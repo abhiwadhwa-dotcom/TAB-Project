@@ -210,7 +210,7 @@ RCPI4057,A4,Long,58.71764705882353,129.59,15.0,8.63933333,Low,PASS,PASS,PASS,FAI
 RCPI6630,A4,Long,54.88823529411765,112.69,13.0,8.66846154,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5443,A4,Long,63.36470588235294,104.98,12.0,8.74833333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5988,A4,Long,54.18235294117647,114.24,13.0,8.78769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6087,A4,Long,50.923529411764704,141.11,16.0,8.819375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,q1_family_source:sheet_confirmed,,Damon's Attic,Damon's Attic
+RCPI6087,A4,Long,50.923529411764704,141.11,16.0,8.819375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,soft_handextend,REWORK,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,q1_family_source:sheet_confirmed; rework_differentiator:narration_3rd_person_drift_vs_winner_1st; fifth_lever_candidate:narration_person; comp_imp_below_bench_despite_vcomp_pass; metric_mismatch:lens3_lens4_ctrxcti_fail; natural_experiment:damons_attic_person_1st_vs_3rd; era_undetermined,extended_rof,Damon's Attic,Damon's Attic
 RCPI5106,A4,Long,53.61176470588235,71.52,8.0,8.94,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6177,A4,Long,58.15294117647059,99.92,11.0,9.08363636,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5564,A4,Long,55.38823529411765,156.06,17.0,9.18,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
