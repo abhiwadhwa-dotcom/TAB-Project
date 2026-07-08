@@ -129,3 +129,38 @@ first-match base assignment (fixed for now by merging at the EARLIEST anchor) an
 raises the question of whether some scripts are genuine hybrids that merge
 through beats of more than one base. NOT investigated yet — logged so it stays
 visible. Revisit when cataloguing coverage is complete.
+
+**[2026-07-09] — Populated `opening_device` + `q1_family` from the Way Fwd
+experiment-tracker sheets (`Track Name` column).** Parser fix: cells write a
+prefix once then bare numbers (`RCPI1747,1414,...,2122`), so the old regex
+dropped later codes — now the prefix carries through comma-lists. Grouped by
+Track Name across all rows (per Abhi's rule); merged only exact + the two
+confirmed typo/rework variants (Broken Neclace/Neckalce, Rogue Witch/Witch
+Merge). KEY FINDING: the sheet Track-Name label is BROADER than a Q1-text
+family — many sheet-grouped members fail Q1-only segmentation. So `opening_device`
+= sheet Track Name (production grouping); `q1_family` = Q1-segmentation-verified
+subset only.
+  - q1_family (verified, sheet-named): Cinderluna {4787,5761,4028,4343,4414,4830,
+    5125,6088,6607}; Broken Necklace {2488,2675,3194}; Diadom {6390,6129,6194};
+    Magic Mirror {3931,3963}; Damon's Attic {6087,6370}.
+  - opening_device-only (carry the label, FAILED Q1-verification, NOT in q1_family):
+    6200 (Cinderluna 0.13), 6189 (Magic Mirror 0.27), 4013 (Magic Mirror no-anchor),
+    3256 (Broken Necklace rework 0.31), 6372/4624/4640 (Damon's Attic fail),
+    5368 (Damon's Attic no-anchor), 5634 (Cinderthrone Merge, unverified).
+  - opening_device left BLANK + flagged `sheet_track_is_production_not_q1`:
+    RCPI4561 (CH Experiment on ROF), RCPI1737 (Rework on IU624), RCPI2574 (Q1
+    Merge with base). RCPI3249 absent from both sheets (flagged).
+
+**[2026-07-09] — DEFERRED (flagged, not investigated now):**
+  - RCPI5761 dual-tagged: appears under both `Cinderluna` and `Cinderthrone
+    Merge`. Not forced into one family (q1_family=Cinderluna, flag records the
+    dual-tag). Examine during its lens-coding pass: 5634↔5761 share "Cinderthrone
+    Merge" in the sheet yet have only 0.12 Q1-similarity — likely "…Merge" tracks
+    splice two openings.
+  - RCPI3988, RCPI4310 flagged `extended_rof_candidate` — they share the "CH
+    Experiment on ROF" track with the extended_rof exemplar RCPI4561; verify their
+    base later.
+  - Other near-duplicate Track Names (Matchmaker/Match Maker, Prophecy/Rework on
+    Prophecy, Magic Well/Merge, Wolfering Heights/Merge, Wolfless in School/in a
+    School, Dress of Colors variants, Buried Alive variants incl. a malformed
+    6-concept compound cell) surfaced but NOT merged — pending confirmation.

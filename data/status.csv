@@ -1,26 +1,26 @@
 script_code,archetype,length,duration_min,spend,installs,cpi,confidence,v_3sec,v_tp,v_25tp,v_ctrxcti,v_occ,v_q1,v_comp,lens1_status,lens2_status,lens3_status,lens4_status,lens5_status,lens6_status,lens7_status,lens8_status,lens9_status,lens10_status,lens11_status,lens12_status,pov_anchor,core_question_preserved,irony_direction,cliffhanger_type,verdict,coding_status,prior_batch,era_tag,source_flag,coder,date_coded,notes,flags,base_id,q1_family,opening_device
 RCPI2325,A0,Long,39.4,351.96,91.0,3.86769231,Medium,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,,,,,,lens_complete_verified,batch1_A0_pilot_or_verified,,historical,,,,,,,
 RCPI4064,A0,Long,56.76470588235294,353.38,85.0,4.15741176,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,,,,,,lens_complete_verified,batch1_A0_pilot_or_verified,,historical,,,,,,,
-RCPI3249,A0,Long,74.05882352941177,350.71,83.0,4.22542169,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,WINNER (canon_flag),lens_complete_verified,batch1_A0_disputed,2025-09,historical,claude-opus-4-8,2026-07-08,,canon_violation:mate_reveal_to_betas_caden_maya; character_count_high:11; pov_person_shift:3rd_to_1st; ps_family:divine_lineage_deprivation; ps_contract_slack:power_unlocked_by_sylvie_not_damon; era:2025-09; q1_relationship_corrected:originally_flagged_as_shared_q1_confirmed_base_only_via_segmentation,fitp,,violet_eyes_rejection
-RCPI3256,A0,Long,40.53529411764706,313.16,71.0,4.41070423,Medium,PASS,PASS,PASS,PASS,PASS,PASS,FAIL,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,tension_injection,SCALE-WATCH,lens_complete_verified,batch1_A0_disputed,2025-09,historical,claude-opus-4-8,2026-07-08,,archetype_label_inconsistency:A0_tagged_but_vcomp_fail; internal_contradiction:talia_feels_bond_L76_vs_wolfless_no_bond_L237; canon_watch:talia_feels_mate_pull_at_first_sight; pov_anchor_drift:damon_dominant_mid_q1; comfort_lean_payoff; damon_sexual_detours:nora+marcy_dilute_talia_throughline; added_rival:nora; ps_family:heirloom_lineage_chosen_over_princess; era:2025-09; base_tweak:walkin_opening,rof,,walkin
-RCPI4869,A0,Long,63.63529411764706,255.9,57.0,4.48947368,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,base_tweak:celestial_prophecy_prologue_added; q1_relationship_corrected:originally_flagged_as_shared_q1_confirmed_base_only_via_segmentation,fitp,,celestial_prophecy
-RCPI3931,A0,Long,52.13529411764706,338.68,75.0,4.51573333,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,QF02,
-RCPI5761,A0,Long,64.25294117647059,252.98,56.0,4.5175,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,QF03,
-RCPI4787,A0,Long,61.923529411764704,339.21,75.0,4.5228,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,QF03,
-RCPI2675,A0,Short,33.62352941176471,351.18,75.0,4.6824,Medium,PASS,PASS,PASS,PASS,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,rof,QF01,necklace_party
-RCPI2574,A0,Short,35.34117647058824,354.74,73.0,4.85945205,Medium,PASS,PASS,PASS,PASS,FAIL,NA,PASS,done,done,done,done,done,done,done,done,done,done,done,done,,,,,,lens_complete_verified,batch1_A0_pilot_or_verified,,historical,,,,q1_family_source:sheet_ignored_row_standalone,,standalone,
+RCPI3249,A0,Long,74.05882352941177,350.71,83.0,4.22542169,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,WINNER (canon_flag),lens_complete_verified,batch1_A0_disputed,2025-09,historical,claude-opus-4-8,2026-07-08,,canon_violation:mate_reveal_to_betas_caden_maya; character_count_high:11; pov_person_shift:3rd_to_1st; ps_family:divine_lineage_deprivation; ps_contract_slack:power_unlocked_by_sylvie_not_damon; era:2025-09; q1_relationship_corrected:originally_flagged_as_shared_q1_confirmed_base_only_via_segmentation; opening_device_unknown:absent_from_wayfwd_sheets,fitp,,
+RCPI3256,A0,Long,40.53529411764706,313.16,71.0,4.41070423,Medium,PASS,PASS,PASS,PASS,PASS,PASS,FAIL,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,tension_injection,SCALE-WATCH,lens_complete_verified,batch1_A0_disputed,2025-09,historical,claude-opus-4-8,2026-07-08,,archetype_label_inconsistency:A0_tagged_but_vcomp_fail; internal_contradiction:talia_feels_bond_L76_vs_wolfless_no_bond_L237; canon_watch:talia_feels_mate_pull_at_first_sight; pov_anchor_drift:damon_dominant_mid_q1; comfort_lean_payoff; damon_sexual_detours:nora+marcy_dilute_talia_throughline; added_rival:nora; ps_family:heirloom_lineage_chosen_over_princess; era:2025-09; base_tweak:walkin_opening; rework_variant:broken_necklace_q1_0.31_below_bar,rof,,Broken Necklace
+RCPI4869,A0,Long,63.63529411764706,255.9,57.0,4.48947368,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,base_tweak:celestial_prophecy_prologue_added; q1_relationship_corrected:originally_flagged_as_shared_q1_confirmed_base_only_via_segmentation,fitp,,Rogue Witch
+RCPI3931,A0,Long,52.13529411764706,338.68,75.0,4.51573333,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,Magic Mirror,Magic Mirror
+RCPI5761,A0,Long,64.25294117647059,252.98,56.0,4.5175,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed; dual_tagged_opening:cinderluna+cinderthrone_merge,,Cinderluna,Cinderluna
+RCPI4787,A0,Long,61.923529411764704,339.21,75.0,4.5228,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,Cinderluna,Cinderluna
+RCPI2675,A0,Short,33.62352941176471,351.18,75.0,4.6824,Medium,PASS,PASS,PASS,PASS,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,rof,Broken Necklace,Broken Necklace
+RCPI2574,A0,Short,35.34117647058824,354.74,73.0,4.85945205,Medium,PASS,PASS,PASS,PASS,FAIL,NA,PASS,done,done,done,done,done,done,done,done,done,done,done,done,,,,,,lens_complete_verified,batch1_A0_pilot_or_verified,,historical,,,,q1_family_source:sheet_ignored_row_standalone; sheet_track_is_production_not_q1:q1_merge_with_base,,standalone,
 RCPI4272,A0,Long,53.83529411764706,252.7,52.0,4.85961538,Medium,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,,,,
-RCPI2488,A0,Long,36.423529411764704,352.62,72.0,4.8975,Medium,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,rof,QF01,necklace_party
-RCPI6390,A0,Long,62.45882352941177,235.68,48.0,4.91,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,QF04,
-RCPI3963,A0,Long,50.523529411764706,251.33,49.0,5.12918367,Medium,PASS,PASS,PASS,PASS,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,fitp,QF02,magic_mirror
+RCPI2488,A0,Long,36.423529411764704,352.62,72.0,4.8975,Medium,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,rof,Broken Necklace,Broken Necklace
+RCPI6390,A0,Long,62.45882352941177,235.68,48.0,4.91,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,Diadom,Diadom
+RCPI3963,A0,Long,50.523529411764706,251.33,49.0,5.12918367,Medium,PASS,PASS,PASS,PASS,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,fitp,Magic Mirror,Magic Mirror
 RCPI5956,A0,Long,56.4,252.37,44.0,5.73568182,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,,,,
-RCPI6370,A0,Long,50.976470588235294,206.87,35.0,5.91057143,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,QF05,
+RCPI6370,A0,Long,50.976470588235294,206.87,35.0,5.91057143,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_confirmed,,Damon's Attic,Damon's Attic
 RCPI4342,A0,Long,15.147058823529411,170.51,28.0,6.08964286,Medium,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,,,,
 RCPI2146,A0,Long,42.65294117647059,151.86,23.0,6.6026087,Medium,PASS,PASS,PASS,PASS,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,,,,
 RCPI6612,A0,Long,58.970588235294116,153.2,23.0,6.66086957,Medium,PASS,PASS,PASS,PASS,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,,,,
 RCPI6436,A0,Long,57.46470588235294,126.56,17.0,7.44470588,Low,PASS,PASS,PASS,PASS,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,,,,
-RCPI1737,A0,Short,19.03529411764706,151.85,19.0,7.99210526,Medium,PASS,PASS,PASS,PASS,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_ignored_row_standalone,,standalone,
-RCPI6088,A1,Long,56.22941176470588,252.54,45.0,5.612,Medium,FAIL,FAIL,PASS,PASS,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI1737,A0,Short,19.03529411764706,151.85,19.0,7.99210526,Medium,PASS,PASS,PASS,PASS,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,claimed_complete_NEEDS_VERIFICATION,batch1_A0_disputed,,historical,,,,q1_family_source:sheet_ignored_row_standalone; sheet_track_is_production_not_q1:rework_on_iu624,,standalone,
+RCPI6088,A1,Long,56.22941176470588,252.54,45.0,5.612,Medium,FAIL,FAIL,PASS,PASS,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
 RCPI2550,A1,Long,37.9,252.78,45.0,5.61733333,Medium,FAIL,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5078,A1,Long,52.77058823529412,217.54,36.0,6.04277778,Medium,FAIL,PASS,FAIL,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI1913,A1,Long,65.12352941176471,232.79,37.0,6.29162162,Medium,FAIL,FAIL,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -28,10 +28,10 @@ RCPI4056,A1,Long,62.89411764705882,152.44,24.0,6.35166667,Medium,FAIL,FAIL,PASS,
 RCPI5121,A1,Long,60.805882352941175,129.35,20.0,6.4675,Low,FAIL,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI3193,A1,Long,44.1,131.22,20.0,6.561,Low,FAIL,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2140,A1,Long,46.92941176470588,151.75,22.0,6.89772727,Medium,FAIL,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4310,A1,Long,53.870588235294115,151.96,22.0,6.90727273,Medium,FAIL,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4310,A1,Long,53.870588235294115,151.96,22.0,6.90727273,Medium,FAIL,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,extended_rof_candidate:shares_ch_experiment_on_rof_track_with_RCPI4561,,,
 RCPI2155,A1,Long,75.71764705882353,85.33,12.0,7.11083333,Low,FAIL,FAIL,FAIL,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2018,A1,Long,38.7,151.86,21.0,7.23142857,Medium,FAIL,FAIL,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4830,A1,Long,59.89411764705882,118.77,16.0,7.423125,Low,FAIL,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4830,A1,Long,59.89411764705882,118.77,16.0,7.423125,Low,FAIL,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
 RCPI2324,A1,Long,59.305882352941175,151.8,19.0,7.98947368,Medium,FAIL,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI3239,A1,Long,44.11764705882353,131.22,16.0,8.20125,Low,FAIL,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4785,A1,Long,60.71176470588235,67.55,8.0,8.44375,Low,FAIL,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -53,7 +53,7 @@ RCPI5034,A1,Long,65.31764705882352,77.1,7.0,11.01428571,Low,FAIL,FAIL,PASS,FAIL,
 RCPI5605,A1,Long,62.64705882352941,102.63,9.0,11.40333333,Low,FAIL,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4647,A1,Long,59.21176470588235,96.04,8.0,12.005,Low,FAIL,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2600,A1,Long,76.34705882352941,109.48,9.0,12.16444444,Low,FAIL,FAIL,FAIL,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5634,A1,Long,63.65294117647059,70.93,5.0,14.186,Low,FAIL,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,q1_family_source:sheet_confirmed,,QF03,
+RCPI5634,A1,Long,63.65294117647059,70.93,5.0,14.186,Low,FAIL,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,q1_family_source:sheet_confirmed,,,Cinderthrone Merge
 RCPI3255,A1,Long,62.358823529411765,99.72,7.0,14.24571429,Low,FAIL,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4751,A1,Long,55.54117647058823,71.52,5.0,14.304,Low,FAIL,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5220,A1,Long,64.37058823529412,57.49,4.0,14.3725,Low,FAIL,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -65,14 +65,14 @@ RCPI6634,A1,Long,55.970588235294116,53.61,2.0,26.805,Low,FAIL,FAIL,FAIL,FAIL,PAS
 RCPI5552,A1,Long,61.15294117647059,51.74,1.0,51.74,Low,FAIL,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6179,A1,Long,60.470588235294116,62.35,1.0,62.35,Low,FAIL,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2173,A2,Long,64.08823529411765,251.3,50.0,5.026,Medium,PASS,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2122,A2,Long,31.870588235294118,288.96,55.0,5.25381818,Medium,PASS,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,,buried_alive
+RCPI2122,A2,Long,31.870588235294118,288.96,55.0,5.25381818,Medium,PASS,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,,Buried Alive
 RCPI2245,A2,Long,43.59411764705882,223.37,42.0,5.31833333,Medium,PASS,FAIL,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2090,A2,Long,46.258823529411764,251.43,47.0,5.34957447,Medium,PASS,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI1629,A2,Long,57.970588235294116,266.11,48.0,5.54395833,Medium,PASS,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI1853,A2,Long,55.23529411764706,172.07,28.0,6.14535714,Medium,PASS,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5987,A2,Long,57.15294117647059,122.0,19.0,6.42105263,Low,PASS,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5335,A2,Long,59.04117647058823,148.87,23.0,6.4726087,Low,PASS,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI3988,A2,Long,38.85294117647059,154.7,23.0,6.72608696,Medium,PASS,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI3988,A2,Long,38.85294117647059,154.7,23.0,6.72608696,Medium,PASS,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,extended_rof_candidate:shares_ch_experiment_on_rof_track_with_RCPI4561,,,
 RCPI6295,A2,Long,55.61176470588235,151.13,21.0,7.19666667,Medium,PASS,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI3262,A2,Long,54.794117647058826,86.78,12.0,7.23166667,Low,PASS,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2658,A2,Long,48.247058823529414,75.92,10.0,7.592,Low,PASS,FAIL,FAIL,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -138,7 +138,7 @@ RCPI6632,A3,Long,53.54705882352941,31.51,2.0,15.755,Low,PASS,PASS,FAIL,FAIL,PASS
 RCPI2068,A4,Long,43.82941176470588,353.03,87.0,4.05781609,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2223,A4,Long,34.5,350.53,85.0,4.12388235,Medium,PASS,PASS,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2248,A4,Long,42.72941176470588,334.5,78.0,4.28846154,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI3194,A4,Long,42.023529411764706,254.46,55.0,4.62654545,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI3194,A4,Long,42.023529411764706,254.46,55.0,4.62654545,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Broken Necklace,Broken Necklace
 RCPI3962,A4,Long,53.87647058823529,252.58,54.0,4.67740741,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4080,A4,Long,60.758823529411764,253.89,52.0,4.8825,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI3213,A4,Long,42.28823529411765,206.1,42.0,4.90714286,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -149,17 +149,17 @@ RCPI4274,A4,Long,57.38823529411765,251.91,47.0,5.35978723,Medium,PASS,PASS,PASS,
 RCPI5030,A4,Long,59.65294117647059,251.32,45.0,5.58488889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5482,A4,Long,51.45294117647059,61.68,11.0,5.60727273,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5438,A4,Long,61.40588235294118,202.73,36.0,5.63138889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4013,A4,Long,51.71764705882353,252.74,44.0,5.74409091,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4013,A4,Long,51.71764705882353,252.74,44.0,5.74409091,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_magic_mirror_no_anchor_unverified,,,Magic Mirror
 RCPI2469,A4,Long,45.65882352941176,253.14,44.0,5.75318182,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5510,A4,Long,57.741176470588236,234.98,40.0,5.8745,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4397,A4,Long,61.95294117647059,152.81,26.0,5.87730769,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI3798,A4,Long,61.88823529411765,165.03,28.0,5.89392857,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4414,A4,Long,59.06470588235294,181.53,30.0,6.051,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4414,A4,Long,59.06470588235294,181.53,30.0,6.051,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
 RCPI4672,A4,Long,63.088235294117645,151.65,25.0,6.066,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4028,A4,Long,51.60588235294118,157.93,26.0,6.07423077,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4028,A4,Long,51.60588235294118,157.93,26.0,6.07423077,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
 RCPI4435,A4,Long,62.241176470588236,219.2,36.0,6.08888889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4877,A4,Long,64.97058823529412,182.75,30.0,6.09166667,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4561,A4,Long,68.51176470588236,207.15,34.0,6.09264706,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,,walkin
+RCPI4561,A4,Long,68.51176470588236,207.15,34.0,6.09264706,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_track_is_production_not_q1:ch_experiment_on_rof,extended_rof,,
 RCPI4832,A4,Long,52.01176470588236,152.96,25.0,6.1184,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4673,A4,Long,62.77058823529412,154.58,25.0,6.1832,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4159,A4,Long,61.38823529411765,150.95,24.0,6.28958333,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -172,24 +172,24 @@ RCPI5122,A4,Long,70.30588235294118,152.09,23.0,6.6126087,Medium,PASS,PASS,PASS,F
 RCPI4014,A4,Long,56.870588235294115,86.24,13.0,6.63384615,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4929,A4,Long,60.805882352941175,152.6,23.0,6.63478261,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6161,A4,Long,57.33529411764706,86.71,13.0,6.67,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5125,A4,Long,71.28823529411764,150.08,22.0,6.82181818,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI5125,A4,Long,71.28823529411764,150.08,22.0,6.82181818,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
 RCPI5256,A4,Long,54.688235294117646,130.85,19.0,6.88684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5245,A4,Long,65.47647058823529,110.7,16.0,6.91875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5142,A4,Long,62.34117647058824,89.98,13.0,6.92153846,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5024,A4,Long,62.67058823529412,92.11,13.0,7.08538462,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2055,A4,Long,46.252941176470586,92.53,13.0,7.11769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2172,A4,Long,71.47058823529412,151.58,21.0,7.21809524,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6200,A4,Long,58.34117647058824,152.48,21.0,7.26095238,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,,,,
-RCPI6129,A4,Long,64.30588235294118,153.14,21.0,7.29238095,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed,,QF04,
+RCPI6200,A4,Long,58.34117647058824,152.48,21.0,7.26095238,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,sheet_cinderluna_q1_fail_0.13_opening_only,,,Cinderluna
+RCPI6129,A4,Long,64.30588235294118,153.14,21.0,7.29238095,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed,,Diadom,Diadom
 RCPI5650,A4,Long,51.9,153.6,21.0,7.31428571,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2209,A4,Long,67.88235294117646,139.24,19.0,7.32842105,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5165,A4,Long,65.48823529411764,153.94,21.0,7.33047619,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5501,A4,Long,52.923529411764704,80.74,11.0,7.34,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI1827,A4,Long,40.86470588235294,74.08,10.0,7.408,Low,PASS,PASS,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4624,A4,Long,57.358823529411765,82.45,11.0,7.49545455,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5368,A4,Long,53.21176470588235,128.02,17.0,7.53058824,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4624,A4,Long,57.358823529411765,82.45,11.0,7.49545455,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_q1_fail_0.02_opening_only,,,Damon's Attic
+RCPI5368,A4,Long,53.21176470588235,128.02,17.0,7.53058824,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_no_anchor_unverified,,,Damon's Attic
 RCPI5782,A4,Long,54.18235294117647,151.63,20.0,7.5815,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6372,A4,Long,57.83529411764706,152.18,20.0,7.609,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed,,QF05,
+RCPI6372,A4,Long,57.83529411764706,152.18,20.0,7.609,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed; sheet_damons_attic_q1_fail_vs_core_opening_only,,,Damon's Attic
 RCPI4398,A4,Long,64.21764705882353,122.04,16.0,7.6275,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6045,A4,Long,54.73529411764706,146.02,19.0,7.68526316,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4629,A4,Long,59.46470588235294,99.97,13.0,7.69,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -197,20 +197,20 @@ RCPI6285,A4,Long,54.85294117647059,84.66,11.0,7.69636364,Low,PASS,PASS,PASS,FAIL
 RCPI5991,A4,Long,60.28235294117647,61.75,8.0,7.71875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5689,A4,Long,63.870588235294115,147.0,19.0,7.73684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6629,A4,Long,59.741176470588236,117.07,15.0,7.80466667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6194,A4,Long,52.32941176470588,149.82,19.0,7.88526316,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed,,QF04,
+RCPI6194,A4,Long,52.32941176470588,149.82,19.0,7.88526316,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed,,Diadom,Diadom
 RCPI5563,A4,Long,57.65882352941176,295.37,37.0,7.98297297,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4042,A4,Long,57.36470588235294,152.95,19.0,8.05,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5346,A4,Long,59.72941176470588,145.08,18.0,8.06,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5430,A4,Long,64.87058823529412,146.29,18.0,8.12722222,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4027,A4,Long,48.98823529411764,117.15,14.0,8.36785714,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6607,A4,Long,59.3235294117647,66.97,8.0,8.37125,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,,,,
+RCPI6607,A4,Long,59.3235294117647,66.97,8.0,8.37125,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,,,Cinderluna,Cinderluna
 RCPI5344,A4,Long,60.94705882352941,152.03,18.0,8.44611111,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI3978,A4,Long,57.04117647058823,154.85,18.0,8.60277778,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4057,A4,Long,58.71764705882353,129.59,15.0,8.63933333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6630,A4,Long,54.88823529411765,112.69,13.0,8.66846154,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5443,A4,Long,63.36470588235294,104.98,12.0,8.74833333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5988,A4,Long,54.18235294117647,114.24,13.0,8.78769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6087,A4,Long,50.923529411764704,141.11,16.0,8.819375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,q1_family_source:sheet_confirmed,,QF05,
+RCPI6087,A4,Long,50.923529411764704,141.11,16.0,8.819375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,q1_family_source:sheet_confirmed,,Damon's Attic,Damon's Attic
 RCPI5106,A4,Long,53.61176470588235,71.52,8.0,8.94,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6177,A4,Long,58.15294117647059,99.92,11.0,9.08363636,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5564,A4,Long,55.38823529411765,156.06,17.0,9.18,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -218,14 +218,14 @@ RCPI3777,A4,Long,63.31764705882353,130.63,14.0,9.33071429,Low,PASS,PASS,PASS,FAI
 RCPI5985,A4,Long,54.42941176470588,102.76,11.0,9.34181818,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6608,A4,Long,58.44117647058823,105.6,11.0,9.6,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,,,,,,lens_complete_verified,batch1_A0_pilot_or_verified,,historical,,,,,,,
 RCPI5345,A4,Long,57.423529411764704,116.04,12.0,9.67,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6189,A4,Long,56.4,111.3,11.0,10.11818182,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI6189,A4,Long,56.4,111.3,11.0,10.11818182,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_magic_mirror_q1_fail_0.27_opening_only,,,Magic Mirror
 RCPI6360,A4,Long,67.0764705882353,101.9,10.0,10.19,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2343,A4,Long,41.44705882352941,112.29,11.0,10.20818182,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6397,A4,Long,59.747058823529414,123.65,12.0,10.30416667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5193,A4,Long,61.370588235294115,93.39,9.0,10.37666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5163,A4,Long,58.576470588235296,83.72,8.0,10.465,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6294,A4,Long,61.641176470588235,94.71,9.0,10.52333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4640,A4,Long,55.05294117647059,95.12,9.0,10.56888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4640,A4,Long,55.05294117647059,95.12,9.0,10.56888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_q1_fail_0.02_opening_only,,,Damon's Attic
 RCPI5918,A4,Long,55.54705882352941,105.89,10.0,10.589,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5511,A4,Long,62.205882352941174,85.38,8.0,10.6725,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2020,A4,Long,50.50588235294118,86.75,8.0,10.84375,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
@@ -243,7 +243,7 @@ RCPI5954,A4,Long,54.55882352941177,71.41,5.0,14.282,Low,PASS,PASS,PASS,FAIL,PASS
 RCPI6192,A4,Long,58.43529411764706,57.13,4.0,14.2825,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4498,A4,Long,54.2,72.12,5.0,14.424,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6240,A4,Long,62.641176470588235,72.22,5.0,14.444,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4343,A4,Long,61.11764705882353,87.15,6.0,14.525,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4343,A4,Long,61.11764705882353,87.15,6.0,14.525,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
 RCPI5306,A4,Long,54.51176470588236,58.19,4.0,14.5475,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5091,A4,Short,13.364705882352942,58.22,4.0,14.555,Low,PASS,PASS,PASS,FAIL,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5461,A4,Long,47.18235294117647,52.07,3.0,17.35666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
