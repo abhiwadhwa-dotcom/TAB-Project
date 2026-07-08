@@ -61,3 +61,71 @@ logged here so that, by the time all 18 are coded and we are deciding whether to
 trust tools/rework_diagnostic (Tool 4) on this model, this counter-evidence is
 visible and not lost. Do not promote rubric_v1.0 to "validated" without
 explicitly reconciling both weaknesses against a locked holdout set.
+
+**[2026-07-08]** — Infrastructure pass: added `base_id` and `q1_family` columns
+to status.csv and catalogued base architectures in `model/base_architectures.md`
+(fitp_violet_eyes, attic_servant, and the attic_servant new-base extension /
+RCPI4561 lineage). See that file for definitions.
+
+**[2026-07-08] — TOP-PRIORITY NEXT TARGETS (two natural-experiment q1_family
+clusters).** The next analysis targets are two officially-tracked Q1 lineages in
+which the SAME Q1 experiment produced an A0 winner alongside Batch-2-flagged A4
+failures — the exact winner-vs-loser natural-experiment structure the original
+four-lever model was built from, and neither has been analyzed yet:
+  1. **QF04 = {RCPI6390 (A0, CPI 4.91), RCPI6129 (A4, 7.29), RCPI6194 (A4, 7.89)}**
+  2. **QF05 priority pair = {RCPI6370 (A0, CPI 5.91), RCPI6087 (A4, 8.82)}**
+     — UPDATED 2026-07-09 (see method-validation entry below). The original
+     QF05 pairing was {RCPI6370, RCPI6372}, but Q1-segmentation shows RCPI6370
+     and RCPI6372 share almost no Q1 (0.009); the real shared-Q1 winner/loser
+     pair is RCPI6370 (A0) ~ RCPI6087 (A4) at 0.926. **RCPI6372 is DROPPED from
+     this natural experiment** — it remains an independent A4 (analyze
+     separately if useful, not as part of the QF05 pairing).
+Analyzing winner vs. loser WITHIN a shared Q1 lineage (base held constant) is the
+cleanest available test of what actually moves CPI. Do these before continuing
+the generic disputed-A0 queue.
+  - NOTE: the sheet's fuller listings for these lineages included RCPI6265,
+    RCPI6794 (QF04) and RCPI6373 (QF05), but those three codes DO NOT EXIST in
+    this 252-script dataset (absent from raw scripts, PS variants, and
+    status.csv). The families are recorded here as their in-dataset subsets.
+
+**[2026-07-09] — METHOD VALIDATED: marker-based Q1-segmentation is now the
+trusted method for `q1_family` claims; whole-body similarity is NOT.** Finding:
+whole-body text similarity CONFLATES base and Q1 — because the base is the large
+majority of every merged script, two scripts can score high whole-body purely by
+sharing a base, and can score low whole-body while sharing a Q1 (the base
+dilutes it). Trusted method going forward: detect each script's merge point
+against the signature markers in `model/base_architectures.md`, strip the base,
+and compare **Q1-only** segments. Any `q1_family` claim must be supported by
+Q1-only similarity, not whole-body similarity.
+  - Validated via positive control: QF01 {RCPI2488, RCPI2675} Q1-only = 0.415
+    (a genuine Q1-family survives base-stripping).
+  - Validated via the case it correctly OVERTURNED: QF06 {RCPI3249, RCPI4869}
+    had whole-body 0.138 but Q1-only **0.000** (base-only 0.192). QF06 was a
+    base-vs-Q1 conflation and has been DISSOLVED — RCPI3249 & RCPI4869 are
+    `fitp_violet_eyes` base siblings with no confirmed shared Q1. See
+    wiki/RCPI3249.md and wiki/RCPI4869.md.
+  - Consequence for the eventual confirm-vs-contradict tally: a shared base is
+    NOT a shared Q1. Only Q1-only-validated `q1_family` clusters may be collapsed
+    to one vote; base siblings remain independent on the Q1 axis.
+
+  CORRECTED priority-family Q1 tightness (using EARLIEST-anchor merge — see the
+  multi-anchor note below; supersedes an earlier inflated QF04 figure of 0.819):
+  - **QF04 {RCPI6390, RCPI6129, RCPI6194}: Q1-only mean 0.627.** The two A4
+    losers 6129~6194 share Q1 at 0.849; the A0 winner RCPI6390 shares ~0.52 Q1
+    with each A4 loser (6390~6129 = 0.516, 6390~6194 = 0.516). Still a valid
+    winner-vs-loser natural experiment. (The earlier 0.819 was inflated: forcing
+    the attic anchor on 6129/6194 left shared fitp-base content inside the "Q1".)
+  - **QF05 DISSOLVED as a 3-script Q1-family.** RCPI6370 (A0) ~ RCPI6087 (A4) =
+    **0.926** (genuine shared Q1); RCPI6372 shares almost nothing with either
+    (6087~6372 = 0.015, 6370~6372 = 0.009). The QF05 priority experiment is now
+    specifically {RCPI6370, RCPI6087}; RCPI6372 is dropped (independent A4).
+
+**[2026-07-09] — FLAGGED CATEGORY FOR LATER (not resolved): multi-anchor /
+possible hybrid-base scripts.** RCPI6129 and RCPI6194 each contain BOTH the
+`fitp_violet_eyes` merge anchor ("is this what being dead is like") AND the
+`attic_servant` merge anchor ("scared the soul out of her") — i.e. they carry
+signature markers of two different catalogued bases. This breaks naive
+first-match base assignment (fixed for now by merging at the EARLIEST anchor) and
+raises the question of whether some scripts are genuine hybrids that merge
+through beats of more than one base. NOT investigated yet — logged so it stays
+visible. Revisit when cataloguing coverage is complete.
