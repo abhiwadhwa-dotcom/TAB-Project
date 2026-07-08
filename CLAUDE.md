@@ -94,6 +94,16 @@ Given a script's status.csv row (12 lenses coded + real metrics):
 
 Never output a verdict without citing which lens(es) drove it.
 
+**Canon-flag qualifier (mandatory, permanent):** Any script whose `flags`
+field contains a `canon_violation:*` tag must carry the qualifier `(canon_flag)`
+appended to its verdict in `data/status.csv` — e.g. `WINNER (canon_flag)`,
+`REWORK (canon_flag)`. This qualifier is permanent and must never be stripped:
+it guarantees no future reader or tool ever sees a bare `WINNER` without knowing
+a canon rule (see STANDING RULES) was broken to achieve that result. A canon
+violation does not by itself downgrade the verdict — a script can be a genuine
+WINNER on all four levers and still carry the flag — but the verdict must always
+disclose it.
+
 ## STANDING RULES (carried over from prior sessions — do not violate)
 
 - Verbatim PS quotes always, no ellipses, no paraphrase-as-quote.
