@@ -64,8 +64,8 @@ explicitly reconciling both weaknesses against a locked holdout set.
 
 **[2026-07-08]** — Infrastructure pass: added `base_id` and `q1_family` columns
 to status.csv and catalogued base architectures in `model/base_architectures.md`
-(fitp_violet_eyes, attic_servant, and the attic_servant new-base extension /
-RCPI4561 lineage). See that file for definitions.
+(the three real bases: `fitp`, `rof`, and `extended_rof` / RCPI4561). See that
+file for definitions.
 
 **[2026-07-08] — TOP-PRIORITY NEXT TARGETS (two natural-experiment q1_family
 clusters).** The next analysis targets are two officially-tracked Q1 lineages in
@@ -102,7 +102,7 @@ Q1-only similarity, not whole-body similarity.
   - Validated via the case it correctly OVERTURNED: QF06 {RCPI3249, RCPI4869}
     had whole-body 0.138 but Q1-only **0.000** (base-only 0.192). QF06 was a
     base-vs-Q1 conflation and has been DISSOLVED — RCPI3249 & RCPI4869 are
-    `fitp_violet_eyes` base siblings with no confirmed shared Q1. See
+    `fitp` base siblings with no confirmed shared Q1. See
     wiki/RCPI3249.md and wiki/RCPI4869.md.
   - Consequence for the eventual confirm-vs-contradict tally: a shared base is
     NOT a shared Q1. Only Q1-only-validated `q1_family` clusters may be collapsed
@@ -122,8 +122,8 @@ Q1-only similarity, not whole-body similarity.
 
 **[2026-07-09] — FLAGGED CATEGORY FOR LATER (not resolved): multi-anchor /
 possible hybrid-base scripts.** RCPI6129 and RCPI6194 each contain BOTH the
-`fitp_violet_eyes` merge anchor ("is this what being dead is like") AND the
-`attic_servant` merge anchor ("scared the soul out of her") — i.e. they carry
+`fitp` merge anchor ("is this what being dead is like") AND the
+`rof` merge anchor ("scared the soul out of her") — i.e. they carry
 signature markers of two different catalogued bases. This breaks naive
 first-match base assignment (fixed for now by merging at the EARLIEST anchor) and
 raises the question of whether some scripts are genuine hybrids that merge
