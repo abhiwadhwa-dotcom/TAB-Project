@@ -94,6 +94,28 @@ Given a script's status.csv row (12 lenses coded + real metrics):
 
 Never output a verdict without citing which lens(es) drove it.
 
+**Conversion failure vs. completion/retention failure — they are NOT the same,
+and REWORK requires the FORMER (this distinction is load-bearing):** The
+viewership gates split into two families:
+- **Conversion gate:** `v_ctrxcti` (CTR × CTI) — did viewers who saw the ad
+  click through / install. A FAIL here is a *conversion failure*.
+- **Completion / retention gates:** `v_3sec`, `v_tp`, `v_25tp`, `v_occ`,
+  `v_q1`, `v_comp` — did viewers keep watching. A FAIL here is a
+  *completion/retention failure*, NOT a conversion failure.
+
+REWORK's "conversion fails" clause means specifically **`v_ctrxcti` FAIL**. A
+script whose `v_ctrxcti` PASSES but that leaks on a retention/completion gate
+(e.g. `v_comp` FAIL) is **NOT** a REWORK — most so when raw CPI (the north
+star) is strong. That profile is at most a **SCALE-WATCH**: sound at the
+conversion layer, needing only a surgical fix on the retention side. Do not tag
+REWORK unless `v_ctrxcti` itself fails. (Worked example: RCPI3256 — CPI $4.41,
+`v_ctrxcti` PASS, `v_comp` FAIL → SCALE-WATCH, not REWORK. Note on the CPI
+rank: it was initially asserted as "near-best / 2nd–3rd among A0" and then
+corrected to the verified **#4 of 21 A0 scripts** by querying `data/status.csv`
+directly. The correction is kept visible here on purpose — it is a live example
+of the verify-before-assert standing rule: never let a remembered/estimated
+figure stand in a permanent doc without confirming it against the CSV.)
+
 **Canon-flag qualifier (mandatory, permanent):** Any script whose `flags`
 field contains a `canon_violation:*` tag must carry the qualifier `(canon_flag)`
 appended to its verdict in `data/status.csv` — e.g. `WINNER (canon_flag)`,
