@@ -164,3 +164,29 @@ subset only.
     Prophecy, Magic Well/Merge, Wolfering Heights/Merge, Wolfless in School/in a
     School, Dress of Colors variants, Buried Alive variants incl. a malformed
     6-concept compound cell) surfaced but NOT merged — pending confirmation.
+
+**[2026-07-09] — THIRD (and strongest) data point against the four-lever model:
+the Diadom natural experiment.** Coded the Diadom q1_family {RCPI6390, RCPI6129,
+RCPI6194}: same Diadom Q1, same `extended_rof` base, same PS 2, same soft
+hand-extend ending, 77% paragraph-identical, and IDENTICAL four-lever coding
+(A=talia_suffering, B=yes, C=comfort, D=soft_handextend). Outcomes diverge
+sharply — RCPI6390 A0 WINNER (CPI $4.91), RCPI6129 A4 (CPI $7.29), RCPI6194 A4
+(CPI $7.89) — and they split on EXACTLY ONE metric: **CTRxCTI (conversion)** —
+6390 passes, both losers fail. Every retention gate passes for all three.
+  - Implication: with all four levers held constant by design, the model has NO
+    lever to point at to explain the winner/loser difference. The differentiator
+    lives BELOW the levers, in sub-lever execution — the losers insert a
+    dream + midnight-beatdown near-death interlude that delays the mate-payoff,
+    and RCPI6194 (worst CPI) additionally has a colder/weaker attic mate-payoff
+    (Talia rejects comfort; pressured hand-extend).
+  - Also notable: RCPI6390 WON with two "losing" lever settings (C=comfort,
+    D=soft hand-extend). The taxonomy calls the soft hand-extend a losing
+    cliffhanger, yet here it is the cohort winner — lever D contradicted.
+  - Verdict-rubric note: RCPI6129/6194 fit the REWORK metric profile (conversion
+    fails, retention passes) but the rubric's "name the specific wrong lever"
+    step CANNOT be satisfied — their levers equal the winner's. Logged as
+    model-unexplained REWORKs.
+  - Net: the four levers are neither sufficient to predict a win nor able to
+    separate winners from losers within a matched cohort. Do NOT promote
+    rubric_v1.0 without confronting this. The next model iteration likely needs a
+    "mate-payoff warmth / conversion-beat execution" axis the current levers miss.
