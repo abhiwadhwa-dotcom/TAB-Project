@@ -128,6 +128,18 @@ disclose it.
      `irony_direction`, `cliffhanger_type`)
    - the `flags` column (see rule 3) — MANDATORY whenever applicable
    - `coder` + `date_coded`
+   - `coding_status` — **auto-transition (see the rule immediately below)**
+
+   **AUTO-TRANSITION `coding_status` (automatic, no separate approval):** In the
+   same write in which all 12 `lensN_status` columns become `done`, set that
+   row's `coding_status` to `lens_complete_verified` — from either `not_started`
+   or `claimed_complete_NEEDS_VERIFICATION`. This happens every time, as part of
+   the coding write itself; you do NOT pause to ask. The one non-negotiable
+   condition: the transition must never be silent — the per-script report
+   (rule 6) MUST state it explicitly, e.g.
+   `coding_status: claimed_complete_NEEDS_VERIFICATION → lens_complete_verified`.
+   (If any of the 12 lenses is not `done`, do NOT transition — the row stays in
+   its current state.)
 3. **Populate `flags` — never silently drop a finding.** The four lever
    columns only capture what Lenses 3/4/5/6/9 surface. Anything significant
    that Lens 1 (PS Science), 2 (Q1 architecture), 7 (Emotional Beats),
@@ -142,8 +154,10 @@ disclose it.
 5. Do NOT batch multiple scripts into one commit — one script, one commit,
    so the history is auditable script-by-script.
 6. Give the user a short report: lens findings + which lever settings this
-   script demonstrates + which `flags` were raised + whether it agrees or
-   disagrees with the current four-lever model.
+   script demonstrates + which `flags` were raised + the explicit
+   `coding_status` transition that occurred (per rule 2's auto-transition —
+   e.g. `coding_status: claimed_complete_NEEDS_VERIFICATION → lens_complete_verified`)
+   + whether it agrees or disagrees with the current four-lever model.
 
 **Why `flags` and the wiki file matter (read this — it is a rule, not a note):**
 The four levers are a *current, unproven theory* — a lossy compression of the
