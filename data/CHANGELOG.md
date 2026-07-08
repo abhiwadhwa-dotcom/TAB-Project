@@ -190,3 +190,23 @@ sharply — RCPI6390 A0 WINNER (CPI $4.91), RCPI6129 A4 (CPI $7.29), RCPI6194 A4
     separate winners from losers within a matched cohort. Do NOT promote
     rubric_v1.0 without confronting this. The next model iteration likely needs a
     "mate-payoff warmth / conversion-beat execution" axis the current levers miss.
+
+**[2026-07-09] — Reverse-engineered what `V_Comp`/`v_comp` actually measures
+(before relying on it as a completion gate).** Tested candidate rules against all
+273 Layer1 rows with a defined V_Comp:
+  - **`V_Comp` = PASS iff `Comp_Imp / Comp_benchmark ≥ 0.90` — 100% match (273/273).**
+    Clean separation: lowest passing ratio 0.903, highest failing ratio 0.900.
+  - It is a **10%-tolerance gate on `Comp_Imp`**, NOT a strict `≥ benchmark` cut. A
+    strict `Comp_Imp ≥ Comp_benchmark` rule mislabels 29 scripts (all PASS-while-
+    modestly-below-benchmark). It is NOT derived from `Comp025_Imp` (that matched
+    only ~50%).
+  - Consequence for coding: `v_comp`=PASS means "completion within 10% of, or above,
+    the per-script benchmark" — so do NOT read `v_comp`=PASS as "at/above benchmark."
+    Cite the actual `Comp_Imp/Comp_benchmark` ratio in wiki files, especially near
+    the 0.90 boundary.
+  - Correction applied: RCPI6087's earlier "v_comp PASS despite Comp_Imp<benchmark
+    inconsistency" flag was MY mislabel — its ratio is 0.903 (the lowest passing
+    ratio in the dataset), a genuine boundary pass. Flag reworded to
+    `vcomp_boundary_pass`. (RCPI2488 is the same pattern at ratio 0.976.)
+  - STILL UNKNOWN: `V_Q1`'s rule is NOT `Comp025_Imp ≥ Q1_benchmark` (only ~20%
+    match). Do not assume V_Q1's definition until it too is reverse-engineered.
