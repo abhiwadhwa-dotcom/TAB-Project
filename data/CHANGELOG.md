@@ -210,3 +210,35 @@ sharply — RCPI6390 A0 WINNER (CPI $4.91), RCPI6129 A4 (CPI $7.29), RCPI6194 A4
     `vcomp_boundary_pass`. (RCPI2488 is the same pattern at ratio 0.976.)
   - STILL UNKNOWN: `V_Q1`'s rule is NOT `Comp025_Imp ≥ Q1_benchmark` (only ~20%
     match). Do not assume V_Q1's definition until it too is reverse-engineered.
+
+**[2026-07-09] — Reverse-engineered ALL eight Layer1 gates (empirical, vs the full
+Layer1 dataset). Two are tolerance gates, five are fixed thresholds, one is
+conditional/unpinned.** Do NOT read any gate PASS as "met or exceeded benchmark"
+— see the two completion gates especially.
+
+| Gate | Rule (reproduces V_* on Layer1) | Accuracy | Type |
+|---|---|---|---|
+| `v_q1`   | `Comp025_pct / Q1_benchmark ≥ 0.90` | 264/264 (100%) | 10%-tolerance ratio |
+| `v_comp` | `Comp_Imp / Comp_benchmark ≥ 0.90`  | 273/273 (100%) | 10%-tolerance ratio |
+| `v_3sec` | `3Sec ≥ ~0.40`         | 273/273 (100%) | fixed threshold |
+| `v_tp`   | `ThruPlay ≥ ~0.20`     | 273/273 (100%) | fixed threshold |
+| `v_25tp` | `25/TP ≥ ~0.20`        | 273/273 (100%) | fixed threshold |
+| `v_carry`| `Carry_3s_TP ≥ ~0.40`  | 273/273 (100%) | fixed threshold |
+| `v_occ`  | `OCC ≥ ~0.68`          | 273/273 (100%) | fixed threshold |
+| `v_ctrxcti` (`V_CTRCTI`) | `CTRxCTI ≥ ~0.0052` — CLEAN (100%) only WITHIN the all-other-gates-pass regime (n=90, cut at 0.00517); globally ~97-98% with 6 low-CTRxCTI PASS exceptions (mixed confidence/archetype/spend, no shared attribute) | not fully pinned | conditional / ~fixed threshold |
+
+Key points:
+  - The 10%-tolerance pattern is SPECIFIC to the two completion gates, NOT universal —
+    the other five are hard fixed cuts (tested, not assumed).
+  - PASS ≠ "above benchmark" for `v_q1`/`v_comp`: a PASS can sit AT OR BELOW the raw
+    benchmark figure, down to 90% of it (RCPI6087 `v_comp` PASS at 90.3%).
+  - `v_ctrxcti` is only a clean, reproducible cut once the other gates pass — which
+    empirically VALIDATES the pre-registered Lens 3 caveat (CTRxCTI is only interpretable
+    once completion clears). Outside that regime, treat `v_ctrxcti` as unreliable and cite
+    raw CTRxCTI.
+  - CLAUDE.md Lens 3 caveat updated accordingly (spells out PASS ≠ benchmark-met).
+  - STILL to fix (identified, NOT yet corrected — pending review): five already-coded wikis
+    use "Comp_Imp > benchmark → PASS" phrasing that IMPLIES a strict cut for the `v_comp`
+    tolerance gate — RCPI4869, RCPI6390, RCPI6129, RCPI6194, RCPI6370. All are factually
+    above benchmark (no wrong verdicts), so this is a wording/rule-framing fix only.
+    RCPI6087 already corrected.

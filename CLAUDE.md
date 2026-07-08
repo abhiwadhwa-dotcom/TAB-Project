@@ -157,13 +157,27 @@ Where the figures live: the raw metric figures + their benchmarks are in
 CTRxCTI, OCC, Comp025_Imp, Comp_Imp, CPI, Q1_benchmark, Comp_benchmark`, etc.),
 keyed by `Script Code`. `data/status.csv` carries only the pass/fail summaries
 (`v_3sec, v_tp, v_25tp, v_ctrxcti, v_occ, v_q1, v_comp`) + `cpi/spend/installs` —
-use those for the above/below direction, and Layer1 for the actual number.
+use those for pass/fail and Layer1 for the actual number. CAUTION: PASS ≠ "above
+benchmark." The two completion gates are 10%-tolerance ratios (`v_q1`, `v_comp` —
+see Lens 3); the five fixed-threshold gates are `v_3sec` 3Sec≥~0.40, `v_tp`
+ThruPlay≥~0.20, `v_25tp` 25/TP≥~0.20, `v_carry` Carry_3s_TP≥~0.40, `v_occ`
+OCC≥~0.68; `v_ctrxcti` ≈ CTRxCTI≥~0.0052 but only clean in the all-gates-pass
+regime. Full reverse-engineered gate rules: `data/CHANGELOG.md` (2026-07-09).
 
 **Lens → metric mapping (PRE-REGISTERED — do not swap a lens's metric after seeing results):**
 - Lens 1 (PS Science) → **ThruPlay%**
 - Lens 2 (Q1 architecture) → **25/TP**
-- Lens 3 (Q1×Base compat) → **CTRxCTI** — only meaningfully interpretable once
-  `Comp025_Imp` then `Comp_Imp` both pass; note this caveat but record the number regardless
+- Lens 3 (Q1×Base compat) → **CTRxCTI**. Only meaningfully interpretable once BOTH
+  completion gates clear: **`v_q1`** (early completion: `Comp025_pct / Q1_benchmark ≥ 0.90`)
+  then **`v_comp`** (full completion: `Comp_Imp / Comp_benchmark ≥ 0.90`). Both are
+  **10%-tolerance gates: a PASS does NOT mean "met or exceeded benchmark." It means
+  "within the tolerance band," and a PASS can sit AT OR BELOW the raw benchmark figure
+  itself — anywhere down to 90% of it** (e.g. RCPI6087 `v_comp`=PASS at Comp_Imp = 90.3%
+  of its benchmark). So never read a completion PASS as "above benchmark"; cite the actual
+  `metric / benchmark` ratio, especially near the 0.90 boundary. Record CTRxCTI regardless.
+  (Empirically, CTRxCTI's own gate is a clean cut — `CTRxCTI ≥ ~0.0052` — ONLY within the
+  all-other-gates-pass regime; outside it, `v_ctrxcti` has unexplained exceptions. This is
+  exactly why the completion precondition matters. Full gate rules in `data/CHANGELOG.md`.)
 - Lens 4 (PS×Q1×Cliffhanger) → **CTRxCTI**
 - Lens 5 (Question architecture) → **Comp_Imp AND CTRxCTI** (track both separately)
 - Lens 6 (POV & narration) → **CTRxCTI AND Carry_3s_TP** (track both separately)
