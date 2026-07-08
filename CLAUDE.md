@@ -139,6 +139,47 @@ disclose it.
 
 ## AFTER EVERY SCRIPT YOU CODE
 
+**SEQUENCING (mandatory, do not reorder) — read-first, then metric-check, per lens.**
+For each script: first read the full body and form ALL 12 lens findings from the
+TEXT ALONE — do NOT look up or reference any metric numbers while forming a lens
+finding. ONLY AFTER a lens finding is fully written, pull that lens's
+pre-registered target metric(s), state the actual figure, and say whether it sits
+ABOVE or BELOW the documented benchmark. Then explicitly state whether the
+number's direction MATCHES what the lens finding would predict. If it does NOT
+match, SAY SO PLAINLY — never adjust or soften the lens finding to fit the number.
+This order exists specifically to prevent metric-driven bias in the qualitative
+read, consistent with the standing rule "unbiased read FIRST, cross-reference
+SECOND." (Real precedent: RCPI3256 — CPI+CTRxCTI-only reasoning produced the wrong
+verdict, REWORK instead of SCALE-WATCH, until the fuller picture was checked.)
+
+Where the figures live: the raw metric figures + their benchmarks are in
+`raw/TAB_Layer1_Verdicts.csv` (columns: `3Sec, ThruPlay, Carry_3s_TP, 25/TP,
+CTRxCTI, OCC, Comp025_Imp, Comp_Imp, CPI, Q1_benchmark, Comp_benchmark`, etc.),
+keyed by `Script Code`. `data/status.csv` carries only the pass/fail summaries
+(`v_3sec, v_tp, v_25tp, v_ctrxcti, v_occ, v_q1, v_comp`) + `cpi/spend/installs` —
+use those for the above/below direction, and Layer1 for the actual number.
+
+**Lens → metric mapping (PRE-REGISTERED — do not swap a lens's metric after seeing results):**
+- Lens 1 (PS Science) → **ThruPlay%**
+- Lens 2 (Q1 architecture) → **25/TP**
+- Lens 3 (Q1×Base compat) → **CTRxCTI** — only meaningfully interpretable once
+  `Comp025_Imp` then `Comp_Imp` both pass; note this caveat but record the number regardless
+- Lens 4 (PS×Q1×Cliffhanger) → **CTRxCTI**
+- Lens 5 (Question architecture) → **Comp_Imp AND CTRxCTI** (track both separately)
+- Lens 6 (POV & narration) → **CTRxCTI AND Carry_3s_TP** (track both separately)
+- Lens 7 (Emotional beats) → **Comp_Imp**
+- Lens 8 (Character economy) → **Comp_Imp AND OCC** (track both separately)
+- Lens 9 (Opening device) → **3Sec**
+- Lens 10 (Winner vs Loser PS) → no metric; internal-validity check on Lens 1 only
+- Lens 11 (Concept/Setting family) → **CPI**, benchmarked against the QUARTILE CPI
+  within that script's `opening_device`/`q1_family` cohort (era-adjusted, NOT a fixed dollar figure)
+- Lens 12 (Time & Fatigue) → no metric; applies as an adjustment factor to ALL the
+  above, not a standalone test
+
+Apply this inline in each `wiki/<SCRIPT_CODE>.md` (lens finding → metric figure →
+match/mismatch verdict). Do NOT build a separate `lens_metric_tracking.md` yet —
+that gets assembled once enough scripts are coded to warrant it.
+
 1. **Write the full lens-by-lens findings to `wiki/<SCRIPT_CODE>.md`** — all
    12 lenses, each with its actual finding and supporting verbatim quotes, NOT
    a summary. This file is the durable evidence record for the script.
