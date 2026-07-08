@@ -107,14 +107,45 @@ Never output a verdict without citing which lens(es) drove it.
 
 ## AFTER EVERY SCRIPT YOU CODE
 
-1. Update that script's row in `data/status.csv` (all 12 lens columns +
-   lever columns + coder + date_coded).
-2. Do ONE git commit for that script: `git add data/status.csv && git commit -m "code: <SCRIPT_CODE> — 12 lenses complete"`
-3. Do NOT batch multiple scripts into one commit — one script, one commit,
+1. **Write the full lens-by-lens findings to `wiki/<SCRIPT_CODE>.md`** — all
+   12 lenses, each with its actual finding and supporting verbatim quotes, NOT
+   a summary. This file is the durable evidence record for the script.
+   status.csv holds the *compressed codes*; the wiki file holds the *reasoning
+   and evidence* behind them. If it's not in the wiki file, it wasn't coded.
+2. Update that script's row in `data/status.csv`:
+   - all 12 `lensN_status` columns → `done`
+   - the four lever columns (`pov_anchor`, `core_question_preserved`,
+     `irony_direction`, `cliffhanger_type`)
+   - the `flags` column (see rule 3) — MANDATORY whenever applicable
+   - `coder` + `date_coded`
+3. **Populate `flags` — never silently drop a finding.** The four lever
+   columns only capture what Lenses 3/4/5/6/9 surface. Anything significant
+   that Lens 1 (PS Science), 2 (Q1 architecture), 7 (Emotional Beats),
+   8 (Character Economy), 10 (Winner-vs-Loser PS), 11 (Concept Family), or
+   12 (Time & Fatigue) surfaces, and that does NOT map cleanly onto one of the
+   four lever columns, goes into `flags` as short, semicolon-separated tags —
+   e.g. `canon_violation:mate_reveal_to_betas; character_count_high:12; ps_family:divine_lineage`.
+   Leave `flags` blank ONLY when a script genuinely surfaces nothing beyond the
+   four levers. The full prose behind each tag lives in the wiki file.
+4. Do ONE git commit for that script:
+   `git add data/status.csv wiki/<SCRIPT_CODE>.md && git commit -m "code: <SCRIPT_CODE> — 12 lenses complete"`
+5. Do NOT batch multiple scripts into one commit — one script, one commit,
    so the history is auditable script-by-script.
-4. Give the user a short report: lens findings + which lever settings this
-   script demonstrates + whether it agrees or disagrees with the current
-   four-lever model.
+6. Give the user a short report: lens findings + which lever settings this
+   script demonstrates + which `flags` were raised + whether it agrees or
+   disagrees with the current four-lever model.
+
+**Why `flags` and the wiki file matter (read this — it is a rule, not a note):**
+The four levers are a *current, unproven theory* — a lossy compression of the
+richer 12-lens data down to four axes we *think* drive CPI. They are NOT a
+replacement for the 12 lenses, and coding a script is NOT "fill in four
+levers." If a real signal lives in a lens the four levers ignore (e.g. the
+possible Caden/Maya canon violation found on RCPI3249, which fits no lever
+column), the only place it survives is `flags` + the wiki file. A finding
+dropped because "there is no column for it" is a finding that can never be
+promoted into the 5th lever. Therefore: **nothing surfaced by any of the 12
+lenses is ever discarded silently — it is either a lever, a `flags` tag, or
+prose in the wiki file (and significant findings are all three).**
 
 ## WHAT NOT TO DO
 
