@@ -34,3 +34,11 @@ is now the single source of truth going forward.
 **[DATE TBD]** — Decision made to train the first full model pass on all
 252 available scripts (not just the 93-script A0+A4 subset), to get a
 statistically sounder, non-cherry-picked evidence base from the start.
+
+**[2026-07-08]** — Resolved the 259-vs-252 script-count discrepancy. The raw
+`raw/TAB_Phase2_259_Scripts__Scripts.csv` file contains 259 data rows but only
+252 unique Script Codes — 7 codes appear twice (RCPI1795, RCPI1852, RCPI2157,
+RCPI4192, RCPI4982, RCPI6003, RCPI6087), i.e. 7 duplicate rows. status.csv
+intentionally uses the deduplicated 252 as the working set. This is expected,
+NOT a data error. Verified by CSV parse (unique Script Code count) at migration
+time.
