@@ -1,0 +1,128 @@
+# TAB Creative Science — Project Constitution
+
+You are coding promotional scripts for "The Alpha's Bride" (TAB) to build an
+evidence-based model of what drives cheap installs (raw CPI is the north star).
+This file is read at the start of every session. Follow it exactly.
+
+## THE ONE RULE THAT MATTERS MOST
+
+**`data/status.csv` is the single source of truth. Not your memory of past
+sessions. Not a summary in a markdown file. The CSV.**
+
+Before claiming any script is "done," "complete," or "read," you MUST:
+1. Open `data/status.csv`
+2. Find that script's row
+3. Confirm all 12 `lensN_status` columns say `done`
+4. If they don't, the script is NOT complete — no matter what any other
+   document claims.
+
+Never write a sentence like "all 21 scripts have been fully read" without
+first grep-ing status.csv to confirm it. If a synthesis document and
+status.csv disagree, status.csv wins and the synthesis document is wrong
+until proven otherwise.
+
+## SESSION START PROTOCOL (do this every time, unprompted)
+
+1. Read this file (CLAUDE.md) in full.
+2. Run: count rows in `data/status.csv` where `coding_status = not_started`,
+   `claimed_complete_NEEDS_VERIFICATION`, and `lens_complete_verified`.
+   Report these counts to the user before doing anything else.
+3. Ask the user (or check `data/CHANGELOG.md`) what the goal of this session is.
+4. Never resume "where we left off" from memory — resume from what
+   status.csv says is unfinished.
+
+## THE 12 LENSES (the coding framework — apply to every script)
+
+1. **PS Science** — hook type, promise, contract
+2. **Q1 Science** — standalone architecture of the opening act
+3. **Q1 × Base Compatibility** — merge integrity with the base episodes
+4. **PS × Q1 × Cliffhanger Chain** — is the contract kept or broken?
+5. **Question Architecture** — what's planted / answered / still open at the end
+6. **POV & Narration Mechanics** — person, POV count, dread-irony vs comfort-irony
+7. **Emotional Beat Sequencing** — suffering onset, first contact, micro-payoffs
+8. **Character Economy** — named-character count, antagonist entry point
+9. **Opening Device** — first line, and how it maps to 3-Second-Play / ThruPlay
+10. **Winner vs Loser PS** — compare PS variants within the same script, body held constant
+11. **Concept/Setting Family** — which "territory" this script occupies (for whitespace mapping)
+12. **Time & Fatigue** — doc creation era, concept decay, benchmark aging
+
+## THE FOUR LEVERS (current model — status: PARTIALLY VALIDATED, NOT PROVEN)
+
+| Lever | Winning setting | Losing setting |
+|---|---|---|
+| A — POV anchor | Talia-suffering POV | Damon-POV dominant |
+| B — Core question | Preserved past the cliffhanger | Answered early (~10%) |
+| C — Irony direction | Dread | Comfort |
+| D — Cliffhanger type | Tension-injection | Soft canonical hand-extend |
+
+**IMPORTANT — honesty requirement:** This model was built from 21 A0 winners
+only. It was tested against 72 A4 failures and LARGELY FAILED — median A4
+scripts already look like A0 winners on these four levers. Do not present
+this model as proven. Always say "the current, not-yet-fully-validated
+four-lever model" when referencing it in any output, until `tools/rework_diagnostic`
+shows a documented pass rate on a held-out sample.
+
+## CLIFFHANGER TAXONOMY (worked examples — prevents the reversed-classification bug)
+
+**Tension-injection (GOOD — wins):**
+- War-freeze: "WHERE IS MY MATE?!" + a wrist-snap + "This is war!" — frozen at peak chaos.
+- Revelation-interrupted: an envelope/letter tossed down, unopened — "I know why your wolf won't awaken."
+- Recognition-freeze: "It's you!"
+
+**Soft canonical hand-extend (BAD — loses):**
+- Damon extends his hand: "Let me prove it to you." Talia has not yet said yes.
+  This is the ROF base's natural resting point. If a script ends here or within
+  ~50 words of here with no new information added, it is a LOSING cliffhanger,
+  even if the dialogue sounds tense on a surface read. Do not misclassify this
+  as tension-injection just because there is unresolved emotional tension — the
+  test is whether NEW information/danger is introduced past this point, not
+  whether the moment feels emotionally charged.
+
+If you are unsure which type a cliffhanger is, quote the final 2 lines of the
+script verbatim in your output before classifying it. This forces verification
+instead of guessing.
+
+## VERDICT RUBRIC (for tools/rework_diagnostic)
+
+Given a script's status.csv row (12 lenses coded + real metrics):
+- **WINNER** — passed full chain (A0 archetype) and lever coding matches winning settings
+- **REWORK** — retention passes, conversion fails, AND a specific lever is
+  identifiably wrong (name which one + cite the evidence)
+- **SCALE-WATCH** — mostly right, minor surgical fix needed, low priority
+- **KILL** — structurally off (e.g., PS-Q1 contract fully broken, wrong
+  contract family) — no single-lever fix will hit CPI target
+
+Never output a verdict without citing which lens(es) drove it.
+
+## STANDING RULES (carried over from prior sessions — do not violate)
+
+- Verbatim PS quotes always, no ellipses, no paraphrase-as-quote.
+- Spend-confidence weighting: Medium ($150–500) = primary evidence;
+  Low (<$150) = validation only, never primary evidence.
+- CPI (raw) = north star metric. All other metrics serve CPI diagnosis.
+- Unbiased read FIRST, cross-reference against the playbook/prior findings SECOND.
+- Canon flags — flag but do not silently fix: Talia must never feel warmth
+  toward Damon before meeting him in the base; Caden and Maya must never
+  learn Talia is Damon's mate in any Q1 or merge; bond secrecy must hold.
+
+## AFTER EVERY SCRIPT YOU CODE
+
+1. Update that script's row in `data/status.csv` (all 12 lens columns +
+   lever columns + coder + date_coded).
+2. Do ONE git commit for that script: `git add data/status.csv && git commit -m "code: <SCRIPT_CODE> — 12 lenses complete"`
+3. Do NOT batch multiple scripts into one commit — one script, one commit,
+   so the history is auditable script-by-script.
+4. Give the user a short report: lens findings + which lever settings this
+   script demonstrates + whether it agrees or disagrees with the current
+   four-lever model.
+
+## WHAT NOT TO DO
+
+- Do not mark a script "done" based on reading the Full_Batch1 synthesis
+  document alone — that document is a summary, not evidence. Go to the
+  actual script body in `raw/TAB_Phase2_259_Scripts__Scripts.csv`.
+- Do not average/summarize across scripts you have not individually coded
+  in status.csv.
+- Do not build or modify anything in `/tools` (the generative or diagnostic
+  tools) until told the validation gate has passed. Check
+  `data/CHANGELOG.md` for the current gate status first.
