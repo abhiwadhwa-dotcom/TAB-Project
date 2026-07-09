@@ -243,7 +243,7 @@ RCPI5954,A4,Long,54.55882352941177,71.41,5.0,14.282,Low,PASS,PASS,PASS,FAIL,PASS
 RCPI6192,A4,Long,58.43529411764706,57.13,4.0,14.2825,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4498,A4,Long,54.2,72.12,5.0,14.424,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6240,A4,Long,62.641176470588235,72.22,5.0,14.444,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4343,A4,Long,61.11764705882353,87.15,6.0,14.525,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
+RCPI4343,A4,Long,61.11764705882353,87.15,6.0,14.525,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,INCONCLUSIVE (low_confidence),lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,low_confidence_cpi_outlier:spend_87_installs_6_validation_only_not_primary; levers_and_cliffhanger_match_winners; cpi_outlier_is_sample_noise_not_quality; era_undetermined,fitp,Cinderluna,Cinderluna
 RCPI5306,A4,Long,54.51176470588236,58.19,4.0,14.5475,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5091,A4,Short,13.364705882352942,58.22,4.0,14.555,Low,PASS,PASS,PASS,FAIL,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5461,A4,Long,47.18235294117647,52.07,3.0,17.35666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
