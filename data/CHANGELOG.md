@@ -296,6 +296,11 @@ verdicts on LOW-confidence data (verdict step didn't check confidence). RCPI4830
 This wiped out the only NARRATION-PERSON case (6087) and the only PRODUCTION-SUSPECTED case (4830) — both
 are now LOW-CONFIDENCE HYPOTHESES, not established categories.
 
+> **⚠️ SUPERSEDED FOR RCPI6088 — see [2026-07-10] (rev.4) below.** RCPI6088's base_id/cliffhanger/verdict
+> were corrected (fitp→extended_rof; tension_injection→soft_handextend; REWORK→SCALE-WATCH). It is REMOVED
+> from `MODEL-BLIND-BUT-DIAGNOSABLE` (→ 0) and EXCLUDED from the loser tally as a SCALE-WATCH. The rev.3
+> numbers below are historical; use rev.4 for current counts.
+
 Per-loser classification (11 non-winner scripts across 4 families):
 | Script | Family | Category | Note |
 |---|---|---|---|
@@ -460,3 +465,62 @@ for 1.000 (or ~≥0.96) tail-Jaccard to find every literal-copy ending cluster. 
 literal-copy endings are NOT independent evidence — they should not be double-counted as separate
 data points when reasoning about what a given base's ending "does" for CPI/retention. Not run yet;
 logged here so it isn't lost.
+
+**[2026-07-10] — TAXONOMY CORRECTION: RCPI6088 & RCPI6607 were mislabeled `fitp`; both are `extended_rof`.
+Full chain of corrections + a framing retraction (weight: comparable to the QF06 dissolution).** Triggered
+by the systematic tail-Jaccard scan (2026-07-10 above): RCPI6088/RCPI6607 showed 1.000 last-600-token tails
+matching the extended_rof 5956-sub-variant, across the fitp/extended_rof label boundary. **Abhi confirmed
+directly** the final cliffhanger is verbatim **"He extended his hand toward Talia, palm up. 'Let me prove it
+to you.'"** — the extended_rof soft hand-extend, NOT the fitp war-freeze ("WHERE IS MY MATE?!" is absent in
+both). The chain of corrections:
+  1. **base_id `fitp → extended_rof`** for BOTH (verified via the verbatim hand-extend ending; tail matches
+     the 5956/6390/6370 pattern). Flag on both: `base_id_corrected:was_fitp_now_extended_rof_verified_via_
+     verbatim_handextend_ending_matches_5956_6390_6370_pattern`.
+  2. **cliffhanger_type `tension_injection → soft_handextend`** for BOTH (entailed by the same verified
+     ending) → **lever D flips from winning to LOSING** on both.
+  3. **RCPI6088 verdict `REWORK → SCALE-WATCH`**: its retention chain fails (3sec/tp/comp) while `v_ctrxcti`
+     nominally passes → SCALE-WATCH by the rubric, NOT REWORK (REWORK requires a `v_ctrxcti` FAIL). And
+     `v_ctrxcti` (0.00542) was UNRELIABLE anyway — 6088 is outside the all-gates-pass regime. RCPI6607 stays
+     **INCONCLUSIVE (low_confidence)** — 8 installs, dispositive regardless of levers.
+  4. **FRAMING RETRACTION (state plainly, do not let it quietly vanish — cited elsewhere):** RCPI6088 was
+     earlier this session presented as the ONE positive example of `MODEL-BLIND-BUT-DIAGNOSABLE` — the
+     12-lens read catching a loss the four levers missed. **That is retracted.** With D correctly coded
+     `soft_handextend` (losing), **the four levers DO flag this script** — it was never four-lever-blind; the
+     original coding simply had D wrong. (Same class of visible correction as the RCPI5956 "strongest
+     counter-example" retraction logged 2026-07-10 above.) The Cinderluna comparison cohort (a `q1_family`/
+     opening grouping) is unchanged and still valid for the opening/retention analysis; what was wrong was
+     the claim "cliffhanger matches the winners" — Cinderluna winners RCPI5761 (war-freeze) and RCPI4787
+     (tension_injection) do NOT use the hand-extend, so 6088's ending differs from them on the losing side.
+
+**base_id recount (direct from status.csv, verify-before-assert):** fitp **16 → 14**; extended_rof **9 → 11**
+(rof 4, none_q1_short 2 unchanged). The two moved: {RCPI6088, RCPI6607}.
+
+**De-duplication (confirmed):** RCPI6088/RCPI6607 are a near-twin / rework pair — 4,390-token identical
+suffix, full-body Jaccard **0.919**, identical opening. Treat as **ONE data point** for any family-level
+tally (same caution as RCPI6129/6390 and RCPI3194/3256). In practice 6607 is already excluded (Low-conf),
+so only 6088 would ever have counted — and it is now excluded as a SCALE-WATCH.
+
+**RUNNING TALLY — rev.4 (supersedes rev.3 for RCPI6088).** RCPI6088 moves OUT of
+`MODEL-BLIND-BUT-DIAGNOSABLE` and is **EXCLUDED from the loser buckets** (new exclusion reason:
+`EXCLUDED — SCALE-WATCH`, i.e. conversion intact/unconfirmable + retention-side leak = not a genuine
+CPI-loss; parallel to the RCPI3194 archetype↔CPI-inversion exclusion). Updated confidence-adequate
+genuine CPI-losses = **4** (was 5):
+  | Category | count | scripts |
+  |---|---|---|
+  | LEVER-EXPLAINED | 1 | 5125 |
+  | MODEL-BLIND-BUT-DIAGNOSABLE | **0** | *(was 1: RCPI6088 — retracted; D is losing, so four-lever-visible)* |
+  | MODEL-UNEXPLAINED-DIFFUSE | 3 | 6129, 4414, 4028 |
+  | NARRATION-PERSON | 0 | (6087 = low-conf hypothesis) |
+  | PRODUCTION-SUSPECTED | 0 | (4830 = low-conf hypothesis) |
+  | INCONCLUSIVE-LOW-CONF | 5 | 4830, 6194, 6087, 4343, 6607 |
+  | EXCLUDED — ARCHETYPE↔CPI-INVERSION | 1 | 3194 |
+  | EXCLUDED — SCALE-WATCH (new) | 1 | **6088** |
+  **Headline (rev.4): 4 confidence-adequate genuine CPI-losses — 1 lever-explained (5125), 0 model-blind,
+  3 diffuse (6129/4414/4028).** The `MODEL-BLIND-BUT-DIAGNOSABLE` category is now EMPTY: the 12-lens read no
+  longer has a case where it out-diagnoses the four levers on reliable data. Cinderluna reliable losers are
+  now {5125, 4414, 4028} (6088 removed).
+
+**RCPI6200 — noted for future (NOT acted on):** uncoded (`partial_batch2_flagged`), Cinderluna
+opening_device-only (Q1-sim 0.13, below the 0.35 bar → not a genuine q1_family member), and its ending is
+the hand-extend. When it is eventually coded it should be `extended_rof`, **not** `fitp` — same mislabel
+pattern. Flagged so it isn't re-mislabeled.
