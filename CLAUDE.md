@@ -24,11 +24,15 @@ until proven otherwise.
 ## SESSION START PROTOCOL (do this every time, unprompted)
 
 1. Read this file (CLAUDE.md) in full.
-2. Run: count rows in `data/status.csv` where `coding_status = not_started`,
+2. Load the `tab-script-coding` skill (`.claude/skills/tab-script-coding/SKILL.md`)
+   — the mechanical 12-lens coding checklist. It layers on top of this file;
+   if the two ever conflict, CLAUDE.md wins. Use it whenever coding,
+   re-verifying, or auditing a script.
+3. Run: count rows in `data/status.csv` where `coding_status = not_started`,
    `claimed_complete_NEEDS_VERIFICATION`, and `lens_complete_verified`.
    Report these counts to the user before doing anything else.
-3. Ask the user (or check `data/CHANGELOG.md`) what the goal of this session is.
-4. Never resume "where we left off" from memory — resume from what
+4. Ask the user (or check `data/CHANGELOG.md`) what the goal of this session is.
+5. Never resume "where we left off" from memory — resume from what
    status.csv says is unfinished.
 
 ## THE 12 LENSES (the coding framework — apply to every script)
