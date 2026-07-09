@@ -524,3 +524,21 @@ genuine CPI-losses = **4** (was 5):
 opening_device-only (Q1-sim 0.13, below the 0.35 bar → not a genuine q1_family member), and its ending is
 the hand-extend. When it is eventually coded it should be `extended_rof`, **not** `fitp` — same mislabel
 pattern. Flagged so it isn't re-mislabeled.
+
+**[2026-07-10] — CODING PRIORITY: rof-family expansion (test whether the rof merge contract generalizes
+beyond Broken Necklace).** The `rof` merge contract in `model/merge_contracts.md` rests ENTIRELY on the
+Broken Necklace opening — all 4 coded rof members (RCPI2488, RCPI2675, RCPI3256, RCPI3194) share that one
+Q1. So the rof preconditions, and especially the §4 scent-carrier requirement (mother's **emerald
+necklace + letter**), are **genuinely untested** as *general* rof requirements vs Broken-Necklace-specific
+devices. **PRIORITY when resuming the not_started queue:** find and code a **non-Broken-Necklace rof-base**
+script to test whether the rof preconditions generalize or are Broken-Necklace-specific.
+  - **Grounded candidates (exist in the dataset):** bodies carrying the rof-specific **envelope-revelation
+    signature** ("I know why your wolf won't awaken" — which distinguishes `rof` from `extended_rof`'s
+    hand-extend) AND lacking the Broken Necklace markers ("vipers" / "emerald necklace"):
+    **RCPI2469, RCPI2550, RCPI2657, RCPI3193, RCPI3223, RCPI3239** — all `not_started`, Long.
+  - At coding time, VERIFY each is genuinely `rof` (via the `"scared the soul out of her"` merge anchor,
+    per base_architectures.md) and confirm a non-Broken-Necklace `opening_device` before treating it as the
+    generalization test. (Also RCPI2574 — coded Short, base_id blank, carries the envelope signature — worth
+    a second look, but the 6 not_started Longs are the primary targets.)
+  - Goal: code ≥1 of these before declaring the rof merge contract generalizable. Sequencing vs the
+    existing QF04/QF05 natural-experiment targets is Abhi's call.

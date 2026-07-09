@@ -68,7 +68,10 @@ Prophecy, Rogue Witch). Primary sources cited: RCPI2146, RCPI4272, RCPI5761, RCP
 Coverage: **THIN (single-Q1-family caveat)** — all 4 coded members are the **Broken Necklace** opening
 (RCPI2488, RCPI2675, RCPI3256, RCPI3194). These preconditions are therefore derived from ONE Q1 family;
 the scent-carrier mechanism in particular (see §4) may be Broken-Necklace-specific rather than a general
-`rof` requirement. **Needs a non-Broken-Necklace rof Q1 to confirm.**
+`rof` requirement. **Needs a non-Broken-Necklace rof Q1 to confirm — now a coding priority** (CHANGELOG
+[2026-07-10]). Grounded candidates carrying the rof-specific envelope signature but NOT the Broken Necklace
+markers: **RCPI2469, 2550, 2657, 3193, 3223, 3239** (all not_started, Long) — code at least one to test
+generalization.
 
 ### 1. Character-knowledge states
 - **Talia is wolfless AND does not feel the mate bond — HARD precondition.** The rof base explicitly
@@ -147,12 +150,21 @@ is NOT a Q1 precondition.
 Reviewed the CHANGELOG and wikis for merge-relevant findings that don't fit the four categories. Only the
 following are grounded in coded scripts; all are flagged for the strength of their evidence.
 
-### 5. POV / narration-person continuity across the merge — **NOT a binding precondition (grounded)**
-A person **shift** across the merge is **tolerated**: RCPI4272 merged a **3rd-person Q1 into the 1st-person
-fitp base with no conversion penalty** (`pov_person_shift:q1_3rd_to_base_1st_no_conversion_penalty`). So a
-new Q1 need **not** match the base's narration person. The broader idea that narration-person drives
-outcomes is an **unconfirmed low-confidence hypothesis** (CHANGELOG: the Damon's Attic 6087/6370 case was
-retracted to a hypothesis after the confidence audit). *(RCPI4272; CHANGELOG 2026-07-09.)*
+### 5. POV / narration-person continuity across the merge — **UNCONFIRMED HYPOTHESIS (n=1), pending a second example**
+Single data point: RCPI4272 merged a **3rd-person Q1 into the 1st-person fitp base with no conversion
+penalty** (`pov_person_shift:q1_3rd_to_base_1st_no_conversion_penalty`), suggesting a new Q1 need not match
+the base's narration person.
+- **Basis confirmed against the FULLY CORRECTED metric picture (not a stale read):** post the
+  OCC-explanation correction this session, 4272's lone OCC fail is a **verified low-CTR (2.39%) / high-CTI
+  (22.61%) funnel-shape artifact — NOT caused by the person-shift** — while `v_ctrxcti` PASSES, both
+  completion gates PASS, and CPI is the best of the disputed-A0s ($4.86). So "no penalty" is not a
+  pre-correction artifact.
+- **BUT n=1 → downgraded framing.** Apply the same standard used for the Damon's Attic narration-person
+  candidate (which lost its second data point in the confidence audit and was demoted to a hypothesis):
+  treat "person-continuity is non-binding across the merge" as an **unconfirmed hypothesis pending a second
+  qualifying example**, NOT a settled rule. The broader "narration-person drives outcomes" idea likewise
+  remains a low-confidence hypothesis only.
+*(RCPI4272 wiki incl. the OCC funnel decomposition; CHANGELOG 2026-07-09 + 2026-07-10.)*
 
 ### 6. Tonal / opening-to-body continuity — **provisional (CPI candidate, not a validity precondition)**
 RCPI2146's Step-6 dig named the **opening_device tonal mismatch** (a salacious "caught-watching" PS hook vs
