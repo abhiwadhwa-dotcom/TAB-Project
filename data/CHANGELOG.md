@@ -433,3 +433,30 @@ segment is INVALID BY CONSTRUCTION — not merely premature. Consequences:
     are NOT valid partners; `q1_family` flag changed pending → not_applicable.
 This refines the marker-based Q1-segmentation method (validated 2026-07-09 above): match substrate
 (short↔short, Long↔Long) before comparing Q1-only similarity.
+
+**[2026-07-10] — FINDING: "base" in this dataset can mean a LITERALLY PASTED, unedited ending block —
+not merely a structurally-similar tail. A 1.000 tail-Jaccard indicates verbatim copy-paste, distinct
+from the 0.70–0.80 range that indicates genuine structural family membership without verbatim copying.**
+Surfaced while confirming `base_id=extended_rof` for RCPI6612 (tail-Jaccard against the extended_rof
+family). RCPI5956 and RCPI6194 scored **1.000/1.000** on the last-600-token tail. Verified this is NOT a
+data-loading bug: the two are genuinely different scripts overall —
+  - different SHA1 (c3284f… vs 36baf4…), different lengths (5956 = 8,923 words / 6194 = 8,519 words),
+  - completely different openings ("Alpha Damon did not bend for anyone…" vs "Deep within the snowcapped
+    mountains… Crescent City…"),
+  - full-body Jaccard only **0.62**,
+  - yet their **final 1,320 tokens (~4,973 chars, ~15% of each body) are byte-for-byte identical** — the
+    entire Damon-finds-Talia-in-attic rescue climax + hand-extend + CTA.
+So two supposedly-different scripts share an actually-identical ending, a stronger fact than "same base."
+Consequences for reading base_id confirmations going forward:
+  - **A 1.000 (or ~0.96–1.00) tail match = suspected literal copy-paste**, not just family membership.
+    Note it explicitly as such; do NOT report it as ordinary "tight tail match."
+  - **A ~0.70–0.80 tail match = genuine structural family membership WITHOUT verbatim copying** (the
+    band RCPI6612 sits in vs RCPI5956: 0.772). This is the normal "same base, independently written"
+    signal. RCPI6612 is a member of the 5956-sub-variant but is NOT a literal copy (0.772, not 1.000).
+  - Within extended_rof the {6390, 6129, 6087, 6370} sub-variant also shows near-identical endings among
+    its members (0.96–1.00) — likely the same copy-paste pattern.
+**TODO (flagged, not yet run) — SYSTEMATIC CHECK:** scan ALL base_id-confirmed pairs across the dataset
+for 1.000 (or ~≥0.96) tail-Jaccard to find every literal-copy ending cluster. This matters because
+literal-copy endings are NOT independent evidence — they should not be double-counted as separate
+data points when reasoning about what a given base's ending "does" for CPI/retention. Not run yet;
+logged here so it isn't lost.
