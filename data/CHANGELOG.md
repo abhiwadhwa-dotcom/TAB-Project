@@ -384,3 +384,35 @@ trustworthy and must be earned, not inherited.
     figure needed (this is a deliberate instruction to NOT re-litigate RCPI1624's borderline $151.35).
   - Until the trigger fires, the 5 rows are left AS-IS (still `lens_complete_verified`) by explicit
     instruction — the sequencing (8 disputed-A0s first) is intentional, not an oversight.
+
+**[2026-07-09] — FOUR-LEVER MODEL: accumulating disconfirmation (RCPI5956 corroborates RCPI6370).**
+RCPI5956 (Damon's Dream, extended_rof, Medium, CPI $5.74) is an A0 that passes ALL EIGHT gates including
+conversion, yet carries LOSING settings on three of four levers: A=damon_dominant (the clearest yet —
+Damon 208 mentions vs Talia 48, 4.3:1), C=comfort, D=soft_handextend. B is coded yes (forward union-
+question preserved; mate identity merely telegraphed early).
+
+**This is NOT a new record, and the earlier "breaks lever D" framing is withdrawn as inaccurate.** The
+already-coded Medium WINNER **RCPI6370 (Damon's Attic) has the identical 3-losing-lever profile**
+(damon_dominant + comfort + soft_handextend). And D=soft_handextend is the extended_rof **base norm** —
+present in WINNERS 6390 and 6370 — so it is not a lever 5956 "broke." The one D-linked loss, RCPI5125
+(LEVER-EXPLAINED), involved a DIFFERENT D value (`soft_anticipation`) in a DIFFERENT base (fitp), whose
+winning D is the war-freeze. **Lever D's apparent explanatory power is therefore BASE-SPECIFIC, not
+general.**
+
+**Prior record-holder for lever disconfirmation was RCPI3256** (SCALE-WATCH; missed 2 of 4 — A + C — yet
+strong CPI #4 of 21). The picture now: A was disconfirmed-as-necessary by 3256 and 6370; C by 3256, 6370,
+6390; D by 6370, 6390. RCPI5956 stacks A+C+D in one clean all-gates-pass A0, tying 6370, and adds the most
+extreme A-violation + a new opening device + the newest era (5/15/2026).
+
+**Quantified, with the caveat stated:** within extended_rof, damon_dominant winners (6370 $5.91, 5956
+$5.74) run ~17-20% costlier on CPI than the talia_suffering winner (6390 $4.91) — SUGGESTIVE that A/C
+carry *some* CPI signal, but CONFOUNDED (different opening devices: Damon's Attic vs Damon's Dream vs
+Diadom), so not a clean A/C experiment and NOT a gate-level "loss" (every gate passes).
+
+**Synthesis implication (weigh heavily, whichever way synthesis goes):** with each confidence-adequate
+data point the four-lever model's predictive power looks WEAKER, not stronger — losing lever settings keep
+co-occurring with clean wins, and the one lever that seemed to explain a loss (D) turns out to be
+base-specific. The eventual synthesis must weigh whether to (a) revise the model with new levers, or
+(b) reconsider whether lever-based prediction is the right frame at all — rather than treat the levers as
+established. This is logged alongside the rubric_v1.0 "Known issue" (A4 losers matched winning levers) and
+RCPI3256, which point the same direction.
