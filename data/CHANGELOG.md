@@ -283,7 +283,12 @@ levers. Categories:
   - INCONCLUSIVE-LOW-CONF — spend <$150 / tiny install count; CPI not primary evidence (excluded from
     tallies + holdout).
 
-Families coded so far: Diadom, Damon's Attic, Cinderluna. Broken Necklace (RCPI3194) NOT yet included.
+Families coded so far: Diadom, Damon's Attic, Cinderluna, **Broken Necklace**.
+NEW EXCLUSION REASON (Broken Necklace): a script can be excluded from the loser buckets not only for low
+confidence but for an ARCHETYPE↔CPI INVERSION — reliable data, but its gate-derived archetype disagrees
+with the north-star CPI, so it isn't a genuine CPI-loss. **Broken Necklace produced 0 genuine losers:**
+its "A4 loser" RCPI3194 has the BEST CPI in the family ($4.627), beating both A0 "winners" (2675 $4.682,
+2488 $4.898) — all Medium-confidence. RCPI3194 coded SCALE-WATCH (not a loss) and EXCLUDED here.
 
 Per-loser classification:
 | Script | Family | Category | Decisive mechanism |
@@ -299,7 +304,7 @@ Per-loser classification:
 | RCPI4343 | Cinderluna | INCONCLUSIVE-LOW-CONF | $87 / 6 installs |
 | RCPI6607 | Cinderluna | INCONCLUSIVE-LOW-CONF | $67 / 8 installs |
 
-Counts (10 losers total):
+Counts (10 diagnosed losers; Broken Necklace added 0):
 | Category | count |
 |---|---|
 | LEVER-EXPLAINED | 1 |
@@ -308,6 +313,7 @@ Counts (10 losers total):
 | PRODUCTION-SUSPECTED | 1 |
 | MODEL-UNEXPLAINED-DIFFUSE | 4 |
 | INCONCLUSIVE-LOW-CONF | 2 |
+| *(excluded)* ARCHETYPE↔CPI-INVERSION — not a CPI-loss | 1 (RCPI3194) |
 
 **Headline (revised):** of the **8 confidence-adequate losers**, **4 have a named decisive mechanism**
 (1 lever, 1 12-lens-diagnosable retention-chain, 1 narration-person, 1 production) and only **4 are
@@ -320,4 +326,10 @@ Notes for synthesis + Tool 4: (a) recurring 5th-axis candidates: narration-perso
 and pacing/beat-density (the 4 diffuse cases hint at it but none isolates it). (b) PRODUCTION-SUSPECTED
 (4830) is a reminder Tool 4 must not attribute every loss to the script. (c) the only truly-diffuse
 bucket is the 4 dream/paraphrase/pacing cases — the real "model can't explain this at all" set.
-(d) low-confidence losers (4343, 6607) parked, not counted.
+(d) low-confidence losers (4343, 6607) parked, not counted. (e) NEW — Broken Necklace exposed an
+ARCHETYPE↔CPI INVERSION: across all 3 reliable-confidence scripts the gate-derived A0/A4 labels run
+OPPOSITE to CPI (the A4 has the best CPI, an A0 the worst). Tool 4 must NOT treat the A0/A4 archetype as
+a CPI proxy. RCPI3194 also concretely confirms the earlier finding that `v_ctrxcti` mis-fires outside
+the all-gates-pass regime (its CTRxCTI "FAIL" is contradicted by the family-best CPI). (f) so far only
+ONE family (Diadom) is a clean multi-loser natural experiment; Damon's Attic + Cinderluna gave usable
+losers too, but Broken Necklace gave none — worth remembering when weighting the eventual synthesis.
