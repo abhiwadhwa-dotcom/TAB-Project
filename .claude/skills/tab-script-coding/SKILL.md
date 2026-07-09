@@ -165,6 +165,34 @@ count explicitly in the final summary** — e.g. "Cinderluna: 7 of 9 members cod
   (the chat assistant) for the actual cross-script analysis. This step raises the checkpoint; it
   does not act on it.
 
+## Step 12 — Merge-contract sync check (ONLY if base_id is fitp / rof / extended_rof)
+
+After the commit, if this script's `base_id` is `fitp`, `rof`, or `extended_rof`, check whether anything
+found during its coding is relevant to `model/merge_contracts.md`. Exactly one of three things can warrant
+an update — otherwise leave the file alone:
+1. **Confirms** an existing precondition (the Q1 established it, the base beats depended on it, it held).
+2. **Contradicts / weakens** one — e.g. a `canon_violation` on something the contract states as a HARD
+   rule, or a Q1 that merged validly while violating a documented precondition.
+3. **Reveals a NEW candidate precondition** not yet documented.
+
+**This is a genuine check that often finds nothing — NOT a mandate to edit every time.** Coding a script
+on one of these bases does not by itself require a merge_contracts.md change. Only edit if 1, 2, or 3
+actually happened; if not, say "Step 12: no merge-contract impact" in the summary and move on.
+
+When you DO update `model/merge_contracts.md`:
+- **(1) Cite the specific script** (e.g. "confirmed by RCPI####") on the precondition.
+- **(2) Adjust confidence framing by distinct-Q1-concept count** (concepts, not script count):
+  - If this is the **2nd+ independent Q1 concept** confirming an existing precondition, UPGRADE its framing
+    (e.g. "unconfirmed hypothesis, n=1" → "confirmed across 2 distinct Q1 concepts: X, Y"). A near-twin /
+    rework-pair of an already-cited script is NOT an independent concept — do not upgrade on it.
+  - If it is a base's **first** data point for something, add it as **provisional**.
+  - A contradiction downgrades or removes the "hard" framing — state it plainly (don't quietly soften).
+- **(3) Keep the coverage table in sync** — update that base's `wikis / distinct Q1 concepts (grounding)`
+  figure and the total-pool column whenever the grounding set changes.
+- Commit the merge_contracts.md edit (a docs commit is fine; it need not ride the script's own commit).
+
+Report the Step 12 outcome in the per-script summary either way (impact + what changed, or "no impact").
+
 ---
 
 **What this skill does NOT do:** decide whether an ambiguous lever coding should go one way or
