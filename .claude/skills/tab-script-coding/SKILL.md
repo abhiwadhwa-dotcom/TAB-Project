@@ -27,6 +27,16 @@ Read the full script body and form all 12 lens findings from the text alone. Do 
 or reference ThruPlay%, 25/TP, CTRxCTI, Comp_Imp, or any other metric while forming these
 findings. This prevents metric-driven bias in the qualitative read.
 
+**Step 0's confidence lookup must not smuggle in metrics.** Pull confidence (and
+`coding_status`) from `data/status.csv` with a query that EXCLUDES the `v_` gate columns
+(`v_3sec`…`v_comp`) AND `cpi` — e.g. select only the `confidence` and `coding_status` fields;
+never `grep` the whole row. A combined data pull that returns the full CSV row (the gate
+PASS/FAILs, cpi, spend, installs) COUNTS as "looking at the metrics" even though it was
+technically run for Step 0 — the sequencing rule is about what enters your context, not your
+stated purpose. If a full row must be pulled for any reason, the 12 lens findings must be
+drafted in a separate message/turn BEFORE any `raw/TAB_Layer1_Verdicts.csv` lookup happens, and
+you must disclose in your findings that the full row was already seen.
+
 Only after a lens finding is fully written, pull that lens's target metric and state:
 1. The actual figure.
 2. Whether it's above/below the relevant benchmark or tolerance band.
