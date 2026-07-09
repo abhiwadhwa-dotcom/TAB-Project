@@ -268,33 +268,56 @@ forbidden. (3) Do NOT revisit or change any benchmark value before that checkpoi
 This exists so benchmark-tuning can never become a way to manufacture agreement
 between the model and the data.
 
-**[2026-07-09] — RUNNING TALLY: natural-experiment losers by diagnosis (UPDATE AFTER EACH FAMILY).**
-Purpose: pre-aggregate the confirm-vs-contradict count so the eventual synthesis pass doesn't recount.
-Categories: LEVER-EXPLAINED = one of the four levers differs from the winning sibling and explains the
-loss; MODEL-UNEXPLAINED = four levers match the winner, loss driven by something the 4 levers don't
-capture (sub-lever execution, narration-person, production, or retention-chain); INCONCLUSIVE-LOW-CONF =
-spend <$150 / tiny install count, CPI not primary evidence (excluded from tallies + holdout).
+**[2026-07-09, rev.2] — RUNNING TALLY: natural-experiment losers by diagnosis (UPDATE AFTER EACH FAMILY).**
+Purpose: pre-aggregate the confirm-vs-contradict count so the synthesis pass doesn't recount. Taxonomy
+revised: "model-unexplained" now means ONLY truly-diffuse (no decisive mechanism at all). Every loss
+with a NAMED, DECISIVE mechanism gets its own category, even if the mechanism sits outside the four
+levers. Categories:
+  - LEVER-EXPLAINED — one of the four levers differs from the winning sibling and explains the loss.
+  - MODEL-BLIND-BUT-DIAGNOSABLE — four levers don't explain it, but the 12-lens read names a concrete
+    mechanism (a scope gap, not a mystery).
+  - NARRATION-PERSON — decisive mechanism is narration person / POV-stability (a 5th-lever candidate).
+  - PRODUCTION-SUSPECTED — decisive cause is non-script (ad production/delivery); not script-diagnosable.
+  - MODEL-UNEXPLAINED-DIFFUSE — four levers match AND a full sub-lever dig finds no single decisive
+    mechanism, only vague/unisolable differences.
+  - INCONCLUSIVE-LOW-CONF — spend <$150 / tiny install count; CPI not primary evidence (excluded from
+    tallies + holdout).
 
 Families coded so far: Diadom, Damon's Attic, Cinderluna. Broken Necklace (RCPI3194) NOT yet included.
 
-| Family | losers | lever-explained | model-unexplained | inconclusive-low-conf |
-|---|---|---|---|---|
-| Diadom | 2 | 0 | 2 (6129, 6194) | 0 |
-| Damon's Attic | 1 | 0 | 1 (6087) | 0 |
-| Cinderluna | 7 | 1 (5125) | 4 (4414, 4028, 4830, 6088) | 2 (4343, 6607) |
-| **TOTAL** | **10** | **1** | **7** | **2** |
+Per-loser classification:
+| Script | Family | Category | Decisive mechanism |
+|---|---|---|---|
+| RCPI5125 | Cinderluna | LEVER-EXPLAINED | lever D — cliffhanger softened out of tension-injection |
+| RCPI6088 | Cinderluna | MODEL-BLIND-BUT-DIAGNOSABLE | retention-chain leak (12-lens L9/L1/L7); conversion fine |
+| RCPI6087 | Damon's Attic | NARRATION-PERSON | 3rd-person drift vs winner's stable 1st-person |
+| RCPI4830 | Cinderluna | PRODUCTION-SUSPECTED | 3Sec fails on a winner-identical opening → not script |
+| RCPI6129 | Diadom | MODEL-UNEXPLAINED-DIFFUSE | (inserted dream+beatdown interlude; no decisive isolate) |
+| RCPI6194 | Diadom | MODEL-UNEXPLAINED-DIFFUSE | (dream+beatdown + colder payoff; no decisive isolate) |
+| RCPI4414 | Cinderluna | MODEL-UNEXPLAINED-DIFFUSE | (paraphrase + lower beat-density pacing) |
+| RCPI4028 | Cinderluna | MODEL-UNEXPLAINED-DIFFUSE | (paraphrase + lower beat-density pacing) |
+| RCPI4343 | Cinderluna | INCONCLUSIVE-LOW-CONF | $87 / 6 installs |
+| RCPI6607 | Cinderluna | INCONCLUSIVE-LOW-CONF | $67 / 8 installs |
 
-**Headline: of the 8 confidence-adequate losers, only 1 (RCPI5125) is lever-explained; 7 are
-model-unexplained.** The four-lever model diagnoses ~1/8 of real losses.
+Counts (10 losers total):
+| Category | count |
+|---|---|
+| LEVER-EXPLAINED | 1 |
+| MODEL-BLIND-BUT-DIAGNOSABLE | 1 |
+| NARRATION-PERSON | 1 |
+| PRODUCTION-SUSPECTED | 1 |
+| MODEL-UNEXPLAINED-DIFFUSE | 4 |
+| INCONCLUSIVE-LOW-CONF | 2 |
 
-Sub-breakdown of the 7 MODEL-UNEXPLAINED (differentiator, all with four levers == winner):
-  - added-beat / diffuse-execution: 6129, 6194 (inserted dream+beatdown interlude), 4414, 4028
-    (paraphrase + lower beat-density pacing) — 4
-  - narration-person / POV-stability (5th-lever candidate): 6087 (3rd-person drift vs winner 1st-person) — 1
-  - production-suspected (identical opening text, 3Sec still fails): 4830 — 1
-  - retention-chain, conversion-fine (4-lever-blind but 12-lens-diagnosable via L9/L1/L7): 6088 — 1
+**Headline (revised):** of the **8 confidence-adequate losers**, **4 have a named decisive mechanism**
+(1 lever, 1 12-lens-diagnosable retention-chain, 1 narration-person, 1 production) and only **4 are
+truly diffuse/unexplained**. So the earlier "7 model-unexplained" overstated the mystery — half the
+confidence-adequate losses ARE diagnosable, just spread across the 4-lever gap, the 12-lens scope, a
+5th-lever candidate (narration-person), and production. Only 1/8 is diagnosable by the four levers
+specifically.
 
-Notes for synthesis: (a) the single lever-explained loss was a cliffhanger softened out of tension-
-injection (lever D). (b) Recurring 5th-axis candidates across families: narration-person/POV-stability
-(6087) and pacing/beat-density (4414, 4028). (c) 6088 shows the 12-lens read still diagnoses losses the
-4 levers miss. (d) Low-confidence losers (4343, 6607) are parked, not counted.
+Notes for synthesis + Tool 4: (a) recurring 5th-axis candidates: narration-person/POV-stability (6087)
+and pacing/beat-density (the 4 diffuse cases hint at it but none isolates it). (b) PRODUCTION-SUSPECTED
+(4830) is a reminder Tool 4 must not attribute every loss to the script. (c) the only truly-diffuse
+bucket is the 4 dream/paraphrase/pacing cases — the real "model can't explain this at all" set.
+(d) low-confidence losers (4343, 6607) parked, not counted.
