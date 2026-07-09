@@ -267,3 +267,34 @@ our own lens findings or verdicts look more validated — that is circular and
 forbidden. (3) Do NOT revisit or change any benchmark value before that checkpoint.
 This exists so benchmark-tuning can never become a way to manufacture agreement
 between the model and the data.
+
+**[2026-07-09] — RUNNING TALLY: natural-experiment losers by diagnosis (UPDATE AFTER EACH FAMILY).**
+Purpose: pre-aggregate the confirm-vs-contradict count so the eventual synthesis pass doesn't recount.
+Categories: LEVER-EXPLAINED = one of the four levers differs from the winning sibling and explains the
+loss; MODEL-UNEXPLAINED = four levers match the winner, loss driven by something the 4 levers don't
+capture (sub-lever execution, narration-person, production, or retention-chain); INCONCLUSIVE-LOW-CONF =
+spend <$150 / tiny install count, CPI not primary evidence (excluded from tallies + holdout).
+
+Families coded so far: Diadom, Damon's Attic, Cinderluna. Broken Necklace (RCPI3194) NOT yet included.
+
+| Family | losers | lever-explained | model-unexplained | inconclusive-low-conf |
+|---|---|---|---|---|
+| Diadom | 2 | 0 | 2 (6129, 6194) | 0 |
+| Damon's Attic | 1 | 0 | 1 (6087) | 0 |
+| Cinderluna | 7 | 1 (5125) | 4 (4414, 4028, 4830, 6088) | 2 (4343, 6607) |
+| **TOTAL** | **10** | **1** | **7** | **2** |
+
+**Headline: of the 8 confidence-adequate losers, only 1 (RCPI5125) is lever-explained; 7 are
+model-unexplained.** The four-lever model diagnoses ~1/8 of real losses.
+
+Sub-breakdown of the 7 MODEL-UNEXPLAINED (differentiator, all with four levers == winner):
+  - added-beat / diffuse-execution: 6129, 6194 (inserted dream+beatdown interlude), 4414, 4028
+    (paraphrase + lower beat-density pacing) — 4
+  - narration-person / POV-stability (5th-lever candidate): 6087 (3rd-person drift vs winner 1st-person) — 1
+  - production-suspected (identical opening text, 3Sec still fails): 4830 — 1
+  - retention-chain, conversion-fine (4-lever-blind but 12-lens-diagnosable via L9/L1/L7): 6088 — 1
+
+Notes for synthesis: (a) the single lever-explained loss was a cliffhanger softened out of tension-
+injection (lever D). (b) Recurring 5th-axis candidates across families: narration-person/POV-stability
+(6087) and pacing/beat-density (4414, 4028). (c) 6088 shows the 12-lens read still diagnoses losses the
+4 levers miss. (d) Low-confidence losers (4343, 6607) are parked, not counted.
