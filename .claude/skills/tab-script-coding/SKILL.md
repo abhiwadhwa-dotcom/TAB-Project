@@ -149,6 +149,22 @@ Update `data/status.csv` (12 lens statuses, four levers, verdict, flags, base_id
 q1_family, coder, date) and write/update `wiki/<SCRIPT_CODE>.md` together, then one git commit
 per script. Never batch multiple scripts into one commit.
 
+## Step 11 — Family threshold check (after the Step 10 commit)
+
+After the commit, query `data/status.csv` for this script's `q1_family` value, count how many
+members of that family currently have `coding_status = lens_complete_verified`, and **report the
+count explicitly in the final summary** — e.g. "Cinderluna: 7 of 9 members coded" or
+"Prophecy: 2 of 3 known members coded."
+
+- If the family is `not_applicable` / blank / standalone (no real family), say so briefly and skip
+  the checkpoint — there is no family to synthesize.
+- **If the count reaches 3 or more coded members for the first time, add an explicit flag in the
+  summary:** `FAMILY SYNTHESIS CHECKPOINT: [family name] now has 3+ coded members — recommend a
+  synthesis pass before continuing.`
+- **Do NOT perform the synthesis yourself.** Only surface the flag so Abhi can bring it to Claude
+  (the chat assistant) for the actual cross-script analysis. This step raises the checkpoint; it
+  does not act on it.
+
 ---
 
 **What this skill does NOT do:** decide whether an ambiguous lever coding should go one way or
