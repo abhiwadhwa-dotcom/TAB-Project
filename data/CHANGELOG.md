@@ -337,3 +337,30 @@ pacing/beat-density remain the top 5th-axis CANDIDATES, but neither is establish
 experiment and now has just 1 reliable loser (6129); Damon's Attic's pair is now winner-only-reliable
 (6087 low-conf); Cinderluna is the workhorse (3 reliable diffuse + 1 lever + 1 model-blind). (e) LESSON:
 check confidence BEFORE assigning any non-INCONCLUSIVE verdict (now a mandatory step — see CLAUDE.md).
+
+**[2026-07-09] — WHAT THE CONFIDENCE CORRECTIONS DID TO THE EARLIER EXPERIMENTS (read before any synthesis).**
+Two of the four natural experiments lost their original framing once low-confidence losers were removed.
+Do NOT cite the original framings; use these:
+  - **Damon's Attic — NO LONGER a clean 1-winner/1-loser natural experiment.** Its only loser, RCPI6087,
+    is LOW confidence (16 installs) → INCONCLUSIVE. You cannot compare a Medium-confidence winner
+    (RCPI6370, 35 installs) against a Low-confidence loser. The **NARRATION-PERSON** result (stable
+    1st-person winner vs 3rd-person loser → conversion loss) is therefore an **UNCONFIRMED HYPOTHESIS**,
+    not a demonstrated finding. It needs a fresh Medium+ winner/loser pair before it can be claimed.
+  - **Diadom — now effectively a PAIR, not a trio.** RCPI6194 (Low, 19 installs) dropped to INCONCLUSIVE,
+    leaving **RCPI6390 (winner, Medium) vs RCPI6129 (loser, Medium)** as the only confidence-adequate
+    contrast. The core Diadom finding (identical four levers, split only on CTRxCTI → model-unexplained
+    loss) still holds on that one reliable pair, but cite it as a 1-loser result, not "6129 AND 6194."
+  - Unaffected: Cinderluna (still the workhorse: winners 4787/5761 + reliable losers 5125, 4414, 4028,
+    6088) and Broken Necklace (0 losers; RCPI3194 excluded as archetype↔CPI inversion).
+
+**Recount verification (verify-before-assert, direct from status.csv):** rev.3 tally reproduced exactly —
+confidence-adequate genuine CPI-losses = 5: LEVER-EXPLAINED {5125}, MODEL-BLIND-BUT-DIAGNOSABLE {6088},
+MODEL-UNEXPLAINED-DIFFUSE {6129, 4414, 4028}; NARRATION-PERSON 0; PRODUCTION-SUSPECTED 0;
+INCONCLUSIVE-LOW-CONF 5 {6194, 6087, 4830, 4343, 6607}; EXCLUDED-inversion 1 {3194}. Totals reconcile
+(6 family winners + 11 non-winners = 17 scripts across 4 families). Internally consistent.
+
+**Pre-existing blank-verdict verified rows (coder empty; predate this session + the confidence gate) —
+confidence check, NOT re-coded:** RCPI1624 (Medium, $151.35/20), RCPI2325 (Medium), RCPI2574 (Medium),
+RCPI4064 (Medium) — OK; **RCPI6608 (LOW: $105.60, 11 installs) — FLAG.** All 5 lack verdicts. If/when
+they are formally coded, RCPI6608 must be `INCONCLUSIVE (low_confidence)` per the mandatory confidence
+gate; RCPI1624 is borderline (just over $150). None fixed here — reported only.
