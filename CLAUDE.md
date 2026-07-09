@@ -126,6 +126,39 @@ violation does not by itself downgrade the verdict — a script can be a genuine
 WINNER on all four levers and still carry the flag — but the verdict must always
 disclose it.
 
+**Confidence gate (MANDATORY — check BEFORE assigning any verdict):** Before you
+write WINNER / REWORK / SCALE-WATCH / KILL, read the `confidence` column (and/or
+Layer1 `Confidence`). If it is **Low** (spend < $150), you may NOT treat CPI,
+CTRxCTI, or any outcome metric as primary evidence — the verdict is
+**`INCONCLUSIVE (low_confidence)`**, full stop, no matter how clean the lens read
+looks. Do not infer a WINNER/REWORK from a Low-confidence script. (This step is
+mandatory because it was skipped on RCPI4830/6194/6087 — all Low — which were
+wrongly coded REWORK and had to be corrected. State the confidence + install
+count in the wiki header every time.)
+
+**Archetype↔CPI inversion exclusion (formal rule):** A script whose gate-derived
+archetype labels it a loser (any non-A0) is NOT counted as a natural-experiment
+loss — and its verdict follows CPI, not the archetype — when BOTH hold:
+1. **Confidence:** the script AND the family winners it is compared against are
+   ALL Medium+ (spend ≥ $150). If any is Low, this rule does NOT apply — use
+   `INCONCLUSIVE (low_confidence)` instead (you cannot claim an inversion on
+   unreliable CPI).
+2. **CPI test:** `script_CPI ≤ 1.10 × (lowest/best winner CPI in its q1_family)`
+   — i.e. it is within 10% of the best winner, or better, on the north star (so
+   it is not meaningfully worse than the winners it is nominally a "loser"
+   against). Sub-label "clean inversion" if it beats the best winner outright;
+   "effective tie" if merely within the 10% band. A borderline case (1.05–1.10×)
+   should be flagged for human review.
+When it applies: verdict per the CPI reality (usually WINNER or SCALE-WATCH, not
+REWORK/KILL), add flag `archetype_vs_cpi_inversion`, and EXCLUDE from the loser
+tally (a distinct exclusion reason from low-confidence). Rationale: the A0/A4
+archetype is gate-derived, and the gates do not reliably track CPI (the north
+star); when they disagree and CPI is reliable, CPI wins. Worked example: RCPI3194
+(A4-labeled, CPI $4.63 — best in its Broken Necklace family, beating both A0
+winners) → SCALE-WATCH, excluded. Corollary: never trust `v_ctrxcti` as
+conversion evidence for a script OUTSIDE the all-gates-pass regime (see the gate
+analysis in `data/CHANGELOG.md`).
+
 ## STANDING RULES (carried over from prior sessions — do not violate)
 
 - Verbatim PS quotes always, no ellipses, no paraphrase-as-quote.

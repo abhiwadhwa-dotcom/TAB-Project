@@ -290,46 +290,50 @@ with the north-star CPI, so it isn't a genuine CPI-loss. **Broken Necklace produ
 its "A4 loser" RCPI3194 has the BEST CPI in the family ($4.627), beating both A0 "winners" (2675 $4.682,
 2488 $4.898) — all Medium-confidence. RCPI3194 coded SCALE-WATCH (not a loss) and EXCLUDED here.
 
-Per-loser classification:
-| Script | Family | Category | Decisive mechanism |
+**[rev.3 — 2026-07-09] CONFIDENCE-CORRECTED.** A confidence audit found 3 losers had been given confident
+verdicts on LOW-confidence data (verdict step didn't check confidence). RCPI4830 (16 installs), RCPI6194
+(19), RCPI6087 (16) are all Low → corrected to INCONCLUSIVE-LOW-CONF and REMOVED from the diagnosed set.
+This wiped out the only NARRATION-PERSON case (6087) and the only PRODUCTION-SUSPECTED case (4830) — both
+are now LOW-CONFIDENCE HYPOTHESES, not established categories.
+
+Per-loser classification (11 non-winner scripts across 4 families):
+| Script | Family | Category | Note |
 |---|---|---|---|
-| RCPI5125 | Cinderluna | LEVER-EXPLAINED | lever D — cliffhanger softened out of tension-injection |
-| RCPI6088 | Cinderluna | MODEL-BLIND-BUT-DIAGNOSABLE | retention-chain leak (12-lens L9/L1/L7); conversion fine |
-| RCPI6087 | Damon's Attic | NARRATION-PERSON | 3rd-person drift vs winner's stable 1st-person |
-| RCPI4830 | Cinderluna | PRODUCTION-SUSPECTED | 3Sec fails on a winner-identical opening → not script |
-| RCPI6129 | Diadom | MODEL-UNEXPLAINED-DIFFUSE | (inserted dream+beatdown interlude; no decisive isolate) |
-| RCPI6194 | Diadom | MODEL-UNEXPLAINED-DIFFUSE | (dream+beatdown + colder payoff; no decisive isolate) |
-| RCPI4414 | Cinderluna | MODEL-UNEXPLAINED-DIFFUSE | (paraphrase + lower beat-density pacing) |
-| RCPI4028 | Cinderluna | MODEL-UNEXPLAINED-DIFFUSE | (paraphrase + lower beat-density pacing) |
-| RCPI4343 | Cinderluna | INCONCLUSIVE-LOW-CONF | $87 / 6 installs |
-| RCPI6607 | Cinderluna | INCONCLUSIVE-LOW-CONF | $67 / 8 installs |
+| RCPI5125 | Cinderluna | LEVER-EXPLAINED | Medium · lever D cliffhanger softened |
+| RCPI6088 | Cinderluna | MODEL-BLIND-BUT-DIAGNOSABLE | Medium · retention-chain (12-lens L9/L1/L7) |
+| RCPI6129 | Diadom | MODEL-UNEXPLAINED-DIFFUSE | Medium · dream+beatdown interlude |
+| RCPI4414 | Cinderluna | MODEL-UNEXPLAINED-DIFFUSE | Medium · paraphrase + pacing |
+| RCPI4028 | Cinderluna | MODEL-UNEXPLAINED-DIFFUSE | Medium · paraphrase + pacing |
+| RCPI4830 | Cinderluna | INCONCLUSIVE-LOW-CONF | Low (16) — was PRODUCTION-SUSPECTED (now hypothesis) |
+| RCPI6194 | Diadom | INCONCLUSIVE-LOW-CONF | Low (19) — was MODEL-UNEXPLAINED-DIFFUSE |
+| RCPI6087 | Damon's Attic | INCONCLUSIVE-LOW-CONF | Low (16) — was NARRATION-PERSON (now hypothesis) |
+| RCPI4343 | Cinderluna | INCONCLUSIVE-LOW-CONF | Low (6) |
+| RCPI6607 | Cinderluna | INCONCLUSIVE-LOW-CONF | Low (8) |
+| RCPI3194 | Broken Necklace | EXCLUDED — ARCHETYPE↔CPI-INVERSION | Medium · A4 label but best CPI in family; not a CPI-loss |
 
-Counts (10 diagnosed losers; Broken Necklace added 0):
-| Category | count |
-|---|---|
-| LEVER-EXPLAINED | 1 |
-| MODEL-BLIND-BUT-DIAGNOSABLE | 1 |
-| NARRATION-PERSON | 1 |
-| PRODUCTION-SUSPECTED | 1 |
-| MODEL-UNEXPLAINED-DIFFUSE | 4 |
-| INCONCLUSIVE-LOW-CONF | 2 |
-| *(excluded)* ARCHETYPE↔CPI-INVERSION — not a CPI-loss | 1 (RCPI3194) |
+Counts:
+| Category | count | scripts |
+|---|---|---|
+| LEVER-EXPLAINED | 1 | 5125 |
+| MODEL-BLIND-BUT-DIAGNOSABLE | 1 | 6088 |
+| MODEL-UNEXPLAINED-DIFFUSE | 3 | 6129, 4414, 4028 |
+| NARRATION-PERSON | 0 | (6087 = low-conf hypothesis only) |
+| PRODUCTION-SUSPECTED | 0 | (4830 = low-conf hypothesis only) |
+| INCONCLUSIVE-LOW-CONF | 5 | 4830, 6194, 6087, 4343, 6607 |
+| EXCLUDED — ARCHETYPE↔CPI-INVERSION | 1 | 3194 |
 
-**Headline (revised):** of the **8 confidence-adequate losers**, **4 have a named decisive mechanism**
-(1 lever, 1 12-lens-diagnosable retention-chain, 1 narration-person, 1 production) and only **4 are
-truly diffuse/unexplained**. So the earlier "7 model-unexplained" overstated the mystery — half the
-confidence-adequate losses ARE diagnosable, just spread across the 4-lever gap, the 12-lens scope, a
-5th-lever candidate (narration-person), and production. Only 1/8 is diagnosable by the four levers
-specifically.
+**Headline (rev.3): only 5 of the 11 non-winner scripts are confidence-adequate genuine CPI-losses.**
+Of those 5: **1 lever-explained (5125), 1 model-blind-but-diagnosable (6088), 3 truly-diffuse (6129,
+4414, 4028), 0 narration-person, 0 production.** So — on RELIABLE data — the four-lever model explains
+1/5, the 12-lens read adds 1 more, and 3/5 remain genuinely unexplained. Narration-person and production
+survive only as low-confidence hypotheses awaiting a Medium+ pair.
 
-Notes for synthesis + Tool 4: (a) recurring 5th-axis candidates: narration-person/POV-stability (6087)
-and pacing/beat-density (the 4 diffuse cases hint at it but none isolates it). (b) PRODUCTION-SUSPECTED
-(4830) is a reminder Tool 4 must not attribute every loss to the script. (c) the only truly-diffuse
-bucket is the 4 dream/paraphrase/pacing cases — the real "model can't explain this at all" set.
-(d) low-confidence losers (4343, 6607) parked, not counted. (e) NEW — Broken Necklace exposed an
-ARCHETYPE↔CPI INVERSION: across all 3 reliable-confidence scripts the gate-derived A0/A4 labels run
-OPPOSITE to CPI (the A4 has the best CPI, an A0 the worst). Tool 4 must NOT treat the A0/A4 archetype as
-a CPI proxy. RCPI3194 also concretely confirms the earlier finding that `v_ctrxcti` mis-fires outside
-the all-gates-pass regime (its CTRxCTI "FAIL" is contradicted by the family-best CPI). (f) so far only
-ONE family (Diadom) is a clean multi-loser natural experiment; Damon's Attic + Cinderluna gave usable
-losers too, but Broken Necklace gave none — worth remembering when weighting the eventual synthesis.
+Notes for synthesis + Tool 4: (a) HALF the non-winner scripts (5/11) were low-confidence — a reminder
+that confidence-gating is doing a lot of work; be strict. (b) narration-person/POV-stability and
+pacing/beat-density remain the top 5th-axis CANDIDATES, but neither is established on reliable data yet
+(narration-person's only case was low-conf; pacing appears only in diffuse cases that don't isolate it).
+(c) ARCHETYPE↔CPI INVERSION (RCPI3194, Broken Necklace) — do NOT treat A0/A4 as a CPI proxy; and
+`v_ctrxcti` mis-fires outside the all-gates-pass regime. (d) Diadom is the only clean multi-loser
+experiment and now has just 1 reliable loser (6129); Damon's Attic's pair is now winner-only-reliable
+(6087 low-conf); Cinderluna is the workhorse (3 reliable diffuse + 1 lever + 1 model-blind). (e) LESSON:
+check confidence BEFORE assigning any non-INCONCLUSIVE verdict (now a mandatory step — see CLAUDE.md).
