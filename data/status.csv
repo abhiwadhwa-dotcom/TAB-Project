@@ -172,7 +172,7 @@ RCPI5122,A4,Long,70.30588235294118,152.09,23.0,6.6126087,Medium,PASS,PASS,PASS,F
 RCPI4014,A4,Long,56.870588235294115,86.24,13.0,6.63384615,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4929,A4,Long,60.805882352941175,152.6,23.0,6.63478261,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6161,A4,Long,57.33529411764706,86.71,13.0,6.67,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5125,A4,Long,71.28823529411764,150.08,22.0,6.82181818,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
+RCPI5125,A4,Long,71.28823529411764,150.08,22.0,6.82181818,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,comfort,soft_anticipation,REWORK,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,rework_lever_D_wrong:soft_anticipation_vs_winners_tension_injection; irony_shift_comfort; pov_climax_shift_to_damon; differentiator_execution:added_damon_hunt_tail_dissipates_climax; model_agreement:lever_explained_loss_unlike_diadom; era_undetermined,fitp,Cinderluna,Cinderluna
 RCPI5256,A4,Long,54.688235294117646,130.85,19.0,6.88684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5245,A4,Long,65.47647058823529,110.7,16.0,6.91875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI5142,A4,Long,62.34117647058824,89.98,13.0,6.92153846,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
