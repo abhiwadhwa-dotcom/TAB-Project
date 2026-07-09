@@ -18,8 +18,9 @@ contradictory, it is marked **provisional** rather than stated as a rule.
 
 ## base_id = `fitp`
 
-Coverage: **STRONG** — 13 coded wikis across diverse openings (Buried Alive, Magic Mirror, Cinderluna,
-Prophecy, Rogue Witch). Primary sources cited: RCPI2146, RCPI4272, RCPI5761, RCPI4787.
+Coverage: **MODERATE–STRONG** — 13 coded wikis but only **~6 distinct Q1 concepts** (Cinderluna-dominated:
+7 of 13), of which the preconditions below actually cite **3** (Buried Alive/RCPI2146, Prophecy/RCPI4272,
+Cinderluna/RCPI4787+5761). See the coverage table for why the wiki count overstates this.
 
 ### 1. Character-knowledge states the Q1 must have produced
 - **Talia is wolfless / her wolf is unawakened.** The base opens with Edward pressing "show me your wolf"
@@ -105,9 +106,11 @@ generalization.
 
 ## base_id = `extended_rof`
 
-Coverage: **STRONG / diverse** — 10 coded members across Damon's Dream, Damon's Attic, Cinderluna, Diadom,
-plus matchmaking-scheme (RCPI6612) and prophecy-severance (RCPI6436) openings. Primary sources cited:
-RCPI6612, RCPI6436, RCPI5956, RCPI6088, RCPI6607.
+Coverage: **MODERATE–STRONG (most concept-diverse base)** — 10 coded members spanning **~6 distinct Q1
+concepts** (Damon's Dream, Damon's Attic, Cinderluna, Diadom, matchmaking-scheme/RCPI6612,
+prophecy-severance/RCPI6436), **but with verbatim near-twin collapse** (Diadom 6129≡6390; Cinderluna
+6088/6607 rework pair) that shrinks the independent count. Preconditions cite **4** concepts: RCPI6612,
+RCPI6436, RCPI5956, RCPI6088/6607.
 
 **Key structural fact:** `extended_rof` **shares the rof front/mid machinery** (attic, Nora, Caden/Maya,
 Edward office, Marcy strip, attic rescue) and **diverges only at the ending** — the **soft hand-extend**
@@ -182,11 +185,20 @@ within-script pacing notes, not merge-boundary balance findings. No category ass
 
 ## Coverage summary
 
-| Base | Coded wikis | Opening diversity | Contract confidence |
-|---|---|---|---|
-| `fitp` | 13 | High (Buried Alive, Magic Mirror, Cinderluna, Prophecy, Rogue Witch) | **Strong** |
-| `rof` | 4 | **Low — all Broken Necklace** | **Thin** — single-Q1-family; scent-carrier may be Q1-specific |
-| `extended_rof` | 10 | High (Damon's Dream/Attic, Cinderluna, Diadom, matchmaking, prophecy) | **Strong** |
+**⚠ Read the "distinct Q1 concepts" column, NOT the wiki count, as the confidence signal.** Many wikis on
+a base share one Q1 opening, so the wiki count overstates how broadly each contract was actually tested.
+
+| Base | Coded wikis | **Distinct Q1 concepts (coded)** | Concepts the §-preconditions actually cite | Contract confidence |
+|---|---|---|---|---|
+| `fitp` | 13 | **~6** — Cinderluna (7 of 13 wikis), Magic Mirror (2), Prophecy (1), Rogue Witch (1), + descriptive/provisional Buried Alive (RCPI2146) & violet-eyes-rejection (RCPI3249) | **3** (Buried Alive/2146, Prophecy/4272, Cinderluna/4787+5761) | **Moderate–Strong** — genuinely multi-concept, but Cinderluna-heavy |
+| `rof` | 4 | **1** — Broken Necklace only | **1** | **Thin (single concept)** — the 4 wikis collapse to ONE Q1; scent-carrier precondition likely Q1-specific. Untested beyond Broken Necklace (see priority, CHANGELOG [2026-07-10]) |
+| `extended_rof` | 10 | **~6** — Cinderluna, Damon's Attic, Damon's Dream, Diadom, matchmaking-scheme (6612), prophecy-severance (6436); **but near-twin collapse** (Diadom 6129≡6390 identical; Cinderluna 6088/6607 rework pair) shrinks the independent count | **4** (matchmaking/6612, prophecy-severance/6436, Damon's Dream/5956, Cinderluna/6088+6607) | **Moderate–Strong** — most concept-diverse base |
+
+**Why this matters:** "13 fitp wikis" and "4 rof wikis" are NOT proportional confidence signals. fitp's 13
+wikis carry ~6 distinct Q1 concepts (and its preconditions lean on 3); rof's 4 wikis carry exactly **1**
+concept — so the rof contract is effectively an **n=1-concept** generalization, no matter that 4 scripts
+back it. extended_rof's ~6 concepts also over-count because of verbatim near-twins. Treat rof as the
+provisional section until a second rof Q1 concept is coded.
 
 **Biggest coverage gap:** `rof` is derived entirely from the Broken Necklace Q1 — its §4 scent-carrier
 precondition (emerald necklace + letter) has not been tested against any other rof opening. `extended_rof`
