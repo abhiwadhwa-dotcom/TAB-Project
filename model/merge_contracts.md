@@ -185,20 +185,23 @@ within-script pacing notes, not merge-boundary balance findings. No category ass
 
 ## Coverage summary
 
-**⚠ Read the "distinct Q1 concepts" column, NOT the wiki count, as the confidence signal.** Many wikis on
-a base share one Q1 opening, so the wiki count overstates how broadly each contract was actually tested.
+**⚠ Read the "wikis / distinct Q1 concepts" figure, NOT the wiki count alone, as the confidence signal.**
+Many wikis on a base share one Q1 opening, so raw script count overstates how broadly each contract was
+actually tested. The headline number below is the count of **distinct Q1 concepts that actually grounded
+the preconditions** in that base's section.
 
-| Base | Coded wikis | **Distinct Q1 concepts (coded)** | Concepts the §-preconditions actually cite | Contract confidence |
-|---|---|---|---|---|
-| `fitp` | 13 | **~6** — Cinderluna (7 of 13 wikis), Magic Mirror (2), Prophecy (1), Rogue Witch (1), + descriptive/provisional Buried Alive (RCPI2146) & violet-eyes-rejection (RCPI3249) | **3** (Buried Alive/2146, Prophecy/4272, Cinderluna/4787+5761) | **Moderate–Strong** — genuinely multi-concept, but Cinderluna-heavy |
-| `rof` | 4 | **1** — Broken Necklace only | **1** | **Thin (single concept)** — the 4 wikis collapse to ONE Q1; scent-carrier precondition likely Q1-specific. Untested beyond Broken Necklace (see priority, CHANGELOG [2026-07-10]) |
-| `extended_rof` | 10 | **~6** — Cinderluna, Damon's Attic, Damon's Dream, Diadom, matchmaking-scheme (6612), prophecy-severance (6436); **but near-twin collapse** (Diadom 6129≡6390 identical; Cinderluna 6088/6607 rework pair) shrinks the independent count | **4** (matchmaking/6612, prophecy-severance/6436, Damon's Dream/5956, Cinderluna/6088+6607) | **Moderate–Strong** — most concept-diverse base |
+| Base | **Coded wikis / distinct Q1 concepts (grounding)** | Distinct concepts coded on the base (total pool) | Contract confidence |
+|---|---|---|---|
+| `fitp` | **13 wikis / 3 distinct Q1 concepts** — Buried Alive (RCPI2146), Prophecy (RCPI4272), Cinderluna (RCPI4787+5761) | ~6 (Cinderluna-dominated: 7 of 13 wikis; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** — multi-concept but Cinderluna-heavy |
+| `rof` | **4 wikis / 1 distinct Q1 concept** — Broken Necklace only | 1 (Broken Necklace) | **Thin (single concept)** — the 4 wikis collapse to ONE Q1; scent-carrier precondition likely Q1-specific; untested beyond Broken Necklace (priority, CHANGELOG [2026-07-10]) |
+| `extended_rof` | **10 wikis / 4 distinct Q1 concepts** — matchmaking-scheme (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607) | ~6, but **verbatim near-twin collapse** (Diadom 6129≡6390; Cinderluna 6088/6607 rework pair) | **Moderate–Strong** — most concept-diverse base |
 
 **Why this matters:** "13 fitp wikis" and "4 rof wikis" are NOT proportional confidence signals. fitp's 13
-wikis carry ~6 distinct Q1 concepts (and its preconditions lean on 3); rof's 4 wikis carry exactly **1**
-concept — so the rof contract is effectively an **n=1-concept** generalization, no matter that 4 scripts
-back it. extended_rof's ~6 concepts also over-count because of verbatim near-twins. Treat rof as the
-provisional section until a second rof Q1 concept is coded.
+wikis reduce to **3** distinct Q1 concepts actually grounding its preconditions (of ~6 coded on the base);
+rof's 4 wikis reduce to exactly **1** concept — so the rof contract is effectively an **n=1-concept**
+generalization no matter that 4 scripts back it; extended_rof's 10 wikis reduce to **4** grounding concepts
+(and its ~6 total over-count via verbatim near-twins). Treat rof as the provisional section until a second
+rof Q1 concept is coded.
 
 **Biggest coverage gap:** `rof` is derived entirely from the Broken Necklace Q1 — its §4 scent-carrier
 precondition (emerald necklace + letter) has not been tested against any other rof opening. `extended_rof`
