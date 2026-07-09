@@ -542,3 +542,71 @@ script to test whether the rof preconditions generalize or are Broken-Necklace-s
     a second look, but the 6 not_started Longs are the primary targets.)
   - Goal: code ≥1 of these before declaring the rof merge contract generalizable. Sequencing vs the
     existing QF04/QF05 natural-experiment targets is Abhi's call.
+
+**[2026-07-10] — TWO STANDING CORRECTIONS FOR THE SYNTHESIS RECOUNT (one LOCKED IN, one PENDING).**
+Both were directed by Abhi to shape the upcoming synthesis recount. Correction 1 is locked in now;
+correction 2 is analysis-only and must NOT be implemented until after the A4 stress-test batch.
+
+### Correction 1 (LOCKED IN) — four-lever framing demotion
+The **12 lenses are PRIMARY**; the four levers are a **partial, base-conditional, lossy subset** — a
+compressed heuristic, not the model. Per-lever confidence is non-uniform (mirrored into CLAUDE.md's
+FOUR LEVERS section 2026-07-10):
+- **D (cliffhanger) — strongest, but base-conditional.** Only lever with a clean documented explanatory
+  loss (RCPI5125). But `soft_handextend` is the normal winning ending for `extended_rof` and appears in
+  WINNERS (RCPI5956, 6370, 6390) → D predicts a loss only *within a base that expects tension-injection*.
+  Condition on base_id always.
+- **A / C — suggestive but confounded.** `damon_dominant`+`comfort` recur in A0 WINNERS (5956, 6370, 2488,
+  2675, 6612); the within-extended_rof A/C CPI gap is confounded by opening_device.
+- **B — poorly specified.** "Preserved past the cliffhanger" was ambiguous and needed mechanism-specific
+  coding in RCPI6612/6436 (mate answered early yet a separate question open). Not a crisp binary.
+Recount consequence: report via the 12 lenses; treat the four levers as a weak, D-led, base-conditioned
+heuristic, not the spine of the analysis.
+
+### Correction 2 (PENDING — DO NOT IMPLEMENT UNTIL AFTER THE A4 STRESS-TEST) — lens evaluation
+Rationale for deferral: changing the 12-lens structure now would make all 34+ already-coded scripts
+inconsistent with any new definition, and the model has not yet met the harder adversarial A4 sample the
+project always intended to test it against. This is a **recommendation set only.** Per-lens verdict
+(keep / merge / redefine), grounded in cited scripts:
+
+| Lens | Metric | Verdict | Grounds |
+|---|---|---|---|
+| L1 PS Science | ThruPlay | **KEEP** | Distinct hook/promise/contract; clean metric. |
+| L2 Q1 architecture | 25/TP | **KEEP** | Distinct standalone-Q1 read; clean metric. |
+| L3 Q1×Base compat | CTRxCTI | **MERGE (with L4)** | L3 & L4 share the CTRxCTI metric and conversion-contract reasoning; coded near-together across scripts. Candidate single "Q1↔Base↔Cliffhanger conversion contract" lens. Also now backed by `merge_contracts.md` (expand L3 to point there). |
+| L4 PS×Q1×Cliffhanger | CTRxCTI | **MERGE (with L3)** | Same as above. |
+| L5 Question architecture | Comp_Imp + CTRxCTI | **MERGE / REDEFINE (with L7)** | **The pair Abhi flagged:** L5 & L7 both map to Comp_Imp and have repeatedly shared near-identical completion reasoning (2146, 4272, 6612). Either merge, or redefine so L5 = curiosity/open-question engine (→ CTRxCTI) and L7 = affective ramp (→ Comp_Imp) to end the double-count. |
+| L6 POV & narration | CTRxCTI + Carry | **KEEP (redefine metric)** | Distinct read (POV/person/irony; feeds A/C). But shares CTRxCTI with L3/L4/L5 (see cluster note). Keep the read; lean on Carry_3s_TP, de-emphasize CTRxCTI. |
+| L7 Emotional beats | Comp_Imp | **MERGE / REDEFINE (with L5)** | See L5. |
+| L8 Character economy | Comp_Imp + OCC | **REDEFINE** | OCC has REPEATEDLY turned out NOT to reflect character economy — it is a funnel-shape/volume artifact (RCPI4272 funnel decomposition; char-count guess RETRACTED; 2146/4342 OCC flagged-for-decomp). Decouple L8 from OCC. Also shares Comp_Imp with L5/L7. |
+| L9 Opening device | 3Sec | **KEEP** | Clean, distinct, strong (3Sec is a clean gate). |
+| L10 Winner-vs-Loser PS | none (internal) | **REDEFINE / DEMOTE** | **The usability case Abhi flagged:** almost every coded script has only ONE PS present → "internal check only, no metric" (2146, 6612, 6436, 1737, 5761…). Rarely applicable as written. Redefine to a cross-script winner-PS-vs-loser-PS comparison, or demote to a conditional check. |
+| L11 Concept/family | CPI (quartile) | **KEEP** | The north-star lens; essential. |
+| L12 Time & Fatigue | none (modifier) | **RECLASSIFY (modifier, not a diagnostic)** | **The caveat-not-diagnostic case Abhi flagged:** no metric; explicitly "an adjustment factor to ALL the above." Function is a cross-cutting modifier, not a standalone lens. |
+
+**Other overlap/pattern flags (beyond the three Abhi named):**
+- **CTRxCTI over-mapping cluster:** L3, L4, L5, L6 ALL map to CTRxCTI — a four-lens redundancy on one
+  metric, not just the L5/L7 pair. Any redefinition should spread the conversion signal or consolidate.
+- **Comp_Imp cluster:** L5, L7, L8 all map to Comp_Imp — same double/triple-count on completion.
+- **Metric-less/modifier group:** L10 (no metric, internal check) and L12 (no metric, modifier) both
+  function as checks/modifiers rather than diagnostics — the pattern Abhi flagged for L12 also fits L10.
+
+### 13th-lens assessment (is anything recurring that NO lens captures?)
+Reviewed accumulated wiki flags (frequency scan): canon 23, production 14, pacing 11, occ 10, funnel 8,
+beat-density 5, scene-fragmentation 3, internal_contradiction 3.
+- **LEADING candidate — Pacing / Beat-Density (PROVISIONAL, test in A4).** Recurs as an ad-hoc flag owned
+  by no lens (RCPI2146 late-first-contact ~80%; RCPI4272 scene-fragmentation; RCPI4414/4028 diffuse-pacing;
+  already named a "5th-axis candidate" in CHANGELOG 2026-07-09). L7 covers *emotional* beats, not pacing
+  DENSITY. Caveat: it has so far appeared mainly in *diffuse* losses where it can't be isolated → diagnostic
+  power UNPROVEN. Recommend: treat as the leading 13th-lens candidate; decide after A4.
+- **Funnel-shape / production artifact — recurring but NON-SCRIPT → keep as a mandatory FLAG-check, not a
+  creative lens.** (RCPI4272, 2146, 4342, 4830.) It exists to *prevent misattributing* OCC fails to script
+  quality (skill Step 3); it is delivery/audience, not creative — so not a creative-science lens.
+- **Canon Integrity — recurring (23) with clean pass/fail, BUT orthogonal to CPI → keep as the standing-rule
+  flag, not a CPI lens.** RCPI5761 showed a canon_violation was NOT CPI-harmful; canon is content governance,
+  not a CPI diagnostic. Do not promote to a lens.
+- **Base-specific merge preconditions — already captured in `model/merge_contracts.md`; best handled by
+  EXPANDING L3, not a new lens.**
+
+**Bottom line (pending):** the only genuine *new-lens* candidate is **Pacing/Beat-Density**, and only
+provisionally. Everything else is keep / merge (L3+L4; L5+L7) / redefine (L8 off OCC; L10) / reclassify
+(L12 as modifier). **None of this is implemented — revisit after the A4 stress-test batch.**

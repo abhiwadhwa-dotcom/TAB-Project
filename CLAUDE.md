@@ -66,6 +66,27 @@ this model as proven. Always say "the current, not-yet-fully-validated
 four-lever model" when referencing it in any output, until `tools/rework_diagnostic`
 shows a documented pass rate on a held-out sample.
 
+**FRAMING CORRECTION — LOCKED IN 2026-07-10 (shapes the synthesis recount):** The
+**12 lenses are PRIMARY**; the four levers are a **partial, base-conditional, lossy
+subset** of the 12-lens read — a compressed heuristic, NOT the model. Per-lever
+confidence is NOT uniform — weight them accordingly in any recount:
+- **D (cliffhanger) — STRONGEST, but base-conditional.** The only lever with a clean
+  documented explanatory loss (RCPI5125, soft-anticipation in fitp). BUT the losing
+  setting `soft_handextend` is the *normal winning ending* for `extended_rof` and
+  appears in WINNERS (RCPI5956, 6370, 6390) — so D only predicts a loss *within a base
+  that expects tension-injection*. Never read D without conditioning on base_id.
+- **A / C (POV anchor / irony) — SUGGESTIVE but CONFOUNDED.** `damon_dominant` + `comfort`
+  recur in A0 WINNERS (RCPI5956, 6370, 2488, 2675, 6612); the one within-`extended_rof`
+  A/C CPI signal is confounded by `opening_device` (see CHANGELOG). Treat as weak,
+  not decisive.
+- **B (core question) — POORLY SPECIFIED.** "Preserved past the cliffhanger" is ambiguous
+  when the mate is revealed early yet a *separate* question stays open; it required
+  mechanism-specific coding in RCPI6612 / RCPI6436 to code at all. Do not treat B as a
+  crisp binary.
+A separate, flagged **PENDING lens evaluation** (keep/merge/redefine per lens + a
+possible 13th lens) is logged in `data/CHANGELOG.md` [2026-07-10] — to be revisited
+AFTER the A4 stress-test batch. **Do not change the 12-lens structure before then.**
+
 ## CLIFFHANGER TAXONOMY (worked examples — prevents the reversed-classification bug)
 
 **Tension-injection (GOOD — wins):**
