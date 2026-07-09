@@ -31,7 +31,7 @@ RCPI2140,A1,Long,46.92941176470588,151.75,22.0,6.89772727,Medium,FAIL,FAIL,PASS,
 RCPI4310,A1,Long,53.870588235294115,151.96,22.0,6.90727273,Medium,FAIL,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,extended_rof_candidate:shares_ch_experiment_on_rof_track_with_RCPI4561,,,
 RCPI2155,A1,Long,75.71764705882353,85.33,12.0,7.11083333,Low,FAIL,FAIL,FAIL,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI2018,A1,Long,38.7,151.86,21.0,7.23142857,Medium,FAIL,FAIL,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4830,A1,Long,59.89411764705882,118.77,16.0,7.423125,Low,FAIL,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,Cinderluna,Cinderluna
+RCPI4830,A1,Long,59.89411764705882,118.77,16.0,7.423125,Low,FAIL,PASS,PASS,FAIL,FAIL,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,REWORK,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,rework_but_no_lever_wrong:levers_match_winners; production_suspected:3sec_fail_despite_winner_identical_opening; occ_fail; model_unexplained_at_script_level; era_undetermined,fitp,Cinderluna,Cinderluna
 RCPI2324,A1,Long,59.305882352941175,151.8,19.0,7.98947368,Medium,FAIL,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI3239,A1,Long,44.11764705882353,131.22,16.0,8.20125,Low,FAIL,FAIL,PASS,FAIL,PASS,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI4785,A1,Long,60.71176470588235,67.55,8.0,8.44375,Low,FAIL,FAIL,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
