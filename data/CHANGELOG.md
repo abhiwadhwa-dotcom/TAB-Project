@@ -364,3 +364,23 @@ confidence check, NOT re-coded:** RCPI1624 (Medium, $151.35/20), RCPI2325 (Mediu
 RCPI4064 (Medium) — OK; **RCPI6608 (LOW: $105.60, 11 installs) — FLAG.** All 5 lack verdicts. If/when
 they are formally coded, RCPI6608 must be `INCONCLUSIVE (low_confidence)` per the mandatory confidence
 gate; RCPI1624 is borderline (just over $150). None fixed here — reported only.
+
+**[2026-07-09] — QUEUED DIRECTIVE (deferred, condition not yet met): re-verify the 5 unbacked "verified" rows AFTER the 8 disputed-A0s.**
+The 5 pre-existing rows RCPI1624, RCPI2325, RCPI2574, RCPI4064, RCPI6608 currently show
+`coding_status = lens_complete_verified` but with **blank `verdict` AND empty `coder`** — i.e. their
+"verified" status rests only on the OLD pre-migration Pattern DB narrative, never on an actual
+`wiki/<CODE>.md` file or the current 12-lens / read-first-then-metric discipline. That status is not
+trustworthy and must be earned, not inherited.
+  - **TRIGGER (not yet met as of this entry):** the 8 disputed-A0 scripts still in the active
+    `claimed_complete_NEEDS_VERIFICATION` queue — RCPI4272, RCPI3963, RCPI5956, RCPI4342, RCPI2146,
+    RCPI6612, RCPI6436, RCPI1737 — must ALL be coded/complete FIRST.
+  - **THEN:** downgrade all 5 from `lens_complete_verified` → `claimed_complete_NEEDS_VERIFICATION`,
+    add them to the active coding queue, and code each at FULL RIGOR (all 12 lenses, wiki file,
+    read-first-then-metric, per-script commit) — same as every other disputed script.
+  - **Confidence-first (mandatory gate) — use the existing `confidence` column label DIRECTLY:**
+    RCPI6608 = **Low** → resolves to `INCONCLUSIVE (low_confidence)` regardless of how clean the lens
+    read looks. The other four (RCPI1624, RCPI2325, RCPI2574, RCPI4064) = **Medium** → usable as
+    primary evidence; take the Medium label at face value, no further scrutiny of the exact spend
+    figure needed (this is a deliberate instruction to NOT re-litigate RCPI1624's borderline $151.35).
+  - Until the trigger fires, the 5 rows are left AS-IS (still `lens_complete_verified`) by explicit
+    instruction — the sequencing (8 disputed-A0s first) is intentional, not an oversight.
