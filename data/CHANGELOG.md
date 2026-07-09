@@ -416,3 +416,20 @@ base-specific. The eventual synthesis must weigh whether to (a) revise the model
 (b) reconsider whether lever-based prediction is the right frame at all — rather than treat the levers as
 established. This is logged alongside the rubric_v1.0 "Known issue" (A4 losers matched winning levers) and
 RCPI3256, which point the same direction.
+
+**[2026-07-09] — METHOD RULE: Q1-shorts are segmented ONLY against other Q1-shorts, never against Longs.**
+A Q1-short (e.g. RCPI4342, ~15 min, no base merge) and a Long (~50 min, Q1 + base) are DIFFERENT
+SUBSTRATES for Q1-segmentation: a Q1-short's Q1 IS the entire piece, whereas a Long's Q1 is only the
+segment lying before its base merge. Comparing a short's whole-piece Q1 against a Long's pre-merge Q1
+segment is INVALID BY CONSTRUCTION — not merely premature. Consequences:
+  - When a Q1-short's only same-opening siblings are Longs, its `q1_family` is **NOT APPLICABLE**
+    (flag `q1_family_not_applicable:...`), NOT `q1_family_pending`. Coding those Longs later does NOT
+    make them valid segmentation partners; the mismatch is permanent.
+  - Revisit a Q1-short's `q1_family` ONLY if another Q1-SHORT sharing its opening device appears in the
+    dataset.
+  - `opening_device` may still be assigned to a Q1-short from the text/sheet (it is an opening-name label,
+    not a family-collapse claim) — the short-vs-short rule constrains `q1_family` only.
+  - Applied retroactively to RCPI4342 (Magician Q1-short): its Long Magician siblings RCPI4498/RCPI6181
+    are NOT valid partners; `q1_family` flag changed pending → not_applicable.
+This refines the marker-based Q1-segmentation method (validated 2026-07-09 above): match substrate
+(short↔short, Long↔Long) before comparing Q1-only similarity.
