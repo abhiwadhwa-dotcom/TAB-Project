@@ -242,3 +242,28 @@ Key points:
     tolerance gate — RCPI4869, RCPI6390, RCPI6129, RCPI6194, RCPI6370. All are factually
     above benchmark (no wrong verdicts), so this is a wording/rule-framing fix only.
     RCPI6087 already corrected.
+
+**[2026-07-09] — OPEN ITEM (flagged, not actioned): v_ctrxcti follow-up.** The six
+low-CTRxCTI scripts that PASS `v_ctrxcti` yet sit BELOW the ~0.0052 threshold — i.e.
+the exceptions that keep `v_ctrxcti` from being a clean rule OUTSIDE the
+all-other-gates-pass regime — remain unexplained:
+    RCPI1737 (CTRxCTI 0.00391), RCPI2574 (0.00361), RCPI2677 (0.00409),
+    RCPI5242 (0.00359), RCPI5530 (0.00317), RCPI5571 (0.00362).
+They share no single attribute (mixed Medium/Low confidence; archetypes A0/A1/A2/A3;
+spend $68–$355). Does NOT block current coding: every disputed-A0 we are coding sits
+INSIDE the clean regime (all other gates passing), where `v_ctrxcti` = `CTRxCTI ≥
+~0.00517` is 100% reproducible. But it MUST be resolved before Tool 4
+(rework_diagnostic) is built, because that tool will score scripts OUTSIDE the clean
+regime too, where `v_ctrxcti`'s rule is currently unknown.
+
+**[2026-07-09] — GUARDRAIL (pre-registered): benchmark-revisit discipline.** Once
+enough scripts are coded (same 30/60 checkpoint discipline as the lens-metric
+analysis), it MAY be worth testing whether any fixed threshold (3Sec .40, ThruPlay
+.20, 25/TP .20, Carry .40, OCC .68) or tolerance band (the 0.90 completion gates) is
+miscalibrated against real CPI outcomes. STRICT RULES for that test: (1) it must be
+an INDEPENDENT, PRE-REGISTERED test — state in advance what result would confirm vs
+reject the current benchmark, BEFORE looking; (2) NEVER adjust a benchmark to make
+our own lens findings or verdicts look more validated — that is circular and
+forbidden. (3) Do NOT revisit or change any benchmark value before that checkpoint.
+This exists so benchmark-tuning can never become a way to manufacture agreement
+between the model and the data.
