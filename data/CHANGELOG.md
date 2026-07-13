@@ -633,3 +633,23 @@ reconcile old and new codings — so it will not happen at any point.
   NEVER a change to how individual scripts are coded or to the 12-lens structure itself.
 - This closes the earlier "PENDING / revisit after A4" framing: it was NOT a deferred structural decision.
   Individual-script coding always uses the unchanged 12 lenses. Do not reinterpret this as deferred.
+
+**[2026-07-14] — OPEN CANON QUESTION (flagged, NOT resolved unilaterally): the fitp war-freeze
+"WHERE IS MY MATE?!" beta-reveal.** Surfaced while checking the RCPI4064↔RCPI5761 flag. Six fitp scripts
+share the IDENTICAL ending beat (Damon roars "Mine"/"WHERE IS MY MATE?!" with Caden & Maya on-scene, AFTER
+Talia has crawled away — she is absent/unnamed at the roar), but it is coded inconsistently:
+`canon_violation:mate_reveal_to_betas` in **RCPI3249, RCPI4869, RCPI3931, RCPI5761** (all `(canon_flag)`)
+vs **clean/watch** in **RCPI4272, RCPI4064**. Verified 2026-07-14 by reading the endings side by side; the
+wording is essentially word-for-word across them, and RCPI3249's wiki itself notes "the script does not
+show Caden/Maya's explicit on-page realization."
+- Interpretive question: does a public roar that Damon HAS a mate (Talia absent/unnamed) count as the betas
+  learning that *Talia* is the mate? Genuinely ambiguous; prior coding split 4-2.
+- **Recommendation (logged in `model/synthesis.md` §10 item 6): resolve toward CONSISTENT FLAGGING —
+  upgrade RCPI4272/4064 to carry the flag, NOT downgrade the four** — because (a) the canon philosophy
+  favors disclosure, (b) the "(canon_flag) is permanent / never stripped" rule makes downgrading collide
+  with a permanent rule while adding to two is purely additive, (c) it matches the majority read. Needs
+  Abhi's explicit OK (it changes two WINNER → WINNER (canon_flag)).
+- **Clean distinction to adopt regardless:** the *public war-freeze roar* (Talia unnamed) is the ambiguous
+  case; Damon *directly telling* the betas "[Talia] is my mate" (RCPI2574, RCPI1624) is an unambiguous
+  violation and stays flagged.
+- I reverted a premature downgrade of RCPI5761; all six remain as originally coded pending the ruling.

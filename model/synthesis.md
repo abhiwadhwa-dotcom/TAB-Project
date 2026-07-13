@@ -157,6 +157,25 @@ mostly-A0 base** — which is exactly why the A4 stress-test (below) is the real
 3. **rof 3rd concept** (optional) — RCPI2469/2550/2657/3193/3223/3239 to firm up the rof generalization.
 4. **Systematic 1.000-tail-Jaccard scan** (§8) — not yet run.
 5. **216 not_started** — the bulk of the dataset is still uncoded.
+6. **⚠ CANON INTERPRETATION — the fitp war-freeze "WHERE IS MY MATE?!" beat (needs Abhi's ruling).** Six
+   fitp scripts share the *identical* ending beat — Damon roars "Mine"/"WHERE IS MY MATE?!" with Caden &
+   Maya on-scene, but **after Talia has crawled away (she is absent/unnamed at the roar)**. It is coded
+   **inconsistently**: `canon_violation:mate_reveal_to_betas` in **RCPI3249, RCPI4869, RCPI3931, RCPI5761**
+   (all `(canon_flag)`) but **clean/watch** in **RCPI4272, RCPI4064**. (Verified 2026-07-14 by reading the
+   endings; 3249's own wiki even notes "the script does not show Caden/Maya's explicit on-page realization.")
+   - **The interpretive question:** does a public roar that Damon *has* a mate — Talia absent, unnamed —
+     count as the betas "learning **Talia** is Damon's mate"? Genuinely ambiguous; prior coding split 4-2.
+   - **Recommendation: resolve toward CONSISTENT FLAGGING (upgrade RCPI4272/4064 to carry the flag), NOT
+     downgrading the four.** Rationale: (a) the CLAUDE.md canon philosophy favors disclosure ("flag when in
+     doubt"; the flag discloses without downgrading the verdict); (b) the "(canon_flag) is permanent, never
+     stripped" rule means downgrading the four would collide with a permanent rule, whereas adding the flag
+     to two is purely additive; (c) it matches the majority prior read. **This is additive disclosure, not a
+     strip — but it changes two prior WINNER verdicts to WINNER (canon_flag), so it needs your explicit OK.**
+   - **Clean distinction to adopt regardless:** the *public war-freeze roar* (Talia unnamed) is the
+     ambiguous case; Damon *directly telling* the betas "[Talia] is my mate" (RCPI2574 l.36/55; RCPI1624
+     l.509) is an unambiguous `canon_violation` and stays flagged. Only the roar-type is in question here.
+   - Status: **NOT changed unilaterally** — my premature downgrade of 5761 was reverted; all six left as
+     originally coded pending your ruling.
 
 ---
 
