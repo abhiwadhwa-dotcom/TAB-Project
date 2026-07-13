@@ -66,13 +66,23 @@ Cinderluna/RCPI4787+5761). See the coverage table for why the wiki count oversta
 
 ## base_id = `rof`
 
-Coverage: **THIN (single-Q1-family caveat)** — all 4 coded members are the **Broken Necklace** opening
-(RCPI2488, RCPI2675, RCPI3256, RCPI3194). These preconditions are therefore derived from ONE Q1 family;
-the scent-carrier mechanism in particular (see §4) may be Broken-Necklace-specific rather than a general
-`rof` requirement. **Needs a non-Broken-Necklace rof Q1 to confirm — now a coding priority** (CHANGELOG
-[2026-07-10]). Grounded candidates carrying the rof-specific envelope signature but NOT the Broken Necklace
-markers: **RCPI2469, 2550, 2657, 3193, 3223, 3239** (all not_started, Long) — code at least one to test
-generalization.
+Coverage: **NOW 2 distinct Q1 concepts (2026-07-14)** — Broken Necklace (RCPI2488/2675/3256/3194) + the
+**rejection** opening (**RCPI2574**, coded 2026-07-14: pup-teacher rejected by arranged-mate James). 2574
+was the rof-expansion test case (CHANGELOG [2026-07-10]); coding it **answered the generalization question**
+— see the ✅/⚠ split below. (Further candidates still open: RCPI2469, 2550, 2657, 3193, 3223, 3239.)
+
+**What generalized vs. what was Broken-Necklace-specific (RCPI2574 test):**
+- ✅ **Generalizes:** wolfless Talia **AND doesn't feel the bond** (2574 l.206, verbatim); Dark Howler
+  arrival; Talia visibly abused; envelope-revelation ending.
+- ⚠ **Broken-Necklace-specific (do NOT treat as general rof preconditions):** the **§2** "lifelong
+  enslaved-omega Talia + Marcy = mere betrothal candidate" (2574: Talia is a rejected pup-teacher; Marcy is
+  the *reigning* Luna who murders James to trade up) → general form is just "Talia low-status & unbonded;
+  Marcy is Damon's romantic rival." The **§4** pre-planted scent-carrier (emerald necklace+letter) → 2574
+  has NO pre-plant (scent caught at first contact); and the first-sight-warmth `canon_watch` (BN 2488/2675)
+  is **absent** in 2574.
+- ➕ **New (beta-secrecy is NOT guaranteed by the rof base):** 2574 breaks it — Damon tells Caden/Maya the
+  mate directly (l.36/l.55), a `canon_violation`. BN's private envelope kept betas out; the base itself does
+  not enforce it.
 
 ### 1. Character-knowledge states
 - **Talia is wolfless AND does not feel the mate bond — HARD precondition.** The rof base explicitly
@@ -94,10 +104,10 @@ generalization.
   *(RCPI2488, RCPI2675.)*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
-- **A pre-planted scent-carrier links Talia's freesia scent to Damon before contact.** In Broken Necklace
-  this is the **mother's emerald necklace + letter**. The base's "Damon recognizes the scent" beat depends
-  on it. **⚠ Possibly Broken-Necklace-specific — the general rof requirement is "some pre-planted
-  scent-link," not necessarily a necklace.** *(RCPI2488, RCPI2675; base_architectures.)*
+- **Talia's freesia scent reaches Damon — but a PRE-PLANTED carrier is NOT required (RESOLVED 2026-07-14).**
+  Broken Necklace pre-plants it (mother's emerald necklace + letter, RCPI2488/2675), but the rejection-opening
+  **RCPI2574 has no pre-plant — Damon catches the scent on arrival/at first contact**. → the emerald-necklace
+  carrier is **Broken-Necklace-specific**, not a general rof requirement. *(RCPI2488, RCPI2675 pre-plant; RCPI2574 first-contact.)*
 - **The Dark Howler delegation is arriving** for the alliance.
 - **Talia is visibly abused (fresh bruises)** — the base's "Damon sees the bruises → rage" beat needs
   visible injuries. *(base machinery; corroborated in extended_rof RCPI6612/6436.)*
@@ -106,11 +116,11 @@ generalization.
 
 ## base_id = `extended_rof`
 
-Coverage: **MODERATE–STRONG (most concept-diverse base)** — 10 coded members spanning **~6 distinct Q1
-concepts** (Damon's Dream, Damon's Attic, Cinderluna, Diadom, matchmaking-scheme/RCPI6612,
-prophecy-severance/RCPI6436), **but with verbatim near-twin collapse** (Diadom 6129≡6390; Cinderluna
-6088/6607 rework pair) that shrinks the independent count. Preconditions cite **4** concepts: RCPI6612,
-RCPI6436, RCPI5956, RCPI6088/6607.
+Coverage: **MODERATE–STRONG (most concept-diverse base)** — **13 coded members (2026-07-14)** spanning
+**~9 distinct Q1 concepts** (Damon's Dream, Damon's Attic, Cinderluna, Diadom, matchmaking-scheme/RCPI6612,
+prophecy-severance/RCPI6436, + cinderella-attic/RCPI2325, half-human-miracle/RCPI1624, celestial-origin/RCPI6608),
+**but with verbatim near-twin collapse** (Diadom 6129≡6390; Cinderluna 6088/6607 rework pair) and 1 Low-conf
+(6608) that shrink the independent count. Preconditions cite ~6 concepts (6612, 6436, 5956, 6088/6607, 2325, 1624).
 
 **Key structural fact:** `extended_rof` **shares the rof front/mid machinery** (attic, Nora, Caden/Maya,
 Edward office, Marcy strip, attic rescue) and **diverges only at the ending** — the **soft hand-extend**
@@ -139,10 +149,12 @@ is NOT a Q1 precondition.
   base is not a frequent offender. *(RCPI6612, RCPI6436.)*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
-- **A pre-planted scent-carrier links Talia's freesia scent to Damon before contact** — a **letter
-  carrying her scent** (RCPI6612) or **prophecy + recurring night-freesia dreams** (RCPI6436). More varied
-  than rof's necklace, so the general requirement — "*some* pre-planted freesia-scent link" — is better
-  evidenced here. *(RCPI6612, RCPI6436.)*
+- **Scent-link to Damon — but the pre-plant is NOT required (WEAKENED 2026-07-14).** In some scripts it is
+  pre-planted before contact (letter, RCPI6612; night-freesia dreams/prophecy, RCPI6436; Moon-Goddess-blown
+  freesia + dreams, RCPI6608). But in others **Damon catches the scent at FIRST CONTACT with no pre-plant**
+  (RCPI2325, RCPI1624; and rof RCPI2574). → The scent-*carrier* is **variable across the family**; the only
+  general requirement is that Talia's freesia scent hits Damon (whether pre-planted or at first contact). Do
+  NOT treat a pre-planted carrier as a precondition. *(pre-plant: 6612, 6436, 6608; first-contact: 2325, 1624, 2574.)*
 - **The Dark Howler delegation is arriving** for the Marcy alliance.
 - **Talia is visibly abused (fresh bruises)** — the "Damon sees bruises → rage" beat. *(RCPI6612, RCPI6436.)*
 
@@ -190,23 +202,24 @@ Many wikis on a base share one Q1 opening, so raw script count overstates how br
 actually tested. The headline number below is the count of **distinct Q1 concepts that actually grounded
 the preconditions** in that base's section.
 
+*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof.)*
+
 | Base | **Coded wikis / distinct Q1 concepts (grounding)** | Distinct concepts coded on the base (total pool) | Contract confidence |
 |---|---|---|---|
-| `fitp` | **13 wikis / 3 distinct Q1 concepts** — Buried Alive (RCPI2146), Prophecy (RCPI4272), Cinderluna (RCPI4787+5761) | ~6 (Cinderluna-dominated: 7 of 13 wikis; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** — multi-concept but Cinderluna-heavy |
-| `rof` | **4 wikis / 1 distinct Q1 concept** — Broken Necklace only | 1 (Broken Necklace) | **Thin (single concept)** — the 4 wikis collapse to ONE Q1; scent-carrier precondition likely Q1-specific; untested beyond Broken Necklace (priority, CHANGELOG [2026-07-10]) |
-| `extended_rof` | **10 wikis / 4 distinct Q1 concepts** — matchmaking-scheme (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607) | ~6, but **verbatim near-twin collapse** (Diadom 6129≡6390; Cinderluna 6088/6607 rework pair) | **Moderate–Strong** — most concept-diverse base |
+| `fitp` | **14 wikis / 4 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Damon-father-deathbed-curse (4064) | ~7 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
+| `rof` | **5 wikis / 2 distinct Q1 concepts** — Broken Necklace (2488/2675/3256/3194) + **rejection (2574)** | 2 | **Moderate (upgraded from Thin)** — 2nd concept (2574) tested the generalization: core preconditions hold; §2/§4 specifics were Broken-Necklace-specific (see rof section) |
+| `extended_rof` | **13 wikis / ~6 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624) | ~9, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
 
-**Why this matters:** "13 fitp wikis" and "4 rof wikis" are NOT proportional confidence signals. fitp's 13
-wikis reduce to **3** distinct Q1 concepts actually grounding its preconditions (of ~6 coded on the base);
-rof's 4 wikis reduce to exactly **1** concept — so the rof contract is effectively an **n=1-concept**
-generalization no matter that 4 scripts back it; extended_rof's 10 wikis reduce to **4** grounding concepts
-(and its ~6 total over-count via verbatim near-twins). Treat rof as the provisional section until a second
-rof Q1 concept is coded.
+**Why this matters:** wiki counts are NOT proportional confidence signals — read the distinct-concept
+figure. fitp's 14 wikis reduce to ~4 grounding concepts (Cinderluna-heavy); extended_rof's 13 reduce to ~6
+(near-twins + 1 Low-conf over-count the pool); **rof is now 2 concepts** (was n=1) after RCPI2574.
 
-**Biggest coverage gap:** `rof` is derived entirely from the Broken Necklace Q1 — its §4 scent-carrier
-precondition (emerald necklace + letter) has not been tested against any other rof opening. `extended_rof`
-(which shares rof's machinery and shows the scent-carrier in ≥2 different forms) is the better guide to the
-*general* rof-family scent requirement until a non-Broken-Necklace `rof` Q1 is coded.
+**Biggest coverage gap — PARTIALLY CLOSED (2026-07-14):** `rof` was derived entirely from Broken Necklace;
+RCPI2574 (rejection opening) added the 2nd concept and **resolved the key question** — the core rof
+preconditions (wolfless→no-bond, arrival, abuse, envelope ending) **generalize**, while the §2 relationship
+specifics and the §4 pre-planted scent-carrier were **Broken-Necklace-specific** (2574 has neither). Still
+useful to code a 3rd rof concept (candidates RCPI2469/2550/2657/3193/3223/3239) to firm this up, but rof is
+no longer an n=1 generalization.
 
 **Not asserted (insufficient/absent evidence):** merge-point pacing balance (§7); narration-person as an
 outcome driver (§5, low-conf hypothesis only).
