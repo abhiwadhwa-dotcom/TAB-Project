@@ -83,9 +83,19 @@ confidence is NOT uniform — weight them accordingly in any recount:
   when the mate is revealed early yet a *separate* question stays open; it required
   mechanism-specific coding in RCPI6612 / RCPI6436 to code at all. Do not treat B as a
   crisp binary.
-A separate, flagged **PENDING lens evaluation** (keep/merge/redefine per lens + a
-possible 13th lens) is logged in `data/CHANGELOG.md` [2026-07-10] — to be revisited
-AFTER the A4 stress-test batch. **Do not change the 12-lens structure before then.**
+**PERMANENT RULE — LOCKED 2026-07-14 (supersedes the earlier "revisit after A4"
+framing):** The 12-lens structure will **NEVER** be restructured, merged, redefined,
+or reduced — not after A4, not ever. It is a **fixed rubric**, not a temporarily-fixed
+one. Reason: 34+ scripts are already coded under the current 12 definitions, and every
+future script MUST remain evaluable on the exact same criteria as every prior one;
+merging or redefining lenses at any point would create two permanently incompatible
+coding regimes with no clean way to reconcile old and new. The keep/merge/redefine/
+reclassify recommendations logged in `data/CHANGELOG.md` [2026-07-10] (L3+L4, L5+L7,
+L6, L8, L10, L12) and the possible 13th lens remain valid and useful — but STRICTLY as
+input for how a future TOOL (Tool 4 or later) might weight, group, or reason about lens
+OUTPUTS, NEVER as a change to how individual scripts are coded or to the 12-lens
+structure itself. This is a fixed rule, not a deferred decision — do not reinterpret it
+as one.
 
 ## CLIFFHANGER TAXONOMY (worked examples — prevents the reversed-classification bug)
 

@@ -562,11 +562,13 @@ FOUR LEVERS section 2026-07-10):
 Recount consequence: report via the 12 lenses; treat the four levers as a weak, D-led, base-conditioned
 heuristic, not the spine of the analysis.
 
-### Correction 2 (PENDING — DO NOT IMPLEMENT UNTIL AFTER THE A4 STRESS-TEST) — lens evaluation
-Rationale for deferral: changing the 12-lens structure now would make all 34+ already-coded scripts
-inconsistent with any new definition, and the model has not yet met the harder adversarial A4 sample the
-project always intended to test it against. This is a **recommendation set only.** Per-lens verdict
-(keep / merge / redefine), grounded in cited scripts:
+### Correction 2 (RECOMMENDATIONS ONLY — the 12-lens structure is now PERMANENTLY FIXED) — lens evaluation
+**FRAMING SUPERSEDED 2026-07-14:** the earlier "revisit / implement after A4" deferral is REPLACED by a
+PERMANENT rule — the 12-lens structure will NEVER be restructured/merged/redefined (see the [2026-07-14]
+entry below and CLAUDE.md). The verdicts here are **NOT a to-do list for changing the lenses.** They are
+**input for how a future TOOL (Tool 4+) might weight, group, or reason about lens OUTPUTS** — individual
+scripts are ALWAYS coded on the unchanged 12 lenses. Read the per-lens verdicts below as tool-weighting
+guidance, never as coding-rubric changes:
 
 | Lens | Metric | Verdict | Grounds |
 |---|---|---|---|
@@ -593,11 +595,17 @@ project always intended to test it against. This is a **recommendation set only.
 ### 13th-lens assessment (is anything recurring that NO lens captures?)
 Reviewed accumulated wiki flags (frequency scan): canon 23, production 14, pacing 11, occ 10, funnel 8,
 beat-density 5, scene-fragmentation 3, internal_contradiction 3.
-- **LEADING candidate — Pacing / Beat-Density (PROVISIONAL, test in A4).** Recurs as an ad-hoc flag owned
-  by no lens (RCPI2146 late-first-contact ~80%; RCPI4272 scene-fragmentation; RCPI4414/4028 diffuse-pacing;
-  already named a "5th-axis candidate" in CHANGELOG 2026-07-09). L7 covers *emotional* beats, not pacing
-  DENSITY. Caveat: it has so far appeared mainly in *diffuse* losses where it can't be isolated → diagnostic
-  power UNPROVEN. Recommend: treat as the leading 13th-lens candidate; decide after A4.
+- **LEADING candidate — Pacing / Beat-Density (PROVISIONAL).** Recurs as an ad-hoc flag owned by no lens
+  (RCPI2146 late-first-contact ~80%; RCPI4272 scene-fragmentation; RCPI4414/4028 diffuse-pacing; named a
+  "5th-axis candidate" 2026-07-09). L7 covers *emotional* beats, not pacing DENSITY.
+  **CRITICAL CAVEAT (2026-07-14) — it may be a residual, not a real signal.** This pattern emerged
+  specifically in cases where a genuine sub-lever dig came up **EMPTY on every other explanation**
+  (RCPI4414, RCPI4028 — both coded MODEL-UNEXPLAINED-DIFFUSE). So it may be functioning as **"the leftover
+  explanation when nothing else fits"** — a residual label for unexplained losses — rather than a
+  positively-confirmed, independently-diagnosable pattern. Consequence for any future A4 test: it must check
+  whether pacing/density has **real, POSITIVE diagnostic power** (does it predict outcomes on its own, on
+  cases where the other lenses are NOT silent?), NOT merely whether it remains the fallback label for
+  otherwise-unexplained cases. Until it demonstrates positive power it is a residual, not a lens candidate.
 - **Funnel-shape / production artifact — recurring but NON-SCRIPT → keep as a mandatory FLAG-check, not a
   creative lens.** (RCPI4272, 2146, 4342, 4830.) It exists to *prevent misattributing* OCC fails to script
   quality (skill Step 3); it is delivery/audience, not creative — so not a creative-science lens.
@@ -607,6 +615,21 @@ beat-density 5, scene-fragmentation 3, internal_contradiction 3.
 - **Base-specific merge preconditions — already captured in `model/merge_contracts.md`; best handled by
   EXPANDING L3, not a new lens.**
 
-**Bottom line (pending):** the only genuine *new-lens* candidate is **Pacing/Beat-Density**, and only
-provisionally. Everything else is keep / merge (L3+L4; L5+L7) / redefine (L8 off OCC; L10) / reclassify
-(L12 as modifier). **None of this is implemented — revisit after the A4 stress-test batch.**
+**Bottom line:** the merge/redefine/reclassify verdicts (L3+L4, L5+L7, L6, L8, L10, L12) and the
+Pacing/Beat-Density candidate are **permanent-record guidance for a future weighting/grouping TOOL only.**
+The 12-lens coding rubric itself is FIXED and never changes (see the [2026-07-14] permanent rule). Nothing
+here is a deferred structural change — there is NO future point at which the lenses get merged/redefined.
+
+**[2026-07-14] — PERMANENT RULE: the 12-lens structure is FIXED FOREVER (supersedes "revisit after A4").**
+Mirrored into CLAUDE.md's FOUR LEVERS section. The 12 lenses will **NEVER** be restructured, merged,
+redefined, or reduced — not after the A4 stress-test, not ever. It is a **fixed rubric, not a
+temporarily-fixed one.** Reason: 34+ scripts are already coded under the current 12 definitions; every
+future script must remain evaluable on the EXACT same criteria as every prior one. Merging or redefining
+lenses at any point would create **two permanently incompatible coding regimes** with no clean way to
+reconcile old and new codings — so it will not happen at any point.
+- The [2026-07-10] lens-evaluation verdicts (KEEP/MERGE/REDEFINE/RECLASSIFY for L3+L4, L5+L7, L6, L8, L10,
+  L12) and the Pacing/Beat-Density 13th-lens candidate **remain valid and useful** — but STRICTLY as input
+  for how a future TOOL (Tool 4 or later) might **weight, group, or reason about lens OUTPUTS.** They are
+  NEVER a change to how individual scripts are coded or to the 12-lens structure itself.
+- This closes the earlier "PENDING / revisit after A4" framing: it was NOT a deferred structural decision.
+  Individual-script coding always uses the unchanged 12 lenses. Do not reinterpret this as deferred.
