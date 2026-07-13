@@ -157,25 +157,17 @@ mostly-A0 base** — which is exactly why the A4 stress-test (below) is the real
 3. **rof 3rd concept** (optional) — RCPI2469/2550/2657/3193/3223/3239 to firm up the rof generalization.
 4. **Systematic 1.000-tail-Jaccard scan** (§8) — not yet run.
 5. **216 not_started** — the bulk of the dataset is still uncoded.
-6. **⚠ CANON INTERPRETATION — the fitp war-freeze "WHERE IS MY MATE?!" beat (needs Abhi's ruling).** Six
-   fitp scripts share the *identical* ending beat — Damon roars "Mine"/"WHERE IS MY MATE?!" with Caden &
-   Maya on-scene, but **after Talia has crawled away (she is absent/unnamed at the roar)**. It is coded
-   **inconsistently**: `canon_violation:mate_reveal_to_betas` in **RCPI3249, RCPI4869, RCPI3931, RCPI5761**
-   (all `(canon_flag)`) but **clean/watch** in **RCPI4272, RCPI4064**. (Verified 2026-07-14 by reading the
-   endings; 3249's own wiki even notes "the script does not show Caden/Maya's explicit on-page realization.")
-   - **The interpretive question:** does a public roar that Damon *has* a mate — Talia absent, unnamed —
-     count as the betas "learning **Talia** is Damon's mate"? Genuinely ambiguous; prior coding split 4-2.
-   - **Recommendation: resolve toward CONSISTENT FLAGGING (upgrade RCPI4272/4064 to carry the flag), NOT
-     downgrading the four.** Rationale: (a) the CLAUDE.md canon philosophy favors disclosure ("flag when in
-     doubt"; the flag discloses without downgrading the verdict); (b) the "(canon_flag) is permanent, never
-     stripped" rule means downgrading the four would collide with a permanent rule, whereas adding the flag
-     to two is purely additive; (c) it matches the majority prior read. **This is additive disclosure, not a
-     strip — but it changes two prior WINNER verdicts to WINNER (canon_flag), so it needs your explicit OK.**
-   - **Clean distinction to adopt regardless:** the *public war-freeze roar* (Talia unnamed) is the
-     ambiguous case; Damon *directly telling* the betas "[Talia] is my mate" (RCPI2574 l.36/55; RCPI1624
-     l.509) is an unambiguous `canon_violation` and stays flagged. Only the roar-type is in question here.
-   - Status: **NOT changed unilaterally** — my premature downgrade of 5761 was reverted; all six left as
-     originally coded pending your ruling.
+6. **✅ RESOLVED (by Abhi, 2026-07-14) — the fitp war-freeze "WHERE IS MY MATE?!" beta beat.** Six fitp
+   scripts share the *identical* ending beat (Damon roars "Mine"/"WHERE IS MY MATE?!" with Caden & Maya
+   on-scene, Talia having crawled away/unnamed). They had been coded inconsistently (4 as
+   `canon_violation`, 2 clean). **Ruling: CONSISTENT FLAGGING** — the beat carries
+   `canon_violation:mate_reveal_to_betas_caden_maya` + `(canon_flag)` on **all six** (3249, 4869, 3931,
+   5761, 4272, 4064). RCPI4272 and RCPI4064 were **upgraded** (additive disclosure — the flag discloses,
+   it does not downgrade the WINNER); nothing was stripped. Rationale: disclosure-favoring canon philosophy
+   + the permanent-canon-flag rule. **Adopted distinction:** the *public war-freeze roar* (Talia unnamed)
+   carries the flag; Damon *directly telling* the betas (RCPI2574, RCPI1624) is the same violation via a
+   more explicit mechanism. Corpus-wide canon invariant (canon_violation tag ⇔ `(canon_flag)`) re-verified
+   clean. **This was a human call, not automated.**
 
 ---
 

@@ -653,3 +653,15 @@ show Caden/Maya's explicit on-page realization."
   case; Damon *directly telling* the betas "[Talia] is my mate" (RCPI2574, RCPI1624) is an unambiguous
   violation and stays flagged.
 - I reverted a premature downgrade of RCPI5761; all six remain as originally coded pending the ruling.
+
+**[2026-07-14] — RESOLVED BY ABHI: the fitp war-freeze "WHERE IS MY MATE?!" beta beat is a canon flag on
+all six.** Supersedes the open question logged above. The identical war-freeze beat (Damon roars
+"Mine"/"WHERE IS MY MATE?!" with Caden & Maya on-scene, Talia crawled away/unnamed) had been coded
+inconsistently across RCPI3249/4869/3931/5761 (violation) vs RCPI4272/4064 (clean). **Abhi's ruling:
+consistent flagging** — RCPI4272 and RCPI4064 UPGRADED to carry `canon_violation:mate_reveal_to_betas_caden_maya`
++ `(canon_flag)`; the four already-flagged scripts unchanged; nothing stripped (additive disclosure, the
+flag discloses without downgrading the WINNER verdict). All six now consistent; corpus-wide canon invariant
+(canon_violation tag ⇔ `(canon_flag)`) re-verified clean. **Adopted rule:** the *public war-freeze roar*
+(Talia unnamed) carries the flag; Damon *directly telling* the betas (RCPI2574, RCPI1624) is the same
+violation via a more explicit mechanism. This was a human decision, not automated. Wikis for 4272/4064
+updated with the "resolved by Abhi, 2026-07-14" citation.
