@@ -633,3 +633,42 @@ reconcile old and new codings — so it will not happen at any point.
   NEVER a change to how individual scripts are coded or to the 12-lens structure itself.
 - This closes the earlier "PENDING / revisit after A4" framing: it was NOT a deferred structural decision.
   Individual-script coding always uses the unchanged 12 lenses. Do not reinterpret this as deferred.
+
+**[2026-07-14] — LOCKED HOLDOUT CARVED (by whole Q1 concept). NEVER touch for tuning/fitting.** Per Abhi's
+decision. The holdout is defined at the **Q1-CONCEPT level** (a script's concept assignment is fixed; a
+holdout-concept script never migrates to the tune set and is never used to adjust the rubric/levers). Two
+concepts are TEST, two are READ/TUNE.
+
+**⚠ Boundary caveat (honest):** membership was drawn with a first-pass **unigram** Q1-Jaccard, which
+over-includes (Wolfering Heights matched 45 scripts down to Q1 0.36, with cross-concept leakage). So below
+we lock the **CONFIRMED CORE** (winner + tail-near-twin cluster members, Q1 ≥ ~0.6 — unambiguous); broader
+0.35–0.6 matches are **CANDIDATE members pending 8-gram verification** and are assigned to the concept (and
+thus to the same train/test side) only once 8-gram-confirmed. Refining the boundary with 8-gram does NOT
+"unlock" — the concept→side mapping is fixed.
+
+### HELD-OUT / TEST (locked — never used for tuning)
+- **Wolfering Heights** — anchor winner **RCPI4064** [coded WINNER — PRE-SEEN, already in synthesis;
+  contamination-flagged, so use only the UNCODED members as pristine blind-test cases]. Confirmed core (all
+  `not_started`, tail-near-twins of 4064): **RCPI4274, 4435, 4042, 4397, 4672, 4673, 4907, 4929, 5030, 5245.**
+  Candidate (8-gram pending): 3978, 3777, 4629, 4398, 4013, 4173, 5122, 4057, 3798, 5564, 5563, 6003, 4080,
+  5689, 4832, 4877, 5165, … (the 0.35–0.6 tail).
+- **Diadom** — anchor winner **RCPI6390** [coded WINNER — PRE-SEEN]. Confirmed core: **RCPI6129 [coded
+  REWORK — PRE-SEEN], RCPI6194 [coded INCONCLUSIVE — PRE-SEEN], RCPI5952, RCPI5991.** Candidate (8-gram
+  pending): 6177, 6240, 5510, 5346, 5306. **NOTE: 6129/6194 are already coded & in the loser taxonomy — the
+  Diadom holdout is partly pre-seen; only 5952/5991 (+ candidates) are pristine.**
+
+### READ / TUNE (fair game for coding + model development)
+- **Cinderluna** — winners RCPI5761/4787. Members (mostly coded): RCPI5125, 4028, 4414, 4343, 6607 [coded];
+  RCPI6200 [partial]. Plus 8-gram-pending candidates.
+- **extended_rof-2325** — winner RCPI2325. Members: **RCPI4561 (Q1 1.00 — Q1-identical to 2325)**, 2469,
+  6372 [partial], 6042, 6233, 6040, 5988, 5985, 5954, 6285, 6608 [coded INCONCLUSIVE], 6630, 6189, 6631, …
+
+**Rule going forward:** anything in a TEST concept (Wolfering Heights / Diadom) is off-limits for
+rubric/lever tuning and for any "confirmed across N concepts" claim. The eventual Tool-4 validation predicts
+on the pristine (uncoded) TEST members blind, then compares to their real CPI-based verdict.
+
+**FLAGGED CONFLICT (unresolved, needs Abhi):** RCPI4274 (Q1 0.99 → confirmed **Wolfering Heights = TEST**)
+was also named for immediate coding. Coding a locked-holdout script — especially with a sub-lever dig vs its
+winner 4064 — contradicts "never touched for tuning." NOT coded pending Abhi's call (options: code as a
+ground-truth label ONLY with a firewall / no sub-lever dig / no model feedback; OR hold pristine; OR swap
+the coding target to a tune-set script).
