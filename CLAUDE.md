@@ -200,6 +200,14 @@ analysis in `data/CHANGELOG.md`).
 - Spend-confidence weighting: Medium ($150–500) = primary evidence;
   Low (<$150) = validation only, never primary evidence.
 - CPI (raw) = north star metric. All other metrics serve CPI diagnosis.
+- **DISTINCT-Q1-CONCEPT COUNTING (permanent, 2026-07-14): every project-level
+  "learning" is counted by distinct Q1 CONCEPT, never by raw script count.** Any
+  claim stated as "confirmed," "generalizes," "recurs," or any lever/merge-contract
+  signal MUST be expressed as **"confirmed across N distinct Q1 concepts."** A
+  near-twin / literal-copy pair (high tail- or full-body-Jaccard) counts as **ONE
+  concept**, not two — do not inflate evidence by counting copies. **N=1 is
+  PROVISIONAL regardless of how many scripts back it** (one concept = one data point).
+  This binds synthesis, merge_contracts, CHANGELOG tallies, and any tool reasoning.
 - Unbiased read FIRST, cross-reference against the playbook/prior findings SECOND.
 - Canon flags — flag but do not silently fix: Talia must never feel warmth
   toward Damon before meeting him in the base; Caden and Maya must never

@@ -21,6 +21,30 @@ Do not infer it, do not assume it, do not check it after forming a verdict.
 
 State the confidence level as the first line of your findings, before any lens work.
 
+## Step 0.5 — Pre-BATCH mapping (run ONCE before coding any new batch; persist to a file)
+
+Before individual coding of a new batch (e.g. the A4 stress-test batch), run this pre-batch pass ONCE
+and **save it to a durable file** (e.g. `model/q1_batch_map_A4.md`) — it persists for future batches:
+1. **Inventory** `base_id` / `opening_device` / `q1_family` across the full batch population, using existing
+   sheet labels (status.csv + the `raw/WW CPI - Experiment Tracker` files) where available. Mark each cell
+   as *sheet-labeled* vs *blank*.
+2. **Near-twin scan (upfront):** tail-Jaccard (last ~500 tokens) and full-body-Jaccard across the batch.
+   Cluster near-twins (≥0.90 tail, or ≥0.85 full-body) — **a near-twin/literal-copy cluster is ONE Q1
+   concept** (Step-11/Standing-Rule counting). Flag clusters before coding so copies aren't double-counted.
+3. **Natural-experiment pairs:** identify winner-vs-loser pairs — especially any batch script sharing a Q1
+   (Q1-only Jaccard ≥0.35, base-stripped) with an **already-coded A0 WINNER**. These are the highest-value
+   coding targets (they test discrimination). Prioritize distinct-concept coverage over random selection.
+4. **New-base flag:** flag any script whose ENDING does not match one of the 4 known anchor patterns
+   (`fitp` war-freeze / `rof` envelope-revelation / `extended_rof` hand-extend / `none_q1_short`) as a
+   **candidate NEW base** — do NOT force it into the closest existing one. Use the full tail-SIGNATURE
+   method from `base_architectures.md` (not a single end-phrase — an exact-phrase check over-flags, since
+   coded scripts use ending variants).
+5. **Method caveat to record in the file:** a first-pass **unigram** Jaccard is fine for *flagging
+   candidates*, but it over-counts vs the validated **8-gram** marker method — every borderline Q1 match
+   (~0.35–0.6) MUST be 8-gram-verified before it is locked/trusted.
+
+This step produces candidates and a map; it does NOT code anything. Individual coding (Steps 0–12) follows.
+
 ## Step 1 — Read before metrics
 
 Read the full script body and form all 12 lens findings from the text alone. Do not look up
@@ -150,6 +174,13 @@ q1_family, coder, date) and write/update `wiki/<SCRIPT_CODE>.md` together, then 
 per script. Never batch multiple scripts into one commit.
 
 ## Step 11 — Family threshold check (after the Step 10 commit)
+
+**COUNTING RULE (permanent — CLAUDE.md STANDING RULES, 2026-07-14):** every project-level "learning"
+(a merge-contract precondition, a lever signal, anything stated as "confirmed"/"generalizes"/"recurs")
+is counted by **distinct Q1 CONCEPT, never raw script count.** A near-twin / literal-copy pair (high
+tail- or full-body-Jaccard) = **ONE concept.** State findings as "confirmed across N distinct Q1
+concepts," and treat **N=1 as PROVISIONAL** no matter how many scripts back it. Applies to this step's
+family count and to Steps 8/12.
 
 After the commit, query `data/status.csv` for this script's `q1_family` value, count how many
 members of that family currently have `coding_status = lens_complete_verified`, and **report the

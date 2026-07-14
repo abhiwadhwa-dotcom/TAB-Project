@@ -72,7 +72,9 @@ was the rof-expansion test case (CHANGELOG [2026-07-10]); coding it **answered t
 — see the ✅/⚠ split below. (Further candidates still open: RCPI2469, 2550, 2657, 3193, 3223, 3239.)
 
 **What generalized vs. what was Broken-Necklace-specific (RCPI2574 test):**
-- ✅ **Generalizes:** wolfless Talia **AND doesn't feel the bond** (2574 l.206, verbatim); Dark Howler
+- ✅ **Generalizes — CONFIRMED ACROSS 2 DISTINCT Q1 CONCEPTS** (Broken Necklace + rejection/2574; the 4
+  Broken Necklace scripts are near-twins = 1 concept). N=2 → holds but still modest, not strongly
+  established. wolfless Talia **AND doesn't feel the bond** (2574 l.206, verbatim); Dark Howler
   arrival; Talia visibly abused; envelope-revelation ending.
 - ⚠ **Broken-Necklace-specific (do NOT treat as general rof preconditions):** the **§2** "lifelong
   enslaved-omega Talia + Marcy = mere betrothal candidate" (2574: Talia is a rejected pup-teacher; Marcy is

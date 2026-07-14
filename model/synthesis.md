@@ -29,8 +29,9 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
   discriminating power. "Preserved past the cliffhanger" is ambiguous whenever the mate is revealed early
   but a separate question stays open (needed mechanism-specific coding in RCPI6612/6436/6436). **B carries
   no signal and should not be weighted at all** until redefined for tool use.
-- **A (POV anchor) / C (irony) — SUGGESTIVE but CONFOUNDED.** Losing settings recur in WINNERS:
-  `damon_dominant` in 5956/6370/2488/2675/6612/**2325**; `comfort` likewise. The cleanest counter-example is
+- **A (POV anchor) / C (irony) — SUGGESTIVE but CONFOUNDED.** Losing settings recur in WINNERS across
+  **~5 distinct Q1 concepts**: 5956, 6370, {2488≈2675 = one concept, near-twins 0.86}, 6612, **2325**
+  (`damon_dominant`; `comfort` similarly). The cleanest counter-example is
   **RCPI2325** — `damon_dominant` + `comfort` (both "losing") yet the **best CPI in the entire corpus
   ($3.87)**. A/C do not decide outcomes on current data.
 - **D (cliffhanger) — STRONGEST but BASE-CONDITIONAL.** The only lever with a clean documented explanatory
@@ -38,13 +39,16 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
   D) is the *normal winning ending* of `extended_rof` and sits in winners (5956, 6370, 6390). **Never read D
   without conditioning on base_id.**
 
-**Bottom line:** the four levers explain **1 of 5** confidence-adequate losses (D, via 5125). The other 4
-are not lever-explained (see §3). Report findings through the 12 lenses; treat the levers as a weak,
-D-led, base-conditioned summary — not the spine.
+**Bottom line:** the four levers explain **1 of 4 distinct-concept** confidence-adequate losses (D, via
+5125). The other 3 concepts are not lever-explained (see §3). Report findings through the 12 lenses; treat
+the levers as a weak, D-led, base-conditioned summary — not the spine.
 
 ---
 
-## 3. What separates winners from losers (loser taxonomy — 5 confidence-adequate CPI-losses)
+## 3. What separates winners from losers (loser taxonomy — 5 scripts = **4 distinct Q1 concepts**)
+> **Concept-count correction (2026-07-14, per the distinct-Q1-concept standing rule):** RCPI4028 and
+> RCPI4414 are **near-twins (full-body Jaccard 0.881)** → they count as **ONE** concept, not two. So the
+> confidence-adequate loss set is **5 scripts but 4 distinct Q1 concepts.**
 | Script | Verdict | base | CPI | Diagnosis |
 |---|---|---|---|---|
 | RCPI1624 | **KILL** | extended_rof | $7.57 | **PS-Q1 contract break** (named A3 exemplar). L1/L2/L4-driven; 25/TP cratered to 0.078. |
@@ -58,8 +62,9 @@ D-led, base-conditioned summary — not the spine.
    D=`tension_injection` at their *winning* settings — the four levers see nothing wrong; only L1/L2/L4 (PS
    science / Q1 architecture / contract chain) catch the PS-Q1 contract break. (Logged as tool-weighting
    input; the 12-lens structure itself is fixed forever — CLAUDE.md 2026-07-14.)
-2. **The residual is "pacing/beat-density," and it is only ever a RESIDUAL.** All 3 diffuse REWORKs
-   (4414/4028/6129) name it — but only where a genuine sub-lever dig came up empty on everything else. It
+2. **The residual is "pacing/beat-density," and it is only ever a RESIDUAL.** The diffuse REWORKs — **2
+   distinct concepts: {RCPI4028 ≈ RCPI4414} (near-twins, full-body 0.88) + RCPI6129** — name it, but only
+   where a genuine sub-lever dig came up empty on everything else. It
    has **no positively-confirmed diagnostic power**; any A4 test must check whether it predicts on its own,
    not whether it remains the fallback label (CHANGELOG 2026-07-14).
 
