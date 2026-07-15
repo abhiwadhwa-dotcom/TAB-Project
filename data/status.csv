@@ -195,18 +195,18 @@ RCPI6045,A4,Long,54.73529411764706,146.02,19.0,7.68526316,Low,PASS,PASS,PASS,FAI
 RCPI4629,A4,Long,59.46470588235294,99.97,13.0,7.69,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
 RCPI6285,A4,Long,54.85294117647059,84.66,11.0,7.69636364,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
 RCPI5991,A4,Long,60.28235294117647,61.75,8.0,7.71875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Diadom,Diadom
-RCPI5689,A4,Long,63.870588235294115,147.0,19.0,7.73684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Road_Arrival
+RCPI5689,A4,Long,63.870588235294115,147.0,19.0,7.73684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Cassendra's Prophecy,Cassendra's Prophecy
 RCPI6629,A4,Long,59.741176470588236,117.07,15.0,7.80466667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Damon's Attic,Damons_Attic
 RCPI6194,A4,Long,52.32941176470588,149.82,19.0,7.88526316,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,comfort,soft_handextend,INCONCLUSIVE (low_confidence),lens_complete_verified,batch2_A4_partial_match,,historical,claude-opus-4-8,2026-07-09,,q1_family_source:sheet_confirmed; rework_but_no_lever_wrong:identical_levers_to_winner_6390; differentiator_subLever:dream+marcy_beatdown_and_colder_weaker_attic_matepayoff; worst_in_diadom_cohort; metric_mismatch:lens3_lens4_lens6_ctrxcti_fail_despite_winner_identical_read; natural_experiment:diadom_levers_constant; era_undetermined; verdict_corrected_20260709:was_REWORK_now_inconclusive__confidence_Low_not_checked_at_coding; low_confidence:installs_19_validation_only_not_primary,extended_rof,Diadom,Diadom
 RCPI5563,A4,Long,57.65882352941176,295.37,37.0,7.98297297,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Oracle,Oracle
 RCPI4042,A4,Long,57.36470588235294,152.95,19.0,8.05,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Pack_Trial,Dungeon_Captivity
 RCPI5346,A4,Long,59.72941176470588,145.08,18.0,8.06,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Diadom,Diadom
-RCPI5430,A4,Long,64.87058823529412,146.29,18.0,8.12722222,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Library
+RCPI5430,A4,Long,64.87058823529412,146.29,18.0,8.12722222,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,TAB_TheLycrarianMerge,TAB_TheLycrarianMerge
 RCPI4027,A4,Long,48.98823529411764,117.15,14.0,8.36785714,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
 RCPI6607,A4,Long,59.3235294117647,66.97,8.0,8.37125,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,soft_handextend,INCONCLUSIVE (low_confidence),lens_complete_verified,batch2_A4_partial_match,,historical,claude-opus-4-8,2026-07-09,,base_id_corrected:was_fitp_now_extended_rof_verified_via_verbatim_handextend_ending_let_me_prove_it_to_you;cliffhanger_corrected:was_tension_injection_now_soft_handextend;framing_corrected:cliffhanger_does_NOT_match_winners_D_is_soft_handextend_losing_not_recognition_freeze;low_confidence:spend_67_installs_8_validation_only_not_primary;q1_genuine_relative_0.37_not_sheet_label_only;era_undetermined;rework_pair_with_6088:near_twin_4390token_identical_suffix_fullbody_0.919_count_as_one_datapoint,extended_rof,Cinderluna,Cinderluna
 RCPI5344,A4,Long,60.94705882352941,152.03,18.0,8.44611111,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
 RCPI3978,A4,Long,57.04117647058823,154.85,18.0,8.60277778,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
-RCPI4057,A4,Long,58.71764705882353,129.59,15.0,8.63933333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Waterfall_Cliff
+RCPI4057,A4,Long,58.71764705882353,129.59,15.0,8.63933333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Waterfall Short Promo Merge,Waterfall Short Promo Merge
 RCPI6630,A4,Long,54.88823529411765,112.69,13.0,8.66846154,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Damon's Attic,Damons_Attic
 RCPI5443,A4,Long,63.36470588235294,104.98,12.0,8.74833333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Cinderluna,Cinderluna
 RCPI5988,A4,Long,54.18235294117647,114.24,13.0,8.78769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Broken Necklace,Broken_Necklace
@@ -223,11 +223,11 @@ RCPI6360,A4,Long,67.0764705882353,101.9,10.0,10.19,Low,PASS,PASS,PASS,FAIL,FAIL,
 RCPI2343,A4,Long,41.44705882352941,112.29,11.0,10.20818182,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
 RCPI6397,A4,Long,59.747058823529414,123.65,12.0,10.30416667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,CBF,CBF
 RCPI5193,A4,Long,61.370588235294115,93.39,9.0,10.37666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Crystal_Wolf,Crystal_Wolf
-RCPI5163,A4,Long,58.576470588235296,83.72,8.0,10.465,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,unknown,Talia_Forest
+RCPI5163,A4,Long,58.576470588235296,83.72,8.0,10.465,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,WELL,WELL
 RCPI6294,A4,Long,61.641176470588235,94.71,9.0,10.52333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
 RCPI4640,A4,Long,55.05294117647059,95.12,9.0,10.56888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_q1_fail_0.02_opening_only,rof,Damon's Attic,Damons_Attic
 RCPI5918,A4,Long,55.54705882352941,105.89,10.0,10.589,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken_Prophecy,Broken_Prophecy
-RCPI5511,A4,Long,62.205882352941174,85.38,8.0,10.6725,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,unknown,Talia_dungeon
+RCPI5511,A4,Long,62.205882352941174,85.38,8.0,10.6725,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Wine Draught,Wine Draught
 RCPI2020,A4,Long,50.50588235294118,86.75,8.0,10.84375,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,MTVA,MTVA
 RCPI5290,A4,Long,57.65294117647059,88.83,8.0,11.10375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
 RCPI1747,A4,Long,41.51764705882353,102.95,9.0,11.43888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Pack_Trial,Pack_Trial
@@ -239,9 +239,9 @@ RCPI5928,A4,Long,52.83529411764706,84.32,6.0,14.05333333,Low,PASS,PASS,PASS,FAIL
 RCPI5952,A4,Long,62.55294117647059,98.96,7.0,14.13714286,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Diadom,Diadom
 RCPI6233,A4,Long,57.17058823529412,85.46,6.0,14.24333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Broken Necklace,Broken_Necklace
 RCPI6042,A4,Long,54.67058823529412,85.63,6.0,14.27166667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
-RCPI5954,A4,Long,54.55882352941177,71.41,5.0,14.282,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,unknown,Rogue_Rescue
+RCPI5954,A4,Long,54.55882352941177,71.41,5.0,14.282,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Release the Rogue,Release the Rogue
 RCPI6192,A4,Long,58.43529411764706,57.13,4.0,14.2825,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Talia_Exile,Talia_Exile
-RCPI4498,A4,Long,54.2,72.12,5.0,14.424,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,unknown,Theater_Announcement
+RCPI4498,A4,Long,54.2,72.12,5.0,14.424,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Magician,Magician
 RCPI6240,A4,Long,62.641176470588235,72.22,5.0,14.444,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Broken Necklace,Broken_Necklace
 RCPI4343,A4,Long,61.11764705882353,87.15,6.0,14.525,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,INCONCLUSIVE (low_confidence),lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,low_confidence_cpi_outlier:spend_87_installs_6_validation_only_not_primary; levers_and_cliffhanger_match_winners; cpi_outlier_is_sample_noise_not_quality; era_undetermined,fitp,Cinderluna,Cinderluna
 RCPI5306,A4,Long,54.51176470588236,58.19,4.0,14.5475,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Magic Mirror,Magic_Mirror
@@ -249,5 +249,5 @@ RCPI5091,A4,Short,13.364705882352942,58.22,4.0,14.555,Low,PASS,PASS,PASS,FAIL,FA
 RCPI5461,A4,Long,47.18235294117647,52.07,3.0,17.35666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
 RCPI5562,A4,Long,61.46470588235294,22.76,1.0,22.76,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
 RCPI4986,A4,Long,61.45882352941177,52.25,2.0,26.125,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken_Prophecy,Broken_Prophecy
-RCPI5688,A4,Long,59.976470588235294,52.62,2.0,26.31,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,unknown
+RCPI5688,A4,Long,59.976470588235294,52.62,2.0,26.31,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Cassendra's Prophecy,Cassendra's Prophecy
 RCPI6040,A4,Long,55.8,52.7,2.0,26.35,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
