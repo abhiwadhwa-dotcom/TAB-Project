@@ -18,9 +18,9 @@ contradictory, it is marked **provisional** rather than stated as a rule.
 
 ## base_id = `fitp`
 
-Coverage: **MODERATE–STRONG** — 13 coded wikis but only **~6 distinct Q1 concepts** (Cinderluna-dominated:
-7 of 13), of which the preconditions below actually cite **3** (Buried Alive/RCPI2146, Prophecy/RCPI4272,
-Cinderluna/RCPI4787+5761). See the coverage table for why the wiki count overstates this.
+Coverage: **MODERATE–STRONG** — 14 coded wikis but only **~7 distinct Q1 concepts** (Cinderluna-dominated:
+7 of 14), of which the preconditions below actually cite **4** (Buried Alive/RCPI2146, Prophecy/RCPI4272,
+Cinderluna/RCPI4787+5761, Broken_Prophecy/RCPI4173). See the coverage table for why the wiki count overstates this.
 
 ### 1. Character-knowledge states the Q1 must have produced
 - **Talia is wolfless / her wolf is unawakened.** The base opens with Edward pressing "show me your wolf"
@@ -52,7 +52,7 @@ Cinderluna/RCPI4787+5761). See the coverage table for why the wiki count oversta
 - **Base-ending canon property (important for the Q1 author's choice of ending):** the fitp **war-freeze**
   ending ("WHERE IS MY MATE?!" with Caden & Maya present) **inherently outs the bond to the betas → a
   canon violation**; the **recognition-freeze** tension-injection sub-variant avoids it. So merging into
-  fitp-war-freeze carries a built-in Caden/Maya reveal. **CONFIRMED ACROSS 2 DISTINCT Q1 CONCEPTS
+  fitp-war-freeze carries a built-in Caden/Maya reveal. **CONFIRMED ACROSS 3 DISTINCT Q1 CONCEPTS
   (upgraded 2026-07-15):** *(RCPI5761 = war-freeze, Cinderluna Q1, `canon_violation:mate_reveal_to_betas`;
   RCPI4672 = war-freeze, Pack_Trial Q1, same violation — Caden/Maya present at line 644, Damon roars
   "WHERE IS MY MATE?!" at line 650; RCPI4787 = recognition-freeze, canon-clean; Q1-identical twins,
@@ -60,7 +60,11 @@ Cinderluna/RCPI4787+5761). See the coverage table for why the wiki count oversta
   Q1 on fitp, same `canon_violation:mate_reveal_to_betas` — Caden & Maya in defensive positions in hallway,
   Damon roars "WHERE IS MY MATE?!" (coded 2026-07-15). Note: RCPI4672 and RCPI5122 are both Pack_Trial q1_family;
   their Q1 Jaccard similarity has not been verified — they may be distinct concepts or near-twins within Pack_Trial.
-  Do not count as a 3rd distinct concept until verified.)*
+  Do not count as a 3rd distinct concept until verified. **Third distinct concept (2026-07-15):** RCPI4173 = war-freeze,
+  Broken_Prophecy/Marcy_abuse Q1 on fitp, same `canon_violation:mate_reveal_to_betas` — Caden & Maya take
+  defensive positions around Damon in hallway; "Mine" growl + "WHERE IS MY MATE?!" with Talia as the
+  implicit referent. This is an independently-verified Q1 concept (Broken_Prophecy, Q1 Jaccard = 0 vs Cinderluna
+  or Pack_Trial). Upgrades citation count to 3 confirmed distinct Q1 concepts.)*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
 - **The Dark Howler delegation is arriving** for the Marcy alliance (delegation → Maya suite inspection →
