@@ -135,119 +135,119 @@ RCPI6667,A3,Long,58.15882352941176,99.07,8.0,12.38375,Low,PASS,PASS,FAIL,FAIL,PA
 RCPI6178,A3,Long,56.641176470588235,56.79,4.0,14.1975,Low,PASS,PASS,FAIL,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6008,A3,Long,56.15294117647059,59.04,4.0,14.76,Low,PASS,PASS,FAIL,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
 RCPI6632,A3,Long,53.54705882352941,31.51,2.0,15.755,Low,PASS,PASS,FAIL,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2068,A4,Long,43.82941176470588,353.03,87.0,4.05781609,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2223,A4,Long,34.5,350.53,85.0,4.12388235,Medium,PASS,PASS,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2248,A4,Long,42.72941176470588,334.5,78.0,4.28846154,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI2068,A4,Long,43.82941176470588,353.03,87.0,4.05781609,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,unknown,Forced_Marriage_Ceremony
+RCPI2223,A4,Long,34.5,350.53,85.0,4.12388235,Medium,PASS,PASS,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Heat_Festival
+RCPI2248,A4,Long,42.72941176470588,334.5,78.0,4.28846154,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,unknown,Forced_Marriage_Ceremony
 RCPI3194,A4,Long,42.023529411764706,254.46,55.0,4.62654545,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,tension_injection,SCALE-WATCH,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,archetype_vs_cpi_inversion:A4_labeled_but_best_cpi_in_family; ctrxcti_fail_out_of_clean_regime_contradicted_by_cpi; comp_leak_0.84; occ_fail_like_the_A0_winners; q1_genuine_0.62_to_2488; cliffhanger_and_levers_match_winners; not_a_genuine_cpi_loss; era_undetermined,rof,Broken Necklace,Broken Necklace
-RCPI3962,A4,Long,53.87647058823529,252.58,54.0,4.67740741,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4080,A4,Long,60.758823529411764,253.89,52.0,4.8825,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI3213,A4,Long,42.28823529411765,206.1,42.0,4.90714286,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4907,A4,Long,63.38235294117647,251.41,51.0,4.92960784,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI3190,A4,Long,54.84705882352941,317.12,64.0,4.955,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2057,A4,Long,50.805882352941175,250.88,50.0,5.0176,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4274,A4,Long,57.38823529411765,251.91,47.0,5.35978723,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5030,A4,Long,59.65294117647059,251.32,45.0,5.58488889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5482,A4,Long,51.45294117647059,61.68,11.0,5.60727273,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5438,A4,Long,61.40588235294118,202.73,36.0,5.63138889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4013,A4,Long,51.71764705882353,252.74,44.0,5.74409091,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_magic_mirror_no_anchor_unverified,,,Magic Mirror
-RCPI2469,A4,Long,45.65882352941176,253.14,44.0,5.75318182,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5510,A4,Long,57.741176470588236,234.98,40.0,5.8745,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4397,A4,Long,61.95294117647059,152.81,26.0,5.87730769,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI3798,A4,Long,61.88823529411765,165.03,28.0,5.89392857,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI3962,A4,Long,53.87647058823529,252.58,54.0,4.67740741,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Damon's Dream,Damon's Dream
+RCPI4080,A4,Long,60.758823529411764,253.89,52.0,4.8825,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Cinderluna,Damon_Intro
+RCPI3213,A4,Long,42.28823529411765,206.1,42.0,4.90714286,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Broken_Prophecy,Cinderluna_Wolfless
+RCPI4907,A4,Long,63.38235294117647,251.41,51.0,4.92960784,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
+RCPI3190,A4,Long,54.84705882352941,317.12,64.0,4.955,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Fate Never Forgets,Fate Never Forgets
+RCPI2057,A4,Long,50.805882352941175,250.88,50.0,5.0176,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,unknown,Forced_Marriage_Ceremony
+RCPI4274,A4,Long,57.38823529411765,251.91,47.0,5.35978723,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Deathbed_Revelation
+RCPI5030,A4,Long,59.65294117647059,251.32,45.0,5.58488889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
+RCPI5482,A4,Long,51.45294117647059,61.68,11.0,5.60727273,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
+RCPI5438,A4,Long,61.40588235294118,202.73,36.0,5.63138889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Oracle,Oracle
+RCPI4013,A4,Long,51.71764705882353,252.74,44.0,5.74409091,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_magic_mirror_no_anchor_unverified,fitp,Magic Mirror,Magic_Mirror
+RCPI2469,A4,Long,45.65882352941176,253.14,44.0,5.75318182,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Oracle,Oracle
+RCPI5510,A4,Long,57.741176470588236,234.98,40.0,5.8745,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Diadom,Diadom
+RCPI4397,A4,Long,61.95294117647059,152.81,26.0,5.87730769,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
+RCPI3798,A4,Long,61.88823529411765,165.03,28.0,5.89392857,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Broken_Prophecy,Marcy_abuse
 RCPI4414,A4,Long,59.06470588235294,181.53,30.0,6.051,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,REWORK,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,rework_but_no_lever_wrong:levers_and_cliffhanger_match_winners; differentiator_subLever:paraphrase_plus_lower_beat_density_pacing; model_unexplained_at_lever_level; era_undetermined,fitp,Cinderluna,Cinderluna
-RCPI4672,A4,Long,63.088235294117645,151.65,25.0,6.066,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4672,A4,Long,63.088235294117645,151.65,25.0,6.066,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
 RCPI4028,A4,Long,51.60588235294118,157.93,26.0,6.07423077,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,REWORK,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,rework_but_no_lever_wrong:levers_and_cliffhanger_match_winners; differentiator_subLever:paraphrase_plus_lower_beat_density_pacing; model_unexplained_at_lever_level; era_undetermined,fitp,Cinderluna,Cinderluna
-RCPI4435,A4,Long,62.241176470588236,219.2,36.0,6.08888889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4877,A4,Long,64.97058823529412,182.75,30.0,6.09166667,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4435,A4,Long,62.241176470588236,219.2,36.0,6.08888889,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Damon_Deathbed
+RCPI4877,A4,Long,64.97058823529412,182.75,30.0,6.09166667,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Crystal_Wolf,Crystal_Wolf
 RCPI4561,A4,Long,68.51176470588236,207.15,34.0,6.09264706,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,soft_handextend,REWORK,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-14,,natural_experiment_lever_D_explained:vs_Q1_identical_winner_2325_same_ABC_differ_only_D;q1_identical_to_2325:Q1jac_1.00_verbatim_opening_tail_differs_0.19_NOT_copy_paste;base_id_extended_rof_EXEMPLAR:handextend_plus_calm_leave_together_edward_one_week;verdict_REWORK:ctrxcti_FAIL_raw_0.00373_cpi_6.09_vs_2325_3.87_lever_D_wrong;lever_D_discriminates_2nd_distinct_concept_but_base_conditional:soft_handextend_wins_in_5956_6370_6390;vctrxcti_outside_regime_read_raw:occ_fail_raw_ctrxcti_0.00373_low_confirms_weak_conversion;occ_fail_funnel_flag_not_character_economy;pov_damon_dominant;irony_comfort;adult_content_high;canon_watch:caden_maya_suspect_not_told_bond_secrecy_holds;merge_contract_confirms_no_new:extended_rof_exemplar_wolfless_no_bond_scent_first_contact;read_tune_set_not_holdout,extended_rof,cinderella_attic_wolfless,
-RCPI4832,A4,Long,52.01176470588236,152.96,25.0,6.1184,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4673,A4,Long,62.77058823529412,154.58,25.0,6.1832,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4159,A4,Long,61.38823529411765,150.95,24.0,6.28958333,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4173,A4,Long,56.99411764705882,150.97,24.0,6.29041667,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4641,A4,Long,49.22352941176471,151.15,24.0,6.29791667,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4952,A4,Long,55.34705882352941,153.71,24.0,6.40458333,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6631,A4,Long,55.26470588235294,102.84,16.0,6.4275,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2129,A4,Long,24.94705882352941,169.42,26.0,6.51615385,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5122,A4,Long,70.30588235294118,152.09,23.0,6.6126087,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4014,A4,Long,56.870588235294115,86.24,13.0,6.63384615,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4929,A4,Long,60.805882352941175,152.6,23.0,6.63478261,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6161,A4,Long,57.33529411764706,86.71,13.0,6.67,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI4832,A4,Long,52.01176470588236,152.96,25.0,6.1184,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Cinderluna,Cinderluna
+RCPI4673,A4,Long,62.77058823529412,154.58,25.0,6.1832,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
+RCPI4159,A4,Long,61.38823529411765,150.95,24.0,6.28958333,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Talia_Exile,Talia_Exile
+RCPI4173,A4,Long,56.99411764705882,150.97,24.0,6.29041667,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Broken_Prophecy,Marcy_abuse
+RCPI4641,A4,Long,49.22352941176471,151.15,24.0,6.29791667,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI4952,A4,Long,55.34705882352941,153.71,24.0,6.40458333,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken Necklace,Road_Arrival
+RCPI6631,A4,Long,55.26470588235294,102.84,16.0,6.4275,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI2129,A4,Long,24.94705882352941,169.42,26.0,6.51615385,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Oracle,Oracle
+RCPI5122,A4,Long,70.30588235294118,152.09,23.0,6.6126087,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Pack_Trial,Pack_Trial
+RCPI4014,A4,Long,56.870588235294115,86.24,13.0,6.63384615,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Broken_Prophecy,Broken_Necklace
+RCPI4929,A4,Long,60.805882352941175,152.6,23.0,6.63478261,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Pack_Trial,Pack_Trial
+RCPI6161,A4,Long,57.33529411764706,86.71,13.0,6.67,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Cinderluna,Cinderluna
 RCPI5125,A4,Long,71.28823529411764,150.08,22.0,6.82181818,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,comfort,soft_anticipation,REWORK,lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,rework_lever_D_wrong:soft_anticipation_vs_winners_tension_injection; irony_shift_comfort; pov_climax_shift_to_damon; differentiator_execution:added_damon_hunt_tail_dissipates_climax; model_agreement:lever_explained_loss_unlike_diadom; era_undetermined,fitp,Cinderluna,Cinderluna
-RCPI5256,A4,Long,54.688235294117646,130.85,19.0,6.88684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5245,A4,Long,65.47647058823529,110.7,16.0,6.91875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5142,A4,Long,62.34117647058824,89.98,13.0,6.92153846,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5024,A4,Long,62.67058823529412,92.11,13.0,7.08538462,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2055,A4,Long,46.252941176470586,92.53,13.0,7.11769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2172,A4,Long,71.47058823529412,151.58,21.0,7.21809524,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6200,A4,Long,58.34117647058824,152.48,21.0,7.26095238,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,sheet_cinderluna_q1_fail_0.13_opening_only,,,Cinderluna
+RCPI5256,A4,Long,54.688235294117646,130.85,19.0,6.88684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI5245,A4,Long,65.47647058823529,110.7,16.0,6.91875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Pack_Trial,Pack_Trial
+RCPI5142,A4,Long,62.34117647058824,89.98,13.0,6.92153846,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Crystal_Wolf,Crystal_Wolf
+RCPI5024,A4,Long,62.67058823529412,92.11,13.0,7.08538462,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Pack_Trial,Pack_Trial
+RCPI2055,A4,Long,46.252941176470586,92.53,13.0,7.11769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Pack_Trial,Pack_Trial
+RCPI2172,A4,Long,71.47058823529412,151.58,21.0,7.21809524,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken_Prophecy,Broken_Prophecy
+RCPI6200,A4,Long,58.34117647058824,152.48,21.0,7.26095238,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,sheet_cinderluna_q1_fail_0.13_opening_only,fitp,Cinderluna,Cinderluna
 RCPI6129,A4,Long,64.30588235294118,153.14,21.0,7.29238095,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,comfort,soft_handextend,REWORK,lens_complete_verified,batch2_A4_partial_match,,historical,claude-opus-4-8,2026-07-09,,q1_family_source:sheet_confirmed; rework_but_no_lever_wrong:identical_levers_to_winner_6390; differentiator_subLever:inserted_dream_and_edward_whipping_interlude; metric_mismatch:lens3_lens4_lens6_ctrxcti_fail_despite_winner_identical_read; natural_experiment:diadom_levers_constant; era_undetermined,extended_rof,Diadom,Diadom
-RCPI5650,A4,Long,51.9,153.6,21.0,7.31428571,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2209,A4,Long,67.88235294117646,139.24,19.0,7.32842105,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5165,A4,Long,65.48823529411764,153.94,21.0,7.33047619,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5501,A4,Long,52.923529411764704,80.74,11.0,7.34,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI1827,A4,Long,40.86470588235294,74.08,10.0,7.408,Low,PASS,PASS,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4624,A4,Long,57.358823529411765,82.45,11.0,7.49545455,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_q1_fail_0.02_opening_only,,,Damon's Attic
-RCPI5368,A4,Long,53.21176470588235,128.02,17.0,7.53058824,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_no_anchor_unverified,,,Damon's Attic
-RCPI5782,A4,Long,54.18235294117647,151.63,20.0,7.5815,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6372,A4,Long,57.83529411764706,152.18,20.0,7.609,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed; sheet_damons_attic_q1_fail_vs_core_opening_only,,,Damon's Attic
-RCPI4398,A4,Long,64.21764705882353,122.04,16.0,7.6275,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6045,A4,Long,54.73529411764706,146.02,19.0,7.68526316,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4629,A4,Long,59.46470588235294,99.97,13.0,7.69,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6285,A4,Long,54.85294117647059,84.66,11.0,7.69636364,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5991,A4,Long,60.28235294117647,61.75,8.0,7.71875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5689,A4,Long,63.870588235294115,147.0,19.0,7.73684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6629,A4,Long,59.741176470588236,117.07,15.0,7.80466667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI5650,A4,Long,51.9,153.6,21.0,7.31428571,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Puberty,Puberty
+RCPI2209,A4,Long,67.88235294117646,139.24,19.0,7.32842105,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken_Prophecy,Broken_Prophecy
+RCPI5165,A4,Long,65.48823529411764,153.94,21.0,7.33047619,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Crystal_Wolf,Crystal_Wolf
+RCPI5501,A4,Long,52.923529411764704,80.74,11.0,7.34,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI1827,A4,Long,40.86470588235294,74.08,10.0,7.408,Low,PASS,PASS,PASS,FAIL,FAIL,FAIL,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken_Prophecy,Broken_Prophecy
+RCPI4624,A4,Long,57.358823529411765,82.45,11.0,7.49545455,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_q1_fail_0.02_opening_only,fitp,Damon's Attic,Damons_Attic
+RCPI5368,A4,Long,53.21176470588235,128.02,17.0,7.53058824,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_no_anchor_unverified,fitp,Damon's Attic,Damons_Attic
+RCPI5782,A4,Long,54.18235294117647,151.63,20.0,7.5815,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI6372,A4,Long,57.83529411764706,152.18,20.0,7.609,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,partial_batch2_flagged,batch2_A4_partial_match,,historical,,,,q1_family_source:sheet_confirmed; sheet_damons_attic_q1_fail_vs_core_opening_only,rof,Damon's Attic,Damons_Attic
+RCPI4398,A4,Long,64.21764705882353,122.04,16.0,7.6275,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
+RCPI6045,A4,Long,54.73529411764706,146.02,19.0,7.68526316,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Puberty,Puberty
+RCPI4629,A4,Long,59.46470588235294,99.97,13.0,7.69,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
+RCPI6285,A4,Long,54.85294117647059,84.66,11.0,7.69636364,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
+RCPI5991,A4,Long,60.28235294117647,61.75,8.0,7.71875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Diadom,Diadom
+RCPI5689,A4,Long,63.870588235294115,147.0,19.0,7.73684211,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Road_Arrival
+RCPI6629,A4,Long,59.741176470588236,117.07,15.0,7.80466667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Damon's Attic,Damons_Attic
 RCPI6194,A4,Long,52.32941176470588,149.82,19.0,7.88526316,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,comfort,soft_handextend,INCONCLUSIVE (low_confidence),lens_complete_verified,batch2_A4_partial_match,,historical,claude-opus-4-8,2026-07-09,,q1_family_source:sheet_confirmed; rework_but_no_lever_wrong:identical_levers_to_winner_6390; differentiator_subLever:dream+marcy_beatdown_and_colder_weaker_attic_matepayoff; worst_in_diadom_cohort; metric_mismatch:lens3_lens4_lens6_ctrxcti_fail_despite_winner_identical_read; natural_experiment:diadom_levers_constant; era_undetermined; verdict_corrected_20260709:was_REWORK_now_inconclusive__confidence_Low_not_checked_at_coding; low_confidence:installs_19_validation_only_not_primary,extended_rof,Diadom,Diadom
-RCPI5563,A4,Long,57.65882352941176,295.37,37.0,7.98297297,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4042,A4,Long,57.36470588235294,152.95,19.0,8.05,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5346,A4,Long,59.72941176470588,145.08,18.0,8.06,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5430,A4,Long,64.87058823529412,146.29,18.0,8.12722222,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4027,A4,Long,48.98823529411764,117.15,14.0,8.36785714,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI5563,A4,Long,57.65882352941176,295.37,37.0,7.98297297,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Oracle,Oracle
+RCPI4042,A4,Long,57.36470588235294,152.95,19.0,8.05,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,Pack_Trial,Dungeon_Captivity
+RCPI5346,A4,Long,59.72941176470588,145.08,18.0,8.06,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Diadom,Diadom
+RCPI5430,A4,Long,64.87058823529412,146.29,18.0,8.12722222,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Library
+RCPI4027,A4,Long,48.98823529411764,117.15,14.0,8.36785714,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
 RCPI6607,A4,Long,59.3235294117647,66.97,8.0,8.37125,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,soft_handextend,INCONCLUSIVE (low_confidence),lens_complete_verified,batch2_A4_partial_match,,historical,claude-opus-4-8,2026-07-09,,base_id_corrected:was_fitp_now_extended_rof_verified_via_verbatim_handextend_ending_let_me_prove_it_to_you;cliffhanger_corrected:was_tension_injection_now_soft_handextend;framing_corrected:cliffhanger_does_NOT_match_winners_D_is_soft_handextend_losing_not_recognition_freeze;low_confidence:spend_67_installs_8_validation_only_not_primary;q1_genuine_relative_0.37_not_sheet_label_only;era_undetermined;rework_pair_with_6088:near_twin_4390token_identical_suffix_fullbody_0.919_count_as_one_datapoint,extended_rof,Cinderluna,Cinderluna
-RCPI5344,A4,Long,60.94705882352941,152.03,18.0,8.44611111,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI3978,A4,Long,57.04117647058823,154.85,18.0,8.60277778,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4057,A4,Long,58.71764705882353,129.59,15.0,8.63933333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6630,A4,Long,54.88823529411765,112.69,13.0,8.66846154,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5443,A4,Long,63.36470588235294,104.98,12.0,8.74833333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5988,A4,Long,54.18235294117647,114.24,13.0,8.78769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI5344,A4,Long,60.94705882352941,152.03,18.0,8.44611111,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
+RCPI3978,A4,Long,57.04117647058823,154.85,18.0,8.60277778,Medium,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
+RCPI4057,A4,Long,58.71764705882353,129.59,15.0,8.63933333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,Waterfall_Cliff
+RCPI6630,A4,Long,54.88823529411765,112.69,13.0,8.66846154,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Damon's Attic,Damons_Attic
+RCPI5443,A4,Long,63.36470588235294,104.98,12.0,8.74833333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Cinderluna,Cinderluna
+RCPI5988,A4,Long,54.18235294117647,114.24,13.0,8.78769231,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Broken Necklace,Broken_Necklace
 RCPI6087,A4,Long,50.923529411764704,141.11,16.0,8.819375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,soft_handextend,INCONCLUSIVE (low_confidence),lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,q1_family_source:sheet_confirmed; rework_differentiator:narration_3rd_person_drift_vs_winner_1st; fifth_lever_candidate:narration_person; metric_mismatch:lens3_lens4_ctrxcti_fail; natural_experiment:damons_attic_person_1st_vs_3rd; era_undetermined; vcomp_boundary_pass:comp_imp_90.3pct_of_bench_at_tolerance_floor; verdict_corrected_20260709:was_REWORK_now_inconclusive__confidence_Low_not_checked_at_coding; low_confidence:installs_16_validation_only_not_primary,extended_rof,Damon's Attic,Damon's Attic
-RCPI5106,A4,Long,53.61176470588235,71.52,8.0,8.94,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6177,A4,Long,58.15294117647059,99.92,11.0,9.08363636,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5564,A4,Long,55.38823529411765,156.06,17.0,9.18,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI3777,A4,Long,63.31764705882353,130.63,14.0,9.33071429,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5985,A4,Long,54.42941176470588,102.76,11.0,9.34181818,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6608,A4,Long,58.44117647058823,105.6,11.0,9.6,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,soft_handextend,INCONCLUSIVE (low_confidence),lens_complete_verified,batch1_A0_pilot_or_verified,,historical,claude-opus-4-8,2026-07-14,,inconclusive_low_confidence:spend_105.6_installs_11;metrics_validation_only:ctrxcti_0.00335_FAIL_cpi_9.60_NOT_primary;named_A4_exemplar:all_retention_gates_pass_conversion_fails_RCPI6608_type;levers_text_only_not_evidence:A_damon_dominant_B_yes_C_comfort_D_soft_handextend_3_losing;base_id_extended_rof:handextend_l574_backhalf_near_identical_6436_6612;opening_device_descriptive:celestial_origin_stolen_by_vampire_moon_goddess_framing;cliffhanger_soft_handextend:ends_at_handextend_no_new_danger;canon_watch:caden_maya_suspect_not_told_bond_secrecy_holds;adult_content_high;merge_contract_note_lowconf:pre_planted_scent_present_here_unlike_2325_2574_scent_carrier_variable,extended_rof,,
-RCPI5345,A4,Long,57.423529411764704,116.04,12.0,9.67,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6189,A4,Long,56.4,111.3,11.0,10.11818182,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_magic_mirror_q1_fail_0.27_opening_only,,,Magic Mirror
-RCPI6360,A4,Long,67.0764705882353,101.9,10.0,10.19,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2343,A4,Long,41.44705882352941,112.29,11.0,10.20818182,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6397,A4,Long,59.747058823529414,123.65,12.0,10.30416667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5193,A4,Long,61.370588235294115,93.39,9.0,10.37666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5163,A4,Long,58.576470588235296,83.72,8.0,10.465,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6294,A4,Long,61.641176470588235,94.71,9.0,10.52333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4640,A4,Long,55.05294117647059,95.12,9.0,10.56888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_q1_fail_0.02_opening_only,,,Damon's Attic
-RCPI5918,A4,Long,55.54705882352941,105.89,10.0,10.589,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5511,A4,Long,62.205882352941174,85.38,8.0,10.6725,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI2020,A4,Long,50.50588235294118,86.75,8.0,10.84375,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5290,A4,Long,57.65294117647059,88.83,8.0,11.10375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI1747,A4,Long,41.51764705882353,102.95,9.0,11.43888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5690,A4,Long,56.90588235294118,60.63,5.0,12.126,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6003,A4,Long,58.023529411764706,101.67,8.0,12.70875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5330,A4,Long,61.93529411764706,51.45,4.0,12.8625,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5554,A4,Long,61.38823529411765,52.72,4.0,13.18,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5928,A4,Long,52.83529411764706,84.32,6.0,14.05333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5952,A4,Long,62.55294117647059,98.96,7.0,14.13714286,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6233,A4,Long,57.17058823529412,85.46,6.0,14.24333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6042,A4,Long,54.67058823529412,85.63,6.0,14.27166667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5954,A4,Long,54.55882352941177,71.41,5.0,14.282,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6192,A4,Long,58.43529411764706,57.13,4.0,14.2825,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4498,A4,Long,54.2,72.12,5.0,14.424,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6240,A4,Long,62.641176470588235,72.22,5.0,14.444,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI5106,A4,Long,53.61176470588235,71.52,8.0,8.94,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI6177,A4,Long,58.15294117647059,99.92,11.0,9.08363636,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
+RCPI5564,A4,Long,55.38823529411765,156.06,17.0,9.18,Medium,PASS,PASS,PASS,FAIL,FAIL,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Oracle,Oracle
+RCPI3777,A4,Long,63.31764705882353,130.63,14.0,9.33071429,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
+RCPI5985,A4,Long,54.42941176470588,102.76,11.0,9.34181818,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Damon_Wolf_Vision,Damon_Wolf_Vision
+RCPI6608,A4,Long,58.44117647058823,105.6,11.0,9.6,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,damon_dominant,yes,comfort,soft_handextend,INCONCLUSIVE (low_confidence),lens_complete_verified,batch1_A0_pilot_or_verified,,historical,claude-opus-4-8,2026-07-14,,inconclusive_low_confidence:spend_105.6_installs_11;metrics_validation_only:ctrxcti_0.00335_FAIL_cpi_9.60_NOT_primary;named_A4_exemplar:all_retention_gates_pass_conversion_fails_RCPI6608_type;levers_text_only_not_evidence:A_damon_dominant_B_yes_C_comfort_D_soft_handextend_3_losing;base_id_extended_rof:handextend_l574_backhalf_near_identical_6436_6612;opening_device_descriptive:celestial_origin_stolen_by_vampire_moon_goddess_framing;cliffhanger_soft_handextend:ends_at_handextend_no_new_danger;canon_watch:caden_maya_suspect_not_told_bond_secrecy_holds;adult_content_high;merge_contract_note_lowconf:pre_planted_scent_present_here_unlike_2325_2574_scent_carrier_variable,extended_rof,Broken_Prophecy,Broken_Prophecy
+RCPI5345,A4,Long,57.423529411764704,116.04,12.0,9.67,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI6189,A4,Long,56.4,111.3,11.0,10.11818182,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_magic_mirror_q1_fail_0.27_opening_only,fitp,Magic Mirror,Magic_Mirror
+RCPI6360,A4,Long,67.0764705882353,101.9,10.0,10.19,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Oracle,Oracle
+RCPI2343,A4,Long,41.44705882352941,112.29,11.0,10.20818182,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
+RCPI6397,A4,Long,59.747058823529414,123.65,12.0,10.30416667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,CBF,CBF
+RCPI5193,A4,Long,61.370588235294115,93.39,9.0,10.37666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Crystal_Wolf,Crystal_Wolf
+RCPI5163,A4,Long,58.576470588235296,83.72,8.0,10.465,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,unknown,Talia_Forest
+RCPI6294,A4,Long,61.641176470588235,94.71,9.0,10.52333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
+RCPI4640,A4,Long,55.05294117647059,95.12,9.0,10.56888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,sheet_damons_attic_q1_fail_0.02_opening_only,rof,Damon's Attic,Damons_Attic
+RCPI5918,A4,Long,55.54705882352941,105.89,10.0,10.589,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken_Prophecy,Broken_Prophecy
+RCPI5511,A4,Long,62.205882352941174,85.38,8.0,10.6725,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,unknown,Talia_dungeon
+RCPI2020,A4,Long,50.50588235294118,86.75,8.0,10.84375,Low,PASS,PASS,PASS,FAIL,FAIL,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,forced_wedding_ceremony
+RCPI5290,A4,Long,57.65294117647059,88.83,8.0,11.10375,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
+RCPI1747,A4,Long,41.51764705882353,102.95,9.0,11.43888889,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Pack_Trial,Pack_Trial
+RCPI5690,A4,Long,56.90588235294118,60.63,5.0,12.126,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Magic Mirror,Magic_Mirror
+RCPI6003,A4,Long,58.023529411764706,101.67,8.0,12.70875,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Oracle,Oracle
+RCPI5330,A4,Long,61.93529411764706,51.45,4.0,12.8625,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Crystal_Wolf,Crystal_Wolf
+RCPI5554,A4,Long,61.38823529411765,52.72,4.0,13.18,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Crystal_Wolf,Crystal_Wolf
+RCPI5928,A4,Long,52.83529411764706,84.32,6.0,14.05333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,cinderella_attic_wolfless,Cinderluna_Wolfless
+RCPI5952,A4,Long,62.55294117647059,98.96,7.0,14.13714286,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Diadom,Diadom
+RCPI6233,A4,Long,57.17058823529412,85.46,6.0,14.24333333,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Broken Necklace,Broken_Necklace
+RCPI6042,A4,Long,54.67058823529412,85.63,6.0,14.27166667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Marcy_POV,Marcy_POV
+RCPI5954,A4,Long,54.55882352941177,71.41,5.0,14.282,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,unknown,Rogue_Rescue
+RCPI6192,A4,Long,58.43529411764706,57.13,4.0,14.2825,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Talia_Exile,Talia_Exile
+RCPI4498,A4,Long,54.2,72.12,5.0,14.424,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,unknown,Theater_Announcement
+RCPI6240,A4,Long,62.641176470588235,72.22,5.0,14.444,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,rof,Broken Necklace,Broken_Necklace
 RCPI4343,A4,Long,61.11764705882353,87.15,6.0,14.525,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,done,done,done,done,done,done,done,done,done,done,done,done,talia_suffering,yes,dread,tension_injection,INCONCLUSIVE (low_confidence),lens_complete_verified,,,historical,claude-opus-4-8,2026-07-09,,low_confidence_cpi_outlier:spend_87_installs_6_validation_only_not_primary; levers_and_cliffhanger_match_winners; cpi_outlier_is_sample_noise_not_quality; era_undetermined,fitp,Cinderluna,Cinderluna
-RCPI5306,A4,Long,54.51176470588236,58.19,4.0,14.5475,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5091,A4,Short,13.364705882352942,58.22,4.0,14.555,Low,PASS,PASS,PASS,FAIL,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5461,A4,Long,47.18235294117647,52.07,3.0,17.35666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5562,A4,Long,61.46470588235294,22.76,1.0,22.76,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI4986,A4,Long,61.45882352941177,52.25,2.0,26.125,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI5688,A4,Long,59.976470588235294,52.62,2.0,26.31,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
-RCPI6040,A4,Long,55.8,52.7,2.0,26.35,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,,,
+RCPI5306,A4,Long,54.51176470588236,58.19,4.0,14.5475,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Magic Mirror,Magic_Mirror
+RCPI5091,A4,Short,13.364705882352942,58.22,4.0,14.555,Low,PASS,PASS,PASS,FAIL,FAIL,NA,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Pack_Trial,Pack_Trial
+RCPI5461,A4,Long,47.18235294117647,52.07,3.0,17.35666667,Low,PASS,PASS,PASS,FAIL,PASS,PASS,FAIL,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
+RCPI5562,A4,Long,61.46470588235294,22.76,1.0,22.76,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Oracle,Oracle
+RCPI4986,A4,Long,61.45882352941177,52.25,2.0,26.125,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,extended_rof,Broken_Prophecy,Broken_Prophecy
+RCPI5688,A4,Long,59.976470588235294,52.62,2.0,26.31,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,unknown,unknown,unknown
+RCPI6040,A4,Long,55.8,52.7,2.0,26.35,Low,PASS,PASS,PASS,FAIL,PASS,PASS,PASS,,,,,,,,,,,,,,,,,,not_started,,,historical,,,,,fitp,Cinderluna,Cinderluna
