@@ -300,8 +300,14 @@ members of that family currently have `coding_status = lens_complete_verified`, 
 count explicitly in the final summary** — e.g. "Cinderluna: 7 of 9 members coded" or
 "Prophecy: 2 of 3 known members coded."
 
-- If the family is `not_applicable` / blank / standalone (no real family), say so briefly and skip
-  the checkpoint — there is no family to synthesize.
+- If the family is `not_applicable` / blank / standalone (no real family), say so briefly. There
+  is no family to synthesize — skip the checkpoint. **However, do NOT treat standalone scripts as
+  excluded from backfill.** They still require all four new columns to be extracted individually
+  (`suffering_type`, `damon_appearance_timing`, `q1_architecture_verdict`, `l4_break_point`).
+  Standalone backfill runs LAST — after all family synthesis passes are complete. The full list of
+  standalone coded scripts is tracked in `model/backfill_tracker.md` (Standalone Scripts section).
+  For new scripts coded into a blank/standalone family: fill all four columns at coding time per
+  Step 10 — do not leave them as `to_extract`.
 - **If the count reaches 3 or more coded members for the first time, add an explicit flag in the
   summary:** `FAMILY SYNTHESIS CHECKPOINT: [family name] now has 3+ coded members — recommend a
   synthesis pass before continuing.`

@@ -106,6 +106,46 @@ When running a synthesis pass for a family, complete ALL of these (SKILL.md Step
 
 ---
 
+## No Family / Standalone Scripts
+
+Scripts with `q1_family` blank or `not_applicable` have no synthesis pass to trigger their
+backfill. They are read and evaluated **individually** — one script at a time, extracting the
+four new columns from their wiki file. This runs **LAST**, after all family synthesis passes
+complete.
+
+**Rule:** Do NOT skip these scripts. Do NOT batch them into family synthesis. Read each wiki
+file → extract → update status.csv individually → commit.
+
+**Commit format:** `data: backfill standalone [SCRIPT_CODE] — suffering/damon/q1_arch/l4_break`
+
+| Script Code | Archetype | Base | Confidence | CPI | suffering_type | damon_appearance_timing | q1_architecture_verdict | l4_break_point |
+|---|---|---|---|---|---|---|---|---|
+| RCPI2325 | A0 | extended_rof | Medium | $3.87 | to_extract | to_extract | to_extract | to_extract |
+| RCPI4064 | A0 | fitp | Medium | $4.16 | to_extract | to_extract | to_extract | to_extract |
+| RCPI3249 | A0 | fitp | Medium | $4.23 | to_extract | to_extract | to_extract | to_extract |
+| RCPI3256 | A0 | rof | Medium | $4.41 | to_extract | to_extract | to_extract | to_extract |
+| RCPI4869 | A0 | fitp | Medium | $4.49 | to_extract | to_extract | to_extract | to_extract |
+| RCPI2574 | A0 | rof | Medium | $4.86 | to_extract | to_extract | to_extract | to_extract |
+| RCPI4272 | A0 | fitp | Medium | $4.86 | to_extract | to_extract | to_extract | to_extract |
+| RCPI5956 | A0 | extended_rof | Medium | $5.74 | to_extract | to_extract | to_extract | to_extract |
+| RCPI4342 | A0 | none_q1_short | Medium | $6.09 | to_extract | to_extract | to_extract | to_extract |
+| RCPI2146 | A0 | fitp | Medium | $6.60 | to_extract | to_extract | to_extract | to_extract |
+| RCPI6612 | A0 | extended_rof | Medium | $6.66 | to_extract | to_extract | to_extract | to_extract |
+| RCPI6436 | A0 | extended_rof | Low | $7.44 | to_extract | to_extract | to_extract | to_extract |
+| RCPI1737 | A0 | none_q1_short | Medium | $7.99 | to_extract | to_extract | to_extract | to_extract |
+| RCPI1624 | A3 | extended_rof | Medium | $7.57 | to_extract | to_extract | to_extract | to_extract |
+
+**Total standalone scripts:** 14 (13 A0 + 1 A3)
+
+**Note on RCPI6436:** Low confidence — backfill still runs (the columns are factual text
+findings, not metric verdicts), but `q1_architecture_verdict` must be noted as
+`insufficient_data` regardless of CPI.
+
+**Priority within standalones:** A0 winners first (RCPI2325 → RCPI6612), then A3 (RCPI1624),
+then Low-confidence A0 (RCPI6436) last.
+
+---
+
 ## era_tag Backfill
 
 244 scripts had era_tag populated in the session of 2026-07-15 and this WAS committed
