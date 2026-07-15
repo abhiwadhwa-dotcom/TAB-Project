@@ -210,6 +210,32 @@ the base's narration person.
   remains a low-confidence hypothesis only.
 *(RCPI4272 wiki incl. the OCC funnel decomposition; CHANGELOG 2026-07-09 + 2026-07-10.)*
 
+### 5.1 Uniform narration-person (3rd vs 1st throughout the entire script) — **NEW PROVISIONAL CANDIDATE (n=1, 2026-07-15)**
+**Distinct from §5** (which is about person-shift ACROSS the Q1→base merge boundary). This finding is about the OVERALL narration person of the script when it is uniform throughout.
+
+Natural experiment: RCPI4064 (Wolfering Heights/Damon-father-deathbed-curse Q1 on fitp) uses
+**3rd-person narration throughout** (PS + body) → WINNER, CTRxCTI 0.00600 PASS, OCC 0.931, CPI $4.157.
+RCPI4274 is the **1st-person twin** of the same concept (same plot, same characters, same fitp war-freeze base,
+same Q1 architecture) — **1st-person narration throughout** (PS + body, dual-POV: Damon "I" in Q1 then
+Talia "I" in body) → REWORK (canon_flag), CTRxCTI 0.00446 FAIL, OCC 0.694, CPI $5.360.
+
+Key metric contrast (same Q1 concept, same base, different narration person):
+- 3Sec: 4274 actually BETTER (0.495 vs 0.440) — 1st-person hooks slightly more at the opening
+- ThruPlay: 4274 slightly better (0.276 vs 0.254)
+- CTRxCTI: 4274 worse by 25.7% (0.00446 vs 0.00600) — conversion gap
+- OCC: 4274 worse by 25.5% (0.694 vs 0.931) — organic conversion gap
+- CPI: 4274 worse by 28.9% ($5.360 vs $4.157)
+
+Pattern: 1st-person version hooks better at the opening (3Sec, ThruPlay) but fails to convert —
+consistent with a hypothesis that 3rd-person narration creates stronger "follow the character's
+story" install urgency, while 1st-person may satisfy audiences more fully during listening
+(reducing install motivation). Alternatively: the dual-"I" structure (Damon "I" → Talia "I")
+creates friction at the POV switch that reduces OCC.
+
+**Status: PROVISIONAL, n=1 concept.** Do NOT treat as a hard precondition. Record as a CPI/conversion
+factor candidate for fitp. A second qualifying example (different Q1 concept, same 1st-vs-3rd contrast)
+is required before upgrading. *(RCPI4064 wiki, RCPI4274 wiki.)*
+
 ### 6. Tonal / opening-to-body continuity — **provisional (CPI candidate, not a validity precondition)**
 RCPI2146's Step-6 dig named the **opening_device tonal mismatch** (a salacious "caught-watching" PS hook vs
 the grim slow-burn body) as a **candidate** for its completion under-performance against the winner RCPI4272
@@ -231,11 +257,11 @@ Many wikis on a base share one Q1 opening, so raw script count overstates how br
 actually tested. The headline number below is the count of **distinct Q1 concepts that actually grounded
 the preconditions** in that base's section.
 
-*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts). Updated 2026-07-15: +RCPI5122→fitp (Pack_Trial/divine-lineage Q1; additional war-freeze beta-reveal confirming script; not counted as 6th distinct concept until Q1 Jaccard vs RCPI4672 verified).)*
+*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts). Updated 2026-07-15: +RCPI5122→fitp (Pack_Trial/divine-lineage Q1; additional war-freeze beta-reveal confirming script; not counted as 6th distinct concept until Q1 Jaccard vs RCPI4672 verified). Updated 2026-07-15: +RCPI4274→fitp (Wolfering Heights/Damon-father-deathbed-curse Q1 — same concept as RCPI4064; 1st-person twin of 3rd-person WINNER RCPI4064; narration-person natural experiment — see §5.1).)*
 
 | Base | **Coded wikis / distinct Q1 concepts (grounding)** | Distinct concepts coded on the base (total pool) | Contract confidence |
 |---|---|---|---|
-| `fitp` | **16 wikis / 5 distinct Q1 concepts (min; may be 6 pending RCPI5122 vs 4672 Q1 verification)** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Damon-father-deathbed-curse (4064), Pack_Trial (4672+5122 cluster) | ~7 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
+| `fitp` | **17 wikis / 5 distinct Q1 concepts (min; may be 6 pending RCPI5122 vs 4672 Q1 verification)** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Wolfering Heights/Damon-father-deathbed-curse (4064+4274), Pack_Trial (4672+5122 cluster) | ~7 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
 | `rof` | **5 wikis / 2 distinct Q1 concepts** — Broken Necklace (2488/2675/3256/3194) + **rejection (2574)** | 2 | **Moderate (upgraded from Thin)** — 2nd concept (2574) tested the generalization: core preconditions hold; §2/§4 specifics were Broken-Necklace-specific (see rof section) |
 | `extended_rof` | **15 wikis / ~7 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624), **cooking-competition/Pack_Trial (4673+4397)** | ~10, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
 
