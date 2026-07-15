@@ -56,7 +56,11 @@ Cinderluna/RCPI4787+5761). See the coverage table for why the wiki count oversta
   (upgraded 2026-07-15):** *(RCPI5761 = war-freeze, Cinderluna Q1, `canon_violation:mate_reveal_to_betas`;
   RCPI4672 = war-freeze, Pack_Trial Q1, same violation — Caden/Maya present at line 644, Damon roars
   "WHERE IS MY MATE?!" at line 650; RCPI4787 = recognition-freeze, canon-clean; Q1-identical twins,
-  same CPI as 5761.)*
+  same CPI as 5761. **Additional confirming script (Pack_Trial cluster):** RCPI5122 = war-freeze, Pack_Trial/divine-lineage
+  Q1 on fitp, same `canon_violation:mate_reveal_to_betas` — Caden & Maya in defensive positions in hallway,
+  Damon roars "WHERE IS MY MATE?!" (coded 2026-07-15). Note: RCPI4672 and RCPI5122 are both Pack_Trial q1_family;
+  their Q1 Jaccard similarity has not been verified — they may be distinct concepts or near-twins within Pack_Trial.
+  Do not count as a 3rd distinct concept until verified.)*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
 - **The Dark Howler delegation is arriving** for the Marcy alliance (delegation → Maya suite inspection →
@@ -153,11 +157,14 @@ is NOT a Q1 precondition.
 - **NEW WARNING (2026-07-15): When an extended_rof script escalates PAST the soft-handextend to a
   war-freeze "WHERE IS MY MATE?!" cliffhanger, it inherits the fitp war-freeze beta-reveal risk.**
   RCPI4673 ends with Damon roaring "WHERE IS MY MATE?!" while Caden and Maya are explicitly present and
-  taking defensive positions → `canon_violation:mate_reveal_to_betas`. This is the same failure mode
-  documented for fitp war-freeze endings (see fitp §3), now confirmed to apply to extended_rof when the
-  base's natural soft-handextend ending is overridden by an escalated cliffhanger. The private hand-extend
-  is what keeps extended_rof canon-safe; deviating from it to a war-freeze forfeits that protection.
-  *(RCPI4673, REWORK canon_flag.)*
+  taking defensive positions → `canon_violation:mate_reveal_to_betas`. RCPI4397 (same Pack_Trial concept,
+  same extended_rof base) repeats the identical pattern — Damon growls "Mine" + roars "WHERE IS MY MATE?!"
+  with Caden/Maya in defensive positions nearby → `canon_violation:mate_claim_witnessed_by_betas(soft)`.
+  Both are REWORK. This is the same failure mode documented for fitp war-freeze endings (see fitp §3), now
+  confirmed to apply to extended_rof when the base's natural soft-handextend ending is overridden by an
+  escalated cliffhanger. The private hand-extend is what keeps extended_rof canon-safe; deviating from it
+  to a war-freeze forfeits that protection.
+  *(RCPI4673 war-freeze; RCPI4397 parallel — both Pack_Trial concept, both REWORK.)*
 - **No pre-meeting warmth** — satisfied in the diverse exemplars (Talia is terrified, not warm), so this
   base is not a frequent offender. *(RCPI6612, RCPI6436.)*
 
@@ -221,10 +228,10 @@ the preconditions** in that base's section.
 |---|---|---|---|
 | `fitp` | **15 wikis / 5 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Damon-father-deathbed-curse (4064), Pack_Trial (4672) | ~7 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
 | `rof` | **5 wikis / 2 distinct Q1 concepts** — Broken Necklace (2488/2675/3256/3194) + **rejection (2574)** | 2 | **Moderate (upgraded from Thin)** — 2nd concept (2574) tested the generalization: core preconditions hold; §2/§4 specifics were Broken-Necklace-specific (see rof section) |
-| `extended_rof` | **14 wikis / ~7 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624), **cooking-competition/Pack_Trial (4673)** | ~10, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
+| `extended_rof` | **15 wikis / ~7 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624), **cooking-competition/Pack_Trial (4673+4397)** | ~10, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
 
 **Why this matters:** wiki counts are NOT proportional confidence signals — read the distinct-concept
-figure. fitp's 14 wikis reduce to ~4 grounding concepts (Cinderluna-heavy); extended_rof's 13 reduce to ~6
+figure. fitp's 15 wikis reduce to ~5 grounding concepts (Cinderluna-heavy); extended_rof's 15 reduce to ~7
 (near-twins + 1 Low-conf over-count the pool); **rof is now 2 concepts** (was n=1) after RCPI2574.
 
 **Biggest coverage gap — PARTIALLY CLOSED (2026-07-14):** `rof` was derived entirely from Broken Necklace;
