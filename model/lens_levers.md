@@ -1,0 +1,158 @@
+# TAB — Lens Levers Tracking Document
+
+**Purpose:** Tracks the evidence base and confidence level for each lever across all
+10 active lenses. Updated when a family synthesis checkpoint fires (SKILL.md Step 11).
+Never updated on single-script evidence alone.
+
+**Counting rule:** Evidence is counted in distinct Q1 CONCEPTS, not raw script count.
+Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script count.
+
+**Confidence tiers:**
+- **Provisional** — 1 distinct Q1 concept. Valid but treat with caution.
+- **Suggestive** — 2 distinct Q1 concepts.
+- **Confirmed** — 3+ distinct Q1 concepts from different families.
+- **Contradicted** — Prior lever falsified by a clean counter-example. Do not delete;
+  mark contradicted and cite the counter-example.
+
+**Last updated:** 2026-07-15 (initial population from 21 A0 winners + 37 A4 losers)
+
+---
+
+## LENS 1 — PS Science Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L1-A | Winning PSes name one exact stake (hyper-specific, not situational) | Suggestive | Observed across Cinderluna, Pack_Trial A0 winners | None identified |
+| L1-B | Winning PSes anchor in Talia's subjective fear, not external description | Suggestive | Confirmed in A0 winners across multiple families | None |
+| L1-C | Comfort irony in PS correlates with ThruPlay < 0.20 on fitp/rof | Provisional | 1 Q1 concept (direct comparison limited) | extended_rof winners contradict for that base |
+| L1-D | PSes promising base content (not Q1-specific) underperform | Provisional | Observed in 3 A4 families; not yet family-synthesised | None |
+| L1-E | PS length > 3 sentences correlates with weaker ThruPlay | Provisional | Pattern observed in A4 bulk coding; not yet verified against A0 controls | None |
+| L1-F | Name-first PSes (no context) perform worse with cold audiences | Provisional | Not directly tested; inferred from hook-type analysis | None |
+
+---
+
+## LENS 2 — Q1 Architecture Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L2-A | Winning Q1s open mid-conflict; losing Q1s open with world-building | Suggestive | Pattern across A0 winners vs A4 losers in Cinderluna, Fate_Never_Forgets | None |
+| L2-B | Named, specific threat in Q1 correlates with higher engagement | Provisional | Observed in A0 winners; not formally counted by concept | None |
+| L2-C | Q1 ending at Talia's maximum vulnerability is a winning pattern | Suggestive | Observed across 5+ A0 winners in different families | None |
+| L2-D | Q1 that resolves its own central question = dead-end (losing pattern) | Confirmed | Seen across Cinderluna, Diadom, Pack_Trial, Fate_Never_Forgets families — 4+ distinct concepts | None |
+| L2-E | Talia agency within Q1 suffering (failed attempt) is a winning pattern | Provisional | Not yet explicitly extracted; inferred from A0 winner reads | To verify during synthesis |
+| L2-F | Q1 > 40% of total word count correlates with completion failure | Provisional | Pattern observed in 3–4 A4 scripts; not yet family-synthesised | None |
+
+---
+
+## LENS 3 — Q1 × Base Compatibility Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L3-A | Knowledge state violation at merge (early mate reveal) = losing | Confirmed | Seen across multiple Q1 families; 4+ distinct concepts affected | None |
+| L3-B | Physical position break at merge = conversion failure | Provisional | Identified in specific A4 scripts; not yet family-synthesised | None |
+| L3-C | Emotional continuity break at merge = losing | Provisional | Identified in A4 bulk coding; 2 concepts | None |
+| L3-D | Information compatibility — Q1 contradicting base rule = losing | Provisional | 2 distinct concepts identified | None |
+
+---
+
+## LENS 4 — PS × Q1 × Cliffhanger Chain Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L4-A | Chain coherence (PS → Q1 → Cliffhanger developing same question) = winning | Suggestive | Validated across multiple A0 winner families | None |
+| L4-B | Tension-injection cliffhanger = winning on fitp/rof | Confirmed | RCPI5125 (documented loss), 4+ A0 winners — 5+ distinct concepts | extended_rof: soft_handextend is the winning cliffhanger there |
+| L4-B | Soft_handextend = losing on fitp/rof | Confirmed | RCPI5125 clean natural experiment; corroborated by 6+ A4 scripts | extended_rof contradicts — base-conditional |
+| L4-C | Cliffhanger escalating the Q1's specific question > generic tension-injection | Provisional | Pattern identified in A0 winners; not yet formally counted | None |
+
+---
+
+## LENS 5 — Question Architecture Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L5-A | Core question resolved before 80% mark = losing (completion failure) | Confirmed | Consistent across 5+ A4 families; mate reveal in Q1 is the most common instance | None |
+| L5-B | ≥2 secondary questions live at cliffhanger = winning pattern | Suggestive | Present in A0 winners across 3+ families | None |
+| L5-C | Question drought > 2,000 words in second half = completion risk | Provisional | Pattern in A4 bulk; not yet family-synthesised | None |
+| L5-D | Cliffhanger that answers core question = losing | Confirmed | Co-occurs with L4-B losing cliffhanger in most cases; 5+ distinct concepts | None |
+
+---
+
+## LENS 6 — POV & Narration Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L6-A | Talia-suffering POV dominant (≥60% body) = winning on fitp/rof | Suggestive | A0 winners on fitp/rof consistently show this | extended_rof: Damon-dominant can win (RCPI5956, 6370, 6390) |
+| L6-B | Damon sympathetic interiority before ~60% mark = comfort irony, losing | Provisional | Pattern in A4 reads; not formally counted | None |
+| L6-C | Dread irony > comfort irony = winning on fitp/rof | Suggestive | Consistent in A0 winners; CONFOUNDED by other variables (see CLAUDE.md) | extended_rof: comfort irony appears in A0 winners |
+| L6-D | Tonal mismatch (contemplative narration mid-danger) = retention risk | Provisional | Identified in A4 bulk; not yet synthesised | None |
+| L6-E | Over-explained internal state = completion risk | Provisional | Pattern in A4 reads; not formally counted | None |
+| L6-F | Passive Talia (no agency) = weaker dread | Provisional | Inferred from A0/A4 comparison; not formally counted | None |
+| L6-G | Secondary character POV intrusion = POV anchor break | Provisional | Identified in specific A4 scripts | None |
+| L6-H | Narration person instability = completion risk | Provisional | Rare but present in 2–3 A4 scripts | None |
+| L6-I | Dialogue-heavy Q1 = weaker emotional escalation | Provisional | Pattern in A4 bulk coding; 2 concepts identified | None |
+
+---
+
+## LENS 7 — Emotional Beat Sequencing Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L7-A | Suffering onset > scene 3 = retention risk | Suggestive | Seen in 3+ A4 families; confirmed pattern | None |
+| L7-B | Escalating suffering type (not repetitive) = winning pattern | Suggestive | Consistent difference between A0 winners and A4 losers in family comparisons | None |
+| L7-C | Damon first appearance 20–35% of script = winning zone | Provisional | Pattern from A0 winners; not formally extracted/counted | Needs backfill to verify |
+| L7-D | No micro-payoff > 3,000 words = completion failure risk | Suggestive | Present in multiple A4 completion failures | None |
+| L7-E | Power hint in 60–85% zone = winning pattern | Provisional | Present in A0 winners; not formally counted | None |
+| L7-F | Emotional peak at cliffhanger (not mid-script) = winning | Suggestive | A4 losers frequently plateau after mid-script peak | None |
+| L7-G | First Damon-Talia interaction: charged/cold = winning; warm = losing | Provisional | Pattern observed in A0 vs A4 comparison; not formally counted | Needs backfill extraction |
+
+---
+
+## LENS 9 — Opening Device Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L9-A | Active conflict / subjective fear as first line = winning opening type | Suggestive | Consistent in A0 winners across families | None |
+| L9-B | Conflict before 150 words = 3Sec ≥ 0.40 predictor | Provisional | Pattern in A4 slow opens; not formally counted | None |
+| L9-C | > 3 characters in first 300 words = overloaded opening | Provisional | Identified in 2–3 A4 scripts | None |
+
+---
+
+## LENS 10 — Winner vs. Loser PS Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L10-A | Wrong PS variant deployed is a recoverable problem | Confirmed | Verified principle — ThruPlay varies by PS variant within same script | None |
+| L10-B | All-variant PS failure indicates hook CONCEPT problem, not execution | Suggestive | Seen in 3+ A4 families where all PS variants underperform | None |
+
+---
+
+## LENS 11 — Q1 Architecture vs. Base Levers
+
+| Sub-lens | Lever | Confidence | Evidence base | Challengers |
+|---|---|---|---|---|
+| L11-A | Q1 architecture match to winning patterns on this base = CPI predictor | Suggestive | Within-family analysis confirms pattern; 4+ families checked | None |
+| L11-B | Q1 on wrong base = base mismatch, fixable by switching | Provisional | Limited direct evidence; principle derived from base architecture analysis | None |
+| L11-C | Q1 failing on all tested bases = terminal | Provisional | Not yet formally tested with sufficient distinct concepts | Needs more data |
+
+---
+
+## Update Protocol
+
+When a family synthesis checkpoint fires:
+1. Read the wiki files for all coded members of that family
+2. For each lever above: has the new family data confirmed, contradicted, or added nuance?
+3. Update the confidence tier (provisional → suggestive → confirmed, or mark as contradicted)
+4. Add the new Q1 concept to the evidence base column
+5. Note any challengers (scripts that contradict the lever without invalidating it)
+6. Commit as a docs commit: `docs: lens_levers.md — [family name] synthesis update`
+
+---
+
+## Known Gaps (to fill during synthesis passes)
+
+- L7-C (Damon appearance timing): raw percentage not yet extracted from wiki files
+- L7-G (first interaction quality): not yet systematically extracted
+- L6-I (dialogue ratio): not yet formally counted
+- L11-C (terminal diagnosis): needs more families to be confident in this verdict
+- L2-E (Talia agency): needs explicit extraction during synthesis passes
+- L1-F (name-first PSes): needs controlled comparison to verify
