@@ -117,13 +117,25 @@ why the wiki count overstates grounding breadth (Cinderluna-dominated among Cind
   distinct from all seven prior concepts. NOTE: This script is a REWORK (A4 archetype, multiple gate failures)
   and is also notable as the FIRST documented fitp Q1 that OMITS the eye-power/near-death precondition (see §4
   counter-example note). Do NOT count as 8th confirmed distinct concept until Q1 Jaccard vs all prior concepts
-  verified. (REWORK, canon_flag; RCPI2223, coded 2026-07-15.))*
+  verified. (REWORK, canon_flag; RCPI2223, coded 2026-07-15.)
+  **Ninth candidate (2026-07-15):** RCPI4159 = war-freeze, Talia_Exile Q1 on fitp (q1_family=Talia_Exile),
+  same `canon_violation:mate_reveal_to_betas` — "Beta Caden and Maya took defensive positions around Alpha
+  Damon" (l.472) during the war-freeze; Damon growls "Mine" (l.460) + roars "WHERE IS MY MATE?!" (l.485)
+  with betas proximate. Q1 content is the rejection-at-ceremony → cliff-jump → reborn-with-Moon-Goddess-powers
+  concept (Talia accepts rejection → jumps from cliff → awakens with violet eyes/silver hair/purple-fire/
+  time-freeze; Sylvie as Moon Goddess messenger; Oracle/memory-erasure — Damon visits witch Cassandra and
+  erases his conscious memory of Talia before the Dark Howler return visit). CAUTION: Q1 Jaccard vs
+  Crystal_Wolf (RCPI4877) and magic_well_wolfless (RCPI4641) unverified — both share Moon Goddess daughter
+  arc + Sylvie + violet eyes + purple-fire elements; may share moderate lexical overlap. Also verify Q1
+  Jaccard vs Diadom (RCPI5510) which shares Sylvie/Moon-Goddess-messenger. Do NOT count as 9th confirmed
+  distinct concept until Q1 Jaccard vs all prior eight concepts is verified. (REWORK, canon_flag; RCPI4159,
+  coded 2026-07-15.))*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
 - **The Dark Howler delegation is arriving** for the Marcy alliance (delegation → Maya suite inspection →
   Alpha suite → welcome party). *(RCPI2146.)*
 - **Talia's eye-glow power (± time-freeze) is active/emerging** — required by the Marcy-freeze beat.
-  *(RCPI2146, RCPI5761, RCPI4641 — magic well encounter + Edward whipping to unconsciousness → violet eyes + purple-hands time-freeze confirmed active in Q1.)*
+  *(RCPI2146, RCPI5761, RCPI4641 — magic well encounter + Edward whipping to unconsciousness → violet eyes + purple-hands time-freeze confirmed active in Q1; RCPI4159 — cliff-jump → hospital awakening → violet eyes + purple-fire + time-freeze active throughout servitude arc.)*
   **COUNTER-EXAMPLE (2026-07-15): RCPI2223 (CBF Q1, REWORK) OMITS this precondition entirely.** No near-death
   event fires, no eye-glow, no time-freeze is ever established. The script is a REWORK (A4 archetype, V_Q1
   FAIL, V_Comp FAIL). The merge-incompatibility — base beats requiring the eye-power that the Q1 never sets
@@ -294,6 +306,27 @@ creates friction at the POV switch that reduces OCC.
 factor candidate for fitp. A second qualifying example (different Q1 concept, same 1st-vs-3rd contrast)
 is required before upgrading. *(RCPI4064 wiki, RCPI4274 wiki.)*
 
+### 5.2 Oracle/memory-erasure as a Q1 mechanism compatible with fitp merge — **NEW PROVISIONAL CANDIDATE (n=1, 2026-07-15)**
+
+RCPI4159 introduces a Q1 mechanism not seen in any other coded fitp script: Damon visits a witch/Oracle
+(Cassandra) and voluntarily erases his conscious memory of Talia before the Dark Howler return visit.
+This means Damon arrives at the Red Moon pack with no conscious knowledge of Talia as his mate — yet
+his wolf still claims "Mine" at the Alpha-suite encounter and roars "WHERE IS MY MATE?!" at the
+war-freeze. Key merge-compatibility observation: the memory-erasure SATISFIES the fitp precondition
+"Talia does not know Damon and does not know she is his mate" in spirit (Damon cannot consciously
+recognize her → bond secrecy holds at the merge, albeit via an unusual mechanism). Talia has in fact
+MET Damon (the rejection ceremony) but Damon has no memory of her — his Alpha-suite encounter is
+effectively "first contact" for his conscious mind. This is a gray area, not a clean precondition
+violation. Notable complication: the PS promises "the alpha who rejected her would do anything to get
+her back" — but the Q1 establishes Damon voluntarily erased her. At the cliffhanger his wolf breaks
+through ("WHERE IS MY MATE?!"), but the viewer who tracked the Oracle scene now faces a logical
+question (how does he know she's his mate if he erased her?) that may reduce install urgency. This
+is a candidate mechanism for the CTRxCTI FAIL on this script — but n=1, not confirmed per Step 3.
+
+**Status: PROVISIONAL, n=1.** Record as a new Q1 mechanism class (deliberate memory-erasure before
+base merge) compatible with fitp. A second qualifying example is required before asserting any
+merge-validity implication or conversion prediction. *(RCPI4159 wiki.)*
+
 ### 6. Tonal / opening-to-body continuity — **provisional (CPI candidate, not a validity precondition)**
 RCPI2146's Step-6 dig named the **opening_device tonal mismatch** (a salacious "caught-watching" PS hook vs
 the grim slow-burn body) as a **candidate** for its completion under-performance against the winner RCPI4272
@@ -315,16 +348,16 @@ Many wikis on a base share one Q1 opening, so raw script count overstates how br
 actually tested. The headline number below is the count of **distinct Q1 concepts that actually grounded
 the preconditions** in that base's section.
 
-*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts). Updated 2026-07-15: +RCPI5122→fitp (Pack_Trial/divine-lineage Q1; additional war-freeze beta-reveal confirming script; not counted as 6th distinct concept until Q1 Jaccard vs RCPI4672 verified). Updated 2026-07-15: +RCPI4274→fitp (Wolfering Heights/Damon-father-deathbed-curse Q1 — same concept as RCPI4064; 1st-person twin of 3rd-person WINNER RCPI4064; narration-person natural experiment — see §5.1). Updated 2026-07-15: +RCPI4877→fitp (Crystal_Wolf Q1; war-freeze beta-reveal confirmed as 5th distinct concept; 18 total coded wikis on fitp). Updated 2026-07-15: +RCPI4641→fitp (magic_well_wolfless Q1, cinderella_attic_wolfless family; candidate 6th beta-reveal confirming concept — Q1 Jaccard vs existing 5 concepts unverified; also confirms §4 eye-glow/time-freeze precondition; 19 total coded wikis on fitp). Updated 2026-07-15: +RCPI5782→extended_rof (Cinderluna_Wolfless/cinderella_attic_wolfless Q1; war-freeze beta-reveal on extended_rof base — confirms §3 extended_rof warning as 2nd distinct Q1 concept beyond Pack_Trial; 16 total coded wikis on extended_rof). Updated 2026-07-15: +RCPI4013→fitp (Magic Mirror Q1; beta-reveal confirmed as 6th distinct concept — RCPI3931 was already coded with the flag and formally cited for the first time; also +RCPI4013 in same concept; 21 total coded wikis on fitp). Updated 2026-07-15: +RCPI5510→fitp (Diadom Q1; candidate 7th beta-reveal concept pending Jaccard vs RCPI4641; 22 total coded wikis on fitp — NOTE: 22 is a tentative count; verify against prior totals). Updated 2026-07-15: +RCPI2223→fitp (CBF Q1 — heat_hunt/Cinderella_Broken_Female concept; candidate 8th beta-reveal concept pending Jaccard vs all prior concepts; REWORK, canon_flag; FIRST fitp Q1 documented WITHOUT eye-power/near-death precondition — associated with REWORK outcome, see §4 counter-example; 23 total coded wikis on fitp).)*
+*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts). Updated 2026-07-15: +RCPI5122→fitp (Pack_Trial/divine-lineage Q1; additional war-freeze beta-reveal confirming script; not counted as 6th distinct concept until Q1 Jaccard vs RCPI4672 verified). Updated 2026-07-15: +RCPI4274→fitp (Wolfering Heights/Damon-father-deathbed-curse Q1 — same concept as RCPI4064; 1st-person twin of 3rd-person WINNER RCPI4064; narration-person natural experiment — see §5.1). Updated 2026-07-15: +RCPI4877→fitp (Crystal_Wolf Q1; war-freeze beta-reveal confirmed as 5th distinct concept; 18 total coded wikis on fitp). Updated 2026-07-15: +RCPI4641→fitp (magic_well_wolfless Q1, cinderella_attic_wolfless family; candidate 6th beta-reveal confirming concept — Q1 Jaccard vs existing 5 concepts unverified; also confirms §4 eye-glow/time-freeze precondition; 19 total coded wikis on fitp). Updated 2026-07-15: +RCPI5782→extended_rof (Cinderluna_Wolfless/cinderella_attic_wolfless Q1; war-freeze beta-reveal on extended_rof base — confirms §3 extended_rof warning as 2nd distinct Q1 concept beyond Pack_Trial; 16 total coded wikis on extended_rof). Updated 2026-07-15: +RCPI4013→fitp (Magic Mirror Q1; beta-reveal confirmed as 6th distinct concept — RCPI3931 was already coded with the flag and formally cited for the first time; also +RCPI4013 in same concept; 21 total coded wikis on fitp). Updated 2026-07-15: +RCPI5510→fitp (Diadom Q1; candidate 7th beta-reveal concept pending Jaccard vs RCPI4641; 22 total coded wikis on fitp — NOTE: 22 is a tentative count; verify against prior totals). Updated 2026-07-15: +RCPI2223→fitp (CBF Q1 — heat_hunt/Cinderella_Broken_Female concept; candidate 8th beta-reveal concept pending Jaccard vs all prior concepts; REWORK, canon_flag; FIRST fitp Q1 documented WITHOUT eye-power/near-death precondition — associated with REWORK outcome, see §4 counter-example; 23 total coded wikis on fitp). Updated 2026-07-15: +RCPI4159→fitp (Talia_Exile Q1 — rejection-at-ceremony/cliff-jump/Oracle-memory-erasure concept; candidate 9th beta-reveal concept pending Q1 Jaccard vs Crystal_Wolf, magic_well_wolfless, Diadom; also confirms §4 eye-glow/time-freeze precondition; new provisional §5.2 Oracle/memory-erasure mechanism; REWORK, canon_flag; base_id corrected from rof→fitp; 24 total coded wikis on fitp).)*
 
 | Base | **Coded wikis / distinct Q1 concepts (grounding)** | Distinct concepts coded on the base (total pool) | Contract confidence |
 |---|---|---|---|
-| `fitp` | **23 wikis / 6–8 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Wolfering Heights/Damon-father-deathbed-curse (4064+4274), Pack_Trial (4672+5122 cluster; count as 1 or 2 pending Q1 Jaccard), Crystal_Wolf (4877), magic_well_wolfless/cinderella_attic (4641; candidate pending Q1 Jaccard), **Magic Mirror (3931+4013; 6th confirmed distinct concept for beta-reveal)**, Diadom (5510; 7th candidate), **CBF/heat_hunt (2223; 8th candidate — REWORK; first Q1 without eye-power precondition)** | ~10 (Rogue Witch, violet-eyes-rejection not yet cited) | **Moderate–Strong** |
+| `fitp` | **24 wikis / 6–9 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Wolfering Heights/Damon-father-deathbed-curse (4064+4274), Pack_Trial (4672+5122 cluster; count as 1 or 2 pending Q1 Jaccard), Crystal_Wolf (4877), magic_well_wolfless/cinderella_attic (4641; candidate pending Q1 Jaccard), **Magic Mirror (3931+4013; 6th confirmed distinct concept for beta-reveal)**, Diadom (5510; 7th candidate), **CBF/heat_hunt (2223; 8th candidate — REWORK; first Q1 without eye-power precondition)**, **Talia_Exile (4159; 9th candidate — REWORK; Oracle/memory-erasure mechanism; base_id corrected rof→fitp)** | ~11 (Rogue Witch, violet-eyes-rejection not yet cited) | **Moderate–Strong** |
 | `rof` | **5 wikis / 2 distinct Q1 concepts** — Broken Necklace (2488/2675/3256/3194) + **rejection (2574)** | 2 | **Moderate (upgraded from Thin)** — 2nd concept (2574) tested the generalization: core preconditions hold; §2/§4 specifics were Broken-Necklace-specific (see rof section) |
 | `extended_rof` | **16 wikis / ~8 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624), **cooking-competition/Pack_Trial (4673+4397)**, **Cinderluna_Wolfless/cinderella_attic_wolfless (5782)** | ~10, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
 
 **Why this matters:** wiki counts are NOT proportional confidence signals — read the distinct-concept
-figure. fitp's 21 wikis reduce to 6–8 grounding concepts; extended_rof's 15 reduce to ~7
+figure. fitp's 24 wikis reduce to 6–9 grounding concepts; extended_rof's 15 reduce to ~7
 (near-twins + 1 Low-conf over-count the pool); **rof is now 2 concepts** (was n=1) after RCPI2574.
 
 **Biggest coverage gap — PARTIALLY CLOSED (2026-07-14):** `rof` was derived entirely from Broken Necklace;
