@@ -74,13 +74,21 @@ Cinderluna/RCPI4787+5761, Broken_Prophecy/RCPI4173). See the coverage table for 
   positions around Alpha Damon" in hallway; Damon says "Mine" + roars "WHERE IS MY MATE?!" with betas
   proximate. Q1 content is the divine-sterling-serpent prophecy/silver-tongue/Moon-Goddess-daughter
   concept — structurally distinct from all four prior concepts (divine serpent as fate-confirming agent
-  with Sylvie guardian-wolf). Upgrades citation count to 5 confirmed distinct Q1 concepts.)*
+  with Sylvie guardian-wolf). Upgrades citation count to 5 confirmed distinct Q1 concepts.
+  **Sixth candidate (2026-07-15):** RCPI4641 = war-freeze, magic_well_wolfless Q1 on fitp
+  (cinderella_attic_wolfless sheet family), same `canon_violation:mate_reveal_to_betas` — Beta Caden and
+  Maya "took defensive positions around Alpha Damon" (line 427) during the war-freeze; Damon growls "Mine"
+  (line 415) + roars "WHERE IS MY MATE?!" (line 441) with betas proximate. Q1 content is the
+  magic-well/divine-selection/wolfless-power-awakening concept (magic fortune well in forest shows Talia
+  crowned with Damon; violet eyes + purple burning hands + time-freeze power awakening; Sylvie as Moon
+  Goddess messenger-wolf) — narratively distinct from all five prior concepts. Do NOT yet count as 6th
+  confirmed distinct concept until Q1 Jaccard verified against all five existing concepts.)*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
 - **The Dark Howler delegation is arriving** for the Marcy alliance (delegation → Maya suite inspection →
   Alpha suite → welcome party). *(RCPI2146.)*
 - **Talia's eye-glow power (± time-freeze) is active/emerging** — required by the Marcy-freeze beat.
-  *(RCPI2146, RCPI5761.)*
+  *(RCPI2146, RCPI5761, RCPI4641 — magic well encounter + Edward whipping to unconsciousness → violet eyes + purple-hands time-freeze confirmed active in Q1.)*
 - **Talia's anomalous survival and rapid-healing are established.** *(RCPI2146.)*
 
 ---
@@ -262,11 +270,11 @@ Many wikis on a base share one Q1 opening, so raw script count overstates how br
 actually tested. The headline number below is the count of **distinct Q1 concepts that actually grounded
 the preconditions** in that base's section.
 
-*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts). Updated 2026-07-15: +RCPI5122→fitp (Pack_Trial/divine-lineage Q1; additional war-freeze beta-reveal confirming script; not counted as 6th distinct concept until Q1 Jaccard vs RCPI4672 verified). Updated 2026-07-15: +RCPI4274→fitp (Wolfering Heights/Damon-father-deathbed-curse Q1 — same concept as RCPI4064; 1st-person twin of 3rd-person WINNER RCPI4064; narration-person natural experiment — see §5.1). Updated 2026-07-15: +RCPI4877→fitp (Crystal_Wolf Q1; war-freeze beta-reveal confirmed as 5th distinct concept; 18 total coded wikis on fitp).)*
+*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts). Updated 2026-07-15: +RCPI5122→fitp (Pack_Trial/divine-lineage Q1; additional war-freeze beta-reveal confirming script; not counted as 6th distinct concept until Q1 Jaccard vs RCPI4672 verified). Updated 2026-07-15: +RCPI4274→fitp (Wolfering Heights/Damon-father-deathbed-curse Q1 — same concept as RCPI4064; 1st-person twin of 3rd-person WINNER RCPI4064; narration-person natural experiment — see §5.1). Updated 2026-07-15: +RCPI4877→fitp (Crystal_Wolf Q1; war-freeze beta-reveal confirmed as 5th distinct concept; 18 total coded wikis on fitp). Updated 2026-07-15: +RCPI4641→fitp (magic_well_wolfless Q1, cinderella_attic_wolfless family; candidate 6th beta-reveal confirming concept — Q1 Jaccard vs existing 5 concepts unverified; also confirms §4 eye-glow/time-freeze precondition; 19 total coded wikis on fitp).)*
 
 | Base | **Coded wikis / distinct Q1 concepts (grounding)** | Distinct concepts coded on the base (total pool) | Contract confidence |
 |---|---|---|---|
-| `fitp` | **18 wikis / 5–6 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Wolfering Heights/Damon-father-deathbed-curse (4064+4274), Pack_Trial (4672+5122 cluster; count as 1 or 2 pending Q1 Jaccard), Crystal_Wolf (4877) | ~8 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
+| `fitp` | **19 wikis / 5–7 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Wolfering Heights/Damon-father-deathbed-curse (4064+4274), Pack_Trial (4672+5122 cluster; count as 1 or 2 pending Q1 Jaccard), Crystal_Wolf (4877), magic_well_wolfless/cinderella_attic (4641; candidate 6th or 7th pending Q1 Jaccard) | ~8 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
 | `rof` | **5 wikis / 2 distinct Q1 concepts** — Broken Necklace (2488/2675/3256/3194) + **rejection (2574)** | 2 | **Moderate (upgraded from Thin)** — 2nd concept (2574) tested the generalization: core preconditions hold; §2/§4 specifics were Broken-Necklace-specific (see rof section) |
 | `extended_rof` | **15 wikis / ~7 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624), **cooking-competition/Pack_Trial (4673+4397)** | ~10, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
 
