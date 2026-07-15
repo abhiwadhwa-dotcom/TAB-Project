@@ -292,7 +292,61 @@ Before beginning tool development, the following must be complete:
 
 ---
 
-## 9. Implementation Notes
+## 9. Known Data Gaps at Build Time — and How the Tool Resolves Each
+
+Three gaps were identified during pre-build data preparation (2026-07-15). Each is
+documented here so it is addressed at build time without a separate reminder.
+
+**Gap 1 — Sub-lens flags not stored as structured fields in status.csv**
+
+*What the gap means:* The 72 existing wiki files record lens findings in prose without
+sub-lens codes. The tool cannot query "which scripts have L6-B flagged" from a CSV column.
+
+*How the tool resolves it:*
+- For diagnosing a NEW script: irrelevant. The Phase 1 agents read the script directly
+  and apply `model/lens_rules.md` — they do not need pre-extracted wiki data.
+- For pattern learning across historical scripts: agents read `model/lens_levers.md`
+  (which has the aggregate patterns) and `model/q1_architecture_map.md` (family-level
+  verdicts). Individual script history is accessible via wiki file reads if needed.
+- Ongoing: all new wiki files from 2026-07-15 onward use sub-lens codes (SKILL.md
+  Step 1.5), so the gap shrinks over time.
+- At build time: the Phase 1 agents should be given `model/lens_rules.md` as their
+  primary instruction set, not the wiki files. The wiki files are the evidence archive,
+  not the diagnostic rulebook.
+
+**Gap 2 — PS variant performance data not available per variant**
+
+*What the gap means:* We have the "Winning PS Text" per script but not a per-variant
+ThruPlay table. L10-A (swap to a better-performing variant) requires knowing which
+variants were tested and what each scored.
+
+*How the tool resolves it:*
+- L10-A requires USER INPUT at diagnosis time: when running the tool on a script, the
+  user must provide whether other PS variants exist and their ThruPlay performance.
+  Add this to the tool's input specification as an optional field:
+  `ps_variants`: array of `{variant_text, thruplay_pct}` — if not provided, L10-A
+  is skipped and the tool goes directly to L10-B assessment.
+- L10-B (write a new PS) does not require variant data — it uses `model/ps_gallery.md`
+  and the L1/L4/L6 signal from the current diagnostic run.
+- Future data enrichment: if the raw Meta campaign API data becomes available with
+  per-variant ThruPlay, this becomes a structured input. Until then, user-provided.
+
+**Gap 3 — L4 break point not historically recorded**
+
+*What the gap means:* For 72 existing coded scripts, the break point in the PS→Q1→
+Cliffhanger chain (ps / q1 / cliffhanger / none) is in wiki prose but not in a
+queryable column.
+
+*How the tool resolves it:*
+- Going forward: `l4_break_point` column added to status.csv (2026-07-15) and recorded
+  for all new scripts per SKILL.md Step 10.
+- Historical backfill: extracted from wiki L4 sections during synthesis passes per
+  `model/backfill_tracker.md`.
+- At build time: the L4 Phase 1 agent outputs break_point as a structured field in
+  its JSON schema — the tool generates this at run time even for scripts whose
+  historical l4_break_point is blank or `to_extract`.
+
+## 10. Implementation Notes
 
 **Workflow parallelism:** Phase 1's nine agents can run simultaneously because each
 reads only the script text and its own lens rules — no inter-agent dependencies.

@@ -68,11 +68,116 @@ Only after a lens finding is fully written, pull that lens's target metric and s
    plainly if there is one. Do not soften or quietly drop a mismatch.
 
 Lens → metric mapping (source: `raw/TAB_Layer1_Verdicts.csv`, direction from `status.csv` `v_` columns):
-- L1 → ThruPlay% · L2 → 25/TP · L3/L4 → CTRxCTI (only reliable once Comp025_Imp then Comp_Imp
-  both pass — see Step 4) · L5 → Comp_Imp AND CTRxCTI · L6 → CTRxCTI AND Carry_3s_TP ·
-  L7 → Comp_Imp · L8 → Comp_Imp AND OCC · L9 → 3Sec · L10 → no metric (internal check on L1) ·
-  L11 → CPI vs. quartile within the script's opening_device/q1_family cohort · L12 → no metric
-  (adjustment factor on all of the above).
+- L1 → ThruPlay% · L2 → CTRxCTI (clean regime only — NOT 25/TP) · L3 → CTRxCTI (clean regime) ·
+  L4 → CTRxCTI · L5 → Comp_Imp AND CTRxCTI · L6 → CTRxCTI AND Carry_3s_TP ·
+  L7 → Comp_Imp · L9 → 3Sec · L10 → no metric (internal check + action) ·
+  L11 → CPI vs. cohort quartile (era-adjusted, NOT fixed dollar figure)
+- **L8 and L12 are removed from tool scope** — record findings in wiki prose as before,
+  but do NOT use them to drive diagnostic flags or resolutions in any tool output.
+
+**UPDATED LENS REFERENCE (2026-07-15):** The definitive sub-lens rules, levers, and
+problem-specific resolutions for all 10 active lenses live in `model/lens_rules.md`.
+CLAUDE.md has the brief summaries; `model/lens_rules.md` is the source of truth for
+tool development and for resolving any ambiguity about what a lens measures or how
+to code it.
+
+## Step 1.5 — Wiki file format for future scripts (sub-lens codes)
+
+**ALL wiki files written from this point forward must use sub-lens codes.** This
+makes findings structured enough for synthesis agents to extract without re-reading
+the full prose. Use this exact format in `wiki/<SCRIPT_CODE>.md`:
+
+```markdown
+## Lens-by-lens (read-first → metric → match)
+
+### L1 — PS Science → ThruPlay
+- **L1-A (promise specificity):** [finding — what stake does PS name?]
+- **L1-B (POV anchor):** [finding — subjective fear or external description?]
+- **L1-C (irony direction):** [finding — dread or comfort? base-conditional]
+- **L1-D (promise-body alignment):** [finding — Q1-specific or base-generic?]
+- **L1-E (parsimony):** [finding — one bet or compound explanation?]
+- **L1-F (viewer entry point):** [finding — cold-viewer legible?]
+**Flags fired:** [e.g. L1-C: comfort irony in PS] or [none]
+**Metric:** ThruPlay X% (PASS/FAIL) → CONFIRMS / CONTRADICTS text finding
+
+### L2 + L3 — Q1 Architecture + Base Compatibility → CTRxCTI
+- **L2-A (conflict immediacy):** [finding]
+- **L2-B (threat specificity):** [finding]
+- **L2-C (vulnerability endpoint):** [finding]
+- **L2-D (question carry-forward):** [finding]
+- **L2-E (Talia agency):** [finding]
+- **L2-F (Q1 proportion):** [finding — Q1 word count / total ≈ X%]
+- **L3-A (knowledge state):** [finding]
+- **L3-B (physical position):** [finding]
+- **L3-C (emotional continuity):** [finding]
+- **L3-D (info compatibility):** [finding]
+**L2 flags fired:** [e.g. L2-D: dead-end Q1] or [none]
+**L3 flags fired:** [e.g. L3-A: knowledge state violation] or [none]
+**Metric:** CTRxCTI X.XXXX (PASS/FAIL, clean regime: YES/NO) → CONFIRMS / CONTRADICTS
+
+### L4 — PS × Q1 × Cliffhanger Chain → CTRxCTI
+- **L4-A (chain coherence):** [finding — does PS→Q1→Cliffhanger develop same question?]
+- **L4-B (cliffhanger type):** [tension_injection / soft_handextend / soft_anticipation]
+  **Final 2 lines verbatim:** "[quote]"
+- **L4-C (cliffhanger-Q1 relevance):** [finding — does cliffhanger escalate the Q1 question?]
+**Break point:** [ps / q1 / cliffhanger / none]
+**Flags fired:** [e.g. L4-B: soft_handextend on fitp] or [none]
+**Metric:** CTRxCTI X.XXXX (PASS/FAIL) → CONFIRMS / CONTRADICTS
+
+### L5 — Question Architecture → Comp_Imp + CTRxCTI
+- **L5-A (core question timing):** [finding — what is core question, when planted, open at cliffhanger?]
+- **L5-B (secondary questions):** [finding — count, distribution, open at cliffhanger?]
+- **L5-C (question drought):** [finding — any > 2,000 word gap in second half?]
+- **L5-D (cliffhanger direction):** [finding — escalates or answers?]
+**Flags fired:** [e.g. L5-A: core question resolved at 65% mark] or [none]
+**Metric:** Comp_Imp X.XX / benchmark X.XX (PASS/FAIL) → CONFIRMS / CONTRADICTS
+
+### L6 — POV & Narration → CTRxCTI + Carry_3s_TP
+- **L6-A (dominant POV):** [finding — Talia% / Damon% / split]
+- **L6-B (Damon interiority timing):** [finding — when does reader see Damon's internal state?]
+- **L6-C (irony direction):** [dread / comfort / mixed — base-conditional]
+- **L6-D (tonal stability):** [finding]
+- **L6-E (internal state):** [over-explained / shown / appropriate]
+- **L6-F (Talia agency):** [finding — any failed attempt? location?]
+- **L6-G (secondary POV):** [finding — any non-Talia interiority?]
+- **L6-H (narration person):** [1st / 3rd / mixed — stable?]
+- **L6-I (dialogue ratio):** [narration-heavy / dialogue-heavy / balanced]
+**Flags fired:** [e.g. L6-B: Damon comfort interiority at scene 3] or [none]
+**Metric:** CTRxCTI X.XXXX → CONFIRMS / CONTRADICTS | Carry_3s_TP X.XX → CONFIRMS / CONTRADICTS
+
+### L7 — Emotional Beat Sequencing → Comp_Imp
+- **L7-A (suffering immediacy):** [finding — onset scene/word count]
+- **L7-B (escalation type):** [escalating / repetitive — describe pattern]
+- **L7-C (Damon appearance timing):** [scene N / approx X% mark — early/mid/late]
+- **L7-D (micro-payoff distribution):** [finding — any desert > 3,000 words?]
+- **L7-E (power hint timing):** [finding — scene/% mark — early/optimal/absent]
+- **L7-F (emotional peak placement):** [cliffhanger / mid-script / other]
+- **L7-G (first Damon-Talia interaction):** [charged / cold / warm / distant — quote key line]
+**Flags fired:** [e.g. L7-B: repetitive suffering, L7-G: warm first interaction] or [none]
+**Metric:** Comp_Imp X.XX / benchmark X.XX (PASS/FAIL) → CONFIRMS / CONTRADICTS
+
+### L9 — Opening Device → 3Sec
+- **L9-A (first line type):** [active conflict / subjective fear / passive — quote first line]
+- **L9-B (conflict arrival):** [~X words before first conflict beat]
+- **L9-C (opening density):** [N characters, N threads in first 300 words]
+**Flags fired:** [e.g. L9-A: passive opening] or [none]
+**Metric:** 3Sec X.XX (PASS/FAIL) → CONFIRMS / CONTRADICTS
+
+### L10 — Winner vs. Loser PS
+- **L10-A (variant performance):** [best variant ThruPlay vs deployed variant — swap needed?]
+- **L10-B (all variants failing):** [YES / NO — if YES, new PS required]
+**Action:** [swap to variant X] or [write new PS] or [none — deployed variant is best]
+
+### L11 — Q1 Architecture vs. Base Compatibility → CPI
+- **L11-A (winner pattern match):** [has this Q1 architecture type won on this base?]
+- **L11-B (cross-base record):** [Q1 type on other bases — results?]
+- **L11-C (terminal diagnosis):** [TERMINAL / not terminal — cite evidence]
+**q1_architecture_verdict:** [viable / base_mismatch / insufficient_data / terminal]
+**Metric:** CPI $X.XX vs. family cohort → CONFIRMS / CONTRADICTS
+```
+
+**Existing wiki files (pre-2026-07-15)** do NOT need to be reformatted. The information
+is in prose. Sub-lens values are extracted during synthesis passes per `model/backfill_tracker.md`.
 
 ## Step 2 — Verbatim quote before classifying the cliffhanger
 
@@ -169,9 +274,17 @@ of a subset of the 12-lens read, not a replacement for it.
 
 ## Step 10 — One script, one commit
 
-Update `data/status.csv` (12 lens statuses, four levers, verdict, flags, base_id/opening_device/
-q1_family, coder, date) and write/update `wiki/<SCRIPT_CODE>.md` together, then one git commit
-per script. Never batch multiple scripts into one commit.
+Update `data/status.csv` with ALL of the following in the same write — never partial:
+- 12 lens statuses (lens1_status … lens12_status) → `done`
+- Four lever columns: pov_anchor, core_question_preserved, irony_direction, cliffhanger_type
+- Three new lever columns: suffering_type, damon_appearance_timing, q1_architecture_verdict
+  (fill from the L7/L11 findings you just wrote — do NOT leave as `to_extract` for new scripts)
+- **l4_break_point** → `ps` / `q1` / `cliffhanger` / `none` (from L4 chain diagnostic)
+- verdict, coding_status (auto-transition to lens_complete_verified), flags, coder, date_coded
+
+Write/update `wiki/<SCRIPT_CODE>.md` using the sub-lens coded format from Step 1.5.
+
+One git commit per script. Never batch multiple scripts into one commit.
 
 ## Step 11 — Family threshold check (after the Step 10 commit)
 
@@ -195,6 +308,61 @@ count explicitly in the final summary** — e.g. "Cinderluna: 7 of 9 members cod
 - **Do NOT perform the synthesis yourself.** Only surface the flag so Abhi can bring it to Claude
   (the chat assistant) for the actual cross-script analysis. This step raises the checkpoint; it
   does not act on it.
+
+## Step 11 (continued) — Synthesis Pass Protocol (run WHEN a synthesis is actually executed)
+
+When Abhi brings a family for synthesis (separate session/invocation), the following steps
+are MANDATORY in addition to the cross-script analysis itself. These keep model docs current
+and replace any manual reminder:
+
+**11-A — Backfill status.csv for this family:**
+For every script in the family with `coding_status = lens_complete_verified` AND any of
+`suffering_type / damon_appearance_timing / q1_architecture_verdict / l4_break_point` = `to_extract`:
+- Read `wiki/<SCRIPT_CODE>.md` → extract values from L4, L7, L11 sections
+- Update status.csv rows for those scripts with the extracted values
+- Commit: `data: backfill [family] — suffering_type / damon_timing / q1_arch / l4_break`
+
+**11-B — Update model/q1_architecture_map.md:**
+- Re-query status.csv for this family's A0/A4 counts per base (may have changed)
+- Update the family's row(s) in the compatibility table
+- Update verdict if synthesis changes it (e.g. provisional → confirmed / terminal_candidate → terminal)
+- Update the within-family discriminator notes if new winners/losers change the picture
+- Commit: `docs: q1_architecture_map — [family] synthesis update`
+
+**11-C — Update model/lens_levers.md:**
+- For each lever that the synthesis confirms or contradicts, update confidence tier:
+  provisional → suggestive → confirmed (or mark contradicted)
+- Add the new Q1 concept to the evidence base column
+- Note any challenger scripts
+- Commit: `docs: lens_levers.md — [family] synthesis update`
+
+**11-D — Refresh model/ps_gallery.md:**
+Run this Python command to regenerate ps_gallery.md from current data (includes any newly coded
+scripts that have PS texts):
+```bash
+cd /Users/abhiwadhwa/Documents/TAB-Project && python3 << 'PYEOF'
+import csv, os
+from collections import defaultdict
+# [same extraction script used on 2026-07-15 — see git history of model/ps_gallery.md]
+# Short version: join TAB_Phase2_259_Scripts__Scripts.csv PS texts with status.csv data,
+# group by q1_family, A0 winners first, write to model/ps_gallery.md
+PYEOF
+```
+The full script is in git history (commit 74caadb). Re-run it; do not manually edit ps_gallery.md.
+Commit: `docs: ps_gallery.md — refresh after [family] synthesis`
+
+**11-E — Update model/backfill_tracker.md:**
+- Mark this family as `synthesis done` in the tracker table
+- Update the "Coded scripts" column with current count
+- If all backfill values are now filled for this family, note it
+- Commit can ride with 11-B or 11-C commit.
+
+**11-F — Report the synthesis outcomes:**
+The per-synthesis summary must state explicitly:
+- Which levers were confirmed / contradicted / newly identified
+- What the within-family discriminator is (what separates A0 winners from A4 losers)
+- Which L11 verdict changed (if any)
+- How many total distinct Q1 concepts now back each updated lever
 
 ## Step 12 — Merge-contract sync check (ONLY if base_id is fitp / rof / extended_rof)
 

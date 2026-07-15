@@ -324,6 +324,32 @@ promoted into the 5th lever. Therefore: **nothing surfaced by any of the 12
 lenses is ever discarded silently — it is either a lever, a `flags` tag, or
 prose in the wiki file (and significant findings are all three).**
 
+## MODEL DOCS (added 2026-07-15 — read these when building or debugging the tool)
+
+These files are the authoritative references for tool development. CLAUDE.md has
+the summary rules; these docs have the full operational detail.
+
+| File | What it contains |
+|---|---|
+| `model/lens_rules.md` | **Definitive 10-lens operationalization.** Sub-lenses L1-A through L11-C with flags and problem-specific resolutions. Source of truth for tool development and for resolving any ambiguity about a lens. |
+| `model/tool_architecture.md` | **Full diagnostic tool spec.** 3-phase workflow (parallel lens reads → synthesis → resolution), input/output schema, data source map, build prerequisites. |
+| `model/lens_levers.md` | **Lever tracking.** Evidence base (N distinct Q1 concepts) and confidence level (provisional/suggestive/confirmed) per lever. Updated at synthesis checkpoints. |
+| `model/q1_architecture_map.md` | **Q1 family × base compatibility.** Which Q1 types work on which bases; terminal candidates; within-family discriminator targets. Updated at synthesis checkpoints. |
+| `model/ps_gallery.md` | **PS gallery.** All 249+ PS texts grouped by family, A0 winners first. Used by L10-B (write new PS) and L1 resolution. Refresh at synthesis checkpoints. |
+| `model/backfill_tracker.md` | **Backfill status.** Per-family tracking of new columns and sub-lens lever extraction. Update at each synthesis pass. |
+
+**Tool scope (2026-07-15 LOCKED):**
+- **L8 (Character Economy) and L12 (Time & Fatigue) are REMOVED from the diagnostic tool.**
+  They remain as status.csv columns (for historical record) and as wiki prose observations,
+  but they generate no diagnostic flags and no resolutions in any tool output.
+- **Canon violations are EXCLUDED from tool scope entirely** — not flagged, not resolved.
+- **Short assets (Length = Short / NCPI) are EXCLUDED** — they are a separate learning.
+- **Production quality is a constant** — not a variable the tool evaluates.
+
+**Wiki format for future scripts (from 2026-07-15):**
+All new wiki files must use sub-lens codes (L1-A, L1-B, L2-A, etc.) per the template
+in `SKILL.md Step 1.5`. Existing wiki files are not retroactively reformatted.
+
 ## WHAT NOT TO DO
 
 - Do not mark a script "done" based on reading the Full_Batch1 synthesis
