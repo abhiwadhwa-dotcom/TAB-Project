@@ -222,11 +222,11 @@ Many wikis on a base share one Q1 opening, so raw script count overstates how br
 actually tested. The headline number below is the count of **distinct Q1 concepts that actually grounded
 the preconditions** in that base's section.
 
-*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts).)*
+*(Updated 2026-07-14 after re-coding 5 previously-unbacked rows: +RCPI4064→fitp, +RCPI2325/1624/6608→extended_rof, +RCPI2574→rof. Updated 2026-07-15: +RCPI4672→fitp (Pack_Trial Q1, 5th distinct fitp concept; confirms war-freeze beta-reveal to n=2 distinct Q1 concepts). Updated 2026-07-15: +RCPI5122→fitp (Pack_Trial/divine-lineage Q1; additional war-freeze beta-reveal confirming script; not counted as 6th distinct concept until Q1 Jaccard vs RCPI4672 verified).)*
 
 | Base | **Coded wikis / distinct Q1 concepts (grounding)** | Distinct concepts coded on the base (total pool) | Contract confidence |
 |---|---|---|---|
-| `fitp` | **15 wikis / 5 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Damon-father-deathbed-curse (4064), Pack_Trial (4672) | ~7 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
+| `fitp` | **16 wikis / 5 distinct Q1 concepts (min; may be 6 pending RCPI5122 vs 4672 Q1 verification)** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Damon-father-deathbed-curse (4064), Pack_Trial (4672+5122 cluster) | ~7 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
 | `rof` | **5 wikis / 2 distinct Q1 concepts** — Broken Necklace (2488/2675/3256/3194) + **rejection (2574)** | 2 | **Moderate (upgraded from Thin)** — 2nd concept (2574) tested the generalization: core preconditions hold; §2/§4 specifics were Broken-Necklace-specific (see rof section) |
 | `extended_rof` | **15 wikis / ~7 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624), **cooking-competition/Pack_Trial (4673+4397)** | ~10, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
 
