@@ -94,7 +94,19 @@ why the wiki count overstates grounding breadth (Cinderluna-dominated among Cind
   no serpent, no deathbed curse, no prophecy, no Marcy abuse opening; the mirror-temple setting is unique).
   RCPI3931 was already coded and carried the `canon_violation:mate_reveal_to_betas_caden_maya` flag; previously
   listed in the coverage table as "not cited" — now formally cited. RCPI4013 confirms within the same concept.
-  Upgrades beta-reveal citation count to **6 confirmed distinct Q1 concepts**.)*
+  Upgrades beta-reveal citation count to **6 confirmed distinct Q1 concepts**.
+  **Seventh candidate (2026-07-15):** RCPI5510 = war-freeze, Diadom Q1 on fitp (q1_family=Diadom),
+  same `canon_violation:mate_reveal_to_betas` — Damon growls "Mine" (line 938) + roars "WHERE IS MY MATE?!"
+  (line 967) with "Beta Caden and Maya took defensive positions around Alpha Damon" (line 952) in hallway.
+  Q1 content is the sacred-diadem-trial/Crescent-City concept (Diadem of Artemis artifact selects Talia over
+  Marcy; violet eyes + silver hair + purple burning hands + time-freeze awakening; Sylvie as Moon Goddess
+  messenger inside Talia; Damon smells Talia's scent on the diadem during his own blessing ritual and tracks
+  her to Red Moon). Narratively distinct from all six prior concepts (different artifact/setting/trigger
+  mechanism from Mirror of Selene, Cinderluna, Pack_Trial, Broken_Prophecy, Wolfering Heights, Crystal_Wolf).
+  CAUTION: Q1 Jaccard vs RCPI4641 (magic_well_wolfless) unverified — both share Sylvie/Moon-Goddess-messenger
+  and violet-power-awakening elements; may share moderate lexical overlap. Do NOT count as 7th confirmed
+  distinct concept until Q1 Jaccard vs RCPI4641 and the six earlier concepts is verified. (SCALE-WATCH,
+  canon_flag; RCPI5510, coded 2026-07-15.))*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
 - **The Dark Howler delegation is arriving** for the Marcy alliance (delegation → Maya suite inspection →
