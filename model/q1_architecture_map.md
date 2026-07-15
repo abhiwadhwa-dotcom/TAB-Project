@@ -19,10 +19,11 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
 | Q1 Family | Base | A0 | A4 | Other | Verdict | Confidence | Notes |
 |---|---|---|---|---|---|---|---|
-| Broken Necklace | rof | 2 | 3 | 0 | viable | Suggestive | RCPI2675, RCPI2488 win on rof |
+| Broken Necklace | rof | 3 | 3 | 0 | viable | Suggestive | RCPI2675, RCPI2488, RCPI3256 win on rof |
 | Broken Necklace | fitp | 0 | 2 | 0 | base_mismatch | Provisional | No wins on fitp; wins on rof |
 | Broken_Prophecy | extended_rof | 0 | 7 | 0 | terminal_candidate | Provisional | 7 A4s, zero wins — but needs synthesis |
-| Broken_Prophecy | fitp | 0 | 1 | 0 | base_mismatch | Provisional | Single data point |
+| Broken_Prophecy | broken_prophecy_reveal | 0 | 1 | 0 | insufficient_data | Provisional | Single data point on novel base |
+| Broken_Prophecy | fitp | 1 | 1 | 0 | viable | Provisional | RCPI4272 A0 ($4.86) wins on fitp — family not terminal on fitp; 1 A0 vs 1 A4, discriminator needed |
 | CBF | fitp | 0 | 2 | 0 | insufficient_data | Provisional | Only tested on fitp; 2 scripts |
 | Cinderluna | fitp | 2 | 10 | 1 | viable | Confirmed | RCPI5761, RCPI4787 win — 2 A0 winners but 10 A4 losers; within-family discriminator needed |
 | Cinderluna | extended_rof | 0 | 3 | 1 | base_mismatch | Provisional | No wins on extended_rof; wins on fitp |
@@ -32,7 +33,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Damon's Attic | extended_rof | 1 | 3 | 0 | viable | Provisional | RCPI6370 wins; 3 A4s lose — within-family discriminator needed |
 | Damon's Attic | fitp | 0 | 2 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
 | Damon's Attic | rof | 0 | 2 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
-| Damon's Dream | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point; no A0 base to compare |
+| Damon's Dream | extended_rof | 1 | 1 | 0 | viable | Provisional | RCPI5956 A0 ($5.74) wins on extended_rof; 1 A4 loser — within-family discriminator needed |
 | Damon_Wolf_Vision | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Diadom | extended_rof | 1 | 2 | 0 | viable | Provisional | RCPI6390 wins; 2 A4s lose — within-family discriminator needed |
 | Diadom | fitp | 0 | 4 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
@@ -52,10 +53,19 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Talia_Exile | rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | WELL | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Wine Draught | fitp | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
-| Wolfering Heights | fitp | 0 | 2 | 0 | insufficient_data | Provisional | Only 2 scripts; needs full coding |
+| Wolfering Heights | fitp | 1 | 2 | 0 | viable | Provisional | RCPI4064 A0 ($4.16) wins on fitp; 2 A4 losers — synthesis checkpoint triggered (3 coded); within-family discriminator needed |
 | cinderella_attic_wolfless | fitp | 0 | 2 | 0 | base_mismatch_candidate | Provisional | 0 wins on fitp; may belong on extended_rof |
 | cinderella_attic_wolfless | extended_rof | 0 | 3 | 0 | terminal_candidate | Provisional | 0 wins on extended_rof either |
 | cinderella_attic_wolfless | rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
+| BTS | fitp | 1 | 0 | 0 | insufficient_data | Provisional | RCPI2146 A0 ($6.60); single data point — no loser to compare |
+| Matchmaker | extended_rof | 1 | 0 | 0 | insufficient_data | Provisional | RCPI6612 A0 ($6.66); single data point — no loser to compare |
+| Ring_on_Fire | extended_rof | 1 | 0 | 0 | insufficient_data | Provisional | RCPI2325 A0 ($3.87 — best CPI in dataset); single data point — no loser to compare |
+| Rogue_Witch | fitp | 1 | 0 | 0 | insufficient_data | Provisional | RCPI4869 A0 ($4.49); single data point |
+| Rogue_Witch | extended_rof | 1 | 0 | 0 | insufficient_data | Provisional | RCPI6436 A0 ($7.44 Low confidence); treat as validation only |
+| Second_Chance_Luna | fitp | 1 | 0 | 0 | insufficient_data | Provisional | RCPI3249 A0 ($4.23); single data point |
+| Second_Chance_Luna | rof | 1 | 0 | 0 | insufficient_data | Provisional | RCPI2574 A0 ($4.86); single data point — wins on both tested bases |
+| Tropes_with_Talia | extended_rof | 0 | 0 | 1 | insufficient_data | Provisional | RCPI1624 A3 — "not mentioned in base cleanly"; excluded from tool (base mismatch flag) |
+| Tropes_with_Talia | none_q1_short | 1 | 0 | 0 | excluded | n/a | RCPI1737 — short asset; excluded from tool per standing rule |
 
 ---
 
@@ -64,7 +74,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 ### Families with confirmed wins on specific bases (use as positive reference):
 
 **Broken Necklace → rof is the proven base**
-- 2 A0 winners on rof (RCPI2675 $4.68, RCPI2488 $4.90)
+- 3 A0 winners on rof (RCPI2675 $4.68, RCPI2488 $4.90, RCPI3256 $4.41)
 - 0 wins on fitp despite 2 attempts
 - Architectural reading: the Broken Necklace Q1 promise (revelation of a past wrong)
   maps naturally to the rof base's envelope/letter revelation format.
@@ -97,6 +107,23 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
 ---
 
+**Wolfering Heights → fitp is the emerging base (synthesis checkpoint triggered)**
+- 1 A0 winner on fitp (RCPI4064 $4.16) + 2 A4 losers on fitp — base appears correct
+- 0 scripts on other bases — within-family discriminator is the live question
+- Tool instruction: fitp confirmed as the right base; Q1 execution quality is what separates winners from losers here.
+
+**Damon's Dream → extended_rof is the emerging base**
+- 1 A0 winner on extended_rof (RCPI5956 $5.74) + 1 A4 loser on extended_rof
+- Same single-base pattern as Damon's Attic — extended_rof appears correct for Damon's perspective openings
+- Distinct Q1 concept from Damon's Attic (different premise, different execution); do not conflate.
+
+**Broken_Prophecy update — not purely terminal on fitp**
+- Previously appeared all-A4 on fitp; RCPI4272 A0 ($4.86) now shows fitp can work
+- extended_rof remains terminal candidate (0 A0, 7 A4)
+- fitp: 1 A0, 1 A4 — discriminator needed; do NOT call this terminal without synthesis
+
+---
+
 ### Families with cross-base failure (terminal candidates after synthesis):
 
 **Oracle** — 6 A4s on fitp + 5 A4s on extended_rof, zero wins on either base.
@@ -117,11 +144,16 @@ The extended_rof concentration with zero wins is notable.
 
 ### Families with insufficient data (do not make architectural claims):
 
-CBF, Damon's Dream, Damon_Wolf_Vision, Fate Never Forgets, Magician, MTVA,
-Puberty, Release the Rogue, Talia_Exile, WELL, Wine Draught, Wolfering Heights.
+CBF, Damon_Wolf_Vision, Fate Never Forgets, Magician, MTVA,
+Puberty, Release the Rogue, Talia_Exile, WELL, Wine Draught.
 
-These have 1–3 scripts each. A single data point is provisional per the counting rule.
-Do not assign a terminal verdict or base_mismatch verdict from these alone.
+**New single-data-point families (A0 winners only, no losers to compare):**
+BTS (fitp), Matchmaker (extended_rof), Ring_on_Fire (extended_rof),
+Rogue_Witch (fitp + extended_rof Low-conf), Second_Chance_Luna (fitp + rof).
+
+These have 1–2 scripts each with no loser to compare. A single data point is provisional
+per the counting rule. Do not assign a terminal verdict or base_mismatch verdict from
+these alone — they need at least one A4 comparison point before any architectural claim.
 
 ---
 
@@ -138,7 +170,10 @@ directly.
 | Damon's Attic | extended_rof | 1 | 3 | MEDIUM |
 | Magic Mirror | fitp | 2 | 4 | MEDIUM |
 | Diadom | extended_rof | 1 | 2 | MEDIUM |
-| Broken Necklace | rof | 2 | 3 | MEDIUM |
+| Broken Necklace | rof | 3 | 3 | MEDIUM |
+| Wolfering Heights | fitp | 1 | 2 | MEDIUM — synthesis checkpoint just triggered |
+| Damon's Dream | extended_rof | 1 | 1 | MEDIUM — small N but clean pair |
+| Broken_Prophecy | fitp | 1 | 1 | LOW — only 2 scripts, but overturns terminal assumption |
 
 For each of these: run a full synthesis pass comparing the A0 winner(s) vs. the A4 losers
 on every sub-lens. The differences found become the within-family discriminators —
@@ -148,14 +183,17 @@ these are the most precise lens levers we can derive.
 
 ## A0 Winners Not Yet Family-Assigned
 
-Several A0 winners in status.csv have blank or unverified q1_family fields. Their
-architectural classification is incomplete. Assign during next coding session using
-the Q1 Jaccard method from SKILL.md Step 0.5.
+**Status as of 2026-07-15: ZERO remaining A0 winners with blank q1_family.**
+All 21 A0 winners have been assigned to families. This section is kept as a standing
+query reference for future sessions.
 
-Query to find them:
+Query to find any new unassigned A0s:
 ```python
 # In status.csv: archetype == 'A0' AND (q1_family == '' OR q1_family == 'q1_family_pending_segmentation')
 ```
+
+When any blank A0 is found, assign family immediately and cascade-update all model docs
+per the Q1 FAMILY CASCADE RULE in CLAUDE.md.
 
 ---
 

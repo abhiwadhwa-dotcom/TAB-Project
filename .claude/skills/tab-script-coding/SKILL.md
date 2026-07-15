@@ -266,6 +266,35 @@ an inversion (see Step 0).
   below it, treat the relationship as base-level only, not a real Q1 match, even if a sheet or a
   prior note says otherwise.
 
+## Step 8.5 — Q1 family lookup + cascade update (when q1_family is blank)
+
+If a script's `q1_family` field is blank in status.csv, do NOT leave it blank. Run this
+lookup sequence before proceeding:
+
+1. **Search raw CSV:** grep `raw/TAB_Phase2_259_Scripts__Scripts.csv` for the script code
+   and read its Q1 text (everything before the base merge anchor). Then check if any
+   existing `q1_family` name in status.csv has a Q1 Jaccard ≥ 0.35 (use Step 0.5 method).
+
+2. **Search sheet row:** The user's tracking sheets (TAB Way Fwd Sheet, TAB New Base Way Fwd)
+   assign Q1 family by row number. The row number can sometimes be inferred from the script
+   code or the batch. If you cannot determine it, **ask the user** — do not guess or leave blank.
+
+3. **Once assigned:** immediately execute the **Q1 FAMILY CASCADE UPDATE** (all 4 docs per
+   CLAUDE.md STANDING RULES):
+   - `data/status.csv` — write the q1_family
+   - `model/backfill_tracker.md` — remove from standalone table (if listed); update family row
+   - `model/q1_architecture_map.md` — add/update family row(s) with A0/A4 counts + verdict
+   - `model/lens_levers.md` — update evidence base if new A0 winner added
+   - Commit: `data: q1_family — [SCRIPT_CODE] assigned to [family]`
+
+4. **Short assets (base_id = none_q1_short):** still assign the family name the user provides
+   for historical record, but mark the architecture map row as `excluded` and do NOT count
+   the script in any lever claim or synthesis pass.
+
+**This cascade is NOT optional and NOT deferrable.** A blank q1_family left in place
+means the script will never appear in synthesis counts, architecture map verdicts, or
+lever evidence. That is a silent data loss.
+
 ## Step 9 — Never silently drop a finding
 
 Anything a lens surfaces that doesn't map to one of the four levers goes into `flags` as a

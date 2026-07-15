@@ -212,6 +212,26 @@ analysis in `data/CHANGELOG.md`).
 - Canon flags — flag but do not silently fix: Talia must never feel warmth
   toward Damon before meeting him in the base; Caden and Maya must never
   learn Talia is Damon's mate in any Q1 or merge; bond secrecy must hold.
+- **SHORT ASSETS EXCLUDED (permanent, 2026-07-15):** Scripts with `base_id =
+  none_q1_short` (Length = Short / NCPI) are excluded from all tool analysis,
+  synthesis passes, and lever evidence. They are NOT coded under the 12-lens
+  framework. Record their q1_family for historical completeness but do NOT count
+  them in any architectural verdict or lever claim.
+- **Q1 FAMILY CASCADE RULE (permanent, 2026-07-15):** Whenever a `q1_family` is
+  assigned or corrected for any script (in status.csv), the following docs MUST
+  be updated in the SAME session — no exceptions, no deferred updates:
+  1. `data/status.csv` — the assignment itself
+  2. `model/backfill_tracker.md` — move script off standalone table (if applicable);
+     update family row counts; flag synthesis checkpoint if family reaches 3+ coded
+  3. `model/q1_architecture_map.md` — update or add the family's row(s) with
+     correct A0/A4 counts and verdict (viable / insufficient_data / base_mismatch /
+     terminal_candidate)
+  4. `model/lens_levers.md` — update evidence base if a new A0 winner is added to
+     a family (it may change lever confidence)
+  Commit all four files together: `data: q1_family — [SCRIPT_CODE(s)] assigned`.
+  The lookup method: search the raw CSV and the TAB Way Fwd / TAB New Base Way Fwd
+  sheets by script code (row number) when q1_family is blank. If not findable,
+  ask the user before leaving the field blank.
 
 ## AFTER EVERY SCRIPT YOU CODE
 

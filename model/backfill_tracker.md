@@ -53,41 +53,49 @@ passes in priority order (see below). After each pass, update this table.
 | Cinderluna | 19 | 14 | OVERDUE | pending | NO |
 | Pack_Trial | 15 | 8 | OVERDUE | pending | NO |
 | Oracle | 11 | 5 | OVERDUE | pending | NO |
-| Broken_Prophecy | 10 | 5 | OVERDUE | pending | NO |
+| Broken_Prophecy | 11 | 6 | OVERDUE | pending | NO |
 | Damon's Attic | 8 | 3 | OVERDUE | pending | NO |
 | Diadom | 7 | 4 | OVERDUE | pending | NO |
-| Broken Necklace | 7 | 4 | OVERDUE | pending | NO |
+| Broken Necklace | 8 | 5 | OVERDUE | pending | NO |
 | Magic Mirror | 6 | 3 | OVERDUE | pending | NO |
 | cinderella_attic_wolfless | 9 | 3 | OVERDUE | pending | NO |
 | MTVA | 4 | 3 | OVERDUE | pending | NO |
+| Wolfering Heights | 3 | 3 | OVERDUE (checkpoint triggered 2026-07-15) | pending | NO |
 | Crystal_Wolf | 6 | 2 | not yet | pending | NO |
+| Rogue_Witch | 2 | 2 | not yet (need 1 more) | pending | NO |
+| Second_Chance_Luna | 2 | 2 | not yet (need 1 more) | pending | NO |
+| Tropes_with_Talia | 2 | 2 | not yet — excluded (short asset + base mismatch) | n/a | NO |
 | CBF | 2 | 1 | not yet | pending | NO |
-| Wolfering Heights | 2 | 2 | not yet | code first | NO |
+| Damon's Dream | 2 | 1 | not yet | pending | NO |
+| Talia_Exile | 2 | 1 | not yet | pending | NO |
+| BTS | 1 | 1 | not yet (need 2 more) | pending | NO |
+| Matchmaker | 1 | 1 | not yet (need 2 more) | pending | NO |
+| Ring_on_Fire | 1 | 1 | not yet (need 2 more) | pending | NO |
 | Marcy_POV | 5 | 0 | not yet | code first | NO |
 | Puberty | 2 | 0 | not yet | code first | NO |
-| Damon's Dream | 1 | 0 | not yet | code first | NO |
-| Fate Never Forgets | 1 | 0 | not yet | code first | NO |
-| Talia_Exile | 2 | 1 | not yet | pending | NO |
+| Cassendra's Prophecy | 2 | 0 | not yet | pending | NO |
+| Fate Never Forgets | 1 | 0 | not yet | pending | NO |
 | Wine Draught | 1 | 0 | not yet | pending | NO |
 | WELL | 1 | 0 | not yet | pending | NO |
 | Magician | 1 | 0 | not yet | pending | NO |
 | Release the Rogue | 1 | 0 | not yet | pending | NO |
-| Cassendra's Prophecy | 2 | 0 | not yet | pending | NO |
 | TAB_TheLycrarianMerge | 1 | 0 | not yet | pending | NO |
+| Waterfall Short Promo Merge | 1 | 0 | not yet | pending | NO |
+| Damon_Wolf_Vision | 1 | 0 | not yet | pending | NO |
 
 ---
 
 ## Priority Order for Synthesis Passes
 
-1. **Wolfering Heights** — code fully first (confirmed not holdout), then synthesize
-2. **Diadom** — code fully first (confirmed not holdout), then synthesize
-3. **Cinderluna** — 14 coded, 2 A0 winners vs 10 A4 losers on same base — highest evidence value
-4. **Pack_Trial** — 8 coded, terminal candidate (0 wins on 2 bases) — confirm terminal verdict
-5. **Oracle** — 5 coded, terminal candidate (0 wins on 2 bases) — confirm terminal verdict
-6. **Magic Mirror** — 3 coded, 2 A0 winners + 4 A4 losers on fitp — natural experiment
-7. **Broken Necklace** — 4 coded, 2 A0 winners on rof + 2 A4 on fitp — base mismatch test
-8. **Damon's Attic** — 3 coded, 1 A0 winner on extended_rof — validate base match finding
-9. **Broken_Prophecy** — 5 coded, all A4, terminal candidate — confirm
+1. **Wolfering Heights** — 3 coded (1 A0 + 2 A4 on fitp), synthesis checkpoint triggered 2026-07-15 — synthesize now
+2. **Diadom** — code remaining first, then synthesize
+3. **Cinderluna** — 14 coded, 2 A0 vs 10 A4 on fitp — largest natural experiment
+4. **Pack_Trial** — 8 coded, terminal candidate (0 wins on 2 bases) — confirm
+5. **Oracle** — 5 coded, terminal candidate — confirm
+6. **Broken_Prophecy** — 6 coded, 1 A0 on fitp + 7 A4 on extended_rof — high value (mixed verdict)
+7. **Magic Mirror** — 3 coded, 2 A0 + 4 A4 on fitp — natural experiment
+8. **Broken Necklace** — 5 coded, 3 A0 on rof + 2 A4 on fitp — base mismatch confirmed
+9. **Damon's Attic** — 3 coded, 1 A0 on extended_rof — validate base match
 10. **cinderella_attic_wolfless** — 3 coded, all A4 — terminal or base mismatch
 11. All other families by coded count
 
@@ -108,41 +116,21 @@ When running a synthesis pass for a family, complete ALL of these (SKILL.md Step
 
 ## No Family / Standalone Scripts
 
-Scripts with `q1_family` blank or `not_applicable` have no synthesis pass to trigger their
-backfill. They are read and evaluated **individually** — one script at a time, extracting the
-four new columns from their wiki file. This runs **LAST**, after all family synthesis passes
-complete.
+**Status as of 2026-07-15: ALL 14 previously-standalone scripts have been assigned
+to families.** The standalone table is now empty. Zero A0 winners remain without
+a q1_family.
 
-**Rule:** Do NOT skip these scripts. Do NOT batch them into family synthesis. Read each wiki
-file → extract → update status.csv individually → commit.
+The rule remains active for any future scripts found with blank q1_family:
+- Do NOT skip — read and backfill individually
+- Run LAST after all family synthesis passes
+- Commit format: `data: backfill standalone [SCRIPT_CODE] — suffering/damon/q1_arch/l4_break`
 
-**Commit format:** `data: backfill standalone [SCRIPT_CODE] — suffering/damon/q1_arch/l4_break`
+**Families created from former standalones (2026-07-15):**
+BTS, Matchmaker, Ring_on_Fire, Rogue_Witch, Second_Chance_Luna, Tropes_with_Talia
 
-| Script Code | Archetype | Base | Confidence | CPI | suffering_type | damon_appearance_timing | q1_architecture_verdict | l4_break_point |
-|---|---|---|---|---|---|---|---|---|
-| RCPI2325 | A0 | extended_rof | Medium | $3.87 | to_extract | to_extract | to_extract | to_extract |
-| RCPI4064 | A0 | fitp | Medium | $4.16 | to_extract | to_extract | to_extract | to_extract |
-| RCPI3249 | A0 | fitp | Medium | $4.23 | to_extract | to_extract | to_extract | to_extract |
-| RCPI3256 | A0 | rof | Medium | $4.41 | to_extract | to_extract | to_extract | to_extract |
-| RCPI4869 | A0 | fitp | Medium | $4.49 | to_extract | to_extract | to_extract | to_extract |
-| RCPI2574 | A0 | rof | Medium | $4.86 | to_extract | to_extract | to_extract | to_extract |
-| RCPI4272 | A0 | fitp | Medium | $4.86 | to_extract | to_extract | to_extract | to_extract |
-| RCPI5956 | A0 | extended_rof | Medium | $5.74 | to_extract | to_extract | to_extract | to_extract |
-| RCPI4342 | A0 | none_q1_short | Medium | $6.09 | to_extract | to_extract | to_extract | to_extract |
-| RCPI2146 | A0 | fitp | Medium | $6.60 | to_extract | to_extract | to_extract | to_extract |
-| RCPI6612 | A0 | extended_rof | Medium | $6.66 | to_extract | to_extract | to_extract | to_extract |
-| RCPI6436 | A0 | extended_rof | Low | $7.44 | to_extract | to_extract | to_extract | to_extract |
-| RCPI1737 | A0 | none_q1_short | Medium | $7.99 | to_extract | to_extract | to_extract | to_extract |
-| RCPI1624 | A3 | extended_rof | Medium | $7.57 | to_extract | to_extract | to_extract | to_extract |
-
-**Total standalone scripts:** 14 (13 A0 + 1 A3)
-
-**Note on RCPI6436:** Low confidence — backfill still runs (the columns are factual text
-findings, not metric verdicts), but `q1_architecture_verdict` must be noted as
-`insufficient_data` regardless of CPI.
-
-**Priority within standalones:** A0 winners first (RCPI2325 → RCPI6612), then A3 (RCPI1624),
-then Low-confidence A0 (RCPI6436) last.
+**Families updated from former standalones (2026-07-15):**
+Broken Necklace (+RCPI3256), Broken_Prophecy (+RCPI4272), Damon's Dream (+RCPI5956),
+Wolfering Heights (+RCPI4064 — synthesis checkpoint triggered)
 
 ---
 
