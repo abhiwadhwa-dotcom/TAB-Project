@@ -147,6 +147,14 @@ is NOT a Q1 precondition.
   was his mate" (to stop Edward using her as leverage). *(RCPI6612 l.386–387; RCPI6436 l.348–349.)*
 - The **hand-extend ending is private** → does NOT out the bond to Caden/Maya. They may *suspect* ("I
   think we just found his weakness") but are not told → `canon_watch`, not violation. *(RCPI6612, RCPI6436.)*
+- **NEW WARNING (2026-07-15): When an extended_rof script escalates PAST the soft-handextend to a
+  war-freeze "WHERE IS MY MATE?!" cliffhanger, it inherits the fitp war-freeze beta-reveal risk.**
+  RCPI4673 ends with Damon roaring "WHERE IS MY MATE?!" while Caden and Maya are explicitly present and
+  taking defensive positions → `canon_violation:mate_reveal_to_betas`. This is the same failure mode
+  documented for fitp war-freeze endings (see fitp §3), now confirmed to apply to extended_rof when the
+  base's natural soft-handextend ending is overridden by an escalated cliffhanger. The private hand-extend
+  is what keeps extended_rof canon-safe; deviating from it to a war-freeze forfeits that protection.
+  *(RCPI4673, REWORK canon_flag.)*
 - **No pre-meeting warmth** — satisfied in the diverse exemplars (Talia is terrified, not warm), so this
   base is not a frequent offender. *(RCPI6612, RCPI6436.)*
 
@@ -210,7 +218,7 @@ the preconditions** in that base's section.
 |---|---|---|---|
 | `fitp` | **14 wikis / 4 distinct Q1 concepts** — Buried Alive (2146), Prophecy (4272), Cinderluna (4787+5761), Damon-father-deathbed-curse (4064) | ~7 (Cinderluna-dominated; + Magic Mirror, Rogue Witch, violet-eyes-rejection not cited) | **Moderate–Strong** |
 | `rof` | **5 wikis / 2 distinct Q1 concepts** — Broken Necklace (2488/2675/3256/3194) + **rejection (2574)** | 2 | **Moderate (upgraded from Thin)** — 2nd concept (2574) tested the generalization: core preconditions hold; §2/§4 specifics were Broken-Necklace-specific (see rof section) |
-| `extended_rof` | **13 wikis / ~6 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624) | ~9, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
+| `extended_rof` | **14 wikis / ~7 distinct Q1 concepts** — matchmaking (6612), prophecy-severance (6436), Damon's Dream (5956), Cinderluna (6088+6607), cinderella-attic (2325), half-human-miracle (1624), **cooking-competition/Pack_Trial (4673)** | ~10, but **near-twin collapse** (6129≡6390; 6088/6607) + 1 Low-conf (6608) | **Moderate–Strong** — most concept-diverse base |
 
 **Why this matters:** wiki counts are NOT proportional confidence signals — read the distinct-concept
 figure. fitp's 14 wikis reduce to ~4 grounding concepts (Cinderluna-heavy); extended_rof's 13 reduce to ~6
