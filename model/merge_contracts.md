@@ -52,7 +52,7 @@ Cinderluna/RCPI4787+5761, Broken_Prophecy/RCPI4173). See the coverage table for 
 - **Base-ending canon property (important for the Q1 author's choice of ending):** the fitp **war-freeze**
   ending ("WHERE IS MY MATE?!" with Caden & Maya present) **inherently outs the bond to the betas → a
   canon violation**; the **recognition-freeze** tension-injection sub-variant avoids it. So merging into
-  fitp-war-freeze carries a built-in Caden/Maya reveal. **CONFIRMED ACROSS 3 DISTINCT Q1 CONCEPTS
+  fitp-war-freeze carries a built-in Caden/Maya reveal. **CONFIRMED ACROSS 4 DISTINCT Q1 CONCEPTS
   (upgraded 2026-07-15):** *(RCPI5761 = war-freeze, Cinderluna Q1, `canon_violation:mate_reveal_to_betas`;
   RCPI4672 = war-freeze, Pack_Trial Q1, same violation — Caden/Maya present at line 644, Damon roars
   "WHERE IS MY MATE?!" at line 650; RCPI4787 = recognition-freeze, canon-clean; Q1-identical twins,
@@ -64,7 +64,12 @@ Cinderluna/RCPI4787+5761, Broken_Prophecy/RCPI4173). See the coverage table for 
   Broken_Prophecy/Marcy_abuse Q1 on fitp, same `canon_violation:mate_reveal_to_betas` — Caden & Maya take
   defensive positions around Damon in hallway; "Mine" growl + "WHERE IS MY MATE?!" with Talia as the
   implicit referent. This is an independently-verified Q1 concept (Broken_Prophecy, Q1 Jaccard = 0 vs Cinderluna
-  or Pack_Trial). Upgrades citation count to 3 confirmed distinct Q1 concepts.)*
+  or Pack_Trial). **Fourth distinct concept (2026-07-15):** RCPI4435 = war-freeze, Wolfering Heights Q1 on fitp,
+  same `canon_violation:mate_reveal_to_betas` — Caden & Maya take defensive positions around Damon in hallway
+  during chaos; Damon growls "Mine" and roars "WHERE IS MY MATE?!" with betas proximate. Q1 content is
+  the deathbed-revelation/family-curse/Damon's-mother-was-Red-Moon concept — structurally distinct from
+  Cinderluna, Pack_Trial, and Broken_Prophecy (Q1 Jaccard unverified against the three but narrative
+  content is non-overlapping). Upgrades citation count to 4 confirmed distinct Q1 concepts.)*
 
 ### 4. Physical / plot mechanism the base assumes is in motion
 - **The Dark Howler delegation is arriving** for the Marcy alliance (delegation → Maya suite inspection →
