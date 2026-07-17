@@ -769,3 +769,34 @@ The confidence-adequate genuine CPI-losses tally (rev.4: 4 losses across 4 disti
 ### Synthesis passes: ALL OVERDUE
 
 11 families now have 3+ coded members with no synthesis pass run. Backfill (4 new columns) is `to_extract` for all 72 coded scripts. Priority order is in backfill_tracker.md. No synthesis was run in this session — all work was coding and infrastructure build.
+
+**[2026-07-17] — INFRASTRUCTURE SESSION: doc auto-update wiring, synthesis backfill, data anomaly fixes.**
+
+No scripts coded. Session focused on closing infrastructure gaps identified in the 2026-07-15 retroactive entry.
+
+**Changes committed:**
+
+*SKILL.md:*
+- Added **Step 11-G** — `model/synthesis.md` is now a mandatory update after every family synthesis pass. §1/§9/§10 always updated; §2-§8 updated only when analysis materially changes. Staleness rule: update §1/§9/§10 immediately if §1 coded count is >10 behind status.csv `lens_complete_verified` count.
+
+*CLAUDE.md:*
+- Added **SESSION END PROTOCOL** — 4 mandatory steps to run before closing any session: (1) write CHANGELOG entry + commit, (2) check synthesis.md staleness, (3) confirm q1_family cascade updates fired, (4) check open data anomalies. Canonical failure example: 2026-07-15 session.
+- Expanded **DOC UPDATE RULES** table to cover `model/lens_rules.md`, `model/base_architectures.md`, `model/tool_architecture.md` — each now has a named trigger and commit format.
+- Added explicit `git commit` command to SESSION END PROTOCOL step 1 (CHANGELOG update) so the commit format is in the same place as the mandate.
+
+*model/synthesis.md:*
+- Added STALE WARNING block (§2–§8 reflect 34-script analysis, not 72).
+- §1 backfilled to 72-script state: verdict counts, base_id breakdown, confidence split, A0/A4 counts.
+- §9 and §10 updated to 72-script state.
+
+*data/status.csv:*
+- **RCPI4832** `base_id` corrected: `Cinderluna` → `extended_rof`. (Cinderluna is the q1_family/opening_device, not a base_id.)
+- **RCPI4929** `base_id` corrected: `unknown` → `extended_rof`. (Matches near-twin RCPI4907; wiki left it uncertain but near-twin base_id is the correct resolution.)
+
+**Doc auto-update coverage audit (2026-07-17):**
+9 docs are now fully wired to SKILL.md steps with named commit formats. 5 docs (CLAUDE.md, SKILL.md, lens_rules.md, base_architectures.md, tool_architecture.md) remain judgment-triggered — their triggers are deliberate decisions, not mechanical events, so they cannot be automated. All 14 docs accounted for.
+
+**Corpus state at session close:**
+- `lens_complete_verified`: 73 (synthesis.md §1 says 72 — 1-script gap, within 10-script tolerance, no update needed)
+- `not_started`: ~179
+- All synthesis passes still OVERDUE — no synthesis work was done this session.
