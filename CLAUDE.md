@@ -43,6 +43,7 @@ until proven otherwise.
    - A finding that changes model understanding was reached
    - Any infrastructure change (new columns, new docs, new tool scope)
    Write the entry BEFORE closing. The 2026-07-15 session is the canonical example of what happens when this is skipped — the entry had to be written retroactively.
+   **Commit:** `git add data/CHANGELOG.md && git commit -m "docs: CHANGELOG — [date] [brief description]"`
 
 2. **Check synthesis.md staleness** — run: `grep "lens_complete_verified" data/status.csv | wc -l` and compare to the coded count in synthesis.md §1. If more than 10 scripts behind, update §1/§9/§10 now (see SKILL.md Step 11-G staleness rule).
 
