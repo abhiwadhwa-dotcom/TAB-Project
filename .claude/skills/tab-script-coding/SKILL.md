@@ -33,6 +33,9 @@ and **save it to a durable file** (e.g. `model/q1_batch_map_A4.md`) — it persi
    `unknown` `q1_family` or `base_id`. Do this for the **entire batch upfront**, before coding any
    individual script. Record results in the batch map file AND fire the cascade (Step 5 of that skill)
    for each assignment. Do not defer resolution to Step 8.5.
+   **Atomicity rule: complete all 5 cascade targets and the cascade commit for script N before
+   moving to script N+1.** A partially-cascaded script — some targets written, commit not yet fired —
+   is the hardest interrupted state to recover from and cannot be detected automatically.
 
 3. **Near-twin scan (upfront):** tail-Jaccard (last ~500 tokens) and full-body-Jaccard across the batch.
    Cluster near-twins (≥0.90 tail, or ≥0.85 full-body) — **a near-twin/literal-copy cluster is ONE Q1

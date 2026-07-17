@@ -160,12 +160,16 @@ with open('data/status.csv') as f:
     reader = csv.DictReader(f)
     for row in reader:
         if row['script_code'] == 'RCPIXXXX':
-            print('q1_family:', row['q1_family'])
-            print('base_id:  ', row['base_id'])
+            print('q1_family:    ', row['q1_family'])
+            print('base_id:      ', row['base_id'])
             print('opening_device:', row['opening_device'])
+            print('archetype:    ', row.get('archetype', ''))
             break
 "
 ```
+
+**Save the `archetype` value from this read** — you will need it at Step 5C to know whether to
+increment the A0 or A4 count in backfill_tracker.md.
 
 **status.csv is the source of truth.**
 - If status.csv already has a confirmed, non-blank value → use it. Do not overwrite with a
@@ -208,7 +212,8 @@ Update `q1_family`, `base_id`, and `opening_device` columns for the script row.
 ### 5C — `model/backfill_tracker.md`
 
 - If script was on the standalone table: move it off. Update the standalone count.
-- Update the family's row count (scripts coded in that family).
+- Update the family's row count — increment the **A0 count** if `archetype = A0` (read at Step 4),
+  or the **A4 count** otherwise. Do not guess; read the value from Step 4.
 - If the family now has 3+ coded members: flag the synthesis checkpoint.
 
 ### 5D — `model/q1_architecture_map.md`
