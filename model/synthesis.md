@@ -70,38 +70,49 @@ the levers as a weak, D-led, base-conditioned summary — not the spine.
 
 ---
 
-## 3. What separates winners from losers (loser taxonomy — 5 scripts = **4 distinct Q1 concepts**)
+## 3. What separates winners from losers (loser taxonomy — rev.5: 7 scripts = **6 distinct Q1 concepts**)
 > **Concept-count correction (2026-07-14, per the distinct-Q1-concept standing rule):** RCPI4028 and
-> RCPI4414 are **near-twins (full-body Jaccard 0.881)** → they count as **ONE** concept, not two. So the
-> confidence-adequate loss set is **5 scripts but 4 distinct Q1 concepts.**
+> RCPI4414 are **near-twins (full-body Jaccard 0.881)** → they count as **ONE** concept, not two.
+> **Rev.5 update (2026-07-17, Phase 1 synthesis):** +RCPI6372 (Damon's Attic, 5th concept) + RCPI2248
+> (MTVA, 6th concept). Wolfering Heights TEST holdout (RCPI4274/4435) excluded from tally per holdout rules.
+
 | Script | Verdict | base | CPI | Diagnosis |
 |---|---|---|---|---|
 | RCPI1624 | **KILL** | extended_rof | $7.57 | **PS-Q1 contract break** (named A3 exemplar). L1/L2/L4-driven; 25/TP cratered to 0.078. |
 | RCPI5125 | REWORK | fitp | $6.82 | **Lever-explained (D)** — soft_anticipation vs winners' tension_injection. |
 | RCPI4414 | REWORK | fitp | $6.05 | Model-unexplained-diffuse (paraphrase + lower beat-density). |
-| RCPI4028 | REWORK | fitp | $6.07 | Model-unexplained-diffuse (same). |
+| RCPI4028 | REWORK | fitp | $6.07 | Model-unexplained-diffuse (same; near-twin of 4414 = 1 concept). |
 | RCPI6129 | REWORK | extended_rof | $7.29 | Model-unexplained-diffuse (inserted dream+whipping interlude; near-twin of winner 6390). |
+| RCPI6372 | REWORK | extended_rof | $7.609 | **Named mechanism (L6, outside levers)** — narration-person instability: 1st→3rd POV switch at merge boundary. Natural experiment vs winner RCPI6370 ($5.91, stable 1st-person). First Medium-conf data point for this mechanism (Damon's Attic concept). |
+| RCPI2248 | REWORK | mtva | $4.29 | **Model-unexplained-diffuse** — all 4 levers at winning settings; OCC + CTRxCTI both fail. No A0 MTVA anchor for comparison. Family-level conversion weakness suspected. |
 
-**Two load-bearing observations:**
+**Three load-bearing observations:**
 1. **The four levers miss the biggest failure mode (contract break).** RCPI1624 is a KILL with C=`dread` and
    D=`tension_injection` at their *winning* settings — the four levers see nothing wrong; only L1/L2/L4 (PS
    science / Q1 architecture / contract chain) catch the PS-Q1 contract break. (Logged as tool-weighting
    input; the 12-lens structure itself is fixed forever — CLAUDE.md 2026-07-14.)
-2. **The residual is "pacing/beat-density," and it is only ever a RESIDUAL.** The diffuse REWORKs — **2
-   distinct concepts: {RCPI4028 ≈ RCPI4414} (near-twins, full-body 0.88) + RCPI6129** — name it, but only
-   where a genuine sub-lever dig came up empty on everything else. It
-   has **no positively-confirmed diagnostic power**; any A4 test must check whether it predicts on its own,
-   not whether it remains the fallback label (CHANGELOG 2026-07-14).
+2. **The residual is "pacing/beat-density," and it is only ever a RESIDUAL.** The diffuse REWORKs — **3
+   distinct concepts: {RCPI4028 ≈ RCPI4414} (near-twins, full-body 0.88) + RCPI6129 + RCPI2248** — name it,
+   but only where a genuine sub-lever dig came up empty on everything else. It has **no positively-confirmed
+   diagnostic power**; any A4 test must check whether it predicts on its own, not whether it remains the
+   fallback label (CHANGELOG 2026-07-14).
+3. **A sub-lever (narration-person) now has a Medium-conf natural experiment (NEW — 2026-07-17).** RCPI6372
+   vs RCPI6370 (Damon's Attic) isolates 1st→3rd POV switch as the conversion mechanism — all four levers
+   identical between winner and loser. This is N=1 concept (Provisional) and doesn't change lever confidence
+   tiers, but it is the clearest mechanism identification outside the four levers to date. Fix is mechanical.
 
 ---
 
 ## 4. Base-conditionality is real — CPI clusters by base (Medium+ only)
+*(Table reflects the original 34-script analysis for rof/fitp/extended_rof; mtva row added 2026-07-17. Full recount of all rows deferred to Phase 2 synthesis.)*
+
 | Base | n | CPI range | median | note |
 |---|---|---|---|---|
 | **rof** | 5 | **$4.41–$4.90** | **$4.68** | tightest, cheapest, lowest-variance base (all 5 cluster cheap) |
 | fitp | 12 | $4.16–$6.82 | $4.69 | wide; the REWORK losses (5125/4414/4028) live here |
 | **extended_rof** | 8 | **$3.87–$7.57** | $5.82 | highest-variance: holds BOTH the cheapest script (2325 $3.87) AND a KILL (1624 $7.57) |
 | none_q1_short | 2 | $6.09–$7.99 | $7.04 | expensive (Q1-shorts) |
+| **mtva** | 3 | $4.06–$5.02 | $4.29 | new base confirmed 2026-07-17; all 3 A4, zero wins — no A0 anchor yet; CPI range tight but conversion structurally fails |
 
 `rof` is the most reliably cheap base; `extended_rof` is high-variance (the same base yields the best and
 among the worst). This is the empirical face of D's base-conditionality: a `soft_handextend` ending is fine
