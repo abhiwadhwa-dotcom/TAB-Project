@@ -173,7 +173,7 @@
     "base_id": "unknown",
     "opening_device": "Waterfall_Cliff",
     "confidence": "low",
-    "notes": "Opens mid-story: Talia on a cursed waterfall cliff about to jump to awaken her wolf or die; Damon is already her fated mate who rescued her and is now near death after an ambush; no Q1 setup \u2014 in medias res action hook, does not map to any standard Q1 family"
+    "notes": "Waterfall Short Promo Merge (NCPI1778). Base UNKNOWN \u2014 atypical Short Promo Merge structure. Script starts in-medias-res at waterfall cliff. Edward appears late (char 14860), Marcy as reference at char 1234. Duration 58.71 min. Base cannot be confirmed without reading the base section. Set after coding."
   },
   {
     "script_code": "RCPI4080",
@@ -237,7 +237,7 @@
     "base_id": "fitp",
     "opening_device": "Wolfering_Heights",
     "confidence": "medium",
-    "notes": "Wolfering Heights family per TAB Way Fwd sheet (Track39). Script not yet read; q1_family and base assigned from sheet lookup. Coding status: not_started."
+    "notes": "Wolfering Heights family per TAB Way Fwd sheet (Track39). Script not yet read; q1_family and base assigned from sheet lookup. Coding status: not_started. | Base fitp confirmed: Wolfering Heights family confirmed fitp by q1_architecture_map (RCPI4064 A0 winner on fitp). Script not yet read."
   },
   {
     "script_code": "RCPI4498",
@@ -490,10 +490,10 @@
   {
     "script_code": "RCPI5430",
     "q1_family": "The_Lycarian",
-    "base_id": "unknown",
+    "base_id": "fitp",
     "opening_device": "Library",
     "confidence": "low",
-    "notes": "Opens in the Red Moon Library at night; Talia as wolfless omega teaching herself to read in secret; reads fairy tales (Cinderella her favourite) as escape from abuse \u2014 no matching Q1 family; library setting is unique, no ceremony/oracle/mirror/diadem keyword"
+    "notes": "Opens in the Red Moon Library at night; Talia as wolfless omega teaching herself to read in secret; reads fairy tales (Cinderella her favourite) as escape from abuse \u2014 no matching Q1 family; library setting is unique, no ceremony/oracle/mirror/diadem keyword | Base fitp inferred: Edward@char447 (very early), Marcy@char1257, 11028 words; Q1 content is Talia-as-servant in Edward's pack with Marcy scheming \u2014 classic fitp structure; track TAB_TheLycrarianMerge."
   },
   {
     "script_code": "RCPI5438",
@@ -562,10 +562,10 @@
   {
     "script_code": "RCPI5555",
     "q1_family": "The_Lycarian",
-    "base_id": "unknown",
+    "base_id": "fitp",
     "opening_device": "The_Lycarian",
     "confidence": "medium",
-    "notes": "The_Lycarian family per TAB Way Fwd sheet (TAB_TheLycrarianMerge track, NCPI5191). Script not yet read; q1_family assigned from sheet lookup. Base unknown pending deeper read. Coding status: not_started."
+    "notes": "The_Lycarian family per TAB Way Fwd sheet (TAB_TheLycrarianMerge track, NCPI5191). Script not yet read; q1_family assigned from sheet lookup. Base unknown pending deeper read. Coding status: not_started. | Base fitp inferred: same The_Lycarian track as RCPI5430 (TAB_TheLycrarianMerge, NCPI5191). Script not yet read \u2014 base assigned from sibling RCPI5430 fitp inference."
   },
   {
     "script_code": "RCPI5562",
@@ -594,18 +594,18 @@
   {
     "script_code": "RCPI5688",
     "q1_family": "Cassendra's Prophecy",
-    "base_id": "unknown",
+    "base_id": "fitp",
     "opening_device": "unknown",
     "confidence": "low",
-    "notes": "Opens with Edward's car arriving at a city square at sunset; Talia is silent omega servant in back seat, Marcy publicly humiliates her in the city square ('prized Red Moon pig'). No diadem, no gathering ceremony, no mirror, no serpent \u2014 insufficient Q1 family signal in the opening 1800 characters to assign a family."
+    "notes": "Opens with Edward's car arriving at a city square at sunset; Talia is silent omega servant in back seat, Marcy publicly humiliates her in the city square ('prized Red Moon pig'). No diadem, no gathering ceremony, no mirror, no serpent \u2014 insufficient Q1 family signal in the opening 1800 characters to assign a family. | Base fitp inferred: sibling RCPI4952 confirmed fitp; Edward@char167 (early), Marcy@char846 in script body; New Base sheet NCPI4531 Asset Base; no explicit \"ROF Base\" qualifier in track name."
   },
   {
     "script_code": "RCPI5689",
     "q1_family": "Cassendra's Prophecy",
-    "base_id": "unknown",
+    "base_id": "fitp",
     "opening_device": "Road_Arrival",
     "confidence": "low",
-    "notes": "Opens on road arrival into a city square in Edward's car; Talia as invisible servant, Marcy mocking her publicly in the crowd; destination/ceremony type not revealed in first 1800 chars \u2014 no clear Q1 family keyword"
+    "notes": "Opens on road arrival into a city square in Edward's car; Talia as invisible servant, Marcy mocking her publicly in the crowd; destination/ceremony type not revealed in first 1800 chars \u2014 no clear Q1 family keyword | Base fitp inferred: same Cassendra track as RCPI5688; Edward@char167, 10858 words consistent with fitp length; sibling RCPI4952=fitp."
   },
   {
     "script_code": "RCPI5690",
