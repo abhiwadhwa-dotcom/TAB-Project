@@ -370,6 +370,49 @@ the summary rules; these docs have the full operational detail.
 All new wiki files must use sub-lens codes (L1-A, L1-B, L2-A, etc.) per the template
 in `SKILL.md Step 1.5`. Existing wiki files are not retroactively reformatted.
 
+## DOC UPDATE RULES (permanent — read before ending any session)
+
+Every project doc has a specific trigger for when it must be updated. "I'll do it later"
+is not acceptable — stale docs are the root cause of the most expensive errors this
+project has made. This section specifies the trigger, the commit format, and who is
+responsible (always: the session that creates the triggering event).
+
+### When each doc must be updated
+
+| Doc | Update trigger | Commit format |
+|---|---|---|
+| `data/status.csv` | After EVERY script coded — all columns in one write | `code: <SCRIPT_CODE> — 12 lenses complete` |
+| `wiki/<SCRIPT_CODE>.md` | After EVERY script coded — same commit as status.csv | (rides the script commit) |
+| `data/CHANGELOG.md` | After EVERY session that produces: (a) a new permanent rule, (b) a batch of scripts coded, (c) a finding that changes model understanding, or (d) any infrastructure change to files/columns/tools. Write the entry BEFORE the session ends, not in a future session. | `docs: CHANGELOG — [date] [brief description]` |
+| `model/backfill_tracker.md` | (1) When any script's q1_family is assigned → update family row counts. (2) After each synthesis pass → mark family done. (3) When standalone scripts are resolved. | `docs: backfill_tracker — [family] [event]` |
+| `model/q1_architecture_map.md` | (1) When q1_family is assigned for any script → update A0/A4 counts for that family+base. (2) After each synthesis pass → update verdict + discriminator notes. | `docs: q1_architecture_map — [family] [event]` |
+| `model/lens_levers.md` | After each family synthesis pass → update confidence tier and evidence base for any lever the synthesis confirmed/contradicted. Do NOT update on single-script evidence. | `docs: lens_levers.md — [family] synthesis update` |
+| `model/merge_contracts.md` | When a script's coding confirms, contradicts, or reveals a new precondition for a base (fitp / rof / extended_rof). See SKILL.md Step 12 — this check is mandatory after every script on these bases. | `docs: merge_contracts — [base] [change]` |
+| `model/ps_gallery.md` | After each synthesis pass — regenerate via the extraction script (commit 74caadb). Do NOT manually edit. | `docs: ps_gallery — refresh after [family] synthesis` |
+| `model/synthesis.md` | After a MAJOR synthesis pass that materially changes the model's headline findings (lever confidence, loser taxonomy count, corpus snapshot). Not after every single script. | `docs: synthesis — recount after [families] synthesis` |
+| `CLAUDE.md` | When a new PERMANENT rule is established (standing rules, canon flags, confidence gate, etc.). Happens at most a few times per major session. | `docs: CLAUDE.md — [rule name] permanent rule` |
+| `.claude/skills/tab-script-coding/SKILL.md` | When a new mandatory step is added to the coding protocol (e.g., new column to fill at coding time, new gate check). Keep in sync with CLAUDE.md. | `docs: SKILL.md — [step] update` |
+
+### The no-defer rule
+
+**If you create a triggering event, you update the doc in the same session — always.**
+The two most-violated docs historically are CHANGELOG and merge_contracts.md. Both now
+have explicit SKILL.md steps (Step 12 for merge_contracts; this section for CHANGELOG).
+
+**CHANGELOG specifically:** write the entry at the END of the session, not in the next one.
+A session that codes 37 scripts, creates 4 new docs, and enacts 3 permanent rules without
+a CHANGELOG entry leaves the next session flying blind. The 2026-07-15 session is the
+canonical example of what not to do — the entry was written retroactively.
+
+### synthesis.md staleness check
+
+At the start of any session where a synthesis pass is planned, READ synthesis.md and
+check the corpus snapshot ("N coded"). If the snapshot is more than 10 scripts behind
+the current lens_complete_verified count in status.csv, the synthesis.md is stale and
+must be refreshed at the end of the synthesis session. **Current status (2026-07-17):
+synthesis.md reflects 34 coded scripts; actual count is 72. It is stale and must be
+rewritten after synthesis passes complete.**
+
 ## WHAT NOT TO DO
 
 - Do not mark a script "done" based on reading the Full_Batch1 synthesis
