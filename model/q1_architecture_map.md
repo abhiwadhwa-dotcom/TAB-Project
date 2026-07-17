@@ -41,7 +41,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Magic Mirror | fitp | 2 | 4 | 0 | viable | Suggestive | RCPI3931, RCPI3963 win; within-family discriminator needed |
 | Magician | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Marcy_POV | fitp | 0 | 5 | 0 | terminal_candidate | Provisional | 5 A4s, zero wins — concept may be structurally weak |
-| MTVA | rof | 0 | 3 | 0 | insufficient_data | Provisional | 3 Medium-conf A4s, zero wins — but base_id "rof" is INCORRECT for RCPI2248 and RCPI2057 (candidate new base patterns identified; synthesis 2026-07-17). Cannot call terminal on a base the scripts may not use. Base assignment needs human review before architectural verdict can be set. |
+| MTVA | mtva | 0 | 3 | 0 | insufficient_data | Provisional | MTVA is its own base (confirmed 2026-07-17). 3 Medium-conf A4s on mtva, zero wins. Base newly recognized — no A0 anchor exists yet; verdict pending. |
 | Oracle | fitp | 0 | 6 | 0 | terminal_candidate | Provisional | 6 A4s on fitp, zero wins |
 | Oracle | extended_rof | 0 | 5 | 0 | terminal_candidate | Provisional | 5 A4s on extended_rof, zero wins — cross-base failure emerging |
 | Pack_Trial | fitp | 0 | 6 | 0 | terminal_candidate | Provisional | 6 A4s, zero wins |
@@ -112,6 +112,16 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
 ---
 
+---
+
+**MTVA → mtva is its own base (confirmed 2026-07-17)**
+- 3 coded scripts (RCPI2068, 2248, 2057) — all A4, no A0 anchor.
+- Base endings vary: Maya near-revelation (2068), red-door transformation (2248), Olivia/locket-key escape decision (2057). These are distinct cliffhanger sub-types within the mtva base — or potentially further sub-bases as more scripts are coded.
+- Prior label "rof" was incorrect for all three (zero rof markers in any).
+- Verdict: insufficient_data — cannot declare terminal without an A0 anchor test.
+
+---
+
 **Wolfering Heights → fitp is the proven base; discriminator identified — ⚠ TEST HOLDOUT, not for tuning (synthesis 2026-07-17)**
 - 1 A0 winner on fitp (RCPI4064 $4.16, 3rd-person stable) — pre-seen anchor
 - 2 A4 losers: RCPI4274 (1st-person dual-POV, $5.36) + RCPI4435 (split-pov/Damon-heavy PS + Talia supernatural body, $6.09)
@@ -153,7 +163,7 @@ The extended_rof concentration with zero wins is notable.
 
 ### Families with insufficient data (do not make architectural claims):
 
-CBF, Damon_Wolf_Vision, Fate Never Forgets, Magician, **MTVA** (3 coded A4s but base_id is incorrect for 2/3 scripts — cannot assign architectural verdict until base is confirmed; see synthesis note 2026-07-17),
+CBF, Damon_Wolf_Vision, Fate Never Forgets, Magician, **MTVA** (3 coded A4s on the newly-confirmed `mtva` base — no A0 anchor yet; verdict pending),
 Puberty, Release the Rogue, Talia_Exile, WELL, Wine Draught.
 
 **New single-data-point families (A0 winners only, no losers to compare):**
