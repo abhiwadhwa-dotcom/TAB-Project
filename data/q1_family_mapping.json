@@ -1,0 +1,826 @@
+[
+  {
+    "script_code": "RCPI1747",
+    "q1_family": "Pack_Trial",
+    "base_id": "fitp",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Talia buried alive in a coffin full of rats as a hazing ritual: 'We need to awaken your wolf! None of the other hazing rituals have worked!' Roland and Shaun bullies, orphan omega, deep woods of Red Moon Pack \u2014 classic Pack_Trial opening"
+  },
+  {
+    "script_code": "RCPI1827",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "extended_rof",
+    "opening_device": "Broken_Prophecy",
+    "confidence": "high",
+    "notes": "Henry (deserter Alpha) and human Kimberly hunted by Red Moon pack; Talia born stillborn then miraculously revives; Moon Goddess prophesied half-wolf/half-human child destined to topple the wolf world \u2014 clear bloodline/prophecy origin concept"
+  },
+  {
+    "script_code": "RCPI2020",
+    "q1_family": "MTVA",
+    "base_id": "mtva",
+    "opening_device": "forced_wedding_ceremony",
+    "confidence": "low",
+    "notes": "Opens at a solemn ceremony hall mid-wedding between Talia and Alpha Damon; Talia is surprised and panicked, talks to Sylvie. Starts in media res at an unusual forced-marriage moment that matches no known Q1 family template"
+  },
+  {
+    "script_code": "RCPI2055",
+    "q1_family": "Pack_Trial",
+    "base_id": "fitp",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Blood moon cliffs, iron coffin/casket thrown into sea: 'They locked me in an iron coffin and threw me into the sea. The orphan needs to drown!'; Alpha Edward + Marcy + Elders overseeing execution; near-death hazing/execution ritual opening; fitp pattern (Edward-orchestrated near-death)"
+  },
+  {
+    "script_code": "RCPI2057",
+    "q1_family": "MTVA",
+    "base_id": "mtva",
+    "opening_device": "Forced_Marriage_Ceremony",
+    "confidence": "medium",
+    "notes": "Opens mid-ceremony: Elder asks Damon to accept Talia as wife/Luna; stone altar, dark fabrics, gathering of wolves. Talia shocked to learn it is the 'cold-blooded killer Alpha Damon.' Q1 concept does not match any named family \u2014 closest analogy is a forced union ceremony before ROF base content."
+  },
+  {
+    "script_code": "RCPI2068",
+    "q1_family": "MTVA",
+    "base_id": "mtva",
+    "opening_device": "Forced_Marriage_Ceremony",
+    "confidence": "medium",
+    "notes": "Near-identical opening to RCPI2057: same somber ceremony hall, stone altar, Elder's vow, Talia shocked by Damon's identity. Minor dialogue variation ('we're fated' added). Same forced marriage ceremony Q1 concept, not matching any listed family."
+  },
+  {
+    "script_code": "RCPI2129",
+    "q1_family": "Oracle",
+    "base_id": "unknown",
+    "opening_device": "Oracle",
+    "confidence": "medium",
+    "notes": "Script opens with multiple PS variants: Seer warning Alpha Damon \u2014 'The dead are whispering your name, Alpha Damon. The Veil is thinning'; fate/prophecy urgent ultimatum; no body Q1 visible in excerpt; base unclear without reading further"
+  },
+  {
+    "script_code": "RCPI2172",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "extended_rof",
+    "opening_device": "Broken_Prophecy",
+    "confidence": "high",
+    "notes": "Blood moon forest clearing, crying infant surrounded by snarling wolves that cannot bite, Talia narrates her miraculous origin 19 years later \u2014 wolves held back by unknown force, establishing divine/prophetic bloodline concept"
+  },
+  {
+    "script_code": "RCPI2209",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "extended_rof",
+    "opening_device": "Broken_Prophecy",
+    "confidence": "high",
+    "notes": "Near-identical opening to RCPI2172 \u2014 blood moon forest, infant left to die, Talia narrates 19-years-to-the-day framing; then fleeing through forest hunted by omega girls on Blood Moon sacrifice night"
+  },
+  {
+    "script_code": "RCPI2223",
+    "q1_family": "CBF",
+    "base_id": "fitp",
+    "opening_device": "Heat_Festival",
+    "confidence": "medium",
+    "notes": "Sacred forest clearing, Talia announces she is in heat during the Harvest Moon Festival. Wolfless but heat-fertile; scent impossible to hide. No match to any named Q1 family. Novel concept: Talia in heat at a pack festival as the inciting tension."
+  },
+  {
+    "script_code": "RCPI2248",
+    "q1_family": "MTVA",
+    "base_id": "mtva",
+    "opening_device": "Forced_Marriage_Ceremony",
+    "confidence": "medium",
+    "notes": "Same ceremony hall as RCPI2057/2068. Slight dialogue variation: Talia's shock expressed as 'What kind of sick sense of humor did the Moon Goddess have?' Q1 concept is the same forced marriage ceremony; no listed family matches."
+  },
+  {
+    "script_code": "RCPI2343",
+    "q1_family": "Oracle",
+    "base_id": "extended_rof",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Damon visits Cassandra the Seer in a shadowy oracle chamber; she cuts his hand, drips blood onto a crystal ball, and begins to chant \u2014 classic Oracle/prophet prophecy setup from Damon's POV"
+  },
+  {
+    "script_code": "RCPI2469",
+    "q1_family": "Oracle",
+    "base_id": "fitp",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Dark mountain top, gaunt Oracle with blind eyes chanting \u2014 'The spirits have spoken!' Edward present, prophecy: 'A child shall be born\u2026 hair like fire\u2026 to your brother.' Classic Oracle family."
+  },
+  {
+    "script_code": "RCPI3213",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "medium",
+    "notes": "Opens with Marcy backhanding wolfless Talia ('The Orphan'), thrown into catacombs. Then pivots to 'a prophecy older than the packs was waking \u2014 the first thread of fate had just been pulled' and an oracle's chamber lit by bone magic. Opening device is abuse/wolfless scene (Cinderluna_Wolfless-adjacent); Q1 concept resolves to Broken_Prophecy. Presence of Edward/Marcy suggests fitp base."
+  },
+  {
+    "script_code": "RCPI3777",
+    "q1_family": "Marcy_POV",
+    "base_id": "fitp",
+    "opening_device": "Marcy_POV",
+    "confidence": "medium",
+    "notes": "Opens in Marcy's POV watching Talia serve at an inter-pack feast (Ironfang wolves present); Marcy jealous that Talia draws attention effortlessly. Cuts to Edward's study at night \u2014 fitp structure suggested by study scene transition."
+  },
+  {
+    "script_code": "RCPI3798",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "fitp",
+    "opening_device": "Marcy_abuse",
+    "confidence": "medium",
+    "notes": "Red Moon Pack house interior, Marcy backhands Talia ('Blood spilled from Talia's mouth'). Wolfless omega/orphan framing. Prophecy is the Q1 concept: 'a prophecy older than the packs was waking \u2014 the first thread of fate had just been pulled.' Opening device is Marcy abuse scene before prophecy pivot."
+  },
+  {
+    "script_code": "RCPI3978",
+    "q1_family": "Cinderluna",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna",
+    "confidence": "high",
+    "notes": "Ironfang wolf guests at Red Moon Pack ogling Talia as she serves; Marcy furious; Edward confirms 'Alpha Damon will be here tomorrow to take your hand in marriage' \u2014 pre-selection eve scene; visiting pack wolves + Damon arriving next day = Cinderluna gathering context"
+  },
+  {
+    "script_code": "RCPI4013",
+    "q1_family": "Magic_Mirror",
+    "base_id": "fitp",
+    "opening_device": "Magic_Mirror",
+    "confidence": "high",
+    "notes": "Ancient temple built by Moon-Goddess priests, legendary mirror ('old magic, older than memory'), Lunas make pilgrimages; 'the mirror would give secrets: future mates, hidden wolves, the shape of destiny.' Alpha Edward and Marcy in carriage with servant Talia. Classic Magic_Mirror Q1. Edward/Marcy presence signals fitp base."
+  },
+  {
+    "script_code": "RCPI4014",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "unknown",
+    "opening_device": "Broken_Necklace",
+    "confidence": "medium",
+    "notes": "First scene is Marcy backhanding Talia in packhouse ('The Orphan'), then immediately cuts to 'a prophecy older than the packs was waking \u2014 the first thread of fate had just been pulled' and 'her fated mate bled for the first time' in a hidden oracle chamber; Q1 concept is prophecy/bloodline awakening"
+  },
+  {
+    "script_code": "RCPI4027",
+    "q1_family": "Oracle",
+    "base_id": "extended_rof",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Opens in medias res: circular underground stone hall, Damon and Talia chained before the Council of Alphas; 'Cassandra, the Oracle' in white at the far end with waters of Vision \u2014 Oracle family, explicit oracle/prophet figure central to the scene"
+  },
+  {
+    "script_code": "RCPI4042",
+    "q1_family": "Pack_Trial",
+    "base_id": "unknown",
+    "opening_device": "Dungeon_Captivity",
+    "confidence": "medium",
+    "notes": "Opens in a rat-infested dungeon; Alpha Edward drunk and abusing Talia on the floor; she prays to Moon Goddess for a savior; Marcy arrives as 'omega punching bag' threat \u2014 dungeon/hazing captivity matches Pack_Trial (rats, dungeon) more than any other family"
+  },
+  {
+    "script_code": "RCPI4057",
+    "q1_family": "Waterfall",
+    "base_id": "unknown",
+    "opening_device": "Waterfall_Cliff",
+    "confidence": "low",
+    "notes": "Opens mid-story: Talia on a cursed waterfall cliff about to jump to awaken her wolf or die; Damon is already her fated mate who rescued her and is now near death after an ambush; no Q1 setup \u2014 in medias res action hook, does not map to any standard Q1 family"
+  },
+  {
+    "script_code": "RCPI4080",
+    "q1_family": "Cinderluna",
+    "base_id": "extended_rof",
+    "opening_device": "Damon_Intro",
+    "confidence": "medium",
+    "notes": "Opens with narrator-style portrait of Damon (cold, carved from war, untouchable). Courtyard scene: 'every she-wolf standing near the training grounds straightened as he passed'; one steps forward hoping for his attention. Informal courtyard gathering of she-wolves hoping to attract Damon \u2014 closest to Cinderluna's assembly dynamic, though not a formal ceremony. Then cuts to Bedroom Chamber. 10k words suggests extended Q1 before ROF base merge."
+  },
+  {
+    "script_code": "RCPI4159",
+    "q1_family": "Talia_Exile",
+    "base_id": "rof",
+    "opening_device": "Talia_Exile",
+    "confidence": "medium",
+    "notes": "Last day of a gathering ceremony; Damon rejects Talia mid-ceremony: 'Accept your rejection and get out of my sight forever!' Primary Q1 event is the rejection/casting-out. Gathering is context, not the concept."
+  },
+  {
+    "script_code": "RCPI4173",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "fitp",
+    "opening_device": "Marcy_abuse",
+    "confidence": "medium",
+    "notes": "Identical opening to RCPI3798 word-for-word: Red Moon Pack house, Marcy backhands Talia, 'The Orphan', wolfless, prophecy waking. Same classification applies."
+  },
+  {
+    "script_code": "RCPI4274",
+    "q1_family": "Wolfering Heights",
+    "base_id": "fitp",
+    "opening_device": "Deathbed_Revelation",
+    "confidence": "low",
+    "notes": "Interior hospice room; POV character ('I') confronts dying father Alpha Solomon who commands him to marry a Red Moon daughter (enemy's kin). Father alludes to 'a dark family secret that only the men know.' Deathbed arranged-marriage-reveal concept does not match any listed Q1 family. Base cannot be determined from 900 chars."
+  },
+  {
+    "script_code": "RCPI4397",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Years of degrading Luna trials: Luna Duels, Luna Feats of Strength, Luna Swim (were-sharks, were-alligators). Alpha Damon uses competitions to reject all potential mates. Elaborate Q1 trial concept before merging into base."
+  },
+  {
+    "script_code": "RCPI4398",
+    "q1_family": "Marcy_POV",
+    "base_id": "fitp",
+    "opening_device": "Marcy_POV",
+    "confidence": "high",
+    "notes": "Marcy's close-third perspective watching wolfless Talia draw attention at pack dinner; jealousy drives scheme to remove Talia from serving duty; Edward reveals Damon arriving tomorrow for marriage \u2014 Marcy plotting against Talia as rival for Damon"
+  },
+  {
+    "script_code": "RCPI4435",
+    "q1_family": "Wolfering Heights",
+    "base_id": "fitp",
+    "opening_device": "Damon_Deathbed",
+    "confidence": "medium",
+    "notes": "Rustic Hospice Room: dying father Alpha Jacob tells Damon to marry Edward's daughter. Damon's POV, father's dark secret. Does not match any listed Q1 family \u2014 deathbed paternal revelation is a novel concept. Cannot determine base from 900 chars."
+  },
+  {
+    "script_code": "RCPI4466",
+    "q1_family": "Wolfering Heights",
+    "base_id": "fitp",
+    "opening_device": "Wolfering_Heights",
+    "confidence": "medium",
+    "notes": "Wolfering Heights family per TAB Way Fwd sheet (Track39). Script not yet read; q1_family and base assigned from sheet lookup. Coding status: not_started."
+  },
+  {
+    "script_code": "RCPI4498",
+    "q1_family": "unknown",
+    "base_id": "extended_rof",
+    "opening_device": "Theater_Announcement",
+    "confidence": "medium",
+    "notes": "Pack gathering called by Edward to attend a traveling magician's theater performance; Edward secretly plans to introduce Marcy to a powerful Alpha present at the event. No standard Q1 family marker (no ceremony, mirror, diadem, or kitchen). Unique social-event-based Q1 opener."
+  },
+  {
+    "script_code": "RCPI4624",
+    "q1_family": "Damons_Attic",
+    "base_id": "fitp",
+    "opening_device": "Damons_Attic",
+    "confidence": "high",
+    "notes": "Damon's POV running through Red Moon hallways desperate to find copper-haired girl; mate bond felt like betrayal; Caden/Maya confused by erratic behavior; Marcy seduction refused twice \u2014 textbook Damons_Attic with fitp-length development"
+  },
+  {
+    "script_code": "RCPI4629",
+    "q1_family": "Marcy_POV",
+    "base_id": "fitp",
+    "opening_device": "Marcy_POV",
+    "confidence": "high",
+    "notes": "Identical opening to RCPI4398 \u2014 Marcy watching wolfless Talia at inter-pack dinner, jealousy, Edward's study confrontation, Ironfang pack courtyard scene; Damon arriving tomorrow for marriage negotiation"
+  },
+  {
+    "script_code": "RCPI4640",
+    "q1_family": "Damons_Attic",
+    "base_id": "rof",
+    "opening_device": "Damons_Attic",
+    "confidence": "high",
+    "notes": "Opens in Damon's POV running through Red Moon Pack House halls chasing a girl whose scent he caught twice; Caden and Maya betas present and confused by his behavior \u2014 textbook Damons_Attic pattern"
+  },
+  {
+    "script_code": "RCPI4641",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "medium",
+    "notes": "Interior kitchen, stone flooring, wooden counters. Alpha Edward sends Talia on forest duty ('Yes, Alpha'). Marcy watches from pillars: 'Forest duty? How fitting. How convenient.' Domestic-service kitchen setting with Marcy plotting. No slap visible in 900 chars but kitchen + Marcy menace + servant dynamics fit Cinderluna_Wolfless closest."
+  },
+  {
+    "script_code": "RCPI4672",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Identical opening to RCPI4397: years of degrading Luna trials (Luna Duels, Feats of Strength, Luna Swim). Same Pack_Trial classification."
+  },
+  {
+    "script_code": "RCPI4673",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Identical opening to RCPI4397 and RCPI4672: years of degrading Luna trials (Luna Duels, Feats of Strength, Luna Swim). Same Pack_Trial classification."
+  },
+  {
+    "script_code": "RCPI4832",
+    "q1_family": "Cinderluna",
+    "base_id": "extended_rof",
+    "opening_device": "Cinderluna",
+    "confidence": "medium",
+    "notes": "Ceremonial Grounds, Elder from High Council orders 'every unmated she-wolf of rank to present herself at the pack grounds' for Alpha Damon's Luna selection. Marcy groomed privately inside. She-wolves assembled for Luna evaluation \u2014 Cinderluna family with Elder/Council variant. Elaborate Q1 setup suggests extended_rof."
+  },
+  {
+    "script_code": "RCPI4877",
+    "q1_family": "Crystal_Wolf",
+    "base_id": "fitp",
+    "opening_device": "Crystal_Wolf",
+    "confidence": "medium",
+    "notes": "Sacred moonlit forest clearing; divine silver serpent, 1000 years old, blesses worthy Alphas/Lunas with 'silver tongue' and kills the unworthy. Ancient divine entity judging worthiness. Then cuts to Edward and Marcy in limo with omega Talia \u2014 fitp structure indicated. Serpent replaces crystal wolf but same archetypal function."
+  },
+  {
+    "script_code": "RCPI4907",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Narrator recounts Damon's history of degrading Luna trials (Duels, Feats of Strength, Swim) used as excuses to reject mates. This year's trial: cooking contest. Then Elder Council Chamber. Clearly Pack_Trial Q1 family. 10.7k words and extended Q1 narrative point to extended_rof base."
+  },
+  {
+    "script_code": "RCPI4929",
+    "q1_family": "Pack_Trial",
+    "base_id": "unknown",
+    "opening_device": "Pack_Trial",
+    "confidence": "medium",
+    "notes": "History of 'degrading Luna trials disguised as competitions' (Luna Duels, Feats of Strength, Luna Swim); this year's contest is a cooking competition; cuts to 'Dark Howler Elder Council Chamber'; Luna trial/competition Q1 with narrated backstory opening"
+  },
+  {
+    "script_code": "RCPI4952",
+    "q1_family": "Broken_Necklace",
+    "base_id": "extended_rof",
+    "opening_device": "Road_Arrival",
+    "confidence": "medium",
+    "notes": "Opens on dirt road, Alpha Edward's car arriving in town; Talia is attic omega servant with 'tattered copy of Cinderella'; 'Quiet. Small. Invisible.' Broken_Necklace territory but unique road/car arrival opening device before settling into domestic servant Q1"
+  },
+  {
+    "script_code": "RCPI4986",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "extended_rof",
+    "opening_device": "Broken_Prophecy",
+    "confidence": "high",
+    "notes": "Opens with 'The Moon marked Talia at birth, making her an all powerful Luna.' Edward strips her power, hides her in attic as omega. On her fifth birthday Edward gives Talia to Marcy as a literal pet on a leash. Classic bloodline/prophecy suppression Q1 before extended backstory merges into base."
+  },
+  {
+    "script_code": "RCPI5024",
+    "q1_family": "Pack_Trial",
+    "base_id": "unknown",
+    "opening_device": "Pack_Trial",
+    "confidence": "medium",
+    "notes": "First-person narration by Talia; packrun competition framing \u2014 'Marcy didn't pick me as her competition because she thought I was worthy. She picked me because she thought I was easy'; omega forced in attic but Q1 concept is the competition/trial; competition narration is the opening device"
+  },
+  {
+    "script_code": "RCPI5030",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Virtually identical opening to RCPI4907: same Luna trials history (Duels, Feats, Swim), same cooking contest setup, same Elder Council Chamber scene tag. 10.1k words. Pack_Trial Q1 family; extended_rof base."
+  },
+  {
+    "script_code": "RCPI5091",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "medium",
+    "notes": "Marcy straps wolfless Talia to a metal table with no anesthetic to test safety of implanting a harvested witch's heart. Talia is used as a surgical test subject. Closest fit is Pack_Trial (Talia undergoing forced ordeal/trial), though the mechanism is medical experiment rather than coffin or rats hazing."
+  },
+  {
+    "script_code": "RCPI5106",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "unknown",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "medium",
+    "notes": "Kitchen servant scene: Talia sent to forest for wood by Alpha Edward, Marcy watches with 'How convenient' \u2014 wolfless domestic-service setup. No slap/ring-bruise in opening and no guest arrival; forest-duty hook is atypical for this family."
+  },
+  {
+    "script_code": "RCPI5122",
+    "q1_family": "Pack_Trial",
+    "base_id": "fitp",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Packhouse dungeon, chains on wall, wolfsbane-soaked whip, Alpha Edward descending stairs to punish Talia for leaving grounds; classic fitp near-death/punishment setup leading to Edward whipping"
+  },
+  {
+    "script_code": "RCPI5142",
+    "q1_family": "Crystal_Wolf",
+    "base_id": "unknown",
+    "opening_device": "Crystal_Wolf",
+    "confidence": "high",
+    "notes": "Opens in crystal cave: 'a divine giant wolf made of crystals, an ancient angel who has lived for over ten thousand years\u2026 The Crystal Wolf. Her body is carved of living gemstone\u2026 She sees all fates'; then cuts to packhouse below"
+  },
+  {
+    "script_code": "RCPI5163",
+    "q1_family": "WELL",
+    "base_id": "extended_rof",
+    "opening_device": "Talia_Forest",
+    "confidence": "low",
+    "notes": "Opens with Talia gathering berries in a forest meadow as pack servant and cook \u2014 wolfless, no rank, survival mode. Does not match any named Q1 family; no ceremony, no mirror, no oracle, no necklace, no attic"
+  },
+  {
+    "script_code": "RCPI5165",
+    "q1_family": "Crystal_Wolf",
+    "base_id": "fitp",
+    "opening_device": "Crystal_Wolf",
+    "confidence": "medium",
+    "notes": "Divine forest serpent (1000-year-old) tests Alpha/Luna worthiness via silver tongue; Edward/Marcy/Talia traveling to serpent so Marcy can prove herself worthy before meeting Damon \u2014 closest family is Crystal_Wolf (ancient divine entity testing worthiness) though entity is a serpent not a wolf"
+  },
+  {
+    "script_code": "RCPI5193",
+    "q1_family": "Crystal_Wolf",
+    "base_id": "fitp",
+    "opening_device": "Crystal_Wolf",
+    "confidence": "high",
+    "notes": "Opens explicitly in Crystal Cave: 'a divine giant wolf made of crystals, an ancient angel who has lived for over ten thousand years\u2026 The Crystal Wolf. She sees all fates.' Then cuts to Red Moon packhouse servant scene, consistent with fitp merge pattern"
+  },
+  {
+    "script_code": "RCPI5245",
+    "q1_family": "Pack_Trial",
+    "base_id": "unknown",
+    "opening_device": "Pack_Trial",
+    "confidence": "medium",
+    "notes": "Nearly identical to RCPI4929 \u2014 same 'degrading Luna trials' backstory narration, same cooking competition setup, same 'Dark Howler Elder Council Chamber'; likely near-twin/copy of RCPI4929"
+  },
+  {
+    "script_code": "RCPI5256",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "unknown",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "medium",
+    "notes": "Pack kitchen, Alpha Edward orders Talia to gather wood from forest; Marcy watches from stone pillars: 'How fitting\u2026 How convenient.' Kitchen servant setting with Marcy plotting; no explicit slap/wolfless in excerpt but kitchen+Marcy abuse dynamic fits Cinderluna_Wolfless"
+  },
+  {
+    "script_code": "RCPI5290",
+    "q1_family": "Cinderluna",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna",
+    "confidence": "medium",
+    "notes": "Damon has held annual degrading 'Luna trials' (duels, feats of strength, swim) as selection/rejection ceremonies; this year it is a cooking contest. Same core concept as Cinderluna: a structured selection event where all she-wolves are evaluated for Damon's Luna. Dark Howler Elder Council mentioned, consistent with fitp"
+  },
+  {
+    "script_code": "RCPI5306",
+    "q1_family": "Magic_Mirror",
+    "base_id": "fitp",
+    "opening_device": "Magic_Mirror",
+    "confidence": "high",
+    "notes": "Ancient temple built by Moon-Goddess priests, legendary well with old magic; Lunas pilgrimage to it; 'the well would give secrets: future mates, hidden wolves, the shape of destiny itself.' Identical archetype to Magic_Mirror (sacred object in ancient temple that reveals mates/destiny); object is a well rather than mirror but concept is identical. Marcy and Edward traveling there with Talia."
+  },
+  {
+    "script_code": "RCPI5330",
+    "q1_family": "Crystal_Wolf",
+    "base_id": "extended_rof",
+    "opening_device": "Crystal_Wolf",
+    "confidence": "medium",
+    "notes": "Thousand-year-old divine sterling serpent in sacred moonlit forest clearing tests worthiness; those without 'silver tongue' die. Closest analog to Crystal_Wolf (divine supernatural entity judging worthiness). Serpent rather than crystal wolf. Edward and Marcy travel nearby in opulent limo with Talia as unnamed omega."
+  },
+  {
+    "script_code": "RCPI5344",
+    "q1_family": "Cinderluna",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna",
+    "confidence": "high",
+    "notes": "Opens in Palace Attic (Talia's moldy mattress, wolfless omega); then rumor spreads: 'Alpha Damon was coming to Red Moon Palace. He was considering Marcy as his bride.' \u2014 classic Cinderluna whisper/selection setup; Talia feels hope Marcy will leave"
+  },
+  {
+    "script_code": "RCPI5345",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "unknown",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "medium",
+    "notes": "Identical opening to RCPI5106: kitchen scene, Alpha Edward sends Talia to forest for wood, Marcy watches with 'Forest duty? How fitting. How convenient.' Same classification applies \u2014 kitchen servant hook without slap or guest-arrival trigger."
+  },
+  {
+    "script_code": "RCPI5346",
+    "q1_family": "Diadom",
+    "base_id": "fitp",
+    "opening_device": "Diadom",
+    "confidence": "high",
+    "notes": "'Crescent City', 'sacred enclave', 'legendary diadem', 'Moon Goddess herself', 'worthy left blessed, unworthy left broken' \u2014 canonical Diadom keywords verbatim; sled with Edward, Marcy, Talia at their feet"
+  },
+  {
+    "script_code": "RCPI5368",
+    "q1_family": "Damons_Attic",
+    "base_id": "fitp",
+    "opening_device": "Damons_Attic",
+    "confidence": "high",
+    "notes": "Damon's POV in guest bedroom at Red Moon; refused Marcy and Nora; follows freesia/citrus scent to kitchen at 2am; finds Talia at refrigerator \u2014 Nora subplot and extended development suggest fitp base"
+  },
+  {
+    "script_code": "RCPI5430",
+    "q1_family": "The_Lycarian",
+    "base_id": "unknown",
+    "opening_device": "Library",
+    "confidence": "low",
+    "notes": "Opens in the Red Moon Library at night; Talia as wolfless omega teaching herself to read in secret; reads fairy tales (Cinderella her favourite) as escape from abuse \u2014 no matching Q1 family; library setting is unique, no ceremony/oracle/mirror/diadem keyword"
+  },
+  {
+    "script_code": "RCPI5438",
+    "q1_family": "Oracle",
+    "base_id": "fitp",
+    "opening_device": "Oracle",
+    "confidence": "medium",
+    "notes": "Sacred moonlit forest clearing; a divine sterling serpent (1,000 years old) tests worthiness \u2014 'those who approach without the silver tongue\u2026 Shall die.' Then Red Moon limo: Edward and Marcy travelling, Talia the unnamed omega servant. Oracle Q1 concept (mystic divine being testing worthiness, fate stakes). Presence of Edward/Marcy in limo heading toward the oracle signals fitp base merge."
+  },
+  {
+    "script_code": "RCPI5443",
+    "q1_family": "Cinderluna",
+    "base_id": "extended_rof",
+    "opening_device": "Cinderluna",
+    "confidence": "high",
+    "notes": "Pack mate-or-exile ceremony: 'One night. One mate. No exceptions. One moon ceremony' \u2014 unmated omegas are cast out at sunrise; Talia is a seventeen-year-old wolfless orphan dreading the event."
+  },
+  {
+    "script_code": "RCPI5461",
+    "q1_family": "Oracle",
+    "base_id": "extended_rof",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Opens in sacred moonlit clearing with a divine silver serpent that reveals fortunes of Lunas \u2014 a living oracle/prophet figure. Talia is omega servant in Red Moon limo with Edward and Marcy heading to meet Alpha Damon; Marcy slaps Talia in limo. Extended serpent-oracle Q1 before merging into base."
+  },
+  {
+    "script_code": "RCPI5482",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "high",
+    "notes": "Same Luna trials narrative as RCPI4907/5030 (Duels, Feats, Swim, cooking contest) but delivered in Talia's first-person omega POV: 'Every omega knew\u2026 The Moon Goddess, time, and destiny conspired to make every moment of this story known to me.' Meta-narrator framing is the opening hook before settling into Pack_Trial Q1. 8.7k words; extended_rof base."
+  },
+  {
+    "script_code": "RCPI5501",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "extended_rof",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "medium",
+    "notes": "Talia as servant in Marcy's bedroom carrying portrait to painter; ribs bruised and scabbed from Edward's wolfsbane whip; Marcy sending portrait to Damon as pre-visit charm \u2014 domestic servant abuse pattern fits Cinderluna_Wolfless though bedroom rather than kitchen setting"
+  },
+  {
+    "script_code": "RCPI5510",
+    "q1_family": "Diadom",
+    "base_id": "fitp",
+    "opening_device": "Diadom",
+    "confidence": "high",
+    "notes": "'Crescent City, Sacred District', 'legendary diadem: old magic', 'judged by the Moon Goddess herself', 'only the worthy left blessed'. Edward and Marcy in lavish sled with Talia 'at their feet'. Exact Diadom keywords match."
+  },
+  {
+    "script_code": "RCPI5511",
+    "q1_family": "Wine Draught",
+    "base_id": "fitp",
+    "opening_device": "Talia_dungeon",
+    "confidence": "low",
+    "notes": "Opens in media res with Talia already imprisoned in a dungeon at Red Moon palace; Marcy references 'burning me with your witchy purple hands' (post-violet-eyes scene) and 'nearly ruining my engagement' \u2014 clearly deep into fitp base, no Q1 opening present"
+  },
+  {
+    "script_code": "RCPI5554",
+    "q1_family": "Crystal_Wolf",
+    "base_id": "extended_rof",
+    "opening_device": "Crystal_Wolf",
+    "confidence": "medium",
+    "notes": "Near-identical to RCPI5330 \u2014 same divine sterling serpent worthiness-test opener, same limo scene. Narrated in first person (Talia POV: 'They were my masters'). Crystal_Wolf archetype via divine serpent entity. Likely a near-twin of RCPI5330."
+  },
+  {
+    "script_code": "RCPI5555",
+    "q1_family": "The_Lycarian",
+    "base_id": "unknown",
+    "opening_device": "The_Lycarian",
+    "confidence": "medium",
+    "notes": "The_Lycarian family per TAB Way Fwd sheet (TAB_TheLycrarianMerge track, NCPI5191). Script not yet read; q1_family assigned from sheet lookup. Base unknown pending deeper read. Coding status: not_started."
+  },
+  {
+    "script_code": "RCPI5562",
+    "q1_family": "Oracle",
+    "base_id": "extended_rof",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Near-twin of RCPI5461: Marcy's POV desire to visit the divine silver serpent oracle ('revealed the fortunes of Lunas'); same sacred clearing, same limo scene, same Marcy-slap-Talia structure. Serpent described as 'medium\u2026 living bridge between werewolves and the divine.'"
+  },
+  {
+    "script_code": "RCPI5563",
+    "q1_family": "Oracle",
+    "base_id": "fitp",
+    "opening_device": "Oracle",
+    "confidence": "medium",
+    "notes": "Marcy and Edward travel to consult a divine serpent \u2014 'ancient being who, for a thousand years, had revealed the fortunes of Lunas'; serpent is 'a medium, a living bridge between werewolves and the divine' \u2014 mystic oracle figure in a moonlit forest clearing"
+  },
+  {
+    "script_code": "RCPI5564",
+    "q1_family": "Oracle",
+    "base_id": "fitp",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Marcy and Alpha Edward travel to a 'divine serpent' in a sacred moonlit clearing \u2014 the serpent is a medium/oracle that reveals fortunes of Lunas for a thousand years. Clear Oracle structure with Marcy+Edward pilgrimage matching fitp arc."
+  },
+  {
+    "script_code": "RCPI5688",
+    "q1_family": "Cassendra's Prophecy",
+    "base_id": "unknown",
+    "opening_device": "unknown",
+    "confidence": "low",
+    "notes": "Opens with Edward's car arriving at a city square at sunset; Talia is silent omega servant in back seat, Marcy publicly humiliates her in the city square ('prized Red Moon pig'). No diadem, no gathering ceremony, no mirror, no serpent \u2014 insufficient Q1 family signal in the opening 1800 characters to assign a family."
+  },
+  {
+    "script_code": "RCPI5689",
+    "q1_family": "Cassendra's Prophecy",
+    "base_id": "unknown",
+    "opening_device": "Road_Arrival",
+    "confidence": "low",
+    "notes": "Opens on road arrival into a city square in Edward's car; Talia as invisible servant, Marcy mocking her publicly in the crowd; destination/ceremony type not revealed in first 1800 chars \u2014 no clear Q1 family keyword"
+  },
+  {
+    "script_code": "RCPI5690",
+    "q1_family": "Magic_Mirror",
+    "base_id": "fitp",
+    "opening_device": "Magic_Mirror",
+    "confidence": "medium",
+    "notes": "Brief kitchen opening then cuts to Marcy on golden throne with Alpha Edward telling her 'You must commune with the Goddess, you must have her reveal your destiny' \u2014 Edward+Marcy divine-entity journey for destiny/Luna revelation matches Magic Mirror pattern. fitp implied by Edward+Marcy+divine-journey structure"
+  },
+  {
+    "script_code": "RCPI5782",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "extended_rof",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "medium",
+    "notes": "Identical opening to RCPI5501 \u2014 Marcy's bedroom, portrait for Damon, Talia servant with bruised ribs and scab-covered back from wolfsbane whip; bare feet on wet cobblestones carrying painting"
+  },
+  {
+    "script_code": "RCPI5918",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "extended_rof",
+    "opening_device": "Broken_Prophecy",
+    "confidence": "medium",
+    "notes": "18-years-ago flashback: baby Talia abandoned on Moon Goddess Temple steps with only a name bracelet; Priestess calls her 'a gift from the Moon Goddess herself.' Origin/bloodline reveal setup. Extended backstory Q1 before merging into main base"
+  },
+  {
+    "script_code": "RCPI5928",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "high",
+    "notes": "'I should have known better than to be alone in the kitchen after midnight. That was the first rule of being a wolfless omega.' Talia scrubbing blood-soaked meat plates, kitchen midnight scene, wolfless/no family/no wolf. Classic Cinderluna_Wolfless domestic-service-kitchen-wolfless opener."
+  },
+  {
+    "script_code": "RCPI5952",
+    "q1_family": "Diadom",
+    "base_id": "fitp",
+    "opening_device": "Diadom",
+    "confidence": "high",
+    "notes": "Exact Diadom keywords all present: 'Crescent City', 'Sacred District', 'legendary diadem', 'worthy/unworthy', 'Moon Goddess herself'. Edward, Marcy, and Talia (wolfless omega at their feet) traveling by sled to sacred enclave. Textbook Diadom."
+  },
+  {
+    "script_code": "RCPI5954",
+    "q1_family": "unknown",
+    "base_id": "rof",
+    "opening_device": "Rogue_Rescue",
+    "confidence": "medium",
+    "notes": "Opens in medias res: Talia's face covered in blood after rogue wolf attack; mysterious commanding man carries her away ('Don't you dare die on me'). Flashback reveals she was trying to save Princess Marcy from a rogue in the woods. No standard family pattern; unique action-rescue opener."
+  },
+  {
+    "script_code": "RCPI5985",
+    "q1_family": "Damon_Wolf_Vision",
+    "base_id": "extended_rof",
+    "opening_device": "Damon_Wolf_Vision",
+    "confidence": "high",
+    "notes": "Damon in a hospice room sees his father's ghost (dead 10+ years) commanding him to marry a Red Moon daughter \u2014 'How could I marry a Red Moon, a daughter of your greatest enemy' \u2014 ghost prophecy/vision before Damon meets Talia."
+  },
+  {
+    "script_code": "RCPI5988",
+    "q1_family": "Broken_Necklace",
+    "base_id": "fitp",
+    "opening_device": "Broken_Necklace",
+    "confidence": "high",
+    "notes": "Attic bedroom opening: 'I sleep in the attic of the Red Moon Palace on a moldy mattress' \u2014 wolfless, no rank, 18 years of Marcy's abuse (iron-burn not necklace), 'whisper came' transition signals gathering news arriving."
+  },
+  {
+    "script_code": "RCPI5991",
+    "q1_family": "Diadom",
+    "base_id": "fitp",
+    "opening_device": "Diadom",
+    "confidence": "high",
+    "notes": "'Crescent City', 'Sacred District', 'legendary diadem', 'judged by the Moon Goddess herself', 'worthy left blessed, unworthy left broken' \u2014 exact Diadom keywords; sled with Edward, Marcy, Talia at their feet"
+  },
+  {
+    "script_code": "RCPI6003",
+    "q1_family": "Oracle",
+    "base_id": "fitp",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Marcy, Alpha Edward, and Talia (servant) travel to a divine serpent in a sacred forest clearing \u2014 'the ancient being who, for a thousand years, had revealed the fortunes of Lunas\u2026 a medium, a living bridge between werewolves and the divine.' Oracle entity + Edward+Marcy journey = fitp base"
+  },
+  {
+    "script_code": "RCPI6040",
+    "q1_family": "Cinderluna",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna",
+    "confidence": "medium",
+    "notes": "Damon's degrading Luna trials (Duels, Feats of Strength, Swim); this year a cooking competition to find his Luna. Elder Council chamber scene: elders warn this is the last competition. 'All the potential future Lunas of the realm had arrived.' Fits Cinderluna (all she-wolves assembled for selection). Elder Council + formal Luna-selection structure suggests fitp base."
+  },
+  {
+    "script_code": "RCPI6042",
+    "q1_family": "Marcy_POV",
+    "base_id": "fitp",
+    "opening_device": "Marcy_POV",
+    "confidence": "high",
+    "notes": "'I was born to be Luna... Future mate to Alpha Damon of the Dark Howlers.' Marcy then visits blind witch soothsayer Tylene whose revelation threatens Marcy's certainty. Classic Marcy_POV: opens on Marcy's entitlement about her destined role as Damon's Luna, disrupted by a witch/prophecy."
+  },
+  {
+    "script_code": "RCPI6161",
+    "q1_family": "Cinderluna",
+    "base_id": "rof",
+    "opening_device": "Cinderluna",
+    "confidence": "high",
+    "notes": "Main Courtyard, torchlight; 'mate or exile' pack law, 'one moon ceremony to find someone special'; unmated omegas cast out at 18; Talia at 'my final moon ceremony' as wolfless omega \u2014 clear Cinderluna gathering/selection ceremony"
+  },
+  {
+    "script_code": "RCPI6177",
+    "q1_family": "Pack_Trial",
+    "base_id": "extended_rof",
+    "opening_device": "Pack_Trial",
+    "confidence": "medium",
+    "notes": "Talia locked in a dungeon cell; 'The pig landed in Talia's dungeon cell at midnight. Squealing, thrashing, filth everywhere.' Marcy visits with cruel smile on ceremony night \u2014 hazing/trial scenario, not a standard domestic or gathering hook."
+  },
+  {
+    "script_code": "RCPI6189",
+    "q1_family": "Magic_Mirror",
+    "base_id": "fitp",
+    "opening_device": "Magic_Mirror",
+    "confidence": "high",
+    "notes": "Ancient temple, 'a legendary mirror: old magic, older than memory' \u2014 pilgrimage by Alpha Edward and Marcy, Talia is servant in carriage. 'The mirror would give secrets \u2014 future mates, hidden wolves, the shape of destiny itself.' Textbook Magic_Mirror."
+  },
+  {
+    "script_code": "RCPI6192",
+    "q1_family": "Talia_Exile",
+    "base_id": "rof",
+    "opening_device": "Talia_Exile",
+    "confidence": "high",
+    "notes": "'I, Damon of the Dark Howlers, reject you, Talia, as my future Luna and mate.' Formal rejection at a pack ceremony (last day), ordering her to leave his sight forever. Talia discovered she was adopted at 16. Classic Talia_Exile/rejection opener; rof base (Rejection of Fate pattern)."
+  },
+  {
+    "script_code": "RCPI6200",
+    "q1_family": "Cinderluna",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna",
+    "confidence": "high",
+    "notes": "Pack courtyard exterior, list of chosen names read aloud, wolfless omega Talia's name mysteriously called for Luna trials despite it being punishable by death \u2014 classic Cinderluna gathering/selection ceremony"
+  },
+  {
+    "script_code": "RCPI6233",
+    "q1_family": "Broken_Necklace",
+    "base_id": "rof",
+    "opening_device": "Broken_Necklace",
+    "confidence": "medium",
+    "notes": "Biblical 'account of Alpha Edward's household' style; Talia as orphan servant, Marcy cruelly domineering ('Faster, orphan'), a visiting Alpha incoming. Household servant/domestic setting matches Broken_Necklace broadly. No explicit attic/vipers/mother's necklace in first 900 chars; confidence medium pending deeper read."
+  },
+  {
+    "script_code": "RCPI6240",
+    "q1_family": "Broken_Necklace",
+    "base_id": "rof",
+    "opening_device": "Broken_Necklace",
+    "confidence": "medium",
+    "notes": "Bedroom suite; Talia scrubbing Marcy's floors as Marcy's 'punching bag' and 'omega pet'; Marcy throwing tantrum to Edward about Alpha Council exclusion. Domestic servant opener without kitchen, vipers, or necklace specifics \u2014 household servant pattern is Broken_Necklace territory; confidence medium pending deeper read."
+  },
+  {
+    "script_code": "RCPI6285",
+    "q1_family": "Cinderluna",
+    "base_id": "fitp",
+    "opening_device": "Cinderluna",
+    "confidence": "medium",
+    "notes": "Elder from High Council travels to Red Moon Pack to formally evaluate she-wolves as Luna candidates for Alpha Damon; Alpha Edward had requested the assessment expecting Marcy to pass \u2014 selection/evaluation ceremony variant of Cinderluna"
+  },
+  {
+    "script_code": "RCPI6294",
+    "q1_family": "Marcy_POV",
+    "base_id": "fitp",
+    "opening_device": "Marcy_POV",
+    "confidence": "medium",
+    "notes": "Marcy schemes to send her portrait to Alpha Damon as a pre-emptive bid to be chosen as Luna; Talia is the bruised servant carrying the canvas. Central Q1 concept is Marcy's belief she is destined to be Damon's Luna. fitp base implied by Marcy/Edward/Damon alliance-marriage plotline"
+  },
+  {
+    "script_code": "RCPI6360",
+    "q1_family": "Oracle",
+    "base_id": "fitp",
+    "opening_device": "Oracle",
+    "confidence": "high",
+    "notes": "Identical opening to RCPI5564: Marcy and Alpha Edward at a sacred moonlit clearing to consult the divine serpent oracle \u2014 'the ancient being who, for a thousand years, had revealed the fortunes of Lunas.' Same Oracle classification applies."
+  },
+  {
+    "script_code": "RCPI6372",
+    "q1_family": "Damons_Attic",
+    "base_id": "rof",
+    "opening_device": "Damons_Attic",
+    "confidence": "high",
+    "notes": "Damon's POV waiting overnight in kitchen of Red Moon packhouse for copper-haired girl; asks blonde omega about her, learns she is in the attic; goes directly to attic \u2014 quick discovery arc consistent with shorter rof base pattern"
+  },
+  {
+    "script_code": "RCPI6608",
+    "q1_family": "Broken_Prophecy",
+    "base_id": "extended_rof",
+    "opening_device": "Broken_Prophecy",
+    "confidence": "high",
+    "notes": "Celestial Realm opening: 'The Moon Goddess bears children once in a thousand years' \u2014 Talia revealed as last heir of an ancient divine bloodline, 'every dark force in the realm felt it' when she was born. Pure bloodline-reveal/prophecy hook."
+  },
+  {
+    "script_code": "RCPI6629",
+    "q1_family": "Damons_Attic",
+    "base_id": "rof",
+    "opening_device": "Damons_Attic",
+    "confidence": "medium",
+    "notes": "First-person Damon POV narration: 'I am Damon Blake. Alpha of the Dark Howlers.' Border patrol scene catching a Red Moon spy \u2014 Damon's POV is defining; setting is his own border rather than Red Moon Pack interior, but closest match is Damons_Attic"
+  },
+  {
+    "script_code": "RCPI6630",
+    "q1_family": "Damons_Attic",
+    "base_id": "extended_rof",
+    "opening_device": "Damons_Attic",
+    "confidence": "high",
+    "notes": "Opens in Damon's first-person POV \u2014 'I commanded without hesitation... ice in my chest where a heart should be' \u2014 lone-wolf identity monologue, patrolling territory at nightfall, does not believe in mates or destiny."
+  },
+  {
+    "script_code": "RCPI6631",
+    "q1_family": "Cinderluna_Wolfless",
+    "base_id": "rof",
+    "opening_device": "Cinderluna_Wolfless",
+    "confidence": "high",
+    "notes": "Kitchen setting, mating season, 'She had no wolf. No heat. And no chance of ever getting a mate.' Marcy dumps icy water over Talia's head \u2014 servant/abuse dynamic in kitchen; all Cinderluna_Wolfless markers present"
+  }
+]
