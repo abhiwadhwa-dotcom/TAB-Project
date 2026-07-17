@@ -35,6 +35,21 @@ until proven otherwise.
 5. Never resume "where we left off" from memory — resume from what
    status.csv says is unfinished.
 
+## SESSION END PROTOCOL (do this before closing every session, unprompted)
+
+1. **Update `data/CHANGELOG.md`** if any of these happened in this session:
+   - A new permanent rule was established
+   - A batch of scripts was coded (even if just one)
+   - A finding that changes model understanding was reached
+   - Any infrastructure change (new columns, new docs, new tool scope)
+   Write the entry BEFORE closing. The 2026-07-15 session is the canonical example of what happens when this is skipped — the entry had to be written retroactively.
+
+2. **Check synthesis.md staleness** — run: `grep "lens_complete_verified" data/status.csv | wc -l` and compare to the coded count in synthesis.md §1. If more than 10 scripts behind, update §1/§9/§10 now (see SKILL.md Step 11-G staleness rule).
+
+3. **Confirm all cascade updates fired** — if any `q1_family` was assigned or corrected this session, confirm all four docs were updated (status.csv, backfill_tracker.md, q1_architecture_map.md, lens_levers.md). If any is missing, do it now.
+
+4. **Check for open data anomalies** — any `base_id` set to `Cinderluna`, `unknown`, or `unverified` on a `lens_complete_verified` script should be resolved or explicitly flagged in CHANGELOG before the session closes.
+
 ## THE 12 LENSES (the coding framework — apply to every script)
 
 1. **PS Science** — hook type, promise, contract
@@ -392,6 +407,9 @@ responsible (always: the session that creates the triggering event).
 | `model/synthesis.md` | After a MAJOR synthesis pass that materially changes the model's headline findings (lever confidence, loser taxonomy count, corpus snapshot). Not after every single script. | `docs: synthesis — recount after [families] synthesis` |
 | `CLAUDE.md` | When a new PERMANENT rule is established (standing rules, canon flags, confidence gate, etc.). Happens at most a few times per major session. | `docs: CLAUDE.md — [rule name] permanent rule` |
 | `.claude/skills/tab-script-coding/SKILL.md` | When a new mandatory step is added to the coding protocol (e.g., new column to fill at coding time, new gate check). Keep in sync with CLAUDE.md. | `docs: SKILL.md — [step] update` |
+| `model/lens_rules.md` | When a new problem-specific resolution is added during coding (e.g., an ambiguous lens case is resolved and the resolution should apply to future scripts). NOT updated just because a script was coded — only when the resolution is novel enough to generalize. | `docs: lens_rules.md — [lens] resolution added` |
+| `model/base_architectures.md` | When a new base is confirmed (a candidate new base flagged in Step 0.5 is verified via tail-signature analysis and Abhi confirms it). Also update when a multi-anchor / hybrid-base pattern is resolved. | `docs: base_architectures — [base_id] confirmed` |
+| `model/tool_architecture.md` | When tool scope changes (e.g., a lens is added/removed from the diagnostic tool, a new phase is added to the workflow). | `docs: tool_architecture — [change description]` |
 
 ### The no-defer rule
 

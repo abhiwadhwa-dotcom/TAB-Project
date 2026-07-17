@@ -399,6 +399,26 @@ The per-synthesis summary must state explicitly:
 - Which L11 verdict changed (if any)
 - How many total distinct Q1 concepts now back each updated lever
 
+**11-G — Update model/synthesis.md:**
+This is MANDATORY after every synthesis pass. Do NOT skip it.
+
+Always update these three sections regardless of whether analysis findings changed:
+1. **§1 Corpus snapshot** — re-query status.csv: update coded count, not_started count, base_id breakdown, verdict counts, confidence split (Medium / Low). This is purely mechanical.
+2. **§9 Confidence discipline** — update the Medium+ coded count and the confidence-adequate loss set count if it changed.
+3. **§10 Open items** — cross off any items now completed (e.g., a partial_batch2_flagged script that was coded, a rof-expansion target that was coded, the systematic scan if it was run). Add any new open items surfaced during this synthesis.
+
+Additionally update these sections if the synthesis materially changed the analysis:
+4. **§3 Loser taxonomy** — if the synthesis adds new confidence-adequate losses to the tally (rev.4 or later), update the table and headline count. Use the CHANGELOG running-tally format.
+5. **§2 Four-lever framing** — only if a lever's confidence tier changed (provisional → suggestive → confirmed, or a new challenger appeared). Do NOT update for minor nuances.
+6. **§4 Base-conditionality CPI table** — if a new Medium+ script on a known base is coded, update that base's n, range, and median.
+7. **§11 Honest headline** — only if the overall predictive picture materially changed (a lever becomes confirmed, the residual explanation is broken, etc.).
+
+Commit: `docs: synthesis — recount after [family] synthesis`
+
+**Staleness rule:** if the §1 coded count is more than 10 scripts behind the current
+`lens_complete_verified` count in status.csv, synthesis.md is stale — update §1/§9/§10
+immediately even without a full synthesis pass.
+
 ## Step 12 — Merge-contract sync check (ONLY if base_id is fitp / rof / extended_rof)
 
 After the commit, if this script's `base_id` is `fitp`, `rof`, or `extended_rof`, check whether anything

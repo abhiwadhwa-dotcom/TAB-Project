@@ -1,6 +1,12 @@
 # TAB Creative Science — Synthesis (state of the model)
 
-**Status: NOT VALIDATED. This is a descriptive synthesis of 34 coded scripts, not a proven model.**
+> **⚠ PARTIAL BACKFILL — 2026-07-17:** §1, §9, and §10 below have been updated to reflect the
+> current 72-script coded state. **§2 through §8 and §11 still reflect the 34-script analysis
+> (2026-07-14).** They remain accurate for the scripts they cover but do not yet incorporate the
+> 37 new scripts coded on 2026-07-15. These sections will be rewritten after family synthesis passes
+> run per SKILL.md Step 11-G. Do not cite §2-§8 figures as reflecting the full 72-script corpus.
+
+**Status: NOT VALIDATED. This is a descriptive synthesis of coded scripts, not a proven model.**
 The four-lever model was built from 21 A0 winners and LARGELY FAILED against 72 A4 failures in a prior
 session (median A4 already looked like A0 winners on the four levers). Nothing here is promoted to
 "validated" until `tools/rework_diagnostic` shows a documented pass rate on a held-out A4 sample.
@@ -14,10 +20,28 @@ Always reference it as "the current, not-yet-fully-validated model."
 ---
 
 ## 1. Corpus snapshot
-34 coded (`lens_complete_verified`), 216 not_started, 2 partial. **27 Medium / 7 Low** confidence — the
-confidence gate held (all 7 Low → `INCONCLUSIVE`; every Medium carries a real verdict). Base_id:
-fitp 15 (14 coded), extended_rof 14 (13 coded), rof 5, none_q1_short 2. Verdicts: 16 WINNER, 6 SCALE-WATCH,
-4 REWORK, 1 KILL, 7 INCONCLUSIVE.
+*(Updated 2026-07-17 — reflects full 72-script coded state. §2–§8 analysis below still reflects 34-script state.)*
+
+**72 coded** (`lens_complete_verified`), **180 not_started**. **65 Medium / 7 Low** confidence — the
+confidence gate held (all 7 Low → `INCONCLUSIVE`; every Medium carries a real verdict).
+
+**Base_id (coded):**
+fitp 36 · extended_rof 22 · rof 8 · none_q1_short 2 · other/unverified 4
+
+**Verdicts (coded):**
+| Verdict | Count | Notes |
+|---|---|---|
+| WINNER | 16 | 11 clean + 5 canon_flag |
+| REWORK | 35 | 14 clean + 17 canon_flag + 4 variant labels |
+| SCALE-WATCH | 12 | 8 clean + 3 canon_flag + 1 archetype_vs_cpi_inversion |
+| KILL | 2 | both canon_flag |
+| INCONCLUSIVE (low_confidence) | 7 | all Low-spend |
+
+**A0 winners coded: 21 · A4 losers coded: 48 · Other archetypes: 3**
+
+> *Note: The running loser tally (rev.4 — 4 confidence-adequate genuine CPI-losses) reflects only the
+> original 35-script cohort. The 37 new scripts have not yet been incorporated into the tally.
+> Update during family synthesis passes per SKILL.md Step 11-F.*
 
 ---
 
@@ -148,20 +172,28 @@ scripts are coded under it; changing it would create two incompatible regimes). 
 ---
 
 ## 9. Confidence discipline (why the reliable evidence base is small)
-Of 34 coded, only **27 are Medium+**, and of those, the confidence-adequate loss set is just **5** scripts
-(§3). Half of all non-winners historically were Low-confidence. **The reliable model rests on a small,
-mostly-A0 base** — which is exactly why the A4 stress-test (below) is the real test, not this synthesis.
+*(Updated 2026-07-17)*
+
+Of **72 coded, 65 are Medium+** and 7 are Low (all Low → INCONCLUSIVE). The **confidence-adequate loss set
+from the original 34-script analysis** is 5 scripts / 4 distinct Q1 concepts (§3). The 37 new scripts coded
+2026-07-15 include many more A4 losers, but their confidence-adequate subset has not yet been analyzed in a
+synthesis context — that happens during family synthesis passes. **The reliable model still rests on a small,
+mostly-A0 base** — which is exactly why family synthesis passes (starting with Wolfering Heights, MTVA,
+Damon's Attic) are the immediate priority, not coding more raw scripts.
 
 ---
 
 ## 10. Open items / next steps
-1. **A4 stress-test batch** — the decisive test. The four-lever model already largely failed A4 once; the
-   12-lens read + merge_contracts + the KILL/contract-break lens (L1/L2/L4) have not yet faced a held-out A4
-   sample. This gates any "validated" claim.
-2. **RCPI6200 / RCPI6372** — the 2 `partial_batch2_flagged` rows; 6200 → extended_rof (not fitp) when coded.
-3. **rof 3rd concept** (optional) — RCPI2469/2550/2657/3193/3223/3239 to firm up the rof generalization.
-4. **Systematic 1.000-tail-Jaccard scan** (§8) — not yet run.
-5. **216 not_started** — the bulk of the dataset is still uncoded.
+*(Updated 2026-07-17)*
+
+1. **Family synthesis passes (OVERDUE — 11 families)** — Wolfering Heights, MTVA, Damon's Attic (3 scripts each, fastest), then Cinderluna (14 coded, largest natural experiment), Pack_Trial (12 failures — confirm terminal), Oracle (11 failures — confirm terminal), etc. Priority order in `model/backfill_tracker.md`. This is the #1 blocker for updating §2-§8 of this document.
+2. **Backfill 4 new columns** — all 72 coded scripts have `suffering_type / damon_appearance_timing / q1_architecture_verdict / l4_break_point = to_extract`. Filled during synthesis passes via wiki files (SKILL.md Step 11-A).
+3. **A4 stress-test batch** — the decisive test. The four-lever model already largely failed A4 once; the 12-lens read + merge_contracts + KILL/contract-break lens (L1/L2/L4) have not yet faced a held-out A4 sample. This gates any "validated" claim.
+4. ~~**RCPI6200 / RCPI6372**~~ — ✅ **DONE (2026-07-15).** Both coded: RCPI6200 (Cinderluna · REWORK), RCPI6372 (Damon's Attic · REWORK narration-person).
+5. **rof 3rd concept** — partially addressed: RCPI2469 coded (Oracle family, rof-adjacent), but the targeted non-Broken-Necklace rof scripts (RCPI2550/2657/3193/3223/3239) are still not_started. The rof merge contract generalization is unconfirmed beyond Broken Necklace + RCPI2574.
+6. **Systematic 1.000-tail-Jaccard scan** (§8) — not yet run.
+7. ~~**Data anomalies to resolve:** RCPI4832 has `base_id=Cinderluna` (should be `fitp`); RCPI4929 has `base_id=unknown` despite being `lens_complete_verified`.~~ ✅ **DONE (2026-07-17).** RCPI4832 → `extended_rof` (Cinderluna is q1_family, not base); RCPI4929 → `extended_rof` (matches near-twin RCPI4907).
+8. **180 not_started** — bulk of the dataset is still uncoded.
 
 ---
 
