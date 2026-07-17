@@ -208,6 +208,7 @@ Confidence levels:
 ### 5B — `data/status.csv`
 
 Update `q1_family`, `base_id`, and `opening_device` columns for the script row.
+**Deriving `opening_device`:** default to the `q1_family` name (e.g. `q1_family = Pack_Trial` → `opening_device = Pack_Trial`). Override only if Abhi has assigned a more specific device name — check `model/base_architectures.md` §opening_device axis for known named devices (e.g. `buried_alive`, `magic_mirror`). If none of those match and the family name is the best available label, use the family name.
 
 ### 5C — `model/backfill_tracker.md`
 
