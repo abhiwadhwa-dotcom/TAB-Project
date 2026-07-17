@@ -24,10 +24,14 @@ until proven otherwise.
 ## SESSION START PROTOCOL (do this every time, unprompted)
 
 1. Read this file (CLAUDE.md) in full.
-2. Load the `tab-script-coding` skill (`.claude/skills/tab-script-coding/SKILL.md`)
-   — the mechanical 12-lens coding checklist. It layers on top of this file;
-   if the two ever conflict, CLAUDE.md wins. Use it whenever coding,
-   re-verifying, or auditing a script.
+2. Load the appropriate skill(s) for this session:
+   - **Always:** `tab-script-coding` (`.claude/skills/tab-script-coding/SKILL.md`)
+     — the mechanical 12-lens coding checklist. Use whenever coding, re-verifying,
+     or auditing a script. CLAUDE.md wins if they ever conflict.
+   - **If this session includes a synthesis pass:** also load `synthesis-pass`
+     (`.claude/skills/synthesis-pass/SKILL.md`) — the 7-step mandatory protocol
+     (11-A through 11-G). Load it BEFORE beginning any cross-script analysis.
+     Do not run synthesis steps from memory or from tab-script-coding.
 3. Run: count rows in `data/status.csv` where `coding_status = not_started`,
    `claimed_complete_NEEDS_VERIFICATION`, and `lens_complete_verified`.
    Report these counts to the user before doing anything else.
@@ -408,6 +412,7 @@ responsible (always: the session that creates the triggering event).
 | `model/synthesis.md` | After a MAJOR synthesis pass that materially changes the model's headline findings (lever confidence, loser taxonomy count, corpus snapshot). Not after every single script. | `docs: synthesis — recount after [families] synthesis` |
 | `CLAUDE.md` | When a new PERMANENT rule is established (standing rules, canon flags, confidence gate, etc.). Happens at most a few times per major session. | `docs: CLAUDE.md — [rule name] permanent rule` |
 | `.claude/skills/tab-script-coding/SKILL.md` | When a new mandatory step is added to the coding protocol (e.g., new column to fill at coding time, new gate check). Keep in sync with CLAUDE.md. | `docs: SKILL.md — [step] update` |
+| `.claude/skills/synthesis-pass/SKILL.md` | When the synthesis pass protocol changes (new mandatory step, new section to update, new staleness rule). Keep in sync with the synthesis section of CLAUDE.md. | `docs: synthesis-pass SKILL.md — [change]` |
 | `model/lens_rules.md` | When a new problem-specific resolution is added during coding (e.g., an ambiguous lens case is resolved and the resolution should apply to future scripts). NOT updated just because a script was coded — only when the resolution is novel enough to generalize. | `docs: lens_rules.md — [lens] resolution added` |
 | `model/base_architectures.md` | When a new base is confirmed (a candidate new base flagged in Step 0.5 is verified via tail-signature analysis and Abhi confirms it). Also update when a multi-anchor / hybrid-base pattern is resolved. | `docs: base_architectures — [base_id] confirmed` |
 | `model/tool_architecture.md` | When tool scope changes (e.g., a lens is added/removed from the diagnostic tool, a new phase is added to the workflow). | `docs: tool_architecture — [change description]` |

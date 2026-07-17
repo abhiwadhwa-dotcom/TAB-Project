@@ -344,84 +344,14 @@ count explicitly in the final summary** — e.g. "Cinderluna: 7 of 9 members cod
   (the chat assistant) for the actual cross-script analysis. This step raises the checkpoint; it
   does not act on it.
 
-## Step 11 (continued) — Synthesis Pass Protocol (run WHEN a synthesis is actually executed)
+## Step 11 (continued) — Synthesis Pass Protocol
 
-When Abhi brings a family for synthesis (separate session/invocation), the following steps
-are MANDATORY in addition to the cross-script analysis itself. These keep model docs current
-and replace any manual reminder.
+**When a synthesis pass is needed, invoke the `synthesis-pass` skill:**
+`.claude/skills/synthesis-pass/SKILL.md`
 
-**THIS SECTION HAS 7 MANDATORY STEPS: 11-A, 11-B, 11-C, 11-D, 11-E, 11-F, 11-G.**
-Read all 7 before starting any of them. Do NOT declare synthesis complete until the
-11-G commit (`docs: synthesis — recount after [family] synthesis`) is confirmed.
-
-**11-A — Backfill status.csv for this family:**
-For every script in the family with `coding_status = lens_complete_verified` AND any of
-`suffering_type / damon_appearance_timing / q1_architecture_verdict / l4_break_point` = `to_extract`:
-- Read `wiki/<SCRIPT_CODE>.md` → extract values from L4, L7, L11 sections
-- Update status.csv rows for those scripts with the extracted values
-- Commit: `data: backfill [family] — suffering_type / damon_timing / q1_arch / l4_break`
-
-**11-B — Update model/q1_architecture_map.md:**
-- Re-query status.csv for this family's A0/A4 counts per base (may have changed)
-- Update the family's row(s) in the compatibility table
-- Update verdict if synthesis changes it (e.g. provisional → confirmed / terminal_candidate → terminal)
-- Update the within-family discriminator notes if new winners/losers change the picture
-- Commit: `docs: q1_architecture_map — [family] synthesis update`
-
-**11-C — Update model/lens_levers.md:**
-- For each lever that the synthesis confirms or contradicts, update confidence tier:
-  provisional → suggestive → confirmed (or mark contradicted)
-- Add the new Q1 concept to the evidence base column
-- Note any challenger scripts
-- Commit: `docs: lens_levers.md — [family] synthesis update`
-
-**11-D — Refresh model/ps_gallery.md:**
-Run this Python command to regenerate ps_gallery.md from current data (includes any newly coded
-scripts that have PS texts):
-```bash
-cd /Users/abhiwadhwa/Documents/TAB-Project && python3 << 'PYEOF'
-import csv, os
-from collections import defaultdict
-# [same extraction script used on 2026-07-15 — see git history of model/ps_gallery.md]
-# Short version: join TAB_Phase2_259_Scripts__Scripts.csv PS texts with status.csv data,
-# group by q1_family, A0 winners first, write to model/ps_gallery.md
-PYEOF
-```
-The full script is in git history (commit 74caadb). Re-run it; do not manually edit ps_gallery.md.
-Commit: `docs: ps_gallery.md — refresh after [family] synthesis`
-
-**11-E — Update model/backfill_tracker.md:**
-- Mark this family as `synthesis done` in the tracker table
-- Update the "Coded scripts" column with current count
-- If all backfill values are now filled for this family, note it
-- Commit can ride with 11-B or 11-C commit.
-
-**11-F — Report the synthesis outcomes:**
-The per-synthesis summary must state explicitly:
-- Which levers were confirmed / contradicted / newly identified
-- What the within-family discriminator is (what separates A0 winners from A4 losers)
-- Which L11 verdict changed (if any)
-- How many total distinct Q1 concepts now back each updated lever
-
-**11-G — Update model/synthesis.md:**
-This is MANDATORY after every synthesis pass. Do NOT skip it.
-
-Always update these three sections regardless of whether analysis findings changed:
-1. **§1 Corpus snapshot** — re-query status.csv: update coded count, not_started count, base_id breakdown, verdict counts, confidence split (Medium / Low). This is purely mechanical.
-2. **§9 Confidence discipline** — update the Medium+ coded count and the confidence-adequate loss set count if it changed.
-3. **§10 Open items** — cross off any items now completed (e.g., a partial_batch2_flagged script that was coded, a rof-expansion target that was coded, the systematic scan if it was run). Add any new open items surfaced during this synthesis.
-
-Additionally update these sections if the synthesis materially changed the analysis:
-4. **§3 Loser taxonomy** — if the synthesis adds new confidence-adequate losses to the tally (rev.4 or later), update the table and headline count. Use the CHANGELOG running-tally format.
-5. **§2 Four-lever framing** — only if a lever's confidence tier changed (provisional → suggestive → confirmed, or a new challenger appeared). Do NOT update for minor nuances.
-6. **§4 Base-conditionality CPI table** — if a new Medium+ script on a known base is coded, update that base's n, range, and median.
-7. **§11 Honest headline** — only if the overall predictive picture materially changed (a lever becomes confirmed, the residual explanation is broken, etc.).
-
-Commit: `docs: synthesis — recount after [family] synthesis`
-
-**Staleness rule:** if the §1 coded count is more than 10 scripts behind the current
-`lens_complete_verified` count in status.csv, synthesis.md is stale — update §1/§9/§10
-immediately even without a full synthesis pass.
+Do NOT run synthesis steps from memory or from this file. Load that skill first,
+read all 7 steps (11-A through 11-G) before starting any of them, and treat the
+11-G commit as the completion signal for the entire pass.
 
 ## Step 12 — Merge-contract sync check (ONLY if base_id is fitp / rof / extended_rof)
 
