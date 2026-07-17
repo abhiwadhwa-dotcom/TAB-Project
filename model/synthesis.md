@@ -26,7 +26,8 @@ Always reference it as "the current, not-yet-fully-validated model."
 confidence gate held (all 7 Low → `INCONCLUSIVE`; every Medium carries a real verdict).
 
 **Base_id (coded):**
-fitp 36 · extended_rof 22 · rof 8 · none_q1_short 2 · other/unverified 4
+fitp 36 · extended_rof 24 · rof 5 · mtva 3 · none_q1_short 2 · broken_prophecy_reveal 1 · extended_rof_unverified 1
+*(rof count corrected 2026-07-17: 3 MTVA scripts moved rof → mtva; extended_rof count reflects RCPI6372 base_id correction from prior session)*
 
 **Verdicts (coded):**
 | Verdict | Count | Notes |
@@ -186,7 +187,7 @@ Damon's Attic) are the immediate priority, not coding more raw scripts.
 ## 10. Open items / next steps
 *(Updated 2026-07-17)*
 
-1. **Family synthesis passes (OVERDUE — 11 families)** — Wolfering Heights, MTVA, Damon's Attic (3 scripts each, fastest), then Cinderluna (14 coded, largest natural experiment), Pack_Trial (12 failures — confirm terminal), Oracle (11 failures — confirm terminal), etc. Priority order in `model/backfill_tracker.md`. This is the #1 blocker for updating §2-§8 of this document.
+1. **Family synthesis passes — Phase 1 DONE (2026-07-17).** ~~Wolfering Heights, MTVA, Damon's Attic~~ complete. Key findings: narration-person stability discriminator confirmed in Damon's Attic (Medium-conf); MTVA recognized as its own base; Wolfering Heights TEST holdout observed (not tuned). **Phase 2 queue:** Cinderluna (14 coded, largest natural experiment), Pack_Trial (12 failures — confirm terminal), Oracle (11 failures — confirm terminal), Broken_Prophecy (6 coded, mixed verdict), Magic Mirror (3 coded), Broken Necklace (5 coded). Run synthesis BEFORE coding new scripts from any of these families. Priority order in `model/backfill_tracker.md`. This is the #1 blocker for updating §2–§8 of this document.
 2. **Backfill 4 new columns** — all 72 coded scripts have `suffering_type / damon_appearance_timing / q1_architecture_verdict / l4_break_point = to_extract`. Filled during synthesis passes via wiki files (SKILL.md Step 11-A).
 3. **A4 stress-test batch** — the decisive test. The four-lever model already largely failed A4 once; the 12-lens read + merge_contracts + KILL/contract-break lens (L1/L2/L4) have not yet faced a held-out A4 sample. This gates any "validated" claim.
 4. ~~**RCPI6200 / RCPI6372**~~ — ✅ **DONE (2026-07-15).** Both coded: RCPI6200 (Cinderluna · REWORK), RCPI6372 (Damon's Attic · REWORK narration-person).
