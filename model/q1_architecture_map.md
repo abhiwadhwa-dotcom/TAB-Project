@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-15 (preliminary — from status.csv; update during synthesis passes)
+**Last updated:** 2026-07-17 (Phase 1 synthesis: Wolfering Heights + MTVA + Damon's Attic)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -30,7 +30,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Cinderluna | rof | 0 | 1 | 0 | base_mismatch | Provisional | Single data point |
 | Crystal_Wolf | fitp | 0 | 3 | 0 | terminal_candidate | Provisional | No wins on either tested base |
 | Crystal_Wolf | extended_rof | 0 | 2 | 0 | terminal_candidate | Provisional | No wins |
-| Damon's Attic | extended_rof | 1 | 3 | 0 | viable | Provisional | RCPI6370 wins; 3 A4s lose — within-family discriminator needed |
+| Damon's Attic | extended_rof | 1 | 3 | 0 | viable | Provisional | RCPI6370 A0 ($5.91) wins; 3 A4s — **discriminator identified (synthesis 2026-07-17): narration-person stability**. Stable 1st-person Damon wins (RCPI6370); 1st→3rd POV switch at merge boundary = REWORK (RCPI6372, Medium-conf — first reliable data point; RCPI6087 Low-conf, validation only). N=1 concept. |
 | Damon's Attic | fitp | 0 | 2 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
 | Damon's Attic | rof | 0 | 2 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
 | Damon's Dream | extended_rof | 1 | 1 | 0 | viable | Provisional | RCPI5956 A0 ($5.74) wins on extended_rof; 1 A4 loser — within-family discriminator needed |
@@ -41,7 +41,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Magic Mirror | fitp | 2 | 4 | 0 | viable | Suggestive | RCPI3931, RCPI3963 win; within-family discriminator needed |
 | Magician | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Marcy_POV | fitp | 0 | 5 | 0 | terminal_candidate | Provisional | 5 A4s, zero wins — concept may be structurally weak |
-| MTVA | rof | 0 | 3 | 0 | terminal_candidate | Provisional | 3 A4s, zero wins |
+| MTVA | rof | 0 | 3 | 0 | insufficient_data | Provisional | 3 Medium-conf A4s, zero wins — but base_id "rof" is INCORRECT for RCPI2248 and RCPI2057 (candidate new base patterns identified; synthesis 2026-07-17). Cannot call terminal on a base the scripts may not use. Base assignment needs human review before architectural verdict can be set. |
 | Oracle | fitp | 0 | 6 | 0 | terminal_candidate | Provisional | 6 A4s on fitp, zero wins |
 | Oracle | extended_rof | 0 | 5 | 0 | terminal_candidate | Provisional | 5 A4s on extended_rof, zero wins — cross-base failure emerging |
 | Pack_Trial | fitp | 0 | 6 | 0 | terminal_candidate | Provisional | 6 A4s, zero wins |
@@ -53,7 +53,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Talia_Exile | rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | WELL | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Wine Draught | fitp | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
-| Wolfering Heights | fitp | 1 | 2 | 0 | viable | Provisional | RCPI4064 A0 ($4.16) wins on fitp; 2 A4 losers — synthesis checkpoint triggered (3 coded); within-family discriminator needed |
+| Wolfering Heights | fitp | 1 | 2 | 0 | viable | Provisional | RCPI4064 A0 ($4.16) wins on fitp; 2 A4 losers — **synthesis 2026-07-17. Discriminator: (1) narration-person** (3rd-person stable wins; 1st-person dual-POV RCPI4274 fails); **(2) PS-to-body POV alignment** (Damon-dominant PS/Q1 + Talia-heavy supernatural body = conversion drag; RCPI4435). ⚠ All 3 scripts are TEST holdout or pre-seen — not used for lever tuning. |
 | cinderella_attic_wolfless | fitp | 0 | 2 | 0 | base_mismatch_candidate | Provisional | 0 wins on fitp; may belong on extended_rof |
 | cinderella_attic_wolfless | extended_rof | 0 | 3 | 0 | terminal_candidate | Provisional | 0 wins on extended_rof either |
 | cinderella_attic_wolfless | rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
@@ -89,12 +89,17 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
   within the Q1 execution discriminates winners from losers. See Cinderluna synthesis.
 - Tool instruction: if a Cinderluna script is on extended_rof, recommend switching to fitp.
 
-**Damon's Attic → extended_rof is the proven base**
-- 1 A0 winner on extended_rof (RCPI6370 $5.91)
+**Damon's Attic → extended_rof is the proven base; discriminator = narration-person stability (synthesis 2026-07-17)**
+- 1 A0 winner on extended_rof (RCPI6370 $5.91) — stable 1st-person Damon throughout
 - 0 wins on fitp or rof
 - Architectural reading: the Damon's Attic Q1 (Damon discovering/watching Talia in his
   attic) ends in a moment of quiet confrontation that fits the soft handextend better
   than the war-freeze.
+- **Within-family discriminator:** narration-person stability. RCPI6370 (stable 1st-person Damon,
+  $5.91, A0, CTRxCTI 0.00528 PASS) vs RCPI6372 (1st→3rd POV switch at merge boundary, $7.61,
+  REWORK, Medium-conf, CTRxCTI 0.00499 FAIL). RCPI6087 (same 1st→3rd pattern, Low-conf,
+  validation only). N=1 concept (Provisional). Fix: keep 1st-person Damon throughout; do
+  not switch to 3rd-person for the base section.
 
 **Diadom → extended_rof is the proven base**
 - 1 A0 winner on extended_rof (RCPI6390 $4.91)
@@ -107,10 +112,14 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
 ---
 
-**Wolfering Heights → fitp is the emerging base (synthesis checkpoint triggered)**
-- 1 A0 winner on fitp (RCPI4064 $4.16) + 2 A4 losers on fitp — base appears correct
-- 0 scripts on other bases — within-family discriminator is the live question
-- Tool instruction: fitp confirmed as the right base; Q1 execution quality is what separates winners from losers here.
+**Wolfering Heights → fitp is the proven base; discriminator identified — ⚠ TEST HOLDOUT, not for tuning (synthesis 2026-07-17)**
+- 1 A0 winner on fitp (RCPI4064 $4.16, 3rd-person stable) — pre-seen anchor
+- 2 A4 losers: RCPI4274 (1st-person dual-POV, $5.36) + RCPI4435 (split-pov/Damon-heavy PS + Talia supernatural body, $6.09)
+- **⚠ All 3 scripts are TEST holdout or pre-seen — findings not used for lever tuning.**
+- Within-family discriminators (TEST observation only):
+  1. **Narration person:** 3rd-person stable wins; 1st-person dual-POV loses (clean natural experiment RCPI4064 vs RCPI4274, matched Q1 concept, same base)
+  2. **PS-to-body alignment:** Damon-dominant PS/Q1 + extended Talia supernatural backstory not promised by PS = conversion drag (RCPI4435). Three of four levers at winning settings, yet fails.
+- Tool instruction: fitp confirmed as the right base. Use these observations at A4 validation time only.
 
 **Damon's Dream → extended_rof is the emerging base**
 - 1 A0 winner on extended_rof (RCPI5956 $5.74) + 1 A4 loser on extended_rof
@@ -144,7 +153,7 @@ The extended_rof concentration with zero wins is notable.
 
 ### Families with insufficient data (do not make architectural claims):
 
-CBF, Damon_Wolf_Vision, Fate Never Forgets, Magician, MTVA,
+CBF, Damon_Wolf_Vision, Fate Never Forgets, Magician, **MTVA** (3 coded A4s but base_id is incorrect for 2/3 scripts — cannot assign architectural verdict until base is confirmed; see synthesis note 2026-07-17),
 Puberty, Release the Rogue, Talia_Exile, WELL, Wine Draught.
 
 **New single-data-point families (A0 winners only, no losers to compare):**
@@ -167,11 +176,11 @@ directly.
 | Family | Base | A0 wins | A4 losses | Priority |
 |---|---|---|---|---|
 | Cinderluna | fitp | 2 | 10 | HIGH — largest A0/A4 natural experiment |
-| Damon's Attic | extended_rof | 1 | 3 | MEDIUM |
+| Damon's Attic | extended_rof | 1 | 3 | MEDIUM — **discriminator identified** (synthesis 2026-07-17): narration-person stability |
 | Magic Mirror | fitp | 2 | 4 | MEDIUM |
 | Diadom | extended_rof | 1 | 2 | MEDIUM |
 | Broken Necklace | rof | 3 | 3 | MEDIUM |
-| Wolfering Heights | fitp | 1 | 2 | MEDIUM — synthesis checkpoint just triggered |
+| Wolfering Heights | fitp | 1 | 2 | ⚠ TEST HOLDOUT — discriminator identified but not used for tuning (synthesis 2026-07-17) |
 | Damon's Dream | extended_rof | 1 | 1 | MEDIUM — small N but clean pair |
 | Broken_Prophecy | fitp | 1 | 1 | LOW — only 2 scripts, but overturns terminal assumption |
 

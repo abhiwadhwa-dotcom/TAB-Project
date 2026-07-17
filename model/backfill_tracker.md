@@ -54,13 +54,13 @@ passes in priority order (see below). After each pass, update this table.
 | Pack_Trial | 15 | 8 | OVERDUE | pending | NO |
 | Oracle | 11 | 5 | OVERDUE | pending | NO |
 | Broken_Prophecy | 11 | 6 | OVERDUE | pending | NO |
-| Damon's Attic | 8 | 3 | OVERDUE | pending | NO |
+| Damon's Attic | 8 | 3 | DONE 2026-07-17 | complete | YES — discriminator identified: narration-person stability |
 | Diadom | 7 | 4 | OVERDUE | pending | NO |
 | Broken Necklace | 8 | 5 | OVERDUE | pending | NO |
 | Magic Mirror | 6 | 3 | OVERDUE | pending | NO |
 | cinderella_attic_wolfless | 9 | 3 | OVERDUE | pending | NO |
-| MTVA | 4 | 3 | OVERDUE | pending | NO |
-| Wolfering Heights | 3 | 3 | OVERDUE (checkpoint triggered 2026-07-15) | pending | NO |
+| MTVA | 4 | 3 | DONE 2026-07-17 | complete | YES — base_id incorrect for 2/3 scripts; verdict changed to insufficient_data |
+| Wolfering Heights | 3 | 3 | DONE 2026-07-17 | complete | YES — ⚠ TEST holdout; findings not used for tuning |
 | Crystal_Wolf | 6 | 2 | not yet | pending | NO |
 | Rogue_Witch | 2 | 2 | not yet (need 1 more) | pending | NO |
 | Second_Chance_Luna | 2 | 2 | not yet (need 1 more) | pending | NO |
@@ -87,17 +87,21 @@ passes in priority order (see below). After each pass, update this table.
 
 ## Priority Order for Synthesis Passes
 
-1. **Wolfering Heights** — 3 coded (1 A0 + 2 A4 on fitp), synthesis checkpoint triggered 2026-07-15 — synthesize now
-2. **Diadom** — code remaining first, then synthesize
-3. **Cinderluna** — 14 coded, 2 A0 vs 10 A4 on fitp — largest natural experiment
-4. **Pack_Trial** — 8 coded, terminal candidate (0 wins on 2 bases) — confirm
-5. **Oracle** — 5 coded, terminal candidate — confirm
-6. **Broken_Prophecy** — 6 coded, 1 A0 on fitp + 7 A4 on extended_rof — high value (mixed verdict)
-7. **Magic Mirror** — 3 coded, 2 A0 + 4 A4 on fitp — natural experiment
-8. **Broken Necklace** — 5 coded, 3 A0 on rof + 2 A4 on fitp — base mismatch confirmed
-9. **Damon's Attic** — 3 coded, 1 A0 on extended_rof — validate base match
-10. **cinderella_attic_wolfless** — 3 coded, all A4 — terminal or base mismatch
-11. All other families by coded count
+**Phase 1 — COMPLETE (2026-07-17):**
+- ~~**Wolfering Heights** — DONE. Discriminator: narration-person (TEST holdout — no tuning)~~
+- ~~**MTVA** — DONE. Base_id incorrect for 2/3 scripts; verdict: insufficient_data~~
+- ~~**Damon's Attic** — DONE. Discriminator: narration-person stability (Medium-conf confirmed)~~
+
+**Phase 2 — Next (run synthesis BEFORE coding new scripts from these families):**
+1. **Cinderluna** — 14 coded, 2 A0 vs 10 A4 on fitp — largest natural experiment, highest priority
+2. **Pack_Trial** — 8 coded, terminal candidate (0 wins on 2 bases) — confirm
+3. **Oracle** — 5 coded, terminal candidate — confirm
+4. **Broken_Prophecy** — 6 coded, 1 A0 on fitp + 7 A4 on extended_rof — high value (mixed verdict)
+5. **Magic Mirror** — 3 coded, 2 A0 + 4 A4 on fitp — natural experiment
+6. **Broken Necklace** — 5 coded, 3 A0 on rof + 2 A4 on fitp — base mismatch confirmed
+7. **Diadom** — code remaining first, then synthesize
+8. **cinderella_attic_wolfless** — 3 coded, all A4 — terminal or base mismatch
+9. All other families by coded count
 
 ---
 
