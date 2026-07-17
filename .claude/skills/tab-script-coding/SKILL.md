@@ -25,21 +25,29 @@ State the confidence level as the first line of your findings, before any lens w
 
 Before individual coding of a new batch (e.g. the A4 stress-test batch), run this pre-batch pass ONCE
 and **save it to a durable file** (e.g. `model/q1_batch_map_A4.md`) — it persists for future batches:
-1. **Inventory** `base_id` / `opening_device` / `q1_family` across the full batch population, using existing
-   sheet labels (status.csv + the `raw/WW CPI - Experiment Tracker` files) where available. Mark each cell
-   as *sheet-labeled* vs *blank*.
-2. **Near-twin scan (upfront):** tail-Jaccard (last ~500 tokens) and full-body-Jaccard across the batch.
+
+1. **Inventory** `base_id` / `opening_device` / `q1_family` across the full batch population using
+   status.csv. Mark each as *confirmed* (non-blank, non-unknown) vs *blank*.
+
+2. **Resolve all blanks now** — invoke `q1-family-lookup` skill for every script with a blank or
+   `unknown` `q1_family` or `base_id`. Do this for the **entire batch upfront**, before coding any
+   individual script. Record results in the batch map file AND fire the cascade (Step 5 of that skill)
+   for each assignment. Do not defer resolution to Step 8.5.
+
+3. **Near-twin scan (upfront):** tail-Jaccard (last ~500 tokens) and full-body-Jaccard across the batch.
    Cluster near-twins (≥0.90 tail, or ≥0.85 full-body) — **a near-twin/literal-copy cluster is ONE Q1
    concept** (Step-11/Standing-Rule counting). Flag clusters before coding so copies aren't double-counted.
-3. **Natural-experiment pairs:** identify winner-vs-loser pairs — especially any batch script sharing a Q1
+
+4. **Natural-experiment pairs:** identify winner-vs-loser pairs — especially any batch script sharing a Q1
    (Q1-only Jaccard ≥0.35, base-stripped) with an **already-coded A0 WINNER**. These are the highest-value
    coding targets (they test discrimination). Prioritize distinct-concept coverage over random selection.
-4. **New-base flag:** flag any script whose ENDING does not match one of the 4 known anchor patterns
+
+5. **New-base flag:** flag any script whose ENDING does not match one of the known anchor patterns
    (`fitp` war-freeze / `rof` envelope-revelation / `extended_rof` hand-extend / `none_q1_short`) as a
-   **candidate NEW base** — do NOT force it into the closest existing one. Use the full tail-SIGNATURE
-   method from `base_architectures.md` (not a single end-phrase — an exact-phrase check over-flags, since
-   coded scripts use ending variants).
-5. **Method caveat to record in the file:** a first-pass **unigram** Jaccard is fine for *flagging
+   **candidate NEW base** — do NOT force it into the closest existing one. Use the full tail-signature
+   method from `model/base_architectures.md`.
+
+6. **Method caveat to record in the file:** a first-pass **unigram** Jaccard is fine for *flagging
    candidates*, but it over-counts vs the validated **8-gram** marker method — every borderline Q1 match
    (~0.35–0.6) MUST be 8-gram-verified before it is locked/trusted.
 
@@ -266,34 +274,34 @@ an inversion (see Step 0).
   below it, treat the relationship as base-level only, not a real Q1 match, even if a sheet or a
   prior note says otherwise.
 
-## Step 8.5 — Q1 family lookup + cascade update (when q1_family is blank)
+## Step 8.5 — Q1 family + base confirmation (per-script gate before reading)
 
-If a script's `q1_family` field is blank in status.csv, do NOT leave it blank. Run this
-lookup sequence before proceeding:
+Before reading any script: confirm `q1_family` AND `base_id` are resolved. This is a hard
+gate — do not begin the 12-lens read until both fields are non-blank and non-unknown.
 
-1. **Search raw CSV:** grep `raw/TAB_Phase2_259_Scripts__Scripts.csv` for the script code
-   and read its Q1 text (everything before the base merge anchor). Then check if any
-   existing `q1_family` name in status.csv has a Q1 Jaccard ≥ 0.35 (use Step 0.5 method).
+**If either field is blank or `unknown` → invoke the `q1-family-lookup` skill immediately.**
+That skill has the complete protocol. Do not re-derive it here.
 
-2. **Search sheet row:** The user's tracking sheets (TAB Way Fwd Sheet, TAB New Base Way Fwd)
-   assign Q1 family by row number. The row number can sometimes be inferred from the script
-   code or the batch. If you cannot determine it, **ask the user** — do not guess or leave blank.
+```
+.claude/skills/q1-family-lookup/SKILL.md
+Steps: 1 (fast path) → 2 (sheets for family) → 3 (tail for base) → 4 (status.csv check) → 5 (cascade)
+```
 
-3. **Once assigned:** immediately execute the **Q1 FAMILY CASCADE UPDATE** (all 4 docs per
-   CLAUDE.md STANDING RULES):
-   - `data/status.csv` — write the q1_family
-   - `model/backfill_tracker.md` — remove from standalone table (if listed); update family row
-   - `model/q1_architecture_map.md` — add/update family row(s) with A0/A4 counts + verdict
-   - `model/lens_levers.md` — update evidence base if new A0 winner added
-   - Commit: `data: q1_family — [SCRIPT_CODE] assigned to [family]`
+**If both fields were already confirmed at Step 0.5:** still verify them against what you
+actually observe when reading the script. If the tail doesn't match the recorded `base_id`,
+flag it immediately — don't silently proceed with the wrong base.
 
-4. **Short assets (base_id = none_q1_short):** still assign the family name the user provides
-   for historical record, but mark the architecture map row as `excluded` and do NOT count
-   the script in any lever claim or synthesis pass.
+**Cascade timing:** the cascade (Step 5 of q1-family-lookup) fires when q1_family is
+*assigned for the first time*. This produces its own commit before the script coding
+commit. The two commits are always separate:
+1. `data: q1_family — [SCRIPT_CODE] assigned to [family] on [base]`  ← fires at Step 8.5
+2. `code: [SCRIPT_CODE] — 12 lenses complete`  ← fires at Step 10
 
-**This cascade is NOT optional and NOT deferrable.** A blank q1_family left in place
-means the script will never appear in synthesis counts, architecture map verdicts, or
-lever evidence. That is a silent data loss.
+**Short assets (`base_id = none_q1_short`):** assign q1_family for historical record only.
+Mark the architecture map row as `excluded`. Do not code or count in any lever claim.
+
+**This step is not optional and not deferrable.** A blank q1_family means the script never
+appears in synthesis counts, architecture map verdicts, or lever evidence — silent data loss.
 
 ## Step 9 — Never silently drop a finding
 
@@ -303,6 +311,13 @@ of a subset of the 12-lens read, not a replacement for it.
 
 ## Step 10 — One script, one commit
 
+**Pre-commit gate:** before writing anything, verify these four fields are non-blank
+and non-unknown in status.csv. If any are blank, stop and resolve via Step 8.5 first:
+- `q1_family` — must be set (cascade already fired at Step 8.5)
+- `base_id` — must be set (tail confirmed at Step 8.5)
+- `opening_device` — must be set
+- `confidence` — must be set (from Step 0)
+
 Update `data/status.csv` with ALL of the following in the same write — never partial:
 - 12 lens statuses (lens1_status … lens12_status) → `done`
 - Four lever columns: pov_anchor, core_question_preserved, irony_direction, cliffhanger_type
@@ -310,10 +325,13 @@ Update `data/status.csv` with ALL of the following in the same write — never p
   (fill from the L7/L11 findings you just wrote — do NOT leave as `to_extract` for new scripts)
 - **l4_break_point** → `ps` / `q1` / `cliffhanger` / `none` (from L4 chain diagnostic)
 - verdict, coding_status (auto-transition to lens_complete_verified), flags, coder, date_coded
+- q1_family, base_id, opening_device — confirm they are already correct; update if Step 8.5
+  found a correction during the actual read
 
 Write/update `wiki/<SCRIPT_CODE>.md` using the sub-lens coded format from Step 1.5.
 
 One git commit per script. Never batch multiple scripts into one commit.
+The coding commit is always separate from the q1_family cascade commit (Step 8.5).
 
 ## Step 11 — Family threshold check (after the Step 10 commit)
 
