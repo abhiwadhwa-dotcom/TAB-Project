@@ -1,22 +1,20 @@
 ---
 name: q1-family-lookup
-description: Look up a script's Q1 family AND base from both TAB Way Fwd sheets. Use whenever q1_family or base_id is blank, "unknown", or uncertain in status.csv or q1_family_mapping.json. Always run this BEFORE asking the user what family or base a script belongs to.
+description: Look up a script's Q1 family from the TAB Way Fwd sheets, and determine base_id from tail signature. Two separate protocols — sheets for family only, script tail for base. Use whenever q1_family or base_id is blank or unknown. Always run before asking the user.
 ---
 
 # Q1 Family + Base Lookup — Mechanical Protocol
 
-When a script's `q1_family` or `base_id` is blank, `unknown`, or uncertain, look it up
-from the source sheets **before** asking the user. This skill covers both fields — family
-and base — because both are resolvable from the sheets in most cases.
+Two completely separate lookups. **Never use the tracker sheets to determine base_id.**
 
-**Trigger conditions:**
-- `q1_family` is empty or `"unknown"` in `data/status.csv` or `data/q1_family_mapping.json`
-- `base_id` is empty or `"unknown"` in either file
-- You are about to assign `q1_family_pending_segmentation` as a placeholder
+| What you need | Where to look |
+|---|---|
+| `q1_family` | TAB Way Fwd sheets (Step 2) |
+| `base_id` | Script tail — match against `model/base_architectures.md` (Step 3) |
 
 ---
 
-## STEP 1 — Check q1_family_mapping.json (fast path)
+## STEP 1 — Fast path: check q1_family_mapping.json
 
 ```bash
 python3 -c "
@@ -28,15 +26,13 @@ print(match)
 "
 ```
 
-If `match` exists AND `q1_family != 'unknown'` AND `base_id != 'unknown'` → use both. Done.
+If `q1_family != 'unknown'` AND `base_id != 'unknown'` → use both. Done.
 
-If missing, or either field is `unknown` → proceed to Step 2.
+If either is missing or `unknown` → proceed to the relevant step below.
 
 ---
 
-## STEP 2 — Search BOTH sheets in parallel
-
-Search both files simultaneously with grep:
+## STEP 2 — Q1 FAMILY: search both sheets in parallel
 
 ```bash
 SCRIPT="RCPIXXXX"
@@ -44,74 +40,68 @@ grep -n "$SCRIPT" "raw/WW CPI - Experiment Tracker - TAB - Way Fwd.csv"
 grep -n "$SCRIPT" "raw/WW CPI - Experiment Tracker - TAB New Base Way Fwd.csv"
 ```
 
-### Sheet A: `raw/WW CPI - Experiment Tracker - TAB - Way Fwd.csv`
-
-When the script code appears, read ±8 lines around each match to find the **Track Name**
-in the header row of that block (column 3, typically the first non-blank row above the
-script code). The Track Name is the Q1 family name.
-
-Also look for the **NCPI/RCPI reference** in that same block — this is the Asset Base
-(the parent content the Q1 was merged onto). Format: `NCPI####` or `RCPI####` alongside
-the track name row.
-
-### Sheet B: `raw/WW CPI - Experiment Tracker - TAB New Base Way Fwd.csv`
-
-This sheet has an explicit **"Asset Base"** column (column 4). When the script appears
-here (or when you know the track name from Sheet A), find the matching track row and
-read column 4.
+Once you have line numbers, read ±8 lines around each match:
 
 ```bash
-# Read surrounding context once you have the line number
-sed -n 'NNN,MMM p' "raw/WW CPI - Experiment Tracker - TAB New Base Way Fwd.csv"
+sed -n 'NNN,MMM p' "raw/WW CPI - Experiment Tracker - TAB - Way Fwd.csv"
 ```
 
-The New Base sheet is structured: `Week, Track No., Track Name, Asset Base, Writer, ...`
+**The Track Name in the surrounding block (column 3) is the Q1 family name.**
+The NCPI/RCPI reference in the same block is the parent asset — useful for cross-checking
+sibling scripts, but **NOT** for determining base_id.
 
-**CRITICAL: The track name in the New Base sheet often encodes the base type directly:**
-- "... with ROF Base" → `base_id = rof`
-- "... with FITP" → `base_id = fitp`
-- "... with Extended ROF" → `base_id = extended_rof`
-- "... Merge" (no qualifier) → base must be inferred from Asset Base (see Step 3)
+> **Warning:** One TAB row can list scripts from multiple bases. The track tells you the
+> Q1 concept only. A single track may have fitp variants AND extended_rof variants listed
+> together. Do not read base from this data.
+
+### Normalization table: TAB track name → canonical `q1_family`
+
+| TAB Sheet Track Name | Canonical `q1_family` |
+|---|---|
+| Marrying to Vicious Alpha | `MTVA` |
+| CBF (any CBF track) | `CBF` |
+| Wolfering Heights / Wolfering Heights Merge | `Wolfering Heights` |
+| Cassendra's Prophecy | `Cassendra's Prophecy` |
+| TAB_TheLycrarianMerge | `The_Lycarian` |
+| WELL | `WELL` |
+| Wine Draught | `Wine Draught` |
+| Waterfall / Waterfall Short Promo Merge | `Waterfall` |
+| Chopped / Pack Trial / Luna Trial variant | `Pack_Trial` |
+| Snake Eyes / Crystal Wolf | `Crystal_Wolf` |
+| Beta Gesserit / Beta Gasserite | `Diadom` |
+| Magic Well Merge | `Magic_Mirror` |
+| Painting | `Cinderluna_Wolfless` |
+| Damon's Attic | `Damon's Attic` |
+| Rogue Witch Merge | `Rogue_Witch` |
+| Powerless Pet | `Broken_Prophecy` |
+| Marcy POV | `Marcy_POV` |
+| Talia Left for Wolves / Rejection | `Talia_Exile` |
+| Last Unmated Omega Merge / Elder's Test | `Cinderluna` |
+| Match Maker / Matchmaker | `Matchmaker` |
+| Damon's Dream (any variant) | `Damon's Dream` |
+| Release the Rogue | `Release the Rogue` |
+| Twolfth Night / Twolf Night | `Twolf_Night` |
+| Damon Wolf Vision / Dream Wolf | `Damon_Wolf_Vision` |
+
+**Normalization rules:**
+- Strip "Merge", "Short Promo Merge", "with ROF Base", "with FITP" suffixes
+- Strip "TAB_", "US_The Alpha's Bride_" prefixes  
+- Strip "GT###" / "NCPI###" references
+- Keep the core concept name
+- When ambiguous: check sibling scripts' `q1_family` in status.csv
+
+**Keep base-separate families separate.** If a Q1 concept like `Pack_Trial` or `Damon's Attic`
+appears on both fitp and extended_rof, those are distinct architectural rows in
+`q1_architecture_map.md` and remain separate entries. Do NOT collapse them into one.
 
 ---
 
-## STEP 3 — Determine base_id from Asset Base reference
+## STEP 3 — BASE ID: read the script tail
 
-Once you have the Asset Base NCPI/RCPI from either sheet, determine the base type:
+**Read `model/base_architectures.md` first if you haven't already this session.**
 
-### 3A — Look for base keyword in the NEW BASE SHEET track name
-This is the fastest path. New Base sheet track names often state the base directly:
-- "Beta Gasserite **with ROF Base**" → `rof`
-- "Damon's Dream **with ROF Base**" → `rof`
-- "Q1 Short **for ROF Base**" → `rof`
-- "FITP Skeleton Base" → `fitp`
-- "CBF Q1 **with Mating Ball base**" → a separate base (confirm separately)
-
-If no base keyword → continue to 3B.
-
-### 3B — Cross-reference confirmed siblings in status.csv
-
-Other scripts in the same TAB track have the same base. Find their `base_id`:
-
-```bash
-python3 -c "
-import csv
-# Replace with all script codes from the same TAB track
-siblings = {'RCPI4952','RCPI5121','RCPI4643','RCPI5311'}
-with open('data/status.csv') as f:
-    reader = csv.DictReader(f)
-    for row in reader:
-        if row['script_code'] in siblings and row['base_id'] not in ('','unknown'):
-            print(row['script_code'], row['base_id'])
-"
-```
-
-If any sibling has a confirmed base → use it. Note: a sibling with base=`''` or
-`'unknown'` is not a confirmed source; skip it and try 3C.
-
-### 3C — Determine base from script content
-
-Read the script from `raw/TAB_Phase2_259_Scripts__Scripts.csv`:
+The base is defined by the tail/ending of the script — NOT by word count, NOT by when
+Edward or Marcy first appears, NOT by anything in the tracker sheets.
 
 ```bash
 python3 -c "
@@ -120,122 +110,103 @@ with open('raw/TAB_Phase2_259_Scripts__Scripts.csv') as f:
     reader = csv.DictReader(f)
     for row in reader:
         if row['Script Code'] == 'RCPIXXXX':
-            body = row.get('Script Body','')
-            words = row.get('Word Count','')
-            print('Word count:', words)
-            print('Base Start Method:', row.get('Base Start Method',''))
-            # Find first appearance of key base markers
-            for m in ['Edward','Marcy','Alpha Damon is coming','extend his hand','You are my mate','reject you']:
-                pos = body.find(m)
-                if pos != -1:
-                    print(f'{m!r} @ char {pos}: ...{body[max(0,pos-30):pos+60]}...')
+            body = row.get('Script Body', '')
+            print('=== LAST 2000 CHARS (tail) ===')
+            print(body[-2000:])
             break
 "
 ```
 
-**Base heuristics (calibrated against coded scripts):**
+### Tail signature matching (from `model/base_architectures.md`)
 
-| Signal | Likely base |
-|---|---|
-| Track name contains "with ROF Base" | `rof` |
-| Track name contains "FITP" | `fitp` |
-| Word count < 8000 + no Edward/Marcy in Q1 section | `rof` |
-| Word count 8000–10000 + Edward/Marcy in Q1 section | `fitp` or `extended_rof` (check Step 3D) |
-| Word count > 10000 + Edward/Marcy in Q1 section | `extended_rof` (more likely) |
-| "Short Promo Merge" in track name | base is inherited from the parent promo; check content |
-| `Base Start Method = "BASE SCRIPT label"` | content has an explicit merge boundary — read from that boundary to identify base type |
+**`fitp`** — ending is the war-freeze cliffhanger:
+- `"WHERE IS MY MATE?!"` — the definitive fitp closing line
+- Preceded by: Edward `"How dare you! This is war!"`, Damon snaps Marcy's wrist,
+  George/Caden/Maya in the scene, Talia crawling away bloodied
+- Merge anchor (Q1 ends here, base begins): `"alpha edward what can i do for you"` /
+  `"is this what being dead is like"` / `"marcy reaches forward and claps the back of my neck"`
 
-> **Known calibration points:**  
-> fitp A0 winners: RCPI4787/5761 → edward@2660 chars, ~10.5k words  
-> extended_rof A0: RCPI6370 → edward@3466 chars, ~8.7k words  
-> extended_rof: RCPI6390 → edward@711 chars, ~10.6k words (Q1 ceremony involves Edward)  
-> The position of Edward's *first* mention alone does NOT distinguish fitp from extended_rof — both can have Edward early when the Q1 setting is Edward's pack.
+**`rof`** — ending is the envelope-revelation cliffhanger:
+- `"I know why your wolf won't awaken"` — the definitive rof closing line
+- Preceded by: attic rescue / wrist-lick, Nora subplot, wine closet, kitchen/fridge encounter,
+  Damon tracks scent, mother's necklace + letter, Caden/Maya beta scene
+- Merge anchor: `"scared the soul out of her"`
 
-### 3D — When word count alone is ambiguous (8k–10k range)
+**`extended_rof`** — ending is the soft hand-extend (LOSING cliffhanger per CLAUDE.md):
+- `"Let me prove it to you"` — Damon extends hand, palm up
+- Followed by a calm leave-together denouement (Damon and betas depart Red Moon;
+  Edward gives Marcy "one week")
+- Shares rof machinery (attic, Nora, wrist-lick, Caden/Maya, Edward office, Marcy strip)
+  but DIFFERENT ending
+- Note: extended_rof's ending is the ROF base's natural resting point — it is the
+  losing cliffhanger pattern
 
-Look for the base transition signature in the script body. In fitp, the base starts
-when Damon arrives at Edward's pack. In rof/extended_rof, the base involves Damon
-rejecting Talia and the ROF sequence. Find which marker appears:
+**`mtva`** — own base, own ending. Scripts RCPI2057/2068/2248/2020 — forced marriage
+ceremony opening, no standard rof/fitp/extended_rof tail. Confirm by checking for
+ceremony hall setting + Elder's vows + no war-freeze and no envelope-reveal ending.
 
-```python
-# fitp base signature
-fitp_markers = ['Damon arrived', 'Alpha Damon stepped', 'Damon extended his hand', 'You are dismissed', 'welcome to Dark Howlers']
-# rof base signature
-rof_markers = ['I reject you', 'your mate bond', 'You are free to go', 'release you from']
-```
+**`broken_prophecy_reveal`** — provisional separate base (RCPI3798 only so far).
+Distinct from standard fitp/rof/extended_rof — verify by reading the tail.
 
-If fitp markers appear → `fitp`. If rof markers appear → `rof` or `extended_rof`.
+**`none_q1_short`** — short promo assets (Length=Short/NCPI). No 12-lens coding.
+
+### When the tail is atypical / doesn't match any signature:
+Set `base_id = 'unknown'` and add a note: `"Tail does not match any known base signature — [describe what the tail contains]. Needs human confirmation."` Do NOT guess.
 
 ---
 
-## STEP 4 — Normalize family name
+## STEP 4 — Cross-check against status.csv (mandatory)
 
-| TAB Sheet Track Name | Canonical `q1_family` | Notes |
-|---|---|---|
-| Marrying to Vicious Alpha | `MTVA` | base: `mtva` |
-| CBF (any CBF track) | `CBF` | base: `fitp` (confirmed) |
-| Wolfering Heights / Wolfering Heights Merge | `Wolfering Heights` | base: `fitp` (confirmed) |
-| Cassendra's Prophecy | `Cassendra's Prophecy` | base: `fitp` (inferred from sibling RCPI4952 + early Edward/Marcy in scripts; no explicit "ROF Base" qualifier in New Base sheet) |
-| TAB_TheLycrarianMerge | `The_Lycarian` | base: `fitp` (inferred from early Edward at char 447, fitp-style Q1 content in RCPI5430) |
-| WELL | `WELL` | base: `extended_rof` (confirmed RCPI5163) |
-| Wine Draught | `Wine Draught` | base: `fitp` (confirmed RCPI5511) |
-| Waterfall / Waterfall Short Promo Merge | `Waterfall` | base: `unknown` — atypical "Short Promo Merge" structure; read script to confirm before assigning |
-| Chopped / Luna Trial / Pack Trial variant | `Pack_Trial` | |
-| Snake Eyes / Crystal Wolf | `Crystal_Wolf` | |
-| Beta Gesserit / Beta Gasserite | `Diadom` | |
-| Magic Well Merge | `Magic_Mirror` | |
-| Painting | `Cinderluna_Wolfless` | |
-| Damon's Attic | `Damon's Attic` | base: `extended_rof` |
-| Rogue Witch Merge | `Rogue_Witch` | |
-| Powerless Pet | `Broken_Prophecy` | |
-| Marcy POV | `Marcy_POV` | |
-| Talia Left for Wolves / Rejection | `Talia_Exile` | |
-| Last Unmated Omega Merge | `Cinderluna` | |
-| Elder's Test | `Cinderluna` | |
-| Cassendra's Prophecy | `Cassendra's Prophecy` | |
-| Match Maker / Matchmaker | `Matchmaker` | base: `extended_rof` |
-| Damon's Dream / Damon's Dream with ROF Base | `Damon's Dream` | base: `rof` (explicit in New Base sheet) |
-| Release the Rogue with ROF Base | `Release the Rogue` | base: `rof` (explicit) |
-| Twolfth Night / Twolf Night | `Twolf_Night` | |
-| Damon Wolf Vision / Dream Wolf | `Damon_Wolf_Vision` | |
+**status.csv is the source of truth.** Before writing any base_id to the JSON:
 
-**Note:** This table grows as new tracks are confirmed. When a track name maps ambiguously,
-check the New Base sheet Asset Base and track name first, then siblings in status.csv.
+```bash
+python3 -c "
+import csv
+with open('data/status.csv') as f:
+    reader = csv.DictReader(f)
+    for row in reader:
+        if row['script_code'] == 'RCPIXXXX':
+            print('status.csv base_id:', row['base_id'])
+            break
+"
+```
+
+- If status.csv has a confirmed base → use it, regardless of what the tail read suggests.
+  If they conflict, the tail read may have been wrong — investigate, don't override.
+- If status.csv has `''` or `'unknown'` → your tail-read is the best available source.
+  Record it with confidence level.
 
 ---
 
 ## STEP 5 — Update both files (mandatory, same session)
 
-Once family AND base are identified:
-
-**A. Update `data/q1_family_mapping.json`** — set `q1_family`, `base_id`, and
-`opening_device`. If missing, add an entry:
-
+**A. `data/q1_family_mapping.json`** — update `q1_family`, `base_id`, and `opening_device`.
+For the `notes` field: always state HOW the base was determined:
 ```json
 {
   "script_code": "RCPIXXXX",
   "q1_family": "Family Name",
-  "base_id": "fitp|rof|extended_rof|mtva|unknown",
-  "opening_device": "Family_Name_or_specific_device",
+  "base_id": "fitp",
+  "opening_device": "Family_Name_or_opening_device",
   "confidence": "high|medium|low",
-  "notes": "Source: TAB Way Fwd Track39 [Track Name] + New Base Way Fwd Row N. Base inferred from [method: track name / sibling / content]. Script not yet read — family and base assigned from sheet lookup."
+  "notes": "q1_family: TAB Way Fwd Track39 [Track Name]. base_id: fitp CONFIRMED by tail — 'WHERE IS MY MATE?!' war-freeze ending per base_architectures.md."
 }
 ```
 
-**B. Update `data/status.csv`** — if `q1_family` or `base_id` is blank or `unknown`.
+**B. `data/status.csv`** — update `q1_family` and `base_id` if blank or `unknown`.
 
-The Q1 FAMILY CASCADE RULE (CLAUDE.md) requires four docs updated together when a
-`q1_family` is assigned: status.csv, backfill_tracker.md, q1_architecture_map.md,
-lens_levers.md. This skill handles A and B; the coder handles the other two at coding time.
+Q1 FAMILY CASCADE RULE (CLAUDE.md): when `q1_family` is assigned, four docs must be
+updated in the same session — status.csv, backfill_tracker.md, q1_architecture_map.md,
+lens_levers.md. This skill handles the JSON and status.csv; the coder handles the rest
+at coding time.
 
 ---
 
-## STEP 6 — If still unresolvable after all steps
+## STEP 6 — If still unresolvable
 
-Only then ask the user. State exactly:
-> "I searched both TAB Way Fwd sheets and found [what you found] but could not determine
-> [family / base] because [specific reason]. Can you confirm?"
+Only then ask the user. State:
+> "I searched both TAB Way Fwd sheets for the Q1 family and found [result]. I read the script
+> tail for the base and [describe what the tail contains — why it doesn't match any signature].
+> Can you confirm [family / base / both]?"
 
-Do NOT leave both fields as `unknown` without surfacing the gap. A partial resolution
-(family known, base unknown) is better than nothing — record it with a note explaining
-what is still needed.
+Never leave both fields `unknown` silently. A partial result with an honest note beats a blank.

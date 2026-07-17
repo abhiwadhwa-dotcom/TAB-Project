@@ -106,10 +106,10 @@
   {
     "script_code": "RCPI3213",
     "q1_family": "Broken_Prophecy",
-    "base_id": "fitp",
+    "base_id": "extended_rof",
     "opening_device": "Cinderluna_Wolfless",
     "confidence": "medium",
-    "notes": "Opens with Marcy backhanding wolfless Talia ('The Orphan'), thrown into catacombs. Then pivots to 'a prophecy older than the packs was waking \u2014 the first thread of fate had just been pulled' and an oracle's chamber lit by bone magic. Opening device is abuse/wolfless scene (Cinderluna_Wolfless-adjacent); Q1 concept resolves to Broken_Prophecy. Presence of Edward/Marcy suggests fitp base."
+    "notes": "Opens with Marcy backhanding wolfless Talia ('The Orphan'), thrown into catacombs. Then pivots to 'a prophecy older than the packs was waking \u2014 the first thread of fate had just been pulled' and an oracle's chamber lit by bone magic. Opening device is abuse/wolfless scene (Cinderluna_Wolfless-adjacent); Q1 concept resolves to Broken_Prophecy. Presence of Edward/Marcy suggests fitp base. | BASE CORRECTED: was 'fitp', corrected to 'extended_rof' \u2014 status.csv is source of truth."
   },
   {
     "script_code": "RCPI3777",
@@ -122,10 +122,10 @@
   {
     "script_code": "RCPI3798",
     "q1_family": "Broken_Prophecy",
-    "base_id": "fitp",
+    "base_id": "broken_prophecy_reveal",
     "opening_device": "Marcy_abuse",
     "confidence": "medium",
-    "notes": "Red Moon Pack house interior, Marcy backhands Talia ('Blood spilled from Talia's mouth'). Wolfless omega/orphan framing. Prophecy is the Q1 concept: 'a prophecy older than the packs was waking \u2014 the first thread of fate had just been pulled.' Opening device is Marcy abuse scene before prophecy pivot."
+    "notes": "Red Moon Pack house interior, Marcy backhands Talia ('Blood spilled from Talia's mouth'). Wolfless omega/orphan framing. Prophecy is the Q1 concept: 'a prophecy older than the packs was waking \u2014 the first thread of fate had just been pulled.' Opening device is Marcy abuse scene before prophecy pivot. | BASE CORRECTED: was 'fitp', corrected to 'broken_prophecy_reveal' \u2014 status.csv is source of truth."
   },
   {
     "script_code": "RCPI3978",
@@ -186,10 +186,10 @@
   {
     "script_code": "RCPI4159",
     "q1_family": "Talia_Exile",
-    "base_id": "rof",
+    "base_id": "fitp",
     "opening_device": "Talia_Exile",
     "confidence": "medium",
-    "notes": "Last day of a gathering ceremony; Damon rejects Talia mid-ceremony: 'Accept your rejection and get out of my sight forever!' Primary Q1 event is the rejection/casting-out. Gathering is context, not the concept."
+    "notes": "Last day of a gathering ceremony; Damon rejects Talia mid-ceremony: 'Accept your rejection and get out of my sight forever!' Primary Q1 event is the rejection/casting-out. Gathering is context, not the concept. | BASE CORRECTED: was 'rof', corrected to 'fitp' \u2014 status.csv is source of truth."
   },
   {
     "script_code": "RCPI4173",
@@ -282,10 +282,10 @@
   {
     "script_code": "RCPI4672",
     "q1_family": "Pack_Trial",
-    "base_id": "extended_rof",
+    "base_id": "fitp",
     "opening_device": "Pack_Trial",
     "confidence": "high",
-    "notes": "Identical opening to RCPI4397: years of degrading Luna trials (Luna Duels, Feats of Strength, Luna Swim). Same Pack_Trial classification."
+    "notes": "Identical opening to RCPI4397: years of degrading Luna trials (Luna Duels, Feats of Strength, Luna Swim). Same Pack_Trial classification. | BASE CORRECTED: was 'extended_rof', corrected to 'fitp' \u2014 status.csv is source of truth."
   },
   {
     "script_code": "RCPI4673",
@@ -330,10 +330,10 @@
   {
     "script_code": "RCPI4952",
     "q1_family": "Broken_Necklace",
-    "base_id": "extended_rof",
+    "base_id": "fitp",
     "opening_device": "Road_Arrival",
     "confidence": "medium",
-    "notes": "Opens on dirt road, Alpha Edward's car arriving in town; Talia is attic omega servant with 'tattered copy of Cinderella'; 'Quiet. Small. Invisible.' Broken_Necklace territory but unique road/car arrival opening device before settling into domestic servant Q1"
+    "notes": "Opens on dirt road, Alpha Edward's car arriving in town; Talia is attic omega servant with 'tattered copy of Cinderella'; 'Quiet. Small. Invisible.' Broken_Necklace territory but unique road/car arrival opening device before settling into domestic servant Q1 | BASE CORRECTED: was 'extended_rof', corrected to 'fitp' \u2014 status.csv is source of truth."
   },
   {
     "script_code": "RCPI4986",
@@ -354,10 +354,10 @@
   {
     "script_code": "RCPI5030",
     "q1_family": "Pack_Trial",
-    "base_id": "extended_rof",
+    "base_id": "fitp",
     "opening_device": "Pack_Trial",
     "confidence": "high",
-    "notes": "Virtually identical opening to RCPI4907: same Luna trials history (Duels, Feats, Swim), same cooking contest setup, same Elder Council Chamber scene tag. 10.1k words. Pack_Trial Q1 family; extended_rof base."
+    "notes": "Virtually identical opening to RCPI4907: same Luna trials history (Duels, Feats, Swim), same cooking contest setup, same Elder Council Chamber scene tag. 10.1k words. Pack_Trial Q1 family; extended_rof base. | BASE CORRECTED: was 'extended_rof', corrected to 'fitp' \u2014 status.csv is source of truth."
   },
   {
     "script_code": "RCPI5091",
@@ -493,7 +493,7 @@
     "base_id": "fitp",
     "opening_device": "Library",
     "confidence": "low",
-    "notes": "Opens in the Red Moon Library at night; Talia as wolfless omega teaching herself to read in secret; reads fairy tales (Cinderella her favourite) as escape from abuse \u2014 no matching Q1 family; library setting is unique, no ceremony/oracle/mirror/diadem keyword | Base fitp inferred: Edward@char447 (very early), Marcy@char1257, 11028 words; Q1 content is Talia-as-servant in Edward's pack with Marcy scheming \u2014 classic fitp structure; track TAB_TheLycrarianMerge."
+    "notes": "fitp \u2014 CONFIRMED by tail: \"WHERE IS MY MATE?!\" + \"This is war!\" war-freeze ending per base_architectures.md fitp signature. Previous note citing Edward position was wrong methodology."
   },
   {
     "script_code": "RCPI5438",
@@ -565,7 +565,7 @@
     "base_id": "fitp",
     "opening_device": "The_Lycarian",
     "confidence": "medium",
-    "notes": "The_Lycarian family per TAB Way Fwd sheet (TAB_TheLycrarianMerge track, NCPI5191). Script not yet read; q1_family assigned from sheet lookup. Base unknown pending deeper read. Coding status: not_started. | Base fitp inferred: same The_Lycarian track as RCPI5430 (TAB_TheLycrarianMerge, NCPI5191). Script not yet read \u2014 base assigned from sibling RCPI5430 fitp inference."
+    "notes": "fitp \u2014 CONFIRMED by tail: identical to RCPI5430 \u2014 \"WHERE IS MY MATE?!\" war-freeze ending."
   },
   {
     "script_code": "RCPI5562",
@@ -597,7 +597,7 @@
     "base_id": "fitp",
     "opening_device": "unknown",
     "confidence": "low",
-    "notes": "Opens with Edward's car arriving at a city square at sunset; Talia is silent omega servant in back seat, Marcy publicly humiliates her in the city square ('prized Red Moon pig'). No diadem, no gathering ceremony, no mirror, no serpent \u2014 insufficient Q1 family signal in the opening 1800 characters to assign a family. | Base fitp inferred: sibling RCPI4952 confirmed fitp; Edward@char167 (early), Marcy@char846 in script body; New Base sheet NCPI4531 Asset Base; no explicit \"ROF Base\" qualifier in track name."
+    "notes": "fitp \u2014 CONFIRMED by tail: \"WHERE IS MY MATE?!\" + \"This is war!\" war-freeze ending per base_architectures.md fitp signature."
   },
   {
     "script_code": "RCPI5689",
@@ -605,7 +605,7 @@
     "base_id": "fitp",
     "opening_device": "Road_Arrival",
     "confidence": "low",
-    "notes": "Opens on road arrival into a city square in Edward's car; Talia as invisible servant, Marcy mocking her publicly in the crowd; destination/ceremony type not revealed in first 1800 chars \u2014 no clear Q1 family keyword | Base fitp inferred: same Cassendra track as RCPI5688; Edward@char167, 10858 words consistent with fitp length; sibling RCPI4952=fitp."
+    "notes": "fitp \u2014 CONFIRMED by tail: identical to RCPI5688 \u2014 \"WHERE IS MY MATE?!\" war-freeze ending."
   },
   {
     "script_code": "RCPI5690",
@@ -786,10 +786,10 @@
   {
     "script_code": "RCPI6372",
     "q1_family": "Damons_Attic",
-    "base_id": "rof",
+    "base_id": "extended_rof",
     "opening_device": "Damons_Attic",
     "confidence": "high",
-    "notes": "Damon's POV waiting overnight in kitchen of Red Moon packhouse for copper-haired girl; asks blonde omega about her, learns she is in the attic; goes directly to attic \u2014 quick discovery arc consistent with shorter rof base pattern"
+    "notes": "Damon's POV waiting overnight in kitchen of Red Moon packhouse for copper-haired girl; asks blonde omega about her, learns she is in the attic; goes directly to attic \u2014 quick discovery arc consistent with shorter rof base pattern | BASE CORRECTED: was 'rof', corrected to 'extended_rof' \u2014 status.csv is source of truth."
   },
   {
     "script_code": "RCPI6608",
