@@ -348,7 +348,11 @@ count explicitly in the final summary** — e.g. "Cinderluna: 7 of 9 members cod
 
 When Abhi brings a family for synthesis (separate session/invocation), the following steps
 are MANDATORY in addition to the cross-script analysis itself. These keep model docs current
-and replace any manual reminder:
+and replace any manual reminder.
+
+**THIS SECTION HAS 7 MANDATORY STEPS: 11-A, 11-B, 11-C, 11-D, 11-E, 11-F, 11-G.**
+Read all 7 before starting any of them. Do NOT declare synthesis complete until the
+11-G commit (`docs: synthesis — recount after [family] synthesis`) is confirmed.
 
 **11-A — Backfill status.csv for this family:**
 For every script in the family with `coding_status = lens_complete_verified` AND any of

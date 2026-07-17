@@ -114,7 +114,8 @@ When running a synthesis pass for a family, complete ALL of these (SKILL.md Step
 - [ ] 11-C: Update lens_levers.md (confidence levels, challenger notes)
 - [ ] 11-D: Refresh ps_gallery.md (run extraction script from git history commit 74caadb)
 - [ ] 11-E: Update this backfill_tracker.md (mark family synthesis done)
-- [ ] Report: levers confirmed/contradicted, within-family discriminator, L11 verdict change
+- [ ] 11-F: Report: levers confirmed/contradicted, within-family discriminator, L11 verdict change
+- [ ] 11-G: Update model/synthesis.md (§1 corpus snapshot, §3 loser taxonomy, §4 base CPI table, §9, §10) — MANDATORY LAST STEP; commit: `docs: synthesis — recount after [family] synthesis`
 
 ---
 
