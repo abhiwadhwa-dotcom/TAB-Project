@@ -14,7 +14,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 - **Contradicted** — Prior lever falsified by a clean counter-example. Do not delete;
   mark contradicted and cite the counter-example.
 
-**Last updated:** 2026-07-15 (initial population from 21 A0 winners + 37 A4 losers)
+**Last updated:** 2026-07-17 (Phase 1 synthesis: Wolfering Heights + MTVA + Damon's Attic)
 
 ---
 
@@ -88,7 +88,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 | L6-E | Over-explained internal state = completion risk | Provisional | Pattern in A4 reads; not formally counted | None |
 | L6-F | Passive Talia (no agency) = weaker dread | Provisional | Inferred from A0/A4 comparison; not formally counted | None |
 | L6-G | Secondary character POV intrusion = POV anchor break | Provisional | Identified in specific A4 scripts | None |
-| L6-H | Narration person instability = completion risk | Provisional | Rare but present in 2–3 A4 scripts | None |
+| L6-H | Narration person instability (1st→3rd POV switch) = CTRxCTI failure | Provisional | 1 distinct Q1 concept: Damon's Attic (RCPI6370 stable 1st-person A0 WINNER, CTRxCTI 0.00528 PASS vs RCPI6372 1st→3rd switch REWORK, CTRxCTI 0.00499 FAIL, Medium-conf; RCPI6087 same pattern Low-conf, validation only). N=1 concept. Synthesis 2026-07-17. | ⚠ Wolfering Heights TEST holdout shows OPPOSITE direction (3rd-person wins, 1st-person loses) — not used for tuning per holdout rules; will resolve at A4 validation. |
 | L6-I | Dialogue-heavy Q1 = weaker emotional escalation | Provisional | Pattern in A4 bulk coding; 2 concepts identified | None |
 
 ---
