@@ -5,6 +5,36 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-17] — INFRASTRUCTURE SESSION: synthesis-pass skill split + 11-G miss post-mortem.**
+
+No scripts coded. Session focused on skill architecture improvement following the 11-G miss in the prior session's Phase 1 synthesis.
+
+**Root cause documented:** Step 11-G was missed during Phase 1 synthesis because the synthesis steps were executed from memory (pattern-matched A–E) rather than from a fresh read of the full skill file. 11-F and 11-G were not in the mental checklist.
+
+**Infrastructure changes committed:**
+
+*bae0e93 — SKILL.md + backfill_tracker (initial prevention):*
+- Added "THIS SECTION HAS 7 MANDATORY STEPS: 11-A through 11-G" header to the synthesis section of `tab-script-coding/SKILL.md`.
+- Added 11-F and 11-G as explicit checkbox lines in `backfill_tracker.md` execution checklist.
+
+*df83054 — synthesis-pass skill extracted (structural fix):*
+- Created `.claude/skills/synthesis-pass/SKILL.md` as a standalone skill containing the full 7-step synthesis pass protocol. The 7-step header and execution checklist are the first thing loaded — there is no other content to read past.
+- Removed the embedded "Step 11 continued" block from `tab-script-coding/SKILL.md`; replaced with a 4-line pointer to the new skill.
+- Updated `CLAUDE.md` Session Start Protocol: if the session includes a synthesis pass, load `synthesis-pass` skill BEFORE beginning any cross-script analysis.
+- Updated `CLAUDE.md` DOC UPDATE RULES table: added `synthesis-pass/SKILL.md` row with update trigger and commit format.
+
+**Skills — current state (2026-07-17):**
+- `tab-script-coding` — mandatory every session (individual script coding, audit, re-verification)
+- `synthesis-pass` — mandatory whenever a synthesis pass is planned (load before cross-script analysis)
+
+**Corpus state at session close:**
+- `lens_complete_verified`: 73
+- `not_started`: ~179
+- Phase 1 synthesis (Wolfering Heights + MTVA + Damon's Attic): COMPLETE (prior session)
+- Phase 2 synthesis queue: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror → Broken Necklace → Diadom — all OVERDUE
+
+---
+
 ## Current stage: PHASE 0 — Infrastructure migration
 
 - [ ] All 252 scripts loaded into status.csv — DONE (this file's initial commit)
