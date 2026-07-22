@@ -14,7 +14,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 - **Contradicted** — Prior lever falsified by a clean counter-example. Do not delete;
   mark contradicted and cite the counter-example.
 
-**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle)
+**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy)
 
 ---
 
@@ -104,7 +104,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 | L7-E | Power hint in 60–85% zone = winning pattern | Provisional | Present in A0 winners; not formally counted | None |
 | L7-F | Emotional peak at cliffhanger (not mid-script) = winning | Suggestive | A4 losers frequently plateau after mid-script peak | None |
 | L7-G | First Damon-Talia interaction: charged/cold = winning; warm = losing | Provisional | Pattern observed in A0 vs A4 comparison; not formally counted | Needs backfill extraction |
-| L7-H | Beat-density (para-breaks per 10k words) ≥ ~480 = winning; lower density = conversion risk | Provisional | Cinderluna synthesis 2026-07-22 (N=1 concept): RCPI4414/4028 (near-twin pair = 1 concept, all levers match winners, CTRxCTI fails) have 351–391 paras vs winners' 529–565 paras at near-identical word counts (~30% fewer beat-pause boundaries). Only candidate differentiator when levers are otherwise correct. Sub-lever — not measurable from the four levers alone; requires para-count extraction. | Cannot yet rule out word-count confound; needs cross-family verification |
+| L7-H | Beat-density (para-breaks per 10k words) ≥ ~480 = winning; lower density = conversion risk | Provisional | Cinderluna synthesis 2026-07-22 (N=1 concept): RCPI4414/4028 (near-twin pair = 1 concept, all levers match winners, CTRxCTI fails) have 351–391 paras vs winners' 529–565 paras at near-identical word counts (~30% fewer beat-pause boundaries). Only candidate differentiator when levers are otherwise correct. Sub-lever — not measurable from the four levers alone; requires para-count extraction. Broken_Prophecy synthesis 2026-07-23: RCPI4173 (fitp, all 4 levers winning, CTRxCTI 0.00297 FAIL) vs RCPI4272 (fitp, same Q1 concept, all 4 levers winning, CTRxCTI 0.00540 PASS) — a 2nd candidate case for beat-density discrimination. Para counts NOT yet measured for these two scripts; beat density remains a hypothesis, not confirmed. A 2nd distinct Q1 concept adds weight but does not upgrade confidence without measurement. | Cannot yet rule out word-count confound; needs cross-family verification via para-count extraction |
 
 ---
 
@@ -133,7 +133,8 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 |---|---|---|---|---|
 | L11-A | Q1 architecture match to winning patterns on this base = CPI predictor | Suggestive | Within-family analysis confirms pattern; 4+ families checked | None |
 | L11-B | Q1 on wrong base = base mismatch, fixable by switching | Provisional | Limited direct evidence; principle derived from base architecture analysis | None |
-| L11-C | Q1 failing on all tested bases = terminal | Provisional | Pack_Trial synthesis 2026-07-22: 3 distinct Q1 concepts, 0 wins on fitp + extended_rof — terminal confirmed. Oracle synthesis 2026-07-22: 3 distinct Q1 concepts, 0 wins on fitp + extended_rof — terminal confirmed. **2 formally confirmed terminal families.** Confirmed tier requires 3+ distinct terminal families with formal synthesis. 1 more terminal confirmation needed (Marcy_POV, cinderella_attic_wolfless, Crystal_Wolf are candidates). | Provisional — upgrade to Suggestive after 3rd confirmed terminal family |
+| L11-C | Q1 failing on all tested bases = terminal | Provisional | Pack_Trial synthesis 2026-07-22: 3 distinct Q1 concepts, 0 wins on fitp + extended_rof — terminal confirmed. Oracle synthesis 2026-07-22: 3 distinct Q1 concepts, 0 wins on fitp + extended_rof — terminal confirmed. **2 formally confirmed terminal families.** Confirmed tier requires 3+ distinct terminal families with formal synthesis. 1 more terminal confirmation needed (Marcy_POV, cinderella_attic_wolfless, Crystal_Wolf are candidates). **Broken_Prophecy synthesis 2026-07-23: NOT terminal** — 1 A0 winner (RCPI4272) on fitp confirms the dual-thread oracle Q1 concept is viable; extended_rof remains terminal_candidate pending 4 not_started scripts. Broken_Prophecy does NOT add to the terminal tally. | Provisional — upgrade to Suggestive after 3rd confirmed terminal family |
+| L11-D | Concept-level ceiling within viable families: all 4 levers winning but conversion fails = model-unexplained failure beyond lever framework | Provisional | Pack_Trial synthesis 2026-07-22: RCPI5030 (fitp, all levers winning, CTRxCTI FAIL) + RCPI4042 (fitp, all levers winning, KILL — mixed fail). Broken_Prophecy synthesis 2026-07-23: RCPI3798 (broken_prophecy_reveal, all levers winning, CTRxCTI FAIL, SCALE-WATCH) + RCPI4173 (fitp, all levers winning, CTRxCTI FAIL, REWORK model-unexplained). **4 known scripts across 2 distinct Q1 concept families where all levers match winning settings but conversion fails.** Pattern is not random: appears in both terminal families (Pack_Trial) AND viable families (Broken_Prophecy). Candidate explanations: beat density sub-lever (L7-H), opening device quality, body-length/fatigue. The 4-lever model has a systematic blind spot at the concept-execution level. | Provisional — 2 distinct Q1 concept families, but execution-mechanism not yet isolated |
 
 ---
 
