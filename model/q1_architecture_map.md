@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-17 (Phase 1 synthesis: Wolfering Heights + MTVA + Damon's Attic)
+**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -25,9 +25,9 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Broken_Prophecy | broken_prophecy_reveal | 0 | 1 | 0 | insufficient_data | Provisional | Single data point on novel base |
 | Broken_Prophecy | fitp | 1 | 1 | 0 | viable | Provisional | RCPI4272 A0 ($4.86) wins on fitp — family not terminal on fitp; 1 A0 vs 1 A4, discriminator needed |
 | CBF | fitp | 0 | 2 | 0 | insufficient_data | Provisional | Only tested on fitp; 2 scripts |
-| Cinderluna | fitp | 2 | 10 | 1 | viable | Confirmed | RCPI5761, RCPI4787 win — 2 A0 winners but 10 A4 losers; within-family discriminator needed |
-| Cinderluna | extended_rof | 0 | 3 | 1 | base_mismatch | Provisional | No wins on extended_rof; wins on fitp |
-| Cinderluna | rof | 0 | 1 | 0 | base_mismatch | Provisional | Single data point |
+| Cinderluna | fitp | 2 | 8 | 1 | viable | Confirmed | RCPI5761, RCPI4787 win (CPI $4.52 — tied-best in fitp cohort). 5 coded A4 + 3 not_started A4; 1 Other (A1: RCPI4830 low-conf, production-suspected). **Discriminator identified (synthesis 2026-07-22)** — 3 distinct loss mechanisms: (1) D wrong: cliffhanger extended past tension peak → soft_anticipation (RCPI5125, Q1-identical to winners, Medium-conf — cleanest natural experiment); (2) C wrong: comfort-irony PS pre-spoils fate (RCPI5344, Medium-conf); (3) execution_diffuse: all levers match winners, paraphrase + lower beat-density pacing (RCPI4414/4028 near-twin pair = 1 concept, Medium-conf). Note: "Other" count corrected from prior 10 A4 — RCPI6088/6607 moved to extended_rof after base_id correction. |
+| Cinderluna | extended_rof | 0 | 2 | 1 | base_mismatch | Provisional | No wins on extended_rof; 1 coded A4 (RCPI6607, low-conf) + 1 not_started A4 (RCPI5443); 1 Other (A1: RCPI6088, SCALE-WATCH, Medium-conf). Both coded extended_rof scripts end with soft_handextend — structurally incompatible with Cinderluna's tension-injection arc. Count corrected from prior "3 A4" (includes base_id-corrected scripts). |
+| Cinderluna | rof | 0 | 1 | 0 | base_mismatch | Provisional | Single data point (RCPI6161, not_started) |
 | Crystal_Wolf | fitp | 0 | 3 | 0 | terminal_candidate | Provisional | No wins on either tested base |
 | Crystal_Wolf | extended_rof | 0 | 2 | 0 | terminal_candidate | Provisional | No wins |
 | Damon's Attic | extended_rof | 1 | 3 | 0 | viable | Provisional | RCPI6370 A0 ($5.91) wins; 3 A4s — **discriminator identified (synthesis 2026-07-17): narration-person stability**. Stable 1st-person Damon wins (RCPI6370); 1st→3rd POV switch at merge boundary = REWORK (RCPI6372, Medium-conf — first reliable data point; RCPI6087 Low-conf, validation only). N=1 concept. |
@@ -80,14 +80,16 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
   maps naturally to the rof base's envelope/letter revelation format.
 - Tool instruction: if a Broken Necklace script is on fitp, recommend switching to rof.
 
-**Cinderluna → fitp is the proven base**
-- 2 A0 winners on fitp (RCPI5761 $4.52, RCPI4787 $4.52)
+**Cinderluna → fitp is the proven base; 3 within-family discriminators identified (synthesis 2026-07-22)**
+- 2 A0 winners on fitp (RCPI5761 $4.52, RCPI4787 $4.52 — tied-best CPI in fitp cohort)
 - 0 wins on extended_rof or rof despite attempts
-- Architectural reading: Cinderluna's premise (omega servant hidden identity) creates
-  maximum tension when it ends at the war-freeze, not the soft handextend.
-- Critical problem: 10 A4 losers also exist on fitp — base is right but something
-  within the Q1 execution discriminates winners from losers. See Cinderluna synthesis.
-- Tool instruction: if a Cinderluna script is on extended_rof, recommend switching to fitp.
+- Architectural reading: the Cinderluna arc (omega servant → Luna Trials → stolen-glove misdirection → recognition) reaches maximum tension at the war-freeze / recognition-freeze. The extended_rof base requires a soft hand-extend ending — structurally incompatible with this arc.
+- **Within-family discriminator — 3 loss mechanisms (all Medium-conf, all CTRxCTI-fail losers):**
+  1. **Lever D wrong** — RCPI5125 (Q1-identical to winners, only adds a Damon-hunt tail past the peak → soft_anticipation cliffhanger → conversion fails). Cleanest natural experiment in the family. N=1 concept (Cinderluna Q1). Confirms L4-B: do NOT extend past the peak tension moment.
+  2. **Lever C wrong** — RCPI5344 (comfort-irony PS pre-spoils mate fate; D is correct war-freeze → conversion fails). Isolates C as an independent variable. N=1 concept within Cinderluna.
+  3. **Execution quality (model-unexplained)** — RCPI4414/RCPI4028 (1 near-twin concept): all four levers correct, recognition-freeze cliffhanger matches winners, yet CTRxCTI fails. Candidate: paraphrase + lower beat-density pacing (391/351 paras vs winners' 529/565 at same word count — ~30% fewer beat-pause boundaries). Not lever-diagnosable; requires sub-lever beat-density metric.
+- **Production as confound** — RCPI4830 (A1, Low-conf): winner-identical opening text, 3Sec fails → production/delivery artifact, not script. A reminder that some A1 failures are non-script-diagnosable.
+- Tool instruction: if a Cinderluna script is on extended_rof, recommend switching to fitp. If on fitp, check: (1) does the cliffhanger reach a genuine tension-injection peak (war-freeze / recognition-freeze)? (2) is the PS dread-irony (not comfort/fate-pre-spoiled)? (3) is beat-density comparable to winners (paras-per-10k-words in the 500+ range)?
 
 **Damon's Attic → extended_rof is the proven base; discriminator = narration-person stability (synthesis 2026-07-17)**
 - 1 A0 winner on extended_rof (RCPI6370 $5.91) — stable 1st-person Damon throughout
@@ -185,7 +187,7 @@ directly.
 
 | Family | Base | A0 wins | A4 losses | Priority |
 |---|---|---|---|---|
-| Cinderluna | fitp | 2 | 10 | HIGH — largest A0/A4 natural experiment |
+| Cinderluna | fitp | 2 | 8 | HIGH — **discriminator identified (synthesis 2026-07-22)**: 3 loss mechanisms — D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028 pair) |
 | Damon's Attic | extended_rof | 1 | 3 | MEDIUM — **discriminator identified** (synthesis 2026-07-17): narration-person stability |
 | Magic Mirror | fitp | 2 | 4 | MEDIUM |
 | Diadom | extended_rof | 1 | 2 | MEDIUM |
