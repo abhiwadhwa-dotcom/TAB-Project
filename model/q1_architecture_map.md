@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror → Broken Necklace → Diadom)
+**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror → Broken Necklace → Diadom → cinderella_attic_wolfless)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -54,9 +54,9 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | WELL | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Wine Draught | fitp | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Wolfering Heights | fitp | 1 | 2 | 0 | viable | Provisional | RCPI4064 A0 ($4.16) wins on fitp; 2 A4 losers — **synthesis 2026-07-17. Discriminator: (1) narration-person** (3rd-person stable wins; 1st-person dual-POV RCPI4274 fails); **(2) PS-to-body POV alignment** (Damon-dominant PS/Q1 + Talia-heavy supernatural body = conversion drag; RCPI4435). ⚠ All 3 scripts are TEST holdout or pre-seen — not used for lever tuning. |
-| cinderella_attic_wolfless | fitp | 0 | 2 | 0 | base_mismatch_candidate | Provisional | 0 wins on fitp; may belong on extended_rof |
-| cinderella_attic_wolfless | extended_rof | 0 | 3 | 0 | terminal_candidate | Provisional | 0 wins on extended_rof either |
-| cinderella_attic_wolfless | rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
+| cinderella_attic_wolfless | fitp | 0 | 2 | 0 | insufficient_data | Provisional | **Synthesis 2026-07-23.** RCPI4641 coded (A4, $6.30, REWORK canon_flag, Medium-conf) — magic-well-wolfless Q1 concept. ALL 4 levers winning (talia_suffering/yes/dread/tension_injection) → model-unexplained conversion fail. V_CTRCTI 0.00414 clean fail. L11-D concept-level ceiling candidate. RCPI5928 not_started Low. Insufficient data to declare terminal vs base_mismatch for this sub-concept. |
+| cinderella_attic_wolfless | extended_rof | 0 | 3 | 0 | terminal_candidate | Provisional | **Synthesis 2026-07-23.** 3 A4 archetype scripts, 0 wins. RCPI4561 coded (Medium-conf, $6.09, REWORK) — **lever-D-explained**: same Q1 as RING_OF_FIRE WINNER RCPI2325 (Q1-Jaccard 1.00); only D differs (soft_handextend loses vs tension_injection wins). The Q1 concept IS viable on extended_rof (proven by RCPI2325). RCPI5782 coded (Medium-conf, $7.58, REWORK canon_flag) — lever-D wrong (uses war-freeze / tension_injection instead of soft_handextend expected on extended_rof) + A=split_pov. RCPI5501 not_started Low. **NOT terminal for Concept 1 (cinderella-attic)** — fixable via D lever; the Q1 wins as RCPI2325. **Insufficient data for Concept 3 (scent-on-portrait)** — only 1 Medium-conf script. Terminal_candidate status preserved pending more data on Concept 3. |
+| cinderella_attic_wolfless | rof | 0 | 1 | 0 | insufficient_data | Provisional | RCPI6631 not_started Low. Single not-coded data point. |
 | BTS | fitp | 1 | 0 | 0 | insufficient_data | Provisional | RCPI2146 A0 ($6.60); single data point — no loser to compare |
 | Matchmaker | extended_rof | 1 | 0 | 0 | insufficient_data | Provisional | RCPI6612 A0 ($6.66); single data point — no loser to compare |
 | Ring_on_Fire | extended_rof | 1 | 0 | 0 | insufficient_data | Provisional | RCPI2325 A0 ($3.87 — best CPI in dataset); single data point — no loser to compare |
@@ -151,6 +151,15 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 - **Dual-thread oracle concept on fitp: viable (1 A0, 1 A4)** — within-fitp gap is model-unexplained (both RCPI4272 and RCPI4173 have all 4 levers correct). Discriminator candidates: Prophecy cold-open vs Marcy_abuse, beat density, canon violation prominence.
 - **Archetype_vs_cpi_inversion confirmed: RCPI3213** — A4 archetype on extended_rof, but CPI $4.91 is effective tie with winner RCPI4272 ($4.86), both Medium+, 1.010× ratio. Excluded from loser tally. Natural experiment: same dual-thread oracle Q1 on different bases (fitp wins, extended_rof ~ties) — base portability of this Q1 concept is HIGH.
 - Tool instruction: Broken_Prophecy oracle scripts on extended_rof are not obviously broken (RCPI3213 CPI ties the winner); extended_rof verdict remains terminal_candidate pending 4 not_started. Fitp is the safer base assignment.
+
+---
+
+**cinderella_attic_wolfless → heterogeneous family; NOT terminal overall (synthesis 2026-07-23)**
+- Family groups 3+ distinct Q1 concepts; NOT a homogeneous concept block
+- **Concept 1 (cinderella-attic Q1, RCPI4561)**: Q1-identical to A0 WINNER RCPI2325 (Ring_on_Fire family, CPI $3.87 — best in corpus). RCPI4561 fails because D=soft_handextend (resting point) vs winner's D=tension_injection (injected note). Lever-D-explained REWORK. **The Q1 is viable on extended_rof if D is corrected.**
+- **Concept 2 (magic-well-wolfless, RCPI4641)**: ALL 4 levers winning (talia_suffering/yes/dread/tension_injection), CTRxCTI FAIL 0.00414 clean regime. Model-unexplained; L11-D concept-ceiling candidate. Only 1 Medium-conf script on fitp — insufficient data for terminal declaration.
+- **Concept 3 (Cinderluna_Wolfless / scent-on-portrait, RCPI5782)**: Lever D wrong (war-freeze on extended_rof instead of soft_handextend) + A=split_pov. Lever-partially-explained. Q1 concept has no winner anywhere.
+- Tool instruction: if a cinderella_attic script is on extended_rof, check D first — if it ends with a calm hand-extend (no injected note) OR a war-freeze (wrong for extended_rof), that is the fixable lever. If all levers are correct and conversion still fails (like RCPI4641 on fitp), suspect concept-ceiling (L11-D pattern).
 
 ---
 
