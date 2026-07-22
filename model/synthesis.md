@@ -38,7 +38,7 @@ fitp 36 · extended_rof 24 · rof 5 · mtva 3 · none_q1_short 2 · broken_proph
 
 **A0 winners coded: 21 · A4 losers coded: 48 · Other archetypes: 3**
 
-**Synthesis passes completed:** Phase 1 (2026-07-17): Wolfering Heights, MTVA, Damon's Attic. Phase 2 (2026-07-22–23): Cinderluna ✅, Pack_Trial ✅, Oracle ✅, Broken_Prophecy ✅, Magic Mirror ✅, Broken Necklace ✅, Diadom ✅. Remaining: cinderella_attic_wolfless.
+**Synthesis passes completed:** Phase 1 (2026-07-17): Wolfering Heights, MTVA, Damon's Attic. Phase 2 (2026-07-22–23): Cinderluna ✅, Pack_Trial ✅, Oracle ✅, Broken_Prophecy ✅, Magic Mirror ✅, Broken Necklace ✅, Diadom ✅, cinderella_attic_wolfless ✅. **All overdue Phase 2 synthesis passes complete.**
 
 ---
 
@@ -64,7 +64,7 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
 
 ---
 
-## 3. What separates winners from losers (loser taxonomy — rev.10: 17 scripts = **16 distinct Q1 concepts**)
+## 3. What separates winners from losers (loser taxonomy — rev.11: 17 scripts = **16 distinct Q1 concepts**)
 > **Concept-count correction (2026-07-14, per the distinct-Q1-concept standing rule):** RCPI4028 and
 > RCPI4414 are **near-twins (full-body Jaccard 0.881)** → they count as **ONE** concept, not two.
 > **Rev.5 update (2026-07-17, Phase 1 synthesis):** +RCPI6372 (Damon's Attic, 5th concept) + RCPI2248
@@ -74,6 +74,7 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
 > **Rev.8 update (2026-07-22, Oracle synthesis):** +3 concepts (11th: serpent-oracle RCPI5438; 12th: villain-origin-oracle RCPI2469; 13th: seer-blood-ritual RCPI2129). Oracle TERMINAL confirmed. Key distinction: Oracle's dominant failure is RETENTION (V_Comp/V_OCC fail in 4/5 scripts), not just conversion. Repetitive suffering arc drives completion dropout.
 > **Rev.9 update (2026-07-23, Broken_Prophecy synthesis):** +2 concepts (14th: dual-thread oracle Q1 on fitp RCPI4173; 15th: origin-myth Q1 RCPI2172). **NOT terminal** — RCPI4272 is an A0 winner on fitp ($4.86). RCPI3213 ($4.91) is archetype_vs_cpi_inversion-excluded (effective tie with winner, 1.010×, SCALE-WATCH). Key finding: 2 more scripts with all-levers-winning but conversion failing (RCPI3798 SCALE-WATCH + RCPI4173 REWORK) — concept-level ceiling pattern confirmed in a 2nd viable family. Within-fitp discriminator is model-unexplained (opening device, beat density candidate).
 > **Rev.10 update (2026-07-23, Diadom synthesis):** +1 concept (16th: Diadom extended_rof RCPI6129). Cleanest natural experiment in dataset: RCPI6129 vs winner RCPI6390 — 77% paragraph-identical, IDENTICAL four levers, differ ONLY on CTRxCTI. Sub-lever discriminator IDENTIFIED: RCPI6129 inserts a dream+whipping episode between diadem reveal and Damon arrival, delaying the mate-payoff → CTRxCTI 0.00422 FAIL (winner 0.00628 PASS). L7-H upgraded to Suggestive (N=2 concepts: Cinderluna + Diadom). Lever D confirmed base-conditional for extended_rof (winner uses soft_handextend). RCPI6194 (Low-conf) corroborates with additional colder mate-payoff discriminator.
+> **Rev.11 update (2026-07-23, cinderella_attic_wolfless synthesis):** +1 concept (16th distinct clean addition → **RCPI4641**, cinderella_attic_wolfless Q1 on fitp). All 4 levers at winning settings (talia_suffering/yes/dread/tension_injection), V_Q1 PASS, V_comp PASS — clean-regime CTRxCTI 0.00414 FAIL. Third distinct Q1 concept family with all-levers-winning but conversion failing — **L11-D upgraded Provisional → Suggestive** (N=3 families: Pack_Trial + Broken_Prophecy + cinderella_attic_wolfless). **Duplicate row correction:** the brief RCPI6129 row present at position 6 (from before the rev.10 detailed entry was added at position 17) has been removed; the detailed rev.10 entry is the authoritative row. Net: 17 scripts / 16 distinct Q1 concepts (unchanged count, corrected composition).
 
 | Script | Verdict | base | CPI | Diagnosis |
 |---|---|---|---|---|
@@ -82,7 +83,6 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
 | RCPI4414 | REWORK | fitp | $6.05 | Model-unexplained-diffuse (paraphrase + lower beat-density). |
 | RCPI4028 | REWORK | fitp | $6.07 | Model-unexplained-diffuse (same; near-twin of 4414 = 1 concept). |
 | RCPI5344 | REWORK (canon_flag) | fitp | $8.45 | **Lever-explained (C)** — comfort-irony PS pre-spoils mate fate; D correct (war-freeze tension_injection). Cinderluna matchmaker-Q1 variant. Best within-concept isolation of C yet: same family, same base, same D → only C differs from dread-irony winners. |
-| RCPI6129 | REWORK | extended_rof | $7.29 | Model-unexplained-diffuse (inserted dream+whipping interlude; near-twin of winner 6390). |
 | RCPI6372 | REWORK | extended_rof | $7.609 | **Named mechanism (L6, outside levers)** — narration-person instability: 1st→3rd POV switch at merge boundary. Natural experiment vs winner RCPI6370 ($5.91, stable 1st-person). First Medium-conf data point for this mechanism (Damon's Attic concept). |
 | RCPI2248 | REWORK | mtva | $4.29 | **Model-unexplained-diffuse** — all 4 levers at winning settings; OCC + CTRxCTI both fail. No A0 MTVA anchor for comparison. Family-level conversion weakness suspected. |
 | RCPI5030 | REWORK | fitp | $5.58 | **Concept-level ceiling (Pack_Trial).** All 4 levers matching winning settings (talia_suffering / yes / dread / tension_injection) — model would predict a winner; script is A4. Cooking-contest Pack_Trial concept (1 concept, 6 scripts across 2 bases): ZERO wins on either base. This is the cleanest demonstration that the four-lever framework has no diagnostic power within terminal-territory concepts. L10 natural experiment: RCPI4907 (Damon-sensory PS, $4.93) vs RCPI4929 (comfort PS, same body, $6.63) — 25.6% CPI gap attributable to PS variant alone, but PS optimisation cannot rescue a terminal concept. |
@@ -94,6 +94,7 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
 | RCPI4173 | REWORK (model-unexplained, canon_flag) | fitp | $6.29 | **Concept-level ceiling within a VIABLE family.** Dual-thread oracle Q1 (RCPI3798+4173 near-twin pair = 1 concept; Q1 8-gram Jaccard=1.00). ALL 4 levers: A=talia_suffering / B=yes / C=dread / D=tension_injection (war-freeze) — all in winning positions. V_Q1 PASS, V_Comp PASS (ratio 0.931, borderline), CTRxCTI 0.00297 FAIL in clean regime. Canon flag: mate_reveal_to_betas (RCPI4173) + 11 named characters. **The same Q1 concept WINS on fitp (RCPI4272, $4.86)** — this is a within-concept, within-base failure where all levers are identical and the 4-lever model predicts a winner but gets a loser. CTRxCTI gap: RCPI4272 0.00540 vs RCPI4173 0.00297. Execution-level discriminator not identified (opening device: Prophecy vs Marcy_abuse; beat density: untested). |
 | RCPI2172 | REWORK | extended_rof | $7.22 | **Lever A partially explains; tonal mismatch amplifies.** Origin-myth Q1 (abandoned baby, wolves won't strike, 19-year flash-forward, temple prayer). A=split_pov with Damon-dominant middle section (explicit sexual encounters with Marcy/Nora); C=dread; D=tension_injection (sacrifice altar cliffhanger). Q1 register is mythic/spiritual; base delivers crude adult content early (Damon: "Pick up your panties and get out") — tonal mismatch drives conversion failure. CTRxCTI 0.002585 FAIL (half the ~0.0052 benchmark) in clean regime. Script is 71.47 min (12,150 words) — longest in family; length/fatigue compound the issue. Origin-myth Q1 is a distinct concept from the dual-thread oracle Q1; N=1 insufficient to declare terminal. |
 | RCPI6129 | REWORK | extended_rof | $7.29 | **Sub-lever execution (episode insertion delays mate-payoff).** Diadom Q1 concept. 77% paragraph-identical to A0 winner RCPI6390; IDENTICAL four levers (talia_suffering/yes/comfort/soft_handextend). SINGLE text difference: inserts silver-wolf dream beat + midnight Edward-whipping episode between diadem reveal and Damon arrival, delaying the mate-payoff. CTRxCTI: winner 0.00628 PASS vs RCPI6129 0.00422 FAIL (V_Comp passes in BOTH — clean-regime conversion failure for 6129). All retention gates pass; conversion alone fails. **This is the cleanest controlled natural experiment in the dataset**: levers, Q1, base, PS, cliffhanger all held constant; only the narrative pacing/episode between the diadem spectacle and the mate-payoff differs. L7-H mechanism: added episode = delayed mate-payoff = CTRxCTI FAIL. The four-lever model has no lever to point at — sub-lever execution is the only differentiator. |
+| RCPI4641 | REWORK (canon_flag) | fitp | $6.30 | **Concept-level ceiling within a viable family (L11-D pattern).** cinderella_attic_wolfless Q1 on fitp. ALL 4 levers at winning settings: A=talia_suffering / B=yes / C=dread / D=tension_injection (war-freeze). V_Q1 PASS, V_comp PASS — clean-regime CTRxCTI 0.00414 FAIL (Medium-conf, $151 spend). The 4-lever model predicts a winner; script is REWORK. **Third distinct Q1 concept family** (after Pack_Trial RCPI5030 fitp and Broken_Prophecy RCPI4173 fitp) where all levers match winning settings but conversion fails — confirms L11-D is a systematic model blind spot, not a one-off. Sibling RCPI4561 (extended_rof, all levers winning on extended_rof including D=soft_handextend, CPI $6.09 vs same-Q1 winner RCPI2325 $3.87 — within-concept anomaly unexplained). Sibling RCPI5782 (extended_rof, lever-D wrong — tension_injection instead of winning soft_handextend + A=split_pov; partially lever-explained). |
 
 **Six load-bearing observations:**
 1. **The four levers miss the biggest failure mode (contract break).** RCPI1624 is a KILL with C=`dread` and
@@ -118,7 +119,11 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
    framework predicts a winner and is wrong. Pack_Trial is TERMINAL across 3 distinct Q1 concepts, 2 bases,
    8 Medium-conf coded scripts. The L11 (concept/setting family) verdict supersedes the lever-level read when
    the concept territory itself is wrong. Any tool or diagnostic that reads levers without first checking L11
-   family verdict will misclassify terminal-territory scripts as fixable REWORKs.
+   family verdict will misclassify terminal-territory scripts as fixable REWORKs. **cinderella_attic_wolfless
+   synthesis (2026-07-23) adds RCPI4641 as the 3rd distinct Q1 concept family with this all-levers-winning
+   but conversion-failing profile in a VIABLE family — L11-D upgraded Provisional → Suggestive (N=3 families:
+   Pack_Trial + Broken_Prophecy + cinderella_attic_wolfless). Candidate mechanism remains beat-density / opening
+   device quality; none is yet isolated.**
 6. **Retention failure is a distinct and worse failure mode than conversion failure (NEW — 2026-07-22, Oracle
    synthesis).** Oracle scripts fail predominantly at the RETENTION layer (V_Comp and/or V_OCC) — 4 of 5
    Oracle coded scripts fail before conversion is even evaluable. The best Oracle performer (RCPI5438) barely
@@ -213,25 +218,31 @@ scripts are coded under it; changing it would create two incompatible regimes). 
 *(Updated 2026-07-23)*
 
 Of **72 coded, 65 are Medium+** and 7 are Low (all Low → INCONCLUSIVE). The **confidence-adequate loss set**
-is now **17 scripts / 16 distinct Q1 concepts** (§3 rev.10) — expanded from rev.4 (4 concepts) through Phase 1
+is now **17 scripts / 16 distinct Q1 concepts** (§3 rev.11) — expanded from rev.4 (4 concepts) through Phase 1
 synthesis (concepts 5–6), Cinderluna synthesis (concept 7), Pack_Trial synthesis (concepts 8–10), Oracle
 synthesis (concepts 11–13: serpent-oracle / villain-origin-oracle / seer-blood-ritual), Broken_Prophecy
-synthesis (concepts 14–15: dual-thread oracle RCPI4173, origin-myth RCPI2172), and Diadom synthesis
-(concept 16: Diadom extended_rof RCPI6129 — sub-lever episode insertion delays mate-payoff). Of these 16 concepts:
-2 are lever-explained (D via RCPI5125, C via RCPI5344), 2 are diffuse/model-unexplained ({4414≈4028}, 2248),
-**2 are sub-lever execution (6372 narration-person, 6129 episode-insertion — NOW L7-H Suggestive tier)**, 2 are KILLs/contract-breaks (1624 + 4042),
-4 are concept-level ceiling with all levers correct (5030 + 5122 in Pack_Trial terminal, 5438 in Oracle terminal,
-**4173 in Broken_Prophecy viable**), 2 are retention-failure dominant (Oracle mixed-fail: 2469 + 2129), 1 is Lever A/body-POV
-partially explained (2172 origin-myth), 1 is diffuse/model-unexplained (6129 previously counted; now moved to sub-lever — net: 2 diffuse, 2 sub-lever).
-**The reliable model still rests on a small base** — which is exactly why the remaining family synthesis pass
-(cinderella_attic_wolfless) is the immediate priority.
+synthesis (concepts 14–15: dual-thread oracle RCPI4173, origin-myth RCPI2172), Diadom synthesis
+(concept 16: Diadom extended_rof RCPI6129 — sub-lever episode insertion delays mate-payoff), and
+cinderella_attic_wolfless synthesis (same count 16 concepts, corrected composition: duplicate RCPI6129 row removed,
+RCPI4641 added as 16th clean distinct concept). Of these 16 concepts:
+**2 lever-explained:** RCPI5125 (D — soft_anticipation on fitp), RCPI5344 (C — comfort-irony PS).
+**2 diffuse/model-unexplained:** {4414≈4028} (Cinderluna near-twin pair, 1 concept), RCPI2248 (MTVA, all levers winning).
+**2 sub-lever execution (L7-H Suggestive tier):** RCPI6372 (narration-person instability), RCPI6129 (episode insertion delays mate-payoff).
+**2 KILLs/contract-breaks:** RCPI1624 (PS-Q1 contract break), RCPI4042 (Pack_Trial Moon-Goddess-curse — all levers winning + KILL).
+**3 concept-level ceiling with ALL levers winning (L11-D — Suggestive, N=3 families):** RCPI5030 (Pack_Trial fitp), RCPI4173 (Broken_Prophecy fitp), RCPI4641 (cinderella_attic_wolfless fitp).
+**2 lever-partially-explained (C or A in losing position):** RCPI5122 (wolfsbane-phantom-pain: C=comfort + A=split_pov), RCPI5438 (serpent-oracle: C=comfort, otherwise winning).
+**2 retention-failure dominant:** RCPI2469 (villain-origin-oracle, mixed-fail), RCPI2129 (seer-blood-ritual, all levers losing).
+**1 Lever A/body-POV partially explained:** RCPI2172 (origin-myth, A=split_pov + tonal mismatch).
+Total: 2+2+2+2+3+2+2+1 = **16 concepts** ✓.
+**The reliable model rests on a small but growing base — all overdue Phase 2 synthesis passes are now complete.
+The A4 stress-test batch is the next decisive gate.**
 
 ---
 
 ## 10. Open items / next steps
 *(Updated 2026-07-22)*
 
-1. **Family synthesis passes — Phase 1 DONE (2026-07-17). Phase 2 in progress.** ~~Wolfering Heights, MTVA, Damon's Attic~~ (Phase 1 complete). ~~**Cinderluna** — DONE 2026-07-22~~ — 3 discriminators. ~~**Pack_Trial** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases). ~~**Oracle** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases; retention failure dominant). ~~**Broken_Prophecy** — DONE 2026-07-23~~ — NOT terminal (RCPI4272 A0 winner on fitp). RCPI3213 archetype_vs_cpi_inversion (excluded from loss tally). Concept-level ceiling confirmed in 2nd viable family (RCPI4173). ~~**Magic Mirror** — DONE 2026-07-23~~ — Viable fitp (RCPI3931 A0 $4.52). RCPI3963 (near-identical to winner, all levers same) has UNEXPLAINED completion gap (0.79× vs 1.17×) — not script-attributable. RCPI4013: C=comfort + 52-min length → completion failure, C confounded. ~~**Broken Necklace** — DONE 2026-07-23~~ — Viable rof (3 A0 winners $4.41–$4.90). RCPI3194 archetype_vs_cpi_inversion (A4 archetype, CPI $4.63 = BEST in family, excluded from loser tally). ALL 4 coded rof scripts have IDENTICAL levers (damon_dominant/yes/comfort/tension_injection) — 4-lever model cannot discriminate within this family. Within-rof discriminator: execution quality (Damon sexual detours + added rival Nora in disputed RCPI3256). RCPI4952 fitp = base_mismatch ($6.40, 37% worse). Adds rof challenger concepts to L6-A and L6-C. ~~**Diadom** — DONE 2026-07-23~~ — Viable extended_rof (RCPI6390 A0 $4.91). Cleanest controlled natural experiment in dataset: RCPI6390 vs RCPI6129 (77% para-identical, identical levers, split ONLY on CTRxCTI 0.00628 vs 0.00422). Discriminator: RCPI6129 inserts dream+whipping episode between diadem reveal and Damon arrival → delays mate-payoff → conversion FAIL. L7-H upgraded to Suggestive (N=2 concepts). RCPI6129 added to §3 loss table (rev.10, 16th concept). fitp = base_mismatch confirmed. **Phase 2 remaining:** cinderella_attic_wolfless. Run synthesis BEFORE coding new scripts.
+1. **Family synthesis passes — Phase 1 DONE (2026-07-17). Phase 2 in progress.** ~~Wolfering Heights, MTVA, Damon's Attic~~ (Phase 1 complete). ~~**Cinderluna** — DONE 2026-07-22~~ — 3 discriminators. ~~**Pack_Trial** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases). ~~**Oracle** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases; retention failure dominant). ~~**Broken_Prophecy** — DONE 2026-07-23~~ — NOT terminal (RCPI4272 A0 winner on fitp). RCPI3213 archetype_vs_cpi_inversion (excluded from loss tally). Concept-level ceiling confirmed in 2nd viable family (RCPI4173). ~~**Magic Mirror** — DONE 2026-07-23~~ — Viable fitp (RCPI3931 A0 $4.52). RCPI3963 (near-identical to winner, all levers same) has UNEXPLAINED completion gap (0.79× vs 1.17×) — not script-attributable. RCPI4013: C=comfort + 52-min length → completion failure, C confounded. ~~**Broken Necklace** — DONE 2026-07-23~~ — Viable rof (3 A0 winners $4.41–$4.90). RCPI3194 archetype_vs_cpi_inversion (A4 archetype, CPI $4.63 = BEST in family, excluded from loser tally). ALL 4 coded rof scripts have IDENTICAL levers (damon_dominant/yes/comfort/tension_injection) — 4-lever model cannot discriminate within this family. Within-rof discriminator: execution quality (Damon sexual detours + added rival Nora in disputed RCPI3256). RCPI4952 fitp = base_mismatch ($6.40, 37% worse). Adds rof challenger concepts to L6-A and L6-C. ~~**Diadom** — DONE 2026-07-23~~ — Viable extended_rof (RCPI6390 A0 $4.91). Cleanest controlled natural experiment in dataset: RCPI6390 vs RCPI6129 (77% para-identical, identical levers, split ONLY on CTRxCTI 0.00628 vs 0.00422). Discriminator: RCPI6129 inserts dream+whipping episode between diadem reveal and Damon arrival → delays mate-payoff → conversion FAIL. L7-H upgraded to Suggestive (N=2 concepts). RCPI6129 added to §3 loss table (rev.10, 16th concept). fitp = base_mismatch confirmed. ~~**Phase 2 remaining:** cinderella_attic_wolfless.~~ ✅ **DONE 2026-07-23** — NOT terminal. Heterogeneous family (3 distinct failure modes). L11-D Suggestive (N=3 families). **All Phase 2 synthesis passes complete.**
 2. **Backfill 4 new columns** — ~~all 72 coded scripts have `to_extract`~~ Cinderluna (10) + Pack_Trial (8) + Oracle (5) + Broken_Prophecy (6) + Magic Mirror (3) + Broken Necklace (5) + Diadom (4) now backfilled (2026-07-22/23). All other families remain `to_extract` — filled during each family's synthesis pass.
 3. **A4 stress-test batch** — the decisive test. The four-lever model already largely failed A4 once; the 12-lens read + merge_contracts + KILL/contract-break lens (L1/L2/L4) have not yet faced a held-out A4 sample. This gates any "validated" claim.
 4. ~~**RCPI6200 / RCPI6372**~~ — ✅ **DONE (2026-07-15).** Both coded: RCPI6200 (Cinderluna · REWORK), RCPI6372 (Damon's Attic · REWORK narration-person).
