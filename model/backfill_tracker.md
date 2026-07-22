@@ -52,7 +52,7 @@ passes in priority order (see below). After each pass, update this table.
 |---|---|---|---|---|---|
 | Cinderluna | 15 | 10 | DONE 2026-07-22 | complete | YES — 3 discriminators: D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028 pair) |
 | Pack_Trial | 15 | 8 | DONE 2026-07-22 | complete | YES — terminal confirmed (3 distinct Q1 concepts, 0 wins on 2 bases). L10 natural experiment: RCPI4907 (Damon-sensory PS) vs RCPI4929 (comfort PS, same body) — 25.6% CPI gap, PS variant matters but doesn't rescue. |
-| Oracle | 11 | 5 | OVERDUE | pending | NO |
+| Oracle | 11 | 5 | DONE 2026-07-22 | complete | YES — terminal confirmed (3 distinct Q1 concepts: serpent-oracle/villain-origin/seer-ritual, 0 wins on 2 bases). Key finding: dominant failure is RETENTION (V_Comp/OCC fail), not just conversion. Repetitive suffering arc = completion dropout. |
 | Broken_Prophecy | 11 | 6 | OVERDUE | pending | NO |
 | Damon's Attic | 8 | 3 | DONE 2026-07-17 | complete | YES — discriminator identified: narration-person stability |
 | Diadom | 7 | 4 | OVERDUE | pending | NO |
@@ -97,7 +97,7 @@ passes in priority order (see below). After each pass, update this table.
 
 **Phase 2 — Next:**
 1. ~~**Pack_Trial** — DONE 2026-07-22. Terminal confirmed, 3 distinct Q1 concepts. L10 natural experiment documented.~~
-2. **Oracle** — 5 coded, terminal candidate — confirm
+2. ~~**Oracle** — DONE 2026-07-22. Terminal confirmed, 3 distinct Q1 concepts. Retention failure dominant.~~
 4. **Broken_Prophecy** — 6 coded, 1 A0 on fitp + 7 A4 on extended_rof — high value (mixed verdict)
 5. **Magic Mirror** — 3 coded, 2 A0 + 4 A4 on fitp — natural experiment
 6. **Broken Necklace** — 5 coded, 3 A0 on rof + 2 A4 on fitp — base mismatch confirmed
