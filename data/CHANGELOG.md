@@ -5,6 +5,47 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-23] — MODEL BUILDING STEP 1: WITHIN-FAMILY DISCRIMINANT ANALYSIS — TWO MECHANISMS NAMED.**
+
+Cinderluna backfill complete (RCPI4080/4832/6200/3978 — `l4_break_point`, `suffering_type`, `damon_appearance_timing`, `q1_architecture_verdict` populated). No new scripts coded.
+
+**Model Building Step 1 executed: within-family discriminant analysis across all eligible natural-experiment pairs.** Findings below.
+
+### Finding 1 — Narration-person stability (L6-H): Provisional → **Suggestive (N=2)**
+
+Two families, two distinct Q1 concepts, same mechanism in both:
+
+| Family | Winner | Loser | Mechanism |
+|---|---|---|---|
+| Damon's Attic (extended_rof) | RCPI6370 $5.91 CTRxCTI 0.00528 PASS — stable 1st-person Damon throughout | RCPI6372 $7.61 CTRxCTI 0.00499 FAIL — 1st-person Q1 → explicit 3rd-person base (stage direction "ROF BASE (3RD PERSON)") | 1st → 3rd narration shift |
+| Wolfering Heights (fitp) | RCPI4064 $4.157 CTRxCTI 0.00600 PASS — stable 3rd-person throughout | RCPI4274 $5.360 CTRxCTI 0.00446 FAIL — dual 1st-person: Damon-I in Q1, Talia-I in body | 1st_Damon → 1st_Talia POV shift |
+
+**Common principle:** STABILITY of narration person is the lever — not which person wins. Any shift at or across the Q1-to-base boundary → CTRxCTI fails. The winning person (1st vs 3rd) is concept-specific.
+
+Both pairs are Medium-confidence with clean CTRxCTI regimes (all other gates pass). The four levers are IDENTICAL between winner and loser in both families — the four-lever model cannot distinguish these pairs. L6-H is the fifth-lever candidate for this failure mode.
+
+**lens_levers.md updated:** L6-H upgraded to Suggestive. Prior "Wolfering Heights holdout — opposite direction" note was a mischaracterization and is corrected. WH confirms the stability principle, not contradicts it.
+
+### Finding 2 — Beat-density / pacing (L7-H): Cinderluna execution_diffuse cases confirmed
+
+Diadom synthesis (prior session) already established L7-H at Suggestive via the Diadom episode-insertion natural experiment. This session confirms that the Cinderluna execution_diffuse cases (RCPI4414, RCPI4028) have the same underlying mechanism:
+
+- RCPI4414 (A4, $6.05): 391 paragraphs vs A0 winners 529/565 at similar word counts — ~31% fewer beat/pause boundaries. Q1-sim 0.58 (paraphrase, not new content). CTRxCTI 0.00413 FAIL; all retention gates PASS; all four levers identical to winners.
+- RCPI4028 (A4, $6.07): 351 paragraphs vs A0 winners 529/565. Q1-sim 0.57. CTRxCTI 0.00413 FAIL; same profile.
+
+RCPI4414 and RCPI4028 are likely near-twins (both paraphrases of the same winner Cinderluna concept) — they count as ONE distinct concept for L7-H purposes, not two. L7-H remains Suggestive at N=2 distinct Q1 concepts (Cinderluna + Diadom), as already recorded in lens_levers.md.
+
+### Model miss rate quantified
+
+Of the 45 coded A4 scripts, those on the SAME BASE as an A0 winner in the same family with IDENTICAL four-lever profiles account for the majority of natural-experiment pairs checked in Step 1. The four-lever model cannot distinguish the winner from the loser in the majority of clean within-family comparisons. This confirms the Step 1 diagnosis: the levers are necessary but not sufficient; execution-level dimensions (L6-H narration-person stability, L7-H beat density) are carrying the discriminant weight the four levers are missing.
+
+### Next steps
+- **Step 1 remaining**: Broken_Prophecy (RCPI4272 A0 vs RCPI4173 A4 — mechanism not yet named) and Wolfering Heights (already named above; no further work needed).
+- **Step 2**: Structural audit of the 45 coded A4 scripts — tabulate lever distribution, identify which sub-lenses differ most systematically from A0.
+- **Step 4 candidates**: Families with A0 winners but no coded A4 comparison yet.
+
+---
+
 **[2026-07-23] — MODEL BUILDING PLAN LOCKED.**
 
 No scripts coded. Following a review of the A0 corpus and four-lever model status, a 5-step model building plan was agreed and locked. This plan governs all future model-building and tool-development sessions.
