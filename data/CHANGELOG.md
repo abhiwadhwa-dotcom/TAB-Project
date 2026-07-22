@@ -5,6 +5,31 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-23] — MODEL BUILDING STEP 4 (continued): RCPI3962 CODED — L6-H CONFIRMED, 4th CPI INVERSION EXCLUSION.**
+
+RCPI3962 (Damon's Dream, extended_rof, Medium confidence, $252.58 spend, 54 installs). Step 4 gap-coding target: first A4-Medium coded in the Damon's Dream family.
+
+**Verdict: SCALE-WATCH (canon_flag) — archetype_vs_cpi_inversion (clean inversion).**
+CPI $4.677 beats the only A0 winner in the Damon's Dream family (RCPI5956, $5.736, Medium). Excluded from loser tally. 4th CPI-inversion exclusion overall (joining RCPI3194, RCPI4080, RCPI3213).
+
+**Key finding — L6-H now Confirmed (N=3 distinct Q1 concepts):**
+Narration-person shift (3rd-person Damon Q1 → 1st-person Talia base) → CTRxCTI FAIL (0.00452). This is the third distinct Q1 concept where the L6-H mechanism fires (Damon's Attic + Wolfering Heights + Damon's Dream). Confidence upgraded from Suggestive to Confirmed in `model/lens_levers.md` and `model/discriminant_model.md`.
+
+**Critical nuance — L6-H predicts CTRxCTI FAIL, NOT CPI failure.** RCPI3962 has CTRxCTI FAIL as predicted, but CPI beats the winner. The mechanism is a conversion-layer signal only. All model docs updated with this caveat.
+
+**Step 4 finding — Primary-evidence coding pool is exhausted:**
+After RCPI3962, only Low-confidence A4 scripts remain uncoded (all INCONCLUSIVE per standing rules). No uncoded A0s exist. The primary-evidence coding phase is complete. Step 4 produced one new inversion rather than a natural experiment loss — no new clean A0 vs A4 pair to add to the discriminant evidence base.
+
+**Canon violation confirmed:**
+War-freeze ending on extended_rof (Caden/Maya present at "WHERE IS MY MATE?!" roar) → `canon_violation:mate_reveal_to_betas`. 3rd distinct Q1 concept confirming the extended_rof war-freeze beta-reveal warning. `model/merge_contracts.md` updated (section header: "2 → 3 distinct Q1 concepts").
+
+**Corpus state after this session:**
+- `lens_complete_verified`: 73 (was 72)
+- `not_started`: remains 180 (Low-conf only)
+- CPI-inversion exclusions: 4 (was 3)
+
+---
+
 **[2026-07-23] — MODEL BUILDING STEPS 2+3: CORPUS-LEVEL AUDIT + DISCRIMINANT MODEL FORMALIZED.**
 
 Steps 2 and 3 of the model-building plan completed in this session. No new scripts coded.
