@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna → Pack_Trial)
+**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -42,8 +42,8 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Magician | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Marcy_POV | fitp | 0 | 5 | 0 | terminal_candidate | Provisional | 5 A4s, zero wins — concept may be structurally weak |
 | MTVA | mtva | 0 | 3 | 0 | insufficient_data | Provisional | MTVA is its own base (confirmed 2026-07-17). 3 Medium-conf A4s on mtva, zero wins. Base newly recognized — no A0 anchor exists yet; verdict pending. |
-| Oracle | fitp | 0 | 6 | 0 | terminal_candidate | Provisional | 6 A4s on fitp, zero wins |
-| Oracle | extended_rof | 0 | 5 | 0 | terminal_candidate | Provisional | 5 A4s on extended_rof, zero wins — cross-base failure emerging |
+| Oracle | fitp | 0 | 6 | 0 | terminal | Provisional | **TERMINAL confirmed (synthesis 2026-07-22).** 5 coded A4s across 3 distinct Q1 concepts: (1) Serpent-Oracle (RCPI5438/5563/5564 = 1 concept): silver serpent bows to Talia; (2) Villain-Origin-Oracle (RCPI2469): wolf-binding murder backstory; (3) Seer-Blood-Ritual (RCPI2129): Cassandra blood ritual on Damon. All 3 concepts fail. Dominant failure pattern = retention (V_Comp and/or V_OCC fail in 4/5 scripts) — worse than Pack_Trial which mostly failed conversion only. Only RCPI5438 reaches clean-regime CTRxCTI fail (V_Comp barely passes 96.2%). Repetitive suffering body arc (repetitive abuse→Sylvie cycles + multiple suicidal-ideation scenes) drives completion dropout in RCPI5563/5564. Concept-level barrier confirmed. |
+| Oracle | extended_rof | 0 | 5 | 0 | terminal | Provisional | See fitp row. RCPI2129 (seer-blood-ritual concept, extended_rof_unverified) fails: all 4 levers in losing positions (damon_dominant / B answered early / comfort / soft_anticipation), V_OCC catastrophically fails. Not a clean lever isolation but shows the worst possible lever configuration. |
 | Pack_Trial | fitp | 0 | 6 | 0 | terminal | Provisional | 8 coded A4s (4 fitp, 3 extended_rof, 1 unknown-base) across **3 distinct Q1 concepts**, zero wins on either base. **TERMINAL confirmed (synthesis 2026-07-22).** 3 distinct concepts tested: (1) cooking-contest Pack_Trial (RCPI4907/4929/5030/4397/4672/4673 = 1 concept, 6 scripts); (2) wolfsbane-phantom-pain Pack_Trial (RCPI5122); (3) Moon-Goddess-curse + Dungeon_Captivity (RCPI4042). All levers can match winning settings and conversion still fails — concept-level barrier, not lever-explainable. L10 natural experiment: RCPI4907 (Damon-sensory PS) CPI $4.93 outperforms RCPI4929 (comfort PS, same body) CPI $6.63 — PS variant explains ~25% within-concept CPI gap but does not rescue from A4. |
 | Pack_Trial | extended_rof | 0 | 6 | 0 | terminal | Provisional | See fitp row — same terminal verdict. Cooking-contest concept on extended_rof (RCPI4907, RCPI4397, RCPI4673): Lever D wrong (war-freeze non-standard for extended_rof; winners use soft_handextend) — but D correction alone would not produce A0 given concept-level barrier. |
 | Puberty | fitp | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
@@ -147,9 +147,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
 ### Families with cross-base failure (terminal candidates after synthesis):
 
-**Oracle** — 6 A4s on fitp + 5 A4s on extended_rof, zero wins on either base.
-The Q1 concept has now been tested on two distinct bases with a combined 11 failures.
-This is approaching terminal. Needs synthesis pass to confirm L11-C verdict.
+**Oracle** — **TERMINAL CONFIRMED (synthesis 2026-07-22).** 5 coded Medium-conf A4s across 3 distinct Q1 concepts, 0 wins on fitp or extended_rof. Key distinction from Pack_Trial: Oracle's dominant failure mode is RETENTION (V_Comp/V_OCC failures in 4/5 scripts) not just conversion. Repetitive suffering body arc (abuse→Sylvie reassurance cycles, multiple suicidal-ideation scenes) drives completion dropout before conversion can even occur. RCPI5438 ($5.63) is best in family and the only clean-regime REWORK (CTRxCTI FAIL, all retention gates pass), with Lever C wrong (comfort irony) as the identifiable mechanism.
 
 **Pack_Trial** — **TERMINAL CONFIRMED (synthesis 2026-07-22).** 8 Medium-conf coded A4s across 3 distinct Q1 concepts, 0 wins on fitp or extended_rof. Model-unexplained at four-lever level: all levers can be in winning positions (talia_suffering / yes / dread / tension_injection) and conversion still fails (RCPI5030, RCPI4042). The failure is at L11 concept-territory level, above what lever framework can resolve. Within-concept PS experiment (RCPI4907 vs RCPI4929 near-twin): Damon-sensory PS outperforms comfort PS by 25.6% CPI on same body — PS variant matters but doesn't rescue from terminal territory.
 
