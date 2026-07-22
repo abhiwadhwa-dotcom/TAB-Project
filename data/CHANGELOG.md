@@ -5,6 +5,51 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-23] — MODEL BUILDING STEPS 2+3: CORPUS-LEVEL AUDIT + DISCRIMINANT MODEL FORMALIZED.**
+
+Steps 2 and 3 of the model-building plan completed in this session. No new scripts coded.
+
+### Step 2 — Structured audit of 45 coded A4 scripts
+
+Working set: A0=11, A4-Medium=36 (excl. `to_extract` ROF group; excl. CPI-inversion scripts RCPI3194, RCPI4080, RCPI3213).
+
+**Model miss rate: 47%.** 20 of 43 A4-Medium scripts have a lever profile (pov_anchor + irony_direction + cliffhanger_type) identical to at least one A0 winner.
+
+**Four levers have near-zero global discriminating power:**
+- `irony_direction`: 55% dread in A0, 54% dread in A4-Med — identical.
+- `cliffhanger_type`: A4-Med has MORE `tension_injection` (85%) than A0 (82%).
+- `core_question_preserved`: 100% yes A0, 95% yes A4-Med — trivial separation.
+- `pov_anchor` (talia vs damon): 64% talia_suffering in both A0 and A4-Med — identical. Only `split_pov` (0% A0, 23% A4-Med) discriminates.
+
+**Real discriminating dimensions identified:**
+1. `q1_architecture_verdict = terminal` — 33% recall, 100% precision
+2. `damon_appearance_timing = late` — 46% recall, 95% precision (exception: extended_rof base)
+3. `l4_break_point != none` — 38% recall, 100% precision
+4. `pov_anchor = split_pov` — 23% recall, 100% precision
+5. `suffering_type = repetitive` — 8% recall, 100% precision
+
+Union coverage (Tier 1+2): **75% recall, 9% false-positive** (1 A0 falsely flagged due to extended_rof exception).
+
+### Step 3 — Discriminant model formalized
+
+New doc created: `model/discriminant_model.md`. This is the authoritative spec for the Step 5 tool and supersedes the four-lever model as the primary global classifier.
+
+**The tiered model:**
+- **Tier 1 (100% precision, global):** `q1_architecture_verdict=terminal`, `q1_architecture_verdict=base_mismatch`, `l4_break_point!=none`, `pov_anchor=split_pov`, `suffering_type=repetitive`
+- **Tier 2 (95% precision, base-conditioned):** `damon_appearance_timing=late` on fitp/rof bases
+- **Tier 3 (within-family):** L6-H narration person shift (Damon's Attic, Wolfering Heights); irony direction (Magic Mirror, provisional)
+- **Tier 4 (complexity, no numeric column yet):** Q1 overload + character count — explains RCPI4832 and partially RCPI4173
+
+**Hard cases:** 9 remaining. MTVA × 3 (no A0 winners in family — Step 4 priority). L6-H × 2 (Tier 3 explains, column missing). Complexity × 1 (RCPI4832). Base mismatch candidate × 2 (Broken_Prophecy).
+
+**Infrastructure gaps identified:**
+- Missing column: `narration_person_shift` — needed for Tier 3 to be tool-accessible
+- Missing columns: `named_character_count`, `q1_word_count` — needed for Tier 4
+
+**Four levers revised status:** Retired as global classifiers. `split_pov` promoted to Tier 1. Levers A/C/D have no global signal. Lever B (core_question) has trivial signal. All four retained in status.csv for historical record only.
+
+---
+
 **[2026-07-23] — MODEL BUILDING STEP 1: WITHIN-FAMILY DISCRIMINANT ANALYSIS — TWO MECHANISMS NAMED.**
 
 Cinderluna backfill complete (RCPI4080/4832/6200/3978 — `l4_break_point`, `suffering_type`, `damon_appearance_timing`, `q1_architecture_verdict` populated). No new scripts coded.
