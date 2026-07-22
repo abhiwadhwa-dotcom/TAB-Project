@@ -14,7 +14,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 - **Contradicted** — Prior lever falsified by a clean counter-example. Do not delete;
   mark contradicted and cite the counter-example.
 
-**Last updated:** 2026-07-17 (Phase 1 synthesis: Wolfering Heights + MTVA + Damon's Attic)
+**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna)
 
 ---
 
@@ -60,8 +60,8 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 | Sub-lens | Lever | Confidence | Evidence base | Challengers |
 |---|---|---|---|---|
 | L4-A | Chain coherence (PS → Q1 → Cliffhanger developing same question) = winning | Suggestive | Validated across multiple A0 winner families | None |
-| L4-B | Tension-injection cliffhanger = winning on fitp/rof | Confirmed | RCPI5125 (documented loss), 4+ A0 winners — 5+ distinct concepts | extended_rof: soft_handextend is the winning cliffhanger there |
-| L4-B | Soft_handextend = losing on fitp/rof | Confirmed | RCPI5125 clean natural experiment; corroborated by 6+ A4 scripts | extended_rof contradicts — base-conditional |
+| L4-B | Tension-injection cliffhanger = winning on fitp/rof | Confirmed | RCPI5125 (documented loss), 4+ A0 winners — 5+ distinct concepts. Cinderluna synthesis 2026-07-22: RCPI5125 (Q1-identical to winners, only tail differs → soft_anticipation → CTRxCTI fails, Medium-conf) is the cleanest natural experiment in dataset. Does not add a new concept (still Cinderluna), but strongest within-concept evidence yet. | extended_rof: soft_handextend is the winning cliffhanger there |
+| L4-B | Soft_handextend = losing on fitp/rof | Confirmed | RCPI5125 clean natural experiment; corroborated by 6+ A4 scripts. Cinderluna extended_rof: RCPI6088 (A1, SCALE-WATCH, Medium-conf) ends with soft_handextend → retention chain fails. Base-mismatch confirmed. | extended_rof contradicts — base-conditional |
 | L4-C | Cliffhanger escalating the Q1's specific question > generic tension-injection | Provisional | Pattern identified in A0 winners; not yet formally counted | None |
 
 ---
@@ -83,7 +83,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 |---|---|---|---|---|
 | L6-A | Talia-suffering POV dominant (≥60% body) = winning on fitp/rof | Suggestive | A0 winners on fitp/rof consistently show this | extended_rof: Damon-dominant can win (RCPI5956, 6370, 6390) |
 | L6-B | Damon sympathetic interiority before ~60% mark = comfort irony, losing | Provisional | Pattern in A4 reads; not formally counted | None |
-| L6-C | Dread irony > comfort irony = winning on fitp/rof | Suggestive | Consistent in A0 winners; CONFOUNDED by other variables (see CLAUDE.md) | extended_rof: comfort irony appears in A0 winners |
+| L6-C | Dread irony > comfort irony = winning on fitp/rof | Suggestive | Consistent in A0 winners; CONFOUNDED by other variables (see CLAUDE.md). Cinderluna synthesis 2026-07-22: RCPI5344 (comfort-irony PS + correct D war-freeze → CTRxCTI 0.003 fails) vs RCPI5761/4787 (dread + same base/cliffhanger type → wins) — best within-concept isolation of C yet. Still 2 distinct Q1 concepts total; not yet Confirmed. | extended_rof: comfort irony appears in A0 winners |
 | L6-D | Tonal mismatch (contemplative narration mid-danger) = retention risk | Provisional | Identified in A4 bulk; not yet synthesised | None |
 | L6-E | Over-explained internal state = completion risk | Provisional | Pattern in A4 reads; not formally counted | None |
 | L6-F | Passive Talia (no agency) = weaker dread | Provisional | Inferred from A0/A4 comparison; not formally counted | None |
@@ -104,6 +104,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 | L7-E | Power hint in 60–85% zone = winning pattern | Provisional | Present in A0 winners; not formally counted | None |
 | L7-F | Emotional peak at cliffhanger (not mid-script) = winning | Suggestive | A4 losers frequently plateau after mid-script peak | None |
 | L7-G | First Damon-Talia interaction: charged/cold = winning; warm = losing | Provisional | Pattern observed in A0 vs A4 comparison; not formally counted | Needs backfill extraction |
+| L7-H | Beat-density (para-breaks per 10k words) ≥ ~480 = winning; lower density = conversion risk | Provisional | Cinderluna synthesis 2026-07-22 (N=1 concept): RCPI4414/4028 (near-twin pair = 1 concept, all levers match winners, CTRxCTI fails) have 351–391 paras vs winners' 529–565 paras at near-identical word counts (~30% fewer beat-pause boundaries). Only candidate differentiator when levers are otherwise correct. Sub-lever — not measurable from the four levers alone; requires para-count extraction. | Cannot yet rule out word-count confound; needs cross-family verification |
 
 ---
 
