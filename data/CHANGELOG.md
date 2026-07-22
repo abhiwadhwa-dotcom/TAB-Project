@@ -65,6 +65,11 @@ synthesis.md §3 table had a duplicate RCPI6129 row (brief pre-rev.10 entry at p
 - Phase 2 synthesis: **ALL COMPLETE** (Cinderluna, Pack_Trial, Oracle, Broken_Prophecy, Magic Mirror, Broken Necklace, Diadom, cinderella_attic_wolfless)
 - synthesis.md §3 at rev.11 (17 scripts / 16 distinct Q1 concepts); §9 breakdown fully corrected
 
+### Open item for next session — FIRST TASK:
+**4 Cinderluna scripts missed in 11-A backfill:** RCPI4080, RCPI4832, RCPI6200, RCPI3978 — all `lens_complete_verified`, all 4 backfill columns still `to_extract`. Read their wiki L4/L7/L11 sections and backfill `suffering_type`, `damon_appearance_timing`, `q1_architecture_verdict`, `l4_break_point`. Commit: `data: backfill Cinderluna stragglers — RCPI4080/4832/6200/3978`.
+Note: RCPI6200 failed Q1 verification (q1_family=Cinderluna is opening_device label, not Q1-verified); RCPI4832 had base_id corrected to extended_rof. Both still need backfill regardless.
+After that: 19 total scripts across small families have `to_extract` — these will be filled during their respective family synthesis passes (most families need 1–2 more coded scripts before synthesis is warranted).
+
 ---
 
 **[2026-07-17] — INFRASTRUCTURE SESSION: synthesis-pass skill split + 11-G miss post-mortem.**
