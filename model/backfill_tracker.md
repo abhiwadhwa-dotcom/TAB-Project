@@ -58,7 +58,7 @@ passes in priority order (see below). After each pass, update this table.
 | Diadom | 7 | 4 | DONE 2026-07-23 | complete | YES — viable on extended_rof (RCPI6390 A0 $4.91). Cleanest natural experiment: RCPI6390 vs RCPI6129 (77% para-identical, identical levers, split ONLY on CTRxCTI). Discriminator: inserted episode (dream+whipping) delays mate-payoff. L7-H upgraded to Suggestive (N=2 concepts). fitp = base_mismatch confirmed. |
 | Broken Necklace | 8 | 5 | DONE 2026-07-23 | complete | YES — viable on rof (3 A0 winners $4.41–$4.90). RCPI3194 archetype_vs_cpi_inversion (A4 archetype but BEST CPI $4.63 in family). ALL 4 coded rof scripts have IDENTICAL levers (damon_dominant/yes/comfort/tension_injection) — 4-lever model cannot discriminate. Execution-quality discriminator (Damon detours, rival count). RCPI4952 fitp base_mismatch confirmed ($6.40, 37% worse). |
 | Magic Mirror | 6 | 3 | DONE 2026-07-23 | complete | YES — viable on fitp (RCPI3931 A0 $4.52). RCPI3963 (A0 archetype, SCALE-WATCH): within-family gap vs near-identical winner is UNEXPLAINED (same levers, completion 0.79× vs 1.17×, not audience variance). RCPI4013 (A4 SCALE-WATCH): C=comfort + 52-min length → completion failure, C confounded. |
-| cinderella_attic_wolfless | 9 | 3 | OVERDUE | pending | NO |
+| cinderella_attic_wolfless | 9 | 3 | DONE 2026-07-23 | complete | YES — heterogeneous family, NOT terminal. 3 distinct failure modes: RCPI4561 lever-D-explained (fixable); RCPI4641 model-unexplained / L11-D (all levers winning, CTRxCTI FAIL) → L11-D upgraded to Suggestive (N=3 families); RCPI5782 lever-D wrong (war-freeze on extended_rof) + A=split_pov. |
 | MTVA | 4 | 3 | DONE 2026-07-17 | complete | YES — base_id incorrect for 2/3 scripts; verdict changed to insufficient_data |
 | Wolfering Heights | 3 | 3 | DONE 2026-07-17 | complete | YES — ⚠ TEST holdout; findings not used for tuning |
 | Crystal_Wolf | 6 | 2 | not yet | pending | NO |
@@ -102,7 +102,7 @@ passes in priority order (see below). After each pass, update this table.
 5. ~~**Magic Mirror** — DONE 2026-07-23. Viable. RCPI3963 completion gap unexplained; RCPI4013 C=comfort + length-driven.~~
 6. ~~**Broken Necklace** — DONE 2026-07-23. Viable on rof (3 A0 winners). RCPI3194 archetype_vs_cpi_inversion. ALL levers identical across family — 4-lever model cannot discriminate. Execution-quality discriminator (detours, rival count). fitp = base_mismatch.~~
 7. ~~**Diadom** — DONE 2026-07-23. Discriminator: sub-lever episode insertion delays mate-payoff. L7-H upgraded to Suggestive. fitp = base_mismatch.~~
-8. **cinderella_attic_wolfless** — 3 coded, all A4 — terminal or base mismatch
+8. ~~**cinderella_attic_wolfless** — DONE 2026-07-23. NOT terminal. Heterogeneous family (3 distinct failure modes). L11-D upgraded to Suggestive.~~
 9. All other families by coded count
 
 ---
