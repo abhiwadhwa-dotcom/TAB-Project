@@ -38,7 +38,7 @@ fitp 36 · extended_rof 24 · rof 5 · mtva 3 · none_q1_short 2 · broken_proph
 
 **A0 winners coded: 21 · A4 losers coded: 48 · Other archetypes: 3**
 
-**Synthesis passes completed:** Phase 1 (2026-07-17): Wolfering Heights, MTVA, Damon's Attic. Phase 2 (2026-07-22–23): Cinderluna ✅, Pack_Trial ✅, Oracle ✅, Broken_Prophecy ✅, Magic Mirror ✅. Remaining: Broken Necklace, Diadom, cinderella_attic_wolfless.
+**Synthesis passes completed:** Phase 1 (2026-07-17): Wolfering Heights, MTVA, Damon's Attic. Phase 2 (2026-07-22–23): Cinderluna ✅, Pack_Trial ✅, Oracle ✅, Broken_Prophecy ✅, Magic Mirror ✅, Broken Necklace ✅. Remaining: Diadom, cinderella_attic_wolfless.
 
 ---
 
@@ -222,15 +222,15 @@ concept-level ceiling with all levers correct (5030 + 5122 in Pack_Trial termina
 not identified), 2 are retention-failure dominant (Oracle mixed-fail: 2469 + 2129), 1 is Lever A/body-POV
 partially explained (2172 origin-myth, split_pov + tonal mismatch).
 **The reliable model still rests on a small base** — which is exactly why remaining family synthesis passes
-(Magic Mirror, Broken Necklace, Diadom, cinderella_attic_wolfless) are the immediate priority.
+(Diadom, cinderella_attic_wolfless) are the immediate priority.
 
 ---
 
 ## 10. Open items / next steps
 *(Updated 2026-07-22)*
 
-1. **Family synthesis passes — Phase 1 DONE (2026-07-17). Phase 2 in progress.** ~~Wolfering Heights, MTVA, Damon's Attic~~ (Phase 1 complete). ~~**Cinderluna** — DONE 2026-07-22~~ — 3 discriminators. ~~**Pack_Trial** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases). ~~**Oracle** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases; retention failure dominant). ~~**Broken_Prophecy** — DONE 2026-07-23~~ — NOT terminal (RCPI4272 A0 winner on fitp). RCPI3213 archetype_vs_cpi_inversion (excluded from loss tally). Concept-level ceiling confirmed in 2nd viable family (RCPI4173). ~~**Magic Mirror** — DONE 2026-07-23~~ — Viable fitp (RCPI3931 A0 $4.52). RCPI3963 (near-identical to winner, all levers same) has UNEXPLAINED completion gap (0.79× vs 1.17×) — not script-attributable. RCPI4013: C=comfort + 52-min length → completion failure, C confounded. **Phase 2 remaining:** Broken Necklace (5 coded, 3 A0 on rof + 2 A4 on fitp), Diadom, cinderella_attic_wolfless. Run synthesis BEFORE coding new scripts from any of these families.
-2. **Backfill 4 new columns** — ~~all 72 coded scripts have `to_extract`~~ Cinderluna (10) + Pack_Trial (8) + Oracle (5) + Broken_Prophecy (6) + Magic Mirror (3) now backfilled (2026-07-22/23). All other families remain `to_extract` — filled during each family's synthesis pass.
+1. **Family synthesis passes — Phase 1 DONE (2026-07-17). Phase 2 in progress.** ~~Wolfering Heights, MTVA, Damon's Attic~~ (Phase 1 complete). ~~**Cinderluna** — DONE 2026-07-22~~ — 3 discriminators. ~~**Pack_Trial** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases). ~~**Oracle** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases; retention failure dominant). ~~**Broken_Prophecy** — DONE 2026-07-23~~ — NOT terminal (RCPI4272 A0 winner on fitp). RCPI3213 archetype_vs_cpi_inversion (excluded from loss tally). Concept-level ceiling confirmed in 2nd viable family (RCPI4173). ~~**Magic Mirror** — DONE 2026-07-23~~ — Viable fitp (RCPI3931 A0 $4.52). RCPI3963 (near-identical to winner, all levers same) has UNEXPLAINED completion gap (0.79× vs 1.17×) — not script-attributable. RCPI4013: C=comfort + 52-min length → completion failure, C confounded. ~~**Broken Necklace** — DONE 2026-07-23~~ — Viable rof (3 A0 winners $4.41–$4.90). RCPI3194 archetype_vs_cpi_inversion (A4 archetype, CPI $4.63 = BEST in family, excluded from loser tally). ALL 4 coded rof scripts have IDENTICAL levers (damon_dominant/yes/comfort/tension_injection) — 4-lever model cannot discriminate within this family. Within-rof discriminator: execution quality (Damon sexual detours + added rival Nora in disputed RCPI3256). RCPI4952 fitp = base_mismatch ($6.40, 37% worse). Adds rof challenger concepts to L6-A and L6-C. **Phase 2 remaining:** Diadom, cinderella_attic_wolfless. Run synthesis BEFORE coding new scripts from either.
+2. **Backfill 4 new columns** — ~~all 72 coded scripts have `to_extract`~~ Cinderluna (10) + Pack_Trial (8) + Oracle (5) + Broken_Prophecy (6) + Magic Mirror (3) + Broken Necklace (5) now backfilled (2026-07-22/23). All other families remain `to_extract` — filled during each family's synthesis pass.
 3. **A4 stress-test batch** — the decisive test. The four-lever model already largely failed A4 once; the 12-lens read + merge_contracts + KILL/contract-break lens (L1/L2/L4) have not yet faced a held-out A4 sample. This gates any "validated" claim.
 4. ~~**RCPI6200 / RCPI6372**~~ — ✅ **DONE (2026-07-15).** Both coded: RCPI6200 (Cinderluna · REWORK), RCPI6372 (Damon's Attic · REWORK narration-person).
 5. **rof 3rd concept** — partially addressed: RCPI2469 coded (Oracle family, rof-adjacent), but the targeted non-Broken-Necklace rof scripts (RCPI2550/2657/3193/3223/3239) are still not_started. The rof merge contract generalization is unconfirmed beyond Broken Necklace + RCPI2574.
