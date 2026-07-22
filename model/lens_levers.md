@@ -14,7 +14,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 - **Contradicted** — Prior lever falsified by a clean counter-example. Do not delete;
   mark contradicted and cite the counter-example.
 
-**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna)
+**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna → Pack_Trial)
 
 ---
 
@@ -83,7 +83,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 |---|---|---|---|---|
 | L6-A | Talia-suffering POV dominant (≥60% body) = winning on fitp/rof | Suggestive | A0 winners on fitp/rof consistently show this | extended_rof: Damon-dominant can win (RCPI5956, 6370, 6390) |
 | L6-B | Damon sympathetic interiority before ~60% mark = comfort irony, losing | Provisional | Pattern in A4 reads; not formally counted | None |
-| L6-C | Dread irony > comfort irony = winning on fitp/rof | Suggestive | Consistent in A0 winners; CONFOUNDED by other variables (see CLAUDE.md). Cinderluna synthesis 2026-07-22: RCPI5344 (comfort-irony PS + correct D war-freeze → CTRxCTI 0.003 fails) vs RCPI5761/4787 (dread + same base/cliffhanger type → wins) — best within-concept isolation of C yet. Still 2 distinct Q1 concepts total; not yet Confirmed. | extended_rof: comfort irony appears in A0 winners |
+| L6-C | Dread irony > comfort irony = winning on fitp/rof | Suggestive | Consistent in A0 winners; CONFOUNDED by other variables (see CLAUDE.md). Cinderluna synthesis 2026-07-22: RCPI5344 (comfort-irony PS + correct D war-freeze → CTRxCTI 0.003 fails) vs RCPI5761/4787 (dread + same base/cliffhanger type → wins) — best within-concept isolation of C yet. Still 2 distinct Q1 concepts total; not yet Confirmed. Pack_Trial 2026-07-22: RCPI5122 (comfort irony + split_pov on fitp → CTRxCTI 0.00363 fails) — corroborating data point, but Lever A is also in losing position (split_pov), so C is NOT isolated. Does not add a third distinct concept to C evidence; caveat noted. | extended_rof: comfort irony appears in A0 winners |
 | L6-D | Tonal mismatch (contemplative narration mid-danger) = retention risk | Provisional | Identified in A4 bulk; not yet synthesised | None |
 | L6-E | Over-explained internal state = completion risk | Provisional | Pattern in A4 reads; not formally counted | None |
 | L6-F | Passive Talia (no agency) = weaker dread | Provisional | Inferred from A0/A4 comparison; not formally counted | None |
@@ -122,7 +122,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 
 | Sub-lens | Lever | Confidence | Evidence base | Challengers |
 |---|---|---|---|---|
-| L10-A | Wrong PS variant deployed is a recoverable problem | Confirmed | Verified principle — ThruPlay varies by PS variant within same script | None |
+| L10-A | Wrong PS variant deployed is a recoverable problem | Confirmed | Verified principle — ThruPlay varies by PS variant within same script. Pack_Trial synthesis 2026-07-22: RCPI4907 (Damon-sensory-revelation PS, CPI $4.93, CTRxCTI 0.00466) vs RCPI4929 (Talia-unknowing-comfort PS, same body, CPI $6.63, CTRxCTI 0.00410) — cleanest PS natural experiment in dataset. Damon-sensory PS outperforms comfort PS by 25.6% CPI and 13.7% CTRxCTI on identical body. PS variant explains within-concept gap but cannot rescue a terminal-territory concept. | None |
 | L10-B | All-variant PS failure indicates hook CONCEPT problem, not execution | Suggestive | Seen in 3+ A4 families where all PS variants underperform | None |
 
 ---
@@ -133,7 +133,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 |---|---|---|---|---|
 | L11-A | Q1 architecture match to winning patterns on this base = CPI predictor | Suggestive | Within-family analysis confirms pattern; 4+ families checked | None |
 | L11-B | Q1 on wrong base = base mismatch, fixable by switching | Provisional | Limited direct evidence; principle derived from base architecture analysis | None |
-| L11-C | Q1 failing on all tested bases = terminal | Provisional | Not yet formally tested with sufficient distinct concepts | Needs more data |
+| L11-C | Q1 failing on all tested bases = terminal | Provisional | Pack_Trial synthesis 2026-07-22: 3 distinct Q1 concepts (cooking-contest, wolfsbane-phantom-pain, Moon-Goddess-curse), 0 wins on fitp + extended_rof, all Medium-conf — terminal confirmed for Pack_Trial. Oracle is a second terminal candidate pending synthesis. 2 families approaching terminal classification; Confirmed requires 3+ families with formal synthesis. | Still Provisional pending Oracle + 1 more family |
 
 ---
 
