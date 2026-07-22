@@ -57,7 +57,7 @@ passes in priority order (see below). After each pass, update this table.
 | Damon's Attic | 8 | 3 | DONE 2026-07-17 | complete | YES — discriminator identified: narration-person stability |
 | Diadom | 7 | 4 | OVERDUE | pending | NO |
 | Broken Necklace | 8 | 5 | OVERDUE | pending | NO |
-| Magic Mirror | 6 | 3 | OVERDUE | pending | NO |
+| Magic Mirror | 6 | 3 | DONE 2026-07-23 | complete | YES — viable on fitp (RCPI3931 A0 $4.52). RCPI3963 (A0 archetype, SCALE-WATCH): within-family gap vs near-identical winner is UNEXPLAINED (same levers, completion 0.79× vs 1.17×, not audience variance). RCPI4013 (A4 SCALE-WATCH): C=comfort + 52-min length → completion failure, C confounded. |
 | cinderella_attic_wolfless | 9 | 3 | OVERDUE | pending | NO |
 | MTVA | 4 | 3 | DONE 2026-07-17 | complete | YES — base_id incorrect for 2/3 scripts; verdict changed to insufficient_data |
 | Wolfering Heights | 3 | 3 | DONE 2026-07-17 | complete | YES — ⚠ TEST holdout; findings not used for tuning |
@@ -99,7 +99,7 @@ passes in priority order (see below). After each pass, update this table.
 1. ~~**Pack_Trial** — DONE 2026-07-22. Terminal confirmed, 3 distinct Q1 concepts. L10 natural experiment documented.~~
 2. ~~**Oracle** — DONE 2026-07-22. Terminal confirmed, 3 distinct Q1 concepts. Retention failure dominant.~~
 4. ~~**Broken_Prophecy** — DONE 2026-07-23. NOT terminal. Dual-thread oracle Q1 viable on fitp; archetype_vs_cpi_inversion for RCPI3213. Concept-level ceiling pattern in 2nd family.~~
-5. **Magic Mirror** — 3 coded, 2 A0 + 4 A4 on fitp — natural experiment
+5. ~~**Magic Mirror** — DONE 2026-07-23. Viable. RCPI3963 completion gap unexplained; RCPI4013 C=comfort + length-driven.~~
 6. **Broken Necklace** — 5 coded, 3 A0 on rof + 2 A4 on fitp — base mismatch confirmed
 7. **Diadom** — code remaining first, then synthesize
 8. **cinderella_attic_wolfless** — 3 coded, all A4 — terminal or base mismatch
