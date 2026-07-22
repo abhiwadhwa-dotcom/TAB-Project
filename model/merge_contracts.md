@@ -229,7 +229,7 @@ is NOT a Q1 precondition.
   was his mate" (to stop Edward using her as leverage). *(RCPI6612 l.386–387; RCPI6436 l.348–349.)*
 - The **hand-extend ending is private** → does NOT out the bond to Caden/Maya. They may *suspect* ("I
   think we just found his weakness") but are not told → `canon_watch`, not violation. *(RCPI6612, RCPI6436.)*
-- **WARNING — CONFIRMED ACROSS 2 DISTINCT Q1 CONCEPTS (upgraded 2026-07-15): When an extended_rof script
+- **WARNING — CONFIRMED ACROSS 3 DISTINCT Q1 CONCEPTS (upgraded 2026-07-23): When an extended_rof script
   escalates PAST the soft-handextend to a war-freeze "WHERE IS MY MATE?!" cliffhanger, it inherits the fitp
   war-freeze beta-reveal risk.**
   RCPI4673 ends with Damon roaring "WHERE IS MY MATE?!" while Caden and Maya are explicitly present and
@@ -241,9 +241,18 @@ is NOT a Q1 precondition.
   "Mine," and roars "WHERE IS MY MATE?!" after she slips away; "Beta Caden and Maya took defensive positions
   around Alpha Damon" during the chaos → `canon_violation:mate_reveal_to_betas`. REWORK (canon_flag). CPI
   $7.58. This is a structurally distinct Q1 (scent-on-portrait mechanism, Cinderluna_Wolfless opening device)
-  from the Pack_Trial concept, confirming the warning generalizes across Q1 concepts. The private hand-extend
-  is what keeps extended_rof canon-safe; deviating from it to a war-freeze forfeits that protection.
-  *(RCPI4673 + RCPI4397 — Pack_Trial concept; RCPI5782 — Cinderluna_Wolfless concept. Both REWORK.)*
+  from the Pack_Trial concept, confirming the warning generalizes across Q1 concepts. **Third distinct Q1
+  concept confirming the warning (2026-07-23):** RCPI3962 (Damon's Dream concept, extended_rof base) — Damon
+  snaps Marcy's wrist, pins Talia, growls "Mine," roars "WHERE IS MY MATE?!"; "Beta Caden and Maya took
+  defensive positions around Alpha Damon" while "Edward shouts 'This is war!'" → `canon_violation:mate_reveal_to_betas`.
+  **IMPORTANT NUANCE:** RCPI3962 is SCALE-WATCH (canon_flag), NOT REWORK — archetype_vs_cpi_inversion: CPI
+  $4.68 beats the A0 winner in the Damon's Dream family (RCPI5956 $5.74). Canon violation fires, but the
+  economic outcome is positive. This confirms the warning generalizes (canon rule always fires) but does NOT
+  confirm that the war-freeze causes a CPI loss — the conversion failure (CTRxCTI FAIL) has a separate
+  mechanism (L6-H narration person shift). The private hand-extend is what keeps extended_rof canon-safe;
+  deviating from it to a war-freeze forfeits that protection regardless of economic outcome.
+  *(RCPI4673 + RCPI4397 — Pack_Trial concept, REWORK; RCPI5782 — Cinderluna_Wolfless concept, REWORK;
+  RCPI3962 — Damon's Dream concept, SCALE-WATCH/inversion.)*
 - **No pre-meeting warmth** — satisfied in the diverse exemplars (Talia is terrified, not warm), so this
   base is not a frequent offender. *(RCPI6612, RCPI6436.)*
 
