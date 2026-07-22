@@ -14,7 +14,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 - **Contradicted** — Prior lever falsified by a clean counter-example. Do not delete;
   mark contradicted and cite the counter-example.
 
-**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna → Pack_Trial)
+**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle)
 
 ---
 
@@ -83,7 +83,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 |---|---|---|---|---|
 | L6-A | Talia-suffering POV dominant (≥60% body) = winning on fitp/rof | Suggestive | A0 winners on fitp/rof consistently show this | extended_rof: Damon-dominant can win (RCPI5956, 6370, 6390) |
 | L6-B | Damon sympathetic interiority before ~60% mark = comfort irony, losing | Provisional | Pattern in A4 reads; not formally counted | None |
-| L6-C | Dread irony > comfort irony = winning on fitp/rof | Suggestive | Consistent in A0 winners; CONFOUNDED by other variables (see CLAUDE.md). Cinderluna synthesis 2026-07-22: RCPI5344 (comfort-irony PS + correct D war-freeze → CTRxCTI 0.003 fails) vs RCPI5761/4787 (dread + same base/cliffhanger type → wins) — best within-concept isolation of C yet. Still 2 distinct Q1 concepts total; not yet Confirmed. Pack_Trial 2026-07-22: RCPI5122 (comfort irony + split_pov on fitp → CTRxCTI 0.00363 fails) — corroborating data point, but Lever A is also in losing position (split_pov), so C is NOT isolated. Does not add a third distinct concept to C evidence; caveat noted. | extended_rof: comfort irony appears in A0 winners |
+| L6-C | Dread irony > comfort irony = winning on fitp/rof | Suggestive | Consistent in A0 winners; CONFOUNDED by other variables (see CLAUDE.md). Cinderluna synthesis 2026-07-22: RCPI5344 (comfort-irony PS + correct D war-freeze → CTRxCTI 0.003 fails) vs RCPI5761/4787 (dread + same base/cliffhanger type → wins) — best within-concept isolation of C yet. Still 2 distinct Q1 concepts total; not yet Confirmed. Pack_Trial 2026-07-22: RCPI5122 (comfort irony + split_pov on fitp → CTRxCTI 0.00363 fails) — corroborating data point, but Lever A is also in losing position (split_pov), so C is NOT isolated. Does not add a third distinct concept to C evidence; caveat noted. Oracle synthesis 2026-07-22: RCPI5438 (serpent-oracle concept, fitp; A=talia_suffering WINNING, B=yes WINNING, C=comfort LOSING, D=tension_injection WINNING → CTRxCTI 0.00403 FAIL in clean regime) — closest to isolated C failure outside Cinderluna. However, concept is terminal (no Oracle winners to compare against), so isolation is imperfect — cannot rule out concept-ceiling vs. C-lever attribution. Does add a 3rd corroborating case for C=comfort failing, but cross-concept isolation is weaker than RCPI5344's within-concept experiment. | extended_rof: comfort irony appears in A0 winners |
 | L6-D | Tonal mismatch (contemplative narration mid-danger) = retention risk | Provisional | Identified in A4 bulk; not yet synthesised | None |
 | L6-E | Over-explained internal state = completion risk | Provisional | Pattern in A4 reads; not formally counted | None |
 | L6-F | Passive Talia (no agency) = weaker dread | Provisional | Inferred from A0/A4 comparison; not formally counted | None |
@@ -98,7 +98,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 | Sub-lens | Lever | Confidence | Evidence base | Challengers |
 |---|---|---|---|---|
 | L7-A | Suffering onset > scene 3 = retention risk | Suggestive | Seen in 3+ A4 families; confirmed pattern | None |
-| L7-B | Escalating suffering type (not repetitive) = winning pattern | Suggestive | Consistent difference between A0 winners and A4 losers in family comparisons | None |
+| L7-B | Escalating suffering type (not repetitive) = winning pattern | Suggestive | Consistent difference between A0 winners and A4 losers in family comparisons. Oracle synthesis 2026-07-22: within serpent-oracle concept, RCPI5438 (escalating suffering arc, V_Comp barely passes 96.2%) outperforms RCPI5563/5564 (repetitive abuse→Sylvie reassurance cycle + multiple suicidal-ideation scenes, V_Comp catastrophically fails 82.8% / 79.5%). All 3 scripts have the same Q1 concept; body execution separates them. N=1 concept (serpent-oracle) — Provisional tier. | None |
 | L7-C | Damon first appearance 20–35% of script = winning zone | Provisional | Pattern from A0 winners; not formally extracted/counted | Needs backfill to verify |
 | L7-D | No micro-payoff > 3,000 words = completion failure risk | Suggestive | Present in multiple A4 completion failures | None |
 | L7-E | Power hint in 60–85% zone = winning pattern | Provisional | Present in A0 winners; not formally counted | None |
@@ -133,7 +133,7 @@ Near-twins (high Jaccard) = one concept. N=1 = provisional regardless of script 
 |---|---|---|---|---|
 | L11-A | Q1 architecture match to winning patterns on this base = CPI predictor | Suggestive | Within-family analysis confirms pattern; 4+ families checked | None |
 | L11-B | Q1 on wrong base = base mismatch, fixable by switching | Provisional | Limited direct evidence; principle derived from base architecture analysis | None |
-| L11-C | Q1 failing on all tested bases = terminal | Provisional | Pack_Trial synthesis 2026-07-22: 3 distinct Q1 concepts (cooking-contest, wolfsbane-phantom-pain, Moon-Goddess-curse), 0 wins on fitp + extended_rof, all Medium-conf — terminal confirmed for Pack_Trial. Oracle is a second terminal candidate pending synthesis. 2 families approaching terminal classification; Confirmed requires 3+ families with formal synthesis. | Still Provisional pending Oracle + 1 more family |
+| L11-C | Q1 failing on all tested bases = terminal | Provisional | Pack_Trial synthesis 2026-07-22: 3 distinct Q1 concepts, 0 wins on fitp + extended_rof — terminal confirmed. Oracle synthesis 2026-07-22: 3 distinct Q1 concepts, 0 wins on fitp + extended_rof — terminal confirmed. **2 formally confirmed terminal families.** Confirmed tier requires 3+ distinct terminal families with formal synthesis. 1 more terminal confirmation needed (Marcy_POV, cinderella_attic_wolfless, Crystal_Wolf are candidates). | Provisional — upgrade to Suggestive after 3rd confirmed terminal family |
 
 ---
 
