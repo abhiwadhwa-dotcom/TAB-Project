@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror → Broken Necklace)
+**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror → Broken Necklace → Diadom)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -35,8 +35,8 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Damon's Attic | rof | 0 | 2 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
 | Damon's Dream | extended_rof | 1 | 1 | 0 | viable | Provisional | RCPI5956 A0 ($5.74) wins on extended_rof; 1 A4 loser — within-family discriminator needed |
 | Damon_Wolf_Vision | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
-| Diadom | extended_rof | 1 | 2 | 0 | viable | Provisional | RCPI6390 wins; 2 A4s lose — within-family discriminator needed |
-| Diadom | fitp | 0 | 4 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
+| Diadom | extended_rof | 1 | 2 | 0 | viable | Provisional | **Synthesis 2026-07-23.** RCPI6390 A0 WINNER ($4.91, CTRxCTI 0.00628 PASS). RCPI6129 A4 REWORK ($7.29, CTRxCTI 0.00422 FAIL, Medium-conf). RCPI6194 A4 INCONCLUSIVE ($7.89, Low-conf — corroboration only). All three share Q1/base/PS/hand-extend + 77% paragraph-identical + IDENTICAL four-lever coding (talia_suffering/yes/comfort/soft_handextend). **Within-family discriminator IDENTIFIED**: sub-lever execution — winner has clean diadem→Damon transition; losers insert (a) silver-wolf dream beat + (b) midnight whipping episode (RCPI6129) / Marcy-beatdown episode (RCPI6194) between diadem reveal and mate-payoff. These episodes delay the mate-payoff and reduce conversion (CTRxCTI). RCPI6194 additionally has a colder/weaker attic mate-payoff (Talia actively rejects Damon) → worst CPI. **Lever D CONTRADICTED for extended_rof**: the "losing" soft_handextend wins here. N=1 Q1 concept (all three scripts = same concept). |
+| Diadom | fitp | 0 | 4 | 0 | base_mismatch | Provisional | Winner is on extended_rof. RCPI5510 coded (A4, $5.87, SCALE-WATCH canon_flag, Medium-conf); 3 not_started (RCPI5991, RCPI5346, RCPI5952 $14.14). base_mismatch confirmed across coded fitp scripts. |
 | Fate Never Forgets | rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Magic Mirror | fitp | 2 | 4 | 0 | viable | Suggestive | **Synthesis 2026-07-23.** RCPI3931 A0 WINNER ($4.52, all 4 levers winning); RCPI3963 A0 archetype, SCALE-WATCH ($5.13, all 4 levers winning, V_comp FAIL ratio 0.79 — UNEXPLAINED, not audience variance, near-identical script to winner). RCPI4013 A4 SCALE-WATCH ($5.74, C=comfort losing, V_comp FAIL — primary driver = 52min script length). RCPI6189/5690/5306 not_started. All 3 coded = ONE distinct Q1 concept (Mirror-of-Selene ignores princess, responds to omega). **Within-family discriminator**: (1) RCPI3963 gap vs winner: UNEXPLAINED — same levers, near-identical script, completion gap not script-attributable. Damon marginally more hesitant; mild warmth-pull post-mirror (canon_watch). No confirmed mechanism. (2) RCPI4013 gap: length-driven completion failure (52 min) + C=comfort irony confounded by length. C cannot be cleanly isolated from length here. |
 | Magician | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
@@ -104,10 +104,11 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
   validation only). N=1 concept (Provisional). Fix: keep 1st-person Damon throughout; do
   not switch to 3rd-person for the base section.
 
-**Diadom → extended_rof is the proven base**
-- 1 A0 winner on extended_rof (RCPI6390 $4.91)
-- 0 wins on fitp despite 4 attempts
-- Tool instruction: if a Diadom script is on fitp, strong base_mismatch candidate.
+**Diadom → extended_rof is the proven base; discriminator identified (synthesis 2026-07-23)**
+- 1 A0 winner on extended_rof (RCPI6390 $4.91); 0 wins on fitp despite 4 attempts (RCPI5510 coded $5.87 SCALE-WATCH canon_flag; 3 not_started)
+- **Cleanest controlled natural experiment in the dataset**: RCPI6390 vs RCPI6129/6194 — same Q1/base/PS/cliffhanger + 77% paragraph-identical + IDENTICAL four levers. Splits ONLY on CTRxCTI. **Within-family discriminator: sub-lever execution — added suffering episode (dream+whipping or dream+beatdown) between diadem reveal and mate-payoff = CTRxCTI FAIL.** Winner has no interlude: clean diadem→Damon→hand-extend. Secondary discriminator (suggestive, Low-conf validation only): mate-payoff warmth (coldest = worst CPI).
+- **Lever D base-conditionality confirmed**: soft_handextend wins here (extended_rof). Never read D without conditioning on base_id.
+- Tool instruction: if a Diadom script is on fitp → base_mismatch; switch to extended_rof. On extended_rof: (1) no added suffering interlude between diadem reveal and Damon arrival; (2) attic mate-payoff must be warm/surrendering (not Talia-resisting); (3) soft_handextend is correct (don't add a war-freeze).
 
 **Magic Mirror → fitp is the proven base; synthesis 2026-07-23**
 - 1 clean A0 WINNER: RCPI3931 ($4.52, all 4 levers winning)
@@ -193,7 +194,7 @@ directly.
 | Cinderluna | fitp | 2 | 8 | HIGH — **discriminator identified (synthesis 2026-07-22)**: 3 loss mechanisms — D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028 pair) |
 | Damon's Attic | extended_rof | 1 | 3 | MEDIUM — **discriminator identified** (synthesis 2026-07-17): narration-person stability |
 | Magic Mirror | fitp | 2 | 4 | LOW — **synthesis 2026-07-23**: within-family discriminator for RCPI3963 (near-twin of winner, same levers) is UNEXPLAINED (completion gap 0.79× vs winner's 1.17×, not audience variance, not script-attributable). RCPI4013: C=comfort + 52-min length → completion failure, but C confounded by length. Model cannot separate winner from near-twin SCALE-WATCH. |
-| Diadom | extended_rof | 1 | 2 | MEDIUM |
+| Diadom | extended_rof | 1 | 2 | MEDIUM — **discriminator identified (synthesis 2026-07-23)**: sub-lever execution — winner (RCPI6390) has clean diadem→Damon transition; losers (RCPI6129 REWORK Medium-conf; RCPI6194 INCONCLUSIVE Low-conf) insert added suffering episodes (dream+whipping / dream+beatdown) that delay the mate-payoff → CTRxCTI FAILS (0.00422 vs winner 0.00628). All four levers IDENTICAL. Cleanest natural experiment in dataset. Secondary discriminator (Low-conf): mate-payoff warmth (colder = worse CPI). Lever D soft_handextend WINS here — extended_rof is base-conditional. N=1 Q1 concept. |
 | Broken Necklace | rof | 3 | 3 | MEDIUM — **synthesis 2026-07-23**: ALL 4 coded rof scripts have identical levers (damon_dominant/yes/comfort/tension_injection) — 4-lever model cannot discriminate. RCPI3194 (A4 archetype) has BEST CPI in family ($4.63) — archetype_vs_cpi_inversion confirmed. RCPI3256 (disputed A0, v_comp FAIL): execution discriminator candidate = Damon sexual detours + added rival Nora. Within-family discriminator: execution quality, NOT levers. N=1 Q1 concept. |
 | Wolfering Heights | fitp | 1 | 2 | ⚠ TEST HOLDOUT — discriminator identified but not used for tuning (synthesis 2026-07-17) |
 | Damon's Dream | extended_rof | 1 | 1 | MEDIUM — small N but clean pair |
