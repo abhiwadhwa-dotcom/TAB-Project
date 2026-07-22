@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy)
+**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -38,7 +38,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 | Diadom | extended_rof | 1 | 2 | 0 | viable | Provisional | RCPI6390 wins; 2 A4s lose — within-family discriminator needed |
 | Diadom | fitp | 0 | 4 | 0 | base_mismatch | Provisional | Winner is on extended_rof |
 | Fate Never Forgets | rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
-| Magic Mirror | fitp | 2 | 4 | 0 | viable | Suggestive | RCPI3931, RCPI3963 win; within-family discriminator needed |
+| Magic Mirror | fitp | 2 | 4 | 0 | viable | Suggestive | **Synthesis 2026-07-23.** RCPI3931 A0 WINNER ($4.52, all 4 levers winning); RCPI3963 A0 archetype, SCALE-WATCH ($5.13, all 4 levers winning, V_comp FAIL ratio 0.79 — UNEXPLAINED, not audience variance, near-identical script to winner). RCPI4013 A4 SCALE-WATCH ($5.74, C=comfort losing, V_comp FAIL — primary driver = 52min script length). RCPI6189/5690/5306 not_started. All 3 coded = ONE distinct Q1 concept (Mirror-of-Selene ignores princess, responds to omega). **Within-family discriminator**: (1) RCPI3963 gap vs winner: UNEXPLAINED — same levers, near-identical script, completion gap not script-attributable. Damon marginally more hesitant; mild warmth-pull post-mirror (canon_watch). No confirmed mechanism. (2) RCPI4013 gap: length-driven completion failure (52 min) + C=comfort irony confounded by length. C cannot be cleanly isolated from length here. |
 | Magician | extended_rof | 0 | 1 | 0 | insufficient_data | Provisional | Single data point |
 | Marcy_POV | fitp | 0 | 5 | 0 | terminal_candidate | Provisional | 5 A4s, zero wins — concept may be structurally weak |
 | MTVA | mtva | 0 | 3 | 0 | insufficient_data | Provisional | MTVA is its own base (confirmed 2026-07-17). 3 Medium-conf A4s on mtva, zero wins. Base newly recognized — no A0 anchor exists yet; verdict pending. |
@@ -108,9 +108,12 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 - 0 wins on fitp despite 4 attempts
 - Tool instruction: if a Diadom script is on fitp, strong base_mismatch candidate.
 
-**Magic Mirror → fitp is the proven base**
-- 2 A0 winners on fitp (RCPI3931 $4.52, RCPI3963 $5.13)
-- No wins on other bases tested.
+**Magic Mirror → fitp is the proven base; synthesis 2026-07-23**
+- 1 clean A0 WINNER: RCPI3931 ($4.52, all 4 levers winning)
+- 1 A0 archetype but SCALE-WATCH: RCPI3963 ($5.13, V_comp FAIL 0.79×, unexplained completion gap vs near-identical winner)
+- 1 A4 SCALE-WATCH: RCPI4013 ($5.74, C=comfort, 52-min length → completion failure)
+- **Within-family discriminator**: near-identical winner vs loser (RCPI3931 vs RCPI3963) has UNEXPLAINED completion gap — same levers, near-identical text, V_ctrxcti both pass at boundary. No confirmed mechanism (not script, not audience variance). The model cannot distinguish them. Remaining difference candidates: Damon decisiveness (marginally more hesitant in 3963), mild warmth-pull post-mirror. 
+- Note: no wins on other bases tested (all 3 coded scripts on fitp).
 
 ---
 
@@ -188,7 +191,7 @@ directly.
 |---|---|---|---|---|
 | Cinderluna | fitp | 2 | 8 | HIGH — **discriminator identified (synthesis 2026-07-22)**: 3 loss mechanisms — D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028 pair) |
 | Damon's Attic | extended_rof | 1 | 3 | MEDIUM — **discriminator identified** (synthesis 2026-07-17): narration-person stability |
-| Magic Mirror | fitp | 2 | 4 | MEDIUM |
+| Magic Mirror | fitp | 2 | 4 | LOW — **synthesis 2026-07-23**: within-family discriminator for RCPI3963 (near-twin of winner, same levers) is UNEXPLAINED (completion gap 0.79× vs winner's 1.17×, not audience variance, not script-attributable). RCPI4013: C=comfort + 52-min length → completion failure, but C confounded by length. Model cannot separate winner from near-twin SCALE-WATCH. |
 | Diadom | extended_rof | 1 | 2 | MEDIUM |
 | Broken Necklace | rof | 3 | 3 | MEDIUM |
 | Wolfering Heights | fitp | 1 | 2 | ⚠ TEST HOLDOUT — discriminator identified but not used for tuning (synthesis 2026-07-17) |
