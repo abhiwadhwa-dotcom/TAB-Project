@@ -55,7 +55,7 @@ passes in priority order (see below). After each pass, update this table.
 | Oracle | 11 | 5 | DONE 2026-07-22 | complete | YES — terminal confirmed (3 distinct Q1 concepts: serpent-oracle/villain-origin/seer-ritual, 0 wins on 2 bases). Key finding: dominant failure is RETENTION (V_Comp/OCC fail), not just conversion. Repetitive suffering arc = completion dropout. |
 | Broken_Prophecy | 11 | 6 | DONE 2026-07-23 | complete | YES — NOT terminal. Dual-thread oracle Q1 viable on fitp (RCPI4272 A0 $4.86 wins). RCPI3213 archetype_vs_cpi_inversion (CPI $4.91, 1.010× winner, SCALE-WATCH). 2 scripts with all-levers-winning + CTRxCTI FAIL (RCPI3798, RCPI4173) = concept-level ceiling. Within-fitp discriminator: model-unexplained (execution quality, opening device, beat density candidate). |
 | Damon's Attic | 8 | 3 | DONE 2026-07-17 | complete | YES — discriminator identified: narration-person stability |
-| Diadom | 7 | 4 | OVERDUE | pending | NO |
+| Diadom | 7 | 4 | DONE 2026-07-23 | complete | YES — viable on extended_rof (RCPI6390 A0 $4.91). Cleanest natural experiment: RCPI6390 vs RCPI6129 (77% para-identical, identical levers, split ONLY on CTRxCTI). Discriminator: inserted episode (dream+whipping) delays mate-payoff. L7-H upgraded to Suggestive (N=2 concepts). fitp = base_mismatch confirmed. |
 | Broken Necklace | 8 | 5 | DONE 2026-07-23 | complete | YES — viable on rof (3 A0 winners $4.41–$4.90). RCPI3194 archetype_vs_cpi_inversion (A4 archetype but BEST CPI $4.63 in family). ALL 4 coded rof scripts have IDENTICAL levers (damon_dominant/yes/comfort/tension_injection) — 4-lever model cannot discriminate. Execution-quality discriminator (Damon detours, rival count). RCPI4952 fitp base_mismatch confirmed ($6.40, 37% worse). |
 | Magic Mirror | 6 | 3 | DONE 2026-07-23 | complete | YES — viable on fitp (RCPI3931 A0 $4.52). RCPI3963 (A0 archetype, SCALE-WATCH): within-family gap vs near-identical winner is UNEXPLAINED (same levers, completion 0.79× vs 1.17×, not audience variance). RCPI4013 (A4 SCALE-WATCH): C=comfort + 52-min length → completion failure, C confounded. |
 | cinderella_attic_wolfless | 9 | 3 | OVERDUE | pending | NO |
@@ -101,7 +101,7 @@ passes in priority order (see below). After each pass, update this table.
 4. ~~**Broken_Prophecy** — DONE 2026-07-23. NOT terminal. Dual-thread oracle Q1 viable on fitp; archetype_vs_cpi_inversion for RCPI3213. Concept-level ceiling pattern in 2nd family.~~
 5. ~~**Magic Mirror** — DONE 2026-07-23. Viable. RCPI3963 completion gap unexplained; RCPI4013 C=comfort + length-driven.~~
 6. ~~**Broken Necklace** — DONE 2026-07-23. Viable on rof (3 A0 winners). RCPI3194 archetype_vs_cpi_inversion. ALL levers identical across family — 4-lever model cannot discriminate. Execution-quality discriminator (detours, rival count). fitp = base_mismatch.~~
-7. **Diadom** — code remaining first, then synthesize
+7. ~~**Diadom** — DONE 2026-07-23. Discriminator: sub-lever episode insertion delays mate-payoff. L7-H upgraded to Suggestive. fitp = base_mismatch.~~
 8. **cinderella_attic_wolfless** — 3 coded, all A4 — terminal or base mismatch
 9. All other families by coded count
 
