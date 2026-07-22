@@ -38,7 +38,7 @@ fitp 36 · extended_rof 24 · rof 5 · mtva 3 · none_q1_short 2 · broken_proph
 
 **A0 winners coded: 21 · A4 losers coded: 48 · Other archetypes: 3**
 
-**Synthesis passes completed:** Phase 1 (2026-07-17): Wolfering Heights, MTVA, Damon's Attic. Phase 2 in progress (2026-07-22): Cinderluna ✅. Remaining: Pack_Trial, Oracle, Broken_Prophecy, Magic Mirror, Broken Necklace, Diadom, cinderella_attic_wolfless.
+**Synthesis passes completed:** Phase 1 (2026-07-17): Wolfering Heights, MTVA, Damon's Attic. Phase 2 in progress (2026-07-22): Cinderluna ✅, Pack_Trial ✅. Remaining: Oracle, Broken_Prophecy, Magic Mirror, Broken Necklace, Diadom, cinderella_attic_wolfless.
 
 ---
 
@@ -64,12 +64,13 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
 
 ---
 
-## 3. What separates winners from losers (loser taxonomy — rev.6: 8 scripts = **7 distinct Q1 concepts**)
+## 3. What separates winners from losers (loser taxonomy — rev.7: 11 scripts = **10 distinct Q1 concepts**)
 > **Concept-count correction (2026-07-14, per the distinct-Q1-concept standing rule):** RCPI4028 and
 > RCPI4414 are **near-twins (full-body Jaccard 0.881)** → they count as **ONE** concept, not two.
 > **Rev.5 update (2026-07-17, Phase 1 synthesis):** +RCPI6372 (Damon's Attic, 5th concept) + RCPI2248
 > (MTVA, 6th concept). Wolfering Heights TEST holdout (RCPI4274/4435) excluded from tally per holdout rules.
 > **Rev.6 update (2026-07-22, Cinderluna synthesis):** +RCPI5344 (Cinderluna matchmaker-Q1 variant, 7th concept) — Lever C wrong (comfort-irony PS), D correct (war-freeze). First lever-C loss in the tally.
+> **Rev.7 update (2026-07-22, Pack_Trial synthesis):** +3 concepts (8th: cooking-contest Pack_Trial RCPI5030; 9th: wolfsbane-phantom-pain RCPI5122; 10th: Moon-Goddess-curse RCPI4042). Pack_Trial TERMINAL confirmed — 3 distinct Q1 concepts × 0 wins on 2 bases. Key finding: concept-level ceiling exists above the four-lever framework.
 
 | Script | Verdict | base | CPI | Diagnosis |
 |---|---|---|---|---|
@@ -81,8 +82,11 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
 | RCPI6129 | REWORK | extended_rof | $7.29 | Model-unexplained-diffuse (inserted dream+whipping interlude; near-twin of winner 6390). |
 | RCPI6372 | REWORK | extended_rof | $7.609 | **Named mechanism (L6, outside levers)** — narration-person instability: 1st→3rd POV switch at merge boundary. Natural experiment vs winner RCPI6370 ($5.91, stable 1st-person). First Medium-conf data point for this mechanism (Damon's Attic concept). |
 | RCPI2248 | REWORK | mtva | $4.29 | **Model-unexplained-diffuse** — all 4 levers at winning settings; OCC + CTRxCTI both fail. No A0 MTVA anchor for comparison. Family-level conversion weakness suspected. |
+| RCPI5030 | REWORK | fitp | $5.58 | **Concept-level ceiling (Pack_Trial).** All 4 levers matching winning settings (talia_suffering / yes / dread / tension_injection) — model would predict a winner; script is A4. Cooking-contest Pack_Trial concept (1 concept, 6 scripts across 2 bases): ZERO wins on either base. This is the cleanest demonstration that the four-lever framework has no diagnostic power within terminal-territory concepts. L10 natural experiment: RCPI4907 (Damon-sensory PS, $4.93) vs RCPI4929 (comfort PS, same body, $6.63) — 25.6% CPI gap attributable to PS variant alone, but PS optimisation cannot rescue a terminal concept. |
+| RCPI5122 | REWORK (canon_flag) | fitp | $6.61 | **Lever-partially-explained (C + A confounded).** Wolfsbane-phantom-pain Pack_Trial concept. Comfort irony + split_pov both in losing positions; war-freeze cliffhanger (D correct). C and A confounded — not a clean C isolation (RCPI5344 is the cleaner C experiment). Canon flag: mate_reveal_to_betas via fitp war-freeze. |
+| RCPI4042 | **KILL** (canon_flag) | fitp | $8.05 | **Concept-level ceiling — structural body failure.** Moon-Goddess-curse + Dungeon_Captivity Q1 concept. All 4 levers at winning positions; both v_comp AND v_ctrxcti FAIL (mixed-fail KILL). Extended repetitive dark-valley (suicidal ideation ×4, repetitive abuse cycles) → completion failure precedes conversion failure. Worst CPI in Pack_Trial family. No lever fix possible — concept and body structure both wrong. |
 
-**Four load-bearing observations:**
+**Five load-bearing observations:**
 1. **The four levers miss the biggest failure mode (contract break).** RCPI1624 is a KILL with C=`dread` and
    D=`tension_injection` at their *winning* settings — the four levers see nothing wrong; only L1/L2/L4 (PS
    science / Q1 architecture / contract chain) catch the PS-Q1 contract break. (Logged as tool-weighting
@@ -100,6 +104,12 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
    PS, D correct war-freeze) vs RCPI5761/4787 (dread-irony, same base, same cliffhanger type) → CTRxCTI fails
    for 5344. This is the first within-concept, same-D comparison that isolates C. Still N=1 concept (Suggestive
    tier unchanged — confounders from extended_rof A0 winners remain). But it is the strongest C evidence to date.
+5. **Concept-level ceilings exist and the four-lever framework cannot see them (NEW — 2026-07-22, Pack_Trial
+   synthesis).** RCPI5030 and RCPI4042 have all four levers in winning positions yet are A4 failures — the
+   framework predicts a winner and is wrong. Pack_Trial is TERMINAL across 3 distinct Q1 concepts, 2 bases,
+   8 Medium-conf coded scripts. The L11 (concept/setting family) verdict supersedes the lever-level read when
+   the concept territory itself is wrong. Any tool or diagnostic that reads levers without first checking L11
+   family verdict will misclassify terminal-territory scripts as fixable REWORKs.
 
 ---
 
@@ -186,20 +196,22 @@ scripts are coded under it; changing it would create two incompatible regimes). 
 *(Updated 2026-07-22)*
 
 Of **72 coded, 65 are Medium+** and 7 are Low (all Low → INCONCLUSIVE). The **confidence-adequate loss set**
-is now **8 scripts / 7 distinct Q1 concepts** (§3 rev.6) — expanded from rev.4 (4 concepts) through Phase 1
-synthesis (Damon's Attic + MTVA added concepts 5–6) and Cinderluna synthesis (RCPI5344 added concept 7). Of
-these 7 concepts: 2 are lever-explained (D via RCPI5125, C via RCPI5344), 3 are diffuse/model-unexplained
-({4414≈4028}, 6129, 2248), 1 is sub-lever explained (6372 narration-person), 1 is a KILL/contract-break
-(1624). **The reliable model still rests on a small base** — which is exactly why remaining family synthesis
-passes (Pack_Trial, Oracle, Broken_Prophecy, Magic Mirror, Broken Necklace, Diadom) are the immediate priority.
+is now **11 scripts / 10 distinct Q1 concepts** (§3 rev.7) — expanded from rev.4 (4 concepts) through Phase 1
+synthesis (Damon's Attic + MTVA: concepts 5–6), Cinderluna synthesis (RCPI5344: concept 7), and Pack_Trial
+synthesis (3 new concepts: 8th cooking-contest Pack_Trial / 9th wolfsbane-phantom-pain / 10th Moon-Goddess-curse).
+Of these 10 concepts: 2 are lever-explained (D via RCPI5125, C via RCPI5344), 3 are diffuse/model-unexplained
+({4414≈4028}, 6129, 2248), 1 is sub-lever explained (6372 narration-person), 2 are KILLs/contract-breaks
+(1624 + 4042), 2 are concept-level ceiling (5030 + 5122 in Pack_Trial territory — all levers correct but
+concept is terminal). **The reliable model still rests on a small base** — which is exactly why remaining family
+synthesis passes (Oracle, Broken_Prophecy, Magic Mirror, Broken Necklace, Diadom) are the immediate priority.
 
 ---
 
 ## 10. Open items / next steps
 *(Updated 2026-07-22)*
 
-1. **Family synthesis passes — Phase 1 DONE (2026-07-17). Phase 2 in progress.** ~~Wolfering Heights, MTVA, Damon's Attic~~ (Phase 1 complete). ~~**Cinderluna** — DONE 2026-07-22~~ — 3 discriminators identified: D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028). **Phase 2 remaining:** Pack_Trial (confirm terminal, 12 failures), Oracle (confirm terminal, 11 failures), Broken_Prophecy (6 coded, mixed verdict), Magic Mirror (3 coded), Broken Necklace (5 coded), Diadom, cinderella_attic_wolfless. Run synthesis BEFORE coding new scripts from any of these families. This is the #1 blocker for fully updating §2–§8.
-2. **Backfill 4 new columns** — ~~all 72 coded scripts have `to_extract`~~ Cinderluna (10 scripts) now backfilled (2026-07-22). All other families remain `to_extract` — filled during each family's synthesis pass.
+1. **Family synthesis passes — Phase 1 DONE (2026-07-17). Phase 2 in progress.** ~~Wolfering Heights, MTVA, Damon's Attic~~ (Phase 1 complete). ~~**Cinderluna** — DONE 2026-07-22~~ — 3 discriminators. ~~**Pack_Trial** — DONE 2026-07-22~~ — terminal confirmed (3 concepts, 0 wins on 2 bases; concept-level ceiling finding). **Phase 2 remaining:** Oracle (confirm terminal, 5 coded), Broken_Prophecy (6 coded, mixed verdict), Magic Mirror (3 coded), Broken Necklace (5 coded), Diadom, cinderella_attic_wolfless. Run synthesis BEFORE coding new scripts from any of these families. This is the #1 blocker for fully updating §2–§8.
+2. **Backfill 4 new columns** — ~~all 72 coded scripts have `to_extract`~~ Cinderluna (10 scripts) + Pack_Trial (8 scripts) now backfilled (2026-07-22). All other families remain `to_extract` — filled during each family's synthesis pass.
 3. **A4 stress-test batch** — the decisive test. The four-lever model already largely failed A4 once; the 12-lens read + merge_contracts + KILL/contract-break lens (L1/L2/L4) have not yet faced a held-out A4 sample. This gates any "validated" claim.
 4. ~~**RCPI6200 / RCPI6372**~~ — ✅ **DONE (2026-07-15).** Both coded: RCPI6200 (Cinderluna · REWORK), RCPI6372 (Damon's Attic · REWORK narration-person).
 5. **rof 3rd concept** — partially addressed: RCPI2469 coded (Oracle family, rof-adjacent), but the targeted non-Broken-Necklace rof scripts (RCPI2550/2657/3193/3223/3239) are still not_started. The rof merge contract generalization is unconfirmed beyond Broken Necklace + RCPI2574.
