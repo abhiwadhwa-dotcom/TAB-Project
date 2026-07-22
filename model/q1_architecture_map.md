@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror)
+**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy → Magic Mirror → Broken Necklace)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -19,8 +19,8 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
 | Q1 Family | Base | A0 | A4 | Other | Verdict | Confidence | Notes |
 |---|---|---|---|---|---|---|---|
-| Broken Necklace | rof | 3 | 3 | 0 | viable | Suggestive | RCPI2675, RCPI2488, RCPI3256 win on rof |
-| Broken Necklace | fitp | 0 | 2 | 0 | base_mismatch | Provisional | No wins on fitp; wins on rof |
+| Broken Necklace | rof | 3 | 3 | 0 | viable | Suggestive | **Synthesis 2026-07-23.** 3 A0 winners (RCPI2675 $4.68, RCPI2488 $4.90, RCPI3256 $4.41) + 1 A4 SCALE-WATCH (RCPI3194 $4.63 — archetype_vs_cpi_inversion: BEST CPI in family, excluded from loser tally). 2 not_started A4s (RCPI6233, RCPI6240). ALL 4 coded rof scripts share IDENTICAL lever settings (damon_dominant/yes/comfort/tension_injection) — 4-lever model CANNOT separate winners from losers. RCPI3256 is disputed A0 (archetype A0 but v_comp FAIL; Damon sexual detours + added rival Nora dilute Talia throughline). OCC fails in ALL four rof scripts — not discriminating. **Within-rof discriminator**: execution quality (sexual detours, rival count). N=1 distinct Q1 concept (vipers-open + necklace + Marcy-beats + Damon-hunt + attic-rescue + envelope-revelation cliffhanger). |
+| Broken Necklace | fitp | 0 | 2 | 0 | base_mismatch | Provisional | **Synthesis 2026-07-23.** RCPI4952 coded (A4, $6.40 = 37% worse than best rof winner, REWORK canon_flag) + RCPI5988 not_started. RCPI4952 uses psychic_shop Q1 (distinct from rof Broken Necklace Q1 concept) — base_mismatch confirmed for the psychic_shop variant. Canon violation: war-freeze with Caden/Maya present confirms mate_reveal_to_betas. No wins on fitp in any variant tested. |
 | Broken_Prophecy | extended_rof | 0 | 7 | 0 | terminal_candidate | Provisional | **Synthesis 2026-07-23.** 7 A4 archetype scripts; 4 not_started. Confidence-adequate losses: RCPI2172 (origin-myth concept, REWORK, $7.22) — 1 coded Medium-conf loss. RCPI3213 ($4.91) is EXCLUDED from loser tally: archetype_vs_cpi_inversion (1.010× best winner RCPI4272 $4.86, effective tie, both Medium+) → SCALE-WATCH. RCPI6608 excluded (Low-conf). Cannot confirm terminal until remaining 4 not_started coded. |
 | Broken_Prophecy | broken_prophecy_reveal | 0 | 1 | 0 | insufficient_data | Provisional | RCPI3798 — provisional new base (recognition-freeze alpha-bedroom ending); all 4 levers winning, CTRxCTI FAIL (0.00404). Verdict SCALE-WATCH (model-unexplained, provisional_base). Cannot assess base viability until confirmed as a distinct base. |
 | Broken_Prophecy | fitp | 1 | 1 | 0 | viable | Provisional | **Synthesis 2026-07-23.** RCPI4272 A0 ($4.86) winner. RCPI4173 A4 ($6.29, REWORK model-unexplained, canon_flag). Both have ALL 4 levers in winning positions → 4-lever model cannot explain the within-base gap. **Within-fitp discriminator candidates**: opening device (RCPI4272 = Prophecy cold-open, strong covenant; RCPI4173 = Marcy_abuse standard open), character count (RCPI4173 = 11 named chars with canon_violation:mate_reveal_to_betas), beat density (untested). CTRxCTI gap large: RCPI4272 0.00540 vs RCPI4173 0.00297. Execution-level discriminator, not lever-diagnosable. N=1 concept (dual-thread oracle Q1). |
@@ -73,12 +73,13 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
 ### Families with confirmed wins on specific bases (use as positive reference):
 
-**Broken Necklace → rof is the proven base**
-- 3 A0 winners on rof (RCPI2675 $4.68, RCPI2488 $4.90, RCPI3256 $4.41)
-- 0 wins on fitp despite 2 attempts
-- Architectural reading: the Broken Necklace Q1 promise (revelation of a past wrong)
-  maps naturally to the rof base's envelope/letter revelation format.
-- Tool instruction: if a Broken Necklace script is on fitp, recommend switching to rof.
+**Broken Necklace → rof is the proven base; synthesis 2026-07-23**
+- 3 A0 winners on rof (RCPI2675 $4.68, RCPI2488 $4.90, RCPI3256 $4.41); 0 wins on fitp despite 2 attempts
+- Architectural reading: the Broken Necklace Q1 promise (revelation of a past wrong) maps naturally to the rof base's envelope/letter revelation format.
+- **Key synthesis finding:** ALL four coded rof scripts (3 A0 + 1 A4 SCALE-WATCH) have IDENTICAL lever settings (damon_dominant/yes/comfort/tension_injection). The four-lever model offers NO discriminating power within this family. The A4 script (RCPI3194) is actually the best-CPI script in the family ($4.63), confirmed archetype_vs_cpi_inversion. Archetype label unreliable for Broken Necklace.
+- **Distinct Q1 concepts:** N=1 (all rof scripts share the same core Q1 hook: vipers-open, necklace, Marcy beats, Damon-hunt, attic-rescue, envelope cliffhanger). Confidence stays Suggestive — 3 scripts but 1 concept.
+- **Within-rof discriminator candidate:** execution quality (sexual detour scenes, rival count — RCPI3256 disputed A0 has Nora as added rival + 2 Damon sexual scenes diluting Talia throughline). Not yet confirmed with hard evidence (para counts unmeasured).
+- Tool instruction: if a Broken Necklace script is on fitp, recommend switching to rof. On rof: check for sexual-detour scenes and rival count inflation as completion-leak risks.
 
 **Cinderluna → fitp is the proven base; 3 within-family discriminators identified (synthesis 2026-07-22)**
 - 2 A0 winners on fitp (RCPI5761 $4.52, RCPI4787 $4.52 — tied-best CPI in fitp cohort)
@@ -193,7 +194,7 @@ directly.
 | Damon's Attic | extended_rof | 1 | 3 | MEDIUM — **discriminator identified** (synthesis 2026-07-17): narration-person stability |
 | Magic Mirror | fitp | 2 | 4 | LOW — **synthesis 2026-07-23**: within-family discriminator for RCPI3963 (near-twin of winner, same levers) is UNEXPLAINED (completion gap 0.79× vs winner's 1.17×, not audience variance, not script-attributable). RCPI4013: C=comfort + 52-min length → completion failure, but C confounded by length. Model cannot separate winner from near-twin SCALE-WATCH. |
 | Diadom | extended_rof | 1 | 2 | MEDIUM |
-| Broken Necklace | rof | 3 | 3 | MEDIUM |
+| Broken Necklace | rof | 3 | 3 | MEDIUM — **synthesis 2026-07-23**: ALL 4 coded rof scripts have identical levers (damon_dominant/yes/comfort/tension_injection) — 4-lever model cannot discriminate. RCPI3194 (A4 archetype) has BEST CPI in family ($4.63) — archetype_vs_cpi_inversion confirmed. RCPI3256 (disputed A0, v_comp FAIL): execution discriminator candidate = Damon sexual detours + added rival Nora. Within-family discriminator: execution quality, NOT levers. N=1 Q1 concept. |
 | Wolfering Heights | fitp | 1 | 2 | ⚠ TEST HOLDOUT — discriminator identified but not used for tuning (synthesis 2026-07-17) |
 | Damon's Dream | extended_rof | 1 | 1 | MEDIUM — small N but clean pair |
 | Broken_Prophecy | fitp | 1 | 1 | LOW — **synthesis 2026-07-23**: 4-lever model cannot explain within-fitp gap (both scripts have all 4 levers winning). Discriminator candidates: Prophecy cold-open (RCPI4272) vs Marcy_abuse (RCPI4173); character count/canon violation; beat density. CTRxCTI gap: 0.00540 vs 0.00297. N=1 Q1 concept. |
