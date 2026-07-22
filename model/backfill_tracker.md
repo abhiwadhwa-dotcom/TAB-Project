@@ -53,7 +53,7 @@ passes in priority order (see below). After each pass, update this table.
 | Cinderluna | 15 | 10 | DONE 2026-07-22 | complete | YES — 3 discriminators: D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028 pair) |
 | Pack_Trial | 15 | 8 | DONE 2026-07-22 | complete | YES — terminal confirmed (3 distinct Q1 concepts, 0 wins on 2 bases). L10 natural experiment: RCPI4907 (Damon-sensory PS) vs RCPI4929 (comfort PS, same body) — 25.6% CPI gap, PS variant matters but doesn't rescue. |
 | Oracle | 11 | 5 | DONE 2026-07-22 | complete | YES — terminal confirmed (3 distinct Q1 concepts: serpent-oracle/villain-origin/seer-ritual, 0 wins on 2 bases). Key finding: dominant failure is RETENTION (V_Comp/OCC fail), not just conversion. Repetitive suffering arc = completion dropout. |
-| Broken_Prophecy | 11 | 6 | OVERDUE | pending | NO |
+| Broken_Prophecy | 11 | 6 | DONE 2026-07-23 | complete | YES — NOT terminal. Dual-thread oracle Q1 viable on fitp (RCPI4272 A0 $4.86 wins). RCPI3213 archetype_vs_cpi_inversion (CPI $4.91, 1.010× winner, SCALE-WATCH). 2 scripts with all-levers-winning + CTRxCTI FAIL (RCPI3798, RCPI4173) = concept-level ceiling. Within-fitp discriminator: model-unexplained (execution quality, opening device, beat density candidate). |
 | Damon's Attic | 8 | 3 | DONE 2026-07-17 | complete | YES — discriminator identified: narration-person stability |
 | Diadom | 7 | 4 | OVERDUE | pending | NO |
 | Broken Necklace | 8 | 5 | OVERDUE | pending | NO |
@@ -98,7 +98,7 @@ passes in priority order (see below). After each pass, update this table.
 **Phase 2 — Next:**
 1. ~~**Pack_Trial** — DONE 2026-07-22. Terminal confirmed, 3 distinct Q1 concepts. L10 natural experiment documented.~~
 2. ~~**Oracle** — DONE 2026-07-22. Terminal confirmed, 3 distinct Q1 concepts. Retention failure dominant.~~
-4. **Broken_Prophecy** — 6 coded, 1 A0 on fitp + 7 A4 on extended_rof — high value (mixed verdict)
+4. ~~**Broken_Prophecy** — DONE 2026-07-23. NOT terminal. Dual-thread oracle Q1 viable on fitp; archetype_vs_cpi_inversion for RCPI3213. Concept-level ceiling pattern in 2nd family.~~
 5. **Magic Mirror** — 3 coded, 2 A0 + 4 A4 on fitp — natural experiment
 6. **Broken Necklace** — 5 coded, 3 A0 on rof + 2 A4 on fitp — base mismatch confirmed
 7. **Diadom** — code remaining first, then synthesize
