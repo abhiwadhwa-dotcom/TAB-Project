@@ -39,8 +39,37 @@ RCPI4414 and RCPI4028 are likely near-twins (both paraphrases of the same winner
 
 Of the 45 coded A4 scripts, those on the SAME BASE as an A0 winner in the same family with IDENTICAL four-lever profiles account for the majority of natural-experiment pairs checked in Step 1. The four-lever model cannot distinguish the winner from the loser in the majority of clean within-family comparisons. This confirms the Step 1 diagnosis: the levers are necessary but not sufficient; execution-level dimensions (L6-H narration-person stability, L7-H beat density) are carrying the discriminant weight the four levers are missing.
 
+### Finding 3 — Broken_Prophecy discriminant: COMPLICATING CASE (narration-person trajectory)
+
+**Pair:** RCPI4272 (A0, Broken_Prophecy, fitp, CPI $4.86, CTRxCTI 0.00540 PASS) vs RCPI4173 (A4, Broken_Prophecy, fitp, CPI $6.29, CTRxCTI 0.00297 FAIL). Same concept, same base, same four levers — all identical.
+
+**One structural difference found:** Narration-person trajectory:
+- RCPI4272 (winner): 3rd-person Q1 → 1st-person body (shift toward intimacy; wiki flags as "3rd→1st shift, conversion did NOT suffer here")
+- RCPI4173 (loser): stable 3rd-person throughout
+
+The winner's body is in 1st-person; the loser's body is stable 3rd. At the war-freeze cliffhanger, the winner's listener is INSIDE Talia's 1st-person experience (stronger install urgency); the loser's listener is an external observer in 3rd-person (weaker urgency).
+
+**Why this COMPLICATES L6-H (not simply confirms it):**
+The Broken_Prophecy finding contradicts the simple "stability = winning" principle. A shift toward intimacy (3rd→1st) doesn't fail — it wins. The Damon's Attic and Wolfering Heights losses were shifts AWAY from or disrupting the dominant intimate voice. The underlying mechanism may be: **the narration person active during the body and cliffhanger determines install urgency**, not narration stability per se.
+
+Revised framing (provisional): shifts that DECREASE body intimacy = losing; shifts that INCREASE body intimacy = fine or good; stable 3rd-person throughout may be sufficient for some concepts (Wolfering Heights RCPI4064 wins with stable 3rd) but insufficient for others (Broken_Prophecy RCPI4173 loses with stable 3rd).
+
+**lens_levers.md updated:** L6-H Challenger column expanded with Broken_Prophecy complicating case note.
+
+**Status:** Step 1 discriminant analysis COMPLETE for all naturally-eligible within-family pairs.
+
+### Step 1 summary across all families
+
+| Family | Winner | Loser | Mechanism named | Confidence |
+|---|---|---|---|---|
+| Damon's Attic | RCPI6370 (1st-stable) | RCPI6372 (1st→3rd) | L6-H: narration shift away from intimate voice | Provisional (1 concept) |
+| Wolfering Heights | RCPI4064 (3rd-stable) | RCPI4274 (1st_D→1st_T) | L6-H: narration POV character switch | Provisional (1 concept) |
+| Cinderluna execution_diffuse | RCPI5761/4787 | RCPI4414/4028 | L7-H: beat/para density (~31% fewer breaks) | Already Suggestive |
+| Broken_Prophecy | RCPI4272 (3rd→1st) | RCPI4173 (stable 3rd) | L6-H complicating case: body intimacy matters more than stability | Provisional (1 concept) |
+
+**Combined L6-H framing (post-Step 1):** Narration-person shifts AWAY from intimate body voice = losing. Shifts TOWARD 1st-person body = fine or winning. Stable 3rd may or may not be sufficient depending on concept strength. The common factor is whether the body narration person enables 1st-person intimacy at the install decision point.
+
 ### Next steps
-- **Step 1 remaining**: Broken_Prophecy (RCPI4272 A0 vs RCPI4173 A4 — mechanism not yet named) and Wolfering Heights (already named above; no further work needed).
 - **Step 2**: Structural audit of the 45 coded A4 scripts — tabulate lever distribution, identify which sub-lenses differ most systematically from A0.
 - **Step 4 candidates**: Families with A0 winners but no coded A4 comparison yet.
 
