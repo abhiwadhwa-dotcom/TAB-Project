@@ -50,7 +50,7 @@ passes in priority order (see below). After each pass, update this table.
 
 | Q1 Family | Total scripts | Coded | Synthesis checkpoint | Status | Backfill done |
 |---|---|---|---|---|---|
-| Cinderluna | 19 | 14 | OVERDUE | pending | NO |
+| Cinderluna | 15 | 10 | DONE 2026-07-22 | complete | YES — 3 discriminators: D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028 pair) |
 | Pack_Trial | 15 | 8 | OVERDUE | pending | NO |
 | Oracle | 11 | 5 | OVERDUE | pending | NO |
 | Broken_Prophecy | 11 | 6 | OVERDUE | pending | NO |
@@ -92,9 +92,11 @@ passes in priority order (see below). After each pass, update this table.
 - ~~**MTVA** — DONE. Base_id incorrect for 2/3 scripts; verdict: insufficient_data~~
 - ~~**Damon's Attic** — DONE. Discriminator: narration-person stability (Medium-conf confirmed)~~
 
-**Phase 2 — Next (run synthesis BEFORE coding new scripts from these families):**
-1. **Cinderluna** — 14 coded, 2 A0 vs 10 A4 on fitp — largest natural experiment, highest priority
-2. **Pack_Trial** — 8 coded, terminal candidate (0 wins on 2 bases) — confirm
+**Phase 2 — In progress:**
+- ~~**Cinderluna** — DONE 2026-07-22. Discriminators: D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028). 5 not_started A4s remain (all Low-conf, deprioritized).~~
+
+**Phase 2 — Next:**
+1. **Pack_Trial** — 8 coded, terminal candidate (0 wins on 2 bases) — confirm
 3. **Oracle** — 5 coded, terminal candidate — confirm
 4. **Broken_Prophecy** — 6 coded, 1 A0 on fitp + 7 A4 on extended_rof — high value (mixed verdict)
 5. **Magic Mirror** — 3 coded, 2 A0 + 4 A4 on fitp — natural experiment
