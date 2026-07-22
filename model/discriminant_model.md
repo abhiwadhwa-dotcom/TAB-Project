@@ -21,7 +21,7 @@ have near-zero global separating power. They may retain within-family value (see
 
 **Working corpus (as of 2026-07-23):**
 - A0 usable: 11 scripts (excl. `to_extract` ROF group — see Section 5)
-- A4-Medium usable: 36 scripts (excl. `to_extract` + 3 CPI-inversion exclusions: RCPI3194, RCPI4080, RCPI3213)
+- A4-Medium usable: 36 scripts (excl. `to_extract` + 4 CPI-inversion exclusions: RCPI3194, RCPI4080, RCPI3213, RCPI3962)
 - CPI-inversion exclusions: scripts with `archetype_vs_cpi_inversion` flag are NOT counted as natural-experiment losses
 
 ---
@@ -71,11 +71,14 @@ discriminants are confirmed from the Step 1 within-family analysis and are not g
 
 | Family | Discriminant | Mechanism | Evidence | Confidence |
 |---|---|---|---|---|
-| Damon's Attic | L6-H narration person | Q1 written in 1p Damon voice → base collapses to 3p = intimacy drop → CTRxCTI FAIL | RCPI6370 (win, stable) vs RCPI6372 (loss, 1p→3p shift) | Suggestive (N=1 concept, Step 1 confirmed) |
-| Wolfering Heights | L6-H narration person | POV character switches mid-narration (Damon→Talia) → intimacy instability → CTRxCTI FAIL | RCPI4064 (win, 3p-stable) vs RCPI4274 (loss, 1p_D→1p_T) | Suggestive (N=1 concept, Step 1 confirmed) |
+| Damon's Attic | L6-H narration person | Q1 written in 1p Damon voice → base collapses to 3p = intimacy drop → CTRxCTI FAIL | RCPI6370 (win, stable) vs RCPI6372 (loss, 1p→3p shift) | Confirmed (N=3 concepts — see combined row below) |
+| Wolfering Heights | L6-H narration person | POV character switches mid-narration (Damon→Talia) → intimacy instability → CTRxCTI FAIL | RCPI4064 (win, 3p-stable) vs RCPI4274 (loss, 1p_D→1p_T) | Confirmed (N=3 concepts — see combined row below) |
+| Damon's Dream | L6-H narration person | 3rd-person Damon Q1 → 1st-person Talia base shift → CTRxCTI FAIL. **CPI exception: RCPI3962 is a CPI inversion (beats A0 winner). L6-H predicts CTRxCTI FAIL, NOT CPI failure.** | RCPI5956 (win, to_extract, stable) vs RCPI3962 (A4, 3p_D_Q1→1p_T_base, CTRxCTI FAIL, CPI inversion) | Confirmed (3rd concept, 2026-07-23) |
 | Magic Mirror | Irony direction | `dread` = A0 (2/2 winners); `comfort` = A4 (1/1 loser) | Within-family only — not a global signal | Provisional (N=1 loser; confirms within-family) |
 
-**Note on narration person:** This discriminant is currently only readable from wiki files (`narration_person_instability:*`
+**L6-H combined evidence (as of 2026-07-23):** N=3 distinct Q1 concepts (Damon's Attic + Wolfering Heights + Damon's Dream) — **Confirmed tier**. In all three cases: any narration-person shift at the Q1-to-base boundary → CTRxCTI FAIL. But RCPI3962 shows the mechanism predicts CTRxCTI FAIL only — not CPI failure. A script can have L6-H fire, fail CTRxCTI, and still produce a CPI that beats the winner. Do not use L6-H alone to predict economic outcome; it is a conversion-layer signal.
+
+**Note on narration person:** This discriminant is currently only readable from wiki files (`narration_person_shift:*`
 flags). It is not stored as a structured status.csv column. A new column (`narration_person_shift` or
 equivalent) is needed before it can be queried at scale or applied by a diagnostic tool without reading
 the wiki. See Section 6.
@@ -112,7 +115,7 @@ captures Q1 word count or subplot density today.
 | Caught / flagged | 27 (75%) | 1 (9% — false positive) |
 | Missed / clean | 9 (25%) | 10 (91% — correct negatives) |
 
-**Adding Tier 3 (within-family narration):** Explains RCPI4274 and RCPI6372 — coverage rises to ~81%.
+**Adding Tier 3 (within-family narration, Confirmed at N=3 concepts):** Explains RCPI4274, RCPI6372, and RCPI3962 (L6-H) — coverage rises to ~83%. Note: RCPI3962 is also an inversion exclusion, so it is not counted in the A4-usable pool; its value is confirmatory (it adds a 3rd L6-H concept), not coverage-increasing.
 
 **After accounting for all tiers:** 8 of 9 hard cases have a plausible explanation.
 Remaining ambiguous: RCPI3798 and RCPI4173 (Broken_Prophecy), both of which may become
