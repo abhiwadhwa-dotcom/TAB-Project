@@ -1,10 +1,9 @@
 # TAB Creative Science — Synthesis (state of the model)
 
-> **⚠ PARTIAL BACKFILL — 2026-07-17:** §1, §9, and §10 below have been updated to reflect the
-> current 72-script coded state. **§2 through §8 and §11 still reflect the 34-script analysis
-> (2026-07-14).** They remain accurate for the scripts they cover but do not yet incorporate the
-> 37 new scripts coded on 2026-07-15. These sections will be rewritten after family synthesis passes
-> run per SKILL.md Step 11-G. Do not cite §2-§8 figures as reflecting the full 72-script corpus.
+> **⚠ PARTIAL BACKFILL — 2026-07-22 (Cinderluna synthesis):** §1, §2 (bottom line), §3, §4, §9, and §10
+> updated. **§5 through §8 and §11 still reflect the 34-script analysis (2026-07-14).** They remain
+> accurate for the scripts they cover but do not yet incorporate the full 72-script corpus.
+> Do not cite §5-§8 figures as reflecting the full corpus.
 
 **Status: NOT VALIDATED. This is a descriptive synthesis of coded scripts, not a proven model.**
 The four-lever model was built from 21 A0 winners and LARGELY FAILED against 72 A4 failures in a prior
@@ -20,14 +19,13 @@ Always reference it as "the current, not-yet-fully-validated model."
 ---
 
 ## 1. Corpus snapshot
-*(Updated 2026-07-17 — reflects full 72-script coded state. §2–§8 analysis below still reflects 34-script state.)*
+*(Updated 2026-07-22 — Cinderluna synthesis pass. Corpus state unchanged at 72 coded / 180 not_started; §3 loser tally updated.)*
 
 **72 coded** (`lens_complete_verified`), **180 not_started**. **65 Medium / 7 Low** confidence — the
 confidence gate held (all 7 Low → `INCONCLUSIVE`; every Medium carries a real verdict).
 
 **Base_id (coded):**
 fitp 36 · extended_rof 24 · rof 5 · mtva 3 · none_q1_short 2 · broken_prophecy_reveal 1 · extended_rof_unverified 1
-*(rof count corrected 2026-07-17: 3 MTVA scripts moved rof → mtva; extended_rof count reflects RCPI6372 base_id correction from prior session)*
 
 **Verdicts (coded):**
 | Verdict | Count | Notes |
@@ -40,9 +38,7 @@ fitp 36 · extended_rof 24 · rof 5 · mtva 3 · none_q1_short 2 · broken_proph
 
 **A0 winners coded: 21 · A4 losers coded: 48 · Other archetypes: 3**
 
-> *Note: The running loser tally (rev.4 — 4 confidence-adequate genuine CPI-losses) reflects only the
-> original 35-script cohort. The 37 new scripts have not yet been incorporated into the tally.
-> Update during family synthesis passes per SKILL.md Step 11-F.*
+**Synthesis passes completed:** Phase 1 (2026-07-17): Wolfering Heights, MTVA, Damon's Attic. Phase 2 in progress (2026-07-22): Cinderluna ✅. Remaining: Pack_Trial, Oracle, Broken_Prophecy, Magic Mirror, Broken Necklace, Diadom, cinderella_attic_wolfless.
 
 ---
 
@@ -64,29 +60,29 @@ Per the locked-in framing (CLAUDE.md, 2026-07-10) and the recount evidence, per-
   D) is the *normal winning ending* of `extended_rof` and sits in winners (5956, 6370, 6390). **Never read D
   without conditioning on base_id.**
 
-**Bottom line:** the four levers explain **1 of 4 distinct-concept** confidence-adequate losses (D, via
-5125). The other 3 concepts are not lever-explained (see §3). Report findings through the 12 lenses; treat
-the levers as a weak, D-led, base-conditioned summary — not the spine.
+**Bottom line (updated 2026-07-22):** the four levers now explain **2 of 7 distinct-concept** confidence-adequate losses: D (via RCPI5125 — cleanest natural experiment in the dataset, Q1-identical to winners with only the cliffhanger changed) and C (via RCPI5344 — comfort-irony PS on same Cinderluna family, D correct, best within-concept isolation of C to date). The other 5 concepts are not lever-explained (see §3). Report findings through the 12 lenses; treat the levers as a weak, D-led, base-conditioned summary — not the spine.
 
 ---
 
-## 3. What separates winners from losers (loser taxonomy — rev.5: 7 scripts = **6 distinct Q1 concepts**)
+## 3. What separates winners from losers (loser taxonomy — rev.6: 8 scripts = **7 distinct Q1 concepts**)
 > **Concept-count correction (2026-07-14, per the distinct-Q1-concept standing rule):** RCPI4028 and
 > RCPI4414 are **near-twins (full-body Jaccard 0.881)** → they count as **ONE** concept, not two.
 > **Rev.5 update (2026-07-17, Phase 1 synthesis):** +RCPI6372 (Damon's Attic, 5th concept) + RCPI2248
 > (MTVA, 6th concept). Wolfering Heights TEST holdout (RCPI4274/4435) excluded from tally per holdout rules.
+> **Rev.6 update (2026-07-22, Cinderluna synthesis):** +RCPI5344 (Cinderluna matchmaker-Q1 variant, 7th concept) — Lever C wrong (comfort-irony PS), D correct (war-freeze). First lever-C loss in the tally.
 
 | Script | Verdict | base | CPI | Diagnosis |
 |---|---|---|---|---|
 | RCPI1624 | **KILL** | extended_rof | $7.57 | **PS-Q1 contract break** (named A3 exemplar). L1/L2/L4-driven; 25/TP cratered to 0.078. |
-| RCPI5125 | REWORK | fitp | $6.82 | **Lever-explained (D)** — soft_anticipation vs winners' tension_injection. |
+| RCPI5125 | REWORK | fitp | $6.82 | **Lever-explained (D)** — soft_anticipation vs winners' tension_injection. Q1-identical to winners; only tail differs. Cleanest D natural experiment in dataset. |
 | RCPI4414 | REWORK | fitp | $6.05 | Model-unexplained-diffuse (paraphrase + lower beat-density). |
 | RCPI4028 | REWORK | fitp | $6.07 | Model-unexplained-diffuse (same; near-twin of 4414 = 1 concept). |
+| RCPI5344 | REWORK (canon_flag) | fitp | $8.45 | **Lever-explained (C)** — comfort-irony PS pre-spoils mate fate; D correct (war-freeze tension_injection). Cinderluna matchmaker-Q1 variant. Best within-concept isolation of C yet: same family, same base, same D → only C differs from dread-irony winners. |
 | RCPI6129 | REWORK | extended_rof | $7.29 | Model-unexplained-diffuse (inserted dream+whipping interlude; near-twin of winner 6390). |
 | RCPI6372 | REWORK | extended_rof | $7.609 | **Named mechanism (L6, outside levers)** — narration-person instability: 1st→3rd POV switch at merge boundary. Natural experiment vs winner RCPI6370 ($5.91, stable 1st-person). First Medium-conf data point for this mechanism (Damon's Attic concept). |
 | RCPI2248 | REWORK | mtva | $4.29 | **Model-unexplained-diffuse** — all 4 levers at winning settings; OCC + CTRxCTI both fail. No A0 MTVA anchor for comparison. Family-level conversion weakness suspected. |
 
-**Three load-bearing observations:**
+**Four load-bearing observations:**
 1. **The four levers miss the biggest failure mode (contract break).** RCPI1624 is a KILL with C=`dread` and
    D=`tension_injection` at their *winning* settings — the four levers see nothing wrong; only L1/L2/L4 (PS
    science / Q1 architecture / contract chain) catch the PS-Q1 contract break. (Logged as tool-weighting
@@ -100,23 +96,26 @@ the levers as a weak, D-led, base-conditioned summary — not the spine.
    vs RCPI6370 (Damon's Attic) isolates 1st→3rd POV switch as the conversion mechanism — all four levers
    identical between winner and loser. This is N=1 concept (Provisional) and doesn't change lever confidence
    tiers, but it is the clearest mechanism identification outside the four levers to date. Fix is mechanical.
+4. **Lever C now has its best isolation (NEW — 2026-07-22, Cinderluna synthesis).** RCPI5344 (comfort-irony
+   PS, D correct war-freeze) vs RCPI5761/4787 (dread-irony, same base, same cliffhanger type) → CTRxCTI fails
+   for 5344. This is the first within-concept, same-D comparison that isolates C. Still N=1 concept (Suggestive
+   tier unchanged — confounders from extended_rof A0 winners remain). But it is the strongest C evidence to date.
 
 ---
 
 ## 4. Base-conditionality is real — CPI clusters by base (Medium+ only)
-*(Table reflects the original 34-script analysis for rof/fitp/extended_rof; mtva row added 2026-07-17. Full recount of all rows deferred to Phase 2 synthesis.)*
+*(Updated 2026-07-22 with full 72-script coded dataset. rof unchanged. fitp and extended_rof fully recounted.)*
 
 | Base | n | CPI range | median | note |
 |---|---|---|---|---|
 | **rof** | 5 | **$4.41–$4.90** | **$4.68** | tightest, cheapest, lowest-variance base (all 5 cluster cheap) |
-| fitp | 12 | $4.16–$6.82 | $4.69 | wide; the REWORK losses (5125/4414/4028) live here |
-| **extended_rof** | 8 | **$3.87–$7.57** | $5.82 | highest-variance: holds BOTH the cheapest script (2325 $3.87) AND a KILL (1624 $7.57) |
+| fitp | 34 | $4.12–$9.18 | $6.07 | wide; A0 winners cluster $4.12–$5.13, A4 losses spread $5.36–$9.18. Median rose from $4.69 (34-script read) as A4 losers added |
+| **extended_rof** | 19 | **$3.87–$7.61** | $6.09 | highest-variance: holds BOTH the cheapest script (2325 $3.87) AND a high-CPI REWORK (6372 $7.61). Median rose from $5.82 as more A4 losers added |
 | none_q1_short | 2 | $6.09–$7.99 | $7.04 | expensive (Q1-shorts) |
-| **mtva** | 3 | $4.06–$5.02 | $4.29 | new base confirmed 2026-07-17; all 3 A4, zero wins — no A0 anchor yet; CPI range tight but conversion structurally fails |
+| **mtva** | 3 | $4.06–$5.02 | $4.29 | confirmed base 2026-07-17; all 3 A4, zero wins — no A0 anchor yet; CPI range tight but conversion structurally fails |
 
 `rof` is the most reliably cheap base; `extended_rof` is high-variance (the same base yields the best and
-among the worst). This is the empirical face of D's base-conditionality: a `soft_handextend` ending is fine
-(even optimal) in extended_rof but a `soft_anticipation` in fitp (5125) is a loss.
+among the worst). For fitp, the winner zone ($4.12–$5.13) is clean but the distribution has a long right tail of A4 losses. This is the empirical face of D's base-conditionality: a `soft_handextend` ending is fine (even optimal) in extended_rof but a `soft_anticipation` in fitp (5125) is a loss.
 
 ---
 
@@ -184,22 +183,23 @@ scripts are coded under it; changing it would create two incompatible regimes). 
 ---
 
 ## 9. Confidence discipline (why the reliable evidence base is small)
-*(Updated 2026-07-17)*
+*(Updated 2026-07-22)*
 
-Of **72 coded, 65 are Medium+** and 7 are Low (all Low → INCONCLUSIVE). The **confidence-adequate loss set
-from the original 34-script analysis** is 5 scripts / 4 distinct Q1 concepts (§3). The 37 new scripts coded
-2026-07-15 include many more A4 losers, but their confidence-adequate subset has not yet been analyzed in a
-synthesis context — that happens during family synthesis passes. **The reliable model still rests on a small,
-mostly-A0 base** — which is exactly why family synthesis passes (starting with Wolfering Heights, MTVA,
-Damon's Attic) are the immediate priority, not coding more raw scripts.
+Of **72 coded, 65 are Medium+** and 7 are Low (all Low → INCONCLUSIVE). The **confidence-adequate loss set**
+is now **8 scripts / 7 distinct Q1 concepts** (§3 rev.6) — expanded from rev.4 (4 concepts) through Phase 1
+synthesis (Damon's Attic + MTVA added concepts 5–6) and Cinderluna synthesis (RCPI5344 added concept 7). Of
+these 7 concepts: 2 are lever-explained (D via RCPI5125, C via RCPI5344), 3 are diffuse/model-unexplained
+({4414≈4028}, 6129, 2248), 1 is sub-lever explained (6372 narration-person), 1 is a KILL/contract-break
+(1624). **The reliable model still rests on a small base** — which is exactly why remaining family synthesis
+passes (Pack_Trial, Oracle, Broken_Prophecy, Magic Mirror, Broken Necklace, Diadom) are the immediate priority.
 
 ---
 
 ## 10. Open items / next steps
-*(Updated 2026-07-17)*
+*(Updated 2026-07-22)*
 
-1. **Family synthesis passes — Phase 1 DONE (2026-07-17).** ~~Wolfering Heights, MTVA, Damon's Attic~~ complete. Key findings: narration-person stability discriminator confirmed in Damon's Attic (Medium-conf); MTVA recognized as its own base; Wolfering Heights TEST holdout observed (not tuned). **Phase 2 queue:** Cinderluna (14 coded, largest natural experiment), Pack_Trial (12 failures — confirm terminal), Oracle (11 failures — confirm terminal), Broken_Prophecy (6 coded, mixed verdict), Magic Mirror (3 coded), Broken Necklace (5 coded). Run synthesis BEFORE coding new scripts from any of these families. Priority order in `model/backfill_tracker.md`. This is the #1 blocker for updating §2–§8 of this document.
-2. **Backfill 4 new columns** — all 72 coded scripts have `suffering_type / damon_appearance_timing / q1_architecture_verdict / l4_break_point = to_extract`. Filled during synthesis passes via wiki files (SKILL.md Step 11-A).
+1. **Family synthesis passes — Phase 1 DONE (2026-07-17). Phase 2 in progress.** ~~Wolfering Heights, MTVA, Damon's Attic~~ (Phase 1 complete). ~~**Cinderluna** — DONE 2026-07-22~~ — 3 discriminators identified: D wrong (RCPI5125), C wrong (RCPI5344), execution_diffuse (RCPI4414/4028). **Phase 2 remaining:** Pack_Trial (confirm terminal, 12 failures), Oracle (confirm terminal, 11 failures), Broken_Prophecy (6 coded, mixed verdict), Magic Mirror (3 coded), Broken Necklace (5 coded), Diadom, cinderella_attic_wolfless. Run synthesis BEFORE coding new scripts from any of these families. This is the #1 blocker for fully updating §2–§8.
+2. **Backfill 4 new columns** — ~~all 72 coded scripts have `to_extract`~~ Cinderluna (10 scripts) now backfilled (2026-07-22). All other families remain `to_extract` — filled during each family's synthesis pass.
 3. **A4 stress-test batch** — the decisive test. The four-lever model already largely failed A4 once; the 12-lens read + merge_contracts + KILL/contract-break lens (L1/L2/L4) have not yet faced a held-out A4 sample. This gates any "validated" claim.
 4. ~~**RCPI6200 / RCPI6372**~~ — ✅ **DONE (2026-07-15).** Both coded: RCPI6200 (Cinderluna · REWORK), RCPI6372 (Damon's Attic · REWORK narration-person).
 5. **rof 3rd concept** — partially addressed: RCPI2469 coded (Oracle family, rof-adjacent), but the targeted non-Broken-Necklace rof scripts (RCPI2550/2657/3193/3223/3239) are still not_started. The rof merge contract generalization is unconfirmed beyond Broken Necklace + RCPI2574.
