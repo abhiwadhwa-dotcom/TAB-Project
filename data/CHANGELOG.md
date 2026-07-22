@@ -5,6 +5,32 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-23] — MODEL BUILDING PLAN LOCKED.**
+
+No scripts coded. Following a review of the A0 corpus and four-lever model status, a 5-step model building plan was agreed and locked. This plan governs all future model-building and tool-development sessions.
+
+**Corpus baseline confirmed:**
+- Usable A0 pool: 19 scripts (21 minus RCPI4342 + RCPI1737, both `none_q1_short` — excluded per standing rule)
+- Coded A4: 45 scripts
+- Not coded: 180 scripts
+
+**Short assets rule reinforced:** Scripts with `base_id = none_q1_short` are excluded from all model building. RCPI4342 ($6.09, Long) and RCPI1737 ($7.99, Short) are the only two A0 scripts affected.
+
+**The 5-step plan (follow in order):**
+1. Within-family discriminant analysis — side-by-side 12-lens comparison for every family with both A0 and A4 coded
+2. Audit the 45 coded A4 scripts structurally — which lever settings, which lenses differ from A0
+3. Identify the real discriminating dimensions (likely Q1 family × base × structural features, not just four levers)
+4. Code more A4 scripts strategically — only in families where A0 winners exist but no A4 comparison yet
+5. Build and validate tools/rework_diagnostic once Step 3 produces a discriminant model
+
+**Key rationale:** The four-lever model failed against A4 because it lacks discriminant analysis, not data. Adding more scripts before Steps 1–3 are complete will not fix this.
+
+**Session priority order for next session:**
+1. FIRST: 4 Cinderluna backfill stragglers (RCPI4080/4832/6200/3978)
+2. THEN: Start model building Step 1
+
+---
+
 **[2026-07-22–23] — PHASE 2 SYNTHESIS COMPLETE: all 8 overdue family synthesis passes done.**
 
 No new scripts coded. Session focus: running all overdue Phase 2 synthesis passes in priority order.
