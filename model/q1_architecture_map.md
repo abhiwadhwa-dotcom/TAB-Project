@@ -4,7 +4,7 @@
 performance data. This is the empirical source for Lens 2 and Lens 11 diagnostics.
 The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 
-**Last updated:** 2026-07-22 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle)
+**Last updated:** 2026-07-23 (Phase 2 synthesis: Cinderluna → Pack_Trial → Oracle → Broken_Prophecy)
 **Evidence base:** 252 scripts (21 A0 winners, 116 A4 losers, remainder other archetypes)
 
 **How to read this map:**
@@ -21,9 +21,9 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 |---|---|---|---|---|---|---|---|
 | Broken Necklace | rof | 3 | 3 | 0 | viable | Suggestive | RCPI2675, RCPI2488, RCPI3256 win on rof |
 | Broken Necklace | fitp | 0 | 2 | 0 | base_mismatch | Provisional | No wins on fitp; wins on rof |
-| Broken_Prophecy | extended_rof | 0 | 7 | 0 | terminal_candidate | Provisional | 7 A4s, zero wins — but needs synthesis |
-| Broken_Prophecy | broken_prophecy_reveal | 0 | 1 | 0 | insufficient_data | Provisional | Single data point on novel base |
-| Broken_Prophecy | fitp | 1 | 1 | 0 | viable | Provisional | RCPI4272 A0 ($4.86) wins on fitp — family not terminal on fitp; 1 A0 vs 1 A4, discriminator needed |
+| Broken_Prophecy | extended_rof | 0 | 7 | 0 | terminal_candidate | Provisional | **Synthesis 2026-07-23.** 7 A4 archetype scripts; 4 not_started. Confidence-adequate losses: RCPI2172 (origin-myth concept, REWORK, $7.22) — 1 coded Medium-conf loss. RCPI3213 ($4.91) is EXCLUDED from loser tally: archetype_vs_cpi_inversion (1.010× best winner RCPI4272 $4.86, effective tie, both Medium+) → SCALE-WATCH. RCPI6608 excluded (Low-conf). Cannot confirm terminal until remaining 4 not_started coded. |
+| Broken_Prophecy | broken_prophecy_reveal | 0 | 1 | 0 | insufficient_data | Provisional | RCPI3798 — provisional new base (recognition-freeze alpha-bedroom ending); all 4 levers winning, CTRxCTI FAIL (0.00404). Verdict SCALE-WATCH (model-unexplained, provisional_base). Cannot assess base viability until confirmed as a distinct base. |
+| Broken_Prophecy | fitp | 1 | 1 | 0 | viable | Provisional | **Synthesis 2026-07-23.** RCPI4272 A0 ($4.86) winner. RCPI4173 A4 ($6.29, REWORK model-unexplained, canon_flag). Both have ALL 4 levers in winning positions → 4-lever model cannot explain the within-base gap. **Within-fitp discriminator candidates**: opening device (RCPI4272 = Prophecy cold-open, strong covenant; RCPI4173 = Marcy_abuse standard open), character count (RCPI4173 = 11 named chars with canon_violation:mate_reveal_to_betas), beat density (untested). CTRxCTI gap large: RCPI4272 0.00540 vs RCPI4173 0.00297. Execution-level discriminator, not lever-diagnosable. N=1 concept (dual-thread oracle Q1). |
 | CBF | fitp | 0 | 2 | 0 | insufficient_data | Provisional | Only tested on fitp; 2 scripts |
 | Cinderluna | fitp | 2 | 8 | 1 | viable | Confirmed | RCPI5761, RCPI4787 win (CPI $4.52 — tied-best in fitp cohort). 5 coded A4 + 3 not_started A4; 1 Other (A1: RCPI4830 low-conf, production-suspected). **Discriminator identified (synthesis 2026-07-22)** — 3 distinct loss mechanisms: (1) D wrong: cliffhanger extended past tension peak → soft_anticipation (RCPI5125, Q1-identical to winners, Medium-conf — cleanest natural experiment); (2) C wrong: comfort-irony PS pre-spoils fate (RCPI5344, Medium-conf); (3) execution_diffuse: all levers match winners, paraphrase + lower beat-density pacing (RCPI4414/4028 near-twin pair = 1 concept, Medium-conf). Note: "Other" count corrected from prior 10 A4 — RCPI6088/6607 moved to extended_rof after base_id correction. |
 | Cinderluna | extended_rof | 0 | 2 | 1 | base_mismatch | Provisional | No wins on extended_rof; 1 coded A4 (RCPI6607, low-conf) + 1 not_started A4 (RCPI5443); 1 Other (A1: RCPI6088, SCALE-WATCH, Medium-conf). Both coded extended_rof scripts end with soft_handextend — structurally incompatible with Cinderluna's tension-injection arc. Count corrected from prior "3 A4" (includes base_id-corrected scripts). |
@@ -138,10 +138,14 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 - Same single-base pattern as Damon's Attic — extended_rof appears correct for Damon's perspective openings
 - Distinct Q1 concept from Damon's Attic (different premise, different execution); do not conflate.
 
-**Broken_Prophecy update — not purely terminal on fitp**
-- Previously appeared all-A4 on fitp; RCPI4272 A0 ($4.86) now shows fitp can work
-- extended_rof remains terminal candidate (0 A0, 7 A4)
-- fitp: 1 A0, 1 A4 — discriminator needed; do NOT call this terminal without synthesis
+**Broken_Prophecy → fitp is the proven base; extended_rof uncertain; synthesis 2026-07-23**
+- 1 A0 winner on fitp: RCPI4272 ($4.86, dual-thread oracle Q1, Prophecy cold-open)
+- 0 wins on extended_rof (7 A4s; but RCPI3213 is archetype_vs_cpi_inversion-excluded, 4 not_started unresolved)
+- 0 wins on broken_prophecy_reveal (1 A4, provisional base, insufficient data)
+- **Distinct Q1 concepts tested:** 2 — (1) Dual-thread oracle Q1 (RCPI4272/3213/3798/4173: Talia in catacombs + Damon at Seer Cassandra, chant echoes between both, Blood Moon stakes); (2) Origin-myth Q1 (RCPI2172: abandoned baby + wolves won't strike + temple prayer)
+- **Dual-thread oracle concept on fitp: viable (1 A0, 1 A4)** — within-fitp gap is model-unexplained (both RCPI4272 and RCPI4173 have all 4 levers correct). Discriminator candidates: Prophecy cold-open vs Marcy_abuse, beat density, canon violation prominence.
+- **Archetype_vs_cpi_inversion confirmed: RCPI3213** — A4 archetype on extended_rof, but CPI $4.91 is effective tie with winner RCPI4272 ($4.86), both Medium+, 1.010× ratio. Excluded from loser tally. Natural experiment: same dual-thread oracle Q1 on different bases (fitp wins, extended_rof ~ties) — base portability of this Q1 concept is HIGH.
+- Tool instruction: Broken_Prophecy oracle scripts on extended_rof are not obviously broken (RCPI3213 CPI ties the winner); extended_rof verdict remains terminal_candidate pending 4 not_started. Fitp is the safer base assignment.
 
 ---
 
@@ -154,8 +158,7 @@ The diagnostic tool's L2/L3/L11 agents read this file to evaluate a script's Q1.
 **Marcy_POV** — 5 A4s on fitp, zero wins. Only tested on one base (insufficient for
 terminal), but the concept (Marcy's perspective as the opening) has no positive signal.
 
-**Broken_Prophecy** — 7 A4s on extended_rof + 1 each on fitp and broken_prophecy_reveal.
-The extended_rof concentration with zero wins is notable.
+**Broken_Prophecy** — **NOT TERMINAL (synthesis 2026-07-23).** 1 A0 winner exists on fitp (RCPI4272 $4.86). The dual-thread oracle Q1 concept is viable on fitp. extended_rof has 7 A4 archetype scripts but only 1 confidence-adequate loss (RCPI2172); RCPI3213 is archetype_vs_cpi_inversion-excluded (CPI tie with winner). Within-fitp gap between winner and loser is model-unexplained at 4-lever level — likely execution-quality discriminator (opening device, beat density). 4 not_started scripts on extended_rof remain to be coded before terminal verdict possible on that base.
 
 ---
 
@@ -190,7 +193,7 @@ directly.
 | Broken Necklace | rof | 3 | 3 | MEDIUM |
 | Wolfering Heights | fitp | 1 | 2 | ⚠ TEST HOLDOUT — discriminator identified but not used for tuning (synthesis 2026-07-17) |
 | Damon's Dream | extended_rof | 1 | 1 | MEDIUM — small N but clean pair |
-| Broken_Prophecy | fitp | 1 | 1 | LOW — only 2 scripts, but overturns terminal assumption |
+| Broken_Prophecy | fitp | 1 | 1 | LOW — **synthesis 2026-07-23**: 4-lever model cannot explain within-fitp gap (both scripts have all 4 levers winning). Discriminator candidates: Prophecy cold-open (RCPI4272) vs Marcy_abuse (RCPI4173); character count/canon violation; beat density. CTRxCTI gap: 0.00540 vs 0.00297. N=1 Q1 concept. |
 
 For each of these: run a full synthesis pass comparing the A0 winner(s) vs. the A4 losers
 on every sub-lens. The differences found become the within-family discriminators —
