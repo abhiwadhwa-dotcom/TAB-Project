@@ -199,7 +199,32 @@ Gates must be earned from data, not assumed.
 
 ---
 
-## 7. Build Sequence (once data arrives)
+## 7. Check-in Cadence (aligned 2026-07-24)
+
+Three mandatory check-ins before anything is built. No learnings are discussed from a
+partial sample mid-extraction — full pool first, then discussion. Partial distributions
+mislead; a pattern in the first 40 scripts may disappear or reverse by script 100.
+
+**Check-in 1 — After 15-script beat alignment**
+Not about findings. About process. We each read the same 15 scripts and compare how we
+broke them into beats. If we disagree on more than 2–3 scripts, the extraction definition
+needs fixing before running on the full corpus. This is a go/no-go gate on methodology.
+
+**Check-in 2 — After full FITP feature extraction (~124 scripts)**
+Raw distributions shown before any analysis — winners vs losers on every feature. User
+reviews first. User intuitions about these scripts are load-bearing: if a distribution
+surprises the user, that is a signal the extraction may be wrong, not just an interesting
+finding. We align on whether the numbers feel right before gates are derived.
+
+**Check-in 3 — After discriminant analysis on FITP**
+Gates that survive (features that actually separate winners from losers) are presented
+with thresholds. Discussion: does each gate make creative sense? A gate that is
+statistically clean but makes no creative sense is probably a confound, not a real signal.
+User confirms before anything is built.
+
+---
+
+## 8. Build Sequence (once data arrives)
 
 1. User shares full corpus CSV + confirms metrics CSV coverage
 2. User selects 10–15 script codes for beat alignment exercise
