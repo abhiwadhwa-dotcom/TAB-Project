@@ -1,0 +1,213 @@
+# TAB Beat Evaluator + Q1 Writer — Architecture Plan
+
+**Status:** Pre-build. Data from user pending.
+**Last updated:** 2026-07-24
+**Author:** Claude Sonnet 4.6 (session with Abhi Wadhwa)
+
+---
+
+## 1. Purpose
+
+Writers spend ~2 days per script: 1 day writing the Q1, 1 day breadcrumbing the merge.
+Most fail not because the Q1 idea is bad, but because the Q1 does not merge cleanly with
+the base. This tool catches that failure BEFORE any spend.
+
+**Tool 1 — Beat Evaluator**
+- Input: writer's bullet-point beats + base selection (FITP / ROF / etc.)
+- Output: pass / fail verdict per gate, with explanation of exactly what to fix
+
+**Tool 2 — Q1 Writer**
+- Input: beats that passed evaluation + base selection
+- Output: full Q1 prose + stitched merge → complete ready-to-test script
+
+These are two sequential tools, not one. A writer must pass the evaluator before the
+writer runs.
+
+---
+
+## 2. What Gets Extracted from Every Script
+
+### 2A — Structural Features (programmatic, no LLM)
+
+Extracted via text processing + detect_bases.py:
+
+| Feature | Description | Representation |
+|---|---|---|
+| q1_word_count | Word count of Q1 portion (before merge point) | Integer |
+| q1_pct_of_total | Q1 as % of total script length | 0.0–1.0 |
+| merge_point_position | Character index where base probe first matches | Integer |
+| dialogue_pct | % of Q1 text that is dialogue (in quotes / speech verbs) | 0.0–1.0 |
+| monologue_pct | % of Q1 text that is first-person internal thought | 0.0–1.0 |
+| narration_pct | % of Q1 text that is action/description (remainder) | 0.0–1.0 |
+| sentence_length_avg | Average sentence length in words | Float |
+| sentence_length_std | Sentence length variance (punchy vs flowing) | Float |
+| named_character_count | Count of named characters appearing in Q1 | Integer |
+| tab_vocab_density | Frequency of TAB-universe terms (mate/alpha/bond/wolf) per 100 words | Float |
+| suffering_onset_pct | % into Q1 where Talia's suffering first appears | 0.0–1.0 |
+| first_contact_pct | % into Q1 where Talia and Damon first interact | 0.0–1.0 |
+
+Suffering onset detected via keyword patterns: "pain", "fear", "blood", "tears",
+"couldn't breathe", "trembled", "ached", etc. First contact detected via co-occurrence
+of Talia + Damon dialogue or action within a 50-word window.
+
+### 2B — Semantic Features (LLM-extracted, manually validated)
+
+Extracted by sending each Q1 to claude-sonnet-5 with a structured prompt.
+Model returns a JSON object. Validated on a 15-script sample before full corpus run.
+
+| Feature | Categories / Range | Representation |
+|---|---|---|
+| pov_anchor | talia_primary / damon_dominant / split / other | Categorical (0–3) |
+| irony_direction | dread / comfort / mixed | 0 / 1 / 0.5 |
+| emotional_state_start | fear / defiance / neutrality / despair / other | Categorical |
+| emotional_state_merge | fear / defiance / neutrality / despair / resolve / other | Categorical |
+| emotional_trajectory | escalating / plateau / dip_then_rise / flat | Categorical |
+| core_question_type | mystery / identity / survival / relationship / none | Categorical |
+| question_plant_pct | % into Q1 where core question is first planted | 0.0–1.0 |
+| question_state_at_merge | open / answered / partial | Categorical |
+| opening_device_type | action / internal_monologue / dialogue / description | Categorical |
+| cliffhanger_type | tension_injection / soft_handextend / neutral_transition | Categorical |
+| tension_level_at_merge | peak / mid / low | Categorical |
+| damon_knowledge_state | talia_knows_mate / talia_feels_nothing / talia_feels_pull / na | Categorical |
+
+### 2C — Metric Features (from Layer1 CSV, joined by script code)
+
+| Feature | Source column | Notes |
+|---|---|---|
+| cpi | CPI | North star — primary outcome |
+| three_sec | 3Sec | Opening hook effectiveness |
+| thruplay | ThruPlay | PS effectiveness |
+| twenty_five_tp | 25/TP | Q1 engagement |
+| ctr_x_cti | CTRxCTI | Conversion |
+| occ | OCC | Overall completion |
+| comp_imp | Comp_Imp | Full completion |
+| spend | Spend | Confidence tier |
+| installs | Installs | Confidence tier |
+| archetype | Archetype | A0 / A4 / etc. |
+
+Label each script: **winner** = A0 archetype + spend ≥ $150 (Medium+ confidence) + CPI
+in top quartile for its base. **Loser** = A4 archetype + spend ≥ $150.
+Low-confidence scripts (spend < $150) are excluded from discriminant analysis — validation
+only, per standing rule.
+
+---
+
+## 3. Full Extraction Pipeline
+
+### Phase 1 — Corpus Prep
+
+1. Run `tools/detect_bases.py` on full corpus CSV → bucket every script by base
+   (FITP / ROF Extended / ROF Short / Mating Ball / MTVA / Unknown)
+2. Split each script at merge point → Q1 text isolated from base body
+3. Join with Layer1 metrics CSV → attach CPI + all gate metrics to every script
+4. Label: winner / loser / low_confidence / excluded (short assets, MTVA)
+
+### Phase 2 — Feature Extraction
+
+5. **Programmatic pass** — extract all 2A structural features via text processing.
+   Fast, no LLM, runs on full corpus in one pass.
+
+6. **LLM pass** — send each Q1 to claude-sonnet-5 (via Madeye proxy) with structured
+   extraction prompt. Returns JSON object with all 2B semantic features per Q1.
+   Batch in parallel — one agent per script.
+
+7. **Manual validation** — take 15 scripts (user selects codes, mix of winners and losers).
+   Compare LLM-extracted features against human read. Adjust extraction prompt where labels
+   are wrong. Re-run those 15 after adjustment. Only proceed to Phase 3 when alignment is
+   confirmed on the sample.
+
+### Phase 3 — Discriminant Analysis
+
+8. Per base (FITP first, then ROF): compare all ~25 feature distributions across
+   winner Q1s vs loser Q1s. Use distribution separation (mean difference + overlap) to
+   rank features by discriminant value.
+
+9. Features where winner/loser distributions are clearly separated → **candidate gates**
+
+10. Features where distributions overlap completely → **dropped** (do not discriminate,
+    do not include in evaluator)
+
+11. For each surviving gate: set threshold from winner distribution
+    (e.g. 80th percentile of winners = pass threshold)
+
+12. Validate gates: apply to a held-out set of scripts not used in analysis.
+    Check: does gate pass/fail predict winner/loser correctly?
+
+The gates must be derived from step 11 — not assumed from the 12-lens framework.
+The 25 features listed above are candidates. The data decides which survive.
+
+### Phase 4 — Tool Build
+
+13. **Beat evaluator**: check writer's submitted beats against surviving gates in order.
+    Fail-fast — stop at first failing gate, tell writer exactly what to fix.
+    Do not report all 6 gates simultaneously; one clear fix at a time.
+
+14. **Q1 writer**: once beats pass evaluation —
+    - Pull 3–5 winner Q1s from same base as style examples
+    - Retrieve validated gate constraints for that base (merge point requirements)
+    - Take writer's beats as the structural spine
+    - Generate full Q1 in one pass (not beat-by-beat — avoids awkward transitions)
+    - Stitch at merge point → return complete script
+
+---
+
+## 4. What Is NOT Extracted (Locked Exclusions)
+
+Per CLAUDE.md tool scope rules (locked 2026-07-15):
+- **L8 (Character Economy)** — excluded from tool scope
+- **L12 (Time & Fatigue)** — excluded from tool scope
+- **Canon violations** — excluded entirely
+- **Production quality** — constant, not a variable
+- **Short assets** (base_id = none_q1_short) — excluded
+- **MTVA scripts** — no Q1s written for this base, excluded from Q1 analysis
+
+---
+
+## 5. Key Design Decisions
+
+**Why fail-fast evaluation (not a full report)?**
+Writers need one clear fix, not 6 simultaneous notes. A writer who gets 6 failing gates
+cannot act on all of them at once. Stop at the first failure; fix it; re-evaluate.
+
+**Why generate the Q1 in one pass (not beat-by-beat)?**
+Beat-by-beat expansion creates awkward transitions between segments. The LLM maintains
+narrative flow and voice consistency better when it sees the whole arc at once.
+
+**Why winner Q1s as style examples instead of explicit style rules?**
+Showing is more effective than telling for prose style. Explicit rules ("use short
+sentences", "start with action") produce generic output. Seeing 3–5 actual winning Q1s
+in the prompt teaches voice implicitly. The quality of example selection matters as much
+as generation.
+
+**Why discriminant analysis rather than using the 12-lens framework directly as gates?**
+The four-lever model was built from A0 winners only and largely failed against A4 scripts.
+Median A4 scripts already look like A0 winners on the four levers. Using the framework as
+gates without corpus validation would embed an already-invalidated model into the tool.
+Gates must be earned from data, not assumed.
+
+---
+
+## 6. Dependencies and Blockers
+
+| Dependency | Status | Owner |
+|---|---|---|
+| Full 1000+ script corpus CSV | Pending | User to share |
+| Full metrics CSV (Layer1 for full corpus) | Pending | User to confirm coverage |
+| Script codes for beat alignment validation | Pending | User to select |
+| Base to build first (FITP recommended) | Pending confirmation | User |
+| Madeye proxy + VPN for LLM pass | Available | Requires PocketFM VPN |
+
+---
+
+## 7. Build Sequence (once data arrives)
+
+1. User shares full corpus CSV + confirms metrics CSV coverage
+2. User selects 10–15 script codes for beat alignment exercise
+3. Run detect_bases.py on full corpus → bucket scripts
+4. Break selected scripts into beats together → align on beat definition
+5. If aligned: run full programmatic extraction on corpus
+6. Run LLM semantic extraction on corpus (Madeye proxy)
+7. Manual validation on selected sample
+8. Discriminant analysis → identify real gates
+9. Build beat evaluator
+10. Build Q1 writer
