@@ -142,16 +142,90 @@ The 25 features listed above are candidates. The data decides which survive.
     Fail-fast — stop at first failing gate, tell writer exactly what to fix.
     Do not report all 6 gates simultaneously; one clear fix at a time.
 
-14. **Q1 writer**: once beats pass evaluation —
-    - Pull 3–5 winner Q1s from same base as style examples
-    - Retrieve validated gate constraints for that base (merge point requirements)
-    - Take writer's beats as the structural spine
-    - Generate full Q1 in one pass (not beat-by-beat — avoids awkward transitions)
-    - Stitch at merge point → return complete script
+14. **Q1 writer**: once beats pass evaluation — see Section 4A for full generation logic.
 
 ---
 
-## 4. What Is NOT Extracted (Locked Exclusions)
+## 4A. Q1 Generation Logic (Draft — will be revisited after corpus is read)
+
+> **IMPORTANT:** This is a pre-corpus hypothesis. Once the full corpus is read and
+> winner Q1s are extracted, this logic — specifically the example selection method,
+> gate constraints, target length range, and merge point handoff states — must be
+> revisited and updated from what the data actually shows. Do not treat this as fixed.
+
+### What the model sees (7 inputs, in order)
+
+**Input 1 — System context**
+Model is told it is writing a TAB Q1 specifically. Not generic romantic fiction.
+Explicit framing: Talia in 1st person suffering POV, dread-irony tone, internal
+monologue heavy, fast-paced short sentences, specific TAB-universe vocabulary.
+
+**Input 2 — Canon hard constraints (NEVER DO rules)**
+Stated explicitly before anything else:
+- Talia cannot feel warmth toward Damon before meeting him in the base
+- Bond secrecy holds — Caden and Maya cannot learn Talia is Damon's mate
+- No comfort-irony between Talia and Damon before they meet
+- Do not add characters not present in the writer's beats
+- Do not add plot events not implied by the beats
+- Do not resolve the core question before the merge point
+
+**Input 3 — Winner Q1 examples (voice calibration)**
+3–5 winner Q1s from the same base. Selection method: closest match to the writer's
+beat structure (same POV anchor, similar emotional arc). Instruction to model:
+"Match the sentence rhythm, internal monologue density, and pace of revelation from
+these examples. Do not copy phrases verbatim — use them to calibrate voice only."
+
+**Input 4 — Validated gate constraints (structural requirements)**
+Each gate that survived discriminant analysis for this base, stated as a concrete rule.
+Examples (actual values set from data after Phase 3):
+- "Talia must be in primary POV from the first line"
+- "Suffering must begin within the first [X%] of the Q1"
+- "The core question must be planted by beat [N] and remain unanswered at the merge point"
+- "The irony direction must be dread throughout — Talia should not know something the reader knows will hurt her"
+- "The ending must inject new tension, not softly extend existing tension"
+
+**Input 5 — Writer's beats (the spine)**
+The beats the writer submitted, in order. Instruction: "Realize each beat in sequence.
+Do not skip beats, do not reorder them, do not add plot events not implied by the beats.
+If a beat is thin, expand it through Talia's internal monologue — not by adding new plot."
+
+**Input 6 — Merge point instruction (the destination)**
+Two parts given together:
+- Required handoff state: the emotional + knowledge state Talia must be in at the end
+  of the Q1 (base-specific, derived from corpus analysis)
+- First 3 lines of the base: "Your Q1 must flow directly into these lines. Write the
+  final beat of the Q1 so it creates a natural bridge into this base opening — no seam."
+The model writes backwards from the base opening, not forwards from beat 1.
+
+**Input 7 — Target length**
+Derived from winner Q1 word count distribution on this base (set after corpus analysis).
+Example: "FITP winner Q1s average 400–600 words. Write within this range."
+
+### Retry logic
+
+After generation, the Q1 is automatically run through the evaluator:
+1. If all gates pass → return Q1 to writer
+2. If a gate fails → send the specific failure back to the model. Ask it to rewrite
+   only the section that caused the failure, not the whole Q1.
+3. Max 2 retries. If still failing after 2 → flag to user: "Generation could not
+   satisfy gate [X] — human review required."
+
+Two retries is the cap. Prevents infinite loops and keeps the writer in the loop on
+genuinely hard cases.
+
+### What will need to change after reading the corpus
+
+- **Example selection method** — which 3–5 winners to pull may need refinement based
+  on what structural similarities actually matter
+- **Gate constraints** — values (X%, beat N, etc.) are placeholders until Phase 3
+  discriminant analysis sets them from data
+- **Target length range** — set from winner Q1 length distribution, not assumed
+- **Merge point handoff states** — base-specific, fully data-derived
+- **Canon constraints** — may need additions if corpus reveals violations not yet known
+
+---
+
+## 4B. What Is NOT Extracted (Locked Exclusions)
 
 Per CLAUDE.md tool scope rules (locked 2026-07-15):
 - **L8 (Character Economy)** — excluded from tool scope
