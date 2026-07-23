@@ -5,6 +5,20 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-23] — WEBAPP BUILT — LOCAL WEB INTERFACE FOR rework_diagnostic COMPLETE.**
+
+`tools/webapp.py` written and committed. Flask app on port 8080. Two features:
+
+**Corpus tab:** Sidebar lists all non-Short scripts from status.csv (base tag, CODED/RAW badge, CPI, q1_family). Click a script → header updates. "Run Diagnostic" streams `rework_diagnostic.py` via SSE — real-time agent pills light up as Phase 1 agents complete, then verdict banner + expandable finding cards with verbatim quotes. "Dry Run" flag passes `--dry_run` to skip API calls.
+
+**New Script tab:** Base selector (fitp/rof/extended_rof, required), q1_family input (optional, auto-detected if blank), script textarea with live character count, `.txt` file upload button. "Run Diagnostic" POSTs text to `/run-new` → gets job_id → streams SSE from `/stream/<job_id>`. Backend writes script to tempfile, runs `rework_diagnostic.py --script_file <tmp> --base_id <base>`, streams output same as corpus path.
+
+**API / network:** Uses Madeye proxy (OpenAI-compatible) at `https://madeye.internal.pocketfm.org/v1`. Key stored in `~/.zshrc` as `MADEYE_API_KEY`. Requires PocketFM VPN. Models: `claude-haiku-4-5` (Phase 1), `claude-sonnet-5` (Phase 2+3).
+
+**Mode B deferred:** Full rewrite brief — guardrails PENDING.
+
+---
+
 **[2026-07-23] — TOOL 4 (rework_diagnostic) BUILT — MODE A COMPLETE.**
 
 `tools/rework_diagnostic.py` written and committed (631 lines, commit dc3bf57).
