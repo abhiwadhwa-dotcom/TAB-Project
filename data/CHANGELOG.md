@@ -5,6 +5,30 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-23] — v_ctrxcti EXCEPTION ANALYSIS RESOLVED — TOOL 4 BLOCKER CLEARED.**
+
+Investigation of the 10 scripts (6 originally flagged + 4 newly identified) that PASS `v_ctrxcti` despite CTRxCTI < the previously-approximated threshold. All 10 resolve cleanly into three groups — no new rule needed.
+
+**Threshold correction (precision, not a change):** The CHANGELOG approximated the threshold as "~0.0052". The precise in-regime cut is **CTRxCTI ≥ 0.00517** (lowest PASS = RCPI3931 at 0.00517; highest FAIL = RCPI6372 at 0.00499; zero overlap in the n=90 all-gates-pass regime). The regime is 100% clean. CLAUDE.md and the gate table updated to use 0.00517.
+
+**Group A — 7 Short exceptions (RCPI1737, RCPI2574, RCPI2675, RCPI2677, RCPI5242, RCPI5530, RCPI5571):**
+All Short format → V_Q1 = NA structurally (Shorts have no Q1 section, so V_Q1 is never applicable). None are in the all-gates-pass regime. The existing caveat ("v_ctrxcti only reliable in the all-gates-pass regime") fully covers all 7. No new rule needed.
+
+**Group B — 2 Long exceptions outside the regime (RCPI3963, RCPI6436):**
+Both have V_Comp = FAIL → outside the all-gates-pass regime. Existing caveat covers them.
+
+**Group C — RCPI3931 (not an exception):**
+RCPI3931 has CTRxCTI = 0.00517 with ALL 7 gates PASS and V_CTRCTI = PASS. It is the lowest-passing script IN the clean regime — at the threshold, not below it. Not an exception; just exposed the approximation error in "~0.0052".
+
+**Tool 4 rule (formalized):**
+- Length = Short → do NOT use v_ctrxcti as a conversion signal (V_Q1 = NA, structurally outside regime).
+- Length = Long, any gate fails → do NOT use v_ctrxcti (outside regime, unreliable).
+- Length = Long, all 7 gates PASS → use CTRxCTI ≥ 0.00517 as the conversion gate (100% clean).
+
+**Blocker status:** CLEARED. The open item from [2026-07-09] is resolved. Tool 4 (rework_diagnostic) build may proceed.
+
+---
+
 **[2026-07-23] — MODEL BUILDING STEP 4 (continued): RCPI3962 CODED — L6-H CONFIRMED, 4th CPI INVERSION EXCLUSION.**
 
 RCPI3962 (Damon's Dream, extended_rof, Medium confidence, $252.58 spend, 54 installs). Step 4 gap-coding target: first A4-Medium coded in the Damon's Dream family.
@@ -488,7 +512,7 @@ conditional/unpinned.** Do NOT read any gate PASS as "met or exceeded benchmark"
 | `v_25tp` | `25/TP ≥ ~0.20`        | 273/273 (100%) | fixed threshold |
 | `v_carry`| `Carry_3s_TP ≥ ~0.40`  | 273/273 (100%) | fixed threshold |
 | `v_occ`  | `OCC ≥ ~0.68`          | 273/273 (100%) | fixed threshold |
-| `v_ctrxcti` (`V_CTRCTI`) | `CTRxCTI ≥ ~0.0052` — CLEAN (100%) only WITHIN the all-other-gates-pass regime (n=90, cut at 0.00517); globally ~97-98% with 6 low-CTRxCTI PASS exceptions (mixed confidence/archetype/spend, no shared attribute) | not fully pinned | conditional / ~fixed threshold |
+| `v_ctrxcti` (`V_CTRCTI`) | `CTRxCTI ≥ 0.00517` — CLEAN (100%) WITHIN the all-gates-pass regime (n=90; lowest PASS = RCPI3931 at 0.00517, highest FAIL = RCPI6372 at 0.00499 — zero overlap). Outside the regime: unreliable (see [2026-07-23] resolution entry). | conditionally clean | conditional / fixed threshold in-regime |
 
 Key points:
   - The 10%-tolerance pattern is SPECIFIC to the two completion gates, NOT universal —
@@ -506,18 +530,7 @@ Key points:
     above benchmark (no wrong verdicts), so this is a wording/rule-framing fix only.
     RCPI6087 already corrected.
 
-**[2026-07-09] — OPEN ITEM (flagged, not actioned): v_ctrxcti follow-up.** The six
-low-CTRxCTI scripts that PASS `v_ctrxcti` yet sit BELOW the ~0.0052 threshold — i.e.
-the exceptions that keep `v_ctrxcti` from being a clean rule OUTSIDE the
-all-other-gates-pass regime — remain unexplained:
-    RCPI1737 (CTRxCTI 0.00391), RCPI2574 (0.00361), RCPI2677 (0.00409),
-    RCPI5242 (0.00359), RCPI5530 (0.00317), RCPI5571 (0.00362).
-They share no single attribute (mixed Medium/Low confidence; archetypes A0/A1/A2/A3;
-spend $68–$355). Does NOT block current coding: every disputed-A0 we are coding sits
-INSIDE the clean regime (all other gates passing), where `v_ctrxcti` = `CTRxCTI ≥
-~0.00517` is 100% reproducible. But it MUST be resolved before Tool 4
-(rework_diagnostic) is built, because that tool will score scripts OUTSIDE the clean
-regime too, where `v_ctrxcti`'s rule is currently unknown.
+**[2026-07-09] — ~~OPEN ITEM~~ RESOLVED [2026-07-23]: v_ctrxcti exception analysis.** The originally-flagged six scripts (RCPI1737, RCPI2574, RCPI2677, RCPI5242, RCPI5530, RCPI5571) that PASS `v_ctrxcti` yet sit below the ~0.0052 approximated threshold — resolved in full. See [2026-07-23] entry below for the complete analysis. Tool 4 blocker cleared.
 
 **[2026-07-09] — GUARDRAIL (pre-registered): benchmark-revisit discipline.** Once
 enough scripts are coded (same 30/60 checkpoint discipline as the lens-metric

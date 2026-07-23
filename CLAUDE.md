@@ -277,8 +277,9 @@ use those for pass/fail and Layer1 for the actual number. CAUTION: PASS ≠ "abo
 benchmark." The two completion gates are 10%-tolerance ratios (`v_q1`, `v_comp` —
 see Lens 3); the five fixed-threshold gates are `v_3sec` 3Sec≥~0.40, `v_tp`
 ThruPlay≥~0.20, `v_25tp` 25/TP≥~0.20, `v_carry` Carry_3s_TP≥~0.40, `v_occ`
-OCC≥~0.68; `v_ctrxcti` ≈ CTRxCTI≥~0.0052 but only clean in the all-gates-pass
-regime. Full reverse-engineered gate rules: `data/CHANGELOG.md` (2026-07-09).
+OCC≥~0.68; `v_ctrxcti` = CTRxCTI≥0.00517 but ONLY clean in the all-gates-pass
+regime (Short scripts: unreliable — V_Q1=NA means they never satisfy the regime).
+Full reverse-engineered gate rules + exception resolution: `data/CHANGELOG.md`.
 
 **Lens → metric mapping (PRE-REGISTERED — do not swap a lens's metric after seeing results):**
 - Lens 1 (PS Science) → **ThruPlay%**
@@ -291,9 +292,11 @@ regime. Full reverse-engineered gate rules: `data/CHANGELOG.md` (2026-07-09).
   itself — anywhere down to 90% of it** (e.g. RCPI6087 `v_comp`=PASS at Comp_Imp = 90.3%
   of its benchmark). So never read a completion PASS as "above benchmark"; cite the actual
   `metric / benchmark` ratio, especially near the 0.90 boundary. Record CTRxCTI regardless.
-  (Empirically, CTRxCTI's own gate is a clean cut — `CTRxCTI ≥ ~0.0052` — ONLY within the
-  all-other-gates-pass regime; outside it, `v_ctrxcti` has unexplained exceptions. This is
-  exactly why the completion precondition matters. Full gate rules in `data/CHANGELOG.md`.)
+  (Empirically, CTRxCTI's own gate is a clean cut — `CTRxCTI ≥ 0.00517` — ONLY within the
+  all-other-gates-pass regime (100% clean, n=90; lowest PASS=0.00517, highest FAIL=0.00499).
+  Outside that regime, v_ctrxcti is unreliable. Short scripts structurally cannot be in the
+  regime because V_Q1=NA. This is exactly why the completion precondition matters. Full gate
+  rules + exception resolution: `data/CHANGELOG.md` [2026-07-09] and [2026-07-23].)
 - Lens 4 (PS×Q1×Cliffhanger) → **CTRxCTI**
 - Lens 5 (Question architecture) → **Comp_Imp AND CTRxCTI** (track both separately)
 - Lens 6 (POV & narration) → **CTRxCTI AND Carry_3s_TP** (track both separately)
