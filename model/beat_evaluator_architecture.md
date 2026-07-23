@@ -224,7 +224,41 @@ User confirms before anything is built.
 
 ---
 
-## 8. Build Sequence (once data arrives)
+## 8. Q1 Writer Check-in Cadence (aligned 2026-07-24)
+
+Different from the evaluator cadence — writing quality cannot be validated statistically
+the way gates can. Check-ins 1 and 2 are quality gates, not statistical ones. User is
+the judge at both. Only Check-in 3 gives a real answer.
+
+**Check-in 1 — After first single generated Q1**
+Before running on any real writer input, generate one Q1 using beats from a script
+already known to be a winner from the corpus. User reads it. Three questions:
+- Does it sound like TAB? Does Talia's voice feel right?
+- Did it follow the beats faithfully or drift?
+- Does the ending flow into the base opening without a seam?
+If it fails any of the three, the example selection or generation prompt needs fixing
+before moving forward. No metric can answer these — human judgment only.
+
+**Check-in 2 — After 5 generated Q1s across different beat sets**
+Generate Q1s for 5 different beat sequences on FITP. Check for consistency: does the
+voice hold across different inputs or drift depending on what beats were given? A tool
+that produces good output on one beat set but loses the voice on another is not
+production-ready.
+
+**Check-in 3 — After first real-world Meta result**
+The first Q1 a real writer submits through the tool, gets generated, and gets tested on
+Meta. This is Threshold 2 from Section 4 — does it actually win? Cannot be skipped or
+replaced by any internal check.
+
+**The threshold difference:**
+The evaluator has a statistical threshold (70% classification accuracy on held-out data).
+The Q1 writer has no equivalent threshold before real-world testing. Internal checks
+(Check-ins 1 and 2) confirm structural and voice correctness only. Real-world CPI
+is the only honest validation of the writer.
+
+---
+
+## 9. Build Sequence (once data arrives)
 
 1. User shares full corpus CSV + confirms metrics CSV coverage
 2. User selects 10–15 script codes for beat alignment exercise
