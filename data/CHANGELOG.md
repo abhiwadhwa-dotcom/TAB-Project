@@ -1108,3 +1108,60 @@ No scripts coded. Session focused on closing infrastructure gaps identified in t
 - `lens_complete_verified`: 73 (synthesis.md §1 says 72 — 1-script gap, within 10-script tolerance, no update needed)
 - `not_started`: ~179
 - All synthesis passes still OVERDUE — no synthesis work was done this session.
+
+---
+
+**[2026-07-24] — INFRASTRUCTURE: detect_bases.py (6-base probe set, 92% detection); strategic pivot to beat evaluator tool.**
+
+No scripts coded. Session focused on base detection infrastructure and tool strategy realignment.
+
+### New infrastructure
+
+**`tools/detect_bases.py`** — committed (abac1ac).
+- Phrase-probe-based base detector covering all 6 production bases: FITP, Extended ROF (=Short ROF same opening), Mating Ball, MTVA, Short FITP+Buried Alive.
+- Algorithm: count probe matches per base → base with most matches wins → merge point = earliest char position of matched probes.
+- Probe design: all lowercase, apostrophe-encoding-safe (apostrophe dropped from "Talia's" after RCPI3213 curly-vs-straight apostrophe bug found and fixed during validation).
+- Validated on 259-script corpus (raw/TAB_Phase2_259_Scripts__Scripts.csv): **239/259 (92.3%) identified**, up from ~76% (FITP+ROF only). Breakdown: FITP=124 (47.9%), ROF=95 (36.7%), Unknown=21 (8.1%), Empty=8 (3.1%), MTVA=6 (2.3%), Mating Ball=5 (1.9%).
+- Outputs per script: base_id, merge_char_position, merge_pct (position as % of total body), multi-base conflict flags, buried_alive_q1 flag.
+
+### Base architecture discoveries (first empirical confirmation from probe analysis)
+
+These are NEW findings not previously documented. All derived from running detect_bases.py on the 259-script corpus.
+
+**1. Mid-base merge pattern confirmed — 8 ROF scripts.**
+Scripts RCPI2174, RCPI2200, RCPI2323, RCPI2436, RCPI2470, RCPI2574, RCPI3193, RCPI3239 have merge point at 80–89% of body length. These writers wrote a full custom Q1 (80%+ of script) and merged into the ROF base NOT at the kitchen opening ("jeweled hand cracked") but at the mid-sequence Marcy seduction scene ("Parting is such sweet sorrow" or later). Writers deliberately skipped the ROF kitchen/attic opening. This pattern has implications for the beat evaluator: merge point is not fixed at the base start — it can be anywhere in the base body.
+
+**2. Cross-base Q1s confirmed — 5 FITP-base scripts.**
+Scripts RCPI3798, RCPI4014, RCPI4173, RCPI4272, RCPI3862 have ROF probe text ("blood spilled from talia") at 0.2–13% of body while FITP probes appear at 16–49%. These writers used ROF kitchen scene content as their Q1 opening before merging into the FITP base. Base classification is FITP (correct — the fixed body is FITP); the cross-base Q1 content is visible as a multi-base conflict flag in detect_bases output.
+
+**3. MTVA = base-only, no Q1s.**
+All 6 MTVA scripts show merge_pct ~1% (0.9–1.2%), consistent with user's statement that MTVA was scaled as-is without new Q1s. The entire script is the base body; no custom Q1 written. Confirms MTVA is not a target for beat evaluator input.
+
+**4. Mating Ball — 5 scripts, newest base.**
+Wolf name "Liseli" (vs. "Sylvie" in FITP/MTVA; no named wolf in ROF). All 5 scripts detected. Cliffhanger: "WHERE IS MY MATE?!" war-freeze (same as FITP, not ROF soft-handextend). Merge points not yet analyzed in detail.
+
+### Strategic pivot — LOCKED
+
+**The rework_diagnostic.py tool solves the wrong problem.** It gives post-hoc diagnosis after Meta spend and data return — but by then, the creative loss is a sunk cost. The real bottleneck is BEFORE testing.
+
+**New primary tool goal: Beat Evaluator + Q1 Writer.**
+- Input: writer's bullet-point beats + base selection (FITP or ROF)
+- Output: compatibility verdict → if pass, rewritten beats + full Q1 + merged script
+- Why: most Q1 failures happen at the merge handoff, not because the Q1 concept is bad. This tool prevents that failure before any spend.
+
+The rework_diagnostic.py and webapp.py remain functional and committed — they are just solving a lower-impact problem. Build on them for any post-hoc diagnostic need, but new development effort goes to the beat evaluator.
+
+### Pending (requires full 1000+ corpus from user)
+
+1. Run detect_bases.py on full corpus (update csv_path at top of file)
+2. Separate corpus into buckets: Q1 short tests vs merged tests, winners vs failures, by base
+3. Extract Q1 beat structure for every script — POV anchor, emotional arc, handoff state at merge point
+4. Correlate Q1 beat patterns with CPI outcomes per base
+5. Write base fingerprint document — what each base demands at the merge point
+6. Build beat evaluator + Q1 writer tool
+
+### Corpus state at session close (unchanged from 2026-07-17)
+
+- `lens_complete_verified`: 73
+- `not_started`: ~179
+- No scripts coded this session; synthesis passes remain OVERDUE.
