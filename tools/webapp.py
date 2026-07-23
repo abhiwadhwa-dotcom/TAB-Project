@@ -6,9 +6,12 @@ Run:  python3 tools/webapp.py
 Open: http://localhost:5000
 """
 
-import os, sys, csv, json, tempfile, subprocess
+import os, sys, csv, json, tempfile, subprocess, uuid
 from pathlib import Path
 from flask import Flask, render_template_string, request, Response
+
+# Temporary store: job_id → {"script_tmp": path, "output_tmp": path, "base": str, "family": str}
+_JOBS: dict = {}
 
 ROOT = Path(__file__).parent.parent
 app = Flask(__name__)
@@ -146,6 +149,56 @@ HTML = r"""<!DOCTYPE html>
     font-family: var(--font);
   }
   .filter-btn.active { border-color: var(--accent); color: var(--accent); background: rgba(124,111,255,0.1); }
+
+  /* ── Tabs ── */
+  .tab-row { display: flex; gap: 0; border-bottom: 1px solid var(--border); flex-shrink: 0; }
+  .tab-btn {
+    flex: 1; padding: 10px; font-size: 12px; font-weight: 500;
+    border: none; background: transparent; color: var(--muted);
+    cursor: pointer; font-family: var(--font);
+    border-bottom: 2px solid transparent; margin-bottom: -1px;
+    transition: all 0.15s;
+  }
+  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .tab-panel { display: none; flex: 1; flex-direction: column; overflow: hidden; }
+  .tab-panel.active { display: flex; }
+
+  /* ── New Script form ── */
+  .new-script-form { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+  .form-label { font-size: 10px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 5px; }
+  .form-select, .form-input {
+    width: 100%; background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px; color: var(--text);
+    font-family: var(--font); font-size: 12px; outline: none; transition: border-color 0.2s;
+  }
+  .form-select:focus, .form-input:focus { border-color: var(--accent); }
+  .form-select option { background: var(--card); }
+  .script-textarea {
+    width: 100%; background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px 12px; color: var(--text);
+    font-family: var(--mono); font-size: 11px; outline: none;
+    resize: vertical; min-height: 160px; line-height: 1.6;
+    transition: border-color 0.2s;
+  }
+  .script-textarea:focus { border-color: var(--accent); }
+  .script-textarea::placeholder { color: var(--dim); }
+  .upload-btn {
+    width: 100%; padding: 8px; border-radius: 8px;
+    border: 1px dashed var(--border); background: transparent;
+    color: var(--muted); font-size: 12px; cursor: pointer;
+    font-family: var(--font); transition: all 0.15s; text-align: center;
+  }
+  .upload-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .char-count { font-size: 10px; color: var(--dim); text-align: right; }
+  .new-run-btn {
+    width: 100%; background: var(--accent); color: white;
+    border: none; border-radius: 10px; padding: 11px;
+    font-size: 13px; font-weight: 600; cursor: pointer;
+    font-family: var(--font); transition: all 0.2s;
+  }
+  .new-run-btn:hover { background: var(--accent2); }
+  .new-run-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
   .script-list { flex: 1; overflow-y: auto; padding: 8px; }
   .script-list::-webkit-scrollbar { width: 4px; }
   .script-list::-webkit-scrollbar-track { background: transparent; }
@@ -389,18 +442,68 @@ HTML = r"""<!DOCTYPE html>
 
   <!-- Sidebar -->
   <aside>
-    <div class="sidebar-header">
-      <div class="sidebar-title">Select Script</div>
-      <input class="search-box" id="searchBox" placeholder="Search code, family, base…" oninput="filterScripts()">
-      <div class="filter-row">
-        <button class="filter-btn active" onclick="setFilter('all', this)">All</button>
-        <button class="filter-btn" onclick="setFilter('coded', this)">Coded</button>
-        <button class="filter-btn" onclick="setFilter('fitp', this)">fitp</button>
-        <button class="filter-btn" onclick="setFilter('rof', this)">rof</button>
-        <button class="filter-btn" onclick="setFilter('extended_rof', this)">ext_rof</button>
+    <!-- Tabs -->
+    <div class="tab-row">
+      <button class="tab-btn active" onclick="switchTab('corpus', this)">Corpus Scripts</button>
+      <button class="tab-btn" onclick="switchTab('new', this)">+ New Script</button>
+    </div>
+
+    <!-- Tab: Corpus -->
+    <div class="tab-panel active" id="tab-corpus">
+      <div class="sidebar-header">
+        <input class="search-box" id="searchBox" placeholder="Search code, family, base…" oninput="filterScripts()">
+        <div class="filter-row">
+          <button class="filter-btn active" onclick="setFilter('all', this)">All</button>
+          <button class="filter-btn" onclick="setFilter('coded', this)">Coded</button>
+          <button class="filter-btn" onclick="setFilter('fitp', this)">fitp</button>
+          <button class="filter-btn" onclick="setFilter('rof', this)">rof</button>
+          <button class="filter-btn" onclick="setFilter('extended_rof', this)">ext_rof</button>
+        </div>
+      </div>
+      <div class="script-list" id="scriptList"></div>
+    </div>
+
+    <!-- Tab: New Script -->
+    <div class="tab-panel" id="tab-new">
+      <div class="new-script-form">
+
+        <div>
+          <div class="form-label">Base *</div>
+          <select class="form-select" id="newBase">
+            <option value="">— select base —</option>
+            <option value="fitp">fitp</option>
+            <option value="rof">rof</option>
+            <option value="extended_rof">extended_rof</option>
+          </select>
+        </div>
+
+        <div>
+          <div class="form-label">Q1 Family (optional)</div>
+          <input class="form-input" id="newFamily" placeholder="e.g. Cinderluna  (auto-detect if blank)">
+        </div>
+
+        <div>
+          <div class="form-label">Script Text *</div>
+          <textarea class="script-textarea" id="newScriptText"
+            placeholder="Paste full script here…"
+            oninput="updateCharCount()"></textarea>
+          <div class="char-count" id="charCount">0 characters</div>
+        </div>
+
+        <div>
+          <div class="form-label">Or upload a .txt file</div>
+          <input type="file" id="fileInput" accept=".txt,.csv" style="display:none" onchange="loadFile(this)">
+          <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+            📂  Choose file…
+          </button>
+        </div>
+
+        <button class="new-run-btn" id="newRunBtn" onclick="runNewScript()">
+          ▶ Run Diagnostic
+        </button>
+
       </div>
     </div>
-    <div class="script-list" id="scriptList"></div>
   </aside>
 
   <!-- Main -->
@@ -750,6 +853,90 @@ function renderBrief(text) {
 function toggleFinding(i) {
   document.getElementById(`fc-${i}`).classList.toggle('open');
 }
+
+// ── Tabs ──────────────────────────────────────────────────────────
+function switchTab(name, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-' + name).classList.add('active');
+}
+
+// ── New Script ────────────────────────────────────────────────────
+function updateCharCount() {
+  const len = document.getElementById('newScriptText').value.length;
+  document.getElementById('charCount').textContent = len.toLocaleString() + ' characters';
+}
+
+function loadFile(input) {
+  const file = input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    document.getElementById('newScriptText').value = e.target.result;
+    updateCharCount();
+  };
+  reader.readAsText(file);
+}
+
+function runNewScript() {
+  const base   = document.getElementById('newBase').value.trim();
+  const family = document.getElementById('newFamily').value.trim();
+  const text   = document.getElementById('newScriptText').value.trim();
+
+  if (!base)  { alert('Please select a base (fitp / rof / extended_rof).'); return; }
+  if (!text)  { alert('Please paste or upload a script.'); return; }
+  if (running) return;
+
+  running = true;
+  document.getElementById('newRunBtn').disabled = true;
+  document.getElementById('emptyState') && (document.getElementById('emptyState').style.display = 'none');
+
+  resetAgents();
+  document.getElementById('content').innerHTML = renderProgress();
+
+  // POST the script text to the backend
+  fetch('/run-new', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text, base, family })
+  }).then(r => r.json()).then(d => {
+    if (d.error) {
+      document.getElementById('resultsArea').innerHTML =
+        `<div style="color:#f87171;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.3);border-radius:10px;padding:16px;font-size:13px;"><strong>Error:</strong> ${d.error}</div>`;
+      running = false;
+      document.getElementById('newRunBtn').disabled = false;
+      return;
+    }
+    // Stream progress via SSE using the job_id
+    const es = new EventSource('/stream/' + d.job_id);
+    es.onmessage = e => {
+      const msg = JSON.parse(e.data);
+      if (msg.type === 'progress') {
+        const doneMatch = msg.line.match(/✓\s+([A-Z0-9]+)/);
+        const errMatch  = msg.line.match(/✗\s+([A-Z0-9]+)/);
+        const norm = a => a.replace(/L(\d)L(\d)/, 'L$1L$2').toUpperCase();
+        if (doneMatch) updatePill(norm(doneMatch[1]), 'done');
+        if (errMatch)  updatePill(norm(errMatch[1]),  'error');
+        if (msg.line.includes('Phase 2') && msg.line.includes('gate'))    setPhaseActive('phase2item');
+        if (msg.line.includes('Phase 3'))  { setPhaseComplete('phase2item'); setPhaseActive('phase3item'); }
+      }
+      if (msg.type === 'brief') { setPhaseComplete('phase2item'); setPhaseComplete('phase3item'); renderBrief(msg.content); }
+      if (msg.type === 'error') {
+        document.getElementById('resultsArea').innerHTML =
+          `<div style="color:#f87171;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.3);border-radius:10px;padding:16px;font-size:13px;"><strong>Error:</strong> ${msg.msg}</div>`;
+        finish(es);
+      }
+      if (msg.type === 'done') finish(es);
+    };
+    es.onerror = () => finish(es);
+
+    function finish(es) {
+      es.close(); running = false;
+      document.getElementById('newRunBtn').disabled = false;
+    }
+  });
+}
 </script>
 </body>
 </html>"""
@@ -808,6 +995,83 @@ def run_stream():
         yield f"data: {json.dumps({'type':'done'})}\n\n"
 
     return Response(generate(), mimetype="text/event-stream",
+                    headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+
+@app.route("/run-new", methods=["POST"])
+def run_new_prepare():
+    data   = request.get_json(force=True, silent=True) or {}
+    text   = (data.get("text") or "").strip()
+    base   = (data.get("base") or "").strip()
+    family = (data.get("family") or "").strip()
+
+    if not text:
+        return {"error": "No script text provided."}, 400
+    if not base:
+        return {"error": "No base selected."}, 400
+
+    # Write script text to a temp file
+    script_fd, script_tmp = tempfile.mkstemp(suffix=".txt")
+    os.close(script_fd)
+    Path(script_tmp).write_text(text, encoding="utf-8")
+
+    # Reserve an output temp file
+    out_fd, output_tmp = tempfile.mkstemp(suffix=".txt")
+    os.close(out_fd)
+
+    job_id = str(uuid.uuid4())
+    _JOBS[job_id] = {"script_tmp": script_tmp, "output_tmp": output_tmp,
+                     "base": base, "family": family}
+    return {"job_id": job_id}
+
+
+@app.route("/stream/<job_id>")
+def stream_job(job_id):
+    job = _JOBS.pop(job_id, None)
+    if not job:
+        def _err():
+            yield f"data: {json.dumps({'type':'error','msg':'Job not found or already consumed'})}\n\n"
+            yield f"data: {json.dumps({'type':'done'})}\n\n"
+        return Response(_err(), mimetype="text/event-stream")
+
+    def generate(job):
+        script_tmp = job["script_tmp"]
+        output_tmp = job["output_tmp"]
+        base       = job["base"]
+        family     = job["family"]
+        try:
+            cmd = [sys.executable, str(ROOT / "tools" / "rework_diagnostic.py"),
+                   "--script_file", script_tmp,
+                   "--base_id", base,
+                   "--output", output_tmp]
+            if family:
+                cmd += ["--q1_family", family]
+
+            env = {**os.environ}
+            proc = subprocess.Popen(cmd, stderr=subprocess.PIPE, text=True,
+                                    env=env, cwd=str(ROOT))
+            for line in proc.stderr:
+                line = line.strip()
+                if line:
+                    yield f"data: {json.dumps({'type':'progress','line':line})}\n\n"
+            proc.wait()
+
+            brief_path = Path(output_tmp)
+            if brief_path.exists() and brief_path.stat().st_size > 0:
+                brief = brief_path.read_text(encoding="utf-8")
+                brief_path.unlink(missing_ok=True)
+                yield f"data: {json.dumps({'type':'brief','content':brief})}\n\n"
+            else:
+                yield f"data: {json.dumps({'type':'error','msg':'Tool produced no output. Check terminal for errors.'})}\n\n"
+
+        except Exception as e:
+            yield f"data: {json.dumps({'type':'error','msg':str(e)})}\n\n"
+        finally:
+            Path(script_tmp).unlink(missing_ok=True)
+
+        yield f"data: {json.dumps({'type':'done'})}\n\n"
+
+    return Response(generate(job), mimetype="text/event-stream",
                     headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
 
 
