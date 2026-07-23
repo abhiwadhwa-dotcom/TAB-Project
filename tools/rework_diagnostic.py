@@ -31,8 +31,8 @@ import anthropic
 # ── Configuration ──────────────────────────────────────────────────────────────
 
 ROOT = Path(__file__).parent.parent
-PHASE1_MODEL    = "claude-haiku-4-5-20251001"  # Mechanical lens reads — schema-enforced, Haiku sufficient
-SYNTHESIS_MODEL = "claude-sonnet-4-6"          # Phase 2 synthesis + Phase 3 writer brief — reasoning required
+PHASE1_MODEL    = "claude-haiku-4-5-20251001"  # Mechanical lens reads — Haiku sufficient
+SYNTHESIS_MODEL = "claude-sonnet-5"            # Phase 2 synthesis + Phase 3 writer brief
 
 CHAR_COUNT_THRESHOLD = 10    # > 10 named characters → Tier 4 flag
 Q1_PROP_HIGH         = 0.40  # Q1 > 40% of total → over-long
@@ -316,7 +316,7 @@ _LENS_NUMBERS = {
 }
 
 def _run_one_agent(agent_key, script_body, base_id, q1_family, lens_rules, extra_ctx=""):
-    client = anthropic.Anthropic()
+    client    = anthropic.Anthropic()
     section   = extract_lens_section(lens_rules, _LENS_NUMBERS[agent_key])
     tool_name = AGENT_TOOLS[agent_key][0]["name"]
 
@@ -326,7 +326,6 @@ def _run_one_agent(agent_key, script_body, base_id, q1_family, lens_rules, extra
         "Text-first analysis only. Every evidence_quote must be verbatim from the script.\n"
         "Only raise flags the rules explicitly define — do not invent new ones."
     )
-
     ctx_block = f"ADDITIONAL CONTEXT:\n{extra_ctx}\n\n" if extra_ctx else ""
     user = (
         f"LENS RULES:\n{section}\n\n"
@@ -652,7 +651,8 @@ def main():
     args = p.parse_args()
 
     if not args.dry_run and not os.environ.get("ANTHROPIC_API_KEY"):
-        sys.exit("ERROR: ANTHROPIC_API_KEY environment variable is not set.")
+        sys.exit("ERROR: ANTHROPIC_API_KEY environment variable is not set.\n"
+                 "       export ANTHROPIC_API_KEY='sk-ant-...'  (from console.anthropic.com)")
 
     # ── Load inputs ────────────────────────────────────────────────────────────
     print("Loading data...", file=sys.stderr)
