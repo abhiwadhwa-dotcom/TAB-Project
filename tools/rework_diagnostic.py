@@ -32,7 +32,7 @@ import anthropic
 
 ROOT = Path(__file__).parent.parent
 PHASE1_MODEL    = "claude-haiku-4-5-20251001"  # Mechanical lens reads — schema-enforced, Haiku sufficient
-SYNTHESIS_MODEL = "claude-sonnet-5"            # Phase 2 synthesis + Phase 3 writer brief — reasoning required
+SYNTHESIS_MODEL = "claude-sonnet-4-6"          # Phase 2 synthesis + Phase 3 writer brief — reasoning required
 
 CHAR_COUNT_THRESHOLD = 10    # > 10 named characters → Tier 4 flag
 Q1_PROP_HIGH         = 0.40  # Q1 > 40% of total → over-long
