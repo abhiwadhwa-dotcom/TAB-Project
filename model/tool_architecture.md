@@ -280,60 +280,175 @@ the tool must meet them there. Phase 3 translates every diagnostic finding befor
 
 ### 6A. Brief output schema (writer-facing)
 
+Each finding has four parts: what's wrong, where in the script, why it matters, and
+what to fix. The script excerpt is mandatory — without it the writer has to guess where
+the problem is, which makes the finding useless.
+
 ```
 VERDICT: [WINNER / REWORK / SCALE-WATCH / KILL / INCONCLUSIVE]
 Confidence: [Medium / Low — only shown if Low or borderline]
 CPI: $X.XX | Spend: $XXX | Installs: N
 
-━━━ WHAT'S WRONG ━━━
+━━━ FINDING 1 (most severe first) ━━━
 
-[Plain-language finding 1 — most severe first]
-Why: [one-line corpus evidence or cross-family signal]
-Fix: [specific actionable instruction in creative language]
-Confidence in fix: [Level 1 — corpus proven / Level 2 — directional / Level 3 — flag for human review]
+WHAT'S WRONG:
+  The story can't decide whose story it is — it splits between Talia
+  and Damon as equal narrators. Listeners lose their anchor.
 
-[Plain-language finding 2]
-Why: ...
-Fix: ...
+WHERE IN YOUR SCRIPT:
+  ┌─ Lines 1–12 (Damon's POV):
+  │  "I watched her from the shadows, my wolf straining against my control..."
+  │
+  └─ Lines 47–61 (switches to Talia's POV):
+     "I had no idea he was watching. All I knew was the cold stone floor
+      beneath my feet and the Alpha's voice echoing down the corridor..."
+
+  [The script continues switching between the two voices four more times
+   — at lines 89, 134, 201, and 278.]
+
+WHY IT FAILS:
+  No A0 winner in the corpus uses a split POV. Every time the narrator
+  switches, the listener has to re-orient — that friction accumulates
+  exactly where you need them most engaged.
+
+FIX:
+  Choose one anchor character and hold it throughout. If Damon opens
+  the story, Damon narrates everything. Cut all Talia-POV passages or
+  rewrite them as Damon observing Talia from the outside.
+
+Fix confidence: HIGH — global rule, zero exceptions in corpus.
+
+━━━ FINDING 2 ━━━
+
+WHAT'S WRONG:
+  Talia's suffering repeats the same pattern three times without
+  escalating. Listeners feel stuck and disengage before the end.
+
+WHERE IN YOUR SCRIPT:
+  ┌─ First cycle (lines 34–67):
+  │  "Alpha Edward's fist connected with my jaw... I picked myself up
+  │   from the stone floor, blood on my lips."
+  │
+  ├─ Second cycle (lines 112–145) — same pattern:
+  │  "The blow came without warning... I pressed my back against the
+  │   wall and forced myself upright."
+  │
+  └─ Third cycle (lines 189–223) — same pattern again:
+     "I couldn't stop the cry that escaped me... Somehow I found my
+      feet once more."
+
+WHY IT FAILS:
+  Each cycle is structurally identical: hit, fall, recover. There is
+  no new information, no new threat, no escalation. Listeners who
+  reach line 189 have already seen this twice and disengage.
+
+FIX:
+  Each act of suffering must introduce something new — a new threat,
+  a revealed secret, or a higher stake. Cycle 1: establish the danger.
+  Cycle 2: raise it (Edward threatens something Talia cares about, not
+  just Talia herself). Cycle 3: the highest possible stake before the
+  mate-bond reveal.
+
+Fix confidence: MEDIUM — pattern consistent across 3 families,
+no single clean natural experiment.
 
 ━━━ IF SCALE-WATCH ━━━
+
 Conversion: Working — listeners who finish are installing.
-Retention leak: [which gate, plain language]
-Fix: [specific retention-side instruction]
-Urgency: Fix this to improve volume, not to rescue a broken script.
+
+Retention leak detected:
+
+WHERE IN YOUR SCRIPT (the drop-off point):
+  ┌─ Lines 201–267:
+  │  "Sylvie's voice filled my mind for the third time that morning.
+  │   'You are chosen, Talia. The Moon Goddess herself...' She went on
+  │   for what felt like an eternity, explaining the prophecy again..."
+
+WHY IT MATTERS:
+  Listeners are completing the first half but dropping before the end.
+  The Sylvie explanation sequence at lines 201–267 is the most likely
+  drop point — it pauses all external action for an extended internal
+  dialogue the listener has already heard twice.
+
+FIX:
+  Cut Sylvie's third explanation to two lines maximum. The listener
+  already knows Talia is chosen — re-explaining it stalls the story
+  at the worst moment.
+
+Urgency: Lower than REWORK — conversion is sound. Fix this to
+improve volume, not to rescue a broken script.
 
 ━━━ IF KILL ━━━
+
 This concept doesn't work as an ad on any tested base.
-A targeted rewrite won't reach CPI target — start with a new concept.
+
+WHERE THE CONCEPT FAILS:
+  ┌─ The core premise (lines 1–45):
+  │  "[quote the Q1 concept opening]"
+
+  The Pack Trial concept — a Q1 built around alpha selection rituals —
+  has been tested across 12 scripts on two bases. Zero wins. The
+  premise cannot generate the 'I need to know what happens next'
+  urgency that drives installs.
+
+A targeted rewrite won't reach CPI target. Start with a new concept.
 ```
+
+**Rule:** Every finding must quote the specific lines from the submitted script. The
+Phase 1 agent extracts verbatim quotes as evidence — Phase 3 surfaces those quotes
+directly in the output, wrapped in plain-language context. A finding with no script
+quote is incomplete and must not be output.
+
+**Quote selection rule:** Quote the earliest occurrence of the problem plus one
+recurrence if the pattern repeats. For patterns that repeat many times, note the
+count ("the script continues switching four more times — at lines 89, 134, 201,
+and 278") rather than quoting every instance.
+
+---
 
 ### 6B. Full rewrite output (writer-facing)
 
-Full revised script text followed by a plain-language change log:
+Full revised script text followed by a plain-language change log. Each change log
+entry references the original lines that were changed so the writer can compare:
 
 ```
 ━━━ WHAT WAS CHANGED AND WHY ━━━
 
-[1] Opening line rewritten.
-    Problem: Listeners were skipping in the first 3 seconds.
-    Change: Led with Talia's immediate physical danger instead of
-            Damon's internal monologue.
+[1] Opening line rewritten (was lines 1–3).
 
-[2] Narration voice held consistent throughout.
+    Original:
+    "Alpha Damon stood at the window, his jaw tight, watching the
+     omega girls file into the courtyard below."
+
+    Rewritten to:
+    "I heard her scream before I saw her — the kind of sound that
+     reaches your wolf before your ears do."
+
+    Why: Listeners were skipping in the first 3 seconds. The original
+    opens on Damon observing passively. The rewrite opens on immediate
+    danger that forces the listener to ask what happened.
+
+[2] Narration voice held consistent from line 89 onward (was switching
+    between 1st and 3rd person at lines 89, 134, 201, 278).
+
     Problem: Story switched from Damon's close first-person to
-             third-person narrator at the base merge — listeners
-             lost immersion at the install decision point.
+    third-person narrator at the base merge — listeners lost immersion
+    at the install decision point.
+
     Change: Maintained Damon's 'I' voice through the base section.
-    Evidence: Winning version of this concept (RCPI6370) uses this
-              pattern and converts. Losing version (RCPI6372) makes
-              the switch and fails.
+    All "Damon watched" / "he felt" constructions converted to
+    "I watched" / "I felt".
+
+    Evidence: Winning version of this concept (RCPI6370) uses stable
+    first-person throughout and converts. Losing version (RCPI6372)
+    makes the same 1st→3rd switch and fails at the same gate.
 ...
 ```
 
-**Note:** The internal lens/gate codes are never shown in writer output. The change log
-cites corpus script codes only when they are a direct natural experiment for this script's
-concept family (Level 1 prescription). For Level 2/3 suggestions, cite the cross-family
-pattern in plain language without script codes.
+**Note:** Internal lens/gate codes never appear in writer output. The change log
+cites corpus script codes only for Level 1 prescriptions (direct natural experiment
+for this concept family). For Level 2/3 suggestions, the evidence is described in
+plain language without script codes.
 
 ---
 
