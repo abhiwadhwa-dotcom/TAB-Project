@@ -5,6 +5,24 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-23] — TOOL 4 (rework_diagnostic) BUILT — MODE A COMPLETE.**
+
+`tools/rework_diagnostic.py` written and committed (631 lines, commit dc3bf57).
+
+**Architecture (three phases):**
+- Phase 1: 9 lens-reader agents running in parallel via `ThreadPoolExecutor`, each using Anthropic `tool_use` for structured JSON output (per-agent schemas with discriminant fields: `pov_anchor`, `narration_person_shift`, `irony_direction`, `suffering_type`, `damon_appearance_timing`, `q1_architecture_verdict`, `named_character_count`, `q1_proportion`, `cliffhanger_type`, `l4_break_point`). Text-first — no metrics passed to Phase 1 agents.
+- Phase 2 Step 0: Pure Python discriminant gate (10 steps, no LLM cost). Implements the full tiered model from `discriminant_model.md §7`: Tier 1 global kills (split_pov, repetitive_suffering, chain_break), Tier 2 base-conditioned (damon_late on fitp/rof only), Tier 3 family-conditioned (narration_person_shift for Damon's Attic/Wolfering Heights/Damon's Dream; Magic Mirror irony provisional), Tier 4 complexity overload (character count, Q1 proportion). to_extract routing skips Tier 2+3.
+- Phase 2 Steps 1-4: LLM synthesis call with Phase 1 JSON + gate flags + performance metrics. Assigns verdict per rubric. States metric CONFIRMS/CONTRADICTS for each lens.
+- Phase 3: LLM writer-facing renderer. Enforces no-jargon rule (no lens codes, gate codes, technical terms). Produces WHAT'S WRONG / WHERE IN YOUR SCRIPT (verbatim quotes) / WHY IT FAILS / FIX schema per finding.
+
+**Input modes:** `--script_code` (corpus, auto-loads body + metrics from CSVs) | `--script_file` (new script). `--base_id` auto-loaded from status.csv for corpus scripts. Confidence short-circuit fires before Phase 1 to avoid wasted API calls on Low-spend scripts.
+
+**Model:** `claude-sonnet-5` for all agent calls. `ANTHROPIC_API_KEY` required.
+
+**Pre-build audit fixed (from prior session):** 14 issues across tool_architecture.md and lens_rules.md corrected before build began: L2 metric corrected (CTRxCTI → 25/TP, per CLAUDE.md authoritative mapping); L6-A scope corrected (rof flag removed, extended_rof confirmed no-flag); discriminant gate integrated into tool_architecture.md (was only in discriminant_model.md); Section 10 structured output schema extended with per-agent discriminant fields; to_extract routing added; q1_family=unknown detection path added to Agent-L11; verbatim excerpt requirement added to Section 6 (four-part finding schema). Mode B (full rewrite) deferred — guardrails PENDING.
+
+---
+
 **[2026-07-23] — v_ctrxcti EXCEPTION ANALYSIS RESOLVED — TOOL 4 BLOCKER CLEARED.**
 
 Investigation of the 10 scripts (6 originally flagged + 4 newly identified) that PASS `v_ctrxcti` despite CTRxCTI < the previously-approximated threshold. All 10 resolve cleanly into three groups — no new rule needed.
