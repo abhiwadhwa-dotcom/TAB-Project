@@ -88,9 +88,9 @@ the textual finding. A ThruPlay < 0.20 with a clean textual read is a mismatch �
 ---
 
 ## LENS 2 — Q1 Architecture
-**Metric:** CTRxCTI (validation after textual read; only reliable when V_Q1 PASS AND V_Comp PASS)
+**Metric:** 25/TP (target ≥ 0.20; per CLAUDE.md pre-registered lens→metric mapping — this overrides any prior CTRxCTI assignment to this lens)
 **What it measures:** Is this Q1 built on an architecture that has produced winners?
-Primary evaluation is text-against-L11-learnings. CTRxCTI is the validation signal only.
+Primary evaluation is text-against-L11-learnings. 25/TP is the metric cross-reference signal.
 
 ### Sub-lenses and flags:
 
@@ -145,13 +145,14 @@ What percentage of the script's total word count is Q1?
   the merge anchor.
 
 ### Metric cross-reference:
-Pull CTRxCTI ONLY after all L2 flags are written, and ONLY if V_Q1 PASS AND V_Comp PASS
-(clean regime). Outside clean regime, note CTRxCTI but do not use it as diagnostic evidence.
+Pull **25/TP** after all L2 flags are written. State whether 25/TP ≥ 0.20 (PASS) or < 0.20 (FAIL).
+A 25/TP FAIL with a clean textual Q1 read is a mismatch — flag it plainly.
+CTRxCTI is NOT the L2 metric (it belongs to L3 and L4). Do not apply CTRxCTI here.
 
 ---
 
 ## LENS 3 — Q1 × Base Compatibility
-**Metric:** CTRxCTI (same clean-regime condition as L2)
+**Metric:** CTRxCTI (clean-regime condition: only reliable when V_Q1 PASS AND V_Comp PASS)
 **What it measures:** Does the Q1 hand off correctly to the base?
 Evaluated in the same pass as Lens 2. Both grounded in Lens 11 learnings.
 
@@ -308,11 +309,17 @@ losing patterns. Always check base_id before applying any POV or irony flags.
 
 **L6-A — Dominant POV anchor**
 Is Talia-suffering dominant at ≥60% of the body?
-- FLAG (fitp/rof): Damon-dominant POV → *"Dominant Damon POV on tension-dependent base —
-  losing pattern. Rewrite scenes from Damon's perspective to show only what Talia
-  observes of his external behavior."*
-- RESOLUTION: Identify every scene written from Damon's perspective. Rewrite to Talia's
-  perception of Damon's behavior. The reader sees Damon only through what Talia observes.
+- FLAG (**fitp base only**, with confidence): Damon-dominant POV → *"Dominant Damon POV on
+  a tension-dependent base — losing pattern. Rewrite scenes from Damon's perspective to show
+  only what Talia observes of his external behavior."*
+- FLAG (**rof base — lower confidence, evidence mixed as of 2026-07-23**): Do NOT flag
+  damon_dominant as a definitive loser on rof. Broken Necklace synthesis shows ALL 3 A0 rof
+  winners (RCPI2488, RCPI2675, RCPI3256) are coded `damon_dominant`. If surfacing a note,
+  label it: *"Damon-dominant POV on rof — signal is mixed. Check family-specific discriminants
+  instead of relying on L6-A alone."*
+- **extended_rof: no flag.** Damon-dominant POV is expected and wins here.
+- RESOLUTION (fitp only): Identify every scene written from Damon's perspective. Rewrite to
+  Talia's perception of Damon's behavior. The reader sees Damon only through what Talia observes.
 
 **L6-B — Damon's sympathetic interiority timing**
 Does Damon get internal perspective (thoughts, feelings, conflict) before Talia has any

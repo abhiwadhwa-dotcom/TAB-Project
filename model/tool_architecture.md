@@ -31,18 +31,29 @@ independently; neither is a prerequisite of the other.
 ### Required inputs (always):
 - **Script body** — the full script text (Q1 + base sections)
 - **base_id** — which base the script is on: `fitp`, `rof`, or `extended_rof`
-- **q1_family** — which Q1 family this script belongs to
+- **q1_family** — which Q1 family this script belongs to, if known. If unknown, pass `unknown`.
+  Agent-L11 will attempt to detect the family from the script text by comparing the Q1 premise
+  to patterns in `model/q1_architecture_map.md`. If detection fails, it outputs `family_unrecognized`
+  and Tier 3 family-specific discriminants are skipped — Tier 1+2 global diagnosis still runs.
 
 ### Required inputs (for tested scripts):
 - **Performance metrics** — from `raw/TAB_Layer1_Verdicts.csv`:
   `3Sec, ThruPlay, 25/TP, CTRxCTI, OCC, Comp025_Imp, Comp_Imp, CPI, Confidence`
 - **Gate results** — from `data/status.csv`:
   `v_3sec, v_tp, v_25tp, v_ctrxcti, v_occ, v_q1, v_comp`
-- **PS variants** — all tested PS texts and their ThruPlay results (for Lens 10)
 
 ### Optional inputs (improves resolution quality):
-- **Family context** — CPI of other scripts in the same q1_family
+- **PS variants** — array of `{variant_text, thruplay_pct}`. If not provided, L10-A
+  (swap to better-performing variant) is skipped; tool goes directly to L10-B assessment.
+  These are NOT required — do not block the diagnostic if they are absent.
+- **Family context** — CPI of other scripts in the same q1_family (used for SCALE-WATCH
+  Case 3 CPI comparison; the tool can also look this up from `data/status.csv` if not provided)
 - **Opening device** — if different from q1_family name
+- **q1_word_count** — integer. Word count of the Q1 section. Pre-computed from `data/status.csv`
+  for coded corpus scripts. For new scripts, Agent-L2L3 estimates this from the text.
+- **named_character_count** — integer. Count of distinct named characters in the full script.
+  Pre-computed from `data/status.csv` for coded scripts. For new scripts, Agent-L2L3 counts
+  from the text. Used for Tier 4 character-economy detection.
 
 ### Exclusions:
 - Scripts with `confidence = Low` → return `INCONCLUSIVE (low_confidence)` immediately,
@@ -61,17 +72,28 @@ Nine agents run simultaneously. Each receives: (a) the full script text,
 **No agent sees performance metrics during Phase 1.** Text-first sequencing is enforced
 by design — metrics are injected in Phase 2.
 
+**`to_extract` ROF group — mandatory scoping before Phase 1 results are used:**
+Before Phase 2 applies discriminant checks, it must confirm whether this script is a
+ROF extraction script. Detection: `q1_architecture_verdict = to_extract` in Agent-L11's
+structured output (or from status.csv for corpus scripts). If confirmed:
+- **Skip Tier 2 entirely** — `damon_appearance_timing = late` is NOT a loser signal here.
+  Damon's entry timing is structurally dictated by the extraction premise, not a creative choice.
+- **Skip Tier 3** — within-`to_extract` discriminants have not been built (insufficient coded A4 data).
+- **Apply Tier 1 global checks only** (split_pov, repetitive suffering, l4_break_point).
+- Phase 3 output must note: "`to_extract` ROF script — Damon timing discriminant not applicable;
+  within-group analysis pending more coded A4 data."
+
 | Agent | Lenses covered | Primary question |
 |---|---|---|
 | Agent-L1 | Lens 1 (PS Science) | Does the PS hook earn viewership? |
-| Agent-L2L3 | Lenses 2+3 (Q1 Architecture + Base Compat) | Is the Q1 well-built and does it merge cleanly? |
+| Agent-L2L3 | Lenses 2+3 (Q1 Architecture + Base Compat) | Is the Q1 well-built and does it merge cleanly? **Metric note:** L2 cross-references **25/TP** (not CTRxCTI). L3 cross-references **CTRxCTI** (clean-regime only). Pull and report both separately. Also outputs: `named_character_count`, `q1_word_count`, `total_word_count`, `q1_proportion`. |
 | Agent-L4 | Lens 4 (Chain) | Where in the PS→Q1→Cliffhanger chain does it break? |
 | Agent-L5 | Lens 5 (Question Architecture) | Is the question chain intact end-to-end? |
 | Agent-L6 | Lens 6 (POV & Narration) | Is POV anchored? Is narration person stable or shifting? Which direction? Is irony dread or comfort? |
 | Agent-L7 | Lens 7 (Emotional Beats) | Is the suffering→payoff→escalation structure correct? |
 | Agent-L9 | Lens 9 (Opening Device) | Does the first line earn the 3-second threshold? |
 | Agent-L10 | Lens 10 (Winner vs Loser PS) | Is the right PS variant deployed? |
-| Agent-L11 | Lens 11 (Q1 Architecture vs Base) | Does this Q1 type belong on this base? Terminal verdict authority. |
+| Agent-L11 | Lens 11 (Q1 Architecture vs Base) | Does this Q1 type belong on this base? Terminal verdict authority. **Family detection:** if input `q1_family = unknown`, compare the Q1 premise to family descriptions in `model/q1_architecture_map.md` and output `q1_family_detected` (best match string) or `family_unrecognized`. If unrecognized, Tier 3 discriminants are skipped — note this in output. |
 
 **Agent-L6 narration-person classification (three-way, not binary):**
 Agent-L6 must classify the narration-person pattern and handle each case differently:
@@ -101,6 +123,63 @@ Agent-L6 must classify the narration-person pattern and handle each case differe
 One synthesis agent receives all nine Phase 1 findings simultaneously.
 
 **Tasks:**
+
+**Step 0 — Discriminant Gate (runs first, before metric injection)**
+
+Using Phase 1 structured output fields (not free-form flags — this is why the schema fields matter):
+
+1. **Confidence check:** If `confidence = Low` (spend < $150) → return
+   `INCONCLUSIVE (low_confidence)`. Stop immediately. Do not run Steps 1–4.
+
+2. **`to_extract` check:** If `q1_architecture_verdict = to_extract` → route to the
+   `to_extract` diagnostic path: apply Tier 1 checks only (Steps 4–5 below); skip Tier 2
+   (Step 6) and Tier 3 (Steps 7–8). Note in Phase 3 output.
+
+3. **Terminal check — KILL short-circuit:**
+   - If `q1_architecture_verdict = terminal` → **KILL**. Stop immediately. Do not run
+     Steps 1–4. Phase 3 receives one instruction: output the KILL brief only (Section 6A
+     KILL schema). No loophole list — it is moot.
+   - If `q1_architecture_verdict = base_mismatch` → check `model/q1_architecture_map.md`
+     whether this Q1 architecture has won on a different base. If yes → REWORK with
+     base-switch recommendation (not KILL). If it fails on all tested bases → KILL.
+
+4. **Chain break check:**
+   - If `l4_break_point ≠ none` → flag REWORK candidate. Record which break tier
+     (ps / q1 / cliffhanger / execution_diffuse). If KILL also fires from Step 3, KILL takes precedence.
+
+5. **Split POV check:**
+   - If `pov_anchor = split_pov` → flag REWORK: "Narrative voice split — Tier 1 kill
+     flag, zero false positives in corpus." Cite Phase 1 L6 evidence quote.
+
+6. **Suffering type check:**
+   - If `suffering_type = repetitive` → flag REWORK: "Flat/circular emotional arc —
+     Tier 1 kill flag, zero false positives in corpus." Cite Phase 1 L7 evidence quote.
+
+7. **Damon appearance timing — base-conditioned (Tier 2, skip for `to_extract`):**
+   - If `damon_appearance_timing = late` AND `base_id ∈ {fitp, rof}` → flag REWORK:
+     "Damon arrives too late for this base type (Tier 2, 95% precision on fitp/rof)."
+   - If `damon_appearance_timing = late` AND `base_id = extended_rof` → **no flag.**
+     Late Damon is structurally expected on extended_rof (RCPI6390 wins with late entry).
+   - If `q1_architecture_verdict = to_extract` → **skip this check entirely.**
+
+8. **Narration-person check — family-conditioned Tier 3:**
+   - If `q1_family ∈ {Damon's Attic, Wolfering Heights, Damon's Dream}` AND
+     `narration_person_shift ≠ stable` → flag REWORK: "Narration person shifts at the
+     Q1-to-base boundary — Confirmed signal (N=3 distinct Q1 concepts), predicts
+     CTRxCTI FAIL. Note: L6-H predicts CTRxCTI failure, not necessarily CPI failure
+     (RCPI3962 is a CPI inversion with L6-H firing)."
+
+9. **Magic Mirror irony check — Tier 3, provisional:**
+   - If `q1_family = Magic Mirror` AND `irony_direction = comfort` → flag for REWORK with
+     caveat: "Comfort irony within Magic Mirror family — provisional signal (N=1 loser,
+     confounded by script length in RCPI4013). Low confidence — treat as supporting evidence
+     only, not a definitive verdict driver."
+
+10. **Proceed to Steps 1–4** with all discriminant gate flags set. If any KILL fired in
+    Step 3, do not proceed — return KILL immediately.
+
+---
+
 1. **Metric injection** — pull performance metrics from `raw/TAB_Layer1_Verdicts.csv`
    and `data/status.csv`. For each lens finding, check whether the metric
    confirms or contradicts the textual finding. State mismatches plainly.
@@ -148,9 +227,15 @@ One synthesis agent receives all nine Phase 1 findings simultaneously.
 - Metric confirmation/contradiction notes
 
 **Phase 2 data sources:**
-- Phase 1 findings (all nine agent outputs)
-- `raw/TAB_Layer1_Verdicts.csv` (metrics)
-- `data/status.csv` (gate pass/fail)
+- Phase 1 findings (all nine agent outputs — structured fields, not just flags)
+- `raw/TAB_Layer1_Verdicts.csv` (metric figures: ThruPlay, 25/TP, CTRxCTI, Comp_Imp, CPI, etc.)
+- `data/status.csv` (gate pass/fail + A0 scripts in same q1_family, for SCALE-WATCH Case 3
+  CPI comparison: filter `archetype = A0` AND `q1_family = [this script's family]` AND
+  `base_id = [this script's base]` → get min CPI → apply the ≤1.10× inversion threshold)
+- `model/q1_architecture_map.md` (family verdict + family CPI context, for base_mismatch
+  resolution in Step 3 and SCALE-WATCH Case 3)
+- `model/discriminant_model.md` Section 3 (Tier 3 family-specific discriminants and
+  natural experiments to cite in finding output)
 
 ### Phase 3 — Resolution
 
@@ -267,7 +352,7 @@ the tool must meet them there. Phase 3 translates every diagnostic finding befor
 | `l4_break_point = cliffhanger` | "The ending doesn't leave enough urgency to install. The listener feels resolved, not hooked." |
 | `l4_break_point = q1` | "The opening story wraps itself up completely — there's no open question left to pull the listener into the app." |
 | `l4_break_point = ps` | "The ad teaser makes a promise the story doesn't keep." |
-| `damon_appearance_timing = late` | "Damon shows up too late. Listeners lose interest before the most important character arrives." |
+| `damon_appearance_timing = late` (fitp or rof base only) | "Damon shows up too late. Listeners lose interest before the most important character arrives." **Note to renderer: do NOT output this finding for `extended_rof` scripts — late Damon entry is structurally expected on that base and can win (RCPI6390). Also do not output for `to_extract` scripts.** |
 | `named_character_count > threshold` | "Too many named characters. Listeners can't track the cast and start tuning out." |
 | `q1_overload` | "The opening tries to set up too many storylines at once. Pick the single most important hook and cut the rest." |
 | v_3sec FAIL | "Listeners are skipping in the first 3 seconds — the very first line isn't stopping the scroll." |
@@ -561,12 +646,32 @@ Phase 2 and Phase 3 must run sequentially (each depends on the prior phase).
 receives only: (a) the script, (b) its lens rules (~500–800 words), (c) base_id and
 q1_family. This keeps each agent's context lean.
 
-**Schema enforcement:** Each Phase 1 agent should output structured JSON (using the
-Workflow `schema` option) so Phase 2 can aggregate findings reliably without parsing
-free-form text. Schema fields per agent:
+**Schema enforcement:** Each Phase 1 agent must output structured JSON (using the
+Workflow `schema` option). Phase 2's discriminant gate reads structured fields directly —
+it cannot reliably parse free-form flag text. Every discriminant field must be a named
+schema field, not embedded in flag text.
+
+**Schema fields — all agents:**
 - `flags`: array of `{sub_lens, flag_text, evidence_quote, confidence}`
-- `cliffhanger_verbatim`: string (L4 agent only)
-- `cliffhanger_type`: enum (L4 agent only)
+
+**Schema fields — per agent (in addition to `flags`):**
+
+| Agent | Additional structured output fields |
+|---|---|
+| Agent-L4 | `cliffhanger_verbatim` (string — final 2 lines quoted verbatim), `cliffhanger_type` (enum: `tension_injection` / `soft_handextend` / `soft_anticipation` / `other`), `l4_break_point` (enum: `none` / `ps` / `q1` / `cliffhanger` / `execution_diffuse` — or compound value e.g. `ps+q1`) |
+| Agent-L6 | `pov_anchor` (enum: `talia_suffering` / `damon_dominant` / `split_pov`), `narration_person_shift` (enum: `stable` / `q1_to_base_shift` / `dual_pov` / `unclear`), `irony_direction` (enum: `dread` / `comfort` / `mixed`) |
+| Agent-L7 | `suffering_type` (enum: `escalating` / `repetitive` / `to_extract`), `damon_appearance_timing` (enum: `early` / `on_time` / `late` / `to_extract` — where `early` = <20% mark, `on_time` = 20–35%, `late` = >35%) |
+| Agent-L11 | `q1_architecture_verdict` (enum: `terminal` / `base_mismatch` / `viable` / `insufficient_data` / `to_extract`), `q1_family_detected` (string — best-match family name when input `q1_family = unknown`; `family_unrecognized` if no match found) |
+| Agent-L2L3 | `named_character_count` (integer — distinct named characters in full script), `q1_word_count` (integer — estimated Q1 section word count), `total_word_count` (integer — estimated total word count), `q1_proportion` (float — `q1_word_count / total_word_count`) |
+
+**Tier 4 detection for new scripts:** Agent-L2L3's `named_character_count` and
+`q1_word_count` outputs enable Tier 4 detection when these columns are not pre-populated
+in status.csv (i.e., for new scripts not yet in the corpus). Phase 2 checks:
+- `named_character_count > 10` → raise Tier 4 character economy flag
+- `q1_proportion > 0.40` → raise L2-F flag (Q1 over-long)
+- `q1_proportion < 0.10` → raise L2-F flag (Q1 too thin)
+
+Without these structured fields, Tier 4 is invisible for new script submissions.
 
 **The terminal short-circuit:** If L11-C fires in Phase 1, Phase 2 should still run
 (to confirm the finding and provide the metric picture) but Phase 3 should return
