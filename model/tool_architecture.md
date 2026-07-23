@@ -67,17 +67,28 @@ by design — metrics are injected in Phase 2.
 | Agent-L2L3 | Lenses 2+3 (Q1 Architecture + Base Compat) | Is the Q1 well-built and does it merge cleanly? |
 | Agent-L4 | Lens 4 (Chain) | Where in the PS→Q1→Cliffhanger chain does it break? |
 | Agent-L5 | Lens 5 (Question Architecture) | Is the question chain intact end-to-end? |
-| Agent-L6 | Lens 6 (POV & Narration) | Is POV anchored, irony direction right, narration stable? |
+| Agent-L6 | Lens 6 (POV & Narration) | Is POV anchored? Is narration person stable or shifting? Which direction? Is irony dread or comfort? |
 | Agent-L7 | Lens 7 (Emotional Beats) | Is the suffering→payoff→escalation structure correct? |
 | Agent-L9 | Lens 9 (Opening Device) | Does the first line earn the 3-second threshold? |
 | Agent-L10 | Lens 10 (Winner vs Loser PS) | Is the right PS variant deployed? |
 | Agent-L11 | Lens 11 (Q1 Architecture vs Base) | Does this Q1 type belong on this base? Terminal verdict authority. |
+
+**Agent-L6 narration-person classification (three-way, not binary):**
+Agent-L6 must classify the narration-person pattern and handle each case differently:
+
+| Pattern detected | Classification | Tool action |
+|---|---|---|
+| `pov_anchor = split_pov` | Tier 1 kill flag — global, 0% false positive | Definitive verdict, no family match needed. Plain-language output: "Story splits between two POV characters — never produces a winner." |
+| `narration_person_shift = q1_to_base_shift` or `dual_pov` | Tier 3 corpus-backed flag — Confirmed (N=3 distinct Q1 concepts) | Corpus-backed verdict given. Cite the relevant natural experiment from the known family if q1_family matches; otherwise state the cross-family signal. |
+| 3rd-person Q1 → 1st-person body | Not flagged | Corpus shows this direction can win (RCPI4272 Broken_Prophecy). Do not flag. |
+| Novel/untested shift not matching above | Low-priority flag | Output: "Narration voice shifts at the merge point. Unknown whether this matters for your specific concept — flag for human review if script underperforms." |
 
 **Phase 1 output per agent:** A structured finding block containing:
 - Active loophole flags (from the lens's defined flag list)
 - Confidence in each flag: HIGH / MEDIUM / UNCERTAIN
 - Verbatim quotes from script that evidence each flag
 - For L4 only: the final 2 lines of the script quoted verbatim + cliffhanger classification
+- For L6 only: narration-person classification (one of the four rows above) + which POV character anchors the body and cliffhanger
 
 **Phase 1 data sources:**
 - Script body: direct input or `raw/TAB_Phase2_259_Scripts__Scripts.csv`
@@ -108,8 +119,27 @@ One synthesis agent receives all nine Phase 1 findings simultaneously.
    - L2 dead-end Q1 + L5 no carry-forward → same root: Q1 self-contained, no hook into base
 
 4. **Verdict assignment** — following the verdict rubric from `CLAUDE.md`:
-   - WINNER / REWORK / SCALE-WATCH / KILL / INCONCLUSIVE (low_confidence)
-   - If L11-C fires regardless of other lens results: KILL
+
+   | Verdict | Gate condition | Requirement |
+   |---|---|---|
+   | WINNER | All gates PASS | Lever profile matches winning settings |
+   | REWORK (clean) | All gates PASS except v_ctrxcti | v_ctrxcti FAIL (CTRxCTI < 0.00517) + specific discriminant identified |
+   | REWORK (mixed) | v_ctrxcti FAIL + one or more retention gates also FAIL | v_ctrxcti clearly below 0.00517; diagnose with mixed-fail caveat |
+   | SCALE-WATCH | v_ctrxcti PASS (or unreliable) + one or more retention gates FAIL | Full retention-side diagnostic + fix suggestions still output — verdict label reflects lower urgency, NOT absence of a fix |
+   | SCALE-WATCH | All gates PASS but CPI elevated vs family peers | Fine-tuning opportunity; output optimization suggestions |
+   | SCALE-WATCH | CPI-inversion (A4 archetype, CPI ≤ 1.10× best family winner) | Verdict follows CPI reality, not gate-derived archetype |
+   | KILL | L11-C fires (terminal concept) or L4 break + L11 base_mismatch both fire | Single recommendation: replace Q1 concept |
+   | INCONCLUSIVE | Confidence = Low (spend < $150) | Return immediately at Step 1; do not run diagnostic |
+
+   **Critical SCALE-WATCH rule:** SCALE-WATCH does NOT mean no fix is available. It means the conversion layer is sound (or unconfirmable) and the issue is retention-side — lower urgency than REWORK, but the tool ALWAYS outputs:
+   - Which retention gate is failing
+   - Which lens explains the failure
+   - A specific plain-language fix suggestion (where corpus supports it)
+   - Urgency framing: "Conversion is working — fix this to improve volume, not to rescue a broken script"
+
+   **v_ctrxcti reliability rule:** v_ctrxcti is ONLY reliable when all other gates PASS (the clean regime). If any other gate fails, v_ctrxcti is unreliable — do not use it to confirm or deny a conversion failure. Short scripts (Length = Short, V_Q1 = NA) are structurally outside the clean regime and must never use v_ctrxcti as a conversion signal.
+
+   If L11-C fires regardless of other lens results: KILL.
 
 **Phase 2 output:**
 - Prioritized loophole list (Tier 1 first)
@@ -126,19 +156,26 @@ One synthesis agent receives all nine Phase 1 findings simultaneously.
 
 One resolution agent receives the Phase 2 synthesis.
 
+**Family-conditioned prescription depth:**
+
+Phase 3 must check whether the script's `q1_family` has a confirmed corpus winner with a
+natural experiment before deciding how deep to go on fix suggestions.
+
+| Family status | Prescription level | What Phase 3 outputs |
+|---|---|---|
+| Known family with corpus winner + Tier 3 natural experiment | Level 1 — Prescriptive | Specific fix citing the winner: "The winning version of this concept (RCPI6370) holds stable 1st-person throughout. The losing version (RCPI6372) makes the switch and fails at the same gate." |
+| Known family, no within-family natural experiment | Level 2 — Directional | Cross-family pattern cited: "This shift pattern fails in 3 tested concept families. Direction: hold the body narration voice consistent." |
+| Unknown / new family | Level 3 — Structural only | Tier 1+2 global diagnosis given in full. Tier 3 findings flagged: "Narration voice shifts at the merge point. No corpus comparison available for this concept. Flag for human review if script underperforms." |
+
 **User selects one of two modes:**
 
 **Mode A — Brief:**
 Produces a structured document covering:
 - Verdict + confidence
-- Prioritized loophole list with:
-  - Which sub-lens fired
-  - The specific flag (verbatim from lens_rules.md)
-  - The specific resolution for THIS script (not the generic template — grounded in
-    the verbatim evidence found in Phase 1)
-  - Priority tier
-- Root cause groupings
-- What to change (the brief) — not how to write it
+- Prioritized loophole list with plain-language findings and fixes (see Section 6A)
+- Root cause groupings (where multiple flags share one fix)
+- Prescription level stated explicitly (Level 1 / Level 2 / Level 3 — so the writer
+  knows how confident the fix suggestion is)
 
 **Mode B — Full Rewrite:**
 Produces a revised script with:
@@ -146,12 +183,14 @@ Produces a revised script with:
 - All Tier 1–3 loopholes resolved in the text
 - Tier 4–5 fixes applied where they do not conflict with Tier 1–3 fixes
 - Rewrite guardrails applied (see Section 7)
-- Change log: for each modification, which loophole it addresses
+- Change log: for each modification, which loophole it addresses and the prescription
+  level of confidence behind it
 
 **Phase 3 data sources:**
 - Phase 2 synthesis
 - `model/ps_gallery.md` (if L10-B fires and a new PS must be written)
 - `model/q1_architecture_map.md` (if base switch is recommended by L11)
+- `model/discriminant_model.md` Section 3 (Tier 3 family-specific discriminants + natural experiments to cite)
 
 ---
 
@@ -204,46 +243,97 @@ reaches 3+ coded members). At that point:
 
 ## 6. Output Formats
 
-### Brief output schema
+### Two-layer output architecture
+
+The tool operates on two layers that must be kept separate:
+
+**Layer 1 — Diagnostic engine output (internal):** Technical findings in lens/gate language.
+Used by Phase 2 synthesis and for the internal change log. Never shown to writers directly.
+
+**Layer 2 — Writer-facing output (external):** Plain creative language. No lens numbers,
+no gate names, no metric codes. Writers speak in story, character, voice, and urgency —
+the tool must meet them there. Phase 3 translates every diagnostic finding before output.
+
+**Translation table (diagnostic engine → writer language):**
+
+| Internal finding | Writer sees |
+|---|---|
+| `pov_anchor = split_pov` | "The story can't decide whose story it is — it splits between characters. Listeners lose their anchor. Fix: commit to one character's perspective throughout." |
+| `narration_person_shift = q1_to_base_shift` | "The opening uses a close personal voice ('I felt...') then switches to a distant narrator for the main story. Listeners lose immersion right at the install decision point." |
+| `narration_person_shift = dual_pov` | "The story shifts POV character mid-script (Damon's 'I' becomes Talia's 'I'). The listener loses their anchor at the merge point." |
+| `suffering_type = repetitive` | "Talia's suffering feels circular — the same bad things keep happening without escalating. Listeners feel stuck and disengage before the end." |
+| `q1_architecture_verdict = terminal` | "This story concept can't create the 'I need to know what happens next' feeling on any tested base. The premise doesn't pull toward an install." |
+| `q1_architecture_verdict = base_mismatch` | "The opening story and the main story don't fit together — they feel like two different shows joined at the middle." |
+| `l4_break_point = cliffhanger` | "The ending doesn't leave enough urgency to install. The listener feels resolved, not hooked." |
+| `l4_break_point = q1` | "The opening story wraps itself up completely — there's no open question left to pull the listener into the app." |
+| `l4_break_point = ps` | "The ad teaser makes a promise the story doesn't keep." |
+| `damon_appearance_timing = late` | "Damon shows up too late. Listeners lose interest before the most important character arrives." |
+| `named_character_count > threshold` | "Too many named characters. Listeners can't track the cast and start tuning out." |
+| `q1_overload` | "The opening tries to set up too many storylines at once. Pick the single most important hook and cut the rest." |
+| v_3sec FAIL | "Listeners are skipping in the first 3 seconds — the very first line isn't stopping the scroll." |
+| v_tp FAIL | "Listeners are dropping off in the first 15 seconds — the hook isn't strong enough to make them stay." |
+| v_comp FAIL | "Listeners who start aren't finishing — something in the middle of the story is losing them." |
+| v_occ FAIL | "Listeners aren't choosing to re-engage with the story organically — something is suppressing their initiative to continue." |
+| v_ctrxcti FAIL (clean regime) | "Listeners are finishing the ad but not installing — the story isn't creating enough urgency to find out what happens next." |
+
+---
+
+### 6A. Brief output schema (writer-facing)
+
 ```
 VERDICT: [WINNER / REWORK / SCALE-WATCH / KILL / INCONCLUSIVE]
-CONFIDENCE: [High / Medium / Low]
+Confidence: [Medium / Low — only shown if Low or borderline]
 CPI: $X.XX | Spend: $XXX | Installs: N
 
-LOOPHOLES (prioritized):
+━━━ WHAT'S WRONG ━━━
 
-TIER 1 — TERMINAL (if present, all other fixes are moot):
-  [L11-C] Terminal Q1 verdict: [quote evidence]
-  → Resolution: [specific recommendation]
+[Plain-language finding 1 — most severe first]
+Why: [one-line corpus evidence or cross-family signal]
+Fix: [specific actionable instruction in creative language]
+Confidence in fix: [Level 1 — corpus proven / Level 2 — directional / Level 3 — flag for human review]
 
-TIER 2 — CONVERSION FAILURE:
-  [L4-B] Cliffhanger type: soft_handextend
-  → Final lines: "[verbatim quote]"
-  → Resolution: [specific rewrite instruction]
-  ...
+[Plain-language finding 2]
+Why: ...
+Fix: ...
 
-TIER 3 — COMPLETION FAILURE:
-  ...
+━━━ IF SCALE-WATCH ━━━
+Conversion: Working — listeners who finish are installing.
+Retention leak: [which gate, plain language]
+Fix: [specific retention-side instruction]
+Urgency: Fix this to improve volume, not to rescue a broken script.
 
-ROOT CAUSE GROUPINGS:
-  Flags [L4 + L5] share root cause: [description]
-  Single fix: [what to change]
-
-METRIC CONFIRMATION:
-  L1 finding: [text finding] | ThruPlay: X% → [CONFIRMS / CONTRADICTS]
-  ...
+━━━ IF KILL ━━━
+This concept doesn't work as an ad on any tested base.
+A targeted rewrite won't reach CPI target — start with a new concept.
 ```
 
-### Full rewrite output
-Full script text with a change log appended:
+### 6B. Full rewrite output (writer-facing)
+
+Full revised script text followed by a plain-language change log:
+
 ```
---- CHANGE LOG ---
-[1] Lines 12-14: Rewrote cliffhanger from soft_handextend to revelation-interrupted.
-    Addresses: L4-B (cliffhanger type)
-[2] Line 3: Rewrote PS to lead with Talia's fear rather than Damon's power.
-    Addresses: L1-C (irony direction in PS)
+━━━ WHAT WAS CHANGED AND WHY ━━━
+
+[1] Opening line rewritten.
+    Problem: Listeners were skipping in the first 3 seconds.
+    Change: Led with Talia's immediate physical danger instead of
+            Damon's internal monologue.
+
+[2] Narration voice held consistent throughout.
+    Problem: Story switched from Damon's close first-person to
+             third-person narrator at the base merge — listeners
+             lost immersion at the install decision point.
+    Change: Maintained Damon's 'I' voice through the base section.
+    Evidence: Winning version of this concept (RCPI6370) uses this
+              pattern and converts. Losing version (RCPI6372) makes
+              the switch and fails.
 ...
 ```
+
+**Note:** The internal lens/gate codes are never shown in writer output. The change log
+cites corpus script codes only when they are a direct natural experiment for this script's
+concept family (Level 1 prescription). For Level 2/3 suggestions, cite the cross-family
+pattern in plain language without script codes.
 
 ---
 
