@@ -77,6 +77,137 @@ def get_corpus_data(script_code):
         "winning_ps":  script_row.get("Winning PS Text", ""),
     }
 
+# ── Dry-run helper: reconstruct gate inputs from status.csv coded fields ───────
+
+def reconstruct_p1_from_status(status, total_word_count=0):
+    """
+    Build Phase 1 discriminant fields from status.csv coded values.
+    Used by --dry_run to bypass Phase 1 LLM agents entirely.
+    Only populates the fields the discriminant gate reads; other agents are stubs.
+    """
+    q1_wc = int(status.get("q1_word_count") or 0)
+    q1_prop = (q1_wc / total_word_count) if total_word_count > 0 else 0.0
+
+    return {
+        "l4": {
+            "flags": [],
+            "cliffhanger_verbatim": "(coded — not reconstructed in dry run)",
+            "cliffhanger_type":    status.get("cliffhanger_type", "") or "",
+            "l4_break_point":      status.get("l4_break_point", "none") or "none",
+        },
+        "l6": {
+            "flags": [],
+            "pov_anchor":            status.get("pov_anchor", "") or "",
+            "narration_person_shift":status.get("narration_person_shift", "stable") or "stable",
+            "irony_direction":       status.get("irony_direction", "") or "",
+        },
+        "l7": {
+            "flags": [],
+            "suffering_type":          status.get("suffering_type", "") or "",
+            "damon_appearance_timing": status.get("damon_appearance_timing", "") or "",
+        },
+        "l11": {
+            "flags": [],
+            "q1_architecture_verdict": status.get("q1_architecture_verdict", "insufficient_data") or "insufficient_data",
+        },
+        "l2l3": {
+            "flags": [],
+            "named_character_count": int(status.get("named_character_count") or 0),
+            "q1_word_count":         q1_wc,
+            "total_word_count":      total_word_count,
+            "q1_proportion":         round(q1_prop, 3),
+        },
+        # Stubs — gate doesn't read these
+        "l1": {"flags": []}, "l5": {"flags": []},
+        "l9": {"flags": []}, "l10": {"flags": []},
+    }
+
+
+def format_dry_run_report(script_code, status, metrics, p1, gate, base_id, q1_family, confidence):
+    """Print a readable dry-run report: inputs → gate flags → verdict."""
+    sep  = "━" * 50
+    thin = "─" * 50
+
+    lines = [
+        "",
+        sep,
+        f"DRY RUN — DISCRIMINANT GATE ONLY (no API calls)",
+        sep,
+        f"Script : {script_code}",
+        f"Base   : {base_id}  |  Q1 Family: {q1_family}  |  Confidence: {confidence}",
+    ]
+
+    if metrics:
+        lines.append(
+            f"CPI    : ${metrics.get('CPI','N/A')}  |  "
+            f"Spend: ${metrics.get('Spend','N/A')}  |  "
+            f"Installs: {metrics.get('Installs','N/A')}"
+        )
+
+    # Inputs the gate actually reads
+    lines += [
+        "",
+        "── Gate Inputs (from status.csv) " + "─" * 17,
+        f"  q1_architecture_verdict : {p1['l11']['q1_architecture_verdict']}",
+        f"  l4_break_point          : {p1['l4']['l4_break_point']}",
+        f"  cliffhanger_type        : {p1['l4']['cliffhanger_type']}",
+        f"  pov_anchor              : {p1['l6']['pov_anchor']}",
+        f"  narration_person_shift  : {p1['l6']['narration_person_shift']}",
+        f"  irony_direction         : {p1['l6']['irony_direction']}",
+        f"  suffering_type          : {p1['l7']['suffering_type']}",
+        f"  damon_appearance_timing : {p1['l7']['damon_appearance_timing']}",
+        f"  named_character_count   : {p1['l2l3']['named_character_count']}",
+        f"  q1_word_count           : {p1['l2l3']['q1_word_count']}  "
+        f"/ total {p1['l2l3']['total_word_count']}  "
+        f"→ q1_proportion {p1['l2l3']['q1_proportion']:.2f}",
+    ]
+
+    # Gate result
+    lines += ["", "── Gate Flags " + "─" * 36]
+
+    if gate.get("stop"):
+        lines.append(f"  STOP — {gate.get('verdict')}  |  {gate.get('reason','')}")
+    else:
+        flags = gate.get("gate_flags", [])
+        if not flags:
+            lines.append("  (none — script passes all discriminant checks)")
+        else:
+            for i, f in enumerate(flags, 1):
+                tier = {
+                    "to_extract_routing": "INFO",
+                    "base_mismatch": "Tier 1",
+                    "chain_break": "Tier 1",
+                    "split_pov": "Tier 1",
+                    "repetitive_suffering": "Tier 1",
+                    "damon_late": "Tier 2",
+                    "narration_person_shift": "Tier 3",
+                    "magic_mirror_comfort_irony": "Tier 3",
+                    "character_economy_tier4": "Tier 4",
+                    "q1_overlong_tier4": "Tier 4",
+                    "q1_too_thin_tier4": "Tier 4",
+                }.get(f["type"], "?")
+                conf = f.get("confidence", "")
+                conf_str = f"  [{conf}]" if conf else ""
+                lines.append(f"  [{i}] {tier} — {f['type']}{conf_str}")
+                lines.append(f"       {f.get('note') or f.get('break_point','') or ''}")
+
+    # Verdict
+    verdict = gate.get("verdict") if gate.get("stop") else "(needs Phase 2 LLM synthesis — run without --dry_run)"
+    lines += [
+        "",
+        "── Verdict " + "─" * 38,
+        f"  {verdict}",
+        "",
+        sep,
+        "Dry run complete. Phase 1 (LLM), Phase 2 synthesis, and Phase 3 were skipped.",
+        "Remove --dry_run to get the full writer-facing brief (requires ANTHROPIC_API_KEY).",
+        sep,
+        "",
+    ]
+
+    return "\n".join(lines)
+
+
 # ── Phase 1 tool schemas ───────────────────────────────────────────────────────
 
 _FLAGS_SCHEMA = {
@@ -288,9 +419,9 @@ def run_discriminant_gate(p1, base_id, q1_family, confidence):
             "note": "Q1 placed on incompatible base. Check q1_architecture_map.md for the viable base.",
         })
 
-    # Step 4 — PS × Q1 × Cliffhanger chain break
+    # Step 4 — PS × Q1 × Cliffhanger chain break (skip for to_extract: L4 not applicable)
     l4_break = l4.get("l4_break_point", "none") or "none"
-    if l4_break != "none":
+    if l4_break not in ("none", "to_extract", "") and not is_to_extract:
         gate_flags.append({
             "type": "chain_break", "break_point": l4_break, "confidence": "HIGH",
             "cliffhanger_verbatim": l4.get("cliffhanger_verbatim", ""),
@@ -357,16 +488,18 @@ def run_discriminant_gate(p1, base_id, q1_family, confidence):
             "note": (f"{char_count} named characters — above threshold of {CHAR_COUNT_THRESHOLD}. "
                      "Canonical case: RCPI4832 (14 chars, Q1 overload)."),
         })
-    if q1_prop > Q1_PROP_HIGH:
-        gate_flags.append({
-            "type": "q1_overlong_tier4", "value": round(q1_prop, 2), "confidence": "MEDIUM",
-            "note": f"Q1 is {round(q1_prop*100)}% of total — above the 40% ceiling.",
-        })
-    elif 0 < q1_prop < Q1_PROP_LOW:
-        gate_flags.append({
-            "type": "q1_too_thin_tier4", "value": round(q1_prop, 2), "confidence": "MEDIUM",
-            "note": f"Q1 is {round(q1_prop*100)}% of total — below the 10% minimum.",
-        })
+    # Q1 proportion only meaningful for scripts with a discrete Q1 section
+    if not is_to_extract and q1_prop > 0:
+        if q1_prop > Q1_PROP_HIGH:
+            gate_flags.append({
+                "type": "q1_overlong_tier4", "value": round(q1_prop, 2), "confidence": "MEDIUM",
+                "note": f"Q1 is {round(q1_prop*100)}% of total — above the 40% ceiling.",
+            })
+        elif q1_prop < Q1_PROP_LOW:
+            gate_flags.append({
+                "type": "q1_too_thin_tier4", "value": round(q1_prop, 2), "confidence": "MEDIUM",
+                "note": f"Q1 is {round(q1_prop*100)}% of total — below the 10% minimum.",
+            })
 
     return {"gate_flags": gate_flags, "is_to_extract": is_to_extract, "stop": False,
             "q1_arch_verdict": q1v}
@@ -512,9 +645,13 @@ def main():
     p.add_argument("--confidence", choices=["Low", "Medium", "High"],
                    help="Override confidence level (auto-loaded for corpus scripts)")
     p.add_argument("--output", help="Write brief to this file instead of stdout")
+    p.add_argument("--dry_run", action="store_true",
+                   help="Gate-only mode: reconstruct Phase 1 from status.csv, run discriminant "
+                        "gate, print results — no API calls, no ANTHROPIC_API_KEY needed. "
+                        "Corpus --script_code only.")
     args = p.parse_args()
 
-    if not os.environ.get("ANTHROPIC_API_KEY"):
+    if not args.dry_run and not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ERROR: ANTHROPIC_API_KEY environment variable is not set.")
 
     # ── Load inputs ────────────────────────────────────────────────────────────
@@ -546,11 +683,36 @@ def main():
     else:
         script_body = Path(args.script_file).read_text(encoding="utf-8")
 
-    if not script_body.strip():
+    if not script_body.strip() and not args.dry_run:
         sys.exit("ERROR: Script body is empty.")
 
     if not args.base_id:
         sys.exit("ERROR: --base_id is required for new scripts (not in corpus).")
+
+    # ── Dry-run path (no API) ──────────────────────────────────────────────────
+    if args.dry_run:
+        if not args.script_code:
+            sys.exit("ERROR: --dry_run requires --script_code (corpus scripts only).")
+        if not status:
+            sys.exit(f"ERROR: {args.script_code} not found in status.csv.")
+
+        total_wc = 0
+        try:
+            total_wc = int(load_csv_row(
+                ROOT / "raw" / "TAB_Phase2_259_Scripts__Scripts.csv",
+                "Script Code", args.script_code
+            ).get("Word Count") or 0)
+        except Exception:
+            pass
+
+        p1_mock = reconstruct_p1_from_status(status, total_wc)
+        gate    = run_discriminant_gate(p1_mock, args.base_id, args.q1_family, confidence)
+        report  = format_dry_run_report(
+            args.script_code, status, metrics, p1_mock, gate,
+            args.base_id, args.q1_family, confidence
+        )
+        _output(report, args.output)
+        return
 
     # ── Load model files ───────────────────────────────────────────────────────
     lens_rules       = load_model_file("lens_rules.md")
