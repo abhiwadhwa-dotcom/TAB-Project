@@ -26,13 +26,19 @@ Environment variable required: ANTHROPIC_API_KEY
 import os, sys, csv, json, argparse, re
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
-import anthropic
+from openai import OpenAI
 
 # ── Configuration ──────────────────────────────────────────────────────────────
 
 ROOT = Path(__file__).parent.parent
-PHASE1_MODEL    = "claude-haiku-4-5-20251001"  # Mechanical lens reads — Haiku sufficient
-SYNTHESIS_MODEL = "claude-sonnet-5"            # Phase 2 synthesis + Phase 3 writer brief
+MADEYE_BASE_URL = "https://madeye.internal.pocketfm.org/v1"
+PHASE1_MODEL    = "claude-haiku-4-5"   # Mechanical lens reads — Haiku sufficient
+SYNTHESIS_MODEL = "claude-sonnet-5"    # Phase 2 synthesis + Phase 3 writer brief
+_USER_EMAIL     = "abhi.wadhwa@pocketfm.com"  # Required on every Madeye call
+
+
+def _client():
+    return OpenAI(api_key=os.environ.get("MADEYE_API_KEY", ""), base_url=MADEYE_BASE_URL)
 
 CHAR_COUNT_THRESHOLD = 10    # > 10 named characters → Tier 4 flag
 Q1_PROP_HIGH         = 0.40  # Q1 > 40% of total → over-long
@@ -232,8 +238,10 @@ def _make_tool(name, description, extra_props=None, extra_required=None):
         props.update(extra_props)
     if extra_required:
         required += extra_required
-    return [{"name": name, "description": description,
-             "input_schema": {"type": "object", "properties": props, "required": required}}]
+    return [{"type": "function", "function": {
+        "name": name, "description": description,
+        "parameters": {"type": "object", "properties": props, "required": required},
+    }}]
 
 AGENT_TOOLS = {
     "l1": _make_tool("record_l1_findings", "Lens 1 — PS Science findings"),
@@ -316,9 +324,9 @@ _LENS_NUMBERS = {
 }
 
 def _run_one_agent(agent_key, script_body, base_id, q1_family, lens_rules, extra_ctx=""):
-    client    = anthropic.Anthropic()
+    client    = _client()
     section   = extract_lens_section(lens_rules, _LENS_NUMBERS[agent_key])
-    tool_name = AGENT_TOOLS[agent_key][0]["name"]
+    tool_name = AGENT_TOOLS[agent_key][0]["function"]["name"]
 
     system = (
         "You are a TAB promotional script analyst applying specific lens rules.\n"
@@ -336,18 +344,17 @@ def _run_one_agent(agent_key, script_body, base_id, q1_family, lens_rules, extra
         "For L4: quote the final 2 lines verbatim before classifying the cliffhanger."
     )
 
-    resp = client.messages.create(
-        model=PHASE1_MODEL,
-        max_tokens=4096,
-        system=system,
-        messages=[{"role": "user", "content": user}],
+    resp = client.chat.completions.create(
+        model=PHASE1_MODEL, max_tokens=4096,
+        messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
         tools=AGENT_TOOLS[agent_key],
-        tool_choice={"type": "any"},
+        tool_choice="required",
+        extra_body={"metadata": {"user_email": _USER_EMAIL}},
     )
-    for block in resp.content:
-        if block.type == "tool_use":
-            return {agent_key: block.input}
-    return {agent_key: {"flags": [], "_error": "No tool_use block returned"}}
+    tool_calls = resp.choices[0].message.tool_calls
+    if tool_calls:
+        return {agent_key: json.loads(tool_calls[0].function.arguments)}
+    return {agent_key: {"flags": [], "_error": "No tool_call returned"}}
 
 
 def run_phase1(script_body, base_id, q1_family, lens_rules, q1_arch_map, ps_gallery):
@@ -507,7 +514,7 @@ def run_discriminant_gate(p1, base_id, q1_family, confidence):
 # ── Phase 2 Steps 1-4: LLM Synthesis ──────────────────────────────────────────
 
 def run_phase2_synthesis(p1, gate, metrics, gates, base_id, q1_family, discriminant_model):
-    client = anthropic.Anthropic()
+    client = _client()
 
     metrics_block = ""
     if metrics:
@@ -552,17 +559,18 @@ Q1_benchmark {metrics.get('Q1_benchmark','N/A')} | Comp_benchmark {metrics.get('
         "5. For SCALE-WATCH: specify which retention gate fails and which lens explains it."
     )
 
-    resp = client.messages.create(
-        model=SYNTHESIS_MODEL, max_tokens=6000, system=system,
-        messages=[{"role": "user", "content": user}],
+    resp = client.chat.completions.create(
+        model=SYNTHESIS_MODEL, max_tokens=6000,
+        messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+        extra_body={"metadata": {"user_email": _USER_EMAIL}},
     )
-    return resp.content[0].text
+    return resp.choices[0].message.content
 
 
 # ── Phase 3: Writer-Facing Brief ───────────────────────────────────────────────
 
-def run_phase3_resolution(phase2, p1, gate, script_body, base_id, q1_family, q1_arch_map):
-    client = anthropic.Anthropic()
+def run_phase3_resolution(phase2, p1, gate, script_body, base_id, q1_family, q1_arch_map, metrics=None, confidence=""):
+    client = _client()
 
     # Collect all evidence quotes from Phase 1 for WHERE IN YOUR SCRIPT sections
     all_flags = []
@@ -587,7 +595,11 @@ def run_phase3_resolution(phase2, p1, gate, script_body, base_id, q1_family, q1_
         f"PHASE 2 SYNTHESIS (technical, do not show this directly):\n{phase2}\n\n"
         f"PHASE 1 EVIDENCE QUOTES (use for WHERE IN YOUR SCRIPT):\n{evidence}\n\n"
         f"SCRIPT BODY (for additional quote extraction):\n{script_body[:10000]}\n\n"
-        f"BASE: {base_id} | Q1 FAMILY: {q1_family}\n\n"
+        f"BASE: {base_id} | Q1 FAMILY: {q1_family}\n"
+        f"CPI: ${metrics.get('CPI','N/A') if metrics else 'N/A'} | "
+        f"Spend: ${metrics.get('Spend','N/A') if metrics else 'N/A'} | "
+        f"Installs: {metrics.get('Installs','N/A') if metrics else 'N/A'} | "
+        f"Confidence: {confidence or 'N/A'}\n\n"
         f"Q1 ARCHITECTURE MAP (cite natural experiments for Level 1 prescriptions):\n{q1_arch_map[:2500]}\n\n"
         "Generate the Mode A brief using this EXACT format:\n\n"
         "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
@@ -622,11 +634,12 @@ def run_phase3_resolution(phase2, p1, gate, script_body, base_id, q1_family, q1_
         "If WINNER, state what is working and why, then add any SCALE-WATCH notes if CPI is elevated."
     )
 
-    resp = client.messages.create(
-        model=SYNTHESIS_MODEL, max_tokens=8000, system=system,
-        messages=[{"role": "user", "content": user}],
+    resp = client.chat.completions.create(
+        model=SYNTHESIS_MODEL, max_tokens=8000,
+        messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+        extra_body={"metadata": {"user_email": _USER_EMAIL}},
     )
-    return resp.content[0].text
+    return resp.choices[0].message.content
 
 
 # ── Main ───────────────────────────────────────────────────────────────────────
@@ -650,9 +663,9 @@ def main():
                         "Corpus --script_code only.")
     args = p.parse_args()
 
-    if not args.dry_run and not os.environ.get("ANTHROPIC_API_KEY"):
-        sys.exit("ERROR: ANTHROPIC_API_KEY environment variable is not set.\n"
-                 "       export ANTHROPIC_API_KEY='sk-ant-...'  (from console.anthropic.com)")
+    if not args.dry_run and not os.environ.get("MADEYE_API_KEY"):
+        sys.exit("ERROR: MADEYE_API_KEY environment variable is not set.\n"
+                 "       Run: export MADEYE_API_KEY='sk-...'  (from your Madeye Slack message)")
 
     # ── Load inputs ────────────────────────────────────────────────────────────
     print("Loading data...", file=sys.stderr)
@@ -774,7 +787,8 @@ def main():
     # ── Phase 3: writer-facing brief ───────────────────────────────────────────
     print("Phase 3 — Writer-facing brief...", file=sys.stderr)
     brief = run_phase3_resolution(
-        synthesis, p1, gate, script_body, args.base_id, args.q1_family, q1_arch_map
+        synthesis, p1, gate, script_body, args.base_id, args.q1_family, q1_arch_map,
+        metrics=metrics, confidence=confidence
     )
 
     print("\n" + "─" * 50, file=sys.stderr)
