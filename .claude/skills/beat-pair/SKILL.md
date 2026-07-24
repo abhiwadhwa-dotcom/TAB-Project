@@ -128,12 +128,65 @@ for code in [WINNER_CODE, LOSER_CODE]:
         print(f"\nPS {i}: {ps[:400]}")
 ```
 
-## Step 2 — Read beat_learnings.md to find the next pair number
+## Step 2 — Look up and analyze the winning PS for both scripts
+
+Look up the winning PS number from column "PS Number" in the CSV for each script.
+Read the full PS text verbatim. **Never use column "Winning PS Primary Text" — confirmed
+wrong on multiple scripts.** Always read the PS text from the script document itself.
+
+```python
+import csv
+from pathlib import Path
+
+def get_winning_ps_number(code):
+    csv_path = Path('beat_evaluator/data/TAB Final Script Data with PS  Automation - Sheet1.csv')
+    with open(csv_path, encoding='utf-8-sig') as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            for col in ['Script Code', 'RCPI Code', 'Code']:
+                if code in str(row.get(col, '')):
+                    return row.get('PS Number', '').strip()
+    return None
+
+for code, role in [(WINNER_CODE, 'Winner'), (LOSER_CODE, 'Loser')]:
+    ps_num = get_winning_ps_number(code)
+    print(f"{code} ({role}): Winning PS = {ps_num if ps_num else 'NOT FOUND IN CSV'}")
+```
+
+Then read the full PS text from the extracted blocks printed in Step 1:
+- If ps_num = "Base" or blank: script ran without a PS — note it, skip PS analysis for this script
+- If ps_num = "1", "2", etc.: find that numbered block in the Step 1 output and read its full text
+
+For each script, write:
+- **Winning PS:** [number, or Base/none]
+- **Full PS text:** [verbatim — no truncation, no paraphrase. A PS may open with one frame
+  and close with another — the full arc is what matters. This is permanent rule from CLAUDE.md.]
+- **Emotional frame:** what this PS establishes before the Q1 starts
+  - *Mechanism frame* — centers Damon's inability to control his response (compulsion, involuntary pull)
+  - *Outcome frame* — centers what destiny decrees or what Talia will become
+  - *Irony frame* — juxtaposes who Talia is vs. how she's treated (or vs. what Damon did)
+  - *Suffering frame* — centers Talia's current pain or status; no hidden promise
+  - *Power frame* — announces Talia's hidden power directly before Q1 begins
+  - *Other* — describe
+- **Listener entry state:** the emotional posture the listener carries INTO beat 1 of the Q1.
+  Concretely: what is the listener primed to notice or look for because of this PS?
+
+**If PS-only script (Q1% < 10%):** the PS is the full creative differentiation.
+Analyze it with the same beat-reading depth as a Q1 arc — not as a header, as the main event.
+
+**PS comparison (write after analyzing both):**
+- Does the winner PS frame something the loser PS doesn't?
+- Does winner PS prime the listener to notice a specific beat in the Q1 that the loser PS would cause them to miss?
+- Does the PS difference compound the Q1 arc difference, or are they independent?
+
+---
+
+## Step 3 — Read beat_learnings.md to find the next pair number
 
 Check `beat_evaluator/model/beat_learnings.md` for the last pair number analyzed. New pair = last + 1.
 Also read the existing pairs to understand what patterns and failure modes have been identified.
 
-## Step 3 — Read both Q1s deeply before building beat tables
+## Step 4 — Read both Q1s deeply before building beat tables
 
 Read each Q1 as a sequence of emotional beats — not plot events. 
 
@@ -147,7 +200,7 @@ Read each Q1 as a sequence of emotional beats — not plot events.
 
 Do NOT collapse to action descriptions. The emotion column enforces the beat reading standard.
 
-## Step 4 — Build 3-column beat tables
+## Step 5 — Build 3-column beat tables
 
 One table per script. Format (mandatory — never collapse):
 
@@ -162,7 +215,7 @@ Group beats at whatever granularity captures the emotional arc. Typically 6–12
 per Q1. Add columns if they add value (e.g. "Power signal" for tracking hidden power
 establishment, "Base readiness" at merge beat).
 
-## Step 5 — Identify listener state at merge
+## Step 6 — Identify listener state at merge
 
 For each script, state explicitly:
 - What listener state does the Q1 deliver at the merge point?
@@ -171,7 +224,7 @@ For each script, state explicitly:
 
 Compare winner vs loser on this dimension.
 
-## Step 6 — Classify pattern / failure mode
+## Step 7 — Classify pattern / failure mode
 
 **Winning patterns (from existing pairs):**
 - Pattern A: Damon's dream → silver wolf → seer → search → hall recognition. Two open questions.
@@ -185,7 +238,7 @@ Compare winner vs loser on this dimension.
 
 Classify winner and loser, or note if a new pattern/failure mode is emerging.
 
-## Step 7 — Extract learnings
+## Step 8 — Extract learnings
 
 Write 3–5 learnings for the pair. Format:
 - **Learning [letter]:** [what this pair teaches, stated as a generalizable rule]
@@ -193,7 +246,7 @@ Write 3–5 learnings for the pair. Format:
 Reference specific beats as evidence. Note if a learning confirms or refines an existing
 pattern, or introduces something new.
 
-## Step 8 — Append to beat_learnings.md
+## Step 9 — Append to beat_learnings.md
 
 Append the full pair analysis to `beat_evaluator/model/beat_learnings.md` using this structure:
 
@@ -201,6 +254,23 @@ Append the full pair analysis to `beat_evaluator/model/beat_learnings.md` using 
 ---
 
 ## Pair N — [BASE] Base: [WINNER_CODE] (winner, $X.XX) vs [LOSER_CODE] (loser, $X.XX)
+
+### PS Analysis
+
+**[WINNER_CODE] — Winning PS (PS [N] / Base):**
+[Full PS text verbatim]
+**Frame:** [mechanism / outcome / irony / suffering / power / other]
+**Listener entry state:** [emotional posture listener carries into beat 1 of Q1]
+
+**[LOSER_CODE] — Winning PS (PS [N] / Base):**
+[Full PS text verbatim — or "No PS — base script" if AN = Base]
+**Frame:** [frame type]
+**Listener entry state:** [emotional posture]
+
+**PS comparison:** [does winner PS prime the listener differently? does the PS difference
+compound or counteract the Q1 arc difference?]
+
+---
 
 **[WINNER_CODE]** — Winner, $X.XX, Q1=X% — "[Q1 concept name]"
 [Beat table]
@@ -226,13 +296,13 @@ Append the full pair analysis to `beat_evaluator/model/beat_learnings.md` using 
 
 ### Pair N Learnings
 
-[Learning A through E]
+[Learning letters — Q1 learnings first, PS learnings labeled separately if any]
 ```
 
 Also update the "Pairs Still to Analyze" table at the bottom of beat_learnings.md —
 mark this pair as Done, remove it from the queue.
 
-## Step 9 — Commit
+## Step 10 — Commit
 
 ```
 git add beat_evaluator/model/beat_learnings.md && git commit -m "analysis: beat-pair N — [WINNER_CODE] vs [LOSER_CODE]"
@@ -243,6 +313,10 @@ git add beat_evaluator/model/beat_learnings.md && git commit -m "analysis: beat-
 - Always show merge scene text (not just %). This is how the user confirms the detection is correct.
 - Always use 3-column beat tables. Never collapse to single column even for speed.
 - Always check listener state at merge — this is the core evaluator question.
-- PS analysis: note what the PS frames (Damon's compulsion vs Talia's power). 
-  Winning PS frames Damon's compulsion. Losing PS frames Talia's suffering or raw power.
+- **PS analysis is mandatory in every pair (Step 2).** Always read the full PS text before
+  forming any frame judgment — a PS may open with one frame and close with another.
+  Never use column "Winning PS Primary Text" (AO) — confirmed wrong. Always use column
+  "PS Number" (AN) to identify the PS, then read it from the script document.
+- **PS-only scripts (Q1% < 10%):** treat the PS as the Q1 arc, not as a header. Analyze
+  its beats with the same depth as a standard Q1.
 - If bases differ between winner and loser, flag it — cross-base pairs are less controlled.

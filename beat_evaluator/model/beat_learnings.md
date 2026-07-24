@@ -13,6 +13,11 @@ For each winner/loser pair (same base, different CPI):
 3. Identify what PS + Q1 together set up the listener to anticipate
 4. Extract learnings independently; flag where data reading differs from human intuition
 
+**PS Analysis Format Change (from Pair 10 onward — established 2026-07-25):**
+Every pair now includes a PS Analysis section before the beat tables: winning PS identified
+via column AN, full text verbatim, emotional frame, listener entry state, and a comparison
+of how winner vs loser PS differ. Pairs 1–9 have Q1 beat analysis only. Pairs 10+ have both.
+
 **PS Data Rule (permanent — established 2026-07-24):**
 Column AN in the CSV = the winning PS number. Always read the PS text from the script document at that number. Never use column AO ("Winning PS Primary Text") — it is unreliable and has been confirmed wrong on multiple scripts (RCPI2246, RCPI5954, RCPI3191). Prior analyses corrected on this basis are marked in-place.
 

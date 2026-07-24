@@ -22,8 +22,8 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 2 | **Evaluation content derives AFTER all planned pairs are read.** Do not finalize evaluation gates, state tracking framework, failure mode taxonomy, or suggestion priority until all pairs are analyzed, learnings are complete, and patterns can be weighed and clustered. Current status: Phase 1, 9 pairs done. | 2026-07-25 |
 | 3 | **Build order: Mode 1 → Mode 2 → Mode 3.** Mode 3 cannot be built until Mode 1 works reliably. Mode 2 is Mode 1 + beat extraction from prose (same engine). | 2026-07-25 |
 | 4 | **Mode 3 writing approach: 3-5 best-matching winning scripts as generation examples.** When the tool writes a Q1, it finds the winning scripts whose beats most closely match the writer's aligned beat plan and uses those as reference. | 2026-07-25 |
-| 5 | **PS evaluation deferred.** Needs a dedicated PS pair analysis pass before this can be built. Add after PS knowledge base is complete. | 2026-07-24 |
-| 6 | **Merge readiness check deferred.** Only 3 distinct merge entry points understood (ROF kitchen, ROF towel, FITP). Entry-point-specific listener state requirements not yet mapped. | 2026-07-24 |
+| 5 | **PS analysis integrated into pair format (starting Pair 10).** Every beat pair includes a PS analysis section: winning PS identified via column AN, full text read verbatim, emotional frame and listener entry state captured, comparison written. PS evaluation rules derive from pair learnings in Phase 2 — same process as Q1 rules. PS-only scripts are analyzed as full arcs, not headers. | 2026-07-25 |
+| 6 | **Merge entry point pass: planned one-time analysis, not indefinitely deferred.** Read ROF kitchen, ROF towel, and FITP hospital merge entry points; document what listener state each requires. Done once per base, not per script. Once mapped, merge readiness slots into all three modes as a base-specific gate: writer selects base → tool checks if the listener state the beats build toward matches what that base entry point requires. | 2026-07-25 |
 | 7 | **Output format: 5-column beat table + overall verdict.** Format is fixed. Content of the verdict fields (pattern match, failure mode label) derives from Phase 2 rules — but the format itself does not change. | 2026-07-24 |
 | 8 | **This tool is fully separate from the Diagnostic Tool (`diagnostic/model/`).** Do not reference lens_rules.md, lens_levers.md, the 12-lens framework, or tool_architecture.md when building or modifying this tool. Different purpose, different methodology, different pipeline stage. | 2026-07-25 |
 
@@ -346,17 +346,19 @@ The full set of rules the evaluator applies, in order, with weights. Derives fro
 
 ---
 
-## 6. Deferred Features
+## 6. In-Progress Features (not yet built, but actively being built toward)
 
-These two features require more knowledge before they can be built:
+**PS evaluation** — Knowledge base being built now. PS analysis is integrated into every
+beat pair starting Pair 10 (Step 2 of the pair format). As pairs accumulate, PS learnings
+accumulate alongside Q1 learnings in beat_learnings.md. Phase 2 derives PS evaluation
+rules from the full picture — same process as Q1. The tool then evaluates both Q1 and PS.
 
-**PS evaluation** — Deferred. Need a PS-specific pair analysis pass (same format as
-beat pairs: winner PS vs loser PS on the same base) before the tool can evaluate PS.
-Until that knowledge base exists, the tool evaluates Q1 beats only.
-
-**Merge readiness check** — Deferred. Only 3 distinct merge entry points understood
-(ROF kitchen, ROF towel, FITP hospital). Haven't mapped what specific listener state
-each entry point requires. Add after merge-point-specific analysis is complete.
+**Merge readiness check** — Requires one-time base analysis (not per-script). Plan:
+read ROF kitchen, ROF towel, and FITP hospital merge entry points; document what specific
+listener state each entry point requires for the base moment to land. Once that analysis
+is done, merge readiness slots into all three modes: writer selects base → tool checks
+if their beat arc builds toward the state that base entry point requires. This is a
+separate task from pair analysis and only needs to be done once per base.
 
 ---
 
