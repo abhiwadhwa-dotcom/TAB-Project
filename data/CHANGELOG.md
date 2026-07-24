@@ -5,6 +5,24 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-25] — FOLDER REORGANISATION — Per-tool top-level directories**
+
+Full project reorganised into per-tool top-level folders. Commit: e5883de.
+
+```
+beat_evaluator/model/    ← Beat Evaluator spec + beat_learnings
+diagnostic/model/        ← all 12-lens diagnostic docs (on hold)
+diagnostic/tools/        ← rework_diagnostic.py, webapp.py
+shared/tools/            ← detect_bases.py, session_logger.py
+data/, raw/, wiki/       ← unchanged at project root
+```
+
+Python ROOT depths fixed (parent.parent → parent.parent.parent for tools now 2 levels deep).
+All 6 skills updated: sys.path → shared/tools, model paths → tool-specific folders.
+CLAUDE.md fully updated to reflect new structure.
+
+---
+
 **[2026-07-25] — TOOL SEPARATION — Beat Evaluator and Diagnostic Tool now in separate folders**
 
 Two distinct tools now have completely separate directory structures. No shared model/ files.
