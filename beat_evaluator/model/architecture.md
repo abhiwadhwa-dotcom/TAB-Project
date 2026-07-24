@@ -1,6 +1,7 @@
 # TAB Beat Evaluator — Architecture
 
-**Status:** Design locked 2026-07-25.
+**Status:** Phase 1 in progress (data collection). Methodology and format locked.
+Evaluation content — rules, state tracking framework, final taxonomy — derives in Phase 2.
 **Last updated:** 2026-07-25
 **Location:** `beat_evaluator/model/` — separate from Diagnostic Tool in `diagnostic/model/`
 
@@ -8,19 +9,22 @@
 
 ## LOCKED DECISIONS — READ THIS BEFORE CHANGING ANYTHING
 
-These decisions were aligned on in sessions 2026-07-24 and 2026-07-25.
-Before proposing any change to the items below, cite the specific reason and get
-explicit confirmation from the user. These are not suggestions — they are locked.
+These decisions are locked. Before proposing any change, cite the specific reason and
+get explicit confirmation from the user.
+
+**What is locked here:** methodology, output format, build order.
+**What is NOT locked here:** evaluation rules, state tracking, failure mode taxonomy,
+winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Section 5B.
 
 | # | Decision | Locked |
 |---|---|---|
 | 1 | **Beat-based approach, not discriminant analysis.** The old 4-lever/discriminant model largely failed against A4 scripts. This tool reasons from beat pattern knowledge built pair by pair. | 2026-07-24 |
-| 2 | **Gates come AFTER all planned pairs are read.** Do not derive or implement evaluation gates until all pairs are analyzed, learnings are complete, and patterns can be weighed and clustered. Current status: data collection phase (9 pairs done). | 2026-07-25 |
+| 2 | **Evaluation content derives AFTER all planned pairs are read.** Do not finalize evaluation gates, state tracking framework, failure mode taxonomy, or suggestion priority until all pairs are analyzed, learnings are complete, and patterns can be weighed and clustered. Current status: Phase 1, 9 pairs done. | 2026-07-25 |
 | 3 | **Build order: Mode 1 → Mode 2 → Mode 3.** Mode 3 cannot be built until Mode 1 works reliably. Mode 2 is Mode 1 + beat extraction from prose (same engine). | 2026-07-25 |
 | 4 | **Mode 3 writing approach: 3-5 best-matching winning scripts as generation examples.** When the tool writes a Q1, it finds the winning scripts whose beats most closely match the writer's aligned beat plan and uses those as reference. | 2026-07-25 |
 | 5 | **PS evaluation deferred.** Needs a dedicated PS pair analysis pass before this can be built. Add after PS knowledge base is complete. | 2026-07-24 |
 | 6 | **Merge readiness check deferred.** Only 3 distinct merge entry points understood (ROF kitchen, ROF towel, FITP). Entry-point-specific listener state requirements not yet mapped. | 2026-07-24 |
-| 7 | **Output format: 5-column beat table + overall verdict.** Format is fixed. | 2026-07-24 |
+| 7 | **Output format: 5-column beat table + overall verdict.** Format is fixed. Content of the verdict fields (pattern match, failure mode label) derives from Phase 2 rules — but the format itself does not change. | 2026-07-24 |
 | 8 | **This tool is fully separate from the Diagnostic Tool (`diagnostic/model/`).** Do not reference lens_rules.md, lens_levers.md, the 12-lens framework, or tool_architecture.md when building or modifying this tool. Different purpose, different methodology, different pipeline stage. | 2026-07-25 |
 
 ---
@@ -71,8 +75,9 @@ Mode 3 requires:
 The tool's evaluation rules come from `beat_evaluator/model/beat_learnings.md` —
 the running record of winner/loser pair analysis.
 
-As of 2026-07-25: 9 pairs analyzed, learnings A–Z extracted (Y withdrawn),
-3 winning patterns (A/B/C) and 6 failure modes/mechanisms (Types A/B/C/D, Mechanisms V/W).
+As of 2026-07-25: 9 pairs analyzed, learnings A–Z extracted (Y withdrawn).
+Phase 1 observations recorded in Section 5A. Phase 2 will derive evaluation rules
+from the complete picture once all planned pairs are read.
 
 **This is the key difference from the old approach:** evaluation rules are not derived
 from statistics on the full corpus. They come from understanding WHY the listener stops
@@ -80,7 +85,7 @@ leaning in — beat by beat, pair by pair. The tool grows stronger as more pairs
 
 ---
 
-## 4. Output Format
+## 4. Output Format (locked — format only, content derives from Phase 2)
 
 ### 4A. Beat Table (5 columns — fixed format)
 
@@ -90,85 +95,23 @@ leaning in — beat by beat, pair by pair. The tool grows stronger as more pairs
 **Columns 1–3** = tool's read of each beat. Shows its work. Auditable — writer can
 see if the tool misread a beat before trusting the judgment.
 
-**Column 4 (Problem)** = what this beat does wrong relative to the evaluation rules.
-Blank if the beat is clean. Specific, not generic — names the failure mode.
+**Column 4 (Problem)** = what this beat does wrong. Blank if clean. Specific, not
+generic — names the failure type. Exact labels derive from Phase 2 taxonomy.
 
 **Column 5 (Suggestion + Why)** = one concrete fix + the corpus evidence behind it.
 The Why is mandatory — a suggestion without evidence is just an opinion.
 
 Also tracked per beat: **open thread count** — how many unresolved questions the
-listener is carrying. Tracked cumulatively; flagged if > 2 at merge.
+listener is carrying. Tracked cumulatively.
 
 ### 4B. Overall Verdict (after the table)
 
 - **Listener state at merge** — the cumulative emotional posture delivered to the base
-- **Pattern match** — which winning pattern the Q1 resembles (A / B / C / PS-only / none)
-- **Failure mode** — if failing, which type (A / B / C / D / V / W) — translated into
-  plain language for the writer, not shown as an internal code
-- **Pass / Fail** — single gate: is the listener in forward-lean urgency at merge?
+- **Pattern match** — which winning template the Q1 resembles, or none
+- **Failure mode** — if failing, what specifically broke — in plain language for the writer
+- **Pass / Fail** — single gate against the Phase 2 evaluation criterion
 
----
-
-## 5. Evaluation Logic
-
-### 5A. The Core Question (fixed — this does not change)
-
-At every beat, the tool asks one thing: **what is the listener's cumulative emotional
-posture, and is it moving toward forward-lean urgency at the merge point?**
-
-Forward-lean urgency = listener has one specific unresolved thing they need the base
-to answer. Not grief. Not confusion. Not resignation. Active anticipation with a direction.
-
-### 5B. State Tracking (sequential, not per-beat)
-
-The tool does not judge each beat in isolation. It tracks state across beats. State tracked:
-- Has a power signal been established? (yes/no + which beat)
-- Is the power signal still alive? (yes/no)
-- How many open threads is the listener carrying?
-- What is Talia's emotional posture heading into the merge?
-
-### 5C. Evaluation Rules — TO BE DERIVED AFTER ALL PAIRS ARE READ
-
-**This section is intentionally a placeholder.**
-
-The evaluation rules (which patterns matter, in what sequence, with what weight) will be
-derived AFTER all planned beat pairs are analyzed. The process:
-
-1. Read all planned pairs → accumulate learnings in beat_learnings.md
-2. Stop adding pairs when learnings are confirmatory rather than new
-3. Weigh each learning by how many pairs confirm it
-4. Identify which learnings cluster together and which are sequential dependencies
-5. Derive evaluation rules from that full, weighted picture
-
-**DO NOT derive rules or gates prematurely.** 9 pairs is not enough to know which
-patterns are real vs noise. Current failure mode taxonomy (Types A/B/C/D, V/W) and
-winning patterns (A/B/C) are provisional — they may merge, split, or reorder once
-the full set of pairs is analyzed.
-
-### 5D. Failure Mode → Problem Column Mapping (current — subject to revision)
-
-| Failure mode | What the Problem column says |
-|---|---|
-| Type A | No hidden power signal established. The listener has nothing to wait for — only suffering to observe. |
-| Type B | Power signal established in beat [N] then destroyed on screen in beat [M]. Listener shifts from anticipation to grief before the merge. |
-| Type C | [N] open threads at merge across [themes]. Listener is mid-processing when the base begins. |
-| Type D | Power explicitly tested for in beat [N] and confirmed absent. Listener accepts absence as fact, not mystery. |
-| Mechanism V | Talia's posture at merge is [dread/avoidance]. Listener is leaning toward the encounter; Talia is moving away. |
-| Mechanism W | Talia actively dismisses the power signal in beat [N]. The listener watched her extinguish the connection. |
-
-### 5E. Suggestion Priority Order (locked — determines which problems surface first)
-
-When a Q1 has multiple problems, suggestions are ranked in this order:
-
-1. **Signal establishment** — is hidden power ever proven? (If no, this is the root failure — nothing else matters)
-2. **Signal survival** — is the established power signal still alive at merge? (Destroyed power = Type B — listener shifts to grief)
-3. **Thread convergence** — does the listener arrive at merge carrying ≤ 1 open thread? (> 2 = Type C)
-4. **Talia posture at merge** — is Talia moving toward the encounter? (Avoidance at merge = Mechanism V)
-
-This hierarchy is sequential: if #1 fails, the suggestion for #1 is the ONLY suggestion given.
-Do not pile on suggestions for #2, #3, #4 when the signal isn't established yet. Fix in order.
-
-### 5F. Suggestion + Why — Format
+### 4C. Suggestion Format (locked)
 
 Every suggestion must have two parts:
 
@@ -177,39 +120,233 @@ e.g. "Replace the wolf-awakening test with a beat where Damon's wolf responds to
 before they've met. The listener needs external proof, not a failed internal test."
 
 **The Why:** reference the specific learning and corpus evidence.
-e.g. "Learning T — Type D failure: every ROF winner proves hidden worth through what
-Damon can't control (RCPI3793, RCPI4488, RCPI7000). When the test produces silence
-instead of proof, the listener accepts the absence as final."
+e.g. "Learning T (Pair 7, RCPI5954): every ROF winner proves hidden worth through what
+Damon can't control. When the test produces silence instead of proof, the listener
+accepts the absence as final."
 
 ---
 
-## 6. Winning Pattern Recognition
+## 5. Evaluation Content
 
-After evaluating the arc, the tool identifies which winning pattern (if any) the Q1 matches.
-Patterns from `beat_evaluator/model/beat_learnings.md`:
+### 5A. Phase 1 Observations (recorded from analyzed pairs — explicitly provisional)
 
-**Pattern A** — Damon's dream → silver wolf / seer → active search → hall recognition.
-Damon-POV dominant. Power proven through his involuntary compulsion. Payoff = eyes.
-Confirmed winners: RCPI3793 ($3.94), RCPI4488 ($4.23).
-
-**Pattern B** — Dramatic injustice → one stolen cosmic choice → listener demands restoration.
-Talia-POV. Single specific injustice at merge. Listener has one clear thing to correct.
-Confirmed winner: RCPI5761 ($4.52).
-
-**Pattern C** — Celestial prophecy at birth → bond suppression proven by resistance →
-villain's plan already reversing → Damon sensing at distance → destiny approach.
-Confirmed winner: RCPI7000 ($4.58).
-
-**PS-only** — Q1 is near-zero. Full creative differentiation in the PS. PS must deliver
-either mechanism ("can't resist the pull") or ironic impossibility ("fell for me while
-being pleasured by the princess"). Confirmed winners: RCPI2325 ($3.87), RCPI2246 ($3.67).
-
-**None** — Q1 does not match any confirmed pattern. Does not automatically mean fail —
-a new pattern may be emerging. Flag for human review.
+These are observations from the 9 pairs analyzed so far. They are the raw material
+for Phase 2 rule derivation. Nothing in this section is locked as a tool rule.
+More pairs may add to, merge, or revise any item here.
 
 ---
 
-## 7. Deferred Features
+#### Strongest hypothesis: Forward-lean urgency at merge
+
+**Observed in all 9 pairs.** Every winner delivers it. Every loser fails on this dimension.
+This is the strongest, most consistent finding in the knowledge base — but it remains a
+hypothesis until Phase 2 confirms it across the full set of pairs.
+
+**What forward-lean urgency means (in concrete terms):**
+
+At the merge point, the listener is holding one specific unresolved question that they
+need the base to answer. They are actively leaning toward the encounter — not observing
+from a distance, not grieving what's been lost, not waiting passively. The unresolved
+question creates a pull: the listener WANTS to see what happens next because something
+specific is at stake.
+
+Key characteristics:
+- **One specific direction:** not "what happens next generally" but "will the specific
+  thing Talia deserves / Damon can't control actually play out?" The question has a shape.
+- **Active, not passive:** the listener is emotionally invested in the outcome. They
+  are leaning in, not watching from outside.
+- **Not grief:** grief means the bad thing already happened and is being mourned. Nothing
+  to lean toward — only a wound to observe. Listener is present but not pulled forward.
+- **Not confusion:** too many open threads means the listener doesn't know which question
+  the base is answering. Lean has no direction.
+- **Not resignation:** the listener has accepted that the bad outcome is final. Pull collapses.
+- **Not relief-seeking:** pure suffering → escape creates empathy but not urgency. The
+  listener wants Talia to be safe; they don't urgently need to see the next chapter to
+  resolve a specific open question.
+
+**Why it matters specifically at the merge:**
+The base starts with a fixed moment — Damon's hand extended, or the jeweled hand cracking
+across Talia's face. The base is not a full story; it's a moment. The listener needs to
+arrive at that moment already holding the question that the moment answers. If they arrive
+in grief, the base moment feels like more of what they just watched. If they arrive in
+confusion, the base moment is hard to locate emotionally. If they arrive with
+forward-lean urgency, the base moment delivers: it's the thing they were leaning toward.
+
+**Evidence from analyzed pairs:**
+
+| Pair | Winner | Listener state at merge |
+|---|---|---|
+| 1 | JUN251355 | Anticipation of reversal — hidden power proven; waiting for the eyes |
+| 2 | RCPI3793 | "Something Damon can't control is about to happen" — haunted, searched, arrived |
+| 3 | RCPI4488 | Same template as Pair 2, same state |
+| 4 | RCPI5761 | Righteous urgency — one cosmic choice was stolen; this moment begins restoration |
+| 5 | RCPI7000 | Celestial inevitability — destiny approaching; base is where it lands |
+| 6 | RCPI3251 | Righteous urgency + identity proof — letter establishes truth; confrontation now |
+| 7 | RCPI2325 | PS delivers mechanism — listener arrives knowing the pull is real, watching it happen |
+| 8 | (loser analysis) | Loser RCPI6240 fails because Talia moves AWAY at merge — listener leans toward; Talia leans away |
+| 9 | RCPI2246 | PS delivers outcome/irony — listener arrives with the impossibility framed |
+
+**Loser contrast:**
+
+| Loser | Listener state at merge | Why it fails |
+|---|---|---|
+| RCPI6994 | Resigned empathy | She suffers; I feel for her; but I don't need the next chapter |
+| RCPI3399 | Grief | Power established then destroyed; nothing to lean toward |
+| RCPI5564 | Mid-processing | Too many threads; listener doesn't know which question the base answers |
+| RCPI5954 | Resigned helplessness | Power tested for, absent; listener accepts absence as final |
+| RCPI6240 | Listener-Talia posture mismatch | Talia avoiding the encounter the listener is leaning toward |
+
+---
+
+#### Failure instances observed (by script — NOT a closed taxonomy)
+
+These are specific failure patterns observed in specific losers. They are recorded as
+instances, not as a final taxonomy. Phase 2 will determine which instances cluster
+together, which are variants of the same root cause, and which warrant distinct names
+in the tool.
+
+**Instance: No power signal established (RCPI6994, Pair 1)**
+Q1 is pure victimhood. Talia suffers with no indication that anything hidden is waiting
+to be revealed. Listener arrives at merge with empathy but no anticipation — nothing
+is being withheld, nothing is coming. Pure suffering without a secret.
+
+**Instance: Power signal established then destroyed on screen (RCPI3399, Pair 2)**
+Q1 establishes hidden power — then shows it being destroyed in the same Q1. The listener
+watches the power disappear. They arrive at the merge in grief, not anticipation. The
+base has no hidden power left to deliver.
+
+**Instance: Multiple open threads + thematic discontinuity at merge (RCPI5564, Pair 4)**
+Q1 opens too many simultaneous threads (pack conflict, rank challenge, cosmic injustice,
+Sylvie's betrayal mid-sentence at merge). Listener is still processing when the base
+starts. No single clear question is being answered by the merge moment.
+
+**Instance: Power explicitly tested for and absent (RCPI5954, Pair 7)**
+Q1 runs a wolf-awakening ritual. It fails. Listener watches Talia try to access the power
+and confirmed it isn't there. They arrive at merge having accepted the absence as fact,
+not mystery — no hidden thing left to wait for.
+
+**Instance: Listener-Talia posture misalignment at merge (RCPI6240, Pair 8)**
+Talia's posture at merge is avoidance ("please don't let him be in his room"). Listener
+is leaning toward the encounter; Talia is moving away from it. The emotional directions
+don't match — the listener's forward lean has nowhere to go.
+
+**Instance: Self-silencing of power signal (RCPI6240, Pair 8)**
+Talia actively dismisses signs of the bond ("nobody grabs nothing on purpose"). Listener
+watched the power signal appear, then watched Talia extinguish it herself. Signal
+established and self-cancelled.
+
+---
+
+#### Winning templates observed so far (NOT exhaustive)
+
+These are Q1 structural templates that have produced winning scripts. They are starting
+points — not a complete map. More pairs will likely add templates not yet seen. A Q1
+that doesn't match any of these is not automatically wrong; it may be attempting
+something new.
+
+**Template A — Damon's involuntary compulsion**
+Structure: Damon's dream → silver wolf or seer signal → active search → hall recognition.
+POV: Damon-dominant. Power proven through his inability to control his wolf's response.
+Payoff: his eyes locking on hers at the merge.
+Evidence: RCPI3793 ($3.94), RCPI4488 ($4.23) — two confirmations, same template.
+
+**Template B — One stolen cosmic choice**
+Structure: Dramatic injustice → one specific cosmic right taken from Talia → listener
+arrives demanding that specific wrong be corrected.
+POV: Talia. The injustice is singular and specific — not general suffering.
+Payoff: merge is where the correction begins.
+Evidence: RCPI5761 ($4.52) — one confirmation.
+
+**Template C — Celestial inevitability**
+Structure: Prophecy at birth → bond proven real by the force required to suppress it →
+villain's containment already failing → Damon sensing at distance → destiny approach.
+POV: mixed. The arc is larger than Talia's suffering — it's cosmic.
+Payoff: the approach itself is the forward-lean (destiny is moving toward Talia).
+Evidence: RCPI7000 ($4.58) — one confirmation.
+
+**Template PS-only — Near-zero Q1, full PS differentiation**
+Structure: Q1 is minimal (base or near-base). All creative differentiation lives in the PS.
+PS must deliver either the mechanism frame ("can't resist the pull") or ironic
+impossibility ("fell for me while being pleasured by the princess").
+Evidence: RCPI2325 ($3.87, mechanism-first), RCPI2246 ($3.67, outcome/irony-first) —
+two confirmations, different PS approaches.
+
+**Note on template coverage:** Templates A/B/C cover FITP-adjacent and ROF patterns.
+More ROF pairs are needed before ROF-specific templates can be identified with confidence.
+Template map is explicitly incomplete until Phase 1 is done.
+
+---
+
+### 5B. Phase 2 Deliverables (ALL EMPTY — derive after all pairs are read)
+
+**Do not fill these sections until Phase 1 is complete.** The items below are what
+Phase 2 produces. Candidate directions are noted where observations suggest them —
+but candidates are not rules.
+
+---
+
+**5B-1. Final evaluation gate**
+
+Candidate: forward-lean urgency at merge (observed in all 9 pairs — see 5A).
+Will be confirmed, refined, or revised after the full pair set is analyzed.
+
+*[Empty — derive in Phase 2]*
+
+---
+
+**5B-2. State tracking framework**
+
+What the tool tracks beat-by-beat as it reads a Q1. Must be derived from Phase 2
+clustering — what dimensions actually discriminate winners from losers across the
+full pair set?
+
+Candidate dimensions (inferred from Phase 1 failure instances):
+- Power signal: established? still alive?
+- Open thread count: how many unresolved questions at each beat?
+- Talia's posture heading into merge: toward or away from the encounter?
+
+*[Empty — derive in Phase 2]*
+
+---
+
+**5B-3. Final failure mode taxonomy**
+
+Phase 1 instances (Section 5A) will be clustered, named, and weighted in Phase 2.
+Some instances may merge (Type B and self-silencing may be variants of the same
+root cause). Some may split. More pairs may add instances not yet seen.
+
+*[Empty — derive in Phase 2]*
+
+---
+
+**5B-4. Suggestion priority order**
+
+When a Q1 has multiple problems, which does the tool surface first?
+
+Candidate order (inferred from Phase 1 instance hierarchy):
+1. Power signal established? (no signal = root failure; nothing else matters until this is fixed)
+2. Power signal still alive? (destroyed signal = grief before merge)
+3. Thread count at merge: ≤ 1 open thread? (> 2 = listener mid-processing)
+4. Talia's posture at merge: toward the encounter? (avoidance = listener-Talia misalignment)
+
+*[Empty — derive in Phase 2]*
+
+---
+
+**5B-5. Evaluation rules and gates**
+
+The full set of rules the evaluator applies, in order, with weights. Derives from:
+1. All planned pairs read → learnings complete in beat_learnings.md
+2. Stop adding pairs when learnings are confirmatory, not new
+3. Weight each learning by how many pairs confirm it
+4. Cluster learnings by type; identify sequential dependencies
+5. Derive evaluation rules from the full, weighted picture
+
+*[Empty — derive in Phase 2]*
+
+---
+
+## 6. Deferred Features
 
 These two features require more knowledge before they can be built:
 
@@ -223,7 +360,7 @@ each entry point requires. Add after merge-point-specific analysis is complete.
 
 ---
 
-## 8. Script Reading Rules (locked)
+## 7. Script Reading Rules (locked)
 
 These rules apply whenever reading any script for beat extraction.
 
@@ -256,7 +393,7 @@ Flag as needing manual merge point review.
 
 ---
 
-## 9. Validation
+## 8. Validation
 
 **Check 1 — Back-test on analyzed pairs**
 Run the tool on a script already manually analyzed in beat_learnings.md. Does the
@@ -272,7 +409,7 @@ Does it win? This is the only honest validation.
 
 ---
 
-## 10. Build Sequence
+## 9. Build Sequence
 
 **Phase 1 — Data collection (NOW — in progress)**
 Continue reading beat pairs. Stop when learnings are confirmatory, not new.
@@ -280,7 +417,7 @@ Target: enough ROF pairs that ROF patterns are as well-understood as FITP.
 
 **Phase 2 — Evaluation rule derivation**
 Weigh all learnings in beat_learnings.md. Cluster by type. Identify sequential
-dependencies. Derive evaluation rules from the full picture.
+dependencies. Fill Sections 5B-1 through 5B-5 from the full picture.
 
 **Phase 3 — Mode 1 build**
 1. Build beat evaluator (evaluation rules applied to writer's submitted beats)
