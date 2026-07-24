@@ -3,6 +3,9 @@ name: fetch-script
 description: Fetch a TAB script from Google Drive, save to cache, run base detection, and report Q1 boundary. Use before beat-pair whenever a script isn't already in beat_evaluator/data/script_cache/.
 ---
 
+> **TOOL BOUNDARY — DO NOT CROSS**
+> This skill operates entirely within `beat_evaluator/`. Do NOT read from `diagnostic/` or `data/status.csv` for any reason during this task. Permitted sources: `beat_evaluator/data/`, `beat_evaluator/tools/`, and the `TAB Final Script Data` CSV. Base detection must come from `detect_bases` running on the fetched script — never from base_id in status.csv.
+
 # fetch-script — Fetch, Cache, and Detect Base
 
 Triggered when the user types `/fetch-script` or provides a Google Drive link + RCPI code

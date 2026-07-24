@@ -3,6 +3,9 @@ name: check-merges
 description: Bulk pre-session merge detection across multiple scripts. Shows one confirmation table before any beat-pair work starts. Use at the start of any session with 2+ pairs planned.
 ---
 
+> **TOOL BOUNDARY — DO NOT CROSS**
+> This skill operates entirely within `beat_evaluator/`. Do NOT read from `diagnostic/` or `data/status.csv` for any reason during this task. Permitted sources: `beat_evaluator/data/script_cache/`, `beat_evaluator/tools/`, and the `TAB Final Script Data` CSV. Base assignment must come from `detect_bases` on the actual script text — never from base_id or any diagnostic metadata.
+
 # check-merges — Bulk Merge Point Confirmation
 
 Triggered when the user types `/check-merges` or asks to confirm merge points before starting pair analysis.

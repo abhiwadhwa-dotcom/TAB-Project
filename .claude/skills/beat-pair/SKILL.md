@@ -3,6 +3,9 @@ name: beat-pair
 description: Run beat alignment analysis on a winner/loser script pair. Extracts Q1s, scaffolds 3-column beat tables, identifies listener state at merge, and appends findings to beat_evaluator/model/beat_learnings.md.
 ---
 
+> **TOOL BOUNDARY — DO NOT CROSS**
+> This skill operates entirely within `beat_evaluator/`. Do NOT read from `diagnostic/` or `data/status.csv` for any reason during this task. Permitted sources: `beat_evaluator/data/script_cache/`, `beat_evaluator/model/`, `beat_evaluator/tools/`, and the `TAB Final Script Data` CSV. Concept family and base must come from the fetched script text and `detect_bases` — never from q1_family, base_id, or any 12-lens field in the Diagnostic Tool.
+
 # beat-pair — Beat Alignment Analysis
 
 Triggered when the user types `/beat-pair` or asks to analyze a winner/loser pair.
