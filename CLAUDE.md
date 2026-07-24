@@ -466,8 +466,8 @@ responsible (always: the session that creates the triggering event).
 | `diagnostic/model/lens_rules.md` | When a new problem-specific resolution is added during coding (e.g., an ambiguous lens case is resolved and the resolution should apply to future scripts). NOT updated just because a script was coded — only when the resolution is novel enough to generalize. | `docs: lens_rules.md — [lens] resolution added` |
 | `diagnostic/model/base_architectures.md` | When a new base is confirmed (a candidate new base flagged in Step 0.5 is verified via tail-signature analysis and Abhi confirms it). Also update when a multi-anchor / hybrid-base pattern is resolved. | `docs: base_architectures — [base_id] confirmed` |
 | `diagnostic/model/architecture.md` | When tool scope changes (e.g., a lens is added/removed from the diagnostic tool, a new phase is added to the workflow). | `docs: diagnostic/architecture — [change description]` |
-| `beat_evaluator/model/architecture.md` | When a locked decision changes (requires explicit user confirmation) or a new phase is added to the build sequence. | `docs: beat_evaluator/architecture — [change description]` |
-| `beat_evaluator/model/beat_learnings.md` | After every beat pair analysis session. Never modify learnings retroactively without re-reading the source pair. | (rides the beat-pair commit) |
+| `beat_evaluator/model/architecture.md` | (1) Per pair: pair count auto-updated by beat-pair skill. (2) Per pair: Section 5A updated if a new failure instance or winning template is found (mandatory Step 10 in skill). (3) When a locked decision changes or a new phase is added to the build sequence. | `analysis: beat-pair N — ...` (rides pair commit) or `docs: beat_evaluator/architecture — [change]` |
+| `beat_evaluator/model/beat_learnings.md` | After every beat pair. Never modify learnings retroactively without re-reading the source pair. | (rides the beat-pair commit) |
 
 ### The no-defer rule
 

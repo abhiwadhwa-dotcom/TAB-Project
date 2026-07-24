@@ -302,11 +302,63 @@ compound or counteract the Q1 arc difference?]
 Also update the "Pairs Still to Analyze" table at the bottom of beat_learnings.md —
 mark this pair as Done, remove it from the queue.
 
-## Step 10 — Commit
+## Step 10 — Section 5A check (mandatory — do before committing)
+
+Read `beat_evaluator/model/architecture.md` Section 5A. Answer these three questions
+explicitly before proceeding. This step cannot be skipped or deferred.
+
+**Q1 — New failure instance?**
+Does the loser in this pair exhibit a failure behavior not already listed in Section 5A?
+- If YES: add it to Section 5A now under "Failure instances observed" with the script code
+  and a concrete description. Same format as existing entries.
+- If NO: write "Section 5A failure instances — no new instance. [LOSER_CODE] maps to
+  existing: [which instance]."
+
+**Q2 — New winning template?**
+Does the winner use a Q1 structure not already listed in Section 5A?
+- If YES: add it to Section 5A under "Winning templates observed" with the script code,
+  CPI, and a description of the structural arc.
+- If NO: write "Section 5A templates — no new template. [WINNER_CODE] matches existing:
+  [which template]."
+
+**Q3 — Existing entry materially wrong or incomplete?**
+Does this pair show that an existing Section 5A entry is mis-described or missing
+a key dimension?
+- If YES: update the entry now and note what changed.
+- If NO: write "Section 5A existing entries — no revision needed."
+
+Only proceed to Step 11 after all three questions are answered in writing.
+
+## Step 11 — Update pair count + commit
+
+**First: update the pair count in architecture.md (automated)**
+
+```python
+import re
+from pathlib import Path
+
+arch_path = Path('beat_evaluator/model/architecture.md')
+content = arch_path.read_text(encoding='utf-8')
+updated = re.sub(
+    r'(\d+) pairs analyzed',
+    lambda m: f"{int(m.group(1)) + 1} pairs analyzed",
+    content
+)
+arch_path.write_text(updated, encoding='utf-8')
+print("Pair count updated in architecture.md.")
+```
+
+**Then commit — include architecture.md if Section 5A or pair count changed:**
 
 ```
-git add beat_evaluator/model/beat_learnings.md && git commit -m "analysis: beat-pair N — [WINNER_CODE] vs [LOSER_CODE]"
+git add beat_evaluator/model/beat_learnings.md beat_evaluator/model/architecture.md \
+  && git commit -m "analysis: beat-pair N — [WINNER_CODE] vs [LOSER_CODE]"
 ```
+
+**CHANGELOG reminder (session-end — not per pair):**
+If any pairs were run this session, `data/CHANGELOG.md` must be updated before
+the session closes. This is part of the SESSION END PROTOCOL in CLAUDE.md.
+Do not defer it to the next session.
 
 ## Rules
 
