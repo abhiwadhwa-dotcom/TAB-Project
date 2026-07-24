@@ -1165,3 +1165,44 @@ The rework_diagnostic.py and webapp.py remain functional and committed — they 
 - `lens_complete_verified`: 73
 - `not_started`: ~179
 - No scripts coded this session; synthesis passes remain OVERDUE.
+
+---
+
+## 2026-07-24 — Beat alignment exercise + beat evaluator skills
+
+### Beat alignment — 5 pairs complete, learnings in model/beat_learnings.md
+
+**Pairs analyzed:**
+| Pair | Winner | Loser | Base | Winner CPI |
+|------|--------|-------|------|-----------|
+| 1 | JUN251355 | RCPI6994 | ROF | $2.87 |
+| 2 | RCPI3793 | RCPI3399 | FITP | $3.94 |
+| 3 | RCPI4488 | RCPI3862 | FITP | $4.23 |
+| 4 | RCPI5761 | RCPI5564 | FITP | $4.52 |
+| 5 | RCPI7000 | RCPI6994 | ROF | $4.58 |
+
+**3 winning Q1 patterns extracted:**
+- Pattern A ($3.94–$4.23): Damon dream → silver wolf → seer → hall recognition. Damon-POV.
+- Pattern B ($4.52): Dramatic injustice → one stolen cosmic choice → listener demands restoration.
+- Pattern C ($4.58): Celestial prophecy → bond proven by suppression force → destiny approach.
+
+**3 failure modes typed:**
+- Type A: No hidden power — pure victimhood. Listener in resigned empathy at merge.
+- Type B: Hidden power established then destroyed on screen. Anticipation flips to grief.
+- Type C: Multiple open threads + thematic discontinuity. Listener mid-processing at merge.
+
+**Universal rule confirmed:** Listener must be in forward-lean urgency at merge. Mechanism varies; listener state does not.
+
+**Pair 6 blocked:** RCPI3251 vs RCPI3191 — both cache files contain wrong content. Correct Drive links needed.
+
+**Next:** 2–3 more ROF pairs (FITP has 3 pairs; ROF only 2). Then tool build.
+
+### Beat evaluator skills built (commits 9da8171, 1c330e6)
+
+Three slash commands automate the full beat alignment workflow:
+- `/fetch-script CODE LINK` — Drive fetch → cache → base detect → Q1% + merge scene. Confirms once.
+- `/check-merges CODE CODE ...` — bulk pre-session scan. One confirmation table, one reply, all pairs unlocked.
+- `/beat-pair WINNER LOSER` — Q1 extraction → 3-column beat tables → pattern/failure classification → append to beat_learnings.md. Auto-proceeds; stops only on anomaly (Q1>40%, Q1<5%, base conflict, not detected).
+
+Fully automated in all three: slugline stripping, PS block extraction, base detection (all 6 bases).
+CLAUDE.md session start protocol updated to reference all three commands.
