@@ -156,7 +156,19 @@ the full set of pairs is analyzed.
 | Mechanism V | Talia's posture at merge is [dread/avoidance]. Listener is leaning toward the encounter; Talia is moving away. |
 | Mechanism W | Talia actively dismisses the power signal in beat [N]. The listener watched her extinguish the connection. |
 
-### 5E. Suggestion + Why — Format
+### 5E. Suggestion Priority Order (locked — determines which problems surface first)
+
+When a Q1 has multiple problems, suggestions are ranked in this order:
+
+1. **Signal establishment** — is hidden power ever proven? (If no, this is the root failure — nothing else matters)
+2. **Signal survival** — is the established power signal still alive at merge? (Destroyed power = Type B — listener shifts to grief)
+3. **Thread convergence** — does the listener arrive at merge carrying ≤ 1 open thread? (> 2 = Type C)
+4. **Talia posture at merge** — is Talia moving toward the encounter? (Avoidance at merge = Mechanism V)
+
+This hierarchy is sequential: if #1 fails, the suggestion for #1 is the ONLY suggestion given.
+Do not pile on suggestions for #2, #3, #4 when the signal isn't established yet. Fix in order.
+
+### 5F. Suggestion + Why — Format
 
 Every suggestion must have two parts:
 
