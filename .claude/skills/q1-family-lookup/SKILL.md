@@ -23,7 +23,7 @@ Do not defer resolution to Step 8.5 unless a script was missed in the pre-batch 
 | Field | Source | NOT from |
 |---|---|---|
 | `q1_family` | TAB Way Fwd sheets — Track Name only | Sheet base annotations, word count, script content |
-| `base_id` | Script tail — match against `model/base_architectures.md` | Tracker sheets — one row can list scripts from multiple bases |
+| `base_id` | Script tail — match against `model/diagnostic/base_architectures.md` | Tracker sheets — one row can list scripts from multiple bases |
 
 ---
 
@@ -114,7 +114,7 @@ The `q1_family` name is the same; `base_id` distinguishes them.
 
 ## STEP 3 — BASE ID: read the script tail
 
-Read `model/base_architectures.md` if you haven't already this session.
+Read `model/diagnostic/base_architectures.md` if you haven't already this session.
 
 Base is defined by the tail/ending. **Not word count. Not Edward/Marcy timing. Not the sheet.**
 
@@ -208,23 +208,23 @@ Confidence levels:
 ### 5B — `data/status.csv`
 
 Update `q1_family`, `base_id`, and `opening_device` columns for the script row.
-**Deriving `opening_device`:** default to the `q1_family` name (e.g. `q1_family = Pack_Trial` → `opening_device = Pack_Trial`). Override only if Abhi has assigned a more specific device name — check `model/base_architectures.md` §opening_device axis for known named devices (e.g. `buried_alive`, `magic_mirror`). If none of those match and the family name is the best available label, use the family name.
+**Deriving `opening_device`:** default to the `q1_family` name (e.g. `q1_family = Pack_Trial` → `opening_device = Pack_Trial`). Override only if Abhi has assigned a more specific device name — check `model/diagnostic/base_architectures.md` §opening_device axis for known named devices (e.g. `buried_alive`, `magic_mirror`). If none of those match and the family name is the best available label, use the family name.
 
-### 5C — `model/backfill_tracker.md`
+### 5C — `model/diagnostic/backfill_tracker.md`
 
 - If script was on the standalone table: move it off. Update the standalone count.
 - Update the family's row count — increment the **A0 count** if `archetype = A0` (read at Step 4),
   or the **A4 count** otherwise. Do not guess; read the value from Step 4.
 - If the family now has 3+ coded members: flag the synthesis checkpoint.
 
-### 5D — `model/q1_architecture_map.md`
+### 5D — `model/diagnostic/q1_architecture_map.md`
 
 - Find the row for this `q1_family × base_id` combination.
 - If it doesn't exist: add a new row with A0/A4 count and `insufficient_data` verdict.
 - If it exists: increment the A0 or A4 count based on this script's archetype.
 - Update the Notes column if the new script changes the family picture.
 
-### 5E — `model/lens_levers.md`
+### 5E — `model/diagnostic/lens_levers.md`
 
 - **Only update if this script is an A0 winner being added to a family for the first time.**
 - If the family already had A0 winners, check whether this one confirms or contradicts
@@ -234,8 +234,8 @@ Update `q1_family`, `base_id`, and `opening_device` columns for the script row.
 ### Cascade commit format
 
 ```bash
-git add data/q1_family_mapping.json data/status.csv model/backfill_tracker.md \
-        model/q1_architecture_map.md model/lens_levers.md
+git add data/q1_family_mapping.json data/status.csv model/diagnostic/backfill_tracker.md \
+        model/diagnostic/q1_architecture_map.md model/diagnostic/lens_levers.md
 git commit -m "data: q1_family — RCPIXXXX assigned to [family] on [base]"
 ```
 

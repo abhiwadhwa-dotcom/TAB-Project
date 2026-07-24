@@ -34,7 +34,7 @@ until proven otherwise.
      Do not run synthesis steps from memory or from tab-script-coding.
    - **If this session includes beat alignment work** (analyzing winner/loser Q1 pairs
      for the Beat Evaluator tool): use the two slash commands below — do NOT do this
-     work ad-hoc. All learnings go to `model/beat_learnings.md`.
+     work ad-hoc. All learnings go to `model/beat_evaluator/beat_learnings.md`.
      - `/fetch-script RCPI_CODE DRIVE_LINK` — fetches a script from Google Drive,
        saves to `data/script_cache/`, auto-strips sluglines, auto-extracts PS blocks,
        runs base detection, reports Q1% and merge scene. Asks for confirmation before
@@ -44,7 +44,7 @@ until proven otherwise.
        for all scripts; one "confirmed" reply unlocks all pair analysis for the session.
      - `/beat-pair WINNER_CODE LOSER_CODE` — extracts Q1s, builds 3-column beat tables
        (What happens / Underlying emotion / Listener state), classifies pattern/failure
-       mode, appends full analysis to `model/beat_learnings.md`. Auto-proceeds unless
+       mode, appends full analysis to `model/beat_evaluator/beat_learnings.md`. Auto-proceeds unless
        a merge anomaly is detected (Q1 > 40%, < 5%, base conflict, or not detected).
      
      **Automated in all three commands:** slugline stripping, PS block extraction,
@@ -260,12 +260,12 @@ analysis in `data/CHANGELOG.md`).
   assigned or corrected for any script (in status.csv), the following docs MUST
   be updated in the SAME session — no exceptions, no deferred updates:
   1. `data/status.csv` — the assignment itself
-  2. `model/backfill_tracker.md` — move script off standalone table (if applicable);
+  2. `model/diagnostic/backfill_tracker.md` — move script off standalone table (if applicable);
      update family row counts; flag synthesis checkpoint if family reaches 3+ coded
-  3. `model/q1_architecture_map.md` — update or add the family's row(s) with
+  3. `model/diagnostic/q1_architecture_map.md` — update or add the family's row(s) with
      correct A0/A4 counts and verdict (viable / insufficient_data / base_mismatch /
      terminal_candidate)
-  4. `model/lens_levers.md` — update evidence base if a new A0 winner is added to
+  4. `model/diagnostic/lens_levers.md` — update evidence base if a new A0 winner is added to
      a family (it may change lever confidence)
   Commit all four files together: `data: q1_family — [SCRIPT_CODE(s)] assigned`.
   The lookup method: search the raw CSV and the TAB Way Fwd / TAB New Base Way Fwd
@@ -386,28 +386,46 @@ promoted into the 5th lever. Therefore: **nothing surfaced by any of the 12
 lenses is ever discarded silently — it is either a lever, a `flags` tag, or
 prose in the wiki file (and significant findings are all three).**
 
-## MODEL DOCS (added 2026-07-15 — read these when building or debugging the tool)
+## MODEL DOCS (updated 2026-07-25 — two separate tools, two separate folders)
 
-These files are the authoritative references for tool development. CLAUDE.md has
-the summary rules; these docs have the full operational detail.
+**CRITICAL: Two distinct tools exist. They are in separate folders. Do NOT mix them.**
 
-**There are two distinct tools. Read the correct doc for the tool you are working on.**
+### Beat Evaluator — ACTIVE BUILD (`model/beat_evaluator/`)
 
-| Tool | What it is | Architecture doc |
-|---|---|---|
-| **Beat Evaluator** | Pre-script writer-facing tool. Beat-based. No metrics. Builds from `model/beat_learnings.md`. | `model/beat_evaluator_architecture.md` ← **ACTIVE BUILD** |
-| **Diagnostic Tool** | Post-test. 12-lens. Requires performance metrics. Produces WINNER/REWORK/KILL. | `model/tool_architecture.md` ← on hold |
+Pre-script writer-facing tool. Beat-based. No metrics. No 12-lens framework.
 
 | File | What it contains |
 |---|---|
-| `model/beat_evaluator_architecture.md` | **Beat Evaluator full spec.** Evaluation logic, failure mode mapping, output format, build sequence. Read this for the active build. |
-| `model/beat_learnings.md` | **Beat pattern knowledge base.** Learnings A–Z from winner/loser pair analysis. This is what the Beat Evaluator reasons from. |
-| `model/lens_rules.md` | **Definitive 10-lens operationalization.** Sub-lenses L1-A through L11-C with flags and problem-specific resolutions. Source of truth for tool development and for resolving any ambiguity about a lens. |
-| `model/tool_architecture.md` | **Diagnostic tool spec (on hold).** 3-phase workflow (parallel lens reads → synthesis → resolution), input/output schema, data source map, build prerequisites. |
-| `model/lens_levers.md` | **Lever tracking.** Evidence base (N distinct Q1 concepts) and confidence level (provisional/suggestive/confirmed) per lever. Updated at synthesis checkpoints. |
-| `model/q1_architecture_map.md` | **Q1 family × base compatibility.** Which Q1 types work on which bases; terminal candidates; within-family discriminator targets. Updated at synthesis checkpoints. |
-| `model/ps_gallery.md` | **PS gallery.** All 249+ PS texts grouped by family, A0 winners first. Used by L10-B (write new PS) and L1 resolution. Refresh at synthesis checkpoints. |
-| `model/backfill_tracker.md` | **Backfill status.** Per-family tracking of new columns and sub-lens lever extraction. Update at each synthesis pass. |
+| `model/beat_evaluator/architecture.md` | **Full spec — READ THIS FIRST.** Contains LOCKED DECISIONS section at the top. Evaluation logic, 3 modes (incl. Mode 3 writing approach), output format, build sequence. |
+| `model/beat_evaluator/beat_learnings.md` | **Beat pattern knowledge base.** Learnings A–Z from winner/loser pair analysis. This is what the Beat Evaluator reasons from. |
+
+**Skills for Beat Evaluator sessions:** `/fetch-script`, `/check-merges`, `/beat-pair`
+
+### Diagnostic Tool — ON HOLD (`model/diagnostic/`)
+
+Post-test. 12-lens. Requires performance metrics. Produces WINNER/REWORK/KILL.
+
+| File | What it contains |
+|---|---|
+| `model/diagnostic/architecture.md` | **Diagnostic tool spec (on hold).** 3-phase workflow, 12-lens agents, verdict rubric. |
+| `model/diagnostic/lens_rules.md` | Definitive 10-lens operationalization. Sub-lenses L1-A through L11-C. |
+| `model/diagnostic/lens_levers.md` | Lever tracking. Evidence base and confidence per lever. |
+| `model/diagnostic/q1_architecture_map.md` | Q1 family × base compatibility. |
+| `model/diagnostic/ps_gallery.md` | All 249+ PS texts grouped by family. |
+| `model/diagnostic/backfill_tracker.md` | Per-family backfill status. |
+| `model/diagnostic/merge_contracts.md` | Base-specific merge preconditions. |
+| `model/diagnostic/synthesis.md` | Cross-script synthesis findings. |
+| `model/diagnostic/base_architectures.md` | Confirmed base architectures. |
+
+**Skills for Diagnostic Tool sessions:** `tab-script-coding`, `synthesis-pass`, `q1-family-lookup`
+
+### Shared project files (not tool-specific)
+
+- `CLAUDE.md` — project constitution (this file)
+- `data/CHANGELOG.md` — project-level session log
+- `data/status.csv` — single source of truth for script coding status
+- `wiki/` — per-script evidence records
+- `raw/` — source data
 
 **Tool scope (2026-07-15 LOCKED):**
 - **L8 (Character Economy) and L12 (Time & Fatigue) are REMOVED from the diagnostic tool.**
@@ -435,18 +453,20 @@ responsible (always: the session that creates the triggering event).
 | `data/status.csv` | After EVERY script coded — all columns in one write | `code: <SCRIPT_CODE> — 12 lenses complete` |
 | `wiki/<SCRIPT_CODE>.md` | After EVERY script coded — same commit as status.csv | (rides the script commit) |
 | `data/CHANGELOG.md` | After EVERY session that produces: (a) a new permanent rule, (b) a batch of scripts coded, (c) a finding that changes model understanding, or (d) any infrastructure change to files/columns/tools. Write the entry BEFORE the session ends, not in a future session. | `docs: CHANGELOG — [date] [brief description]` |
-| `model/backfill_tracker.md` | (1) When any script's q1_family is assigned → update family row counts. (2) After each synthesis pass → mark family done. (3) When standalone scripts are resolved. | `docs: backfill_tracker — [family] [event]` |
-| `model/q1_architecture_map.md` | (1) When q1_family is assigned for any script → update A0/A4 counts for that family+base. (2) After each synthesis pass → update verdict + discriminator notes. | `docs: q1_architecture_map — [family] [event]` |
-| `model/lens_levers.md` | After each family synthesis pass → update confidence tier and evidence base for any lever the synthesis confirmed/contradicted. Do NOT update on single-script evidence. | `docs: lens_levers.md — [family] synthesis update` |
-| `model/merge_contracts.md` | When a script's coding confirms, contradicts, or reveals a new precondition for a base (fitp / rof / extended_rof). See SKILL.md Step 12 — this check is mandatory after every script on these bases. | `docs: merge_contracts — [base] [change]` |
-| `model/ps_gallery.md` | After each synthesis pass — regenerate via the extraction script (commit 74caadb). Do NOT manually edit. | `docs: ps_gallery — refresh after [family] synthesis` |
-| `model/synthesis.md` | After a MAJOR synthesis pass that materially changes the model's headline findings (lever confidence, loser taxonomy count, corpus snapshot). Not after every single script. | `docs: synthesis — recount after [families] synthesis` |
+| `model/diagnostic/backfill_tracker.md` | (1) When any script's q1_family is assigned → update family row counts. (2) After each synthesis pass → mark family done. (3) When standalone scripts are resolved. | `docs: backfill_tracker — [family] [event]` |
+| `model/diagnostic/q1_architecture_map.md` | (1) When q1_family is assigned for any script → update A0/A4 counts for that family+base. (2) After each synthesis pass → update verdict + discriminator notes. | `docs: q1_architecture_map — [family] [event]` |
+| `model/diagnostic/lens_levers.md` | After each family synthesis pass → update confidence tier and evidence base for any lever the synthesis confirmed/contradicted. Do NOT update on single-script evidence. | `docs: lens_levers.md — [family] synthesis update` |
+| `model/diagnostic/merge_contracts.md` | When a script's coding confirms, contradicts, or reveals a new precondition for a base (fitp / rof / extended_rof). See SKILL.md Step 12 — this check is mandatory after every script on these bases. | `docs: merge_contracts — [base] [change]` |
+| `model/diagnostic/ps_gallery.md` | After each synthesis pass — regenerate via the extraction script (commit 74caadb). Do NOT manually edit. | `docs: ps_gallery — refresh after [family] synthesis` |
+| `model/diagnostic/synthesis.md` | After a MAJOR synthesis pass that materially changes the model's headline findings (lever confidence, loser taxonomy count, corpus snapshot). Not after every single script. | `docs: synthesis — recount after [families] synthesis` |
 | `CLAUDE.md` | When a new PERMANENT rule is established (standing rules, canon flags, confidence gate, etc.). Happens at most a few times per major session. | `docs: CLAUDE.md — [rule name] permanent rule` |
 | `.claude/skills/tab-script-coding/SKILL.md` | When a new mandatory step is added to the coding protocol (e.g., new column to fill at coding time, new gate check). Keep in sync with CLAUDE.md. | `docs: SKILL.md — [step] update` |
 | `.claude/skills/synthesis-pass/SKILL.md` | When the synthesis pass protocol changes (new mandatory step, new section to update, new staleness rule). Keep in sync with the synthesis section of CLAUDE.md. | `docs: synthesis-pass SKILL.md — [change]` |
-| `model/lens_rules.md` | When a new problem-specific resolution is added during coding (e.g., an ambiguous lens case is resolved and the resolution should apply to future scripts). NOT updated just because a script was coded — only when the resolution is novel enough to generalize. | `docs: lens_rules.md — [lens] resolution added` |
-| `model/base_architectures.md` | When a new base is confirmed (a candidate new base flagged in Step 0.5 is verified via tail-signature analysis and Abhi confirms it). Also update when a multi-anchor / hybrid-base pattern is resolved. | `docs: base_architectures — [base_id] confirmed` |
-| `model/tool_architecture.md` | When tool scope changes (e.g., a lens is added/removed from the diagnostic tool, a new phase is added to the workflow). | `docs: tool_architecture — [change description]` |
+| `model/diagnostic/lens_rules.md` | When a new problem-specific resolution is added during coding (e.g., an ambiguous lens case is resolved and the resolution should apply to future scripts). NOT updated just because a script was coded — only when the resolution is novel enough to generalize. | `docs: lens_rules.md — [lens] resolution added` |
+| `model/diagnostic/base_architectures.md` | When a new base is confirmed (a candidate new base flagged in Step 0.5 is verified via tail-signature analysis and Abhi confirms it). Also update when a multi-anchor / hybrid-base pattern is resolved. | `docs: base_architectures — [base_id] confirmed` |
+| `model/diagnostic/architecture.md` | When tool scope changes (e.g., a lens is added/removed from the diagnostic tool, a new phase is added to the workflow). | `docs: diagnostic/architecture — [change description]` |
+| `model/beat_evaluator/architecture.md` | When a locked decision changes (requires explicit user confirmation) or a new phase is added to the build sequence. | `docs: beat_evaluator/architecture — [change description]` |
+| `model/beat_evaluator/beat_learnings.md` | After every beat pair analysis session. Never modify learnings retroactively without re-reading the source pair. | (rides the beat-pair commit) |
 
 ### The no-defer rule
 
