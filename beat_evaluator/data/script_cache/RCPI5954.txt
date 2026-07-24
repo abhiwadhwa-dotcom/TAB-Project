@@ -1,0 +1,1176 @@
+**TOPSHEET**
+
+  
+
+Show Name:  The Alpha’s Bride
+
+Date: 05/14/2026
+
+Script Title: **US\_TAB\_Release the Rogue + RoF Merge\_FULL CMS\_POD Constantine\_Zach Shucklin**
+
+Writer: Zach Shucklin
+
+Pod Lead: Constantine Trakas
+
+AI Voice: Britney
+
+Writer’s Intention: **Extending Q3-Q4 with FULL CMS script (full attic scene included)**
+
+**(Code RCPI4310 for ROF, NCPI2632 for Release the Rogue Q1)**
+
+**Color of Changes:** **GREEN**
+
+  
+  
+
+Changes:  3 sec play  Thruplay
+
+Highlight  Q1 rewrite Q2 Rewrite Q3 Rewrite Q4 Rewrite
+
+Each Category Cliffhanger Breadcrumbs  Overall Rewrite
+
+  
+
+**PS1**
+
+He's a ruthless womanizer who sleeps with a new woman every night and discards them by dawn. Yet, no woman dares say no because he is the richest, most handsome, and the strongest Alpha. 
+
+  
+
+He has never chased anyone in his life. Then why is he chasing me, a beaten and broken slave with no inner wolf to protect me? 
+
+  
+
+His wolf howled at the mere thought of me, and Damon would end up solving the greatest mystery of my life: why I don't have a wolf.
+
+  
+
+But would he be able to find me in time? 
+
+  
+
+The first time we encountered each other was when he found me near death in the forest. Little did I know who he was at the time.
+
+  
+
+**PS2**
+
+I was supposed to die in that forest.
+
+That was the plan.
+
+My pack tied up a rogue wolf, lured me into its jaws, and waited to see if death would finally wake my inner wolf.
+
+It didn’t.
+
+But something else came for me.
+
+A black wolf with blue eyes.
+
+A ruthless Alpha with no mercy…
+
+And a mate bond neither of us was ready for.
+
+**PS3**
+
+I called out for help, but all I heard was laughter. 
+
+  
+
+They wanted me to die.
+
+  
+
+They laughed while the rogue wolf ripped into my flesh.
+
+Because if I died?
+
+Oh well.
+
+The wolfless omega was useless anyway.
+
+But if the attack awakened my inner wolf…
+
+Then maybe I’d finally be worth something to the pack.
+
+Instead, the attack awakened something far more dangerous.
+
+Alpha Damon’s obsession with me.
+
+  
+
+**BASE SCRIPT:**
+
+**\[Exterior, Forest, Day\]**
+
+My face was covered in blood after a rogue wolf attacked me. A mysterious man with a low, commanding voice scooped me up and carried me away from the carnage in the woods back toward the Red Moon Pack compound. Something about my scent drew him to me just in time.
+
+"Stay with me, little one," his voice rumbled against my ear, deep and protective. "Don't you dare die on me." 
+
+But I was trying to save the princess. That's what had gotten me into this mess.
+
+**\[Exterior, Gothic mansion patio near a forest, Day\]**
+
+It was true. Minutes before the rogue wolf attacked me, I was serving lunch to the Omega boys while Alpha Edward and his Betas went on their weekly pack hunt.
+
+I had just set down the wooden platters when we heard a shriek pierce the afternoon air.
+
+"Help me\!"
+
+The cry came from the woods beyond the compound. I recognized that voice immediately. It was Princess Marcy, Alpha Edward's daughter.
+
+The Omega boys dropped their bread and looked toward the forest. A heavy, menacing growl followed Marcy's scream.
+
+"The princess is in trouble\! We have to save her\!" I shouted, already moving toward the woods.
+
+**\[Exterior, Forest, Day\]**
+
+The Omega boys followed behind me, but they soon slowed almost to a halt. 
+
+"Move, you cowards\!" I demanded, but they didn't listen to me. They had other plans I had no idea about.
+
+"Over here\!" Marcy's voice called from deeper in the woods.
+
+I followed the sounds of her desperate cries until I found her hiding in a cramped cave. But blocking her escape was something that made my blood run cold.
+
+A massive rogue wolf, easily twice the size of any pack wolf I'd ever seen, was straining against a thick rope tied to a nearby tree. The beast's yellow eyes were wild with bloodlust, its black lips pulled back to reveal razor-sharp fangs. It was trying desperately to reach Marcy, the rope stretched to its absolute limit.
+
+"Who captured a rogue wolf and tied it to a tree?" I gasped, backing away instinctively.
+
+The rogue wolves were the stuff of nightmares: werewolves who had been cast out from their packs, driven mad by isolation and rage. Even fully transformed pack members feared them.
+
+I turned to the Omega boys for help, but they just stood there, watching. At first, I thought they were paralyzed by fear.
+
+"Do something\!" I pleaded with them.
+
+They remained motionless, their faces unreadable.
+
+"The Alpha's daughter is in there\!"
+
+Something felt off. The Omegas were uncharacteristically uncooperative. I didn't have time to think twice, so I grabbed a rock and hurled it at the rogue wolf. I missed. I threw another and missed again. Finally, I picked up a heavy branch and advanced toward the beast.
+
+"Get back\!" I shouted, swinging the branch to keep the wolf at bay.
+
+The rogue wolf snarled and snapped, but the rope held it just out of reach. I could see Marcy peeking out from the cave.
+
+"Run, Marcy\! I'll keep it distracted\!"
+
+As the princess scrambled out of the cave and fled, the rogue wolf's attention turned to its original prey. But now it had found a new target: me.
+
+The beast lunged forward, and I heard the sickening sound of rope snapping. "" ''
+
+Before I knew it, I was on the forest floor. The rogue wolf had broken free and pounced on me with crushing force. I screamed for help, but something felt horribly wrong.
+
+Around me, I heard Marcy and the Omegas screaming with me at the top of their lungs. But what I thought were screams at first turned out to be laughter.
+
+"What's wrong with you?\!" I gasped, trying to push the massive wolf off me.
+
+The beast's claws raked across my face, mixing mud with my blood and tears. Its breath was hot and rancid against my skin as it prepared to tear out my throat.
+
+"Alpha Edward\!" I called out desperately as I saw him emerge from the trees with his hunting party.
+
+Surely he would save me. 
+
+But Alpha Edward just stood there watching. His cold eyes assessed the situation with calculated indifference.
+
+"Please\!" I begged, blood streaming down my face. "Help me\!"
+
+"Kill or be killed, orphan," he said simply. "This is how wolves are made."
+
+That's when the horrifying truth crashed over me. This wasn't an accident. This wasn't a random rogue wolf attack.
+
+They had set this up.
+
+Every member of our pack had an inner wolf that awakened around their eighteenth birthday. It's what allowed them to transform from human to werewolf. But mine had never come. I was twenty years old and still wolfless, still weak, still human.
+
+So they had decided to force my awakening. They thought mortal danger would finally bring out my wolf, the way it did for others during their violent initiation rituals.
+
+The Omega boys weren't cowards. They were following orders. And Alpha Edward wasn't here to save me. He was here to observe the experiment.
+
+The rogue wolf's jaws clamped down on my shoulder, and I felt something tear deep inside my flesh. White-hot agony shot through my body.
+
+I heard a roar building up from somewhere deep within me. For a moment, I thought it was my wolf finally awakening.
+
+But the roar wasn't coming from me.
+
+It was coming from behind the rogue wolf.
+
+An enormous black wolf, even larger than the rogue, came crashing through the underbrush. Its fur was midnight black, its eyes a piercing blue, and it moved with the fluid power of a true Alpha.
+
+Marcy, Alpha Edward, and the Omega boys scattered in terror, abandoning me to face both beasts alone. This new beast was clearly not part of their initial plan to get my inner wolf to come out.
+
+The black wolf pounced on the rogue with incredible force, knocking it off of me. I watched through a haze of pain as the two massive creatures squared off against each other, snarling and circling.
+
+The black wolf's presence was overwhelming: powerful, protective, and strangely familiar. Even through my agony, I felt drawn to it in a way I couldn't understand. He, too, felt drawn to me, but not in a way I could ever expect.
+
+The blood loss was too much. My vision started to blur, and the sounds of the epic battle faded into darkness.
+
+I passed out to the sounds of wolves fighting over my broken body.
+
+I heard a voice break through my dark daze. "Stay with me, little one," he gently breathed against my ear. "Don't you dare die on me."
+
+My limp body was gently hoisted off the forest floor. The mysterious shifter took me from the middle of the woods back to my pack compound. He took in my scent and was so enraptured by the smell of citrus and freesia that he considered stealing me from my pack.
+
+But when he heard the Omega boys rustling through the brush, he delicately placed me on the ground to be discovered by my pack, shifted, and ran deep into the woods so as not to get caught.
+
+**\[Interior, Gothic mansion hospital wing, Day\]**
+
+I didn't know how much time had passed when I woke up in the hospital wing of the Red Moon Pack house. My injuries had been bandaged, though I could feel the deep ache of healing wounds beneath the wrappings.
+
+The first thought I had when regaining consciousness was of my unknown hero. Where was he? What did he want from me? Was it something sinister? But my wandering mind was quickly interrupted when I heard her.
+
+"Finally awake, are we?" Luna Layla's sharp voice cut through my grogginess. Alpha Edward's mate stood beside my bed, her arms crossed and her expression impatient. "You're lucky we found your feeble body on the front lawn. Apparently, you managed to crawl away from those rogues all on your own."
+
+Crawl away on my own? They had no idea that I didn't escape the rogues, I was saved by one. Meanwhile, I had no idea what day it was.
+
+"How long was I...?"
+
+"Three days," she snapped. "Three days of you lying here uselessly while we have important guests to attend to. The Dark Howlers Pack has arrived, and we need every servant working."
+
+My stomach dropped. The Dark Howlers: the most powerful pack in The Realm. Alpha Edward had been planning this visit for months, hoping to arrange a marriage between Princess Marcy and their Alpha, Damon.
+
+"You'd better get back to work immediately. Alpha Damon needs fresh towels taken to his chambers right now. What are you waiting for?\!"
+
+I struggled to sit up, every movement sending shocks of pain through my healing body. But I knew better than to argue with Luna Layla.
+
+**\[Interior, Gothic mansion hallway, Day\]**
+
+I gathered a stack of clean towels and made my way carefully through the mansion's corridors toward the guest wing. My legs were still weak, and I had to stop several times to catch my breath.
+
+Please don't let him be in his room, I prayed silently. I wasn't ready to face any Dark Howler wolves, especially not their Alpha.
+
+**\[Interior, Gothic mansion bedroom, Day\]**
+
+When I pushed open the door to Alpha Damon's chambers, I froze in horror.
+
+Damon was indeed in his room. But he wasn't alone.
+
+There was Marcy. On her knees. Between Damon’s legs. 
+
+Marcy whipped around, her eyes blazing with fury as they locked onto Talia’s. The insolence\! 
+
+A jolt of fear shot up Talia’s spine. Retribution would be certain.
+
+Damon’s eyes snapped to Talia.
+
+“Stop\!” he barked.
+
+But Talia was gone, bolting from the room, too terrified to look back.
+
+What Talia didn’t know, what she *couldn’t* have known, is that in that moment, Damon’s world had shifted.
+
+*Her scent.* It hit his veins like a spark of kindling, igniting something primal within him.
+
+Could it be? His inner wolf howled the truth within him, again and again. She, a lowly omega, a serving girl without a friend, was his *fated mate*?
+
+**\[SFX: TALIA’S FOOTSTEPS POUNDING UP THE STAIRS\]**
+
+**\[Attic, night.  A dilapidated, dank attic space, sparsely furnished.\]**
+
+Ignoring the mocking laughter of Anna and the others, Talia ran until she reached the attic, shoving the cabinet against the door before collapsing in the corner, struggling to quiet her frantic breathing.
+
+'Is this it? Is this the day I die?'
+
+**\[SFX: SMACK AS MARCY HITS THE FLOOR, ZIP OF DAMON’S ZIPPER\]**
+
+**\[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furnishings.\]**
+
+Back in Damon’s room, Marcy landed clumsily on her backside as Damon shoved her away, his expression thunderous and unreadable.
+
+"Who was that girl?" he demanded, hastily buttoning his pants.
+
+Marcy knew exactly who she was. Talia. That wolf-less bitch. How dare she step into an Alpha’s chambers uninvited? And worse, if word got out that Marcy had been *pleasuring* Damon before he’d even proposed... she’d be humiliated. A laughingstock. Her reputation would be in shreds.
+
+Marcy’s jaw clenched with fury. She should’ve done more than just beat the girl this morning.
+
+But Damon didn’t notice Marcy’s simmering rage. He was too distracted, his mind replaying the moment when *she* walked in. How that intoxicating scent, freesia and citrus, had struck him. How his wolf had howled, wild and urgent. All he could think about was pulling her into his arms.
+
+'Mate.' His wolf howled in confirmation. 
+
+He had never expected to hear that word. Never wanted to. And yet, the moment Talia entered the room, something inside him had shifted, changed.
+
+His wolf growled inside him. 'Find her\!'
+
+Damon clenched his jaw. "Find her,” He ordered. “Now."
+
+Marcy hesitated, she was confused. Why would an Alpha give a shit about a slave? Damon’s Alpha energy radiated off of her, making her lower her head. "Yes, Alpha Damon."
+
+But Marcy already knew. She’d be doing much more than just finding her… 
+
+Meanwhile, Damon paced, running his tongue over his teeth, irritated beyond reason. His body still ached with unfinished release, but the thought of Marcy’s coconut scent made him recoil. It wasn’t her scent he wanted, it wasn’t her body against his that he needed.
+
+It was her. Talia.
+
+The girl with the smart doe eyes and copper-colored hair.
+
+**\[SFX: HEAVY FOOTSTEPS ECHOING DOWN THE HALLWAY\]**
+
+Damon prowled through the packhouse, inhaling deeply. Nothing. No trace of her scent.
+
+His wolf snarled. 'Find her\!'
+
+'If she was really my mate, why did she run? Why didn’t she feel it too?'
+
+'You had another woman on her knees in front of you,' his wolf sneered. 'What did you expect? That she’d throw herself into your arms?'
+
+Damon scowled. His instincts screamed at him to chase, but logic held him back. He needed to stay in control. If he lost control and Marcy found out the truth, there was no telling what they would do to her\! 
+
+For now, he would wait.
+
+**\[SFX: KNOCKS ON THE DOOR\]**
+
+Later that night, Marcy returned to Damon’s chambers. She couldn't wait to tell him how she put the girl in her place, that wretched, wolf-less slave. But when she saw Damon standing there, Marcy forgot all about the girl.
+
+And she would make him forget all about her too.
+
+But Damon barely acknowledged her, his mind consumed by the memory of that freesia scent.
+
+Marcy advanced, “Hello, Damon.”
+
+Damon swiftly turned toward the door to see Marcy peeking in. He wondered if she even knocked, but even if she did, he probably wouldn't have noticed.
+
+He never felt this distracted\!
+
+What if that was an enemy? That copper-haired girl already caused him to be weak, and he didn't even acknowledge their mate bond.
+
+"Why are you here?" Damon asked.
+
+"You look tense..." Marcy said while reluctantly putting her palms on Damon's firm chest. 
+
+"I can help you relax."
+
+Damon's lips lifted into a half-smirk. "And how would you do that?"
+
+"I know that nothing is confirmed, but technically, we are engaged,"
+
+Damon observed her fingers as they moved slightly. 
+
+She felt him out over the thin fabric of his shirt.
+
+He noticed a big ring on her right middle finger, an oval-shaped ruby with small diamonds surrounding it. 
+
+Damon looked at her almond-shaped blue eyes, straight nose, and full lips, and he confirmed that she objectively appeared attractive.
+
+Damon felt his wolf's anger and dejection, but he decided to ignore it.
+
+Unaware of the conversation Damon had with his wolf, Marcy inched closer to Damon and she smiled seductively.
+
+"I can..."
+
+Before Marcy could finish her sentence, Damon's hand landed at the back of her head, and he pulled her closer for a kiss, pulling her toward the bed.
+
+“Wait,” Marcy breathed.
+
+"Wait?” Damon replied, “What happened to were technically engaged? Get out."
+
+Marcy didn't understand.
+
+"What?"
+
+"I said... GET OUT\!"
+
+**\[SFX: CLOCK CHIMING\]**
+
+**\[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier.\]**
+
+The clock struck two. Damon lay restless, tension coiled in his muscles, his thoughts tangled in a torment he refused to name. The oppressive stillness of the Red Moon packhouse suffocated him. He needed air. Control. Escape.
+
+He moved silently, intent on a midnight run—until it hit him. Freesia.
+
+That intoxicating scent. Sweet citrus and wild temptation. His pulse pounded, his body moving before his mind caught up, drawn to the scent like a predator to prey. His hunt led him to the kitchen, shadow pooling in the corner, the hum of the refrigerator filling the quiet.
+
+**\[Royal Pack Mansion, Kitchen, dead of night. Empty workspace with copper pots, stone countertops, moonlight streaming through high windows, wall pantry shelves in shadows.\]**
+
+And there she was.
+
+A small figure bathed in the cold glow of the open fridge, unaware of the danger lurking just behind her.
+
+Damon closed the distance. Too close. Close enough that his heat ghosted over her nape, close enough that he could imagine how she’d feel beneath him. Soft. His.
+
+"Mhm." His voice came unbidden, dark, possessive.
+
+Talia gasped, jerking back—right into him.
+
+**\[SFX: SHARP INHALE, HEAD THUDDING AGAINST SHELF\]**
+
+She spun, eyes wide, body trembling. Fear. A scent he despised on her.
+
+"Aw," she whimpered, rubbing the back of her head, shrinking under his gaze. Wrong move, little one. You’re not leaving.
+
+She scurried sideways, but Damon was faster, his arm blocking her escape.
+
+"What are you sorry for?" he murmured, his voice low, dangerous.
+
+She stammered, refusing to meet his eye, her lip caught between her teeth—a sight that shouldn’t send heat curling in his gut, but damn it, it did.
+
+He cupped her chin, tilting her face toward the light. Sparks. A wildfire licked up his arm, searing through his vein. His wolf howled, triumphant. Mate.
+
+But that momentary euphoria crashed when he saw her bruise.
+
+His grip tightened. Rage.
+
+"What happened?" His voice was no longer smooth. It was a blade, sharp with violence.
+
+She flinched. "I—I fell."
+
+"Lies." His thumb ghosted over the mark on her cheek. It was shaped like—a ring.
+
+Marcy.
+
+His wolf roared inside him, demanding blood. Demanding vengeance.
+
+"Who did this?" he growled.
+
+Talia shuddered. "No one."
+
+A lie. A plea. A desperate attempt to protect the monster who hurt her.
+
+Damon inhaled deeply, trying to rein in the storm inside him, but her scent—the sweetness, the fragility—it wrecked him.
+
+"I will not hurt you," he swore, his tone softer now, but she didn't believe him. He could see it in the way her body coiled, ready to run.
+
+Then, she did.
+
+Gone. Vanished.
+
+She had run from him AGAIN, Damon couldn’t believe it.
+
+**\[SFX: DOOR SWINGING SHUT, FOOTSTEP FLEEING\]**
+
+Damon stood frozen for a second. Then—"Damn it\!"
+
+His wolf snarled. Find her.
+
+Damon’s body moved on instinct, chasing the fading scent of freesia into the night.
+
+**\[SFX: OUTDOOR SOUNDS, OWLS HOOTING, GENTLE WIND\]**
+
+**\[Royal Pack Mansion Garden Courtyard, nighttime, Snow-covered formal gardens with iron gates, bare tree branches outlined in white, moonlight reflecting off pristine snow.\]**
+
+Damon halted in the middle of the garden, nostrils flaring as he inhaled deeply, searching for her scent. 
+
+The freesia and citrus still lingered in the air, but it was interwoven with the overpowering fragrance of hydrangeas and roses, scattered wildly by the wind.
+
+"Shit\!" he cursed, his fists clenching. "I lost her. Why did she run?"
+
+'Maybe because you scared the soul out of her.' His wolf growled.
+
+Damon frowned. 'I scared her?'
+
+'You grabbed her, cornered her, demanded answers... You think she’s not used to being mistreated? 
+
+And let’s not forget, the first time she saw you, another she-wolf was on her knees for you, and you barked at her to stop. Hardly a warm introduction, if I may say.'
+
+Damon cursed under his breath. He hadn’t considered it from that angle.
+
+The girl haunted him. Her wide, fearful eyes. The bruises marring her delicate face. The way she shrank when he spoke. It made something primal inside him snap.
+
+'If she’s my mate, why didn’t she feel it? She should have wanted to be near me, not running for her life.'
+
+'Maybe she doesn’t know you’re her mate.'
+
+'Is she too young?'
+
+'No, she’s small and malnourished, but she’s definitely over eighteen.' His wolf hesitated. 'The problem is... I can’t sense her wolf.'
+
+Damon’s body stiffened. 'She’s a human?'
+
+That thought made him recoil. A human? The Moon Goddess paired a fragile human with an Alpha like him? That was insanity.
+
+'No,' his wolf corrected. 'She’s a she-wolf. But for some reason, her inner wolf hasn’t awakened. It could be abuse. Starvation. Or something darker. Maybe… her wolf has been silenced.”
+
+*Silenced? Who would do such a thing? What reason could they possibly have to justify such cruelty?* Ripping a wolf from her other half, severing the sacred bond between soul and beast.  Damon couldn’t imagine a fate more brutal. More inhumane.
+
+Damon raked a hand through his hair, his frustration mounting. He’d frightened her. He let her leave without food. And now, she was out there—alone, vulnerable.
+
+'How do I fix this?'
+
+His wolf growled. 'Fix what? 
+
+You came here to seduce Marcy, ruin Alpha Edward’s plans, and leave. 
+
+What changed? You want to apologize for being an ass and take her out for dinner?'
+
+Damon scowled, staring at the darkened tree line in the distance.
+
+**\[SFX: TREES RUSTLING IN THE WIND\]**
+
+He wasn’t the kind of man to coddle or chase after anyone. He told himself to forget her, to move on. 
+
+But the truth was, he wasn’t sure if he could.
+
+**\[Royal Pack Mansion, night. Grand Stairway, Interior, A large staircase lined with ancestral portraits, burgundy carpet, wall sconces mounted with dim lighting.\]**
+
+Damon stormed up the stairs, each step heavier than the last. His blood ran hot, his chest tight with frustration he couldn’t shake.
+
+She ran from him.
+
+The copper-haired girl with those wide, frightened eyes and the scent that still clung to his skin. Like she wanted nothing to do with him.
+
+Fine. Let her go.
+
+He threw the bedroom door open without thinking—and froze.
+
+**\[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, silk tapestries depicting pack history, private sitting area with velvet furnishings.\]**
+
+Nora was already there, draped across his bed like she belonged, wearing nothing but a wicked smirk.
+
+“I figured you’d need company,” she purred, stretching, letting her fingers trail across his pillow. Marking her territory. "Rough night?"
+
+Damon exhaled hard, his fists clenching at his sides. The girl’s scent was still in his head, citrus and freesia, clinging like a curse.
+
+But Nora smelled of want. Willing. Available.
+
+A distraction.
+
+That’s all he needed. That’s all this was.
+
+He closed the door with a snap and stepped toward the bed, gaze dark and unreadable.
+
+“Shut up,” he growled.
+
+Then he grabbed her.
+
+**\[SFX: SOUND OF THE SHOWER RUNNING AND TURNING OFF, DAMON SIGHS\]**
+
+Damon sat on the edge of the bed later, running a hand through his damp hair. The shower hadn’t washed away the frustration, nor the bitter aftertaste of what just happened. Nora was already gone.
+
+He glanced down and saw a pair of torn panties near the foot of the bed.
+
+Not Marcy’s.
+
+Nora’s.
+
+His lip curled. Perfect. Just another mess to clean up.
+
+*"You’re a damn fool."* His wolf's voice slithered into his mind, thick with disgust. *"Did that make you forget her? Did she feel like our mate?"*
+
+Damon clenched his jaw. No.
+
+Nora had been warm, willing—everything he should’ve wanted. But it had been empty. Pointless. The moment his release faded, the hunger in his chest only grew sharper.
+
+His wolf sneered. *"I warned you. She is the only one who can satisfy us."*
+
+Damon growled under his breath. He didn’t want this to be true. He didn’t want to need the girl with the copper-colored hair.
+
+And yet… he did.
+
+If he was ever going to find peace again, he needed to find her.
+
+His frail, elusive mate.
+
+The Omega who kept slipping through his fingers.
+
+**\[SFX: BIRDS CHIRPING, EARLY MORNING AMBIENCE\]**
+
+The next morning, Damon contacted Caden and Maya through their mind link.
+
+'Are you guys up?'
+
+'We are now,' Caden grumbled.
+
+They had an agreement—nights were private between him and Maya, and Damon only disturbed them if something urgent came up.
+
+Maya’s voice grew alert. 'Did something happen?'
+
+'Caden, come to my room.'
+
+There was a pause before Caden responded. 'On my way.'
+
+When Caden arrived, he gave the room a once-over before raising a brow at Damon. "You look like shit. Were you attacked?"
+
+His gaze fell on the shredded panties discarded on the floor. "Oh. Never mind. Guess you had a long night."
+
+Damon wasn’t in the mood for jokes. 
+
+He tossed and turned the entire night, plagued by nightmares. He saw the copper-haired girl trapped in darkness, shadowy hands choking her, bruising her skin. He clawed at an invisible barrier, screaming her name.
+
+Except he didn’t even know her name.
+
+"How did you feel when you met Maya?" Damon asked abruptly.
+
+Caden’s grin faded. "Why? Is Marcy your mate?"
+
+Damon rolled his eyes. "Just answer the damn question."
+
+**\[SFX: CADEN SIGHS\]**
+
+"Attraction, sparks, happiness. I needed Maya to be happy so I could be happy. I thought I knew what happiness was before, but after meeting her, I realized I’d been clueless."
+
+Damon clenched his jaw. That wasn’t what he felt. He felt restless, furious, out of control.
+
+"Did you ever think about resisting it?"
+
+Caden looked appalled. "Why the hell would I? She’s the best thing that ever happened to me. I waited my whole life for her. Why would I reject her?"
+
+Damon’s stomach twisted. "What if Maya was in danger because of you? Would you pick her safety over your happiness? What if the only way to protect her was to reject her?"
+
+Caden frowned. "What kind of twisted scenario is that? I wouldn’t be happy if she suffered. Rejection would break us both, so I’d rather face danger together."
+
+He eyed Damon sharply. "What’s going on? Did last night fry your brain?"
+
+Damon exhaled harshly. "I don’t know what’s going on."
+
+Caden shrugged. "Alright. We’re still leaving after breakfast, right?"
+
+Damon hesitated. Could he really leave without seeing her again? Just one more time—to make sure she was okay, to confirm that the sparks weren’t in his head?
+
+"Let me think about it.”
+
+Caden studied his Alpha, his oldest friend. There was something Damon wasn’t saying. He could feel it. But he didn’t press. Damon would talk when he was ready, and when he did, Caden would be there. He always was.
+
+He couldn’t have known Damon’s mind was consumed by the copper-haired girl, his true fated mate. Or that beneath his calm exterior, he was seething over the bruise Marcy had left on her skin. That cruel woman. His so-called betrothed. He could tear her apart if it wouldn't start a damn war. Though maybe there were other ways to destroy her…
+
+Caden turned toward the door when Damon’s voice stopped him. “Could you look into Marcy for me? Anything we can use to discredit her: past scandals, secrets, whatever you can find.”
+
+Caden nodded without hesitation. “Anything, Damon.” He slipped out, closing the door softly behind him.
+
+**\[MUSIC: PENSIVE STRINGS\]**
+
+'Are you thinking about rejecting her?' his wolf asked.
+
+Damon sighed. 'I need to protect her.'
+
+'Then keep her close. Don’t reject her.'
+
+His wolf had explained that, without her wolf, Talia didn’t feel the bond. She wasn’t drawn to him the way he was to her. To win her, he’d have to do it the human way; court her, earn her trust. 
+
+But without the bond, nothing guaranteed she would stay and that terrified Damon the most\!
+
+Damon didn’t know the first thing about romance, but he knew one thing—no one could know she was his mate.
+
+If Alpha Edward learned, he’d use her against him. She’d become leverage, a hostage. Damon couldn’t allow that.
+
+**\[Royal Pack Mansion, morning. Alpha’s Private Office, Interior, A vast room with polished blackwood furniture, high ceilings, and a floor-to-ceiling window filtering soft mid-day light.\]**
+
+After breakfast, Damon met with Alpha Edward in his office.
+
+**\[SFX: KNOCKING ON DOOR, DOOR OPENING\]**
+
+"I wonder if you’re aware of how your Omegas are treated," Damon said.
+
+Alpha Edward frowned. "Elaborate."
+
+"Do they get paid? Fed? Protected?"
+
+Edward bristled. “We provide accommodations, three meals a day. They have access to the kitchen. We train them, discipline them if necessary, but no one is mistreated."
+
+Damon leaned forward. "Then why did I see one yesterday, perfectly fine—and hours later, covered in bruises?"
+
+Alpha Edward’s jaw tightened. "Disputes happen."
+
+Damon smirked. "Then maybe you should have a chat with your daughter."
+
+Edward’s eyes sharpened. "Marcy?"
+
+"A Luna should protect her people—not beat them to a pulp. If my mate was ever treated like that—" Damon cut himself off, clenching his fists.
+
+Edward narrowed his eyes. "I’ll speak with her."
+
+Damon smirked. "I’m counting on it."
+
+\[MUSIC: TENSE STRING MUSIC\]
+
+Later when Marcy entered Edward’s study, he cut straight to the point.
+
+"How is your relationship with Damon?"
+
+Marcy smiled. "We’re getting along well. I think he plans on making me his Luna."
+
+Edward’s voice darkened. "Then explain why he thinks you beat Omegas half to death."
+
+Marcy paled.
+
+"What were you thinking?\!" he roared. "You don’t beat an Omega when an Alpha you’re trying to impress is watching\!"
+
+Marcy swallowed hard. She had just made a very dangerous mistake.
+
+**\[SFX: OMINOUS HUM\]**
+
+"Do whatever it takes. Do you understand me?"
+
+Alpha Edward’s voice was razor-sharp, slicing through the thick air between them. His hand slammed against the desk, the loud *crack* making Marcy jump.
+
+Marcy swallowed hard, nodding fervently. "Yes, Father."
+
+"Don’t just ‘yes, Father’ me\!" he snapped, eyes gleaming with fury. "I gave you everything. Position, power, the opportunity to become Luna of the strongest pack\! And you’re ruining it because of your carelessness. Do you know what happens if you fail me? If you mess this up?"
+
+Marcy’s breath hitched. "I—I can fix it. I promise."
+
+Edward’s jaw clenched. "You’d better. Find Damon. Make him yours. By any means necessary."
+
+**\[SFX: FOOTSTEPS HURRYING AWAY, DOOR CLOSING\]**
+
+**\[Royal Pack Mansion Princess Suite, day. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furnishings.\]**
+
+Marcy rushed to her room, slamming the door shut behind her. Her hands trembled as she braced herself against the vanity. *That was close.*
+
+And it was all *her* fault. That lowly mutt, Talia. A constant thorn in Marcy’s side. Why would Alpha Damon, of all people, care so much about such a useless little omega? It made no sense. 
+
+After a deep breath, Marcy steeled herself. She wouldn’t fail.
+
+She stripped off her dress, selected something more daring—plunging neckline, fabric that clung in all the right places—and touched up her makeup before making her way to find Damon.
+
+**\[Royal Pack Mansion, Day. Grand Hallway, Interior, A long corridor lined with portraits, burgundy carpet, wall sconces between doorways, connecting to the guest wing.\]**
+
+She found him outside his room, speaking with his mated betas Caden and Maya.
+
+"Are you guys going out?" she asked, feigning casual interest.
+
+Caden nodded. "James offered to show us around the warrior training grounds."
+
+Marcy barely suppressed her grimace. The training grounds reeked of sweat and desperation, two things she had no interest in.
+
+Damon’s eyes were cold as they landed on her. "Can I help you, Marcy?"
+
+She nearly flinched. His tone was ice. It was worse than anger—he was indifferent.
+
+*He found out.*
+
+The bruised little rat had reached his ears. Her father had been right. She needed to fix this—fast.
+
+She smiled sweetly. "I was hoping we could talk. Just the two of us."
+
+Damon glanced at Caden, who gave him a knowing nod before leading an eye rolling Maya away. 
+
+**\[Royal Pack Mansion Royal Guest Suite, Night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furnishings.\]**
+
+Once they were alone, Marcy stepped forward and, without hesitation, wrapped her arms around Damon’s waist.
+
+He didn’t return the embrace.
+
+Instead, his hands gripped her wrists and peeled her off him as if she were something repugnant.
+
+**\[SFX: DAMON CLEARING HIS THROAT\]**
+
+"What are you doing?"
+
+"I’m sorry," Marcy said quickly.
+
+Damon arched a brow. "For what?"
+
+She hesitated. Did she mean last night? Or the Omega? Or both?
+
+"My behavior yesterday was… unacceptable."
+
+Damon leaned back against the chair, his arms folding over his chest. "You came here to apologize. Do it without touching me."
+
+Marcy took a breath. "I also want to fix things."
+
+His brow lifted. "Fix what, exactly?"
+
+She clenched her hands at her sides. *Just do it. Give him what he wants. You can control him once you’re Luna.*
+
+"I wasn’t thinking straight last night," she admitted. "I said things I didn’t mean."
+
+Damon smirked. "You didn’t mean what you said? About your limits? What you’d do?"
+
+Marcy’s cheeks burned. "I mean… I said we needed to know we were heading toward marriage first. And we are. So… I’m fine with whatever you want to do."
+
+Damon leaned forward, his smirk darkening. "Whatever I want?"
+
+Marcy swallowed. "Yes."
+
+"Undress."
+
+She blinked. *He’s serious.*
+
+With slightly trembling fingers, she unbuttoned the front of her dress, letting the fabric pool around her ankles. She stood before him in lace lingerie, heart hammering.
+
+Damon’s gaze swept over her body, unreadable.
+
+"All of it."
+
+She hesitated for only a second before obeying. The bra slid from her shoulders, the panties kicked to the side. She stood bare, feeling powerful and vulnerable all at once.
+
+Damon’s smirk remained. "Turn around."
+
+She did. Slowly.
+
+Gritting her teeth, she obeyed. Damon circled her slowly. 
+
+**\[SFX: MARCY BREATHING HEAVILY\]**
+
+And then—
+
+*Smack\!*
+
+**\[SFX: SHARP SLAP\]**
+
+Marcy jolted as his palm connected with her bare skin, leaving a bright pink imprint on her skin. The sting melted into pleasure, making her whimper.
+
+She arched her hips, offering more. But Damon stepped away.
+
+She turned, confused, just in time to see him buttoning his cuffs.
+
+"What?" she gasped. "What are you doing?"
+
+Damon smirked, voice dripping amusement. "Parting is such sweet sorrow."
+
+And with that, he walked to the bathroom, washed his hands as if cleansing himself of her, and left without looking back.
+
+Marcy stood there, naked, humiliated.
+
+*He. Just. Left.*
+
+**\[SFX: WOLVES HOWLING IN THE DISTANCE\]**
+
+Damon used his mind link to check on Caden and Maya. 
+
+**\[Royal Pack Mansion, day. Grand Hallway, Interior, A long corridor lined with portraits, burgundy carpet, wall sconces between doorways, connecting to the guest wing.\]**
+
+"That was fast," Caden teased as Damon joined them.
+
+"Shut up," Damon replied.
+
+Maya crossed her arms. "Did you get anything we can use against Marcy?"
+
+Damon exhaled. "No."
+
+Caden and Maya exchanged a look.
+
+"She’s been careful," Caden admitted. "No photos. No proof of her messing around. Just whispers."
+
+Damon’s jaw tightened. "Keep digging. Someone has something."
+
+“We did find something else,” Maya said, holding up a sealed envelope.
+
+Damon’s eyes narrowed. “About Marcy?”
+
+“No,” Caden shook his head. “Another girl from the Red Moon Pack. A servant girl. With copper hair.”
+
+Damon’s eyes widened, his entire body stilled. He snatched the envelope from Maya’s hand and tore it open. He couldn't believe his eyes. 
+
+His grip tightened, voice low and urgent. “We need to find her. The copper-haired girl. *Now*.”
+
+"You don’t even know her name," Maya pointed out.
+
+Damon clenched his fists. *But I know her scent.*
+
+He turned abruptly. "I’ll be back in ten minutes."
+
+Maya and Caden exchanged another look as he strode off.
+
+"What’s gotten into him?" Maya asked.
+
+Caden sighed. "Hell if I know. But I think we just found his weakness."
+
+**\[SFX: FOOTSTEPS, LOW HUM OF NIGHT\]**
+
+As Damon searched the grounds more desperately, he hatched an idea. Damon knew that as a guest he couldn't go anywhere he wanted, so he asked Alpha Edward to assign him an escort.
+
+"Can Marcy accompany you?" Alpha Edward asked. He obviously wanted to increase the time that Damon and Marcy spent together.
+
+He immediately contacted Marcy through the mind link and after a brief pause, he said, "Oh, sorry. She's busy right now. Can you wait a little bit?"
+
+Damon guessed that Marcy sulked after he left her hanging in his room. That made him feel good.
+
+Damon didn't care who accompanied him. He had no clear goal in mind and as long as that person didn't get in his way, it seemed fine. "I'd like to start now if it's OK with you. You can tell Marcy to join me whenever she's ready."
+
+Alpha Edward wondered why Damon seemed in a rush, but he didn't question it. Damon wanted to walk around, and he even acted considerate enough to ask for someone to escort him.
+
+It took Alpha Edward two seconds to find his next candidate. A person who knew what went on and wouldn't embarrass him.
+
+Nora waited for Damon in front of the study with a big smile on her face. "Alpha Edward asked me to escort you and to answer any questions you might have."
+
+Damon hummed in understanding. "Take me to where Omegas stay."
+
+"Sure."
+
+Damon eyed Nora. If she was surprised by this demand, she didn't show it.
+
+Damon observed the two-story high building. The bottom floor had a kitchen, a common area that doubled as a lounge and dining room, and four bedrooms. The upper floor had ten bedrooms.
+
+Based on the information they received about the Red Moon pack, each room housed six to eight people, so Damon estimated about one hundred people in each building.
+
+Nora didn't understand why Damon asked to visit this place, but other than walking through the hallways, he didn't stop.
+
+"Do you want to see inside rooms?"
+
+Damon refused. "That's not necessary. Is this the only building for Omegas?"
+
+"No, there are three more," Nora responded.
+
+"I want to visit them."
+
+Three buildings later, Damon lost hope that he would find the mysterious copper haired girl.
+
+Not a single whiff of freesia appeared, no matter how much he searched.
+
+After four buildings without any hints of the copper haired girl., Damon was frustrated.
+
+"Are you looking for anything in particular?", Nora asked when she saw Damon spacing out in the middle of the hallway.
+
+Damon shrugged and shook his head. He was not sure himself.
+
+Nora stepped closer to him and spoke in a sultry voice, "Whatever you want, I can give you…"
+
+Damon frowned. "Keep your distance, Miss Nora, or people might get the wrong idea." She didn't move and his expression darkened.
+
+"Do you want to start the rumors about us? I wonder, what would Alpha Edward say if he thinks there is something going on between us? I'm sure you are aware of my reputation. One more girl won't make a difference, but for you who tried to ruin Marcy's chances of becoming the Luna of the Dark Howlers pack..." Damon clicked his tongue.
+
+Nora gave him a tight smile and increased the distance between them. She got the message to stay away. For now.
+
+Damon became immersed in his thoughts, completely ignoring Nora who fidgeted by his side. He was recollecting everything he knew about the copper haired girl and trying to come up with something that makes sense. Damon assumed that she was an Omega because she brought towels into his bathroom, and because of the poor treatment she received.
+
+If she had any standing, Alpha Edward wouldn't be oblivious that she was mistreated. Of course, there was a possibility that Alpha Edward knew about it, and he was pretending to be oblivious. However, if he was concealing the issue, he would deny it and not tell Damon that he would talk to Marcy.
+
+Damon spent the last decade among Alphas, and he learned a thing or two about reading them. He was confident that Alpha Edward didn't know that Marcy (and maybe someone else) was physically punishing Omegas.
+
+Damon wanted to ask Nora if she knew something about beatings or the girl with copper-colored hair, but he quickly decided not to. He didn't want to appear to be snooping into something that was not his business and if anyone suspected that he was specifically interested in one girl with poor standing, that could backfire big time.
+
+The last thing he wanted was to jeopardize her in any way. He had to connect the dots on his own.
+
+Anyone with such injuries would probably stay in bed, either in the pack hospital or in her room, and an Omega would help her out. Hell, even if she was an Omega, someone should take care of her and not let her search for food in the middle of the night.
+
+The fact that she was looking for food in the middle of the night while injured, meant that she didn't have dinner, and her skinny appearance told Damon that she skipped many other meals as well. His heart ached.
+
+He thought that maybe she committed some crime and was being punished, but if she was imprisoned or tortured, she wouldn't be able to come to the kitchen, so he crossed off that as a possibility.
+
+If she truly was an Omega, she would live in one of these common buildings, and Damon could pick up her scent. Another mystery was, why would she look for food in the packhouse when there was a kitchen in each of these buildings?
+
+The more Damon thought about it, the less sense it made. It all felt like he was trapped in a game of hide-and-seek. He was exasperated and his mind was a mess.
+
+His life was so much simpler before he saw that girl sneaking out of his room while Marcy was pleasuring him.
+
+Damon didn't want to think about the copper haired girl, and he couldn't believe that he spent so much time searching for her. The girl ran away, and she probably didn't care about him.
+
+The smartest thing to do was leave this pack and return to his routine. Eventually, her addictive scent would fade from his mind, and he would be normal again.
+
+Damon wanted to leave the Red Moon pack and go home. He really did. But as time passed, Damon realized that he couldn't leave without seeing the girl with the copper-colored hair again. Just one more time.
+
+He wanted to ensure that she was fine. At least that's what he told himself. Damon hoped that if he could inhale her sweet citrusy scent of freesia a few more times, he might get sated, or maybe he would find out that it didn't affect him anymore. And then there were those sparks that felt divine. Yes, he needed to feel those again also.
+
+Just once and then he would leave. Definitely.
+
+Damon came up with a million reasons to see the girl he couldn't get out of his mind, and he roamed around the packhouse and community buildings, but with no luck.
+
+It was like the girl simply disappeared.
+
+Damon was desperate. Was she a ghost who came to torture him? He was never this anxious.
+
+Caden and Maya realized that Damon was acting strangely, but he didn't explain anything, no matter how many times they asked.
+
+Damon was irritable and he said more than once that they were leaving, only to turn around and tell them they were staying longer.
+
+To say that Maya and Caden were confused, was an understatement.
+
+When Damon announced that they would stay another night, Caden and Maya started suspecting that Marcy or Alpha Edward drugged Damon or cast some mind-muddling spell on him because this was not Damon they knew.
+
+Damon was never indecisive, and he never refused a naked woman and this was enough proof for Caden and Maya that Damon was losing it.
+
+Caden and Maya agreed that if Damon's behavior escalated, they would take him away by force. The plan was that Maya would distract Damon, and Caden would whack Damon in the head, and then they would drag him into the car and drive away.
+
+Oblivious to Caden's and Maya's plans, Damon thought about his situation and realized that there was only one thing for him to do. He left his room around midnight and headed downstairs.
+
+Damon sat in the kitchen of the packhouse with the lights off and waited. That's where he saw the copper-haired girl, so he hoped that she would show up again.
+
+Damon didn't sleep the previous night, and he was not in his best shape, but every one of his muscles was tense, and he didn't feel like sleeping.
+
+His mind was going through numerous scenarios of what he would say when the mysterious girl showed up, and how she would respond.
+
+Would he play it cool and ask casually how she was doing?
+
+Or maybe he should show a stern expression and demand an explanation to why she disappeared last night without a goodbye?
+
+Or maybe he should make a pitiful expression and say how she hurt his feelings? Based on the internet, girls liked it when a man exposed his vulnerable side.
+
+Damon was still not sure if he should embrace this madness or reject her, but he knew that he had to see her.
+
+**\[SFX: WOLF GROWLING\]**
+
+His wolf would growl in displeasure whenever Damon thought about rejecting her as his mate, and whimper sadly when Damon worried why she was not there yet.
+
+What if she is hurt? Did she leave? Was she hungry? Damon shoved his hand into his hair. Maybe the girl was fine and sleeping and he was an idiot for spending the night in the kitchen.
+
+**\[SFX: CLOCK TICKING\]**
+
+Seconds ticked into minutes that turned to hours, painfully slow, and Damon was exasperated when he saw dawn cracking through the window. She didn't come.
+
+Damon was about to give up and head to his room when footsteps from the hallway got his attention.
+
+He impatiently jumped to his feet, in the hope that it was the copper haired girl.
+
+Damon's handsome eyebrows came together when he saw a woman with a duster in her hand. A blonde Omega in her late-twenties.
+
+Her eyes widened in surprise, and she stuttered. "Can… can I help you, Alpha Damon?"
+
+Damon rubbed his chin. Could she help him? Maybe. He looked around, making sure they were not overheard.
+
+"Can I ask you something, but you make sure it stays between us?"
+
+The woman nodded fervently in small jerky movements.
+
+"I'm trying to find a girl. I believe she is an Omega. This tall…" He gestured with his hand. "Skinny. Waifish. Copper-colored hair this long…" He pointed below his shoulder.
+
+The woman shook her head, indicating that she didn't know the person Damon was searching for.
+
+Damon remembered one more detail. "She wore old clothes that were oversized for her."
+
+The woman made a thoughtful expression.
+
+"You know her?", Damon asked in an urgent whisper while inching closer to the Omega who was now blushing profusely.
+
+"I… I…" The words were stuck in her throat. He was too handsome and too close, and all this was too sudden. "She… maybe…"
+
+"Yes? Yes\!?" He asked impatiently.
+
+She blinked rapidly. "The attic. There is a girl living in the attic."
+
+**\[Interior, Attic,  a dilapidated, dank attic space, sparsely furnished, Day\]**
+
+**\[SFX: DAMON CLIMBING STAIRS\]**
+
+Damon climbed to the attic faster than the wind and his lips curved into a smile when he inhaled the scent of freesia he was craving for.
+
+The girl was there.
+
+He stared at the closed door in front of him and took a moment to compose himself.
+
+Damon thought about how he went all around the Red Moon pack's properties in search of the girl. Why didn't he think of checking the packhouse thoroughly?
+
+He already knew that the girl was not in the common buildings because she came to the kitchen in the packhouse.
+
+Now that he was standing in the attic, he realized that the obvious places would be to check the basement and the attic, as well as any isolated places where guests didn't venture. It seemed that his mind was muddled and he didn't think straight.
+
+Well, it didn't matter. The time had come. She was right there. Behind that door. Hopefully.
+
+Damon knocked on the door lightly and waited.
+
+**\[SFX: KNOCKING ON DOOR\]**
+
+Nothing. He knocked again, this time with a bit more force.
+
+**\[SFX: HARDER KNOCKING\]**
+
+Damon thought that he heard some shuffling from inside, but he was not sure because his heart thundered in his ears. He was never this anxious.
+
+He gave it another knock andDamon thought that he heard some shuffling from inside, but he was not sure because his heart thundered in his ears. He was never this anxious.
+
+He gave it another knock and his patience snapped. Damon turned the handle, stepping inside. 
+
+**\[SFX: MORE KNOCKING\]**
+
+**\[SFX: TURNING DOOR HANDLE\]**
+
+**\[SFX: DOOR OPENING\]**
+
+The attic was dark, the only light filtering through a small window, illuminating a frail figure curled in the corner.
+
+Copper-colored hair spilled over her face, but he could see her wide, honey-brown eyes locked on him.
+
+His breath hitched.
+
+He had found her.
+
+**\[SFX: TENSE STRING MUSIC SWELLS\]**
+
+Talia looked up…and froze.
+
+Her eyes went wide, not with relief, but fear.
+
+“No,” she whispered, scrambling back until there was nowhere left to go. “You—you can’t be here.”
+
+Damon stopped immediately, hands lifting in a placating gesture. “I won’t hurt you.”
+
+Her breath came fast, shallow. She shook her head, panic flashing across her face.
+
+*Why him?*  The thought screamed through her mind. *Why does he keep finding me?*
+
+Then he saw it—the bruises, fresh ones layered over the old. And when she shifted, her sleeve hitched, revealing a swollen wrist.
+
+*Marcy.*
+
+A savage growl rumbled deep in his chest. "She hit you again, didn’t she?"
+
+Panic flickered across her face. "Please don’t say anything. If you do, she’ll hurt me more."
+
+His wolf roared in fury. *She fears more punishment because of me.*
+
+Damon clenched his fists, barely restraining the need to storm out and rip Marcy apart. But the girl in front of him—*his mate*—was trembling. 
+
+He forced his anger down. He did the only thing that made sense in that moment.
+
+He sat down beside her and wrapped her in his arms.
+
+She froze. Then squirmed out of his grip.
+
+“No…” She struggled. “Let go. Please…”
+
+He released her immediately, hands lifting away. “All right. I’m sorry.”
+
+She pulled her knees to her chest, eyes darting to the door, then back to him. His presence wasn’t comfort. It was danger.
+
+*‘She doesn’t trust you’,* his wolf said quietly. ‘*You will have to be patient. Court her. Earn her trust.’*
+
+Damon swallowed. That went against every instinct screaming inside him, but his wolf was right.
+
+“I’m not here to hurt you,” he said carefully. “I want to protect you. You don’t belong here. You don’t have to stay.”
+
+She shook her head at once. “You don’t understand.”
+
+“Then help me,” he said. “Come with me.”
+
+“Why?” She asked, as if she couldn’t bring herself to believe him.
+
+"Because I’ll give you what you deserve. A home. A room of your own. Clothes that fit. Food whenever you want. A doctor for every scratch. No one will ever lay a hand on you again. And if they do, I’ll *deal with them* myself."
+
+His wolf let out a low, possessive growl.
+
+Talia stared at him as if he’d lost his mind. And maybe he had.
+
+"Why do you want to help me?" she whispered.
+
+"Because."
+
+*Because you’re mine.* He thought. 
+
+She didn’t believe him. He could see it in the way her shoulders stayed tense, in the way she never stopped watching the exit.
+
+Damon knew time was of the essence. He feared that at any minute, Edward or one of the other guards would begin to inquire where Damon had gone.
+
+“We have to leave,” Damon said. “Now. You can trust me\!”
+
+Talia’s gaze flicked to the door, then to the small window, then back to him. Escape routes. Distances. Survival. She began to hyperventilate.
+
+“You don’t have a choice,” Damon said, the words heavy with desperation. “Please. You must come with me…You’re in danger. We all are.”
+
+*Danger?\! What does that mean? From who? From what?*
+
+Her chest rose and fell rapidly. 
+
+*What would she do… what could she do?\!*
+
+Trust him and risk everything. Stay and suffer what she knew was coming. Run—and face the unknown alone.
+
+The estate groaned softly around them, footsteps echoing somewhere below.
+
+Talia looked at Damon, her expression unreadable.
+
+She bit the inside of her cheek while considering her options.
+
+One was staying at the Red Moon pack. Anna's bullying was escalating, and Marcy was unpredictable. Yesterday Marcy came to the attic and Talia got a beating for something she didn't do.
+
+The second option was to go to the Dark Howlers pack. Alpha Damon said that in his pack people were accepted. Could it be worse than here? Probably not.
+
+Of course, there was also the third option for Talia to leave on her own somewhere, but that option was scary and uncertain, and it will exist even if she goes with Alpha Damon.
+
+“Come with me.” Damon asked, holding out his hand.
+
+"Just like that?"
+
+Damon nodded. "Just like that."
+
+Talia paused and decided to ask the question that was bothering her from the moment he came to the attic. "How do I know that you are not tricking me?"
+
+Damon stood up and Talia felt chills surround her when his body separated from hers.
+
+He extended his hand toward Talia, palm up. "Let me prove it to you."
+
+***Now that Damon has found his fated mate, how will he keep her safe?\! And what will Talia choose?\! Will she trust him?\! Stay a slave at the Red Moon Estate? Will she attempt to escape from all of them?***
+
+***And what will happen when Edward and Marcy discover Damon has found Talia?\!***
+
+**To find out what happens next, install the PocketFM app in the next minute to get free access to twenty two episodes of  “The Alpha’s Bride,”. Click now before the offer disappears.** 
+
+  

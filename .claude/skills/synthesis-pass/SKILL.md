@@ -31,7 +31,7 @@ and synthesis findings produced by this pass.
 
 For every script in the family with `coding_status = lens_complete_verified` AND any of
 `suffering_type / damon_appearance_timing / q1_architecture_verdict / l4_break_point` = `to_extract`:
-- Read `wiki/<SCRIPT_CODE>.md` → extract values from L4, L7, L11 sections
+- Read `diagnostic/wiki/<SCRIPT_CODE>.md` → extract values from L4, L7, L11 sections
 - Update status.csv rows for those scripts with the extracted values
 - Commit: `data: backfill [family] — suffering_type / damon_timing / q1_arch / l4_break`
 

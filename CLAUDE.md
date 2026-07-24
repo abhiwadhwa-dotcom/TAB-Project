@@ -36,7 +36,7 @@ until proven otherwise.
      for the Beat Evaluator tool): use the two slash commands below — do NOT do this
      work ad-hoc. All learnings go to `beat_evaluator/model/beat_learnings.md`.
      - `/fetch-script RCPI_CODE DRIVE_LINK` — fetches a script from Google Drive,
-       saves to `data/script_cache/`, auto-strips sluglines, auto-extracts PS blocks,
+       saves to `beat_evaluator/data/script_cache/`, auto-strips sluglines, auto-extracts PS blocks,
        runs base detection, reports Q1% and merge scene. Asks for confirmation before
        proceeding. Use this whenever a script isn't already cached.
      - `/check-merges CODE CODE CODE ...` — bulk pre-session scan. Run this ONCE at
@@ -288,7 +288,7 @@ SECOND." (Real precedent: RCPI3256 — CPI+CTRxCTI-only reasoning produced the w
 verdict, REWORK instead of SCALE-WATCH, until the fuller picture was checked.)
 
 Where the figures live: the raw metric figures + their benchmarks are in
-`raw/TAB_Layer1_Verdicts.csv` (columns: `3Sec, ThruPlay, Carry_3s_TP, 25/TP,
+`diagnostic/data/TAB_Layer1_Verdicts.csv` (columns: `3Sec, ThruPlay, Carry_3s_TP, 25/TP,
 CTRxCTI, OCC, Comp025_Imp, Comp_Imp, CPI, Q1_benchmark, Comp_benchmark`, etc.),
 keyed by `Script Code`. `data/status.csv` carries only the pass/fail summaries
 (`v_3sec, v_tp, v_25tp, v_ctrxcti, v_occ, v_q1, v_comp`) + `cpi/spend/installs` —
@@ -328,11 +328,11 @@ Full reverse-engineered gate rules + exception resolution: `data/CHANGELOG.md`.
 - Lens 12 (Time & Fatigue) → no metric; applies as an adjustment factor to ALL the
   above, not a standalone test
 
-Apply this inline in each `wiki/<SCRIPT_CODE>.md` (lens finding → metric figure →
+Apply this inline in each `diagnostic/wiki/<SCRIPT_CODE>.md` (lens finding → metric figure →
 match/mismatch verdict). Do NOT build a separate `lens_metric_tracking.md` yet —
 that gets assembled once enough scripts are coded to warrant it.
 
-1. **Write the full lens-by-lens findings to `wiki/<SCRIPT_CODE>.md`** — all
+1. **Write the full lens-by-lens findings to `diagnostic/wiki/<SCRIPT_CODE>.md`** — all
    12 lenses, each with its actual finding and supporting verbatim quotes, NOT
    a summary. This file is the durable evidence record for the script.
    status.csv holds the *compressed codes*; the wiki file holds the *reasoning
@@ -365,7 +365,7 @@ that gets assembled once enough scripts are coded to warrant it.
    Leave `flags` blank ONLY when a script genuinely surfaces nothing beyond the
    four levers. The full prose behind each tag lives in the wiki file.
 4. Do ONE git commit for that script:
-   `git add data/status.csv wiki/<SCRIPT_CODE>.md && git commit -m "code: <SCRIPT_CODE> — 12 lenses complete"`
+   `git add data/status.csv diagnostic/wiki/<SCRIPT_CODE>.md && git commit -m "code: <SCRIPT_CODE> — 12 lenses complete"`
 5. Do NOT batch multiple scripts into one commit — one script, one commit,
    so the history is auditable script-by-script.
 6. Give the user a short report: lens findings + which lever settings this
@@ -424,8 +424,9 @@ Post-test. 12-lens. Requires performance metrics. Produces WINNER/REWORK/KILL.
 - `CLAUDE.md` — project constitution (this file)
 - `data/CHANGELOG.md` — project-level session log
 - `data/status.csv` — single source of truth for script coding status
-- `wiki/` — per-script evidence records
-- `raw/` — source data
+- `diagnostic/wiki/` — per-script 12-lens coding evidence records
+- `diagnostic/data/` — diagnostic tool source data (CSVs, q1_family_mapping.json)
+- `beat_evaluator/data/` — beat evaluator data (script_cache/, TAB Final Script Data CSV)
 
 **Tool scope (2026-07-15 LOCKED):**
 - **L8 (Character Economy) and L12 (Time & Fatigue) are REMOVED from the diagnostic tool.**
@@ -451,7 +452,7 @@ responsible (always: the session that creates the triggering event).
 | Doc | Update trigger | Commit format |
 |---|---|---|
 | `data/status.csv` | After EVERY script coded — all columns in one write | `code: <SCRIPT_CODE> — 12 lenses complete` |
-| `wiki/<SCRIPT_CODE>.md` | After EVERY script coded — same commit as status.csv | (rides the script commit) |
+| `diagnostic/wiki/<SCRIPT_CODE>.md` | After EVERY script coded — same commit as status.csv | (rides the script commit) |
 | `data/CHANGELOG.md` | After EVERY session that produces: (a) a new permanent rule, (b) a batch of scripts coded, (c) a finding that changes model understanding, or (d) any infrastructure change to files/columns/tools. Write the entry BEFORE the session ends, not in a future session. | `docs: CHANGELOG — [date] [brief description]` |
 | `diagnostic/model/backfill_tracker.md` | (1) When any script's q1_family is assigned → update family row counts. (2) After each synthesis pass → mark family done. (3) When standalone scripts are resolved. | `docs: backfill_tracker — [family] [event]` |
 | `diagnostic/model/q1_architecture_map.md` | (1) When q1_family is assigned for any script → update A0/A4 counts for that family+base. (2) After each synthesis pass → update verdict + discriminator notes. | `docs: q1_architecture_map — [family] [event]` |
@@ -492,7 +493,7 @@ rewritten after synthesis passes complete.**
 
 - Do not mark a script "done" based on reading the Full_Batch1 synthesis
   document alone — that document is a summary, not evidence. Go to the
-  actual script body in `raw/TAB_Phase2_259_Scripts__Scripts.csv`.
+  actual script body in `diagnostic/data/TAB_Phase2_259_Scripts__Scripts.csv`.
 - Do not average/summarize across scripts you have not individually coded
   in status.csv.
 - Do not build or modify anything in `/tools` (the generative or diagnostic

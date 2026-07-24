@@ -16,7 +16,7 @@ One confirmation table. One "yes." Then proceed to pair analysis without re-conf
 
 ## Step 1 — Verify all scripts are cached
 
-Check `data/script_cache/` for each code. If any are missing, list them and stop:
+Check `beat_evaluator/data/script_cache/` for each code. If any are missing, list them and stop:
 > "The following scripts are not in cache: [LIST]. Run `/fetch-script CODE DRIVE_LINK` for each before proceeding."
 
 Do not proceed until all codes are cached.
@@ -58,7 +58,7 @@ codes = [CODE1, CODE2, ...]  # replace with actual codes from arguments
 results = []
 
 for code in codes:
-    raw = Path(f'data/script_cache/{code}.txt').read_text(encoding='utf-8')
+    raw = Path(f'beat_evaluator/data/script_cache/{code}.txt').read_text(encoding='utf-8')
     ps_blocks = extract_ps_blocks(raw)
     body = strip_sluglines(strip_ps_sections(raw))
     base_id, merge_pos, match_counts, flags = detect_base(body)

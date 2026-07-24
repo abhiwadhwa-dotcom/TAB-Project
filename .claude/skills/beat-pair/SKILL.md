@@ -9,7 +9,7 @@ Triggered when the user types `/beat-pair` or asks to analyze a winner/loser pai
 
 **Usage:** `/beat-pair WINNER_CODE LOSER_CODE`
 
-Both scripts must already be in `data/script_cache/`. If not, run `/fetch-script` first.
+Both scripts must already be in `beat_evaluator/data/script_cache/`. If not, run `/fetch-script` first.
 If analyzing multiple pairs this session, run `/check-merges` first to confirm all merge points in one go.
 
 ---
@@ -48,7 +48,7 @@ def extract_ps_blocks(raw):
 
 anomalies = []
 for code, role in [(WINNER_CODE, 'Winner'), (LOSER_CODE, 'Loser')]:
-    raw = Path(f'data/script_cache/{code}.txt').read_text(encoding='utf-8')
+    raw = Path(f'beat_evaluator/data/script_cache/{code}.txt').read_text(encoding='utf-8')
     ps_blocks = extract_ps_blocks(raw)
     body = strip_sluglines(strip_ps_sections(raw))
     base_id, merge_pos, match_counts, flags = detect_base(body)
@@ -111,7 +111,7 @@ def extract_ps_blocks(raw):
     return results
 
 for code in [WINNER_CODE, LOSER_CODE]:
-    raw = Path(f'data/script_cache/{code}.txt').read_text(encoding='utf-8')
+    raw = Path(f'beat_evaluator/data/script_cache/{code}.txt').read_text(encoding='utf-8')
     ps_blocks = extract_ps_blocks(raw)
     body = strip_sluglines(strip_ps_sections(raw))
     base_id, merge_pos, match_counts, flags = detect_base(body)

@@ -37,7 +37,7 @@ independently; neither is a prerequisite of the other.
   and Tier 3 family-specific discriminants are skipped — Tier 1+2 global diagnosis still runs.
 
 ### Required inputs (for tested scripts):
-- **Performance metrics** — from `raw/TAB_Layer1_Verdicts.csv`:
+- **Performance metrics** — from `diagnostic/data/TAB_Layer1_Verdicts.csv`:
   `3Sec, ThruPlay, 25/TP, CTRxCTI, OCC, Comp025_Imp, Comp_Imp, CPI, Confidence`
 - **Gate results** — from `data/status.csv`:
   `v_3sec, v_tp, v_25tp, v_ctrxcti, v_occ, v_q1, v_comp`
@@ -113,7 +113,7 @@ Agent-L6 must classify the narration-person pattern and handle each case differe
 - For L6 only: narration-person classification (one of the four rows above) + which POV character anchors the body and cliffhanger
 
 **Phase 1 data sources:**
-- Script body: direct input or `raw/TAB_Phase2_259_Scripts__Scripts.csv`
+- Script body: direct input or `diagnostic/data/TAB_Phase2_259_Scripts__Scripts.csv`
 - Lens rules: `model/lens_rules.md`
 - Q1 architecture patterns: `model/q1_architecture_map.md` (for L2/L3 and L11)
 - PS gallery: `model/ps_gallery.md` (for L10)
@@ -180,7 +180,7 @@ Using Phase 1 structured output fields (not free-form flags — this is why the 
 
 ---
 
-1. **Metric injection** — pull performance metrics from `raw/TAB_Layer1_Verdicts.csv`
+1. **Metric injection** — pull performance metrics from `diagnostic/data/TAB_Layer1_Verdicts.csv`
    and `data/status.csv`. For each lens finding, check whether the metric
    confirms or contradicts the textual finding. State mismatches plainly.
 
@@ -228,7 +228,7 @@ Using Phase 1 structured output fields (not free-form flags — this is why the 
 
 **Phase 2 data sources:**
 - Phase 1 findings (all nine agent outputs — structured fields, not just flags)
-- `raw/TAB_Layer1_Verdicts.csv` (metric figures: ThruPlay, 25/TP, CTRxCTI, Comp_Imp, CPI, etc.)
+- `diagnostic/data/TAB_Layer1_Verdicts.csv` (metric figures: ThruPlay, 25/TP, CTRxCTI, Comp_Imp, CPI, etc.)
 - `data/status.csv` (gate pass/fail + A0 scripts in same q1_family, for SCALE-WATCH Case 3
   CPI comparison: filter `archetype = A0` AND `q1_family = [this script's family]` AND
   `base_id = [this script's base]` → get min CPI → apply the ≤1.10× inversion threshold)
@@ -319,8 +319,8 @@ reaches 3+ coded members). At that point:
 | `model/q1_architecture_map.md` | Q1 family × base compatibility — feeds L2/L3/L11 |
 | `model/ps_gallery.md` | Winning PS texts by family — feeds L10-B (new PS writing) |
 | `data/status.csv` | Gate pass/fail, archetype, confidence, q1_family, base_id, verdict |
-| `raw/TAB_Layer1_Verdicts.csv` | Actual metric figures (ThruPlay, CTRxCTI, Comp_Imp, CPI, etc.) |
-| `raw/TAB_Phase2_259_Scripts__Scripts.csv` | Script bodies and PS texts |
+| `diagnostic/data/TAB_Layer1_Verdicts.csv` | Actual metric figures (ThruPlay, CTRxCTI, Comp_Imp, CPI, etc.) |
+| `diagnostic/data/TAB_Phase2_259_Scripts__Scripts.csv` | Script bodies and PS texts |
 | `model/merge_contracts.md` | Base-level preconditions — feeds L3 merge integrity check |
 | `wiki/<SCRIPT_CODE>.md` | Full 12-lens findings for coded scripts — reference for L11 patterns |
 

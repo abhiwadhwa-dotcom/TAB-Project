@@ -129,7 +129,7 @@ def detect_base(body: str):
 
 
 def main():
-    csv_path = 'raw/TAB_Phase2_259_Scripts__Scripts.csv'
+    csv_path = 'diagnostic/data/TAB_Phase2_259_Scripts__Scripts.csv'
     print(f"Reading: {csv_path}\n")
 
     results = []

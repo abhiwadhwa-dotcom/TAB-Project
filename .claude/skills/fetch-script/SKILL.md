@@ -1,6 +1,6 @@
 ---
 name: fetch-script
-description: Fetch a TAB script from Google Drive, save to cache, run base detection, and report Q1 boundary. Use before beat-pair whenever a script isn't already in data/script_cache/.
+description: Fetch a TAB script from Google Drive, save to cache, run base detection, and report Q1 boundary. Use before beat-pair whenever a script isn't already in beat_evaluator/data/script_cache/.
 ---
 
 # fetch-script — Fetch, Cache, and Detect Base
@@ -23,7 +23,7 @@ Read the full content as plain text.
 
 ## Step 2 — Save to cache
 
-Write the raw content to: `data/script_cache/{RCPI_CODE}.txt`
+Write the raw content to: `beat_evaluator/data/script_cache/{RCPI_CODE}.txt`
 
 Confirm the save (character count).
 
@@ -56,7 +56,7 @@ def extract_ps_blocks(raw):
     return results
 
 code = '{RCPI_CODE}'
-raw = Path(f'data/script_cache/{code}.txt').read_text(encoding='utf-8')
+raw = Path(f'beat_evaluator/data/script_cache/{code}.txt').read_text(encoding='utf-8')
 ps_blocks = extract_ps_blocks(raw)
 body = strip_sluglines(strip_ps_sections(raw))
 base_id, merge_pos, match_counts, flags = detect_base(body)
@@ -82,7 +82,7 @@ of first uncertainty — always confirm here, regardless of whether the detectio
 | Field | Value |
 |-------|-------|
 | Script | `{RCPI_CODE}` |
-| Cached at | `data/script_cache/{RCPI_CODE}.txt` |
+| Cached at | `beat_evaluator/data/script_cache/{RCPI_CODE}.txt` |
 | Base detected | (base name) |
 | Q1% | X% |
 | Merge scene | "first line of base body — where Q1 hands off" |

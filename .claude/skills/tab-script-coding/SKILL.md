@@ -11,7 +11,7 @@ CLAUDE.md, CLAUDE.md wins — this skill is a checklist layered on top of it, no
 
 ## Step 0 — Confidence gate (check this FIRST, before reading anything else)
 
-Look up the script's `Confidence` value directly from `data/status.csv` / `raw/TAB_Layer1_Verdicts.csv`.
+Look up the script's `Confidence` value directly from `data/status.csv` / `diagnostic/data/TAB_Layer1_Verdicts.csv`.
 Do not infer it, do not assume it, do not check it after forming a verdict.
 
 - **Low** → the verdict is `INCONCLUSIVE (low_confidence)`, full stop. CPI, CTRxCTI, and every
@@ -69,7 +69,7 @@ never `grep` the whole row. A combined data pull that returns the full CSV row (
 PASS/FAILs, cpi, spend, installs) COUNTS as "looking at the metrics" even though it was
 technically run for Step 0 — the sequencing rule is about what enters your context, not your
 stated purpose. If a full row must be pulled for any reason, the 12 lens findings must be
-drafted in a separate message/turn BEFORE any `raw/TAB_Layer1_Verdicts.csv` lookup happens, and
+drafted in a separate message/turn BEFORE any `diagnostic/data/TAB_Layer1_Verdicts.csv` lookup happens, and
 you must disclose in your findings that the full row was already seen.
 
 Only after a lens finding is fully written, pull that lens's target metric and state:
@@ -78,7 +78,7 @@ Only after a lens finding is fully written, pull that lens's target metric and s
 3. Whether the metric's direction matches what the lens finding predicted — state a mismatch
    plainly if there is one. Do not soften or quietly drop a mismatch.
 
-Lens → metric mapping (source: `raw/TAB_Layer1_Verdicts.csv`, direction from `status.csv` `v_` columns):
+Lens → metric mapping (source: `diagnostic/data/TAB_Layer1_Verdicts.csv`, direction from `status.csv` `v_` columns):
 - L1 → ThruPlay% · L2 → CTRxCTI (clean regime only — NOT 25/TP) · L3 → CTRxCTI (clean regime) ·
   L4 → CTRxCTI · L5 → Comp_Imp AND CTRxCTI · L6 → CTRxCTI AND Carry_3s_TP ·
   L7 → Comp_Imp · L9 → 3Sec · L10 → no metric (internal check + action) ·
@@ -96,7 +96,7 @@ to code it.
 
 **ALL wiki files written from this point forward must use sub-lens codes.** This
 makes findings structured enough for synthesis agents to extract without re-reading
-the full prose. Use this exact format in `wiki/<SCRIPT_CODE>.md`:
+the full prose. Use this exact format in `diagnostic/wiki/<SCRIPT_CODE>.md`:
 
 ```markdown
 ## Lens-by-lens (read-first → metric → match)
@@ -331,7 +331,7 @@ Update `data/status.csv` with ALL of the following in the same write — never p
 - q1_family, base_id, opening_device — confirm they are already correct; update if Step 8.5
   found a correction during the actual read
 
-Write/update `wiki/<SCRIPT_CODE>.md` using the sub-lens coded format from Step 1.5.
+Write/update `diagnostic/wiki/<SCRIPT_CODE>.md` using the sub-lens coded format from Step 1.5.
 
 One git commit per script. Never batch multiple scripts into one commit.
 The coding commit is always separate from the q1_family cascade commit (Step 8.5).

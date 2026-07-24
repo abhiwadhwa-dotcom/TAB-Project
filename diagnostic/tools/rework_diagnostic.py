@@ -72,9 +72,9 @@ def extract_lens_section(text, lens_numbers):
 def get_corpus_data(script_code):
     """Load body, metrics, gates, and status for a corpus script."""
     status  = load_csv_row(ROOT / "data" / "status.csv", "script_code", script_code)
-    metrics = load_csv_row(ROOT / "raw" / "TAB_Layer1_Verdicts.csv", "Script Code", script_code)
+    metrics = load_csv_row(ROOT / "diagnostic" / "data" / "TAB_Layer1_Verdicts.csv", "Script Code", script_code)
     script_row = load_csv_row(
-        ROOT / "raw" / "TAB_Phase2_259_Scripts__Scripts.csv", "Script Code", script_code
+        ROOT / "diagnostic" / "data" / "TAB_Phase2_259_Scripts__Scripts.csv", "Script Code", script_code
     )
     return {
         "status":      status,
@@ -712,7 +712,7 @@ def main():
         total_wc = 0
         try:
             total_wc = int(load_csv_row(
-                ROOT / "raw" / "TAB_Phase2_259_Scripts__Scripts.csv",
+                ROOT / "diagnostic" / "data" / "TAB_Phase2_259_Scripts__Scripts.csv",
                 "Script Code", args.script_code
             ).get("Word Count") or 0)
         except Exception:

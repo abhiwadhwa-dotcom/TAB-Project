@@ -32,7 +32,7 @@ Do not defer resolution to Step 8.5 unless a script was missed in the pre-batch 
 ```bash
 python3 -c "
 import json
-with open('data/q1_family_mapping.json') as f:
+with open('diagnostic/data/q1_family_mapping.json') as f:
     data = json.load(f)
 match = next((d for d in data if d['script_code'] == 'RCPIXXXX'), None)
 print(match)
@@ -50,8 +50,8 @@ If either field is missing or `unknown` → proceed.
 
 ```bash
 SCRIPT="RCPIXXXX"
-grep -n "$SCRIPT" "raw/WW CPI - Experiment Tracker - TAB - Way Fwd.csv"
-grep -n "$SCRIPT" "raw/WW CPI - Experiment Tracker - TAB New Base Way Fwd.csv"
+grep -n "$SCRIPT" "diagnostic/data/WW CPI - Experiment Tracker - TAB - Way Fwd.csv"
+grep -n "$SCRIPT" "diagnostic/data/WW CPI - Experiment Tracker - TAB New Base Way Fwd.csv"
 ```
 
 Read ±8 lines around each match to find the **Track Name** (column 3 in the surrounding
@@ -121,7 +121,7 @@ Base is defined by the tail/ending. **Not word count. Not Edward/Marcy timing. N
 ```bash
 python3 -c "
 import csv
-with open('raw/TAB_Phase2_259_Scripts__Scripts.csv') as f:
+with open('diagnostic/data/TAB_Phase2_259_Scripts__Scripts.csv') as f:
     reader = csv.DictReader(f)
     for row in reader:
         if row['Script Code'] == 'RCPIXXXX':
@@ -185,7 +185,7 @@ increment the A0 or A4 count in backfill_tracker.md.
 When `q1_family` or `base_id` is being **set for the first time** (status.csv was blank/unknown),
 the **Q1 FAMILY CASCADE** fires. All five targets must be updated in the same session — no exceptions.
 
-### 5A — `data/q1_family_mapping.json`
+### 5A — `diagnostic/data/q1_family_mapping.json`
 
 Add or update the entry. The `notes` field must state HOW each value was determined:
 
@@ -205,7 +205,7 @@ Confidence levels:
 - `medium` — one of the two required some inference
 - `low` — both required inference, or only one source available
 
-### 5B — `data/status.csv`
+### 5B — `data/status.csv` (shared)
 
 Update `q1_family`, `base_id`, and `opening_device` columns for the script row.
 **Deriving `opening_device`:** default to the `q1_family` name (e.g. `q1_family = Pack_Trial` → `opening_device = Pack_Trial`). Override only if Abhi has assigned a more specific device name — check `diagnostic/model/base_architectures.md` §opening_device axis for known named devices (e.g. `buried_alive`, `magic_mirror`). If none of those match and the family name is the best available label, use the family name.
@@ -234,7 +234,7 @@ Update `q1_family`, `base_id`, and `opening_device` columns for the script row.
 ### Cascade commit format
 
 ```bash
-git add data/q1_family_mapping.json data/status.csv diagnostic/model/backfill_tracker.md \
+git add diagnostic/data/q1_family_mapping.json data/status.csv diagnostic/model/backfill_tracker.md \
         diagnostic/model/q1_architecture_map.md diagnostic/model/lens_levers.md
 git commit -m "data: q1_family — RCPIXXXX assigned to [family] on [base]"
 ```
