@@ -391,10 +391,19 @@ prose in the wiki file (and significant findings are all three).**
 These files are the authoritative references for tool development. CLAUDE.md has
 the summary rules; these docs have the full operational detail.
 
+**There are two distinct tools. Read the correct doc for the tool you are working on.**
+
+| Tool | What it is | Architecture doc |
+|---|---|---|
+| **Beat Evaluator** | Pre-script writer-facing tool. Beat-based. No metrics. Builds from `model/beat_learnings.md`. | `model/beat_evaluator_architecture.md` ← **ACTIVE BUILD** |
+| **Diagnostic Tool** | Post-test. 12-lens. Requires performance metrics. Produces WINNER/REWORK/KILL. | `model/tool_architecture.md` ← on hold |
+
 | File | What it contains |
 |---|---|
+| `model/beat_evaluator_architecture.md` | **Beat Evaluator full spec.** Evaluation logic, failure mode mapping, output format, build sequence. Read this for the active build. |
+| `model/beat_learnings.md` | **Beat pattern knowledge base.** Learnings A–Z from winner/loser pair analysis. This is what the Beat Evaluator reasons from. |
 | `model/lens_rules.md` | **Definitive 10-lens operationalization.** Sub-lenses L1-A through L11-C with flags and problem-specific resolutions. Source of truth for tool development and for resolving any ambiguity about a lens. |
-| `model/tool_architecture.md` | **Full diagnostic tool spec.** 3-phase workflow (parallel lens reads → synthesis → resolution), input/output schema, data source map, build prerequisites. |
+| `model/tool_architecture.md` | **Diagnostic tool spec (on hold).** 3-phase workflow (parallel lens reads → synthesis → resolution), input/output schema, data source map, build prerequisites. |
 | `model/lens_levers.md` | **Lever tracking.** Evidence base (N distinct Q1 concepts) and confidence level (provisional/suggestive/confirmed) per lever. Updated at synthesis checkpoints. |
 | `model/q1_architecture_map.md` | **Q1 family × base compatibility.** Which Q1 types work on which bases; terminal candidates; within-family discriminator targets. Updated at synthesis checkpoints. |
 | `model/ps_gallery.md` | **PS gallery.** All 249+ PS texts grouped by family, A0 winners first. Used by L10-B (write new PS) and L1 resolution. Refresh at synthesis checkpoints. |
