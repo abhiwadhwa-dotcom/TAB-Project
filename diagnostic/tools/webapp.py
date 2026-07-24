@@ -13,7 +13,7 @@ from flask import Flask, render_template_string, request, Response
 # Temporary store: job_id → {"script_tmp": path, "output_tmp": path, "base": str, "family": str}
 _JOBS: dict = {}
 
-ROOT = Path(__file__).parent.parent
+ROOT = Path(__file__).parent.parent.parent  # diagnostic/tools/ -> diagnostic/ -> TAB-Project/
 app = Flask(__name__)
 
 
@@ -966,7 +966,7 @@ def run_stream():
 
     def generate():
         tmp = tempfile.mktemp(suffix=".txt")
-        cmd = [sys.executable, str(ROOT / "tools" / "rework_diagnostic.py"),
+        cmd = [sys.executable, str(ROOT / "diagnostic" / "tools" / "rework_diagnostic.py"),
                "--script_code", code, "--output", tmp]
         if dry:
             cmd.append("--dry_run")
@@ -1040,7 +1040,7 @@ def stream_job(job_id):
         base       = job["base"]
         family     = job["family"]
         try:
-            cmd = [sys.executable, str(ROOT / "tools" / "rework_diagnostic.py"),
+            cmd = [sys.executable, str(ROOT / "diagnostic" / "tools" / "rework_diagnostic.py"),
                    "--script_file", script_tmp,
                    "--base_id", base,
                    "--output", output_tmp]

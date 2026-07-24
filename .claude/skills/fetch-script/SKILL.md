@@ -34,7 +34,7 @@ Execute this Python block:
 ```python
 import re, sys
 from pathlib import Path
-sys.path.insert(0, 'tools')
+sys.path.insert(0, 'shared/tools')
 from detect_bases import detect_base, PROBES
 
 def strip_sluglines(text):

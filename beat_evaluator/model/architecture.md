@@ -2,7 +2,7 @@
 
 **Status:** Design locked 2026-07-25.
 **Last updated:** 2026-07-25
-**Location:** `model/beat_evaluator/` — separate from Diagnostic Tool in `model/diagnostic/`
+**Location:** `beat_evaluator/model/` — separate from Diagnostic Tool in `diagnostic/model/`
 
 ---
 
@@ -21,7 +21,7 @@ explicit confirmation from the user. These are not suggestions — they are lock
 | 5 | **PS evaluation deferred.** Needs a dedicated PS pair analysis pass before this can be built. Add after PS knowledge base is complete. | 2026-07-24 |
 | 6 | **Merge readiness check deferred.** Only 3 distinct merge entry points understood (ROF kitchen, ROF towel, FITP). Entry-point-specific listener state requirements not yet mapped. | 2026-07-24 |
 | 7 | **Output format: 5-column beat table + overall verdict.** Format is fixed. | 2026-07-24 |
-| 8 | **This tool is fully separate from the Diagnostic Tool (`model/diagnostic/`).** Do not reference lens_rules.md, lens_levers.md, the 12-lens framework, or tool_architecture.md when building or modifying this tool. Different purpose, different methodology, different pipeline stage. | 2026-07-25 |
+| 8 | **This tool is fully separate from the Diagnostic Tool (`diagnostic/model/`).** Do not reference lens_rules.md, lens_levers.md, the 12-lens framework, or tool_architecture.md when building or modifying this tool. Different purpose, different methodology, different pipeline stage. | 2026-07-25 |
 
 ---
 
@@ -68,7 +68,7 @@ Mode 3 requires:
 
 ## 3. Knowledge Base
 
-The tool's evaluation rules come from `model/beat_evaluator/beat_learnings.md` —
+The tool's evaluation rules come from `beat_evaluator/model/beat_learnings.md` —
 the running record of winner/loser pair analysis.
 
 As of 2026-07-25: 9 pairs analyzed, learnings A–Z extracted (Y withdrawn),
@@ -174,7 +174,7 @@ instead of proof, the listener accepts the absence as final."
 ## 6. Winning Pattern Recognition
 
 After evaluating the arc, the tool identifies which winning pattern (if any) the Q1 matches.
-Patterns from `model/beat_evaluator/beat_learnings.md`:
+Patterns from `beat_evaluator/model/beat_learnings.md`:
 
 **Pattern A** — Damon's dream → silver wolf / seer → active search → hall recognition.
 Damon-POV dominant. Power proven through his involuntary compulsion. Payoff = eyes.

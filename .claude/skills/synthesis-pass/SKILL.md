@@ -37,7 +37,7 @@ For every script in the family with `coding_status = lens_complete_verified` AND
 
 ---
 
-## 11-B — Update model/diagnostic/q1_architecture_map.md
+## 11-B — Update diagnostic/model/q1_architecture_map.md
 
 - Re-query status.csv for this family's A0/A4 counts per base (may have changed since last pass)
 - Update the family's row(s) in the compatibility table
@@ -47,7 +47,7 @@ For every script in the family with `coding_status = lens_complete_verified` AND
 
 ---
 
-## 11-C — Update model/diagnostic/lens_levers.md
+## 11-C — Update diagnostic/model/lens_levers.md
 
 - For each lever the synthesis confirms or contradicts, update confidence tier:
   provisional → suggestive → confirmed (or mark contradicted)
@@ -57,7 +57,7 @@ For every script in the family with `coding_status = lens_complete_verified` AND
 
 ---
 
-## 11-D — Refresh model/diagnostic/ps_gallery.md
+## 11-D — Refresh diagnostic/model/ps_gallery.md
 
 Run the extraction script to regenerate ps_gallery.md from current data:
 ```bash
@@ -66,7 +66,7 @@ import csv, os
 from collections import defaultdict
 # Full script is in git history (commit 74caadb) — re-run it; do not manually edit ps_gallery.md.
 # Short version: join TAB_Phase2_259_Scripts__Scripts.csv PS texts with status.csv data,
-# group by q1_family, A0 winners first, write to model/diagnostic/ps_gallery.md
+# group by q1_family, A0 winners first, write to diagnostic/model/ps_gallery.md
 PYEOF
 ```
 Commit: `docs: ps_gallery.md — refresh after [family] synthesis`
@@ -76,7 +76,7 @@ but confirm the check was run.
 
 ---
 
-## 11-E — Update model/diagnostic/backfill_tracker.md
+## 11-E — Update diagnostic/model/backfill_tracker.md
 
 - Mark this family as `synthesis done` in the tracker table with the date
 - Update the "Coded scripts" column with current count
@@ -96,7 +96,7 @@ The per-synthesis summary must state explicitly:
 
 ---
 
-## 11-G — Update model/diagnostic/synthesis.md  ← MANDATORY LAST STEP
+## 11-G — Update diagnostic/model/synthesis.md  ← MANDATORY LAST STEP
 
 **This is MANDATORY after every synthesis pass. Do NOT skip it.**
 The 11-G commit is the completion signal for the entire synthesis pass.
@@ -136,4 +136,4 @@ immediately even without a full synthesis pass.
 - [ ] 11-D: Refresh ps_gallery.md (run extraction script; skip commit if no new scripts)
 - [ ] 11-E: Update backfill_tracker.md (mark family synthesis done)
 - [ ] 11-F: Report outcomes (levers, discriminator, verdict changes, concept counts)
-- [ ] 11-G: Update model/diagnostic/synthesis.md — commit `docs: synthesis — recount after [family] synthesis`
+- [ ] 11-G: Update diagnostic/model/synthesis.md — commit `docs: synthesis — recount after [family] synthesis`

@@ -30,7 +30,7 @@ from openai import OpenAI
 
 # ── Configuration ──────────────────────────────────────────────────────────────
 
-ROOT = Path(__file__).parent.parent
+ROOT = Path(__file__).parent.parent.parent  # diagnostic/tools/ -> diagnostic/ -> TAB-Project/
 MADEYE_BASE_URL = "https://madeye.internal.pocketfm.org/v1"
 PHASE1_MODEL    = "claude-haiku-4-5"   # Mechanical lens reads — Haiku sufficient
 SYNTHESIS_MODEL = "claude-sonnet-5"    # Phase 2 synthesis + Phase 3 writer brief
@@ -55,7 +55,7 @@ def load_csv_row(filepath, key_col, key_val):
     return {}
 
 def load_model_file(name):
-    return (ROOT / "model" / name).read_text(encoding="utf-8")
+    return (ROOT / "diagnostic" / "model" / name).read_text(encoding="utf-8")
 
 def extract_lens_section(text, lens_numbers):
     """Pull ## LENS N blocks from lens_rules.md for the given lens numbers."""

@@ -48,7 +48,7 @@ and **save it to a durable file** (e.g. `model/q1_batch_map_A4.md`) — it persi
 5. **New-base flag:** flag any script whose ENDING does not match one of the known anchor patterns
    (`fitp` war-freeze / `rof` envelope-revelation / `extended_rof` hand-extend / `none_q1_short`) as a
    **candidate NEW base** — do NOT force it into the closest existing one. Use the full tail-signature
-   method from `model/diagnostic/base_architectures.md`.
+   method from `diagnostic/model/base_architectures.md`.
 
 6. **Method caveat to record in the file:** a first-pass **unigram** Jaccard is fine for *flagging
    candidates*, but it over-counts vs the validated **8-gram** marker method — every borderline Q1 match
@@ -87,8 +87,8 @@ Lens → metric mapping (source: `raw/TAB_Layer1_Verdicts.csv`, direction from `
   but do NOT use them to drive diagnostic flags or resolutions in any tool output.
 
 **UPDATED LENS REFERENCE (2026-07-15):** The definitive sub-lens rules, levers, and
-problem-specific resolutions for all 10 active lenses live in `model/diagnostic/lens_rules.md`.
-CLAUDE.md has the brief summaries; `model/diagnostic/lens_rules.md` is the source of truth for
+problem-specific resolutions for all 10 active lenses live in `diagnostic/model/lens_rules.md`.
+CLAUDE.md has the brief summaries; `diagnostic/model/lens_rules.md` is the source of truth for
 tool development and for resolving any ambiguity about what a lens measures or how
 to code it.
 
@@ -188,7 +188,7 @@ the full prose. Use this exact format in `wiki/<SCRIPT_CODE>.md`:
 ```
 
 **Existing wiki files (pre-2026-07-15)** do NOT need to be reformatted. The information
-is in prose. Sub-lens values are extracted during synthesis passes per `model/diagnostic/backfill_tracker.md`.
+is in prose. Sub-lens values are extracted during synthesis passes per `diagnostic/model/backfill_tracker.md`.
 
 ## Step 2 — Verbatim quote before classifying the cliffhanger
 
@@ -355,7 +355,7 @@ count explicitly in the final summary** — e.g. "Cinderluna: 7 of 9 members cod
   excluded from backfill.** They still require all four new columns to be extracted individually
   (`suffering_type`, `damon_appearance_timing`, `q1_architecture_verdict`, `l4_break_point`).
   Standalone backfill runs LAST — after all family synthesis passes are complete. The full list of
-  standalone coded scripts is tracked in `model/diagnostic/backfill_tracker.md` (Standalone Scripts section).
+  standalone coded scripts is tracked in `diagnostic/model/backfill_tracker.md` (Standalone Scripts section).
   For new scripts coded into a blank/standalone family: fill all four columns at coding time per
   Step 10 — do not leave them as `to_extract`.
 - **If the count reaches 3 or more coded members for the first time, add an explicit flag in the
@@ -377,7 +377,7 @@ read all 7 steps (11-A through 11-G) before starting any of them, and treat the
 ## Step 12 — Merge-contract sync check (ONLY if base_id is fitp / rof / extended_rof)
 
 After the commit, if this script's `base_id` is `fitp`, `rof`, or `extended_rof`, check whether anything
-found during its coding is relevant to `model/diagnostic/merge_contracts.md`. Exactly one of three things can warrant
+found during its coding is relevant to `diagnostic/model/merge_contracts.md`. Exactly one of three things can warrant
 an update — otherwise leave the file alone:
 1. **Confirms** an existing precondition (the Q1 established it, the base beats depended on it, it held).
 2. **Contradicts / weakens** one — e.g. a `canon_violation` on something the contract states as a HARD
@@ -388,7 +388,7 @@ an update — otherwise leave the file alone:
 on one of these bases does not by itself require a merge_contracts.md change. Only edit if 1, 2, or 3
 actually happened; if not, say "Step 12: no merge-contract impact" in the summary and move on.
 
-When you DO update `model/diagnostic/merge_contracts.md`:
+When you DO update `diagnostic/model/merge_contracts.md`:
 - **(1) Cite the specific script** (e.g. "confirmed by RCPI####") on the precondition.
 - **(2) Adjust confidence framing by distinct-Q1-concept count** (concepts, not script count):
   - If this is the **2nd+ independent Q1 concept** confirming an existing precondition, UPGRADE its framing

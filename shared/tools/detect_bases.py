@@ -39,6 +39,7 @@ PROBES = {
             "blood spilled from talia",            # Curly-apostrophe-safe; covers "Talia's mouth" variants
         ],
         'any': [
+            'there was marcy. on her knees. between damon',  # Towel delivery scene — merge point for long Q1s
             'parting is such sweet sorrow',        # Mid-base: Damon rejects Marcy
             'there is a girl living in the attic', # Mid-base: blonde omega tells Damon
             "i'll be back in ten minutes",         # Late-base: Damon to betas after envelope

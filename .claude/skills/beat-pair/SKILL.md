@@ -1,6 +1,6 @@
 ---
 name: beat-pair
-description: Run beat alignment analysis on a winner/loser script pair. Extracts Q1s, scaffolds 3-column beat tables, identifies listener state at merge, and appends findings to model/beat_evaluator/beat_learnings.md.
+description: Run beat alignment analysis on a winner/loser script pair. Extracts Q1s, scaffolds 3-column beat tables, identifies listener state at merge, and appends findings to beat_evaluator/model/beat_learnings.md.
 ---
 
 # beat-pair — Beat Alignment Analysis
@@ -22,7 +22,7 @@ unless an anomaly is flagged — do not ask for confirmation if everything looks
 ```python
 import re, sys
 from pathlib import Path
-sys.path.insert(0, 'tools')
+sys.path.insert(0, 'shared/tools')
 from detect_bases import detect_base
 
 def strip_sluglines(text):
@@ -89,7 +89,7 @@ Run this Python block for each code (winner, then loser):
 ```python
 import re, sys
 from pathlib import Path
-sys.path.insert(0, 'tools')
+sys.path.insert(0, 'shared/tools')
 from detect_bases import detect_base
 
 def strip_sluglines(text):
@@ -130,7 +130,7 @@ for code in [WINNER_CODE, LOSER_CODE]:
 
 ## Step 2 — Read beat_learnings.md to find the next pair number
 
-Check `model/beat_evaluator/beat_learnings.md` for the last pair number analyzed. New pair = last + 1.
+Check `beat_evaluator/model/beat_learnings.md` for the last pair number analyzed. New pair = last + 1.
 Also read the existing pairs to understand what patterns and failure modes have been identified.
 
 ## Step 3 — Read both Q1s deeply before building beat tables
@@ -195,7 +195,7 @@ pattern, or introduces something new.
 
 ## Step 8 — Append to beat_learnings.md
 
-Append the full pair analysis to `model/beat_evaluator/beat_learnings.md` using this structure:
+Append the full pair analysis to `beat_evaluator/model/beat_learnings.md` using this structure:
 
 ```markdown
 ---
@@ -235,7 +235,7 @@ mark this pair as Done, remove it from the queue.
 ## Step 9 — Commit
 
 ```
-git add model/beat_evaluator/beat_learnings.md && git commit -m "analysis: beat-pair N — [WINNER_CODE] vs [LOSER_CODE]"
+git add beat_evaluator/model/beat_learnings.md && git commit -m "analysis: beat-pair N — [WINNER_CODE] vs [LOSER_CODE]"
 ```
 
 ## Rules
