@@ -1275,3 +1275,52 @@ Three slash commands automate the full beat alignment workflow:
 
 Fully automated in all three: slugline stripping, PS block extraction, base detection (all 6 bases).
 CLAUDE.md session start protocol updated to reference all three commands.
+
+---
+
+## 2026-07-25 — PS backfill + PS Learnings infrastructure
+
+### PS analysis backfilled for all 9 pairs
+
+Formal `### PS Analysis` sections added to all 9 pairs in `beat_evaluator/model/beat_learnings.md`.
+Each section contains: full PS text (verbatim, from script document via column AN — never AO),
+frame classification, listener entry state, and PS comparison.
+
+Previously analyzed pairs (1–6) had PS info embedded informally or missing entirely.
+Pairs 7 and 8 added this session. Pair 9 (RCPI2246) already written in PS-first format.
+
+**Key finding from backfill:** Three PS failure patterns identified:
+1. Suffering-dominant frame buries mechanism as afterthought (RCPI5954, RCPI3399) — listener enters Q1 from survival baseline, not forbidden-mate baseline
+2. PS and Q1 frame contradiction: PS promises awakening, Q1 explicitly shows awakening failing (RCPI5954) — the two frames undercut each other
+3. Well-framed mechanism PS cannot override Q1 self-silencing (RCPI6240) — PS-to-Q1 contract fires, Q1's own destruction breaks it afterward
+
+### PS Learnings section created (PS-1 through PS-4)
+
+New standalone section in `beat_evaluator/model/beat_learnings.md` — separate from the A-Z Q1 arc series.
+
+**Design decision (permanent):** PS learnings and Q1 arc learnings are in separate series.
+- A-Z series: Q1 arc learnings (listener state, beat structure, forward-lean mechanics)
+- PS-N series: PS frame rules, testable before reading the Q1
+- PS×Q1 interaction insights (PS can't rescue Q1, POV alignment, mismatch amplification): stay in per-pair comparison prose until more controlled evidence accumulates
+
+**Test for promotion to PS-N:** can the rule be applied to the PS alone, before reading the Q1? If not → prose only.
+
+**PS-1:** Mechanism frame wins. Two sub-variants: fated mate (cosmic, irreversible) > obsession/awakened (event-triggered, conditional). All losing frames confirmed: power-in-bloodline, suffering-dominant, Talia-POV waiting.
+**PS-2:** Two winning PS-only structures — mechanism-first OR spoiler-outcome-first. Suffering alone creates sympathy, not forward lean.
+**PS-3:** Revelation trap — PS front-loading the Q1's central question makes the Q1 redundant confirmation. New rule, not previously in A-Z.
+**PS-4:** PS-only completeness checklist — all four required: hook + baseline + mechanism + forbidden stakes.
+
+### beat-pair SKILL.md updated — Step 10 split into 10A + 10B
+
+Step 10A: Section 5A check (Q1 arc learnings — Q1/Q2/Q3, unchanged)
+Step 10B: PS Learnings check (new — Q4/Q5)
+- Q4: New PS learning? (must pass standalone test before promoting)
+- Q5: Existing PS-N entry needs update?
+
+Both checks mandatory before commit from Pair 10 onwards. No backfill needed for Pairs 1–9 (PS Learnings section was built from those pairs in one retrospective pass).
+
+### Corpus state at session close
+
+- `lens_complete_verified`: 74 (+2 from prior session close count of 72)
+- `not_started`: 211
+- synthesis.md reflects 72 coded — 2 scripts behind, within 10-script staleness threshold. No update required.
