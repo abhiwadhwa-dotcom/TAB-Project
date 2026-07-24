@@ -556,6 +556,152 @@ Implication for evaluator: when comparing ROF pairs, note which merge entry poin
 
 ---
 
+## Pair 7 — ROF Base: RCPI2325 (winner, $3.87) vs RCPI5954 (loser, $14.28)
+
+**Scripts:** Both ROF, different merge entries. 2025-Q3 winner vs 2026-Q2 loser.
+- Winner merge: *"jeweled hand cracked across Talia's face"* (early ROF entry — kitchen slap), Q1=0.4%
+- Loser merge: *"There was Marcy. On her knees. Between Damon's legs."* (late ROF entry — towel scene), Q1=16.7%
+
+Note: Cross-merge-point within same base. The primary learning here is about PS vs Q1 approach, not merge timing.
+
+### RCPI2325 — Winner, $3.87, Q1=0.4% — "Ring of Fire New CH" / PS-only approach
+
+**Q1:** Near-zero — just the kitchen slugline and the first two words ("Princess Marcy's") before the base merge. The entire creative differentiation is in the PS.
+
+**Winning PS (PS1/CSV):**
+*"We should've let you die, omega scum." Talia was a wolfless slave. Powerless. Unclaimed. Forgotten. Then came Alpha Damon—the fiercest in the realm. Feared. Ruthless. Bound to marry the cruel Princess Marcy. But the moment he saw Talia, everything changed. Because even the strongest Alpha can't resist the pull of his true mate… no matter how forbidden.*
+
+**PS beat analysis:**
+
+| # | PS beat | Underlying move | Listener state |
+|---|---|---|---|
+| 1 | "We should've let you die, omega scum." | Hook via dialogue — brutal insult as first line, listener immediately inside the cruelty | Visceral shock — pulled in immediately |
+| 2 | Wolfless. Powerless. Unclaimed. Forgotten. | Talia's baseline established in 4 words — efficient, no padding | Sympathy baseline set |
+| 3 | Damon: fiercest, feared, ruthless, bound to marry Marcy | The obstacle introduced — powerful, committed to the wrong person | Stakes raised |
+| 4 | "But the moment he saw Talia, everything changed." | Pivot — the story's entire engine announced in 10 words | Curiosity activated — what changed? |
+| 5 | "Even the strongest Alpha can't resist the pull of his true mate… no matter how forbidden." | Damon's compulsion proves Talia's cosmic worth — she's not just special, she overrides free will itself | **Anticipation locked** — listener enters base already knowing this is a forbidden-mate story. The "moment he saw her" is coming. |
+
+**Listener state at merge:** Fully primed. The PS has established: Damon's compulsion (proof of hidden worth), the mate bond, the forbidden stakes, Marcy as obstacle. The base delivers exactly what the PS promised — the forbidden encounter plays out.
+
+---
+
+### RCPI5954 — Loser, $14.28, Q1=16.7% — "Release the Rogue" / rogue wolf attack / failed awakening
+
+**PS (from CSV, PS3):**
+*"Who did this to you? Tell me!" Alpha Damon growled, grabbing her face until the girl finally looked at him—she was scared and shaking. Talia whispered that her princess had beaten her. "Help me. Find me. Save me…"*
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Opens in medias res: Talia bloodied, mysterious man carrying her through the woods — "Stay with me, little one. Don't you dare die on me." | Rescue framing from line 1 — someone strong saving someone helpless | Curiosity + sympathy — who is the savior? Why does she matter to him? |
+| 2 | Flashback: Marcy screams from forest, Talia runs to save her despite the Omega boys hanging back | She runs toward danger for someone who has never cared about her — selflessness as survival reflex | Respect for her bravery, unease about the setup |
+| 3 | Revelation: the rogue wolf was tied there deliberately — the whole thing was a trap to force Talia's wolf to awaken | Her bravery was engineered. Their cruelty has a clinical purpose: use mortal danger to force what normal development couldn't. | Anger — the trap was set by the people she serves. The ordeal is not random cruelty; it's an experiment. |
+| 4 | Omega boys watch. Alpha Edward watches. "Kill or be killed, orphan. This is how wolves are made." | The ritual brutality of their world — Talia's suffering is their method, not their failure | Dread + disgust — they're waiting to see what she's worth |
+| 5 | **Wolf awakening experiment fails.** The rogue wolf clamps down on her shoulder. No wolf emerges. Her roar is someone else's. | **She is tested for hidden power and the test produces silence.** The universe does not rescue her from within. | **Shift to grief/resignation** — the moment designed to reveal power reveals absence instead |
+| 6 | Enormous black wolf (Damon, unrecognized) crashes through, fights rogue wolf, saves her. She blacks out. | Rescue from outside — she is saved by external force, not by anything within herself. Dependency established. | Gratitude + confusion — who was that? Why did he come? |
+| 7 | Wakes in hospital wing. Luna Layla: "Dark Howlers Pack has arrived. Alpha Damon needs fresh towels right now." | The rescue and the political visit were simultaneous, never connected in Talia's mind | Mild curiosity — but from an "I almost died" baseline, not a "my destiny is arriving" baseline |
+| 8 | Talia goes to deliver towels — "Please don't let him be in his room" → MERGE | Not cosmic anticipation. Just dread of encountering power. She's hoping to go unnoticed. | **At merge: relief-seeking + compliance** — she wants to complete the task and leave. The last emotion installed is dread of the Alpha. |
+
+**Listener state at merge:** Survival relief + disconnected curiosity about the mysterious black wolf. No hidden power established (test explicitly failed). Dread of Alpha Damon is Talia's dominant feeling at merge. The listener knows Damon saved her but Talia doesn't — and Talia's ignorance reads as helplessness, not dramatic irony, because there's nothing specific the listener is waiting for her to discover.
+
+---
+
+### Winner vs Loser at Merge
+
+| Moment | RCPI5954 (loser, $14.28) | RCPI2325 (winner, $3.87) |
+|---|---|---|
+| Creative approach | 16.7% Q1 narrative | PS-only (0.4% Q1) |
+| Hidden power signal | Wolf awakening test FAILS — explicit absence | Damon's compulsion proves cosmic worth — established in PS |
+| Talia's state at merge | Dread of Alpha / relief-seeking | Not relevant — base delivers the PS promise directly |
+| Listener's "wait for X" | None established | "The moment he saw Talia everything changed" — already told when and why |
+| Damon connection to Q1 | Unknown mysterious savior — not connected to towel delivery | PS explicitly frames: mate bond compulsion, can't resist |
+| Listener state at merge | Survival relief + helplessness | Forward-lean anticipation — the promised moment is happening now |
+
+### Pair 7 Learnings
+
+**Learning S — A PS that establishes Damon's compulsion can substitute for an entire Q1.**
+
+RCPI2325 runs a compressed but complete Pattern A setup in its PS: Damon's inability to resist ("even the strongest Alpha can't resist") is the proof of Talia's cosmic worth. This tells the listener exactly what kind of story they're entering — a forbidden mate story where the most powerful Alpha is overridden by something beyond his control. The base then delivers this premise.
+
+Zero Q1 is needed if the PS has: (1) a visceral hook, (2) a clear baseline for Talia, (3) Damon's compulsion as the hidden-power signal, (4) the forbidden stakes. All four are present in RCPI2325's PS in ~60 words.
+
+Implication for evaluator: the "hidden power signal" doesn't require Q1 narrative time. If the PS delivers it cleanly, the Q1 can be minimal or absent. The question is whether the PS correctly frames Damon's compulsion (winning frame) vs. Talia's inherent power stated abstractly (losing frame).
+
+**Learning T — Explicit power-test failure installs "absence" as the listener's last impression.**
+
+RCPI5954's wolf-awakening setup (rogue wolf attack as forced initiation ritual) is structurally interesting — it suggests the hidden power exists and is being called forth. But Q1 then shows the ritual explicitly failing. The wolf doesn't emerge. The universe doesn't intervene from within. Talia is saved from outside.
+
+The listener watched the designated "power awakening moment" produce silence. This is a new failure mode — not Type B (power destroyed) but **Type D: Power tested for and absent.** The distinction: Type B listeners mourn what was; Type D listeners accept absence as fact. Neither creates anticipation.
+
+Compare to all three winning patterns: Pattern A (power proven through Damon's compulsion), Pattern B (stolen cosmic choice = power confirmed by who wanted it suppressed), Pattern C (power proven by how much force was needed to suppress it). In every winner, power is proven by SOMEONE ELSE'S BEHAVIOR TOWARD TALIA, not by Talia directly. When Talia's own body is tested and fails, the failure reads as confirmation of lack, not mystery.
+
+**Learning U — Damon's connection to Q1 must be established or implied before merge.**
+
+In the winning scripts (Pairs 2–7 winners), Damon's pull toward Talia is established in Q1 either directly (he's dream-haunted, wolf compelled) or via PS framing. The listener carries that knowledge to the merge — the Alpha in the towel scene is already the one whose wolf is calling for her.
+
+In RCPI5954, Damon appears only as an anonymous black wolf who saved her. Talia doesn't know his name. His arrival for the political visit is announced clinically by Luna Layla. The towel delivery sends Talia to "Alpha Damon's room" — but to Talia and the listener, "Alpha Damon" is only "the most powerful pack's Alpha, here for Marcy." The cosmic connection is entirely absent from the frame at merge.
+
+---
+
+## Pair 8 — ROF Base: RCPI6240 (loser, $14.44) analyzed against established patterns
+
+**Script:** ROF, 2026-Q2. Q1=32.7%, merge at *"There was Marcy. On her knees. Between Damon's legs."*
+
+Note: No clean controlled winner to pair directly (RCPI3251 at same merge already analyzed in Pair 6). RCPI6240 documented here because its failure mode is distinct from all prior losers and worth recording for the evaluator.
+
+### RCPI6240 — Loser, $14.44, Q1=32.7% — "Twelfth Night" / Alpha Council disguise / buried wrist
+
+**PS variants:**
+
+| PS | Setup |
+|---|---|
+| PS1 | "You lied to me, Alpha Damon. You said you'd consider my daughter. So why are you chasing my servant boy?" Damon's wolf compelled by a scent at the Alpha Council. Scent came from a disguised servant girl. Most powerful Alpha can't get her out of his head. |
+| PS2 | "You're so undeveloped, so boyish… I think you could pass for a man." Talia sent to spy at Alpha Council. One drop of sweat. The most powerful Alpha stopped mid-sentence. Marcy waiting downstairs — but Alpha's attention was elsewhere. |
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Marcy spots an opportunity: Alpha Council is all-male, she wants intel on the next Alpha Supreme. Sends Talia disguised as a male omega eunuch spy. | Talia sent into danger to serve Marcy's ambitions — another form of the same servitude, now with extra peril | Cautious curiosity — interesting setup |
+| 2 | Alpha Council of Six: Damon vs Edward clash over Alpha Supreme nomination. Talia hidden in the shadows, terrified of being caught by Edward. | High political stakes — the entire realm's power structure being negotiated | Tension — Talia is in danger simply by being present |
+| 3 | Talia serves Damon's drink from behind. One drop of sweat falls. Damon catches her scent — "Mate!" His wolf erupts. He seizes her wrist. | **Hidden power proven through Damon's compulsion — his wolf's response before he even sees her face is the strongest possible signal.** Iron grip. "Heat that seared through to her bones." | **Lift + dramatic irony** — the listener sees the mate recognition. Damon holding a "male servant's" wrist while his wolf howls. The irony is maximum. |
+| 4 | Edward covers: "My daughter's scent reaches this far." Damon is confused but accepts the invitation to Red Moon. Talia slips away, escapes. | Villain deflects the truth. Damon goes to Red Moon for the wrong reason — but fate will correct him. | Forward lean — Damon is going to Red Moon. The truth will emerge. |
+| 5 | Talia strips the disguise, climbs into the omega wagon, returns to Red Moon. In the attic, alone, she stares at her wrist. | The moment of recognition is now in her hands — literally. Does she let herself understand what it meant? | Holding breath — what does she make of this? |
+| 6 | **"Nobody grabs nothing on purpose. She was nothing. And nobody comes back for nothing."** Talia actively decides the wrist moment meant nothing. She buries it. | **She extinguishes the connection on her own terms.** Not cruelly — from survival instinct. To feel hope is too dangerous. | **Lift collapses.** The listener watched her receive the signal and choose to silence it. A new grief: self-imposed. |
+| 7 | Days pass. Marcy punishes her for the "failed" spy mission. Routine abuse resumes. | Talia's daily reality reasserts itself. The wrist moment recedes into a memory she's actively suppressing. | Listlessness — the most dynamic beat of the Q1 is now history. The listener is back in the routine. |
+| 8 | News: Alpha Damon is coming to Red Moon. Marcy excited. Talia doesn't connect "Alpha Damon" to the Alpha who grabbed her wrist at the council. | The two experiences are separated in her mind. She doesn't know his name. | Mild curiosity — but from a listlessness baseline, not an anticipation baseline |
+| 9 | Damon arrives. Dinner. Marcy schemes. Towel delivery assigned. Talia goes. "Please don't let him be in his room." | She's hoping to go unnoticed — survival mode, not anticipation | **At merge: resignation + dread** — Talia's emotional state is "complete the task safely." The listener knows she's walking toward the Alpha who recognized her as mate. Talia does not. |
+
+**Listener state at merge:** Strong dramatic irony is established and then undermined. The listener KNOWS Damon is the Alpha who seized her wrist. Talia does NOT. This should create urgency — but Talia's state is resignation/dread, not anticipation. The listener's "lean" has nowhere to land because Talia's emotional frame is going the wrong direction.
+
+### Why this Q1 is close but fails
+
+**What it gets right:**
+- PS2 correctly establishes Damon's compulsion (one drop of sweat, he stops mid-sentence, his attention is elsewhere from Marcy) — this is Pattern A framing
+- The wrist-grab is the strongest hidden-power beat in any loser analyzed: Damon's wolf erupting before he sees her face, iron grip, "heat that seared through to her bones" — more visceral than any power signal in the winning scripts
+- Dramatic irony IS created: listener knows, Talia doesn't
+
+**What breaks it:**
+- Talia actively, deliberately buries the wrist moment over several days. The listener watches her extinguish the most powerful connection beat in the Q1. The script doesn't ignore the power signal; it shows Talia refusing it.
+- Q1 length (32.7%) means the wrist grab happens EARLY and is then superseded by days of routine servitude, punishment, and forgetting. The beat sequence creates LIFT then COLLAPSE then ROUTINE before merge.
+- At merge, Talia's emotional posture is "survival mode / hoping to be invisible" — the exact opposite of the winners' posture at merge ("something is drawing me toward him")
+- Multiple threads: Alpha Council politics, Edward's lie, the disguise revelation, Damon's confusion about male/female scent — listener is still mid-processing the council plotline when the base begins
+
+### Pair 8 Learning
+
+**Learning V — Listener state and Talia's state at merge must be aligned. If the listener is leaning forward but Talia is in survival mode, the merge lands flat.**
+
+Every winner (Pairs 1–7) has Talia moving TOWARD the merge moment with some form of pull — even if she doesn't understand it. RCPI3251's Talia felt "something drawing her in." RCPI7000's Talia walked knowing "every step carried her closer to the path paved by the Moon Goddess." JUN251355's Talia was compelled without knowing why. Even RCPI2325 (PS-only) sets up "the moment he saw Talia" as an event Talia and the listener are approaching together.
+
+RCPI6240's Talia arrives at merge in the opposite posture: "Please don't let him be in his room." She is dreading the encounter. The listener knows something profound is about to happen; Talia is hoping it doesn't. This misalignment means the dramatic irony has no forward momentum — the listener's anticipation is real but Talia's corresponding state is avoidance.
+
+Rule: **The listener's lean must be matched by Talia's lean, even if she doesn't know why she's leaning.** The body should pull toward the moment, even when the mind doesn't understand it. An intellectual dramatic irony where the character is moving in the opposite direction from what the listener wants doesn't create urgency — it creates sadness about the gap.
+
+**Learning W — Self-imposed silencing of the power signal is a new failure mechanism.**
+
+Prior losers showed power destroyed by external actors (Type B: Oracle severs bond, cult silences wolf). RCPI6240 shows Talia actively silencing her own recognition of the power signal. "Nobody grabs nothing on purpose. She was nothing." This is Talia using her internalized abuser's logic to dismiss the universe's signal. The mechanism is different: external destruction requires waiting for the universe to reassert itself; self-silencing requires Talia's own agency to reverse — a harder problem.
+
+But paradoxically, Talia's self-silencing creates a more emotionally complex Q1 than simple external destruction. The listener watches her make a choice they don't agree with. This could be powerful if the base immediately challenged her certainty — but in ROF, the first scene (Marcy on her knees) doesn't directly address the wrist memory. The disconnect between what Talia silenced and what the base delivers is thematically right but landing in the wrong order.
+
+---
+
 ## Open Questions (to answer with more pairs)
 
 1. ~~Does "power through Damon's eyes" hold in other winners?~~ → PARTIALLY. Confirmed in Pairs 2+3,
@@ -577,8 +723,10 @@ Implication for evaluator: when comparing ROF pairs, note which merge entry poin
 
 | Priority | Winner | Loser | Base | Why |
 |---|---|---|---|---|
-| Next | RCPI2325 ($3.87) | RCPI5562 ($22.76) | ROF | Largest CPI spread — clearest signal |
-| Queue | RCPI3256 ($4.41) | RCPI5954 ($14.28) or RCPI6240 ($14.44) | ROF | Necklace concept vs loser |
+| Queue | RCPI3256 ($4.41) | RCPI5954 ($14.28) or RCPI6240 ($14.44) | ROF | Necklace concept — late merge suspect (Q1=77-79%); investigate before pairing |
+| Note | RCPI5562 ($22.76) | — | FITP (not ROF) | Misclassified in CSV; actually FITP merge at Sylvie intro |
+| Done | RCPI2325 ($3.87) | RCPI5954 ($14.28) | ROF | Pair 7 — PS-only winner vs failed wolf awakening |
+| Done | RCPI6240 ($14.44) | — | ROF | Pair 8 — Twelfth Night / buried wrist failure mode (solo analysis) |
 | Done | RCPI3251 ($3.31) | RCPI3191 ($8.97) | ROF | Pair 6 — stolen identity vs bond-break-on-screen |
 | Done | RCPI5761 ($4.52) | RCPI5564 ($9.18) | FITP | Pair 4 — dramatic irony + Type C failure (46% late merge) |
 | Done | RCPI4488 ($4.23) | RCPI3862 ($9.73) | FITP | Pair 3 — confirms Damon-POV template |
