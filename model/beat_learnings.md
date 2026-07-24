@@ -1,0 +1,586 @@
+# Beat Learnings — Q1 Pattern Analysis
+
+Running record of beat breakdowns and cross-pair learnings.
+Updated each session as new script pairs are analyzed.
+
+---
+
+## Method
+
+For each winner/loser pair (same base, different CPI):
+1. Extract all PS variants + full Q1
+2. Break Q1 into emotional beats using the three-column format (see below)
+3. Identify what PS + Q1 together set up the listener to anticipate
+4. Extract learnings independently; flag where data reading differs from human intuition
+
+**Beat table format (always three columns, minimum):**
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+
+- **What happens** — surface action/event
+- **Underlying emotion** — what the scene really is emotionally; capture the feeling, not the plot
+- **Listener state** — cumulative emotional posture the listener carries INTO the next beat
+
+Add columns when a pair reveals additional dimensions worth tracking (e.g. power signal, base readiness).
+
+**Beat reading standard:** The action is not the beat. "Sets up Marcy's chambers with flowers and
+candles" is the action. The beat is: "Pours herself into helping her torturer — because it's her only
+way out."
+
+---
+
+## Pair 1 — ROF Base: JUN251355 (winner, $2.87) vs RCPI6994 (loser, $7.61)
+
+**Scripts:** Both ROF. 2025-Q2 winner vs 2026-Q3 loser.
+Merge scene for both: *"jeweled hand cracked across Talia"*
+
+### JUN251355 — Winner, $2.87, Q1=7.7%
+
+PS: Not extracted this session.
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Mother dying → ruby ring → "never reveal you're the heir" → child making an impossible promise | A child being handed an unbearable burden by a dying parent — love and impossible weight in one moment | Uneasy curiosity — something important is at stake that hasn't resolved |
+| 2 | Marcy steals the ring → alpha declares Marcy heir → Talia stays silent, watches destiny stolen | Choosing silence over truth — keeping a deathbed promise even as it costs her everything | Tension — the listener knows the truth, Talia knows the truth, but she swallows it |
+| 3 | Talia whipped while Marcy drives away — punished for keeping the promise | Injustice compounded — she's being punished for her own integrity, invisibly | Ache + urgency — her sacrifice is invisible. What will it take to reverse this? |
+| 4 | Years of abuse → wolf gone silent → gradually erased | She didn't just lose her position — she's losing herself. The heir is disappearing. | Anticipation with urgency — the longer this goes, the more the listener actively needs the reversal |
+
+### RCPI6994 — Loser, $7.61, Q1=18.2%
+
+PS: All 3 variants set: "I'm worthless, I wanted to escape, Damon found me" — no hidden greatness established.
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | 18 years of abuse accepted as fate — fully broken | Not just suffering — resignation. She's stopped fighting. She's become what they said she was. | Sympathy, but no hook — nothing to wait for yet |
+| 2 | Whisper: Damon is coming | External news arriving into a closed world — not hope yet, just information | Mild curiosity — who is Damon? |
+| 3 | First spark of hope → decides to engineer Marcy's romance | Hope weaponized immediately into a plan — she doesn't let herself feel it, converts it to action | Slight forward lean — she's moving, there's a plan |
+| 4 | Plants false stories about Marcy — lying to help her abuser, for freedom | Moral compromise as survival — sacrificing integrity to escape. Not heroic, but deeply human. | Invested but uneasy — is this plan going to work? At what cost? |
+| 5 | Sets up Marcy's chambers — pouring herself into helping her torturer because it's her only way out | Serving her abuser with her whole self — because the alternative is hopelessness | Dread/compassion — the plan is fragile, the cost is already high |
+| 6 | Flowers move toward Talia, candles flicker — something responds to her, not Marcy | The universe nudging — a whisper that something is off about this arrangement | Curious uptick — what was that? |
+| 7 | Marcy returns, misreads scene, throws Talia in attic — hope crushed | Her plan destroyed before it began — back to a worse position than she started | Disappointment → resignation renewed |
+| 8 | "Hope is the most dangerous thing I can feel" — retreats to numbness | Choosing numbness as self-protection — rejecting the only thing that could save her | Grief — the listener watches her give up |
+| 9 | Guard brings letter task — unexpected second chance | The universe trying again — she didn't engineer this one | Guarded hope — will she allow herself to try? |
+| 10 | Talia writes letter as her true self, signs Marcy's name | Her authentic self can only exist anonymously — she's real but cannot be seen or claimed | Bittersweet — her realness matters but she can't own it |
+| 11 | Damon smells freesia, wolf surges, rides faster — universe responds to Talia unknowingly | The mate bond activating without either knowing — the universe has already decided | Forward lean — something is converging, listener feels it building |
+| 12 | Marcy's rage building as Damon approaches — danger immediate, hope distant | The thing that could save her is approaching, but her destroyer stands between them | Tension — collision coming, listener unsure it ends well for Talia |
+
+### Pair 1 Learning
+
+Winners establish hidden power/identity/destiny in Q1 — listener anticipates the rise. Losers set
+escape plan and victimhood only — no "waiting for" moment built. The PS must reinforce or substitute
+for the hidden-power beat. RCPI6994's PS set "I'm worthless, I wanted out, Damon found me" — no
+hidden greatness, no anticipation.
+
+---
+
+## Pair 2 — FITP Base: RCPI3793 (winner, $3.94) vs RCPI3399 (loser, $9.48)
+
+**Scripts:** Both FITP, 2025-Q4.
+- Winner merge: *"jeweled hand cracked sharply against my face"* (after hall scene)
+- Loser merge: *"constant soft beeps are soothing"* (hospital scene)
+
+### RCPI3793 — Winner, $3.94, Q1=13.4%
+
+**PS:** None — Q1 alone carries the full listener setup.
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Damon: cold, untouchable, desired by all she-wolves, moved by none | A man sealed off — not by arrogance, but by the absence of something real he hasn't found yet | Intrigued — what could possibly reach him? |
+| 2 | Privately: haunted every night by a dream — bruised girl with ruby-red eyes, "Mate… please… help me…" | His iron control has a hidden fracture. Something the world can't see is pulling at him against his will. | Anticipation — someone is already calling for him. Who is she? |
+| 3 | Beta notices tension; Damon denies it — but his wolf claws at his chest every time the dream replays | The pull is stronger than his denial. He can't close it off even in daylight. | Forward lean — the need is growing, listener wants it resolved |
+| 4 | Blood Moon: silver wolf with ruby eyes collapses before him. He follows without resisting. | The universe stepping into the physical world — this is no longer just a dream | Urgency — she's real, she's out there somewhere, and she needs help |
+| 5 | Seer: "You will know her by her eyes — eyes that hold divinity." | Not just a mate bond — destiny. Whoever has those eyes is chosen by something larger than pack law. | Anticipation locked in — listener now has a specific thing to watch for: the eyes |
+| 6 | Cavern dissolves. Seer gone. Prophecy burning, nothing to hold. She's hidden among the powerless. | He knows she exists and matters — but can't reach her. The urgency intensifies in the absence. | Forward-leaning frustration — she's out there, he can't find her |
+| 7 | Tears through territories, storms slave quarters — finds nothing | The most powerful alpha in the realm is helpless without her. She's more powerful than him just by existing somewhere. | Taut anticipation — when does he find her? |
+| 8 | Summoned for political marriage to Marcy. Accepts coldly — just another step. | The universe positioning him without his knowledge — the political world thinks it controls him, but something else does | Irony + anticipation — listener knows this summons him to her; he doesn't |
+| 9 | Enters Red Moon hall → servant girl drops jug → looks up → ruby eyes. Earth shifts. | Every beat in this Q1 has been building to this moment. The slave on the floor is the chosen one. | **Payoff** — the anticipation resolves. New urgency: she's a slave. What happens now? |
+| 10 | His wolf roars. Her heart races — "strange warmth, almost happiness." Pull mutual before either understands. | The universe already chose. Both bodies respond before the mind can intervene. | Forward lean into base — the collision is set |
+| 11 | Marcy greets him loudly. Damon can't look away from the kneeling girl. | The political marriage is already irrelevant. His attention has declared what matters before he says a word. | Tension + excitement — the base now delivers the protective rage payoff |
+
+### RCPI3399 — Loser, $9.48, Q1=28.7%
+
+**PS variants:**
+
+| PS | Setup |
+|---|---|
+| PS1 | Stillborn baby came back. Goddess protected her. Uncle fears her — oracle warned fire/moonlight. Wants to silence her. |
+| PS2 | Uncle tried to kill her as infant. Can't — mother's spell. Marcy does his bidding. "Hidden power in her veins." Alpha is coming. He can unlock it all. |
+| PS3 | Wolf silenced at birth. Uncle killed her parents. Raised as slave. Damon coming — her fated mate. Could his love awaken her wolf? |
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Oracle tells Edward: "Your reign will fall — a she-wolf from your brother's line will unite the packs" | Power is promised — but listener receives it through the villain's fear, not through Talia's experience | Mild intrigue, but distant — the listener is watching, not feeling |
+| 2 | Edward murders Charles & Clara, tries to kill baby Talia — can't. Mother's spell holds. | Talia's power protects her passively. She does nothing; magic saves her. Power framed as something that happens TO her, not something she holds. | Sympathy for the infant, unease about Edward — still watching from outside |
+| 3 | Baby Talia's eyes flash violet, blazing — even the serpent recoils. But it turns on her mother instead. | Brief moment where power flares actively — then immediately causes her mother's death. Power = loss. | Grief + unease — the power's first appearance kills someone |
+| 4 | Silencing ritual: oracles rip the wolf from Talia's body, seal it in an orb. "Her wolf is silenced forever." | **The power the PS promised — the listener just watched it physically removed. Sealed. Gone.** | **Shift to grief/dread** — the hidden greatness has been extinguished on screen |
+| 5 | 18 years of slavery, wolfbane whip, no wolf awakening. Talia herself asks: "Why hasn't my wolf awakened?" | She doesn't know she has power. She's asking the same question as the listener — but from hopelessness, not anticipation. | Resignation — listener is in the grief with her, not waiting for a reversal |
+| 6 | Dream wolf whispers: "You are more than you know. I am coming." | Faint counter-signal — but it must compete against 17k chars of established destruction | Weak hope — feels like wishful thinking against the weight of what we've seen |
+| 7 | Edward announces Damon's arrival — important guest, alliance with Marcy | First structural movement. Something is about to change. | Mild curiosity — but from a baseline of resignation, not anticipation |
+| 8 | Marcy beats Talia viciously — glass shards, ribs snapped, jaw broken, wolfsbane whip. Most graphic violence, right as hope appears. | The most damage inflicted right at the point of potential change — hope and maximum harm arrive simultaneously | Dread — listener in maximum pain just before the Q1 ends |
+| 9 | Talia's vision: serpent triggers a flicker of memory — her parents. Something stirs — but she's fading. | Something almost awakens — but too faint, too late | Weak flicker, quickly extinguished |
+| 10 | Talia blacks out hearing "I am coming." Is this death? | Q1 ends on her near-death, not on her power. Listener's last frame: her broken on the floor. | **Grief at merge** — the base begins with the listener in the lowest emotional state |
+
+### Pair 2 Learnings
+
+**Learning A — Two distinct failure modes (not one):**
+
+The Pair 1 pattern ("loser doesn't establish hidden power") is incomplete. RCPI3399 establishes hidden
+power explicitly — PS says it three times, oracle names it, baby Talia's eyes flash. The failure is
+that Q1 then shows that power being ritually destroyed and sealed. The listener watches 17,800 chars
+of systematic destruction. The power beat was set up, then immediately undercut.
+
+Two failure modes:
+- **Type A (ROF loser RCPI6994):** No hidden power established at all. Pure victimhood/escape plan.
+  Listener has nothing to wait for.
+- **Type B (FITP loser RCPI3399):** Hidden power established but then destroyed in Q1. Listener state
+  shifts from anticipation to grief. They're not waiting for emergence — they're mourning the loss.
+
+Psychological distinction:
+- Dormant hidden power → listener anticipates awakening ("when will she find out?")
+- Destroyed hidden power → listener feels grief/dread ("can it ever come back?")
+
+**Learning B — Power proven by Damon's compulsion is more credible than power stated by the Goddess.**
+
+RCPI3793: Hidden power demonstrated by Damon's involuntary response — dream-haunted, silver wolf
+physically leads him, seer names "eyes that hold divinity," tears through territories. A powerful
+Alpha being unmistakably pulled toward someone before they've met. Her power is proven by its effect
+on him.
+
+RCPI3399: Power stated verbally by oracle to Edward (the villain), then shown being physically
+destroyed. The claim is asserted; the disproof is shown. Assertion loses to demonstration.
+
+**Learning C — Q1 length is a symptom, not a cause:**
+
+RCPI3399's 28.7% vs RCPI3793's 13.4% isn't the root problem. The extra length is spent on origin
+story (oracle prophecy, parents' murder, silencing ritual, 18 years of backstory). Placing the
+silencing ritual inside Q1 is the structural error — once the listener sees the wolf ripped out, the
+emotional frame flips from anticipation to grief regardless of length.
+
+---
+
+## Pair 3 — FITP Base: RCPI4488 (winner, $4.23) vs RCPI3862 (loser, $9.73)
+
+**Scripts:** Both FITP, 2026-Q1.
+- Both merge at: *"Alpha Edward is an alcoholic…"* (FITP early probe)
+- RCPI3862 has FITP+ROF conflict (kitchen slap scene shared by both bases)
+
+### RCPI4488 — Winner, $4.23, Q1=13.8%
+
+**PS:** None in document. Winning PS from CSV (PS2): *"Alpha Damon rejected all the she-wolves throwing
+themselves at him… Until something even more powerful than Alpha Damon changed everything by showing
+him his fate. A lowly, wolfless, powerless slave girl. Alpha Damon's fated mate."*
+
+Note: near-identical prose to RCPI3793 (Pair 2 winner). Same template confirmed across two quarters.
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Damon: cold, untouchable, desired by all, moved by none | Sealed off — not arrogance, but the absence of something real | Intrigued — what could reach him? |
+| 2 | Privately: haunted by dream of bruised girl with ruby-red eyes, "Mate… please… help me…" | Hidden fracture in his control — something the world doesn't see pulls at him every night | Anticipation — someone is already calling for him |
+| 3 | Beta notices; Damon denies — wolf claws at his chest every replay | Pull stronger than his denial — can't close it off even in daylight | Forward lean — the need is growing |
+| 4 | Blood Moon: silver wolf with ruby eyes collapses before him. He follows without resisting. | Universe stepping into physical world — this is no longer just a dream | Urgency — she's real, she's out there, she needs help |
+| 5 | Seer: "Eyes that hold divinity." | Not just mate bond — destiny. Whoever has those eyes is chosen by something larger. | Anticipation locked — listener has a specific signal to watch for: the eyes |
+| 6 | Cavern dissolves. Nothing to hold. She's hidden among the powerless. | He knows she exists — but can't find her. Urgency intensifies in the absence. | Forward-leaning frustration — she's out there, he can't reach her |
+| 7 | Tears through territories, storms slave quarters — finds nothing | The most powerful alpha is helpless without her. She's more powerful than him just by existing somewhere. | Taut anticipation — when does he find her? |
+| 8 | Summoned for political marriage to Marcy. Accepts coldly. | Universe positioning him without his knowledge — political world thinks it controls him | Irony + anticipation — listener knows this summons him to her |
+| 9 | Enters Red Moon hall → servant girl drops jug → looks up → ruby eyes | **Payoff.** Every prior beat has been building to this. The slave is the chosen one. | Payoff + new urgency — she's a slave. What happens now? |
+| 10 | His wolf roars. Her heart races — "strange warmth, almost happiness." Pull mutual before either understands. | Universe already chose. Bodies respond before minds can intervene. | Forward lean into base |
+| 11 | Marcy greets him. Damon can't look away from the kneeling girl. | Political marriage already irrelevant — his attention declares what matters before he speaks | Tension + excitement → base delivers protective rage |
+
+### RCPI3862 — Loser, $9.73, Q1=18.1%, FITP+ROF conflict
+
+**PS variants:**
+
+| PS | Setup |
+|---|---|
+| PS1 | Goddess answered Talia's prayer: "your wolf isn't missing — she's special. Divine power inside you, dormant. Your wolf awakens when your mate arrives. Together you will rise to rule." |
+| PS2 | "Talia was secretly the most powerful werewolf. Nobody knew it — not even Talia. Her powers would awaken soon. Damon would choose her as his mate." |
+| PS3 | "The Goddess answered. She promised my mate is coming. I'm just waiting for him." (This is the winning PS.) |
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | High school: forced to drink toilet water, cardboard clown, Marcy's cruelty, George's mockery — wolfless in a world where wolf = worth | Not just bullying — erasure. She's being told she has no right to exist in this world. | Sympathy, but no hook — no promise of reversal yet |
+| 2 | Moon Harvest Festival: every wolf shifts except Talia. Marcy's silver wolf cheered. Talia runs. | The most public possible proof of her lack — witnessed by the whole community | Grief — the gap between her and them feels insurmountable |
+| 3 | Temple: collapses before Goddess statue. "Why me? Why different? What did I do wrong?" | Rock bottom — asking the universe for an explanation, not even asking for rescue | Low — no anticipation, listener in grief with her |
+| 4 | **Goddess answers: "You are chosen. Divine power inside you, dormant. Your wolf awakens when your mate arrives. He's coming."** | The universe answers — she's not broken, she's waiting for something specific | **Lift — real anticipation created. Listener now has something to wait for.** |
+| 5 | Time skip — years of continued slavery, beatings, wolfbane whip. Still wolfless. Hope compressed to a distant memory. | The promise was made and then the suffering continued anyway — hope from Beat 4 immediately undercut | **Back to grief/resignation — the lift is cancelled. Forward momentum lost.** |
+| 6 | Pack excited: Alpha Damon arriving for Marcy. | External news arriving into Talia's broken world — she has no reason to connect this to herself | Mild curiosity, from a low baseline |
+| 7 | Talia in crowd — something inside her whispers "He's here." She feels the pull before seeing him. | She feels the mate bond first — but after the time skip of suffering, this lands as surprising rather than inevitable | Confused curiosity — she feels it, but she just compressed hope into a distant memory |
+| 8 | Damon arrives. Talia drops jug. He stares — recognizes "something ancient and unexplainable." | Recognition is happening — but listener has been through 3 humiliation cycles and a time skip | Partial payoff — the recognition is there, but listener isn't at peak anticipation to receive it |
+| 9 | She looks up, freezes. He's staring with shock. She flinches expecting punishment for existing. | Her instinct is punishment, not connection — years of conditioning override the universe's signal | Ache — the payoff is arriving but she can't receive it |
+| 10 | Damon: rage at her fear, protective pull. Marcy greets him. He doesn't look at her. | Same as winner — his attention declares what matters | Forward lean into base, but from a lower emotional height than the winner's version |
+| 11 | Marcy drags Talia to kitchen. Kitchen slap. → Merge. | | |
+
+### Pair 3 Learnings
+
+**Learning D — Promise then more suffering kills anticipation.**
+
+RCPI3862 correctly establishes hidden power in Beat 4 (Goddess answers). PS reinforces it three times.
+But immediately after the promise, Q1 shows a time skip into continued slavery and daily beatings (Beat
+5). The listener state column makes this visible: Beat 4 creates a genuine lift, Beat 5 cancels it.
+
+In the winning scripts, once the promise is made (Damon's dream/seer), the Q1 moves directly toward
+the payoff. No detour back into suffering after the promise. Anticipation stays live.
+
+Structure contrast:
+- **Winner:** Promise (dream/seer) → Active search → Payoff (recognition). Every beat is forward.
+- **RCPI3862:** Promise (Goddess) → More suffering → Payoff (recognition). Listener falls back to
+  grief before the payoff arrives. Payoff lands against a backdrop of resignation, not anticipation.
+
+**Learning E — Power proven by Damon's compulsion is more credible than power stated by the Goddess.**
+
+Winners: Hidden power demonstrated by Damon's involuntary response. The listener watches a powerful
+Alpha be unmistakably pulled toward someone before meeting her. Proof by demonstration.
+
+RCPI3862: Power stated verbally by the Goddess to Talia ("you are chosen"). Then shown continuing to
+be suppressed for years. Proof by assertion — and assertion loses to demonstrated suffering.
+
+**Learning F — Winning PS frames Damon's compulsion, not Talia's power:**
+
+RCPI4488 winning PS: "Alpha Damon rejected all she-wolves… Until something even more powerful than
+Alpha Damon changed everything — a lowly, wolfless, powerless slave girl. Alpha Damon's fated mate."
+Not "she's special." Not "she has hidden power." The claim is: the most powerful Alpha was overridden
+by a slave. Her power is proven by his inability to resist. PS and Q1 aligned in both frame and
+direction — both deliver through what Damon can't control.
+
+RCPI3862 winning PS: "My wolf wasn't missing — she was sleeping… The Goddess answered." Talia-POV.
+Hidden power explicitly stated. Still lost at $9.73. PS framing alone cannot rescue a Q1 that puts
+the listener in grief.
+
+**Learning G — Validated winning FITP template (2 confirmations, $3.94 and $4.23):**
+
+RCPI3793 and RCPI4488 use near-identical Q1 prose across two quarters. The functional beat sequence:
+1. Damon: externally controlled, internally compelled by a recurring dream
+2. Dream specifies: ruby eyes, bruised girl, "mate, help me" — suffering + destiny in one image
+3. Physical confirmation in waking world: silver wolf with same eyes (universe responds, not just sleep)
+4. Cosmic declaration: seer names the quality ("divinity") — specific, not generic "she's special"
+5. Active search: he looks everywhere, can't find her — she's hidden among the powerless
+6. Political path closes the gap: brought to her world without knowing it
+7. Recognition: she looks up → the eyes. His reaction IS the proof. She doesn't know she's chosen.
+
+**Flag — recognition scene alone isn't the differentiator:**
+
+RCPI3862 also contains the hall recognition scene (Beats 8–10) — same elements, same Damon reaction.
+It IS there. The failure is what comes before it. High school + post-Goddess suffering create cycles
+that drop the listener back into grief before the recognition lands. The winner has no such detours.
+
+Rule: listener must be in forward-leaning anticipation when the recognition hits. Anything that drops
+them back into grief or resignation between the promise and the payoff costs CPI.
+
+---
+
+---
+
+## Pair 4 — FITP Base: RCPI5761 (winner, $4.52) vs RCPI5564 (loser, $9.18)
+
+**Scripts:** Both FITP, 2026-Q2.
+- Winner merge: *"constant soft beeps are soothing"* (hospital scene)
+- Loser merge: *"whisperer of the moon. But I like you, so I'll let you call me Sylvie"* (very late — Sylvie's self-introduction mid-sentence)
+
+### RCPI5761 — Winner, $4.52, Q1=28.1% — "Cinderluna Merge" / Luna Trials / stolen scent
+
+**PS variants:**
+
+| PS | Setup |
+|---|---|
+| PS1 | "I wasn't invited to the Luna Trials. I was bait... The moment I entered the hall, Alpha Damon turned and his eyes locked onto mine... An unknown voice whispered: 'He knows.'" |
+| PS2 | "I was the girl meant to pour wine and keep her eyes down. Until my name was spoken — and Alpha Damon turned like he'd been waiting for it." (Winning PS) |
+| PS3 | "The pack princess stole my scent to claim my mate... He turned toward Marcy. She didn't know the secret in my blood. The power the Moon Goddess awakened the day my name was called." |
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Luna Trials announced — every girl dreams of being chosen. Talia wants to disappear. | Her instinct is to make herself smaller — not ambition, but survival mode | Curious — what is this event? Why does Talia dread it? |
+| 2 | Talia's name is called — entering as an omega is punishable by death. She didn't enter it. | She's been put in danger without her knowledge — sacrificed against her will by an unknown hand | Tension + curiosity — who entered her name? Death sentence or destiny? |
+| 3 | Marcy confronts her — "you think Damon would waste a second on trash?" — beats her, tears her dress | Marcy wouldn't bother erasing her if she weren't a threat. The cruelty reveals Marcy's fear. | Ache — but also a flicker: Marcy's overreaction signals something is possible here |
+| 4 | In the dungeon, Sylvie awakens: "I'm your wolf. There is a power within you, greater than you know." | At her lowest moment, the hidden truth reveals itself — she's not broken, she's unfinished | **Lift — hidden power beat. Listener knows something Talia doesn't fully grasp yet.** |
+| 5 | Sylvie and Talia stitch a midnight-blue silk gown through the night. "The Moon Goddess provides." | Transformation — from rags to something real; from shame to potential | Hope building — she's preparing. Something is shifting. |
+| 6 | Morning — she looks beautiful for the first time. Dares to dream of being chosen. | For one heartbeat she allows herself to exist as someone who matters | Forward lean + dread — the hope is real, the danger is still real |
+| 7 | Luna Trials: Damon rejects she-wolf after she-wolf cruelly. Talia watches from the back, terrified. | She sees his power and cruelty — he destroys everyone. Fear of him confirmed. | High tension — her turn is coming and he's vicious |
+| 8 | Caden calls her forward. Her turn. She forces her legs to obey. | She can't escape it. The moment has come with no way out. | Peak dread/anticipation — everything converges |
+| 9 | Marcy tears Talia's gown, steals the midnight-silk gloves — and with them, Talia's scent. | The one thing that made her visible is stolen and claimed by her oppressor at the worst possible moment | Injustice + urgency — this is wrong and the listener feels it viscerally |
+| 10 | Damon follows the scent — walks past Talia, straight to Marcy. Presses gloved hand to his nose. "It's… it's you." | Talia's mate bond fraudulently claimed through stolen scent. The most intimate cosmic connection redirected. | **Urgent injustice at peak** — listener knows the truth, Damon doesn't. This MUST be corrected. |
+| 11 | Crowds cheer. Marcy crowned Luna. Talia dragged back to dungeon. "A stolen scent." | The universe's choice was made, then stolen. The natural order violated. | **Righteous urgency at merge** — listener enters the base demanding revelation |
+
+### RCPI5564 — Loser, $9.18, Q1=46% — "Snake Eyes V3" / divine serpent / power awakening
+
+**PS variants:**
+
+| PS | Setup |
+|---|---|
+| PS1 | "The weakest wolf in the realm shall wed the most powerful Alpha…" said the divine serpent — choosing Talia, not Marcy. Marcy's fury: "It was supposed to be me." (Winning PS) |
+| PS2 | Only Lunas with silver tongue can speak to the serpent. Wolfless omega stands before her — serpent speaks. Talia haunted. Damon smells a scent his wolf refuses to forget. "She's out there. His mate." |
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Marcy takes Talia to visit the divine silver serpent — Talia is the omega aide, along as "snake food if things go wrong" | Talia's worth measured in her disposability — she doesn't even know why she's there | Curious, observing from outside — new mythology being introduced |
+| 2 | Marcy steps before the serpent with her silver tongue. The serpent stays silent. Marcy's certainty collapses. | The universe refusing what the powerful expect — the system doesn't work for those who assume it will | Surprise + curiosity — why didn't it work? |
+| 3 | Talia approaches tentatively: "Is there a future for me?" — the divine serpent speaks to HER | The one who expects nothing is chosen. Universe's logic is the inverse of the world's hierarchy. | **Lift + astonishment — hidden power beat lands. The listener feels: she IS the chosen one.** |
+| 4 | Serpent: "Your fate is coming. The Black Wolf is coming for you… to take you away from your humiliated life." | Not just a mate bond — liberation. Universe promises both escape and destiny. | Anticipation — what is the Black Wolf? When does he come? |
+| 5 | Marcy beats Talia severely for "angering" the serpent. Edward throws her in the trunk. | Their punishment is proportional to their fear — they sensed the shift even if they won't name it | Dread + anger — promise just made, then she's punished for receiving it |
+| 6 | Wakes in dungeon — eyes have turned violet, hair turned silver. Matching the serpent. | The serpent's power has physically marked her — the change is real, visible, undeniable | Wonder/awe — tangible proof. Anticipation deepens. |
+| 7 | Marcy sees the violet eyes, tries to gouge them out. Time freezes. Talia's hands glow purple — Marcy's hands burned. Marcy runs. | Power defending itself without being controlled — not mastered, but real and alive | Excited surprise — power is awake. Marcy is scared. But listener still accumulating new information. |
+| 8 | Talia alone: "Something inside me has shifted. Awakened." | First moment of self-recognition — incomplete, uncertain, but real | Forward lean — awakening beginning, but multiple open threads still unresolved |
+| 9 | News at dinner: Alpha Damon is coming to Red Moon — for Marcy as his Luna. | The Black Wolf from the prophecy is arriving — but he's coming for Marcy | Irony + anticipation — listener connects prophecy to this news |
+| 10 | Midnight — Sylvie's voice: "I am the messenger of the Moon Goddess. The…" → **MERGE** | The final revelation arriving — but Q1 cuts mid-sentence as Sylvie introduces herself | **Mid-revelation at merge — Sylvie's introduction incomplete. Listener still processing when base begins.** |
+
+### Pair 4 Learnings
+
+**Learning H — Dramatic irony creates the same urgency as hidden destiny. The mechanism isn't fixed.**
+
+RCPI5761 doesn't use the Damon's Dream template. No dream, no seer, no silver wolf. Q1 is entirely
+from Talia's POV. Damon appears only at the end as an external figure she observes. Yet it wins at
+$4.52. What it does instead: stolen-scent dramatic irony. Listener knows Talia is the real mate;
+Damon doesn't. This creates exactly the same forward-lean urgency as the hidden-destiny template.
+
+The pattern is not "use Damon's dreams" or "Damon's POV." The pattern is:
+**give the listener one clear thing to wait for that the base can deliver.**
+
+**Learning I — Q1 must end on one unresolved injustice, not multiple open revelations.**
+
+RCPI5761 at merge: one thread. Mate bond stolen. Talia dragged away. Demands resolution. Base delivers.
+
+RCPI5564 at merge: multiple open threads — serpent mythology unexplained, Black Wolf identity only
+hinted at, power awakening incomplete, Sylvie mid-sentence. Listener is still processing when the base
+narrative begins. Base delivers some threads eventually but not immediately, and never the serpent
+mythology that opened the Q1.
+
+**Learning J — Q1 thematic world must be continuous with the base.**
+
+RCPI5564 builds a distinct mythological world: divine serpent, silver tongue, Black Wolf, violet eyes,
+time freezing. The FITP base has none of this. At the merge point, the thematic world disappears.
+Serpent mythology is abandoned. The listener invested in a story that the base doesn't continue.
+
+RCPI5761's world (Luna Trials, scent bond, mate selection, Marcy scheming) maps directly onto what
+the FITP base delivers. No discontinuity.
+
+**Learning K — Spectacular power moments don't create forward lean if the "waiting for" is unclear.**
+
+RCPI5564 shows power more visibly than any script we've analyzed: violet eyes, hair silver, time
+freezing, hands glowing, Marcy burned. Genuinely compelling. But these beats don't create a specific
+anticipation the base can answer. Listener watches power awaken without knowing what it's for or when
+it will matter. Having dramatic power moments is not sufficient. The power beat must create a specific
+question the base resolves.
+
+**Updated winner template map — two confirmed patterns now exist:**
+
+Pattern A (Pairs 2+3, $3.94–$4.23): Damon's dream → seer → search → hall recognition. Power proven
+through his compulsion. Listener state at merge: righteous protective urgency.
+
+Pattern B (Pair 4, $4.52): Dramatic injustice → one stolen cosmic choice → listener demands
+restoration. Power via Sylvie, but primary hook is the injustice. Listener state at merge: righteous
+corrective urgency.
+
+Both produce similar CPI. Both put listener in forward-lean urgency at merge. Different mechanisms,
+same listener state outcome.
+
+---
+
+---
+
+## Pair 5 — ROF Base: RCPI7000 (winner, $4.58) vs RCPI6994 (loser, $7.61) — 2026-Q3
+
+**Both ROF, same quarter.** RCPI6994 beats already in Pair 1 — referenced, not repeated.
+- Winner merge: *"There was Marcy. On her knees. Between Damon's legs."* (towel delivery scene, mid-ROF base)
+- Loser merge: *"jeweled hand cracked across Talia"* (standard ROF kitchen opening)
+
+### RCPI7000 — Winner, $4.58, Q1=24.0% — "Rogue Witch + RoF" / celestial prophecy / origin story
+
+**PS variants:**
+
+| PS | Setup |
+|---|---|
+| PS1 | "Prophecy carved in the stars before either were born. Edward hired rogue witch to destroy it. Witch severed bond, stripped wolf, dropped Talia in frozen lake. Talia survived as battered orphan servant. Damon woke to her presence every night." |
+| PS2 (winning) | "Talia visited Alpha Damon every night in his dreams. Copper hair and freesia scent felt more real than anything in his waking life. He never told anyone. Meanwhile Talia beaten daily as wolfless omega servant. No idea her name had been written beside the strongest Alpha alive since birth." |
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Opening: celestial prophecy at Talia's birth — Moon burned brighter than in a century, constellations shifted, elders wept. She was born to rule alongside Damon. | Greatness declared before she can speak or act — the universe wrote it before she existed | **Cosmic anticipation from line 1** — listener knows this before Talia does. Everything after is about reclaiming what was already true. |
+| 2 | Edward reads the prophecy. His plan requires Marcy to marry Damon. He will not yield to fate. Hires the rogue witch. | A powerful man choosing to war against the universe itself — not just cruelty, but hubris | Tension + dramatic irony — the listener knows this will fail. How badly will it backfire? |
+| 3 | Witch to Edward: "Their bond is celestial. It was not crafted by wolves. It was crafted by the Moon." Edward: "Then break it." | Even the instrument of destruction acknowledges the power she's hired to erase | Awe + dread — if it's this extraordinary, what happens when someone tries to sever it? |
+| 4 | Witch severs the bond — "A thousand bonds I've severed. None have burned like this." Bond tears rather than cuts. Something primal survives. | The universe resisting its own violation — the witch's words confirm Talia's exceptional nature even as she destroys it | **Hidden power proven through the force needed to suppress it — not Talia's action, but the effort of her enemies** |
+| 5 | Baby Talia tossed into the icy lake. Red Moon wolves find her. Carried back to Edward's own palace — the man who tried to eliminate her. | The universe redirecting Edward's destruction back into his own house — fate already beginning to reverse his plan | Dramatic irony — the villain's scheme is already failing at the cosmic level even while he believes it succeeded |
+| 6 | Edward never recognizes the girl he tried to eliminate. She becomes his slave. The girl marked by the Moon Goddess scrubs his floors. | Hubris complete — he's raising his own undoing without knowing it | Waiting for the other shoe to drop — listener knows Edward lives in a trap of his own making |
+| 7 | Years of abuse. Edward gives Talia to Marcy as a "gift" to watch her grow stronger as Talia grows weaker. | Her suffering is the price of someone else's fear of what she represents — not random cruelty | Ache — but within the cosmic frame, not grief. The listener isn't mourning; they're counting down. |
+| 8 | Marcy parades Talia's bruises before nobles as trophies of her own charm. | Even in Talia's lowest state, Marcy needs to perform dominance over her. The cruelty reveals fear. | Anger — still within the countdown frame. This will be answered. |
+| 9 | Meanwhile, Damon: powerful, restless. Wakes with pain in his chest. Smells freesia that isn't there. Sees flashes of a crying girl in darkness. Doesn't know who she is. | The severed bond still bleeding through — something primal refuses to be erased even by witchcraft | **Urgency + connection** — listener holds both sides simultaneously. Damon searches without knowing it. Talia suffers without knowing why. |
+| 10 | Political pressure forces marriage. All women smell wrong. He agrees to marry Marcy — "it meant nothing to him." | Walking toward the answer without knowing what he's searching for | Irony + anticipation — marriage summons him to her |
+| 11 | Arrives at Red Moon palace — wolf stirs uneasily. Something feels off. Everything choreographed. | His instincts detecting the wrongness of what Edward built | Tension — something is about to crack |
+| 12 | Dinner — Marcy schemes, Nora lusts, Luna Layla maneuvers. Narrator: "fate had already chosen a different path. And a different girl." | All their scheming is backdrop noise — the universe has already decided | Forward lean — narrator explicitly tells listener: this convergence is cosmic |
+| 13 | Omegas send Talia to deliver towels as a cruel joke. Narrator: "None of them realized they were serving a far greater purpose." | Every human agent thinks they control the outcome. None of them do. | **Peak anticipation** — collision seconds away. Listener knows what Talia doesn't. |
+| 14 | Talia walks toward the guest suite — "every step carried her closer to the path paved by the Moon Goddess herself. She only knew she was delivering towels." → MERGE | The gap between what she knows and what is true. Walking into destiny thinking she's doing chores. | **Urgency + ache at merge** — listener enters the base with the full weight of the prophecy behind every step |
+
+### Cross-pair comparison: listener state at key moments
+
+| Moment | RCPI6994 (loser, $7.61) | RCPI7000 (winner, $4.58) |
+|---|---|---|
+| Opening | Sympathy — no hook | Cosmic anticipation from line 1 |
+| Mid-Q1 | Invested but uneasy — plan is fragile | Dramatic irony — villain already losing |
+| Power moment | Weak flicker (flowers, candles) | Force of suppression proves the power |
+| Damon signal | Late, disconnected (freesia) | Built from Beat 9 — sensing her for years |
+| At merge | Tension — Marcy's rage, hope distant | Urgency + ache — destiny about to be reclaimed |
+
+### Pair 5 Learnings
+
+**Learning L — Cosmic frame vs survival frame is the core ROF divergence.**
+
+RCPI7000 opens at cosmic scope — "Their prophecy was written in the stars the night Talia was born."
+Every beat operates within that frame. Even Talia's suffering is "destiny stolen, about to be
+reclaimed." Listener posture is forward-looking from line 1.
+
+RCPI6994 operates within human survival stakes — Talia's escape plan, compromises, hope cycles.
+No cosmic frame. Damon's connection appears late and disconnected. Listener in "will her plan work?"
+not "destiny about to be reclaimed."
+
+**Learning M — Power proven through the force required to suppress it.**
+
+New mechanism: witch says "A thousand bonds I've severed. None have burned like this." Bond doesn't
+break cleanly. Something survives. The villain's effort proves the power. Talia does nothing — the
+lengths required to suppress her reveal her exceptional nature. Third credible method for hidden power
+alongside Damon's compulsion (Pattern A) and dramatic irony (Pattern B).
+
+**Learning N — Villain's plan backfiring is its own anticipation beat.**
+
+Edward tries to eliminate Talia. His pack returns her to his own palace. He never recognizes her.
+He raises his own undoing. This tells the listener: the universe is already working. His plan failed
+at the moment he believed it succeeded. "Waiting for the other shoe to drop" anticipation, with no
+power display from Talia required.
+
+**Pattern C confirmed — third winning template ($4.58):**
+
+Celestial prophecy frame + origin story → bond survives suppression (proven by resistance) → villain's
+plan already reversed by fate → Damon sensing at distance → political marriage brings him to her →
+destiny approach at merge.
+
+**Universal rule across all 3 winning patterns:**
+Listener is in forward-lean urgency at merge — not grief, not confusion, not resignation.
+Mechanism varies. Listener state at merge does not.
+
+---
+
+## Pair 6 — ROF Base: RCPI3251 (winner, $3.31) vs RCPI3191 (loser, $8.97)
+
+**Scripts:** Both ROF, 2025-Q3.
+- Winner merge: *"There was Marcy. On her knees. Between Damon's legs."* (late ROF entry — towel delivery scene)
+- Loser merge: *"jeweled hand cracked across Talia's face"* (early ROF entry — kitchen slap)
+
+Note: different entry points into the same ROF base. Winner lands at the towel scene (more charged); loser lands at the kitchen opening (routine base entry). Q1 lengths nearly identical (20.8% vs 22.6%).
+
+### RCPI3251 — Winner, $3.31, Q1=20.8% — "It is Written" / orphanage / stolen destiny letter
+
+**PS variants:**
+
+| PS | Setup |
+|---|---|
+| PS1 | "Blood of the Moon Goddess flowed through my veins—and when the most powerful Alpha's gaze fell on me, not the princess, I became the pack's greatest sin." Bizarre abuse (stale fish skin, collar, bark) + hidden goddess blood |
+| PS2 | "Heir of the moon goddess, enslaved to Marcy's pack. Somedays she makes me wear a collar. Other days she forces me to eat out of the dog bowl. But I will never give up on the promise my mother begged me to keep the day she died: 'Never reveal who you are until your fated Alpha comes for you.'" |
+| PS3 | "Chosen Luna. Chained to a toilet. She stole everything from me — my birthright, my mother's promise, and even my fated mate. But every night I clung to the secret my mother whispered before she took her last breath: a truth about my bloodline that could shatter the realm." |
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Mother dying → slips 6-year-old Talia an envelope with ancient writing: "Only your fated alpha can read it. Promise me." | Love weaponized into sacred obligation — a dying mother makes her child the keeper of destiny's key | Tender weight — something precious has been entrusted. The promise creates a thread: when does the alpha come? |
+| 2 | Orphanage: Marcy steals the envelope at the exact moment an Alpha arrives looking for the chosen girl | Destiny theft at the worst possible moment — the thing meant to protect Talia is taken when it matters most | Outrage — wrong person, wrong hands, wrong identification |
+| 3 | Alpha misidentifies Marcy as chosen → whispers plan to "bend the most powerful alpha to my will." Talia punished for "stealing" her own letter — whipped in dungeon while Marcy leaves in a limousine | Punished for the crime done TO her — justice inverted. Her mother's gift used as the instrument of her punishment | Ache + anger — the gap between truth and penalty is unbearable |
+| 4 | Cruelest fate: Talia adopted by the SAME Alpha who took Marcy — not as daughter but as slave. Marcy is the heir. Talia is the servant. | Enslaved to the people who stole her identity — she serves under her own stolen destiny every single day | **Peak injustice established** — the full shape of the wrong is visible. Every moment of her suffering traces back to the orphanage theft |
+| 5 | Years of abuse at Red Moon — attic, wolf gone silent, daily beatings. She survives but she's disappearing. | Each day of suffering is the direct price of Marcy's lie — the listener holds this causal chain through the suffering | Not grief — counting down. "When does the truth come out and who pays?" |
+| 6 | News arrives: Alpha Damon coming. Most powerful alpha in the realm. Untouchable, no woman has reached him. | He is EXACTLY the person Talia's mother described — the one who can read the letter | Signal moment — listener clicks in. Damon IS the alpha in the promise. The revelation's trigger is approaching |
+| 7 | Edward schemes: Marcy to secure Damon politically. Marcy gloating in silk gown. | The false heir is actively being deployed — Marcy will try to fraudulently claim what is Talia's again | Tension — the letter is still hidden, Damon doesn't know the truth, Marcy is scheming |
+| 8 | Damon crosses the territory, wolf stirs uneasily. Dinner — Marcy maneuvering. | His instincts detecting the wrongness without naming it. The universe trying to correct the mistake. | Forward lean — the wolf knows something Damon doesn't yet |
+| 9 | Cruel Omega Anna forces Talia to deliver towels to Damon's room. "Are you questioning me?" | Small cruelty accidentally placing her in Damon's path — fate working through Marcy's enemies | Dark irony — this act of meanness is actually cosmic timing. "The universe using her tormentors to guide her." |
+| 10 | Talia walks toward his room — "something was drawing her in, closer and closer" → MERGE | The bond reaching through walls before they meet. Centuries of destiny in each step. | **At merge: righteous urgency + forward-lean** — the alpha who can read the letter is yards away. The moment of revelation approaches. |
+
+**Listener state at merge:** Pure dramatic irony urgency. Listener holds: the letter exists, Talia is the real chosen one, Damon is the alpha who can reveal it. Everything is converging. The listener is leaning in, not grieving.
+
+---
+
+### RCPI3191 — Loser, $8.97, Q1=22.6% — "Fate Never Forgets" / centuries-ago bond break
+
+**PS:** None in document. Production PS (from CSV): *"Every full moon, Talia lives someone else's life."* (BTS hybrid frame).
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Opening declaration: "Centuries ago, a Seer broke the fated bond between Talia and Damon — the strongest alpha-luna couple ever existing. Their memories wiped, hearts erased, love buried." | Listener told what was lost before they can feel what was lost — no emotional investment yet in either character | Intellectual curiosity — something important happened. But "who are these people?" |
+| 2 | Underground chamber: Council forces Oracle (Cassandra) to break the bond — "together they're unstoppable." Oracle reluctant, weeping. | Villain is fear-driven, not cruel-for-fun — but the listener is watching political machination from outside | Observational — a political scene, not an emotionally inside moment |
+| 3 | Bond broken on screen: silver threads of light, Talia screams "No!", Damon roars "Talia!" — both collapse motionless, memories gone | **The first feeling the listener gets is watching them lose each other.** Brief glimpse of what they had — then it's destroyed. | **Grief enters from line 1.** The listener's emotional anchor is loss before it can be anticipation |
+| 4 | "Some bonds were never meant to be broken. Because prophecy always finds a way back. Fate never forgets." → 100-year time skip | Abstract promise of reversal AFTER concrete witnessed loss. The promise must compete against the grief already installed | Muted hope — weaker than anticipation because it's rebuilding from a negative baseline |
+| 5 | Present day: Talia as omega slave — blistered hands, attic, no wolf, no memory, only faint golden eyes in dreams | She doesn't know what she lost. But the listener does. The gap between what she was and what she is now is the full measure of the tragedy. | Ache — watching her not know she was once loved and cosmically chosen |
+| 6 | Far away: Damon — powerful, untouchable, wolf restless. No woman worthy. "Love was a distraction." | His restlessness hints at the severed bond without naming it | Mild curiosity — is this the bond trying to heal? But from a grief baseline |
+| 7 | Council forces Damon to take a mate. Selects Red Moon Pack. | Political machinery aligning with fate's plan — but the Council is the same villain who broke the bond originally | Slight forward lean — the mechanism bringing them together is the villain. Complicated. |
+| 8 | Talia senses Damon crossing the territory — "something long buried was waking up" | The bond trying to heal — the universe working | Guarded hope — but the listener watched this bond be severed, so the "healing" feels fragile |
+| 9 | Damon enters pack grounds, wolf stirs uneasily. Dinner: Marcy schemes, freesia scent reaches Damon. | His wolf responding to her presence — standard beat | Curiosity, not urgency — but arriving into a listener already grieving |
+| 10 | Princess Marcy enters kitchen where Talia is scrubbing → "Her jeweled hand cracked across Talia's face" → MERGE | Cruelty arriving. But the listener has been in grief framing for the entire Q1. | **At merge: grief + muted hope.** The listener enters the base still carrying the opening loss. No single specific injustice to resolve — just "fate, please, do something." |
+
+**Listener state at merge:** Grief-tinged hope. No single "watch for X" thread. The abstract promise ("fate never forgets") is the only forward signal. Contrast: RCPI3251 gives the listener a specific physical object (the letter), a specific person who can unlock it (Damon), and a specific moment they're waiting for. RCPI3191 gives them a theme.
+
+---
+
+### Winner vs Loser at Merge
+
+| Moment | RCPI3191 (loser, $8.97) | RCPI3251 (winner, $3.31) |
+|---|---|---|
+| Opening emotional anchor | Grief — watching a bond destroyed | Tenderness → outrage — watching a destiny stolen from a child |
+| Power / destiny signal | Stated via narrative ("strongest couple ever") then shown destroyed | Encoded in a physical object (letter) with a specific revelation condition |
+| Villain's role | Political machination — abstract, historical | Concrete theft — Marcy took something specific from a 6-year-old |
+| What listener is waiting for | Abstract: "fate reversal, somehow" | Specific: Damon reads the letter. Truth revealed. |
+| Damon's connection to Q1 | His wolf is restless (faint echo of severed bond) | He is the specific KEY to the locked secret — his arrival is the unlock |
+| Listener state at merge | Grief + muted hope | Righteous urgency + dramatic irony forward-lean |
+
+### Pair 6 Learnings
+
+**Learning O — Witnessing the bond destruction creates grief; learning about suppression at birth creates anticipation.**
+
+RCPI3191 opens with adult Talia and Damon in their prime, bonded and fighting their separation as the Oracle tears the silver thread apart. The listener's first emotional experience is mourning what they briefly glimpsed then watched be destroyed. Even "fate never forgets" must compete against the grief already installed.
+
+RCPI7000 (Pair 5, Pattern C, $4.58) also uses a bond-suppression frame — but the suppression happens to BABY Talia. The listener never sees Talia and Damon together. There's nothing to mourn; only something to anticipate (the first meeting of people the cosmos already chose for each other).
+
+Rule: **Never let the listener witness a relationship being destroyed before you've given them a reason to want it restored.** An adult couple's bond broken on screen = grief framing from line 1. A destiny suppressed at birth = anticipation framing from line 1. Same structural choice (suppressed bond); opposite emotional outcome.
+
+**Learning P — Physical proof object with specific revelation condition is a durable "wait for X" anchor.**
+
+RCPI3251's envelope: ancient text only a fated alpha can read, carrying a sacred promise a dying mother extracted. The listener knows: when Damon reads the letter, the truth emerges. The revelation has a specific trigger (the right Alpha), a specific mechanism (reading the ancient text), and a specific payload (Talia's true identity). Listener carries a clear "watch for X" through the entire base.
+
+"Fate never forgets" is thematically resonant but gives no specific watch-for moment. When does fate reverse things? What's the signal? How? Abstract promises of reversal are structurally weaker than specific conditional revelations: *if* [trigger] *then* [revelation].
+
+**Learning Q — Stolen identity from childhood is more powerful than severed bond from adulthood as injustice hook.**
+
+RCPI3251: A 6-year-old's most precious possession stolen at the moment of destiny's arrival. Every subsequent beat of suffering traces directly to this single act of theft. Talia is enslaved BY her own destiny-thieves. Cause-effect chain is tight, specific, and emotionally visceral (a child's vulnerability against a cosmic wrong).
+
+RCPI3191: Council of Alphas forces an Oracle to sever a bond a century ago. Scale is enormous (Councils, Oracles, ancient magic) but intimacy is absent. The listener watches political machination, not a child's grief. And what the listener mourns is a relationship — which creates backward-looking attachment rather than forward-looking anticipation.
+
+Stolen identity works when: (1) it happens to Talia before she has agency, (2) Marcy is the specific agent of the theft, (3) the theft is the direct cause of every current beat of suffering.
+
+**Learning R — Different ROF merge entry points are a structural variable.**
+
+RCPI3251 enters the ROF base at the towel scene (late entry — more charged, immediate shock payoff). RCPI3191 enters at the kitchen slap (early entry — standard base opening, full dinner/towel sequence follows in the base). Winner chooses the LATER, more emotionally loaded base entry. Loser uses the standard opening.
+
+Implication for evaluator: when comparing ROF pairs, note which merge entry point is used. Late entry (towel) may require the Q1 to have earned that moment; early entry (kitchen slap) gives more base context to work with but may feel less immediate.
+
+---
+
+## Open Questions (to answer with more pairs)
+
+1. ~~Does "power through Damon's eyes" hold in other winners?~~ → PARTIALLY. Confirmed in Pairs 2+3,
+   but RCPI5761 (Pair 4) wins WITHOUT it using dramatic irony instead. Pattern is listener state, not POV.
+2. ~~Are there winning scripts that establish power through Talia directly?~~ → YES. RCPI5761 is
+   Talia-POV throughout and wins. The key isn't POV — it's the listener state at merge.
+3. Does Q1 length (short = winner) hold consistently?
+   Current data: winners at 13.4%, 13.8%, 28.1%; losers at 18.1%, 28.7%, 46%.
+   Conclusion: length is a weak signal. 28% can win OR lose. 46% is too much. Short tends to win
+   but isn't sufficient/necessary on its own.
+4. ~~RCPI5564 (Q1=46%, loser) — what failure mode?~~ → NEW TYPE C: multiple open threads + thematic
+   world discontinuity. Power established and physically manifested, but no single resolvable injustice
+   at merge. Listener arrives mid-revelation, not at forward-lean urgency.
+5. ~~Does the PS independently recover a weak Q1?~~ → No. RCPI3862 confirms this.
+
+---
+
+## Pairs Still to Analyze
+
+| Priority | Winner | Loser | Base | Why |
+|---|---|---|---|---|
+| Next | RCPI2325 ($3.87) | RCPI5562 ($22.76) | ROF | Largest CPI spread — clearest signal |
+| Queue | RCPI3256 ($4.41) | RCPI5954 ($14.28) or RCPI6240 ($14.44) | ROF | Necklace concept vs loser |
+| Done | RCPI3251 ($3.31) | RCPI3191 ($8.97) | ROF | Pair 6 — stolen identity vs bond-break-on-screen |
+| Done | RCPI5761 ($4.52) | RCPI5564 ($9.18) | FITP | Pair 4 — dramatic irony + Type C failure (46% late merge) |
+| Done | RCPI4488 ($4.23) | RCPI3862 ($9.73) | FITP | Pair 3 — confirms Damon-POV template |
+| Done | RCPI3793 ($3.94) | RCPI3399 ($9.48) | FITP | Pair 2 — establishes Type B failure mode |
+| Done | JUN251355 ($2.87) | RCPI6994 ($7.61) | ROF | Pair 1 — establishes Type A failure mode |
