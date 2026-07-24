@@ -5,6 +5,22 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-25] — TOOL SEPARATION — Beat Evaluator and Diagnostic Tool now in separate folders**
+
+Two distinct tools now have completely separate directory structures. No shared model/ files.
+
+**New structure:**
+- `model/beat_evaluator/` — Beat Evaluator (active build): `architecture.md`, `beat_learnings.md`
+- `model/diagnostic/` — Diagnostic Tool (on hold): all 12-lens files (architecture, lens_rules, lens_levers, q1_architecture_map, ps_gallery, backfill_tracker, merge_contracts, synthesis, base_architectures, discriminant_model, q1_batch_map_A4)
+
+**Architecture doc locked decisions (8 items, 2026-07-25):** Beat-based approach; gates after all pairs read; build order Mode 1→2→3; Mode 3 uses 3-5 best-matching winning scripts as generation examples; PS evaluation deferred; merge readiness deferred; 5-column output fixed; tool is separate from diagnostic tool.
+
+**Mode 3 alignment recovered and locked:** Writer submits beats → tool aligns with writer using corpus learnings → tool writes Q1 using 3-5 best-matching winning scripts as examples.
+
+**Why separated:** Sessions were mixing Beat Evaluator and Diagnostic Tool files, causing methodology confusion. Hard folder separation prevents this. CLAUDE.md MODEL DOCS section rewritten; all skills updated to reference new paths. Commit: 42d245a.
+
+---
+
 **[2026-07-23] — WEBAPP BUILT — LOCAL WEB INTERFACE FOR rework_diagnostic COMPLETE.**
 
 `tools/webapp.py` written and committed. Flask app on port 8080. Two features:
