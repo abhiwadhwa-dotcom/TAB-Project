@@ -46,6 +46,20 @@ way out."
 **Scripts:** Both ROF. 2025-Q2 winner vs 2026-Q3 loser.
 Merge scene for both: *"jeweled hand cracked across Talia"*
 
+### PS Analysis
+
+**JUN251355 — Winning PS: Base (AN=Base)**
+No PS used. Script ran directly from the base. Listener enters Q1 cold — no priming.
+
+**RCPI6994 — Winning PS: PS 3**
+*"I didn't know Alpha Damon had already caught my scent when he arrived for his arranged marriage to Princess Marcy. I didn't know the fated mate bond had been pulling him toward the attic, I'm only let out to clean and collect my beating from Princess Marcy. I didn't know Alpha Damon would pound his fist against my door and roar 'MINE!' like I'm the Luna he came to marry. I'm Talia, the omega-servant. I'm invisible. I'm worthless. And I had exactly one plan for Alpha Damon's visit: make him fall in love with Marcy so she'd be too happy to remember I existed."*
+**Frame:** Dramatic irony + plan frame. The PS establishes the bond is already active (Damon's compulsion toward the attic), then reveals Talia's plan to redirect him toward Marcy — a plan the listener immediately knows will fail.
+**Listener entry state:** Positioned above Talia. Enters Q1 holding two things: the bond is already pulling Damon toward her, and she doesn't know it. Her plan to help Marcy is going to collide with a force she can't see.
+
+**PS comparison:** Winner has no PS — listener enters Q1 cold. Loser has decent dramatic irony framing. Notable: a PS with good dramatic irony setup (bond + plan collision) still couldn't rescue the Q1 arc, which delivers grief at merge. This pair demonstrates that a strong PS doesn't compensate for a Q1 that fails on its own merits.
+
+---
+
 ### JUN251355 — Winner, $2.87, Q1=7.7%
 
 PS: Not extracted this session.
@@ -90,6 +104,22 @@ hidden greatness, no anticipation.
 **Scripts:** Both FITP, 2025-Q4.
 - Winner merge: *"jeweled hand cracked sharply against my face"* (after hall scene)
 - Loser merge: *"constant soft beeps are soothing"* (hospital scene)
+
+### PS Analysis
+
+**RCPI3793 — Winning PS: PS 1**
+*"All the she-wolves fell for him… but the fiercest Alpha, Damon, defied them all. He never bowed to beauty, never cared for desire— until fate placed a slave girl before him… as his fated mate. A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms."*
+**Frame:** Dual frame — Damon's compulsion (mechanism) + Talia's hidden destiny (power). The first stanza is entirely about Damon's resistance being overridden. The second stanza declares Talia's hidden worth despite her visible degradation.
+**Listener entry state:** Enters Q1 holding both active simultaneously: Damon will fall for this slave girl despite his iron will, AND she is secretly destined for greatness. Listener watches the Q1 to see both claims play out — specifically looking for the evidence of her exceptional quality through HIS involuntary response.
+
+**RCPI3399 — Winning PS: PS 2**
+*"Talia was a day old when her uncle tried to kill her. Her blood carried a power that would burn his rule to ash. With her last dying breath, her mother cast a protective spell. Talia would survive. But at what cost? No wolf. No life. No chance at love. Her uncle, Edward, could not touch her. So his cruel daughter, Princess Marcy, took his place. Locked in a cage. Almost eaten by her own pack. They couldn't see the hidden power in her veins. But the Alpha was coming. And he could unlock it all."*
+**Frame:** Power frame + suffering frame. The PS announces hidden power (blood that burns a rule to ash) then spends equal weight on what the suppression cost: no wolf, no life, no love. The Alpha becomes the activation key — power is in HIS hands to unlock, not Talia's.
+**Listener entry state:** Enters Q1 knowing power exists but has been suppressed since birth. The Alpha will unlock it. Watching for the power to manifest — but the Q1 then shows the power being ritually destroyed, directly contradicting the PS setup.
+
+**PS comparison:** Both PSes establish hidden power. The key difference: winner PS frames Damon's compulsion as the evidence of Talia's power — HIS resistance being broken is the proof. Loser PS frames power as something Talia has that Damon will unlock — power is in Talia's blood, Damon is the key. Then the Q1 shows that power being sealed. The PS setup (power exists) is directly contradicted by the Q1 (power destroyed on screen). PS + Q1 mismatch compounds the failure.
+
+---
 
 ### RCPI3793 — Winner, $3.94, Q1=13.4%
 
@@ -176,6 +206,22 @@ emotional frame flips from anticipation to grief regardless of length.
 **Scripts:** Both FITP, 2026-Q1.
 - Both merge at: *"Alpha Edward is an alcoholic…"* (FITP early probe)
 - RCPI3862 has FITP+ROF conflict (kitchen slap scene shared by both bases)
+
+### PS Analysis
+
+**RCPI4488 — Winning PS: PS 2**
+*"Alpha Damon rejected all the hordes of she-wolves throwing themselves at him, begging him to their beds. He was never even tempted. He was too powerful, too vicious, too untameable for love. Beauty never swayed him. Only lust and blood. Until something even more powerful than Alpha Damon changed everything by showing him his fate. A lowly, wolfless, powerless slave girl. Alpha Damon's fated mate."*
+**Frame:** Pure mechanism frame. Entirely Damon-POV. His resistance to everything — then something overrides even him. Near-identical to RCPI3793 PS 1 (Pair 2 winner) — same frame, same approach.
+**Listener entry state:** Enters Q1 knowing Damon has been unmoveable by beauty and power — so THIS slave girl breaks through what nothing else could. Watching for the evidence of her hidden exceptional quality through his involuntary response.
+
+**RCPI3862 — Winning PS: PS 3**
+*"They thought I was weak because my wolf never came. They never knew… my wolf wasn't missing — she was sleeping. Every night I prayed for her to awaken, to prove that I was more than a slave, more than their pity. And then, under the harvest moon, the wind spoke — a voice softer than light, fiercer than fire. 'You are my child. Wait for your time.' That night, I stopped praying. Because the Goddess herself had answered. She promised that my mate is coming… I'm just waiting for him."*
+**Frame:** Power frame + Talia-POV. Entirely Talia's inner experience. Wolf sleeping, Goddess spoke, mate is coming. Listener placed inside Talia's waiting perspective.
+**Listener entry state:** Enters Q1 knowing Talia has a sleeping wolf and the Goddess's promise. Not primed to watch Damon's compulsion — primed to watch the wolf awakening and mate arrival from Talia's side.
+
+**PS comparison:** Winner = Damon-POV mechanism. Loser = Talia-POV power promise. The Q1 arc of RCPI3862 correctly establishes the Goddess's answer (Beat 4 lift) but then undercuts with more suffering (Beat 5 collapse). Talia-POV PS + Talia-suffering Q1 = grief. Damon-POV PS + Damon-compulsion Q1 = urgency. PS-to-Q1 POV alignment matters — loser misaligns both PS frame and Q1 arc relative to the mechanism.
+
+---
 
 ### RCPI4488 — Winner, $4.23, Q1=13.8%
 
@@ -289,6 +335,22 @@ them back into grief or resignation between the promise and the payoff costs CPI
 - Winner merge: *"constant soft beeps are soothing"* (hospital scene)
 - Loser merge: *"whisperer of the moon. But I like you, so I'll let you call me Sylvie"* (very late — Sylvie's self-introduction mid-sentence)
 
+### PS Analysis
+
+**RCPI5761 — Winning PS: PS 2**
+*"The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war. So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies. No one sent me. I was the girl meant to pour wine and keep her eyes down. Until my name was spoken….and Alpha Damon turned like he'd been waiting for it."*
+**Frame:** Dramatic irony / mechanism hint. The PS doesn't explain HOW her name got called or WHY Damon turned — it just establishes that it happened and that his turning felt like recognition ("like he'd been waiting for it"). Mechanism is implied, not stated.
+**Listener entry state:** Enters Q1 knowing: Talia wasn't supposed to be there, her name was called anyway, and Damon turned toward her with something that felt like recognition. The HOW is the question the Q1 answers — listener enters with the end result and watches the setup unfold.
+
+**RCPI5564 — Winning PS: PS 1**
+*"'The weakest wolf in the realm shall wed the most powerful Alpha…' Said the shining sterling serpent. The divine serpent had chosen her as the Luna…. Not the princess. But Talia. A wolfless omega. A servant. A mistake. Talia stood frozen, the words sinking into her like something alive, something irreversible. Me…? She had never imagined a future. Let alone one that would change everything. Marcy's shock twisted into fury, her nails digging into her palms. 'It was supposed to be me.' In that moment… she knew. This wasn't fate. And Talia… would suffer for it."*
+**Frame:** Revelation frame. The PS announces the divine selection outcome upfront — the serpent chose Talia, Marcy is furious, Talia will suffer. The central conflict is stated before the Q1 begins.
+**Listener entry state:** Enters Q1 already knowing: divine selection happened, Marcy is the enemy, Talia will pay for being chosen. The Q1 is now backstory/setup for an outcome the listener already knows. "Will she be chosen?" is already answered — only "how does she survive?" remains.
+
+**PS comparison:** Winner PS maintains mystery — Damon turned, but the listener doesn't know why yet. Q1 answers the question. Loser PS front-loads the revelation the Q1 is supposed to be building toward — by the time the serpent speaks in the Q1, the listener already knows it will. The loser PS converts the Q1's central dramatic question (will the universe choose her?) into a foregone conclusion. Winner PS creates forward-lean into Q1; loser PS reduces Q1 to confirmation of what's already stated.
+
+---
+
 ### RCPI5761 — Winner, $4.52, Q1=28.1% — "Cinderluna Merge" / Luna Trials / stolen scent
 
 **PS variants:**
@@ -395,6 +457,21 @@ same listener state outcome.
 - Winner merge: *"There was Marcy. On her knees. Between Damon's legs."* (towel delivery scene, mid-ROF base)
 - Loser merge: *"jeweled hand cracked across Talia"* (standard ROF kitchen opening)
 
+### PS Analysis
+
+**RCPI7000 — Winning PS: PS 3**
+*"Talia visited Alpha Damon every night in his dreams. Her copper hair and freesia scent felt more real than anything in his waking life. He never told anyone. He was the most powerful Alpha in North America. Thousands of miles away, that girl was living a nightmare. Talia was a wolfless omega servant beaten daily by Princess Marcy. Talia lived in an attic above Alpha Edward—the same man who had destroyed her destiny. She had no idea she'd been born beneath a celestial prophecy. No idea her name had been written beside the strongest Alpha alive since birth. No idea that Alpha Edward had paid a rogue witch to destroy it."*
+**Frame:** Mechanism frame + full dramatic irony setup. Damon's dreams of Talia (his involuntary pull). Then the contrast: she's living a nightmare and has no idea about the prophecy, the bond, or Edward's role. The listener enters Q1 knowing everything Talia doesn't.
+**Listener entry state:** Maximum dramatic irony. Knows: the bond is pulling Damon toward her nightly, the prophecy exists, Edward destroyed it and doesn't recognize who Talia is. Every beat of Talia's suffering is immediately reframed within the cosmic arc — the listener isn't grieving, they're counting down.
+
+**RCPI6994 — Winning PS: PS 3** (same script as Pair 1 — full text in Pair 1 PS Analysis)
+**Frame:** Dramatic irony + plan frame.
+**Listener entry state:** Bond is pulling Damon toward her; Talia's plan to redirect him toward Marcy is going to collide with what the listener already knows.
+
+**PS comparison:** Winner PS creates richer, multi-layered dramatic irony — the listener knows the prophecy, the witch, the bond, Edward's role. Every Q1 beat lands within that full context. Loser PS creates single-layer dramatic irony — the bond is active, Talia doesn't know. Winner PS stacks the deck more completely before the Q1 starts; the Q1 then confirms and deepens what the PS established. Loser PS establishes less, and then the Q1 fails to build urgency regardless.
+
+---
+
 ### RCPI7000 — Winner, $4.58, Q1=24.0% — "Rogue Witch + RoF" / celestial prophecy / origin story
 
 **PS variants:**
@@ -476,6 +553,18 @@ Mechanism varies. Listener state at merge does not.
 - Loser merge: *"jeweled hand cracked across Talia's face"* (early ROF entry — kitchen slap)
 
 Note: different entry points into the same ROF base. Winner lands at the towel scene (more charged); loser lands at the kitchen opening (routine base entry). Q1 lengths nearly identical (20.8% vs 22.6%).
+
+### PS Analysis
+
+**RCPI3251 — Winning PS: Base (AN=Base)**
+No PS used. Script ran directly from the base. Listener enters Q1 cold.
+
+**RCPI3191 — Winning PS: Base (AN=Base)**
+No PS used. Script ran directly from the base. Listener enters Q1 cold.
+
+**PS comparison:** Neither script used a PS. Both listeners enter Q1 with no priming — the entire difference is the Q1 arc. This pair is a clean test of Q1 arc quality with PS as a constant (zero for both). Winner RCPI3251 delivers righteous urgency at merge through a physical proof object (the letter) and specific revelation condition. Loser RCPI3191 delivers grief + muted hope through a witnessed bond destruction. No PS effect on either side.
+
+---
 
 ### RCPI3251 — Winner, $3.31, Q1=20.8% — "It is Written" / orphanage / stolen destiny letter
 
@@ -576,6 +665,22 @@ Implication for evaluator: when comparing ROF pairs, note which merge entry poin
 
 Note: Cross-merge-point within same base. The primary learning here is about PS vs Q1 approach, not merge timing.
 
+### PS Analysis
+
+**RCPI2325 — Winning PS (PS 2):**
+*"We should've let you die, omega scum." Talia was a wolfless slave. Powerless. Unclaimed. Forgotten. Then came Alpha Damon—the fiercest in the realm. Feared. Ruthless. Bound to marry the cruel Princess Marcy. But the moment he saw Talia, everything changed. Because even the strongest Alpha can't resist the pull of his true mate… no matter how forbidden.*
+**Frame:** Mechanism — Damon's compulsion ("can't resist the pull of his true mate") established as the proof of Talia's cosmic worth. Cruelty hook opens → Talia's baseline in 4 words → obstacle (Marcy) → the inevitable pivot. Pure mechanism framing: Damon has no choice.
+**Listener entry state:** Fully primed to watch an inevitability unfold. Listener enters the base knowing: (1) Talia is wolfless/powerless (baseline), (2) Damon's wolf cannot resist the pull (mechanism), (3) Marcy is the forbidden obstacle. RCPI2325's Q1 is 0.4% — the PS is the entire creative differentiation; analyzed in full below.
+
+**RCPI5954 — Winning PS (PS 3):**
+*"I called out for help, but all I heard was laughter. They wanted me to die. They laughed while the rogue wolf ripped into my flesh. Because if I died? Oh well. The wolfless omega was useless anyway. But if the attack awakened my inner wolf… Then maybe I'd finally be worth something to the pack. Instead, the attack awakened something far more dangerous. Alpha Damon's obsession with me."*
+**Frame:** Suffering → mechanism (buried). Four sentences of persecution framing before the mechanism arrives in the final sentence. "Damon's obsession" is the mechanism signal — but framed as a consequence of witnessing near-death, not as cosmic mate bond recognition. Dominant impression: survival and persecution. Secondary: Damon's interest.
+**Listener entry state:** Aware that Damon's obsession was awakened by the attack, but entering Q1 from a suffering/survival baseline. Not primed for cosmic inevitability — primed for a rescue/survival story where Damon's interest is the unexpected outcome of a near-death ordeal.
+
+**PS comparison:** Winner centers compulsion as the lead signal — "CAN'T RESIST the pull of his true mate" is the frame's core, cosmic and involuntary. Loser buries mechanism after extensive suffering framing; "Damon's obsession" arrives as final-sentence twist but from a rescue/near-death frame, not a cosmic mate bond. Compulsion type differs: winner's is mate-bond (fated, irreversible), loser's is triggered by a specific event (watching her nearly die — protective instinct, not recognition). Additionally, the loser's Q1 compounds the PS contradiction: PS says "the attack awakened something far more dangerous" — but the Q1 explicitly shows the wolf test failing. PS promised awakening; Q1 delivered absence. The two frames undercut each other.
+
+---
+
 ### RCPI2325 — Winner, $3.87, Q1=0.4% — "Ring of Fire New CH" / PS-only approach
 
 **Q1:** Near-zero — just the kitchen slugline and the first two words ("Princess Marcy's") before the base merge. The entire creative differentiation is in the PS.
@@ -667,6 +772,17 @@ Combined with Type D failure (wolf didn't awaken) and Talia's merge posture (dre
 **Script:** ROF, 2026-Q2. Q1=32.7%, merge at *"There was Marcy. On her knees. Between Damon's legs."*
 
 Note: No clean controlled winner to pair directly (RCPI3251 at same merge already analyzed in Pair 6). RCPI6240 documented here because its failure mode is distinct from all prior losers and worth recording for the evaluator.
+
+### PS Analysis
+
+**RCPI6240 — Winning PS (PS 2):**
+*"'You're so undeveloped, so boyish… I think you could pass for a man.' That's what my princess told me before she sent me to spy on her future husband... One drop of sweat hit the floor. The most powerful Alpha in the realm stopped mid-sentence... But Alpha's attention was caught somewhere else."*
+**Frame:** Mechanism — Damon's compulsion via one drop of sweat. PS correctly establishes Damon's involuntary response: he stops mid-sentence, attention pulled elsewhere from Marcy. The irony frame amplifies the mechanism — his compulsion fires before the disguise is even questioned, while Talia is still passing as a male servant.
+**Listener entry state:** Primed to watch mechanism play out. Knows: (1) Talia sent to spy disguised as male, (2) one drop of sweat triggered Damon's involuntary response, (3) his attention "was caught somewhere else" from Marcy. Good mechanism framing — listener enters expecting Damon's compulsion to drive the story.
+
+**PS comparison (single-script analysis):** No controlled winner at this merge point not already analyzed. Key finding: PS 2 correctly establishes mechanism frame — the Q1 failure is entirely independent of PS quality. Even well-framed mechanism PS cannot override a Q1 where Talia actively buries the power signal (Beat 6: "nobody grabs nothing on purpose… she was nothing"). PS and Q1 begin in contract (PS promises mechanism → Q1 delivers the wrist-grab that proves it) but the Q1 then dismantles what it built over several beats. The PS-to-Q1 contract fires; Talia's own self-silencing breaks it afterward.
+
+---
 
 ### RCPI6240 — Loser, $14.44, Q1=32.7% — "Twelfth Night" / Alpha Council disguise / buried wrist
 
