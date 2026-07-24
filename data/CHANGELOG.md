@@ -5,6 +5,18 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-25] — SESSION CLOSE — Infrastructure + scaling approach**
+
+Two changes this session:
+
+1. **bypassPermissions configured** — `.claude/settings.json` `defaultMode` changed from `acceptEdits` to `bypassPermissions`. Bash commands and file operations no longer prompt for approval in this project. Reason: user requested full automation of approvals to speed up pair work.
+
+2. **Scaling approach decided** — Beat pair analysis will stay sequential (each pair builds on prior learnings). Automation target: use `/check-merges` at session start to batch-confirm 4-5 scripts at once, then run pairs back-to-back without interruption. Parallel agents NOT used for beat reading — accumulation of knowledge across pairs is the point.
+
+No new pairs run this session. 10 pairs complete. Next session: pre-select 4-5 pairs, batch /check-merges, then sequential pair work.
+
+---
+
 **[2026-07-25] — FOLDER REORGANISATION — Tool-wise data/raw sort (complete)**
 
 Completed in commit 6d10c5e. Final structure — everything in its tool's folder:
