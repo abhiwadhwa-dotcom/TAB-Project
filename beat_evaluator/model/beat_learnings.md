@@ -939,6 +939,57 @@ The PS-only approach is not a shortcut — it's the full job done in one sentenc
 
 ---
 
+## PS Learnings
+
+*Rules about PS frame quality in isolation — applicable before reading the Q1.*
+*PS×Q1 interaction insights (PS can't rescue a failing Q1, POV alignment, mismatch compounding) stay in per-pair comparison prose until more controlled evidence accumulates.*
+
+**PS-1 — Mechanism frame is the winning PS frame.**
+
+Center Damon's compulsion — his involuntary pull toward Talia — not Talia's inherent power, her lineage, or her suffering. The critical distinction: mechanism outsources the proof of Talia's worth to Damon's behavior. The listener doesn't take the PS's word for her power — they watch Damon's body prove it (he can't resist, he stops mid-sentence, his wolf erupts before seeing her face).
+
+Two confirmed sub-variants within mechanism:
+- *Fated mate* ("can't resist the pull of his true mate") — cosmic, irreversible, permanent. Strongest signal.
+- *Obsession/awakened* ("awakened something far more dangerous — Damon's obsession") — event-triggered, reads as protective/rescue instinct. Mechanism signal present but weaker: conditional, not cosmic recognition.
+
+Losing frames (all confirmed losses): power-in-Talia's-blood ("goddess blood flows through my veins"), suffering-dominant (persecution + near-death with mechanism as afterthought), Talia-POV waiting ("my wolf wasn't missing — she was sleeping").
+
+Evidence: Pairs 2, 3, 4, 5, 7. (Extends Learning F.)
+
+---
+
+**PS-2 — Two winning PS structures for PS-only scripts.**
+
+When Q1 is near-zero (<5%), the PS must deliver what the Q1 would otherwise deliver. Two confirmed structures, both win:
+- *Mechanism-first* (RCPI2325, $3.87): "even the strongest Alpha can't resist the pull of his true mate." Listener knows WHY it happens — wants to watch it play out.
+- *Spoiler-outcome-first* (RCPI2246, $3.67): "I never imagined an Alpha would fall for me, not while being pleasured by the princess." Listener knows it HAPPENS under impossible circumstances — wants to find out HOW.
+
+Test for any PS-only script: does the PS give the listener something specific to lean into? Suffering alone (wolfless, beaten, powerless) creates sympathy but no forward lean. Mechanism OR impossibility is required.
+
+Evidence: Pairs 7 and 9. (Extends Learnings X and Z.)
+
+---
+
+**PS-3 — PS revelation trap: front-loading the Q1's central question removes its dramatic purpose.**
+
+If the PS states what the Q1 is supposed to reveal — the fate is confirmed, the power is proven, the cosmic choice is declared — the Q1 becomes confirmation rather than revelation. The listener watches the Q1 to verify something they already know, not to discover something.
+
+The winning PS maintains mystery and creates forward-lean INTO the Q1 by establishing the conditions without stating the conclusion. The losing PS answers the question the Q1 was about to ask.
+
+Concrete example: RCPI5564 PS 1 declares "the universe has chosen me" outright. When the serpent speaks in the Q1 to prove this same thing, the beat has no reveal power — the listener already knows. The Q1 becomes redundant confirmation.
+
+Evidence: Pair 4. (New — not previously in A-Z series.)
+
+---
+
+**PS-4 — PS-only scripts: all four components required, not just one or two.**
+
+A complete PS-only setup requires: (1) cruelty or irony hook that pulls the listener in immediately, (2) Talia's baseline established (wolfless, powerless, enslaved), (3) mechanism or impossibility signal (why Damon is drawn to her despite the baseline), (4) the forbidden stakes (Marcy as obstacle, the mate bond as violation). If the PS delivers suffering without mechanism, or mechanism without baseline, or mechanism without forbidden stakes, the listener enters the base missing a necessary frame.
+
+Evidence: RCPI2325 (Pair 7) and RCPI2246 (Pair 9) both deliver all four. RCPI5954 (Pair 7) delivers suffering + buried mechanism but frames Damon's interest as "obsession" triggered by near-death — omits the cosmic forbidden-mate stakes. Listener enters from a survival baseline, not a forbidden-mate baseline.
+
+---
+
 ## Pairs Still to Analyze
 
 | Priority | Winner | Loser | Base | Why |
