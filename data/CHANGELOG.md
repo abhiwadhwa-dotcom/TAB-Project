@@ -5,26 +5,38 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
-**[2026-07-25] — FOLDER REORGANISATION — Per-tool top-level directories (final)**
+**[2026-07-25] — FOLDER REORGANISATION — Tool-wise data/raw sort (complete)**
 
-Completed in two commits (e5883de, 3c8d4cd). Final structure:
+Completed in commit 6d10c5e. Final structure — everything in its tool's folder:
 
 ```
 beat_evaluator/
   model/    ← architecture.md, beat_learnings.md
-  tools/    ← detect_bases.py (used only by beat evaluator skills)
+  tools/    ← detect_bases.py
+  data/     ← script_cache/ (21 cached scripts) + TAB Final Script Data with PS Automation CSV
 diagnostic/
   model/    ← all 12-lens diagnostic docs (on hold)
   tools/    ← rework_diagnostic.py, webapp.py
+  data/     ← TAB_Phase2_259_Scripts, TAB_Layer1_Verdicts, TAB_All_PS_Variants,
+               WW CPI trackers (2), q1_family_mapping.json, Copy of Scripts CSV
+  wiki/     ← 73 per-script 12-lens coding records (moved from root wiki/)
 .claude/
   hooks/    ← session_logger.py (stop hook)
-data/       ← shared project data (status.csv, CHANGELOG, script_cache)
-raw/        ← source CSVs
-wiki/       ← per-script coding records
-views/      ← unchanged (has settings.local.json)
+data/       ← SHARED ONLY: status.csv, CHANGELOG.md, session_notes.md
+views/      ← unchanged
 ```
 
-No `shared/` or `tools/` at project root. Everything belongs to a specific tool or is project-level data.
+raw/ and wiki/ at project root are GONE. All 6 skills updated (beat-pair, check-merges,
+fetch-script, q1-family-lookup, tab-script-coding, synthesis-pass). rework_diagnostic.py
+and detect_bases.py Python paths updated. CLAUDE.md updated.
+
+---
+
+**[2026-07-25] — FOLDER REORGANISATION — Per-tool top-level directories**
+
+Completed in two commits (e5883de, 3c8d4cd). This pass created beat_evaluator/ and diagnostic/
+as top-level tool folders, moved tools/, model/ docs, skills, and fixed Python ROOT depth.
+(Superseded/completed by the tool-wise data sort above — final structure documented above.)
 
 ---
 
