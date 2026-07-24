@@ -702,6 +702,93 @@ But paradoxically, Talia's self-silencing creates a more emotionally complex Q1 
 
 ---
 
+## Pair 9 — ROF Base: RCPI2246 (winner, $3.67) — solo PS analysis / extended ROF arc
+
+**Script:** ROF, 2023-Q2. Q1=0.3% (PS-only), kitchen slap merge. CPI $3.67, 96 installs, $352 spend — Medium confidence.
+**Writer:** Rachel Wheelock. Script name: "Silenced Wolf / Ring of Fire V1 / It Was Nora! base."
+
+Note: Solo winner analysis — no controlled loser pair available at this merge point not already analyzed. Documented because: (1) confirms PS-only pattern on ROF, (2) introduces flash-forward PS technique, (3) the extended ROF base arc in this script is the canonical "silenced wolf" pattern.
+
+### Structure
+
+Q1 is 123 characters — just the kitchen slugline and "Princess Marcy's" before the base begins. Zero original narrative. The entire creative differentiation is the PS.
+
+The script body is extended ROF — significantly longer than the standard ROF base, running through the attic cliffhanger scene. This is the source of the "It Was Nora!" naming: Damon finds Nora's torn panties in his room mid-script, confirming a key extended ROF waypoint.
+
+### PS variants (4 in document)
+
+| PS | Opening hook | Frame |
+|---|---|---|
+| PS1 | "I never imagined an Alpha would fall for me, not while being pleasured by the princess." | Shock/irony — listener imagines walking in on that scene |
+| PS2 | "We should have left you to die as a baby, you wolf-less abomination!" | Cruelty hook — same as RCPI2325 |
+| PS3 | "They told me my inner-wolf abandoned me... Then I discovered the truth." | Mystery hook — implies deliberate concealment |
+| PS4 | "They told her she had no wolf. *They lied.*" | Revelation frame — two-word proof of deliberate suppression |
+
+**Winning PS (from CSV — not in script document, custom-built):**
+*"Come with me." Alpha Damon demanded, holding out his hand to me, the inferior omega-servant trapped in the attic of the Red Moon Palace. I was wolfless, rankless, and untouchable. I was held captive by the evil princess Marcy who had dreamt of becoming Alpha Damon's wife for as long as she could remember. Marcy was determined to evolve into the most beautiful and immortal queen any territory had ever seen. She was willing to undergo any medical procedure to meet the criteria. And she was willing to risk my life to get what she wanted. I was her lab rat.*
+
+### Winning PS beat analysis
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | "Come with me." Damon demands, holding out his hand — to the omega servant in the attic | Flash-forward to resolution: the most powerful Alpha is already choosing her, already in the attic, already extending protection | **Immediate lean** — we're starting at the climax. How did we get here? |
+| 2 | Talia frames herself: wolfless, rankless, untouchable, trapped in attic | Her baseline from her own voice — the distance between her and "worthy of an Alpha's attention" is maximum | Sympathy locked — she's describing her own worthlessness, and Damon is still choosing her |
+| 3 | Marcy: beautiful and immortal queen ambitions, willing to undergo any medical procedure | The villain's specific mechanism revealed — not just cruelty but clinical, deliberate, weaponized beauty procedures | Stakes raised — this isn't random violence, this is strategic |
+| 4 | "She was willing to risk my life to get what she wanted. I was her lab rat." | **The hidden power signal**: wolf silenced by deliberate medical suppression, not just abuse. Someone invested resources to keep Talia powerless. Power is proven by the effort taken to contain it. | **Forward-lean locked** — what did they do? What does the envelope contain? What happens when Damon finds out? |
+
+**Listener state entering base:** Curiosity-urgency hybrid. The PS has shown the destination (Damon choosing her in the attic) AND planted the most urgent unanswered question (what specific thing did Marcy do to her wolf?). The "lab rat" frame makes the suppression feel clinical and reversible — not "her wolf is gone" but "her wolf was taken and could be restored."
+
+### What the extended ROF base delivers
+
+The base runs through a rich arc before reaching the planted cliffhanger:
+
+| Moment | Emotional function |
+|---|---|
+| Towel delivery → Marcy on knees → Damon's scent recognition ("Mate.") | First confirmation: the PS's promise fires immediately. Damon's wolf recognizes her. |
+| Midnight kitchen: sparks, Talia runs from him twice | Damon proved by compulsion — he hunts her scent through the packhouse at 2am. He can't stop. |
+| Wolf dialogue: "her wolf has been silenced" | The KEY revelation — confirms the PS's "lab rat" frame. His wolf can't sense hers. Someone suppressed it deliberately. |
+| Nora encounter (empty substitute) | Proof by negation: he tries another woman and it does nothing. Talia is the only one. |
+| Caden/Maya's envelope: "copper-haired servant girl" | The mystery deepens — Caden found something. What does the pack know about Talia? |
+| Attic discovery: arms around her, "I will not hurt you" | First contact — but she still runs. The bond can't fire from her side without her wolf. |
+| **Cliffhanger**: "Come with me. I know why your wolf won't awaken. I know what they did to you, and I know why they did it." + sealed envelope | **Revelation-interrupted tension-injection.** The envelope is the proof. The listener has been waiting to know what they did since the PS. |
+
+### Why this script wins
+
+The PS and the cliffhanger are in perfect contract. The PS plants: "her wolf was suppressed deliberately — I was her lab rat." The entire base runs the listener toward the moment when the truth is revealed. The cliffhanger is Damon saying "I have the proof" — and then the episode cuts. The listener installs to find out what's in the envelope.
+
+This is Pattern C with a specific structural innovation: **the PS reveals the suppression mechanism FIRST, before the base begins.** The listener doesn't discover the silenced wolf in the base — they already know from the PS. They enter the base already asking "what specifically did they do and how does Damon fix it?"
+
+Compare to standard Pattern C (FITP): the suppression is revealed DURING the Q1, building toward the merge. RCPI2246 short-circuits this by putting the suppression reveal in the PS, then using the extended ROF base to deliver the discovery arc (Damon's wolf can't sense hers → midnight kitchen sparks → wolf dialogue confirms suppression → envelope proves it → "come with me").
+
+### Pair 9 Learnings
+
+**Learning X — Flash-forward PS technique: opening with the climactic resolution creates a "how did we get here?" lean.**
+
+The winning PS for RCPI2246 opens with Damon in the attic saying "Come with me" — the LAST scene of the script, the resolution moment. The listener enters the kitchen slap scene (base start) already knowing where this is going. Every beat in the base is now charged with "this is the path to that attic moment."
+
+This is different from all prior winning PS approaches: RCPI2325 establishes Damon's compulsion abstractly ("can't resist the pull of his true mate"). RCPI2246 shows the specific moment of Damon acting on that compulsion — him already in the attic, already extending his hand. The proof is concrete action, not described compulsion.
+
+Implication for evaluator: the PS doesn't have to build toward the payoff — it can show the payoff first and pull the listener BACKWARD into the story to understand it. Both directions work if Damon's compulsion is the anchor.
+
+**Learning Y — "Lab rat" framing makes suppression feel reversible, creating restoration urgency.**
+
+The wolf suppression framing matters. "Her wolf went silent from abuse and starvation" (RCPI5954's implicit frame) reads as permanent — a system failure. "She was willing to undergo any medical procedure. I was her lab rat" (RCPI2246's frame) reads as reversible — a deliberate act that could be undone with evidence and action.
+
+Reversible suppression creates urgency to act; permanent suppression creates grief. The listener's question shifts from "will she ever get her wolf back?" (low urgency, resigned) to "what exactly did they do and how does Damon reverse it?" (high urgency, forward-lean).
+
+Pattern C works when the suppression has a MECHANISM — something specific that was done, which implies something specific that can be undone. Vague suppression (abuse/starvation/malnutrition) is less compelling than clinical suppression (medical procedures, deliberate bone-silencing, stolen ceremony artifact).
+
+**Learning Z — The PS-only pattern works because the PS correctly does the Q1's job.**
+
+RCPI2246 and RCPI2325 are the two confirmed PS-only ROF winners in the corpus. Both win because the PS establishes what a Q1 would otherwise establish:
+- Hidden power signal (wolf suppressed deliberately / mate bond compulsion)
+- Damon's compulsion proven (by action in RCPI2246, by "can't resist" in RCPI2325)
+- The specific "wait for X" the listener carries into the base
+
+The PS-only approach is NOT a shortcut — it's the full job done in 60 words instead of 800. The question the evaluator must ask for PS-only scripts: does the PS establish signal + compulsion + wait-for-X? If yes, the script needs zero Q1 and should go straight to base. If the PS only establishes suffering (Talia is beaten and powerless) without the other two, the base will fail.
+
+---
+
 ## Open Questions (to answer with more pairs)
 
 1. ~~Does "power through Damon's eyes" hold in other winners?~~ → PARTIALLY. Confirmed in Pairs 2+3,
@@ -724,6 +811,7 @@ But paradoxically, Talia's self-silencing creates a more emotionally complex Q1 
 | Priority | Winner | Loser | Base | Why |
 |---|---|---|---|---|
 | Queue | RCPI3256 ($4.41) | RCPI5954 ($14.28) or RCPI6240 ($14.44) | ROF | Necklace concept — late merge suspect (Q1=77-79%); investigate before pairing |
+| Done | RCPI2246 ($3.67) | — | ROF | Pair 9 — PS-only solo winner / flash-forward technique / silenced wolf arc |
 | Note | RCPI5562 ($22.76) | — | FITP (not ROF) | Misclassified in CSV; actually FITP merge at Sylvie intro |
 | Done | RCPI2325 ($3.87) | RCPI5954 ($14.28) | ROF | Pair 7 — PS-only winner vs failed wolf awakening |
 | Done | RCPI6240 ($14.44) | — | ROF | Pair 8 — Twelfth Night / buried wrist failure mode (solo analysis) |
