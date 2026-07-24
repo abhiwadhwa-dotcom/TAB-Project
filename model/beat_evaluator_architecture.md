@@ -157,49 +157,54 @@ The 25 features listed above are candidates. The data decides which survive.
 
 **Input 1 — System context**
 Model is told it is writing a TAB Q1 specifically. Not generic romantic fiction.
-Explicit framing: Talia in 1st person suffering POV, dread-irony tone, internal
-monologue heavy, fast-paced short sentences, specific TAB-universe vocabulary.
+The framing (POV type, tone, style) will be derived from reading winner Q1s in the
+corpus — not assumed in advance. This input is populated after corpus analysis.
 
-**Input 2 — Canon hard constraints (NEVER DO rules)**
-Stated explicitly before anything else:
-- Talia cannot feel warmth toward Damon before meeting him in the base
-- Bond secrecy holds — Caden and Maya cannot learn Talia is Damon's mate
-- No comfort-irony between Talia and Damon before they meet
-- Do not add characters not present in the writer's beats
-- Do not add plot events not implied by the beats
-- Do not resolve the core question before the merge point
+**Input 2 — Constraints (derived from corpus, NOT assumed)**
+This is the input that was wrongly pre-filled in the first draft. Constraints like
+"Talia cannot feel warmth toward Damon" or "bond secrecy holds" came from the
+12-lens framework, not from reading the scripts. They may be true — but they must
+be confirmed from the data, not stated as fixed rules before reading.
+
+What to look for in winner Q1s when reading the corpus:
+- What does Talia consistently feel or not feel toward Damon across winners?
+- What character interactions appear in winners vs losers?
+- What information is revealed vs withheld in winning Q1s at the merge point?
+- What does Talia know, feel, and want at the end of every winner Q1?
+- What appears in loser Q1s that never appears in winners?
+
+The answers to these questions become the constraints. This input stays blank until
+corpus analysis is complete.
 
 **Input 3 — Winner Q1 examples (voice calibration)**
 3–5 winner Q1s from the same base. Selection method: closest match to the writer's
-beat structure (same POV anchor, similar emotional arc). Instruction to model:
+beat structure (same POV anchor, similar emotional arc) — selection criteria to be
+refined after reading the corpus. Instruction to model:
 "Match the sentence rhythm, internal monologue density, and pace of revelation from
 these examples. Do not copy phrases verbatim — use them to calibrate voice only."
 
 **Input 4 — Validated gate constraints (structural requirements)**
 Each gate that survived discriminant analysis for this base, stated as a concrete rule.
-Examples (actual values set from data after Phase 3):
-- "Talia must be in primary POV from the first line"
-- "Suffering must begin within the first [X%] of the Q1"
-- "The core question must be planted by beat [N] and remain unanswered at the merge point"
-- "The irony direction must be dread throughout — Talia should not know something the reader knows will hurt her"
-- "The ending must inject new tension, not softly extend existing tension"
+All values (X%, beat N, thresholds) are set from Phase 3 data — nothing is assumed.
+This input is populated only after the discriminant analysis is complete.
 
 **Input 5 — Writer's beats (the spine)**
 The beats the writer submitted, in order. Instruction: "Realize each beat in sequence.
 Do not skip beats, do not reorder them, do not add plot events not implied by the beats.
-If a beat is thin, expand it through Talia's internal monologue — not by adding new plot."
+If a beat is thin, expand it through the protagonist's internal experience — not by
+adding new plot." (Exact framing refined after reading how winner Q1s handle thin beats.)
 
 **Input 6 — Merge point instruction (the destination)**
 Two parts given together:
-- Required handoff state: the emotional + knowledge state Talia must be in at the end
-  of the Q1 (base-specific, derived from corpus analysis)
+- Required handoff state: the emotional + knowledge state the protagonist must be in
+  at the end of the Q1 — base-specific, fully derived from corpus analysis
 - First 3 lines of the base: "Your Q1 must flow directly into these lines. Write the
   final beat of the Q1 so it creates a natural bridge into this base opening — no seam."
 The model writes backwards from the base opening, not forwards from beat 1.
 
 **Input 7 — Target length**
 Derived from winner Q1 word count distribution on this base (set after corpus analysis).
-Example: "FITP winner Q1s average 400–600 words. Write within this range."
+Placeholder only — actual range set from data.
 
 ### Retry logic
 
@@ -213,12 +218,13 @@ After generation, the Q1 is automatically run through the evaluator:
 Two retries is the cap. Prevents infinite loops and keeps the writer in the loop on
 genuinely hard cases.
 
-### What will need to change after reading the corpus
+### What stays blank until corpus is read
 
-- **Example selection method** — which 3–5 winners to pull may need refinement based
-  on what structural similarities actually matter
-- **Gate constraints** — values (X%, beat N, etc.) are placeholders until Phase 3
-  discriminant analysis sets them from data
+- **Input 1 (system context)** — tone, style, POV framing derived from winner Q1s
+- **Input 2 (constraints)** — every constraint must be observed from data, not assumed
+- **Input 4 (gate constraints)** — all values set from Phase 3 discriminant analysis
+- **Input 6 (handoff state)** — base-specific, fully data-derived
+- **Input 7 (target length)** — set from winner Q1 length distribution per base
 - **Target length range** — set from winner Q1 length distribution, not assumed
 - **Merge point handoff states** — base-specific, fully data-derived
 - **Canon constraints** — may need additions if corpus reveals violations not yet known
