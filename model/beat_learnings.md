@@ -13,6 +13,9 @@ For each winner/loser pair (same base, different CPI):
 3. Identify what PS + Q1 together set up the listener to anticipate
 4. Extract learnings independently; flag where data reading differs from human intuition
 
+**PS Data Rule (permanent — established 2026-07-24):**
+Column AN in the CSV = the winning PS number. Always read the PS text from the script document at that number. Never use column AO ("Winning PS Primary Text") — it is unreliable and has been confirmed wrong on multiple scripts (RCPI2246, RCPI5954, RCPI3191). Prior analyses corrected on this basis are marked in-place.
+
 **Beat table format (always three columns, minimum):**
 
 | # | What happens | Underlying emotion | Listener state |
@@ -82,7 +85,8 @@ hidden greatness, no anticipation.
 
 ### RCPI3793 — Winner, $3.94, Q1=13.4%
 
-**PS:** None — Q1 alone carries the full listener setup.
+**Winning PS (PS 1 from script document):**
+*"All the she-wolves fell for him… but the fiercest Alpha, Damon, defied them all. He never bowed to beauty, never cared for desire— until fate placed a slave girl before him… as his fated mate. A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms."*
 
 | # | What happens | Underlying emotion | Listener state |
 |---|---|---|---|
@@ -167,7 +171,7 @@ emotional frame flips from anticipation to grief regardless of length.
 
 ### RCPI4488 — Winner, $4.23, Q1=13.8%
 
-**PS:** None in document. Winning PS from CSV (PS2): *"Alpha Damon rejected all the she-wolves throwing
+**Winning PS (PS 2 from script document):** *"Alpha Damon rejected all the she-wolves throwing
 themselves at him… Until something even more powerful than Alpha Damon changed everything by showing
 him his fate. A lowly, wolfless, powerless slave girl. Alpha Damon's fated mate."*
 
@@ -494,7 +498,7 @@ Note: different entry points into the same ROF base. Winner lands at the towel s
 
 ### RCPI3191 — Loser, $8.97, Q1=22.6% — "Fate Never Forgets" / centuries-ago bond break
 
-**PS:** None in document. Production PS (from CSV): *"Every full moon, Talia lives someone else's life."* (BTS hybrid frame).
+**PS:** AN=Base — no PS used. The ad ran directly from the base script. (The AO column in the CSV showed a BTS hybrid frame text; this was incorrect — AO is unreliable and is not used.)
 
 | # | What happens | Underlying emotion | Listener state |
 |---|---|---|---|
@@ -568,7 +572,7 @@ Note: Cross-merge-point within same base. The primary learning here is about PS 
 
 **Q1:** Near-zero — just the kitchen slugline and the first two words ("Princess Marcy's") before the base merge. The entire creative differentiation is in the PS.
 
-**Winning PS (PS1/CSV):**
+**Winning PS (PS 2 / Power Start 2 from script document):**
 *"We should've let you die, omega scum." Talia was a wolfless slave. Powerless. Unclaimed. Forgotten. Then came Alpha Damon—the fiercest in the realm. Feared. Ruthless. Bound to marry the cruel Princess Marcy. But the moment he saw Talia, everything changed. Because even the strongest Alpha can't resist the pull of his true mate… no matter how forbidden.*
 
 **PS beat analysis:**
@@ -587,8 +591,8 @@ Note: Cross-merge-point within same base. The primary learning here is about PS 
 
 ### RCPI5954 — Loser, $14.28, Q1=16.7% — "Release the Rogue" / rogue wolf attack / failed awakening
 
-**PS (from CSV, PS3):**
-*"Who did this to you? Tell me!" Alpha Damon growled, grabbing her face until the girl finally looked at him—she was scared and shaking. Talia whispered that her princess had beaten her. "Help me. Find me. Save me…"*
+**PS (PS 3 from script document — corrected 2026-07-24; prior entry used wrong AO column data):**
+*"I called out for help, but all I heard was laughter. They wanted me to die. They laughed while the rogue wolf ripped into my flesh. Because if I died? Oh well. The wolfless omega was useless anyway. But if the attack awakened my inner wolf… Then maybe I'd finally be worth something to the pack. Instead, the attack awakened something far more dangerous. Alpha Damon's obsession with me."*
 
 | # | What happens | Underlying emotion | Listener state |
 |---|---|---|---|
@@ -613,7 +617,7 @@ Note: Cross-merge-point within same base. The primary learning here is about PS 
 | Hidden power signal | Wolf awakening test FAILS — explicit absence | Damon's compulsion proves cosmic worth — established in PS |
 | Talia's state at merge | Dread of Alpha / relief-seeking | Not relevant — base delivers the PS promise directly |
 | Listener's "wait for X" | None established | "The moment he saw Talia everything changed" — already told when and why |
-| Damon connection to Q1 | Unknown mysterious savior — not connected to towel delivery | PS explicitly frames: mate bond compulsion, can't resist |
+| Damon connection to Q1 | PS ends with "Damon's obsession with me" (rescue-frame, not cosmic mate bond); Talia doesn't know his name in Q1 — anonymous black wolf | PS explicitly frames: mate bond compulsion, can't resist |
 | Listener state at merge | Survival relief + helplessness | Forward-lean anticipation — the promised moment is happening now |
 
 ### Pair 7 Learnings
@@ -634,11 +638,19 @@ The listener watched the designated "power awakening moment" produce silence. Th
 
 Compare to all three winning patterns: Pattern A (power proven through Damon's compulsion), Pattern B (stolen cosmic choice = power confirmed by who wanted it suppressed), Pattern C (power proven by how much force was needed to suppress it). In every winner, power is proven by SOMEONE ELSE'S BEHAVIOR TOWARD TALIA, not by Talia directly. When Talia's own body is tested and fails, the failure reads as confirmation of lack, not mystery.
 
-**Learning U — Damon's connection to Q1 must be established or implied before merge.**
+**Learning U — The TYPE of Damon connection matters, not just whether Damon is mentioned.**
 
-In the winning scripts (Pairs 2–7 winners), Damon's pull toward Talia is established in Q1 either directly (he's dream-haunted, wolf compelled) or via PS framing. The listener carries that knowledge to the merge — the Alpha in the towel scene is already the one whose wolf is calling for her.
+In the winning scripts (Pairs 2–7 winners), Damon's pull toward Talia is established as a COSMIC MATE BOND: dream-haunted, wolf compelled, seer prophecy, or mate bond compulsion. The listener enters the base knowing Talia is the one Damon's wolf has already chosen.
 
-In RCPI5954, Damon appears only as an anonymous black wolf who saved her. Talia doesn't know his name. His arrival for the political visit is announced clinically by Luna Layla. The towel delivery sends Talia to "Alpha Damon's room" — but to Talia and the listener, "Alpha Damon" is only "the most powerful pack's Alpha, here for Marcy." The cosmic connection is entirely absent from the frame at merge.
+RCPI5954's correct PS 3 (corrected from wrong AO data 2026-07-24) DOES mention Damon: "Instead, the attack awakened something far more dangerous. Alpha Damon's obsession with me." So the listener DOES know, going into the base, that the Alpha waiting in the room is the one obsessed with Talia. This creates dramatic irony — Talia doesn't know, the listener does.
+
+But the connection type is fundamentally different from winning scripts:
+- **Winning frame:** "Even the strongest Alpha can't resist the pull of his true mate" — cosmic, inevitable, fated
+- **RCPI5954 frame:** "Damon's obsession" triggered by witnessing her near-death — protective, primal, but not cosmically validated
+
+"Obsession" is a weaker signal than "mate bond compulsion" because: (1) obsession can be conditional or transient; (2) no wolf recognition has fired from Talia's side (wolf test failed); (3) the reason for the draw is pity/rescue instinct, not cosmic recognition. The listener isn't waiting for destiny to confirm itself — they're waiting for a protective instinct to play out.
+
+Combined with Type D failure (wolf didn't awaken) and Talia's merge posture (dread, survival mode), the rescue-frame Damon connection isn't strong enough to overcome the "absence" installed by the wolf-test failure.
 
 ---
 
