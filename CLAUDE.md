@@ -234,6 +234,7 @@ analysis in `data/CHANGELOG.md`).
 ## STANDING RULES (carried over from prior sessions — do not violate)
 
 - **PS DATA SOURCE RULE (permanent, 2026-07-24): Column AN in the CSV ("PS Number") identifies which PS variant won. ALWAYS read the PS text from the script document at that PS number. NEVER use column AO ("Winning PS Primary Text") — it has been confirmed wrong on multiple scripts (RCPI2246, RCPI5954, RCPI3191) and must be ignored entirely.** For beat analysis, beat pair analysis, or any work referencing winning PS text: look up column AN first, then find that numbered PS in the script document. If AN=Base, no PS was used — the ad ran directly from the base script.
+- **PS FULL-READ RULE (permanent, 2026-07-24): Always read the COMPLETE PS text before forming any analysis or learning. Never base a conclusion on a partial read.** A PS may open with one frame (e.g. Damon's compulsion) and close with another (e.g. Talia's destiny) — the full arc determines the correct classification. (Real precedent: RCPI3793 PS 1 — reading only the closing stanza produced wrong classification; the opening establishes Damon's compulsion frame.)
 - Verbatim PS quotes always, no ellipses, no paraphrase-as-quote.
 - Spend-confidence weighting: Medium ($150–500) = primary evidence;
   Low (<$150) = validation only, never primary evidence.

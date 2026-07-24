@@ -16,6 +16,9 @@ For each winner/loser pair (same base, different CPI):
 **PS Data Rule (permanent — established 2026-07-24):**
 Column AN in the CSV = the winning PS number. Always read the PS text from the script document at that number. Never use column AO ("Winning PS Primary Text") — it is unreliable and has been confirmed wrong on multiple scripts (RCPI2246, RCPI5954, RCPI3191). Prior analyses corrected on this basis are marked in-place.
 
+**PS Reading Rule (permanent — established 2026-07-24):**
+Always read the FULL PS before forming any analysis or learning. Never read only part of a PS. The opening lines and closing lines often carry different frames — a PS may open with Damon's compulsion and close with Talia's destiny, or vice versa. A learning built on a partial read will misclassify the PS frame. (Real precedent: RCPI3793 PS 1 — the closing stanza is Talia-destiny but the opening is Damon-compulsion. Reading only the closing produced the wrong classification.)
+
 **Beat table format (always three columns, minimum):**
 
 | # | What happens | Underlying emotion | Listener state |
