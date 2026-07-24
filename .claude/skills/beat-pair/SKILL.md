@@ -22,7 +22,7 @@ unless an anomaly is flagged — do not ask for confirmation if everything looks
 ```python
 import re, sys
 from pathlib import Path
-sys.path.insert(0, 'shared/tools')
+sys.path.insert(0, 'beat_evaluator/tools')
 from detect_bases import detect_base
 
 def strip_sluglines(text):
@@ -89,7 +89,7 @@ Run this Python block for each code (winner, then loser):
 ```python
 import re, sys
 from pathlib import Path
-sys.path.insert(0, 'shared/tools')
+sys.path.insert(0, 'beat_evaluator/tools')
 from detect_bases import detect_base
 
 def strip_sluglines(text):

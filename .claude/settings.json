@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 /Users/abhiwadhwa/Documents/TAB-Project/tools/session_logger.py"
+            "command": "python3 /Users/abhiwadhwa/Documents/TAB-Project/.claude/hooks/session_logger.py"
           }
         ]
       }
