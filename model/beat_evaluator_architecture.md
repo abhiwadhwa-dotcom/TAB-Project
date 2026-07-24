@@ -1,7 +1,7 @@
 # TAB Beat Evaluator + Q1 Writer — Architecture Plan
 
 **Status:** Pre-build. Data from user pending.
-**Last updated:** 2026-07-24
+**Last updated:** 2026-07-25
 **Author:** Claude Sonnet 4.6 (session with Abhi Wadhwa)
 
 ---
@@ -143,6 +143,45 @@ The 25 features listed above are candidates. The data decides which survive.
     Do not report all 6 gates simultaneously; one clear fix at a time.
 
 14. **Q1 writer**: once beats pass evaluation — see Section 4A for full generation logic.
+
+---
+
+## 3A. Script Reading Rules (locked)
+
+These rules apply whenever reading any script from the corpus for analysis, beat
+extraction, or Q1 identification.
+
+**Rule 1 — Ignore sluglines**
+Lines in the format `[Exterior, Location, description, Time]` or
+`[Interior, Location, description, Time]` are production notes to the video team.
+They are NOT part of the script. Skip them entirely. Read only dialogue and narration.
+
+**Rule 2 — Ignore PS sections inside the script document**
+Many script documents list PS 1, PS 2, PS 3 etc. as options at the top before the
+"Script:" header. When reading for Q1 analysis:
+- If AN = "Base": skip ALL PS sections in the document. Read only the script body
+  from the first non-slugline line after the "Script:" header.
+- If AN = "PS 2" (or any numbered PS): the winning PS text is in column AO.
+  The script body begins at the first non-slugline line after the "Script:" header.
+  The PS plays first, then the script body follows immediately.
+
+**Rule 3 — Base identification markers (do NOT mix bases)**
+Each base has distinct early-appearing probe phrases. Use the correct markers:
+
+| Base | Early markers (appear near start of base body) |
+|---|---|
+| FITP | "packhouse has a dungeon" / "alpha edward is an alcoholic" |
+| ROF | "jeweled hand cracked across talia" / "blood spilled from talia" |
+| Mating Ball | "eve of the mating ball" / "wolfless runt of the red moon pack" |
+| MTVA | "marrying me off to the most vicious alpha" |
+
+FITP and ROF are different bases. "jeweled hand cracked" is ROF, NOT FITP.
+Never use ROF markers to identify an FITP base start, or vice versa.
+
+**Rule 4 — Heavily rewritten scripts**
+Some scripts have "Heavy base changes" noted in their topsheet. In these cases the
+canonical base markers may not appear verbatim. Do not force a base identification —
+flag the script as needing manual review of the merge point.
 
 ---
 
