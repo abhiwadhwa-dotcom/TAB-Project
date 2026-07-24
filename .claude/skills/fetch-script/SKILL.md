@@ -72,20 +72,35 @@ for i, ps in enumerate(ps_blocks, 1):
     print(f"  PS {i}: {ps[:300]}")
 ```
 
-## Step 4 — Report to user
+## Step 4 — Report and confirm
 
-Output:
-- **Script:** `{RCPI_CODE}`
-- **Base detected:** (base name) at Q1=X%
-- **Merge scene:** (first line of base body — the exact text where Q1 hands off)
-- **PS sections:** (count and first 200 chars each)
-- **Cached at:** `data/script_cache/{RCPI_CODE}.txt`
+Present the results as a table, then ask for explicit confirmation. This is the moment
+of first uncertainty — always confirm here, regardless of whether the detection looks clean.
 
-**If base = UNKNOWN:** flag it explicitly. Do not force a match. Ask user to confirm
-before proceeding to beat-pair.
+**Output table:**
 
-**If Q1 percentage seems wrong** (e.g. >40% or <5%): show all probe positions and
-let the user verify the merge point before proceeding.
+| Field | Value |
+|-------|-------|
+| Script | `{RCPI_CODE}` |
+| Cached at | `data/script_cache/{RCPI_CODE}.txt` |
+| Base detected | (base name) |
+| Q1% | X% |
+| Merge scene | "first line of base body — where Q1 hands off" |
+| PS blocks found | N (auto-extracted from pre-Script section) |
+| Sluglines | stripped ✓ |
+| Conflicts | (list or "none") |
+
+**PS blocks** (each on its own line, first 300 chars):
+> PS 1: "..."
+> PS 2: "..."
+
+Then write this exact line and stop:
+**"Does this merge point look correct? Reply 'yes' to cache this and proceed, or tell me where the base actually starts."**
+
+**If base = UNKNOWN:** flag it explicitly. Do not force a match.
+
+**If Q1% > 40% or < 5%:** show all probe hit positions (each probe, position %, and
+surrounding text) so the user can identify the correct merge point.
 
 ## Rules
 

@@ -36,12 +36,19 @@ until proven otherwise.
      for the Beat Evaluator tool): use the two slash commands below — do NOT do this
      work ad-hoc. All learnings go to `model/beat_learnings.md`.
      - `/fetch-script RCPI_CODE DRIVE_LINK` — fetches a script from Google Drive,
-       saves to `data/script_cache/`, runs base detection, reports Q1% and merge scene.
-       Use this whenever a script isn't already cached.
-     - `/beat-pair WINNER_CODE LOSER_CODE` — extracts Q1s for both scripts, builds
-       3-column beat tables (What happens / Underlying emotion / Listener state),
-       identifies listener state at merge, classifies pattern/failure mode, and appends
-       the full pair analysis to `model/beat_learnings.md`.
+       saves to `data/script_cache/`, auto-strips sluglines, auto-extracts PS blocks,
+       runs base detection, reports Q1% and merge scene. Asks for confirmation before
+       proceeding. Use this whenever a script isn't already cached.
+     - `/check-merges CODE CODE CODE ...` — bulk pre-session scan. Run this ONCE at
+       the start of any session with 2+ pairs planned. Shows one confirmation table
+       for all scripts; one "confirmed" reply unlocks all pair analysis for the session.
+     - `/beat-pair WINNER_CODE LOSER_CODE` — extracts Q1s, builds 3-column beat tables
+       (What happens / Underlying emotion / Listener state), classifies pattern/failure
+       mode, appends full analysis to `model/beat_learnings.md`. Auto-proceeds unless
+       a merge anomaly is detected (Q1 > 40%, < 5%, base conflict, or not detected).
+     
+     **Automated in all three commands:** slugline stripping, PS block extraction,
+     base detection. These never need to be done manually.
 3. Run: count rows in `data/status.csv` where `coding_status = not_started`,
    `claimed_complete_NEEDS_VERIFICATION`, and `lens_complete_verified`.
    Report these counts to the user before doing anything else.
