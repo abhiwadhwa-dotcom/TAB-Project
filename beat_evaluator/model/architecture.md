@@ -75,7 +75,7 @@ Mode 3 requires:
 The tool's evaluation rules come from `beat_evaluator/model/beat_learnings.md` —
 the running record of winner/loser pair analysis.
 
-As of 2026-07-25: 9 pairs analyzed, learnings A–Z extracted (Y withdrawn).
+As of 2026-07-25: 10 pairs analyzed, learnings A–Z extracted (Y withdrawn).
 Phase 1 observations recorded in Section 5A. Phase 2 will derive evaluation rules
 from the complete picture once all planned pairs are read.
 
@@ -130,7 +130,7 @@ accepts the absence as final."
 
 ### 5A. Phase 1 Observations (recorded from analyzed pairs — explicitly provisional)
 
-These are observations from the 9 pairs analyzed so far. They are the raw material
+These are observations from the 10 pairs analyzed so far. They are the raw material
 for Phase 2 rule derivation. Nothing in this section is locked as a tool rule.
 More pairs may add to, merge, or revise any item here.
 
@@ -224,6 +224,8 @@ starts. No single clear question is being answered by the merge moment.
 Q1 runs a wolf-awakening ritual. It fails. Listener watches Talia try to access the power
 and confirmed it isn't there. They arrive at merge having accepted the absence as fact,
 not mystery — no hidden thing left to wait for.
+*Sub-pattern (Pair 10): Altitude collapse before merge.* After a genuine high-drama peak (Damon's black wolf crashing in), the Q1 descends to mundane servant duty — three-day time skip, errand delivery — before the merge. Listener urgency cannot be recovered by arrival at the door alone.
+*Sub-pattern (Pair 10): In media res survival reveal.* Opening shows Talia already saved before the threat plays out. Listener watches the attack knowing she survives — mutes tension throughout.
 
 **Instance: Listener-Talia posture misalignment at merge (RCPI6240, Pair 8)**
 Talia's posture at merge is avoidance ("please don't let him be in his room"). Listener
@@ -271,7 +273,16 @@ impossibility ("fell for me while being pleasured by the princess").
 Evidence: RCPI2325 ($3.87, mechanism-first), RCPI2246 ($3.67, outcome/irony-first) —
 two confirmations, different PS approaches.
 
-**Note on template coverage:** Templates A/B/C cover FITP-adjacent and ROF patterns.
+**Template D — Stolen inheritance (object) → active retrieval pursuit → threshold discovery**
+Structure: Power object established (mother's necklace, deferred revelation condition) →
+object stolen by antagonist → Talia pursues it despite physical cost → pursuit leads
+her to Damon's door as a direct consequence of chasing the object.
+POV: Talia. The agency is hers — she opens the door because she has to, not because
+she was sent.
+Payoff: merge is where the stolen object (and the truth it carries) is located.
+Evidence: RCPI3256 ($4.41) — one confirmation. Provisional.
+
+**Note on template coverage:** Templates A/B/C/D cover FITP-adjacent and ROF patterns.
 More ROF pairs are needed before ROF-specific templates can be identified with confidence.
 Template map is explicitly incomplete until Phase 1 is done.
 

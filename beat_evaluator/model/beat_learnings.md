@@ -951,10 +951,11 @@ Center Damon's compulsion — his involuntary pull toward Talia — not Talia's 
 Two confirmed sub-variants within mechanism:
 - *Fated mate* ("can't resist the pull of his true mate") — cosmic, irreversible, permanent. Strongest signal.
 - *Obsession/awakened* ("awakened something far more dangerous — Damon's obsession") — event-triggered, reads as protective/rescue instinct. Mechanism signal present but weaker: conditional, not cosmic recognition.
+- *Object-anchored recognition* ("My mother's necklace pulsed. Not just with power, but with the truth of who I was. That's why he chose me.") — the mechanism routes through an object that revealed Talia's identity to Damon. Listener enters primed to watch the object as the power vehicle. **Provisional — one data point (RCPI3256, Pair 10).**
 
 Losing frames (all confirmed losses): power-in-Talia's-blood ("goddess blood flows through my veins"), suffering-dominant (persecution + near-death with mechanism as afterthought), Talia-POV waiting ("my wolf wasn't missing — she was sleeping").
 
-Evidence: Pairs 2, 3, 4, 5, 7. (Extends Learning F.)
+Evidence: Pairs 2, 3, 4, 5, 7, 10. (Extends Learning F.)
 
 ---
 
@@ -990,11 +991,134 @@ Evidence: RCPI2325 (Pair 7) and RCPI2246 (Pair 9) both deliver all four. RCPI595
 
 ---
 
+---
+
+## Pair 10 — ROF Base: RCPI3256 (winner, $4.41) vs RCPI5954 (loser, $14.28)
+
+**Note on merge detection:** `detect_bases` returned Q1=77.9% on RCPI3256, latching onto "Parting is such sweet sorrow" within the Q1 body. Correct merge confirmed by user: "There was Marcy. On her knees. In front of him." — actual Q1=17.9%.
+
+---
+
+### PS Analysis
+
+**RCPI3256 — Winning PS (PS 3):**
+*"Omega's aren't supposed to keep secrets. But Alpha Damon knew mine. My mother's necklace pulsed. Not just with power, but with the truth of who I was. That's why he chose me. Not the princess in his bed. Not the she-wolves begging for his mark. Me. Talia. The omega without a wolf."*
+
+**Frame:** Object-anchored mechanism — the necklace carries Talia's hidden identity; Damon's choice of her is validated by what the object revealed, not by fated-mate compulsion alone.
+**Listener entry state:** Damon already knows Talia's secret before she does. The necklace is established as the power vehicle. Listener enters primed to watch the necklace as the engine — specifically, what truth it will reveal and when.
+
+---
+
+**RCPI5954 — Winning PS (PS 3):**
+*(Full text and analysis in Pair 7. Summary for Pair 10 comparison:)*
+*"I called out for help, but all I heard was laughter… Instead, the attack awakened something far more dangerous. Alpha Damon's obsession with me."*
+
+**Frame:** Suffering + outcome label — centers the pack's cruelty and names Damon's obsession as the result, but frames it as a consequence of near-death rather than a cosmic or involuntary mechanism.
+**Listener entry state:** Primed for a survival story with a powerful man drawn in by pity/protectiveness. No object, no necklace, no "truth of who she is" — listener has no specific thing to watch for in the Q1.
+
+**PS comparison:** RCPI3256's PS 3 names a specific object (the necklace) as the power vehicle and tells the listener that Damon chose Talia because of what it revealed. The listener enters the Q1 already watching the necklace. When the necklace appears in beat 3, it confirms the PS frame exactly — compounding effect. RCPI5954's PS names Damon's obsession as an outcome of near-death — but the Q1 then runs the wolf-awakening test and fails it. The PS and Q1 are using different power vehicles (obsession vs. wolf awakening), so they don't compound — they pull in different directions.
+
+---
+
+**RCPI3256** — Winner, $4.41, Q1=17.9% — "Stolen necklace / mother's inheritance / active pursuit"
+
+| # | What happens | Underlying emotion | Listener state |
+|---|---|---|---|
+| 1 | Talia watching Marcy's engagement preparations from her attic mirror, thinking: "Men never recognize which women are vipers until it's too late." | Quiet, contained resentment — she sees danger but has no standing to name it | Curious: who is this narrator? Why is she in an attic? |
+| 2 | Self-description: servant, omega, no wolf, too skinny — wonders if there's "another reason" her wolf never came | Resigned self-knowledge with a crack of doubt — she accepts her position but hasn't fully accepted her powerlessness | Empathy + open question: "another reason" plants doubt about her situation |
+| 3 | Mother's necklace revealed: dying words — "This necklace holds the key to your future, my girl. To your power. Everything will be revealed. When the time is right." | Inherited hope — she's been carrying this promise for years with nothing to show for it; the necklace is her only evidence that something more is coming | Forward lean begins: "what truth? what power?" — specific open question established |
+| 4 | Marcy spots the necklace at the engagement party. Demands it. Talia refuses: "This was my mother's." | Injustice mounting — her one precious thing coveted by the person who already has everything | Dread: the listener knows she's going to lose it |
+| 5 | Marcy has servants pin Talia, steals the necklace, strikes her. Talia hits the ground. Blood. | Violation — not just a beating but the theft of the one object that connected Talia to her future | Outrage + urgency: the promise is now at risk; she must get it back |
+| 6 | Talia regains consciousness, necklace gone. Mother's voice: "Never lose it." She forces herself upright despite pain. | Desperate determination — she has no other option; the necklace is the only anchor for any future | Forward lean: watching her pursue it against all odds |
+| 7 | She moves through dark halls toward Marcy's laughter, hand trembling at the door, opens it. "What I saw made me gasp." → MERGE | Terrified resolve — the fear of confronting Marcy held against the compulsion from her mother's voice | **Active forward lean at merge: she opened the door PURSUING something. Listener is leaning in with her.** |
+
+**Merge scene:** "There was Marcy. On her knees. In front of him."
+**Listener state at merge:** Active urgency — Talia opened this door chasing her mother's stolen inheritance. The listener is mid-pursuit with her. The merge delivers exactly what she (and the listener) was moving toward: the person who has her necklace, in Damon's room.
+
+---
+
+**RCPI5954** — Loser, $14.28, Q1=16.7% — "Release the Rogue" / rogue wolf attack / failed awakening
+
+*(Full beat table in Pair 7. Key data points for this comparison:)*
+
+- Wolf awakening test runs and explicitly fails — listener's last internal-power impression is absence
+- After the high-drama rogue wolf battle (Damon's black wolf crashes in), Q1 descends to mundane servant duty: three-day time skip, Luna Layla orders towels delivered
+- Talia approaches Damon's door praying: "Please don't let him be in his room"
+
+**Merge scene:** "There was Marcy. On her knees. Between Damon's legs."
+**Listener state at merge:** Avoidance-seeking. Talia's last expressed desire is to complete the errand without incident. The listener mirrors her posture — leaning away from the encounter the base immediately delivers.
+
+---
+
+### Winner vs Loser at Merge
+
+| Dimension | RCPI5954 (loser, $14.28) | RCPI3256 (winner, $4.41) |
+|---|---|---|
+| Why is Talia at the door? | Ordered there — delivering towels | Compelled — pursuing her stolen inheritance |
+| Talia's posture at threshold | Avoidance: "please don't let him be here" | Pursuit: "I need it back, no matter the cost" |
+| Listener posture at merge | Leaning away — mirroring Talia's dread | Leaning forward — mirroring Talia's pursuit |
+| Power signal state | Tested, absent (wolf didn't come) | Intact, displaced (necklace stolen but not destroyed — still exists in that room) |
+| Emotional altitude before merge | Collapsed — from wolf battle high to mundane errand | Sustained — beats 5-7 are continuous urgency from theft to pursuit to threshold |
+| PS-Q1 alignment | PS names Damon's obsession; Q1 tests Talia's wolf — different vehicles | PS names the necklace; Q1 centers the necklace — same vehicle throughout |
+
+---
+
+### Pair 10 Learnings
+
+**Learning AA — Agency at the merge door is as load-bearing as the power signal.**
+
+Same physical destination (Damon's door), opposite listener states. RCPI3256's Talia opens the door because she is pursuing something — the necklace compels her forward despite fear. RCPI5954's Talia opens the door because she was told to — and she's praying Damon isn't there. The listener mirrors Talia's posture at the threshold. Active pursuit → forward lean. Passive errand → avoidance. A Q1 can establish a strong power signal and still produce listener avoidance at merge if Talia's reason for being at the door is compliance rather than agency.
+
+**Learning AB — Object-anchored power signal works as well as internal-power signal, provided the object has a specific deferred revelation condition.**
+
+Pattern A winners use internal signals (Damon's wolf erupts, Damon senses her scent, Damon's dream shows her face). RCPI3256 uses an external object: the necklace, with a specific revelation condition ("when the time is right, everything will be revealed"). The listener's forward lean comes from the same mechanism — there is a specific thing to wait for, and the listener knows the condition under which it will be revealed. The object is stolen, not destroyed — it still exists inside the door Talia is about to open. The power signal is intact; it's just displaced. This produces the same forward-lean urgency as Pattern A internal signals.
+
+**Learning AC — Emotional altitude must be sustained from the Q1's highest-drama moment to the merge. Any descent back to mundane status collapses listener urgency.**
+
+RCPI5954 earns a genuine high-drama peak — Damon's black wolf crashing through brush to defeat the rogue. This is spectacular. But then: three-day time skip, hospital wing, Luna Layla ordering towels delivered. The emotional altitude drops from epic to servitude before the merge. By the time Talia opens the door, the listener has been walked down from urgency to resignation. The Q1 cannot recover listener urgency simply by having Talia arrive at the door — the descent already happened. The bridge from highest-drama moment to merge must sustain altitude, not descend to daily routine.
+
+**Learning AD — In media res opening that reveals survival before showing threat removes urgency from everything that follows.**
+
+RCPI5954 opens with Talia already bloodied and being carried — she survived. The listener knows this before watching the rogue wolf attack. Every moment of the Q1 after that is watched from a position of "she lives" — which mutes tension. Contrast with RCPI3256: Talia opens the Q1 at her mirror, unaware of what's coming. The escalation from observation to threat to theft to pursuit is unresolved. Showing the outcome before the conflict is a structural choice that costs urgency for everything that follows.
+
+**Learning AE — PS and Q1 must use the same power vehicle. When they name different vehicles, they pull the listener in different directions.**
+
+RCPI3256: PS 3 names the necklace as the power vehicle ("My mother's necklace pulsed. Not just with power, but with the truth of who I was"). Q1 then centers the necklace from beat 3 onward. PS and Q1 compound each other — the listener is primed for the necklace by the PS, and the Q1 delivers exactly that vehicle. RCPI5954: PS 3 names Damon's obsession (outcome of near-death attack). Q1 centers Talia's wolf awakening (a different power vehicle — internal, not Damon-sourced). The PS primed the listener to watch Damon's behavior; the Q1 runs a test of Talia's body. When the test fails, the listener is stranded — the PS said "obsession," but the Q1 gave them "absence." Note: this learning describes a PS×Q1 interaction and cannot be evaluated from the PS alone. It belongs here, not in PS Learnings.
+
+---
+
+### Section 5A Update (Step 10A)
+
+**Q1 — New failure instance?**
+RCPI5954 is already documented in Pair 7 as Type D (power tested for and absent). No new failure instance from this pair's loser. However, Learning AC (altitude collapse before merge) and Learning AD (in media res survival reveal) are structural sub-observations of how Type D losers compound their failure — worth adding as annotations to the Type D entry in Section 5A.
+→ Section 5A updated: Type D annotated with altitude-collapse and survival-reveal sub-patterns.
+
+**Q2 — New winning template?**
+Yes. RCPI3256 does not match Pattern A (internal signal), B (stolen cosmic choice), or C (celestial prophecy). New pattern:
+→ **Pattern D — Stolen inheritance (object with deferred revelation condition) → active retrieval pursuit → threshold discovery.** Added to Section 5A.
+
+**Q3 — Existing entry materially wrong?**
+No revision needed.
+
+---
+
+### PS Learnings Check (Step 10B)
+
+**Q4 — New PS learning?**
+Learning AE describes PS-Q1 vehicle alignment — but this cannot be evaluated from the PS alone (you need to know what vehicle the Q1 uses). Not a standalone PS rule. Stays in pair comparison prose.
+RCPI3256's PS 3 (object-anchored mechanism via the necklace) is a new sub-variant of PS-1 (mechanism frame). Adding as PS-1 sub-variant — provisional, single data point.
+→ PS-1 updated: third sub-variant added.
+
+**Q5 — Existing PS Learning update needed?**
+PS-1 updated as noted above. No other revisions.
+
+---
+
 ## Pairs Still to Analyze
 
 | Priority | Winner | Loser | Base | Why |
 |---|---|---|---|---|
-| Queue | RCPI3256 ($4.41) | RCPI5954 ($14.28) or RCPI6240 ($14.44) | ROF | Necklace concept — late merge suspect (Q1=77-79%); investigate before pairing |
+| Done | RCPI3256 ($4.41) | RCPI5954 ($14.28) | ROF | Pair 10 — necklace concept / stolen object pursuit / agency at merge |
 | Done | RCPI2246 ($3.67) | — | ROF | Pair 9 — PS-only solo winner / spoiler-frame PS technique / silenced wolf arc |
 | Note | RCPI5562 ($22.76) | — | FITP (not ROF) | Misclassified in CSV; actually FITP merge at Sylvie intro |
 | Done | RCPI2325 ($3.87) | RCPI5954 ($14.28) | ROF | Pair 7 — PS-only winner vs failed wolf awakening |
