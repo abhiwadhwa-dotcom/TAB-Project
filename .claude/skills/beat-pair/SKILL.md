@@ -302,10 +302,13 @@ compound or counteract the Q1 arc difference?]
 Also update the "Pairs Still to Analyze" table at the bottom of beat_learnings.md —
 mark this pair as Done, remove it from the queue.
 
-## Step 10 — Section 5A check (mandatory — do before committing)
+## Step 10 — Section 5A check + PS Learnings check (mandatory — do before committing)
 
-Read `beat_evaluator/model/architecture.md` Section 5A. Answer these three questions
-explicitly before proceeding. This step cannot be skipped or deferred.
+Both checks must be completed in writing before proceeding. Neither can be skipped or deferred.
+
+### 10A — Section 5A check (Q1 arc learnings)
+
+Read `beat_evaluator/model/architecture.md` Section 5A. Answer these three questions explicitly.
 
 **Q1 — New failure instance?**
 Does the loser in this pair exhibit a failure behavior not already listed in Section 5A?
@@ -327,7 +330,27 @@ a key dimension?
 - If YES: update the entry now and note what changed.
 - If NO: write "Section 5A existing entries — no revision needed."
 
-Only proceed to Step 11 after all three questions are answered in writing.
+### 10B — PS Learnings check (PS frame learnings)
+
+Read the `## PS Learnings` section in `beat_evaluator/model/beat_learnings.md`.
+Answer these two questions explicitly.
+
+**Q4 — New PS learning?**
+Does this pair surface a PS insight that is testable before reading the Q1 and is NOT
+already covered by PS-1 through PS-N?
+- If YES: add it to the PS Learnings section now as the next PS-N entry, same format
+  as existing entries. Must be a standalone PS rule — not a PS×Q1 interaction rule.
+  Test: *can this rule be applied to the PS alone, before reading the Q1?* If no → leave
+  in per-pair comparison prose, not a PS Learning.
+- If NO: write "PS Learnings — no new rule. [WINNER/LOSER] PS maps to existing: [which rule]."
+
+**Q5 — Existing PS Learning update needed?**
+Does this pair show that an existing PS-N entry is mis-described, missing a sub-variant,
+or needs a concrete example added?
+- If YES: update the entry now and note what changed.
+- If NO: write "PS Learnings existing entries — no revision needed."
+
+Only proceed to Step 11 after all five questions (Q1–Q5) are answered in writing.
 
 ## Step 11 — Update pair count + commit
 
