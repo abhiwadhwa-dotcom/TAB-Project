@@ -5,6 +5,29 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-25] — FOLDER REORGANISATION — Per-tool top-level directories (final)**
+
+Completed in two commits (e5883de, 3c8d4cd). Final structure:
+
+```
+beat_evaluator/
+  model/    ← architecture.md, beat_learnings.md
+  tools/    ← detect_bases.py (used only by beat evaluator skills)
+diagnostic/
+  model/    ← all 12-lens diagnostic docs (on hold)
+  tools/    ← rework_diagnostic.py, webapp.py
+.claude/
+  hooks/    ← session_logger.py (stop hook)
+data/       ← shared project data (status.csv, CHANGELOG, script_cache)
+raw/        ← source CSVs
+wiki/       ← per-script coding records
+views/      ← unchanged (has settings.local.json)
+```
+
+No `shared/` or `tools/` at project root. Everything belongs to a specific tool or is project-level data.
+
+---
+
 **[2026-07-25] — FOLDER REORGANISATION — Per-tool top-level directories**
 
 Full project reorganised into per-tool top-level folders. Commit: e5883de.
