@@ -64,13 +64,20 @@ until proven otherwise.
 
 ## SESSION END PROTOCOL (do this before closing every session, unprompted)
 
-1. **Update `data/CHANGELOG.md`** if any of these happened in this session:
+1. **Update `data/CHANGELOG.md`** — MANDATORY every session without exception.
+   Write an entry if any of these happened:
    - A new permanent rule was established
    - A batch of scripts was coded (even if just one)
    - A finding that changes model understanding was reached
    - Any infrastructure change (new columns, new docs, new tool scope)
    Write the entry BEFORE closing. The 2026-07-15 session is the canonical example of what happens when this is skipped — the entry had to be written retroactively.
    **Commit:** `git add data/CHANGELOG.md && git commit -m "docs: CHANGELOG — [date] [brief description]"`
+
+1b. **Update `memory/MEMORY.md` and session state file** — MANDATORY every session without exception.
+   - Create a new `memory/session_state_YYYY-MM-DD.md` file summarising: what was done, current state of key files, and what the next session should do first.
+   - Update `MEMORY.md` index: mark the new file as **CURRENT**, mark the previous session state as (superseded).
+   - Also update any other memory files that became stale this session (feedback, project facts, references).
+   This must happen even if the session was short or nothing changed — a blank session state is better than a missing one. Never end a session without updating memory.
 
 2. **[Beat Evaluator sessions] Verify Beat Evaluator memory** — if any pairs were run this session:
    - Confirm `beat_evaluator/model/beat_learnings.md` has the new pair's learnings appended.
@@ -248,6 +255,8 @@ conversion evidence for a script OUTSIDE the all-gates-pass regime (see the gate
 analysis in `data/CHANGELOG.md`).
 
 ## STANDING RULES (carried over from prior sessions — do not violate)
+
+- **BATCH DRIVE OPERATIONS RULE (permanent, 2026-07-26): Whenever a task requires fetching 10 or more scripts from Google Drive in a single session, ALWAYS use the Workflow tool with this exact pattern: sequential batches (BATCH_SIZE=5), with one agent per script running in parallel within each batch. NEVER use all-parallel agents (rate-limit risk) or one-agent-per-batch (unnecessarily slow). The correct loop: `for (let i = 0; i < batches.length; i++) { await parallel(batch.map(s => () => agent(...))) }` — the `parallel()` barrier ensures all agents in a batch finish before the next batch starts, keeping max concurrent Drive calls at 5. Each agent handles exactly one script (simpler, isolated failures). Hardcode the script list in the workflow file — do NOT pass via `args` (breaks on resume). Before starting, tell the user: (a) how many scripts, (b) that Workflow + sequential batches will be used, (c) the Run ID for `/workflows`. If a workflow already exists for this task, resume with `resumeFromRunId`. Reason: all-parallel approach (session 2026-07-24) caused rate-limit failures and session loss; one-agent-per-batch approach (session 2026-07-26) was safe but ~5× slower than needed. See `/detect-inventory` skill for the full template.**
 
 - **TOOL SEPARATION RULE (permanent, 2026-07-25): Beat Evaluator work (`/fetch-script`, `/check-merges`, `/beat-pair`) must NEVER read from `diagnostic/` or `data/status.csv`. Those files belong to the Diagnostic Tool. The only permitted sources for Beat Evaluator tasks are `beat_evaluator/` and the shared `TAB Final Script Data` CSV in `beat_evaluator/data/`. Pairing logic, concept matching, and base assignment must be derived from fetched scripts and `detect_bases` — not from 12-lens coding fields (q1_family, base_id, lens outputs) in status.csv or any diagnostic model file. Reason: importing diagnostic metadata into beat evaluator work contaminates a tool that is explicitly pre-metric and pre-lens — it was built to reason from beats alone.**
 
