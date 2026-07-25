@@ -1,52 +1,144 @@
 ---
 name: check-merges
-description: Bulk pre-session merge detection across multiple scripts. Shows one confirmation table before any beat-pair work starts. Use at the start of any session with 2+ pairs planned.
+description: Bulk pre-session merge detection. Reads scripts directly from Google Drive (no cache), pre-filters shorts and MTVA, runs layered base detection, presents a confirmation table with Q1 preview before any beat-pair work starts.
 ---
 
 > **TOOL BOUNDARY — DO NOT CROSS**
-> This skill operates entirely within `beat_evaluator/`. Do NOT read from `diagnostic/` or `data/status.csv` for any reason during this task. Permitted sources: `beat_evaluator/data/script_cache/`, `beat_evaluator/tools/`, and the `TAB Final Script Data` CSV. Base assignment must come from `detect_bases` on the actual script text — never from base_id or any diagnostic metadata.
+> This skill operates entirely within `beat_evaluator/`. Do NOT read from `diagnostic/` or `data/status.csv`. Permitted sources: `beat_evaluator/tools/`, `beat_evaluator/model/merge_detection_overrides.md`, and the `TAB Final Script Data` CSV. Base assignment must come from `detect_bases` running on fetched script text — never from any diagnostic metadata.
 
 # check-merges — Bulk Merge Point Confirmation
 
-Triggered when the user types `/check-merges` or asks to confirm merge points before starting pair analysis.
+**Usage:** `/check-merges WINNER1 LOSER1 WINNER2 LOSER2 ...`
 
-**Usage:** `/check-merges CODE1 CODE2 CODE3 ...`
+Codes in pair order: (winner, loser, winner, loser...). Pair N = (codes[2N], codes[2N+1]).
 
-Run this ONCE at the start of a session before any `/beat-pair` calls.
-One confirmation table. One "yes." Then proceed to pair analysis without re-confirming.
+Run ONCE at session start. One confirmation table. One "confirmed." Then proceed to beat-pair without re-confirming.
 
----
-
-## Step 1 — Verify all scripts are cached
-
-Check `beat_evaluator/data/script_cache/` for each code. If any are missing, list them and stop:
-> "The following scripts are not in cache: [LIST]. Run `/fetch-script CODE DRIVE_LINK` for each before proceeding."
-
-Do not proceed until all codes are cached.
+**Phase 1 scope:** FITP, ROF, Extended ROF, Mating Ball only. Shorts and MTVA are excluded at Step 0.
 
 ---
 
-## Step 2 — Run bulk detection
+## Step 0 — Pre-filter from CSV
 
-Run this Python block:
+Load metadata and apply exclusions before fetching anything.
+
+```python
+import csv, re
+from pathlib import Path
+
+codes_raw = [CODE1, CODE2, ...]  # replace with actual codes from arguments
+
+csv_path = next(Path('beat_evaluator/data').glob('TAB Final Script Data*.csv'))
+meta = {}
+excluded = []
+
+with open(csv_path, encoding='utf-8') as f:
+    for row in csv.DictReader(f):
+        code = row.get('Script Codes', '').strip()
+        if code not in codes_raw or code in meta:
+            continue
+        length = row.get('Length', '').strip()
+        cpi_raw = row.get('Cost per Install', '').replace('$','').replace(',','').strip()
+        spend_raw = row.get('Amount spent (USD)', '').replace('$','').replace(',','').strip()
+        link = row.get('Script Links', '').strip()
+        try:
+            meta[code] = {
+                'cpi': float(cpi_raw), 'spend': float(spend_raw),
+                'link': link, 'length': length,
+            }
+        except:
+            meta[code] = {'cpi': None, 'spend': None, 'link': link, 'length': length}
+
+# Exclude Short scripts
+for code in codes_raw:
+    if meta.get(code, {}).get('length') == 'Short':
+        excluded.append((code, 'Short — out of scope for Phase 1'))
+
+in_scope = [c for c in codes_raw if c not in [e[0] for e in excluded]]
+
+# Rebuild pairs from in-scope codes only
+pairs = []
+for i in range(0, len(in_scope) - 1, 2):
+    pairs.append((in_scope[i], in_scope[i+1]))
+
+print("=== Pre-filter results ===")
+if excluded:
+    for code, reason in excluded:
+        print(f"  EXCLUDED {code}: {reason}")
+print(f"In-scope codes: {in_scope}")
+print(f"Pairs to analyze: {len(pairs)}")
+for i, (w, l) in enumerate(pairs, 1):
+    wm, lm = meta.get(w, {}), meta.get(l, {})
+    if wm.get('cpi') and lm.get('cpi'):
+        contrast = round(lm['cpi'] / wm['cpi'], 1)
+        print(f"  Pair {i}: {w} (${wm['cpi']:.2f}) vs {l} (${lm['cpi']:.2f}) — contrast {contrast}x")
+    else:
+        print(f"  Pair {i}: {w} vs {l} — CPI lookup failed")
+```
+
+Report exclusions clearly before proceeding.
+
+---
+
+## Step 1 — Fetch scripts from Drive (in-memory, no cache)
+
+For each in-scope code:
+1. Get its Drive link from `meta[code]['link']`
+2. If link is blank: stop and report — do not guess
+3. Extract file ID:
+   - `https://drive.google.com/open?id=FILE_ID` → FILE_ID
+   - `https://docs.google.com/document/d/FILE_ID/edit` → FILE_ID
+4. Fetch via `mcp__claude_ai_Google_Drive__read_file_content`
+5. Store raw content in a dict: `scripts[code] = raw_content`
+6. Report: `Fetched {CODE} ({char_count:,} chars)`
+
+Do **not** write files to disk. Content lives in `scripts` dict for the rest of this session's processing.
+
+After fetching all, report one-line summary:
+> "Fetched N scripts. Total chars: ~X."
+
+---
+
+## Step 2 — Load merge overrides
+
+Check `beat_evaluator/model/merge_detection_overrides.md` for any manual override entries for these codes:
+
+```python
+import re
+from pathlib import Path
+
+overrides = {}
+override_path = Path('beat_evaluator/model/merge_detection_overrides.md')
+if override_path.exists():
+    text = override_path.read_text(encoding='utf-8')
+    # Format: | CODE | base_id | merge_text |
+    for m in re.finditer(r'\|\s*(\w+)\s*\|\s*(\w+)\s*\|\s*(.+?)\s*\|', text):
+        c, b, t = m.group(1).strip(), m.group(2).strip(), m.group(3).strip()
+        if c in in_scope:
+            overrides[c] = {'base': b, 'merge_text': t}
+            print(f"Override loaded: {c} → base={b}")
+```
+
+---
+
+## Step 3 — Run layered base detection
+
+Run detection on all in-scope scripts:
 
 ```python
 import re, sys
 from pathlib import Path
 sys.path.insert(0, 'beat_evaluator/tools')
-from detect_bases import detect_base
+from detect_bases import detect_base_layered, SCOPE_BASES, OUT_OF_SCOPE_BASES
 
 def strip_sluglines(text):
-    # Removes [Exterior ...] / [Interior ...] production notes
     return re.sub(r'\[(?:Exterior|Interior|EXT|INT)[^\]]*\]', '', text, flags=re.IGNORECASE)
 
 def strip_ps_sections(text):
-    # Returns only content after the "Script:" header (strips PS blocks above it)
     match = re.search(r'\*{0,2}(?:BASE\s+)?Script:\*{0,2}', text, re.IGNORECASE)
     return text[match.end():] if match else text
 
 def extract_ps_blocks(raw):
-    # Extracts PS 1, PS 2, etc. from the pre-Script section
     script_match = re.search(r'\*{0,2}(?:BASE\s+)?Script:\*{0,2}', raw, re.IGNORECASE)
     pre_script = raw[:script_match.start()] if script_match else raw[:4000]
     blocks = re.split(r'\n\s*\*{0,2}PS\s*[0-9]+[:.]\*{0,2}', pre_script, flags=re.IGNORECASE)
@@ -57,57 +149,154 @@ def extract_ps_blocks(raw):
             results.append(cleaned[:500])
     return results
 
-codes = [CODE1, CODE2, ...]  # replace with actual codes from arguments
-results = []
+detection = {}
 
-for code in codes:
-    raw = Path(f'beat_evaluator/data/script_cache/{code}.txt').read_text(encoding='utf-8')
+for code in in_scope:
+    raw = scripts[code]  # in-memory from Step 1
     ps_blocks = extract_ps_blocks(raw)
     body = strip_sluglines(strip_ps_sections(raw))
-    base_id, merge_pos, match_counts, flags = detect_base(body)
     total = len(body)
-    q1_pct = round(100 * merge_pos / total, 1) if merge_pos else None
+
+    override_text = overrides.get(code, {}).get('merge_text')
+    base_id, merge_pos, match_counts, flags, tier = detect_base_layered(body, override_text)
+
+    q1_pct = round(100 * merge_pos / total, 1) if merge_pos is not None else None
+    q1_preview = body[:merge_pos].strip()[-120:] if merge_pos else ''  # last 120 chars before merge
     merge_scene = body[merge_pos:merge_pos+200].strip().split('\n')[0] if merge_pos else 'NOT DETECTED'
     conflicts = [b for b in match_counts if b != base_id]
-    anomaly = (q1_pct is not None and q1_pct > 40) or bool(conflicts) or merge_pos is None
-    results.append({
-        'code': code, 'base': base_id.upper(), 'q1_pct': q1_pct,
-        'merge_scene': merge_scene[:100], 'conflicts': conflicts,
-        'ps_count': len(ps_blocks), 'anomaly': anomaly
-    })
-    print(f"{code} | {base_id.upper()} | Q1={q1_pct}% | conflicts={conflicts} | PS={len(ps_blocks)} | anomaly={anomaly}")
-    print(f'  Merge: "{merge_scene[:110]}"')
-    print(f'  Sluglines: stripped | PS blocks: {len(ps_blocks)} extracted')
-    print()
+
+    anomalies = []
+    if base_id == 'unknown':
+        anomalies.append('NOT_DETECTED')
+    elif base_id in OUT_OF_SCOPE_BASES:
+        anomalies.append(f'OUT_OF_SCOPE:{base_id.upper()}')
+    elif q1_pct is not None and q1_pct > 40:
+        anomalies.append('Q1>40%')
+    elif q1_pct is not None and q1_pct < 5:
+        anomalies.append('Q1<5%')
+    if conflicts:
+        anomalies.append(f'CONFLICT:{conflicts}')
+    if tier == 2:
+        anomalies.append('TIER2:pov_variant')
+
+    detection[code] = {
+        'base': base_id, 'q1_pct': q1_pct, 'q1_preview': q1_preview,
+        'merge_scene': merge_scene[:120], 'ps_count': len(ps_blocks),
+        'conflicts': conflicts, 'anomalies': anomalies, 'tier': tier,
+        'in_scope': base_id in SCOPE_BASES,
+    }
+    tier_label = f"T{tier}" if tier > 0 else "T0:override"
+    print(f"{code} | {base_id.upper()} ({tier_label}) | Q1={q1_pct}% | anomalies={anomalies}")
 ```
 
 ---
 
-## Step 3 — Present confirmation table
+## Step 4 — Present confirmation table grouped by pair
 
-Format the results as a markdown table:
-
-| Script | Base | Q1% | PS blocks | Merge scene (first line of base body) | Flag |
-|--------|------|-----|-----------|---------------------------------------|------|
-| RCPIXXXX | ROF | 22.6% | 2 | "jeweled hand cracked across..." | — |
-| RCPIXXXX | FITP | 13.4% | 3 | "she found herself chained..." | — |
-| RCPIXXXX | ROF | 47.2% | 1 | "..." | ⚠️ Q1>40% |
-
-Mark any anomaly with ⚠️:
-- Q1% > 40% — merge detected very late, likely wrong
-- Q1% < 5% — merge detected very early, likely wrong
-- Base conflicts — multiple bases matched, pick may be wrong
-- NOT DETECTED — no probe matched at all
+For each pair, output a header + two-row table:
 
 ---
 
-## Step 4 — Ask for confirmation
+**Pair N — WINNER ($X.XX) vs LOSER ($X.XX) — CPI contrast: Y.Yx**
 
-Write this exact line:
-**"Please confirm the merge points above are correct. Any corrections? If all good, reply 'confirmed' and I'll proceed with pair analysis."**
+| Script | Role | Base | Tier | Q1% | Q1 preview (last ~120 chars before merge) | Merge scene (first line of base) | Flags |
+|--------|------|------|------|-----|-------------------------------------------|----------------------------------|-------|
+| WINNER | Winner | ROF | T1 | 22.6% | "...she clung to the letter, knowing it held the truth about her mother" | "jeweled hand cracked across..." | — |
+| LOSER  | Loser  | ROF | T1 | 31.4% | "...she had searched every drawer, desperate to find it before dawn" | "jeweled hand cracked across..." | — |
+
+Then one of:
+- ✅ **Base match — ready for `/beat-pair`**
+- ⚠️ **BASE MISMATCH — winner={base}, loser={base}. This pair cannot be analyzed.**
+- ⛔ **OUT OF SCOPE — {CODE} detected as MTVA. Replace before proceeding.**
+- ❓ **NOT DETECTED — {CODE} could not be matched to any base. See Step 5.**
+
+**Q1 preview interpretation:** Both previews should describe the same concept (same setting, same emotional hook). If the previews look different, the pair likely has a concept mismatch — flag it now before running beat-pair.
+
+Flag any anomaly in the Flags column with ⚠️:
+- `Q1>40%` — merge very late, likely wrong
+- `Q1<5%` — merge very early, likely wrong
+- `CONFLICT:[bases]` — multiple bases matched
+- `NOT_DETECTED` — no probe matched
+- `TIER2` — POV-variant detection (review merge scene carefully)
+
+---
+
+## Step 5 — Handle NOT_DETECTED scripts (if any)
+
+For each UNKNOWN script, run a probe-hits diagnostic:
+
+```python
+from detect_bases import PROBES
+
+for code, d in detection.items():
+    if d['base'] != 'unknown':
+        continue
+    body = strip_sluglines(strip_ps_sections(scripts[code]))
+    body_lower = body.lower()
+    print(f"\n{code} — no base detected. All probe hits:")
+    any_hit = False
+    for base_name, probe_groups in PROBES.items():
+        all_probes = (probe_groups.get('early', []) + probe_groups.get('any', [])
+                      + probe_groups.get('pov_variant', []))
+        for p in all_probes:
+            pos = body_lower.find(p)
+            if pos >= 0:
+                pct = round(100 * pos / len(body), 1)
+                print(f"  {base_name}: {pct}% — \"{p}\" → context: \"{body[pos:pos+80].strip()}\"")
+                any_hit = True
+    if not any_hit:
+        print("  No probe hits at all. Showing body start:")
+        print(f"  {body[:400].strip()}")
+```
+
+Then for each UNKNOWN, write:
+
+> **"{CODE} could not be auto-detected. Looking at the script body above, where does the original Q1 content end and the base begin? Paste the first distinctive line of the base body (not the Q1 part). I'll record it as a manual override."**
+
+Wait for user input before continuing. When the user provides the merge text:
+1. Record it in `beat_evaluator/model/merge_detection_overrides.md` (see format below)
+2. Re-run detection for that script with the override
+3. Update the detection dict and the confirmation table for that code
+
+---
+
+## Step 6 — Session health summary
+
+```
+Session health:
+  ✅ Clean pairs ready: [Pair N, ...]
+  ⚠️  Base mismatches (cannot run): [Pair N — winner_base vs loser_base]
+  ⛔ Out of scope: [CODE — MTVA / Short]
+  ❓ Still undetected: [CODE — reason]
+  📊 Contrast range: Xx – Xx
+```
+
+---
+
+## Step 7 — Confirmation gate
+
+Write this exact line and stop:
+
+**"Merge points and Q1 previews shown above. Any corrections? If all clean pairs look right, reply 'confirmed' and I'll proceed with beat-pair analysis."**
 
 Stop. Do not proceed until the user replies.
 
-**If user confirms:** proceed to `/beat-pair` calls, no further merge confirmation needed this session.
+**If user confirms:** proceed to `/beat-pair` for all clean pairs. No further merge confirmation needed this session. Pass the `scripts` dict content (or re-fetch) to each beat-pair call.
 
-**If user corrects a merge point:** note the corrected position (user will specify the text or % where the base actually starts). Use that corrected boundary when extracting Q1 for the affected script in `/beat-pair`. Record the correction in the beat-pair output.
+**If user corrects a merge point:** note the corrected text, re-detect, update the table for that script only. Then re-ask for confirmation.
+
+**If a base mismatch or NOT_DETECTED is unresolved:** skip that pair. Do not run `/beat-pair` for it.
+
+---
+
+## merge_detection_overrides.md format
+
+When recording a manual override, append to `beat_evaluator/model/merge_detection_overrides.md`:
+
+```markdown
+| CODE | base_id | merge_text |
+|------|---------|------------|
+| RCPI3978 | fitp | The iris of her left eye was violet |
+```
+
+Commit: `git add beat_evaluator/model/merge_detection_overrides.md && git commit -m "data: merge override — CODE base_id"`

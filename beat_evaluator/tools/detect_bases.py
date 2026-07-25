@@ -1,19 +1,27 @@
 """
-Base detection across 259-script corpus using distinctive phrase probes.
-Covers all 6 bases: FITP, Extended ROF, Short ROF, Mating Ball, MTVA, Short FITP+Buried Alive.
+Base detection across the TAB script corpus using layered phrase probes.
+Phase 1 scope: FITP, ROF, Extended ROF, Mating Ball.
+MTVA: detected but out-of-scope (flagged, not returned as a valid result).
+
+Detection tiers:
+  Tier 1 — Exact phrase probes (early/any groups)
+  Tier 2 — POV-variant probes (third-person reworks of the same base events)
+  Tier 3 — Beat-event probes (future expansion; currently returns unknown)
+  Tier 0 — Manual override (highest priority; set via merge_detection_overrides.md)
 """
 import csv
 import statistics
 import sys
 
-# Probe phrases — all lowercase for case-insensitive search.
-# 'early': appear at the START of the base body → best for merge point estimation.
-# 'any':   appear anywhere in the base body → used only for base identification.
-#
-# Probe selection criteria:
-#   - Verbatim text from the base document that is specific enough to NOT appear in Q1 content.
-#   - Drawn from the base narrative body, NOT from the PS or TOPSHEET.
+# Phase 1 scope
+SCOPE_BASES = ['fitp', 'rof', 'extended_rof', 'mating_ball']
+OUT_OF_SCOPE_BASES = ['mtva']
 
+# Probe phrases — all lowercase for case-insensitive search.
+# 'early'      : appear at the START of the base body → best for merge point estimation.
+# 'any'        : appear anywhere in the base body → used only for base identification.
+# 'pov_variant': third-person POV reworks of the same base-specific events.
+# 'q1_probe'   : mark Q1-concept flags (not used for base ID).
 PROBES = {
     'fitp': {
         'early': [
@@ -21,78 +29,106 @@ PROBES = {
             'alpha edward is an alcoholic',    # Very early — unique FITP characterization
         ],
         'any': [
-            'surgery and hospital stays',      # Edward confrontation after hospital
+            'surgery and hospital stays',
             'that little stunt you pulled cost me a lot of money',
             'i even scored a lamp out of the trash',
             'constant soft beeps',             # Hospital scene
-            'whisperer of the moon',           # Sylvie's self-description (unique to FITP — MTVA uses "my name is Sylvie")
+            'whisperer of the moon',           # Sylvie's self-description (unique to FITP)
+        ],
+        'pov_variant': [
+            # Third-person POV reworks of FITP-specific events (Tier 2 detection)
+            'the iris of her left eye was violet',   # "whisperer of the moon" scene in 3P
+            'iris of her left eye was violet',
+            'edward is an alcoholic',                # Without "alpha" prefix
+            'the packhouse has a dungeon',           # With article
         ],
         'q1_probe': [
-            # Buried Alive Q1 flag — marks Short FITP+Buried Alive scripts
             'buried alive in a coffin',
             'it was a hazing ritual',
         ],
     },
-    'rof': {  # Covers both Extended ROF and Short ROF (same opening)
+
+    'rof': {
+        # Covers both Short ROF and Extended ROF (same opening, shared probes)
         'early': [
             "jeweled hand cracked across talia",
-            "blood spilled from talia",            # Curly-apostrophe-safe; covers "Talia's mouth" variants
+            "blood spilled from talia",
         ],
         'any': [
-            'there was marcy. on her knees. between damon',  # Towel delivery scene — merge point for long Q1s
-            'parting is such sweet sorrow',        # Mid-base: Damon rejects Marcy
-            'there is a girl living in the attic', # Mid-base: blonde omega tells Damon
-            "i'll be back in ten minutes",         # Late-base: Damon to betas after envelope
-            'a serving girl without a friend, was his fated mate',  # Damon's realization
+            'there was marcy. on her knees. between damon',
+            'parting is such sweet sorrow',
+            'there is a girl living in the attic',
+            "i'll be back in ten minutes",
+            'a serving girl without a friend, was his fated mate',
+        ],
+        'pov_variant': [
+            # Third-person POV reworks of ROF-specific events (Tier 2 detection)
+            "jeweled hand cracked across her cheek",
+            "a jeweled hand cracked across",
+            "jeweled ring cracked across talia",
+            "blood spilled from her mouth",
+            "jeweled hand cracked across her face",
         ],
     },
+
     'mating_ball': {
         'early': [
             'eve of the mating ball',
             'wolfless runt of the red moon pack',
         ],
         'any': [
-            'liseli',                              # Wolf name — UNIQUE to Mating Ball (FITP/MTVA use Sylvie; ROF has no named wolf)
+            'liseli',                              # Wolf name unique to Mating Ball
             "moon's breath within you",
             'not a witch, my girl',
         ],
     },
+
     'mtva': {
         'early': [
-            'marrying me off to the most vicious alpha',  # Opening line of MTVA
+            'marrying me off to the most vicious alpha',
         ],
         'any': [
             'cold-blooded killer alpha damon',
             "i don't care about his wolf, sylvie! this is a trap",
-            'can you move any faster',                    # Damon in car
-            "why didn't you kiss me",                     # Talia in car
-            "i'd like to get home sometime today",        # Damon in car
-            'foster mother decided her spoiled',          # MTVA-specific backstory
+            'can you move any faster',
+            "why didn't you kiss me",
+            "i'd like to get home sometime today",
+            'foster mother decided her spoiled',
         ],
     },
 }
 
+# Extended ROF sub-detection: phrases that appear ONLY in Extended ROF's continuation
+# section, past the Short ROF endpoint (the hand-extend / "prove it" scene).
+# These are checked AFTER ROF is confirmed, to upgrade to extended_rof.
+EXTENDED_ROF_PROBES = [
+    'a serving girl without a friend, was his fated mate',  # Damon's realization — deep extended content
+]
+
+# Minimum chars past the ROF merge point for a probe to count as Extended ROF evidence
+EXTENDED_ROF_MIN_OFFSET = 800
+
 
 def detect_base(body: str):
     """
-    Returns (base_id, merge_char_pos, match_count, flags).
+    Tier 1 exact-phrase detection.
+    Returns (base_id, merge_char_pos, match_counts, flags).
     base_id: 'fitp' | 'rof' | 'mating_ball' | 'mtva' | 'unknown'
-    merge_char_pos: int position where base likely starts (None if can't determine)
-    match_count: dict of {base_id: count} for all matching bases
-    flags: list of extra flags (e.g. 'buried_alive_q1')
+    merge_char_pos: int position where base likely starts (None if not determined)
+    match_counts: {base_id: hit_count} for all matching bases
+    flags: list of string flags (e.g. 'buried_alive_q1')
     """
     body_lower = body.lower()
     match_counts = {}
     flags = []
 
-    for base_id, probes in PROBES.items():
-        all_probes = probes.get('early', []) + probes.get('any', [])
+    for base_name, probe_groups in PROBES.items():
+        all_probes = probe_groups.get('early', []) + probe_groups.get('any', [])
         count = sum(1 for p in all_probes if p in body_lower)
         if count > 0:
-            match_counts[base_id] = count
+            match_counts[base_name] = count
 
-        # Check Q1-specific flags (FITP only for now)
-        for q1p in probes.get('q1_probe', []):
+        for q1p in probe_groups.get('q1_probe', []):
             if q1p in body_lower:
                 flags.append('buried_alive_q1')
                 break
@@ -100,24 +136,14 @@ def detect_base(body: str):
     if not match_counts:
         return 'unknown', None, match_counts, flags
 
-    # Winning base = most probe matches; tie-break by highest probe specificity (longer phrases preferred)
     best_base = max(match_counts, key=match_counts.get)
-
-    # If there's a tie, use deterministic tie-break (alphabetical)
     top_count = match_counts[best_base]
     tied = [b for b, c in match_counts.items() if c == top_count]
     if len(tied) > 1:
         best_base = sorted(tied)[0]
 
-    # Merge point: earliest 'early' probe position for the winning base
     early_probes = PROBES[best_base].get('early', [])
-    positions = []
-    for p in early_probes:
-        pos = body_lower.find(p)
-        if pos >= 0:
-            positions.append(pos)
-
-    # Fall back to 'any' probes if no early probe found
+    positions = [body_lower.find(p) for p in early_probes if body_lower.find(p) >= 0]
     if not positions:
         for p in PROBES[best_base].get('any', []):
             pos = body_lower.find(p)
@@ -126,6 +152,64 @@ def detect_base(body: str):
 
     merge_pos = min(positions) if positions else None
     return best_base, merge_pos, match_counts, flags
+
+
+def detect_base_layered(body: str, override_merge_text: str = None):
+    """
+    Layered detection with fallback tiers and Extended ROF sub-detection.
+
+    Tier 0: Manual override — if override_merge_text is provided and found in body.
+    Tier 1: Exact phrase probes (detect_base).
+    Tier 2: POV-variant probes (third-person reworks).
+    Tier 3: Placeholder — returns unknown (future beat-event probes).
+
+    Returns (base_id, merge_char_pos, match_counts, flags, tier_used).
+    base_id: 'fitp' | 'rof' | 'extended_rof' | 'mating_ball' | 'mtva' | 'unknown'
+    tier_used: 0 | 1 | 2 | 3
+    """
+    body_lower = body.lower()
+    flags = []
+
+    # Tier 0 — Manual override
+    if override_merge_text:
+        pos = body_lower.find(override_merge_text.lower())
+        if pos >= 0:
+            flags.append('manual_override')
+            return 'manual_override', pos, {}, flags, 0
+
+    # Tier 1 — Exact phrase probes
+    base_id, merge_pos, match_counts, t1_flags = detect_base(body)
+    flags.extend(t1_flags)
+
+    if base_id != 'unknown':
+        # Extended ROF sub-detection: upgrade 'rof' if extended probes fire deep in base
+        if base_id == 'rof' and merge_pos is not None:
+            for ext_probe in EXTENDED_ROF_PROBES:
+                ext_pos = body_lower.find(ext_probe)
+                if ext_pos >= 0 and ext_pos > merge_pos + EXTENDED_ROF_MIN_OFFSET:
+                    base_id = 'extended_rof'
+                    flags.append('extended_rof_detected')
+                    break
+        return base_id, merge_pos, match_counts, flags, 1
+
+    # Tier 2 — POV-variant probes
+    pov_counts = {}
+    for base_name, probe_groups in PROBES.items():
+        pov_probes = probe_groups.get('pov_variant', [])
+        count = sum(1 for p in pov_probes if p in body_lower)
+        if count > 0:
+            pov_counts[base_name] = count
+
+    if pov_counts:
+        best = max(pov_counts, key=pov_counts.get)
+        pov_probes = PROBES[best].get('pov_variant', [])
+        positions = [body_lower.find(p) for p in pov_probes if body_lower.find(p) >= 0]
+        merge_pos = min(positions) if positions else None
+        flags.append('pov_variant_detection')
+        return best, merge_pos, pov_counts, flags, 2
+
+    # Tier 3 — No detection (beat-event probes: future)
+    return 'unknown', None, {}, flags, 3
 
 
 def main():
@@ -150,27 +234,19 @@ def main():
                 base_counts['empty'] = base_counts.get('empty', 0) + 1
                 continue
 
-            base, merge_pos, match_counts, flags = detect_base(body)
+            base, merge_pos, match_counts, flags, tier = detect_base_layered(body)
             merge_pct = round(100.0 * merge_pos / total_chars, 1) if (merge_pos is not None and total_chars > 0) else None
-
-            # Flag multi-base conflicts
             conflicts = [b for b in match_counts if b != base] if len(match_counts) > 1 else []
 
             results.append({
-                'code': code,
-                'length': length,
-                'base': base,
-                'merge_pos': merge_pos,
-                'merge_pct': merge_pct,
-                'body_len': total_chars,
-                'match_counts': match_counts,
-                'conflicts': conflicts,
-                'flags': flags,
+                'code': code, 'length': length, 'base': base,
+                'merge_pos': merge_pos, 'merge_pct': merge_pct,
+                'body_len': total_chars, 'match_counts': match_counts,
+                'conflicts': conflicts, 'flags': flags, 'tier': tier,
             })
             base_counts[base] = base_counts.get(base, 0) + 1
 
     total = len(results)
-
     print("=" * 65)
     print(f"BASE DETECTION RESULTS — {total} scripts")
     print("=" * 65)
@@ -178,13 +254,10 @@ def main():
         pct = 100.0 * count / total if total else 0
         print(f"  {base:<20} : {count:4d}  ({pct:.1f}%)")
 
-    print()
     unknowns = [r for r in results if r['base'] == 'unknown']
-    print(f"UNKNOWN: {len(unknowns)} scripts")
-    if unknowns:
-        print("  (first 30):")
-        for r in unknowns[:30]:
-            print(f"    {r['code']:<14} len={r['body_len']:6d}  length_tag={r['length']}")
+    print(f"\nUNKNOWN: {len(unknowns)} scripts (first 30):")
+    for r in unknowns[:30]:
+        print(f"    {r['code']:<14} len={r['body_len']:6d}  length_tag={r['length']}")
 
     conflicts_list = [r for r in results if r.get('conflicts')]
     print(f"\nMULTI-BASE CONFLICTS: {len(conflicts_list)} scripts")
@@ -192,29 +265,24 @@ def main():
         print(f"  {r['code']}: detected={r['base']}, also matched {r['conflicts']}, counts={r['match_counts']}")
 
     flagged = [r for r in results if r.get('flags')]
-    print(f"\nFLAGGED (e.g. buried_alive_q1): {len(flagged)} scripts")
+    print(f"\nFLAGGED: {len(flagged)} scripts")
     for r in flagged:
         print(f"  {r['code']}: {r['flags']}")
 
     detected = [r for r in results if r['base'] not in ('unknown', 'empty') and r['merge_pct'] is not None]
-    print(f"\nMERGE POINT STATS — {len(detected)} detected scripts with merge position")
+    print(f"\nMERGE POINT STATS — {len(detected)} scripts with detected merge position")
     if detected:
         pcts = [r['merge_pct'] for r in detected]
-        print(f"  Min:    {min(pcts):.1f}%")
-        print(f"  P25:    {sorted(pcts)[len(pcts)//4]:.1f}%")
-        print(f"  Median: {statistics.median(pcts):.1f}%")
-        print(f"  P75:    {sorted(pcts)[3*len(pcts)//4]:.1f}%")
-        print(f"  Max:    {max(pcts):.1f}%")
-        print(f"  Mean:   {statistics.mean(pcts):.1f}%")
+        print(f"  Median: {statistics.median(pcts):.1f}%  Mean: {statistics.mean(pcts):.1f}%"
+              f"  Min: {min(pcts):.1f}%  Max: {max(pcts):.1f}%")
 
-    # Suspicious merge points (>80% or <5%)
     suspicious = [r for r in detected if r['merge_pct'] > 80 or r['merge_pct'] < 5]
     print(f"\nSUSPICIOUS MERGE POINTS (>80% or <5%): {len(suspicious)}")
     for r in suspicious[:20]:
         print(f"  {r['code']:<14} base={r['base']:<14} merge={r['merge_pct']:5.1f}%  body_len={r['body_len']}")
 
     print("\nPer-base merge point stats:")
-    for base_id in ['fitp', 'rof', 'mating_ball', 'mtva']:
+    for base_id in SCOPE_BASES:
         subset = [r for r in detected if r['base'] == base_id]
         if subset:
             p = [r['merge_pct'] for r in subset]
