@@ -24,7 +24,13 @@ until proven otherwise.
 ## SESSION START PROTOCOL (do this every time, unprompted)
 
 1. Read this file (CLAUDE.md) in full.
-2. Load the appropriate skill(s) for this session:
+2. **Ask the user which tool this session is for: Beat Evaluator or Diagnostic Tool.**
+   Do NOT proceed past this step until answered. The answer determines which subsequent
+   steps apply:
+   - **Beat Evaluator session** → skip steps 3 and 5; go directly to `/check-merges`
+     for planned pairs.
+   - **Diagnostic Tool session** → continue with all steps below.
+3. Load the appropriate skill(s) for this session:
    - **Always:** `tab-script-coding` (`.claude/skills/tab-script-coding/SKILL.md`)
      — the mechanical 12-lens coding checklist. Use whenever coding, re-verifying,
      or auditing a script. CLAUDE.md wins if they ever conflict.
@@ -49,11 +55,11 @@ until proven otherwise.
      
      **Automated in all three commands:** slugline stripping, PS block extraction,
      base detection. These never need to be done manually.
-3. Run: count rows in `data/status.csv` where `coding_status = not_started`,
+4. **Diagnostic Tool only:** Run: count rows in `data/status.csv` where `coding_status = not_started`,
    `claimed_complete_NEEDS_VERIFICATION`, and `lens_complete_verified`.
    Report these counts to the user before doing anything else.
-4. Ask the user (or check `data/CHANGELOG.md`) what the goal of this session is.
-5. Never resume "where we left off" from memory — resume from what
+5. Ask the user (or check `data/CHANGELOG.md`) what the goal of this session is.
+6. Never resume "where we left off" from memory — resume from what
    status.csv says is unfinished.
 
 ## SESSION END PROTOCOL (do this before closing every session, unprompted)
