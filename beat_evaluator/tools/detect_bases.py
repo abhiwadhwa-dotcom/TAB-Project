@@ -46,6 +46,13 @@ PROBES = {
             'buried alive in a coffin',
             'it was a hazing ritual',
         ],
+        'beat_event': [
+            # Tier 3: short conceptual fragments — catch rephrasings that escape Tier 1 + 2
+            'soft beeps',      # hospital monitors
+            'sylvie',          # wolf name (safe at Tier 3 — MTVA would have hit Tier 1)
+            'dungeon',         # FITP dungeon setting
+            'alcoholic',       # Edward characterization (fragment of Tier 1 probe)
+        ],
     },
 
     'rof': {
@@ -69,6 +76,12 @@ PROBES = {
             "blood spilled from her mouth",
             "jeweled hand cracked across her face",
         ],
+        'beat_event': [
+            # Tier 3: short conceptual fragments
+            'jeweled hand',    # shorter form of the opening strike
+            'attic',           # girl in the attic — ROF-specific scene
+            'envelope',        # letter from the attic girl
+        ],
     },
 
     'mating_ball': {
@@ -80,6 +93,11 @@ PROBES = {
             'liseli',                              # Wolf name unique to Mating Ball
             "moon's breath within you",
             'not a witch, my girl',
+        ],
+        'beat_event': [
+            # Tier 3: short conceptual fragments
+            'mating ball',     # direct event reference (shorter than Tier 1 'eve of the mating ball')
+            'wolfless',        # Talia's characterization in this base
         ],
     },
 
@@ -94,6 +112,10 @@ PROBES = {
             "why didn't you kiss me",
             "i'd like to get home sometime today",
             'foster mother decided her spoiled',
+        ],
+        'beat_event': [
+            # Tier 3: short conceptual fragments
+            'vicious alpha',   # fragment of MTVA opening line
         ],
     },
 }
@@ -154,28 +176,23 @@ def detect_base(body: str):
     return best_base, merge_pos, match_counts, flags
 
 
-def detect_base_layered(body: str, override_merge_text: str = None):
+def detect_base_layered(body: str):
     """
-    Layered detection with fallback tiers and Extended ROF sub-detection.
+    Layered base detection. Tries each tier in order; stops at first success.
+    Override (manual merge entry) is NOT handled here — it is the caller's responsibility
+    to check overrides AFTER this returns 'unknown'. This keeps all 3 detection tiers
+    active and prevents override from short-circuiting probe development.
 
-    Tier 0: Manual override — if override_merge_text is provided and found in body.
-    Tier 1: Exact phrase probes (detect_base).
-    Tier 2: POV-variant probes (third-person reworks).
-    Tier 3: Placeholder — returns unknown (future beat-event probes).
+    Tier 1: Exact phrase probes (early + any groups).
+    Tier 2: POV-variant probes (third-person reworks of base-specific events).
+    Tier 3: Beat-event probes (short conceptual fragments, wider net).
 
     Returns (base_id, merge_char_pos, match_counts, flags, tier_used).
     base_id: 'fitp' | 'rof' | 'extended_rof' | 'mating_ball' | 'mtva' | 'unknown'
-    tier_used: 0 | 1 | 2 | 3
+    tier_used: 1 | 2 | 3  (3 + 'unknown' = all tiers failed → caller should check overrides)
     """
     body_lower = body.lower()
     flags = []
-
-    # Tier 0 — Manual override
-    if override_merge_text:
-        pos = body_lower.find(override_merge_text.lower())
-        if pos >= 0:
-            flags.append('manual_override')
-            return 'manual_override', pos, {}, flags, 0
 
     # Tier 1 — Exact phrase probes
     base_id, merge_pos, match_counts, t1_flags = detect_base(body)
@@ -192,7 +209,7 @@ def detect_base_layered(body: str, override_merge_text: str = None):
                     break
         return base_id, merge_pos, match_counts, flags, 1
 
-    # Tier 2 — POV-variant probes
+    # Tier 2 — POV-variant probes (third-person reworks)
     pov_counts = {}
     for base_name, probe_groups in PROBES.items():
         pov_probes = probe_groups.get('pov_variant', [])
@@ -208,7 +225,29 @@ def detect_base_layered(body: str, override_merge_text: str = None):
         flags.append('pov_variant_detection')
         return best, merge_pos, pov_counts, flags, 2
 
-    # Tier 3 — No detection (beat-event probes: future)
+    # Tier 3 — Beat-event probes (short conceptual fragments)
+    beat_counts = {}
+    for base_name, probe_groups in PROBES.items():
+        beat_probes = probe_groups.get('beat_event', [])
+        count = sum(1 for p in beat_probes if p in body_lower)
+        if count > 0:
+            beat_counts[base_name] = count
+
+    if beat_counts:
+        best = max(beat_counts, key=beat_counts.get)
+        top_count = beat_counts[best]
+        tied = [b for b, c in beat_counts.items() if c == top_count]
+        if len(tied) > 1:
+            best = sorted(tied)[0]
+        beat_probes = PROBES[best].get('beat_event', [])
+        positions = [body_lower.find(p) for p in beat_probes if body_lower.find(p) >= 0]
+        # Beat-event merge pos: use earliest hit as approximate; flag for human review
+        merge_pos = min(positions) if positions else None
+        flags.append('beat_event_detection')
+        flags.append('verify_merge_scene')  # Tier 3 merge point needs visual confirmation
+        return best, merge_pos, beat_counts, flags, 3
+
+    # All tiers failed — caller must check manual overrides
     return 'unknown', None, {}, flags, 3
 
 

@@ -91,6 +91,7 @@ body = strip_sluglines(strip_ps_sections(raw))
 total = len(body)
 
 base_id, merge_pos, match_counts, flags, tier = detect_base_layered(body)
+# If 'unknown': check merge_detection_overrides.md before asking the user (see Step 4)
 
 q1_pct = round(100 * merge_pos / total, 1) if merge_pos is not None else None
 q1_preview = body[:merge_pos].strip()[-200:] if merge_pos else body[:200]

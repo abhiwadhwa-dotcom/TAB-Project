@@ -99,29 +99,7 @@ After fetching all, report one-line summary:
 
 ---
 
-## Step 2 — Load merge overrides
-
-Check `beat_evaluator/model/merge_detection_overrides.md` for any manual override entries for these codes:
-
-```python
-import re
-from pathlib import Path
-
-overrides = {}
-override_path = Path('beat_evaluator/model/merge_detection_overrides.md')
-if override_path.exists():
-    text = override_path.read_text(encoding='utf-8')
-    # Format: | CODE | base_id | merge_text |
-    for m in re.finditer(r'\|\s*(\w+)\s*\|\s*(\w+)\s*\|\s*(.+?)\s*\|', text):
-        c, b, t = m.group(1).strip(), m.group(2).strip(), m.group(3).strip()
-        if c in in_scope:
-            overrides[c] = {'base': b, 'merge_text': t}
-            print(f"Override loaded: {c} → base={b}")
-```
-
----
-
-## Step 3 — Run layered base detection
+## Step 2 — Run layered base detection
 
 Run detection on all in-scope scripts:
 
@@ -157,8 +135,7 @@ for code in in_scope:
     body = strip_sluglines(strip_ps_sections(raw))
     total = len(body)
 
-    override_text = overrides.get(code, {}).get('merge_text')
-    base_id, merge_pos, match_counts, flags, tier = detect_base_layered(body, override_text)
+    base_id, merge_pos, match_counts, flags, tier = detect_base_layered(body)
 
     q1_pct = round(100 * merge_pos / total, 1) if merge_pos is not None else None
     q1_preview = body[:merge_pos].strip()[-120:] if merge_pos else ''  # last 120 chars before merge
@@ -178,6 +155,8 @@ for code in in_scope:
         anomalies.append(f'CONFLICT:{conflicts}')
     if tier == 2:
         anomalies.append('TIER2:pov_variant')
+    if tier == 3 and base_id != 'unknown':
+        anomalies.append('TIER3:beat_event — verify merge scene')
 
     detection[code] = {
         'base': base_id, 'q1_pct': q1_pct, 'q1_preview': q1_preview,
@@ -185,13 +164,52 @@ for code in in_scope:
         'conflicts': conflicts, 'anomalies': anomalies, 'tier': tier,
         'in_scope': base_id in SCOPE_BASES,
     }
-    tier_label = f"T{tier}" if tier > 0 else "T0:override"
+    tier_label = f"T{tier}" if isinstance(tier, int) else str(tier)
     print(f"{code} | {base_id.upper()} ({tier_label}) | Q1={q1_pct}% | anomalies={anomalies}")
 ```
 
+After the detection loop completes, apply manual overrides ONLY for scripts that returned 'unknown' from all 3 tiers:
+
+```python
+import re
+from pathlib import Path
+
+override_path = Path('beat_evaluator/model/merge_detection_overrides.md')
+if override_path.exists():
+    text = override_path.read_text(encoding='utf-8')
+    override_map = {}
+    for m in re.finditer(r'\|\s*(\w+)\s*\|\s*(\w+)\s*\|\s*(.+?)\s*\|', text):
+        override_map[m.group(1).strip()] = {'base': m.group(2).strip(), 'merge_text': m.group(3).strip()}
+
+    for code, d in detection.items():
+        if d['base'] != 'unknown':
+            continue  # Only apply override if all 3 tiers failed
+        if code not in override_map:
+            continue
+        ov = override_map[code]
+        body = strip_sluglines(strip_ps_sections(scripts[code]))
+        pos = body.lower().find(ov['merge_text'].lower())
+        if pos >= 0:
+            total = len(body)
+            d['base'] = ov['base']
+            d['merge_pos'] = pos
+            d['q1_pct'] = round(100 * pos / total, 1)
+            d['q1_preview'] = body[:pos].strip()[-120:]
+            d['merge_scene'] = body[pos:pos+200].strip().split('\n')[0][:120]
+            d['tier'] = 'override'
+            d['anomalies'] = [a for a in d['anomalies'] if a != 'NOT_DETECTED']
+            d['in_scope'] = ov['base'] in SCOPE_BASES
+            print(f"Override applied: {code} → base={ov['base']} | Q1={d['q1_pct']}%")
+        else:
+            d['anomalies'].append('OVERRIDE_MISS')
+            print(f"Override MISS: {code} — text not found in body")
+```
+
+Scripts still showing 'unknown' after this block have no override entry — they go to the user fallback in Step 4.
+
 ---
 
-## Step 4 — Present confirmation table grouped by pair
+## Step 3 — Present confirmation table grouped by pair
 
 For each pair, output a header + two-row table:
 
@@ -221,9 +239,10 @@ Flag any anomaly in the Flags column with ⚠️:
 
 ---
 
-## Step 5 — Handle NOT_DETECTED scripts (if any)
+## Step 4 — Handle still-UNKNOWN scripts (if any)
 
-For each UNKNOWN script, run a probe-hits diagnostic:
+Scripts that are still 'unknown' after all 3 tiers AND the override check have failed.
+Run a full probe diagnostic so you can see what, if anything, was close:
 
 ```python
 from detect_bases import PROBES
@@ -233,34 +252,34 @@ for code, d in detection.items():
         continue
     body = strip_sluglines(strip_ps_sections(scripts[code]))
     body_lower = body.lower()
-    print(f"\n{code} — no base detected. All probe hits:")
+    print(f"\n{code} — all tiers failed. Full probe hits (Tier 1+2+3):")
     any_hit = False
     for base_name, probe_groups in PROBES.items():
         all_probes = (probe_groups.get('early', []) + probe_groups.get('any', [])
-                      + probe_groups.get('pov_variant', []))
+                      + probe_groups.get('pov_variant', []) + probe_groups.get('beat_event', []))
         for p in all_probes:
             pos = body_lower.find(p)
             if pos >= 0:
                 pct = round(100 * pos / len(body), 1)
-                print(f"  {base_name}: {pct}% — \"{p}\" → context: \"{body[pos:pos+80].strip()}\"")
+                print(f"  {base_name}: {pct}% — \"{p}\" → \"{body[pos:pos+80].strip()}\"")
                 any_hit = True
     if not any_hit:
-        print("  No probe hits at all. Showing body start:")
+        print("  No probe hits at all. Body start:")
         print(f"  {body[:400].strip()}")
 ```
 
-Then for each UNKNOWN, write:
+Then for each still-UNKNOWN, write:
 
-> **"{CODE} could not be auto-detected. Looking at the script body above, where does the original Q1 content end and the base begin? Paste the first distinctive line of the base body (not the Q1 part). I'll record it as a manual override."**
+> **"{CODE} could not be auto-detected (all 3 tiers failed, no override). Where does the Q1 end and the base begin? Paste the first distinctive line of the base body. I'll record it as a manual override."**
 
-Wait for user input before continuing. When the user provides the merge text:
-1. Record it in `beat_evaluator/model/merge_detection_overrides.md` (see format below)
-2. Re-run detection for that script with the override
-3. Update the detection dict and the confirmation table for that code
+Wait for user input. When the user provides the text:
+1. Append to `beat_evaluator/model/merge_detection_overrides.md`
+2. Apply the override inline to update the detection dict
+3. Update the confirmation table for that code only
 
 ---
 
-## Step 6 — Session health summary
+## Step 5 — Session health summary
 
 ```
 Session health:
@@ -273,7 +292,7 @@ Session health:
 
 ---
 
-## Step 7 — Confirmation gate
+## Step 6 — Confirmation gate
 
 Write this exact line and stop:
 
