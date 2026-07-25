@@ -47,11 +47,21 @@ PROBES = {
             'it was a hazing ritual',
         ],
         'beat_event': [
-            # Tier 3: short conceptual fragments — catch rephrasings that escape Tier 1 + 2
-            'soft beeps',      # hospital monitors
-            'sylvie',          # wolf name (safe at Tier 3 — MTVA would have hit Tier 1)
-            'dungeon',         # FITP dungeon setting
-            'alcoholic',       # Edward characterization (fragment of Tier 1 probe)
+            # Beat: Talia wakes up confined in hospital after Edward's punishment
+            'hospital room',
+            'woke in the hospital',
+            # Beat: Sylvie (wolf) speaks to Talia for the first time
+            'her wolf spoke',
+            'wolf inside her spoke',
+            'wolf spoke to her',
+            # Beat: Edward throws/locks Talia in the dungeon as punishment
+            'locked in the dungeon',
+            'thrown in the dungeon',
+            'dragged to the dungeon',
+            # Beat: Edward's alcoholism surfaces when he confronts Talia
+            'reeked of alcohol',
+            'drunk when he',
+            'smelled of liquor',
         ],
     },
 
@@ -77,10 +87,17 @@ PROBES = {
             "jeweled hand cracked across her face",
         ],
         'beat_event': [
-            # Tier 3: short conceptual fragments
-            'jeweled hand',    # shorter form of the opening strike
-            'attic',           # girl in the attic — ROF-specific scene
-            'envelope',        # letter from the attic girl
+            # Beat: Edward publicly strikes Talia (rephrasings where "jeweled" is dropped)
+            'struck her across',
+            'slapped talia',
+            'hit talia across',
+            # Beat: Marcy delivers intimate service to Damon (towel/kneeling scene)
+            'marcy knelt',
+            'on her knees before damon',
+            # Beat: The attic girl passes Damon a note about Talia
+            'girl in the attic',
+            'note from the attic',
+            'letter under the door',
         ],
     },
 
@@ -95,9 +112,14 @@ PROBES = {
             'not a witch, my girl',
         ],
         'beat_event': [
-            # Tier 3: short conceptual fragments
-            'mating ball',     # direct event reference (shorter than Tier 1 'eve of the mating ball')
-            'wolfless',        # Talia's characterization in this base
+            # Beat: Talia is declared wolfless/unclaimed at the mating ceremony
+            'wolf had not awakened',
+            'wolf never came',
+            'no wolf to claim her',
+            # Beat: Liseli (wolf) speaks to Talia for the first time
+            'liseli spoke',
+            'her wolf liseli',
+            'liseli said to her',
         ],
     },
 
@@ -114,8 +136,12 @@ PROBES = {
             'foster mother decided her spoiled',
         ],
         'beat_event': [
-            # Tier 3: short conceptual fragments
-            'vicious alpha',   # fragment of MTVA opening line
+            # Beat: Talia's family is forcing her into marriage with the most feared alpha
+            'marrying her off to',
+            'forced into marriage with',
+            # Beat: Damon is introduced as a dangerous, cold killer (before Talia meets him)
+            'most dangerous alpha',
+            'feared alpha in',
         ],
     },
 }
