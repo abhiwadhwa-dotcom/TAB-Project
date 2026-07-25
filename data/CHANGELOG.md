@@ -1336,3 +1336,52 @@ Both checks mandatory before commit from Pair 10 onwards. No backfill needed for
 - `lens_complete_verified`: 74 (+2 from prior session close count of 72)
 - `not_started`: 211
 - synthesis.md reflects 72 coded — 2 scripts behind, within 10-script staleness threshold. No update required.
+
+---
+
+## 2026-07-25 — Beat evaluator synthesis pass (all 10 pairs)
+
+### Synthesis findings: all 10 pairs in beat_learnings.md read and cross-analyzed
+
+This pass read Pairs 8, 9, 10 (the portion not visible before context compaction) and synthesized
+cross-pair findings across the complete set of 10 pairs.
+
+**Forward-lean urgency confirmed in all 10 pairs.** Every winner arrives at merge holding one specific
+open question that the base moment begins to answer. Every loser fails on this dimension. The
+mechanism varies (Damon compulsion, object pursuit, PS-delivered mechanism); the listener endpoint
+does not. This remains a hypothesis until Phase 2 confirmation but is the strongest signal in the
+knowledge base.
+
+**6 Q1 arc failure modes now documented (vs 3 after 5 pairs):**
+1. No power signal — pure victimhood. Listener in resigned empathy (RCPI6994 — Pair 1)
+2. Power established then destroyed on screen. Listener arrives in grief (RCPI3399 — Pair 2)
+3. Multiple open threads + thematic discontinuity. Listener mid-processing (RCPI5564 — Pair 4)
+4. Power tested for and explicitly absent. Listener accepts absence as final (RCPI5954 — Pair 7)
+5. Listener-Talia posture misalignment at merge. Talia avoiding what listener is leaning toward (RCPI6240 — Pair 8)
+6. Self-silencing of power signal. Talia actively dismisses the bond herself (RCPI6240 — Pair 8)
+
+Sub-patterns added to Type 4 (Pair 10): altitude collapse before merge; in media res survival reveal.
+
+**5 winning templates:**
+- A: Damon's involuntary compulsion (2 scripts — RCPI3793, RCPI4488)
+- B: One stolen cosmic choice (1 — RCPI5761)
+- C: Celestial inevitability (1 — RCPI7000)
+- D: Stolen inheritance/object → active retrieval pursuit (1 — RCPI3256, provisional)
+- PS-only: Mechanism-first OR spoiler-outcome-first (2 — RCPI2325, RCPI2246)
+
+**PS mechanism frame confirmed across 6 pairs.** Sub-variant: object-anchored mechanism (RCPI3256 PS 3 — the necklace carries Talia's identity; Damon's choice proves via the object). Provisional — one data point.
+
+**Q1 length: still weak signal.** Winners at 13.4%, 13.8%, 17.9%, 28.1%; losers at 16.7%, 18.1%, 28.7%, 32.7%, 46%. No clean cutoff. Length cannot predict outcome without checking listener state and power signal state.
+
+**Key conceptual shift confirmed across pairs:** The original model called this "power through Damon's eyes" (Pairs 1–3). By Pair 4 (RCPI5761 — Talia POV, dramatic irony, no Damon section), the correct frame emerged: it is listener state at merge, not POV, that discriminates. POV is one mechanism; dramatic irony is another; object pursuit is a third. All arrive at the same listener state: urgency, forward lean, one specific open question.
+
+### Documents updated
+
+- `beat_evaluator/model/architecture.md`:
+  - Locked decision #2: "9 pairs done" → "10 pairs done"
+  - Section 5A hypothesis: "all 9 pairs" → "all 10 pairs" (two instances)
+  - Winner evidence table: Pair 10 row added (RCPI3256 — active pursuit)
+  - Section 5B-1 candidate: "all 9 pairs" → "all 10 pairs"
+
+- `beat_evaluator/model/beat_learnings.md`:
+  - Open question #3 (Q1 length): updated with Pair 10 data point (RCPI3256 17.9%)

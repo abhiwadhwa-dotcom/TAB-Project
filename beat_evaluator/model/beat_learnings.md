@@ -929,9 +929,11 @@ The PS-only approach is not a shortcut — it's the full job done in one sentenc
 2. ~~Are there winning scripts that establish power through Talia directly?~~ → YES. RCPI5761 is
    Talia-POV throughout and wins. The key isn't POV — it's the listener state at merge.
 3. Does Q1 length (short = winner) hold consistently?
-   Current data: winners at 13.4%, 13.8%, 28.1%; losers at 18.1%, 28.7%, 46%.
-   Conclusion: length is a weak signal. 28% can win OR lose. 46% is too much. Short tends to win
-   but isn't sufficient/necessary on its own.
+   Current data: winners at 13.4%, 13.8%, 17.9%, 28.1%; losers at 16.7%, 18.1%, 28.7%, 32.7%, 46%.
+   (PS-only winners near 0% excluded — different category.)
+   Conclusion: length is a weak signal. 17.9% wins (RCPI3256). 16.7% loses (RCPI5954). No clean
+   cutoff. 46% appears structurally too long. Short tends to win but isn't sufficient/necessary.
+   RCPI3256 Pair 10 data point: 17.9% winner, confirming length alone doesn't predict outcome.
 4. ~~RCPI5564 (Q1=46%, loser) — what failure mode?~~ → NEW TYPE C: multiple open threads + thematic
    world discontinuity. Power established and physically manifested, but no single resolvable injustice
    at merge. Listener arrives mid-revelation, not at forward-lean urgency.

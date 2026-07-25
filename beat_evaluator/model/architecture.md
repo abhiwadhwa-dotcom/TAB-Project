@@ -19,7 +19,7 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | # | Decision | Locked |
 |---|---|---|
 | 1 | **Beat-based approach, not discriminant analysis.** The old 4-lever/discriminant model largely failed against A4 scripts. This tool reasons from beat pattern knowledge built pair by pair. | 2026-07-24 |
-| 2 | **Evaluation content derives AFTER all planned pairs are read.** Do not finalize evaluation gates, state tracking framework, failure mode taxonomy, or suggestion priority until all pairs are analyzed, learnings are complete, and patterns can be weighed and clustered. Current status: Phase 1, 9 pairs done. | 2026-07-25 |
+| 2 | **Evaluation content derives AFTER all planned pairs are read.** Do not finalize evaluation gates, state tracking framework, failure mode taxonomy, or suggestion priority until all pairs are analyzed, learnings are complete, and patterns can be weighed and clustered. Current status: Phase 1, 10 pairs done. | 2026-07-25 |
 | 3 | **Build order: Mode 1 → Mode 2 → Mode 3.** Mode 3 cannot be built until Mode 1 works reliably. Mode 2 is Mode 1 + beat extraction from prose (same engine). | 2026-07-25 |
 | 4 | **Mode 3 writing approach: 3-5 best-matching winning scripts as generation examples.** When the tool writes a Q1, it finds the winning scripts whose beats most closely match the writer's aligned beat plan and uses those as reference. | 2026-07-25 |
 | 5 | **PS analysis integrated into pair format (starting Pair 10).** Every beat pair includes a PS analysis section: winning PS identified via column AN, full text read verbatim, emotional frame and listener entry state captured, comparison written. PS evaluation rules derive from pair learnings in Phase 2 — same process as Q1 rules. PS-only scripts are analyzed as full arcs, not headers. | 2026-07-25 |
@@ -138,7 +138,7 @@ More pairs may add to, merge, or revise any item here.
 
 #### Strongest hypothesis: Forward-lean urgency at merge
 
-**Observed in all 9 pairs.** Every winner delivers it. Every loser fails on this dimension.
+**Observed in all 10 pairs.** Every winner delivers it. Every loser fails on this dimension.
 This is the strongest, most consistent finding in the knowledge base — but it remains a
 hypothesis until Phase 2 confirms it across the full set of pairs.
 
@@ -185,6 +185,7 @@ forward-lean urgency, the base moment delivers: it's the thing they were leaning
 | 7 | RCPI2325 | PS delivers mechanism — listener arrives knowing the pull is real, watching it happen |
 | 8 | (loser analysis) | Loser RCPI6240 fails because Talia moves AWAY at merge — listener leans toward; Talia leans away |
 | 9 | RCPI2246 | PS delivers outcome/irony — listener arrives with the impossibility framed |
+| 10 | RCPI3256 | Active pursuit — pursuing stolen inheritance; opens door to recover it, not because sent |
 
 **Loser contrast:**
 
@@ -298,7 +299,7 @@ but candidates are not rules.
 
 **5B-1. Final evaluation gate**
 
-Candidate: forward-lean urgency at merge (observed in all 9 pairs — see 5A).
+Candidate: forward-lean urgency at merge (observed in all 10 pairs — see 5A).
 Will be confirmed, refined, or revised after the full pair set is analyzed.
 
 *[Empty — derive in Phase 2]*
