@@ -5,6 +5,22 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-26] — SESSION CLOSE — Full base detection complete (199 scripts)**
+
+Detection run completed for all 199 remaining TBD scripts in inventory.json.
+
+- Used Workflow tool with single `parallel()` call (all 199 agents), Workflow's built-in concurrency cap (~10 concurrent) acted as natural throttle — no rate-limit failures
+- 199/199 detected, 0 errors — ran in ~20 minutes
+- inventory.json updated with base + q1_pct for all 199 scripts
+- Google Sheet "Beat Eval Inventory" re-uploaded: 585 rows complete
+- 4 scripts permanently skipped (no Drive link): RCPI3276, RCPI3307, RCPI4946, RCPI7124
+- CLAUDE.md BATCH DRIVE OPERATIONS RULE updated: all-parallel via Workflow (with concurrency cap) confirmed safe; sequential batches remain the conservative fallback
+- Script: `beat_evaluator/tools/detect_all_parallel_wf.js`
+
+**Inventory final state:** 379 previously detected + 199 newly detected = 578 with base; 3 unknown; 4 no-link skipped.
+
+---
+
 **[2026-07-25] — SESSION CLOSE — Beat Eval Inventory + base detection pipeline**
 
 Three changes this session:
