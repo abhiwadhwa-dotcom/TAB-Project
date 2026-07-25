@@ -1385,3 +1385,7 @@ Sub-patterns added to Type 4 (Pair 10): altitude collapse before merge; in media
 
 - `beat_evaluator/model/beat_learnings.md`:
   - Open question #3 (Q1 length): updated with Pair 10 data point (RCPI3256 17.9%)
+
+- `.claude/skills/beat-pair/SKILL.md`:
+  - Step 11 pair count update expanded from 1 pattern to 3 (`N pairs analyzed`, `N pairs done`, `all N pairs`)
+  - All three phrases in architecture.md now auto-increment after every pair (commit 56729c8)
