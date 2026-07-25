@@ -91,12 +91,11 @@ body = strip_sluglines(strip_ps_sections(raw))
 total = len(body)
 
 base_id, merge_pos, match_counts, flags, tier = detect_base_layered(body)
-# If 'unknown': check merge_detection_overrides.md before asking the user (see Step 4)
 
 q1_pct = round(100 * merge_pos / total, 1) if merge_pos is not None else None
 q1_preview = body[:merge_pos].strip()[-200:] if merge_pos else body[:200]
 merge_scene = body[merge_pos:merge_pos+200].strip().split('\n')[0] if merge_pos else 'NOT DETECTED'
-tier_label = f"Tier {tier}" if tier > 0 else "Tier 0 (manual override)"
+tier_label = f"T{tier}"
 
 print(f"\nBase: {base_id.upper()} ({tier_label})")
 print(f"Q1%: {q1_pct}% | In Phase 1 scope: {base_id in SCOPE_BASES}")
@@ -123,12 +122,70 @@ if q1_pct is None or (q1_pct is not None and (q1_pct > 40 or q1_pct < 5)):
 
 ---
 
-## Step 4 — Report and confirm
+## Step 4 — Handle UNKNOWN (if base is still not detected)
+
+If `detect_base_layered()` returned 'unknown', run the full fallback sequence before asking the user:
+
+**Tier 3 — Beat-sequence comparison:**
+1. Load `from detect_bases import BEAT_SEQUENCES`
+2. Read the first ~40% of the script body (the Q1 + early base section)
+3. Extract beats in 3-column format: **What happens / Underlying emotion / Listener state**
+4. Compare against each base's `BEAT_SEQUENCES` entry
+5. If 2+ beats clearly match one base → assign it, set tier label to `T3`, flag `beat_sequence_detection` and `verify_merge_scene`, continue to report
+6. If ambiguous → proceed to override check
+
+**Override check:**
+```python
+import re
+from pathlib import Path
+
+override_path = Path('beat_evaluator/model/merge_detection_overrides.md')
+if override_path.exists() and base_id == 'unknown':
+    text = override_path.read_text(encoding='utf-8')
+    for m in re.finditer(r'\|\s*(\w+)\s*\|\s*(\w+)\s*\|\s*(.+?)\s*\|', text):
+        if m.group(1).strip() == code:
+            ov_base = m.group(2).strip()
+            ov_text = m.group(3).strip()
+            pos = body.lower().find(ov_text.lower())
+            if pos >= 0:
+                base_id, merge_pos = ov_base, pos
+                total = len(body)
+                q1_pct = round(100 * pos / total, 1)
+                q1_preview = body[:pos].strip()[-200:]
+                merge_scene = body[pos:pos+200].strip().split('\n')[0]
+                tier_label = 'override'
+                flags.append('manual_override')
+            else:
+                flags.append('OVERRIDE_MISS')
+            break
+```
+
+**User fallback — only if still unknown after Tier 3 + override:**
+Show probe hits (Tier 1+2 only):
+```python
+if base_id == 'unknown':
+    body_lower = body.lower()
+    print(f"\n{code} — all tiers failed. Probe hits:")
+    for base_name, probe_groups in PROBES.items():
+        all_p = probe_groups.get('early', []) + probe_groups.get('any', []) + probe_groups.get('pov_variant', [])
+        for p in all_p:
+            pos = body_lower.find(p)
+            if pos >= 0:
+                pct = round(100 * pos / total, 1)
+                print(f"  {base_name}: {pct}% — \"{p}\" → \"{body[pos:pos+80].strip()}\"")
+```
+Then ask: **"All 3 tiers failed. Where does the Q1 end and the base begin? Paste the first distinctive line of the base body."**
+Record the answer in `beat_evaluator/model/merge_detection_overrides.md`.
+
+---
+
+## Step 5 — Report and confirm
 
 | Field | Value |
 |-------|-------|
 | Script | `{CODE}` |
-| Base detected | (base name + tier) |
+| Base detected | (base name) |
+| Detection tier | T1 / T2 / T3 / override |
 | In Phase 1 scope | Yes / No |
 | Q1% | X% |
 | Q1 preview | "last ~200 chars of Q1 body" |
@@ -137,9 +194,6 @@ if q1_pct is None or (q1_pct is not None and (q1_pct > 40 or q1_pct < 5)):
 | Conflicts | (list or "none") |
 | Flags | (list or "none") |
 
-Then:
 **"Does this merge point look correct? Reply 'yes' to proceed, or tell me where the base actually starts."**
 
-**If base = UNKNOWN:** flag explicitly. Show probe hits. Ask for merge point text.
-**If user provides merge text:** record in `beat_evaluator/model/merge_detection_overrides.md` (same format as check-merges).
 **If out of scope (Short or MTVA):** state clearly and stop.
