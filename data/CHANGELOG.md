@@ -5,6 +5,20 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-25] — SESSION CLOSE — Beat Eval Inventory + base detection pipeline**
+
+Three changes this session:
+
+1. **CLAUDE.md SESSION START PROTOCOL fixed** — Added Step 2: ask user "Beat Evaluator or Diagnostic Tool?" before running any conditional steps. Prevents Diagnostic Tool status counts from showing in Beat Evaluator sessions.
+
+2. **Beat Eval Inventory built** — New "Beat Eval Inventory" tab in the Google Sheet. 585 rows (15 Done, 397 Pending, 173 SKIP) with columns: Script Code, Script Name, Length, Beat Eval Status, Base, Q1%, CPI, Spend, Drive Link. Tools built: `beat_evaluator/tools/build_inventory.py`, `upload_inventory.py`, `detect_script.py`, `apps_script_inventory_handler.js`. Apps Script webhook deployed and confirmed working.
+
+3. **Base detection partially complete** — 93 scripts now have base + Q1% in the sheet (15 hardcoded from pairs 1-10, 78 detected via Drive fetch + detect_base_layered). 312 scripts still TBD. Formula validated: Q1% = (chars before merge point) / (total chars) × 100 — matches 14/15 known pair values exactly. One known probe issue: RCPI3256 fires late (77.9% vs actual 17.9%). Agent rate-limiting lesson: parallel agents hit Drive API throttle — next session uses sequential batches (one 5-script batch at a time, auto-upload to sheet after each).
+
+**Next session:** Build `update_rows` Apps Script action + sequential runner script to cover remaining 312 scripts.
+
+---
+
 **[2026-07-25] — SESSION CLOSE — Infrastructure + scaling approach**
 
 Two changes this session:
