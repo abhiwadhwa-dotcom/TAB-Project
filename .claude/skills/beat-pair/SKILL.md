@@ -375,7 +375,7 @@ Only proceed to Step 11 after all five questions (Q1–Q5) are answered in writi
 
 ## Step 11 — Update pair count + commit
 
-**First: update the pair count in architecture.md (automated)**
+**First: update all pair count phrases in architecture.md (automated)**
 
 ```python
 import re
@@ -383,13 +383,16 @@ from pathlib import Path
 
 arch_path = Path('beat_evaluator/model/architecture.md')
 content = arch_path.read_text(encoding='utf-8')
-updated = re.sub(
-    r'(\d+) pairs analyzed',
-    lambda m: f"{int(m.group(1)) + 1} pairs analyzed",
-    content
-)
-arch_path.write_text(updated, encoding='utf-8')
-print("Pair count updated in architecture.md.")
+
+def inc_match(m):
+    return m.group(0).replace(m.group(1), str(int(m.group(1)) + 1))
+
+# Covers: "N pairs analyzed", "N pairs done", "all N pairs"
+for pat in [r'(\d+) pairs analyzed', r'(\d+) pairs done', r'all (\d+) pairs']:
+    content = re.sub(pat, inc_match, content)
+
+arch_path.write_text(content, encoding='utf-8')
+print("Pair counts updated in architecture.md.")
 ```
 
 **Then commit — include architecture.md if Section 5A or pair count changed:**
