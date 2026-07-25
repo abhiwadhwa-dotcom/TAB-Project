@@ -381,6 +381,22 @@ git add beat_evaluator/model/beat_learnings.md beat_evaluator/model/architecture
   && git commit -m "analysis: beat-pair N — [WINNER_CODE] vs [LOSER_CODE]"
 ```
 
+**Then log to Google Sheet (mandatory — runs after every pair):**
+
+```bash
+python3 beat_evaluator/tools/track_pair.py \
+  --pair N \
+  --winner WINNER_CODE \
+  --loser LOSER_CODE \
+  --base BASE_ID \
+  --pattern "Pattern name (e.g. Pattern A / new)" \
+  --failure_mode "Failure mode (e.g. Type B / new)" \
+  --notes "One-line summary of the key learning"
+```
+
+Expected output: `✓ Pair N logged to Beat Pair Tracker sheet`
+If it fails (network error), note it but do not block the session.
+
 **CHANGELOG reminder (session-end — not per pair):**
 If any pairs were run this session, `data/CHANGELOG.md` must be updated before
 the session closes. This is part of the SESSION END PROTOCOL in CLAUDE.md.
