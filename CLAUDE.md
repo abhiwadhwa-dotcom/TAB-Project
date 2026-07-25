@@ -72,11 +72,21 @@ until proven otherwise.
    Write the entry BEFORE closing. The 2026-07-15 session is the canonical example of what happens when this is skipped — the entry had to be written retroactively.
    **Commit:** `git add data/CHANGELOG.md && git commit -m "docs: CHANGELOG — [date] [brief description]"`
 
-2. **Check synthesis.md staleness** — run: `grep "lens_complete_verified" data/status.csv | wc -l` and compare to the coded count in synthesis.md §1. If more than 10 scripts behind, update §1/§9/§10 now (see SKILL.md Step 11-G staleness rule).
+2. **[Beat Evaluator sessions] Verify Beat Evaluator memory** — if any pairs were run this session:
+   - Confirm `beat_evaluator/model/beat_learnings.md` has the new pair's learnings appended.
+   - Confirm `beat_evaluator/model/architecture.md` pair count matches actual pairs completed.
+   If either is missing, write it now before closing. These files are the entire knowledge base — a missed update means that pair's analysis is permanently lost.
 
-3. **Confirm all cascade updates fired** — if any `q1_family` was assigned or corrected this session, confirm all four docs were updated (status.csv, backfill_tracker.md, q1_architecture_map.md, lens_levers.md). If any is missing, do it now.
+3. **[Beat Evaluator sessions] Verify inventory sync** — if any base detection ran this session:
+   - Confirm `beat_evaluator/data/inventory.json` reflects all files in `detection_results/`.
+   - Confirm Google Sheet "Beat Eval Inventory" tab matches inventory.json.
+   If behind, run the merge + upload before closing.
 
-4. **Check for open data anomalies** — any `base_id` set to `Cinderluna`, `unknown`, or `unverified` on a `lens_complete_verified` script should be resolved or explicitly flagged in CHANGELOG before the session closes.
+4. **[Diagnostic Tool sessions] Check synthesis.md staleness** — run: `grep "lens_complete_verified" data/status.csv | wc -l` and compare to the coded count in synthesis.md §1. If more than 10 scripts behind, update §1/§9/§10 now (see SKILL.md Step 11-G staleness rule).
+
+5. **[Diagnostic Tool sessions] Confirm all cascade updates fired** — if any `q1_family` was assigned or corrected this session, confirm all four docs were updated (status.csv, backfill_tracker.md, q1_architecture_map.md, lens_levers.md). If any is missing, do it now.
+
+6. **[Diagnostic Tool sessions] Check for open data anomalies** — any `base_id` set to `Cinderluna`, `unknown`, or `unverified` on a `lens_complete_verified` script should be resolved or explicitly flagged in CHANGELOG before the session closes.
 
 ## THE 12 LENSES (the coding framework — apply to every script)
 
