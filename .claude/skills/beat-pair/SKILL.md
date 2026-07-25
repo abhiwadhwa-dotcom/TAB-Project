@@ -4,7 +4,7 @@ description: Run beat alignment analysis on a winner/loser script pair. Extracts
 ---
 
 > **TOOL BOUNDARY — DO NOT CROSS**
-> This skill operates entirely within `beat_evaluator/`. Do NOT read from `diagnostic/` or `data/status.csv` for any reason during this task. Permitted sources: `beat_evaluator/data/script_cache/`, `beat_evaluator/model/`, `beat_evaluator/tools/`, and the `TAB Final Script Data` CSV. Concept family and base must come from the fetched script text and `detect_bases` — never from q1_family, base_id, or any 12-lens field in the Diagnostic Tool.
+> This skill operates entirely within `beat_evaluator/`. Do NOT read from `diagnostic/` or `data/status.csv` for any reason during this task. Permitted sources: `beat_evaluator/model/`, `beat_evaluator/tools/`, the `TAB Final Script Data` CSV, and Google Drive (via MCP). Concept family and base must come from the fetched script text and `detect_bases` — never from q1_family, base_id, or any 12-lens field in the Diagnostic Tool.
 
 # beat-pair — Beat Alignment Analysis
 
@@ -12,33 +12,62 @@ Triggered when the user types `/beat-pair` or asks to analyze a winner/loser pai
 
 **Usage:** `/beat-pair WINNER_CODE LOSER_CODE`
 
-Both scripts must already be in `beat_evaluator/data/script_cache/`. If not, run `/fetch-script` first.
-If analyzing multiple pairs this session, run `/check-merges` first to confirm all merge points in one go.
+Scripts are fetched directly from Google Drive — no cache required.
+If `/check-merges` was already run this session, the script content is already in context — reuse it. Do not re-fetch.
+If running beat-pair standalone (without check-merges), fetch now using Step 0 below.
 
 ---
 
-## Step 0 — Quick merge sanity check (auto-proceeds unless anomaly detected)
+## Step 0 — Fetch scripts + merge sanity check (auto-proceeds unless anomaly detected)
 
-Run base detection on both scripts and display a reference table. **Auto-proceed** to Step 1
-unless an anomaly is flagged — do not ask for confirmation if everything looks normal.
+**Sub-step 0a — Fetch both scripts from Drive (skip if already in context from check-merges)**
 
 ```python
-import re, sys
+import csv, re, sys
 from pathlib import Path
 sys.path.insert(0, 'beat_evaluator/tools')
-from detect_bases import detect_base
+from detect_bases import detect_base_layered, SCOPE_BASES
 
+csv_path = next(Path('beat_evaluator/data').glob('TAB Final Script Data*.csv'))
+meta = {}
+with open(csv_path, encoding='utf-8') as f:
+    for row in csv.DictReader(f):
+        code = row.get('Script Codes', '').strip()
+        if code in [WINNER_CODE, LOSER_CODE] and code not in meta:
+            meta[code] = {
+                'link': row.get('Script Links', '').strip(),
+                'cpi': row.get('Cost per Install', '').strip(),
+                'length': row.get('Length', '').strip(),
+            }
+
+def extract_file_id(link):
+    m = re.search(r'/d/([a-zA-Z0-9_-]+)', link)
+    if m: return m.group(1)
+    m = re.search(r'[?&]id=([a-zA-Z0-9_-]+)', link)
+    if m: return m.group(1)
+    return None
+
+# For each code: extract file ID, fetch via mcp__claude_ai_Google_Drive__read_file_content
+# Store result as: scripts = {code: raw_content_string}
+```
+
+Fetch each code:
+- `file_id = extract_file_id(meta[code]['link'])`
+- Call `mcp__claude_ai_Google_Drive__read_file_content` with `file_id`
+- Store raw content in `scripts[code]`
+- Report: `Fetched {code} ({len(raw):,} chars)`
+
+**Sub-step 0b — Run layered base detection on both scripts**
+
+```python
 def strip_sluglines(text):
-    # Strips [Exterior ...] / [Interior ...] production sluglines
     return re.sub(r'\[(?:Exterior|Interior|EXT|INT)[^\]]*\]', '', text, flags=re.IGNORECASE)
 
 def strip_ps_sections(text):
-    # Returns script body only — everything after the "Script:" header
     match = re.search(r'\*{0,2}(?:BASE\s+)?Script:\*{0,2}', text, re.IGNORECASE)
     return text[match.end():] if match else text
 
 def extract_ps_blocks(raw):
-    # Extracts PS 1 / PS 2 / etc. from the pre-Script section
     script_match = re.search(r'\*{0,2}(?:BASE\s+)?Script:\*{0,2}', raw, re.IGNORECASE)
     pre_script = raw[:script_match.start()] if script_match else raw[:4000]
     blocks = re.split(r'\n\s*\*{0,2}PS\s*[0-9]+[:.]\*{0,2}', pre_script, flags=re.IGNORECASE)
@@ -49,37 +78,48 @@ def extract_ps_blocks(raw):
             results.append(cleaned[:500])
     return results
 
+detection = {}
 anomalies = []
+
 for code, role in [(WINNER_CODE, 'Winner'), (LOSER_CODE, 'Loser')]:
-    raw = Path(f'beat_evaluator/data/script_cache/{code}.txt').read_text(encoding='utf-8')
+    raw = scripts[code]
     ps_blocks = extract_ps_blocks(raw)
     body = strip_sluglines(strip_ps_sections(raw))
-    base_id, merge_pos, match_counts, flags = detect_base(body)
+    base_id, merge_pos, match_counts, flags, tier = detect_base_layered(body)
     total = len(body)
-    q1_pct = round(100 * merge_pos / total, 1) if merge_pos else None
-    merge_scene = body[merge_pos:merge_pos+200].strip().split('\n')[0] if merge_pos else 'NOT DETECTED'
+    q1_pct = round(100 * merge_pos / total, 1) if merge_pos is not None else None
+    merge_scene = body[merge_pos:merge_pos+200].strip().split('\n')[0] if merge_pos is not None else 'NOT DETECTED'
     conflicts = [b for b in match_counts if b != base_id]
-    is_anomaly = (q1_pct is not None and q1_pct > 40) or (q1_pct is not None and q1_pct < 5) or bool(conflicts) or merge_pos is None
+    in_scope = base_id in SCOPE_BASES
+
+    detection[code] = {
+        'base': base_id, 'merge_pos': merge_pos, 'q1_pct': q1_pct,
+        'merge_scene': merge_scene, 'ps_blocks': ps_blocks, 'body': body,
+        'in_scope': in_scope, 'tier': tier,
+    }
+
+    is_anomaly = (not in_scope) or (q1_pct is not None and q1_pct > 40) or \
+                 (q1_pct is not None and q1_pct < 5) or bool(conflicts) or merge_pos is None
     if is_anomaly:
         anomalies.append(code)
     flag = '⚠️' if is_anomaly else '✓'
-    print(f"{flag} {code} ({role}) | {base_id.upper()} | Q1={q1_pct}% | PS={len(ps_blocks)} | conflicts={conflicts}")
+    tier_label = f"T{tier}" if isinstance(tier, int) else str(tier)
+    print(f"{flag} {code} ({role}) | {base_id.upper()} ({tier_label}) | Q1={q1_pct}% | PS={len(ps_blocks)} | conflicts={conflicts}")
     print(f'   Merge: "{merge_scene[:110]}"')
-    print(f'   Auto: sluglines stripped ✓ | PS extracted ({len(ps_blocks)}) ✓ | base detected ✓')
-    print()
-print(f"Anomalies requiring confirmation: {anomalies if anomalies else 'none — proceeding automatically'}")
+
+print(f"\nAnomalies: {anomalies if anomalies else 'none — proceeding automatically'}")
 ```
 
 Display results as a table:
 
-| Script | Role | Base | Q1% | PS blocks | Merge scene | Status |
-|--------|------|------|-----|-----------|-------------|--------|
-| WINNER | Winner | ... | ...% | N | "..." | ✓ / ⚠️ |
-| LOSER | Loser | ... | ...% | N | "..." | ✓ / ⚠️ |
+| Script | Role | Base | Tier | Q1% | PS blocks | Merge scene | Status |
+|--------|------|------|------|-----|-----------|-------------|--------|
+| WINNER | Winner | ... | T1 | ...% | N | "..." | ✓ / ⚠️ |
+| LOSER | Loser | ... | T1 | ...% | N | "..." | ✓ / ⚠️ |
 
 **If no anomalies:** print "Merge points look clean — proceeding with beat analysis." and continue to Step 1 immediately. No user confirmation needed.
 
-**If any anomaly** (Q1 > 40%, Q1 < 5%, base conflict, NOT DETECTED): stop and write:
+**If any anomaly** (out of scope, Q1 > 40%, Q1 < 5%, base conflict, NOT DETECTED): stop and write:
 > "⚠️ Anomaly detected on [CODE]: [reason]. Please confirm the correct merge point before I proceed."
 Wait for user input before continuing.
 
@@ -87,42 +127,20 @@ Wait for user input before continuing.
 
 ## Step 1 — Extract Q1 for both scripts
 
-Run this Python block for each code (winner, then loser):
+Using `detection` dict built in Step 0 (already in context — do NOT re-fetch):
 
 ```python
-import re, sys
-from pathlib import Path
-sys.path.insert(0, 'beat_evaluator/tools')
-from detect_bases import detect_base
-
-def strip_sluglines(text):
-    return re.sub(r'\[(?:Exterior|Interior|EXT|INT)[^\]]*\]', '', text, flags=re.IGNORECASE)
-
-def strip_ps_sections(text):
-    match = re.search(r'\*{0,2}(?:BASE\s+)?Script:\*{0,2}', text, re.IGNORECASE)
-    return text[match.end():] if match else text
-
-def extract_ps_blocks(raw):
-    script_match = re.search(r'\*{0,2}(?:BASE\s+)?Script:\*{0,2}', raw, re.IGNORECASE)
-    pre_script = raw[:script_match.start()] if script_match else raw[:4000]
-    blocks = re.split(r'\n\s*\*{0,2}PS\s*[0-9]+[:.]\*{0,2}', pre_script, flags=re.IGNORECASE)
-    results = []
-    for b in blocks[1:]:
-        cleaned = re.sub(r'[\s\*]+', ' ', b.strip()).strip()
-        if len(cleaned) > 50:
-            results.append(cleaned[:700])
-    return results
-
 for code in [WINNER_CODE, LOSER_CODE]:
-    raw = Path(f'beat_evaluator/data/script_cache/{code}.txt').read_text(encoding='utf-8')
-    ps_blocks = extract_ps_blocks(raw)
-    body = strip_sluglines(strip_ps_sections(raw))
-    base_id, merge_pos, match_counts, flags = detect_base(body)
-    total = len(body)
-    q1 = body[:merge_pos].strip() if merge_pos else body
-    q1_pct = round(100 * merge_pos / total, 1) if merge_pos else None
-    merge_scene = body[merge_pos:merge_pos+200].strip() if merge_pos else 'NOT DETECTED'
-    
+    d = detection[code]
+    body = d['body']
+    merge_pos = d['merge_pos']
+    ps_blocks = d['ps_blocks']
+    base_id = d['base']
+    q1_pct = d['q1_pct']
+
+    q1 = body[:merge_pos].strip() if merge_pos is not None else body
+    merge_scene = body[merge_pos:merge_pos+200].strip() if merge_pos is not None else 'NOT DETECTED'
+
     print(f"\n{'='*60}")
     print(f"SCRIPT: {code} | BASE: {base_id.upper()} | Q1={q1_pct}%")
     print(f"Merge: {merge_scene[:120].replace(chr(10),' ')}")
