@@ -168,7 +168,21 @@ for code in in_scope:
     print(f"{code} | {base_id.upper()} ({tier_label}) | Q1={q1_pct}% | anomalies={anomalies}")
 ```
 
-After the detection loop completes, apply manual overrides ONLY for scripts that returned 'unknown' from all 3 tiers:
+**Tier 3 — Beat-sequence comparison (for any code still 'unknown' after the loop):**
+
+For each script where `detection[code]['base'] == 'unknown'`:
+
+1. Read the script body (already in `scripts[code]`)
+2. Load the known base beat sequences: `from detect_bases import BEAT_SEQUENCES`
+3. Extract beats from the first ~40% of the script body (the Q1 + early base section) — use the same 3-column format: **What happens / Underlying emotion / Listener state**
+4. Compare your extracted beats against each base's `BEAT_SEQUENCES` entry
+5. Identify the closest match: which base's scene sequence does this script most resemble?
+6. If confident (2+ beats clearly match one base): assign that base, set tier='T3', flag `beat_sequence_detection` and `verify_merge_scene`
+7. If ambiguous (beats match multiple bases or nothing clearly): leave as 'unknown', proceed to override check below
+
+This is a qualitative judgment call — you are reading the story events and matching them to the known scene fingerprints, not doing substring search.
+
+After Tier 3, apply manual overrides ONLY for scripts still 'unknown':
 
 ```python
 import re
@@ -241,8 +255,8 @@ Flag any anomaly in the Flags column with ⚠️:
 
 ## Step 4 — Handle still-UNKNOWN scripts (if any)
 
-Scripts that are still 'unknown' after all 3 tiers AND the override check have failed.
-Run a full probe diagnostic so you can see what, if anything, was close:
+Scripts still 'unknown' after Tier 1, Tier 2, Tier 3 (beat comparison), and the override check.
+Run a Tier 1+2 probe diagnostic to show what partial hits exist, then show the body start:
 
 ```python
 from detect_bases import PROBES
@@ -252,11 +266,10 @@ for code, d in detection.items():
         continue
     body = strip_sluglines(strip_ps_sections(scripts[code]))
     body_lower = body.lower()
-    print(f"\n{code} — all tiers failed. Full probe hits (Tier 1+2+3):")
+    print(f"\n{code} — all tiers + override failed. Probe hits (Tier 1+2 only):")
     any_hit = False
     for base_name, probe_groups in PROBES.items():
-        all_probes = (probe_groups.get('early', []) + probe_groups.get('any', [])
-                      + probe_groups.get('pov_variant', []) + probe_groups.get('beat_event', []))
+        all_probes = probe_groups.get('early', []) + probe_groups.get('any', []) + probe_groups.get('pov_variant', [])
         for p in all_probes:
             pos = body_lower.find(p)
             if pos >= 0:

@@ -46,23 +46,6 @@ PROBES = {
             'buried alive in a coffin',
             'it was a hazing ritual',
         ],
-        'beat_event': [
-            # Beat: Talia wakes up confined in hospital after Edward's punishment
-            'hospital room',
-            'woke in the hospital',
-            # Beat: Sylvie (wolf) speaks to Talia for the first time
-            'her wolf spoke',
-            'wolf inside her spoke',
-            'wolf spoke to her',
-            # Beat: Edward throws/locks Talia in the dungeon as punishment
-            'locked in the dungeon',
-            'thrown in the dungeon',
-            'dragged to the dungeon',
-            # Beat: Edward's alcoholism surfaces when he confronts Talia
-            'reeked of alcohol',
-            'drunk when he',
-            'smelled of liquor',
-        ],
     },
 
     'rof': {
@@ -86,19 +69,6 @@ PROBES = {
             "blood spilled from her mouth",
             "jeweled hand cracked across her face",
         ],
-        'beat_event': [
-            # Beat: Edward publicly strikes Talia (rephrasings where "jeweled" is dropped)
-            'struck her across',
-            'slapped talia',
-            'hit talia across',
-            # Beat: Marcy delivers intimate service to Damon (towel/kneeling scene)
-            'marcy knelt',
-            'on her knees before damon',
-            # Beat: The attic girl passes Damon a note about Talia
-            'girl in the attic',
-            'note from the attic',
-            'letter under the door',
-        ],
     },
 
     'mating_ball': {
@@ -110,16 +80,6 @@ PROBES = {
             'liseli',                              # Wolf name unique to Mating Ball
             "moon's breath within you",
             'not a witch, my girl',
-        ],
-        'beat_event': [
-            # Beat: Talia is declared wolfless/unclaimed at the mating ceremony
-            'wolf had not awakened',
-            'wolf never came',
-            'no wolf to claim her',
-            # Beat: Liseli (wolf) speaks to Talia for the first time
-            'liseli spoke',
-            'her wolf liseli',
-            'liseli said to her',
         ],
     },
 
@@ -135,15 +95,124 @@ PROBES = {
             "i'd like to get home sometime today",
             'foster mother decided her spoiled',
         ],
-        'beat_event': [
-            # Beat: Talia's family is forcing her into marriage with the most feared alpha
-            'marrying her off to',
-            'forced into marriage with',
-            # Beat: Damon is introduced as a dangerous, cold killer (before Talia meets him)
-            'most dangerous alpha',
-            'feared alpha in',
-        ],
     },
+}
+
+# ---------------------------------------------------------------------------
+# BEAT_SEQUENCES — Tier 3 reference data for Claude-driven scene comparison.
+# Used when Tier 1 + Tier 2 both fail. Claude reads the script body, extracts
+# beats in the same 3-column format, and matches against these known sequences.
+#
+# Format per beat: (scene_name, what_happens, underlying_emotion, listener_state)
+# ---------------------------------------------------------------------------
+
+BEAT_SEQUENCES = {
+
+    'fitp': [
+        (
+            'Hospital confrontation',
+            'Edward summons Talia and coldly itemises the cost of her hospital stay, threatening her for the financial burden she has caused the pack',
+            'Contempt and dominance from Edward; shame, fear, and helplessness from Talia',
+            'Outrage at the injustice; dread for what Edward will do next',
+        ),
+        (
+            'Dungeon punishment',
+            'Edward has Talia thrown or locked in the cold packhouse dungeon as punishment, cutting her off from the rest of the pack',
+            'Cruelty and control from Edward; degradation and despair from Talia',
+            'Horror; deep compassion for Talia',
+        ),
+        (
+            'Sylvie speaks',
+            'Talia\'s inner wolf (Sylvie) speaks to her for the first time, revealing herself and hinting at hidden power',
+            'Wonder and disbelief from Talia; quiet strength from Sylvie',
+            'Sudden hope and intrigue — something powerful is waking inside Talia',
+        ),
+        (
+            'Edward drunk',
+            'Edward arrives drunk or is revealed to be an alcoholic, making his cruelty toward Talia feel even more unstable and dangerous',
+            'Unpredictable aggression from Edward; heightened fear from Talia',
+            'Disgust; escalating dread',
+        ),
+    ],
+
+    'rof': [
+        (
+            'Dinner table strike',
+            'Edward strikes Talia in front of guests or pack members at the dinner table, drawing blood; Talia does not retaliate',
+            'Public humiliation and entitlement from Edward; suppressed pain and dignity from Talia',
+            'Shock; visceral outrage; immediate sympathy for Talia',
+        ),
+        (
+            'Marcy kneels before Damon',
+            'Marcy is discovered on her knees in a submissive or intimate position in Damon\'s room, making clear she is pursuing him sexually',
+            'Calculated seduction from Marcy; detachment or mild contempt from Damon',
+            'Discomfort; the listener understands this is not the right woman for Damon',
+        ),
+        (
+            'Attic girl passes note',
+            'A girl living hidden in the attic slips Damon a note or message revealing information about Talia or herself',
+            'Secrecy and quiet desperation from the attic girl; growing curiosity from Damon',
+            'Intrigue; the listener senses a hidden ally and an incoming revelation',
+        ),
+        (
+            'Damon realises Talia is his mate',
+            'Damon has a moment of recognition — the serving girl, the omega, the forgotten one is his fated mate',
+            'Disbelief crashing into certainty; the weight of what this means for his position',
+            'Anticipation and dread; the listener knows this changes everything',
+        ),
+    ],
+
+    'extended_rof': [
+        # Extended ROF shares all ROF beats above, then continues with:
+        (
+            'Damon returns to prove himself',
+            'After the hand-extend moment, Damon does not simply wait — he takes action to prove his intent to Talia, going back for her',
+            'Determination and vulnerability from Damon; guarded disbelief from Talia',
+            'Cautious hope; the listener wonders if Talia will let herself trust him',
+        ),
+    ],
+
+    'mating_ball': [
+        (
+            'Talia declared wolfless',
+            'At or before the mating ball ceremony, Talia is publicly exposed as wolfless — her wolf has never awakened — making her an outcast and a target',
+            'Shame and exposure from Talia; contempt and mockery from the pack',
+            'Humiliation by proxy; fierce protectiveness for Talia',
+        ),
+        (
+            'Liseli speaks',
+            'Talia\'s wolf (Liseli) speaks to her for the first time, awakening in a moment of crisis or connection',
+            'Shock and wonder from Talia; calm, ancient strength from Liseli',
+            'Relief and excitement — the wolf was there all along; hope surges',
+        ),
+        (
+            'The ceremony itself',
+            'The mating ball takes place — alphas and she-wolves pair off; Talia participates, unwanted or overlooked, until fate intervenes',
+            'Longing and quiet grief from Talia; the pack\'s indifference',
+            'Ache for Talia; anticipation of the moment everything changes',
+        ),
+    ],
+
+    'mtva': [
+        (
+            'Forced marriage announced',
+            'Talia learns her family is marrying her off to Alpha Damon — the most feared and vicious alpha — without her consent',
+            'Betrayal and panic from Talia; cold authority from the family',
+            'Outrage; dread of what Damon will be like',
+        ),
+        (
+            'Damon introduced as killer',
+            'Before Talia meets him, Damon is described or shown as cold-blooded, ruthless, a killer — the reputation lands before the man does',
+            'Fear and resignation from Talia; the pack\'s awe and terror of Damon',
+            'Dread; the listener braces for a monster',
+        ),
+        (
+            'Silent car journey',
+            'Talia and Damon travel together in a car in near-silence — the tension between them building without words',
+            'Suppressed fear from Talia; controlled indifference or cold authority from Damon',
+            'Mounting tension; the listener is hyperaware of every small movement between them',
+        ),
+    ],
 }
 
 # Extended ROF sub-detection: phrases that appear ONLY in Extended ROF's continuation
@@ -251,29 +320,11 @@ def detect_base_layered(body: str):
         flags.append('pov_variant_detection')
         return best, merge_pos, pov_counts, flags, 2
 
-    # Tier 3 — Beat-event probes (short conceptual fragments)
-    beat_counts = {}
-    for base_name, probe_groups in PROBES.items():
-        beat_probes = probe_groups.get('beat_event', [])
-        count = sum(1 for p in beat_probes if p in body_lower)
-        if count > 0:
-            beat_counts[base_name] = count
-
-    if beat_counts:
-        best = max(beat_counts, key=beat_counts.get)
-        top_count = beat_counts[best]
-        tied = [b for b, c in beat_counts.items() if c == top_count]
-        if len(tied) > 1:
-            best = sorted(tied)[0]
-        beat_probes = PROBES[best].get('beat_event', [])
-        positions = [body_lower.find(p) for p in beat_probes if body_lower.find(p) >= 0]
-        # Beat-event merge pos: use earliest hit as approximate; flag for human review
-        merge_pos = min(positions) if positions else None
-        flags.append('beat_event_detection')
-        flags.append('verify_merge_scene')  # Tier 3 merge point needs visual confirmation
-        return best, merge_pos, beat_counts, flags, 3
-
-    # All tiers failed — caller must check manual overrides
+    # Tier 3 — Beat-sequence comparison (Claude-driven, not substring search).
+    # When Tier 1 + Tier 2 both fail, the SKILL layer reads BEAT_SEQUENCES
+    # and has Claude extract beats from the script body and match them against
+    # the known base scene breakdowns. This function's job ends here.
+    # Caller must perform Tier 3 and check overrides before asking the user.
     return 'unknown', None, {}, flags, 3
 
 
