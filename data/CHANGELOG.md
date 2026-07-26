@@ -5,6 +5,22 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-26e] — SESSION CLOSE — Winner pass Phase 1 test run validated; plan structured**
+
+Beat Evaluator session. Key outcomes:
+
+1. **Test run complete — quality validated.** Ran 3 beat extraction agents in parallel (RCPI3251, RCPI3793, RCPI3676). All returned 19–22 beats with correct emotional specificity and structural observations. Quality matches prior pair analysis standard. All 3 marked Done in inventory.json.
+
+2. **Winner pool confirmed — 49 scripts, 10 already done, 39 remaining.** All 9 pair analysis winners (JUN251355, RCPI3793, RCPI4488, RCPI5761, RCPI7000, RCPI3251, RCPI2325, RCPI2246, RCPI3256) are in the pool and marked Done — no re-extraction needed. JUN251355 had a status bug (showing "Pending" despite being Pair 1 winner) — fixed and synced to sheet.
+
+3. **Skip rule added (permanent):** Any winner pass workflow must read inventory.json at runtime, skip all scripts where status starts with "Done", log the skip count, and mark each completed script Done immediately after extraction — so a resume never re-runs completed work.
+
+4. **Phase structure added to plan:** `beat_pair_workflow_design.md` now has explicit Phase 1 (beat extraction), Phase 2 (synthesis per base), Phase 3 (output/winner templates) sections with goals, how-to-run, and current status. MEMORY.md description updated to surface phase status without loading the full file.
+
+**Next session:** Build the Phase 1 workflow for the 39 remaining scripts (batches of 5, skip rule applied at runtime).
+
+---
+
 **[2026-07-26d] — SESSION CLOSE — Permissions root cause found and fixed**
 
 Researched actual Claude Code docs to find the real root causes:
