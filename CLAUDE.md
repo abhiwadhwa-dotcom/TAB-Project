@@ -52,6 +52,10 @@ until proven otherwise.
        (What happens / Underlying emotion / Listener state), classifies pattern/failure
        mode, appends full analysis to `beat_evaluator/model/beat_learnings.md`. Auto-proceeds unless
        a merge anomaly is detected (Q1 > 40%, < 5%, base conflict, or not detected).
+     - `/extract-beats` — bulk Q1 beat extraction for a list of scripts. Saves 3-column
+       beat tables to `beat_evaluator/data/beat_tables/`, updates `inventory.json`, uploads
+       Google Sheet. User specifies scope manually. Discusses parallelism before launching.
+       Fixed 20 tool call cap per agent. Auto-verifies all 3 columns after completion.
      
      **Automated in all three commands:** slugline stripping, PS block extraction,
      base detection. These never need to be done manually.
@@ -254,9 +258,58 @@ winners) → SCALE-WATCH, excluded. Corollary: never trust `v_ctrxcti` as
 conversion evidence for a script OUTSIDE the all-gates-pass regime (see the gate
 analysis in `data/CHANGELOG.md`).
 
+## RULE CHANGE PROTOCOL (follow this every time a standing rule is added, changed, or deleted)
+
+When any rule changes, scope the grep to the **active tool only** — never touch the other tool's files. Run BEFORE editing and again AFTER.
+
+**Memory files live OUTSIDE the project root — always include both paths.**
+
+### Beat Evaluator session — grep scope
+
+```bash
+grep -rn "<rule keyword>" \
+  /Users/abhiwadhwa/Documents/TAB-Project/CLAUDE.md \
+  /Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/beat-pair/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/check-merges/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/fetch-script/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/detect-inventory/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/extract-beats/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/commands/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/data/CHANGELOG.md \
+  /Users/abhiwadhwa/.claude/projects/-Users-abhiwadhwa-Documents-TAB-Project/memory/ \
+  --include="*.md" --include="*.js" --include="*.py" \
+  | grep -v "beat_tables\|detection_results\|detection_batches\|script_cache\|\.git\|\.pyc"
+```
+
+### Diagnostic Tool session — grep scope
+
+```bash
+grep -rn "<rule keyword>" \
+  /Users/abhiwadhwa/Documents/TAB-Project/CLAUDE.md \
+  /Users/abhiwadhwa/Documents/TAB-Project/diagnostic/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/tab-script-coding/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/synthesis-pass/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/skills/q1-family-lookup/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/.claude/commands/ \
+  /Users/abhiwadhwa/Documents/TAB-Project/data/ \
+  /Users/abhiwadhwa/.claude/projects/-Users-abhiwadhwa-Documents-TAB-Project/memory/ \
+  --include="*.md" --include="*.js" --include="*.py" \
+  | grep -v "diagnostic/wiki\|\.git\|\.pyc"
+```
+
+### Rule affects BOTH tools (e.g. a change to CLAUDE.md's standing rules)?
+Use the Beat Evaluator scope + add `diagnostic/model/` to the path list.
+
+**Commit all changed files together** in one commit: `docs: rule change — [rule name]`
+
+---
+
 ## STANDING RULES (carried over from prior sessions — do not violate)
 
-- **BATCH DRIVE OPERATIONS RULE (permanent, 2026-07-26): Whenever a task requires fetching 10 or more scripts from Google Drive in a single session, ALWAYS use the Workflow tool with this exact pattern: sequential batches (BATCH_SIZE=5), with one agent per script running in parallel within each batch. NEVER use all-parallel agents (rate-limit risk) or one-agent-per-batch (unnecessarily slow). The correct loop: `for (let i = 0; i < batches.length; i++) { await parallel(batch.map(s => () => agent(...))) }` — the `parallel()` barrier ensures all agents in a batch finish before the next batch starts, keeping max concurrent Drive calls at 5. Each agent handles exactly one script (simpler, isolated failures). Hardcode the script list in the workflow file — do NOT pass via `args` (breaks on resume). Before starting, tell the user: (a) how many scripts, (b) that Workflow + sequential batches will be used, (c) the Run ID for `/workflows`. If a workflow already exists for this task, resume with `resumeFromRunId`. Reason: all-parallel approach (session 2026-07-24) caused rate-limit failures and session loss; one-agent-per-batch approach (session 2026-07-26) was safe but ~5× slower than needed. See `/detect-inventory` skill for the full template.**
+- **WORKFLOW AGENT DESIGN RULE (permanent, 2026-07-26): Before running any Workflow with agents (for Drive fetches, detection, beat extraction, or any multi-agent task), ALWAYS discuss the agent parallelism approach with the user first — batch size, concurrency, and structure must be agreed before the workflow is launched. Never decide and run unilaterally.**
+
+- **AGENT TOOL-CALL LIMIT RULE (permanent, 2026-07-26): Every workflow agent prompt MUST include an explicit instruction capping the number of tool calls. If the agent cannot find the answer within the cap, it must return success=false with a clear error — not keep trying. Validated caps (from 200 Phase 1 beat extraction agents — median 6, max 16): use **20** for beat extraction tasks, **10** for detection-only tasks. Without this, one hard case can block the entire workflow indefinitely. Example instruction to add to every agent prompt: "If you have not found the answer within 10 tool calls, stop and return success=false with error='merge_point_not_found_within_tool_limit — needs manual review'."**
 
 - **TOOL SEPARATION RULE (permanent, 2026-07-25): Beat Evaluator work (`/fetch-script`, `/check-merges`, `/beat-pair`) must NEVER read from `diagnostic/` or `data/status.csv`. Those files belong to the Diagnostic Tool. The only permitted sources for Beat Evaluator tasks are `beat_evaluator/` and the shared `TAB Final Script Data` CSV in `beat_evaluator/data/`. Pairing logic, concept matching, and base assignment must be derived from fetched scripts and `detect_bases` — not from 12-lens coding fields (q1_family, base_id, lens outputs) in status.csv or any diagnostic model file. Reason: importing diagnostic metadata into beat evaluator work contaminates a tool that is explicitly pre-metric and pre-lens — it was built to reason from beats alone.**
 
@@ -426,7 +479,7 @@ Pre-script writer-facing tool. Beat-based. No metrics. No 12-lens framework.
 | `beat_evaluator/model/architecture.md` | **Full spec — READ THIS FIRST.** Contains LOCKED DECISIONS section at the top. Evaluation logic, 3 modes (incl. Mode 3 writing approach), output format, build sequence. |
 | `beat_evaluator/model/beat_learnings.md` | **Beat pattern knowledge base.** Learnings A–Z from winner/loser pair analysis. This is what the Beat Evaluator reasons from. |
 
-**Skills for Beat Evaluator sessions:** `/fetch-script`, `/check-merges`, `/beat-pair`
+**Skills for Beat Evaluator sessions:** `/fetch-script`, `/check-merges`, `/beat-pair`, `/extract-beats`
 
 ### Diagnostic Tool — ON HOLD (`diagnostic/model/`)
 
