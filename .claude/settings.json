@@ -1,16 +1,15 @@
 {
   "permissions": {
     "allow": [
-      "Bash",
+      "Bash(*)",
       "mcp__claude_ai_Google_Drive__*",
       "Read(//private/tmp/**)",
-      "Read(//Users/abhiwadhwa/.claude/**)",
-      "Bash(python3 /private/tmp/claude-502/-Users-abhiwadhwa-Documents-TAB-Project/5e24e5aa-4a3f-490d-9cb8-a6aa1cc98809/scratchpad/q1_high.py)",
-      "Bash(python3 /private/tmp/claude-502/-Users-abhiwadhwa-Documents-TAB-Project/5e24e5aa-4a3f-490d-9cb8-a6aa1cc98809/scratchpad/get_test_scripts.py)",
-      "Bash(git add *)",
-      "Bash(git commit -m ' *)"
+      "Read(//Users/abhiwadhwa/.claude/**)"
     ],
-    "defaultMode": "bypassPermissions"
+    "defaultMode": "bypassPermissions",
+    "additionalDirectories": [
+      "/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data"
+    ]
   },
   "hooks": {
     "Stop": [
