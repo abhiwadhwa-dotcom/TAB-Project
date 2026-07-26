@@ -5,6 +5,18 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-26d] — SESSION CLOSE — Permissions root cause found and fixed**
+
+Researched actual Claude Code docs to find the real root causes:
+
+1. **VSCode toggle required:** `defaultMode: bypassPermissions` in settings.json is IGNORED by the VSCode extension unless "Allow Bypass Permissions Mode" is explicitly enabled in VSCode extension settings. This is why all previous fixes had no effect.
+2. **`"Bash"` allow-all:** Replaced 20+ individual Bash pattern entries with a single `"Bash"` entry — covers every Bash command without pattern matching complexity.
+3. **Settings now:** `["Bash", "mcp__claude_ai_Google_Drive__*", "Read(//private/tmp/**)", "Read(//Users/abhiwadhwa/.claude/**)" ]` + `defaultMode: bypassPermissions`.
+
+**User action needed:** Enable "Allow Bypass Permissions Mode" toggle in VSCode extension settings (`Cmd+,` → search "Claude").
+
+---
+
 **[2026-07-26c] — SESSION CLOSE — Permissions automation: skill files + global settings**
 
 Follow-up to [2026-07-26b]. Additional fixes to eliminate all remaining permission prompts:
