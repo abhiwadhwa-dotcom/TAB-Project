@@ -423,7 +423,63 @@ Does it win? This is the only honest validation.
 
 ---
 
-## 9. Build Sequence
+## 9. Pending Script Detection Rule (permanent — 2026-07-26)
+
+**This rule applies to Pending scripts only. Done scripts (Winner Pass, Pair winners/losers) are unaffected.**
+
+A Pending script with `q1_pct > 50%` or `base = unknown` must have Tier 3 re-detection
+run before it can be added to any beat extraction workflow. Its merge point is unreliable
+until Tier 3 confirms it.
+
+**Two execution paths — use the right one:**
+
+| Context | How to run Tier 3 |
+|---|---|
+| **CLI / terminal** | `python3 beat_evaluator/tools/detect_script.py < file.txt` — Tier 3 fires automatically via Claude API when `q1_pct > 50%` or `base = unknown`. Requires `ANTHROPIC_API_KEY` set in the shell. |
+| **Workflow agents** | `ANTHROPIC_API_KEY` is NOT exposed to subprocesses — the API call inside `detect_script.py` will fail silently and fall back to Tier 1/2. Instead, the agent must perform Tier 3 natively: read the script, compare against known base beat sequences (in `BEAT_SEQUENCES` in `detect_bases.py`), find the earliest merge point, calculate `q1_pct` directly. |
+
+### Current Pending inventory state (as of 2026-07-26)
+| Group | Count | Action |
+|---|---|---|
+| Pending winner candidates needing Tier 3 (q1_pct > 50%, CPI < $6, spend > $100) | 11 | Re-detect now — may join winner pool |
+| Other Pending scripts with q1_pct > 50% or base=unknown | 64 | Re-detect at time of need, before any beat extraction |
+| Pending scripts with q1_pct ≤ 50% and known base | ~232 | Detection reliable — ready when needed |
+
+The 11 Pending winner candidates: RCPI2174, RCPI3194, RCPI2064, RCPI2173, RCPI1835, RCPI3295,
+RCPI2470, RCPI1626, RCPI5510, RCPI2458, RCPI2157.
+
+---
+
+## 10. Bulk Beat Extraction — Inventory Sync Rule (permanent — 2026-07-26)
+
+Whenever a bulk beat extraction workflow completes, the update-inventory agent MUST
+include both steps — not just the JSON write:
+
+1. Update `beat_evaluator/data/inventory.json` (set status = "Done — Winner Pass" for succeeded scripts)
+2. Run `python3 beat_evaluator/tools/upload_inventory.py` to sync the Google Sheet
+
+The agent prompt template must explicitly list step 2. Stopping at step 1 leaves the
+Google Sheet stale — it will not auto-sync. This was the gap in the 2026-07-26f batch
+(10 new winners extracted, JSON updated, sheet not uploaded until manually run).
+
+**Correct update-inventory agent prompt (use this template):**
+```
+Update inventory status for these scripts in beat_evaluator/data/inventory.json.
+
+Succeeded: [...]
+Failed: [...]
+
+For each succeeded script: set status to "Done — Winner Pass".
+For each failed script: leave status unchanged (keep "Pending").
+Write the updated inventory.json back to disk.
+Then run from /Users/abhiwadhwa/Documents/TAB-Project:
+  python3 beat_evaluator/tools/upload_inventory.py
+Report: list each code and its new status, and confirm whether the upload succeeded.
+```
+
+---
+
+## 11. Build Sequence (was §10)
 
 **Phase 1 — Data collection (NOW — in progress)**
 Continue reading beat pairs. Stop when learnings are confirmatory, not new.
