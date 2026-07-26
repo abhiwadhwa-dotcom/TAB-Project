@@ -93,7 +93,7 @@ until proven otherwise.
    - Confirm Google Sheet "Beat Eval Inventory" tab matches inventory.json.
    If behind, run the merge + upload before closing.
 
-3b. **[Beat Evaluator sessions] Beat table count cross-check** — if any beat extraction ran this session, run this before closing:
+3b. **[Beat Evaluator sessions] Beat table count cross-check** — MANDATORY every Beat Evaluator session close, regardless of whether extraction ran. Run this before closing:
 
    ```python
    import json, os
@@ -113,7 +113,7 @@ until proven otherwise.
    - If `done_no_file` is non-empty: a Done script has no beat table — flag it explicitly in the session state with the reason (pair analysis prose-only, wrong base, etc.).
    - **A non-empty mismatch list must be highlighted in the CHANGELOG entry and session state — never silently accepted.**
 
-3c. **[Beat Evaluator sessions] Closing inventory.json status check** — run a final status summary to confirm the JSON is consistent:
+3c. **[Beat Evaluator sessions] Closing inventory.json status check** — MANDATORY every Beat Evaluator session close. Run a final status summary to confirm the JSON is consistent:
 
    ```python
    import json
