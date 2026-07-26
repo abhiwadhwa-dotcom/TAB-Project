@@ -5,6 +5,20 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-26c] — SESSION CLOSE — Permissions automation: skill files + global settings**
+
+Follow-up to [2026-07-26b]. Additional fixes to eliminate all remaining permission prompts:
+
+- Added `Write(/Users/abhiwadhwa/.claude/**)` and `Edit(/Users/abhiwadhwa/.claude/**)` to `~/.claude/settings.json` — fixes prompts for memory file writes at session end
+- Identified root cause of remaining prompts: `*` wildcard in Bash permission patterns does NOT match newlines — any multi-line Bash command bypasses the allow list
+- Updated 3 skill files to eliminate multi-line Bash commands (logic unchanged, format only):
+  - `beat-pair/SKILL.md` — `track_pair.py` call: multi-line `\` → single line
+  - `q1-family-lookup/SKILL.md` — 3 `python3 -c` blocks → single-line or temp file
+  - `synthesis-pass/SKILL.md` — `python3 << 'PYEOF'` heredoc → `git show` + temp file
+- Saved permanent feedback memory: never write multi-line `python3 -c "..."` commands
+
+---
+
 **[2026-07-26b] — SESSION CLOSE — Permissions automation: Google Drive MCP wildcard added**
 
 Infrastructure session — no scripts coded, no beat pairs run.
