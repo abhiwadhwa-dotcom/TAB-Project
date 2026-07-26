@@ -1,0 +1,123 @@
+{
+  "script_code": "RCPI4907",
+  "base": "fitp",
+  "q1_pct": 43.4,
+  "winning_ps": "PS 3",
+  "ps_text_full": "Alpha Damon’s tongue exploded as layers of coffee-dark sponge and deep chocolate dissolved beneath a silken mascarpone hush, finishing with a cocoa-kissed bitterness that felt decadent, balanced, and utterly consuming.\n\nHe had never tasted anything like it before. What’s more - he’d never smelt anything like it either.\nAlpha Damon never truly wanted a Luna. He just wanted blood, lust, and to satisfy his appetites.\nSo imagine his shock when he was served a dish that made his inner wolf howl - “Mate!”",
+  "ps_opening_frame": "Alpha Damon's tongue exploded as layers of coffee-dark sponge and deep chocolate dissolved beneath a silken mascarpone hush, finishing with a cocoa-kissed bitterness that felt decadent, balanced, and utterly consuming.",
+  "ps_closing_frame": "Alpha Damon never truly wanted a Luna. He just wanted blood, lust, and to satisfy his appetites. So imagine his shock when he was served a dish that made his inner wolf howl - \"Mate!\"",
+  "story_content_total_chars": 57811,
+  "q1_char_cutoff": 25089,
+  "q1_boundary_text_last_20_words": "in shock. \"Maybe. Who knows?\" came the quick reply in her head. \"If you are a messenger, why can't yo",
+  "beat_count": 18,
+  "beat_table": [
+    {
+      "n": 1,
+      "what_happens": "Alpha Damon is revealed to have run rigged, humiliating 'Luna trial' competitions for years (wrestling, feats of strength, a shark-and-alligator swim) purely for his own amusement, never intending to actually choose a mate.",
+      "underlying_emotion": "Damon: bored contempt and entitlement, using cruelty as entertainment",
+      "listener_state": "wary curiosity — what kind of Alpha treats potential mates this callously?"
+    },
+    {
+      "n": 2,
+      "what_happens": "Elder Parker forces Damon's hand: this must be the final competition or the Elder Council will choose Damon's Luna for him, so Damon sets a cooking contest with a 'no help' rule.",
+      "underlying_emotion": "Damon: cornered irritation masked as bored compliance; Parker: exhausted authority",
+      "listener_state": "ticking-clock tension — the stalling window is closing"
+    },
+    {
+      "n": 3,
+      "what_happens": "Three rival pack princesses are shown preparing elaborate, high-status dishes (smoked venison tartare, charred bone marrow, moon-roasted elk loin), establishing the scale and prestige of the contest.",
+      "underlying_emotion": "the princesses: competitive pride and confidence",
+      "listener_state": "world-building orientation — sizing up the field of competitors"
+    },
+    {
+      "n": 4,
+      "what_happens": "In Princess Marcy's kitchen, Marcy hurls a frying pan at her slave Talia and orders her to cook the entry in secret, breaking the contest's 'no help' rule.",
+      "underlying_emotion": "Talia: flinching fear and hyper-vigilance; Marcy: casual cruelty",
+      "listener_state": "protective alarm — the underdog is being abused before she even gets a chance"
+    },
+    {
+      "n": 5,
+      "what_happens": "Marcy pins Talia to the table by the throat, threatening to promote her if she wins and torture/banish her to the dungeon if she loses.",
+      "underlying_emotion": "Talia: suffocating terror and helplessness; Marcy: sadistic enjoyment of power over her",
+      "listener_state": "rising dread — the stakes for Talia personally are now life-or-death, not just a cooking contest"
+    },
+    {
+      "n": 6,
+      "what_happens": "Talia finishes the dark chocolate mocha tiramisu, and the narration reveals she has unknowingly left her own scent (citrus and freesia) baked into the dish.",
+      "underlying_emotion": "Talia: numb resignation and fear; narrator/listener-facing: ominous foreshadowing",
+      "listener_state": "dramatic-irony hook — the listener now knows something neither Talia nor Damon knows yet"
+    },
+    {
+      "n": 7,
+      "what_happens": "Damon tastes and rejects every other princess's dish as unimpressive, privately admitting to his inner wolf that he's never wanted a real Luna at all.",
+      "underlying_emotion": "Damon: jaded disdain layered over quiet resignation about being forced to choose",
+      "listener_state": "anticipatory curiosity — will anything actually break through his indifference?"
+    },
+    {
+      "n": 8,
+      "what_happens": "Damon tastes Marcy's (actually Talia's) tiramisu, is physically overwhelmed by the flavor and scent, and his wolf howls 'Mate!' inside his mind.",
+      "underlying_emotion": "Damon: disbelieving shock cracking through his cynicism; his wolf: instinctive certainty",
+      "listener_state": "peak hook of the sequence — the mate-recognition moment has fired, but pointed at the wrong woman"
+    },
+    {
+      "n": 9,
+      "what_happens": "Despite his wolf's insistence, Damon publicly names Marcy the contest winner and, through mindlink, tells his beta Caden he believes Marcy must be his fated mate since 'my wolf is never wrong.'",
+      "underlying_emotion": "Damon: reluctant, confused acceptance of a conclusion he doesn't want",
+      "listener_state": "frustrated dramatic irony — the listener wants to shout that he has the wrong woman"
+    },
+    {
+      "n": 10,
+      "what_happens": "Hiding in the pantry as instructed, Talia prays to the Moon Goddess, questioning why Marcy gets power and a fated mate while she gets nothing.",
+      "underlying_emotion": "Talia: quiet despair and longing for a different life",
+      "listener_state": "sympathetic ache — rooting for a girl who has no idea she just won everything"
+    },
+    {
+      "n": 11,
+      "what_happens": "Marcy returns, lies that the dish failed and Damon hated it, then clubs Talia in the head with a frying pan, knocking her unconscious and stuffing her body in a case.",
+      "underlying_emotion": "Talia: shattered hope collapsing into shock and pain; Marcy: cold, punitive satisfaction",
+      "listener_state": "shock and outrage — an unearned betrayal right after a moment of fragile hope"
+    },
+    {
+      "n": 12,
+      "what_happens": "Talia's consciousness drifts into a peaceful black void where she feels relief at possibly dying, then glimpses two piercing blue eyes belonging to a large black wolf.",
+      "underlying_emotion": "Talia: eerie calm and relief at the absence of pain, laced with awe at the vision",
+      "listener_state": "mystical intrigue — what does the black wolf vision mean, and is she actually dying?"
+    },
+    {
+      "n": 13,
+      "what_happens": "Talia wakes gasping in the Red Moon dungeon, bloody and confused, then discovers in the mirror that one iris has turned violet and a section of her hair has turned silver-grey.",
+      "underlying_emotion": "Talia: disoriented panic escalating into frightened bewilderment at her own body",
+      "listener_state": "hooked by mystery — first hard proof that something supernatural is happening to her"
+    },
+    {
+      "n": 14,
+      "what_happens": "Marcy arrives in the dungeon, demotes Talia from omega to 'slave,' forces her into a bow, and threatens to end her life if she ever resists.",
+      "underlying_emotion": "Talia: crushed, trembling submission; Marcy: threatened authority masked as dominance",
+      "listener_state": "simmering injustice — the listener wants a reversal of this power dynamic"
+    },
+    {
+      "n": 15,
+      "what_happens": "As Marcy tries to gouge out her eyes, time freezes around Talia; she pulls Marcy's hands away easily and her own hands glow violet, burning Marcy's skin on contact.",
+      "underlying_emotion": "Talia: startled awe at her own sudden power, breaking through her fear",
+      "listener_state": "adrenaline spike — the first real display of the heroine's hidden power, and it lands on the abuser"
+    },
+    {
+      "n": 16,
+      "what_happens": "A shaken Marcy threatens to kill Talia if she tells anyone, then flees; Talia, left alone, whispers a grateful prayer to the Moon Goddess for the unexplained rescue.",
+      "underlying_emotion": "Talia: cautious relief mixed with confusion about what just happened to her",
+      "listener_state": "temporary exhale, but curiosity about the power's source stays open"
+    },
+    {
+      "n": 17,
+      "what_happens": "That night, Talia hears a disembodied woman's voice in her head, who identifies herself as 'Sylvie,' messenger of the Moon Goddess.",
+      "underlying_emotion": "Talia: startled disbelief, fearing she's losing her mind",
+      "listener_state": "new-mystery hook — a second supernatural thread opens right as the first one seemed to settle"
+    },
+    {
+      "n": 18,
+      "what_happens": "Talia questions whether Sylvie is her guardian angel; Sylvie deflects ('Maybe. Who knows?') and Talia begins to press for real answers about who she is (cut off mid-question at the Q1 boundary).",
+      "underlying_emotion": "Talia: wary hope reaching for an explanation; Sylvie: playful evasiveness",
+      "listener_state": "left mid-question — the listener is pulled forward wanting the answer Talia is about to demand"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "script_code": "RCPI5981",
+  "base": "rof",
+  "q1_pct": 15,
+  "winning_ps": "PS 1",
+  "ps_full_text_opening": "Days before his betrothal, Alpha Damon felt something impossible. Pain. Sharp. Repeated. Not his. His wolf told him it was his mate.",
+  "ps_full_text_closing": "So he rode straight to the Red Moon Pack to protect her. To claim her. To make her his Luna. He just didn't know he was riding toward the wrong woman.",
+  "ps_only": false,
+  "q1_boundary_last_20_words": "spilled from Talia's mouth and pooled onto the attic floor. \"Clean it up,\" Marcy ordered. \"Or I'll give you a",
+  "beat_count": 12,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "Talia is publicly accused by her stepsister Marcy of ruining Marcy's betrothal wedding dress, a crime she insists she didn't commit.",
+      "underlying_emotion": "humiliation and dread at being blamed for something she knows she didn't do",
+      "listener_state": "immediate sympathy and outrage — this is unjust, how bad will it get?"
+    },
+    {
+      "n": 2,
+      "what_happens": "Talia recalls she spent three sleepless days perfecting the dress, obsessively checking every stitch out of fear of punishment.",
+      "underlying_emotion": "hypervigilant self-preservation and exhausted perfectionism born of terror",
+      "listener_state": "dawning recognition of how bad Talia's daily existence already is — pity deepening"
+    },
+    {
+      "n": 3,
+      "what_happens": "Marcy inspects the gown, slaps Talia hard enough to draw blood, then tears the seam herself to fabricate a flaw.",
+      "underlying_emotion": "Talia's shock and helplessness against Marcy's cruel enjoyment of her own power",
+      "listener_state": "anger at Marcy building, tension at watching a frame-up unfold in real time"
+    },
+    {
+      "n": 4,
+      "what_happens": "Marcy manufactures further 'proof' by pointing to Talia's own blood on the dress and orders the guards to take her away.",
+      "underlying_emotion": "Talia's panicked realization that the trap is closing and no defense will be heard",
+      "listener_state": "helpless dread — the injustice is sealed, no visible way out for her"
+    },
+    {
+      "n": 5,
+      "what_happens": "Talia is dragged into the courtyard, displayed before the gathered pack, and Alpha Edward pronounces a sentence of twenty lashes.",
+      "underlying_emotion": "resigned terror mixed with shame at being made a public spectacle",
+      "listener_state": "bracing for impact — how much can she possibly endure?"
+    },
+    {
+      "n": 6,
+      "what_happens": "The whipping begins; Talia is forced to count each strike aloud as pain rips through her body strike by strike.",
+      "underlying_emotion": "raw physical agony fought against a will not to fully collapse",
+      "listener_state": "visceral discomfort, urgency to see her make it through each individual strike"
+    },
+    {
+      "n": 7,
+      "what_happens": "By the third and fourth strikes, Talia feels an unfamiliar pressure rising inside her and hears an inner voice say 'Survive, child... the Moon Goddess watches over you.'",
+      "underlying_emotion": "confusion shading into an eerie, unearned hope — something beyond her control is stirring",
+      "listener_state": "sharp intrigue — what is that voice, and why her?"
+    },
+    {
+      "n": 8,
+      "what_happens": "Talia keeps standing through further strikes, defying Marcy's expectation that she would break, which only enrages Marcy further.",
+      "underlying_emotion": "Talia's stubborn, instinctive will to survive against Marcy's escalating frustrated cruelty",
+      "listener_state": "rooting for Talia, curiosity about the source of her sudden endurance"
+    },
+    {
+      "n": 9,
+      "what_happens": "Far away, Alpha Damon suddenly clutches his chest as unexplained pain hits him, and his wolf recognizes the pain as not his own.",
+      "underlying_emotion": "Damon's alarm and confusion at an intrusion he cannot source or control",
+      "listener_state": "the mate-bond reveal lands — dramatic-irony excitement of knowing what Damon doesn't yet"
+    },
+    {
+      "n": 10,
+      "what_happens": "Damon immediately orders his caravan prepared to ride for the Red Moon Pack, linking the pain to his approaching betrothal there.",
+      "underlying_emotion": "urgent protective instinct overriding logic and political caution",
+      "listener_state": "anticipation as the two threads visibly converge — when will he find her?"
+    },
+    {
+      "n": 11,
+      "what_happens": "Back in the courtyard, the beating continues until Talia loses consciousness and everything goes black.",
+      "underlying_emotion": "total physical and mental collapse",
+      "listener_state": "alarm and suspended concern — is she going to be okay?"
+    },
+    {
+      "n": 12,
+      "what_happens": "Talia wakes at dawn on the cold attic floor, still bleeding, and Marcy kicks her, threatening more lashes if the blood isn't cleaned up immediately.",
+      "underlying_emotion": "exhausted despair at realizing the cruelty isn't over, only paused",
+      "listener_state": "renewed outrage, live question planted — how long can this go on before something changes for her?"
+    }
+  ],
+  "observations": "Base=rof, PS1 is short (opening ~30 words and closing ~30 words essentially span the whole PS — it's a single compressed paragraph establishing Damon's mate-pain-across-distance frame and misdirection toward 'the wrong woman'). Q1 (15% of base-script story content) is a single unbroken suffering-onset sequence: false-accusation setup -> escalating public punishment -> a mystical inner-voice beat that seeds the dormant-wolf-awakening arc -> a cross-cut to Damon feeling the pain and mobilizing -> blackout -> waking to renewed abuse. The Q1 cutoff lands mid-beat, inside the second wave of Marcy's cruelty right after Talia regains consciousness — no clean scene break at the 15% mark, meaning the live open question threaded past the cutoff is simply 'how much worse does it get before Damon arrives,' with Damon's search/discovery (not shown in this Q1 slice) as the eventual payoff."
+}

@@ -1,0 +1,105 @@
+{
+  "script_code": "RCPI3964",
+  "base": "fitp",
+  "q1_pct": 13.7,
+  "winning_ps": "PS 2",
+  "ps_only": false,
+  "ps_frames": {
+    "opening_30w": "Alpha Damon rejected all the hordes of she-wolves throwing themselves at him, begging him to their beds. He was never even tempted. He was too powerful, too vicious, too untameable for love.",
+    "closing_30w": "Beauty never swayed him. Only lust and blood. Until something even more powerful than Alpha Damon changed everything by showing him his fate. A lowly, wolfless, powerless slave girl. Alpha Damon's fated mate.",
+    "note": "PS 2 is short (~66 words total); opening and closing segments together comprise the full PS with no register shift mid-way — it stays in one omniscient-narrator prophecy frame throughout, pivoting only at the final beat from 'nothing swayed him' to naming the slave girl as his fated mate."
+  },
+  "q1_boundary_text": "...time? It doesn't take much. Alpha Edward is an alcoholic… It takes enough liquor to drop a bull just for him t[cut off mid-word at exact character boundary]",
+  "q1_char_count": 7431,
+  "total_story_char_count": 54246,
+  "computed_ratio": 0.137,
+  "note_on_near_twin": "This script is a near-twin of RCPI3962 (same fitp base, same PS family/story body, differing only in which PS variant won and the resulting Q1 char cutoff — 13.7% here vs 15.6% for RCPI3962). Per the DISTINCT-Q1-CONCEPT counting rule, these two count as ONE Q1 concept, not two, for any project-level learning tally.",
+  "beat_count": 14,
+  "beat_table": [
+    {
+      "n": 1,
+      "what_happens": "Alpha Damon is introduced as a man who has never let any woman touch his heart, carved from stone and war, desired by every she-wolf yet moved by none.",
+      "underlying_emotion": "Practiced, armored indifference — a wall built so completely he no longer registers desire as a temptation at all.",
+      "listener_state": "Curiosity about what could possibly be powerful enough to crack a man this hardened."
+    },
+    {
+      "n": 2,
+      "what_happens": "In the courtyard, she-wolves angle for his attention and one asks him to join an evening run; Damon brushes past her and replies flatly, 'Not interested.'",
+      "underlying_emotion": "Contempt and boredom — nothing about their desire reaches him.",
+      "listener_state": "Confirmation-seeking — is he really unmoved by everyone, no exceptions?"
+    },
+    {
+      "n": 3,
+      "what_happens": "Alone in his chamber, his cold facade cracks: he collapses onto the bed and jolts awake from a recurring nightmare of a barefoot, bruised girl with glowing ruby eyes whispering, 'Mate… please… help me.'",
+      "underlying_emotion": "Private terror and helplessness he cannot show anyone — the first fracture in his armor.",
+      "listener_state": "Hooked — the untouchable man has a hidden wound; who is she, and why does she haunt him?"
+    },
+    {
+      "n": 4,
+      "what_happens": "Damon tries to dismiss the dream as a trick of the mind, but it returns every night; in council, his Beta notices his tension and Damon snaps that he's fine.",
+      "underlying_emotion": "Denial fraying under a compulsion he can't control or name, plus shame at being caught looking rattled.",
+      "listener_state": "Anticipation — the mystery is deepening rather than resolving."
+    },
+    {
+      "n": 5,
+      "what_happens": "On the night of the Blood Moon, while patrolling, Damon catches a familiar scent and a wounded silver wolf with the same ruby eyes stumbles out of the trees, then leads him deeper into the forest.",
+      "underlying_emotion": "Disbelief colliding with an instinctive pull he can't resist ('This can't be real').",
+      "listener_state": "Eerie fascination — the dream is bleeding into waking reality."
+    },
+    {
+      "n": 6,
+      "what_happens": "The wolf leads him to a mystic seer in a cavern who confirms he is dreaming of his true mate — a girl hidden and humiliated in a pack that fears her power — but withholds her name, saying only 'you will know her by her eyes… that hold divinity,' before the vision dissolves into mist.",
+      "underlying_emotion": "Hunger for an answer met with frustration at being handed only a riddle.",
+      "listener_state": "A concrete quest is planted — the listener now has a specific detail (her eyes) to watch for."
+    },
+    {
+      "n": 7,
+      "what_happens": "Damon tears through territories, questions Alphas, and storms slave quarters searching for the girl with the impossible eyes, but finds no trace of her anywhere.",
+      "underlying_emotion": "Mounting, obsessive desperation beneath his cold exterior.",
+      "listener_state": "Suspense — the search keeps failing; when and where will it finally connect?"
+    },
+    {
+      "n": 8,
+      "what_happens": "Damon is summoned to the Red Moon Pack for a political alliance marriage to Marcy, daughter of Alpha Edward, and accepts coldly, calling it 'just another political step.'",
+      "underlying_emotion": "Emotional numbness toward the arranged marriage — he is entering it without caring at all.",
+      "listener_state": "Dramatic irony — the listener suspects his true mate is about to cross his path exactly where he isn't looking for her."
+    },
+    {
+      "n": 9,
+      "what_happens": "POV shifts to Talia, a servant girl in the Red Moon hall; the instant Damon enters, she drops the jug she's carrying, sinks to her knees, and scrambles to clean the spilled water.",
+      "underlying_emotion": "Instinctive dread — a lifetime of learned fear around powerful men.",
+      "listener_state": "Recognition payoff — this is clearly the girl from the dream; will he notice her?"
+    },
+    {
+      "n": 10,
+      "what_happens": "Damon lifts his gaze to her face and his breath stops — he recognizes her ruby eyes as the exact eyes from his nightmares and the guiding wolf.",
+      "underlying_emotion": "Stunned, overwhelming recognition — a years-long search resolved in a single instant.",
+      "listener_state": "Peak payoff — the promised reunion has finally arrived."
+    },
+    {
+      "n": 11,
+      "what_happens": "Talia misreads his intense stare as anger and braces for punishment for simply existing, while internally Damon feels not anger but a foreign, protective rage on her behalf at her fear.",
+      "underlying_emotion": "Talia: shame and fear of punishment she doesn't understand; Damon: confusion at an alien protective fury he's never felt before.",
+      "listener_state": "Painful, ironic tension — the listener knows the truth neither character can say aloud yet."
+    },
+    {
+      "n": 12,
+      "what_happens": "Marcy's jealousy flares as Damon stays fixated on the kneeling servant girl instead of her; she drags Talia toward the kitchen while Luna Layla interrupts to usher Damon away to rest.",
+      "underlying_emotion": "Marcy's wounded pride curdling into threatened possessiveness.",
+      "listener_state": "Dread on Talia's behalf — the danger hasn't passed, it's only been delayed."
+    },
+    {
+      "n": 13,
+      "what_happens": "The instant Damon is gone, Marcy strikes Talia across the face hard enough to draw blood, orders her to clean it up, and warns her never to let the Alpha see her face again.",
+      "underlying_emotion": "Marcy's cruelty as retaliation for her own jealousy and insecurity.",
+      "listener_state": "Outrage and protectiveness toward Talia — punished for a moment she didn't create."
+    },
+    {
+      "n": 14,
+      "what_happens": "The narrative pivots into Talia's history of lifelong enslavement under the alcoholic, abusive Alpha Edward in the packhouse dungeon; the excerpt cuts off mid-sentence as that same night's routine beating is announced to begin no differently than any other.",
+      "underlying_emotion": "Resigned despair so routine it has become her identity ('that lie became my truth').",
+      "listener_state": "Held-breath dread — braced for the abuse about to unfold, right at the exact Q1 cutoff."
+    }
+  ],
+  "observations": "Dual-track Q1 architecture typical of this prophecy-driven fitp base: Track 1 (majority of the excerpt) is Damon's mate-search arc — recurring nightmare, Blood Moon wolf-guide, seer's cavern prophecy, an unspecified-length fruitless search, then the alliance-marriage pretext that delivers him straight to her. Track 2 is Talia's suffering-onset — first-contact flinch at the merge scene, Marcy's immediate jealous violence, then a pivot into her standing abuse history under Alpha Edward. The 13.7% Q1 boundary (character-count formula) cuts off mid-word, mid-beating, as Edward's nightly violence is just beginning to escalate — a built-in tension-injection stopping point (new danger starting, outcome unresolved) rather than a clean scene break. Live question planted and left open at the Q1 cutoff: will Damon — who has now seen her and reacted with a protective, possessive pull — intervene before Edward's beating goes further, and does he yet know Talia is his mate? The excerpt runs on dread-irony throughout: the listener holds two pieces of information (Damon's recognition, Edward's ongoing violence) that neither in-story party can act on yet. This script is structurally a near-twin of RCPI3962 (identical body, differing PS variant and resulting Q1%) — per the DISTINCT-Q1-CONCEPT rule, treat as one data point, not two, in any cross-script tally."
+}

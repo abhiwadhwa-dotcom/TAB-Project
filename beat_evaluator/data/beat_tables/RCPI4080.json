@@ -1,0 +1,93 @@
+{
+  "code": "RCPI4080",
+  "base": "fitp",
+  "q1_pct": 13.7,
+  "winning_ps": "PS 2",
+  "ps_only": false,
+  "ps_frames": {
+    "opening": "Alpha Damon rejected all the hordes of she-wolves throwing themselves at him, begging him to their beds. He was never even tempted. He was too powerful, too vicious, too untameable for love.",
+    "closing": "Beauty never swayed him. Only lust and blood. Until something even more powerful than Alpha Damon changed everything by showing him his fate. A lowly, wolfless, powerless slave girl. Alpha Damon’s fated mate."
+  },
+  "q1_boundary_text": "...It takes enough liquor to drop a bull just for him to feel anything. Which means he f[ought]",
+  "beat_count": 13,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "Damon is introduced as an Alpha who never bends, never blinks, never lets a woman touch his heart; every she-wolf wants him but he wants none of them.",
+      "underlying_emotion": "guarded pride in his own untouchability, a wall built to hide emptiness",
+      "listener_state": "curiosity-hook — what could possibly crack a man built this hard?"
+    },
+    {
+      "n": 2,
+      "what_happens": "In the courtyard, she-wolves whisper and giggle trying to get his attention; one asks him to join the evening run and he flatly refuses with 'Not interested.'",
+      "underlying_emotion": "contempt and boredom toward attention he considers worthless",
+      "listener_state": "confirmation-building — establishing just how absolute his indifference is, so the coming break feels earned"
+    },
+    {
+      "n": 3,
+      "what_happens": "Alone in his chambers, the cold facade cracks: he collapses exhausted, then jolts awake from a recurring dream of a barefoot, bruised girl with glowing ruby-red eyes whispering 'Mate... please... help me.'",
+      "underlying_emotion": "private terror and helplessness he would never show in public",
+      "listener_state": "sharp lean-in — the one crack in the untouchable Alpha is a girl in pain"
+    },
+    {
+      "n": 4,
+      "what_happens": "Damon tries to rationalize the dream away as a trick of the mind or battle fatigue, but it returns night after night with the same tears, voice, and eyes.",
+      "underlying_emotion": "denial straining against a dread he can't dismiss",
+      "listener_state": "anticipation — the audience already knows denial won't hold"
+    },
+    {
+      "n": 5,
+      "what_happens": "During a council meeting his Beta notices something is wrong; Damon snaps 'I said I'm fine' while inwardly something claws at his chest every time the dream replays.",
+      "underlying_emotion": "irritation as a shield over private unraveling",
+      "listener_state": "reinforced curiosity — even his own inner circle can see the crack now"
+    },
+    {
+      "n": 6,
+      "what_happens": "On patrol during the Blood Moon, Damon catches a strange familiar scent, and a wounded silver wolf with the same ruby-red eyes as his dream-girl stumbles out and beckons him deeper into the forest.",
+      "underlying_emotion": "disbelief colliding with an involuntary pull he can't resist",
+      "listener_state": "mounting suspense — the dream is bleeding into waking reality"
+    },
+    {
+      "n": 7,
+      "what_happens": "The wolf leads him to a mystic cavern where a seer confirms he's dreaming of his true mate, humiliated and hidden in a pack that fears her power, but refuses to name her, saying only 'you will know her by her eyes... eyes that hold divinity' before vanishing.",
+      "underlying_emotion": "frustration at an incomplete answer fused with burning resolve to find her",
+      "listener_state": "planted open question — the search is now the explicit mission driving the plot"
+    },
+    {
+      "n": 8,
+      "what_happens": "Damon tears through territories and packs searching for the girl with no success, until he is summoned to the Red Moon Pack for a political alliance marriage to Marcy, which he accepts with total indifference.",
+      "underlying_emotion": "numb resignation, treating his own wedding as a meaningless formality",
+      "listener_state": "dramatic irony — the audience senses he's about to walk straight into his real fate without knowing it"
+    },
+    {
+      "n": 9,
+      "what_happens": "POV shifts to Talia: a servant girl in the Red Moon hall, she drops a jug in shock at Damon's sudden presence and sinks to her knees scrubbing at the spilled water; when she finally lifts her face, his breath stops as their eyes lock.",
+      "underlying_emotion": "her instinctive fear of punishment for existing in his sightline, versus his sudden breathless shock",
+      "listener_state": "high-payoff recognition beat — 'it's her' lands for the audience before either character can voice it"
+    },
+    {
+      "n": 10,
+      "what_happens": "Damon internally recognizes her ruby eyes as the exact eyes from his dream and the wolf, his own wolf roaring inside him, while Talia only registers his stare as anger and flinches, bracing for punishment.",
+      "underlying_emotion": "his overwhelming, uncontrollable recognition and protective fury versus her purely defensive terror",
+      "listener_state": "tension from asymmetric knowledge — the audience knows what neither character has said aloud yet"
+    },
+    {
+      "n": 11,
+      "what_happens": "Marcy notices Damon's attention has drifted to the kneeling servant girl and flares with jealousy; she grabs Talia's arm and drags her off to the kitchen while Luna Layla ushers Damon away to rest.",
+      "underlying_emotion": "Marcy's wounded pride and territorial threat at being overlooked",
+      "listener_state": "dread — the audience anticipates retaliation is coming for Talia"
+    },
+    {
+      "n": 12,
+      "what_happens": "In the kitchen, Marcy strikes Talia hard enough to draw blood, orders her to clean it up, and threatens her never to let the Alpha see her face again.",
+      "underlying_emotion": "Talia's helpless resignation to routine abuse, absorbing violence without protest",
+      "listener_state": "visceral outrage and pity — stakes for Talia are now made physically explicit"
+    },
+    {
+      "n": 13,
+      "what_happens": "Talia's backstory unfolds in first person: raised a slave in the squalid packhouse, nightly beaten by the drunk Alpha Edward as routine, and tonight is shaping up to be no different as she hears the dungeon door slam open.",
+      "underlying_emotion": "dread and weary resignation to a suffering so routine it barely registers as abnormal anymore",
+      "listener_state": "cliffhanger dread — the audience braces for another beating with no idea how far it will go"
+    }
+  ]
+}

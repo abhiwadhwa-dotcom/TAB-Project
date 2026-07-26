@@ -1,0 +1,112 @@
+{
+  "code": "RCPI4093",
+  "base": "fitp",
+  "q1_pct": 32.4,
+  "winning_ps": "PS 1",
+  "file_id": "1JPXdMR1tUalM1Wr--SsRlBNhlXbhRkQx8ePRN5Z_3H0",
+  "ps_only": false,
+  "ps_1_full_text": "“You don't deserve to be here! You are a rat! You are powerless and weak. My father allowed a wolfless freak like you to attend school. But don't forget that you are just a slave.” Marcy humiliated Talia in front of everyone at school, tearing her down like it was a game. But Talia was secretly the most powerful werewolf. Nobody knew it, not even Talia. Little did she know that her powers would awaken soon and the most dangerous Alpha would choose her as his mate.",
+  "ps_frames": "PS 1 in full (~85 words, single short block, no mid-shift): OPENS “You don't deserve to be here! You are a rat! You are powerless and weak. My father allowed a wolfless freak like you to attend school. But don't forget that you are just a slave.” CLOSES “Marcy humiliated Talia in front of everyone at school, tearing her down like it was a game. But Talia was secretly the most powerful werewolf. Nobody knew it, not even Talia. Little did she know that her powers would awaken soon and the most dangerous Alpha would choose her as his mate.”",
+  "q1_boundary_text": "“Hello?” she whispered loudly down the hallway. “Ugh, Talia. This is no way for a warrior to behave. Get yourself together,” the voice chided. Talia realized the voice was coming from inside her he[ad]",
+  "total_story_chars_after_ps_and_slugline_strip": 42344,
+  "q1_target_chars_at_32_4_pct": 13719,
+  "beat_count": 16,
+  "beat_table": [
+    {
+      "n": 1,
+      "what_happens": "Talia walks the Red Moon High courtyard head down, clutching her books, while confident young wolves radiate power around her and whispers speculate that her wolf 'died before birth.'",
+      "underlying_emotion": "Shame at being publicly marked as defective; chronic anticipatory dread of being noticed",
+      "listener_state": "Sympathetic curiosity -- why is everyone treating her as broken, and what actually happened to her wolf?"
+    },
+    {
+      "n": 2,
+      "what_happens": "Marcy corners Talia at the lockers, mocking her as 'still human' and 'a broken toy' while her friends laugh along.",
+      "underlying_emotion": "Humiliation layered over helplessness -- she has no standing to defend herself",
+      "listener_state": "Rising indignation on Talia's behalf -- will she ever push back?"
+    },
+    {
+      "n": 3,
+      "what_happens": "George, Talia's secret crush, sides with Marcy instead of defending her, smirking that he thought 'the pack would've sent her to the humans by now.'",
+      "underlying_emotion": "Quiet heartbreak -- betrayal by the one person she hoped might care",
+      "listener_state": "Secondhand disappointment -- even the one ally she imagined turns out to be against her"
+    },
+    {
+      "n": 4,
+      "what_happens": "At the Moon Harvest Festival, other wolves complete their first shift in front of a cheering crowd while Talia stands frozen at the edge, waiting for a transformation that never comes, as Marcy taunts her publicly to 'show us your wolf.'",
+      "underlying_emotion": "Dread curdling into public shame as the moment of expected failure arrives on cue",
+      "listener_state": "Cringing anticipation -- the humiliation is about to happen in front of everyone"
+    },
+    {
+      "n": 5,
+      "what_happens": "Talia flees the festival in tears and collapses before the statue in the Temple of the Moon Goddess, sobbing and demanding to know why she was made different.",
+      "underlying_emotion": "Despair shading into self-blame",
+      "listener_state": "Aching empathy -- wanting an answer to be given to her"
+    },
+    {
+      "n": 6,
+      "what_happens": "A soft, radiant voice answers her from the temple, telling her she is 'not cursed' but 'chosen,' that her time is near, and that 'he' is coming to show her the way.",
+      "underlying_emotion": "Fragile, disbelieving hope pushing against years of despair",
+      "listener_state": "Planted mystery -- who is 'he,' and will this promise actually come true?"
+    },
+    {
+      "n": 7,
+      "what_happens": "Time skips forward: grown but still wolfless, Talia has been reduced to a servant, worked from dawn until after midnight under Alpha Edward while Marcy invents new ways to torment her.",
+      "underlying_emotion": "Grinding resignation and eroded self-worth after years of unanswered prayer",
+      "listener_state": "Sense of prolonged, unfair suffering -- how much worse can this get before something changes?"
+    },
+    {
+      "n": 8,
+      "what_happens": "Word spreads that the fearsome Alpha Damon is arriving and may take Marcy's hand in marriage, and Talia realizes with a sick twist that his visit is really about handing Marcy everything she's ever wanted.",
+      "underlying_emotion": "Dull dread -- another way for Marcy to win and for Talia to lose further ground",
+      "listener_state": "Plot curiosity -- why does this specific Alpha's arrival matter so much?"
+    },
+    {
+      "n": 9,
+      "what_happens": "That night a drunk Alpha Edward storms into Talia's room and repeatedly whips her with a wolfsbane-soaked lash while she stands frozen, offering no resistance, until she blacks out.",
+      "underlying_emotion": "Terror collapsing into learned helplessness and dissociation from the pain",
+      "listener_state": "Visceral protective urge -- this is unjust brutality against someone who cannot fight back"
+    },
+    {
+      "n": 10,
+      "what_happens": "Talia's mind drifts into an eerie, peaceful floating darkness where she half-wonders if she is finally dead, before gasping awake -- bloodied but alive back in the dungeon.",
+      "underlying_emotion": "Numb despair edging toward an unspoken death-wish",
+      "listener_state": "Worry -- how much more can she endure, and did some part of her want this?"
+    },
+    {
+      "n": 11,
+      "what_happens": "Cleaning up the next morning, Talia discovers her left eye has turned an unnatural violet -- and no amount of rubbing or blinking undoes it.",
+      "underlying_emotion": "Confusion tipping into fear of the unexplainable",
+      "listener_state": "Sharp curiosity -- the first hard, physical evidence that something supernatural is happening to her"
+    },
+    {
+      "n": 12,
+      "what_happens": "Within a day her other eye turns violet too and a streak of her hair goes silvery gray, with no source she can find or explain to herself.",
+      "underlying_emotion": "Helpless bewilderment layered with a thread of the temple's old promise resurfacing",
+      "listener_state": "Mounting anticipation -- the goddess's promise seems to be visibly manifesting at last"
+    },
+    {
+      "n": 13,
+      "what_happens": "Marcy discovers the violet eyes, grips Talia's face demanding to know if she's a 'mixed-blood,' then presses her thumbs toward Talia's eyes to blind her and destroy the evidence.",
+      "underlying_emotion": "Raw panic -- fear of imminent physical mutilation",
+      "listener_state": "Adrenaline spike -- she needs an escape right now, and there doesn't seem to be one"
+    },
+    {
+      "n": 14,
+      "what_happens": "Time itself freezes around them as Talia screams for it to stop; when motion resumes, her hands are glowing violet and have burned Marcy's hands on contact.",
+      "underlying_emotion": "Terror flashing into stunned awareness of an involuntary power she doesn't understand",
+      "listener_state": "Awe/shock -- the temple's promise is suddenly, dangerously real"
+    },
+    {
+      "n": 15,
+      "what_happens": "Marcy recoils, hisses a threat to kill Talia if she ever tells anyone, punches her in the stomach, and flees -- leaving Talia alone, shaking and sobbing on the dungeon floor.",
+      "underlying_emotion": "Threatened silence layered over exhausted relief at simply having survived",
+      "listener_state": "Tension -- the secret power is now a ticking bomb that could destroy her if discovered"
+    },
+    {
+      "n": 16,
+      "what_happens": "After serving dinner under Edward's murderous glares and finally collapsing into bed, Talia hears an unfamiliar woman's voice call out in the empty hallway -- and realizes with a jolt that it is coming from inside her own head.",
+      "underlying_emotion": "Disorientation shading into wary, half-frightened wonder",
+      "listener_state": "Hook state at the Q1 cutoff -- a new voice is announcing itself inside her mind right as the episode cuts, planting the live question of who or what is speaking to her"
+    }
+  ]
+}

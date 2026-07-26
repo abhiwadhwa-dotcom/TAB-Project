@@ -1,0 +1,118 @@
+{
+  "code": "RCPI3411",
+  "base": "rof",
+  "q1_pct": 23.4,
+  "winning_ps": "PS 3",
+  "ps_full_text": "My spirit wolf clawed her way from my chest.\nI was just a baby when they ripped her from me.\nGlowing, screaming, torn apart.\nAlpha Edward watched, cruelty curling his lips.\nMy own uncle.\nHe stole my wolf so I could never rise,\nnever claim my mate,\nnever awaken the power buried in my blood.\nBut my wolf never forgot.\nShe returned to me in shadow and fog.\nA whisper, a warning.\nOnly she could help reclaim what Edward stole.\nMy mate, my power, my destiny.\nOnly she could break the curse he cast upon my birth.",
+  "ps_frames": {
+    "opening": "My spirit wolf clawed her way from my chest. I was just a baby when they ripped her from me. Glowing, screaming, torn apart. Alpha Edward watched, cruelty curling his lips. My own uncle.",
+    "closing": "But my wolf never forgot. She returned to me in shadow and fog. A whisper, a warning. Only she could help reclaim what Edward stole. My mate, my power, my destiny. Only she could break the curse he cast upon my birth."
+  },
+  "ps_only": false,
+  "q1_boundary_text": "coming. Talia woke for another day of hard labor. She went down to the kitchens to start cleaning when… Talia",
+  "beat_count": 17,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "On a mountain top at night, Alpha Edward interrogates a blind Oracle through a glowing orb, demanding to know the prophecy about his reign.",
+      "underlying_emotion": "arrogant anxiety — bravado masking fear of losing control",
+      "listener_state": "curiosity — what does the oracle know that threatens him?"
+    },
+    {
+      "n": 2,
+      "what_happens": "The Oracle reveals that a she-wolf, not Edward, is destined to lead the werewolves — a child not yet born to his brother Charles and wife Clara.",
+      "underlying_emotion": "humiliated fury at being outranked by an unborn child",
+      "listener_state": "intrigue — a countdown prophecy begins; who is this child?"
+    },
+    {
+      "n": 3,
+      "what_happens": "The Oracle names the child Talia and foretells she will claim her true mate, awaken her power, and burn Edward's reign to ash.",
+      "underlying_emotion": "escalating panic and rage at hearing his downfall spelled out in specifics",
+      "listener_state": "dread-tinged anticipation — the stakes of Talia's existence are now concrete"
+    },
+    {
+      "n": 4,
+      "what_happens": "Edward vows to kill his brother's entire family before the prophecy can unfold and storms out into the night.",
+      "underlying_emotion": "murderous resolve covering deep-seated fear of being replaced",
+      "listener_state": "tension — will he reach them before it's too late?"
+    },
+    {
+      "n": 5,
+      "what_happens": "Weeks later, Charles and Clara are shown sleeping peacefully beside their newborn, copper-haired baby, Talia — a fragile domestic scene just before the threat arrives.",
+      "underlying_emotion": "Charles and Clara's unaware contentment and quiet love for their daughter",
+      "listener_state": "dramatic-irony dread — the audience knows the danger the parents don't"
+    },
+    {
+      "n": 6,
+      "what_happens": "A shadow crosses the window and a dozen giant snakes invade the cabin; Charles fights them off while Clara casts a protection incantation over Talia and hides her in a dresser drawer.",
+      "underlying_emotion": "Clara's protective terror; Charles's desperate physical resolve",
+      "listener_state": "rising alarm — will the baby survive the attack?"
+    },
+    {
+      "n": 7,
+      "what_happens": "Baby Talia's eyes flash with a blinding power that repels the last serpent, which turns instead and fatally bites Clara; she dies in Charles's arms after begging him to keep their daughter safe.",
+      "underlying_emotion": "Clara's anguished self-sacrifice; Charles's helpless grief",
+      "listener_state": "gut-punch grief — the story's first death raises the emotional cost"
+    },
+    {
+      "n": 8,
+      "what_happens": "Edward bursts in seemingly to help, banishes the remaining snake, but then draws a pistol and shoots his own brother Charles dead, revealing he orchestrated the attack.",
+      "underlying_emotion": "Edward's cold, triumphant betrayal; Charles's shocked terror in his final moment",
+      "listener_state": "shock and betrayal — the apparent rescuer was the true threat all along"
+    },
+    {
+      "n": 9,
+      "what_happens": "Edward reaches into the drawer to kill baby Talia, but Clara's dying protection spell locks his body in paralyzing shock, and he realizes he cannot physically harm the child.",
+      "underlying_emotion": "Edward's furious confusion at being thwarted by magic beyond his control",
+      "listener_state": "relief shadowed by suspense — the baby is safe for now, but for how long?"
+    },
+    {
+      "n": 10,
+      "what_happens": "Unable to kill her, Edward decides to instead mold Talia into his servant and steal her power later, and carries the infant away from her parents' bodies.",
+      "underlying_emotion": "cold, calculating menace replacing his earlier rage",
+      "listener_state": "dread — a fate worse than death is being set in motion for an infant"
+    },
+    {
+      "n": 11,
+      "what_happens": "At a ritual altar under a blood-red moon, Edward has oracles tear Talia's spirit wolf from her infant body and seal its dying, silenced form inside an orb he vows to keep and one day claim for himself.",
+      "underlying_emotion": "infant Talia's helpless agony; Edward's cruel satisfaction at securing his throne",
+      "listener_state": "horror — the visceral, permanent cost of the curse is now vivid"
+    },
+    {
+      "n": 12,
+      "what_happens": "Time skips forward: Talia is raised as a nameless, beaten slave-omega in the Red Moon Pack, ignorant of her parents, her power, or the prophecy, while Edward secretly obsesses nightly over the caged orb on his desk.",
+      "underlying_emotion": "Talia's numb, internalized suffering; Edward's simmering, growing obsession",
+      "listener_state": "building sympathy for Talia and curiosity about what the pulsing orb portends"
+    },
+    {
+      "n": 13,
+      "what_happens": "As a young child, Talia is shoved into a dog cage with live snakes by Edward's daughter Marcy and locked there for three days, during which a fragmented vision of the night her parents died strikes her without explanation.",
+      "underlying_emotion": "Talia's terror and confusion at memories she cannot place or understand",
+      "listener_state": "anger at the injustice, paired with curiosity about the vision's meaning"
+    },
+    {
+      "n": 14,
+      "what_happens": "At sixteen, every other teen's wolf awakens except Talia's; Marcy and packmates hunt her through the forest, pelt her with rocks, and declare she'll never have a mate because she has no wolf.",
+      "underlying_emotion": "Talia's shame and despair at being publicly marked as lesser and unlovable",
+      "listener_state": "rooting sympathy — wanting her tormentors proven wrong"
+    },
+    {
+      "n": 15,
+      "what_happens": "Alone at night, Talia hides a stolen book of fairytales beneath her cot, telling herself love and happy endings aren't meant for girls like her, before crying herself to sleep.",
+      "underlying_emotion": "quiet longing beneath a surface of resigned self-protection",
+      "listener_state": "tenderness — a private vulnerability that humanizes her beyond the abuse"
+    },
+    {
+      "n": 16,
+      "what_happens": "In a recurring dream, a majestic spirit wolf tells Talia not to lose hope because 'he is coming' — her mate is coming — and she wakes bewildered, wondering who this 'he' could be.",
+      "underlying_emotion": "fragile, disbelieving hope breaking through years of despair",
+      "listener_state": "anticipation — the mate arc is now explicitly seeded for the listener"
+    },
+    {
+      "n": 17,
+      "what_happens": "Years pass until Talia turns eighteen, scarred and worn from endless forced labor; she still clings to the dream's promise as she heads to the kitchens to begin another day of cleaning, right as the scene cuts off.",
+      "underlying_emotion": "exhausted endurance shadowed by a stubborn, unextinguished ember of hope",
+      "listener_state": "suspense at the cliff-edge — the next humiliation, or the mate's arrival, feels imminent"
+    }
+  ]
+}

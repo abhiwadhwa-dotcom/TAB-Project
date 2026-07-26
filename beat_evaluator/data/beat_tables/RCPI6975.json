@@ -1,0 +1,124 @@
+{
+  "code": "RCPI6975",
+  "base": "rof",
+  "q1_pct": 38.4,
+  "winning_ps": "PS 2",
+  "ps_full_text": "The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war. So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies. No one sent me. I was the girl meant to pour wine and keep her eyes down. Until my name was spoken….and Alpha Damon turned like he'd been waiting for it.",
+  "ps_opening_frame": "The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war. So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies.",
+  "ps_closing_frame": "No one sent me. I was the girl meant to pour wine and keep her eyes down. Until my name was spoken….and Alpha Damon turned like he'd been waiting for it.",
+  "ps_only": false,
+  "q1_boundary_text": "kneeled before him. While the Red Moon Pack celebrated Marcy's future as Damon's Luna, elsewhere in the kitchens, Talia worked",
+  "story_char_count_stripped": 52437,
+  "q1_char_cutoff": 20135,
+  "beat_count": 18,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "At the Luna Trials name-reading assembly, the herald calls out \"Talia\" — a name that should never have been on the list since omegas are forbidden from entering on pain of death.",
+      "underlying_emotion": "disbelieving terror — certainty that this is a death sentence, not an honor",
+      "listener_state": "shock hook — who entered her name, and why would anyone do this to her?"
+    },
+    {
+      "n": 2,
+      "what_happens": "Talia realizes she is caught between two death sentences: showing up means execution for an omega daring to stand before Damon, and not showing up means punishment for defying a royal summons, with three days until the Trials.",
+      "underlying_emotion": "cornered despair — no visible path to survival",
+      "listener_state": "tension at an impossible dilemma, wanting to see how she'll navigate it"
+    },
+    {
+      "n": 3,
+      "what_happens": "Princess Marcy and her clique corner Talia in the hallway, accusing her of scheming her way onto the list and threatening to expose her to Alpha Edward.",
+      "underlying_emotion": "fear of Marcy's power compounded by the humiliation of being called 'worm' and 'trash'",
+      "listener_state": "protective anger building toward Marcy, bracing for the cruelty to escalate"
+    },
+    {
+      "n": 4,
+      "what_happens": "Marcy's group brutally beats Talia — tearing her hair, clawing her skin, splitting her lip, and smearing her own blood on her face 'like blush' before ripping her dress.",
+      "underlying_emotion": "physical agony fused with degradation — being turned into an object of mockery",
+      "listener_state": "visceral outrage, rooting hard for any reversal of fortune"
+    },
+    {
+      "n": 5,
+      "what_happens": "Alone in the attic that night, Talia prays to the Moon Goddess for help — and for the first time in her life, her long-dormant inner wolf speaks to her, introducing herself as Sylvie.",
+      "underlying_emotion": "astonishment — fragile hope cracking through total despair",
+      "listener_state": "curiosity spike — what does this awakening mean, and why now?"
+    },
+    {
+      "n": 6,
+      "what_happens": "Sylvie tells Talia there is a hidden power within her and stays with her as a comforting presence through the final days before the Trials, easing the daily abuse.",
+      "underlying_emotion": "the relief of no longer being completely alone for the first time in her life",
+      "listener_state": "warmth mixed with anxious anticipation of the looming Trial"
+    },
+    {
+      "n": 7,
+      "what_happens": "The night before the Trials, Sylvie guides Talia to a trunk containing midnight-blue silk and elegant gloves, and Talia stitches herself a gown by candlelight through the night.",
+      "underlying_emotion": "a fragile, stolen joy — daring to feel beautiful and worthy for the first time",
+      "listener_state": "bittersweet hope — is this a Cinderella turn, or is heartbreak coming?"
+    },
+    {
+      "n": 8,
+      "what_happens": "Just as Talia finishes admiring herself in the gown, Sylvie's presence suddenly fades, warning she must leave and cannot say why, vanishing the instant the horns announce Damon's arrival.",
+      "underlying_emotion": "panic at abandonment — losing her only ally at the exact moment she needs her most",
+      "listener_state": "dread — the timing feels engineered to hurt, a ticking clock into the confrontation"
+    },
+    {
+      "n": 9,
+      "what_happens": "Damon arrives at the Trials, shoves through a mob of desperate she-wolves, and coldly rejects one girl after another on the stage, reducing them to tears.",
+      "underlying_emotion": "Talia watches in mounting terror, absorbing exactly how merciless his judgment is before her own turn comes",
+      "listener_state": "fear escalation — if he's this brutal with beautiful nobles, what happens to a hidden omega?"
+    },
+    {
+      "n": 10,
+      "what_happens": "Damon's Beta, Caden, spots Talia hiding at the back of the crowd and orders her to line up despite her paralyzing fear of being exposed as an omega.",
+      "underlying_emotion": "trapped panic — her hiding place is gone and there is no more delay",
+      "listener_state": "suspense — is this the moment she gets caught?"
+    },
+    {
+      "n": 11,
+      "what_happens": "Just as her turn arrives, Marcy intercepts her, accuses her of stealing the gown, and has guards seize her while Nora rips her dress and Marcy steals her long gloves for herself.",
+      "underlying_emotion": "violation and humiliation — the one beautiful thing she had is stripped from her in public",
+      "listener_state": "fury at the injustice, urgent need to know what happens next"
+    },
+    {
+      "n": 12,
+      "what_happens": "Caden intervenes, insisting every girl must be presented to Damon, but in the chaos Talia turns and flees rather than face the Alpha.",
+      "underlying_emotion": "self-preserving panic overriding any lingering hope of being chosen",
+      "listener_state": "suspense and loss — did she just throw away her one chance, or just save her life?"
+    },
+    {
+      "n": 13,
+      "what_happens": "Distracted by an intoxicating scent, Damon walks past the entire line of waiting girls and goes straight to Marcy, inhales the stolen scent on her glove, and declares 'It's… it's you.'",
+      "underlying_emotion": "Damon feels primal certainty and relief at finally identifying his mate — the listener knows it is Talia's stolen scent, not Marcy's",
+      "listener_state": "dramatic-irony ache — wanting to shout the truth, the central engine of the story's tension"
+    },
+    {
+      "n": 14,
+      "what_happens": "The pack erupts in celebration crowning Marcy as the presumptive Luna and the marriage contract begins, while Talia — back in the attic — has no idea any of it happened.",
+      "underlying_emotion": "Talia is isolated and oblivious to the theft of her fate; the reader is not",
+      "listener_state": "frustration and urgency, waiting for the truth to surface"
+    },
+    {
+      "n": 15,
+      "what_happens": "The next morning, Talia wakes sore and freshly beaten, reaches inward for Sylvie's comforting voice again, and finds only silence.",
+      "underlying_emotion": "hollow despair — 'alive did not mean saved,' grief at losing her one source of comfort",
+      "listener_state": "sympathy at a fresh low point despite the magical development that came before"
+    },
+    {
+      "n": 16,
+      "what_happens": "Meanwhile at the Red Moon Packhouse, Damon is restless and on edge, craving 'Marcy's' scent obsessively even as the pack already treats the marriage as settled.",
+      "underlying_emotion": "Damon feels hunger and confusion — an itch he can't explain or ignore",
+      "listener_state": "anticipation of when he'll realize something is wrong"
+    },
+    {
+      "n": 17,
+      "what_happens": "At a lavish feast, Marcy postures as the future Luna in front of her father and Damon's betas, while her friend Nora openly eyes Damon with covetous desire.",
+      "underlying_emotion": "Marcy feels smug anxiety to secure her claim; Nora feels covetous rivalry",
+      "listener_state": "intrigue as court politics and jealousy stack on top of the mate mystery"
+    },
+    {
+      "n": 18,
+      "what_happens": "Alone in his room, Damon pulls Marcy close but cannot catch her real scent at all, dismisses the wrongness as perfume, and lets her begin to seduce him, deciding her scent 'could wait.'",
+      "underlying_emotion": "Damon's physical want overrides a nagging instinct that something is wrong",
+      "listener_state": "suspense at the very edge of discovery — his own senses are telling him the truth and he's about to miss it again"
+    }
+  ]
+}

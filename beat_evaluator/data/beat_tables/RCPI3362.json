@@ -1,0 +1,108 @@
+{
+  "script_code": "RCPI3362",
+  "base": "fitp",
+  "q1_pct": 34.8,
+  "winning_ps": "PS 1",
+  "ps_text_full": "I’d never have pups of my own. Rejected by my mate. Broken by my pack. The pack pups were all I had. My heart ached for a family I’d never see. Then he came. The most powerful Alpha. He unlocked the hidden power coursing through my veins.",
+  "ps_frames": {
+    "opening_~30_words": "I’d never have pups of my own. Rejected by my mate. Broken by my pack. The pack pups were all I had. My heart ached for a family I’d never see.",
+    "closing_~30_words": "Then he came. The most powerful Alpha. He unlocked the hidden power coursing through my veins.",
+    "note": "PS is very short (~50 words total, no true register shift). Opening frame establishes double-loss (rejected mate + childless future, pack pups as substitute family); closing frame pivots directly to the Alpha's arrival as the thing that 'unlocks' something inside her — a power/awakening promise, not a romance promise."
+  },
+  "ps_only": false,
+  "q1_boundary_text": "“Up!” one of the pups squeals, running toward him with open arms. I nearly faint. “Oh no! I’m so sor",
+  "beat_count": 15,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "Talia, an unranked, wolfless pack member, is swarmed with joy by the pack pups in the packhouse kitchen, where she works as their unofficial caretaker.",
+      "underlying_emotion": "Quiet contentment that masks a deeper ache — pouring maternal love into children who aren't hers because she believes she'll never have her own.",
+      "listener_state": "Gentle warmth and curiosity — who is this woman, and why does caring for other people's children feel like her 'favorite part of the day'?"
+    },
+    {
+      "n": 2,
+      "what_happens": "Backstory establishes Talia as wolfless and low-status within the Red Moon Pack, ostracized and bullied for it, but resigned rather than bitter.",
+      "underlying_emotion": "Suppressed shame at being fundamentally 'lesser' among her own kind, buried under practiced indifference.",
+      "listener_state": "Sympathy building — an underdog frame is set before any romance enters the picture."
+    },
+    {
+      "n": 3,
+      "what_happens": "Flashback: Talia meets her arranged mate James for the first time as an adult; he recoils at her plainness and lack of a wolf, then formally rejects her on the spot.",
+      "underlying_emotion": "Devastating humiliation — being discarded by the one person fate assigned to want her, in the very moment they meet.",
+      "listener_state": "Sharp indignation on her behalf — the injustice of being judged and thrown away in seconds."
+    },
+    {
+      "n": 4,
+      "what_happens": "James takes Marcy — Talia's lifelong tormentor — as his new Luna two weeks later, leaving Talia alone; the narration explicitly plants the question of whether she'll ever find her true fated mate.",
+      "underlying_emotion": "Grief compounded by isolation — mourning a bond she never truly had, now permanently sealed shut.",
+      "listener_state": "The core live question is planted here — will she find her real mate? — priming the audience to watch for him."
+    },
+    {
+      "n": 5,
+      "what_happens": "Cut to Damon, Alpha of the powerful Dark Howlers pack, riding toward Red Moon with his Beta Caden; he's spent years searching for his fated mate without success and is skeptical that James and Marcy are truly bonded.",
+      "underlying_emotion": "Weary restlessness — a powerful man quietly worn down by an incomplete life no status can fix.",
+      "listener_state": "New protagonist introduced — curiosity shifts to whether this searching Alpha and the just-established heroine will collide."
+    },
+    {
+      "n": 6,
+      "what_happens": "Back at Red Moon, Talia secretly witnesses Marcy having an affair in the woods with an unidentified man, then narrowly avoids being caught eavesdropping.",
+      "underlying_emotion": "Anxious guilt at holding a dangerous secret she never wanted, paired with fear of discovery.",
+      "listener_state": "Planted mystery #2 — who is Marcy's lover, and what will Talia do with this knowledge?"
+    },
+    {
+      "n": 7,
+      "what_happens": "Damon and his betas arrive at the Red Moon packhouse; the instant he steps out of the car, his wolf reacts violently to a scent in the air — 'She's here. My mate.'",
+      "underlying_emotion": "Sudden electric hope after years of fruitless searching — disbelief that the moment has finally arrived.",
+      "listener_state": "Anticipation spikes — the mate has arrived on scene; the audience now waits for the physical reveal."
+    },
+    {
+      "n": 8,
+      "what_happens": "At the welcome party, Damon catches Talia's scent again and then sees her on the patio for the first time; time seems to stop as he takes in her silver-eyed, otherworldly beauty.",
+      "underlying_emotion": "Overwhelming, involuntary awe — being struck by something he can't rationally explain.",
+      "listener_state": "Payoff-adjacent excitement — the mate has finally been visually identified, but not yet confirmed by bond."
+    },
+    {
+      "n": 9,
+      "what_happens": "Marcy immediately snaps at Talia to take the pups away before Damon can approach her, and Talia is hustled out of sight; Damon is left disoriented, unable to explain to Caden why he hasn't felt the wolf bond he'd expect with a true mate.",
+      "underlying_emotion": "Frustrated confusion — wanting something he can't yet claim or even name correctly.",
+      "listener_state": "Tension of interruption — the couple's first possible contact is snatched away before it can develop, raising the stakes on when/how they'll actually meet."
+    },
+    {
+      "n": 10,
+      "what_happens": "Marcy tries and fails to seduce Damon before the party ends, then leaves to secretly murder her own husband James in the woods, framing his death as a drinking accident.",
+      "underlying_emotion": "Marcy's cold, calculating hunger for power completely untethered from love or loyalty.",
+      "listener_state": "Shock and dread — a major, irreversible crime has just been committed in secret, raising the danger level of the world around Talia."
+    },
+    {
+      "n": 11,
+      "what_happens": "Later that night, Marcy sneaks into Damon's guest room and attempts to seduce him directly; Damon rebuffs her coldly and throws her out, remaining consumed by thoughts of the unnamed 'copper-haired girl.'",
+      "underlying_emotion": "Damon's quiet loyalty to a bond he hasn't even confirmed yet, resisting temptation without hesitation.",
+      "listener_state": "Reassurance about the hero's character — he's already proven faithful to a mate he hasn't officially met, deepening investment in the eventual reunion."
+    },
+    {
+      "n": 12,
+      "what_happens": "Down in the dungeon where she's forced to live, Talia is savagely beaten by Alpha Edward (Marcy's father) with a wolfsbane-soaked whip until she loses consciousness, an act framed as routine punishment.",
+      "underlying_emotion": "Terror and learned helplessness — enduring near-fatal violence as an ordinary, expected part of her life.",
+      "listener_state": "Visceral alarm and protective urgency — the stakes of her survival are made brutally, physically real."
+    },
+    {
+      "n": 13,
+      "what_happens": "Talia wakes in the pack hospital and, alone in the bathroom mirror, discovers her left eye has turned an inexplicable glowing violet.",
+      "underlying_emotion": "Disoriented fear of her own body — confusion tipping toward a supernatural unknown she can't control.",
+      "listener_state": "Genre-mystery hook — what is happening to her, and is it connected to Damon's arrival?"
+    },
+    {
+      "n": 14,
+      "what_happens": "Over the following days her transformation spreads — both eyes turning violet and her hair shifting from copper to silver — while she disguises herself with a cap and sunglasses and continues working, avoiding Damon at all costs.",
+      "underlying_emotion": "Mounting dread of exposure — hiding a change she doesn't understand from people who could punish or exploit it.",
+      "listener_state": "Sustained suspense — the transformation mystery stays open and unexplained, layered on top of the still-unmet mate question."
+    },
+    {
+      "n": 15,
+      "what_happens": "Talia returns to the nursery to see the pups and comes face-to-face with Damon for the first time; they exchange names, and as he compliments her strange eyes and reaches to brush her hat aside, electricity passes between them, cut off mid-reaction as the text ends.",
+      "underlying_emotion": "Talia's breathless, disbelieving wonder — daring to feel seen and beautiful for the first time in her life, exactly as PS 1 promised.",
+      "listener_state": "Peak lean-in — the two threads (mate-search and transformation) finally converge in the same scene, cut at the height of first real contact."
+    }
+  ],
+  "observations": "Base = fitp. Q1 (34.8%) is unusually structurally dense: it interleaves THREE parallel threads — (1) Talia's rejection/orphan-of-love backstory tied directly to the PS's 'never have pups of my own' frame, (2) Damon's parallel search-for-mate arc introduced independently and only converging with Talia near the very end of Q1, and (3) a violent power-transformation subplot (Edward's beating -> Talia's eyes/hair changing -> Sylvie not yet even introduced within this Q1 slice) that gives the PS's 'unlocked the hidden power' promise a literal, visible payoff before the couple ever speaks. Marcy is established as both seductress-antagonist toward Damon and a murderer (kills James off-page) well before Q1 ends, raising danger stakes independent of the romance. The Q1 boundary (34.8%) lands mid-sentence in the nursery reunion scene, immediately after Damon and Talia exchange names and he touches her hat/eyes — i.e., the cut lands just past first real face-to-face contact but before any bond-confirmation or new plot information, which reads as a tension-injection stopping point (charged first-contact moment, deliberately withheld resolution) rather than a soft hand-extend. The live open questions carried past the boundary: will Damon recognize her as his mate given the still-unfelt wolf bond; what is causing her transformation; and will Marcy/Edward discover and punish the contact just witnessed."
+}

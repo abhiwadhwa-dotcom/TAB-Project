@@ -1,0 +1,181 @@
+{
+  "script_code": "RCPI4272",
+  "base": "fitp",
+  "q1_pct": 42.9,
+  "winning_ps": "PS 2",
+  "ps_text_full_verbatim": "\"The dead are whispering her name,\" the Seer warned Alpha Damon. \"The copper-haired slave with no wolf, no worth. The Veil is thinning—and if she does not accept you as her mate, the Blood Moon will rise, and the wolf world will fall.\"",
+  "ps_frames": {
+    "opening_~30_words": "\"The dead are whispering her name,\" the Seer warned Alpha Damon. \"The copper-haired slave with no wolf, no worth. The Veil is thinning—and if she does not accept you as",
+    "closing_~30_words": "slave with no wolf, no worth. The Veil is thinning—and if she does not accept you as her mate, the Blood Moon will rise, and the wolf world will fall.\"",
+    "note": "PS 2 is only 43 words total (single continuous quote from the Seer to Damon), so the opening and closing ~30-word windows overlap almost entirely — this is a short, single-register PS with no mid-PS emotional shift."
+  },
+  "q1_boundary": {
+    "method": "Story content (PS and all bracketed sluglines stripped) = 47,432 characters. 42.9% = 20,348 characters.",
+    "last_20_words_at_cutoff": "a warrior. That means you are strong. You will get through this. The packs think you are nothing… yet their"
+  },
+  "beat_count": 27,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "Princess Marcy backhands Talia across the face, calling her 'The Orphan' — no wolf, no family, no value — establishing that the pack starves, whips, and forces her to scrub blood from the floors.",
+      "underlying_emotion": "Learned worthlessness and habituated humiliation — she has absorbed the pack's verdict that she is subhuman.",
+      "listener_state": "Shock at the casual cruelty — immediate sympathy question: how has she survived this, and will she ever fight back?"
+    },
+    {
+      "n": 2,
+      "what_happens": "Talia spits blood at Marcy's boots after a kick to the ribs; Marcy beats her harder and this act is flagged as 'the mistake' that gets her thrown into the catacombs and sets fate in motion.",
+      "underlying_emotion": "A flash of suppressed defiance breaking through fear — a refusal to be fully erased, even knowing the cost.",
+      "listener_state": "Rooting-interest spike for her small act of resistance, immediately undercut by dread about the punishment to come."
+    },
+    {
+      "n": 3,
+      "what_happens": "Parallel cut: 'across the realm... her fated mate bled for the first time' — the narration explicitly links Talia's punishment to an unseen bond igniting elsewhere.",
+      "underlying_emotion": "Dramatic irony rather than character emotion — Talia has no idea a bonded fate is stirring the moment she is being brutalized.",
+      "listener_state": "Curiosity hook — the two threads are announced as connected before either character knows it; listener is now ahead of both leads."
+    },
+    {
+      "n": 4,
+      "what_happens": "Damon stands before the Seer, Cassandra; he resists taking orders from anyone but complies when she demands his hand, and she slashes it with a knife to draw blood.",
+      "underlying_emotion": "Irritated compliance masking vulnerability — he obeys despite himself, suppressing unease he won't name.",
+      "listener_state": "Curiosity about who this arrogant Alpha is and what ritual is being performed on him."
+    },
+    {
+      "n": 5,
+      "what_happens": "Marcy hauls Talia through the dark stairwell into the old catacombs; the door slams; Talia curls up and cries, wanting to die, while the narration notes a bond is being forged elsewhere.",
+      "underlying_emotion": "Total despair — a wish to simply stop existing.",
+      "listener_state": "Heartbreak plus foreboding — the listener knows (she doesn't) that something larger is happening to her right now."
+    },
+    {
+      "n": 6,
+      "what_happens": "Cassandra drips Damon's blood onto the crystal ball and chants a binding rhyme ('With blood I bind, with fate I play...') as the orb darkens and swirls crimson.",
+      "underlying_emotion": "Cassandra's focused ritual intent; Damon is startled, more indignant than frightened, at being cut.",
+      "listener_state": "Mystery-building — what exactly is this spell doing, and to whom?"
+    },
+    {
+      "n": 7,
+      "what_happens": "In the catacombs, Talia feels a shiver down her spine and a vibration in her chest; the same chanted words echo through her bones though she cannot hear them spoken; 'something was waking... inside her too.'",
+      "underlying_emotion": "Eerie disorientation curdling into a dawning, unnamed unease about a power she doesn't understand inside her own body.",
+      "listener_state": "Goosebump curiosity — confirmation that the ritual across the realm is physically reaching her; the bond is real."
+    },
+    {
+      "n": 8,
+      "what_happens": "Damon insists he came only under threat from the Elders; Cassandra calls him a liar, saying he's terrified of what's breaking inside him; Damon growls 'I fear nothing.'",
+      "underlying_emotion": "Defensive denial papering over real, rising fear he refuses to voice.",
+      "listener_state": "Watching the crack in his armor widen — tension builds around what he's actually afraid of."
+    },
+    {
+      "n": 9,
+      "what_happens": "Talia, afraid but drawn by an inexplicable pull, limps deeper into the tunnels to a burnt-black, rune-carved door pulsing with dark energy, hesitates, then shoves it open.",
+      "underlying_emotion": "Fear warring with an almost compulsive pull she can't resist or explain.",
+      "listener_state": "Suspense — what's behind the door, and why does she feel compelled toward it?"
+    },
+    {
+      "n": 10,
+      "what_happens": "Cassandra tells Damon his mate is a child of the Moon Goddess; Damon freezes, his chest tightening, and calls it 'Impossible.'",
+      "underlying_emotion": "Shock and reflexive denial at a truth that threatens his sense of control.",
+      "listener_state": "Anticipation — the central reveal is landing; what does this mean for the still-unnamed girl?"
+    },
+    {
+      "n": 11,
+      "what_happens": "Talia enters the glowing prophecy chamber, sees a rippling black mirror showing a bleeding, storm-eyed man she somehow recognizes in her soul, then falls to her knees as a prophecy pours from her own mouth in a voice not her own ('The Wolf King is broken... If she loves him, the packs survive. If she does not, the wolf world burns'), leaving her panting and asking who she really is.",
+      "underlying_emotion": "Loss of bodily control and possession-like awe shading into terror at being spoken through by something bigger than herself.",
+      "listener_state": "Chills — the two mirrored ritual scenes converge explicitly; the stakes (love/war) are now stated outright for the first time."
+    },
+    {
+      "n": 12,
+      "what_happens": "Cassandra warns Damon that if his mate doesn't fall in love with him by the next blood moon, the entire wolf world burns and the packs will devolve into civil war; Damon insists 'You're lying' even as a cold sweat forms on his neck.",
+      "underlying_emotion": "Mounting dread breaking through his bravado, though he won't admit it aloud.",
+      "listener_state": "Ticking-clock tension is now explicit — a deadline has entered the story."
+    },
+    {
+      "n": 13,
+      "what_happens": "Alone in the catacombs, Talia reflects that she has no last name, no wolf, no parents — she is invisible to everyone — yet feels a strange pull, as if someone far above is demanding to know her name.",
+      "underlying_emotion": "The ache of total erasure colliding with an unbidden flicker of significance she can't yet trust.",
+      "listener_state": "Sympathetic ache paired with quiet hope — will she turn out to matter after all?"
+    },
+    {
+      "n": 14,
+      "what_happens": "Cassandra tells Damon he'll recognize his mate by her scent alone and that he 'will bow' to her; Damon snaps 'I bow to no one!' and storms out as Cassandra warns that if the girl doesn't choose him, darkness will swallow him and the packs will turn on each other.",
+      "underlying_emotion": "Wounded alpha pride at the idea of submitting to anyone, with an unvoiced fear underneath the fury.",
+      "listener_state": "Enemies-to-fate-partners friction seeded early — resistance to the very bond the listener knows is coming."
+    },
+    {
+      "n": 15,
+      "what_happens": "Outside under a thin crescent moon, Damon counts down: 'Only 30 days until the next blood moon,' wondering where and who this girl is.",
+      "underlying_emotion": "Quiet isolation and anxiety leaking through his usual control now that he's alone.",
+      "listener_state": "The countdown becomes concrete — stakes now have a fixed, ticking deadline."
+    },
+    {
+      "n": 16,
+      "what_happens": "Two weeks pass: Talia hides in her room or is dragged out as the pack's punching bag; mocked by the Omegas, she whispers to herself, doubting the prophecy was ever real and calling herself a fool for hoping — yet something in her blood still flickers and refuses to fully die.",
+      "underlying_emotion": "Despair curdling into self-doubt, with a stubborn, barely-alive ember of hope underneath.",
+      "listener_state": "Rooting interest deepens — will hope survive the daily grind of abuse before help arrives?"
+    },
+    {
+      "n": 17,
+      "what_happens": "Parallel: over the same two weeks, Damon visits every allied pack and returns empty-handed and heavier in heart, quietly whispering doubt that the prophecy might be a cruel trick as the thirty days slip away; an Omega summons him to the Elders.",
+      "underlying_emotion": "Frustration and helplessness leaking through his alpha bravado as his search fails.",
+      "listener_state": "Shared frustration — the listener knows the two halves of the puzzle are near each other but still can't connect, raising urgency."
+    },
+    {
+      "n": 18,
+      "what_happens": "The Elders tell Damon they've found his Luna and he will marry her in two weeks; exhausted, he agrees out of resignation, not hope — the narration then reveals that his betrothed, the Red Moon princess, is the very Marcy who tortures his real fated mate, and that the wedding timeline lines up with the delegation visit.",
+      "underlying_emotion": "Numb resignation in Damon, who has no idea of the collision he's just agreed to.",
+      "listener_state": "Peak dramatic irony — the listener alone sees the devastating collision course forming; neither lead can see it yet."
+    },
+    {
+      "n": 19,
+      "what_happens": "That night, a drunk Alpha Edward comes to Talia's room, strangles her, throws her into a wall of broken glass, and whips her with a wolfsbane-soaked lash until she nearly loses consciousness; as darkness takes her, she hears the mysterious chant again and finds the blackness almost peaceful.",
+      "underlying_emotion": "Dissociation from unbearable pain, tipping into a passive longing for death as relief.",
+      "listener_state": "Visceral horror and urgent need for the story to change course — this cannot be allowed to continue."
+    },
+    {
+      "n": 20,
+      "what_happens": "POV shifts to first person: near-unconscious Talia floats in a strange abyss, wonders if this is death and decides it's 'peaceful... but a little boring,' then chooses to open her eyes anyway and gasps back awake, bloody and broken, in the dungeon bedroom.",
+      "underlying_emotion": "Eerie, almost dissociated calm in the abyss giving way to a small, stubborn will to keep living rather than any dramatic will-to-fight.",
+      "listener_state": "Relief mixed with intrigue — something supernatural touched her in that in-between space, and the register has just shifted to her own voice for the first time."
+    },
+    {
+      "n": 21,
+      "what_happens": "Washing up before facing the day, Talia sees in the mirror that the iris of her left eye has turned a bright, glowing violet while her right eye is still its normal silver-gray.",
+      "underlying_emotion": "Sharp, disoriented fear at a change in her own body she cannot explain or blink away.",
+      "listener_state": "Mystery escalation — first hard physical proof that the prophecy is manifesting inside her, not just as chants and visions."
+    },
+    {
+      "n": 22,
+      "what_happens": "By evening her right eye has changed too, and she notices a chunk of her copper hair has turned silvery gray; she sniffs her shampoo bottle to rule out bleach, finds only strawberries, and admits she's never heard of a wolf's eyes or hair changing color like this.",
+      "underlying_emotion": "Bewilderment tipping toward quiet panic as her attempts to find a mundane explanation keep failing.",
+      "listener_state": "Curiosity compounding — the transformation is accelerating and undeniable; what will happen when someone else notices?"
+    },
+    {
+      "n": 23,
+      "what_happens": "Back in her room, Marcy is waiting; she clamps Talia's neck and forces her into a bow, threatening to send her back to the catacombs 'again' — Talia begins shaking uncontrollably, collapses to the floor sobbing, and silently begs the Moon Goddess to just let her go.",
+      "underlying_emotion": "Paralyzing terror and learned helplessness — her body shuts down before her mind can even process a way out.",
+      "listener_state": "Dread of imminent violence — will anyone or anything intervene this time?"
+    },
+    {
+      "n": 24,
+      "what_happens": "Marcy grabs Talia's chin, spots the violet eyes, panics that she's a 'mixed-blood,' and presses her thumbs toward Talia's eyes as if to blind her; Talia screams for her to stop, and time abruptly freezes around them both — mid-motion, mid-scream — as the prophecy chant thunders through her louder than ever.",
+      "underlying_emotion": "Raw animal panic at the threat of mutilation, instantly overtaken by awe/disbelief as reality itself seems to stop for her.",
+      "listener_state": "Peak suspense — the supernatural stakes just physically intruded on the abuse scene at the worst possible moment."
+    },
+    {
+      "n": 25,
+      "what_happens": "Inside the frozen moment, Talia pulls Marcy's hands off her face with startling ease; when time snaps back, her hands are glowing purple and the tops of Marcy's hands are burned where she touched them — then, just as suddenly, Talia's hands are normal again.",
+      "underlying_emotion": "Shock at her own unleashed power — equal parts fear of what she is and a flicker of vindication.",
+      "listener_state": "Adrenaline spike — the power is confirmed real, and for the first time it worked in her favor."
+    },
+    {
+      "n": 26,
+      "what_happens": "Marcy shrieks and stumbles back, threatens to kill Talia if she tells anyone, punches her in the stomach, and flees; alone again, Talia whispers thanks to the Moon Goddess for the 'miracle' and notes she feels calmer, if exhausted.",
+      "underlying_emotion": "Shaky relief and gratitude flooding in to replace terror, even though the threat has only been deferred, not resolved.",
+      "listener_state": "A brief exhale after the spike — a small, hard-won win before the story clearly escalates again."
+    },
+    {
+      "n": 27,
+      "what_happens": "That night in bed, Talia hears an actual spoken voice — 'Hello!' — inside her head, distinct from the chant; after searching the empty room in a panic, she realizes it's coming from within her. The voice names herself Sylvie, 'messenger of the Moon Goddess,' and deflects Talia's questions with 'Names don't matter yet. Destiny does.' Talia despairs that Sylvie has come 'a day too late,' since she's already been made a slave with no way out, and pours out everything that's happened to her, sobbing through the telling. Sylvie answers that Talia is a child of the Moon Goddess, a warrior, strong enough to get through this — that the packs think she is nothing, yet their fate relies solely on her — the sentence cutting off mid-declaration exactly at the Q1 boundary ('...yet their').",
+      "underlying_emotion": "Disorientation and fresh grief over lost time collapsing into the first real, external assertion of her own worth — which she has not yet decided whether to believe.",
+      "listener_state": "Emotional pivot at the cliff's edge — an ally has finally arrived and is mid-sentence declaring the heroine's destined importance when the excerpt is cut off, maximizing anticipation for whether she'll accept it."
+    }
+  ]
+}

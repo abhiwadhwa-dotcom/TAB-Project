@@ -1,0 +1,125 @@
+{
+  "code": "RCPI4013",
+  "base": "fitp",
+  "q1_pct": 43.1,
+  "winning_ps": "PS 1",
+  "file_id": "1oN3rdDLY15TN55_Aqr7dhxBRnuLsaZqFeNb1U37rVR8",
+  "file_id_note": "Task-provided file_id (...U37vR8) 404'd on read. Corrected via beat_evaluator/data/inventory.json entry for RCPI4013, which lists ...U37rVR8. Fetched successfully from the corrected ID.",
+  "ps_only": false,
+  "ps_1_full_text": "“Mirror, Mirror, touched by fate, Show the one that will be my mate.”\n\nThe mirror was meant for noble Alphas… For future queens. For powerful wolves.\n\nNot for the wolfless omega sweeping ashes from the floor.\n\nYet the Mirror awakened for her.\n\nDestiny doesn’t bow to pack laws. Fate chooses who it will.",
+  "ps_frames": "PS 1 in full (~52 words, opening and closing frame are the same short block): OPENS “Mirror, Mirror, touched by fate, Show the one that will be my mate. The mirror was meant for noble Alphas… For future queens. For powerful wolves. Not for the wolfless omega sweeping ashes from the floor.” CLOSES “Yet the Mirror awakened for her. Destiny doesn’t bow to pack laws. Fate chooses who it will.”",
+  "q1_boundary_text": "“Ugh, Talia. This is no way for a warrior to behave. Get yourself together,” the voice chided. Talia realized the voice was coming from inside her head. “Who… who are you?” she asked hesitantly, worried that she’d gone insane. “I am the messenger of the Moon Goddess. The whisperer of the moon. But I like you, so I’ll let you call me Sylvie.”",
+  "total_story_chars_after_ps_and_slugline_strip": 47304,
+  "q1_target_chars_at_43_1_pct": 20388,
+  "beat_count": 18,
+  "beat_table": [
+    {
+      "n": 1,
+      "what_happens": "World-building establishes the Mirror of Selene as a sacred relic that reveals fated mates and hidden destinies -- but only to noble Lunas, never to servants.",
+      "underlying_emotion": "Collective reverence/mystique around the mirror's power (world-level, not yet personal to Talia)",
+      "listener_state": "Curiosity about the rules of this world -- who is allowed to see their fate, and who isn't"
+    },
+    {
+      "n": 2,
+      "what_happens": "In the carriage to the temple, Princess Marcy taunts Talia, calling her a 'wolfless mutt' who will never be chosen and whose 'very existence is a mistake.'",
+      "underlying_emotion": "Talia -- humiliation and rehearsed, resigned shame; Marcy -- smug entitlement",
+      "listener_state": "Sympathy for Talia and anger at Marcy -- rooting against the bully from beat one"
+    },
+    {
+      "n": 3,
+      "what_happens": "They arrive at the temple; the shaman Gideon greets them but stares at Talia noticeably longer than protocol requires.",
+      "underlying_emotion": "Talia -- unease and self-doubt ('Why is he looking at me like that? Does he know something I don't?')",
+      "listener_state": "Planted mystery -- a small, specific detail (the stare) that promises to matter later"
+    },
+    {
+      "n": 4,
+      "what_happens": "Marcy rushes to the mirror certain it will confirm her glorious destiny, but the glass stays dark and silent, refusing to respond to her at all.",
+      "underlying_emotion": "Marcy -- disbelief curdling into rage at being denied the spotlight",
+      "listener_state": "Schadenfreude -- satisfaction at seeing the entitled 'chosen one' get rejected"
+    },
+    {
+      "n": 5,
+      "what_happens": "While Gideon and Edward manage Marcy's tantrum, unnoticed Talia is drawn toward the mirror even though she immediately tells herself it has nothing to show a wolfless servant.",
+      "underlying_emotion": "Talia -- suppressed, almost-forbidden hope layered over deep self-doubt ('I'm wolfless... I'm weak')",
+      "listener_state": "Lean-in anticipation -- will the mirror that rejected the princess respond to the servant instead?"
+    },
+    {
+      "n": 6,
+      "what_happens": "The instant Talia touches the mirror it awakens: a silver wolf appears in the glass, then a second wolf -- dark, powerful -- rises out of the void behind it.",
+      "underlying_emotion": "Talia -- awe fused with fear at witnessing something meant to be forbidden to her",
+      "listener_state": "High curiosity -- two wolves, not one; which is hers, and who is the dark one?"
+    },
+    {
+      "n": 7,
+      "what_happens": "The vision vanishes and the mirror is left cracked; Marcy catches Talia at the glass and slaps her, accusing her of stealing her vision.",
+      "underlying_emotion": "Talia -- instinctive fear and denial; Marcy -- possessive fury at being upstaged",
+      "listener_state": "Dread -- Talia is about to be punished for something she never chose to happen"
+    },
+    {
+      "n": 8,
+      "what_happens": "Alpha Edward, horrified at the cracked mirror, yanks Talia away by the collar and apologizes to Gideon -- but Gideon's lingering look at Talia is quiet recognition, not anger.",
+      "underlying_emotion": "Gideon -- reverent recognition, a contrast to Edward's shame and rage; Talia -- bewildered confusion",
+      "listener_state": "Seeded mystery deepens -- an authority figure clearly suspects Talia is significant, unlike her own family"
+    },
+    {
+      "n": 9,
+      "what_happens": "On the silent ride home, Marcy hisses a final threat never to touch the mirror again -- but privately, Talia feels an unfamiliar warmth and pull stirring in her chest.",
+      "underlying_emotion": "Talia -- fear layered under a new, unfamiliar flicker of hope she doesn't understand",
+      "listener_state": "Anticipation of change -- something has been set in motion that even Talia can feel"
+    },
+    {
+      "n": 10,
+      "what_happens": "Cutaway: far to the north, Alpha Damon visits the same temple and is stopped cold by an unfamiliar scent -- freesia and citrus -- that his wolf refuses to let go of.",
+      "underlying_emotion": "Damon -- bewilderment fighting against denial ('Nonsense,' 'it means nothing')",
+      "listener_state": "Dramatic irony and dread -- the audience knows this is Talia's scent; will he find her?"
+    },
+    {
+      "n": 11,
+      "what_happens": "Damon questions Gideon and learns only 'a servant girl' (unnamed) was present besides Marcy; he then sees the freshly cracked mirror himself and his wolf confirms, 'She was here. Our mate.'",
+      "underlying_emotion": "Damon -- reluctant certainty breaking through his usual iron control; a thread of dread beneath his power",
+      "listener_state": "Rising tension -- Damon now has a mission and a scent to chase; a countdown is planted"
+    },
+    {
+      "n": 12,
+      "what_happens": "That night, a furious, whiskey-drunk Alpha Edward storms into Talia's room and whips her repeatedly for cracking the sacred mirror, beating her until her body gives out.",
+      "underlying_emotion": "Talia -- terror collapsing into numb dissociation as the pain overwhelms her",
+      "listener_state": "Visceral dread/horror -- genuine fear for whether she survives the beating"
+    },
+    {
+      "n": 13,
+      "what_happens": "Talia drifts into an eerie, dreamlike near-death limbo, half-wondering if she has died, before gasping back to consciousness -- bloodied but alive.",
+      "underlying_emotion": "Talia -- unsettling calm bordering on relief at the idea of death, then disorientation on waking",
+      "listener_state": "Relief tangled with unease -- she survived, but at what cost, and for how long?"
+    },
+    {
+      "n": 14,
+      "what_happens": "Cleaning herself the next day, Talia discovers one eye has turned violet and a section of her hair has turned silver -- with no explanation for either.",
+      "underlying_emotion": "Talia -- bewildered alarm ('What is happening to me?!')",
+      "listener_state": "Intrigue -- visible, undeniable proof that something is physically changing in her"
+    },
+    {
+      "n": 15,
+      "what_happens": "Marcy returns to 'finish' the punishment, grabbing Talia by the neck and pressing her thumbs toward her eyes to blind her -- and in that instant, time itself freezes around them.",
+      "underlying_emotion": "Talia -- panic spiking into primal self-preservation",
+      "listener_state": "Adrenaline spike -- is she about to be permanently maimed? What just froze time?"
+    },
+    {
+      "n": 16,
+      "what_happens": "As Talia shoves Marcy's hands away, her own hands glow violet and burn Marcy's skin on contact -- an involuntary power awakening in self-defense.",
+      "underlying_emotion": "Talia -- shock at her own power, the first flicker of agency after pure victimhood",
+      "listener_state": "Triumphant surprise -- the underdog finally has teeth, if only by accident"
+    },
+    {
+      "n": 17,
+      "what_happens": "Left alone and unexpectedly unharmed, Talia thanks the Moon Goddess out loud, sensing that something profound is shifting inside her.",
+      "underlying_emotion": "Talia -- cautious gratitude and wonder starting to displace despair",
+      "listener_state": "Quiet hope -- the first real turning point after an unbroken run of suffering"
+    },
+    {
+      "n": 18,
+      "what_happens": "That night, half-asleep, Talia hears an unfamiliar woman's voice speaking inside her own head, who identifies herself as 'the messenger of the Moon Goddess' and tells Talia to call her Sylvie. Q1 cuts off as Talia begins to ask who -- or what -- Sylvie really is.",
+      "underlying_emotion": "Talia -- startled disbelief edging into fragile, disoriented hope that she isn't alone",
+      "listener_state": "Hook state at the Q1 cutoff -- first direct contact with her wolf/spirit guide, cut mid-reveal right as the biggest new question of the episode opens"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "script_code": "RCPI6091",
+  "base": "rof",
+  "q1_pct": 12.7,
+  "winning_ps": "PS 2",
+  "ps_full_text": "Alpha Damon's wolf dragged him to the omega's door. Talia's freesia scent overtook him, like a destiny he was fated to. But the Alpha is arranged to marry the evil pack house princess, Marcy—who chained Talia up like her pet. Marcy placed a collar around Talia's neck and paraded her through gilded halls on a leash. She had no idea the most powerful Alpha on the continent could smell her cruelty all over her omega—and wanted blood for it.",
+  "ps_opening_frame": "Alpha Damon's wolf dragged him to the omega's door. Talia's freesia scent overtook him, like a destiny he was fated to. But the Alpha is arranged to marry the evil pack house princess, Marcy—who chained Talia up like her pet.",
+  "ps_closing_frame": "Marcy placed a collar around Talia's neck and paraded her through gilded halls on a leash. She had no idea the most powerful Alpha on the continent could smell her cruelty all over her omega—and wanted blood for it.",
+  "q1_boundary_last_words": "wasn't alone. There was Marcy. On her knees. Between Damon's legs. Marcy whipped around, her eyes blazing with fury as they locked onto Talia's. Th[e insolence!]",
+  "stripped_story_char_count": 45725,
+  "q1_char_cutoff": 5807,
+  "beat_count": 13,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "The Moon marks baby Talia at birth as an all-powerful Luna, but Alpha Edward realizes this threatens his own daughter Marcy's future ascension.",
+      "underlying_emotion": "Edward's cold fear of losing dynastic power to a rival heir",
+      "listener_state": "ominous curiosity — what will a powerful man do to a threat this small?"
+    },
+    {
+      "n": 2,
+      "what_happens": "Edward strips baby Talia of her Luna strength, suppresses her wolf, and erases all record of her existence.",
+      "underlying_emotion": "Edward's ruthless, premeditated cruelty toward an infant",
+      "listener_state": "injustice-anger on Talia's behalf, dread of what's coming"
+    },
+    {
+      "n": 3,
+      "what_happens": "Talia grows up recast as a servant in the attic — labeled a mistake, a stray, with no acknowledgment of her true nature.",
+      "underlying_emotion": "Talia's internalized shame and sense of worthlessness from being discarded",
+      "listener_state": "sympathy — rooting for the wronged child before she can even speak"
+    },
+    {
+      "n": 4,
+      "what_happens": "On her fifth birthday Talia is called downstairs hoping she is finally being acknowledged, only to be handed over as a 'gift' — Marcy's pet.",
+      "underlying_emotion": "Talia's crushed hope curdling instantly into humiliation",
+      "listener_state": "gut-punch — the false hope-then-cruelty beat lands hard"
+    },
+    {
+      "n": 5,
+      "what_happens": "Marcy forces Talia to crawl on all fours on a leash and collar, publicly mocked as 'bad dog' in front of the nobility.",
+      "underlying_emotion": "Talia's degradation and shame at being paraded like an animal",
+      "listener_state": "outrage — urgent want for Talia to be rescued"
+    },
+    {
+      "n": 6,
+      "what_happens": "Across fifteen years Talia sleeps on stone, eats from a trough like a pig, and is handcuffed and shoved when she hesitates.",
+      "underlying_emotion": "Talia's exhaustion and despair from prolonged, grinding abuse",
+      "listener_state": "heavy sympathy — sustained dread, waiting for any break in the suffering"
+    },
+    {
+      "n": 7,
+      "what_happens": "Despite the despair, something inside Talia refuses to die — she keeps praying to the Moon Goddess rather than giving up entirely.",
+      "underlying_emotion": "Talia's buried, stubborn will to survive beneath the degradation",
+      "listener_state": "quiet hope planted — she's not broken yet, a live question of when it turns"
+    },
+    {
+      "n": 8,
+      "what_happens": "Alpha Damon — the most powerful, untouchable Alpha who has rejected every political match — arrives at the Red Moon packhouse for the first time.",
+      "underlying_emotion": "Damon's guarded scorn toward love and toward being tamed by anyone",
+      "listener_state": "anticipation — the rescuer figure has entered the story"
+    },
+    {
+      "n": 9,
+      "what_happens": "Alpha Edward introduces Damon to Princess Marcy as a marriage prospect; Talia privately dreads what a crueler, more powerful Luna would mean for her.",
+      "underlying_emotion": "Talia's private fear that her suffering is about to get worse",
+      "listener_state": "worry for Talia layered with dramatic irony — the audience senses Damon isn't what Marcy thinks"
+    },
+    {
+      "n": 10,
+      "what_happens": "The moment Damon and his mated Betas Caden and Maya step onto Red Moon grounds, Damon's wolf senses something is deeply wrong with the pack.",
+      "underlying_emotion": "Damon's instinctive unease and distrust of his hosts",
+      "listener_state": "suspicion — seeds planted for a coming conflict with Edward's household"
+    },
+    {
+      "n": 11,
+      "what_happens": "At the welcome feast, Marcy postures to win Damon's favor while her friend Nora openly covets him too, sparking a jealous undercurrent.",
+      "underlying_emotion": "Marcy's controlling ambition colliding with Nora's brazen desire",
+      "listener_state": "social-tension curiosity — a rivalry forming in the background"
+    },
+    {
+      "n": 12,
+      "what_happens": "The cruel omega ringleader Anna bullies Talia into delivering towels to Damon's room against her will.",
+      "underlying_emotion": "Talia's fear of punishment and powerlessness against her tormentors",
+      "listener_state": "dread — Talia is being pushed toward a room she's afraid to enter"
+    },
+    {
+      "n": 13,
+      "what_happens": "Talia opens the door and finds Damon with Marcy in a compromising position; Marcy whips around, furious, having caught Talia witnessing it — cut off mid-reaction at the Q1 boundary.",
+      "underlying_emotion": "Talia's shock and mortification; Marcy's rage at being seen and at Talia's presence",
+      "listener_state": "sharp cliffhanger tension — what happens to Talia now that she's been caught looking?"
+    }
+  ]
+}

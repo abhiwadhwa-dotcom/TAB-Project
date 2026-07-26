@@ -1,0 +1,107 @@
+{
+  "script_code": "RCPI3963",
+  "base": "fitp",
+  "q1_pct": 43.8,
+  "winning_ps": "PS 2",
+  "ps_only": false,
+  "ps_frames": {
+    "opening": "They say only Lunas can glimpse their fates in the sacred mirror. So what happens when a wolfless, omega servant stands before that very mirror and sees the impossible?",
+    "closing": "Far to the north, the realm's fiercest Alpha breathes in a scent his wolf refuses to forget. She's out there. His mate. And he'll cross any border to claim her."
+  },
+  "q1_boundary_text": "the voice chides. I realize the voice is coming from inside my head. \"Who.. who are you?\" I ask hesitantly, worried that I've gone insane",
+  "beat_count": 15,
+  "beats": [
+    {
+      "n": 1,
+      "what_happens": "On the carriage ride to the temple, Marcy taunts Talia as a 'wolfless mutt' and reminds her that her wolf has gone silent for years, a permanent family shame.",
+      "underlying_emotion": "humiliation and resigned self-loathing at being defined as a mistake by the people who own her",
+      "listener_state": "sympathy for Talia paired with curiosity about why her wolf went silent"
+    },
+    {
+      "n": 2,
+      "what_happens": "At the temple, Marcy presses her palm to the sacred mirror expecting to see her fated Alpha, but the glass stays dark and lifeless, showing her nothing.",
+      "underlying_emotion": "Marcy's disbelief curdling into rage as her sense of entitlement is publicly denied",
+      "listener_state": "quiet satisfaction and anticipation — if the chosen daughter got nothing, who might the mirror actually be for?"
+    },
+    {
+      "n": 3,
+      "what_happens": "While Marcy's tantrum distracts everyone, Talia slips to the mirror herself, touches it, and quietly asks, 'Is there a future for me?'",
+      "underlying_emotion": "fragile, half-ashamed hope fighting against her own conviction that she is wolfless and worthless",
+      "listener_state": "lean-in curiosity — will the mirror answer the girl no one thinks matters?"
+    },
+    {
+      "n": 4,
+      "what_happens": "The mirror reveals a silver wolf, then a dark wolf rising behind it, the image pulsing like a heartbeat, before the glass cracks down its center.",
+      "underlying_emotion": "Talia's shock and disorientation — awe colliding with dread at an unasked-for revelation",
+      "listener_state": "wonder and urgency — what do the two wolves mean, and why did the mirror break?"
+    },
+    {
+      "n": 5,
+      "what_happens": "Marcy catches her, slaps her, and accuses her of stealing her vision; Edward drags Talia away and apologizes to Gideon, who watches Talia with quiet, unexplained recognition instead of anger.",
+      "underlying_emotion": "Talia's fear of imminent punishment beneath Gideon's private, reverent certainty about who she is",
+      "listener_state": "dramatic irony — the listener senses Gideon knows something the family doesn't"
+    },
+    {
+      "n": 6,
+      "what_happens": "On the ride home, Marcy threatens to carve a matching crack into Talia's face if she ever touches the mirror again, but Talia feels an unfamiliar warmth stir in her chest despite the threat.",
+      "underlying_emotion": "fear layered under a new, confusing flicker of hope she can't explain or suppress",
+      "listener_state": "anticipation — something in Talia is changing whether she wants it to or not"
+    },
+    {
+      "n": 7,
+      "what_happens": "Elsewhere at the same temple, Alpha Damon of the Dark Howlers catches an intoxicating, unfamiliar scent and feels his wolf declare it belongs to his fated mate.",
+      "underlying_emotion": "Damon's reflexive denial straining against an instinct he can't dismiss",
+      "listener_state": "parallel-track curiosity — the listener now holds two threads clearly about to collide"
+    },
+    {
+      "n": 8,
+      "what_happens": "Damon touches the now-cracked mirror and his wolf howls 'She was here. Our mate,' while Gideon reveals the mirror fractured right after the Red Moon party's visit.",
+      "underlying_emotion": "Damon's shaken disbelief giving way to a conviction he resents having",
+      "listener_state": "confirmation-seeking suspense — the pieces are visibly locking into place"
+    },
+    {
+      "n": 9,
+      "what_happens": "That night, a drunk and furious Alpha Edward storms into Talia's dungeon room and whips her repeatedly for 'cracking the mirror,' calling her a mistake and a curse on the pack.",
+      "underlying_emotion": "Talia's raw terror and helplessness under repeated, escalating violence",
+      "listener_state": "visceral distress and a protective urge — willing her to survive the beating"
+    },
+    {
+      "n": 10,
+      "what_happens": "Talia wakes bloodied in the dungeon and discovers her left eye has turned an impossible violet, then watches the color spread to her right eye and a streak of her hair turn silver.",
+      "underlying_emotion": "disoriented fear of an inexplicable transformation she can't stop or explain",
+      "listener_state": "intrigue — physical proof that something supernatural is happening to her"
+    },
+    {
+      "n": 11,
+      "what_happens": "Marcy returns to the dungeon, grips Talia by the neck in front of a mirror, spots her violet eyes, and presses her thumbs toward Talia's eyes to blind her.",
+      "underlying_emotion": "raw physical terror and certainty she is about to be permanently maimed",
+      "listener_state": "alarm and tension spike — immediate danger with no rescue in sight"
+    },
+    {
+      "n": 12,
+      "what_happens": "Time itself freezes around them — Talia pulls Marcy's hands away with ease while a fly hangs mid-air and water droplets hang suspended — then resumes, leaving Marcy's hands burned where Talia's glowing purple hands touched her.",
+      "underlying_emotion": "astonished disbelief at discovering a power she never knew she had",
+      "listener_state": "awe — the listener's disbelief mirrors Talia's, sharply raising the stakes"
+    },
+    {
+      "n": 13,
+      "what_happens": "Alone and still shaking, Talia thanks the Moon Goddess out loud for the miracle that just saved her from Marcy.",
+      "underlying_emotion": "fragile gratitude mixed with disbelief that anything or anyone is finally on her side",
+      "listener_state": "quiet relief threaded with anticipation of what comes next"
+    },
+    {
+      "n": 14,
+      "what_happens": "Later, a woman's voice suddenly speaks inside Talia's head; after searching an empty room, she realizes the voice is coming from within her own mind.",
+      "underlying_emotion": "startled disorientation bordering on fear that she is losing her sanity",
+      "listener_state": "mystery hook — who is speaking, and what does it mean?"
+    },
+    {
+      "n": 15,
+      "what_happens": "The voice identifies herself as the Moon Goddess's messenger and offers the name 'Sylvie,' just as Talia demands to know who is speaking and whether this could be her long-silent wolf finally waking.",
+      "underlying_emotion": "cautious, disbelieving hope that she isn't as powerless as she's always been told",
+      "listener_state": "cliffhanger anticipation right at the Q1 cutoff — is this her wolf finally awakening?"
+    }
+  ],
+  "observations": "Base=fitp Q1 runs a full origin arc rather than a single scene: mirror-vision-to-transformation-to-wolf-awakening. Structurally it interleaves a suffering-onset (Marcy taunts, Edward's whipping) with a parallel-POV thread (Damon's scent recognition at the same temple) well before any merge — a dual-POV dread/anticipation braid rather than pure single-POV suffering. The mirror-crack image (Beat 4) plants the load-bearing live question — 'silver wolf vs. dark wolf, what do they mean?' — which is still explicitly open at the Q1 cutoff (Talia has just confirmed Sylvie is likely her wolf but has NOT yet learned who/what the dark wolf is). A second live question is planted directly at the cutoff: is the new voice ('Sylvie') really Talia's wolf. The eye/hair transformation and the time-freeze power (Beats 10-12) are an unusual early-Q1 supernatural escalation for a fitp base, giving this Q1 a steeper stakes-escalation curve than a typical single-incident opening.",
+  "beat_table_source": "beat_evaluator (TOOL SEPARATION RULE compliant) — derived only from fetched script text, no diagnostic/status.csv fields used"
+}

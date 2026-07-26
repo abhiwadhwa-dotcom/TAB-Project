@@ -1,0 +1,78 @@
+{
+  "code": "RCPI1919",
+  "base": "rof",
+  "q1_pct": 0.3,
+  "winning_ps": "PS 4",
+  "ps_only": true,
+  "ps_verbatim": "“I never imagined an Alpha would fall for me, not while being pleasured by the princess.” Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift. When the most powerful Alpha in the realm came to marry the pack’s cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them…",
+  "ps_frames": {
+    "opening_~30_words": "“I never imagined an Alpha would fall for me, not while being pleasured by the princess.” Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
+    "closing_~30_words": "When the most powerful Alpha in the realm came to marry the pack’s cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them…"
+  },
+  "q1_boundary_text": "PS-only — no story content in Q1",
+  "beat_count": 10,
+  "beat_table": [
+    {
+      "n": 1,
+      "what_happens": "PS opens with Talia's retrospective hook line: “I never imagined an Alpha would fall for me...” — spoken as an admission looking back from after the fact.",
+      "underlying_emotion": "disbelief at her own luck, laced with buried self-loathing that makes the outcome feel unthinkable to her",
+      "listener_state": "hooked curiosity — how does the lowest character in the story end up with the most powerful man?"
+    },
+    {
+      "n": 2,
+      "what_happens": "The hook's second clause lands the reveal in the worst possible moment: “...not while being pleasured by the princess.”",
+      "underlying_emotion": "humiliation, retroactively confessed — the falling-for-her moment is entangled with witnessing an intimate betrayal",
+      "listener_state": "shocked intrigue — what exactly did she walk in on, and how does that become the turning point?"
+    },
+    {
+      "n": 3,
+      "what_happens": "Talia is named outright as “the lowest of the low” before any scene plays out — a blunt status statement.",
+      "underlying_emotion": "internalized worthlessness, a self-concept flattened by rank rather than personality",
+      "listener_state": "sympathy beginning to form for an underdog introduced at absolute zero"
+    },
+    {
+      "n": 4,
+      "what_happens": "Her condition is specified: “beaten, starved” — concrete physical abuse stacked onto the status label.",
+      "underlying_emotion": "resignation to pain as routine, not an isolated incident",
+      "listener_state": "protective instinct activating — wanting to see her rescued from this"
+    },
+    {
+      "n": 5,
+      "what_happens": "A further diminishment lands: “too weak to even shift” — she fails even by the baseline standard of her own wolf nature.",
+      "underlying_emotion": "shame at being broken in a way that marks her as lesser even among omegas",
+      "listener_state": "stakes sharpen — she isn't just poor, she's structurally incomplete"
+    },
+    {
+      "n": 6,
+      "what_happens": "The Alpha is introduced by superlative only: “the most powerful Alpha in the realm” — no name yet, just scale.",
+      "underlying_emotion": "(implied, world-level) awe and fear this figure commands, widening the gap between him and Talia to its maximum",
+      "listener_state": "anticipation of an impossible pairing — the contrast is the promise"
+    },
+    {
+      "n": 7,
+      "what_happens": "The political situation is dropped in: the Alpha “came to marry the pack's cruel princess.”",
+      "underlying_emotion": "dread on Talia's behalf — the princess is already marked “cruel,” implying Talia's tormentor is the one about to gain power",
+      "listener_state": "rising tension — a wedding is already set in motion, an obstacle already standing"
+    },
+    {
+      "n": 8,
+      "what_happens": "The marriage's stated purpose is raised: it “was supposed to unite an unstable realm” — personal romance is now weighted against political consequence.",
+      "underlying_emotion": "inevitability pressing down, foreclosing any easy hope of the match falling apart on its own",
+      "listener_state": "stakes broaden — this isn't just a love story, a whole realm hangs on the marriage going through"
+    },
+    {
+      "n": 9,
+      "what_happens": "The pivot line fires: “Everything changed the moment...” — explicitly signaling a rupture is about to be described.",
+      "underlying_emotion": "a shift from resignation toward the possibility of upheaval, though not yet named",
+      "listener_state": "lean-in — this is clearly the payoff of the opening hook, arriving now"
+    },
+    {
+      "n": 10,
+      "what_happens": "The inciting incident is named but withheld mid-sentence: “...Talia accidentally walked in on them…” — PS ends on the ellipsis with no resolution.",
+      "underlying_emotion": "(implied) Talia's shock and humiliation at the moment of walking in, still unspecified to the listener",
+      "listener_state": "cliffhanger pull — the ellipsis withholds exactly what she saw, forcing continued listening to find out"
+    }
+  ],
+  "observations": "This is a PS-only Q1 (Q1%=0.3%) — there is essentially no original story content before the base begins; PS 4 IS the entire Q1. The PS is a compressed status+setup+cliffhanger hook (~71 words) rather than a scene: it stacks Talia's abjection (lowest of the low / beaten / starved / too weak to shift) against the Alpha's maximal power, then plants a single live question — what did Talia walk in on — and cuts on the ellipsis without answering it. No named antagonist action is dramatized in-scene; 'cruel princess' and the abuse are asserted as backstory rather than shown. The base (rof) picks up immediately after this cold open with the full dramatized kitchen-beating scene, meaning the PS's assertions (beaten/starved) are the promise the base scene then makes good on within its first page.",
+  "success": true
+}
