@@ -5,6 +5,26 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-26g] — SESSION CLOSE — 10 new winner beat tables extracted; /extract-beats skill built; winner count corrected**
+
+Beat Evaluator session. Key outcomes:
+
+1. **Tier 3 re-detection for 11 Pending winner candidates** — 10 qualified (q1_pct ≤ 45%), 1 did not (RCPI3194 at 46.8%).
+   New corrected q1_pct values: RCPI1626 6.2%, RCPI2173 9.3%, RCPI2174 10.5%, RCPI2157 19.9%,
+   RCPI2458 27.0%, RCPI2064 27.8%, RCPI1835 32.6%, RCPI5510 32.7%, RCPI2470 41.6%, RCPI3295 6.0% (base corrected rof→fitp).
+2. **10 new beat tables extracted** via `/extract-beats` workflow (wf_6b3ecb0a-28d). All 10 saved to `beat_evaluator/data/beat_tables/`. Inventory + Google Sheet synced. All 198 beats verified: 0 missing columns.
+3. **Winner count corrected** — actual state: 60 winner scripts total (51 Done — Winner Pass + 9 Done — Pair Winners). 49 have structured beat table JSON files. 11 are missing beat tables (9 pair winners + 2 Winner Pass: RCPI2456 base=mtva, RCPI3676 base=rof). 7 loser scripts exist (pair losers), 0 have beat table files.
+4. **Permanent rules added to CLAUDE.md:**
+   - WORKFLOW AGENT DESIGN RULE — discuss parallelism with user before launching any workflow
+   - AGENT TOOL-CALL LIMIT RULE — 20 tool calls for extraction, 10 for detection (validated: 200 agents, median=6, max=16)
+   - RULE CHANGE PROTOCOL — two-path grep (project root + external memory), scoped to active tool
+5. **architecture.md §9 fixed** — Tier 3 rule scoped to Pending scripts only (Done scripts unaffected).
+6. **architecture.md §10 added** — Inventory sync rule: update-inventory agent must always run both steps (inventory.json update + upload_inventory.py). Template prompt included.
+7. **`/extract-beats` skill created** — permanent bulk beat extraction skill with makePrompt() quality rules, 20 tool call cap, mandatory upload step, post-completion column verification.
+8. **RCPI3295 base corrected** — rof → fitp. Merge at Sylvie "Hello, moonshine!" at 6.0% of body. Manual correction after workflow agent hit tool call limit (pre-AGENT TOOL-CALL LIMIT RULE).
+
+---
+
 **[2026-07-26f] — SESSION CLOSE — Phase 1 COMPLETE: 49/49 winner beat tables extracted**
 
 Beat Evaluator session. Phase 1 of winner pass complete.
