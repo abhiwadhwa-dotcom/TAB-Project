@@ -93,6 +93,41 @@ until proven otherwise.
    - Confirm Google Sheet "Beat Eval Inventory" tab matches inventory.json.
    If behind, run the merge + upload before closing.
 
+3b. **[Beat Evaluator sessions] Beat table count cross-check** — if any beat extraction ran this session, run this before closing:
+
+   ```python
+   import json, os
+   with open('beat_evaluator/data/inventory.json') as f:
+       inv = json.load(f)
+   bt_files = set(f.replace('.json','') for f in os.listdir('beat_evaluator/data/beat_tables') if f.endswith('.json'))
+   done_codes = set(r['code'] for r in inv if r.get('status','').startswith('Done'))
+   in_files_not_done = bt_files - done_codes
+   done_no_file = done_codes - bt_files
+   print(f"beat_tables/ files: {len(bt_files)}")
+   print(f"Done in inventory: {len(done_codes)}")
+   print(f"MISMATCH — in beat_tables but not Done: {sorted(in_files_not_done)}")
+   print(f"MISMATCH — Done in inventory but no beat_table file: {sorted(done_no_file)}")
+   ```
+
+   - If `in_files_not_done` is non-empty: a beat table exists with no inventory record — investigate.
+   - If `done_no_file` is non-empty: a Done script has no beat table — flag it explicitly in the session state with the reason (pair analysis prose-only, wrong base, etc.).
+   - **A non-empty mismatch list must be highlighted in the CHANGELOG entry and session state — never silently accepted.**
+
+3c. **[Beat Evaluator sessions] Closing inventory.json status check** — run a final status summary to confirm the JSON is consistent:
+
+   ```python
+   import json
+   from collections import Counter
+   with open('beat_evaluator/data/inventory.json') as f:
+       inv = json.load(f)
+   statuses = Counter(r.get('status','') for r in inv)
+   for s, c in statuses.most_common():
+       print(f"{c:4d}  {s}")
+   ```
+
+   Report these counts in the session state so the next session opens with a known baseline.
+   Flag any unexpected statuses (e.g. a script showing "Pending" that should be "Done").
+
 4. **[Diagnostic Tool sessions] Check synthesis.md staleness** — run: `grep "lens_complete_verified" data/status.csv | wc -l` and compare to the coded count in synthesis.md §1. If more than 10 scripts behind, update §1/§9/§10 now (see SKILL.md Step 11-G staleness rule).
 
 5. **[Diagnostic Tool sessions] Confirm all cascade updates fired** — if any `q1_family` was assigned or corrected this session, confirm all four docs were updated (status.csv, backfill_tracker.md, q1_architecture_map.md, lens_levers.md). If any is missing, do it now.
