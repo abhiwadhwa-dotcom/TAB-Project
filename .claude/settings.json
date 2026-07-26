@@ -27,7 +27,9 @@
       "Read(//private/tmp/**)",
       "Read(//Users/abhiwadhwa/.claude/**)",
       "Bash(python3 /tmp/*)",
-      "Bash(git commit -m ' *)"
+      "Bash(python3 /private/tmp/claude-502/-Users-abhiwadhwa-Documents-TAB-Project/*/scratchpad/*)",
+      "Bash(git commit -m ' *)",
+      "Bash(python3 /private/tmp/claude-502/-Users-abhiwadhwa-Documents-TAB-Project/5e24e5aa-4a3f-490d-9cb8-a6aa1cc98809/scratchpad/bucket_ctr_scripts.py)"
     ],
     "defaultMode": "bypassPermissions"
   },
