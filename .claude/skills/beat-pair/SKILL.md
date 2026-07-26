@@ -405,14 +405,7 @@ git add beat_evaluator/model/beat_learnings.md beat_evaluator/model/architecture
 **Then log to Google Sheet (mandatory — runs after every pair):**
 
 ```bash
-python3 beat_evaluator/tools/track_pair.py \
-  --pair N \
-  --winner WINNER_CODE \
-  --loser LOSER_CODE \
-  --base BASE_ID \
-  --pattern "Pattern name (e.g. Pattern A / new)" \
-  --failure_mode "Failure mode (e.g. Type B / new)" \
-  --notes "One-line summary of the key learning"
+python3 beat_evaluator/tools/track_pair.py --pair N --winner WINNER_CODE --loser LOSER_CODE --base BASE_ID --pattern "Pattern name" --failure_mode "Failure mode" --notes "One-line summary of the key learning"
 ```
 
 Expected output: `✓ Pair N logged to Beat Pair Tracker sheet`

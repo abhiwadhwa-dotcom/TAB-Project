@@ -60,15 +60,11 @@ For every script in the family with `coding_status = lens_complete_verified` AND
 ## 11-D — Refresh diagnostic/model/ps_gallery.md
 
 Run the extraction script to regenerate ps_gallery.md from current data:
+Retrieve the full script from git history (commit `74caadb`) via `git show 74caadb` and run it as a temp file:
 ```bash
-cd /Users/abhiwadhwa/Documents/TAB-Project && python3 << 'PYEOF'
-import csv, os
-from collections import defaultdict
-# Full script is in git history (commit 74caadb) — re-run it; do not manually edit ps_gallery.md.
-# Short version: join TAB_Phase2_259_Scripts__Scripts.csv PS texts with status.csv data,
-# group by q1_family, A0 winners first, write to diagnostic/model/ps_gallery.md
-PYEOF
+git show 74caadb:path/to/script.py > /tmp/ps_gallery_gen.py && python3 /tmp/ps_gallery_gen.py
 ```
+Do not manually edit `ps_gallery.md`.
 Commit: `docs: ps_gallery.md — refresh after [family] synthesis`
 
 If no new scripts were coded since the last pass (grep count unchanged), skip the commit

@@ -30,13 +30,7 @@ Do not defer resolution to Step 8.5 unless a script was missed in the pre-batch 
 ## STEP 1 — Fast path: check q1_family_mapping.json
 
 ```bash
-python3 -c "
-import json
-with open('diagnostic/data/q1_family_mapping.json') as f:
-    data = json.load(f)
-match = next((d for d in data if d['script_code'] == 'RCPIXXXX'), None)
-print(match)
-"
+python3 -c "import json; data=json.load(open('diagnostic/data/q1_family_mapping.json')); print(next((d for d in data if d['script_code']=='RCPIXXXX'),None))"
 ```
 
 If `q1_family != 'unknown'` AND `base_id != 'unknown'` → use both. **Still cross-check
@@ -118,17 +112,15 @@ Read `diagnostic/model/base_architectures.md` if you haven't already this sessio
 
 Base is defined by the tail/ending. **Not word count. Not Edward/Marcy timing. Not the sheet.**
 
-```bash
-python3 -c "
+Write the following to `/tmp/tab_tail.py` using the Write tool, then run `python3 /tmp/tab_tail.py`:
+```python
 import csv
 with open('diagnostic/data/TAB_Phase2_259_Scripts__Scripts.csv') as f:
     reader = csv.DictReader(f)
     for row in reader:
         if row['Script Code'] == 'RCPIXXXX':
-            body = row.get('Script Body', '')
-            print(body[-2000:])
+            print(row.get('Script Body', '')[-2000:])
             break
-"
 ```
 
 ### Tail signature table
@@ -153,8 +145,8 @@ with open('diagnostic/data/TAB_Phase2_259_Scripts__Scripts.csv') as f:
 
 ## STEP 4 — Cross-check against status.csv (mandatory before writing anything)
 
-```bash
-python3 -c "
+Write the following to `/tmp/tab_status.py` using the Write tool, then run `python3 /tmp/tab_status.py`:
+```python
 import csv
 with open('data/status.csv') as f:
     reader = csv.DictReader(f)
@@ -165,7 +157,6 @@ with open('data/status.csv') as f:
             print('opening_device:', row['opening_device'])
             print('archetype:    ', row.get('archetype', ''))
             break
-"
 ```
 
 **Save the `archetype` value from this read** — you will need it at Step 5C to know whether to
