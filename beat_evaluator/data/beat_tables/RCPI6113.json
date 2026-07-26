@@ -1,0 +1,79 @@
+{
+  "code": "RCPI6113",
+  "base": "mating_ball",
+  "q1_pct": 3.7,
+  "ps": "PS 3",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Princess Marcy's jeweled hand cracks across Talia's face, carving a ring-shaped bruise into her cheek — an unprovoked, sudden blow in the kitchen.",
+      "underlying_emotion": "nothing — a void where a flinch used to be; the blow lands and Talia registers it the way a wall registers rain, because she has been struck so many times the sensation no longer produces a reactive inner state.",
+      "listener_state": "shock at the casual violence, immediately followed by the question: who is this person, and why doesn't she fight back?"
+    },
+    {
+      "what_happens": "Talia's internal narrator announces in one sentence: 'I was resigned to the abuse.'",
+      "underlying_emotion": "active resignation — not passive endurance but a deliberate psychological fortress she has constructed to survive; the resignation is willed, not surrendered into.",
+      "listener_state": "dread layered with curiosity — the flat declaration is more disturbing than a scream; listener is pulled to understand how someone reaches this place."
+    },
+    {
+      "what_happens": "Talia identifies herself: omega, lowly servant, orphaned she-wolf too weak to shift — her blood pools on the kitchen floor and she is ordered to clean it up.",
+      "underlying_emotion": "shame calcified into taxonomy — she does not experience her status as injustice in this moment but as fact; she is reciting her own classification with the same affect she might list her chores.",
+      "listener_state": "protective outrage — being ordered to clean up your own blood is a specific degradation that sharpens the listener's need to see this reversed."
+    },
+    {
+      "what_happens": "Marcy orders 'Clean it up'; the narration notes that Marcy was always cruel, but with whispers of a powerful guest's arrival her temper burned hotter than ever.",
+      "underlying_emotion": "heightened hypervigilance — Talia has learned to read Marcy's mood the way a weather instrument reads pressure; the approaching visitor means the danger gradient has just spiked.",
+      "listener_state": "anticipatory dread — who is this powerful guest, and what will his arrival do to an already dangerous situation?"
+    },
+    {
+      "what_happens": "Talia scrubs the floor, the bruises on her knees mirroring those across the rest of her body — each body part a record of accumulated violence.",
+      "underlying_emotion": "dissociated compliance — she performs the task with a part of herself that has stepped outside the experience; the 'mirroring' detail is observed with eerie detachment, not self-pity.",
+      "listener_state": "grim sorrow — the image of a body mapped in bruises is visceral; listener feels the exhaustion of a life lived entirely as someone else's instrument."
+    },
+    {
+      "what_happens": "Talia narrates in retrospect that she had no way of knowing her fate was about to change — that Alpha Damon, the most powerful pack leader in the realm, would soon catch her irresistible scent.",
+      "underlying_emotion": "dramatic irony from inside innocence — the Talia narrating knows what past-Talia didn't; the word 'irresistible' is a quiet shock, because she has never thought of herself as anything anyone would be pulled toward.",
+      "listener_state": "hooked — the promise of transformation is delivered inside the suffering, locking the listener into the story; they are now watching for the first crack in her ceiling."
+    },
+    {
+      "what_happens": "Scene shifts to Talia's daily existence: beaten, starved, shoved into the attic like trash — she lives in the shadows.",
+      "underlying_emotion": "numbness as architecture — her daily life has been organized so thoroughly around degradation that she describes it the way someone describes a commute; it is background, not event.",
+      "listener_state": "settling into the full scope of her suffering — listener now understands this is not one bad day but the texture of her entire existence."
+    },
+    {
+      "what_happens": "Her days are spent scrubbing, serving, surviving; her nights are spent curled on a moldy mattress with a tattered copy of Cinderella — 'the last piece of a life stolen long ago.'",
+      "underlying_emotion": "tender, fragile private hope held in contraband — the Cinderella book is secret survival; she knows it is foolish and clings to it anyway because it is the only thing in her life that belongs entirely to her.",
+      "listener_state": "unexpected softness — the Cinderella detail is humanizing and specific; listener feels the gap between the fairy tale in her hands and the bruises on her body as an almost unbearable irony."
+    },
+    {
+      "what_happens": "Talia tells herself she knows fairy tales don't come true — not for her; her inner wolf went silent years ago, snuffed out by malnutrition, abuse, and pain.",
+      "underlying_emotion": "double foreclosure — she has renounced both narrative hope (fairy tales) and supernatural selfhood (her wolf) simultaneously; losing the wolf is not just a weakness but an extinction of the part of her that was most alive.",
+      "listener_state": "the wolf-silence lands as a wound — listeners in this genre understand a wolf is identity; knowing hers is gone feels like a death notice, and they immediately want it reversed."
+    },
+    {
+      "what_happens": "Without her wolf, Talia is nothing more than a human in a world of predators; she asks internally why her wolf abandoned her, and whether any force — fire, war, love — could bring it back.",
+      "underlying_emotion": "longing that refuses to die despite every surface of resignation — the question is not rhetorical; it is a live ache she keeps returning to even though she has no reason to believe the answer will ever come.",
+      "listener_state": "forward pull — 'could love bring it back?' is heard as a promise about what the story will deliver; the listener's desire and Talia's buried desire are now synchronized."
+    },
+    {
+      "what_happens": "Talia wakes from another day of hard labor, still aching from her beating — the morning identical to every morning before it.",
+      "underlying_emotion": "continuity as its own suffering — it is not that this morning is hard; it is that this morning is indistinguishable from every other morning, and she expects nothing else.",
+      "listener_state": "grim familiarity with her rhythm — the listener is now inside her cycle; this beat confirms the hopelessness just before it is broken."
+    },
+    {
+      "what_happens": "Electric, hushed, breathless whispers spread through the pack: a visitor is coming — Alpha Damon. The most powerful name in the realm enters the story for the first time.",
+      "underlying_emotion": "fearful alertness — Talia does not feel excitement at the name; she feels the animal wariness of someone who has learned that powerful men arriving near Marcy always means more danger for her.",
+      "listener_state": "heightening anticipation — the mythic figure whose name the listener has already heard in the PS is now arriving; the story engine turns over."
+    },
+    {
+      "what_happens": "Talia states plainly: 'I feared their union.' — her immediate response to Alpha Damon's arrival is dread at the thought of him bonded to Marcy.",
+      "underlying_emotion": "self-protective dread layered under social resignation — the fear is not jealousy; it is the calculation of someone who knows her position will worsen if Marcy gains more power, and who has no concept of herself as a factor in Damon's story.",
+      "listener_state": "dramatic irony — the listener suspects this union will not happen; Talia's fear is the final statement of her old worldview, positioned so the reversal can land."
+    },
+    {
+      "what_happens": "Talia narrates in retrospect that she had no idea that in a few short days, Damon would tear the packhouse apart looking for her, humiliate the Alpha's daughter for her, and offer her everything she never dared to want.",
+      "underlying_emotion": "wonder and disbelief bleeding through the narration — even in retrospect, Talia is not confident in her own desirability; the phrase 'never dared to want' reveals how completely she suppressed desire as a survival strategy.",
+      "listener_state": "deep investment confirmed — the Q1 closes with a specific, personal promise that names Talia as the object of the most powerful Alpha's attention; listener is locked in and willing to follow wherever the story goes."
+    }
+  ]
+}

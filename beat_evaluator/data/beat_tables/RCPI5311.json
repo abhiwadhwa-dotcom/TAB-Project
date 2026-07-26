@@ -1,0 +1,89 @@
+{
+  "code": "RCPI5311",
+  "base": "fitp",
+  "q1_pct": 10.2,
+  "ps": "PS 1",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Talia rides in Alpha Edward's black car through town as townspeople bow in the streets; she keeps her hands folded tightly in her lap, making herself small and quiet.",
+      "underlying_emotion": "conditioned self-erasure — the instinct to disappear has become a reflex after years of punishment for being visible, not a choice but a survival mechanism",
+      "listener_state": "early orientation — registering the power hierarchy before any cruelty occurs; Talia's position at the absolute bottom is established through physical posture alone"
+    },
+    {
+      "what_happens": "Talia introduces herself: wolfless omega of Red Moon Pack, left on the pack's doorstep as an infant with no name, no lineage, no wolf — just a burden someone didn't want.",
+      "underlying_emotion": "inherited shame — the grief of never having been wanted from the very beginning; not active resentment yet, just the settled weight of being defined as worthless before she could speak",
+      "listener_state": "sympathy gathering — the listener understands the foundational injustice before any specific cruelty occurs; they are primed to feel Talia's pain as their own"
+    },
+    {
+      "what_happens": "Talia describes her daily reality: a cold dungeon corner to sleep in, scraps barely enough to eat, endless labor — and a tattered copy of Cinderella as her only doorway to a different world.",
+      "underlying_emotion": "private longing protected from the outside — the Cinderella book is a fragile interior life she guards; hope she cannot speak aloud because expressing it would invite it to be crushed",
+      "listener_state": "protective pull — the Cinderella detail makes the listener want to shield that small secret hope; the fairy-tale parallel activates an anticipatory desire for her rescue"
+    },
+    {
+      "what_happens": "Talia registers Marcy sitting beside her — the Pack Princess, Alpha Edward's daughter, future Luna, loved and untouchable — and thinks: everything I am not.",
+      "underlying_emotion": "quiet resignation mixed with envy she has suppressed so long it has become almost neutral — she has accepted the gap as fact, which makes it more painful than raw bitterness would be",
+      "listener_state": "contrast crystallized — the disparity between the two women is complete without a single action; the listener feels the injustice and begins to dread what Marcy will do with her power"
+    },
+    {
+      "what_happens": "The purpose of the trip is revealed: Marcy is going to have her destiny read by the great prophet Cassandra; Talia was brought along not out of kindness but to witness Marcy's triumphant future and carry her things.",
+      "underlying_emotion": "humiliation at being weaponized as an audience — being forced to watch someone else receive what you long for is its own distinct cruelty, separate from physical abuse",
+      "listener_state": "dread coiling — the setup signals that the prophecy visit will not go as Marcy expects, and Talia will somehow be in the middle of it; the listener leans into the coming disruption"
+    },
+    {
+      "what_happens": "The car stops in the center square; the driver opens Marcy's door first. Always first. Cold evening air rushes in as they step out.",
+      "underlying_emotion": "the small, specific wound of permanent secondness — 'always first' reveals this is not occasional but systematic; the minor detail carries the full weight of a life of structural invisibility",
+      "listener_state": "steady accumulation — each small indignity compounds the previous ones; the listener's tolerance for what Talia endures is being deliberately stressed"
+    },
+    {
+      "what_happens": "Walking through the square, Marcy's gaze slides to Talia and her smile turns cruel; she calls out loudly to the crowd: 'have you all ever seen a prized Red Moon pig?' — making Talia the spectacle.",
+      "underlying_emotion": "sudden exposure — the shock of being targeted in public after working so hard to stay invisible; the specific cruelty is that Marcy destroys the only protection Talia has",
+      "listener_state": "visceral secondhand humiliation — the public setting makes the listener feel the exposure physically; it is no longer abstract cruelty but a crowd watching"
+    },
+    {
+      "what_happens": "Marcy's heel catches the back of Talia's foot; Talia stumbles and falls forward into a puddle of dirty muddy street water. Gasps echo through the square. 'Now you see one!' Marcy laughs.",
+      "underlying_emotion": "physical shock compounded by mortification — the body's helplessness as she cannot stop the fall, and the crowd's witnessed laughter transforms a moment of clumsiness into a staged degradation",
+      "listener_state": "surge of protective anger — the physical act crosses from verbal cruelty into bodily harm; the listener's tolerance threshold is breached and rage activates on Talia's behalf"
+    },
+    {
+      "what_happens": "Heat surges in Talia's cheeks; she wants to disappear but the crowd's eyes are all on her. She swallows hard, tasting muddy water and shame, and whispers 'I—I'm sorry,' though she doesn't know what for.",
+      "underlying_emotion": "shame eating inward rather than outward — she apologizes reflexively, absorbing blame for an attack she did nothing to provoke; this is not defeat but years of conditioned self-punishment made automatic",
+      "listener_state": "heartbreak — the unprompted apology for nothing is the line that breaks the listener open; grief and rage fuse at the sight of someone so thoroughly trained to accept blame for her own abuse"
+    },
+    {
+      "what_happens": "Marcy replies sweetly: 'You exist to be sorry.' Alpha Edward says nothing — he never does, he lets his daughter have her fun — then orders 'Come' and walks toward the market road.",
+      "underlying_emotion": "doubled devastation — Marcy's line reduces her entire existence to an instrument of apology; Edward's silence confirms no adult authority will ever intervene, making the world structurally unsafe",
+      "listener_state": "righteous fury at paternal complicity — Edward's deliberate non-intervention makes his guilt greater than Marcy's; the listener's anger is now directed at the system that permits this, not just the actor"
+    },
+    {
+      "what_happens": "Walking invisible behind them, Talia whispers to the Moon Goddess: 'please… save me. I don't know how much longer I can survive this… this life they've trapped me in.'",
+      "underlying_emotion": "desperation reaching toward the supernatural because every earthly option has failed — the prayer is not performance but genuine borderline-breaking; she is asking a god because no human will help",
+      "listener_state": "tender urgency — the prayer reaches the listener as a direct appeal; it also carries a narrative promise that something must answer; the listener is now emotionally invested in her rescue"
+    },
+    {
+      "what_happens": "They pass rows of warm, glowing shops — bakers, jewelers, traders, tavern laughter and the smell of bread and spice. Talia thinks: 'Normal life. A life that would never be mine.'",
+      "underlying_emotion": "grief at exclusion from ordinary joy — not envy of luxury but the more devastating sense of being permanently outside the glass looking in at things everyone else takes for granted",
+      "listener_state": "ache — the contrast between warmth and her exile from it sharpens the longing; the listener feels the unfairness most acutely precisely because what she is excluded from is so ordinary"
+    },
+    {
+      "what_happens": "Marcy stops abruptly, eyes fixing on a narrow storefront with dark curtains, flickering candles, and carved symbols: 'Cassandra — Seer of Fate.' Her eyes light up with slow satisfaction.",
+      "underlying_emotion": "anticipatory dread in Talia — the thought 'nothing Marcy finds exciting ever ends well for me' is pattern recognition built from a lifetime of surviving Marcy's enthusiasms",
+      "listener_state": "curiosity spiked with unease — the setup of the prophecy visit has been primed; the listener knows the Cinderella parallel is about to crack open and expects the disruption to involve Talia"
+    },
+    {
+      "what_happens": "Before entering, Edward grabs Talia's shoulder hard and delivers a low, dangerous warning in escalating clauses: do not speak, do not interfere, do not get in her way — or face consequences.",
+      "underlying_emotion": "acute hypervigilance under threat — the physical grip combined with the deliberately incremental escalation of the warning activates survival instinct; she is on high alert before setting foot inside",
+      "listener_state": "tight anticipation — the explicit prohibition against interfering is a narrative setup; the listener knows she will, somehow, inevitably interfere — not by choice but because the story demands it"
+    },
+    {
+      "what_happens": "Talia steps inside the shop and feels an inexplicable tingle deep within her. The shop smells of ash, herbs, something sacred. Candlelight flickers across bones, crystals, and cracked leather books. Cassandra sits at a small table in deep indigo, silver-threaded hair, pale distant eyes lifting slowly as if she already knew they were coming.",
+      "underlying_emotion": "involuntary recognition that precedes understanding — the tingle is her body or soul responding to something her mind cannot name; it is not fear but an interior stirring toward something larger than herself",
+      "listener_state": "heightened alertness — the unexplained physical sensation signals the supernatural is entering the story; the atmosphere of the room signals that what happens here will not be ordinary"
+    },
+    {
+      "what_happens": "Alpha Edward addresses Cassandra formally, listing her reputation. She responds with quiet composure: who her clients are and what she sees for them is 'not mine to confirm nor deny' — she is trusted to keep such things.",
+      "underlying_emotion": "Talia watches silently under Edward's threat — the danger has not left, but the room is drawing her attention toward something larger than any punishment; the tingle persists",
+      "listener_state": "drawn toward the mystery — Cassandra's composure and her first words establish her as a keeper of fates; the listener knows a secret about Talia is about to be revealed, and the dread and hope are now equal"
+    }
+  ]
+}

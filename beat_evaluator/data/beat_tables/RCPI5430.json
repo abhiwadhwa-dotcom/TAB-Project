@@ -1,0 +1,100 @@
+{
+  "code": "RCPI5430",
+  "base": "fitp",
+  "q1_pct": 32,
+  "ps": "PS 9",
+  "ps_note": "PS 9 not found in document — document contains only PS1, PS2, PS3. PS field is placeholder from task spec.",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Talia identifies herself as the weakest omega in the realm — stolen as a baby, beaten as a child, thrust into womanhood through abuse across all eighteen years of her life",
+      "underlying_emotion": "total resignation internalized so deeply it no longer registers as grief — the abuse is simply the factual architecture of her existence",
+      "listener_state": "immediate pull of protective sympathy — the listener orients toward a character who has been stripped of everything before the story even begins"
+    },
+    {
+      "what_happens": "She describes her daily life under Alpha Edward's rage: constant cooking, cleaning, no time to breathe — fated to be wolfless, hopeless, and alone",
+      "underlying_emotion": "suffocating helplessness, the sense that no escape exists and none was ever possible — not despair but its quieter cousin, numbness",
+      "listener_state": "dread-curiosity — the bleakness sets a ceiling on hope that the listener wants broken"
+    },
+    {
+      "what_happens": "She reveals the discovery of reading as a secret — Alpha Edward banned her from school, so she taught herself by sneaking into the library every night",
+      "underlying_emotion": "quiet, stubborn pride in her own mind — the covert act of self-education as the only form of agency she has ever claimed",
+      "listener_state": "investment spikes — she is not just a victim; she has been secretly building something, and that secret gap creates narrative tension"
+    },
+    {
+      "what_happens": "She describes what she reads — history, poetry, romantasies, Jane Austen — but her favorites are fairy tales: stories of princesses and knights that help her escape her living personal hell",
+      "underlying_emotion": "bittersweet longing — the fairy tales are both comfort and wound, reminders of the life she has never had and fears she never will",
+      "listener_state": "tender identification — the listener feels her relationship with stories as a proxy for hope, which makes the fairy-tale frame load emotionally"
+    },
+    {
+      "what_happens": "She names the first book she ever read — Cinderella, ten years ago, when Princess Marcy left for Europe and Talia had time to breathe for the first time",
+      "underlying_emotion": "nostalgic gratitude for that single window of respite, mixed with the awareness of how small a mercy it was",
+      "listener_state": "the Cinderella parallel registers consciously — the listener begins pattern-matching this story against the fairy-tale arc, activating a separate layer of anticipation"
+    },
+    {
+      "what_happens": "Marcy has returned from Paris, trained to be a Luna queen — and the demon princess is back with a vengeance",
+      "underlying_emotion": "resigned dread re-ignited — the brief peace is over, the threat has upgraded, and Talia knows it",
+      "listener_state": "a specific antagonist comes into focus, sharpening the threat from ambient abuse to targeted cruelty — listener leans forward"
+    },
+    {
+      "what_happens": "In the library Talia disappears between shelves, using stories of magic and destiny to forget who she is: a wolfless freak, an omega loser, a worthless nobody",
+      "underlying_emotion": "shame at her own identity — the self-labels are not performative; they are what she actually believes about herself after years of systematic dehumanization",
+      "listener_state": "the listener absorbs her self-image and quietly refuses it — the empathy gap between how she sees herself and how the listener sees her generates protective tension"
+    },
+    {
+      "what_happens": "She confesses there is one part of the library even she cannot enter: the Forbidden Room, full of occult grimoires, dark prophecies — and the only books she has never read",
+      "underlying_emotion": "a small, carefully suppressed forbidden desire — the ache of someone who has read everything except the one thing they most want",
+      "listener_state": "narrative hook crystallizes — the Forbidden Room is the obvious site of the story's rupture, and the listener is now actively waiting for it"
+    },
+    {
+      "what_happens": "Without warning, Anna kicks down Talia's attic room door — her one door, her only protection from the outside world — and Talia hides her book under her pillow and lies to survive",
+      "underlying_emotion": "the reflex terror of exposure — not just fear of punishment but the visceral panic of having the one private thing discovered",
+      "listener_state": "adrenaline spike — the intrusion is sudden and the listener's protective instinct fires: do not let them find the book"
+    },
+    {
+      "what_happens": "Anna reveals the task: retrieve the Werewolf Tome of Secrets from the Forbidden Room — for Alpha Edward, who needs it to confirm a prophecy before presenting Marcy to her future husband, Alpha Damon",
+      "underlying_emotion": "vertigo at the absurdity — she is being sent into the one forbidden place she secretly wants to enter, by the same authority that has denied her everything",
+      "listener_state": "the Forbidden Room is now activated by an external force, not just her desire — the listener feels the trap closing: she will go in, and something will happen"
+    },
+    {
+      "what_happens": "Talia's mind reacts to the name Alpha Damon: the scariest, most feared alpha in North America — and she wonders why anyone would want to marry him",
+      "underlying_emotion": "involuntary fear-curiosity about Damon, the kind of awe that precedes obsession — she already frames him as terrifyingly magnetic before seeing him",
+      "listener_state": "Damon enters the listener's imagination as a force, not yet a character — the listener's curiosity about him parallels Talia's, but from a safer distance"
+    },
+    {
+      "what_happens": "Anna delivers the death threat: if Talia fails to find the book, attempts to read anything, or does anything to ruin Marcy's marriage to Damon, Alpha Edward will make it the last thing she ever does",
+      "underlying_emotion": "the specific terror of the double bind — she is a reader being sent into a room full of forbidden books under threat of death if she reads any of them",
+      "listener_state": "the listener fully registers the trap: she will read it, she cannot not read it, and the consequences will be catastrophic — forward pull intensifies"
+    },
+    {
+      "what_happens": "Everything inside Talia screams to run — to flee Red Moon and never look back — but she knows she has no choice; her Alpha has given her a task and she must obey",
+      "underlying_emotion": "the crushing defeat of self-betrayal — she can feel the right instinct clearly and is forced to bury it anyway, not from weakness but from a power structure that leaves no exit",
+      "listener_state": "sorrow and frustration — the listener wants her to run and knows she cannot; the gap between desired action and possible action creates the deepest kind of narrative suspense"
+    },
+    {
+      "what_happens": "Talia enters the Forbidden Room and is overwhelmed: cobwebbed dark corners, eternally burning candles, floating grimoires, glowing relics, bejeweled chalices — dancing magical objects everywhere",
+      "underlying_emotion": "wonder cracking through terror — the same awe she has imagined for years finally arriving in real form, more magnificent and more threatening than the fantasy",
+      "listener_state": "sensory immersion — the listener is pulled into the room alongside her, curiosity and dread running together"
+    },
+    {
+      "what_happens": "She sees the Werewolf Tome of Secrets at the room's center, under the moon's spotlight, and reaches for it instinctively as if it is calling to something inside her",
+      "underlying_emotion": "a pull she cannot name or resist — not just curiosity but a recognition that feels like destiny, as if her body knows something her mind does not yet",
+      "listener_state": "breathless anticipation — the listener knows the touch will trigger something; the approach is unbearably slow"
+    },
+    {
+      "what_happens": "The Tome shocks her with violet lightning before she can touch it — like static electricity, but much, much stronger",
+      "underlying_emotion": "startled, stung fear mixed with something like exhilaration — the rejection by the book is also proof of its power, and proof she is somehow in its field",
+      "listener_state": "jolt — the shock is unexpected and physical; the listener's attention snaps fully present"
+    },
+    {
+      "what_happens": "The room erupts: a great gust of wind with no open windows, the grimoire snaps open in a tornado of pages — and then total sudden stillness, the moon shining on the open passage",
+      "underlying_emotion": "awe tipping into sacred terror — she is witnessing something impossible and clearly meant for her; the stillness after the storm is more frightening than the storm",
+      "listener_state": "reverent dread — the listener feels the moment's weight; the book has chosen to open; something is about to be revealed that cannot be unseen"
+    },
+    {
+      "what_happens": "The glowing prophecy calls to her with burning violet letters; her weakness for the written word overrides every warning, and she reads it: 'The black wolf will kneel to none, save the silver fur born of grace. From his strength and her mercy, a new realm will rise...'",
+      "underlying_emotion": "the unbearable joy-terror of compulsion fulfilled — she is doing the exact thing she was told would kill her, and she cannot stop, and on some level she does not want to",
+      "listener_state": "the Q1 question ignites: who is the silver wolf? is it Talia? the listener races ahead of the text"
+    }
+  ]
+}

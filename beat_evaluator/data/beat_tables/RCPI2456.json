@@ -1,0 +1,43 @@
+{
+  "code": "RCPI2456",
+  "base": "mtva",
+  "q1_pct": 0.8,
+  "ps": "Base",
+  "beats": [
+    {
+      "what_happens": "Talia reveals her pack is arranging her marriage to an unknown Alpha, with no say from her — she is being traded away",
+      "underlying_emotion": "hollowed-out powerlessness — she narrates her own disposal as a flat fact, as if she has long internalized that her will counts for nothing",
+      "listener_state": "immediate identification with the underdog — who is this woman being bartered, and by the people who should protect her?"
+    },
+    {
+      "what_happens": "The destination of her marriage is named not as a person but as a reputation — the most vicious Alpha in the realm",
+      "underlying_emotion": "dread leveled by numbness — she delivers this like stating weather, not as a cry for help; the danger has already been accepted",
+      "listener_state": "stakes locked in immediately — this isn't just an unwanted marriage, it is potentially a death sentence"
+    },
+    {
+      "what_happens": "Talia reveals her pack sees her as a lowly omega — the lowest rank, disposable and without standing",
+      "underlying_emotion": "deep shame absorbed across years of being told she is nothing, internalized but not fully believed — a wound held quietly",
+      "listener_state": "protective lean-in — she has been underestimated and discarded; the listener is already rooting for her before knowing anything else"
+    },
+    {
+      "what_happens": "Her pack expects she will not survive the wedding night — the arranged marriage is functionally a death sentence they are comfortable with",
+      "underlying_emotion": "quiet terror at her own mortality held at arm's length by dissociation — she is not screaming because she has processed this alone",
+      "listener_state": "horror at the casualness of the cruelty — the pack is betting she dies and no one objects; will she survive?"
+    },
+    {
+      "what_happens": "Talia discloses that her pack does not know the truth about who she really is — she has a hidden identity or power they are unaware of",
+      "underlying_emotion": "guarded defiance — the private knowledge of her real self is the one thing that cannot be taken, the ember kept alive under the ash",
+      "listener_state": "full lean-in engagement — the core Q1 question is planted: what is she, really? This is the engine driving everything forward"
+    },
+    {
+      "what_happens": "We are dropped in medias res: the Elder is already mid-ceremony, asking Damon if he accepts Talia — the ritual began without our witnessing it",
+      "underlying_emotion": "suspended dread — the machinery of obligation is already in motion; she did not choose to start it and cannot pause it",
+      "listener_state": "urgency — this is happening NOW, she is moments from being bound to a man she has never met"
+    },
+    {
+      "what_happens": "The Elder formally names Talia as 'former member of the Red Moon Pack' in the same breath as she is offered to Damon, publicly dissolving her old identity",
+      "underlying_emotion": "disorientation of being renamed and re-categorized as a transaction — her identity is being stripped in a public ritual before she has even spoken",
+      "listener_state": "the weight of ceremony closing in — even if she wanted to resist, the ritual is already erasing who she was before she can object"
+    }
+  ]
+}

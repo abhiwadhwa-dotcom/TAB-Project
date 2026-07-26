@@ -1,0 +1,93 @@
+{
+  "code": "RCPI2157",
+  "base": "rof",
+  "q1_pct": 19.9,
+  "ps": "PS 3",
+  "beats": [
+    {
+      "what_happens": "Six-year-old Talia watches her mother dying in a hospital bed; her mother places a ruby ring in her hand and pleads with her to keep her powerful bloodline a secret",
+      "underlying_emotion": "Desperate compliance — she will promise anything to hold her mother present for one more moment",
+      "listener_state": "Drawn into the sacred weight of a dying mother's final request; the ring is immediately charged with meaning"
+    },
+    {
+      "what_happens": "The heart monitor blares, her mother dies, and a hospital worker yanks Talia away before she can hug her mother goodbye",
+      "underlying_emotion": "Grief cut off mid-breath — the last goodbye is stolen before it can happen",
+      "listener_state": "Shock at the cruelty of the denied farewell; the abruptness makes the loss feel violent"
+    },
+    {
+      "what_happens": "Talia is taken to a filthy orphanage and hides the ruby ring under her thin mattress as her only remaining link to her mother",
+      "underlying_emotion": "Fierce, lonely protectiveness — the ring is the last material trace of her mother's love and the only proof of who she is",
+      "listener_state": "Anxious vigilance — the listener knows the ring is fragile in this environment and wants to guard it alongside her"
+    },
+    {
+      "what_happens": "Marcy snatches the ring while Talia isn't watching, puts it on and laughs",
+      "underlying_emotion": "Pure violation — something irreplaceable and sacred is seized by someone who treats it as a trinket",
+      "listener_state": "Outrage; the theft feels personal because of how much the ring means; Marcy is locked in as a villain in one gesture"
+    },
+    {
+      "what_happens": "Talia accuses Marcy; Marcy calls her 'a liar and a thief' in front of the worker, who does not take Talia's side",
+      "underlying_emotion": "Powerless humiliation — the truth is useless when she has no standing; her word counts for nothing",
+      "listener_state": "Fury at the injustice; dread that the lie will hold because the system protects those already favored"
+    },
+    {
+      "what_happens": "The worker announces that a man is outside asking for someone with a ring exactly like this — Talia's mind races, believing her mother's prophecy is about to be fulfilled",
+      "underlying_emotion": "Electric, fragile hope — the first moment she believes the promise might actually come true right now",
+      "listener_state": "Tense anticipation — the audience sees everything Talia hopes, and already fears the setup will go wrong"
+    },
+    {
+      "what_happens": "The worker takes Marcy to the lobby instead of Talia; the Alpha in the expensive suit examines the ring on Marcy's finger and declares 'This girl is the heir'",
+      "underlying_emotion": "Silent horror as her entire destiny is handed to the wrong person based on a stolen object",
+      "listener_state": "Gut-punch wrongness; the audience wants to shout the correction; the injustice is formally complete"
+    },
+    {
+      "what_happens": "Two workers grab Talia, drag her to a dungeon, and whip her for stealing; while being lashed, she watches through a window as Marcy rides away in a limousine — Marcy looks back with an evil grin",
+      "underlying_emotion": "Anguish layered with bitter impotence — punished for telling the truth while the thief is rewarded, and the thief savors it",
+      "listener_state": "Visceral horror; Marcy's deliberate backward glance makes the cruelty feel targeted and complete"
+    },
+    {
+      "what_happens": "After a year of beatings in the orphanage, Talia is adopted into the Red Moon pack — but Rosie and Anna immediately torment her, blaming her for the family's social downgrade",
+      "underlying_emotion": "Exhausted resignation — she was rescued into another trap; being 'the runt with no bark and no bite' is her permanent identity here",
+      "listener_state": "Growing sympathy cut with dread; each new setting promises relief and delivers more suffering"
+    },
+    {
+      "what_happens": "Alpha Edward sends Talia to private schools — an unexplained favoritism — but Rosie and Anna secretly force her to drop out and earn money for the family behind his back",
+      "underlying_emotion": "Bewildered trapped shame — someone in authority seems to value her, but the people who control her day-to-day life override it without consequence",
+      "listener_state": "First crack of mystery about Alpha Edward's interest; curiosity about what he knows; the gap between his treatment and Rosie/Anna's treatment plants a question"
+    },
+    {
+      "what_happens": "An enemy pack attacks the sweatshop factory where Talia works; the building burns down and Talia barely escapes with her life, sustaining burns",
+      "underlying_emotion": "Raw survival terror — her life was nearly erased for no reason other than being where she was forced to be",
+      "listener_state": "Breathless fear followed by a subconscious sense that she keeps surviving despite everything; her life has a pull toward continuation"
+    },
+    {
+      "what_happens": "Still nursing her burns, Talia is immediately put to work cleaning the Omegas' dirty underwear — blood and filth — with no acknowledgment of her near-death",
+      "underlying_emotion": "Dehumanization without pause — her body is a tool; her wounds are irrelevant to those who use her",
+      "listener_state": "Aching disgust at the system's casualness; the lack of any pause after a near-fatal fire makes the cruelty feel systematic, not personal"
+    },
+    {
+      "what_happens": "Rosie forces Talia to strip at The Pink Pony Club; she earns two thousand dollars a night but feels it stripping her soul one piece of clothing at a time — Omegas and Betas grab at her and toss money at her feet without looking at her as an equal",
+      "underlying_emotion": "Corrosive shame — she is performing existence rather than living it; each night takes something from her she cannot reclaim",
+      "listener_state": "Deep compassion; 'stripping her soul one piece of clothing at a time' is the emotional nadir of the Q1 suffering sequence"
+    },
+    {
+      "what_happens": "Talia wonders quietly whether she is hated because she doesn't have a spirit wolf — whether she is simply not one of them",
+      "underlying_emotion": "Existential alienation — not just abused but fundamentally not of this world; she cannot name what makes her different, only that it separates her",
+      "listener_state": "Pathos deepened by irony — the audience will understand her dormant wolf is her latent power; her self-diagnosis makes her ignorance of her own worth more painful"
+    },
+    {
+      "what_happens": "Talia works tirelessly day and night, praying for escape, sustained only by her mother's prophecy — and then through the pack house window she spots Marcy entering with the ruby ring still on her finger",
+      "underlying_emotion": "Years of desperate faith suddenly electrified — the ring that was supposed to unlock her future is still here, still findable; the first real opening in years",
+      "listener_state": "Explosive attention shift; the instrument of her destiny is within reach for the first time; tension spikes sharply"
+    },
+    {
+      "what_happens": "The door swings open; Anna catches Talia, shouts 'You stupid rat!', and warns her that an important Alpha is arriving who has already chosen Marcy as his Luna — Talia flinches but stays silent",
+      "underlying_emotion": "Reflexive submission masking a double wound — the news that Marcy will also get a mate lands as one more thing stolen before Talia can even process seeing the ring",
+      "listener_state": "Mounting frustration and the first planted question about the Alpha's identity; the mention of a chosen Luna feels premature and tense"
+    },
+    {
+      "what_happens": "Talia retreats to her attic room, whispers that Marcy gets everything including a mate; but she senses the air crackling differently today — Alpha Damon's arrival sends a ripple through the compound and Luna Layla welcomes him effusively",
+      "underlying_emotion": "Worn-down resignation pierced by an unnamed premonition — something about today feels different from every other day of suffering",
+      "listener_state": "Heightened anticipation as the most powerful Alpha enters the story; the 'ripple through the compound' signals this arrival matters in a way the others did not; listener leans forward"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "code": "RCPI6295",
+  "base": "rof",
+  "q1_pct": 20.5,
+  "ps": "PS 1",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Talia is introduced as an orphan servant scrubbing floors and mending clothes while Marcy wears silk and jewels as the favored daughter.",
+      "underlying_emotion": "Resigned acceptance of her non-status — years of being treated as 'not kin' have taught her that wanting more is pointless; she has learned to make herself small.",
+      "listener_state": "Immediate sympathy sharpened by injustice — the disparity between Talia's labor and Marcy's privilege is vivid enough to create instant investment."
+    },
+    {
+      "what_happens": "Marcy orders Talia to scrub harder mid-task, sneering 'Faster, orphan' while the household laughs; Talia bows her head and hides her shame.",
+      "underlying_emotion": "Internalized humiliation — shame she has rehearsed so many times it no longer surprises her, just settles into her body as the cost of existing in this house.",
+      "listener_state": "Moral indignation rising — the public cruelty and Talia's practiced non-resistance make the listener want someone to intervene."
+    },
+    {
+      "what_happens": "Despite daily degradation, Talia has a recurring dream where she appears as a rare legendary silver wolf with glowing paws, and all the realm's packs bow before her while a mysterious black wolf stands guard behind her.",
+      "underlying_emotion": "Fragile, secret hope — the dream is the only space where Talia's existence has cosmic weight; waking from it is its own small grief, but the questions it plants ('who is the black wolf?') keep her tethered to something beyond survival.",
+      "listener_state": "Curiosity and quiet excitement — the prophetic imagery opens a gap between Talia's visible life and her hidden destiny; listeners are now tracking a question."
+    },
+    {
+      "what_happens": "Alpha Jacob, the wise visiting Alpha from the Northern Pack, uniquely sees Talia — he asks her name, her work, her dreams, and tells her 'The Moon Goddess sees you, child. Even if men pretend not to.'",
+      "underlying_emotion": "Disbelief meeting gratitude — being seen by an Alpha is so far outside Talia's experience that Jacob's attention feels both miraculous and unsafe, as if acknowledging it might make it disappear.",
+      "listener_state": "Relief and warmth — Jacob's regard validates the listener's investment in Talia; his authority gives the prophecy weight."
+    },
+    {
+      "what_happens": "Marcy tries to steal Jacob's attention with fake smiles and flattery, but Jacob sees through her facade and remains consistently more attentive to Talia, never giving Marcy the response she wants.",
+      "underlying_emotion": "Rare, covert vindication for Talia — the one person whose wisdom she trusts chooses her over the girl who has everything; this makes Marcy's superiority feel suddenly brittle.",
+      "listener_state": "Quiet satisfaction at the implicit reversal — the powerless servant outranks the princess in Jacob's eyes; listeners register Marcy's dangerous fury building beneath her surface."
+    },
+    {
+      "what_happens": "Jacob brings Talia a colorful dress woven with starlight-shimmer threads; as he drapes it over her shoulders the fabric glows faintly with silver light, pulsing as if alive and 'recognizing' her.",
+      "underlying_emotion": "Overwhelm at being chosen — it is the first gift anyone has ever given her; the dress's magical response makes her feel real and destined in a way nothing ever has before, which is beautiful and terrifying.",
+      "listener_state": "Enchantment — the glowing response of the dress to Talia's presence makes her hidden worth visible for the first time; the listener is leaning in."
+    },
+    {
+      "what_happens": "Jacob prophesies directly: 'There is something hidden in you, girl. A wolf asleep… you are going to blossom into a very powerful luna. One day, a fated alpha will come for you.'",
+      "underlying_emotion": "First real inner stirring — 'a stirring deep inside, faint but real' — hope she has suppressed finds an external anchor for the first time; her question 'Am I destined for greatness?' is genuine, not rhetorical.",
+      "listener_state": "Thrilled anticipation — the prophecy plants the core story question ('who is this alpha?') that will drive the entire narrative; listeners are now fully inside the promise."
+    },
+    {
+      "what_happens": "Talia thanks Jacob through grateful tears, then the narrator foreshadows: 'Little did she know, it would be the last.' Because from the shadows above, a jealous Marcy watched, her face twisting with envious fury.",
+      "underlying_emotion": "Talia's joy is intact and innocent — she does not see Marcy watching; the warmth of the gift is unshadowed for her in this moment, which makes the listener's awareness of the threat above far more ominous.",
+      "listener_state": "Dread creeping in — the heat of the gift scene is immediately cooled by Marcy's gaze from the shadows; the listener knows something Talia does not."
+    },
+    {
+      "what_happens": "Marcy steals Edward's ruby ring — his most sacred possession — from his private room, pockets it, and slips away.",
+      "underlying_emotion": "Cold, calculated fury — Marcy is not acting on impulse; she is deliberately engineering Talia's destruction by weaponizing the thing Edward values most.",
+      "listener_state": "Mounting horror as the trap is built — the listener watches the machinery of injustice being assembled in real time, unable to stop it."
+    },
+    {
+      "what_happens": "Marcy plants the ruby ring beneath Talia's folded dress in her room and whispers: 'Let's see how Father feels when he finds his treasure in your hands, you piss worm.'",
+      "underlying_emotion": "The cruelty is precise and personal — Marcy has chosen to destroy Talia through the glowing dress, the symbol of Jacob's gift and Talia's first hope; the instrument of the prophecy becomes the instrument of the frame.",
+      "listener_state": "Trapped helplessness — the listener sees the trap set with complete clarity; there is nothing Talia can do because she is asleep."
+    },
+    {
+      "what_happens": "Marcy lies to Edward: Jacob declared Talia destined for greatness and plans to take her away, and his ruby ring is hidden in her room; Edward rises in thunder, grips his dagger.",
+      "underlying_emotion": "Edward's love for Marcy and his Alpha pride are simultaneously activated — a daughter's word is automatically trusted; his fury is the weaponized form of Marcy's plan.",
+      "listener_state": "Anticipatory anguish — the listener knows exactly what is coming and cannot stop it; the dramatic irony is painful."
+    },
+    {
+      "what_happens": "Guards rip Talia from deep sleep; they overturn her dresser, the colorful dress falls, and the ruby ring gleams red beneath it. Edward storms in calling her 'ungrateful, treacherous thief' as her pleas are drowned out.",
+      "underlying_emotion": "Bewilderment layered with terror — Talia was cradling the prophecy as she slept; she wakes to guards and accusation with no frame of reference for what has happened; the gift she just received has become the evidence of her crime.",
+      "listener_state": "Gut-punch fury — the perverse reversal of the gift into a weapon is maximally unjust; Talia's screams and Marcy's sneering make it viscerally enraging."
+    },
+    {
+      "what_happens": "Guards drag Talia to a balcony overlooking the courtyard and force her eyes open; Alpha Jacob kneels in chains below, calm and unresisting, while Marcy laughs behind Talia.",
+      "underlying_emotion": "Talia's scream 'No!' carries everything — the loss of her only protector, the proof that her prophecy provided no protection, and the realization that kindness toward her ends in death for those who offer it.",
+      "listener_state": "Devastation — Jacob's calm acceptance while Talia is forced to watch is the cruelest possible staging; the listener feels both grief and helpless rage."
+    },
+    {
+      "what_happens": "Edward's sword comes down. The courtyard stones drink Jacob's blood in silence.",
+      "underlying_emotion": "Total rupture — the one relationship that made Talia's life bearable is severed in a single stroke; the silence of the courtyard stones is more crushing than screaming would be.",
+      "listener_state": "Grief and a cold, settling fury — Jacob is gone; the listener needs someone to pay for this."
+    },
+    {
+      "what_happens": "Marcy lifts the glowing dress to her chest with a hidden smile, claiming it: 'This will look much better on me. I'll be the prettiest, most powerful luna this pack has ever seen.'",
+      "underlying_emotion": "Talia's loss is now complete and symbolic — the dress is the only thing she ever received, the physical form of the prophecy; watching Marcy claim it is the final erasure of every hope raised in the gift scene.",
+      "listener_state": "Pure, clean rage at Marcy — the theft of the dress is an additional insult after Jacob's murder; the listener's desire for Talia's vindication is now crystallized."
+    },
+    {
+      "what_happens": "Alpha Edward orders Talia sent to the packhouse dungeon to tend prisoners and guards.",
+      "underlying_emotion": "Talia collapses onto the damp floor weeping — this is the lowest point possible; she has fallen from 'destined for greatness' to imprisoned in a dungeon in the span of one night.",
+      "listener_state": "Despair with a thin thread of anticipation — because the prophecy was spoken aloud, the listener holds a fragile 'it cannot stay this way' even as the scene bottoms out."
+    },
+    {
+      "what_happens": "Days blur in the dungeon: Talia's hands bleed from scrubbing slime, rats bite her feet, hunger hollows her body; she fears her dreams will die here even if she does not.",
+      "underlying_emotion": "Grief for her own interiority — it is not just physical suffering; Talia mourns the inner life (the dreams, the hope, the stirring) that the dungeon is methodically extinguishing.",
+      "listener_state": "Grinding anguish — the accumulation of small degradations is more corrosive than a single wound; listeners feel the weight of time passing in cruelty."
+    },
+    {
+      "what_happens": "A faint silver shimmer lingers beneath Talia's skin even as she suffers, and her sleep burns with visions: a vast silver wolf glowing at a crescent moon, the Moon Goddess lifting her hand.",
+      "underlying_emotion": "Her wolf persists without her consent — it is carrying hope forward while Talia's conscious mind has surrendered; the gap between her despair and her body's persistence is quietly heartbreaking.",
+      "listener_state": "Re-ignition of hope — the shimmer and the visions signal that the prophecy is still alive inside her; the listener exhales slightly."
+    },
+    {
+      "what_happens": "Hundreds of miles away Damon wakes, his wolf growling; he tells his inner wolf: 'My true mate is out there. The more she suffers, the stronger our bond becomes.'",
+      "underlying_emotion": "Damon feels the mate-pull as physical urgency from a position of total power — he has never met suffering directly; learning that her suffering strengthens their bond is for him a revelation, not a torment.",
+      "listener_state": "Relief that the mechanism of rescue is real — Damon's certainty and the bond's confirmation shift the listener from dread to impatient anticipation."
+    },
+    {
+      "what_happens": "Caden bursts in breathless: 'Alpha Jacob is dead. Found at the Red Moon Pack.' Damon rises instantly: 'Then we ride before dawn.'",
+      "underlying_emotion": "Damon's decision is immediate and unquestioned — the mate-pull and Jacob's death converge into a single vector; he does not deliberate.",
+      "listener_state": "The rescue is now in motion — the listener's urgency matches Damon's; the question shifts from 'will he go?' to 'will he reach her in time?'"
+    },
+    {
+      "what_happens": "The narrator closes the scene over Talia's unconscious body: 'the cursed, wolfless-servant stirred in her sleep… no longer alone. Her fated mate was on his way.'",
+      "underlying_emotion": "Talia does not know this yet — she is asleep in a dungeon; the cosmic reality of the bond and the subjective reality of her despair coexist, and the gap between them is the emotional engine of the story.",
+      "listener_state": "Bittersweet longing — the listener knows what Talia cannot; the distance between her suffering and the incoming rescue is almost unbearable."
+    },
+    {
+      "what_happens": "Time jump: Talia survives in packhouse service — 'Cook. Serve. Clean. Survive.' She keeps her head down and her mouth shut. 'Thinking was dangerous.'",
+      "underlying_emotion": "She has amputated her inner life as a survival strategy — hope led to Jacob's death; the girl who dreamed of silver wolves has replaced herself with a ghost who completes tasks.",
+      "listener_state": "Quiet grief at the cost of survival — 'thinking was dangerous' is a devastating line; the listener mourns the dreaming Talia."
+    },
+    {
+      "what_happens": "Whispers spread through the packhouse: Alpha Damon — the most powerful Alpha in the realm — is coming to Red Moon to claim Marcy as his Luna.",
+      "underlying_emotion": "Talia hears this and turns away — it is 'not her world'; she does not connect the incoming Alpha to herself or to her dreams; the disconnection is total.",
+      "listener_state": "Dramatic irony peaks — the listener knows Damon is Talia's fated mate; Talia's unawareness of her own story is agonizing and thrilling simultaneously."
+    },
+    {
+      "what_happens": "The Dark Howlers delegation arrives; Talia works through dinner service, catching glimpses of tattooed wolves in black from the kitchen doorway, never seen by those who matter. Then Anna corners her and, raising her hand to strike, forces her to deliver towels to Alpha Damon's room — every step dragging her closer to whatever fate awaits behind that door.",
+      "underlying_emotion": "Talia obeys in fear, not intuition — she takes the towels because resistance means being hit; she approaches the Alpha's quarters with pure dread, not recognition, not pull.",
+      "listener_state": "Electrified suspense — the listener knows this is the meeting; Talia's fearful compliance and unknowing approach to her fated mate create a near-unbearable near-miss tension."
+    },
+    {
+      "what_happens": "Talia enters Damon's room and freezes — Q1 ends on this beat.",
+      "underlying_emotion": "Shock so total that her body stops before her mind can catch up — she sees something that shatters the frame of the errand she was sent on.",
+      "listener_state": "Hard-stop suspense — the freeze at the threshold of the revelation is a cliff edge; the listener's need to know what she sees is maximum."
+    }
+  ]
+}

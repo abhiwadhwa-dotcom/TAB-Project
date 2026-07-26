@@ -1,0 +1,74 @@
+{
+  "code": "RCPI6180",
+  "base": "mating_ball",
+  "q1_pct": 4.4,
+  "ps": "PS 2",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "The Mating Ball is introduced as sacred, romantic, life-changing — the most anticipated night for every unmated wolf in the realm — before Talia pivots: 'For everyone but me.'",
+      "underlying_emotion": "bitter exclusion from a collective joy she was born barred from — not self-pity but a flat factual accounting of what will never be available to her",
+      "listener_state": "immediate curiosity and unease — who is this narrator and why is she locked out of what everyone else gets?"
+    },
+    {
+      "what_happens": "Talia names herself 'the wolfless runt of the Red Moon Pack' — 'Too weak to shift. Too useless to matter.'",
+      "underlying_emotion": "shame so thoroughly internalized it no longer registers as shame — the externally imposed verdict of her pack delivered in her own voice as neutral fact",
+      "listener_state": "sympathetic dread — the listener feels the weight of a self-description with no anger in it, which is worse than anger"
+    },
+    {
+      "what_happens": "The mate bond is explicitly foreclosed: without a wolf she will never feel the sacred pull toward a destined other half, never be claimed beneath moonlight.",
+      "underlying_emotion": "grief for a future closed before she could even want it — not personal failure but structural impossibility, the loss of something she never got to hold",
+      "listener_state": "ache of injustice — the listener registers that she did not choose this deprivation; it was done to her"
+    },
+    {
+      "what_happens": "'It would always just be me. Talia.' — her identity collapses to a lone name with nothing attached.",
+      "underlying_emotion": "desolate self-containment, the interior quiet of someone who has stopped expecting company or rescue — a name as the only thing left that is hers",
+      "listener_state": "stillness, a catch in the chest — the brevity of 'just me. Talia.' lands harder than a longer sentence would"
+    },
+    {
+      "what_happens": "Talia catalogs her full social position: 'A lowly orphan. An omega slave. The girl they kept alive just to torture and abuse for their own amusement.'",
+      "underlying_emotion": "flat recitation of dehumanization so normalized it requires no outrage — she is not venting, she is reporting, which signals how long this has been true",
+      "listener_state": "horror at the matter-of-fact framing, urgency building — the listener wants to know how she survives this and whether she will"
+    },
+    {
+      "what_happens": "'Hey, it's a living. Kind of.' — an immediate dark joke punctuating the abuse catalog.",
+      "underlying_emotion": "black humor as the only affordable defense — the joke is how she metabolizes what cannot be changed without dissolving; it is armor, not lightness",
+      "listener_state": "dark surprised recognition — the listener smiles and flinches at once, pulled between admiring her resilience and fearing what it costs her"
+    },
+    {
+      "what_happens": "Physical conditions of her confinement detailed: a dungeon cot, cracked washbasin, one blanket smelling of mildew and regret. 'Home sweet dungeon.'",
+      "underlying_emotion": "deadpan bitterness that has replaced grief — the sarcasm of someone who processed the bleakness long ago and now maintains ironic distance because open suffering is too expensive",
+      "listener_state": "lean-in darkly — the irony is a hook; the listener wants to see whether and how this person breaks"
+    },
+    {
+      "what_happens": "The contrast is drawn precisely: every beautiful she-wolf will dress in silk and wait for fate to choose her; Talia will attend the same Mating Ball as the servant carrying their wine.",
+      "underlying_emotion": "the specific indignity of proximity to others' joy while structurally excluded from it — she will be in the same room as destiny, but her role is furniture",
+      "listener_state": "injustice rising sharply — the contrast is too exact to be accidental, the listener feels the cruelty of her assigned function"
+    },
+    {
+      "what_happens": "Talia is summoned to Princess Marcy's chambers. The pack princess is introduced in three loaded words: 'The cruel pack princess. My greatest tormentor. Cunning. Beautiful. Vicious.'",
+      "underlying_emotion": "dread that is so familiar it has lost its spike — she goes because she has no choice; each descriptor is a warning she already knows by heart, which is somehow worse than not knowing",
+      "listener_state": "protective alert — the listener braces, knowing physical harm is imminent"
+    },
+    {
+      "what_happens": "'Hold still, mutt,' Marcy sneers, driving a dress pin into Talia's wrist. Talia bites her cheek, keeps her eyes on the marble floor. 'Do not scream. Screaming only made it worse.'",
+      "underlying_emotion": "trained suppression of pain — this is conditioned behavior, the extinguishing of self-protective instinct through repeated punishment; she does not suppress the scream by choice but by reflex",
+      "listener_state": "tension coiling — the restraint she exercises is visible and costs something real; the listener feels the cost accumulating"
+    },
+    {
+      "what_happens": "Marcy stands on a raised platform before three golden mirrors in silver silk, diamond beading, a long train — and Talia registers the gown as 'everything I would never touch unless I was being forced to bleed on it.'",
+      "underlying_emotion": "compound bitterness: envy at the beauty and power she will never have fused with the specific cruelty that the only way she ever touches beautiful things is through forced labor and pain",
+      "listener_state": "the image lodges — listener feels the gap between Marcy's world and Talia's as a physical distance, sharpening investment in Talia's fate"
+    },
+    {
+      "what_happens": "Nora, Marcy's best friend, is introduced kneeling with pins and 'a smile that made me believe she had been a hyena in a past life' — a second figure of cheerful cruelty flanking the first.",
+      "underlying_emotion": "isolation compounded — Talia is not facing one tormentor but two, and the social architecture (best friend, group) means there is no faction to appeal to, no crack to slip through",
+      "listener_state": "dread deeping — the listener registers that Talia is outnumbered even in a domestic scene; there is no safe corner in this room"
+    },
+    {
+      "what_happens": "Nora slides another pin through the hem fabric and into Talia's forearm. Talia sucks in a breath. Nora glances up.",
+      "underlying_emotion": "the same trained suppression, now doubled in a second body part — one controlled breath is all she permits herself; Nora's eye contact implies either feigned apology or performance of power",
+      "listener_state": "rage at the casual cruelty, rooting hard for Talia to do something — the listener is primed for the moment she stops being still"
+    }
+  ]
+}

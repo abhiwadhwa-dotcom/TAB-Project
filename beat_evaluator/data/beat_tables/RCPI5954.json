@@ -1,0 +1,113 @@
+{
+  "code": "RCPI5954",
+  "base": "rof",
+  "q1_pct": 16.7,
+  "ps": "PS 3",
+  "beats": [
+    {
+      "what_happens": "Talia is dropped into the scene already dying — blood covering her face, being carried through the woods by a stranger with a commanding voice",
+      "underlying_emotion": "Semi-conscious surrender edged with confusion — she cannot fight or flee, her body has already failed, and a voice from nowhere holds the only thread to survival",
+      "listener_state": "Disoriented urgency — dropped mid-crisis with no context; who is this man, and will she live?"
+    },
+    {
+      "what_happens": "The stranger's voice rumbles against her ear: 'Stay with me, little one. Don't you dare die on me.'",
+      "underlying_emotion": "Involuntary comfort from an unknown source — the command is protective and intimate, but she doesn't know this person, which makes the tenderness eerie and affecting simultaneously",
+      "listener_state": "Pulled toward the stranger — warmth in the void of her dying creates instant attachment; listener wants to know who this is"
+    },
+    {
+      "what_happens": "Talia's narrator voice pivots: 'I was trying to save the princess — that's what got me into this mess'",
+      "underlying_emotion": "Grim acceptance of consequence without self-pity — she made a choice that had a cost, and she names it plainly; the emotion is resigned, not bitter",
+      "listener_state": "Orientation — the listener is grounded in cause; she acted heroically and ended up here; curiosity shifts to how"
+    },
+    {
+      "what_happens": "Flashback begins: Talia is serving lunch when Princess Marcy's shriek pierces the afternoon air from the woods",
+      "underlying_emotion": "Alarm igniting protective instinct — the world was mundane a moment ago; the shriek bypasses all deliberation and triggers immediate motion toward danger",
+      "listener_state": "Tension activates — the ordinariness of 'serving lunch' contrasts sharply with the sudden cry; the listener leans in"
+    },
+    {
+      "what_happens": "Talia shouts for action and moves toward the woods; the Omega boys follow but slow almost to a halt, uncooperative",
+      "underlying_emotion": "Frustrated dissonance — she expected collective action from people who share her social rank, and instead finds inexplicable passivity; she doesn't have time to interrogate it but the body has clocked something wrong",
+      "listener_state": "First unease — the Omegas' hesitation is not fear; something else is operating here"
+    },
+    {
+      "what_happens": "Talia finds Marcy hiding in a cave, blocked by a massive rogue wolf straining against a rope — yellow-eyed, bloodlusted, fanged, larger than any pack wolf she has seen",
+      "underlying_emotion": "Cold dread flooding the chest — the scale of the threat becomes viscerally real; this is not something she can overpower",
+      "listener_state": "Heart-in-throat fear — the monster is vividly rendered; what can a wolfless omega possibly do against this?"
+    },
+    {
+      "what_happens": "Talia turns to the Omega boys for backup and pleads; they remain motionless and unreadable despite her invoking the Alpha's daughter",
+      "underlying_emotion": "Bewilderment curdling into disorientation — collective refusal where collective action was assumed; the social contract is failing in real time",
+      "listener_state": "Deepening suspicion — this is not cowardice; they have been told not to help"
+    },
+    {
+      "what_happens": "Alone and wolfless, Talia hurls rocks at the rogue wolf, misses twice, then picks up a heavy branch and advances toward the beast",
+      "underlying_emotion": "Desperate courage overriding self-preservation — duty and care for the pack's princess force her forward despite every instinct screaming danger; the act is both irrational and completely in character",
+      "listener_state": "Awe and dread — she is going to get herself killed doing this; the listener wants her to stop and cannot look away"
+    },
+    {
+      "what_happens": "Marcy scrambles free and flees; at that moment the rope snaps and the rogue wolf pounces on Talia with crushing force",
+      "underlying_emotion": "The sacrifice completes — Marcy is safe, Talia is pinned; the underlying emotion is the clean, awful simplicity of the exchange: she gave the only thing she had (her body as bait) and it worked, and now she pays",
+      "listener_state": "Held breath collapsing into horror — the worst has happened exactly as feared"
+    },
+    {
+      "what_happens": "Talia screams for help; what she thought were screams from Marcy and the Omegas turns out to be laughter",
+      "underlying_emotion": "Shattering of the most basic social expectation — the pack is watching her mauling and finding it funny; the disbelief is physical, arriving before the full cognitive horror can form",
+      "listener_state": "Visceral disgust and outrage — this is the cruelest beat so far; the audience's protective instinct for Talia spikes"
+    },
+    {
+      "what_happens": "Alpha Edward emerges from the trees with his hunting party; Talia calls to him; he watches with 'calculated indifference' and says: 'Kill or be killed, orphan. This is how wolves are made.'",
+      "underlying_emotion": "Total abandonment confirmed from the highest authority — the one person with power to stop this chooses not to; and the word 'orphan' names her isolation deliberately, weaponizing her outsider status",
+      "listener_state": "Rage on Talia's behalf — the listener now understands this is sanctioned cruelty; Edward is the architect"
+    },
+    {
+      "what_happens": "The horrifying truth crashes in: her wolflessness at twenty made her a problem, so the pack orchestrated this attack as a forced awakening ritual — the Omegas were following orders, Edward was observing the experiment",
+      "underlying_emotion": "Devastation beneath the physical agony — she was never a person to them, always an experiment; the cruelty is not casual or impulsive but systematic and planned; she processes this while bleeding under the wolf",
+      "listener_state": "Gut-punch — the scale of the betrayal expands; this is institutional, not individual; every person who watched was complicit"
+    },
+    {
+      "what_happens": "The rogue wolf's jaws clamp onto Talia's shoulder and tear deep; white-hot agony floods her body — and she hears a roar building within her; for a moment she thinks her wolf is finally awakening",
+      "underlying_emotion": "Wild desperate hope in the middle of agony — the one redemptive possibility, that all this suffering might produce the transformation she has always lacked; it would make everything meaningful",
+      "listener_state": "A heartbeat of possibility — will she transform? Will the ritual actually work? The listener almost wants it to"
+    },
+    {
+      "what_happens": "The roar is not coming from her — it comes from behind the rogue wolf; an enormous black wolf with midnight fur and piercing blue eyes crashes through the underbrush",
+      "underlying_emotion": "False hope collapses, replaced by something stranger — her wolf did not awaken, but this extraordinary creature arrived for her anyway; the wonder cuts through the pain and the disappointment simultaneously",
+      "listener_state": "Whiplash into fascination — the hope was false but the arrival is astonishing; who is this wolf and why is it here?"
+    },
+    {
+      "what_happens": "Marcy, Edward, and the Omegas scatter in terror; Talia is left alone with the two battling wolves; even through her agony she feels drawn to the black wolf 'in a way I couldn't understand'",
+      "underlying_emotion": "A subliminal pull she cannot consciously name — something ancient and instinctive recognizing what her mind cannot access; it arrives as inexplicable familiarity layered over physical suffering",
+      "listener_state": "Intrigue deepens — the listener registers what Talia cannot: this is the mate pull, felt one-sidedly through her wolflessness"
+    },
+    {
+      "what_happens": "Blood loss overwhelms her; her vision blurs and the battle fades to darkness; she passes out 'to the sounds of wolves fighting over my broken body'",
+      "underlying_emotion": "Complete helplessness and surrender — she can no longer fight, choose, or even witness; her fate belongs entirely to forces outside her control; there is a horrible passive beauty to the phrase 'fighting over my broken body'",
+      "listener_state": "Dread and tenderness — will she survive? The stranger's earlier command ('don't you dare die') resonates; the listener needs her to live"
+    },
+    {
+      "what_happens": "The stranger's voice breaks through her dark daze: 'Stay with me, little one.' He carries her out of the woods, inhales her citrus-and-freesia scent so deeply he considers stealing her — then restrains himself and places her on the ground for the pack to find",
+      "underlying_emotion": "Talia is unconscious and unknowing — but the listener perceives the complexity: a powerful being drawn to her by something neither can name, choosing restraint over instinct, deliberately leaving evidence of her survival without claiming her",
+      "listener_state": "Fascination at the restraint — he could take her and doesn't; the mystery of who this man is, and why he pulled back, becomes the dominant question"
+    },
+    {
+      "what_happens": "Talia wakes in the hospital wing three days later; her first thought is of her unknown hero — where is he, what does he want, is it sinister — but the thought is immediately interrupted by Luna Layla's sharp voice",
+      "underlying_emotion": "A fragile wondering gratitude crushed the instant it surfaces — she barely gets to feel saved before the hostile world reasserts itself; the tenderness of the thought ('my unknown hero') contrasts sharply with the abrupt intrusion",
+      "listener_state": "Frustration on Talia's behalf — she is not allowed even one moment of quiet after surviving an orchestrated murder attempt"
+    },
+    {
+      "what_happens": "Luna Layla fabricates the official story ('you managed to crawl away from those rogues all on your own'), snaps that three days have passed and important guests have arrived, and orders Talia back to work immediately",
+      "underlying_emotion": "Bitter irony and bitter compliance — the pack erases the fact of her rescue and the fact of their experiment simultaneously; her survival has been administratively processed as inconvenient; she knows better than to argue",
+      "listener_state": "Disbelief at the institutional indifference — the pack designed the attack, it nearly killed her, and their response is to demand her labor; the listener's anger sharpens"
+    },
+    {
+      "what_happens": "Still injured and healing, Talia forces herself to gather towels and walk through the corridors toward the guest wing, stopping several times to catch her breath; she prays silently that Alpha Damon won't be in his room",
+      "underlying_emotion": "Practiced submission under physical duress — she has learned that pain does not excuse disobedience; the prayer is not hope but dread; encountering a powerful Alpha in her current state feels like stepping toward another predator",
+      "listener_state": "Tense anticipation — she dreads this encounter; the listener knows something is about to happen that she cannot be prepared for"
+    },
+    {
+      "what_happens": "Talia pushes open the door to Alpha Damon's chambers and freezes in horror — Damon is there, and Marcy is on her knees between his legs; the Q1 cuts at the moment of impact",
+      "underlying_emotion": "Pure shock overriding everything — she has walked into something she was never meant to see, involving the woman who already targeted her for violence; the horror is compounded by total helplessness",
+      "listener_state": "Held breath at maximum tension — Marcy's eyes are about to find Talia's; the listener is suspended in the exact moment before catastrophe"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "code": "RCPI3496",
+  "base": "fitp",
+  "q1_pct": 15.7,
+  "ps": "PS 1",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Matilda calls out 'Come out, princess' to eight-year-old Talia hiding behind a barrel in the dungeon",
+      "underlying_emotion": "Amused self-awareness edged with longing — Talia knows she is a slave and the word 'princess' is absurd, yet she loves being called it precisely because it is absurd",
+      "listener_state": "Warm curiosity pulling forward — who is this Matilda, and what does this relationship cost each of them?"
+    },
+    {
+      "what_happens": "Talia peeks out wearing the makeshift dress Matilda has sewn from scraps of the Luna's old gowns — silk, velvet, and cotton stitched together",
+      "underlying_emotion": "Heart-fluttering excitement held alongside the cognitive dissonance of a child who knows she should not feel beautiful but does anyway",
+      "listener_state": "Delight shaded with preemptive loss — the image is joyful and the listener already senses it is fragile"
+    },
+    {
+      "what_happens": "The dress is described: colorful rags to anyone else, the most beautiful dress in the world to Talia",
+      "underlying_emotion": "Fiercely private pride in beauty found in refuse — the dress is not beautiful because it is fine but because Matilda made it for her, and Talia's love for Matilda has transformed it",
+      "listener_state": "Nostalgic ache — recognizing the specific poverty of a child who must invest enormous meaning in scraps to have anything to cherish"
+    },
+    {
+      "what_happens": "Matilda whispers 'There's my princess,' her scarred face lighting up with pure joy, then Talia drops back to narrate her origins: orphaned at four, brought to the notorious Red Moon Pack",
+      "underlying_emotion": "Quiet resignation — Talia recounts a horrifying background as plain fact; the horror has been so normalized it no longer registers as horror to her",
+      "listener_state": "Dread building under the warmth — the context of brutality reframes the dress scene; the listener understands the stakes of the moment"
+    },
+    {
+      "what_happens": "Talia describes her living conditions: a dungeon room barely larger than a closet, moldy walls, and daily chores completed under threat of fists and anger",
+      "underlying_emotion": "Numbness layered over shame so deep it has become structural — she narrates conditions that should horrify with the flat tone of someone who has run out of capacity for outrage about her own life",
+      "listener_state": "Protective anger coalescing — listeners are building a case for Talia's rescue even before she asks for one"
+    },
+    {
+      "what_happens": "Marcy — the pack princess, one year younger than Talia — is introduced deliberately throwing chocolates on the ground to watch the child slaves scramble, enjoying her own privilege",
+      "underlying_emotion": "The particular humiliation of being forced to perform degradation in front of someone younger who understands exactly what she is doing — not random cruelty but deliberate theater",
+      "listener_state": "Disgust at Marcy sharpening protective investment in Talia — the antagonist is now concrete and personal"
+    },
+    {
+      "what_happens": "Matilda's backstory is revealed: the Alpha forced her to be his mistress; when she tried to leave, he burned her face to destroy her beauty; she refused to let it break her spirit",
+      "underlying_emotion": "Awed love for Matilda — her scarred face is now understood as the price of defiance; every kind word she speaks to Talia is an act of deliberate resistance against a man who tried to erase her",
+      "listener_state": "Deep respect and amplified sorrow — Matilda's tenderness is now understood to be hard-won; her warmth toward Talia is no longer just sweet but heroic"
+    },
+    {
+      "what_happens": "Matilda tells Talia during stolen moments: 'Always hold onto the love in your heart. Don't let them kill your spirit, little one.'",
+      "underlying_emotion": "Talia receiving the only spiritual inheritance available to her — Matilda's philosophy is the compressed wisdom of someone who survived deliberate destruction, passed forward as survival equipment",
+      "listener_state": "Emotional warmth mixed with grief — the advice is beautiful and devastating because it is the counsel of the powerless; it is all Matilda has to give"
+    },
+    {
+      "what_happens": "Matilda invites Talia to step out and model the dress, then says 'Spin for me, princess' — Talia twirls, feeling the fabrics swirl",
+      "underlying_emotion": "Brief transcendence — the most honest joy Talia has experienced, achieved not through any improvement in her circumstances but through imagination and being seen by someone who loves her",
+      "listener_state": "Bittersweet yearning — the joy is genuine and fragile; listeners feel both its beauty and the knowledge it cannot last"
+    },
+    {
+      "what_happens": "Matilda combs Talia's tangled hair with gentle fingers, telling her: 'You are special and perfect. Your spirit will bring you to a beautiful life someday.'",
+      "underlying_emotion": "The particular hunger of a child who has never been touched gently — each stroke of the comb carries the weight of years of rough handling and indifference; she is starved for exactly this",
+      "listener_state": "Ache — the specificity of the gesture crystallizes what Talia has been denied; the listener feels the deprivation in the tenderness"
+    },
+    {
+      "what_happens": "Matilda's voice takes on a dreamy quality: she says she can see the future, and one day a wonderful man will fall in love with Talia, take her away, and give her the life she deserves",
+      "underlying_emotion": "Hope igniting against all rational evidence — Talia has every reason not to believe this and yet Matilda's certainty, delivered in the middle of a dungeon while combing her tangled hair, pierces through",
+      "listener_state": "Curiosity and longing — the listener now wants this to be true; the promise sets the story's engine; they are already asking whether it will be kept"
+    },
+    {
+      "what_happens": "Talia asks 'Really? You promise?' and Matilda confirms with a soft kiss pressed to the top of her head: 'I promise'",
+      "underlying_emotion": "The dangerous vulnerability of choosing to believe — Talia knows she is a slave with no future, but she consciously decides to trust this woman's vision of her; the kiss makes it a sealed contract",
+      "listener_state": "Investment solidifies — the listener is now inside the contract too; they want to know if the promise will hold"
+    },
+    {
+      "what_happens": "Talia throws her arms around Matilda's neck and declares that when the man comes, she will make sure he rescues Matilda too — they will leave together",
+      "underlying_emotion": "Pure uncomplicated child-love — Talia's hope immediately expands to include the person who gave it to her; her first thought upon imagining escape is not escape but rescue of the one who made rescue imaginable",
+      "listener_state": "Moved and quietly alarmed — the generosity given Talia's circumstances is real; the listener senses this plan will be broken"
+    },
+    {
+      "what_happens": "Talia spots movement in the doorway — Marcy stands there glaring, casually eating French chocolates from a golden box, her pristine white dress making her look like a perfect doll with a dangerous expression",
+      "underlying_emotion": "Panic crashing through the warm bubble — Talia's body knows before her mind forms the thought that Marcy's presence is about to destroy everything",
+      "listener_state": "Dread — the intrusion is felt as physical; the listener tenses; the contrast between the golden box and the dungeon is cruel in its precision"
+    },
+    {
+      "what_happens": "Marcy accuses them of stealing the Luna's scraps; in desperation Talia accidentally knocks Marcy over; blood appears on Marcy's cheek; Marcy's wails summon Alpha Edward — 'Talia attacked me!'",
+      "underlying_emotion": "Horror at the accident compounded by the certainty that intent cannot matter here — in this system a slave girl's desperation is an attack, a thin scrape is a wound, and the consequences will be disproportionate",
+      "listener_state": "Stomach-drop fear — the listener knows what is coming and that nothing Talia can say will help"
+    },
+    {
+      "what_happens": "Matilda steps between Talia and Alpha Edward's raised fist, lies calmly — 'I did it. I pushed her. It was me.' — and silences Talia with a look when she tries to protest",
+      "underlying_emotion": "The weight of receiving a sacrifice you did not ask for and cannot refuse — Talia understands immediately what Matilda is doing and that she cannot stop it; the silence Matilda forces on her is an act of love and an act of erasure",
+      "listener_state": "Tight dread — the listener understands the cost before Talia fully does; the selflessness makes what follows worse"
+    },
+    {
+      "what_happens": "Edward beats Matilda with savage fury; Luna Layla enters and grabs Talia with iron fingers, physically forcing her to stand still and watch as the beating becomes more vicious",
+      "underlying_emotion": "Helpless forced witnessing — Talia's screams accomplish nothing; being made to watch is its own separate cruelty layered on top of the violence; the Luna's grip transforms Talia from bystander to unwilling audience",
+      "listener_state": "Revulsion and anguished helplessness — the listener is also forced to witness; the deliberateness of making Talia watch amplifies the violation beyond the physical"
+    },
+    {
+      "what_happens": "Edward beats Matilda until she can no longer stand; her breathing labors and her eyes flutter closed; her gaze finds Talia's one last time; her final words are 'One day, one day...' and she dies",
+      "underlying_emotion": "The specific grief of watching someone die while the love between you is still fully alive — the dying words are the promise collapsing into fragments; Talia receives them as both farewell and obligation",
+      "listener_state": "Grief and the urgent need to know what 'one day' means — Matilda's unfinished sentence is now the question the story must answer"
+    },
+    {
+      "what_happens": "Talia is dragged to her dungeon room and thrown inside; she collapses onto her rice-bag pillow, sobbing, drowning in guilt; she rehearses her responsibility — the dress, hurting Marcy, being stupid",
+      "underlying_emotion": "Total self-blame without any self-defense — Talia does not contest her guilt; she generates the indictment herself, cataloguing every cause she could have avoided; Matilda's death is already her own crime in her mind",
+      "listener_state": "Protective urgency — wanting to tell Talia it is not her fault while knowing that is insufficient; the listener is pulled deeper by the injustice of the guilt"
+    },
+    {
+      "what_happens": "Talia finds a beautiful hair bow sewn from colored silks — and beneath it a note in Matilda's careful handwriting: 'Wear this on your wedding night. He's coming for you, you just have to wait.'",
+      "underlying_emotion": "Grief cracking open into something more complicated — Matilda made this before the catastrophe; she prepared for it; even the prospect of her own death could not stop her from laying provisions for Talia's hope",
+      "listener_state": "Goosebumps and deepened curiosity — the bow was made in advance; Matilda knew; the prophecy is no longer wishful comfort but premeditated belief; the listener leans in"
+    },
+    {
+      "what_happens": "Talia places the bow in her hair as tears stream down her face and makes herself a promise: she will survive long enough to make Matilda's dreams for her come true, long enough to meet the man who will take her away",
+      "underlying_emotion": "Grief transformed into purpose — survival is no longer passive endurance of abuse but an active commitment to honor Matilda by living into the future she foresaw; the bow in the hair is a private ceremony",
+      "listener_state": "Engaged investment — the listener now has a stake in whether the promise is kept; the story's forward engine is fully wound"
+    },
+    {
+      "what_happens": "Talia narrates a time jump: for years she grew up in the depths of the packhouse in mold and dripping pipes, subjected to Edward's nightly wrath; then: it is 11:30 pm, the dungeon door slams open",
+      "underlying_emotion": "Grim endurance pressed flat into routine — the years have not broken her spirit but they have worn away its expressiveness; survival has become daily maintenance of a promise she made to a dead woman",
+      "listener_state": "Tense anticipation — the slam of the dungeon door is an auditory trigger for fear; the listener knows what comes next and braces alongside Talia"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "code": "RCPI3621",
+  "base": "rof",
+  "q1_pct": 22.6,
+  "ps": "PS 3",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Alpha Edward physically kicks Talia into the pit; she falls for what feels like forever, crashes to frozen dirt, may have broken her wrists, and senses something waiting for her in the darkness below.",
+      "underlying_emotion": "Raw physical shock and total exposure — she is at the bottom of a pit, possibly broken, with no wolf and no protection, bracing for whatever is coming.",
+      "listener_state": "Visceral alarm — the violence is immediate and brutal; is she about to die in the first 30 seconds?"
+    },
+    {
+      "what_happens": "Edward addresses a crowd of terror-stricken Omegas above the pit, declaring Talia's death sentence publicly as a warning against praying to the Moon Goddess.",
+      "underlying_emotion": "Humiliation piled onto pain — her death is being staged as spectacle; her faith is being weaponized as a crime in front of people just like her.",
+      "listener_state": "Moral outrage — she is being executed publicly for belief; the crowd is forced to watch as a warning, making her suffering performative and deliberate."
+    },
+    {
+      "what_happens": "Talia reveals she knows the real, hidden reason behind Edward's cruelty — it is not her faith but his fear of her.",
+      "underlying_emotion": "Quiet defiance born from private knowledge — knowing the truth gives her a sliver of power in a moment of complete powerlessness; she understands him better than he wants to be understood.",
+      "listener_state": "Reframe pull — the framing flips from pure victim to someone with buried significance; curiosity hooks the listener into wanting to know what he fears."
+    },
+    {
+      "what_happens": "Talia catalogues Edward's specific fears: the prophecy that she will become the strongest she-wolf, the threat she poses to Marcy's power and to the mate bond Marcy coveted for herself.",
+      "underlying_emotion": "Grim, bitter pride in her own unrecognized worth — the very thing that makes her precious is the thing that has put her in a death pit; she is valued only as a threat to be eliminated.",
+      "listener_state": "Growing intrigue — the stakes are personal, political, and prophetic; she is not random collateral, she is a deliberately targeted person with real significance."
+    },
+    {
+      "what_happens": "Four starving, bloodthirsty WereLions emerge from the shadows and encircle Talia, closing in with cursed, wrathful hunger — not merely animals but deliberately starved killing machines.",
+      "underlying_emotion": "Naked, helpless terror — she has no wolf, no weapon, no allies, and these creatures have been engineered to be more dangerous than nature made them; she is fully prey.",
+      "listener_state": "Maximum tension — physical death is imminent and designed; the question is not whether she can fight back but whether anything can save her at all."
+    },
+    {
+      "what_happens": "Unexpectedly, a sudden divine light bursts from Talia — soft, radiant, powerful — causing the WereLions to freeze mid-attack, then step back in confusion and fear.",
+      "underlying_emotion": "Stunned disbelief at her own power — she did not summon it, did not choose it; it erupted through her without her understanding or control, leaving her as shocked as the lions.",
+      "listener_state": "Shock and wonder — the impossible has just happened; the question shifts from 'will she survive?' to 'what IS she?'"
+    },
+    {
+      "what_happens": "All four WereLions retreat completely; the entire ground falls silent; Talia stands motionless, stunned, breathing in disbelief as she processes that she is alive and intact.",
+      "underlying_emotion": "Hollow, bewildered relief — she is alive but cannot fully understand how; the moment is too surreal for triumph; survival feels dreamlike rather than real.",
+      "listener_state": "Awe held in suspension — the silence after the threat is as charged as the threat itself; what happens now that everyone has witnessed this?"
+    },
+    {
+      "what_happens": "Talia quietly steps out of the lion's den; above, Edward's face drains of color in pure shock as he finally understands that the rumors about her were not whispers but warnings — all of it was real.",
+      "underlying_emotion": "A bruised, hollow satisfaction — the man who condemned her must now reckon with what he dismissed; but this recognition changes nothing about her actual situation yet.",
+      "listener_state": "Vindication on her behalf — he was right to fear her and now he knows it; but she still has to return to the life of a slave; the structural injustice is unchanged."
+    },
+    {
+      "what_happens": "Life returns to outwardly 'normal'; Talia goes back to her enslaved existence in the pack, but every time a firebird passes overhead she feels Edward's fear tighten around her like a shadow — he cannot touch her but cannot let her go.",
+      "underlying_emotion": "Resigned exhaustion under a state of suspended threat — surviving the den did not free her; she lives in a cruel paradox where her power is real enough to frighten him but not enough to free her.",
+      "listener_state": "Ache of deep unfairness — she has power that keeps her alive but cannot liberate her; the Moon Goddess protects her while the world continues to punish her."
+    },
+    {
+      "what_happens": "One night the Moon Goddess visits Talia in a dream, names her as divine blood — 'You are my child' — and tells her she is destined for great things, but warns that first there will be suffering.",
+      "underlying_emotion": "Disbelief colliding with a desperate, almost frightened longing — she wants to believe she is chosen, but years of humiliation make hope feel dangerous; to believe and be wrong would be the cruelest wound.",
+      "listener_state": "Mystical pull — the promise of greatness for someone this broken is both beautiful and painful; the listener leans in to understand what 'great things' could possibly mean from the bottom of a slave's life."
+    },
+    {
+      "what_happens": "The Moon Goddess promises that all suffering will be lifted, Talia's true powers will be restored by her mate — a true mate who has waited for her across lifetimes and is coming very soon.",
+      "underlying_emotion": "Fragile, terrified hope — this is exactly the deliverance she has ached for; but the word 'soon' after years of suffering feels almost unbearable to trust.",
+      "listener_state": "Anticipation and urgency — who is this mate? When? The promise creates a forward tension that the listener cannot release."
+    },
+    {
+      "what_happens": "The Goddess departs, but the single word 'suffering' drags Talia back from the dream into the ruins of her past — into every wound, every humiliation, every moment that proved the word true.",
+      "underlying_emotion": "Grief that has nowhere to go — her pain is not a single event but a texture of daily life accumulated over years; the dream forces her to feel the full weight of it all at once.",
+      "listener_state": "Empathy immersion — the listener is pulled inside her accumulated suffering and not allowed to skip past it; this is not a montage but a reckoning."
+    },
+    {
+      "what_happens": "Talia's memory carries her back to the night she met Alpha Edward — the night painted in blood — when he found her cowering in shadows after killing her family, ready to kill her too, but she stopped him and begged for her life.",
+      "underlying_emotion": "Terror compounded by shame at having had to beg — survival came at the price of dignity; she bargained for her life from the man who destroyed everything she had.",
+      "listener_state": "Rage on her behalf — the origin wound is specific and monstrous; the listener now understands exactly what made her this careful, this small, this silent."
+    },
+    {
+      "what_happens": "Her life after being spared: her existence becomes his mercy and her freedom its price — a life of chains, insults, and silence as a slave in the Red Moon Pack.",
+      "underlying_emotion": "Internalized degradation normalized over time — she has learned to occupy the smallest possible space; silence and invisibility became survival tools rather than choices.",
+      "listener_state": "Sustained outrage — this was not one bad moment; this is years of systematic cruelty rendered matter-of-fact in her narration, which makes it more devastating."
+    },
+    {
+      "what_happens": "When Talia becomes a true threat, Edward has her thrown to the Lion's Den; when she survives, he brings in Cassandra the Seer to bind her powers entirely — silencing her wolf and leaving her half-alive, strength locked away.",
+      "underlying_emotion": "Bitter double defeat — she escaped death only to have the very power that saved her surgically removed; they cannot kill her so they unmake her instead; this is a cruelty more calculated than execution.",
+      "listener_state": "Dread and outrage — the threat is not over; they will keep finding new ways to diminish her; a silenced wolf is a kind of living death."
+    },
+    {
+      "what_happens": "Talia holds onto the Moon Goddess's promise: all of this is going to end — her mate is coming to save her, awaken her wolf, and return the power stolen from her.",
+      "underlying_emotion": "Worn, desperate faith held together through will alone — she believes because she has nothing else; the Goddess is the only relationship in her life that has never betrayed her.",
+      "listener_state": "Forward lean and ache — the listener wants this deliverance for her fiercely; the question is no longer 'will he come?' but 'is it already happening?'"
+    },
+    {
+      "what_happens": "Commotion erupts through the packhouse — servants shout 'Alpha Damon is coming!' and the entire pack shifts into frantic panic to prepare; Talia freezes, having never heard the name before, bewildered by why his arrival causes this scale of fear.",
+      "underlying_emotion": "Alert, confused attentiveness born from years of reading the pack's fear signals — she is finely attuned to the temperature of collective anxiety; this is a new signal unlike any she has felt before.",
+      "listener_state": "Electric anticipation — is THIS the mate the Goddess promised? Why does one name send the whole pack into panic? The listener is pulled hard into what comes next."
+    }
+  ]
+}

@@ -5,6 +5,21 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-27] — SESSION CLOSE — 59 loser beat tables extracted; RCPI3294 winner added; probe false-positive root cause documented; RCPI2122 pending**
+
+Beat Evaluator session. Key outcomes:
+
+1. **59 loser beat tables extracted** — Group A (46 scripts, Q1% ≤ 50%): all succeeded, all 3 columns verified OK. Group B (13 scripts, Q1% > 50%): all succeeded after probe false-positive issue resolved.
+2. **Probe false-positive problem documented** — for high-Q1% ROF scripts, "parting is such sweet sorrow" fires INSIDE the custom Q1 (writers include it as narrative context), not at the actual merge point. Same issue for FITP: violet-eye probe rewritten in first-person ("my left eye") absorbs into Q1. Root cause: probe-based detection is unreliable when Q1% > 50% and writers deliberately echo base language. Fix: boundary-scan + merge-text approach for known cases.
+3. **Group B solution** — 4 scripts used manually-confirmed merge text (RCPI2130, RCPI1956, RCPI1865, RCPI3223); 9 scripts used declared Q1% (boundary-scan confirmed deltas ≤ 1.1pp for all). Full boundary scan completed for all 13 scripts (all 13 agents returned confidence high or medium).
+4. **/extract-beats skill updated** — STEP 1 changed from script_cache/ read to Drive-direct (MCP read_file_content). Cache dependency removed permanently.
+5. **RCPI3294 winner extracted** — ROF base detected via probe (47.9% Q1), 22 beats. Inventory updated, sheet synced.
+6. **RCPI2122 winner PENDING** — FITP base confirmed; probe failed (violet-eye absorbed into Q1); retry launched with merge text "The following morning, any bit of freedom I ever had was gone." Status at session close: retry running, outcome unknown. **First task next session.**
+7. **Beat table state at close:** 127 beat tables / 127 Done in inventory — no mismatch. Inventory: 52 Done—Winner Pass, 59 Done—Loser Pass, 16 Done—Pair (legacy).
+8. **Next:** RCPI2122 beat table (first), then Phase 2 discussion (per-base winning pattern library).
+
+---
+
 **[2026-07-26g] — SESSION CLOSE — 10 new winner beat tables extracted; /extract-beats skill built; winner count corrected**
 
 Beat Evaluator session. Key outcomes:

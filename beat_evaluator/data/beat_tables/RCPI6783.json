@@ -1,0 +1,74 @@
+{
+  "code": "RCPI6783",
+  "base": "rof",
+  "q1_pct": 34.3,
+  "ps": "PS 3",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "A werewolf announces The Chase rules to a crowd of wolves while trembling omega servants cluster together — wolves chase, servants run, and the crowd bellows a roar that chills Talia to the bone",
+      "underlying_emotion": "Existential dread at the collective predator energy she cannot resist — not just fear of one wolf but of a system designed to consume her",
+      "listener_state": "Immediate threat activation — pulled into the question of whether any servant can survive against these odds"
+    },
+    {
+      "what_happens": "The narrator reveals the horrifying rules: ten servants loosed in Everdark Forest while drunk, moon-crazed wolves hunt them; those captured never come back, and their fates are whispered only in dark corners",
+      "underlying_emotion": "Communal, inherited dread — this fear has been passed down through generations of servants, not freshly discovered; Talia carries it before she even runs",
+      "listener_state": "Leaning in to understand the full stakes — the listener is being shown a world with no mercy baked into its rules"
+    },
+    {
+      "what_happens": "The worst fate of all is specified: the last servant caught becomes the exclusive prey of whoever catches them, to do with as they desire on the night they are most animal and primal",
+      "underlying_emotion": "Horror at the specific shape of the worst outcome — not just death but something 'somehow even worse,' unnamed because it cannot be spoken aloud",
+      "listener_state": "Sick dread — the listener is now actively hoping Talia is not the last one caught"
+    },
+    {
+      "what_happens": "Talia's daily life as the lowest servant is established: sleeping on attic straw while making king-sized beds, starving while cleaning plates heaped with food, beaten by Edward and Marcy every single day",
+      "underlying_emotion": "Ground-level shame and bone-deep resignation — this brutal existence is her normal, not an emergency; the floor she lives on",
+      "listener_state": "Protective identification — the listener wants her to escape not just the Chase but her entire life"
+    },
+    {
+      "what_happens": "Marcy grabs Talia by the hair mid-beating and yanks her face up to the mirror, then announces calmly that Talia is being sent as a sacrifice to The Chase so Marcy can get close to Alpha Damon",
+      "underlying_emotion": "Shock layered over chronic pain — being used as a disposable tool by the person who already owns her; the cruelty is so casual it lands worse than rage",
+      "listener_state": "Outrage on Talia's behalf — the transactional coldness of treating a human life as a social prop"
+    },
+    {
+      "what_happens": "Talia scrambles upright, her body 'singing with pain,' and pleads — 'Please! I know that servants taken for The Chase don't come back' — but Marcy smiles coldly and tells her to just run fast enough",
+      "underlying_emotion": "Futile, desperate self-advocacy — she knows her words will not work but cannot not try; the plea is also a test of whether any mercy exists in Marcy, and the answer is no",
+      "listener_state": "Helpless identification — willing Talia to find another way while knowing none exists"
+    },
+    {
+      "what_happens": "Talia is now shivering among ten servants about to run; she looks into the dark woods, cannot see ten feet ahead, and faces ten hulking masked wolves twitching with the desire to hunt",
+      "underlying_emotion": "Strategic despair — no plan is possible, no terrain is visible, survival has been reduced entirely to luck and physical speed",
+      "listener_state": "Tension ratcheting toward breaking point — the moment of release is imminent"
+    },
+    {
+      "what_happens": "The pistol fires, the wolves howl in delirium, and Talia — 'didn't have any thoughts' — ducks out of the group and runs face-first into the forest",
+      "underlying_emotion": "The thinking self surrendering to pure survival instinct — cognition shuts off, the body takes over; this is relief and terror fused into one moment",
+      "listener_state": "Sprint — the listener is pulled physically forward into the run alongside her"
+    },
+    {
+      "what_happens": "Within five seconds, Talia hears the snap of jaws, a wolf growl, a servant's pained wailing, then the sound of crunching bone; then more screams; then eerie silence — the wolves are fast",
+      "underlying_emotion": "Terror translated through sound — she cannot look but what she hears is worse than seeing; each silence marks another person gone",
+      "listener_state": "Horror grounding in the cost of failure — it is now auditory and concrete, not abstract"
+    },
+    {
+      "what_happens": "Blood-scent fills the air; Talia runs without thinking, ducking branches and jumping boulders, constantly flinching — she cannot distinguish a breeze on her neck from the hot breath of a wolf about to take her",
+      "underlying_emotion": "Hypervigilance collapsing into sensory overload — every input is threat, every non-threat feels like threat; the nervous system is fully blown",
+      "listener_state": "Empathic physical tension — the listener feels the vulnerability of her body in the dark"
+    },
+    {
+      "what_happens": "Talia slams her back against a tree and looks up — the canopy is too thick to see the stars, there is no way to navigate; for a moment there is nothing but the wall of her own helplessness",
+      "underlying_emotion": "The moment before giving up — orientation has failed, every directional instinct is gone, she is truly lost",
+      "listener_state": "Suspended in her paralysis — waiting alongside her for something to break"
+    },
+    {
+      "what_happens": "An idea blooms in Talia's head 'like the first crop after a drought' — a desperate, fragile plan forming in the middle of chaos",
+      "underlying_emotion": "Fragile ingenuity piercing through panic — a small, improbable hope; the first moment where her mind rather than her fear is driving",
+      "listener_state": "Lean-in curiosity — what is the plan? Will it work?"
+    },
+    {
+      "what_happens": "A wolf's growling voice sounds fifteen feet behind her — 'I can scent you, little mouse…Come out, come out, wherever you are…' — and Talia, with no time to think, grabs the bark and climbs into the dense foliage",
+      "underlying_emotion": "Terror crystallizing into a single committed action — no deliberation is possible; the body executes the plan before the mind can second-guess it",
+      "listener_state": "Suspended breath — the Q1 ends at the moment of the climb, will she make it before the wolf reaches the tree?"
+    }
+  ]
+}

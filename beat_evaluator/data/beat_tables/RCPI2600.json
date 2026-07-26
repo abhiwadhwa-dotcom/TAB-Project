@@ -1,0 +1,119 @@
+{
+  "code": "RCPI2600",
+  "base": "fitp",
+  "q1_pct": 17.8,
+  "ps": "PS 1",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Henry stands in the dark forest, stunned by the miracle of his early-born baby, while Kimberly insists the child is special",
+      "underlying_emotion": "Henry's pride and awe are shot through with fear — specialness means more danger, and he already knows the cost of loving a human",
+      "listener_state": "hooked by contradiction — if the baby is a miracle, why does this feel like the beginning of a tragedy?"
+    },
+    {
+      "what_happens": "The narrator reveals Kimberly does not know that the baby will get her killed",
+      "underlying_emotion": "dramatic irony imposed on Kimberly's unconditional love — her devotion is unknowingly fatal to herself, and she will never know it",
+      "listener_state": "cold dread — we are given information the character doesn't have; the story is already a tragedy before it starts"
+    },
+    {
+      "what_happens": "Flashback: Kimberly's water breaks six months early in a remote trailer; they are being hunted by wolves because Henry deserted his pack",
+      "underlying_emotion": "Henry's shame and entrapment — his desertion carries a death sentence, his love compounded the crime, and now there is no safe move",
+      "listener_state": "pulled deeper into the backstory — how did a man this powerful end up this cornered?"
+    },
+    {
+      "what_happens": "Henry fell in love with Kimberly fast and became careless — his desire broke every rule of his world",
+      "underlying_emotion": "ruinous devotion — he does not regret loving her even as the love is destroying everything; the softening of an alpha by feeling",
+      "listener_state": "sympathetic dread — his fall is romantic and human, but listeners sense it will cost both of them everything"
+    },
+    {
+      "what_happens": "Kimberly accepts Henry's confession — that he is a wolf, that they will be hunted — and says only 'she's worth it'",
+      "underlying_emotion": "reckless, all-in love — Kimberly knowingly accepts mortal danger without hesitation, subordinating her survival instinct to her feeling for Henry and the baby",
+      "listener_state": "admiration shadowed by foreboding — her certainty is beautiful and listeners already know it will break her"
+    },
+    {
+      "what_happens": "Henry withholds one final secret from Kimberly: the baby is prophesied to topple the entire wolf world",
+      "underlying_emotion": "guilt layered over protectiveness — he cannot bring himself to burden her with the full weight of what he has brought into her life",
+      "listener_state": "intrigue deepening — this child is not just a miracle baby but a world-changing force; the stakes escalate further"
+    },
+    {
+      "what_happens": "In the trailer, Kimberly screams in labor pain and begs for a hospital; Henry freezes in indecisiveness for the first time in his life",
+      "underlying_emotion": "Henry's identity collapse — the invulnerable Alpha who makes split-second decisions discovers he is paralyzed by love and fear of losing what matters most",
+      "listener_state": "tension — his hesitation is genuinely dangerous; listeners feel the urgency of a ticking clock"
+    },
+    {
+      "what_happens": "Henry decides to risk exposure and go to the hospital, saying 'the only way out is through'",
+      "underlying_emotion": "forced courage masking terror — this is not bravery but the only option; he is not confident, he is desperate and resolved",
+      "listener_state": "relieved propulsion — a decision has been made; the action can move forward, but the danger is still present"
+    },
+    {
+      "what_happens": "The baby is born stillborn — then comes back to life; Kimberly holds her and says her name is Talia; it is the last happy moment Kimberly will ever have",
+      "underlying_emotion": "Kimberly's transcendent joy, undercut in the same sentence by the narrator's warning — the happiest moment lands already bracketed by grief",
+      "listener_state": "whiplash of miracle and loss — the baby surviving feels sacred and fragile; something has to go wrong now"
+    },
+    {
+      "what_happens": "Henry smells the Red Moon hunters nearby; the hospital escape begins — Kimberly tears out her IV tubes despite being told she will die if she leaves",
+      "underlying_emotion": "primal maternal override — Kimberly's body is failing but her will to protect the baby overrides every medical reality; she sacrifices herself without knowing it",
+      "listener_state": "sprint energy — this is the peak action beat; no time to think, only to run"
+    },
+    {
+      "what_happens": "Henry realizes Kimberly is no longer beside him; he turns to see her collapsed on the ground with the crying baby on her chest",
+      "underlying_emotion": "disbelief curdling into grief — the thing he feared most has happened while he was looking forward; he was not there to catch her",
+      "listener_state": "gut-drop dread — we knew this was coming from beat 2; it is still devastating when it arrives"
+    },
+    {
+      "what_happens": "Kimberly's last words are 'she's worth it' before she dies; Henry cannot stay with her body as the hunters close in",
+      "underlying_emotion": "Kimberly's absolute selfless love held to the end — her final words reprise the same phrase as her first; she is consistent even in death; Henry must absorb her loss in seconds",
+      "listener_state": "grief-stricken awe — her death is noble and terrible; the speed at which Henry is forced to move on is a second brutality pressed into the same moment"
+    },
+    {
+      "what_happens": "Henry cradles Talia and runs, never looking back; the last image of Kimberly is her dead on the street with the baby's cries still in the air",
+      "underlying_emotion": "traumatized duty replacing grief — Alpha instincts override the need to mourn; he is now running on obligation alone, the love compressed into forward motion",
+      "listener_state": "hollow shock — the narrative moves too fast for mourning; listeners feel the loss in the blankness of 'never looking back'"
+    },
+    {
+      "what_happens": "For weeks Henry hides in the woods, shifting into wolf form to keep Talia warm; the hunters are closing in; he realizes he cannot survive with the baby much longer",
+      "underlying_emotion": "grieving father facing an impossible reckoning — his love for the baby and his instinct to protect her are now in direct conflict with her survival",
+      "listener_state": "mounting dread — the walls are closing in on a man already broken by loss; something must break"
+    },
+    {
+      "what_happens": "Henry hides baby Talia behind trees, tells her she is 'the spark that will topple kingdoms,' and runs to lead the hunters away — knowing he may never see her again",
+      "underlying_emotion": "grief and sacrifice fused into a final act of love — he is abandoning Kimberly's last living piece of herself because it is the only way to save her; his eyes fill with tears he does not have time to shed",
+      "listener_state": "heartbreak at full force — this is the farewell; listeners feel the infinite loneliness of the baby left alone and the father who chose her future over his own presence in it"
+    },
+    {
+      "what_happens": "The hunters catch Henry; baby Talia hears her father get viciously torn apart nearby",
+      "underlying_emotion": "horror compressed into one sensory line — the baby cannot understand what she is hearing, but the listener understands for her; innocence and violence in the same sound",
+      "listener_state": "visceral dread — the sound of a parent's death through a child's ears is almost unbearable; listeners are now with the utterly defenseless baby"
+    },
+    {
+      "what_happens": "The wolves circle baby Talia — Alpha Edward approaches, bares his teeth, but does not destroy her; he senses she will serve him",
+      "underlying_emotion": "predatory calculation replacing destruction — Edward spares her not out of mercy but out of recognition that her power can be used; this is a worse fate than death",
+      "listener_state": "uneasy relief — she is alive, but what comes next is captivity and exploitation; the rescue is really a trap"
+    },
+    {
+      "what_happens": "The narration shifts: 'That child was me' — Talia reveals she has been telling her own origin story",
+      "underlying_emotion": "a fifteen-year-old wound reframed — Talia is not a detached narrator but the survivor of the tragedy she just recounted; every detail lands differently in retrospect",
+      "listener_state": "disorientation snapping into recognition — the whole story was Talia's own history narrated about herself; listeners reprocess everything they just heard"
+    },
+    {
+      "what_happens": "Talia says she has lived in the dungeon for fifteen years, has heard the prophecy about herself, and has come to believe it is all lies — she has no powers",
+      "underlying_emotion": "fifteen years of captivity and abuse have replaced the prophecy's promise with bitter self-erasure — she has been told she is nothing for so long she now believes it herself",
+      "listener_state": "ache and urgency — the gap between the child who was meant to topple kingdoms and the teenager who can barely survive is painful and generates a hunger to see the prophecy prove itself"
+    },
+    {
+      "what_happens": "Post-merge: Talia is alone at 11:30pm finishing her homework when she hears the dungeon door slam open — she immediately knows the drill and is already on her feet waiting",
+      "underlying_emotion": "rote survival dread — this is not fear of something new but the conditioned flinch of someone who has been through this exact routine so many times that preparation is automatic",
+      "listener_state": "visceral horror at the normalization — the fact that she knows the drill and positions herself submissively before anything happens is more disturbing than the attack itself"
+    },
+    {
+      "what_happens": "Edward chokes Talia by the throat, throws her into broken glass, stamps on her ribs and jaw, then returns with a wolfsbane-soaked whip and lashes her until she passes out",
+      "underlying_emotion": "years of accumulated powerlessness — Talia does not fight back, does not cry out loudly, does not dare move; her body has learned complete submission as a survival mechanism",
+      "listener_state": "anguished helplessness — the escalation of violence against someone already this defeated is almost too much; listeners are waiting desperately for the thing that will finally make her fight back"
+    },
+    {
+      "what_happens": "Talia passes out and floats in a dissociated numbness, narrating with dark humor ('at least I don't have to feed the pack') and wondering if this is what death is like, drifting toward the afterlife",
+      "underlying_emotion": "dissociation as the last available defense — her mind has left her body because her body cannot survive this conscious; the dark humor is not funny, it is the sound of a self protecting itself from unbearable reality",
+      "listener_state": "desperate, gripped curiosity — is she dead? Will she survive? The Q1 ends with her between worlds, and listeners need to know which way she falls"
+    }
+  ]
+}

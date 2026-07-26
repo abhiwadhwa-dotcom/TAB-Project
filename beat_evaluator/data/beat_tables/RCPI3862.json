@@ -1,0 +1,108 @@
+{
+  "code": "RCPI3862",
+  "base": "fitp",
+  "q1_pct": 18.1,
+  "ps": "PS 3",
+  "beats": [
+    {
+      "what_happens": "Talia enters the school courtyard surrounded by wolves radiating power and belonging; she walks with her head low, clutching books as if they could shield her from the world.",
+      "underlying_emotion": "Shame so internalized it has become her physical posture — years of being the only wolfless girl in a world where your wolf defines your worth have made self-erasure her default mode.",
+      "listener_state": "Immediate recognition of the outsider — pulled in by the question of what is wrong with her before any details are given; curiosity tethered to protectiveness."
+    },
+    {
+      "what_happens": "Classmates whisper around Talia as if she is not there: 'She's still wolfless?' 'Maybe her wolf died before birth.' 'Can you imagine living without one?'",
+      "underlying_emotion": "The specific indignity of being discussed as a defect rather than addressed as a person — her absence of wolf is treated as a spectacle, not a suffering.",
+      "listener_state": "Low-grade indignation on Talia's behalf — the casual cruelty is worse than deliberate cruelty because it reveals that her pain doesn't even warrant attention."
+    },
+    {
+      "what_happens": "Marcy (Alpha's daughter) publicly calls Talia a 'broken toy' and suggests the Moon Goddess simply forgot her — performing the mockery for an audience.",
+      "underlying_emotion": "Targeted humiliation — Marcy locates Talia's deepest wound (divine abandonment) and turns it into entertainment, weaponizing spiritual longing as social currency.",
+      "listener_state": "Anger at Marcy sharpens listener investment in Talia — the audience is now actively rooting for her, not just sympathizing."
+    },
+    {
+      "what_happens": "George — Talia's secret crush — makes eye contact with her for a moment, then smirks and says 'She's still here? I thought the pack would've sent her to the humans by now.'",
+      "underlying_emotion": "The specific devastation of hoping for defense from someone she loves and receiving rejection instead — this wound is sharper than Marcy's because it comes from trust, not from a known enemy.",
+      "listener_state": "Gut-punch empathy — the betrayal by the one she hoped in makes the listener feel the isolation as total; nobody is coming to help her."
+    },
+    {
+      "what_happens": "Talia can only whisper 'I should get to class' and walks away, swallowing the humiliation without resistance, her heart heavy and breaking.",
+      "underlying_emotion": "Defeated resignation so deep it no longer even produces anger — she has absorbed this enough times that silence and retreat are now automatic, not chosen.",
+      "listener_state": "Suppressed tension — the listener feels the fury she cannot express; the question 'will she ever fight back?' begins to build."
+    },
+    {
+      "what_happens": "At the Moon Harvest Festival, Marcy's wolf transformation draws awed gasps while all eyes then turn expectantly to Talia — and nothing happens for her.",
+      "underlying_emotion": "Public exposure of her most private wound — the festival is the ceremony of becoming, and her absence of wolf is on display before the entire pack at the moment everyone else is validated.",
+      "listener_state": "Dread — the listener can see the humiliation coming before it lands; watching an inevitable wound is worse than the wound itself."
+    },
+    {
+      "what_happens": "Marcy calls out through laughter: 'Come on, Talia! Show us your wolf — if you have one!' The crowd erupts in laughter.",
+      "underlying_emotion": "Acute shame in a new register — her chronic private wound is now a live spectacle; the laughter from many voices makes escape impossible and annihilation feel complete.",
+      "listener_state": "Visceral secondhand shame — the listener wants Talia to disappear as badly as Talia does; the cruelty crosses a threshold that demands a response."
+    },
+    {
+      "what_happens": "Talia runs from the festival, falls to her knees before the Moon Goddess's statue, sobbing: 'Why me? Why am I different? What did I do wrong?'",
+      "underlying_emotion": "Raw spiritual anguish — she has moved past social pain into a cosmic question; this is not self-pity but a genuine demand for explanation from the source of her creation.",
+      "listener_state": "Deep empathy and held breath — the listener is inside the prayer with her, wondering if any answer will come; the silence before the response is unbearable."
+    },
+    {
+      "what_happens": "The candles flicker, the air shifts, and a soft radiant voice fills the temple: 'You are not cursed. You are chosen. He's coming to you, my child. He'll show you the way.'",
+      "underlying_emotion": "Stunned disorientation at the collision of relief and disbelief — after years of feeling forgotten, divine confirmation arrives; her entire framework of self-understanding must now be dismantled.",
+      "listener_state": "Electric hope — the prophecy raises the central dramatic question ('who is He?') and makes the listener a witness to the beginning of something; they are now tethered to the promise."
+    },
+    {
+      "what_happens": "Talia walks home barefoot, tears replaced by hope she has not felt in years, but questions crowd her mind: 'Who is this mysterious man? Why does it sound like a promise that will change my fate?'",
+      "underlying_emotion": "Fragile, untested hope held alongside confusion — she dares to feel something she had abandoned, but does not yet understand it; the hope is real but its basis is still unclear.",
+      "listener_state": "Invested curiosity — the listener is now tethered to both the promise and the person; they need to see how the prophecy lands."
+    },
+    {
+      "what_happens": "Time has passed; the girl from the temple is now fully reduced to pack slave — scrubbing floors, serving every member, enduring daily beatings and humiliation from Marcy and Edward.",
+      "underlying_emotion": "Grinding bone-deep exhaustion beneath a surface of compliance — the hope from the temple has been buried under months of physical labor and abuse; endurance has replaced waiting.",
+      "listener_state": "Re-engaged outrage — the contrast between the divine promise and the grinding reality makes the injustice feel worse; the listener's investment in her rescue deepens."
+    },
+    {
+      "what_happens": "Alpha Damon — the strongest Alpha in the Northern Territories — arrives at the pack; Talia drops a jug as she falls to her knees, but a surging unfamiliar pull strips her of all awareness.",
+      "underlying_emotion": "Involuntary bodily recognition before conscious understanding — something in her body responds to him before her mind can categorize it; it is disorienting because she has been taught she is worthless, yet this force singles her out.",
+      "listener_state": "The prophecy clicking into place — the listener connects Damon to 'He's coming'; the desire for them to truly see each other builds."
+    },
+    {
+      "what_happens": "Talia finally looks up at Damon and freezes — he is staring at her with the same shock, as if recognizing something ancient; she immediately flinches and lowers her head, her body bracing for punishment.",
+      "underlying_emotion": "Recognition layered with conditioned terror — something significant is happening, but her body can only interpret being seen by someone powerful as a prelude to pain.",
+      "listener_state": "Painful dramatic irony — the listener can see what Talia cannot (he is not dangerous to her), but she doesn't know that; her flinch makes the listener want to intervene."
+    },
+    {
+      "what_happens": "Damon is flooded with rage at her fear, fury at the way she trembles, and an overwhelming need to protect her; his eyes never leave her even as Marcy steps forward to greet him.",
+      "underlying_emotion": "(Damon's interior) Violent protective instinct that unsettles even him — the mate bond is forcing a man trained in dominance to feel something he cannot control; his own response frightens him.",
+      "listener_state": "Satisfaction mixed with tension — watching someone powerful be unmade by the powerless confirms the prophecy; but Marcy's presence and Talia's vulnerability create immediate danger."
+    },
+    {
+      "what_happens": "Marcy, furious that Damon won't look at her, grabs Talia by the arm and drags her into the kitchen; a flicker of fear crosses Marcy's eyes — a fear she refuses to name.",
+      "underlying_emotion": "Talia's helplessness even in the moment of potential salvation — she is physically dragged away from the one person who could change her life; Marcy's fear reveals she senses something she cannot control.",
+      "listener_state": "Frustrated protectiveness — the listener is watching Talia be separated from her rescue just as it was becoming possible; the urgency to know what happens next is acute."
+    },
+    {
+      "what_happens": "In the kitchen, Marcy slaps Talia hard across the face; blood spills onto the floor; Marcy orders her to clean it up and never show her face to the Alpha again.",
+      "underlying_emotion": "Wounded pride weaponized as territorial marking — Marcy's blow is not just punishment but a physical assertion that Talia belongs to a category beneath Damon's notice, enforced through blood.",
+      "listener_state": "Outrage — the violence is stark and specific; the listener is being pushed toward needing Damon to discover what happened to her."
+    },
+    {
+      "what_happens": "Talia's narration shifts to first-person as she describes years of living in the dungeon — black mold, dirty water, nightly beatings from Edward that have become routine; 'Just an average Tuesday in the packhouse.'",
+      "underlying_emotion": "Defiant black-humor resignation as survival mechanism — the wry, detached tone is what remains when suffering has been absorbed so completely it can no longer be dramatized; numbness speaking in the register of dark comedy.",
+      "listener_state": "Deeply invested dread — the matter-of-fact tone of normalized abuse is more disturbing than dramatized trauma; the listener braces for what is about to happen."
+    },
+    {
+      "what_happens": "Alpha Edward slams into the dungeon drunk, smashes a whiskey bottle by Talia's head, then closes his hands around her throat and lifts her off the floor; her vision blurs.",
+      "underlying_emotion": "Terror stripped of surprise — she has lived this so many times that there is no shock left, only the procedural bracing of a body that knows what comes next and cannot stop it.",
+      "listener_state": "Visceral physical fear — the violence is immediate and specific; the listener is inside the body that cannot fight back and cannot escape."
+    },
+    {
+      "what_happens": "Edward smashes Talia into a wall (glass shards sink into her back), crushes her ribs with his boot, then returns with a wolfsbane whip — explicitly because Marcy complained about Damon's attention on Talia.",
+      "underlying_emotion": "The specific horror of being beaten for something she did not choose — the mate bond, which is supposed to be her salvation, has become the stated reason for the worst beating; the injustice has a new, cruel dimension.",
+      "listener_state": "Rage and grief — the listener understands the cruel irony that the thing meant to save her is causing tonight's worst suffering; the stakes for what comes next feel unbearable."
+    },
+    {
+      "what_happens": "The beatings reduce Talia to numbness; pain becomes static; the world fades; she wonders 'Is this what dying feels like?' and loses consciousness.",
+      "underlying_emotion": "Complete dissolution of self — she is beyond pain, beyond resistance, beyond the ability to hope or fear; the question is not rhetorical but genuinely uncertain, the last coherent thought of a mind shutting down.",
+      "listener_state": "Urgent helplessness — the listener is fully committed and needs to know what happens; the question 'Is this what dying feels like?' lands as a genuine cliffhanger that demands continuation."
+    }
+  ]
+}

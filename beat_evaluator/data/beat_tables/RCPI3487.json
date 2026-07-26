@@ -1,0 +1,104 @@
+{
+  "code": "RCPI3487",
+  "base": "rof",
+  "q1_pct": 30.3,
+  "ps": "PS 1",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "The Oracle prophesies to Edward that his reign will fall before a she-wolf named Talia, born to his brother Charles — 'You are not the chosen one'",
+      "underlying_emotion": "Existential terror masked as fury — Edward has built his entire identity on being 'the strongest Alpha' and hears that power was never truly his to begin with",
+      "listener_state": "dread-curiosity — the listener senses this is the origin story of evil targeting an innocent, and leans in to find out what Edward will do with this knowledge"
+    },
+    {
+      "what_happens": "Edward vows to stop the prophecy by murdering his brother Charles, Clara, and their unborn child — 'I'll kill them all!'",
+      "underlying_emotion": "Desperate, preemptive terror recoded as ruthless conviction — a man who believes violence can outrun fate",
+      "listener_state": "alarm — an innocent baby is in mortal danger before she is even born; the listener feels the unfairness of a child being condemned for something she did not choose"
+    },
+    {
+      "what_happens": "Weeks later, Charles and Clara awaken in the night sensing a lethal presence closing in on their newborn Talia",
+      "underlying_emotion": "Parental instinct firing before the mind catches up — the body's knowledge of mortal danger for a child who cannot protect herself",
+      "listener_state": "visceral unease — the listener feels the fragility of the sleeping baby and the approaching threat colliding in the same moment"
+    },
+    {
+      "what_happens": "Clara performs a protection incantation, hides baby Talia in a dresser drawer, and gives her life to seal the spell — 'I gladly give my life up for you, my daughter'",
+      "underlying_emotion": "Self-annihilating maternal love with no hesitation — Clara's only grief as she dies is for the pain she cannot protect Talia from in the future",
+      "listener_state": "aching tenderness mixed with dread — the sacrifice is beautiful but the listener already knows it will not save Talia from everything that follows"
+    },
+    {
+      "what_happens": "Clara collapses and dies as the spell completes, her dying thoughts entirely on Talia's future suffering rather than her own death",
+      "underlying_emotion": "Grief without self-pity — a mother who accepts annihilation without flinching, mourning only that her daughter must face her destiny alone",
+      "listener_state": "emotional weight lands — the listener feels the full cost of protection and the orphaned loneliness Talia is about to inherit before she can even speak"
+    },
+    {
+      "what_happens": "Edward arrives pretending to be a concerned brother, then reveals his true intent and shoots Charles dead — 'There can only be one alpha'",
+      "underlying_emotion": "Cold, calculated cruelty of someone who has decided family is an obstacle to power — no guilt, only grim satisfaction at eliminating the final threat to his throne",
+      "listener_state": "horror and helplessness — the listener has watched Talia lose both parents in the same scene; the betrayal of brotherhood makes it worse"
+    },
+    {
+      "what_happens": "Edward opens the dresser drawer and twice tries to kill infant Talia, but Clara's spell jolts him with electricity and then freezes him completely",
+      "underlying_emotion": "Pure murderous intent colliding with supernatural thwarting — Edward's rage and confusion intensify with each failed attempt as the thing he cannot control resists him",
+      "listener_state": "suspended dread — the listener holds their breath wondering if the spell will hold; relief when it does, but the threat is still in the room"
+    },
+    {
+      "what_happens": "Unable to kill Talia, Edward pivots to enslavement — 'If I can't kill you, I'll mold you into my servant' — and walks out cradling the baby, leaving the parents' bodies behind",
+      "underlying_emotion": "Predatory adaptability without moral hesitation — the murder-plan pivots to a lifetime of calculated cruelty designed to break Talia from the inside out",
+      "listener_state": "sickening dread — the listener realizes Talia is condemned not to a quick death but to a slow destruction; the image of Edward cradling her tenderly while planning her ruin is deeply disturbing"
+    },
+    {
+      "what_happens": "The oracles perform a ritual the next night that physically tears Talia's wolf spirit from her tiny body, sucking it into a glowing orb as she floats and screams above the altar",
+      "underlying_emotion": "The violation of something sacred and biological — an infant's most essential self severed from her body while adults chant and the night sky watches",
+      "listener_state": "visceral revulsion — the sensory detail (screaming baby, floating body, wolf spirit wrenched from her chest, a final broken whimper) pulls the listener into grief for what is permanently lost"
+    },
+    {
+      "what_happens": "Edward takes the orb with cold satisfaction, vowing to keep it always and claim the wolf spirit's power for himself when the time is right",
+      "underlying_emotion": "Possessive, patient evil — Edward is not just destroying Talia but hoarding her essence as a future weapon, treating her wolf as property he is storing",
+      "listener_state": "deepened dread — the listener now understands Talia is not just a slave but a living asset being cultivated for future exploitation; the threat did not end with the ritual"
+    },
+    {
+      "what_happens": "The narration fast-forwards through years of Talia's childhood slavery from age five: scrubbing floors until her hands bled, washing rancid laundry at night, fighting pigs and dogs for scraps, beaten for every word out of turn",
+      "underlying_emotion": "Endurance without hope, forged from having no alternative — a child who has learned to survive degradation but who has never experienced a single day of dignity",
+      "listener_state": "protective fury — the accumulation of specific details (rancid underwear, scraps for pigs, whipped for mistakes) makes the abuse feel lived-in and prolonged; the listener wants someone to intervene"
+    },
+    {
+      "what_happens": "At age six, Marcy shoves Talia into a dog cage, lowers sewer rats in to gnaw at her skin, locks her there for three days, then forces moldy bread and fish guts into her mouth while laughing",
+      "underlying_emotion": "The specific, remembered shame of a child treated as less than an animal — not just physical pain but the humiliation of no one coming and no one caring",
+      "listener_state": "visceral protective rage — the detail (three days, rats, moldy food forced into her mouth, friends cheering) makes this feel like testimony rather than fiction; the listener feels Talia's helplessness as their own"
+    },
+    {
+      "what_happens": "At sixteen, when all other teens in the pack shift to wolf form, Talia remains wolfless — her own packmates hunt her through the forest, pelt her with rocks while she scrambles bleeding up a tree",
+      "underlying_emotion": "Existential shame and spiritual abandonment — 'Why has my wolf abandoned me?' carries the anguish of someone who believes she was personally rejected by the divine",
+      "listener_state": "anguished identification — the listener feels Talia's isolation acutely; the question cannot be answered and no one appears to help"
+    },
+    {
+      "what_happens": "Marcy, flanked by handsome suitors, taunts Talia in the tree: 'You'll never have a mate. Because you don't even have a wolf. You'll die alone. I'll make sure of it.'",
+      "underlying_emotion": "The internalized wound of hearing your deepest self-belief spoken aloud by someone who delights in saying it — Talia cannot refute it because she has come to believe it herself",
+      "listener_state": "hollow ache — the listener knows from the prophecy this is false, but Talia does not; the gap between what we know and what she believes creates unbearable dramatic irony"
+    },
+    {
+      "what_happens": "Talia retreats to her attic room and reads from a stolen book of fairytales — knights, damsels, love that conquered all — before pressing it to her chest and crying herself to sleep",
+      "underlying_emotion": "Hope kept alive through borrowed stories alongside the crushing self-knowledge that those stories are not for someone like her — she does not believe she deserves rescue",
+      "listener_state": "bittersweet lean-in — the fragility of Talia's hope, maintained only through fiction, makes the promise of something real feel urgent; the listener wants to give her what the book promises"
+    },
+    {
+      "what_happens": "In a dream, a majestic ancient wolf appears in a moonlit forest and speaks directly to Talia: 'Do not surrender hope. For you are more than you know. And he is coming. Your mate is coming.'",
+      "underlying_emotion": "The first flicker of something larger than despair — not quite belief, not quite hope, but the body's refusal to fully extinguish either",
+      "listener_state": "electric suspense — the listener is now aligned with Talia in wanting the mate to arrive; 'He is coming' locks in curiosity about who he is and what he will do"
+    },
+    {
+      "what_happens": "Alpha Damon is introduced by reputation: the most powerful Alpha in North America, untameable, scorning every political match, rejecting every potential Luna as unworthy",
+      "underlying_emotion": "Not Talia's emotion — this is an orientation beat establishing Damon as someone who cannot be controlled by ordinary means, which makes the inevitable collision with Talia feel consequential",
+      "listener_state": "heightened anticipation — the listener begins assembling that this untameable man and this wolfless girl who has only ever been controlled are about to meet"
+    },
+    {
+      "what_happens": "Talia works exhausted in the kitchen, afraid that if Marcy secures Damon as a mate, her tormentor will become unstoppable — 'Would Marcy's cruelty only intensify if she became Luna to such a powerful Alpha?'",
+      "underlying_emotion": "The specific terror of someone whose abuser is about to gain more power — Talia's fear here is not about losing a mate but about losing whatever small safety she has",
+      "listener_state": "tension — the listener now roots against the Damon-Marcy match not for romantic reasons but for Talia's survival; the stakes feel personal and immediate"
+    },
+    {
+      "what_happens": "Omega ringleader Anna orders Talia to deliver towels to Damon's room, knowing the risk; Talia freezes but is powerless to refuse — 'Are you questioning me?' — and drags herself toward the Alpha's quarters",
+      "underlying_emotion": "Dread layered over exhausted compliance — every step toward the Alpha's room carries the weight of what Marcy will do if she is seen there",
+      "listener_state": "lean-in suspense — the listener knows this is the collision point; the forced proximity feels inevitable and dangerous, and the Q1 ends before Talia reaches the door"
+    }
+  ]
+}

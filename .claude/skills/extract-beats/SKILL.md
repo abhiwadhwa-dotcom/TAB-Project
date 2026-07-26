@@ -100,6 +100,8 @@ Write the workflow script to:
 
 Use this template, replacing `SCRIPTS_PLACEHOLDER` with the actual array:
 
+Each script object MUST include `fileId` (the Google Drive document ID) — agents read directly from Drive, no local cache.
+
 ```javascript
 export const meta = {
   name: 'extract-beats',
@@ -121,9 +123,10 @@ const BEAT_SCHEMA = {
   required: ['code', 'success'],
 }
 
+// Each entry must have: code, base, q1_pct, ps, fileId (Google Drive document ID)
 const SCRIPTS = SCRIPTS_PLACEHOLDER
 
-function makePrompt(code, base, q1_pct, ps) {
+function makePrompt(code, base, q1_pct, ps, fileId) {
   const psInstruction = ps === 'Base'
     ? `This script has NO PS — story content starts from the very beginning of the file.`
     : `The winning PS is "${ps}". Find it in the script (look for "${ps}" as a label/header). Read the COMPLETE PS text. Story content starts immediately after the PS block ends.`
@@ -132,8 +135,9 @@ function makePrompt(code, base, q1_pct, ps) {
 
 TOOL CALL LIMIT: You have a maximum of 20 tool calls. If you cannot complete within 20 tool calls, return success=false with error="exceeded_tool_call_limit".
 
-STEP 1 — Read the script:
-  Read beat_evaluator/data/script_cache/${code}.txt
+STEP 1 — Read the script from Google Drive:
+  Use mcp__claude_ai_Google_Drive__read_file_content with fileId: ${fileId}
+  This reads the Google Doc directly — no local cache needed.
 
 STEP 2 — Prepare the body:
   Strip the PS block: find the line matching "Script:" or "Base Script:" — everything before and including that line is the PS section. Story body starts after it.
@@ -181,7 +185,7 @@ STEP 6 — Return structured output:
 
 phase('Extract Beats')
 const results = await parallel(SCRIPTS.map(s => () =>
-  agent(makePrompt(s.code, s.base, s.q1_pct, s.ps), {
+  agent(makePrompt(s.code, s.base, s.q1_pct, s.ps, s.fileId), {
     label: 'beats:' + s.code,
     phase: 'Extract Beats',
     schema: BEAT_SCHEMA,
@@ -286,6 +290,7 @@ Google Sheet: uploaded ✓
 
 ## Key known issues
 
-- **Scripts not in script_cache/**: if `beat_evaluator/data/script_cache/{CODE}.txt` does not exist, the agent will fail. Run `/fetch-script` first to cache it.
+- **Drive reading (preferred approach)**: pass `fileId` in each script object; agents use `mcp__claude_ai_Google_Drive__read_file_content` directly. No script_cache/ dependency.
+- **Loser scripts — skip inventory update**: for loser extraction batches, omit the "Update Inventory" phase entirely. Do NOT set status to "Done — Winner Pass" for loser codes.
 - **ANTHROPIC_API_KEY not in subprocesses**: agents do Tier 3 natively — do not call `detect_script.py` for Tier 3 from inside a workflow agent.
 - **Hardcode the script list**: do NOT pass scripts via `args` — breaks on workflow resume. Always hardcode directly in the workflow script file.

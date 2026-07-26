@@ -1,0 +1,169 @@
+{
+  "code": "RCPI2130",
+  "base": "rof",
+  "q1_pct": 36.0,
+  "ps": "PS 4",
+  "type": "loser",
+  "beats": [
+    {
+      "what_happens": "Talia narrates her own origin: a stillborn baby abandoned under the Blood Moon, surrounded by snarling wolves that circle her crying body but inexplicably refuse to attack — something holds them back and makes the boldest among them slink away whimpering",
+      "underlying_emotion": "Haunted awe at her own unnatural survival, layered beneath the wound of having been discarded before she could breathe — she is the unwanted thing the universe kept anyway, for reasons she cannot fathom",
+      "listener_state": "Pulled into mystery and unease — what is this baby? Why did predators bow? The question opens before any character stakes are established"
+    },
+    {
+      "what_happens": "The Red Moon Pack drags her home from the forest 'like a cursed thing they were too afraid to leave behind' — the narration makes clear she was not saved, she was condemned",
+      "underlying_emotion": "Grim irony fully internalized — she has no illusion that rescue meant care; she was collected as an omen, not loved as a child; this understanding arrives in the narration without self-pity, which is worse",
+      "listener_state": "Dawning dread — the rescue is not a relief; the listener senses this 'salvation' will cost her everything"
+    },
+    {
+      "what_happens": "Talia describes nineteen years of being 'broken, piece by piece, over years that blurred into one long, endless night of shame and servitude' — reported without affect, in a single flat sentence",
+      "underlying_emotion": "Numbed endurance — the self-erasure of sustained abuse so complete that even her description of suffering is stripped of emotion; she does not narrate her own pain as worthy of full attention",
+      "listener_state": "Sympathetic ache — the flatness is the horror; the listener asks how much a person can absorb before there is nothing left"
+    },
+    {
+      "what_happens": "Tonight is the nineteenth anniversary of her discovery; the Blood Moon has returned and under its light a pack may legally sacrifice its weakest — and Talia is always 'the weakest link'",
+      "underlying_emotion": "Cold resignation with a thin wire of fear she cannot fully suppress — she has anticipated this particular threat; it does not surprise her so much as confirm what she has always known",
+      "listener_state": "Urgent dread — the danger is now, tonight; the listener understands the timeline is immediate"
+    },
+    {
+      "what_happens": "Talia runs barefoot through the storm-lashed forest, soaked dress clinging to her like a 'wet shroud,' copper hair whipping, skin scraped raw by branches she cannot outrun",
+      "underlying_emotion": "Raw animal terror with no plan — pure survival instinct unaccompanied by any hope of escape; she runs because stopping means death, not because she believes she will reach safety",
+      "listener_state": "Breathless visceral urgency — the listener is running with her, pulse elevated, lungs tight"
+    },
+    {
+      "what_happens": "The other Omega girls — her age, twice her strength — have shifted into wolves and hunt Talia for sport; claws rip through mud, laughter echoes through thunder; she has 'no claws, no teeth, no chance — just skin and fear'",
+      "underlying_emotion": "Deep shame beneath the terror — she is being hunted by peers who delight in her fundamental lack; the wolflessness is not just a physical disadvantage but a mark of her worthlessness that she has internalized as truth",
+      "listener_state": "Visceral injustice — these are supposed to be kin; the listener feels the wrongness of predation from within one's own kind"
+    },
+    {
+      "what_happens": "She is hated because she never shifted at eighteen, because the aging Alpha Edward watches her with 'hungry desire,' and because her heat is making the pack violent — she is being punished for facts about her own body she cannot control",
+      "underlying_emotion": "Helpless revulsion at being coveted by someone powerful and despised — she cannot escape the biological fact of her own heat; being desired by Edward is not flattering, it is a death sentence",
+      "listener_state": "Protective disgust — the listener recoils at Edward's predation; this is a different register of horror, institutional and inescapable"
+    },
+    {
+      "what_happens": "Lightning splits the sky; if they catch her tonight under the Blood Moon they 'might not stop — they might eat her alive'",
+      "underlying_emotion": "Flat, accepted doom — she frames her potential death almost serenely, as though she has considered it before and found no escape; the acceptance itself is more disturbing than panic would be",
+      "listener_state": "Dark held-breath dread — the listener cannot look away"
+    },
+    {
+      "what_happens": "Talia tears through hanging vines and stumbles into the forgotten Moon Goddess temple; she falls to her knees at the moss-covered altar, hands pressing cold stone, a breath escaping her 'that sounded more like a sob'",
+      "underlying_emotion": "Desperate, wounded faith — she prefaces her prayer by saying she knows she should not be asking for anything; the self-negation is itself the prayer's most painful element",
+      "listener_state": "Tender ache — a broken person reaching toward something holy in the dark; the listener wants this moment to be answered"
+    },
+    {
+      "what_happens": "Talia confesses everything to the eroded statue — beaten, mocked, starved, sleeping in an attic while others dance in gold — and asks for only one thing: 'one mate who sees me and doesn't flinch... even if it kills us both, let me be loved, just once'",
+      "underlying_emotion": "Bone-deep loneliness whose deepest wound is not the abuse but the invisibility — she has never been truly seen by anyone; this is the first time she has named that wound aloud; it costs her to say it",
+      "listener_state": "Strong emotional lean-in — the listener is fully committed to her; the prayer is earned and specific and true; the listener roots for her completely"
+    },
+    {
+      "what_happens": "After the prayer, a sliver of moonlight pierces the storm clouds; the hungry howls fade in the distance; the narrator offers a fragile 'maybe — tonight, the Moon Goddess heard her prayer'",
+      "underlying_emotion": "Fragile, barely permitted hope — she does not dare believe it fully; hope has been punished too many times; she lets herself imagine it only as a 'maybe'",
+      "listener_state": "A held breath — will the universe answer? The listener leans in, hoping alongside her"
+    },
+    {
+      "what_happens": "The narration cuts to reveal the Goddess has already sent her a mate: Alpha Damon is already at the Red Moon Packhouse, engaged to Marcy via political arrangement, negotiations 'anything but romantic'",
+      "underlying_emotion": "Dramatic irony fully felt by the listener — Talia does not know, but her mate is already near; the convergence is already in motion before she leaves the temple",
+      "listener_state": "Anticipatory tension — when will these two paths collide? The listener knows something Talia doesn't, and that knowledge is both exciting and ominous"
+    },
+    {
+      "what_happens": "Damon dismisses Marcy from his bed with cold contempt — 'pick up your panties and get out' — then interrogates her fitness as Luna with mocking precision, declaring her scent is not that of his fated mate",
+      "underlying_emotion": "Damon's jaded revulsion — he performs dominance out of habit, feels nothing toward Marcy, views the political courtship as theater he has grown tired of performing",
+      "listener_state": "Dark fascination — who is this dangerous, unreadable man? The listener is drawn to him precisely because he is uncontained"
+    },
+    {
+      "what_happens": "Marcy invokes their engagement and presses herself against Damon; he kisses her 'with anger instead of desire,' shoves her onto the bed, touching her 'not with need, but rage'",
+      "underlying_emotion": "Damon's cruelty deployed as control — contempt weaponized with precision; he is not aroused, he is testing how far she will bend; the violence of his indifference is deliberate",
+      "listener_state": "Uneasy — the listener wonders if Damon is the villain; he is capable of casual cruelty and the listener has not yet decided what to do with that"
+    },
+    {
+      "what_happens": "Marcy drops to her knees before Damon; he lowers himself into the 'grand chair meant for an Alpha' and watches her with 'cold detachment, already knowing she was nothing but a pawn he would never claim'",
+      "underlying_emotion": "Damon's exhausted contempt for the political game — he is performing power because it is expected; internally he is narrating her as disposable, a waste of an afternoon",
+      "listener_state": "Queasy tension — the listener is watching someone be humiliated by someone who feels nothing; it is disturbing precisely because Damon is not enjoying this"
+    },
+    {
+      "what_happens": "The narrative cuts back to Talia: barefoot, soaked, trailing rainwater through the packhouse hallway — the attic is close, just a few more stairs",
+      "underlying_emotion": "Exhausted relief mixed with desperate hyper-vigilance — she has survived the night's primary threat; she needs a few more seconds and she will be safe",
+      "listener_state": "Relief beginning to form — and therefore more exposed to what comes next; the listener relaxes slightly, which makes the ambush worse"
+    },
+    {
+      "what_happens": "The lights flare on; Anna, Shawna, and the hunting pack are waiting in the hallway; Anna lunges and slams Talia against the wall before she can run; Shawna drags her down the hallway by the hair",
+      "underlying_emotion": "The gut-punch of hope extinguished — she almost made it; she has no fight left; the cruelty of the timing compounds the cruelty of the act",
+      "listener_state": "Visceral outrage — the listener is sick of watching her get hit; protective fury is building"
+    },
+    {
+      "what_happens": "Anna forces a filthy wad of laundry into Talia's mouth as mockery — 'I thought you were hungry, eat up' — then reveals that Alpha Edward himself told them where to find Talia in the woods tonight",
+      "underlying_emotion": "Double devastation — physical degradation plus the revelation that the highest authority in her pack actively tried to kill her; there is no protected space anywhere in her world; the betrayal is total",
+      "listener_state": "Cold rage — the system is rotten at its apex; the listener understands there is no one Talia can appeal to"
+    },
+    {
+      "what_happens": "The Omegas force Talia to carry towels to Alpha Damon's forbidden quarters in the guest wing — threatening violence if she refuses; they whisper to each other that they hope the visiting Alpha will 'finish her off'",
+      "underlying_emotion": "Trapped with no exit — compliance leads into unknown danger, refusal leads into immediate punishment; she has no choices; she clutches the towels 'like a shield,' the object the only thing between her and the void",
+      "listener_state": "Anxious inevitability — the listener senses the collision coming; this is the plot forcing two trajectories into a single space"
+    },
+    {
+      "what_happens": "Talia steps across the threshold into Damon's candlelit room; he is seated 'like a fallen king,' massive, raven-haired, exuding power that 'bent the air and made the walls feel too close'; she cannot breathe; her thighs press together involuntarily",
+      "underlying_emotion": "Involuntary, shameful desire arriving as a kind of attack — she has no framework for wanting; attraction announces itself as heat and terror simultaneously; the wanting frightens her as much as the man does",
+      "listener_state": "Electric — the fated mate moment arriving; the listener feels it before Talia names it; anticipation crests"
+    },
+    {
+      "what_happens": "Damon turns; his gaze finds hers 'like a blade sliding into flesh, blazing blue, raw, unforgiving'; inside him his wolf roars 'Mate' with enough force to flex his hand; for one moment she sees 'reverence and vulnerability' break open in his expression — 'the eyes of a male starving, not for Marcy, for her'",
+      "underlying_emotion": "Damon shattered open against his will — a man who has never been vulnerable is undone by a slave girl's frightened eyes; he 'recoils and lunges at once,' the internal contradiction of a person who cannot want and cannot stop wanting",
+      "listener_state": "The snap of recognition — the listener feels the bond click into place; this is real; there is no pulling back from this moment"
+    },
+    {
+      "what_happens": "The space between them snaps taut — 'an invisible bond dragging tight around her ribs, her heart, her womb'; heat explodes low in Talia's stomach; his scent hits her — earth, smoke, something wild and dark; her blood races and her heart pounds 'hard enough she thought it might burst'",
+      "underlying_emotion": "Talia's shame at her own body's response — the heat is 'shameful and aching and unstoppable'; she cannot consent to this wanting; the desire arrives without her permission, and that loss of control frightens her more than the desire itself",
+      "listener_state": "Pulled into the physical experience of the bond — the listener feels the pull alongside her; it is seductive and alarming in equal measure"
+    },
+    {
+      "what_happens": "Damon shoves Marcy off him 'with a careless strength that sent her sprawling to the floor like discarded furniture' and steps toward Talia — each step 'coiled with a violence he barely contained'",
+      "underlying_emotion": "Damon's obsessive compulsion — he cannot stop himself; this is not desire he is choosing, it is choosing him; the violence of his movement frightens him as much as it might frighten her",
+      "listener_state": "Heart-pounding tension — what will he do? Is this safe? The listener is uncertain whether this moment is rescue or threat"
+    },
+    {
+      "what_happens": "Talia's gaze is pulled 'helplessly' over the breadth of Damon's shoulders and chest; she wants to 'throw herself at his feet and beg'; Damon rasps 'Stop' in a raw, low voice — the word breaks the spell and she bolts for the door",
+      "underlying_emotion": "Self-betrayal — she runs from the thing she most wants; survival instinct overrides desire; she is ashamed of the wanting and ashamed of the running; the flight is not bravery but collision between two competing fears",
+      "listener_state": "Bittersweet frustration — the listener wanted her to stay; they know she could not; the unsatisfied pull is itself the hook"
+    },
+    {
+      "what_happens": "Alone in the attic, Talia collapses; electricity sparks from her fingertips; her spine bows off the floor; light pours from her eyes; her hair hangs suspended in the air 'like she was underwater'; the room vanishes in a burning flash of silver light — then stops",
+      "underlying_emotion": "Terror at losing all control of her own body — this is happening TO her; she has no framework for it; the physical extremity of the awakening mirrors the extremity of the emotional rupture she has just survived",
+      "listener_state": "Awe and alarm — something divine is waking in her; the listener understands before she does"
+    },
+    {
+      "what_happens": "She crawls to the cracked mirror; one eye is her normal doe-brown, the other is 'glowing pale silver, like moonlight'; she watches it slowly fade back to brown and touches the edge of her eyelid as if she can undo what she saw",
+      "underlying_emotion": "Self-horror crossed with wonder she refuses to acknowledge — 'what's happening to me?' is fear, but she cannot fully suppress the possibility that the answer might be something extraordinary; the refusal to accept it is itself a form of self-erasure",
+      "listener_state": "Wonder tinged with grief — the listener wants to tell her she is extraordinary; they watch her refuse the knowledge and mourn it"
+    },
+    {
+      "what_happens": "She wonders if Damon could be the answer to her prayer — then immediately dismisses it: 'No, that can't be possible. He's the most vicious Alpha on the continent and I'm just a slave!'",
+      "underlying_emotion": "Self-negation so habitual it feels like logic — she cannot conceive of being chosen; the idea of being wanted by someone powerful feels more threatening than familiar abuse, because at least abuse confirms what she already knows about herself",
+      "listener_state": "Aching frustration — the listener knows she is wrong; her inability to believe in herself is the cruelest wound in the script"
+    },
+    {
+      "what_happens": "Just as Talia begins to doze off, Marcy slams into the attic; accuses her of spying; strikes her across the face with the ruby ring, cutting deep enough to scar; then shoves Talia's skull into the floorboards with a 'dull thud'",
+      "underlying_emotion": "Helpless resignation — Talia does not fight, does not explain, does not plead beyond a single word; she absorbs the blow as though it is what she deserves; the absence of resistance is more devastating than resistance would be",
+      "listener_state": "Protective outrage peaking — the listener's desire for someone to intervene has never been stronger; this is the nadir"
+    },
+    {
+      "what_happens": "Marcy delivers a cold death threat — 'if I hear one whisper of you sneaking anywhere near Damon, I will slit your throat' — then leaves; alone, Talia lies broken and believes her: 'she was worth less than the ring that scarred her face'; she questions why she ever prayed at all",
+      "underlying_emotion": "Complete self-erasure — Talia internalizes Marcy's verdict; she does not resist it even in the privacy of her own mind; the prayer she offered to the Goddess now feels like arrogance; she has fully collapsed into the identity her abusers have constructed for her",
+      "listener_state": "Grief — the listener has watched her lowest moment; her inability to hold onto the prayer's hope is the emotional wound the story must answer"
+    },
+    {
+      "what_happens": "Two days without food; ribs throbbing from Marcy's kick; hours pass; Talia waits until the house is silent and slips out of the attic 'like a ghost,' one trembling step at a time down the spiral staircase",
+      "underlying_emotion": "Biological survival overriding spirit — the body demands food even when the mind has surrendered; this is not hope, it is the last instinct that cannot be fully beaten out of her",
+      "listener_state": "Tentative relief — she is moving again; the listener hopes this leads somewhere different from the last hour of her night"
+    },
+    {
+      "what_happens": "Standing at the open fridge in the dark kitchen, the pale silver glow illuminating her, she reaches for food — then freezes completely: no sound, but she *feels* it: 'Heavy Male Breath. A presence behind her — too close'",
+      "underlying_emotion": "Immediate adrenalized fear — the body already knows before the mind processes it; she is hypervigilant after hours of assault and near-death; the freeze is involuntary, primal",
+      "listener_state": "Suspension — the listener suspects who it is; the suspense of the moment before confirmation is its own pleasure"
+    },
+    {
+      "what_happens": "A low, deep sound rolls through the dark kitchen — 'Mhm' — his voice; she gasps and spins around, trembling 'for more reasons than one'",
+      "underlying_emotion": "Terror fused with involuntary attraction she cannot separate or suppress — her body cannot distinguish between the fear of violence and the pull of the bond; both produce the same trembling; she is undone before she even sees his face",
+      "listener_state": "The moment just before the merge — electric, held breath; the listener is fully leaned in as the two trajectories of the Q1 converge"
+    }
+  ]
+}
