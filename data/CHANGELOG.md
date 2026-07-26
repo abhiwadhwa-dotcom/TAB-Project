@@ -5,6 +5,18 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-26b] — SESSION CLOSE — Permissions automation: Google Drive MCP wildcard added**
+
+Infrastructure session — no scripts coded, no beat pairs run.
+
+- Added `mcp__claude_ai_Google_Drive__*` wildcard to `.claude/settings.json` (project-level). Replaces the single previously-listed `read_file_content` entry.
+- This eliminates all permission prompts during Workflow runs (detect-inventory, check-merges, beat-pair). Root cause: `defaultMode: bypassPermissions` covers built-in tools only; MCP tools always require explicit allow-list entries regardless of that setting.
+- All other tools used in workflows (Bash python3, Read, Write, ToolSearch) were already covered by existing entries + bypassPermissions.
+
+**Result:** Future workflow runs (e.g. `/detect-inventory` with 100+ scripts) should complete fully silent — no prompts.
+
+---
+
 **[2026-07-26] — SESSION CLOSE — Full base detection complete (199 scripts)**
 
 Detection run completed for all 199 remaining TBD scripts in inventory.json.

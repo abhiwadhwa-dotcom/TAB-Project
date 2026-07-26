@@ -1,19 +1,5 @@
 {
-  "hooks": {
-    "Stop": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "python3 /Users/abhiwadhwa/Documents/TAB-Project/.claude/hooks/session_logger.py"
-          }
-        ]
-      }
-    ]
-  },
   "permissions": {
-    "defaultMode": "bypassPermissions",
     "allow": [
       "Bash(git status)",
       "Bash(git diff *)",
@@ -33,7 +19,27 @@
       "Bash(uniq *)",
       "Bash(awk *)",
       "Bash(sed *)",
-      "Bash(jq *)"
+      "Bash(jq *)",
+      "Bash(python3 /Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/tools/detect_script.py --help)",
+      "Bash(python3 -c ' *)",
+      "mcp__claude_ai_Google_Drive__*",
+      "Bash(ls -la /tmp/detect_b6_s*.txt 2>/dev/null && echo \"tmp files present\" || echo \"tmp files missing\")",
+      "Read(//private/tmp/**)",
+      "Read(//Users/abhiwadhwa/.claude/**)"
+    ],
+    "defaultMode": "bypassPermissions"
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /Users/abhiwadhwa/Documents/TAB-Project/.claude/hooks/session_logger.py"
+          }
+        ]
+      }
     ]
   }
 }
