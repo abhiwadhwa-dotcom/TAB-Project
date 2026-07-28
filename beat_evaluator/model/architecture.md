@@ -1,8 +1,7 @@
 # TAB Beat Evaluator — Architecture
 
-**Status:** Phase 1 in progress (data collection). Methodology and format locked.
-Evaluation content — rules, state tracking framework, final taxonomy — derives in Phase 2.
-**Last updated:** 2026-07-25
+**Status:** Phase 1 COMPLETE — 128 beat tables (62 winners, 66 losers). Moving to Phase 2.
+**Last updated:** 2026-07-27
 **Location:** `beat_evaluator/model/` — separate from Diagnostic Tool in `diagnostic/model/`
 
 ---
@@ -289,43 +288,58 @@ Template map is explicitly incomplete until Phase 1 is done.
 
 ---
 
-### 5B. Phase 2 Deliverables (ALL EMPTY — derive after all pairs are read)
+### 5B. Phase 2 Deliverables — REVISED PLAN (2026-07-27)
 
-**Do not fill these sections until Phase 1 is complete.** The items below are what
-Phase 2 produces. Candidate directions are noted where observations suggest them —
-but candidates are not rules.
+**Phase 2 goal: build the three reference libraries the tool needs to evaluate a writer's Q1.**
+
+The tool works by comparing a writer's submitted beats against known winning patterns for
+their chosen base, checking whether their arc builds toward the required merge-point listener
+state, and naming the failure mode if it doesn't. Phase 2 produces the content that makes
+those comparisons possible.
 
 ---
 
-**5B-1. Final evaluation gate**
+**5B-1. Per-base winning pattern library**
 
-Candidate: forward-lean urgency at merge (observed in all 10 pairs — see 5A).
-Will be confirmed, refined, or revised after the full pair set is analyzed.
+Synthesise all winner beat tables grouped by base (ROF, FITP, extended_rof, MTVA).
+Within each base, identify the common beat structures — what openings recur, what emotional
+arc shapes repeat, what beat sequences reliably deliver forward-lean urgency at merge.
+
+Output: named winning templates per base (extending the provisional Templates A–D in 5A),
+each with concrete beat-level description and the winner scripts that exemplify it.
+
+This is the tool's primary reference: when a writer submits beats, the tool finds which
+winning template their arc most closely matches (or doesn't).
 
 *[Empty — derive in Phase 2]*
 
 ---
 
-**5B-2. State tracking framework**
+**5B-2. Per-base merge-point listener state targets**
 
-What the tool tracks beat-by-beat as it reads a Q1. Must be derived from Phase 2
-clustering — what dimensions actually discriminate winners from losers across the
-full pair set?
+Read each base's merge entry point (ROF kitchen scene, ROF towel scene, FITP hospital scene).
+Document exactly what listener state each entry point requires for the base moment to land.
 
-Candidate dimensions (inferred from Phase 1 failure instances):
-- Power signal: established? still alive?
-- Open thread count: how many unresolved questions at each beat?
-- Talia's posture heading into merge: toward or away from the encounter?
+Output: one target listener state per base, stated concretely — not "urgency" but the
+specific emotional posture and open question the listener must be holding when the base starts.
 
-*[Empty — derive in Phase 2]*
+This is the tool's pass/fail gate: did the writer's arc build toward this state?
+
+*[Empty — derive in Phase 2 — one-time base read, not per-script]*
 
 ---
 
-**5B-3. Final failure mode taxonomy**
+**5B-3. Per-base failure signature library**
 
-Phase 1 instances (Section 5A) will be clustered, named, and weighted in Phase 2.
-Some instances may merge (Type B and self-silencing may be variants of the same
-root cause). Some may split. More pairs may add instances not yet seen.
+Compare loser beat tables against winner beat tables within the same base. Identify where
+and at which beat the arc breaks. Cluster the Phase 1 failure instances (Section 5A)
+together with any new patterns found in the full loser set.
+
+Output: named failure signatures per base, each with: the beat where it breaks, what the
+listener state becomes as a result, and why that state fails at the merge point.
+
+This is the tool's diagnostic layer: when a writer's arc doesn't match a winning template,
+the tool identifies which failure signature it resembles and explains specifically what broke.
 
 *[Empty — derive in Phase 2]*
 
@@ -333,26 +347,8 @@ root cause). Some may split. More pairs may add instances not yet seen.
 
 **5B-4. Suggestion priority order**
 
-When a Q1 has multiple problems, which does the tool surface first?
-
-Candidate order (inferred from Phase 1 instance hierarchy):
-1. Power signal established? (no signal = root failure; nothing else matters until this is fixed)
-2. Power signal still alive? (destroyed signal = grief before merge)
-3. Thread count at merge: ≤ 1 open thread? (> 2 = listener mid-processing)
-4. Talia's posture at merge: toward the encounter? (avoidance = listener-Talia misalignment)
-
-*[Empty — derive in Phase 2]*
-
----
-
-**5B-5. Evaluation rules and gates**
-
-The full set of rules the evaluator applies, in order, with weights. Derives from:
-1. All planned pairs read → learnings complete in beat_learnings.md
-2. Stop adding pairs when learnings are confirmatory, not new
-3. Weight each learning by how many pairs confirm it
-4. Cluster learnings by type; identify sequential dependencies
-5. Derive evaluation rules from the full, weighted picture
+When a Q1 has multiple failure signatures, which does the tool surface first?
+Derives from Phase 2 clustering — which failures are root causes vs downstream effects.
 
 *[Empty — derive in Phase 2]*
 
@@ -485,9 +481,12 @@ Report: list each code and its new status, and confirm whether the upload succee
 Continue reading beat pairs. Stop when learnings are confirmatory, not new.
 Target: enough ROF pairs that ROF patterns are as well-understood as FITP.
 
-**Phase 2 — Evaluation rule derivation**
-Weigh all learnings in beat_learnings.md. Cluster by type. Identify sequential
-dependencies. Fill Sections 5B-1 through 5B-5 from the full picture.
+**Phase 2 — Reference library construction**
+Three parallel workstreams, all must complete before Phase 3:
+1. **Winning pattern library** — synthesise all 60 winner beat tables by base; extract common beat structures; name winning templates per base. Fill 5B-1.
+2. **Merge-point targets** — read each base's merge entry point once; document the required listener state per base. Fill 5B-2.
+3. **Failure signature library** — compare losers vs winners within each base; cluster and name failure patterns; identify the beat where each breaks. Fill 5B-3 and 5B-4.
+Prerequisite for workstream 3: sufficient loser coverage per base (target: 3–5 structurally distinct losers per base before synthesis).
 
 **Phase 3 — Mode 1 build**
 1. Build beat evaluator (evaluation rules applied to writer's submitted beats)

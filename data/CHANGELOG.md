@@ -5,6 +5,18 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-28] — SESSION CLOSE — RCPI2122 beat table done; Phase 1 marked COMPLETE (128 tables); Phase 2 plan confirmed**
+
+Beat Evaluator session. Key outcomes:
+
+1. **RCPI2122 beat table extracted** — FITP winner ("Buried Alive"), CPI $5.25, PS 1 winning. Merge point provided manually by user (violet eyes / time-freeze scene). Drive fetch succeeded; base detection failed (probe phrases rewritten in this growth-RW). 6 beats extracted, quality verified. Status → Done — Winner Pass.
+2. **Phase 1 COMPLETE** — 128 beat tables total, 0 mismatches: 62 winners (53 Winner Pass + 9 legacy pair winners), 66 losers (59 Loser Pass + 7 legacy pair losers). `beat_tables/` and inventory.json in perfect sync.
+3. **architecture.md updated** — Phase 1 count corrected to 128 (was "60 winners, 7 losers" — stale). Status line updated to reflect Phase 2 active.
+4. **Phase 2 plan confirmed** — synthesis per base (ROF + FITP). Goal: canonical beat sequence, listener state arc, loser failure mode library, merge entry point requirements. Output: `beat_evaluator/model/winner_templates.md`. Three open questions for next session: (a) workflow vs. manual, (b) numbered positions vs. arc stages, (c) co-located vs. separate loser patterns file.
+5. **Beat table state at close:** 128/128, no mismatches. Inventory: 52 Done—Winner Pass, 60 Done—Loser Pass, 16 Done—Pair (legacy).
+
+---
+
 **[2026-07-27] — SESSION CLOSE — 59 loser beat tables extracted; RCPI3294 winner added; probe false-positive root cause documented; RCPI2122 pending**
 
 Beat Evaluator session. Key outcomes:
