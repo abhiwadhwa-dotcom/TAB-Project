@@ -505,22 +505,113 @@ a thin entry produces generic feedback that a writer cannot act on.
 
 **5B-4. PS template library**
 
-Synthesise PS analysis from all analyzed pairs (beat_learnings.md). Identify what PS frames
-work, what PS frames fail, and critically — which PS pattern pairs with which Q1 template.
+Synthesise PS move tables from all 62 winners. Identify what PS frames work, what PS frames
+fail, and critically — which PS pattern pairs with which Q1 template.
 
-Output per base:
-- **Named PS patterns** (e.g. "mechanism-first / Damon's compulsion", "dramatic irony / outcome-first")
-  with the PS beats that define each pattern and exemplar script codes
-- **PS → Q1 alignment rules**: which PS pattern pairs with which Q1 template (confirmed from pairs),
-  and which combinations are confirmed failures (e.g. power-stated PS + suffering Q1 = compound failure)
-- **PS listener entry state** delivered by each pattern: what emotional posture the listener arrives
-  at the Q1 with, and whether that posture sets up the Q1 template correctly
+**PS extraction format — LOCKED 2026-07-29**
+
+Every winning PS is broken into its individual moves using this 6-column table.
+Each move must be described in its own detailed words — no short labels, no pointers.
+The psychological move column must explain the mechanism, not name it.
+The question column must state exactly what opens, closes, or stays open after each move.
+The listener state column must describe what the listener is holding and carrying forward
+— not a label like "curious" but what specific question is active and why.
+
+```
+| # | PS text (verbatim) | Psychological move | POV | Question opened / closed / maintained | Listener state after this move |
+```
+
+Column definitions:
+
+**PS text (verbatim):** The exact words from the script document. No paraphrase.
+Every move quoted exactly as written. If a move is one sentence, quote one sentence.
+If it is a clause, quote the clause. Never summarise.
+
+**Psychological move:** What this move does to the listener at a psychological level —
+the mechanism, not the label. Not "cruelty hook" but what the cruelty hook does: why
+dialogue-as-first-word drops the listener inside the world before they can orient
+themselves, and why that pull is different from a narrator-led opening. Not "establishes
+baseline" but what the compression of 4 words does to the listener's sense of her worth
+relative to what they just heard. Every move explained as if the reader has never seen
+this PS before. 3-4 sentences minimum per move.
+
+**POV:** Whose perspective is this move in — Damon-POV (his compulsion, his inability
+to resist, his response), Talia-POV (her power stated, her suffering, her internal
+experience), or Narrator (external observation). One of three values: Damon / Talia /
+Narrator. This column directly maps to the winning pattern: Damon-POV mechanism wins;
+Talia-POV stated power loses.
+
+**Question opened / closed / maintained:** Does this move open a new question in the
+listener's mind, close an existing one, or maintain an existing open question without
+resolving it? State specifically which question — not "opens mystery" but "opens: what
+does this man have to do with a powerless slave?" A closed question means the listener
+no longer needs the Q1 to answer it. A maintained question means the listener enters
+the Q1 still holding it. This is the diagnostic column — it directly maps to the
+revelation front-loaded failure pattern (a PS where moves close the central question
+before the Q1 begins has already destroyed the Q1's dramatic function).
+
+**Listener state after this move:** What is the listener now holding and carrying into
+the next move? Not a label like "curious" or "anticipation" but the specific emotional
+posture — what question is active, what they now believe vs what they still wonder,
+what they are watching for. The final row's listener state is the entry state the Q1
+receives — this is the most important field in the table and must be written at the
+highest detail level. 3-4 sentences minimum for every move; 5-6 sentences for the
+final row.
+
+---
+
+**Output per pattern (derived from the move tables across all 62 winners):**
+
+Each named PS pattern entry must contain:
+
+```
+PS Pattern — [Name]
+
+WHAT THIS PATTERN IS
+Full paragraph (3-4 sentences) explaining the psychological mechanism. Not the label
+but why this specific sequence of moves creates the specific listener entry state it
+does. What is the pattern doing that other patterns don't?
+
+MOVE SEQUENCE
+The sequence of move types that define this pattern — with the POV of each move,
+the question each opens or maintains, and the cumulative effect. Not a restatement
+of one script's moves but the abstracted sequence that appears across multiple scripts
+using this pattern. 
+
+LISTENER ENTRY STATE DELIVERED
+Full detailed description of the emotional posture this pattern delivers to the Q1.
+What the listener believes, what they wonder, what they are watching for. Specific
+enough that you can check whether a writer's submitted PS is delivering this state
+or not. 4-5 sentences.
+
+WHY THIS PATTERN WORKS
+The underlying psychological principle — why this sequence of POV choices and
+question-opening moves creates forward-lean urgency rather than passive observation.
+What would happen if the order were reversed or a move were changed.
+
+Q1 TEMPLATE PAIRING
+Which Q1 template(s) this PS pattern is confirmed to pair with, and why — what the
+PS establishes that the Q1's first beat depends on being true. What happens to the
+arc when this PS is paired with a mismatched Q1 template.
+
+EXEMPLAR SCRIPTS
+[Code — CPI — one sentence on what specifically this script's PS demonstrates about
+the pattern]
+
+LOSING CONTRAST
+The PS pattern that superficially resembles this one but fails — what the surface
+difference is, what the mechanism difference is, and what the listener state difference
+is at the end.
+```
 
 Mode 3 uses this library to generate a PS alongside the Q1 — writer gets both, aligned.
 The tool selects the PS pattern matched to the Q1 template; writer can override.
 
-Note: PS data currently covers 10 analyzed pairs (beat_learnings.md). Sufficient for clear
-pattern rules. Does not require full 62-winner PS extraction before Phase 2 can proceed.
+**PS extraction scope:** All 62 winners in inventory.json. Column AN → script document
+gives the winning PS number. If AN = Base, no PS was used — record as "Base (no PS)"
+with a note on what listener entry state the Q1 receives cold. PS data from the 10
+analyzed pairs in beat_learnings.md is the starting point — those 10 are already done,
+extract the remaining winners before Phase 2 synthesis begins.
 
 *[Empty — derive in Phase 2]*
 
