@@ -288,25 +288,30 @@ Template map is explicitly incomplete until Phase 1 is done.
 
 ---
 
-### 5B. Phase 2 Deliverables — REVISED PLAN (2026-07-27)
+### 5B. Phase 2 Deliverables — REVISED PLAN (2026-07-28)
 
-**Phase 2 goal: build the three reference libraries the tool needs to evaluate a writer's Q1.**
+**Phase 2 goal: build the four reference libraries the tool needs to evaluate a writer's Q1 and PS, and to generate both when Mode 3 is active.**
 
 The tool works by comparing a writer's submitted beats against known winning patterns for
 their chosen base, checking whether their arc builds toward the required merge-point listener
 state, and naming the failure mode if it doesn't. Phase 2 produces the content that makes
-those comparisons possible.
+those comparisons possible — and the PS/Q1 template pairings that Mode 3 generates from.
 
 ---
 
-**5B-1. Per-base winning pattern library**
+**5B-1. Per-base winning Q1 pattern library**
 
 Synthesise all winner beat tables grouped by base (ROF, FITP, extended_rof, MTVA).
 Within each base, identify the common beat structures — what openings recur, what emotional
 arc shapes repeat, what beat sequences reliably deliver forward-lean urgency at merge.
 
 Output: named winning templates per base (extending the provisional Templates A–D in 5A),
-each with concrete beat-level description and the winner scripts that exemplify it.
+each with:
+- Concrete beat-level description (listener state checkpoints, not just beat positions)
+- **The 3–5 exemplar script codes that best demonstrate this template** (for Mode 3 retrieval)
+  - Exemplar prose is fetched live from Drive at Mode 3 generation time using file_ids from `inventory.json`
+  - Q1 boundary is already stored as `q1_pct` in `inventory.json` — no re-detection needed at fetch time
+- **The paired PS pattern** (from 5B-4) that this Q1 template is confirmed to work with
 
 This is the tool's primary reference: when a writer submits beats, the tool finds which
 winning template their arc most closely matches (or doesn't).
@@ -345,7 +350,30 @@ the tool identifies which failure signature it resembles and explains specifical
 
 ---
 
-**5B-4. Suggestion priority order**
+**5B-4. PS template library**
+
+Synthesise PS analysis from all analyzed pairs (beat_learnings.md). Identify what PS frames
+work, what PS frames fail, and critically — which PS pattern pairs with which Q1 template.
+
+Output per base:
+- **Named PS patterns** (e.g. "mechanism-first / Damon's compulsion", "dramatic irony / outcome-first")
+  with the PS beats that define each pattern and exemplar script codes
+- **PS → Q1 alignment rules**: which PS pattern pairs with which Q1 template (confirmed from pairs),
+  and which combinations are confirmed failures (e.g. power-stated PS + suffering Q1 = compound failure)
+- **PS listener entry state** delivered by each pattern: what emotional posture the listener arrives
+  at the Q1 with, and whether that posture sets up the Q1 template correctly
+
+Mode 3 uses this library to generate a PS alongside the Q1 — writer gets both, aligned.
+The tool selects the PS pattern matched to the Q1 template; writer can override.
+
+Note: PS data currently covers 10 analyzed pairs (beat_learnings.md). Sufficient for clear
+pattern rules. Does not require full 62-winner PS extraction before Phase 2 can proceed.
+
+*[Empty — derive in Phase 2]*
+
+---
+
+**5B-5. Suggestion priority order**
 
 When a Q1 has multiple failure signatures, which does the tool surface first?
 Derives from Phase 2 clustering — which failures are root causes vs downstream effects.
@@ -356,10 +384,9 @@ Derives from Phase 2 clustering — which failures are root causes vs downstream
 
 ## 6. In-Progress Features (not yet built, but actively being built toward)
 
-**PS evaluation** — Knowledge base being built now. PS analysis is integrated into every
-beat pair starting Pair 10 (Step 2 of the pair format). As pairs accumulate, PS learnings
-accumulate alongside Q1 learnings in beat_learnings.md. Phase 2 derives PS evaluation
-rules from the full picture — same process as Q1. The tool then evaluates both Q1 and PS.
+**PS evaluation** — PS analysis from 10 pairs is in beat_learnings.md. Full PS template
+library derives in Phase 2 (5B-4). The tool evaluates both Q1 and PS, and Mode 3 generates
+both, paired and aligned per the Q1→PS mapping in 5B-4.
 
 **Merge readiness check** — Requires one-time base analysis (not per-script). Plan:
 read ROF kitchen, ROF towel, and FITP hospital merge entry points; document what specific
@@ -501,8 +528,13 @@ Prerequisite for workstream 3: sufficient loser coverage per base (target: 3–5
 8. Test on cached scripts from the analyzed pairs
 
 **Phase 5 — Mode 3 build**
-9. Build pattern-match retrieval (find 3-5 winning scripts closest to writer's beats)
-10. Build Q1 generation prompt (winning scripts as examples + aligned beats + base target)
-11. Build writer-tool alignment flow (how writer and tool discuss and agree on beats)
-12. Add PS evaluation module (after PS pair analysis is complete)
-13. Add merge readiness module (after merge-point analysis is complete)
+9. Verify exemplar retrieval: confirm all exemplar script codes named in 5B-1 have valid Drive
+   file IDs and `q1_pct` values in `inventory.json`. (No prose cache needed — Q1 prose is fetched
+   live from Drive at generation time; boundary is already stored as `q1_pct`, no re-detection.)
+10. Build pattern-match retrieval (find 3-5 winning scripts closest to writer's beats)
+11. Build Q1 generation prompt (fetch exemplar prose live from Drive → slice to `q1_pct` →
+    use as generation examples alongside aligned beats + base target)
+12. Build PS generation: look up paired PS pattern from 5B-4 → fetch PS exemplar prose from
+    Drive → generate PS aligned to the Q1 template. Writer gets both PS + Q1, paired.
+13. Build writer-tool alignment flow (how writer and tool discuss and agree on beats)
+14. Add merge readiness module (after merge-point analysis is complete)
