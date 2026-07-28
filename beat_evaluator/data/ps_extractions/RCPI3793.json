@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3793",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "All the she-wolves fell for him… but the fiercest Alpha, Damon, defied them all.",
+      "psychological_move": "The PS opens with a universal social fact about Damon: every woman wants him, and he is unmoved by all of them. The ellipsis after 'fell for him' creates a pause that makes his defiance feel absolute — there is no rush to the reversal, it carries the same weight as the attraction itself. 'The fiercest Alpha' is his primary descriptor — not most handsome or most powerful, but most fierce, which positions him through aggression and dominance rather than charisma. His 'defying them all' is established as a social constant, not a current mood — this is who he is as a baseline.",
+      "pov": "Narrator (Damon as subject, his state as the reference point)",
+      "question": "Opens: What would change this? What could reach someone who defies the universal pull?",
+      "listener_state": "Holding the picture of total immunity. The listener is set up for a 'what breaks the unbreakable' question — not 'does he feel anything' but 'what is the thing that gets through.'"
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "He never bowed to beauty, never cared for desire— until fate placed a slave girl before him… as his fated mate.",
+      "psychological_move": "The construction 'never… until' announces the exception before it arrives. The exception is introduced in two parts separated by an ellipsis: 'a slave girl' (social position — lowest possible) and then 'as his fated mate' (cosmic reason — fate arranged it). The pause between these two phrases is the key move: the listener receives the impossibility first ('a slave girl') and then the explanation ('fated mate') after a beat, rather than both arriving together. Throughout, the framing is cosmic rather than biological — 'fate placed' rather than 'his body responded.' The PS stays in Damon's perspective: what fate placed before him, not what she did or felt.",
+      "pov": "Damon (fate placed before him; his response is the subject)",
+      "question": "Opens: Who is this slave girl? What happens when the fiercest Alpha's fate is a person the pack humiliates?",
+      "listener_state": "Holding the contrast — the most immune man meeting the least likely woman, arranged by fate itself. The listener now knows the pairing is fated but not who she is or what that means for either of them."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms.",
+      "psychological_move": "Three parallel constructions describe the same person from three angles: what she receives (humiliation), what she lacks (protection), what she is meant to become (kingdom-shatterer). The first two descend into vulnerability — humiliation and unprotectedness are both forms of exposure and absence. The third is a hard reversal: 'destined to shatter kingdoms' is an ascent that directly contradicts the first two. 'Destined' repeats the cosmic framing from 'fate placed' — this woman's trajectory is written, not earned. The listener now holds a prophecy alongside a present condition of total vulnerability. These two states (humiliated + world-ending) exist simultaneously without being resolved.",
+      "pov": "Narrator",
+      "question": "Opens: How does this person — humiliated, unprotected — become the one who shatters kingdoms? What does the Q1 do to move her from one state to the other?",
+      "listener_state": "Entering Q1 with two simultaneous images: a slave no one protects, and a woman fate destined to shatter kingdoms. These images have not been connected — the Q1 is watched with the expectation that the connection will be shown. The Damon-POV framing throughout (his immunity, his fate, his fated mate) means the listener is positioned inside his story watching it reach her, not inside her story watching it reach him. Forward lean is directed at the moment of contact between these two fated people. The listener carries an implicit question of whether she knows what she is. The PS does not close the mechanism question — 'fated mate' is stated but 'what that actually looks like for someone this immune' is still open. Strong entry state."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "RCPI2325",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"We should've let you die, omega scum.\"",
+      "psychological_move": "The PS opens mid-attack from a plural authority ('we') pronouncing that Talia's survival was a mistake they now regret. The listener has no orientation — no name, no context, no scene. What arrives is the judgment itself, delivered as a simple statement of fact, not a threat or question. 'Omega scum' establishes a ranked hierarchy where 'omega' is the bottom and Talia occupies it. The violence of the line is not a threat about the future but a past-tense logic: they chose not to let her die once, and now they wish they had — which makes Talia's survival feel provisional, contingent, actively unwanted.",
+      "pov": "Narrator (character dialogue directed at Talia, positions her as recipient/subject)",
+      "question": "Opens: Who is Talia and why does her existence feel like an error to those around her?",
+      "listener_state": "Dropped into an act of verbal dehumanization with no frame. The listener holds the contempt and the hierarchy without knowing the story yet — which creates a pull to understand why this is happening before asking anything else."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia was a wolfless slave. Powerless. Unclaimed. Forgotten.",
+      "psychological_move": "Four fragments, each a separate dimension of absence. 'Wolfless' is a supernatural deficit — she lacks the core defining trait of her species. 'Slave' is social status. 'Powerless' makes the first two concrete as a total condition, not just specific lacks. 'Forgotten' is the hardest: she is not actively oppressed but barely registered as present. The sequence moves from specific deficit to existential erasure. This is the fastest possible compression of a total condition — no explanation, no emotional inflection, just category labels stacked downward.",
+      "pov": "Narrator",
+      "question": "Maintains: Why is this the starting point? Opens: Is there anything about this person that could disrupt this condition?",
+      "listener_state": "Complete zero-state established. The listener holds the picture of someone at absolute ground level — not just persecuted but erased. The gap between this and any future change is maximized."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Then came Alpha Damon—the fiercest in the realm. Feared. Ruthless. Bound to marry the cruel Princess Marcy.",
+      "psychological_move": "'Then came' is a structural counterweight — it arrives immediately after Talia's zero-state, creating a contrast that is purely positional before any connection is established. Damon is introduced in the same fragment-compression style as Talia ('Feared. Ruthless.') but in the opposite direction — ascent instead of descent. 'Bound to marry the cruel Princess Marcy' introduces the named antagonist and the political obstacle in a single clause. 'Cruel' frames Marcy as the active source of harm before the Q1 begins. The listener now has both poles of the story — absolute bottom, absolute top, separated by an established political obligation — set up in three sentences.",
+      "pov": "Narrator",
+      "question": "Opens: What does this person have to do with Talia?",
+      "listener_state": "Holding both poles: the woman at the bottom and the man at the top, bound elsewhere. The contrast is sharp enough that the listener is already asking the connection question even before it's stated."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "But the moment he saw Talia, everything changed. Because even the strongest Alpha can't resist the pull of his true mate… no matter how forbidden.",
+      "psychological_move": "This move resolves the central connection question immediately and completely — before the Q1 begins. 'The moment he saw Talia, everything changed' confirms the meeting happened and had an effect. 'Even the strongest Alpha can't resist the pull of his true mate' introduces the mate-bond mechanism and explains the effect: his response to Talia is not a choice but a biological inevitability. 'No matter how forbidden' maintains the obstacle (Marcy, the arrangement) but frames Damon's trajectory as fixed — he cannot not be drawn to Talia. The Q1's central dramatic question ('will Damon notice Talia?') is now pre-answered. The Q1's job is to show how a pre-answered conclusion unfolds, which weakens its dramatic function.",
+      "pov": "Narrator",
+      "question": "CLOSES: Will Damon be drawn to Talia? (explicitly answered — he can't resist, it is biological). Maintains: What happens because he can't resist, given the political arrangement with Marcy?",
+      "listener_state": "Entering Q1 with the central mechanism already declared. The mate bond has been introduced, Damon's attraction explained as inevitable, and the obstacle named but not yet shown. The listener is not watching for the moment of recognition — they know it will happen. They are watching for how a man who 'can't resist' navigates the situation with Marcy, which is a lower-stakes observation. PATTERN FLAG: Revelation front-loaded. The Q1 cannot generate surprise at the mate-bond connection — only at how it plays out. This reduces the Q1's forward-lean generation capacity."
+    }
+  ]
+}

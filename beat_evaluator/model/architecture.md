@@ -306,6 +306,33 @@ those comparisons possible — and the PS/Q1 template pairings that Mode 3 gener
 
 ---
 
+**DATA SOURCES — MANDATORY (2026-07-29)**
+
+Every Phase 2 synthesis agent must read from the sources listed below. Two categories:
+**Raw data** (must come from here and nowhere else) and **Reference context** (should be
+read before synthesising so the agent builds on existing work rather than rediscovering it).
+
+---
+
+**RAW DATA — authoritative sources (one source per data type, no exceptions):**
+
+| Data needed | Read from | Do NOT read from |
+|---|---|---|
+| Beat tables (Q1 beats, listener states, emotional arc) | `beat_evaluator/data/beat_tables/RCPI1234.json` — one file per script, 3-column format | `beat_evaluator/model/beat_learnings.md` — pair-comparison prose, not authoritative per-script data |
+| PS extraction (move-by-move, POV, listener entry state) | `beat_evaluator/data/ps_extractions/RCPI1234.json` — one file per script, 6-column format | `beat_learnings.md` PS Analysis sections (old prose format); CSV column AO (confirmed wrong on multiple scripts) |
+| Script inventory (base, status, ps_status, q1_pct, CPI, spend) | `beat_evaluator/data/inventory.json` | Any other file |
+| PS number for a script (which PS variant won) | `beat_evaluator/data/TAB Final Script Data with PS Automation - Sheet1.csv` column AN only | Column AO — confirmed wrong on RCPI2246, RCPI5954, RCPI3191 |
+| Merge entry point prose (for 5B-2) | `beat_evaluator/data/script_cache/RCPI1234.txt` at the q1_pct boundary from inventory.json | Pre-summarised merge notes anywhere else |
+| Correct merge point for scripts where auto-detection failed | `beat_evaluator/model/merge_detection_overrides.md` — check this FIRST before using inventory.json q1_pct for 5B-2 work | inventory.json alone (it may have a wrong boundary for override scripts) |
+
+**REFERENCE CONTEXT — read before writing output:**
+
+| Document | What it contributes | How to use it |
+|---|---|---|
+| `beat_evaluator/model/architecture.md` Section 5B | Output format and required detail level for every deliverable (5B-1 entry format, 5B-3 failure signature format, 5B-4 PS pattern format). | Read BEFORE writing any synthesis output — format only, not findings. An entry that does not meet the format spec will be rejected. |
+
+---
+
 **5B-1. Per-base winning Q1 pattern library**
 
 Synthesise all winner beat tables grouped by base (ROF, FITP, extended_rof, MTVA).
@@ -753,11 +780,12 @@ Continue reading beat pairs. Stop when learnings are confirmatory, not new.
 Target: enough ROF pairs that ROF patterns are as well-understood as FITP.
 
 **Phase 2 — Reference library construction**
-Three parallel workstreams, all must complete before Phase 3:
-1. **Winning pattern library** — synthesise all 60 winner beat tables by base; extract common beat structures; name winning templates per base. Fill 5B-1.
-2. **Merge-point targets** — read each base's merge entry point once; document the required listener state per base. Fill 5B-2.
-3. **Failure signature library** — compare losers vs winners within each base; cluster and name failure patterns; identify the beat where each breaks. Fill 5B-3 and 5B-4.
-Prerequisite for workstream 3: sufficient loser coverage per base (target: 3–5 structurally distinct losers per base before synthesis).
+Three parallel workstreams, all must complete before Phase 3.
+**Data sources: see Section 5B DATA SOURCES block — mandatory reading before any Phase 2 agent is written.**
+1. **Winning pattern library (5B-1)** — read all winner `beat_tables/RCPI1234.json` files grouped by base; extract common beat structures; name winning templates per base.
+2. **Merge-point targets (5B-2)** — read each base's merge entry point from `script_cache/` at the q1_pct boundary in `inventory.json`; document required listener state per base.
+3. **Failure signature library + PS library (5B-3 + 5B-4)** — read all loser `beat_tables/` and winner `ps_extractions/` files; compare arcs; cluster failure patterns; build PS template library.
+Prerequisite for workstream 3: all loser PS extractions complete + sufficient loser coverage per base (target: 3–5 structurally distinct losers per base before synthesis).
 
 **Phase 3 — Mode 1 build (LOCKED 2026-07-29)**
 

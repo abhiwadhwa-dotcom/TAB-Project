@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3256",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Omega's aren't supposed to keep secrets. But Alpha Damon knew mine.",
+      "psychological_move": "The PS opens with a social rule — 'omegas aren't supposed to keep secrets' — which establishes that omegas have no right to interiority or privacy in this hierarchy. The 'but' that follows is a direct reversal: despite this rule, Talia has a secret, and specifically the Alpha at the top of this hierarchy already knows it. 'Knew mine' is deliberately incomplete — the secret is not named, the nature of Damon's knowledge is not explained. The listener holds two pieces of tension simultaneously: she is not supposed to have a secret, and the most powerful person in her world already knows what it is before anything is shown.",
+      "pov": "Talia",
+      "question": "Opens: What is the secret? How does Damon know it? What does it mean that he knows before she has told him?",
+      "listener_state": "Holding a social rule and an immediate violation of it. The listener's attention is directed at a secret already shared between the person at the top and the person at the bottom — a connection established through mystery rather than through reveal."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "My mother's necklace pulsed. Not just with power, but with the truth of who I was.",
+      "psychological_move": "A physical object (the necklace) is introduced as the vessel of the secret. 'Pulsed' gives it agency — it is alive, responding to something. 'Not just with power' implies the listener might have expected power as the content, then subverts it: what the necklace carries is information, specifically 'the truth of who I was.' This phrase opens the largest possible question: Talia's identity is not what it appears. The move reframes the PS from a status story (omega at the bottom) into an identity mystery — not 'what will happen to her' but 'who is she actually.'",
+      "pov": "Talia",
+      "question": "Opens: What is the truth of who Talia is? Is she more than an omega?",
+      "listener_state": "Holding the identity question — not just 'poor omega who catches the Alpha's eye' but 'omega whose true identity is hidden in a necklace.' The stakes have shifted from relational (will Damon choose her?) to existential (who is she?)."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "That's why he chose me. Not the princess in his bed. Not the she-wolves begging for his mark. Me. Talia. The omega without a wolf.",
+      "psychological_move": "The sequence starts with a causal explanation — 'that's why' — linking the necklace/secret to Damon's choice. His attraction is explained as recognition of her true identity, not as mate-bond biology or random fate. The series of rejections that follows ('Not the princess in his bed. Not the she-wolves begging for his mark.') uses contrast to make Talia's selection feel even more impossible — he passed over obvious candidates for her specifically. The final reduction — 'Me. Talia. The omega without a wolf.' — breaks down into a name and a deficit label, ending on the most surprising note: the one thing she lacks (a wolf) is her defining characteristic, and it didn't disqualify her. The PS reveals the full premise: he chose the secret over the obvious, which means the Q1 is the story of that choice and what the secret actually is.",
+      "pov": "Talia",
+      "question": "Partially closes: Why did Damon choose Talia (it was about the secret/truth of who she is, not just mate-bond pull). Maintains: What is the truth of who Talia is? What happens now that he has chosen her over the princess?",
+      "listener_state": "Entering Q1 with Damon's choice already declared and the mechanism (the necklace, the secret identity) established as the reason. The listener is not watching for the choosing moment — that has been stated. They are watching for what the secret is and what the choice costs. This is partially revelation-front-loaded (the choosing is pre-stated) but the identity secret remains genuinely open, giving the Q1 something meaningful to hold. The forward lean is specifically toward the identity reveal rather than the mate bond — a different entry state than RCPI2325, and a stronger one: the listener carries an unanswered content question ('who is Talia actually?') rather than just watching a pre-declared connection play out."
+    }
+  ]
+}

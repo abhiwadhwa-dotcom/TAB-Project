@@ -1,0 +1,56 @@
+{
+  "code": "RCPI4488",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Alpha Damon rejected all the hordes of she-wolves throwing themselves at him, begging him to their beds.",
+      "psychological_move": "The word 'hordes' establishes scale — this is not occasional rejection but Damon's default state against a mass of wanting. 'Throwing themselves at him, begging him to their beds' frames the she-wolves as the active agents and Damon as passive-but-rejecting, inverting the expected power dynamic: the most powerful man is being pursued by everyone and choosing nothing. 'Rejected' is stated as fact, not description of a moment — it is how he operates as a constant, not a response to a specific situation.",
+      "pov": "Damon (he is the subject; all action orbits his response)",
+      "question": "Opens: What would it take to reach someone who rejects everything offered?",
+      "listener_state": "Holding the scale of Damon's immunity. Not 'one woman tried and failed' but 'all of them tried and all of them failed.' The question is now structural: what breaks an absolute."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "He was never even tempted. He was too powerful, too vicious, too untameable for love.",
+      "psychological_move": "Three descriptors explain the absence of temptation, each a different register: power (hierarchy), viciousness (aggression), untameability (nature). 'Too untameable for love' is the most interesting — it frames love as a form of taming, and Damon as a thing that cannot be tamed. This positions love as a reduction of power rather than an addition to it. 'Never even tempted' is a stronger statement than 'rejected' — it means the response didn't arise, not that it was suppressed. He is not fighting desire; desire is absent.",
+      "pov": "Damon/Narrator",
+      "question": "Maintains: What could reach something this immune? Opens: Can love actually reach someone like this, or is it fundamentally incompatible with who he is?",
+      "listener_state": "The immunity picture is now complete. The listener holds not just that he rejects, but that the mechanism of rejection isn't suppression — it's absence. This sharpens the question: what changes absence into presence?"
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Beauty never swayed him. Only lust and blood.",
+      "psychological_move": "This confirms Damon's existing relationship with the world — purely transactional, physical, aggressive. 'Lust and blood' strips away any romantic register: his engagement is through combat and physical need, not feeling. The absence of beauty's power over him closes one possible mechanism (attractiveness) before it can be offered as an explanation for what changes. The listener now knows that whatever breaks through will not be conventional appeal — the PS has pre-eliminated it.",
+      "pov": "Narrator",
+      "question": "Maintains: What reaches him? Closes: Will it be beauty? (No — he is immune to that.)",
+      "listener_state": "The listener now has a complete immunity picture: not beauty, not desire from others, not love. The mechanism for change has been pre-eliminated in three consecutive moves. They are watching for something that bypasses all of these."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Until something even more powerful than Alpha Damon changed everything by showing him his fate.",
+      "psychological_move": "'Until' announces the break. 'Something even more powerful than Alpha Damon' is the key phrase — the thing that reaches him is positioned as superior to him in power, which is the only thing that could logically reach someone defined entirely by his power over everything. The framing is cosmic: 'showing him his fate' — not 'he met a girl' but 'fate showed itself to him.' This maintains Damon-POV dominance: even the reversal is happening TO him rather than originating from the woman. He is still passive; something more powerful than him acts on him.",
+      "pov": "Damon (fate acts on him; he receives the revelation)",
+      "question": "Opens: What is the fate? Who is the person fate shows him?",
+      "listener_state": "Holding the cosmic framing — something more powerful than the most powerful man. The listener's expectation has been inverted: the thing that breaks through Damon's immunity is not softer than him but more powerful. They are watching for what that power is, positioned in Damon's perspective as recipients of a revelation."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "A lowly, wolfless, powerless slave girl.",
+      "psychological_move": "The reveal of 'fate' is a four-descriptor fragment that is the exact opposite of everything Damon was described as. He is powerful — she is lowly. He is lust and blood — she is wolfless, lacking even the basic supernatural capacity. He is untameable — she is powerless. 'Slave girl' closes the contrast: he is master of everything, she belongs to everyone. The irony is structural — the thing 'more powerful than Alpha Damon' is a person with less power than anyone in the story. This paradox is the core move of the PS: fate doesn't reach the most powerful man through power, it reaches him through its opposite.",
+      "pov": "Narrator",
+      "question": "Opens: How is this person — the most powerless possible — the thing that changes everything for someone who defies everything?",
+      "listener_state": "Holding the contradiction. The person 'more powerful than Alpha Damon' by virtue of being fated to him is the weakest person in the world. The paradox creates forward lean because it has not been explained — the Q1 must show how this impossibility functions."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "Alpha Damon's fated mate.",
+      "psychological_move": "The final move names the mechanism directly — fated mate. This closes the question 'who is she' and 'what is the connection' in a single clause. It also closes the question from Damon's side: he has a fated mate, and it is her. However, this closing move simultaneously reveals the entire premise of the story before the Q1 begins. The listener now knows she is his fated mate — the only remaining question is how he discovers this, which is a lower-stakes observation than watching for whether the connection will form at all.",
+      "pov": "Narrator",
+      "question": "Closes: Who is she to him? (his fated mate — fully stated). Maintains: When and how does he find out? What does the mate bond look like for someone as immune as Damon?",
+      "listener_state": "Entering Q1 with the full premise declared: the most powerful man is fated to the most powerless woman, and the Q1 will show the discovery. The Damon-POV framing throughout means the listener enters from his side — inside his immunity, waiting for the moment fate overrides it. The fated mate mechanism has been explicitly named, which means the Q1 cannot generate surprise at the connection — only at the process of recognition. PATTERN FLAG: Premise fully declared. Compare to RCPI3793 (same FITP base, same Damon-POV structure) — RCPI3793 ends on 'destined to shatter kingdoms' rather than naming the mate bond explicitly, which leaves the Q1 more room to generate its own forward lean. RCPI4488 closes the connection question fully; RCPI3793 does not."
+    }
+  ]
+}

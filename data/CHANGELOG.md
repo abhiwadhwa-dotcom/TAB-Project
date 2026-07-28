@@ -5,6 +5,22 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-29] — SESSION CLOSE — PS extraction started; Phase 2 architecture locked with data sources; Apps Script redeployed with PS Status column**
+
+Beat Evaluator session. Key outcomes:
+
+1. **PS Status column added to Google Sheet** — `apps_script_inventory_handler.js` updated (10-column layout, PS Status as column 5), Apps Script redeployed, `upload_inventory.py` rerun. Sheet now tracks PS Status per script.
+2. **inventory.json ps_status field populated for all 585 scripts** — 128 Done → "Pending", 12 of those now → "Base — no PS" (ran without PS), 5 → "Done — PS extracted", 284 Pending beat table → "N/A — Beat table pending", 173 SKIP → "N/A — Skip".
+3. **PS extraction test run — 5 winner scripts done** — RCPI2246, RCPI2325, RCPI3256 (ROF), RCPI3793, RCPI4488 (FITP). New 6-column format: verbatim text / psychological move (3-4 sentences) / POV / question opened-closed-maintained / listener state after move (5-6 sentences for final row). Files saved to `beat_evaluator/data/ps_extractions/`. Format validated by user.
+4. **Storage decision locked** — PS extractions in separate `ps_extractions/` folder (not embedded in beat_tables). One JSON per script, same naming convention.
+5. **Phase 2 DATA SOURCES block added to architecture.md** — explicit table: beat tables read from `beat_tables/`, PS from `ps_extractions/`, inventory from `inventory.json`, merge overrides from `merge_detection_overrides.md`, merge prose from `script_cache/`. beat_learnings.md and confidence weighting EXCLUDED from synthesis agents — spend filter already applied upstream; pre-feeding pair hypotheses would bias synthesis. Output format read from architecture.md Section 5B only.
+6. **Winner PS extraction scoped** — 62 winners total: 8 Base (no PS), 5 already extracted, 49 remaining. Of 49: 15 in cache, 34 need Drive fetch. Plan: 10 concurrent agents, Phase A (cached) then Phase B (Drive fetch). Starting next session.
+
+**Beat table state (3b):** 128/128, no mismatches.
+**PS status (3c):** 5 Done—PS extracted, 12 Base—no PS, 111 Pending, 284 N/A—beat table pending, 173 N/A—Skip.
+
+---
+
 **[2026-07-28] — SESSION CLOSE — RCPI2122 beat table done; Phase 1 marked COMPLETE (128 tables); Phase 2 plan confirmed**
 
 Beat Evaluator session. Key outcomes:

@@ -1,0 +1,40 @@
+{
+  "code": "RCPI2246",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\"",
+      "psychological_move": "The PS opens mid-thought in Talia's voice, dropping the listener inside her perspective before any context is established. 'I never imagined' signals a completed reversal — she is speaking from after the event, looking back. The second clause withholds the specific scene ('not while being pleasured by the princess') while establishing that Talia witnessed something that should have excluded her from the story entirely. The listener holds two things simultaneously: an impossible choice (an Alpha chose someone who had no right to be chosen), and a compromising scene whose consequences are not yet shown.",
+      "pov": "Talia",
+      "question": "Opens: Who is this Alpha? What does witnessing the princess have to do with him falling for her? How can the act of watching lead to being chosen?",
+      "listener_state": "Dropped mid-thought into Talia's voice holding an unexplained reversal. The listener knows something impossible happened and that a compromising scene was connected to it — but neither the Alpha nor the outcome is yet clear. They are already tracking backward: what was she watching, and why did it lead to this?"
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
+      "psychological_move": "The shift from first-person dialogue to third-person narration gives the listener the objective social frame. 'Lowest of the low' is a superlative — not low but the floor below which there is nothing. The three modifiers that follow ('beaten, starved, too weak to even shift') descend in severity: beaten is violence, starved is neglect, too weak to shift is a supernatural failure that marks her as categorically less than others in this world. The compression is deliberate — four words establish the total picture without emotional inflation, which makes the gap between her position and an Alpha choosing her feel even wider.",
+      "pov": "Narrator",
+      "question": "Maintains: Why would an Alpha fall for someone at this exact level of impossibility?",
+      "listener_state": "The gap between the hook's promise (Alpha fell for her) and Talia's actual position (the absolute bottom) is now concrete. The listener holds an impossible equation: the most powerful person chose the least possible person. This tension — not resolved, not explained — pulls them forward."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm.",
+      "psychological_move": "This introduces Damon as a political actor bound to someone else. 'Most powerful Alpha in the realm' establishes his absolute status; 'supposed to marry the pack's cruel princess' puts a named obstacle between him and Talia before the Q1 starts. 'Cruel princess' functions as a double move: it tells the listener the antagonist is already established, and it confirms the arrangement has nothing to do with love. 'It was supposed to' is the most important construction — the past-tense conditional tells the listener the expected outcome did not occur, installing a before/after gap the Q1 must fill.",
+      "pov": "Narrator",
+      "question": "Opens: What disrupted the political plan? Maintains: What does this Alpha have to do with Talia?",
+      "listener_state": "Holding the full setup: a political arrangement (Damon + princess), a disruption already known to have happened ('supposed to'), and an impossible woman at the center of it. The listener now has three threads — Talia's impossibility, Damon's obligation elsewhere, a disruption event — and is entering the Q1 waiting for the moment these threads collide."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Everything changed the moment Talia accidentally walked in on them…",
+      "psychological_move": "The ellipsis does specific work: the hook has already told the listener what Talia walked in on ('not while being pleasured by the princess'), but this narration withholds the completion again. 'Accidentally' positions Talia as passive, not an agent — she did not intervene, she stumbled in. 'Everything changed' confirms the Q1 is the story of that change. The sentence ends open, pushing the listener directly into Q1 mid-action holding one specific unresolved question rather than multiple diverging threads.",
+      "pov": "Narrator",
+      "question": "Partially closes: What was the disruption event (it was the witnessing scene). Maintains: What changed specifically? How did Damon respond to seeing Talia in that moment?",
+      "listener_state": "Entering Q1 holding one specific active question: what happened between Talia and Damon in the moment she walked in? The listener knows Talia is powerless, knows Damon is bound elsewhere, and knows the witnessing scene has set something in motion. They are leaning forward with a single directed question — about the moment of first contact between Talia and Damon — and that forward lean is strong and clean. The setup is complete without over-explaining the mechanism."
+    }
+  ]
+}
