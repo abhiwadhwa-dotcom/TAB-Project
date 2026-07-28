@@ -312,16 +312,77 @@ Synthesise all winner beat tables grouped by base (ROF, FITP, extended_rof, MTVA
 Within each base, identify the common beat structures — what openings recur, what emotional
 arc shapes repeat, what beat sequences reliably deliver forward-lean urgency at merge.
 
-Output: named winning templates per base (extending the provisional Templates A–D in 5A),
-each with:
-- Concrete beat-level description (listener state checkpoints, not just beat positions)
-- **The 3–5 exemplar script codes that best demonstrate this template** (for Mode 3 retrieval)
-  - Exemplar prose is fetched live from Drive at Mode 3 generation time using file_ids from `inventory.json`
-  - Q1 boundary is already stored as `q1_pct` in `inventory.json` — no re-detection needed at fetch time
-- **The paired PS pattern** (from 5B-4) that this Q1 template is confirmed to work with
+**Entry format — each template must be written at this level of detail:**
+
+```
+Template [Letter] — [Name]
+
+WHAT THIS TEMPLATE ACHIEVES
+Full paragraph (3-4 sentences) explaining the psychological mechanism. Not "it builds
+anticipation" but WHY this specific arc creates forward-lean urgency — what the listener
+is holding, what they are waiting for, and why arriving at the merge in that state makes
+the base moment land. Detailed enough that a writer can understand the principle, not
+just the pattern.
+
+LISTENER STATE JOURNEY
+
+Opening (beats 1–N):
+Concrete description of where the listener starts — not a label like "intrigued" but
+what specific question the listener is holding, what they are watching for, what has
+been planted that has not yet resolved. If the opening beat were missing, what would
+the listener lack that the rest of the arc depends on? 3-4 sentences minimum.
+
+Midpoint (beats N–M):
+What has shifted since the opening. What new information the listener is now carrying.
+What specific question is now active and deepening. How the arc is building — what
+the listener now needs that they didn't have at the start. 3-4 sentences minimum.
+
+Pre-merge (final beats):
+Exactly what the listener is carrying into the merge — the specific open question,
+the specific emotional posture, the specific thing they need the base to answer.
+Detailed enough that you could check any given arc against it and know whether it
+delivers this state or not. 4-5 sentences minimum.
+
+BEAT SEQUENCE
+
+Beat [#]: [What happens — specific, not generic]
+Listener state this beat creates: Full description of what the listener is now holding
+after this beat. What question just opened or deepened. What they are watching for
+next. What the listener would be missing if this beat were absent — what hole it would
+leave in the arc. Why this specific beat at this specific position matters and not
+somewhere else. 3-4 sentences per beat minimum.
+
+Beat [#]: [What happens]
+Listener state this beat creates: [Same level of detail]
+
+[Continue for all beats in the sequence]
+
+UNDERLYING MECHANISM
+A full paragraph explaining WHY this sequence works at a psychological level. Not a
+summary of the beats but the principle behind them — what the listener's brain is
+doing as these beats unfold, why the specific ordering matters, why variation from
+this sequence produces a different (weaker) listener state. This is what the tool
+uses to justify to a writer why their arc is or isn't achieving the same effect.
+
+WHAT BREAKS THIS TEMPLATE
+Specific patterns that writers attempt when trying this template but fail — not generic
+errors but the precise mistakes that look like this template but aren't. 2-3 concrete
+patterns with brief explanation of what goes wrong in each.
+
+EXEMPLAR SCRIPTS
+[Code — CPI — one sentence on what specifically this script demonstrates about the
+template, not just "it's a winner"]
+
+PAIRED PS PATTERN (from 5B-4)
+Which PS pattern pairs with this Q1 template, and a full explanation of why — what
+the PS needs to establish before the Q1 starts, how it sets up the listener to receive
+the Q1's first beat correctly, and what happens to the arc if the PS frame is wrong.
+```
 
 This is the tool's primary reference: when a writer submits beats, the tool finds which
-winning template their arc most closely matches (or doesn't).
+winning template their arc most closely matches (or doesn't). The detail level is mandatory
+— a thin entry cannot give a writer a meaningful justification for why their arc works
+or doesn't.
 
 *[Empty — derive in Phase 2]*
 
@@ -347,11 +408,96 @@ Compare loser beat tables against winner beat tables within the same base. Ident
 and at which beat the arc breaks. Cluster the Phase 1 failure instances (Section 5A)
 together with any new patterns found in the full loser set.
 
-Output: named failure signatures per base, each with: the beat where it breaks, what the
-listener state becomes as a result, and why that state fails at the merge point.
+**Entry format — each failure signature must be written at this level of detail:**
+
+```
+Failure Signature — [Name]
+
+WHAT THIS FAILURE IS
+Full paragraph (3-4 sentences) explaining exactly what pattern of beats creates this
+failure. Not just the label but the psychological mechanism — why does this specific
+sequence of beats produce this specific listener state shift? What is the writer
+usually trying to achieve, and why does the way they've done it produce the opposite
+effect? Detailed enough that a writer recognises their own arc in this description.
+
+EARLY WARNING SIGNAL
+What do the early beats look like that signal this failure is already developing —
+before the break point arrives? What specific patterns should the tool watch for in
+beats 1-3 that indicate this failure is coming? Give concrete beat-level descriptions,
+not abstract labels. For example: not "the arc lacks energy" but "the first beat
+establishes suffering with no counter-signal — no hidden object, no cosmic response,
+no external force reacting to Talia — which means when the promise beat arrives, it
+has no foundation and the listener doesn't fully believe it." 4-5 sentences minimum.
+The tool uses this to flag the problem early, not just at the break point.
+
+WHERE IT BREAKS
+
+Beat type / position: [Which beat breaks the arc]
+What the beat is doing: [Specific description of the beat's content and what the
+writer intended it to achieve]
+What it actually does to the listener: Full explanation of the mechanism of damage.
+Not "it drops the listener into grief" but WHY this specific beat at this specific
+point in the arc creates that specific state shift. What was the listener holding
+going into this beat, what does this beat do to that state, and why can't the arc
+recover from it even if later beats try to course-correct? 4-5 sentences minimum.
+
+LISTENER STATE CHAIN
+
+Before break: [What state the listener was in — specifically, what they were holding
+and waiting for — going into the beat that breaks the arc. 2-3 sentences.]
+
+At the break: [What shifts and the precise mechanism — not just "listener feels grief"
+but what specifically changed, what question closed or what hope died, and why this
+particular beat caused it rather than just contributing to a general downward drift.
+3-4 sentences.]
+
+Compounding: [Do subsequent beats make it worse? If yes, how — what does each
+subsequent beat do to an already-damaged listener state? If no — explain why the
+damage is already final even without compounding. 2-3 sentences.]
+
+At merge: [The exact state the listener arrives in — not a label but a full concrete
+description of what they are holding, what they are NOT holding, and why arriving
+in this state means the base moment cannot land the way it needs to. 3-4 sentences.]
+
+WHY THIS STATE FAILS AT MERGE
+Detailed paragraph connecting the listener's arrival state to the specific base entry
+point. What does the base entry point require the listener to be feeling and holding?
+What is the listener actually feeling and holding instead? Why does that gap mean the
+base moment lands wrong — what does the listener experience when the base starts, and
+what should they have experienced? 4-5 sentences. This is the explanation the tool
+gives to the writer for why their arc fails — it must be specific enough that a writer
+who has never read the corpus understands exactly what went wrong.
+
+HOW THE TOOL EXPLAINS THIS TO THE WRITER
+The exact framing the tool uses — plain language, no jargon, no corpus references the
+writer wouldn't know. Specific enough that a writer reading it knows exactly which beat
+broke their arc and why fixing it will change what the listener feels at the merge.
+2-3 sentences of example language the tool would actually output.
+
+SCRIPTS + EVIDENCE
+[Code — CPI — specific beats that triggered this failure, described precisely so the
+pattern is recognisable. Not just "the arc fails" but "Beat 4 in RCPI3862 returns to
+suffering immediately after the Goddess promise in Beat 3 — the lift is created and
+cancelled in two consecutive beats, and the listener arrives at merge in resignation
+rather than anticipation ($9.73 vs winner $4.23)."]
+
+STRUCTURAL FIX
+Can this failure be fixed by reordering or pruning the writer's existing beats?
+If yes: describe the specific structural fix — which beat moves where, what gets
+removed, and why that reordering restores the listener state.
+If no: explain why the fix requires a new beat (and what that beat needs to achieve,
+not what it should say — content is Mode 3).
+
+RELATED FAILURES
+Which other failure signatures does this one resemble or co-occur with? When both
+are present, which is the root cause and which is the downstream effect? Cross-reference
+by name.
+```
 
 This is the tool's diagnostic layer: when a writer's arc doesn't match a winning template,
-the tool identifies which failure signature it resembles and explains specifically what broke.
+the tool uses this entry to name what broke, explain why it broke at a psychological level,
+and tell the writer in plain language what to change. The detail level is mandatory —
+a thin entry produces generic feedback that a writer cannot act on.
 
 *[Empty — derive in Phase 2]*
 
