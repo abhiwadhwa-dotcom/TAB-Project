@@ -29,6 +29,9 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 6 | **Merge entry point pass: planned one-time analysis, not indefinitely deferred.** Read ROF kitchen, ROF towel, and FITP hospital merge entry points; document what listener state each requires. Done once per base, not per script. Once mapped, merge readiness slots into all three modes as a base-specific gate: writer selects base → tool checks if the listener state the beats build toward matches what that base entry point requires. | 2026-07-25 |
 | 7 | **Output format: 5-column beat table + overall verdict.** Format is fixed. Content of the verdict fields (pattern match, failure mode label) derives from Phase 2 rules — but the format itself does not change. | 2026-07-24 |
 | 8 | **This tool is fully separate from the Diagnostic Tool (`diagnostic/model/`).** Do not reference lens_rules.md, lens_levers.md, the 12-lens framework, or tool_architecture.md when building or modifying this tool. Different purpose, different methodology, different pipeline stage. | 2026-07-25 |
+| 9 | **Phase 3 (Mode 1) output is three parts: beat table + verdict + structural fix.** The structural fix proposes correct ordering of the writer's existing beats, what to prune, and what TYPE of beat is missing — structural only, no new beat content. New beat content requires Mode 3. | 2026-07-29 |
+| 10 | **Phase 3 validation: smoke test (not back-test on 128 tables).** 128 beat tables are from finished scripts — wrong data type for validating a writer beat plan tool. Validation is: (a) 2-3 synthetic beat plans confirm the engine fires; (b) one real writer on a real beat plan is the usability gate. | 2026-07-29 |
+| 11 | **Mode 3 interaction loop: two-level response, two full tables.** During beat iteration, tool gives quick judgment + downstream check (not a full re-run) on each alternate beat. Full table re-runs exactly twice: (1) on original submission — diagnosis; (2) when arc fully passes — confirmation showing why each beat works. Nothing in between. | 2026-07-29 |
 
 ---
 
@@ -519,12 +522,60 @@ Three parallel workstreams, all must complete before Phase 3:
 3. **Failure signature library** — compare losers vs winners within each base; cluster and name failure patterns; identify the beat where each breaks. Fill 5B-3 and 5B-4.
 Prerequisite for workstream 3: sufficient loser coverage per base (target: 3–5 structurally distinct losers per base before synthesis).
 
-**Phase 3 — Mode 1 build**
-1. Build beat evaluator (evaluation rules applied to writer's submitted beats)
-2. Build output formatter (5-column table + verdict)
-3. Back-test on 3 analyzed pairs (Check 1 above)
-4. Iterate on rules based on back-test
-5. Run Check 2 with user on a fresh script
+**Phase 3 — Mode 1 build (LOCKED 2026-07-29)**
+
+*What Mode 1 does: writer submits beat plan + base → tool evaluates arc → three-part output.*
+
+**Step 1 — Build the evaluator engine**
+Input: writer's beat list + base selection.
+Tool reads each beat → determines listener state it creates → tracks if arc builds toward
+forward-lean urgency or drifts toward grief/resignation/confusion → checks each beat against
+failure signatures (5B-3) → matches overall arc against winning templates (5B-1) → checks
+final listener state against merge-point target for chosen base (5B-2) → checks PS-Q1
+alignment (5B-4).
+Output: raw findings — per-beat emotional readings, flagged beats, matched failure signatures,
+matched template or none, pass/fail verdict.
+
+**Step 2 — Build the output formatter**
+Input: raw findings from Step 1.
+Tool finds the specific corpus learning that applies to each flagged beat → names the real
+script that made the same mistake and its CPI cost → generates a concrete one-action
+suggestion → assembles the 5-column beat table → writes overall verdict → generates
+structural fix.
+Output: three-part writer-facing response —
+  Part 1: Beat-by-beat table (# / What happens / Underlying emotion / Listener state /
+          Problem / Suggestion + Why)
+  Part 2: Overall verdict (closest winning template / failure mode named / pass or fail
+          against merge-point target)
+  Part 3: Structural fix — correct ordering of the writer's existing beats, what to prune,
+          and what TYPE of beat is missing and what it needs to achieve.
+          STRUCTURAL ONLY — no new beat content. Tool does not know the writer's story
+          well enough to propose specific beats. New beat content = Mode 3.
+
+**Step 3 — Smoke test with synthetic beat plans**
+Construct 2-3 beat plans from scratch (not from old scripts, not from real writers):
+  - One arc clearly matching a winning template → must PASS
+  - One arc with a known failure signature → must FAIL and name the correct failure mode
+  - Optionally one borderline arc → confirm tool handles ambiguity sensibly
+Check: does the tool pass the good arc, fail the bad arc, name the right failure mode,
+and propose the correct structural fix? Confirms engine fires before any real writer
+touches it. NOT a back-test on 128 beat tables — those are from finished scripts, wrong
+data type for this validation.
+
+**Step 4 — Fix what doesn't fire**
+If smoke test shows wrong verdict, no verdict, or wrong structural fix: go back to Phase 2
+rule definitions, tighten what is too vague, re-run smoke test. Repeat until all obvious
+cases produce the correct output.
+
+**Step 5 — Real writer submits a real beat plan**
+A real writer submits their actual beat plan for a script they are planning to write.
+Tool runs full evaluation. User reads the output and judges:
+  - Did the tool flag the right beats as broken?
+  - Is the failure mode it named actually what is wrong?
+  - Is the structural fix correct — would reordering those beats fix the arc?
+  - Is the suggestion specific enough that the writer knows exactly what to do?
+Qualitative usability gate — only honest test before real writers use it at scale.
+Passes when the output would genuinely help a writer improve their script before writing it.
 
 **Phase 4 — Mode 2 build**
 6. Build beat extractor (finished script → auto-extract beats)
