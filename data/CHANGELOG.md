@@ -5,6 +5,22 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-29 — SESSION 2] — SESSION CLOSE — Loser PS extraction complete (60/62); RCPI3411 + RCPI3963 manually recovered; RCPI5430 CSV typo fixed; RCPI6047 data anomaly flagged**
+
+Beat Evaluator session. Key outcomes:
+
+1. **Winner manual recoveries (RCPI3411, RCPI3963)** — Both had `drive.google.com/open?id=` URL format that workflow agents could not parse. Both fetched directly via Drive MCP. RCPI3411: ROF base, PS 3 ("wolf-ripping-from-infant" origin, 5 moves). RCPI3963: FITP base, PS 2 (mirror-rule + fate-awakening, 4 moves). Both committed at `a5f84af`.
+2. **VSCode permission prompt root cause identified** — `settings.json defaultMode: bypassPermissions` was overridden by VSCode UI setting "Claude Code: Initial Permission Mode" = "default". Fix: user changed UI setting to "bypassPermissions". Settings.json write rules were already correct.
+3. **Loser PS extraction workflow** — 62 scripts, single phase, 10 concurrent agents, 20 tool-call cap. 60/62 succeeded (97%). Workflow fix required: args arrived as stringified JSON string despite correct tool call; added `typeof args === 'string' ? JSON.parse(args) : args` guard. Committed at `09d7286`.
+4. **Quality verification (Decision 13)** — Two scripts spot-checked post-workflow: RCPI5954 (ROF loser, PS 3, 5 moves — obsession PS, wolf-attack-experiment) and RCPI3399 (FITP loser, PS 2, 6 moves — Matilda/uncle-tried-to-kill origin). Both quality verified excellent. Short-PS edge cases confirmed: RCPI2600 (PS 1, 1 move — "The baby was coming 6 months early." — correct, single sentence PS), RCPI2130 (PS 4, 2 moves — confirmed correct).
+5. **RCPI5430 recovered** — CSV column AN had typo "PS 9"; correct PS is PS 3 (confirmed by exact text match with document and column AO text). 5-move extraction complete.
+6. **RCPI6047 flagged as data anomaly** — CSV says "PS 3" but script TAB_ROFBall only has PS 00, PS1, PS2. Column AO text ("Matilda" narrative) matches none of the document's PSes — likely references a different script. Marked "Pending — data error" in inventory. Needs human investigation.
+
+**Beat table state (3b):** 128/128, no mismatches.
+**PS status (3c):** 114 Done—PS extracted, 13 Base—no PS, 1 Pending—data error (RCPI6047), 284 N/A—beat table pending, 173 N/A—Skip.
+
+---
+
 **[2026-07-29] — SESSION CLOSE — PS extraction started; Phase 2 architecture locked with data sources; Apps Script redeployed with PS Status column**
 
 Beat Evaluator session. Key outcomes:
