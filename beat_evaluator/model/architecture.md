@@ -32,6 +32,8 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 9 | **Phase 3 (Mode 1) output is three parts: beat table + verdict + structural fix.** The structural fix proposes correct ordering of the writer's existing beats, what to prune, and what TYPE of beat is missing — structural only, no new beat content. New beat content requires Mode 3. | 2026-07-29 |
 | 10 | **Phase 3 validation: smoke test (not back-test on 128 tables).** 128 beat tables are from finished scripts — wrong data type for validating a writer beat plan tool. Validation is: (a) 2-3 synthetic beat plans confirm the engine fires; (b) one real writer on a real beat plan is the usability gate. | 2026-07-29 |
 | 11 | **Mode 3 interaction loop: two-level response, two full tables.** During beat iteration, tool gives quick judgment + downstream check (not a full re-run) on each alternate beat. Full table re-runs exactly twice: (1) on original submission — diagnosis; (2) when arc fully passes — confirmation showing why each beat works. Nothing in between. | 2026-07-29 |
+| 12 | **Pre-workflow 7-point checklist (mandatory before every workflow launch).** Before starting any workflow, show the user all 7 points filled in for that specific workflow: (1) Exact scope — which scripts, how many, exclusions; (2) Agent structure — total agents, concurrency cap, tool call cap per agent, behaviour at cap; (3) What each agent does step by step — what is pre-computed vs fetched, what is written and where; (4) Failure handling — whether failed agents block others, what state is left, how failures surface; (5) Update/upload trigger — when inventory.json and sheet are updated, what happens if workflow crashes mid-phase; (6) Verification plan — file count check, how many scripts to spot-check and which; (7) What can go wrong — known failure modes and what manual follow-up looks like. Do NOT launch the workflow until the user gives explicit go-ahead after seeing these 7 points. | 2026-07-29 |
+| 13 | **Post-workflow verification: show full output for 2 scripts.** After every workflow completes, display the full output (complete JSON / extraction table) for 2 scripts — one from each group if the workflow had phases. This is mandatory, not optional. The user reviews these to confirm quality before the results are treated as done. | 2026-07-29 |
 
 ---
 
@@ -420,10 +422,48 @@ or doesn't.
 Read each base's merge entry point (ROF kitchen scene, ROF towel scene, FITP hospital scene).
 Document exactly what listener state each entry point requires for the base moment to land.
 
-Output: one target listener state per base, stated concretely — not "urgency" but the
-specific emotional posture and open question the listener must be holding when the base starts.
-
 This is the tool's pass/fail gate: did the writer's arc build toward this state?
+
+One-time base read (not per-script). Three bases = three entries.
+
+**Output format — LOCKED 2026-07-29 (each base entry must contain all 5 sections):**
+
+```
+BASE: [ROF kitchen / ROF towel / FITP hospital]
+
+BASE ENTRY POINT
+Verbatim or near-verbatim text of the merge moment — what actually happens in the
+base when the listener arrives. This is the fixed event the writer's arc must set up.
+Quote the actual base prose.
+
+REQUIRED LISTENER STATE
+The specific emotional posture and open question the listener must be holding when
+this moment starts. Not a label like "forward-lean urgency" — state the specific
+question (what the listener needs answered), the specific fear or expectation (what
+they are leaning toward), and what they must NOT already know or feel. Detailed enough
+that two states that feel similar (e.g. dread-anticipation vs. resigned-empathy) are
+clearly distinguishable. 4-5 sentences minimum.
+
+WHY THIS STATE MAKES THE BASE LAND
+What does this base moment do to a listener who arrives in the required state?
+What specifically does it answer, escalate, or deliver? Why does arriving in exactly
+this state make the moment feel inevitable rather than arbitrary — what is the
+psychological mechanism connecting the arrival state to the base moment's effect?
+4-5 sentences minimum.
+
+WHAT WRONG ARRIVAL LOOKS LIKE
+2-3 specific wrong arrival states — the ones losers actually produce — and what happens
+to the base moment when the listener arrives in each of those states instead. Be specific:
+not "the listener feels grief" but what exactly the listener is holding, and what the
+base moment then does (or fails to do) to a listener in that state. Each wrong arrival
+state should map to a named failure signature in 5B-3. 3-4 sentences per wrong state.
+
+THE DIAGNOSTIC TEST
+How does the tool detect whether a writer's arc has delivered the required state?
+What signals in the final 2-3 beats confirm the right arrival state vs. a near-miss?
+Concrete enough that the tool can apply this as a check without human judgment.
+3-4 sentences.
+```
 
 *[Empty — derive in Phase 2 — one-time base read, not per-script]*
 
