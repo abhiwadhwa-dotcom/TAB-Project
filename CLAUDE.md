@@ -27,8 +27,7 @@ until proven otherwise.
 2. **Ask the user which tool this session is for: Beat Evaluator or Diagnostic Tool.**
    Do NOT proceed past this step until answered. The answer determines which subsequent
    steps apply:
-   - **Beat Evaluator session** → skip steps 3 and 5; go directly to `/check-merges`
-     for planned pairs.
+   - **Beat Evaluator session** → skip steps 3 and 5; read `memory/MEMORY.md` (current session state) to determine the active phase, then proceed based on what that session state says to do next. Do NOT assume pair work — the phase changes over the project's lifetime.
    - **Diagnostic Tool session** → continue with all steps below.
 3. Load the appropriate skill(s) for this session:
    - **Always:** `tab-script-coding` (`.claude/skills/tab-script-coding/SKILL.md`)
