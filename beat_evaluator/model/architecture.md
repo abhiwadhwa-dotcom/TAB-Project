@@ -34,7 +34,7 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 11 | **Mode 3 interaction loop: two-level response, two full tables.** During beat iteration, tool gives quick judgment + downstream check (not a full re-run) on each alternate beat. Full table re-runs exactly twice: (1) on original submission — diagnosis; (2) when arc fully passes — confirmation showing why each beat works. Nothing in between. | 2026-07-29 |
 | 12 | **Pre-workflow 7-point checklist (mandatory before every workflow launch).** Before starting any workflow, show the user all 7 points filled in for that specific workflow: (1) Exact scope — which scripts, how many, exclusions; (2) Agent structure — total agents, concurrency cap, tool call cap per agent, behaviour at cap; (3) What each agent does step by step — what is pre-computed vs fetched, what is written and where; (4) Failure handling — whether failed agents block others, what state is left, how failures surface; (5) Update/upload trigger — when inventory.json and sheet are updated, what happens if workflow crashes mid-phase; (6) Verification plan — file count check, how many scripts to spot-check and which; (7) What can go wrong — known failure modes and what manual follow-up looks like. Do NOT launch the workflow until the user gives explicit go-ahead after seeing these 7 points. | 2026-07-29 |
 | 13 | **Post-workflow verification: show full output for 2 scripts.** After every workflow completes, display the full output (complete JSON / extraction table) for 2 scripts — one from each group if the workflow had phases. This is mandatory, not optional. The user reviews these to confirm quality before the results are treated as done. | 2026-07-29 |
-| 14 | **Beat sequence representation: arc stages as structure, beat-level examples within each stage.** Templates use Opening / Midpoint / Pre-merge stages (not numbered positions) so they generalize across scripts with different beat counts. Within each stage, specific exemplar beats from real scripts show what achieves the required listener state. A writer checks: "by the end of my Opening stage, is my listener in this state?" — regardless of how many beats they used to get there. | 2026-07-29 |
+| 14 | **Arc stages as structure; required emotional outcomes at stage boundaries; beats are illustrative paths — not requirements.** Templates use Opening / Midpoint / Pre-merge stages (not numbered positions) so they generalize across scripts with different beat counts. Each stage specifies: (1) the required character emotional outcome at the END of that stage; (2) the required listener emotional outcome at the END of that stage; (3) why that state enables the next stage to work; (4) illustrative beat paths from winner scripts that commonly produce that state — examples, never requirements; (5) the stage transition signal — the emotional shift that marks the stage complete. The tool checks: "did this arc arrive at the required character and listener state by the end of each stage?" — not "did these specific beats appear?" A writer can achieve the required state through completely different beats than any winner script used. | 2026-07-29 |
 | 15 | **Phase 2 output: two files, organized by winner vs failure — not by workstream.** `winner_templates.md` = Q1 winning templates (5B-1) + winning merge targets (5B-2 success half) + PS winning patterns (5B-4 winner side). `failure_signatures.md` = Q1 failure signatures (5B-3) + wrong merge arrival states (5B-2 failure half) + PS failure signatures (5B-4 loser side). Both files need a table of contents — they will be long. Rationale: the tool reads one file when checking "does this arc succeed?" and the other when diagnosing "what broke?" — no cross-file lookups mid-evaluation. | 2026-07-29 |
 | 16 | **Phase 2 execution: grouped synthesis agents, one per base per workstream.** Each agent reads one base's files (not all bases at once) and produces output in the exact format specified in 5B-1/5B-2/5B-3/5B-4. Group size target: 10-20 scripts per agent. After each workstream completes, output is reviewed together before the next workstream starts. Total agents across all 4 workstreams: ~14. | 2026-07-29 |
 
@@ -356,38 +356,67 @@ is holding, what they are waiting for, and why arriving at the merge in that sta
 the base moment land. Detailed enough that a writer can understand the principle, not
 just the pattern.
 
-LISTENER STATE JOURNEY
+ARC STAGES
 
-Opening (beats 1–N):
-Concrete description of where the listener starts — not a label like "intrigued" but
-what specific question the listener is holding, what they are watching for, what has
-been planted that has not yet resolved. If the opening beat were missing, what would
-the listener lack that the rest of the arc depends on? 3-4 sentences minimum.
+Opening Stage:
 
-Midpoint (beats N–M):
-What has shifted since the opening. What new information the listener is now carrying.
-What specific question is now active and deepening. How the arc is building — what
-the listener now needs that they didn't have at the start. 3-4 sentences minimum.
+REQUIRED CHARACTER OUTCOME: The specific emotional state the character must be in at the
+END of the Opening stage — not what happens during Opening but what state the character
+has arrived at. Detailed enough to distinguish from a near-miss state. 2-3 sentences.
 
-Pre-merge (final beats):
-Exactly what the listener is carrying into the merge — the specific open question,
-the specific emotional posture, the specific thing they need the base to answer.
-Detailed enough that you could check any given arc against it and know whether it
-delivers this state or not. 4-5 sentences minimum.
+REQUIRED LISTENER OUTCOME: The specific emotional state (question held, what they are
+watching for, what they are leaning toward) the listener must be in at the END of the
+Opening stage. The tool checks every submitted arc against this. Detailed enough that
+two similar states (e.g. dread-irony vs resigned empathy) are clearly distinguishable.
+3-4 sentences minimum.
 
-BEAT SEQUENCE
+WHY THIS ENABLES MIDPOINT: What does the Midpoint stage need from this Opening state
+to work? What would collapse in the Midpoint if the listener arrived in a different
+state? 2-3 sentences.
 
-Beat [#]: [What happens — specific, not generic]
-Listener state this beat creates: Full description of what the listener is now holding
-after this beat. What question just opened or deepened. What they are watching for
-next. What the listener would be missing if this beat were absent — what hole it would
-leave in the arc. Why this specific beat at this specific position matters and not
-somewhere else. 3-4 sentences per beat minimum.
+ILLUSTRATIVE PATHS: Beat patterns from winner scripts that commonly produce this state.
+These are examples of how winners achieved it — not requirements. A writer can produce
+the same state through entirely different beats. List 3-5 patterns with a brief
+explanation of what each does to the listener state and why it produces the required outcome.
 
-Beat [#]: [What happens]
-Listener state this beat creates: [Same level of detail]
+STAGE TRANSITION SIGNAL: The specific emotional shift in the listener that marks Opening
+complete and Midpoint beginning. Not a specific beat — an emotional event. 1-2 sentences.
 
-[Continue for all beats in the sequence]
+---
+
+Midpoint Stage:
+
+REQUIRED CHARACTER OUTCOME: [same structure as Opening stage]
+
+REQUIRED LISTENER OUTCOME: What has shifted since Opening. What the listener is now
+holding that they weren't at the start. What specific question is now active and
+deepening. 3-4 sentences minimum.
+
+WHY THIS ENABLES PRE-MERGE: What does the Pre-merge stage need from this Midpoint state
+to work? What would collapse in the Pre-merge if the listener arrived in a different
+state? 2-3 sentences.
+
+ILLUSTRATIVE PATHS: [same structure as Opening stage]
+
+STAGE TRANSITION SIGNAL: [same structure as Opening stage]
+
+---
+
+Pre-merge Stage:
+
+REQUIRED CHARACTER OUTCOME: [same structure]
+
+REQUIRED LISTENER OUTCOME: Exactly what the listener is carrying into the merge — the
+specific open question, the specific emotional posture, the specific thing they need
+the base to answer. This is the state that 5B-2 defines as the merge-point target.
+4-5 sentences minimum.
+
+WHY THIS STATE MAKES THE BASE LAND: What does the base entry point do to a listener
+who arrives in exactly this state? What does it deliver that they were waiting for?
+What is the mechanism connecting arrival state to the base moment's effect? 3-4 sentences.
+
+ILLUSTRATIVE PATHS: [same structure — beat patterns from winner scripts that commonly
+build this arrival state, illustrative not prescriptive]
 
 UNDERLYING MECHANISM
 A full paragraph explaining WHY this sequence works at a psychological level. Not a
@@ -402,13 +431,22 @@ errors but the precise mistakes that look like this template but aren't. 2-3 con
 patterns with brief explanation of what goes wrong in each.
 
 EXEMPLAR SCRIPTS
-[Code — CPI — one sentence on what specifically this script demonstrates about the
-template, not just "it's a winner"]
+
+CANONICAL EXEMPLAR: [1-2 scripts — code, CPI, and a full note on what makes this the
+clearest, cleanest instance of the template with no noise. This is what the tool cites
+when giving feedback: "your arc diverges from this template at the Midpoint — compare
+[CODE] which is the canonical form." One paragraph minimum per canonical script.]
+
+SUPPORTING SCRIPTS: [Remaining scripts — code, CPI, one sentence on what specific
+variant or aspect of the template this script demonstrates]
 
 PAIRED PS PATTERN (from 5B-4)
-Which PS pattern pairs with this Q1 template, and a full explanation of why — what
-the PS needs to establish before the Q1 starts, how it sets up the listener to receive
-the Q1's first beat correctly, and what happens to the arc if the PS frame is wrong.
+Which PS families align with this Q1 template and why — what the PS needs to establish
+before the Q1 starts, and how it sets up the listener to receive the Opening stage's
+required character and listener state correctly.
+Which PS families conflict with this template — what mismatch they create between
+the PS's delivered listener entry state and the Opening stage's required listener
+outcome, and why that gap breaks the arc before the Q1 begins.
 ```
 
 This is the tool's primary reference: when a writer submits beats, the tool finds which
@@ -914,7 +952,7 @@ Target: enough ROF pairs that ROF patterns are as well-understood as FITP.
 Four workstreams, all must complete before Phase 3. Each is independent — they can run in any order or in parallel.
 **Data sources: see Section 5B DATA SOURCES block — mandatory reading before any Phase 2 agent is written.**
 
-1. **Winning Q1 pattern library (5B-1) → `winner_templates.md`** — read all winner `beat_tables/` files grouped by base; find recurring beat structures using arc stages (Opening/Midpoint/Pre-merge) with beat-level exemplars within each stage; write named templates per base (ROF, FITP, Extended ROF). One synthesis agent per base.
+1. **Winning Q1 pattern library (5B-1) → `winner_templates.md`** — read all winner `beat_tables/` files grouped by base; for each template, identify: required emotional outcomes (character + listener) at each stage boundary (Opening/Midpoint/Pre-merge), why each stage state enables the next, illustrative beat paths that commonly produce each state (from winner scripts — not requirements), stage transition signals, and what wrong moves break the required state at each stage; write named templates per base (ROF, FITP, Extended ROF). One synthesis agent per base.
 
 2. **Merge-point listener state targets (5B-2) → split across both files** — read each base's merge entry point from `script_cache/`; write the success half (required state + why it lands + diagnostic test) to `winner_templates.md`; write the failure half (wrong arrival states) to `failure_signatures.md`. One agent per base.
 
