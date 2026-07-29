@@ -1,0 +1,22 @@
+{
+  "code": "RCPI2130",
+  "base": "rof",
+  "ps_number": "PS 4",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "A bloody stillborn baby was left to the wolves that night, and under strange moonlight I breathed my first breath after death!",
+      "psychological_move": "This move opens in detached third person — 'a bloody stillborn baby' — before pivoting to first person with 'I breathed my first breath after death.' The grammatical distancing makes the abandonment feel witnessed and objective, as if the narrator is reporting something that happened to someone else, before claiming ownership of it mid-sentence. 'Bloody' and 'stillborn' front-load maximum vulnerability: the character was dead before she was alive, discarded as waste. 'Left to the wolves' invokes the most primal form of abandonment — not neglect but active exposure to predators. The phrase 'under strange moonlight' signals the supernatural register: survival here is not a medical accident but a mythic event. 'First breath after death' is a resurrection hook — this character's literal origin is dying and coming back, which primes the listener for a protagonist who cannot be defeated by ordinary means. The 'strange' modifier on moonlight deliberately withholds the source of the miracle, leaving it open and therefore ominous. The exclamation mark gives the resurrection emotional charge — surprise, exhilaration, defiance all at once.",
+      "pov": "Talia",
+      "question": "Opens: How did she survive? What force brought her back from death?",
+      "listener_state": "The listener is dropped into a scene of extreme violence and vulnerability — a dead baby, wolves, abandonment. The rapid pivot to 'I breathed' delivers a shock reversal: this dead thing is alive and speaking. The listener is oriented toward this character as someone who has already defeated death once before the story begins, which creates immediate protective investment. They carry an open question about what force or power made this possible."
+    },
+    {
+      "verbatim_text": "The Wolves never chose me at all; they let me live because even monsters knew better than to abandon a powerful omen.",
+      "psychological_move": "This move performs a radical reframe of what the listener just experienced. The expected narrative from Move 1 is that the wolves were held back by divine grace or mercy — the comforting chosen-one reading. This move destroys that frame immediately: 'the Wolves never chose me at all.' The character actively refuses the comforting interpretation of her own survival. Instead of divine protection, she offers a darker explanation: the wolves deferred not out of mercy but out of recognition of something threatening in her. 'Even monsters knew better' is the load-bearing phrase — it establishes the character's power not through heroism or divine favor but through the instinctive acknowledgment of predators. 'A powerful omen' is deliberately ambiguous — an omen is not inherently good or evil, it is significant and foreboding. The character frames herself not as blessed but as inevitable, as something the world recognizes before it can explain. The semicolon structure creates a two-beat punch: the first clause strips away comfort, the second delivers darker empowerment. This is a pride mechanism that refuses victimhood — the narrator claims her power through the testimony of monsters, not the mercy of gods.",
+      "pov": "Talia",
+      "question": "Maintains: What is she? What does it mean to be a powerful omen?",
+      "listener_state": "The listener is in a state of recalibrated awe — the expected frame of divine protection has been stripped and replaced with something more unsettling: a protagonist so powerful that monsters recognized her before she could walk. This is not a comfortable position for the listener. The character is not simply a victim waiting to be rescued but something that has always been dangerous. The question carried into the script is not 'will she survive?' but 'what will she become?' and 'what does her omen status mean for everyone around her?' The listener holds both her extreme vulnerability from Move 1 and her dark power from Move 2 simultaneously — a paradox of fragility and inevitability that creates high curiosity and a need to see how these two truths resolve in the same person. The PS leaves the listener oriented toward the character's power rather than her suffering, which sets a more threatening and mysterious entry tone than a pure victim-hook."
+    }
+  ]
+}

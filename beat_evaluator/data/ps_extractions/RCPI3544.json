@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3544",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Five hundred years ago, we were starcrossed lovers, fated mates— He, my Dark Alpha King and I, his Princess Bride of Light, chosen by the Moon Goddess herself to rule over all wolves.",
+      "psychological_move": "This move establishes mythological scale and supreme cosmic status before anything is lost. The '500 years ago' temporal frame immediately signals a story of epic, non-ordinary dimensions — this is not a contemporary romance but a legend. The anaphoric pairing 'He, my Dark Alpha King and I, his Princess Bride of Light' creates a matched-set archetype in which the speaker claims royalty equal to her mate — she is not subordinate, she is his counterpart. The phrase 'chosen by the Moon Goddess herself to rule over all wolves' adds divine sanction and political supremacy simultaneously, creating maximum elevation before the fall. This move works by identification through grandeur: the listener is pulled into a love story that is cosmically ordained, which makes the coming destruction feel like a wrong done to the universe itself, not just to two people.",
+      "pov": "Talia",
+      "question": "Opens: What happened to destroy this destined bond?",
+      "listener_state": "The listener is positioned inside a grand mythological romance and feels its elevation. They are primed to feel the weight of impending loss because the status established here is so complete — chosen, royal, eternal. Curiosity about how such a love could be destroyed is already active."
+    },
+    {
+      "verbatim_text": "But our bond was too dangerous, so the Council of old men threw me from the highest tower and made my lover watch. They tore me from his arms, silenced my wolf, and served our bond with evil magic.",
+      "psychological_move": "The 'but' pivot executes a classic betrayal-of-ascent mechanism — the higher Move 1 raised the love, the further and more painful this fall registers. The specific cruelty of 'made my lover watch' transforms destruction into psychological torture, forcing the listener to inhabit Damon's helplessness alongside the physical horror. 'Council of old men' is a pointed diminutive — it names institutional power as petty and small, which makes the injustice feel more outrageous because the destroyers were not even worthy opponents. The tricolon 'tore me from his arms, silenced my wolf, severed our bond with evil magic' operates as a rhythm of accumulating violence, each clause adding a new dimension of loss — physical separation, voice/identity erasure, magical annihilation of the bond itself. The listener absorbs not just the event but its totality.",
+      "pov": "Talia",
+      "question": "Maintains: What happened to destroy this destined bond? — now elaborated as institutional cruelty and witnessed torture.",
+      "listener_state": "The listener feels simultaneous outrage and grief. They are inside Talia's victimhood and Damon's helpless witnessing at once. The institutional framing (a council, not a single villain) makes the destruction feel systematic and near-irreversible, amplifying the stakes."
+    },
+    {
+      "verbatim_text": "Now five centuries later I am reborn as an Omega slave, my memories erased, my skin branded, my life a living hell of pain and punishment.",
+      "psychological_move": "The 'now' pivot collapses five centuries into a present-tense lived reality, making the consequence of Move 2 immediate and ongoing rather than historical. The reincarnation reveal is the PS's central structural hook: she did not merely survive humiliated, she was literally reborn into ignorance — she doesn't even know her own story. 'My memories erased' is the most devastating element because it transforms the listener from sympathetic observer into bearer of privileged knowledge that the protagonist herself lacks. 'My skin branded' is a concrete, visceral image of permanent subjugation — more earthly and immediate than the abstract 'bond severed.' The tricolon 'memories erased, skin branded, life a living hell' descends from the metaphysical to the physical to the daily-experiential, grounding the mythological loss in bodily suffering.",
+      "pov": "Talia",
+      "question": "Closes: What happened to destroy the bond? — fully answered. Opens: Can the bond survive total erasure of the one who carries half of it?",
+      "listener_state": "The listener now holds a painful dramatic irony: they know Talia is the most powerful Luna who ever lived while she herself does not. This knowledge gap is the specific emotional engine of this story. They feel both the weight of her current suffering and the tragedy of her not knowing what she was — or still is."
+    },
+    {
+      "verbatim_text": "But our bond cannot be severed. Our love cannot be erased. And my Alpha has come to claim me again once again.",
+      "psychological_move": "The anaphoric repetition 'cannot be severed... cannot be erased' functions as defiant counter-claim, directly negating the apparent accomplishments of the Council in Move 2. The rhetorical structure is precise: Move 2 said the bond was severed; this move says it cannot be. This creates a paradox the listener must resolve by watching the story. 'My Alpha has come to claim me again once again' — the slightly redundant 'again once again' is rhythmically emphatic, and the word 'claim' positions Damon as active pursuer while Talia narrates — she cannot pursue because she does not remember, but he can and does. This is a genre promise embedded as statement of fact, which is more emotionally satisfying than a question — it tells the listener the pursuit is already underway.",
+      "pov": "Talia",
+      "question": "Maintains: Can the bond survive total erasure? — asserts yes, but the HOW remains open.",
+      "listener_state": "The listener feels relief and forward momentum. The story has not ended in irreversible tragedy; a present-tense quest is already in motion. They are now invested not in whether but in how — how will Damon reach a woman who has no memory of him or herself."
+    },
+    {
+      "verbatim_text": "Desperate to make me remember our eternal love… will he be able to reach me? Or will he be doomed to love a ghost who will never remember him?",
+      "psychological_move": "The final move crystallizes the story's central dramatic question in explicit binary form — reach her, or love a ghost — but the framing is far more precise than a standard 'will they get together' query. 'Desperate' maps Damon's emotional state as vulnerable, not powerful — he is not a triumphant Alpha claiming his prize but a man who might fail at what matters most to him. 'Love a ghost who will never remember him' is the PS's most emotionally devastating formulation: she is simultaneously present and unreachable, the ghost is not absent but hollow. This reframes the genre question from reunion (expected, satisfying) to memory (unusual, genuinely uncertain), which is a sharper and more durable hook. The move also functions as emotional contract: the listener is being told that the specific pain of this story is not separation but amnesia — a more intimate, more internal loss. 'Eternal love' in the setup of the question signals the writers believe in the ending; 'ghost who will never remember him' signals the fear that makes the journey worth watching.",
+      "pov": "Talia",
+      "question": "Opens: Will Talia ever remember who she is and who Damon is to her — before it is too late?",
+      "listener_state": "The listener is fully invested in Talia's amnesia as the central tragedy of the story, not merely a complication of their reunion. They feel the specific grief of a love that is simultaneously eternal and inaccessible — the bond exists cosmically but cannot be felt by the one who carries half of it. They carry the question of memory, not just reunion, into the story proper, which is a more emotionally precise and durable form of investment. The dramatic irony established in Move 3 is now at full pressure: the listener holds the entire backstory that Talia does not, so every scene of her suffering or confusion will land inside that gap. The word 'ghost' lingers as the dominant emotional image — presence without recognition, love without return — and the listener's desire to resolve that specific hollow is the engine that will carry them forward."
+    }
+  ]
+}

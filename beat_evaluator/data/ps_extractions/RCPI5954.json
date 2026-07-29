@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5954",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "I called out for help, but all I heard was laughter.",
+      "psychological_move": "This is the opening betrayal reveal, executed through a single structural inversion. The listener's primed expectation — 'I called out for help and was rescued' — collapses on the word 'laughter.' The mechanism is expectation-violation: the syntactic structure ('I called out for help, but') promises relief, then delivers its opposite. Crucially, the response is not silence or indifference but laughter — active, knowing cruelty that signals awareness and intent. The first-person 'I' anchors the listener immediately in Talia's vulnerability. The single sentence performs the entire betrayal logic: she was not failed by circumstance; she was failed by people who knew and chose mockery.",
+      "pov": "Talia",
+      "question": "Opens: Why are the people laughing instead of helping? Who are they to her?",
+      "listener_state": "The listener is yanked into Talia's perspective mid-crisis. The primal fear of calling for help and being met with mockery rather than rescue is nearly universal, which creates instant identification. The laughter is more disturbing than silence would be — it signals deliberate cruelty. The listener is already asking: who are these people, and why do they want her to suffer?"
+    },
+    {
+      "verbatim_text": "They wanted me to die. They laughed while the rogue wolf ripped into my flesh.",
+      "psychological_move": "This move performs a double escalation: it converts implication into explicit stated intent ('wanted me to die' — not accidental, not negligent, but willed), then grounds that intent in visceral physical sensation. 'Ripped into my flesh' refuses euphemism; it forces the listener to inhabit the tactile reality of the attack. The repetition of 'They laughed' bridges from the opener and intensifies the horror — they are laughing while her body is being destroyed. The juxtaposition of human laughter and animal predation creates a moral inversion: the humans are the true monsters here.",
+      "pov": "Talia",
+      "question": "Maintains: Why do they want Talia to die? What has she done to deserve this?",
+      "listener_state": "The listener is in a state of moral outrage and physical horror. The specificity of 'ripped into my flesh' makes this viscerally immediate rather than abstract. They are now actively tracking the question of WHY — random cruelty has been ruled out; this is purposeful, which makes it worse."
+    },
+    {
+      "verbatim_text": "Because if I died? Oh well. The wolfless omega was useless anyway.",
+      "psychological_move": "This is a ventriloquism move — Talia renders her pack's internal logic in their own imagined voice. The mechanism is radical reframing: the listener gets to hear Talia's dehumanization from the inside of the people perpetrating it. The casual 'Oh well' is the most rhetorically devastating element — its nonchalance captures dismissal more powerfully than any expression of contempt could. A pack that says 'Oh well' about a member's death has fully evacuated that member's humanity. The fragment structure ('Because if I died? / Oh well.') mimics quick, unbothered internal reasoning — this is not tortured justification; it is reflex. 'Wolfless omega' names Talia's core wound and plants the world-building logic: in this world, lacking a wolf makes you categorically worthless.",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia survive? What does 'wolfless' mean in this world?",
+      "listener_state": "The listener is now in a state of deep identification with Talia's worthlessness narrative — not because they believe it, but because they feel its injustice keenly. The 'wolfless' detail plants a world-building seed that immediately raises a compensatory hope: if having a wolf would make her 'worth something,' then the story must be about her finding another form of worth. The listener is fully invested in Talia's survival AND her eventual redemption from this valuation."
+    },
+    {
+      "verbatim_text": "But if the attack awakened my inner wolf… Then maybe I'd finally be worth something to the pack.",
+      "psychological_move": "This pivot move reveals that the attack is not random cruelty but a calculated experiment — the pack believes mortal danger could force Talia's wolf awakening, the way violent initiation works for others. The move has two layers of devastation: first, it reveals premeditation (this was planned); second, it shows that Talia has partly internalized the pack's conditional logic — 'maybe I'd finally be worth something' suggests she half-shares their valuation. The ellipsis '…' performs suspension and genuine uncertainty: will the wolf come? The conditional structure ('But if… Then maybe') keeps everything uncertain while revealing the experiment's stakes and Talia's own ambivalence about her identity.",
+      "pov": "Talia",
+      "question": "Maintains: Will the attack awaken Talia's wolf? Will she finally become 'worth something'?",
+      "listener_state": "The listener now understands the full architecture of horror: systematic dehumanization dressed as pack pragmatism. They are rooting hard for the wolf awakening — the question has become acute and urgent. The word 'maybe' signals that even a wolf awakening wouldn't guarantee acceptance, which deepens the stakes. The listener is primed for a resolution to the wolf question and leaning forward."
+    },
+    {
+      "verbatim_text": "Instead, the attack awakened something far more dangerous. Alpha Damon's obsession with me.",
+      "psychological_move": "This is the PS's master structural move — a double subversion executed in two beats. 'Instead' cancels the anticipated wolf-awakening resolution entirely, pivoting to something unexpected. 'Far more dangerous' creates a brief suspense gap: dangerous to whom, and in what direction? Then the reveal: 'Alpha Damon's obsession with me.' The word 'obsession' is doing enormous load-bearing work — it is not attraction, interest, or even love, but obsession, which implies something powerful, uncontrollable, and potentially threatening to the person who holds it. The move reframes the entire PS retroactively: the attack did not give Talia power over herself (the wolf), it made her the involuntary center of a powerful man's universe. The shift from 'wolfless omega, useless anyway' to 'the object of an Alpha's obsession' executes the core genre promise — the powerless woman who turns out to be irreplaceable — in a single sentence. The narrator voice takes over for this final beat, signaling that something larger than Talia's own awareness is now at stake.",
+      "pov": "Narrator",
+      "question": "Closes: Will the attack awaken Talia's wolf? (No.) Opens: What does Alpha Damon's obsession mean for Talia — is it danger or protection? Why is it 'far more dangerous' than a wolf?",
+      "listener_state": "The listener lands in a state of thrilled surprise and forward-leaning anticipation. The subversion of the wolf-awakening expectation is not a disappointment — it is a trade up. 'Alpha Damon's obsession' is more immediately compelling than a wolf awakening because it promises human drama: a powerful man brought low by fixation, a powerless woman suddenly wielding involuntary influence. The word 'dangerous' sustains a productive ambiguity: dangerous to Talia (he could possess or destroy her) or dangerous to her enemies (his obsession becomes her protection)? The listener's final emotional posture is alert curiosity fused with wish fulfillment — Talia, who was declared worthless, has turned out to be the one thing an Alpha cannot control his desire for. The PS ends with its protagonist elevated from object of contempt to object of obsession, and the listener knows the story that follows is about how those two states are resolved. The install impulse is fully primed."
+    }
+  ]
+}

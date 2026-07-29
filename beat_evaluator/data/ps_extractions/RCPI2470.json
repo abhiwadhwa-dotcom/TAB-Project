@@ -1,0 +1,56 @@
+{
+  "code": "RCPI2470",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "My mother was a child bride, stolen by my father. He stole her from me, too, when I was six.",
+      "psychological_move": "This move establishes Talia through compounding acts of theft. The word 'stolen' is applied first to the mother's autonomy (child bride, taken by the father) and then immediately recycled to describe the mother's removal from Talia's life. The structural echo — stolen once from herself, stolen again from her daughter — forces the listener to feel the double injustice before any backstory is given. The brevity of 'when I was six' grounds the abstract crime in a child's vulnerability, creating immediate protective instinct in the listener. This is not a scene — it is a compressed accounting of two lifetimes of harm delivered in two sentences.",
+      "pov": "Talia",
+      "question": "Opens: Who is this girl and what was taken from her?",
+      "listener_state": "The listener immediately assigns Talia victim status and positions themselves as witnesses to injustice. The double-theft framing creates an instinctive debt-response — something was owed to this child and never given. The listener is alert and sympathetic, leaning forward to understand the shape of the damage."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "The day my father murdered my mother, he also murdered my soul.",
+      "psychological_move": "This move escalates from physical crime to metaphysical destruction. By pairing the literal murder of the mother with the metaphorical murder of Talia's soul, the sentence collapses the boundary between what happened to someone else and what happened to Talia herself. The listener is forced to reckon not just with a tragedy but with total personhood destruction. The declarative structure — no hedging, no qualification — functions as a statement of permanent damage, not a recoverable wound. The father is now a double killer: of a woman and of a child's capacity to be whole.",
+      "pov": "Talia",
+      "question": "Maintains: The question of what kind of person survives this kind of destruction",
+      "listener_state": "The listener's emotional posture deepens from sympathy to something closer to dread-recognition. This is no longer just about a dead mother — it is about a child whose inner life was extinguished at the same moment. The listener is now wondering not only what happened, but whether anything survived."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Not even the secret my mother made me swear to keep as she lay dying could save me.",
+      "psychological_move": "This move does three things simultaneously: it plants a mystery (what is the secret?), weights it with the most emotionally loaded context possible (a dying mother's final request), and then immediately deflates it as insufficient protection. The construction 'not even...could save me' is particularly powerful because it implies that the secret was supposed to be a lifeline — the mother believed it would protect Talia — and yet it failed. The listener now holds a double tension: they want to know what the secret is AND they are already worried because even that wasn't enough. The phrase 'as she lay dying' loads the vow with grief before the listener even knows its content.",
+      "pov": "Talia",
+      "question": "Opens: What is the secret? And if that couldn't save her, what did?",
+      "listener_state": "The listener enters active question mode. The secret functions as a planted hook — the listener now holds it as something they need resolved. Simultaneously, the revelation that even this protection failed deepens the sense of Talia's exposure and isolation. The listener is curious and uneasy in equal measure."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "I'd have to learn to save myself before I could learn how powerful I truly was.",
+      "psychological_move": "This is the agency-pivot move of the PS. After three moves of compounding passivity — stolen, murdered, unable to be saved — the sentence structure shifts: 'I'd have to learn.' The subject is now the actor, not the acted-upon. The double-learning construction ('learn to save myself before I could learn how powerful') creates a temporal journey in one sentence: first survival, then discovery of power. The word 'truly' signals that power is already present but unrealized, which positions the story as a revelation narrative rather than a transformation narrative. Crucially, this is a Talia-POV move that asserts her power directly — telling rather than showing — which tends toward a less effective PS architecture than letting listeners discover power through action.",
+      "pov": "Talia",
+      "question": "Opens: How powerful is she? What will the path from survival to power look like?",
+      "listener_state": "The listener's emotional posture shifts from protectiveness toward anticipation. The promise of power changes the story's contract from 'will she survive?' to 'what will she become?' But because the power is stated rather than demonstrated, the listener holds this as a claim to be verified rather than a fait accompli they have already witnessed."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "My name is Talia and though my inner wolf is silent, the legacy I'll leave will be heard around the world.",
+      "psychological_move": "The identity declaration combined with an explicit supernatural concession and an outsized destiny claim creates the PS's central tension in a single sentence. 'My inner wolf is silent' is a frank admission of weakness — unusual in a PS structure — that makes the claim 'heard around the world' more credible rather than less, because the speaker is not hiding the gap. The contrast between silence (inner, private, a dormancy) and 'heard around the world' (external, public, planetary scale) is the emotional architecture the listener is being asked to carry into the story. This is a promise-of-scope move: the PS is explicitly contracting for a world-scale journey, not a domestic one.",
+      "pov": "Talia",
+      "question": "Maintains: How will a girl with a silent wolf leave a world-scale legacy?",
+      "listener_state": "The listener now holds both the wound and the promise in active tension. The silent wolf establishes a concrete obstacle; the world-scale legacy establishes the destination. The gap between these two states is the story. The listener is pulled forward by the need to see this gap close — to watch someone move from total destruction and supernatural weakness to a legacy heard around the world."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "This is my story.",
+      "psychological_move": "This is the invitation-and-handoff move. After five moves that have established wound, mystery, and promise, this sentence collapses the distance between listener and narrator. Talia takes full authorial ownership: not 'this is the story of Talia' but 'this is MY story,' first person, direct address. It confirms the entire PS has been a monologue aimed at the listener personally, and it formally opens the door into Q1. The brevity is functional — it marks the boundary cleanly without adding new information or diluting the emotional charge accumulated in the prior moves.",
+      "pov": "Talia",
+      "question": "Closes: The PS contract is set; the listener is now inside the story",
+      "listener_state": "The listener is invited in and positioned as audience to a first-person account of suffering-to-power. They carry into Q1 three active questions: What is the dying mother's secret? How does a girl with a silent wolf become powerful? What does 'world-scale legacy' actually look like? The dominant emotional posture is forward-pull — the wounds have been stacked, the destination has been promised, and the listener wants to watch the journey. The Talia-POV dominance throughout (all six moves are from Talia's internal experience or self-declaration) sets a strong suffering-anchor, though the power-assertion in moves 4 and 5 risks signaling outcome before the story earns it, which can reduce urgency in early Q1 beats."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3676",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"You don't deserve to be here! You are a rat! You are powerless and weak. My father allowed a wolfless freak like you to school. But don't forget that you are just a slave.\" Marcy humiliated Talia in front of everyone at school, tearing her down like it was a game.",
+      "psychological_move": "This move establishes Talia's suffering through a cascade of public cruelty that strips away her worth across multiple dimensions simultaneously. Each accusation targets a different layer of identity — belonging ('you don't deserve to be here'), personhood ('you are a rat'), capability ('powerless and weak'), and social rank ('just a slave') — so the listener experiences the full stack of Talia's humiliation rather than a single insult. The public setting and the narrator's framing ('tearing her down like it was a game') amplifies the wound by signalling that Talia's pain is sport rather than conflict — Marcy is not threatened by her, she is entertained by her. This asymmetry of power is what activates the listener's protective instinct and generates the desire for reversal.",
+      "pov": "Talia",
+      "question": "Opens: Is Talia truly as worthless and powerless as Marcy insists? Will she ever be free from this humiliation?",
+      "listener_state": "The listener is fully inside Talia's suffering — feeling the injustice of being publicly dismantled by someone with power over you. There is immediate emotional investment: the cruelty is specific enough to feel real and the power imbalance is stark enough to feel unfair. The listener wants vindication for Talia and is now watching to see if it will come."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "But Talia was secretly the most powerful werewolf. Nobody knew it, not even Talia.",
+      "psychological_move": "This move introduces dramatic irony by giving the listener information that every character in the story — including Talia herself — is denied. The 'secretly' construction reframes everything the listener just witnessed: Marcy's cruelty is not just unjust, it is cosmically ironic, because the target of her contempt is actually the most powerful being in the room. The detail 'not even Talia' is the crucial doubling mechanism: Talia is not hiding her power, she is genuinely ignorant of it, which means her suffering happens in a state of false identity. This creates a special intimacy between narrator and listener — they now share a secret together — and transforms the listener from witness to privileged observer who is waiting for the world to catch up to what they already know.",
+      "pov": "Narrator",
+      "question": "Maintains: Will Talia escape the humiliation? Opens: How and when will she discover her true power?",
+      "listener_state": "The listener has shifted from empathy-pain into anticipatory pleasure. They now hold a secret the characters do not, which creates a distinct emotional register — not just 'this is terrible' but 'this is all about to change, and I know it before she does.' The cruelty just witnessed becomes dramatic setup rather than permanent reality."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Little did she know that her powers would awaken soon and the most dangerous Alpha would choose her as his mate.",
+      "psychological_move": "This move delivers the dual promise — power awakening and mate arrival — in a single compressed sentence that functions as a trailer for the entire story. 'Little did she know' extends the dramatic irony established in Move 2 while adding a forward timeline ('soon'), signalling that resolution is imminent rather than distant. 'The most dangerous Alpha' is a precise qualifier: it is not 'an Alpha' but the highest-stakes, most consequential one available, which raises the magnitude of Talia's incoming transformation. The verb 'choose' is particularly loaded — it positions Talia as someone who will be actively selected by the most powerful person in the world, inverting everything Marcy just said about her worthlessness. This is the core fantasy mechanism: to be unseen and dismissed by everyone, then singularly chosen by the one who matters most.",
+      "pov": "Narrator",
+      "question": "Opens: Will Talia's powers awaken before more harm comes to her? Will she recognize the Alpha as her mate when he arrives?",
+      "listener_state": "The listener enters Q1 carrying three interlocking threads that create forward momentum: Talia's humiliation (the wound that must be healed), the secret of her true power (the hidden truth that must surface), and the incoming Alpha (the agent of transformation who is already on his way). The cruelty just witnessed has been reframed as dramatic irony rather than fixed fate — the listener knows this is not who Talia really is. The qualifier 'most dangerous' introduces a second layer of tension: this mate will not be a simple rescue, he brings his own power and risk, which means the story ahead has friction as well as vindication. The listener is now locked into the forward question of how and when Talia's ignorance of her own identity will break — and the word 'soon' makes the wait feel active rather than open-ended. The dominant posture is urgent anticipatory pleasure: everything is about to change, and the listener wants to be present when it does."
+    }
+  ]
+}

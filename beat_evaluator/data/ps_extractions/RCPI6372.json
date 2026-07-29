@@ -1,0 +1,36 @@
+{
+  "code": "RCPI6372",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"I, Alpha Damon, accepted the Red Moon Alpha's marriage proposal for one reason: revenge.\"",
+      "psychological_move": "This is a cold, authoritative confession that opens with rank and identity before landing on the single driving motivation. The 'one reason' construction primes the listener to receive a revelation — it signals that everything that follows will be organized around that single word. 'Revenge' arrives at the sentence's end as a detonation: not ambition, not love, not politics — a personal score to settle. The self-declaration 'I, Alpha Damon' performs dominance before vulnerability is admitted, establishing the speaker as powerful enough that his admission of grudge-driven motivation reads as strength, not weakness.",
+      "pov": "Damon",
+      "question": "Opens: Why does Damon want revenge? What was the insult that drove him here, and against whom?",
+      "listener_state": "The listener lands in the grip of a cold, calculating Alpha who has just confessed a dark motivation. They are not afraid of him yet — the confession creates a paradoxical intimacy, as if Damon is letting them behind the mask. They are tracking the word 'revenge' and waiting for the story behind it."
+    },
+    {
+      "verbatim_text": "The marriage was political, the insult deliberate. I meant to dismantle their pack from the inside, humiliate the princess, disgrace the Alpha.",
+      "psychological_move": "This move confirms and escalates the calculation established in Move 1. The two short declaratives — 'political… deliberate' — are parallel and staccato, mimicking the precision of a tactical mind. The three-part escalating plan ('dismantle… humiliate… disgrace') maps a predator's full scope of intended damage: structural destruction, personal humiliation, and reputational annihilation. The listener is now tracking a villain-protagonist entering enemy territory with a clear, ruthless mission — which sets up the pivot of Move 3 with maximum contrast.",
+      "pov": "Damon",
+      "question": "Maintains: What insult drove this plan? What will happen when the plan breaks down?",
+      "listener_state": "The listener is inside a cold strategic logic, building tension around how this plan will go wrong. The escalating three-part structure closes the 'what is his plan' question while opening the question of what could possibly interrupt a man this deliberate."
+    },
+    {
+      "verbatim_text": "But then a lowly red-headed omega stumbled into the room… and something I thought dead inside me stirred.",
+      "psychological_move": "The pivot. 'But then' is the structural rupture that fractures the entire tactical frame established in moves 1 and 2. 'A lowly red-headed omega stumbled' — the verb 'stumbled' is critical: it is accidental, ungraceful, unplanned — the exact opposite of Damon's deliberate, controlled entry. The contrast between 'lowly omega' and the political power game creates the identification hook: this unremarkable person has broken through where no adversary could. 'Something I thought dead inside me stirred' is the deepest psychological move in the PS — it does not say what died or when, only that it was presumed gone, and now is not. This incompleteness is the engine of listener investment: the backstory wound is implied, not explained, which is more powerful than any exposition could be.",
+      "pov": "Damon",
+      "question": "Opens: Who is this omega? What died inside Damon, and why? What does it mean that she stirred it?",
+      "listener_state": "The listener has undergone a sudden emotional reframe: the cold tactician is revealed to be a wounded man. The ellipsis before 'something… stirred' creates a held breath — the pause before admission. They are now tracking both the external story (revenge plan) and an internal one (what broke Damon before this?)."
+    },
+    {
+      "verbatim_text": "I'd never truly desire another she-wolf again.",
+      "psychological_move": "This is the confessional close — and it operates on multiple registers simultaneously. 'Never… again' is the grammar of a past wound: it implies a before, a rupture, and a decision to close off. 'Truly desire' distinguishes genuine feeling from functional wanting — Damon can act, but until this omega appeared, he could not feel. The sentence does not name the omega, does not name his past, does not explain what broke him — it only announces, flatly, that this fact exists, and that she has already violated it. The finality of the declaration is what gives it force: it is not a question or a hope, but a historical record that is now being rewritten in real time, in front of the listener. The PS ends not with action but with admission — the most disarming possible close for a character introduced as calculating and dominant.",
+      "pov": "Damon",
+      "question": "Opens: What happened that made Damon swear off desire? Who or what broke him? And what does this omega's effect on him mean for both of them?",
+      "listener_state": "The listener is now holding three simultaneous tensions: the external plot (Damon is inside enemy territory with a revenge mission), the internal wound (something broke him badly enough that he closed off desire entirely), and the destabilizing force (this unnamed omega has already undone a resolution he believed was permanent). They are in a state of identification with the vulnerability beneath the dominance — the PS has successfully reframed Damon from villain-tactician to wounded alpha, which is the exact emotional posture the ROF base needs the listener in before Talia enters. The question 'what will he do now that desire has returned uninvited' is the engine that drives them into the script."
+    }
+  ]
+}

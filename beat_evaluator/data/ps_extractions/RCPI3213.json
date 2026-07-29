@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3213",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "The dead are whispering your name, Alpha Damon.",
+      "psychological_move": "This move opens with an act of supernatural naming — not a vague threat but a specific, personal summons. The dead are not screaming or warning the world; they are whispering his name specifically, which creates an intimate, inescapable quality to the danger. The listener immediately registers that Damon is cosmically singled out — fate has already marked him before the story begins. The phrase 'whispering' rather than 'screaming' heightens dread because whispers imply proximity and inevitability rather than distant alarm; there is nowhere to run from something that already knows your name.",
+      "pov": "Damon",
+      "question": "Opens: Why are the dead summoning Damon by name — what claim does death have on him?",
+      "listener_state": "The listener snaps to attention because 'the dead' speaking is immediately disturbing, but 'whispering your name' makes it personal rather than abstract. They feel a chill of dread on Damon's behalf — he has been noticed by forces beyond the living world. A question is already active: what has he done or what is he meant to do that makes him worth the dead's attention? The listener leans forward, already invested in Damon's fate before knowing anything else about him."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "The Veil is thinning, and something ancient is crawling through.",
+      "psychological_move": "This move escalates the threat from personal to cosmic. 'The Veil is thinning' signals a breakdown of the boundary between worlds — the natural order is failing — which raises the stakes from 'Damon is in danger' to 'the entire structure of existence is at risk.' The word 'crawling' is doing significant psychological work: it evokes something slow, deliberate, predatory, and unstoppable — not a sudden attack but an inexorable approach. 'Ancient' adds weight by implying this threat predates Damon and cannot be defeated by conventional Alpha power. The listener's dread deepens because this is not a manageable enemy but a primordial one.",
+      "pov": "Narrator",
+      "question": "Maintains: What is this ancient thing, and what does it want once it crosses through?",
+      "listener_state": "The listener is now holding two layered fears: Damon is specifically targeted AND a world-level catastrophe is unfolding. The word 'crawling' creates a visceral, creeping unease. The question of what ancient thing is breaking through keeps the listener in suspense — they are watching a door open onto darkness and do not yet know what is on the other side."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "If you don't find your mate, your soul will be the first to burn, and the rest of the wolf world will follow," the Seer warned.",
+      "psychological_move": "This move delivers the conditional-stakes engine that powers the entire PS and the story that follows. It is structured as an ultimatum with two tiers of consequence: first Damon's personal damnation ('your soul will be the first to burn'), then collective destruction ('the rest of the wolf world will follow'). The sequencing is psychologically precise — the personal stake lands first, making it visceral and immediate before widening to the world-level stakes. The word 'first' is crucial: it tells the listener that Damon's suffering precedes everyone else's, isolating him as the hinge point on which all fate turns. The conditional 'if you don't find your mate' simultaneously opens a question (who is his mate?) and a solution path (find her), converting pure dread into urgent quest. The Seer attribution at the end ('the Seer warned') retroactively frames everything as prophetic truth rather than threat — a seer does not threaten, she reports what is already written, which removes any possibility that Damon can simply dismiss this as bluster.",
+      "pov": "Damon",
+      "question": "Opens: Who is Damon's mate, and can he find her before the world burns?",
+      "listener_state": "The listener exits the PS carrying a specific, time-pressured quest: Damon must find his mate or his soul burns and the wolf world falls. This is not a vague romantic premise but a life-or-death cosmic ultimatum delivered by a prophetic authority. The listener knows the stakes are total — failure means world-ending catastrophe — which makes the hunt for the mate feel genuinely urgent rather than merely romantic. At the same time, 'your mate' plants a warm, anticipatory question: who is she? The listener now enters Q1 watching for the mate with both dread (will he find her in time?) and curiosity (who could be fated to this feared Alpha?). The personal-first, world-second sequencing keeps emotional investment anchored in Damon's individual fate while the world-stakes amplify the pressure. The Seer framing closes off any escape hatch — this is prophecy, not opinion — so the listener does not wonder whether Damon could just ignore it. He cannot. The listener is hooked."
+    }
+  ]
+}

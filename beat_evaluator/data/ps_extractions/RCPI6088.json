@@ -1,0 +1,40 @@
+{
+  "code": "RCPI6088",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war.",
+      "psychological_move": "This move establishes macroscopic stakes before any personal story begins. By opening with the superlative 'the world's most powerful Alpha,' the listener is primed to understand the selection event operates at the highest possible level of consequence. The binary 'unite packs… or start a war' installs the stakes as civilizational, not personal — Damon's choice carries geopolitical weight, not just romantic weight. The effect is to make whoever gets chosen feel like the center of world history, which amplifies the protagonist's eventual involvement before she has even been introduced. This is a stakes-inflation move that tells the listener: what happens next matters beyond one woman's feelings.",
+      "pov": "Narrator",
+      "question": "Opens: [Who will Damon choose? Will this choice unite packs or start war?]",
+      "listener_state": "The listener is positioned as a distant, omniscient observer watching a world-shaping event before any protagonist has arrived. They understand the selection is consequential at the highest possible level — the outcome affects entire packs, not just one person. They are oriented toward the central question of who will be chosen, with the implicit understanding that being chosen or not chosen carries civilizational weight. The move creates appetite for the competition that is about to be described, and the listener is ready to learn who is in the running."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies.",
+      "psychological_move": "This move catalogs the competition using a deliberately escalating triple that performs a quiet moral judgment without ever naming it. 'Prettiest daughters' sets the aesthetic frame; 'sharpest smiles' elevates it to strategic charm; 'best lies' reveals the entire selection event as structured around performed deception. Each beat in the list reframes the previous one — beauty is not innocence, smiles are not genuine, and the whole ritual is fabrication. The final word 'lies' lands as a small moral verdict that the listener absorbs without being told how to feel. This move primes the listener to value authenticity as the implicit winning quality — whoever arrives next and doesn't fit this catalog of performed attributes will be positioned as the true alternative. It is a setup move disguised as a description.",
+      "pov": "Narrator",
+      "question": "Maintains: [Who will Damon choose?] Opens: [Who is the authentic one in this crowd of performers?]",
+      "listener_state": "The listener now understands the Luna selection as a performance game rather than a genuine event. They carry an implicit moral framework: the competition operates through calculated beauty, strategic charm, and deception. This frame makes the listener subconsciously ready for a contrast figure — someone who doesn't fit this triple. There is gathering irony in the air: the world's most powerful man is being offered lies. The listener is leaning in, waiting for whoever doesn't belong to this catalog to appear."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "No one sent me. I was the girl meant to pour wine and keep her eyes down.",
+      "psychological_move": "This move introduces the protagonist as the explicit structural inversion of the prior move's catalog. 'No one sent me' directly mirrors and reverses 'the realm sent their prettiest daughters' — she was excluded from the competition by design, by social position, by function. The specific image of 'pour wine and keep her eyes down' concretizes servitude into a physical posture: head down, invisible, defined by the act of serving others rather than being seen or selected. This is the underdog arrival move. The listener bonds with her instantly because she is everything the competition is not — unchosen, unnoticed, honest in her lowliness. The two-sentence structure lands with quiet precision: the first sentence names her exclusion; the second names her role. There is no self-pity in the narration, which makes the resignation more affecting than complaint would be.",
+      "pov": "Talia",
+      "question": "Opens: [Why is she there if no one sent her? How did her name end up on the list?]",
+      "listener_state": "The listener has identified their protagonist and emotionally positioned themselves on her side. She is low-status, unchosen, and carries the quiet dignity of someone who has accepted invisibility as a condition of life. The contrast with the carefully crafted competitors — prettiest daughters, sharpest smiles, best lies — creates instant sympathy for someone who is none of those things. The listener is now actively wondering: if no one sent her, why is she here? The move installs a question that pulls the listener directly into the next line."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Until my name was spoken….and Alpha Damon turned like he'd been waiting for it.",
+      "psychological_move": "This is the PS's emotional payload move. The 'until' construction signals rupture — everything established in the prior three moves is about to be inverted. 'My name was spoken' is the inciting incident, but the power is entirely in Damon's response: 'turned like he'd been waiting for it.' This phrase does several things simultaneously — it implies inevitability, recognition, and latent desire in Damon that existed before she entered his awareness. The listener doesn't need to know what a mate bond is for this to land; the emotional truth of the world's most powerful man reacting as though he was always waiting for this specific, invisible, unchosen girl creates the feeling of destiny retroactively installed across the whole PS. The ellipsis before 'and Alpha Damon turned' performs a beat of held breath — the listener pauses there before the turn lands. It also retroactively reframes the entire PS: the event was never about the other contestants.",
+      "pov": "Talia",
+      "question": "Opens: [Why did Damon react that way? Is she his mate? What happens when the world's most powerful Alpha turns toward the girl meant to pour wine?]",
+      "listener_state": "The listener enters Q1 carrying a specific, layered emotional posture built across four moves. They have been given an underdog protagonist — unchosen, invisible, defined by the physical posture of keeping her eyes down — and have watched the world's most powerful man react to her name as though he had always been expecting it. The contrast between her self-described invisibility and his recognition creates the core emotional engine that will drive the entire script: the listener is not asking whether she will win, but WHY he turned, what that recognition means, and what happens when an invisible girl becomes suddenly, unavoidably seen. There is also a secondary question the listener is holding about Talia herself — she narrates his reaction but says nothing about her own. The listener is pulled into Q1 by the gap between his recognition and her silence, waiting to discover whether she felt it too, and whether this moment will transform or betray her."
+    }
+  ]
+}

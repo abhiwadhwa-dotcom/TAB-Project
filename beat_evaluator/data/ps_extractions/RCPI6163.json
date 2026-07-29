@@ -1,0 +1,36 @@
+{
+  "code": "RCPI6163",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "My stepsister Marcy's face was on the canvas",
+      "psychological_move": "This single sentence does significant misdirection work. 'My stepsister' positions the narrator (Talia) in a subordinate familial relationship — the step-prefix in romance fiction conventionally signals inequality and a power differential the narrator did not choose. 'Marcy's face' establishes that the canvas belongs to Marcy — her image, her artifact, her bid for status. The possessive framing cements Marcy as the apparent subject of the story. The word 'canvas' is specific and visual, creating a concrete prop the listener can picture. The mechanism is setup-through-misdirection: by centering Marcy as the apparent protagonist, the PS primes the listener to expect a story about Marcy, making the reversal in Move 2 hit with maximum force.",
+      "pov": "Talia",
+      "question": "Opens: Why is Marcy's face on a canvas, and what does this have to do with the narrator?",
+      "listener_state": "The listener is in a calm orienting state. A concrete object (a painting) and a family power dynamic (stepsister subordination) have been established. The listener expects a story about Marcy and awaits the narrator's role in it."
+    },
+    {
+      "verbatim_text": "But when the most powerful alpha in the realm looked at it…\n\nHis wolf chose me instead.",
+      "psychological_move": "This is the pivotal move and the most psychologically dense unit in the PS. The 'But' performs an immediate reversal of the expectation set in Move 1. 'The most powerful alpha in the realm' establishes the male lead at apex status immediately — not just any alpha, but the supreme one, which means the stakes of his choice are maximized. The ellipsis after 'looked at it' creates a deliberate micro-pause — a held breath that makes the following revelation land harder. 'His wolf chose me instead' operates on three levels simultaneously: it invokes the fated mate mechanic without explaining it, relying on genre-literacy or sheer emotional logic to convey that this is instinctual and uncontrollable; it positions Talia as the unexpected, rightful recipient of the highest-status male's primal recognition; and the word 'instead' carries the full weight of the injustice-reversal — the artifact that was designed to display Marcy's value inadvertently surfaced Talia's. The mechanism is paradox-through-reversal: the canvas meant to elevate Marcy became the vehicle through which fate chose someone else entirely.",
+      "pov": "Talia",
+      "question": "Opens: Why did his wolf choose Talia and not Marcy? Will the alpha discover the truth?",
+      "listener_state": "The listener is electrified. The central dramatic twist has landed — the apex male was moved not by Marcy but by Talia. The listener now holds superior knowledge over Marcy and is already aligned with the underdog narrator. A pleasurable dramatic irony has been activated."
+    },
+    {
+      "verbatim_text": "Now he's on his way to our pack\n\nShe thinks he's coming to marry her",
+      "psychological_move": "This move converts the abstract twist into a concrete, time-pressured collision. 'Now he's on his way' uses present tense to create urgency — this is not hypothetical or past, it is already in motion. The stakes are maximized: the alpha is moving toward a confrontation that Marcy cannot see coming. 'She thinks he's coming to marry her' deepens the dramatic irony by explicitly naming Marcy's false belief. The listener is now positioned as a privileged witness: they know what Marcy doesn't. This superiority-through-knowledge is a specific pleasure — the listener is complicit with fate and with Talia against Marcy's delusion. The word 'marry' elevates the stakes to their maximum — this is not a casual visit but a life-defining event, making Marcy's false expectation even more charged.",
+      "pov": "Talia",
+      "question": "Maintains: How will the truth surface? What happens when the alpha arrives and meets Talia?",
+      "listener_state": "The listener is leaning in with acute anticipation. They are holding the dramatic irony — Marcy is wrong, the alpha is en route for something Marcy cannot perceive, and a collision is guaranteed. The listener is tracking toward the moment of revelation."
+    },
+    {
+      "verbatim_text": "But fate has other plans.",
+      "psychological_move": "This closing line performs two simultaneous functions. First, it seals a promissory note: 'fate has other plans' guarantees to the listener that the established dramatic irony will be resolved and the truth will emerge. The listener is not left in uncertainty about whether the story will pay off — they are assured it will. Second, the word 'fate' elevates the conflict from the personal (stepsister rivalry) to the cosmic — this is not merely a domestic power struggle but an event ordained by forces larger than any character's intention. In the shifter romance genre, 'fate' and 'fated mates' function as a trump card that overrides social hierarchy, human plans, and deliberate manipulation. The brevity of the line (four words) is precisely its power: after three moves of setup, revelation, and irony-stacking, this short declarative sentence lands like a door closing on Marcy's plan. The mechanism is cosmic-promise with compressed delivery — it gives certainty about the shape of the outcome while withholding the mechanism of revelation.",
+      "pov": "Talia",
+      "question": "Closes: Will Marcy's plan succeed? Opens: How will fate surface the truth? What happens when the alpha and Talia meet face-to-face?",
+      "listener_state": "The listener exits the PS in a state of pleasurable anticipatory certainty. They know the broad shape of what will happen — fate will intervene, Talia will be revealed as the true mate, Marcy's false expectation will shatter — but they do not know the mechanism or the timing. The word 'fate' has connected this story to something larger than a family rivalry: it is a cosmically ordained love story with an obstacle built into its DNA. The listener has been positioned above Marcy through superior knowledge and aligned with Talia through underdog identification. She has been chosen — silently, without her knowledge, against all social expectation — by the apex male. The dominant emotional compound is vindication-anticipation and narrative hunger: the listener needs to witness the collision, needs to watch Marcy's certainty collapse. The PS has done its structural job efficiently — it has promised a specific dramatic satisfaction and left the mechanism of delivery entirely unrevealed, making the only path to resolution to keep listening."
+    }
+  ]
+}

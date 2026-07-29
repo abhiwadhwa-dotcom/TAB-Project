@@ -1,0 +1,50 @@
+{
+  "code": "RCPI5363",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Well, well, well…what do we have here?",
+      "psychological_move": "The triple 'well, well, well' is a pun activating before the listener has been introduced to the magic well as a story element — it collapses the setting (the sacred well) into a clichéd phrase of amused surprise, which creates immediate cognitive play. The Narrator voice established here is omniscient and amused — someone watching events unfold from above with foreknowledge, like a storyteller leaning in to share a secret. 'What do we have here?' is not a genuine question but a rhetorical invitation, positioning the listener as co-observer about to be let in on something surprising. The playfulness disarms defensiveness and signals that something unexpected is about to be revealed. The rhythm of three stressed syllables creates a drumroll effect that primes anticipation.",
+      "pov": "Narrator",
+      "question": "Opens: What unexpected situation are we walking into?",
+      "listener_state": "Intrigued and slightly amused, positioned as a fellow observer. The playful tone creates an immediate sense of being welcomed into a story by a knowing narrator. The listener is leaning forward, ready to be shown something surprising."
+    },
+    {
+      "verbatim_text": "The wolfless servant girl, expecting to see her pathetic reflection in the magic well…",
+      "psychological_move": "This move introduces the protagonist entirely through her deficits (wolfless) and her station (servant), and crucially through her own diminished expectations — she is 'expecting to see her pathetic reflection.' The word 'pathetic' does double psychological work: it is the world's label internalized into her self-image, and it front-loads the humiliation that will be inverted. The ellipsis at the end is structural — it signals incompleteness and an expectation about to be upended. The present tense ('expecting') creates immediacy; the listener is watching it happen. The listener is set up to feel the full weight of Talia's lowness precisely so the inversion lands at maximum amplitude.",
+      "pov": "Narrator",
+      "question": "Opens: What will she discover instead of the expected reflection?",
+      "listener_state": "Identification with Talia through her degradation — the listener feels the full weight of her lowness before the inversion. The ellipsis creates suspense and strong forward momentum. The listener is primed for contrast."
+    },
+    {
+      "verbatim_text": "Instead sees herself as queen of the realm, with Alpha Damon from the Black Howlers pack by her side, as her fated mate…",
+      "psychological_move": "The single word 'Instead' carries enormous weight — it delivers the entire inversion in one syllable, a hard cut from servant to queen. The reveal lands at full magnitude immediately: not just elevated, but queen of the realm. The specificity (Alpha Damon, Black Howlers pack) authenticates the vision — vague destinies feel like fantasy, named powerful figures feel like fate. 'Fated mate' triggers the core supernatural romance contract: this is not preference or coincidence but cosmic predetermination. The contrast with the previous move is maximized: from 'wolfless servant girl expecting her pathetic reflection' to 'queen of the realm beside her fated mate.' The ellipsis continues, holding the listener in forward-lean, signaling there is more to come.",
+      "pov": "Narrator",
+      "question": "Closes: What did she see? / Opens: If this is her fated mate, what stands in the way?",
+      "listener_state": "Charged with the wish-fulfillment inversion. The listener is now holding two realities simultaneously — what Talia is (servant) and what the vision says she will be (queen, Alpha's mate). The tension between those two states creates the engine that will pull them through the rest of the story."
+    },
+    {
+      "verbatim_text": "The same Alpha who was promised to Talia's cruel master, Marcy.",
+      "psychological_move": "This move introduces the antagonist and the love-triangle obstacle in one sentence. 'Promised to' establishes a social and political contract — this is not a rival's mere preference but an arranged alliance with the full force of social order behind it. 'Cruel master' defines Marcy's character (cruel) and Talia's position (subject approaching ownership, not merely servant) simultaneously. The name 'Marcy' is delivered last, completing the sentence like a punch — the listener now has a named villain aligned against the protagonist's destiny. The word 'master' goes beyond employer/servant language into something closer to ownership, maximizing the power differential and the stakes of the conflict.",
+      "pov": "Narrator",
+      "question": "Opens: How can Talia claim what is hers when the person promised the same fate holds power over her very life?",
+      "listener_state": "The thrill of the vision is immediately shadowed by threat. The listener is caught between wanting Talia's destiny to be real and understanding the obstacle aligned against it. Marcy's cruelty activates the listener's protective instinct for Talia."
+    },
+    {
+      "verbatim_text": "Talia wasn't ever supposed to look inside the sacred magic object, but doing so unlocked her future…and revealed the secret magic humming within her blood.",
+      "psychological_move": "This move reframes the discovery from accident to activation. 'Wasn't ever supposed to' positions Talia as a transgressor — but the transgression retroactively reveals itself as fated, since looking unlocked her future. The forbidden frame paradoxically validates the vision: the fact that she was not supposed to look is proof that something real was being guarded. 'Unlocked her future' implies the future pre-existed, waiting to be activated rather than created in the moment. 'Secret magic humming within her blood' is the critical internal-power move: the magic is biological, inherent, not granted by the well. The word 'humming' is sensory and alive — it makes the power feel present and growing, not static or theoretical.",
+      "pov": "Narrator",
+      "question": "Maintains: What is the secret magic in her blood? How will it change the balance of power?",
+      "listener_state": "The listener now understands Talia as secretly special — not a lucky bystander but someone whose inner power is awakening. The vision was not a mistake but a recognition. The listener's investment deepens because the destiny now has an internal mechanism that makes it feel real."
+    },
+    {
+      "verbatim_text": "Marcy will do anything to stop Talia from stealing her future. But Talia's fate will not be directed by those who wish to see her fall. It is her kingdom to rule…or to lose.",
+      "psychological_move": "This three-sentence closing moves through a tight sequence: threat, defiance, stakes. 'Marcy will do anything' states the antagonist's commitment at maximum intensity — 'anything' removes limits and creates genuine danger. The framing 'stealing her future' gives us Marcy's internal logic: she sees herself as the victim, which marks her as a self-righteous villain — more dangerous than a merely selfish one, because she will feel justified in any cruelty. 'But Talia's fate will not be directed by those who wish to see her fall' is the defiance pivot — the word 'directed' implies that fate has its own agency against those who would manipulate it, aligning Talia with a larger cosmic force. 'It is her kingdom to rule…or to lose' is the masterwork closing: 'her kingdom' validates the vision's reality, 'to rule' grants Talia agency, and the ellipsis before 'or to lose' creates a held breath — hope is briefly suspended before the counterweight of genuine risk is named.",
+      "pov": "Narrator",
+      "question": "Maintains: Will Talia claim the kingdom the well revealed, or lose it?",
+      "listener_state": "The listener ends the PS in a state of activated, unresolved investment — they have a protagonist defined by hidden power, an antagonist committed to opposing her destiny at any cost, and a kingdom-level stakes frame that elevates this from personal romance to a story about who holds power over an entire realm. The 'or to lose' refuses to comfort the listener with certainty, which is the correct construction: the story is worth following precisely because the outcome is not guaranteed. The word 'kingdom' performs a final scale-expansion — what began as a servant girl looking in a well has become a contest over sovereign power. The listener carries the image of two possible futures: Talia as queen, Talia fallen — and the gap between those futures is where the story lives. The emotional posture is activated rooting: the listener is on Talia's side, aware of the forces against her, and carrying the open question of whether the magic well's vision was prophecy or cruelty."
+    }
+  ]
+}

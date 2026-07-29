@@ -1,0 +1,72 @@
+{
+  "code": "RCPI6370",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"I reject you, Princess Marcy! Get off of me, right now!\"",
+      "psychological_move": "This opening move drops the listener into the middle of an already-live confrontation with no preamble. The listener hears a male voice issuing a rejection — commanding, contemptuous, zero ambivalence — before they know anything about who is speaking or why. The effect is disorienting in a productive way: the listener must instantly construct a scene around a charged action. The rejection of a princess (a figure of high social status) by someone powerful enough to dismiss her effortlessly signals a social inversion that immediately generates curiosity about the power dynamics at play. The line does not explain itself; it demands the listener stay to find out.",
+      "pov": "Damon",
+      "question": "Opens: Who is this man, who is Marcy, and why is he rejecting a princess?",
+      "listener_state": "The listener is dropped mid-action with no context, which creates an alert, forward-leaning posture. They are asking: what is happening, who is speaking, what is the relationship? The contempt in the voice signals authority and removes ambiguity about who is dominant in this scene."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "As the fiercest alpha in the realm, no she-wolf could ever satisfy me. Especially not the Red Moon princess.",
+      "psychological_move": "This move steps back from the live confrontation to deliver a character frame: the voice belongs to the most powerful alpha in existence, and his standard is impossibly high. The phrase 'no she-wolf could ever satisfy me' operates simultaneously as a status claim and an implicit promise — it tells the listener that whoever eventually does satisfy him must be extraordinary. The singling out of the Red Moon princess as specifically beneath him amplifies the hierarchy: he is rejecting royalty, not just any match. This move plants the question of what could possibly crack this absolute certainty, priming the listener for the disruption to come.",
+      "pov": "Damon",
+      "question": "Opens: If no she-wolf can satisfy him, what kind of woman could? Maintains: Why is the princess specifically insufficient?",
+      "listener_state": "The listener now knows they are inside the POV of an apex male who has rejected a princess. The 'no she-wolf' impossibility framing creates a buried anticipatory question: what would it take to undo this certainty? The listener is beginning to root for whatever force will eventually challenge it."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Alpha Damon is my name. The Dark Howlers are my pack. And my greatest enemy, Alpha Edward of Red Moon…\n\nJust offered me his daughter's hand in marriage.",
+      "psychological_move": "This move delivers the full world-frame in a precise three-beat sequence: identity, allegiance, and the central irony of the plot. The structure (name, pack, enemy) builds authority before landing the twist. The deliberate enjambment — 'my greatest enemy… Just offered me his daughter's hand' — uses the paragraph break as a dramatic pause that stretches the surprise. The enemy-offering-his-daughter construction is inherently unstable and politically fraught: it forces alliance and enmity into the same space. The listener immediately senses that this arrangement will produce conflict and that Damon is not simply walking into a marriage — he is walking into a trap he is choosing to spring.",
+      "pov": "Damon",
+      "question": "Opens: Why would an enemy offer his daughter in marriage? What does this political trap look like from the inside?",
+      "listener_state": "The listener now has a complete setup: a dominant alpha, his enemy pack, and a politically charged marriage offer. The world feels dangerous and complicated. The opening rejection of Marcy retroactively snaps into place — it is a moment from within this arranged-marriage context, and the listener can now replay it with understanding."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "The Red Moon Alpha called it peace. I called it an opportunity.",
+      "psychological_move": "This two-line contrast performs a reframe: it shows the listener that Damon is not a passive actor in this marriage but a strategic one who sees through his enemy's framing. The contrast between 'peace' and 'opportunity' reveals competing interpretations of the same event, signaling that Damon is playing a different game than Edward thinks. This is a classically seductive narrative move — the protagonist who is not a pawn but a player. The extreme compression (two clauses, zero elaboration) signals intelligence; long explanations would dilute the effect. The listener is now aligned with a man who is smarter than the situation arranged around him.",
+      "pov": "Damon",
+      "question": "Opens: What is his plan? How does he intend to exploit the opportunity?",
+      "listener_state": "The listener has moved from observing Damon to actively aligning with him. He is not just dominant — he is strategic. This raises the stakes considerably: the listener is now invested in what his plan is and whether it will work. They are leaning forward, waiting for the plan to be revealed."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "I planned to destroy their power, disgrace their pack princess, and walk away untouched.",
+      "psychological_move": "This move delivers the three-part plan in the specific form that makes the later disruption maximally painful. 'Destroy their power, disgrace their pack princess' establishes a predatory intent — he is not a hero seeking peace but a strategist seeking destruction. The crucial phrase is 'walk away untouched': this is the precise promise that fate will shatter. The listener subconsciously registers 'untouched' as the element most likely to be violated — the more absolute the declaration of invulnerability, the more certain the eventual loss of control. The plan also makes him morally complex, which increases fascination rather than reducing sympathy.",
+      "pov": "Damon",
+      "question": "Opens: Will he succeed? What will prevent him from walking away untouched?",
+      "listener_state": "The listener now holds the complete villain's plan and knows, from narrative convention, that 'walk away untouched' is the phrase that will be broken. There is a pleasurable anticipatory tension — they know something Damon does not yet know about himself. He believes he is in control; the listener already suspects he is not."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "Then, one wolfless omega stepped into my path… And I lost all interest in the princess I was meant to marry.",
+      "psychological_move": "This is the pivot move that detonates the entire setup built in moves 1-5. 'Wolfless omega' is the key disruption: she is at the bottom of the social hierarchy (omega), and she lacks the defining mark of wolf-kind (wolfless), yet she is the one who stops the realm's fiercest alpha cold. The ellipsis creates a beat of held breath before the consequence lands. 'Lost all interest' is deliberately passive — he did not choose to lose interest, it simply happened to him, emphasizing compulsion over agency. This move directly fulfills the implicit promise of move 2 ('no she-wolf could satisfy me') by introducing the exception in the most improbable form: not a rival princess or powerful alpha's daughter, but a wolfless servant.",
+      "pov": "Damon",
+      "question": "Opens: Who is this wolfless omega? Why does she affect him so completely? Closes: Whether Marcy is the central romantic figure (she is not).",
+      "listener_state": "The listener experiences a jolt of surprise and recognition — the 'impossible to satisfy' alpha has been stopped by the least likely candidate. The question of who this wolfless omega is and why she alone breaks his certainty is now the fully active question. The listener's curiosity has shifted entirely away from the Marcy situation and onto this new character."
+    },
+    {
+      "move_number": 7,
+      "verbatim_text": "The moment I smelled her scent, my wolf howled the words I never wanted to hear:\n\n\"My fated mate!\"",
+      "psychological_move": "This move provides the supernatural mechanism for the disruption: the mate bond. 'The moment I smelled her scent' specifies that this is involuntary and instantaneous — a biological and mystical compulsion, not a choice. 'My wolf howled the words I never wanted to hear' is the critical framing: the mate bond is experienced not as a gift but as a verdict. His wolf's recognition is his own loss of the future he planned. This creates a structural tension between his two selves — the calculating alpha who wants to remain untouched and the wolf who has already claimed a mate. The paragraph break before 'My fated mate!' gives the declaration its own visual weight, making it land as a sentence rather than a discovery.",
+      "pov": "Damon",
+      "question": "Opens: Why didn't he want a mate? What will this compulsion cost him? Maintains: Who is she — will she feel the bond, given that she is wolfless?",
+      "listener_state": "The listener now knows the mechanism: this is a fate bond, not mere attraction, and Damon is actively unwilling. The 'never wanted to hear' framing generates empathy for his conflict — he is not a simple romantic lead but a man fighting his own nature. The compulsion frame also introduces the wolfless detail as a new problem: if she has no wolf, will she feel the bond at all? That question is now live and unresolved."
+    },
+    {
+      "move_number": 8,
+      "verbatim_text": "Princess Marcy thought I was her destiny. But fate had other plans.",
+      "psychological_move": "This closing move performs a double function: it resolves the Marcy setup with elegant ironic finality (she believed she was his destiny — she was wrong), and it opens the actual story (fate has different plans, unstated). The phrase 'fate had other plans' is deliberately incomplete — it does not specify who fate chose or what the plans are. This open-endedness is the move's entire mechanism: it positions Q1 as the space where fate's actual design will be revealed. It also retroactively reframes everything the listener has heard: the marriage, the rejection of Marcy, the wolfless omega — all of it now reads as fate's machinery in motion, larger than any single character's plan.",
+      "pov": "Narrator",
+      "question": "Opens: What exactly are fate's other plans? What happens when Damon pursues the wolfless omega while formally engaged to Marcy? Closes: Whether Marcy is the primary romantic figure (definitively no).",
+      "listener_state": "The listener arrives at Q1 carrying multiple active questions simultaneously: Who is the wolfless omega and will she feel the mate bond without a wolf of her own? How will Damon reconcile his plan to use and discard the princess with his compulsion toward the omega? Why is the omega wolfless — abuse, suppression, something darker? The listener is positioned firmly in Damon's perspective and wants him to find her, already sensing the obstacles: the princess, the enemy alpha, his own refusal to want a mate. The 'fate had other plans' close functions as a micro-promise that the story ahead is not the expected arranged-marriage narrative but something more complicated and surprising. The listener enters Q1 alert, curious, emotionally aligned with the man hunting for a woman he cannot explain and does not yet know how to want."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5650",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "They said a she-wolf who couldn't go into heat was broken. Useless.",
+      "psychological_move": "The PS opens by delivering the pack's collective verdict through reported speech — 'they said' — immediately establishing that Talia's status has been judged, named, and sentenced by the community as a whole rather than by a single antagonist. The grammatically isolated sentence 'Useless.' lands like a verdict after a trial: its separation from the preceding sentence performs the same social isolation it describes. The word 'broken' carries biological shame — a body that malfunctions — while 'useless' carries social shame — no value to others. Together they establish a double condemnation. The mechanism is social identification: the listener absorbs the pack's judgment and begins to orient toward how this verdict will shape Talia's treatment. Because the verdict is collective ('they'), it feels totalizing and inescapable.",
+      "pov": "Talia",
+      "question": "Opens: What did being labeled broken and useless mean for Talia's life?",
+      "listener_state": "The listener enters Talia's world through a community verdict, feeling the weight of institutional rejection. They are primed for identification and are orienting toward Talia as an underdog against a unanimous social consensus."
+    },
+    {
+      "verbatim_text": "That's what I was. The girl no Alpha would ever touch. The girl no wolf would ever claim.",
+      "psychological_move": "The shift from 'they said' (third person, external verdict) to 'that's what I was' (first person, internal acceptance) is the critical moment of self-betrayal in this PS. Talia does not resist the label — she has absorbed it completely, and this acceptance is more devastating than the verdict itself because it closes the gap between what the community believes and what she believes about herself. The anaphoric parallelism of 'The girl no Alpha would ever touch / The girl no wolf would ever claim' rhythmically hammers the double rejection across two axes simultaneously: Alpha = romantic partner and wolf = innate spiritual identity. The repetition of 'no' creates a meter of negation that makes each line feel like a door closing. 'Touch' and 'claim' introduce the full spectrum of what she is denied — physical intimacy and ontological belonging — and neither is a soft deprivation: both words carry weight about what it means to be wanted and recognized as real.",
+      "pov": "Talia",
+      "question": "Maintains: What did being labeled broken and useless mean for Talia's life?",
+      "listener_state": "The listener now feels the internalized shame — not just what was done to Talia but what she believes about herself. This deepens identification for any listener who has ever accepted a verdict they were given rather than resisting it. The anaphoric rhythm leaves a residue of negation."
+    },
+    {
+      "verbatim_text": "So when mating season came… they didn't give me flowers. They gave me a pig. And told me to make do.",
+      "psychological_move": "This move delivers abstract cruelty in concrete, visceral form — the specific humiliation that makes everything prior feel real. 'Flowers' are the established currency of romantic worthiness in this world, so 'they gave me a pig' is not just degradation but ritual inversion: the symbol of fertility and romance replaced with livestock, a mockery of the entire mating ceremony. The construction 'they didn't give me flowers / they gave me a pig' sets up expectation and subverts it in a single beat — the listener feels the same whiplash Talia felt. But the cruelest element is 'And told me to make do': it is casual. Not even dramatic cruelty — just the mundane practicality of people who have fully stopped seeing Talia as a person. The ellipsis after 'So when mating season came…' gives the listener a micro-beat of false anticipation, sharpening the impact of the reversal that follows. This move converts the listener's sympathy into active moral outrage.",
+      "pov": "Talia",
+      "question": "Closes: What did being labeled broken mean in practice? Opens: What happened after this humiliation?",
+      "listener_state": "The listener is in active moral outrage, feeling the specific indignity of the pig as mating gift — not a vague cruelty but a precisely designed one. The casual register of 'make do' lingers as its own form of violence. The listener now wants Talia to be rescued or vindicated — emotional investment is fully secured."
+    },
+    {
+      "verbatim_text": "But something happened that night. Something impossible.",
+      "psychological_move": "The word 'but' performs a complete gear shift, signaling that the degradation narrative is about to break. 'Something happened' is deliberately vague, withholding specifics to create forward pull rather than delivering information. The second sentence — 'Something impossible' — then amplifies the mystery through an adjective that carries double meaning in context: impossible by whose rules? By the pack's rules that labeled her broken? The word 'impossible' directly contradicts the social verdict established in the first two moves — if Talia was 'broken,' then the language of the impossible implies the pack's taxonomy of her is about to be disproven. The two-sentence fragment structure creates a suspense rhythm — each sentence is a micro-pause that withholds the revelation. This move teaches the listener to lean forward.",
+      "pov": "Talia",
+      "question": "Opens: What impossible thing happened to Talia that night?",
+      "listener_state": "The listener leans forward. The 'but' signals relief might be coming after the cruelty of the pig scene, and 'something impossible' converts passive sympathy into active curiosity — the listener is now pulling the story forward rather than being moved through it."
+    },
+    {
+      "verbatim_text": "Because now… my body is burning like I was chosen.",
+      "psychological_move": "This is the closing paradox and the entire psychological bet of PS 2. 'My body is burning like I was chosen' — 'burning' carries dual meaning (mating heat, desire, awakening) and directly inverts the earlier claim that she could not go into heat, the biological fact the pack used to declare her broken. The phrase 'like I was chosen' is precisely constructed: not 'I was chosen' (which would be certain and declarative) but 'like I was chosen' (phenomenological, sensory, still uncertain) — this formulation preserves mystery while delivering the emotional payoff, leaving the agent of choosing unnamed and therefore all the more compelling. The ellipsis after 'Because now…' performs a micro-hesitation, as if Talia herself can barely form the words, giving the listener the experience of Talia's disbelief in real time. The word 'chosen' carries the full weight of everything denied in Move 2 — she was the girl no Alpha would touch, no wolf would claim — and now her body is behaving as if fate has overruled the pack. This final line opens the central installation question (who chose her? what does it mean?) without answering it, making continuation the only way to resolve the tension.",
+      "pov": "Talia",
+      "question": "Opens: Who chose Talia, and what will her body burning mean for her fate?",
+      "listener_state": "The listener is in a state of suspended anticipation, experiencing the same disbelief Talia expresses. After maximum degradation — the pig, the casual cruelty — the pivot ('but something happened') promised relief, and 'my body is burning like I was chosen' delivers it in paradox form: satisfying and radically incomplete at the same time. The word 'chosen' reactivates all of Move 2's specific deprivations as promises that may now be fulfilled — the girl no Alpha would touch, the girl no wolf would claim, now apparently chosen by fate itself. The listener is in an active unresolved-question state — who chose her, what will it mean, how will the pack respond — and that state can only be resolved by continuing to listen. The emotional arc of the PS is complete: from verdict, to internalization, to humiliation, to impossible turn, to paradox payoff."
+    }
+  ]
+}

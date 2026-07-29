@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5605",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"You're just a wolfless omega nobody…\nYou don't even deserve to even speak the name of my alpha!\"",
+      "psychological_move": "Opens with a direct verbal assault from the pack princess, establishing the social hierarchy through layered humiliation. The phrase 'wolfless omega nobody' compounds three distinct layers of diminishment — species-deficient (wolfless), social rank (omega), and existential worth (nobody) — in a single breath, collapsing Talia's identity to pure negation. The escalation to 'you don't even deserve to speak the name of my alpha' weaponizes language itself: Talia is so low that even auditory proximity to power is a trespass. The quoted speech form is precise — it drops the listener directly into Talia's ear, bypassing narration and forcing immediate, unmediated identification with the shame of being addressed this way.",
+      "pov": "Talia",
+      "question": "Opens: Who is this alpha whose name is so sacred it cannot be spoken by someone as low as Talia?",
+      "listener_state": "The listener is jolted into Talia's position of maximum social abasement. The cruelty is immediate and specific — a named prohibition that underlines how little she is worth. The listener feels the injustice viscerally and is already primed to root for Talia's inversion."
+    },
+    {
+      "verbatim_text": "My pack princess tried to bury me alive.",
+      "psychological_move": "A single sentence escalates in exactly one beat from social humiliation to attempted murder. The declarative matter-of-factness — no hedging, no emotional inflation — is the key psychological lever: Talia states it the way someone states a fact about weather, which implies this level of violence is her norm. The word 'tried' does double work: it signals Talia survived (micro-relief), while the how-she-survived remains hanging open (forward pull). The brevity and flatness after the quoted cruelty of Move 1 creates a tonal whiplash that makes the violence land harder than dramatized description would.",
+      "pov": "Talia",
+      "question": "Maintains: How did Talia survive? Why would the pack princess want her dead?",
+      "listener_state": "The listener absorbs the stakes upgrade — this is mortal danger, not mere cruelty. The flatness of the delivery creates an uncanny undertow: is this simply normal for Talia? That implication deepens the horror and the identification."
+    },
+    {
+      "verbatim_text": "Princess Marcy loved Alpha Damon.\nBut Damon loved no one.\nAnd I… Was nobody.",
+      "psychological_move": "Three short sentences establish the complete social geometry in deliberate descending order of power. Marcy desires Damon (desire projected upward toward someone above her), Damon is emotionally unavailable — he transcends even desire, he exists in self-contained dominance — and Talia is off the map entirely: not even a rival, not even a subject, she is outside the social ledger. The structural descent performs the argument: desire → indifference → absence. The pause built into 'And I… Was nobody' is not punctuation — it is Talia hesitating before claiming even that noun for herself, as if 'nobody' requires courage to assert. The listener absorbs the complete impossibility of what is about to happen.",
+      "pov": "Talia",
+      "question": "Maintains: What could possibly connect Talia to a world of pack royalty and powerful alphas if she is not even a participant in it?",
+      "listener_state": "The listener feels the weight of Talia's non-status. She is below the level of rivals, below the level of participants. The stage is set for an inversion that will be all the more dramatic for how complete the dispossession is."
+    },
+    {
+      "verbatim_text": "So when I fell into the Cave of Wonders and accidentally rubbed the magic lamp…\nWhose fated mate did the Moon Goddess reveal?",
+      "psychological_move": "The pivot arrives as a rhetorical question, which is psychologically more powerful than a direct statement because it makes the listener co-participant in the wondering rather than passive recipient of information. 'Accidentally' is a precision word — it strips Talia of intentional agency, making the fate-revelation a pure unearned gift, which intensifies the 'chosen' paradox: the person who least sought it was chosen. 'Fell into' rather than 'entered' continues the pattern of things happening to Talia rather than Talia acting, which frames her entire story as fate operating on a passive vessel. The question mark at the end is a micro-cliffhanger embedded within the PS — the answer is withheld for exactly one more beat.",
+      "pov": "Talia",
+      "question": "Opens: Whose fated mate did the Moon Goddess reveal — the answer is suspended at the pivot point",
+      "listener_state": "The listener is now in active suspense, leaning forward. The rhetorical question makes them co-participants in the wondering. They are already rooting for the answer to be Talia, and the PS holds that answer one beat longer."
+    },
+    {
+      "verbatim_text": "A silver wolf fated to the most powerful alpha in the realm…\nBut I don't even have a wolf.\nCould this really be my destiny?",
+      "psychological_move": "The revelation arrives not as a direct answer but as a description of the mate — 'a silver wolf fated to the most powerful alpha in the realm' — which forces the listener to make the logical connection themselves (the lamp revealed this to Talia, therefore she is that silver wolf). Self-derived conclusions create deeper conviction than stated ones. The ellipsis holds the breath one more beat before the devastating contradiction: 'But I don't even have a wolf.' This is the central paradox and the entire PS's payload — the fated bride of the most powerful alpha is a wolfless nobody. The word 'But' performs the impossibility as a collision rather than an explanation. The closing question 'Could this really be my destiny?' is not rhetorical — it is genuine disbelief, and it invites the listener into Talia's uncertainty as a proxy for their own. The silver wolf detail is a hidden promise: it implies she has potential she doesn't yet know about, giving the impossibility a forward-facing resolution shape.",
+      "pov": "Talia",
+      "question": "Maintains: Can a wolfless omega truly be the fated mate of the realm's most powerful alpha — and how can this impossibility be resolved?",
+      "listener_state": "The listener ends in a state of suspended impossibility — they want the answer to be yes, but the internal logic says no. The silver wolf detail is tantalizing because it implies Talia has hidden potential waiting to be awakened, giving the paradox a resolution shape even while leaving it unresolved. The closing question keeps the listener inside Talia's consciousness, experiencing her disbelief alongside her rather than watching from outside. The emotional posture is hopeful disbelief mixed with hunger for resolution — the listener has been given enough to understand the full stakes (most powerful alpha, wolfless omega, fate as the override) and enough impossibility to feel genuine narrative tension that only continuing the story can resolve."
+    }
+  ]
+}

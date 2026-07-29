@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3381",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "My faith in the Moon Goddess got me executed.",
+      "psychological_move": "This is a causality-inversion hook — the listener expects faith to bring reward, not death, and this sentence weaponizes that expectation by reversing it in a single clause. The word 'executed' is precise and formal, implying judgment by institutional authority rather than random violence, which makes the injustice feel systemic and therefore more threatening and unjust. The phrase 'got me executed' uses casual, almost conversational phrasing to describe extreme violence, creating tonal dissonance that forces the listener to register the horror twice — once at the content and once at the speaker's flat affect. This combination of paradox (faith = execution) and tonal mismatch sets up immediate identification: the listener is with a narrator who has been through something so extreme that ordinary emotional registers no longer apply.",
+      "pov": "Talia",
+      "question": "Opens: How does faith lead to execution?",
+      "listener_state": "The listener is jarred into attention by the inversion of a fundamental expectation. They feel both disturbed and curious — disturbed by the violence, curious about the world that would punish faith with death."
+    },
+    {
+      "verbatim_text": "Burned alive.",
+      "psychological_move": "Two-word sentence fragment is a maximum-compression pressure technique — there is no syntactical padding, no subordinate clause, no softening context. The listener receives the image at full force before the mind can buffer it. 'Burned alive' is one of humanity's most universally feared deaths, invoking a primal terror response that bypasses intellectual processing and lands directly in the body. The fragmentation also mirrors the experience of shock itself — thought cut short, incomplete, unresolved — which creates mimetic alignment between the form and the content. This sentence transforms the abstraction of 'executed' into a specific, visceral, physical reality.",
+      "pov": "Talia",
+      "question": "Maintains: How does faith lead to this?",
+      "listener_state": "Visceral horror. The image lands in the body before the mind can process it. The listener is now physically engaged, not just intellectually curious."
+    },
+    {
+      "verbatim_text": "I should have died.",
+      "psychological_move": "This is the survival-paradox setup — the listener already knows the narrator is speaking, which means she survived, so 'I should have died' explicitly frames that survival as anomalous, unnatural, or destined. The word 'should' does precise work: it confirms the severity of what happened (this was genuinely fatal-level harm, not a close call) while simultaneously opening the door to the miraculous or the fated. By asserting what the normal outcome would have been, the sentence primes the listener to accept whatever anomalous explanation comes next as earned rather than arbitrary. The past-tense framing places the moment of expected death in the past — it is already over, which means the anomaly has already occurred.",
+      "pov": "Talia",
+      "question": "Closes: Did she survive? Opens: Why and how did she survive?",
+      "listener_state": "Anticipation and forward lean. The paradox is now fully activated — the listener needs the resolution. Curiosity spikes sharply."
+    },
+    {
+      "verbatim_text": "Instead, I became the thing he fears most:",
+      "psychological_move": "'Instead' is one of the most powerful pivot words in PS writing — it performs a complete narrative reversal in a single syllable, flipping Talia from victim to threat in one breath. 'The thing he fears most' introduces an unnamed 'he' (an oppressor, an Alpha, a power figure) and reframes Talia's survival not as her good fortune but as his catastrophe — her continued existence is now defined by its effect on her enemy's terror. This is the power-inversion move: the person who was supposed to die is now the thing that causes fear. The colon at the end is a deliberate suspension structure — it creates an enforced beat where the listener must hold the anticipation before the reveal arrives. The shift from suffering-Talia to threatening-Talia begins here.",
+      "pov": "Talia",
+      "question": "Maintains: How did she survive? Opens: Who is 'he'? What does she represent that he fears?",
+      "listener_state": "The power shift registers clearly. The listener feels the flip from victim to threat and is energized by it — excitement and mystery build simultaneously as the unnamed 'he' generates a new question."
+    },
+    {
+      "verbatim_text": "Proof that the Wolf King was coming to claim me.",
+      "psychological_move": "This is the revelation-and-promise close, performing three distinct psychological functions in one compressed sentence. First, 'Proof' frames her survival as logical confirmation of something cosmically pre-written, not miracle or luck but evidence — which activates the listener's desire for inevitability, the satisfaction of a universe that is ordered and purposeful rather than random. Second, 'Wolf King' introduces the male lead as mythic and supreme — not just an Alpha but a King, the apex of power in this world — which scales the fantasy proportionally: the most powerful being in existence is the one who is coming. Third, 'coming to claim me' is the seductive core of the entire PS — 'claim' is possessive and dominant, activating the fantasy of being chosen, pursued, and owned without negotiation by the most powerful being available. The present continuous 'coming' keeps him in motion, already en route before the story has properly started, which means the listener is entering a world where the decisive event is already underway. All three functions — cosmic order, supreme power, possessive pursuit — converge on one image: Talia's survival was not an accident but a signal, and the signal has already been answered by a Wolf King who is already moving toward her. The listener does not need to be convinced to stay — they are already inside the fantasy, already asking not 'will he find her' but 'what happens when he does.'",
+      "pov": "Talia",
+      "question": "Closes: Why did she survive? Opens: Who is the Wolf King? What happens when he arrives? Will she survive being claimed by him?",
+      "listener_state": "The listener is now inside the fantasy — identification is complete and the premise is accepted without resistance. They are Talia: the unlikely survivor, the one who was supposed to die but didn't, now carrying inside them proof that something enormous is already coming. The combination of survival, divine selection, and the approach of a dominant possessive mate activates identification, desire, and forward momentum simultaneously. The listener feels chosen by proxy. The forward question is no longer about whether she will be found — the Wolf King is already coming — but about what being claimed by him will cost and require. This is the PS doing its fullest work: converting the listener into a committed audience member who is already thinking about what comes after the arrival, not whether it will happen."
+    }
+  ]
+}

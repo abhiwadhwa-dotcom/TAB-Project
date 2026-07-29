@@ -1,0 +1,43 @@
+{
+  "code": "RCPI4162",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Damon awoke with a thunderous roar that shook the entire Dark Howlers packhouse to its core.",
+      "psychological_move": "Opening with a physical eruption rather than a cognitive observation, this move establishes Damon as a force of nature driven by something beyond rational control. The word 'thunderous' carries acoustic weight — it is not just a roar, it is a roar that vibrates architecture, that reshapes the physical world. 'Shook... to its core' is a double meaning: the literal structural vibration and the metaphor of something foundational being destabilized. The listener's first impression of Damon is not 'calculating Alpha' but 'creature compelled by something larger than himself.' This paradox — the most powerful man in the realm losing control in his sleep — creates immediate fascination and opens the core question: what force could do this?",
+      "pov": "Damon",
+      "question": "Opens: What force is powerful enough to awaken this Alpha with a thunderous roar? What has reached him even in sleep?",
+      "listener_state": "The listener is jolted into attention. They sense enormous stakes — something is pulling at the most powerful Alpha in the realm from the very first line. There is excitement and unease in equal measure: power is being disturbed, not wielded."
+    },
+    {
+      "verbatim_text": "He tore through the dark forest, forging for a scent he couldn't comprehend, only to find a mass grave of slain Ironfangs. A once mighty pack.",
+      "psychological_move": "This move performs double duty with elegant efficiency. 'A scent he couldn't comprehend' reinforces that Damon is not in control — he is being pulled by something beyond his understanding, which paradoxically makes him more compelling rather than less. Then 'a mass grave of slain Ironfangs' delivers a stunning reveal: whoever left this scene possesses power that shocks even an Alpha of Damon's caliber. The elegiac fragment 'A once mighty pack' slows the listener, making them feel the scale of the carnage. The juxtaposition — Damon following an incomprehensible scent and discovering evidence of impossible power — creates an implicit, thrilling question: could this same force, this scent, be responsible for the graves?",
+      "pov": "Damon",
+      "question": "Opens: What created this carnage? Is Damon's mate the source of this impossible power?",
+      "listener_state": "The listener is now tracking two simultaneous mysteries: Damon's uncontrollable compulsion and the mass grave. They feel fascinated and slightly unsettled — a power has entered the story that transcends normal werewolf hierarchy, and it may be attached to the mate."
+    },
+    {
+      "verbatim_text": "Alpha Damon shook his head. But then the aroma returned. The scent that made his heart howl.",
+      "psychological_move": "The brief 'shook his head' — Damon's attempt to rationalize or dismiss what he is experiencing — serves as a false beat that makes the aroma's return hit harder. This is a classic push-pull mechanism: the listener briefly believes he might walk away from the mystery, and then the scent pulls him back with greater force than before. The phrase 'made his heart howl' is a critical escalation: it is not his wolf that howls (the instinctual animal) but his heart (the emotional core). This elevates the bond from primal instinct to something deeper and more human, hitting the emotional register TAB listeners are seeking. Using the definite article 'the aroma' rather than 'an aroma' creates intimacy and inevitability — as if the listener already knows which one, already shares Damon's recognition.",
+      "pov": "Damon",
+      "question": "Maintains: Whose scent is this? What is happening to Damon?",
+      "listener_state": "The listener feels the pull of the scent almost physically. The pause-and-return structure mirrors Damon's own experience, making them feel his compulsion from the inside. They want to know what — who — smells like this, and the word 'heart' has moved them from curiosity into longing."
+    },
+    {
+      "verbatim_text": "\"Mate!\"",
+      "psychological_move": "Isolation is the entire mechanism here. A single word on its own line performs a detonation. All the tension built across the previous three moves — the roar, the incomprehensible scent, the mass grave, the heart that howls — collapses into this one word. In TAB's universe, 'Mate!' carries total narrative weight: fate, inevitability, a bond that cannot be refused. The exclamation mark marks it as eruption, not statement — this word is torn out of Damon, not chosen. Crucially, it closes the 'what is the scent?' question while simultaneously blowing open four new ones: Who is she? Where is she? Does she know? What will he do? The compression of the single-word move, following three moves of building tension, creates the maximum release.",
+      "pov": "Damon",
+      "question": "Closes: What is driving Damon? Opens: Who is this mate? Where is she? Will she accept him?",
+      "listener_state": "The listener feels a rush of recognition and excitement. Everything that came before now coheres, and that coherence is pleasurable. But the new questions — especially 'who is she?' — pull them immediately forward with renewed urgency."
+    },
+    {
+      "verbatim_text": "He would stop at nothing to find her. Even if she was a defenseless omega servant. Even if it meant starting a war.",
+      "psychological_move": "This closing move performs three psychological functions simultaneously. First, 'stop at nothing' establishes the unconditional nature of Damon's commitment — the listener understands this Alpha will not be deterred by any obstacle. Second, 'Even if she was a defenseless omega servant' does significant narrative work: it hints at exactly who she is (listeners following the story know Talia is an omega servant), and it frames this as a deliberate transgression of pack hierarchy — the most powerful Alpha willing to claim the most powerless servant as his fated mate. This cross-status pairing is the core romantic engine of TAB and naming it explicitly here crystallizes the central premise. Third, 'Even if it meant starting a war' escalates stakes to civilizational scale, giving the romance world-altering weight. The anaphoric 'Even if... Even if...' builds rhythmic momentum, making Damon's resolve feel absolute and cumulative — each repetition lands harder than the last.",
+      "pov": "Narrator",
+      "question": "Opens: Will claiming her truly start a war? What sacrifice will this bond demand of both of them?",
+      "listener_state": "The listener is now fully invested in the central conflict. They understand the cross-status romantic premise — the most powerful Alpha claiming a powerless omega servant — and they feel the weight of what this will cost. The final word 'war' leaves them in a state of romantic excitement crossed with narrative dread: they want this bond to happen but they also sense the devastation it will unleash. The anaphoric 'Even if' structure has made them feel Damon's absolute resolve, which is both comforting — he will never stop — and alarming — nothing will stop him, including war. They are compelled to listen to find out if this mate is Talia and what happens when these two worlds collide. The PS has delivered a complete emotional arc: primal disruption, mystery, compulsion, revelation, and unconditional commitment."
+    }
+  ]
+}

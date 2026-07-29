@@ -1,0 +1,50 @@
+{
+  "code": "RCPI4643",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Damon entered the psychic's shop, with his Beta close behind.",
+      "psychological_move": "This opening move performs a POV shift — the listener is repositioned from bystander to witness of power in motion. The title 'Alpha' precedes the name, enforcing hierarchy before the man himself is introduced; the listener meets Damon as a rank before they meet him as a person. 'With his Beta close behind' reinforces that this figure commands loyalty and does not move unguarded — he is both powerful and attended. The move plants structural expectation: an Alpha entering the space where prophecy lives (established in PS1) charges the scene with latent significance before a single thing happens.",
+      "pov": "Narrator",
+      "question": "Opens: What is Alpha Damon doing at the psychic's shop?",
+      "listener_state": "The listener is in a posture of anticipatory watch — they are tracking power entering a charged space. The question of why this specific Alpha is here feels consequential because the figure introduced carries authority, not just curiosity."
+    },
+    {
+      "verbatim_text": "Something lingered in the air. Old. Powerful. Alive.",
+      "psychological_move": "The three staccato fragments — 'Old. Powerful. Alive.' — enact a percussive rhythm that slows the listener into sensory presence; the periods land like heartbeats. 'Lingered' implies persistent trace, not a momentary flash — something was here and has not fully left. Each adjective escalates: 'Old' suggests history that predates this moment; 'Powerful' signals force beyond the ordinary; 'Alive' is the most uncanny — air and atmosphere described as animate creates the feeling of presence-without-body. The move creates shared sensory experience between Damon and the listener: both register 'something' before either can name it.",
+      "pov": "Narrator",
+      "question": "Maintains: What is the something in the air — and will Damon be the one who can sense it?",
+      "listener_state": "The listener has been slowed into heightened sensory attention; the PS has asked them to feel rather than watch. A quality of the uncanny settles — presence where there should be only empty space."
+    },
+    {
+      "verbatim_text": "The mystic sensed nothing.",
+      "psychological_move": "This four-word sentence performs a structural inversion: the expert, the designated perceiver, the woman whose professional identity is sensing the unsensable, registers nothing. The brevity is deliberate — flat, declarative, final, like a verdict. It creates a productive incongruity in the listener's mind: the palpable 'old, powerful, alive' thing that the narration just gave them cannot be detected by the one person who should detect it. This failure implicitly redirects attention — if not Cassandra, then who? The move also pre-elevates Damon's wolf: whatever it is about to perceive will be shown to exceed the mystic's own capacity.",
+      "pov": "Narrator",
+      "question": "Maintains: If the mystic cannot sense it, who can — and what is it?",
+      "listener_state": "The listener is in mild cognitive dissonance — they were handed the sense of something, then told the expert sees nothing. Curiosity sharpens; the resolution must come from somewhere unexpected."
+    },
+    {
+      "verbatim_text": "But inside Damon, his wolf rose—alert… hungry.",
+      "psychological_move": "The pivot word 'But' registers the contrast immediately and signals something different happening inside the Alpha's body. The phrase 'inside Damon' performs an intimacy move: the listener is taken past the controlled exterior into the animal beneath — past rank, past composure, into the primal. 'His wolf rose' is kinetic, not passive: this is an animal coming to attention, elevating, orienting. The em-dash before 'alert… hungry' creates a deliberate beat — a breath — before the two adjectives land with precision. 'Alert' is predator-posture: locked on a target, fully present; 'hungry' carries desire, need, urgency that is not just physical but searching. The two together position the wolf at the cusp of a recognition it is about to name.",
+      "pov": "Damon",
+      "question": "Opens: What exactly is the wolf sensing — and why is it responding this way?",
+      "listener_state": "The listener has moved from observer to passenger inside Damon's body. The wolf's rising is muscular and immediate — 'alert… hungry' registers as a state change, not description. Anticipation is now fully internal, felt rather than watched."
+    },
+    {
+      "verbatim_text": "\"Mate\".",
+      "psychological_move": "A single-word declaration presented in quotation marks and followed by a period — not an ellipsis, not a question mark, but a full stop. The period is the entire psychological mechanism: this is certainty, not inquiry. The wolf does not ask or wonder; it declares. In the werewolf genre, 'mate' is the highest-stakes recognition event — the fated bond — and compressing it into one syllable with final punctuation gives it the weight of fate itself arriving. Everything in this PS before this word was approach and atmosphere; this word is the destination. The single-word unit also creates a caesura in the listener's mind — a pause where the full cascade of implications can assemble: Damon has a mate; his wolf recognized her in this space; she is connected to the psychic's domain; and the wolfless servant from PS1 is the available answer.",
+      "pov": "Damon",
+      "question": "Closes: What triggered the wolf's rising. Opens: Who is Damon's mate — and was she here?",
+      "listener_state": "The listener is at maximum recognition intensity — one word has delivered an entire architecture of implication. Any listener who heard PS1 can make the connection to Talia; the structural parallel between the shop, the prophecy, and the Alpha's wolf converges into pleasurable dramatic irony."
+    },
+    {
+      "verbatim_text": "She had been here. And now—she was gone.",
+      "psychological_move": "The final move performs a double reversal: recognition delivered, then immediately denied. 'She had been here' is past tense — the mate existed in this space — but the tense itself enacts the missed connection; the word 'had' carries the quality of something just missed, a door just closed. 'And now—she was gone' uses the same em-dash structure as Move 4's 'alert… hungry,' but here the dash creates absence rather than intensity — it is the gap between presence and loss, enacted in punctuation. 'Gone' as the closing word refuses resolution with intention: the PS does not end with Damon finding his mate; it ends with him knowing she was close and is now out of reach. This produces the strongest possible compulsive pull for the listener — the mate exists, was here, is gone, and must now be found.",
+      "pov": "Narrator",
+      "question": "Opens: Where is Damon's mate — and will he find her before it is too late?",
+      "listener_state": "The listener is left in suspended longing and directional urgency. They have just experienced, alongside Damon, the recognition of a fated mate — and then, immediately, her loss. The past-tense 'she had been here' makes the listener feel the temporal gap as a real absence, not just a narrative beat. 'And now—she was gone' closes the PS on an open wound rather than a cliffhanger: the danger is not threat but distance, not violence but missed proximity. The listener who heard PS1 knows Talia was in this shop; the pieces are available to connect, which adds a layer of dramatic irony where the listener is fractionally ahead of Damon. The PS closes with a clean directional compulsion: there is a mate, she was near, she is now gone, and the entire engine of the story is powered by the urgency of that gap."
+    }
+  ]
+}

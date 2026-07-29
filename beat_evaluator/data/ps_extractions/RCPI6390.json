@@ -1,0 +1,64 @@
+{
+  "code": "RCPI6390",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"How dare you stand before the sacred diadem?\" Marcy's scream echoed through the temple. \"You're a wolfless omega, Talia. You don't even deserve to look at it!\"",
+      "psychological_move": "This move drops the listener directly into active cruelty without a gentle introduction — no world-building, no context, just a scream. The word 'wolfless omega' performs double duty: it names Talia's exact degradation in pack-world terms and signals the social hierarchy governing this story. The phrase 'you don't even deserve to look at it' frames the sacred diadem as the object of the PS — access to something sacred is what is being contested. The scream 'echoing through the temple' adds a public dimension: this is not private abuse but social erasure performed before witnesses, maximizing the humiliation.",
+      "pov": "Narrator",
+      "question": "Opens: Who is Talia and why is she considered unworthy of the sacred object?",
+      "listener_state": "The listener is thrown mid-scene into injustice — they have not been warmed up to Talia gently but dropped into her humiliation. This triggers immediate identification with the underdog position. Marcy's power and Talia's powerlessness are established simultaneously in a single exchange. The sacred object (the diadem) is introduced as something Talia has no right to, which plants a question the PS will immediately subvert: is that actually true? The listener is poised to take Talia's side before they know anything else about her."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia lowered her head instantly. That was all she had ever done in the Red Moon pack. Stay invisible. Stay silent. Survive the humiliation.",
+      "psychological_move": "The three-beat imperative sequence — 'Stay invisible. Stay silent. Survive the humiliation.' — compresses an entire life of suffering into six words. Each imperative is a strategic retreat from existence rather than a fight or escape. The key word is 'humiliation' in the final beat: she is not just enduring pain but shame, meaning she has internalized the social verdict against her. The phrase 'That was all she had ever done' establishes that this is not an acute bad moment but a chronic condition — a way of being, not a single event. This distinction is psychologically crucial: chronic suffering activates deeper empathy than situational suffering.",
+      "pov": "Talia",
+      "question": "Maintains: Is this all Talia can do — just survive and endure?",
+      "listener_state": "The listener now feels the weight of Talia's history rather than just her present moment. The three imperatives read like a survival mantra she repeats to herself — which means she has had to repeat it many times. The listener's protective instinct is activated: they want her to have more than this. The move efficiently sets up the maximum possible contrast for the reversal that follows — a person who has accepted invisibility as her only strategy is the ideal subject for an object that unexpectedly chooses her."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Marcy laughed coldly. \"The sacred diadem destroys anyone unworthy enough to touch it.\" But Marcy didn't know the truth.",
+      "psychological_move": "The cold laugh before the sentence signals that Marcy's cruelty is pleasurable to her, not merely instrumental — this is not discipline, it is enjoyment. The threat introduces stakes: touching the diadem without worthiness brings destruction. But the final sentence — 'But Marcy didn't know the truth' — is the structural pivot of the PS. It is a narrator intrusion that functions as a contract: what is about to happen will contradict what Marcy believes. The listener is made into a co-conspirator with the narrator, positioned to anticipate the reversal rather than just watch it happen. This shift from observer to foreknowing audience is a key engagement mechanism.",
+      "pov": "Narrator",
+      "question": "Opens: What is the truth Marcy doesn't know?",
+      "listener_state": "The listener's posture shifts here from witnessing suffering to anticipating reversal. The phrase 'Marcy didn't know the truth' is a narrative promise — the listener now knows something is coming that will contradict the established social order. They are no longer just sympathetic; they are invested and leaning forward. The dread established in Moves 1-2 begins converting into anticipation."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "The moment Talia's fingers brushed the silver crown… the temple had gone silent. The diadem had glowed for her. And in that single terrifying moment, Talia saw something that shook her to the core. Something she didn't understand. But the diadem had shown her fate.",
+      "psychological_move": "This is the central revelation move, structured in three escalating beats: silence (the world stops), glow (the sacred object chooses her), vision of fate (the cosmic confirms her significance). The ellipsis after 'silver crown' creates a micro-pause mimicking held breath in the temple. The modifier 'terrifying' is crucial — the diadem choosing her is not triumphant but frightening, which is psychologically honest and prevents this from becoming a simple power fantasy. 'Something she didn't understand' is the strategic incompletion: the listener is promised revelation but not given its content, forcing continuation. 'The diadem had shown her fate' elevates stakes from personal (she is chosen) to cosmic (her fate has been shown).",
+      "pov": "Talia",
+      "question": "Opens: What did the diadem show Talia? What is her fate?",
+      "listener_state": "This is the move where the listener's excitement peaks. The chronic suffering of Move 2 and the narrative promise of Move 3 are paid off: the wolfless omega the pack considers worthless is the one the sacred object chooses. But the move deliberately withholds the content of the vision, so satisfaction is incomplete — the listener has confirmation of Talia's hidden significance but not its meaning. They are in heightened curiosity mixed with Talia's own fear, which is the correct blend: they celebrate the reversal and worry about what it costs."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "If the pack ever discovered what happened inside that temple… she wouldn't survive the night.",
+      "psychological_move": "This single sentence converts the hopeful revelation of Move 4 into active mortal danger. The listener has just experienced Talia being chosen; this move immediately establishes that being chosen is deadly. The conditional 'if the pack ever discovered' plants the fear that discovery is not certain but possible — and the listener now has a stake in her concealment. 'She wouldn't survive the night' is maximally efficient danger language: not exile, not punishment, but death, on the same night. The speed of consequence (that night, not eventually) makes the danger feel immediate and present rather than abstract.",
+      "pov": "Narrator",
+      "question": "Opens: Will the pack discover what happened? Is Talia already at risk?",
+      "listener_state": "The listener's emotional posture is now dual: excitement at Talia's hidden significance combined with fear for her survival. They are not just curious — they are worried. This is the correctly calibrated state to carry into Q1 because it means the listener is invested at two simultaneous levels: the cosmic (what does her fate mean?) and the immediate (will she live to find out?)."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "Far beyond the Red Moon territory, the strongest Alpha in the north crossed the kingdom's border. Alpha Damon. Promised to the future princess. But the moment his wolf caught a scent… he froze.",
+      "psychological_move": "The spatial shift 'Far beyond' signals a new scene and a new POV thread. Damon is introduced through power credentials — 'the strongest Alpha in the north' — before being named, a sequencing that establishes his status before his identity. 'Promised to the future princess' inserts an existing arrangement that the listener immediately recognizes will be disrupted. 'But the moment his wolf caught a scent… he froze' is the disruption: his compulsion triggered involuntarily, not by choice. The freeze is the Damon-compulsion signature — fate acting on him, not him acting from will. This frames Damon from the start as someone whose autonomy is being overridden by the bond.",
+      "pov": "Damon",
+      "question": "Opens: What scent stopped the strongest Alpha in the north?",
+      "listener_state": "The listener now holds two active threads simultaneously: Talia's revelation and mortal jeopardy, and Damon's involuntary response to an unknown scent. The connection between them is implied but not yet stated — which allows the listener to begin assembling it themselves. Damon's freeze activates anticipation: the most powerful Alpha in the world has been stopped cold by something he cannot control, which means the power dynamic the listener has been watching (Talia powerless, the pack powerful) is about to be disrupted from the outside."
+    },
+    {
+      "move_number": 7,
+      "verbatim_text": "It has to be Marcy. But fate had already made a different choice. And when the truth finally surfaced… the entire kingdom would burn for it.",
+      "psychological_move": "This is a dramatic irony close that positions the listener above the characters. The listener already knows from Moves 3-4 that the diadem chose Talia, not Marcy — so Damon's confident misread ('It has to be Marcy') lands as irony, creating the pleasurable superiority effect of knowing something a powerful character does not. 'But fate had already made a different choice' is the narrator explicitly confirming the listener's superior knowledge. The final escalation — 'the entire kingdom would burn for it' — lifts the stakes from personal (Talia's survival, Damon's mate) to civilizational consequence, telling the listener this story matters at a scale beyond any individual's fate.",
+      "pov": "Narrator",
+      "question": "Maintains: What happens when the truth surfaces? How does the kingdom burn? When does Damon discover his error?",
+      "listener_state": "The listener closes PS 1 holding multiple active questions simultaneously and positioned as knowing more than both protagonists. Talia does not yet understand what the diadem showed her. Damon believes his fated mate is Marcy when it is Talia. The pack does not yet know what happened in the temple. The listener knows all three of these things and understands the explosive convergence coming when they collide. The 'entire kingdom would burn for it' close has elevated stakes to the geopolitical level, so the listener understands they are watching something with civilizational weight, not just a personal romance. They carry both fear for Talia's safety and urgent anticipation of the moment Damon discovers the truth — a precisely calibrated dual emotional state that drives continued listening."
+    }
+  ]
+}

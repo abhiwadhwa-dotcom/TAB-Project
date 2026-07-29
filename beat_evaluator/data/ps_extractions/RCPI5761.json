@@ -1,0 +1,40 @@
+{
+  "code": "RCPI5761",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war.",
+      "psychological_move": "This move establishes the stakes of the world before introducing any character. By framing the selection as a civilizational hinge point — uniting or destroying packs — it primes the listener to understand that what follows is not a domestic romance but a power event with geopolitical weight. The move works by anchoring significance before the protagonist is introduced, so when Talia arrives, the listener already understands the magnitude of what she is wandering into. It also activates the listener's need to understand the outcome: a choice this consequential creates an implicit question about which path it takes.",
+      "pov": "Narrator",
+      "question": "Opens: [What will this selection mean — unity or war?]",
+      "listener_state": "The listener is positioned outside the event, observing a world-order moment from a distance. They feel the gravity of a decision that affects an entire realm, not just individuals. There is no protagonist yet — just scale. The listener is being oriented into a high-stakes context before any character asks them to care."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies.",
+      "psychological_move": "This move reframes the selection from a power event to a performance contest. The parallel structure — prettiest daughters, sharpest smiles, best lies — escalates from beauty to strategy to deception in three beats, revealing the competition as corrupt and performative at its core. The final word 'lies' does the heaviest work: it characterizes the entire field of competitors as operating in bad faith, which prepares the listener to recognize an outsider who doesn't have access to these tools. The move creates a moral frame — the selection will reward deception, not merit — that makes any authentic claimant narratively compelling by contrast.",
+      "pov": "Narrator",
+      "question": "Maintains: [Who actually wins a competition built on lies?]",
+      "listener_state": "The listener now understands the rules of this world: the competition favors performance over authenticity. They have a cynical picture of the competition field. They are primed to want someone who breaks this mold — who doesn't play by these rules — even though no such person has been named yet."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "No one sent me. I was the girl meant to pour wine and keep her eyes down.",
+      "psychological_move": "This move is the speaker's self-introduction, and it works by placing her at maximum distance from the competition she has just described. After two moves establishing a high-stakes event populated by calculating elites, the narrator reveals she is not even a participant — she is a servant. The phrase 'keep her eyes down' does specific work: it signals not just low status but enforced invisibility, a posture of erasure. The listener immediately registers the gap between where she is and where the story is, which creates forward tension — something must happen to bridge that gap, or there is no story.",
+      "pov": "Talia",
+      "question": "Opens: [How does she end up in the middle of this?]",
+      "listener_state": "The listener is now inhabiting Talia's perspective for the first time. Her invisibility and enforced servitude creates an immediate empathy response — she is the person the world has decided doesn't count. The contrast with the manipulative competition field also positions her as morally distinct: she has no lies to offer. The listener is now invested in understanding how the girl meant to pour wine ends up at the center of the world's most consequential selection."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Until my name was spoken….and Alpha Damon turned like he'd been waiting for it.",
+      "psychological_move": "This move delivers the reversal that the entire PS has been building toward. The word 'Until' enacts the rupture — everything established in the prior three moves (her invisibility, her servitude, her absence from the competition) is overturned in a single syllable. The more psychologically precise move is the second clause: 'Alpha Damon turned like he'd been waiting for it.' This doesn't say Damon recognized her — it says his response suggested anticipation, as if fate had scripted her name. The phrasing places the weight of significance on Damon's reaction rather than the calling of the name, which frames the connection as mutual recognition across a power gap, not accidental encounter. The ellipsis before 'and' extends the moment slightly, giving the listener a beat to absorb the name-being-called before delivering Damon's reaction, which is the actual hook.",
+      "pov": "Talia",
+      "question": "Opens: [Why did Damon react as if he'd been waiting for her? Are they fated mates?]",
+      "listener_state": "The listener is suspended at the moment of rupture. Everything the PS established — the high-stakes selection, the deceptive competition field, Talia's invisibility — is suddenly insufficient to explain what just happened. Damon's reaction implies foreknowledge or fate, neither of which the listener can yet explain. The question of why he turned 'like he'd been waiting' is specific and irresistible: it doesn't just ask whether they will connect, it implies the connection was already written before the story started. The listener carries this question directly into Q1 — they need to know whether Damon's reaction means what it seems to mean, and whether a servant girl with no business being here is, in fact, exactly where she was always supposed to be."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "code": "RCPI4397",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Alpha Damon was more than the realm's wildest Alpha - he was its most desirable playboy.",
+      "psychological_move": "This is a status-escalation move that establishes Damon's identity through additive superlatives. 'Wildest Alpha' is already a peak-of-hierarchy claim; 'most desirable playboy' layers onto it a social magnetism that goes beyond mere dominance. The construction 'more than X — he was Y' forces the listener to update their mental model of him twice in one sentence, creating an immediate sense that this is a figure outside ordinary categories. The word 'desirable' is load-bearing: it frames Damon not just as feared but as wanted, which plants a specific question about why women pursue someone so dangerous.",
+      "pov": "Narrator",
+      "question": "Opens: [What kind of man is Damon? What makes him exceptional beyond rank?]",
+      "listener_state": "The listener receives Damon as someone both powerful and sexually magnetic — a combination that signals the story will operate in a charged, high-stakes romantic register. They are alert and anticipating, wanting to understand how this particular configuration of power and desirability plays out. A faint tension is present: someone this desirable and this powerful is likely dangerous to anyone who gets close."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "He threw lavish parties, ruled from his golden Dark Howlers throne, and turned prized potential Lunas into gutter wolves.",
+      "psychological_move": "This move builds Damon's world through a three-part list that escalates from luxury (lavish parties) to authority (golden throne) to destruction (gutter wolves). The first two items establish his opulence and dominance; the third item punctures that glamour with a menacing consequence. 'Prized potential Lunas' signals that these are the most eligible, highest-status women — and he specifically destroys them. This reframes the 'desirable playboy' framing from move 1 as something predatory: the desirability is a trap. The contrast between 'prized' and 'gutter' is visceral and fast, creating a warning signal in the listener that his orbit is lethal.",
+      "pov": "Narrator",
+      "question": "Maintains: [What kind of man is Damon?] Opens: [What happens to women who get close to him?]",
+      "listener_state": "The listener now has a fuller threat model: Damon is glamorous and powerful but specifically destructive to women who come near him. The word 'gutter' hits hard after the gold-and-lavish framing and leaves the listener with a specific dread — the question of whether the heroine will be next, and whether she can survive where all others failed. Curiosity is sharpening into something more urgent."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Damon took whatever she-wolf he wanted… And discarded them all.",
+      "psychological_move": "This move closes the behavioral loop established in move 2 and crystallizes it into a clean, brutal pattern. The ellipsis creates a structural pause that gives the listener a beat to absorb 'Damon took whatever she-wolf he wanted' before the second clause arrives — making 'And discarded them all' land with more weight than it would without the pause. The simplicity of 'all' is the punch: not most, not many, all. There are no exceptions in his history. This move functions as pattern confirmation — it signals to the listener that this is not incidental cruelty but a systematic, habitual cycle of conquest and disposal, which makes the question of whether the heroine can be different feel genuinely in doubt.",
+      "pov": "Narrator",
+      "question": "Closes: [Does he keep any of them?] Opens: [Is it possible for anyone to be different?]",
+      "listener_state": "The listener now carries a fully formed villain portrait: he wants, takes, discards — no exceptions on record. The zero-exception framing makes the prospect of the heroine reaching him feel genuinely improbable, which raises the narrative stakes. They are now actively wondering whether this story will offer a real exception or a dark outcome."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Until a runt omega servant stole his heart through the one weakness he had left.",
+      "psychological_move": "This is the pivot move — the single word 'Until' breaks the established cycle and announces that the pattern has an exception. The exception is maximally unexpected: 'runt omega servant' places the heroine at the absolute bottom of the status hierarchy, contrasting completely with the 'prized potential Lunas' he destroyed. 'Stole his heart' implies an involuntary transfer — she did not win his approval through conventional means but bypassed his defenses entirely. 'The one weakness he had left' does two things: it implies Damon has fortified himself against almost everything (making him otherwise impenetrable) and it hints that this weakness is both singular and surprising, creating a mystery the listener now urgently wants resolved.",
+      "pov": "Narrator",
+      "question": "Opens: [Who is this woman? What is his one weakness? How does she reach him?] Closes: [Can anyone break the pattern?]",
+      "listener_state": "The listener's curiosity spikes sharply — they now have a premise that contradicts everything established so far. The lowest-status woman reaching the highest-status, most destructive man creates a maximum-contrast romantic possibility that is both unlikely enough to be intriguing and specific enough to be believable. They want to know immediately what the weakness is and how she exploits it."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "His stomach.",
+      "psychological_move": "This one-word sentence is a deliberate tonal pivot — a comedic reveal that deflates the dread established in moves 2 and 3 without undermining the romantic stakes. After building a portrait of a dangerous, impenetrable Alpha-villain, 'His stomach' recontextualizes him as a man with an absurdly domestic vulnerability. The brevity of the sentence is the mechanism: the listener has been primed for a dramatic revelation and instead gets a punchline. This creates a warmth and playfulness that signals the story will not be purely dark, which broadens the emotional register the listener is willing to enter. It also reframes the heroine — a servant who cooks is now positioned as someone with genuine, if unconventional, power over the most powerful man in the realm. The move leaves the listener in a specific anticipatory state: they want to see how food becomes love, and they now believe it can.",
+      "pov": "Narrator",
+      "question": "Closes: [What is his weakness?] Opens: [How does a servant's cooking break through where all else failed?]",
+      "listener_state": "The listener carries into Q1 a dual emotional posture: the dread of Damon's destructive history toward women sits alongside the charm of his food-based vulnerability. These two registers are in productive tension — the listener knows he is dangerous but now suspects he is also reachable, and food is the unlikely key. They are curious and somewhat amused, which makes them willing to follow the slow-burn arc of a servant earning his attention through cooking rather than beauty or status. They carry a specific question — how does this work, mechanically? — and a desire to see the moment he first recognizes her differently. The tonal shift also signals reliability: the PS has shown it can earn both dread and warmth, which makes the listener trust the storyteller to deliver both."
+    }
+  ]
+}

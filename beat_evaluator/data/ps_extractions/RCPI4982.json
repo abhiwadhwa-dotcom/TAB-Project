@@ -1,0 +1,50 @@
+{
+  "code": "RCPI4982",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Damon made all the werewolves turn their heads – she-wolves, Lunas, and Alphas alike.",
+      "psychological_move": "This opening move uses social proof at the maximum possible scale — not just she-wolves or Lunas, but even other Alphas (his peers and rivals) turn to look. The enumeration 'she-wolves, Lunas, and Alphas alike' signals universal desirability that cuts across every social hierarchy simultaneously. This positions Damon at the absolute apex before anything else about him is revealed. The listener is primed to treat whatever happens to this man as high-stakes, because the entire world already does — establishing him as a prize worth fighting for before the conflict is introduced.",
+      "pov": "Narrator",
+      "question": "Opens: Who is this Alpha, and who could ever match him?",
+      "listener_state": "The listener feels the weight of this man's presence before meeting him. They are prepared to see him as something extraordinary — which means any woman who claims him registers as a victory for the listener too."
+    },
+    {
+      "verbatim_text": "But the fiercest Alpha never loved a single woman. And he certainly never loved another man.",
+      "psychological_move": "The 'But' pivot undercuts the prior move's establishment of desirability with total emotional unavailability. The double negation — not a woman, not a man — rules out all apparent possibilities, creating a vacuum that only something extraordinary can fill. 'And he certainly never loved another man' is structural foreshadowing: it addresses the gender confusion the PS is about to introduce, but the listener doesn't yet know why the denial of male love is relevant. The word 'certainly' carries an ironic charge — it signals overconfidence, and the romance listener recognizes this as a wall about to be shattered.",
+      "pov": "Narrator",
+      "question": "Maintains: Who is this Alpha? Opens: What could possibly break through this wall?",
+      "listener_state": "The listener is holding the paradox — supremely desirable yet completely untouched. This combination is the core romance hook: it signals that whoever breaks through this Alpha will be uniquely, cosmically chosen."
+    },
+    {
+      "verbatim_text": "But when his fated mate disguised herself as a eunuch spy and enchanted Damon with her magical scent…",
+      "psychological_move": "This is the pivot move — 'But when' delivers the promised complication. The disguise (eunuch spy) introduces the gender cross-dressing device, which carries both comedic and dramatic power in this social hierarchy setting. Critically, 'enchanted Damon with her magical scent' anchors the bond as entirely involuntary on both sides — she is not trying to seduce him, and his response is not a choice. This positions her as innocent and him as helpless, both of which are essential emotional conditions for the romance listener's investment. The dangling 'when...' construction leaves the consequence unresolved, holding the listener in suspension.",
+      "pov": "Narrator",
+      "question": "Opens: How does this confusion unfold? What does he do when he realizes his mate is supposedly a man?",
+      "listener_state": "The listener now holds dramatic irony — they know she is a woman in disguise before Damon does. This positions the listener as a knowing observer rooting for the reveal, which creates active emotional investment rather than passive curiosity."
+    },
+    {
+      "verbatim_text": "Damon's inner wolf howled in confusion like a beast unchained.",
+      "psychological_move": "The shift to his inner wolf externalizes his loss of control in vivid animal imagery. 'Howled in confusion' captures the specific emotional texture — this is not a wolf that knows what it wants; it is a wolf disoriented by an impossible situation. 'Like a beast unchained' does something subtler: it implies that what was previously chained was his capacity for connection, not just his wildness. His confusion is simultaneously his unchaining. This transforms his established unavailability (Move 2) into something with an emotional cost — he has been suppressing a primal bond-hunger the entire time, and now it has burst loose in the most confusing circumstances possible.",
+      "pov": "Damon",
+      "question": "Maintains: How does this confusion unfold?",
+      "listener_state": "The listener shifts from curiosity to empathy — Damon's confusion humanizes him. They are now rooting for his confusion to resolve toward the slave, not the princess."
+    },
+    {
+      "verbatim_text": "He was promised to the cruel pack princess, But mated to her lowest slave.",
+      "psychological_move": "This two-line parallel structure is the emotional core of the entire PS. 'Promised' (social obligation, power politics) vs. 'mated' (soul truth, biological imperative) enacts the central conflict in two words. The modifier 'cruel' pre-poisons the princess for the listener before they have met her, ensuring they root against the arranged match. 'Her lowest slave' — the possessive 'her' makes the irony devastating: Damon's fated mate belongs to his arranged bride. This is a hierarchy inversion that the romance listener recognizes as the engine of the fantasy: true love breaking through false social contracts, the least expected person revealed as the most cosmically chosen.",
+      "pov": "Narrator",
+      "question": "Maintains: What happens when he discovers the truth? What will he choose — the promise or the mate?",
+      "listener_state": "The listener is now fully invested in the slave's position. The paradox — cruel princess vs. lowest slave, social promise vs. soul bond — creates a complete emotional triangle that demands resolution."
+    },
+    {
+      "verbatim_text": "So what will happen when the realm's most powerful Alpha… Comes to claim his Luna Queen?",
+      "psychological_move": "The closing rhetorical question uses a direct-address move — 'So what will happen when...' invites the listener into the story as a participant in wondering, not merely a passive recipient of information. The ellipsis before 'Comes to claim his Luna Queen?' creates a held beat of anticipation. The repetition of 'realm's most powerful Alpha' echoes Move 1 and completes a structural frame: from universal admiration to this singular impossible situation. 'Luna Queen' signals the full scale of the prize — this is not a small private romance; it is a claim that will reshape the realm's power structure. The verb 'claim' is active and decisive, implying forward action rather than waiting, which generates momentum toward pressing play.",
+      "pov": "Narrator",
+      "question": "Maintains: all prior questions — crystallizes into: Will the Alpha claim his true mate over his arranged bride, and what does that cost both of them?",
+      "listener_state": "The listener has now absorbed the complete premise: the most powerful Alpha in the realm has found his fated mate, but she is disguised as a man and is the slave of the cruel princess he was promised to marry. The gender-confusion hook and the social hierarchy inversion work together to generate maximum suspense — the listener simultaneously wants to know how the truth comes out and what it will cost everyone when it does. The word 'claim' is active and large, suggesting that what follows will be dramatic and decisive rather than slow or uncertain. The listener is not left passive — they have been asked a direct question that can only be answered by playing the audio. The rhetorical structure closes on a note of momentum: something is about to happen, it will reshape everything, and the listener has been handed exactly one forward question to carry into the episode."
+    }
+  ]
+}

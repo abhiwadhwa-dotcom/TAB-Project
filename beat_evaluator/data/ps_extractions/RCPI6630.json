@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6630",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "I, Alpha Damon, rejected all the hordes of she-wolves throwing themselves at me, begging me to their beds.",
+      "psychological_move": "This move establishes supreme dominance through the logic of reversal: an overwhelming supply of desire (\"hordes of she-wolves throwing themselves at me\") is immediately neutralized by a single word — \"rejected.\" The self-naming construction \"I, Alpha Damon\" carries a proclamatory, almost legal weight, as if this is a formal declaration of identity rather than narration. The phrase \"begging me to their beds\" places the entire force of female sexual pursuit at Damon's feet while he stands unmoved, making him categorically untouchable. The listener's first psychological move is one of status-calibration — they are being told exactly who this person is at the apex of the social hierarchy, and that he exists entirely outside the usual logic of desire and pursuit.",
+      "pov": "Damon",
+      "question": "Opens: Why is the most desired Alpha announcing his total imperviousness to desire?",
+      "listener_state": "The listener immediately registers Damon as a being of supreme, almost inhuman status. They are primed to wonder what could possibly penetrate a fortress this absolute — and the act of being told about his invulnerability implicitly promises the story of its breach."
+    },
+    {
+      "verbatim_text": "I was never even tempted. I was too powerful, too vicious, too untameable for love.",
+      "psychological_move": "This move deepens the invulnerability established in Move 1 with three escalating adjectives: \"powerful, vicious, untameable.\" Each word steps up the intensity — power is status, viciousness is danger, and untameability is the collapse of any external control. But the move's sharpest blade is the final word: \"love.\" Damon does not say he rejected romance or attraction — he says he is constitutionally incapable of love, that he is too dangerous a creature for that most fundamental human need. This creates a tragic undertone beneath the bravado: the listener both fears this alpha and pities him, because something this fortified against love carries the implicit promise of an eventual, devastating fall.",
+      "pov": "Damon",
+      "question": "Maintains: What could possibly breach someone constitutionally incapable of love?",
+      "listener_state": "The listener holds a paradox — extreme desirability meeting extreme self-sealing against connection. They feel the gathering pressure of an inevitable rupture, though they cannot yet see its shape."
+    },
+    {
+      "verbatim_text": "Beauty never swayed me. Only lust and blood.",
+      "psychological_move": "This is a compression move that strips away all romantic pretense. \"Beauty\" represents the soft, aesthetic layer of attraction — the kind that drives poetry and courtship. By dismissing it in four words, Damon replaces the romantic register with the purely animal: \"lust and blood.\" The two-word phrase functions as a credo — rhythmically sharp, impossible to misread. It tells the listener that whatever finally breaches this alpha will not be a pretty face or clever charm; it will have to operate at the deepest, most primitive level of being. This is also a tonal signal to the listener: this story will not be soft.",
+      "pov": "Damon",
+      "question": "Maintains: What operates at a level deeper than beauty, lust, and blood?",
+      "listener_state": "The listener is now fully inside Damon's cold, primal worldview. They have accepted the terms of his self-description and are waiting, with sharpened attention, for the crack that must be coming."
+    },
+    {
+      "verbatim_text": "Until I caught a scent I couldn't name.",
+      "psychological_move": "This is the pivot — the single most load-bearing word is \"Until,\" which marks the exact moment of rupture in the entire PS. The breach does not come through vision or intellect but through scent, the most primitive and pre-verbal of the senses, the one that bypasses conscious filtering entirely. The phrase \"I couldn't name\" is psychologically precise: the inability to classify something triggers unease, fascination, and compulsion. The listener experiences the same disorientation Damon describes — something has arrived that exceeds the existing categories. The anonymity of the scent (no name, no face attached) makes it feel both universal and urgent.",
+      "pov": "Damon",
+      "question": "Closes: What could possibly breach someone constitutionally incapable of love? Opens: What is this scent, and who carries it?",
+      "listener_state": "Attention sharpens to a point. The unnameable quality of the scent signals that this is categorically different from anything in Damon's experience — and, by extension, anything the listener has encountered in this story's universe. They are leaning forward."
+    },
+    {
+      "verbatim_text": "Until a witch cursed me with the one thing I never believed in.",
+      "psychological_move": "This move introduces both the supernatural mechanism (the witch) and reframes the mate bond as a curse — something imposed from outside, against Damon's will, rather than chosen or surrendered to. \"Cursed\" is the operative word: it prevents the romance from becoming saccharine by making the bond an affliction, not a gift. The construction \"the one thing I never believed in\" creates a deliberate delay — the listener does not yet know what that thing is, which generates a micro-gap of suspense. The supernatural framing raises stakes beyond ordinary attraction: this is fate operating through an agent of power, overriding the most willful being in the story.",
+      "pov": "Damon",
+      "question": "Maintains: What is the one thing he never believed in?",
+      "listener_state": "The listener understands that what is happening to Damon is not a choice and cannot be resisted. The supernatural frame elevates the stakes — whatever is coming next was ordained, not accidental."
+    },
+    {
+      "verbatim_text": "A lowly, wolfless, powerless slave girl. My fated mate.",
+      "psychological_move": "The delayed revelation lands with maximum force through stacked contrast. Three adjectives — \"lowly, wolfless, powerless\" — construct the most vulnerable possible figure in this world's hierarchy, placed against the most powerful. The sentence fragment \"A lowly, wolfless, powerless slave girl\" is syntactically isolated, making the listener sit with the extreme of her position before the second fragment lands. \"My fated mate.\" then delivers the central dramatic irony of the entire story in three words: the most feared Alpha in the realm has been fated to the least powerful person in existence. The possessive \"My\" carries the full weight of the ROF base's core architecture — obsessive, compulsive, proprietary desire that precedes any reciprocity. The period is final; this is not a question but a declaration. The PS closes not with a hook question but with the premise itself, stated at maximum contrast, trusting the irony to do all the work.",
+      "pov": "Damon",
+      "question": "Closes: What is the one thing he never believed in? Opens: Who is she? Will she feel the bond? Can the most powerful alpha protect the most powerless girl — and will she let him?",
+      "listener_state": "The listener has just received the entire premise of the story compressed into two sentence fragments. The contrast is visceral and immediate: the alpha who rejected hordes of she-wolves, who runs on lust and blood alone, who was too vicious for love, has been fated to a slave girl without a wolf. This creates layered emotional investment — not just curiosity about what happens, but a felt urgency about the injustice of her situation and the danger that his claiming of her will bring. The word \"fated\" promises eventual union, but the stack of her vulnerabilities signals the road will be brutal. The listener is primed to install because the story's central tension — will he protect her, will she accept him, what will Marcy do when she finds out — has been set up at maximum stakes in minimum words."
+    }
+  ]
+}

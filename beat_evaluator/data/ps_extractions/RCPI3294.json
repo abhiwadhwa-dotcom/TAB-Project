@@ -1,0 +1,48 @@
+{
+  "code": "RCPI3294",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "I'm in heat. And to make matters worse, I'm a wolfless omega—unwanted, unclaimed, disposable. No one would ever choose me as their mate.",
+      "psychological_move": "This opening move deploys a triple-vulnerability stack in rapid succession. It names a condition (heat) that signals biological urgency and exposure without any outlet—the listener immediately understands she is in a desperate, physically betrayed state. Then it compounds that vulnerability with a social verdict: wolfless, unclaimed, disposable. 'Disposable' is the sharpest word—it implies zero social value, not merely low status but the absence of any value at all. The final sentence ('no one would ever choose me') is a pre-emptive self-rejection, absorbing the anticipated rejection from others before they can deliver it. This self-protective pessimism is the mechanism that creates identification: listeners who have ever felt unworthy, invisible, or fundamentally unwanted will recognize this voice as their own.",
+      "pov": "Talia",
+      "question": "Opens: Will anyone ever choose or want Talia despite her being wolfless and in heat?",
+      "listener_state": "The listener has been placed immediately into a posture of sympathetic urgency for an underdog. The 'in heat' framing signals that primal desire and wanting are the core stakes—this is a story about being wanted. The wolfless omega framing establishes the social hierarchy and her position at the very bottom of it. The listener is now carrying low-level pain (her rejection) and a quiet, urgent question: who could possibly want someone this discarded? They are rooting for her before they have any reason to, simply because she has voiced the fear of being unwanted so honestly."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "But tonight, the most dangerous Alpha in the realm is coming to claim me.",
+      "psychological_move": "This is the structural hinge of the entire PS—a naked paradox delivered without explanation. The 'but' performs a hard reversal: everything in move 1 established her as the least desirable female in the pack, and this sentence states that the apex predator is coming specifically for her. 'Most dangerous Alpha in the realm' is the maximum-status male available in this universe. 'Coming to claim me' uses the genre-loaded word 'claim,' which signals permanent mating bond, not a casual encounter. The gap between her established status (disposable wolfless omega) and his (most dangerous Alpha in the realm) is so extreme that it becomes irresistible—the listener cannot logically reconcile it, which creates compulsive forward momentum. They must know how this paradox resolves.",
+      "pov": "Talia",
+      "question": "Opens: Why is the most dangerous Alpha in the realm coming specifically for someone the entire pack considers disposable?",
+      "listener_state": "The listener is now electrified. The paradox has been planted cleanly: the lowest-status female is being sought by the highest-status male, tonight, with the word 'claim' making it permanent rather than tentative. 'Tonight' collapses the temporal distance—this is not a future possibility but an imminent event. The listener wants to understand the mechanism behind the reversal. They are leaning forward."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Why me? Why would an Alpha want a wolfless slave when he could have a pack princess like Marcy? Maybe it's my scent. Maybe it's something deeper, something primal pulling us together.",
+      "psychological_move": "This move verbalizes the listener's own question back at them—'why me?'—and in doing so validates the listener's skepticism while keeping them inside Talia's POV rather than outside it judging the premise. The mention of Marcy as the alternative ('pack princess') sharpens the contrast into a specific rivalry: the princess vs. the slave. This is the first time the central antagonist is named, and she is introduced as the obvious choice, which immediately positions the listener to understand that the Alpha's interest in Talia is not the natural outcome but a defiance of social logic. The two speculated explanations—scent (biological/instinctive) and something primal (fated/spiritual)—offer the listener two satisfying frameworks simultaneously, neither of which closes the question but both of which point toward inevitability.",
+      "pov": "Talia",
+      "question": "Opens: What is it about Talia specifically—her scent or something deeper—that makes the Alpha choose her over the pack princess?",
+      "listener_state": "The listener is now actively theorizing alongside Talia rather than just observing her. They have been given the fated mates framework ('something primal pulling us together') without it being named explicitly, which allows the genre-familiar listener to feel ahead of the story while the newcomer feels the mystery without having the genre vocabulary. The rival (Marcy) has been introduced. The listener is now tracking multiple questions: why Talia, not Marcy; what does the Alpha sense in her; and whether 'something primal' is the explanation they are waiting to have confirmed."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "All I know is this: eyes follow me, whispers cut me, everyone despises me. I'm not safe in my own pack anymore.",
+      "psychological_move": "After the speculative hope of move 3, this move re-grounds the listener in present danger. 'Eyes follow me, whispers cut me' deploys personification to convey social violence as physical sensation—the pack's gaze and speech are weaponized, not merely cold. 'Everyone despises me' is an absolute claim that amplifies her isolation beyond what a softer word like 'dislike' or 'ignore' would do. The final sentence—'I'm not safe in my own pack anymore'—reframes the Alpha's coming as not only romantic but also potentially a rescue. This is the move that transforms the story from pure romance into a stakes-driven survival narrative: she has no allies, no safety, no future in her current pack. The Alpha's arrival is now both a desire and a necessity.",
+      "pov": "Talia",
+      "question": "Maintains: Why does the entire pack despise her? Maintains: Is the Alpha's coming dangerous or protective?",
+      "listener_state": "The listener is now holding dual anxiety—wanting the Alpha to arrive because of the romance paradox established in moves 1-3, while simultaneously recognizing that the environment Talia is in is genuinely dangerous. The stakes have been raised beyond romantic longing into physical safety. The listener is now tracking two parallel threads: will the Alpha claim her (romance), and will she survive long enough for that to happen (danger). These two threads make the listener invested on more than one axis."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "But everything was about to change. Because he had my scent. The Alpha sensed my heat… and nothing would stop him from finding me.",
+      "psychological_move": "This final move is a structural announcement that functions as a narrative contract. 'Everything was about to change' signals that this is the hinge moment—the turn from setup to story. The causal chain that follows is tight and absolute: he has her scent → he sensed her heat → nothing stops him. There is no conditional hedge here. 'Nothing' is the key word: it makes the Alpha's pursuit inevitable rather than probable, which eliminates narrative uncertainty and replaces it with narrative momentum. The final phrase 'nothing would stop him from finding me' holds a deliberate double valence—it is simultaneously thrilling (he is coming FOR her, she is wanted) and menacing (she cannot escape, she has no choice). This coexistence of desire and threat is the emotional signature the listener carries into Q1.",
+      "pov": "Talia",
+      "question": "Closes: Will anyone choose or want Talia? (Answered—yes, the Alpha will find her.) Opens into Q1: What happens when the most dangerous Alpha finds the wolfless omega he has been tracking by scent?",
+      "listener_state": "The listener enters Q1 carrying a clear, loaded question: the most dangerous Alpha in the realm is tracking a wolfless, rejected omega specifically because he has sensed her heat, and nothing will stop him from reaching her. The fated mates framework has been gestured at ('something primal pulling us together') but not confirmed—so the listener is still investigating. They are holding the paradox of the apex predator pursuing the most discarded female and wanting to see the first contact moment. The emotional posture is one of heightened anticipation mixed with low-level dread: this Alpha is coming with certainty and force, and Talia has made clear she is not safe in her own pack. The listener wants both the romance and the rescue, and they are watching for which one arrives first—or whether the two things will turn out to be the same."
+    }
+  ]
+}

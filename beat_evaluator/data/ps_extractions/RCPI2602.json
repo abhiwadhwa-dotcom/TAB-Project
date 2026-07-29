@@ -1,0 +1,29 @@
+{
+  "code": "RCPI2602",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "My father's mistress murdered him right in front of me—then she kidnapped me and forced me into a life of slavery in the Red Moon Pack.",
+      "psychological_move": "This move delivers a triple trauma cascade in a single compound sentence, exploiting the em-dash to accelerate from one horror to the next before the listener can process the first. The phrase 'my father's mistress' establishes betrayal as the organizing logic of this world before the murder even registers — the listener understands that Talia's father was already compromised. 'Murdered him right in front of me' forces witnessed intimacy: this is not reported death but proximity to killing, and 'right in front of me' removes every buffer. The em-dash then accelerates without pause into kidnapping and forced slavery, mimicking the pace of the original trauma — events arrived overwhelming and without mercy. 'Forced me into a life of slavery' uses 'life' rather than 'situation' or 'period,' signaling that this was not a temporary episode but the entire shape of her existence from that point. The compound sentence structure performs the experience of being overwhelmed: three compounding injustices in one breath, with no space for the victim or the listener to recover.",
+      "pov": "Talia",
+      "question": "Opens: Who is this speaker and what has her life become since these events?",
+      "listener_state": "The listener has absorbed three compounding horrors in a single sentence and is in a state of shocked identification with Talia as a figure of maximum injustice. They are tracking her as someone who lost everything — parent, freedom, dignity — and are already invested in her fate before any additional context has been provided."
+    },
+    {
+      "verbatim_text": "For years, I've prayed my inner wolf would emerge, because once they discover who I really am… it won't just change my life.",
+      "psychological_move": "This move pivots from pure victimhood to latent power, and that pivot is the structural engine of the entire PS. 'For years' compounds the suffering already established — this is not recent torment but chronic, long-duration captivity, the duration itself a form of injustice. 'I've prayed' signals helplessness: she cannot will her wolf to emerge, she can only petition, which positions her as still vulnerable and not yet in control. The supernatural mechanic of the inner wolf does double work: it confirms she belongs to a species with power, and confirms she currently lacks access to it — she is simultaneously a member of the dominant group and stripped of its privileges, which is a precise engine of dread-irony. 'Once they discover who I really am' introduces a hidden identity — a secret self, a truth unknown to the captors — and the ellipsis that follows creates a deliberate pause before the blow. 'It won't just change my life' uses double negation to signal that the consequence will exceed a simple life change, preparing the listener to receive a claim of annihilation rather than mere disruption.",
+      "pov": "Talia",
+      "question": "Opens: Who is she really? What secret identity does she carry that would carry such consequence?",
+      "listener_state": "The listener has moved from sympathy into anticipation. The pivot to hidden power provides relief from the unrelenting suffering of Move 1, and the secret identity question now becomes the primary carry — the listener wants to know who she really is more than they want to see her suffering resolved."
+    },
+    {
+      "verbatim_text": "It will destroy theirs.",
+      "psychological_move": "Three words that function as a cold verdict. 'It' refers back to the revelation of her true identity — the same discovery that would change her life will destroy the lives of those who enslaved her. 'Will' asserts future certainty: not a wish, not a hope, but a declarative statement by someone who already knows the outcome. 'Destroy' is not 'disrupt' or 'change' — it is total annihilation, the most extreme word available, chosen deliberately after the double-negation of Move 2 primed the listener to expect something larger than a life change. 'Theirs' is unnamed, which forces the listener to supply the referent (the Red Moon Pack, the captors) and in so doing consciously anticipate that destruction. The brevity of the sentence is its primary mechanism: after the compound cascade of Move 1 and the conditional architecture of Move 2, three words land with the weight of a final judgment. Cold quietness is more threatening than shouting — it performs the composure of someone who does not need to raise their voice because the outcome is already certain.",
+      "pov": "Talia",
+      "question": "Closes: Will her situation ever change? Opens: How will she destroy them? When will her wolf emerge? What is her true identity and what power does it carry?",
+      "listener_state": "The listener is holding a compressed but complete emotional arc — horror at her victimization, anticipation of her hidden power, and cold certainty of a coming reckoning. The three-word closing sentence performs a retroactive reframe: Talia was never only a victim, she is a threat in waiting, and the listener now holds that dramatic irony. The captors do not know what she is; the listener does, or at least knows that she knows, and that asymmetry creates a sustained investment in the moment of revelation. The dominant carry the listener leaves with is a single burning question: what is her true identity? The promise of destruction gives the violence in Move 1 a narrative purpose, converting witnessed suffering into fuel for a reversal the listener now actively wants to see. The PS ends not on suffering but on power — on the cold, certain promise that the enslaved will one day be the destroyer."
+    }
+  ]
+}

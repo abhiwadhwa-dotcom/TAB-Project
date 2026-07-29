@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5782",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "My stepsister Marcy's face was on the canvas",
+      "psychological_move": "This opening sentence establishes a social injustice architecture with extreme economy. The word 'stepsister' triggers the Cinderella cultural script immediately — without any exposition, the listener understands the structural hierarchy: Marcy is the one who is wanted, displayed, valued. 'The canvas' makes Marcy the subject of art, the one worth preserving for some important purpose — it implies she was chosen to be immortalized and offered. By saying 'Marcy's face' rather than 'Marcy's portrait,' the narrator emphasizes possession and identity — Marcy occupies the canvas completely. The listener is planted directly into the unfavored-sibling position alongside the narrator before a single word of context has been provided.",
+      "pov": "Talia",
+      "question": "Opens: Who is Talia, and why does her stepsister's face being on the canvas matter to her?",
+      "listener_state": "The listener is immediately drawn into a position of social identification — they sense the unfairness of the dynamic before being told anything explicitly. There is low-level anticipation of injustice, a readiness to be shown how the underdog is disadvantaged."
+    },
+    {
+      "verbatim_text": "But when the most powerful alpha in the realm looked at it… His wolf chose me instead.",
+      "psychological_move": "This is the core reversal move and the most mechanically powerful sentence in the PS. The 'But' signals a pivot that shatters the listener's established expectation — the listener assumed from Move 1 that this story was about Marcy's canvas and Marcy's claim. The reversal is engineered on two levels: first, 'the most powerful alpha in the realm' elevates the stakes before the twist lands — this is not any man's preference but a cosmic-level designation by the highest power in the world. Second, the ellipsis ('looked at it…') creates a deliberate micro-pause, a held breath that maximizes the impact of what follows. Then: 'His wolf chose me instead.' Six words that contain the entire premise. 'His wolf' — not him, not his conscious choice, but his wolf, the primal force that cannot lie or be argued with or manufactured. 'Chose me' makes this active and definitive, not accidental. 'Instead' is the comparative particle that makes the injustice visible and then overturns it in the same breath. The paradox — Marcy's face on the canvas, fate selecting Talia — is the emotional engine of the entire PS: the universe has corrected an injustice without being asked to.",
+      "pov": "Talia",
+      "question": "Closes: Is the canvas for Marcy? Opens: Why did the wolf choose Talia despite Marcy's face being on the canvas?",
+      "listener_state": "The listener experiences the pleasure of reversal — the underdog has been selected by the highest power without even trying. There is a surge of vicarious satisfaction. Immediately a new tension opens: how will this unfold when no one in Talia's world knows what the listener now knows?"
+    },
+    {
+      "verbatim_text": "Now he's on his way to our pack",
+      "psychological_move": "This move converts the abstract revelation of Move 2 into concrete, present-tense urgency. 'Now' is a time-stamp that collapses distance — the wolf's choosing is not a historical event but a live reality with immediate consequences. 'On his way' implies motion already in progress — the clock has started, the alpha is moving, and no one in Talia's pack knows the real reason. 'To our pack' grounds the stakes in Talia's immediate world, making the collision feel inescapable and imminent. This move transforms the PS from backstory into a countdown.",
+      "pov": "Talia",
+      "question": "Maintains: What will happen when the most powerful alpha arrives?",
+      "listener_state": "The listener feels urgency and forward pull. The arrival is already in motion. The gap between what Talia knows (he's coming because of her) and what everyone else believes is now live and ticking."
+    },
+    {
+      "verbatim_text": "She thinks he's coming to marry her",
+      "psychological_move": "This move introduces dramatic irony as a structural mechanism. 'She thinks' — two words that position the listener as a co-holder of a secret Marcy does not have. The listener now knows something Marcy does not, and this insider position creates a specific emotional pleasure: the anticipation of watching a presumptuous claim collapse under the weight of reality. 'Coming to marry her' is the maximal articulation of Marcy's expected victory — not just a visit, not just an alliance, but marriage, the ultimate social prize. This is Marcy's belief stated at its fullest, which makes the coming reversal all the more complete. The listener is not merely an observer but a complicit witness.",
+      "pov": "Talia",
+      "question": "Maintains: When will Marcy discover the truth? What happens to Talia when she does?",
+      "listener_state": "The listener is experiencing the pleasure of knowing more than a character in the story. There is gleeful anticipation of the collision between Marcy's certainty and reality. The listener is now personally invested in watching this specific misunderstanding resolve."
+    },
+    {
+      "verbatim_text": "But fate has other plans.",
+      "psychological_move": "The final move closes the PS with a genre contract. 'Fate' is the load-bearing word — it signals that this is a fated-mate story where cosmic forces override human arrangements, and the listener who knows the genre understands this word as a promise of inevitability. The 'But' mirrors the 'But' in Move 2, creating structural parallelism: both reversals in this PS are introduced with 'But,' training the listener to understand that Talia's story is defined by reversals that supersede Marcy's claims. 'Other plans' is deliberately understated — the PS does not spell out what fate intends, leaving the listener to project into the gap. This understatement functions as a forward hook: I am not going to tell you what happens; you must enter the story to collect on this promise. The move converts excitement about the established reversal into entry momentum.",
+      "pov": "Talia",
+      "question": "Closes: Will Marcy get what she expects? Opens: How will fate's plans override Marcy's presumption, and what will that cost Talia?",
+      "listener_state": "The listener has been positioned to enter the script with maximum readiness. They hold an asymmetry of knowledge — they know the wolf chose Talia, Marcy does not — and they have been issued a promise by the narrating voice that fate will override Marcy's presumption. The emotional cocktail is anticipation plus vicarious justice plus curiosity. Anticipation: the alpha is already on his way, the collision is imminent. Vicarious justice: the underdog has been cosmically selected and the over-empowered rival does not know it yet. Curiosity: the mechanism of how fate will override Marcy's expectation has been promised but withheld — the listener must watch to collect. The question they carry is not whether Talia will win — fate has already spoken — but how it will happen, and at what cost. This is the optimal listener state for entering a FITP script: engaged with the central injustice, armed with insider knowledge, and holding a promise that has not yet been redeemed."
+    }
+  ]
+}

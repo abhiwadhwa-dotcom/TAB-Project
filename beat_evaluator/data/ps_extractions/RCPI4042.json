@@ -1,0 +1,50 @@
+{
+  "code": "RCPI4042",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "There once lived a selfish and spoiled young Alpha of the Dark Howlers pack.",
+      "psychological_move": "The fairy tale opener 'There once lived' is a priming mechanism that activates the listener's schema for archetypal transformation stories — a world where fixed-role characters are destined to change. The word 'selfish and spoiled' front-loads the flaw immediately, signaling a redemption arc rather than a simple origin story. The specificity of 'Dark Howlers pack' grounds the fairy tale in the established world of the show, creating familiarity within the archetypal frame. The move performs identification-by-anticipation: the listener knows this Alpha is incomplete and awaits what will transform him, establishing curiosity and forward lean before a single scene has been described.",
+      "pov": "Narrator",
+      "question": "Opens: Who is this Alpha and what destiny awaits him?",
+      "listener_state": "The listener enters story-mode — the 'once upon a time' frame creates calm, receptive curiosity. They are orienting to Damon as the protagonist and expecting a journey arc. Emotional stakes are low at this moment; the listener is being positioned, not yet activated."
+    },
+    {
+      "verbatim_text": "Alpha Damon was the most powerful and desirable werewolf in the realm.",
+      "psychological_move": "This move establishes the central paradox of the PS: Damon has everything externally — supreme power and universal desirability — yet is still incomplete. 'Most powerful... in the realm' is status maximization, not merely strength but dominance over all others. 'Desirable' adds a second dimension: he is wanted by everyone and committed to no one. The combination of power and desirability makes his eventual vulnerability and need for a fated mate more dramatically charged — the listener understands that what is withheld from him is the one thing his power cannot purchase. The move functions as a status-elevation that sets up the subsequent fall.",
+      "pov": "Narrator",
+      "question": "Maintains: Who is this Alpha and what destiny awaits him?",
+      "listener_state": "The listener is building an image of Damon — powerful, dominant, impressive. A subtext of irony is already present: the listener senses that his greatest strength may be connected to his greatest obstacle."
+    },
+    {
+      "verbatim_text": "But his cold and callous heart kept the identity of his fated mate hidden from him.",
+      "psychological_move": "The 'but' pivot is the structural hinge of the entire PS and the most mechanically precise move in it. The obstacle introduced is not external — it is Damon's own emotional armor. This is self-inflicted blindness: his coldness actively prevents him from receiving what is already cosmically his. The alliterative pair 'cold and callous' creates a rhythmic, memorable label for the flaw. The crucial word is 'kept' — it frames the mate not as absent or future but as already existing, already hidden, already his, just blocked from his perception. The move performs a double function: it reveals Damon's internal enemy and confirms the fated mate is real, creating dramatic tension between what he is and what is waiting for him.",
+      "pov": "Narrator",
+      "question": "Opens: Will Damon's cold heart ever open? Who is his fated mate?",
+      "listener_state": "The listener feels the emerging dramatic irony — if they have heard PS1 or PS2, they may already suspect Talia is the mate. The pivot from external power to internal flaw creates a narrative lean: something must give, and the listener wants to see it."
+    },
+    {
+      "verbatim_text": "Little did he know - his one true love suffered indescribable cruelties at the claws of Alpha Damon's greatest enemy. The evil Alpha Edward of the Red Moon pack.",
+      "psychological_move": "This is the dramatic irony engine of the PS. 'Little did he know' is a classic dramatic irony marker, positioning the listener above the protagonist — they now hold knowledge Damon does not. 'His one true love' is the PS's first explicit naming of the fated mate as a real, present person. 'Suffered indescribable cruelties' uses paradox of restraint — calling suffering 'indescribable' paradoxically forces the listener to imagine the worst. The structural revelation is the key mechanism: the woman Damon needs is being destroyed by the man Damon hates most, and neither knows the other exists yet. The sentence fragment 'The evil Alpha Edward of the Red Moon pack.' lands as deliberate dramatic punctuation — a villain reveal given its own breath, its own weight.",
+      "pov": "Narrator",
+      "question": "Maintains: Who is his fated mate? Opens: Will Damon find her before it is too late?",
+      "listener_state": "The listener now carries dual knowledge — Talia exists and is suffering, while Damon does not know she exists at all. This asymmetry creates urgent emotional investment. The listener wants to close the gap. The villain is named, the stakes are clear, and the emotional pressure is rising."
+    },
+    {
+      "verbatim_text": "Alpha Damon never planned to change his ways. Not for his wolf. Not for his pack. Not for his Luna.",
+      "psychological_move": "This triple anaphora is a rhetorical escalation that reinforces Damon's resistance through deliberate structural repetition. The three items escalate in intimacy: wolf (instinctual self, the deepest animal layer), pack (social identity, collective belonging), Luna (romantic and fated destiny, the highest relational claim). Each successive 'Not for' increases the force of the declaration, and together they perform a kind of self-sealing: Damon has closed every possible door through which change could enter. The anaphora creates finality through rhythm — it sounds like a conclusion, a locked verdict. Crucially, the explicit introduction of 'his Luna' primes the mate concept in the listener's mind just before the final move delivers the cosmic counter-force.",
+      "pov": "Narrator",
+      "question": "Maintains: Will anything change Damon?",
+      "listener_state": "The listener feels maximum resistance tension — they know change must come (it is a romance), but Damon is positioned as maximally armored against it. The 'never... not... not... not' structure creates a 'something has to give' pressure that builds anticipation for the reversal."
+    },
+    {
+      "verbatim_text": "Little did he know - the Moon Goddess had other plans.",
+      "psychological_move": "This closing move is a masterpiece of economy. The echo of 'Little did he know' from Move 4 creates a deliberate bookend — the PS is structurally organized around the gap between Damon's knowledge and fate's knowledge, and this second use of the phrase confirms that gap is the PS's central mechanism. 'The Moon Goddess had other plans' is the promise move: fate is not asking Damon's permission. The deliberate brevity is load-bearing — the move refuses to elaborate, leaving the listener with pure inevitability rather than explanation. It also activates genre knowledge: in werewolf romance, the Moon Goddess's plans always win. The listener is not left wondering whether the fated encounter will happen; they are left wanting to see how it will happen — which is exactly the correct orientation for entering the script body.",
+      "pov": "Narrator",
+      "question": "Opens: What plans does the Moon Goddess have? How will she force Damon to find his mate?",
+      "listener_state": "The listener is fully engaged and leaning forward. They carry the dual knowledge of Damon's total resistance and the Moon Goddess's cosmic counter-move, and they feel the inevitability of the collision between his 'never' and Talia's undiscovered suffering. The fairy tale frame opened in Move 1 is fulfilled — the selfish Alpha, his hidden mate, the all-knowing cosmic force, and the villain are all in play. The listener's primary question has shifted from 'what is this story about?' to 'how does this collision happen and when?' — which is the exact urgency needed to drive them into the script body. The PS has performed its full function: it has established stakes, created dramatic irony, seeded the fated mate promise, and closed on cosmic inevitability."
+    }
+  ]
+}

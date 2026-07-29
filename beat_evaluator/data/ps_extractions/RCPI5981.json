@@ -1,0 +1,48 @@
+{
+  "code": "RCPI5981",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Days before his betrothal, Alpha Damon felt something impossible.",
+      "psychological_move": "This opening move does three things at once: it timestamps the action at a high-stakes moment (a betrothal is imminent, meaning his life trajectory is locked), it names the protagonist as 'Alpha Damon' establishing his power and status, and it immediately undercuts that power by declaring he 'felt something impossible.' The word 'impossible' functions as a lure — it tells the listener that whatever follows has broken the normal rules of this world, which primes them to lean in. Because Damon has been framed as powerful in the same breath that the impossible is announced, the contrast creates tension: if a man like this is floored by something, it must be extraordinary.",
+      "pov": "Damon",
+      "question": "Opens: What impossible thing did Damon feel?",
+      "listener_state": "The listener is oriented immediately into Damon's POV and primed for something extraordinary. The betrothal context activates a background anxiety — something is about to complicate a life decision that should be settled. They are leaning forward to find out what 'impossible' means."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Pain. Sharp. Repeated. Not his.",
+      "psychological_move": "The staccato fragmentation of this move enacts the sensation it describes — each fragment lands like a separate blow, making the listener physically register the rhythm of the pain rather than just understand it intellectually. The escalation from 'Pain' (vague) to 'Sharp. Repeated.' (physical specificity) builds toward the most important word: 'Not his.' That two-word revelation reframes everything — the pain is external, arriving from outside his body, which is physiologically impossible in ordinary life but carries profound weight in a mate-bond world. The listener's question shifts from 'what is this pain' to 'whose pain is it,' a more urgent and personal question.",
+      "pov": "Damon",
+      "question": "Opens: Whose pain is this if not his own?",
+      "listener_state": "The listener feels the staccato rhythm as mimetic of the sensation — it is viscerally arresting rather than merely descriptive. The surprise of 'Not his' creates a brief cognitive gap that the listener must resolve, pulling them forward. They are now actively wondering about the source of the pain rather than passively receiving information."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "His wolf told him it was his mate.",
+      "psychological_move": "This move resolves the previous question (whose pain) while introducing the mate bond as the mechanism. The phrase 'his wolf told him' does critical world-building work: it establishes that the wolf is a separate, authoritative voice within Damon — an oracle — which explains how he could know something that defies ordinary sense perception. Crucially, this move also reframes the pain: it is not random suffering arriving from the universe, but a message, a bond, a signal from someone fated to him. The resolution of one question instantly opens another more compelling one: who is this mate and where is she?",
+      "pov": "Damon",
+      "question": "Closes: Whose pain is it (his fated mate's) / Opens: Who is she? Where is she?",
+      "listener_state": "The listener receives a satisfying snap of understanding — the mystery has a name and a mechanism — followed immediately by the deeper pull of the unanswered question. They are now invested in the mate as a person, not just a concept, and they want to know her situation. Because the pain has been established, they also carry implicit concern: this mate is suffering."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "So he rode straight to the Red Moon Pack to protect her. To claim her. To make her his Luna.",
+      "psychological_move": "The anaphoric 'To...' structure creates forward momentum that feels almost physically propulsive — the listener experiences Damon already in motion before they consciously register it. Each clause escalates: 'protect' is instinctive and chivalric, 'claim' is possessive and primal, 'make her his Luna' is the highest statement of status and intention. Together they reveal the full architecture of Damon's compulsion: this is not a considered plan, it is an override. The listener witnesses a powerful man completely overrun by the mate bond, which is the core fantasy of the genre. Importantly, this is Damon-POV at its most compelling — his agency, his drive, his certainty, all in service of a woman he has never met. The Red Moon Pack is also named for the first time, grounding the listener in a location.",
+      "pov": "Damon",
+      "question": "Maintains: Who is this mate he is riding toward?",
+      "listener_state": "The listener feels the momentum of inevitability — something large and irreversible is in motion. Damon's certainty is infectious; the listener rides it. The triple escalation leaves them primed for the arrival, expecting a meeting between Damon's powerful drive and whatever reality awaits at the Red Moon Pack."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "He just didn't know he was riding toward the wrong woman.",
+      "psychological_move": "This is the hook move — the dramatic irony twist that transforms the entire PS from backstory into an active dramatic engine. The word 'just' carries a casual, almost offhand quality that makes the revelation feel more devastating, as if the narrator is coolly noting a catastrophic detail Damon is oblivious to. The listener now knows something the protagonist does not: his certainty is misplaced, his confident charge is aimed at the wrong target. This produces a distinctive form of narrative tension — the listener becomes the knowing observer watching a powerful man march confidently toward a mistake, which is more compelling than watching him succeed. The phrase 'the wrong woman' simultaneously plants two questions: who is the wrong woman, and who is the right one? Because the right woman is unidentified, the listener carries anticipatory curiosity about Talia (the true mate) into Q1, watching for the moment the collision between Damon's certainty and reality occurs.",
+      "pov": "Narrator",
+      "question": "Opens: Who is the wrong woman? Who is the right one? What happens when Damon discovers his mistake?",
+      "listener_state": "The listener enters Q1 holding dramatic irony as their primary engagement mechanism — they know Damon is about to be wrong, and they are watching for the collision. This creates a heightened state of observation rather than passive consumption: every scene in Q1 will be filtered through the question of who the real mate is and when Damon will realize it. They also carry implicit sympathy for the true mate, who is suffering somewhere while the powerful man racing to find her is heading the wrong direction. The irony is laced with dread and anticipation in equal measure, producing exactly the forward-pull that makes listeners extend their session."
+    }
+  ]
+}

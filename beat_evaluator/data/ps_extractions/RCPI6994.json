@@ -1,0 +1,43 @@
+{
+  "code": "RCPI6994",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "I didn't know Alpha Damon had already caught my scent when he arrived for his arranged marriage to Princess Marcy.",
+      "psychological_move": "This move opens a triple-anaphora structure ('I didn't know...') that positions Talia as ignorant of forces already in motion. The word 'already' is load-bearing: it establishes that fate initiated a claim on Talia before she had any awareness or agency — the bond recognition is retroactive, invisible to her. The listener is placed in an omniscient position above the narrator, knowing something she doesn't, which immediately activates dramatic irony. The mundane framing of 'arranged marriage to Princess Marcy' sharply contrasts with the supernatural pull of a scent-bond, creating ironic tension. The mechanism is dramatic irony combined with fate-foreshadowing: the listener understands that what Talia 'didn't know' will determine everything.",
+      "pov": "Talia",
+      "question": "Opens: What did Talia not know, and what consequences will her ignorance set in motion?",
+      "listener_state": "The listener is immediately placed above the narrator — they sense Talia's ignorance is pregnant with consequence. A low-level dread-pleasure activates: the listener knows the setup is about to go wrong in a way Talia cannot see."
+    },
+    {
+      "verbatim_text": "I didn't know the fated mate bond had been pulling him toward the attic, I'm only let out to clean and collect my beating from Princess Marcy.",
+      "psychological_move": "This move deepens the dramatic irony while delivering a gut-punch of contextual brutality. 'Fated mate bond had been pulling him toward the attic' is celestially romantic — but the clause that follows immediately deflates that register: 'I'm only let out to clean and collect my beating.' The syntactic pivot from cosmic destiny to routine abuse creates a jarring tonal whiplash. The word 'collect' is devastating in its passivity — it implies beatings are so normalized they are almost administrative, something to be picked up like a delivery. The anaphora ('I didn't know') continues its rhythmic accumulation. The parenthetical casualness with which Talia mentions the beating signals she does not register it as exceptional, which paradoxically makes the horror more acute for the listener.",
+      "pov": "Talia",
+      "question": "Maintains: What did Talia not know? Deepens: How extreme is Talia's confinement and abuse?",
+      "listener_state": "The listener's sympathy sharpens into protective anguish. The casual mention of 'collect my beating' as a routine act signals Talia's self-worth has been systematically annihilated — the listener registers what Talia cannot: that this is not normal."
+    },
+    {
+      "verbatim_text": "I didn't know Alpha Damon would pound his fist against my door and roar \"MINE!\" like I'm the Luna he came to marry.",
+      "psychological_move": "This move delivers the payoff of the triple anaphora — the third and final 'I didn't know' resolves into the central inciting image of the story. The visceral physical language ('pound his fist,' 'roar') contrasts maximally with Talia's subservient status, creating the central romantic paradox in a single beat. 'MINE!' in caps with exclamation is a primal declaration — the listener hears it as Damon's wolf-voice breaking through civilized restraint. The simile 'like I'm the Luna he came to marry' is the emotional detonator: it names the impossible thing (a wolfless omega being claimed as Luna) while Talia herself frames it as impossible ('like'). The three-beat anaphora has been ratcheting tension so that this third beat arrives with maximum force — each prior 'I didn't know' was a coil being compressed, and this releases it.",
+      "pov": "Talia",
+      "question": "Closes: What didn't Talia know? Opens: Why is the most powerful Alpha claiming a worthless omega as 'MINE' when he came for the princess?",
+      "listener_state": "The listener receives a jolt of romantic shock — the forbidden, impossible scenario crystallizes in a single word. The tension between Talia's self-declared worthlessness and Damon's primal claim creates the core desire-engine that drives the story forward."
+    },
+    {
+      "verbatim_text": "I'm Talia, the omega-servant. I'm invisible. I'm worthless. And I had exactly one plan for Alpha Damon's visit: make him fall in love with Marcy so she'd be too happy to remember I existed.",
+      "psychological_move": "This move functions as the formal identity declaration, but structured as rhetorical self-diminishment. The series of short declarative sentences ('I'm Talia, the omega-servant. I'm invisible. I'm worthless.') uses staccato rhythm to simulate the cadence of internalized abuse — beliefs so thoroughly beaten in that they arrive as statements of fact, not complaint. The listener reads these as untrue precisely because Talia presents them as self-evident. The phrase 'too happy to remember I existed' is the move's emotional core: Talia's plan is not escape through strength or agency but through erasure — she wants to become so irrelevant that no one notices she's gone. Juxtaposed against Damon already roaring 'MINE!', this plan creates maximum dramatic irony: her goal is to disappear, and fate's plan is to make her impossible to ignore.",
+      "pov": "Talia",
+      "question": "Maintains: What gap exists between how Talia sees herself and who Damon already sees her to be? Deepens: Can she escape if fate is already claiming her?",
+      "listener_state": "The listener feels protective anger and heartbreak simultaneously. Talia's plan to escape by becoming 'too unimportant to remember' reveals her deepest wound — she does not believe she deserves to be seen. The listener is now rooting not just for Talia's escape but for her to discover she was wrong about herself."
+    },
+    {
+      "verbatim_text": "I wanted nothing more than to run away from this meaningless life forever.",
+      "psychological_move": "This closing move strips Talia's motivation to its barest, most desolate essence: she wants not rescue, not love, not justice — only escape and erasure. The phrase 'meaningless life' positions her imprisonment not as bad luck but as existential emptiness — she has absorbed the message that her life has no value. 'Run away forever' is the language of disappearance, not triumph. Against the backdrop of Damon already roaring 'MINE!', this declaration of wanting permanent flight creates the central tragic irony of the entire PS: the one person who would give her everything is the last person she believes she deserves or wants. The PS closes entirely on Talia's subjective reality — a life so hollow that permanent disappearance feels like the best available outcome — which makes the listener understand that Talia's obstacle is not only external (Marcy, captivity) but internal (she does not know she is worth wanting).",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia escape? Deepens: Can she escape if Damon has already claimed her — and can she escape the belief that her life is meaningless?",
+      "listener_state": "The listener is suspended between Talia's desperate desire to disappear and the knowledge from move 3 that Damon has already roared 'MINE!' — these two forces are on a collision course the listener can see but Talia cannot. The emotional posture is one of aching dramatic irony: Talia wants to vanish into nothing at the exact moment the most powerful Alpha alive has decided she is everything. The PS has moved the listener from dramatic irony (move 1) through horror at her circumstances (moves 2-3) to grief at how thoroughly she has internalized her own worthlessness (moves 4-5). The listener is now fully invested in the collision of these two realities — not just 'will she escape' but 'will she ever believe she deserves to be claimed.' The triple anaphora of the opening created a rhythmic architecture that made the identity drop in move 4 feel earned, and the closing line seals the PS with Talia's subjective prison, not just her physical one."
+    }
+  ]
+}

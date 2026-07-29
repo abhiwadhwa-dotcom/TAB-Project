@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5344",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"Her heat is coming,\" Alpha Damon's wolf roared.",
+      "psychological_move": "This opening line deploys a disorienting pronoun with no antecedent — 'her heat' — whose heat? The listener has no idea. This creates an immediate curiosity gap before the protagonist has even been introduced. More critically, the line is uttered by 'Alpha Damon's wolf' — not Damon himself but his primal animal nature — establishing that something beyond human agency is at play. 'Roared' rather than 'said' signals biological urgency and animal immediacy. The mechanism is crisis-before-context: the listener is dropped into a state of alarm without narrative scaffolding, which forces them to keep listening. 'Her heat is coming' also activates werewolf genre schema — heat cycles signal fated mating — priming the listener for an erotic-biological destiny plot before any characters have been named.",
+      "pov": "Narrator",
+      "question": "Opens: Whose heat is coming, and why is the Alpha's wolf the one roaring this announcement?",
+      "listener_state": "Alert and disoriented. The listener is in a state of heightened curiosity triggered by the unnamed 'her' and the animal urgency of 'roared.' They don't know whose heat, don't know the protagonist, but they know something biological and fated is already in motion."
+    },
+    {
+      "verbatim_text": "He was on his way to my packhouse and I was playing matchmaker.",
+      "psychological_move": "This line introduces Talia through dramatic irony of the most satisfying kind. 'My packhouse' is the first first-person marker, establishing Talia as the narrator-protagonist. The juxtaposition is sharp and almost comedic — the Alpha whose wolf just roared about 'her heat' is heading to Talia's packhouse, and Talia is obliviously 'playing matchmaker.' The tonal contrast between the primal urgency of Move 1 and the mundane cheerfulness of 'playing matchmaker' does the heavy lifting: it signals to the listener that Talia doesn't know what's coming but they do. The mechanism is dramatic irony through tonal collision — the listener is placed in a position of superior knowledge that creates pleasurable suspense.",
+      "pov": "Talia",
+      "question": "Maintains: Whose heat is coming? Opens: Who is Talia matching the Alpha with, and why?",
+      "listener_state": "Amused and curious, with a dawning sense of irony. The listener feels slightly superior to Talia — they have information she doesn't — which creates the pleasurable dramatic irony that hooks them into wanting to see the collision."
+    },
+    {
+      "verbatim_text": "I was working relentlessly to arrange the most romantic meet-cute between him and the woman who enslaved me.",
+      "psychological_move": "The phrase 'the woman who enslaved me' is the emotional gut punch of the PS. 'Enslaved' is not a metaphor — it signals genuine, prolonged oppression. In one clause, Talia's situation crystallizes: she is trying to set up her own enslaver with the Alpha she is apparently fated to mate with. 'Relentlessly' deepens the pathos — she is pouring tremendous effort into her own harm. The mechanism is betrayal-of-self: the listener recognizes Talia is working against her own interests and feels the tragic weight of it. The specificity of 'most romantic meet-cute' — careful, deliberate, tender — set against 'the woman who enslaved me' creates cognitive dissonance that makes the situation feel both absurd and unbearably sad.",
+      "pov": "Talia",
+      "question": "Maintains: Why is Talia doing this? Opens: How did she end up enslaved, and how long has this been going on?",
+      "listener_state": "Empathy sharpens into pain. The listener now feels the full tragedy of Talia's situation. She is not oblivious because she is foolish — she is oblivious because she is broken. The listener wants to rescue her."
+    },
+    {
+      "verbatim_text": "I wanted Marcy to become his Luna, so I could finally break free of the Red Moon dungeon.",
+      "psychological_move": "This move delivers the survival logic that reframes Talia's behavior as desperate pragmatism rather than self-destruction. 'Finally break free' implies long, exhausted imprisonment — the word 'finally' carries years of failed hope inside it. 'Red Moon dungeon' is a concrete image that locks in the stakes: this is not metaphorical, she is literally imprisoned. The logic chain completes cleanly — set up enslaver with Alpha, enslaver leaves, escape becomes possible — and the listener now understands Talia fully. The name 'Marcy' is introduced, beginning to individuate the antagonist who was previously abstracted as 'the woman who enslaved me.'",
+      "pov": "Talia",
+      "question": "Closes: Why is Talia helping her enslaver? (Answered: to escape.) Maintains: Will this plan work?",
+      "listener_state": "The listener fully understands the stakes and feels invested in the plan's success — even while knowing from Move 1 that cosmic forces are already in motion against it. The tension between Talia's logical escape plan and the primal destiny bearing down on her creates pleasurable suspense."
+    },
+    {
+      "verbatim_text": "Little did I know that fate had chosen me, the lowly omega-servant, for a destiny orchestrated by the fertility Gods themselves.",
+      "psychological_move": "The retrospective 'little did I know' frame signals that Talia has survived what is about to happen — she is narrating from a future vantage point — which removes existential anxiety while preserving narrative tension. 'The lowly omega-servant' functions as both identity marker and underdog positioning: the listener is invited to root for the least powerful person in the hierarchy. 'Fate had chosen me' delivers the classic fated-mate promise of the genre with maximum contrast — the lowliest chosen by the most cosmic. 'Destiny orchestrated by the fertility Gods themselves' introduces a mythological layer that elevates the personal love story to epic significance, and 'fertility Gods' connects thematically back to 'her heat is coming' in Move 1 — both are signals of a biological, divine sexual destiny Talia cannot outrun. The emphatic 'themselves' underlines absolute certainty. The full arc of the PS is now complete: biological urgency (Move 1) → oblivious scheming (Move 2) → tragic self-betrayal (Move 3) → desperate survival logic (Move 4) → cosmic destiny revealed (Move 5).",
+      "pov": "Talia",
+      "question": "Closes: Will Talia escape through her matchmaking scheme? Opens: What destiny have the fertility Gods orchestrated for Talia?",
+      "listener_state": "The listener is in a state of eager, pleasurable anticipation suffused with dramatic irony. They have already guessed that Talia IS the 'her' whose heat was announced in Move 1 — the Alpha is coming for her, not for Marcy, and Talia has no idea. The 'lowly omega-servant' framing activates the underdog-triumph promise that drives the genre: the least powerful will be chosen by the most powerful. The fertility Gods framing adds cosmic weight — this is not merely a meet-cute, it is divine orchestration. The listener is primed to hear how a dungeon-dwelling, wolfless omega becomes the destined mate of the most feared Alpha in the realm, and they cannot stop listening because they have to see whether Talia's escape plan and her divine destiny can possibly coexist."
+    }
+  ]
+}

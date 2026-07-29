@@ -1,0 +1,36 @@
+{
+  "code": "RCPI6397",
+  "base": "mating_ball",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "I was never supposed to have a mate. Until I went into heat at the Mating Ball.",
+      "psychological_move": "This is a paradox-and-pivot structure. 'Never supposed to' first installs a fatalistic premise — the listener is positioned inside Talia's lifetime of resigned exclusion, accepting that she stands outside fate's plan. 'Until' is the hinge word that fractures that resignation in a single syllable, creating cognitive dissonance that demands resolution. The Mating Ball as the pivot setting amplifies the stakes: this is the highest-drama moment a werewolf world offers, which makes Talia's exclusion from it feel doubly cruel and the change doubly significant. The move works by first securing listener buy-in to the impossibility, then immediately denying it — the listener cannot stop without finding out what the 'until' unlocks.",
+      "pov": "Talia",
+      "question": "Opens: What changed at the Mating Ball? How does going into heat alter anything for someone fate had already excluded?",
+      "listener_state": "The listener is positioned as a proxy for Talia's resigned self — they have accepted the bleak premise before being surprised by the pivot. They carry a light forward tension: something changed, and the gap between 'never supposed to' and 'until' must be filled."
+    },
+    {
+      "verbatim_text": "I was a wolfless omega. A slave they kept locked in the dungeon. Beaten. Starved. Forgotten.",
+      "psychological_move": "This is a status-depth move using stacking compression. Each unit gets shorter and more brutal: 'I was a wolfless omega' (social rank), 'A slave they kept locked in the dungeon' (captivity, not mere servitude), then three one-word sentences in anaphoric sequence — 'Beaten. Starved. Forgotten.' The rhythm accelerates, making the cruelty feel habitual rather than exceptional, which is more disturbing than a single violent act. 'Wolfless' is world-specific and signals the lowest possible rank; 'dungeon' escalates from servitude to imprisonment; 'Forgotten' lands last and hardest — it is not physical suffering but existential erasure. Listeners who have ever felt unseen or worthless find the hook at 'Forgotten', making identification bodily rather than intellectual.",
+      "pov": "Talia",
+      "question": "Maintains: What changed for someone with this status? (Deepens the gap opened by Move 1.)",
+      "listener_state": "The listener feels the weight of Talia's suffering land cumulatively. They are primed to want transformation or rescue for this character — the identification is now emotional, not just intellectual."
+    },
+    {
+      "verbatim_text": "Then Damon came. The most feared Alpha in the realm. Desired by every she-wolf. Promised to the cruel princess who wanted me dead.",
+      "psychological_move": "This move introduces Damon as the structural antithesis of Talia. She is at the absolute bottom; he is at the absolute top. The three descriptor phrases function as an ascending specificity ladder: 'most feared Alpha in the realm' (raw power), 'desired by every she-wolf' (universal want, maximizing romantic impossibility), 'promised to the cruel princess who wanted me dead' (specific political barrier plus physical threat). The third descriptor carries the most weight: 'promised' signals an arranged bond, not a fated one, which subtly tells the listener the official arrangement is wrong and fate has a different plan. 'Who wanted me dead' adds immediate stakes — this is not romantic rivalry but lethal danger. The contrast between Talia's total erasure and Damon's total power is so extreme it activates the listener's fairy-tale pattern recognition without requiring it to be named.",
+      "pov": "Talia",
+      "question": "Opens: Can fate connect someone so low with someone so high? What barrier will the 'promised to the cruel princess' arrangement create?",
+      "listener_state": "The listener now holds both romantic impossibility and physical danger simultaneously. They are tracking whether the gap between Talia and Damon can be closed and what it will cost."
+    },
+    {
+      "verbatim_text": "But everything changed the night of the Mating Ball. The moment I walked in on Damon being pleasured by Princess Marcy... And his wolf caught my scent.",
+      "psychological_move": "This is the paradoxical revelation move — the most sophisticated in the PS. 'Everything changed' is the universal pivot phrase that signals the narrative break, but what follows violates every romantic-meet convention: the inciting moment of fated connection happens not in a tender encounter but in the most compromising possible scene — Talia walks in on Damon being sexually serviced by the princess who wants her dead. The ellipsis after 'Princess Marcy...' holds the listener in brief suspension before the final clause lands. 'And his wolf caught my scent' uses 'and' casually, almost incidentally, which makes it more devastating — fate operates without ceremony. The wolf recognizing the mate bond overrides the explicit sexual act, Marcy's prior claim, Talia's slave status, and the scene's shame simultaneously. This creates three irreconcilable things stacked in the listener's mind at once: the scandal of the intrusion, the reversal of Talia's impossible status, and the amplified threat now that Marcy has both political and sexual jealousy as motive to destroy Talia. The final phrase functions as the hook-line that pulls the listener directly into the script: the question cannot be held, it must be answered.",
+      "pov": "Talia",
+      "question": "Closes: What changed for Talia? Opens: What does Damon's wolf do when it recognizes Talia in this specific impossible context — will he choose the bond over the arranged princess? Will Marcy destroy Talia before he can act?",
+      "listener_state": "The listener is in a state of held breathlessness, pulled in two directions simultaneously. They carry the sexual charge of the voyeuristic encounter fused with the romantic thrill of fate overriding the arranged bond — both register as transgression, which makes the hook doubly potent. The physical danger is now at maximum: Marcy had motive to kill Talia before; she now has sexual jealousy on top of it. The listener has the romantic impossibility-turned-fated-bond pattern fully activated, and three urgent questions running in parallel: what will Damon do, what will Marcy do, and what does it mean that the most worthless figure in the pack is now the Alpha's fated mate. The PS ends at peak irreconcilability, which is exactly what pulls the listener into the script without resistance."
+    }
+  ]
+}

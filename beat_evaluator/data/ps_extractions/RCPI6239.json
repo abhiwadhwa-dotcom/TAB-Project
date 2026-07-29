@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6239",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "I walked into his room with a stack of towels.",
+      "psychological_move": "This move establishes Talia's POV and servant status in a single, completely mundane sentence. The phrase 'a stack of towels' is a deliberate act of ordinariness — the listener is placed inside the mind of someone performing a routine domestic task, with no indication of what is about to happen. The psychological mechanism is the false floor: the listener is lulled into a low-stakes entry point that makes the shock of the next move all the more effective. The first-person 'I' immediately creates identification — we are Talia before we know anything about her. The mundanity is load-bearing: it sets up the maximum possible contrast with what follows.",
+      "pov": "Talia",
+      "question": "Opens: What is this ordinary scene about to reveal?",
+      "listener_state": "The listener is calm but attentive. They have entered a mundane moment and are tracking a servant performing a routine task. No alarm has been raised. They are open and unsuspecting, exactly as the PS needs them to be before the shock of move 2."
+    },
+    {
+      "verbatim_text": "Princess Marcy was on her knees between his legs.",
+      "psychological_move": "This move delivers a visual shock via collision of registers. The shift from 'a stack of towels' (domestic, mundane) to 'Princess Marcy was on her knees between his legs' (sexually charged, power-laden) is a deliberate contrast designed to jolt the listener into full attention. The mechanism is graphic implication — the language is not explicit but unmistakably clear, forcing the listener to complete the image themselves, which makes it more vivid than description would allow. The word 'Princess' does double work: it signals high status (royalty) immediately before revealing a deeply submissive posture, creating a status inversion that disorients expectations. 'Between his legs' is left unmodified, carrying maximum visual and social weight. The unnamed 'his' creates a secondary tension — the listener does not yet know who this man is.",
+      "pov": "Talia",
+      "question": "Opens: Who is this man whose room we have entered, and what power does he hold?",
+      "listener_state": "The listener is jolted into full alert. The visual shock overrides the prior calm. They are assembling the scene rapidly, trying to understand the power dynamics, and leaning forward to discover who 'his' refers to. Curiosity and mild transgression are the dominant emotions."
+    },
+    {
+      "verbatim_text": "And Alpha Damon.. the most feared wolf in North America.. looked up and locked eyes with me.",
+      "psychological_move": "This move introduces the hero with maximum authority and then creates the pivotal moment — the eye lock. The ellipses enact a cinematic slow-zoom: the sentence pauses to insert the reputation ('the most feared wolf in North America') before delivering the climactic action ('looked up and locked eyes with me'). The mechanism is the authority interrupt — the hero's power is established at the exact moment of connection, so the listener feels the full weight of the moment rather than processing it as a casual glance. 'Locked eyes' is not a look — it is a lock, implying reciprocal, deliberate, sustained contact. The contrast with Talia's invisibility (which has not yet been named but is implied by her servant status) is being set up here before it is articulated. The most feared man has noticed the least powerful woman.",
+      "pov": "Talia",
+      "question": "Opens: Why would the most feared Alpha lock eyes with a servant girl delivering towels?",
+      "listener_state": "The listener is fully activated and tracking. They feel the electric charge of the eye contact — the most powerful and the least powerful, meeting gazes across an impossible social distance. They are beginning to suspect this is not an ordinary encounter, and they need to know what the look means."
+    },
+    {
+      "verbatim_text": "I was wolfless. A slave. A girl the Red Moon pack used for experiments when they wanted to watch something break.",
+      "psychological_move": "This move delivers Talia's true status as a devastating three-stage self-portrait. The fragment construction — 'wolfless,' 'a slave,' 'a girl the Red Moon pack used for experiments when they wanted to watch something break' — is a descending ladder of degradation, each label lower and more specific than the last. 'Wolfless' is marked absence (something that should exist doesn't), 'a slave' is social condition (owned), but 'a girl the Red Moon pack used for experiments when they wanted to watch something break' is an act of institutionalised cruelty so specific it redefines her as a victim of sadism with an audience. 'Watch something break' is the emotional peak — this is not casual mistreatment, it is deliberate destruction performed as spectacle. The mechanism is identification through suffering: the listener is given a profound reason to care about this woman before any romantic plot is established, anchoring their emotional investment in her pain rather than her desirability.",
+      "pov": "Talia",
+      "question": "Maintains: Why would the most feared Alpha notice a girl this powerless and this broken?",
+      "listener_state": "The listener is now holding grief alongside shock. Talia is defined not just as low-status but as actively targeted by institutional cruelty. The eye contact from move 3 acquires new emotional weight: someone has finally looked at the girl who was designed to be invisible, and the listener feels the full pathos of that moment."
+    },
+    {
+      "verbatim_text": "He was promised to the princess. I was supposed to be invisible.",
+      "psychological_move": "This move draws the explicit social barrier between Damon and Talia in clean parallel construction. 'He was promised' (his fate, belonging to another, secured by social contract) / 'I was supposed to be invisible' (her fate, non-existence as design) creates a binary that feels airtight. The mechanism is the impossible setup: the listener now understands exactly why Damon and Talia cannot be together, which makes the reversal question in move 6 land with maximum force. The word 'supposed' is load-bearing — it signals that the expected order has already been disrupted before the disruption is named. 'Invisible' carries more than social hierarchy: it is the erasure of personhood, confirming that Talia's existence is not merely low-valued but actively wished away by the world around her.",
+      "pov": "Talia",
+      "question": "Maintains: If the order is fixed and she is invisible, what has disrupted it?",
+      "listener_state": "The listener is holding the impossibility of a connection between these two people. They feel the barrier as a tangible social force. They are primed for a reversal — the setup is too clean not to be preparing for its own undoing — and the anticipation of that reversal is already pleasurable."
+    },
+    {
+      "verbatim_text": "So why, three days later, was he turning the entire packhouse upside down looking for me?",
+      "psychological_move": "This is the hook question — the move that converts everything before it into a burning need to know. The mechanism is the paradox of obsession: the most powerful wolf in North America, promised to a princess, is tearing the world apart to find the slave who is supposed to be invisible. 'Three days later' creates a time jump that implies sustained, escalating fixation — not an impulse but a prolonged, compulsive hunt. 'Turning the entire packhouse upside down' conveys the scale of his power being weaponised specifically for her. 'Looking for me' is the final shock — the invisible girl has become the object of the most feared man's entire attention. The word 'why' implicates the listener directly: they are asking the question too. The move is engineered so that no listener can proceed without knowing the answer. The psychological payoff is the status reversal made personal: Talia described herself as worthless, broken, and invisible — and the PS closes by showing that the most powerful person in the world does not agree. The gap between her self-image and Damon's behavior is the emotional engine the entire story will run on.",
+      "pov": "Talia",
+      "question": "Opens: Why is the most feared Alpha hunting obsessively for an invisible slave girl?",
+      "listener_state": "The listener is in a state of suspended, activated longing — caught between the devastating portrait of Talia's suffering and the electrifying reversal of Damon's obsession with her. They are simultaneously carrying grief for what she has endured and excitement at the implication that someone powerful has seen through her invisibility. The gap between Talia's self-assessment ('wolfless, a slave, supposed to be invisible') and Damon's behavior ('turning the entire packhouse upside down') is palpable and irresistible. The listener wants two things at once: to understand why Damon is hunting for her, and to watch Talia's erasure undone by being truly found. The PS has successfully converted suffering into anticipation, and power into protective desire. The listener is now inside the story and will not leave until the question is answered."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3562",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "They say only Lunas can glimpse their fates in the sacred mirror. So what happens when a wolfless, omega servant stands before that very mirror and sees the impossible?",
+      "psychological_move": "This move establishes a sacred world rule (only Lunas — the highest-status females — may access the mirror's fate-revealing power) and then immediately violates it with a rhetorical question. The mechanism is paradox plus transgression: the listener is told what is supposed to be true, then asked to imagine its impossible inverse. The word 'impossible' does not close the question — it amplifies it, making the violation feel more dramatic rather than explanatory. The rhetorical question form ('So what happens when...') functions as participatory anticipation: the listener is pulled into leaning toward an answer the PS has not yet delivered. The contrast between 'Lunas' (fated, high-status, powerful) and 'wolfless, omega servant' (zero-status, powerless, doubly excluded) creates maximum voltage through social distance — the gap between who should and who did is as wide as possible.",
+      "pov": "Narrator",
+      "question": "Opens: What did the wolfless omega see in the sacred mirror?",
+      "listener_state": "The listener is caught by paradox — the 'wrong' person has accessed something reserved for the most privileged. They are leaning forward with an open question (what did she see?), and already positioned to root for Talia because she represents the impossible exception to an unjust rule."
+    },
+    {
+      "verbatim_text": "Talia was never meant to touch the mirror. She had no wolf. No rank. No right. But the moment her hand brushed the glass, a new fate awakened.",
+      "psychological_move": "This move performs a tripartite exclusion — no wolf, no rank, no right — before a single pivot word ('But') overturns all three disqualifications in one action. The rule of three is a compression mechanism: it makes the exclusion feel total and inescapable, so that the reversal lands with proportional force. The sentence rhythm is deliberate: three clipped denials followed by the longer 'But the moment' construction that delivers the miracle. Critically, 'a new fate awakened' is passive — fate does something to Talia, she does not claim or take it. This passivity is load-bearing: it frames her as a vessel of destiny rather than an agent of transgression, which allows the listener to root for her without feeling she has grabbed something undeserved. The phrase 'never meant to' invokes prohibition language — a system built to keep her out — which makes the awakening feel both miraculous and dangerous.",
+      "pov": "Narrator",
+      "question": "Maintains: What did she see? Opens: What does 'a new fate awakened' mean for Talia going forward?",
+      "listener_state": "The listener feels the full weight of Talia's exclusion — three layers — and then the sudden lift of the 'But' pivot. They are now tracking two questions (what she saw, what this fate means) and are primed to identify with her as someone destiny itself let in through a door built to keep her out."
+    },
+    {
+      "verbatim_text": "Now Talia returns to the Red Moon pack, haunted by what she saw. Her stepsister, enraged and convinced her destiny was stolen, plots to make her pay.",
+      "psychological_move": "This move introduces the antagonist threat and establishes that the vision now carries immediate social consequences. The word 'haunted' is crucial: it frames the mirror's revelation not as a gift but as a burden that has destabilized Talia's existence — she cannot return to who she was before touching the glass. The stepsister's motivation ('convinced her destiny was stolen') introduces a displacement dynamic: someone with high status believes she is the rightful heir to something Talia now possesses by accident. This framing creates moral complexity — the stepsister is wrong but feels wronged — which makes the antagonist credible rather than cartoonish. 'Plots to make her pay' is a threat-injection: the listener now has an antagonist with active, specific intent. The stepsister becomes the social punishment machine for Talia's impossible destiny.",
+      "pov": "Narrator",
+      "question": "Maintains: What did she see? Opens: What will the stepsister do to Talia and how severe will the punishment be?",
+      "listener_state": "The listener feels the danger closing in — the vision that opened possibility is now generating real suffering. They are tracking three live questions (what was seen, what the fate means, what the stepsister will do) and are anxious for Talia's safety. The emotional register has shifted from wonder to dread."
+    },
+    {
+      "verbatim_text": "Far to the north, the realm's fiercest Alpha breathes in a scent his wolf refuses to forget.",
+      "psychological_move": "This move executes a full POV pivot using geographic distance ('Far to the north') to establish a separate world on a collision course with Talia's. 'The realm's fiercest Alpha' is a status superlative that creates asymmetric anticipation: the most powerful figure in existence is being magnetically pulled toward the most powerless one — the dramatic irony is structural. 'Breathes in a scent his wolf refuses to forget' uses the Alpha's body-wolf duality to establish compulsion beyond rational choice: it is not his mind tracking this, it is his wolf, and the word 'refuses' signals that the wolf is overriding the Alpha's will. This positions the mate bond as force rather than preference — he cannot walk away even if he wanted to. The move establishes the second magnetic pole without naming Damon, letting 'realm's fiercest Alpha' carry the full weight of the status contrast.",
+      "pov": "Narrator",
+      "question": "Opens: Who is this Alpha, what scent is he tracking, and what will he do about it?",
+      "listener_state": "The listener now holds both poles of the central tension — the impossible omega with an awakened fate, and the fiercest Alpha in the realm who cannot forget her scent. They are tracking convergence: when will these two collide, and under what terms? The asymmetry (her powerlessness, his power) makes the coming meeting feel both terrifying and inevitable."
+    },
+    {
+      "verbatim_text": "She's out there. His mate. And he'll cross any border to claim her.",
+      "psychological_move": "This closing move delivers three beats in three sentences, each escalating the stakes through compression. 'She's out there' — a declaration of certainty from the Alpha's perspective, confirming her existence as real and locatable. 'His mate' — two words that reveal the entire core contract of the story: this is a fated mate narrative, and Talia is the Alpha's destined partner. The period after 'His mate' gives the revelation a beat of silence, letting it land before the third sentence arrives. 'And he'll cross any border to claim her' — the commitment phrase, expressing the Alpha's will while establishing the active tension driving the script. 'Claim' is possessive and primal, signaling this will not be a gentle courtship. The three declarative punches — statement, identification, commitment — function as fate being announced rather than narrated, giving the close the rhetorical weight of inevitability. The brevity is the engine: nothing is hedged, nothing is conditional.",
+      "pov": "Narrator",
+      "question": "Closes: Who is this Alpha and why is he tracking that scent? [He is her fated mate.] Opens: Will Talia accept being claimed? Can he reach her before the stepsister destroys her? Does she even know he exists?",
+      "listener_state": "The listener is now fully positioned inside the central dramatic irony: Talia does not know she has a powerful protector, and Damon does not yet know exactly where she is or that she has no wolf. The listener holds both halves of the equation and both characters' ignorance simultaneously. They are in a state of tense, anticipatory dread — holding the stakes (stepsister threat, Talia's isolation, Damon's compulsion to find her), the unresolved questions (what the mirror showed, what happens at first contact), and the explicit promise ('he'll cross any border'). The PS has done its core structural work: it has built the impossible omega and the compelled Alpha, established the threat, and made the listener desperate to know what happens when these two forces collide."
+    }
+  ]
+}

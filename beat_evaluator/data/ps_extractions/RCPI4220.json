@@ -1,0 +1,56 @@
+{
+  "code": "RCPI4220",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "I, Alpha Damon, rejected all the hordes of she-wolves throwing themselves at me, begging me to their beds.",
+      "psychological_move": "This move opens with self-naming ('I, Alpha Damon') — a construction that establishes both the first-person confessional intimacy of the PS and the authority of the speaker in a single breath. The listener receives the impression of being let into the most powerful man's private thoughts, which creates voyeuristic closeness before the script begins. The scale is deliberately hyperbolic ('hordes... throwing themselves... begging') — it isn't about selective rejection but mass dismissal, which positions Damon not as a man avoiding temptation but as someone so far above ordinary desire that the concept barely registers. The move frames Damon's identity through what he has refused rather than what he wants, which is an unusual and arresting construction — the listener's first question becomes not 'who does he want?' but 'what kind of man defines himself by rejection?'",
+      "pov": "Damon",
+      "question": "Opens: What kind of man rejects entire hordes of women begging him — and why is he telling us this?",
+      "listener_state": "The listener is pulled immediately into a first-person confessional with a man of extreme power and extreme restraint. The 'hordes' framing signals this is not an ordinary Alpha — mass adoration has become tedious or irrelevant to him. The listener feels the paradox loading: the most desired man in the world desires nothing. They are oriented as eavesdroppers on something private, which makes the PS feel like an earned revelation rather than a pitch."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "I was never even tempted. I was too powerful, too vicious, too untameable for love.",
+      "psychological_move": "This move closes off the most obvious romantic-setup interpretation — that Damon simply hasn't found the right woman yet. 'Never even tempted' is decisive: it removes agency from every woman who has tried, their beauty and desire didn't register at all. The three-part descriptor ('powerful, vicious, untameable') does something specific: it frames love as a vulnerability that only applies to lesser creatures. Love becomes something Damon is categorically above, not something he has chosen to avoid. 'Untameable' is the load-bearing word — it plants the seed of the central paradox (what does it take to tame the untameable?) while appearing to close the question. The listener unconsciously accepts the premise while feeling the question it creates.",
+      "pov": "Damon",
+      "question": "Maintains: What could possibly break through this constitutional immunity to love? Extends Move 1's portrait of a man beyond ordinary human reach.",
+      "listener_state": "The listener now holds a clearer picture: this is not a man waiting for someone worthy — he is structurally above love. The word 'untameable' creates a specific kind of narrative tension because the listener knows they are inside a romance premise; the PS has just told them the hero cannot be moved. The implicit contract is: something will move him anyway, and the question is what and how. The listener is leaning forward."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Beauty never swayed me. Only lust and blood.",
+      "psychological_move": "This is a compression and darkening move. It answers the implicit question 'what does move him?' with two primal drives that are conspicuously not romantic: lust (physical appetite) and blood (violence, dominance, the battlefield). The explicit exclusion of beauty ('never swayed me') removes the 'prettiest girl' mechanism that drives most romance premises — the listener understands that the conventional trigger won't work here. 'Only lust and blood' is brutal in its brevity — four words that give Damon a predatory rather than romantic nature. This creates a specific kind of unease that is simultaneously attractive: a man governed by primal drives, not sentiment, is dangerous and compelling. The listener now wonders how a story like this ends when its hero's motivational vocabulary contains neither love nor beauty.",
+      "pov": "Damon",
+      "question": "Maintains: What connects this violent, beauty-immune man to a mate? Deepens the paradox from Move 2.",
+      "listener_state": "The listener is slightly unsettled — 'blood' carries violence and domination, not romance. But the unease is productive: it distinguishes this Alpha from softer romantic heroes and signals that whatever draws him to his mate will be something stranger and more primal than attraction. The listener is holding a portrait of a man with no obvious route to love, which makes the 'fated mate' revelation they sense is coming feel genuinely surprising rather than formula."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Until something even more powerful than me changed everything by showing me my fate.",
+      "psychological_move": "This is the structural pivot of the PS — 'until' is the hinge word that overturns everything before it. The critical construction is 'even more powerful than me': by framing the agent of change as a power that outranks Damon, the writer solves the credibility problem of the untameable man being moved. He is not choosing, not attracted, not broken — he is overridden by a force in his own hierarchy. This preserves his dominance while opening the door. The move also frames fate as an active agent ('showing me') rather than a passive condition — fate acts on Damon, which is consistent with the fitp base's compulsion architecture where the bond is experienced as an external force rather than internal desire. 'Changed everything' is a total reset signal — the listener understands the three previous moves are about to be contradicted.",
+      "pov": "Damon",
+      "question": "Opens: What is this force more powerful than Damon? What did it show him as his fate?",
+      "listener_state": "The listener feels the pivot arriving with genuine weight because the three preceding moves have credibly established why nothing should move him. The 'even more powerful than me' framing is satisfying rather than cheap because it honors Damon's established nature — only something beyond his hierarchy could reach him. The listener is actively oriented forward, waiting for the reveal of what this fate is."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "A lowly, wolfless, powerless slave girl.",
+      "psychological_move": "This is the revelation move — but it is constructed entirely through negatives and diminishments rather than appeal or attraction. 'Lowly, wolfless, powerless' are three successive strippings of status: social standing, species identity, and capability are all removed. 'Slave girl' is the floor of the hierarchy. In a werewolf universe where having a wolf is foundational to identity and belonging, 'wolfless' is a profound mark of otherness. The move achieves its effect through contrast: the gap between Damon (most powerful Alpha, untameable, beyond love) and this figure (wolfless, powerless, lowest caste) is so vast it lands as a paradox rather than a romance premise. The listener feels the irony before they can name it — the universe's most powerful being is fated to its least powerful.",
+      "pov": "Damon",
+      "question": "Maintains: Why her? What does this contradiction mean? — while partially Closes: What is his fate? (she is it, though the 'why' remains entirely open)",
+      "listener_state": "The listener receives this as a shock of contrast — the three-beat diminishment ('lowly, wolfless, powerless') creates a rhythmic descent that lands hard. The instinctive response is 'that can't be right,' which is precisely the right emotional posture for a story that will spend its entire runtime proving that it is. The listener is now carrying the central paradox in full: the untameable meets the powerless."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "My fated mate.",
+      "psychological_move": "This closing move derives all its power from contrast with what surrounds it. After a long buildup establishing Damon's immunity to love, beauty, and temptation, and after the jarring revelation of the slave girl, three words snap the entire arc into place. The possessive 'my' is the first ownership claim Damon has made in the entire PS — a man who rejected 'hordes' now claims. 'Fated' acknowledges the external force from Move 4 and removes ambiguity: this is not preference, it is a bond he cannot refuse. 'Mate' is the highest relational designation in the werewolf universe. The brevity creates a full-stop effect that reverberates — the listener is left in silence with the complete paradox, nothing to fill it with, which makes the pull into Q1 almost involuntary. The PS does not explain how this will unfold; it simply delivers the contradiction and stops.",
+      "pov": "Damon",
+      "question": "Opens: What happens now? How does Damon — who rejected hordes, who is untameable — respond to a fate he cannot refuse? How does the most powerful Alpha reckon with a bond to the most powerless girl?",
+      "listener_state": "The listener enters Q1 holding five interlocked pieces: Damon is constitutionally untameable and above love; only a force greater than himself could reach him; that force chose the lowest-status girl in the hierarchy; Damon acknowledges this as real with the possessive 'my'; and the story's central question — what happens when the untameable is bound by fate to the powerless — is fully loaded. The paradox is not resolved, not softened, and not explained. The listener is drawn into Q1 not by attraction to either character but by the gravitational pull of the contradiction itself. They are watching for the moment Damon and the slave girl meet with full knowledge of what the universe has declared, and for what that reckoning looks like when the untameable cannot refuse."
+    }
+  ]
+}

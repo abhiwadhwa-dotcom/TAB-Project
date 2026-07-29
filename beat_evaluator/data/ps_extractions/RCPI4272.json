@@ -1,0 +1,32 @@
+{
+  "code": "RCPI4272",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"The dead are whispering her name,\" the Seer warned Alpha Damon.",
+      "psychological_move": "This move opens on a subject-shift that immediately destabilizes expectations. Rather than declaring Damon's threat or power, the Seer centers an unnamed 'her' — a woman so significant that even the dead know and whisper her name. The phrase 'whispering her name' is intimate and cosmic simultaneously: it positions this woman at the boundary between realms, known across the veil of death itself. By framing Damon as the recipient of this warning rather than its subject, the PS places him in a position of urgent need — he is being told about someone he does not yet know but must find. The listener is given a mystery before they receive any other information: there is a woman, unknown, unnamed, and the dead are already watching her.",
+      "pov": "Narrator",
+      "question": "Opens: Who is 'her'? Why do the dead whisper this particular woman's name?",
+      "listener_state": "The listener enters a supernatural frame in which an unnamed woman holds some form of cosmic importance. The active question — who is she? — is seeded before any context is given. The listener is leaning forward into the PS, waiting for the identity of the woman the dead already know. There is a faint sense of dread layered into 'the dead are whispering' — this is not a neutral prophecy but a warning with weight."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "\"The copper-haired slave with no wolf, no worth.\"",
+      "psychological_move": "This sentence delivers the identity reveal as a brutal tonal drop. The woman the dead whisper about — cosmically significant by the frame established in move 1 — is identified as a slave with no wolf and no worth. The construction is deliberately telegraphic: no verb, just a stark inventory of social negation. 'No wolf, no worth' is the language of the world that has already assessed and discarded her, delivered in the world's own dismissive cadence. The specific physical detail 'copper-haired' makes her vivid and particular while everything else strips her to zero. The gap between the cosmic significance of move 1 (the dead know her name) and this brutal deflation (the world says she is nothing) is the irony engine of the entire PS. The listener registers a contradiction that cannot resolve cleanly: if the dead are marking her across realms, how can this woman have 'no worth'? That instability is the psychological hook.",
+      "pov": "Narrator",
+      "question": "Maintains: Why does fate choose someone the world has already declared worthless?",
+      "listener_state": "The listener now holds a specific image — copper-haired, enslaved, wolfless, formally dismissed by the world — and a question that won't resolve. The irony of move 1 meeting move 2 is active and uncomfortable: the cosmically important woman is the world's defined nobody. The listener is now watching specifically for this woman — wanting to see her, wanting to understand how a slave carries this kind of significance."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "\"The Veil is thinning—and if she does not accept you as her mate, the Blood Moon will rise, and the wolf world will fall.\"",
+      "psychological_move": "This sentence executes three psychological operations in rapid succession. First, it establishes that the supernatural threat is already in motion — the Veil is not merely thin but thinning, an active process, which means the danger is present-tense rather than theoretical. Second, and most critically, it radically inverts the power structure: the fate of the entire wolf world does not rest on Damon's strength, his armies, his tactics, or his will — it rests entirely on whether a slave accepts him. A man with absolute authority is placed in a posture of complete dependency on a woman who has been declared to have nothing. Third, the conditional clause ('if she does not accept you') puts the listener's attention directly on HER choice — her agency — which immediately reframes Q1 as a story the listener will watch through the lens of her willingness and capacity to trust, not just her suffering. The listener is now watching for the conditions that will determine whether this woman could ever choose someone in Damon's position.",
+      "pov": "Narrator",
+      "question": "Opens: Will she accept him? What must she endure before she can trust? What is she like, and what would it take for her to choose?",
+      "listener_state": "The listener enters Q1 carrying a full and active emotional posture with multiple layered questions. They know: there is a copper-haired slave the dead have already marked; the world that surrounds her has declared her worthless; and the survival of the wolf world hangs on her voluntary choice to accept a mate she does not know. The stakes are personal rather than abstract — the listener is now tracking a specific woman through Q1 watching for evidence of who she is and what she carries. The power inversion is the emotional core: the Alpha who has everything needs something from the woman who has nothing, and the woman who has been stripped of all social power is the only one who can save the world. This combination — cosmic stakes, maximum irony, the slave's agency as the hinge of everything — creates the forward pull that will hold attention through Q1. Note: this PS is entirely Narrator POV with no Damon-compulsion moves and no Talia-suffering-as-power moves — it functions as a pure prophecy frame that positions the listener as witness to the irony rather than as a POV character inside either protagonist."
+    }
+  ]
+}

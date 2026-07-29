@@ -1,0 +1,50 @@
+{
+  "code": "RCPI3862",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"They thought I was weak because my wolf never came.\n\nThey never knew… my wolf wasn't missing — she was sleeping.",
+      "psychological_move": "This opening move deploys a social-judgment-to-hidden-truth re-framing. 'They thought' opens with collective external verdict rendered as fact, immediately immersing the listener in Talia's world where wolflessness equals weakness. 'They never knew' signals that the listener is about to receive privileged information denied to her accusers — a position of intimacy. The pivot in the final line — 'wasn't missing — she was sleeping' — is the semantic inversion that transforms Talia's defining flaw into a concealed asset. The em-dash functions as a hinge: what 'they' read as permanent absence, we now understand as dormant potential. The mechanism is identification through injustice: the listener absorbs the unfairness of the judgment and is positioned as the one who finally knows the truth they never did.",
+      "pov": "Talia",
+      "question": "Opens: Why was Talia's wolf sleeping, and what will happen when she wakes?",
+      "listener_state": "The listener has absorbed a social injustice and been granted insider knowledge. They feel the sting of the collective misreading and are positioned as Talia's ally against 'them.' They are curious about the hidden power and tracking the gap between external perception and hidden reality."
+    },
+    {
+      "verbatim_text": "Every night I prayed for her to awaken,\n\nto prove that I was more than a slave, more than their pity.",
+      "psychological_move": "This move reveals the emotional wound beneath the social fact established in Move 1. 'Every night' signals chronic, habituated suffering — not a single humiliation but a repeated, internalized pain that has shaped Talia's entire inner life. Critically, the prayer is not for power, dominance, or revenge — it is for proof of basic worth. The doubling of 'more than' — slave and pity — layers the dehumanization: 'slave' is a formal status role imposed from outside, while 'pity' is an emotional dismissal that robs her of dignity even in sympathy. Together they describe a condition in which Talia is not seen as a person at all. The prayer directed upward sets up the divine response to come, and the listener's identification is deepened because the desire for basic dignity is universally accessible in a way that desire for power is not.",
+      "pov": "Talia",
+      "question": "Maintains: Why was Talia's wolf sleeping? Opens: Will anyone — or any power — finally see her worth?",
+      "listener_state": "The listener is in a posture of deep empathy and growing anticipation. Talia's prayer for dignity rather than power makes her maximally sympathetic. The listener is emotionally invested in whether she will receive an answer."
+    },
+    {
+      "verbatim_text": "And then, under the harvest moon, the wind spoke —\n\na voice softer than light, fiercer than fire.",
+      "psychological_move": "This move executes the supernatural pivot — the moment the divine breaks into ordinary suffering. 'And then' after repeated nightly prayer signals a turning point, priming the listener that something will finally change. 'Under the harvest moon' invokes mythic timing: the harvest moon carries associations of culmination, abundance, and cosmic fulfillment, making it the fitting setting for a divinely timed response. The em-dash after 'spoke' enacts a held breath before the sacred. The dual paradox — 'softer than light, fiercer than fire' — works through synaesthesia and logical impossibility: light does not have a texture of softness, fire does not have fiercer as a meaningful comparative in normal speech. Both phrases break natural sense to signal that what is speaking is beyond nature. The paradox does not name the source; it lets the listener feel its quality first.",
+      "pov": "Talia",
+      "question": "Maintains: Will anyone finally see her worth? Closes: A divine power has responded. Opens: What will it say?",
+      "listener_state": "The listener is suspended in anticipation — the supernatural pivot signals the answer is arriving, and the sensory paradox creates a heightened, slightly otherworldly state of attention. They are leaning in to hear what the voice will say."
+    },
+    {
+      "verbatim_text": "'You are my child. Wait for your time.'",
+      "psychological_move": "This is the identity-affirmation move — the single most psychologically potent unit in the PS. It delivers two operations in seven words. 'You are my child' is a direct claim of divine parentage: it resolves the core wound simultaneously on three registers — you are not forgotten (the Goddess knows you), you are not worthless (you are claimed), and you are not an orphan of fate (you belong to the highest power). The possessive 'my' is the load-bearing word: this is not an impersonal blessing but a personal act of recognition. 'Wait for your time' completes the move by converting Talia's suffering posture — indefinite waiting as defeat — into divinely sanctioned obedience to a plan. Waiting is now not powerlessness but alignment with cosmic timing. The brevity of both lines — three words, four words — is structurally authoritative: the Goddess does not explain, justify, or reassure at length. She declares. That minimalism amplifies the weight of the words and signals that no further argument is needed.",
+      "pov": "Narrator",
+      "question": "Closes: Will anyone finally see her worth? Opens: When is Talia's time, and who is coming?",
+      "listener_state": "The listener experiences a moment of emotional resolution — the identity wound that has driven the PS is addressed directly and without qualification. They feel relief that Talia is seen and claimed. They are now curious about what 'your time' means concretely and when it will arrive."
+    },
+    {
+      "verbatim_text": "That night, I stopped praying.\n\nBecause the Goddess herself had answered.",
+      "psychological_move": "This move delivers the emotional closure of the divine encounter. 'That night' anchors the transformation as immediate and specific — not gradual, but singular. 'I stopped praying' is psychologically surprising and precisely right: the expected response to an answered prayer is more devotion, more gratitude, continued communication. Instead Talia stops — because the stopping is the truest sign of fulfillment. A prayer is an open question; the answer closes the question; the closing ends the prayer. The surprise of stopping therefore signals completeness, not abandonment. 'Because the Goddess herself had answered' adds emphasis through the word 'herself' — not an angel, not a sign, not a feeling, but direct divine address. The word 'herself' also implicitly validates the authority of what was said: when the highest possible source speaks, further seeking is unnecessary.",
+      "pov": "Talia",
+      "question": "Closes: The Goddess has spoken directly to Talia. Maintains: When will the mate arrive?",
+      "listener_state": "The listener feels the quiet fullness of answered prayer — a settled, almost sacred emotional completion. The stopping of prayer signals genuine satisfaction, not resignation. They are now awaiting the concrete promise the Goddess made — what mate is coming, and when."
+    },
+    {
+      "verbatim_text": "She promised that my mate is coming…\n\nI'm just waiting for him …\n\nI'm Talia and this is my story.",
+      "psychological_move": "This closing move performs three operations in sequence. First, 'She promised that my mate is coming…' translates the abstract divine encounter into a narrative promise with a concrete subject — a mate — and the ellipsis holds the promise open, placing the listener in the same suspension as Talia. The word 'promised' is the strongest commitment language available: it binds the Goddess to a specific outcome and gives Talia (and the listener) something to hold onto. Second, 'I'm just waiting for him…' reinforces Talia's patient, non-striving posture — she is not hunting, not scheming, not hoping desperately; she is simply waiting, exactly as commanded. The word 'just' is disarming: it is self-diminishing in surface tone (I'm only waiting, I'm not anyone special) yet spiritually precise (she is doing exactly what the Goddess told her to do). The ellipsis extends the waiting into the present moment, placing the listener inside it. Third, 'I'm Talia and this is my story' executes the identity declaration that closes the PS and opens the invitation to the script — it bridges the retrospective first-person narration back to the present, anchors the character's name in the listener's mind, and issues a direct invitation to stay for what follows.",
+      "pov": "Talia",
+      "question": "Closes: Who will come for her? Maintains: When will the mate arrive and what will change when he does?",
+      "listener_state": "The listener is in a state of engaged, intimate anticipation — they have been given the full emotional architecture of the story (suffering / divine recognition / awaited salvation) and want to see it unfold. The name declaration 'I'm Talia' creates parasocial closeness; the ellipsis on 'I'm just waiting for him…' leaves the listener in the same suspended, hopeful posture as Talia herself — waiting with her, not merely observing her. The dominant emotional register is tender investment mixed with forward-leaning hope. The question the listener carries is not abstract but personal: will this specific girl, claimed by the Goddess herself, finally be found by the mate who is coming? That personal stake is the strongest possible orientation with which to enter the script body."
+    }
+  ]
+}

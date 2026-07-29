@@ -1,0 +1,48 @@
+{
+  "code": "RCPI6091",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Alpha Damon's wolf dragged him to the omega's door.",
+      "psychological_move": "This opening removes Damon's agency and casts his wolf as the active subject — he is not walking toward her, he is being dragged. The involuntary framing immediately signals that what follows is not a choice but a compulsion, something beyond the Alpha's control. This inversion of the power dynamic is psychologically arresting: the most powerful Alpha is subordinate to a force pulling him toward an omega. The listener's first question is not 'who is Damon?' but 'what is powerful enough to drag an Alpha?' — curiosity is hooked on Talia before she appears.",
+      "pov": "Damon",
+      "question": "Opens: What is at the omega's door, and why is the most powerful Alpha being compelled toward it?",
+      "listener_state": "The listener enters with immediate intrigue around the inversion — an Alpha being dragged is unexpected, and the word 'dragged' carries irresistible narrative momentum. There is no time to form a judgment about Damon because the framing preempts choice: this is fate, not predation. The listener is curious and slightly off-balance, waiting to understand the pull."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia's freesia scent overtook him, like a destiny he was fated to.",
+      "psychological_move": "The scent is named specifically — freesia — which grounds the abstraction of mate bond in sensory detail that the listener can access viscerally. 'Overtook him' continues the involuntary frame from move 1: Damon is still not acting, he is being acted upon. The simile 'like a destiny he was fated to' escalates the register from physical to cosmic — this is not attraction, it is fate itself. The doubling of 'destiny' and 'fated' is deliberate redundancy that hammers the inevitable nature of the bond. The listener now understands this is an epic romance, not a situational encounter.",
+      "pov": "Damon",
+      "question": "Maintains: Who is the person attached to this destiny-scent? What does fated mean for an Alpha who presumably resists all bonds?",
+      "listener_state": "Romantic escalation has occurred. The listener is now emotionally primed for a love story framed in cosmic terms — the stakes feel larger than a single scene. Curiosity about Talia has deepened because she is now the center of an Alpha's fated compulsion, not just the object of proximity. The listener leans toward wanting to meet her."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "But the Alpha is arranged to marry the evil pack house princess, Marcy—who chained Talia up like her pet.",
+      "psychological_move": "'But' is the structural pivot word that introduces the obstacle against the fated romance. In a single sentence, this move accomplishes three things simultaneously: it names the antagonist (Marcy), characterizes her as 'evil' without equivocation, and links her directly to Talia through the specific detail of having chained her. The listener now has the love triangle conflict and the abuse situation in one compressed blow. The dash construction is deliberate — 'Marcy — who chained Talia up like her pet' — it drops the bombshell of the abuse as an almost casual addendum to the obstacle, which makes it land harder than if it were its own sentence.",
+      "pov": "Narrator",
+      "question": "Opens: How can the fated bond survive when Damon is obligated to marry the villain who is actively abusing his destined mate?",
+      "listener_state": "The listener's emotional temperature spikes with the unfairness of the situation. The woman Damon is supposed to marry is the exact person brutalizing his fated mate. Outrage and protectiveness activate simultaneously — the listener wants Damon to know, to act, to save Talia from the woman who is supposed to become his Luna. The conflict is now fully live."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Marcy placed a collar around Talia's neck and paraded her through gilded halls on a leash.",
+      "psychological_move": "This move abandons abstraction entirely and delivers the cruelty in its most visceral, specific form. 'Collar,' 'neck,' 'leash,' 'paraded' — these are images with zero interpretive ambiguity. The detail of 'gilded halls' is not decorative; it specifies that the abuse is public, aristocratic, and performed for an audience, which compounds the humiliation beyond the physical act itself. The listener cannot emotionally neutralize this image — it is designed to produce a revulsion response. This move does not advance plot; it cements the emotional stakes so that the listener is now personally invested in Talia's escape.",
+      "pov": "Narrator",
+      "question": "Maintains: The injustice is now fully visible. The question is no longer whether Talia is being mistreated — it is whether anyone powerful enough to stop it will.",
+      "listener_state": "Emotional outrage at Marcy has peaked. The collar and leash image is a visceral anchor that the listener will carry through the entire Q1 — every time Marcy appears, this image reactivates. The listener is now actively rooting for Talia's liberation and Marcy's downfall, not as abstract story preference but as emotional need. The investment in this narrative is now personal."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "She had no idea the most powerful Alpha on the continent could smell her cruelty all over her omega—and wanted blood for it.",
+      "psychological_move": "The 'she had no idea' construction is classic dramatic irony: the listener is given knowledge the villain lacks, which creates a specific kind of pleasurable tension — the anticipation of Marcy's comeuppance. 'Most powerful Alpha on the continent' maximizes the scale of the coming reckoning. The phrase 'smell her cruelty all over her omega' is the most loaded line in the PS: it uses 'her omega' to signal that Damon has already claimed Talia through the bond even if Marcy doesn't know it, and 'smell her cruelty' makes the bond itself into a witness to the abuse — the mate bond detected what Marcy thought was invisible. 'Wanted blood for it' is not metaphorical softening; it is visceral, violent protectiveness that matches the visceral cruelty of the collar image. This move closes the PS on maximum forward momentum: the listener now knows that an unstoppable force is about to be aimed at Marcy, and the only question is when.",
+      "pov": "Damon",
+      "question": "Closes: Why is Damon compelled to the omega's door? Because she is his fated mate and the woman he must marry has been brutalizing her. Opens: What happens when Damon's rage at Marcy ignites?",
+      "listener_state": "The listener carries five things into Q1: (1) Damon is fated and compelled toward Talia — it is cosmic, not casual; (2) Talia is being kept collared and leashed by the woman Damon is supposed to marry; (3) Damon already senses the bond and the abuse together, which makes his protectiveness personal and violent; (4) Marcy has no idea what is coming, which makes the listener feel like a co-conspirator holding a secret against her; (5) the emotional contract is clear — the listener is watching for the moment Damon acts, and the story promises that moment is imminent. The dramatic irony creates active engagement rather than passive observation. The listener is leaning into the story with protective urgency on Talia's behalf and anticipatory satisfaction aimed at Marcy."
+    }
+  ]
+}

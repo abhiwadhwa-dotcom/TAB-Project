@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6414",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "The Pack Princess kept me on a leash\nand yanked until I bled.",
+      "psychological_move": "This opening move deploys visceral physical humiliation as the first impression of the story world. The leash is a dehumanizing prop — it reduces the speaker from person to animal — and 'yanked until I bled' escalates immediately to physical cruelty. The enjambment structure creates a micro-pause after 'leash' before the violence lands, mimicking the physical action of a yank. The listener is placed directly in Talia's body before they know her name, creating involuntary empathy through shared physical sensation. The specificity of the image (leash, yanking, bleeding) makes the abuse tactile and undeniable rather than abstract, foreclosing any distance.",
+      "pov": "Talia",
+      "question": "Opens: Who is this person, and why is she being treated this way?",
+      "listener_state": "The listener is in immediate physical discomfort by proxy — the image is too specific to process from a distance. They are already asking who this person is and whether it gets worse."
+    },
+    {
+      "verbatim_text": "I was a wolfless omega.\nA disgrace to my pack.\nPrincess Marcy's favorite pet.",
+      "psychological_move": "Three staccato declarations build a cumulative social portrait of rock-bottom status. 'Wolfless omega' establishes the genre's power hierarchy and places Talia at the absolute bottom — in this world, lacking a wolf is lacking selfhood. 'A disgrace to my pack' signals rejection not just by one person but by her entire community, expanding the scale of abandonment. 'Princess Marcy's favorite pet' completes the dehumanization — not just owned, but owned by the person who yanks the leash. The anaphoric three-beat structure mimics the logic of internalized shame: each line adds another layer of what she believes herself to be. The word 'favorite' is quietly devastating — it implies Marcy takes pleasure in this, and that this is Talia's defining relationship.",
+      "pov": "Talia",
+      "question": "Maintains: What is this girl's situation?",
+      "listener_state": "The listener now has the full picture of the social order and Talia's position in it. They understand this world's rules and what it costs to be at the very bottom of them."
+    },
+    {
+      "verbatim_text": "Until Alpha Damon arrived.\nThe most powerful Alpha in the realm.\nHe was supposed to marry Marcy.\nTheir union was supposed to unite the packs.",
+      "psychological_move": "The word 'Until' is the structural hinge — it signals reversal before revealing what causes it, giving the listener hope before the content delivers it. Damon's introduction is front-loaded with superlative power ('most powerful Alpha in the realm') — the agent of change is maximally credentialed, which raises the stakes of his noticing Talia. But the next two lines immediately complicate the hope with structural barrier: Damon is spoken for, and his arrangement serves political purposes beyond romance. The doubled 'supposed to' is a subtle tell — it marks the official story as something about to be broken. The listener receives hope and obstacle in the same breath, which creates productive tension rather than false comfort.",
+      "pov": "Talia",
+      "question": "Opens: Will the mate bond override the arranged marriage?",
+      "listener_state": "Alert and tracking two vectors simultaneously: the hope that Damon's arrival represents, and the obstacle that Marcy's political engagement creates. The tension is now structural, not merely personal."
+    },
+    {
+      "verbatim_text": "But the moment he caught my scent…\nhis wolf howled, \"mate.\"",
+      "psychological_move": "The ellipsis creates a physical suspension — the listener leans forward into the gap before the resolution arrives. 'Mate' is then delivered as a single isolated word in quotation marks, given maximum typographic weight. In this genre, 'mate' is the payload word — it carries an entire theology of inevitability, belonging, and cosmic selection. Crucially, it is the wolf that howls, not the man who chooses — the recognition is framed as biological and instinctual override rather than deliberate decision, which is the genre's core fantasy: Talia does not have to earn it, convince anyone, or deserve it by conventional social measures. The most powerful Alpha in the realm is compelled by something deeper than hierarchy. The move answers the structural question from Move 3 decisively and swiftly, before suspense can become frustration.",
+      "pov": "Talia",
+      "question": "Closes: Will Damon notice her? Opens: What happens now that he recognizes her as his mate despite the arrangement?",
+      "listener_state": "The mate recognition delivers a burst of gratification — the omega at the bottom of the hierarchy has been claimed by the most powerful Alpha through force of instinct, not social merit. The listener is in a momentary state of satisfaction before the complications re-emerge."
+    },
+    {
+      "verbatim_text": "Because beneath the omega everyone despised...\nwas the Luna chosen for him by the Moon Goddess.\nThe woman he was destined to love.",
+      "psychological_move": "The 'beneath X was Y' construction is a formal hidden-identity reveal pattern — it inverts the social hierarchy established in Move 2 with a single preposition. The 'omega everyone despised' is secretly the 'Luna chosen by the Moon Goddess,' which means the world's judgment has been wrong all along. The Moon Goddess frame is critical: it elevates the mate recognition from biological urge to cosmic mandate, adding a third tier of authority above both social hierarchy (princess vs. omega) and animal instinct (wolf howl). 'The woman he was destined to love' then adds the emotional register: this is not just political legitimacy (Luna) or instinctual drive (wolf) but romantic destiny. Three levels of validation — divine, animal, and romantic — are stacked in three consecutive lines.",
+      "pov": "Narrator",
+      "question": "Maintains: What happens now that destiny has been revealed?",
+      "listener_state": "The listener receives the formal naming of what the wolf already recognized. The hidden-identity structure satisfies something deep — the despised girl was not just acceptable but chosen at the highest possible level, making every prior humiliation feel retroactively wrong and reversible."
+    },
+    {
+      "verbatim_text": "If Princess Marcy didn't kill me first.",
+      "psychological_move": "Seven words that retroactively reframe everything preceding them. The 'if' holds hope technically alive while 'didn't kill me first' introduces death as a concrete and credible possibility. The word 'first' is structurally precise: it implies that something else — rescue, the bond, love, escape — would come after, but only if Marcy does not get there first. This is not a rhetorical threat; the listener has already seen Marcy yank a leash until Talia bled, establishing her capacity and willingness for physical harm. The move deploys mortality as a stakes-raiser on top of all the emotional architecture already built — destiny, divine selection, mate recognition — transforming the PS from a romance hook into a survival hook. The conditional construction forces the listener to hold the question actively rather than passively trust that destiny will protect Talia.",
+      "pov": "Talia",
+      "question": "Opens: Will Talia survive long enough for destiny to play out?",
+      "listener_state": "The listener is left holding two incompatible states simultaneously — the warm certainty of Moon Goddess-ordained destiny and the cold credibility of a mortal threat from someone they have already seen inflict physical harm. Marcy is not an abstract villain; she is the person who yanked the leash until blood was drawn and who has access, proximity, and political motive to eliminate Talia before the bond can be acknowledged. The 'kill me first' is viscerally plausible given the evidence already present in this very PS, so the threat cannot be safely dismissed as dramatic exaggeration. The listener cannot trust that destiny alone will protect Talia — the PS has established that this world does not operate by justice or merit. The emotional position is maximum jeopardy: the prize is visible (mate recognition, divine destiny, escape from degradation) but endangered by a specific, credible, physically present threat. The listener must continue to find out whether Talia survives to claim what the Moon Goddess has promised."
+    }
+  ]
+}

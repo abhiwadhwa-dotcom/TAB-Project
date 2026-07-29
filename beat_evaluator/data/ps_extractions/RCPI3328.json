@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3328",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\"",
+      "psychological_move": "This is Talia speaking in first person from a retrospective vantage point — she's confessing a disbelief that has already been overturned. The construction 'I never imagined' signals impossibility, but the fact that she's narrating at all implies it happened. The disqualifier 'not while being pleasured by the princess' injects a sexually charged, destabilizing detail before the listener has any context: the Alpha was with another woman, in an intimate act, when this shift occurred. The listener is immediately thrown into a puzzle — how does someone fall for you under those exact conditions? The move recruits the listener's curiosity through contradiction: the thing she couldn't imagine has clearly come to pass.",
+      "pov": "Talia",
+      "question": "Opens: How does the most powerful Alpha fall for someone as low as her, precisely in this compromising moment?",
+      "listener_state": "The listener is jarred awake by the combination of self-deprecation and sexual frankness. They feel the paradox immediately — she claims it's unimaginable, yet she's telling the story, which means it happened. The 'not while being pleasured by the princess' detail is both provocative and grounding: it plants the specific scene before the listener knows anything else. They are leaning forward, not yet with sympathy but with pure curiosity about the mechanism — what could possibly make an Alpha notice this narrator in that moment?"
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift. When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them.",
+      "psychological_move": "This move switches to narrator voice and delivers the full status differential in compressed, stacking form. 'The lowest of the low' is already a superlative; 'omega, beaten, starved, too weak to even shift' compounds it to the point of near-invisibility — this is someone the world has decided does not exist. Against this, 'the most powerful Alpha in the realm' is placed without softening: maximum power meeting minimum status. The political framing ('it was supposed to unite an unstable realm') establishes the expected order — Talia is not in it. Then 'Everything changed the moment Talia accidentally walked in on them' delivers the hinge: the person who was supposed to be irrelevant becomes the fulcrum. The word 'accidentally' is load-bearing — it removes intent, making her fate feel chosen by forces outside her control.",
+      "pov": "Narrator",
+      "question": "Maintains: What specifically changed? What are the consequences — danger, recognition, or both — of this accidental intrusion?",
+      "listener_state": "The listener now has a sharp picture of the stakes. Talia is maximally vulnerable — the system does not protect her, she has no wolf, she is beaten and starved. The Alpha is maximally powerful and was on a fixed political trajectory. Her intrusion is accidental, which means she cannot be blamed but also cannot be protected by intent. The listener feels worried for her survival and intensely curious about what 'everything changed' actually means — does the Alpha see her? Does Marcy retaliate? The emotional register is suspense edged with dread."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "But the love story of Talia and her fated mate has been centuries in the making. Five hundred years ago, they were starcrossed lovers, fated mates—the Dark Alpha King and his Princess Bride of Light, chosen by the Moon Goddess herself to rule over all wolves.",
+      "psychological_move": "The 'But' pivots the entire frame from a contemporary survival drama to a cosmic destiny narrative. This move does not advance the contemporary plot — it recontextualizes everything the listener has just learned. The omega who appeared to be a nobody is revealed as a Princess Bride of Light from a past life; the Alpha who appeared to be coming for a political marriage is revealed as her Dark Alpha King, divinely paired. 'Centuries in the making' signals that the present moment is not the beginning — it is a return. 'Starcrossed' imports a specific register of doomed romance, introducing tragic weight alongside the promise of reunion. 'Chosen by the Moon Goddess herself to rule over all wolves' elevates the stakes to the highest possible register — this is not a love story, it is a divine appointment. The move transforms Talia from a powerless victim into a destined queen who has forgotten her own nature.",
+      "pov": "Narrator",
+      "question": "Opens: How does their ancient divine bond manifest in lives where neither remembers? Will they recognize each other before the princess destroys them?",
+      "listener_state": "The listener enters Q1 holding two parallel frames simultaneously, and the tension between them is the engine of engagement. Frame one is the immediate survival drama: an abused omega has just walked in on a dangerous Alpha and a cruel princess, and her life is at risk. Frame two is the cosmic promise: these two are fated across centuries, divinely chosen, and the universe is pushing them back together. The tragic note of 'starcrossed' means things went wrong before — the listener knows a prior bond was severed, which layers dread alongside hope. They are watching for the moment of recognition — will Damon sense his mate, will Talia's silenced wolf stir — while also dreading what Marcy will do to Talia before that recognition can occur. The listener is now emotionally invested in both the survival stakes and the romance arc at the same time, which is exactly the double-hook structure the rof base is built on."
+    }
+  ]
+}

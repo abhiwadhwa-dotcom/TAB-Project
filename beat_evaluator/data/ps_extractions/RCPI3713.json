@@ -1,0 +1,56 @@
+{
+  "code": "RCPI3713",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "I wasn't invited to the Luna Trials. I was bait.",
+      "psychological_move": "These two short declarative sentences perform a rapid reframe: the listener expects the standard Luna Trials premise (a girl hoping to be chosen), but 'wasn't invited' immediately strips that framing away. The follow-up 'I was bait' lands as a gut-punch reveal in three words — compressed, blunt, confessional. The rhythm mirrors the shock of the information. 'Bait' carries connotations of predation, disposability, and deliberate targeting that mark Talia not as a contestant but as a victim who was deliberately placed in danger. This creates immediate protective outrage in the listener directed toward Talia before they even understand the full context.",
+      "pov": "Talia",
+      "question": "Opens: Who set her as bait, and why?",
+      "listener_state": "The listener is dropped into Talia's perspective as a marked victim with no agency in her own entry into the trials. There is immediate indignation on her behalf and urgent curiosity about the circumstances. The bluntness of 'I was bait' creates an intimacy — Talia is speaking directly, without self-pity flourishes, which makes her feel credible and sympathetic. The listener is already oriented against whoever did this."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "A mistake Princess Marcy set on display, just to watch me break.",
+      "psychological_move": "This move names the antagonist and, more critically, names the motive: cruelty for its own sake. 'A mistake' compounds the prior humiliation — Talia isn't even a threat worth taking seriously, she is a blunder being weaponized. 'Set on display' evokes public spectacle and objectification, the specific horror of being made a spectacle before peers. 'Just to watch me break' is the most psychologically precise clause — Marcy's sole motivation is sadistic entertainment. This makes Marcy a maximally clear villain and deepens the listener's protective instinct. The phrase also plants a defiance question: will Talia break as predicted?",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia break as Marcy expects, or will something prevent that?",
+      "listener_state": "The listener now has a named antagonist with an explicit cruel motive. The weight of Talia's isolation is fully established — she is being used as entertainment by someone powerful and protected. The listener is watching for any sign that Marcy's expectation will be overturned, which creates forward pull into the next beat."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "But the moment I entered the hall, something shifted…",
+      "psychological_move": "The word 'But' performs a structural pivot that signals the established premise is about to be subverted. 'The moment I entered' introduces precise timing — this didn't happen before entry, it happened at the threshold crossing, giving the reversal a mythic quality. 'Something shifted' is deliberately vague, which creates a knowledge gap that the listener's brain automatically works to fill. The ellipsis physically prolongs the beat, inviting the listener to lean in. This is the technique of naming that a change happened without naming what changed — it converts passive reception into active anticipation.",
+      "pov": "Talia",
+      "question": "Opens: What shifted? What is about to happen differently than expected?",
+      "listener_state": "The listener has moved from protective dread — braced for Talia's humiliation — to alert, cautious curiosity. The 'but' signals that Marcy's expected outcome is not the whole story. The listener is now leaning forward rather than cringing back, which is a fundamental emotional gear-shift that primes them for the next reveal."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Alpha Damon turned, and his icy eyes locked onto mine.",
+      "psychological_move": "This is the recognition beat — the most charged moment in werewolf romance PS architecture. 'Turned' is an active verb driven by Damon; he turns toward her, not away, not through her. 'Locked onto mine' uses the mate-pull language of inevitability — 'locked' implies something beyond voluntary attention, a physical compulsion that overrides the normal social dynamics of the hall. 'Icy eyes' establishes both his power (cold, controlled, intimidating) and the paradox that this cold gaze becomes the exact instrument of warmth and recognition. For the genre-fluent listener, this is the mate recognition signal firing.",
+      "pov": "Damon",
+      "question": "Maintains: What does Damon see in Talia? Does he recognize her as his mate?",
+      "listener_state": "The listener experiences a surge of anticipatory thrill — the feared Alpha is not dismissing or killing Talia but is arrested by her. The cruelty scenario set up by Marcy is being overridden by something more powerful. The listener is now fully invested in the outcome of this locked gaze, watching to see whether the genre's promised recognition will be confirmed."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "The room disappeared. My lungs forgot how to work.",
+      "psychological_move": "These two short declarative sentences convey the mate bond's physiological effect without ever naming the mate bond. 'The room disappeared' describes a narrowing of perceptual field — a psychological isolation effect where only Damon exists in Talia's awareness. 'My lungs forgot how to work' is a visceral, specifically physical description of breathlessness caused by overwhelming stimulus. The sentence brevity mirrors the breathlessness described — the syntax enacts the experience. This move validates the listener's excitement by showing that Talia's body is responding with equal involuntary intensity to whatever Damon is experiencing.",
+      "pov": "Talia",
+      "question": "Maintains: What is this connection? Is this recognition mutual?",
+      "listener_state": "The listener is now inside Talia's body-experience. The external world — Marcy, the trials, the danger of being discovered as an omega — has receded entirely. There is a suspended-time quality where only the Damon-Talia connection exists. The listener feels the mate-pull alongside Talia, which is the intended emotional merger of PS architecture."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "And an unknown voice arose within me, whispering like a wolf…. \"He knows.\"",
+      "psychological_move": "This final move introduces a new internal entity — an 'unknown voice' that is not yet named as Talia's wolf, which is key. 'Unknown' signals that Talia's wolf has not yet formally awakened; this is a flash of something primal and not yet understood, which makes it feel more mysterious and consequential than if the wolf were already named. 'Whispering like a wolf' is a sensory-metaphorical construction that grounds the mystical in the physical. Then the two-word payoff: 'He knows.' This creates the most loaded question in the entire PS — what does Damon know? The phrase is grammatically complete but informationally empty, the most effective kind of cliffhanger construction.",
+      "pov": "Talia",
+      "question": "Opens: What does Damon know about Talia that even she doesn't know?",
+      "listener_state": "The listener enters Q1 in a state of electric suspension carrying a specific, unanswered question: what does Damon know? The arc from bait to unexpected recognition to mate-pull to mysterious internal warning has moved the listener from protective dread to heightened anticipatory investment in just eight lines. 'He knows' implies there is information about Talia's identity, power, or destiny that even she doesn't possess — and that Damon may have accessed it before she has. The fact that this knowledge surfaces from within Talia's own body, from a voice she doesn't recognize, makes it feel like a primal truth breaking through rather than an external clue. The listener is positioned to watch Talia discover what she is, with the charged dramatic irony that the Alpha in front of her may already know the answer. This is the optimal listener posture for Q1 engagement: a live question, a watching-for-revelation stance, and emotional investment in both characters simultaneously."
+    }
+  ]
+}

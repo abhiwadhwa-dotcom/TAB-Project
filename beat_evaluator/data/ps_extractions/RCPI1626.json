@@ -1,0 +1,32 @@
+{
+  "code": "RCPI1626",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "They left a screaming baby beneath the bleeding Harvest Moon, certain the wolves would devour her.",
+      "psychological_move": "This move establishes the central injustice in one sentence with maximum sensory compression. 'Screaming baby' activates protective instinct before any context is provided — the listener is made to feel the helplessness of the victim before they understand who she is. 'Bleeding Harvest Moon' layers supernatural dread onto what would otherwise be a straightforward abandonment, signaling this is fated rather than incidental. The word 'certain' is load-bearing: it tells the listener the perpetrators felt no doubt, no hesitation, no mercy, which positions them as fully villainous without requiring any characterization. The move creates an instant moral debt — something monstrous was done to someone utterly innocent — and primes the listener to want that debt repaid.",
+      "pov": "Narrator",
+      "question": "Opens: Will the baby survive? Who abandoned her and why? What is the significance of the Harvest Moon?",
+      "listener_state": "The listener is dropped into a moment of maximum moral asymmetry — an innocent infant against a world that wants her dead. Protective instinct is activated before curiosity. The supernatural imagery signals this is not ordinary cruelty but something cosmically significant. The listener's emotional posture is a blend of horror and protectiveness, leaning forward to find out whether this baby survives."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "But the beasts only circled, whining low, as if they sensed what stirred beneath her skin.",
+      "psychological_move": "The 'But' creates a hard reversal that validates the listener's protective instinct — they wanted the baby to survive, and the reversal rewards that wish while simultaneously deepening the mystery. The wolves, positioned as executioners in Move 1, are now behaving with deference and awe — they sense something the humans who abandoned her could not. 'What stirred beneath her skin' is deliberately withheld as a phrase, making it the PS's central mystery question. The move performs a pivot from 'helpless victim' to 'hidden power' in a single sentence. Crucially, the protagonist's specialness is established through the behavior of wild animals rather than through her own self-assertion, making it feel more credible than a character claiming her own greatness.",
+      "pov": "Narrator",
+      "question": "Maintains: Who is she? Opens: What stirred beneath her skin? What hidden nature does she carry?",
+      "listener_state": "The listener is now carrying two simultaneous emotional threads: relief that the wolves did not kill her, and intensifying curiosity about her hidden nature. The sense of her specialness has been proven through animal instinct rather than human recognition — which makes it feel more like truth than testimony. The listener is beginning to understand this is a story about concealed power, not just suffering."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "One day, her fated mate would come, and the world would pay for leaving her alive.",
+      "psychological_move": "This move completes the PS's rhetorical architecture by transforming the initial injustice into a prophecy of reckoning. 'The world would pay' makes the listener complicit in anticipating retribution — it positions them as co-conspirators in a future revenge before a single scene has played. 'Fated mate' introduces the romance engine of the show in four words that promise both love and consequence in the same breath. The move functions as a forward hook that tells you the story's emotional destination before the story begins, which is counterintuitively compelling: the entire Q1 becomes a countdown to something already promised rather than an uncertain journey. The listener does not enter Q1 wondering IF but HOW and WHEN, which is a fundamentally more engaging posture.",
+      "pov": "Narrator",
+      "question": "Closes: Will she survive? (implicitly yes — she has a fated mate coming). Opens: When does the mate arrive? What form does the world's reckoning take? How great is her power?",
+      "listener_state": "The listener exits the PS carrying a prophecy-frame rather than a victim-frame. They understand the girl they are about to follow is not a helpless omega but a dormant threat to the entire world that rejected her. The word 'pay' carries dual promise — romantic recognition (a mate will come and see her) and retributive consequence (those who wronged her will suffer). The listener is in a state of charged narrative anticipation: the PS has pre-sold the emotional payoff without delivering it, creating strong forward momentum into Q1. The tension between the current state they are about to witness (abused, wolfless omega) and the promised future (world-altering reckoning) creates a dramatic irony that functions as an engine of sustained attention — the listener is watching for the moment the world begins to discover what it tried to bury."
+    }
+  ]
+}

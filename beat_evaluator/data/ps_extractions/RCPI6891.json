@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6891",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "“You’ll never know what it feels like to be chosen… you can’t even shift.”",
+      "psychological_move": "This opens in media res with Marcy’s cruelty delivered as direct speech, narrated by Talia. The ellipsis before “you can’t even shift” mimics a sadistic pause — Marcy savoring the blow before landing the sharpest blow. The word “chosen” invokes destiny language immediately, raising the central genre question before the listener has been given any context. The specific insult — lack of a wolf — names Talia’s core wound in the werewolf hierarchy. The listener is placed instantly as witness to a targeted, intimate cruelty, primed to care whether this stated impossibility (being chosen) will be overturned.",
+      "pov": "Talia",
+      "question": "Opens: Will Talia ever be chosen?",
+      "listener_state": "The listener is thrown into Talia’s world mid-humiliation. The cruelty is specific and personal rather than generic, which makes it more viscerally uncomfortable. The listener’s sympathetic identification with Talia is immediate — a recognizable social wound (being told you are fundamentally unworthy) activates protective instinct within the first sentence."
+    },
+    {
+      "verbatim_text": "Marcy was right. A wolfless omega like me was never meant to have a destiny.",
+      "psychological_move": "Talia’s agreement with her oppressor’s cruelty is the key mechanism here: self-erasure performed in two short sentences. “Marcy was right” signals that the abuse has been so thoroughly internalized that Talia does not resist it even internally. “Was never meant” invokes fate language in a negative frame — destiny exists in this world, but explicitly excludes Talia. This deepens the listener’s protective urgency: we want to argue against Talia’s self-assessment on her behalf. The move generates narrative investment precisely because Talia refuses to claim it herself.",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia ever be chosen?",
+      "listener_state": "The listener is now in quiet disagreement with Talia — they sense she is wrong about herself, which converts passive sympathy into active investment. The listener wants to be proven right against both Marcy and Talia’s self-belief."
+    },
+    {
+      "verbatim_text": "She took me to the Seer’s shop to confirm she was fated to Alpha Damon.. the strongest Alpha in the werewolf realm.",
+      "psychological_move": "This move introduces both the narrative mechanism (prophecy and fate) and the rival archetype (Damon as the ultimate prize). Marcy’s purpose in bringing Talia is to use her as a witness to Marcy’s own supposed triumph — a secondary humiliation ritual built into the situation itself. “The strongest Alpha in the werewolf realm” signals the magnitude of what is at stake and amplifies the hierarchy. The listener, already tracking the inversion setup from Moves 1–2, is now positioned to anticipate that this prophecy will not go as Marcy expects.",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia ever be chosen? Opens: What will the Crystal Ball reveal?",
+      "listener_state": "The listener is in low-level dramatic anticipation — the genre scaffolding (Seer, Crystal Ball, fated mate, strongest Alpha) is recognizable, and its very familiarity signals that the inversion is coming. Tension is pleasurable rather than threatening."
+    },
+    {
+      "verbatim_text": "But the Crystal Ball remained silent for her. Instead… It showed me a fate I couldn’t understand.",
+      "psychological_move": "“But” is the pivot word that delivers the promised reversal. “Remained silent for her” is devastating without requiring any description of Marcy’s reaction — the silence itself is the punishment. The ellipsis after “Instead…” performs a deliberate beat before the impossible is named. “It showed me” places Talia — the one told she has no destiny — as the actual recipient of the universe’s attention. “A fate I couldn’t understand” strategically preserves mystery: the listener gets the emotional payload (Talia is chosen) without the content of the vision, sustaining forward tension rather than resolving it. This move structurally answers Move 2’s self-erasure and closes the question opened in Move 1.",
+      "pov": "Talia",
+      "question": "Closes: Will Talia ever be chosen? (answered: yes). Opens: What fate was she shown?",
+      "listener_state": "The listener experiences the satisfying payoff of their protective investment from Move 2 — the universe has argued back against Marcy. But the withholding of the vision’s content immediately opens a new question, preventing resolution from becoming inertia. The listener is in a state of excited incompleteness."
+    },
+    {
+      "verbatim_text": "At that very place, Alpha Damon caught a scent his wolf couldn’t forget. He believed it belonged to Marcy.",
+      "psychological_move": "The POV widens to third-person narrator to introduce Damon’s perspective, which the listener has just been primed to triangulate against Talia’s. “A scent his wolf couldn’t forget” is mate-bond recognition language, immediately legible in the genre as the fated-mate pull. But “He believed it belonged to Marcy” introduces dramatic irony: the listener, having just learned that the Crystal Ball showed Talia a fate, suspects the scent is Talia’s — and Damon is wrong. The move operates on two levels simultaneously: Damon’s false belief (surface) and the listener’s superior knowledge (subtext).",
+      "pov": "Narrator",
+      "question": "Maintains: What fate was she shown? Opens: Does the scent belong to Talia?",
+      "listener_state": "The listener is now tracking dramatic irony with pleasure — they know something the most powerful character in the story does not. This creates a feeling of insider privilege and anticipatory excitement about the moment of correction."
+    },
+    {
+      "verbatim_text": "Now he’s coming to the Red Moon Pack, searching for that girl. But the scent was never Marcy’s.",
+      "psychological_move": "“Now” shifts the narration to the present tense, creating urgency and imminent collision. “Searching for that girl” deliberately echoes genre conventions of the alpha pursuing the fated mate while keeping Talia unnamed — the listener knows who “that girl” is while Damon does not, deepening the irony. The final sentence — “But the scent was never Marcy’s” — mirrors the structural pivot of Move 4 (“But the Crystal Ball remained silent for her”), confirming the reversal pattern and delivering the explicit dramatic irony. The PS ends without telling us when or how the collision will happen, forcing the listener to act to find out. The “But” pattern across moves 4 and 6 creates a rhythmic doubling of inversion that signals to the listener: everything in this story will be upended.",
+      "pov": "Narrator",
+      "question": "Closes: Does the scent belong to Talia? (confirmed: yes). Opens: What happens when Damon finds Talia?",
+      "listener_state": "The listener is held in pleasurable dramatic irony — they know more than the powerful male lead, which grants a feeling of narrative intimacy and privilege. Talia, who opened the PS believing she had no destiny and agreeing with her tormentor, has been proven wrong by the Crystal Ball and is now the unwitting object of an Alpha’s mate-bond compulsion. The reversal of Move 2’s self-erasure is structurally complete: the universe, Damon’s wolf, and the Crystal Ball have all voted against Marcy’s verdict. The tension is anticipatory rather than threatening — this is a promise of collision, not danger. The listener is primed to install because the payoff (Damon discovering his mistake, Talia discovering she was chosen all along) is structurally inevitable but deliberately withheld."
+    }
+  ]
+}

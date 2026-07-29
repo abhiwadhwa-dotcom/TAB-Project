@@ -1,0 +1,56 @@
+{
+  "code": "RCPI7000",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Talia visited Alpha Damon every night in his dreams.",
+      "psychological_move": "This opening line flips the expected dynamic: instead of framing Damon as the active agent dreaming of a stranger, it positions Talia as the one who visits — as if she has agency over his inner life without knowing it. The verb 'visited' carries a ghostly, liminal quality, suggesting a recurring arrival rather than a fleeting image. By installing Talia as the active party in the very first sentence, the PS grants her a latent power that her waking circumstances (which we don't yet know) will sharply contradict. The listener is immediately primed to ask: who is this person that can penetrate the dreams of a powerful Alpha every single night?",
+      "pov": "Damon",
+      "question": "Opens: Who is the girl haunting Alpha Damon's dreams, and what power does she hold over him?",
+      "listener_state": "The listener is placed at the threshold of a mystery. A powerful Alpha is being visited nightly by someone — and the framing gives that someone agency, not passivity. The listener is curious about the nature of this visitation and already half-expecting the gap between who Talia appears to be in dreams versus who she is in waking life."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Her copper hair and freesia scent felt more real than anything in his waking life. He never told anyone. He was the most powerful Alpha in North America.",
+      "psychological_move": "This move operates through sensory specificity, concealment, and ironic juxtaposition. The details — copper hair, freesia scent — make the dream-girl concrete and particular, anchoring her as a real presence rather than an abstraction. The phrase 'more real than anything in his waking life' inverts the expected hierarchy of dream and reality: the listener is told his public world is the lesser one. Then the concealment: 'He never told anyone.' This creates shame-wrapped longing — a secret that implies both desire and powerlessness. The final sentence, 'He was the most powerful Alpha in North America,' lands as irony. The most dominant man alive is secretly enslaved to a vision he cannot name, explain, or admit. Power and helplessness are placed in direct collision.",
+      "pov": "Damon",
+      "question": "Maintains: Who is this girl, and what does it mean that the world's most powerful Alpha hides his longing for her?",
+      "listener_state": "The listener now holds a secret that no one in Damon's world knows. The intimacy of this is significant — the listener is inside the Alpha's concealed inner life. They feel the tension between his public dominance and private vulnerability, and are curious what happens when this hidden obsession collides with reality."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Thousands of miles away, that girl was living a nightmare. Talia was a wolfless omega servant beaten daily by Princess Marcy.",
+      "psychological_move": "The phrase 'thousands of miles away' creates a geographic and social leap that mirrors the impossibility of their connection — they are separated by distance, status, and circumstance, yet linked through dreams. The deliberate echo of 'nightmare' against Damon's nightly visions creates a dark parallel: he dreams of her while she lives in a nightmare. The brutal compression of 'wolfless omega servant beaten daily' does maximum work in minimum space: wolfless strips power, omega strips status, servant strips autonomy, beaten daily strips safety. This is a suffering portrait designed to trigger both empathy and outrage. The listener now holds both sides of an injustice: Damon unknowingly longs for someone who is being destroyed.",
+      "pov": "Narrator",
+      "question": "Opens: Why is Damon's destined mate being brutalized while he dreams of her? How does she not know what she is to him?",
+      "listener_state": "The listener experiences the full weight of the contrast — Damon's longing and Talia's nightmare running simultaneously, thousands of miles apart. The moral charge is high: something is deeply wrong, and someone needs to stop it. The listener is now invested in whether Damon will find her before she is entirely destroyed."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Talia lived in an attic above Alpha Edward—the same man who had destroyed her destiny. She had no idea she'd been born beneath a celestial prophecy. No idea her name had been written beside the strongest Alpha alive since birth. No idea that Alpha Edward had paid a rogue witch to sever their bond and erase her from history—then arranged Damon's marriage to Marcy to make sure the prophecy stayed buried.",
+      "psychological_move": "This is the structural conspiracy delivered through the lens of Talia's ignorance, creating layered dramatic irony. The detail that Talia lives literally above her destroyer — in his attic, serving him — is almost unbearable: the villain who orchestrated her ruin now benefits from her servitude daily. The triple anaphora 'No idea... No idea... No idea...' builds rhythmically, each repetition adding a new dimension of what has been stolen from her: destiny, identity, history, future. The listener receives the full shape of the crime while Talia has none of it. This asymmetry is the core engine of the dramatic tension — the listener knows everything, the protagonist knows nothing.",
+      "pov": "Narrator",
+      "question": "Maintains: Will Talia ever discover what was done to her? Will the prophecy survive Edward's efforts to bury it?",
+      "listener_state": "The listener now carries the full weight of the conspiracy. They know Edward's crime, they know Talia's true destiny, and they know Talia is completely unaware — living above the man who destroyed her, unknowingly serving him. This creates a specific anguish: wanting to tell Talia, needing her to know, dreading the moment of revelation. The listener is now fully invested and has a clear villain to be furious at."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "The witch tore their bond apart.",
+      "psychological_move": "After the elaborate detail of the previous move, this five-word sentence strips everything to the essential act. The brevity is calculated — the most consequential act of the PS is stated without elaboration or drama, which paradoxically makes it land harder. The verb 'tore' is violent rather than clinical: not severed cleanly, not dissolved, but torn — suggesting something ragged, something that leaves damage on both sides of the cut. The compression also functions as a pivot point, closing the section on what was done before the final reversal.",
+      "pov": "Narrator",
+      "question": "Maintains: Did the tearing fully succeed? Is anything of the bond left?",
+      "listener_state": "The listener absorbs this as a brutal finality — the bond was destroyed by force. But the word 'apart' quietly implies they were once together. The violence of 'tore' leaves the listener sensing that something torn rather than cleanly severed might still have residue, might still leave traces. A faint question opens: did it fully work?"
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "But she couldn't stop Talia's scent from reaching Alpha Damon…",
+      "psychological_move": "The 'But' is the entire pivot of the PS — everything that preceded it, the conspiracy, the tearing, the erasing, is now refuted by a single biological fact: Talia's scent reaches him anyway. The witch could sever the bond, strip the wolf, rewrite territory lines, and bury the prophecy — but she could not stop scent. This is a masterful choice of mechanism: scent is involuntary, embodied, and undeniable. It cannot be controlled by either party. The adversary's plan was nearly perfect except for this one uncontrollable detail. The ellipsis creates suspension rather than closure, pulling the listener forward into the story rather than offering resolution. The listener exits with a question burning in them rather than an answer.",
+      "pov": "Damon",
+      "question": "Closes: Did the destruction succeed? (No) — Opens: What happens when Damon follows the scent to its source?",
+      "listener_state": "The listener exits the PS carrying a specific, irresistible emotional logic. They have watched a nearly perfect crime — prophecy erased, wolf stripped, bond torn, history rewritten — survive its own execution through one detail the perpetrators could not control: a girl's scent crossing thousands of miles to find an Alpha in his dreams. Talia doesn't know her power. Damon doesn't know why he's drawn to her. But the listener knows both sides of the equation simultaneously, and that asymmetry makes the pull toward Q1 feel not like curiosity but necessity. The ellipsis is not a tease — it is an invitation into the exact moment when the scent becomes something more than a dream. The listener is fully primed to watch a buried destiny resurface."
+    }
+  ]
+}

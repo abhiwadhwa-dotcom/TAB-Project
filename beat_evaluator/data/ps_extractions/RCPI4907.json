@@ -1,0 +1,40 @@
+{
+  "code": "RCPI4907",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Alpha Damon's tongue exploded as layers of coffee-dark sponge and deep chocolate dissolved beneath a silken mascarpone hush, finishing with a cocoa-kissed bitterness that felt decadent, balanced, and utterly consuming.",
+      "psychological_move": "This sentence places the listener entirely inside Damon's physical sensation of tasting. The writing mimics the act of tasting itself — layered, progressive, dissolving — so the listener simulates the experience rather than merely observing it. The sensory specificity ('coffee-dark sponge,' 'silken mascarpone hush,' 'cocoa-kissed bitterness') is so precise it forces an involuntary sensory response. The final word 'consuming' carries a double meaning: it names the quality of the taste while planting a subtle signal that something larger than food is at work. The mechanism is immersive identification — the listener becomes Damon for a moment, which creates immediate investment in whatever this experience means.",
+      "pov": "Damon",
+      "question": "Opens: What is this dish, and why does it affect him so powerfully?",
+      "listener_state": "The listener is dropped into a rich sensory moment with no prior context. They are tasting alongside Damon and feeling the specialness of the experience before understanding it. A quiet curiosity has formed: why is this dessert being described with such unusual intensity, and what does it signal about the story to come?"
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "He had never tasted anything like it before. What's more - he'd never smelt anything like it either.",
+      "psychological_move": "This move escalates the singularity of the experience by adding a second axis — smell. In werewolf fiction, scent is the mechanism of mate recognition, so listeners with genre fluency will feel this as a foreshadowing signal even if it is not yet named. The structure works on two levels simultaneously: for all listeners it deepens the sense that something cosmically significant is happening, and for genre-savvy listeners it confirms the shape of the reveal before it arrives. The two-sentence rhythm — declarative statement followed by a 'what's more' escalation — builds a sense of accumulation, as if the strangeness of this moment cannot be contained in one dimension.",
+      "pov": "Damon",
+      "question": "Maintains: What is this dish? Adds: Is there something beyond culinary skill in this scent?",
+      "listener_state": "The listener's curiosity has sharpened from pleasant to pointed. The smell detail registers as a signal — something more than exceptional cooking is at play. They are leaning slightly forward, sensing that a plot turn is near but not yet knowing its shape."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Alpha Damon never truly wanted a Luna. He just wanted blood, lust, and to satisfy his appetites.",
+      "psychological_move": "This is a character establishment move functioning as ironic contrast-loading. By telling us Damon never wanted a Luna — that he operated purely on base appetites — the script builds his armor before it is broken. The mechanism is setup for disruption: the listener now holds Damon's known prior state (indifferent, appetite-driven, resistant to bonding) against whatever just happened to him. This ensures that the coming reveal lands as a genuine rupture in his character rather than a predictable romantic beat. It also creates a mild irony: the man who only cared about satisfying his appetites was undone by food — the very thing he claimed to understand perfectly.",
+      "pov": "Narrator",
+      "question": "Maintains: Who/what is the source of this experience?",
+      "listener_state": "The listener now holds two pieces of information in productive tension: this man wanted nothing, and something just happened to him anyway. The wall has been built. There is a pleasurable anticipation of watching it fall. The irony of a man built for indifference being undone by a dessert has begun to form, and it is amusing as well as intriguing."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "So imagine his shock when he was served a dish that made his inner wolf howl - \"Mate!\"",
+      "psychological_move": "This is the payoff and the hook simultaneously. The rhetorical 'So imagine his shock' is a direct address to the listener — it pulls them out of the immersive sensory mode and makes them an active participant in constructing Damon's emotional experience, which deepens their investment. Then the wolf's howl — 'Mate!' — delivers the werewolf story's central premise in its most compressed, charged form. The single capitalized exclamatory word carries maximum impact: it is abrupt, definitive, and emotionally electric. The move simultaneously closes the sensory mystery established in moves 1–2 (explaining why this dish was so overwhelming) and opens the narrative mystery that will drive the entire story (who is his mate, where is she, and what will he do).",
+      "pov": "Damon",
+      "question": "Closes: Why this dish and scent affected him so powerfully. Opens: Who is his fated mate?",
+      "listener_state": "The listener feels the electric shock of recognition alongside Damon — 'Mate!' lands as a revelation that reframes everything before it. They now understand the story's premise: this is a fated mate discovery through food. But the satisfying payoff immediately generates a more urgent question: who made this dish, and do they know? The listener carries into Q1 a dual state — the pleasant closure of understanding why the PS scene mattered, and the pressing forward-pull of needing to know who the mate is. They are fully committed and eager to follow the story into the base. The use of food as the mate-recognition vehicle is unusual and intriguing, giving this PS a distinct flavor that sets up genuine curiosity about how the base will develop the reveal."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "code": "RCPI3399",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Talia was a day old when her uncle tried to kill her. Her blood carried a power that would burn his rule to ash.",
+      "psychological_move": "The opening lands on extreme vulnerability and extreme threat simultaneously. 'A day old' maximizes innocence and helplessness — it is impossible to be more defenseless, and the listener is immediately placed into protective identification with Talia. 'Her blood carried a power' pivots from victim to latent threat: she is not merely helpless, she carries something the antagonist fears. 'Burn his rule to ash' is prophecy-level language that elevates the stakes from personal violence to dynastic conflict. The two sentences establish the entire dramatic architecture in miniature — she is hunted because she is powerful — and create an immediate dual tracking: the threat to her life AND the mystery of this power.",
+      "pov": "Narrator",
+      "question": "Opens: What happened when he tried to kill her? What is this power that threatens his rule?",
+      "listener_state": "The listener is immediately alarmed — 'a day old' triggers protective instinct before the listener has consciously engaged. They are now tracking two threads at once: the danger to Talia and the unidentified power she carries. The combination of maximum vulnerability and latent threat creates a forward pull that is hard to resist."
+    },
+    {
+      "verbatim_text": "With her last dying breath, her mother cast a protective spell. Talia would survive. But at what cost?",
+      "psychological_move": "The mother's sacrifice introduces a second emotional layer — grief and selfless love. 'Last dying breath' invokes the most extreme form of maternal devotion: a mother who dies to save her child. 'Talia would survive' provides a brief resolution beat, a micro-exhale for the listener. Then 'But at what cost?' immediately destabilizes that relief. The question is rhetorical but genuinely open — the listener does not yet know the answer. The pivot from resolution back to suspense is the key mechanism: survival is not safety, and the listener is pulled forward by the open question of what was lost.",
+      "pov": "Narrator",
+      "question": "Closes: Will Talia survive? Opens: What was the cost of survival?",
+      "listener_state": "The listener feels a mix of grief at the mother's death and relief that Talia lives, then is immediately pulled back into anxiety by 'But at what cost?' They are now specifically waiting to hear what was lost in the bargain of survival."
+    },
+    {
+      "verbatim_text": "No wolf. No life. No chance at love.",
+      "psychological_move": "This is the most formally precise move in the PS. Three short declarative fragments, each naming a specific loss in escalating order of emotional weight. 'No wolf' means loss of identity — in the alpha world, the wolf IS the self; without it, Talia is not fully a person. 'No life' means loss of freedom and agency. 'No chance at love' is the most devastating: it points directly at the show's core emotional promise — the mate bond — and says it has been stolen. The staccato rhythm enacts the violence: short, choppy, each fragment landing like a separate blow. The accumulation bypasses rational resistance — the listener absorbs three losses before they can process any one of them. The final fragment hits the show's central promise and leaves the listener feeling the specific injustice of romantic deprivation.",
+      "pov": "Narrator",
+      "question": "Maintains: What will happen to Talia? Opens: Can she ever get these things back?",
+      "listener_state": "The listener feels a sharp, cumulative grief. The rhythm does not give them time to process one loss before the next arrives. The final fragment — 'No chance at love' — hits the show's emotional core and leaves the listener actively invested in seeing these things restored."
+    },
+    {
+      "verbatim_text": "Her uncle, Edward, could not touch her. So his cruel daughter, Princess Marcy, took his place. Locked in a cage. Almost eaten by her own pack.",
+      "psychological_move": "This move introduces the active ongoing antagonist as a structural escalation. 'Could not touch her' offers a beat of ironic safety — the protective spell worked — immediately negated by 'So his cruel daughter... took his place.' The original threat is not eliminated; it is delegated into daily domestic cruelty. The threat is now proximate and chronic rather than episodic. 'Locked in a cage' and 'Almost eaten by her own pack' are the most visceral images in the PS. Being devoured by the people who should protect you — her own pack — maximizes the betrayal-of-belonging horror. The short, fragmented sentences (Locked in a cage. Almost eaten.) carry the same staccato weight as the loss list above, enacting ongoing violence rhythmically. The move also anchors both antagonists by name (Edward, Marcy), clarifying the power structure of the threat.",
+      "pov": "Narrator",
+      "question": "Maintains: Will Talia escape this suffering?",
+      "listener_state": "The listener experiences a false relief (uncle cannot touch her) immediately reversed by something worse — daily torture by Marcy. The visceral images of caging and near-devourment land as genuine horror. The listener is now tracking Talia's survival under chronic domestic cruelty, not just an initial assassination attempt."
+    },
+    {
+      "verbatim_text": "They couldn't see the hidden power in her veins.",
+      "psychological_move": "This single sentence creates a dramatic irony that positions the listener as privileged insider. The listener was told about the power in Move 1; the pack does not know. 'They couldn't see' implies a blindness — a failure of perception that rewards the listener for having paid attention. The word 'hidden' does double work: it describes the power's current concealed state AND implies it can be revealed. This move is the pivot from 'Talia as victim' to 'Talia as latent force' — it re-activates the dormant power thread buried beneath the suffering moves and shifts the listener's emotional register from grief and horror toward anticipation.",
+      "pov": "Narrator",
+      "question": "Maintains: Who will see the hidden power? When will it be unlocked?",
+      "listener_state": "The listener feels the quiet tension of knowing something the pack does not. Their emotional investment begins to shift from protective concern toward anticipatory excitement — they are now waiting for the moment the power is revealed and the pack's blindness is corrected."
+    },
+    {
+      "verbatim_text": "But the Alpha was coming. And he could unlock it all.",
+      "psychological_move": "This is the PS contract — the promise that converts accumulated emotional investment into installation intent. 'But the Alpha was coming' delivers the turning point in compressed form: two words ('the Alpha') naming the show's entire emotional engine, with the definite article 'the' signaling a known and significant figure. 'And he could unlock it all' is the explicit restoration promise: everything taken (wolf, life, love, power) can be restored by one arrival. 'Unlock' is a precisely chosen verb — it implies the power is already there, merely sealed, not destroyed; nothing is truly lost, only waiting. 'All' is total — not partial restoration but complete reversal of every loss named in Move 3. This transforms Talia's deprivation into a setup, and the Alpha's arrival into the show's central promised event. The brevity of the closing line enacts the promise itself — clean, total, no qualifications.",
+      "pov": "Narrator",
+      "question": "Opens: What will happen when the Alpha arrives? What will he unlock?",
+      "listener_state": "The final move lands as a promise of total restoration. The listener has been given an explicit list of everything Talia lost — wolf, life, love — and has now been told it can all be returned by the Alpha's arrival. The word 'unlock' reframes every prior loss as a sealed potential rather than a permanent wound, which is an emotionally activating shift: suffering becomes anticipation. The listener is now in a state of forward-pull investment — they feel the injustice of what was taken, they know the pack is blind to the real stakes, and they are told the force that will change everything is already in motion. The PS closes with the listener tracking one question: what happens when he gets there? And the only way to find out is to keep listening."
+    }
+  ]
+}

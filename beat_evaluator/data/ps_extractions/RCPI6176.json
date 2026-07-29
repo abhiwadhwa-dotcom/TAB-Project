@@ -1,0 +1,56 @@
+{
+  "code": "RCPI6176",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"You can't pleasure a male wolf. Can't satisfy the bond. Can't be what any real she-wolf is. No one will ever choose you. Not tonight. Not ever.\"",
+      "psychological_move": "Opens with a direct-address attack delivered by an antagonist's voice (Marcy), making the listener receive the words as cruelty witnessed rather than backstory narrated. The repetitive 'Can't... Can't... Can't' structure creates accumulating shame, each clause stripping away another dimension of feminine worthiness — physical, bonding, identity, future. The final 'Not tonight. Not ever.' closes off hope with ruthless finality, using temporal compression to make the verdict feel permanent and total. By using an enemy's voice as the PS opener, the script offloads the work of establishing Talia's impossible situation onto the antagonist — the listener receives it as injustice being done to someone, which generates immediate identification and protectiveness.",
+      "pov": "Narrator",
+      "question": "Opens: Will anyone ever choose Talia?",
+      "listener_state": "The listener is placed immediately into witness mode — they are watching someone be verbally destroyed. The second-person construction ('You can't') creates partial identification: the words land as if aimed at the listener alongside Talia. The primary emotional register is injustice and pathos. The listener's first question is whether this verdict is correct, and their instinct is already to resist it. The antagonist has done the setup work for free."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "They didn't give me a flower crown. They gave me a pig. Dressed it up with a bouquet of freesia and shoved it into my cell. Told me to make do. That was the closest thing to a mating gift I'd ever get.",
+      "psychological_move": "The sharp contrast of 'flower crown' versus 'pig' delivers the full scope of Talia's degradation in a single concrete visual — no abstraction, no explanation needed. The detail of dressing the pig with freesia is psychologically precise: it is a parody of the mating ritual, cruelty designed to mock the exact ceremony that matters most in this world's hierarchy. 'Shoved into my cell' locates Talia physically — she is imprisoned, not merely excluded. The final sentence performs Talia's internalized hopelessness: she has absorbed the pack's verdict as biographical fact, not complaint. The freesia detail also plants a sensory anchor that will pay off in the ROF base when Damon identifies her scent, though the listener does not yet know this.",
+      "pov": "Talia",
+      "question": "Maintains: Will anyone ever choose Talia?",
+      "listener_state": "The listener now holds a concrete image — a pig wearing freesia — that crystallizes the full humiliation. The delivery is flat and matter-of-fact, which is more devastating than outrage would be: Talia is describing her degradation as ordinary life. The emotional posture sharpens from pity toward protectiveness. The listener wants someone to intervene, and the question of whether intervention is possible is now active."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "I was Talia. Wolfless. Can't shift. Can't go into heat like a real she-wolf should. In the Red Moon Pack, that made me nothing.",
+      "psychological_move": "The self-introduction 'I was Talia' uses past tense, subtly signaling that the current narrator is already different from the Talia being described — a temporal gap the listener registers subconsciously as forward momentum. The fragmented syntax ('Wolfless. Can't shift. Can't go into heat') mimics the way Talia has reduced her own deficiencies to bare categorical facts, stripping out emotion. This is more devastating than complaint: she has made peace with being nothing. The final sentence — 'In the Red Moon Pack, that made me nothing' — delivers the world's verdict without self-pity, which paradoxically generates more pathos than rage would. The listener is given the complete score: by every rule this hierarchy runs on, Talia loses.",
+      "pov": "Talia",
+      "question": "Maintains: Will anyone ever choose Talia? (the wolfless condition makes the impossibility structural, not circumstantial)",
+      "listener_state": "The listener now understands exactly who Talia is and exactly why the world says she cannot be chosen. The affectless delivery communicates that Talia has internalized the verdict as truth rather than injustice. The listener is holding the question: is the world right? The setup is complete — the listener is structurally ready for a reversal and is watching for it."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "But something happened that night. Because when the most feared Alpha in the realm arrived…. his wolf caught a scent it had never encountered before. Something raw. Something it couldn't name. Something that had nothing to do with the princess waiting downstairs in silk and perfume.",
+      "psychological_move": "The pivot word 'But' signals a reversal and tells the listener to hold everything they have received so far. 'Something happened that night' is a classic narrative suspension device — it creates a gap the listener leans into without filling it yet. The shift from Talia's POV to Damon's wolf's reaction repositions the story's locus of agency: the most powerful entity in this world is now the one being acted upon by fate, not acting. The triple anaphora — 'Something raw. Something it couldn't name. Something that had nothing to do with...' — builds mystery through accumulation rather than explanation. The final clause's exclusion of the princess eliminates the expected answer (Marcy) and forces the listener to look elsewhere. The hierarchy is already being overturned.",
+      "pov": "Narrator",
+      "question": "Opens: What scent is Damon's wolf reacting to? Why Talia?",
+      "listener_state": "The emotional register shifts from pathos to anticipation. Fate is already moving without Talia's knowledge. The listener now holds information Talia does not have — Damon's wolf has already chosen — which creates dramatic irony. The question is no longer whether anyone will choose her but when she will find out. This is a pleasurably elevated listener state: the listener is ahead of the protagonist and wants to watch the gap close."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "He was certain it was Marcy. And I was still locked in a cell with a pig and a bouquet of flowers.",
+      "psychological_move": "This move works through deadpan irony and structural contrast. Damon's certainty about Marcy ('He was certain it was Marcy') collides with Talia's physical reality — in a cell, with the pig and freesia from the humiliation scene. The sentence structure is deliberately flat, refusing to editorialize; the irony lands harder precisely because the script does not underline it. Two truths exist simultaneously: the realm's most feared Alpha's wolf is responding to the girl everyone dismissed as nothing, and she is completely unaware, sitting in a dungeon with a joke mating gift. The freesia loops back to Move 2, closing a sensory circle the listener can feel snap shut.",
+      "pov": "Talia",
+      "question": "Maintains: When will Talia discover she has been chosen?",
+      "listener_state": "The listener is now fully inside the dramatic irony. They know what Talia does not know. Damon thinks the pull is toward Marcy; Talia has no idea she is the source. The emotional register is a bittersweet compound: delight at the cosmic joke fate is playing on the pack's hierarchy, and ache because Talia is still sitting in the dark with a pig, still believing she is nothing. The listener is holding the irony like a secret and waiting for the moment it breaks open."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "But fate doesn't ask permission. And the girl they said no Alpha would ever want… Is about to find out exactly what it feels like to be chosen.",
+      "psychological_move": "The final move delivers the PS contract explicitly. 'Fate doesn't ask permission' is a direct repudiation of every rule the pack's hierarchy runs on — wolf status, fertility, rank — overriding all of it with a force more powerful than social order. 'The girl they said no Alpha would ever want' calls back directly to Marcy's opening attack ('No one will ever choose you'), closing the loop started in Move 1: the listener feels the callback as poetic justice before the story has even begun. The final clause — 'Is about to find out exactly what it feels like to be chosen' — positions the listener as a co-anticipator. The promise is explicit, binding, and specific: you are about to watch the impossible happen, and the camera will be on Talia's experience of it. The phrase 'what it feels like to be chosen' names the core fantasy directly — not love as abstraction, but the felt experience of being selected by the most powerful entity in the world after being told you are worthless.",
+      "pov": "Narrator",
+      "question": "Closes: Will anyone choose Talia? (answered — fate already has) / Opens: How does Talia discover this? What happens when the chosen moment arrives?",
+      "listener_state": "The listener is now in full forward-lean state. The PS has completed a three-part structure: established Talia's degradation with concrete sensory detail (Moves 1-3), delivered the cosmic reversal Talia doesn't yet know about (Moves 4-5), and made a direct contractual promise about what is coming (Move 6). The emotional register is anticipatory pleasure — the listener has been told the story will be satisfying and they want to see exactly how the impossible unfolds. The specific targeting of 'what it feels like to be chosen' activates the listener's own desire to experience that moment vicariously. They are carrying the question of how Talia will react when she discovers she is the one, watching for the moment Damon's wolf recognizes her directly, and already invested in her survival and triumph."
+    }
+  ]
+}

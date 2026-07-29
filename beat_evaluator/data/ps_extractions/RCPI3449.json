@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3449",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "The mark of the Moon Goddess got me executed.",
+      "psychological_move": "Opens the PS with a paradox that immediately destabilizes the listener's expectations. In werewolf mythology, the Moon Goddess is the source of all wolf power and sacred blessing — her 'mark' should be an honor, not a death sentence. By stating that this divine mark led directly to execution, the sentence creates cognitive dissonance that demands resolution. The word 'executed' (not 'killed' or 'hurt') carries institutional weight — someone in power made a formal, authoritative decision to end her life. The listener is dropped into consequence with no setup, activating an immediate need-to-know drive about the logic of this world.",
+      "pov": "Talia",
+      "question": "Opens: Why would a Moon Goddess mark cause execution? Who ordered it, and what does the mark mean?",
+      "listener_state": "Jarred into attention by the paradox of sacred favor leading to death. They feel the wrongness instantly and are pulled forward to understand how the rules of this world work."
+    },
+    {
+      "verbatim_text": "Burned alive.",
+      "psychological_move": "Two words stripped of all grammatical padding — no 'I was,' no softening construction, no subject. This compression forces maximum visceral impact. 'Burned alive' is one of humanity's oldest and most universally feared forms of death, activating a primal body-horror response. The abrupt rhythm after the longer first sentence creates a physical shock — a second punch following the first. The omission of 'I' collapses narrator distance: the listener is not told about the burning, they are placed inside it. The brevity also signals that the narrator has metabolized this as fact — no hysteria, no pleading — which paradoxically makes the image more disturbing and more real.",
+      "pov": "Talia",
+      "question": "Maintains: The method of execution is confirmed and is the worst possible one. The 'why' question intensifies.",
+      "listener_state": "Visceral impact. The body-horror image activates a survival fear response. The listener carries the physical weight of this sentence into everything that follows."
+    },
+    {
+      "verbatim_text": "I should have died.",
+      "psychological_move": "This sentence performs the paradox pivot. The past modal 'should have' formally signals that natural expectation was violated — she did not die. The delivery is matter-of-fact, without drama or exclamation, which makes the survival feel like confirmed fact rather than claimed miracle. This is also the first moment the narrator's temporal position becomes clear: she is speaking from a place of survival, which provides a subtle safety net for the listener — they know she lives, which allows full emotional investment without the fear of total loss. The word 'should' carries logical and even legal weight: by all natural law, by all expectation, she should be dead — and she is not.",
+      "pov": "Talia",
+      "question": "Maintains: How did she survive? The impossibility is now formally stated, not implied.",
+      "listener_state": "The listener recalibrates from horror to wonder. The 'should have' framing signals that something miraculous or supernatural intervened. Curiosity begins to overtake dread."
+    },
+    {
+      "verbatim_text": "Instead, I became the thing he fears most:",
+      "psychological_move": "The word 'Instead' is the structural hinge of the entire PS — it formally marks the reversal from condemned victim to active threat. 'The thing he fears most' introduces an unnamed antagonist through the lens of his fear, immediately establishing that this antagonist is powerful enough that his fear matters, yet is capable of vulnerability. The colon at the end creates deliberate syntactic suspension — the answer is withheld for one more beat, forcing the listener to lean in. 'Became' signals transformation rather than mere survival: she did not simply live, she changed into something qualitatively different. The anonymous 'he' functions as a shadow antagonist whose identity is withheld, amplifying anticipation further.",
+      "pov": "Talia",
+      "question": "Opens: What is 'the thing he fears most'? Who is 'he' and why does her survival frighten him?",
+      "listener_state": "Maximum anticipation. The colon is a held breath — the listener's mind races to fill the blank. The transformation framing (became) signals this is not just a survival story but an origin story, which raises the emotional stakes."
+    },
+    {
+      "verbatim_text": "Proof that the Wolf King was coming to claim me.",
+      "psychological_move": "The payoff sentence completes three simultaneous reversals in a single line. First, 'Proof' reframes her entire survival from miracle to evidence — her body is not just alive, it is physical proof of a cosmic truth written before her birth. Second, 'the Wolf King' introduces the highest-possible status figure in this world (king outranks alpha), and 'was coming' makes him active and directional — already moving toward her. Third, 'to claim me' delivers the genre's core promise: the most powerful being in this world has chosen this executed, burned, powerless omega as his fated mate. The sentence executes a complete status inversion: she opened the PS as someone condemned by divine mark and closes it as the fated mate of the Wolf King — with her own survival as the evidence of her cosmic significance. 'Claim me' carries both possession and protection simultaneously; in werewolf romance, being claimed is the ultimate form of safety and desire combined, and placing it at the end of a PS that opened with execution makes the emotional payoff land with full force.",
+      "pov": "Talia",
+      "question": "Closes: What is 'the thing he fears most' — her survival is proof of the Wolf King's claim. Opens: Will the Wolf King find her? What stands between them? What is her true identity?",
+      "listener_state": "The listener is in a state of maximum investment and anticipatory desire. They have received suffering (burned alive by divine mark), impossible survival (should have died), transformation (became the thing he fears), and cosmic promise (Wolf King coming to claim her) — all in five sentences. The status inversion is complete and emotionally satisfying: the lowest-status omega is fated to the highest-status figure in the world. The listener wants to know everything — who condemned her, who the Wolf King is, what her true identity means, and whether fate will overcome the forces that tried to destroy her. The PS has fulfilled its full structural job: it opened a question (why was she executed for a divine mark), delivered maximum horror (burned alive), pivoted to miracle (survived impossibly), announced transformation (became the feared thing), and closed with the genre's central promise — the Wolf King is coming to claim her. The listener is primed to follow this story wherever it leads."
+    }
+  ]
+}

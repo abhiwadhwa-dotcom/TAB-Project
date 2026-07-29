@@ -1,0 +1,40 @@
+{
+  "code": "RCPI2064",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "My mama died, and my legacy was stolen.",
+      "psychological_move": "This opening move establishes Talia as the subject through double victimhood in a single compressed breath. The loss of a mother triggers an immediate empathy and protection reflex in the listener — bereavement is universal. The 'legacy was stolen' clause compounds grief with injustice, introducing an active wrongdoer before any name or context is given. This dual-wound structure (death + theft) produces moral urgency: the listener has already identified a victim and suspects a perpetrator before the story begins. The passive construction 'was stolen' implies someone did this deliberately, seeding low-level rage on Talia's behalf.",
+      "pov": "Talia",
+      "question": "Opens: Who stole her legacy, and what was it?",
+      "listener_state": "The listener is placed in immediate empathy with a female protagonist experiencing compounded loss. The mother's death triggers primal protective sympathy. The stolen legacy adds injustice, priming the listener to want restitution. The question 'by whom and what exactly?' is active and unanswered. The listener leans forward, scanning for the wrongdoer."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "I survived only because of the promise I made to my mother on her deathbed: I will never reveal that I'm actually the heir to the Moon Goddess, who created werewolves and orchestrated their fates.",
+      "psychological_move": "This move performs a structurally unusual maneuver: it reveals the secret Talia is sworn to keep, thereby giving the listener narrative privilege over every character in the story. The listener now knows the central hidden truth before Q1 begins. The phrase 'heir to the Moon Goddess' escalates the stakes from a personal family tragedy to cosmological significance — this is not an ordinary orphan but the most powerful being in the werewolf world, rendered powerless. The tension between hidden divine inheritance and lived abjection is the core engine of the PS. Framing survival as contingent on silence adds a mortal cost to the secret, making its maintenance feel like an ongoing act of bravery rather than weakness.",
+      "pov": "Talia",
+      "question": "Opens: What would happen if the secret were revealed? Who is enforcing Talia's silence?",
+      "listener_state": "The listener now holds a secret alongside Talia that no other character possesses. The cosmological revelation creates a rush of narrative privilege — the listener knows something that will reshape everything they watch unfold. The question 'what would happen if this came out?' is active. The listener is invested in Talia's survival and already anticipating the eventual unmasking moment."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "And that I have the power to instill fear in Alphas.",
+      "psychological_move": "This is an explicit power declaration delivered by a character who has just been established as doubly victimized — bereaved and robbed. The contrast between the suffering established in move 1 and the capability stated here creates a paradox that demands narrative resolution: why is someone with this power still enslaved? The declaration also repositions Talia above the dominant hierarchy — she is secretly more powerful than the Alphas who abuse her. This is a forward-tension injection: the listener now waits for the moment this power activates. Importantly, this is a Talia-POV power statement rather than a Damon-compulsion move — it positions the listener inside Talia's latent strength rather than inside Damon's pull toward her.",
+      "pov": "Talia",
+      "question": "Opens: When will this power manifest, and what will trigger it?",
+      "listener_state": "The listener now carries a sense of latent dramatic irony — Talia has power she has not yet used, while everyone around her treats her as worthless. The injustice of her enslavement is compounded by the knowledge she could end it. The question 'when will she finally use this power?' is active and generates forward pull. The listener is firmly on Talia's side, rooting for her awakening against the abusers."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "My name is Talia, and this is the story of how I went from a lowly slave to the Alpha's Bride.",
+      "psychological_move": "The formal name introduction arriving at the end of the PS — rather than the opening — is a deliberate structural inversion. By the time Talia names herself, the listener already cares about her; the name arrives as confirmation and bonding rather than cold introduction. 'This is the story of how I went from' is the oldest narrative promise structure available: it guarantees transformation and invites the listener to witness the journey. The explicit statement of the arc ('lowly slave to the Alpha's Bride') removes ambiguity about the endpoint but opens the HOW question entirely, which is the right trade — the destination is less interesting than the path. 'The Alpha's Bride' also introduces the male lead implicitly while keeping Talia as the subject, sustaining the Talia-centric frame established across all four moves.",
+      "pov": "Talia",
+      "question": "Opens: How does she get from slave to bride? What obstacles does she face? Closes: Who this character is — she has named herself.",
+      "listener_state": "The listener enters Q1 with a complete emotional package: they know Talia's name, her secret identity as heir to the Moon Goddess, her current condition as a slave, her hidden power over Alphas, and her promised destination as the Alpha's Bride. The transformation arc is planted explicitly. The core question active is 'how will she get there, and when will the secret be revealed?' The listener carries both investment in Talia's survival AND anticipation of her awakening. Damon is not yet established as her ally or source of compulsion — he is named only as a destination, not a force acting on her. This PS is entirely Talia-centric and builds around her hidden power, in contrast to Damon-compulsion PSs that frame the pull as originating from him. This distinction is worth tracking against the POV rule: Damon-POV compulsion openings have a documented win signal, and a Talia-power-declaration opening represents a different construct whose win rate should be evaluated independently."
+    }
+  ]
+}

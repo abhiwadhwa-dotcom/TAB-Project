@@ -1,0 +1,15 @@
+{
+  "code": "RCPI2600",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "The baby was coming 6 months early.",
+      "psychological_move": "This sentence functions as a pure danger-signal opener — it drops the listener into an active, ongoing crisis with no character introduction, no backstory, and no orientation. The present-progressive construction 'was coming' creates immediacy: the event is already in motion, not a past event being recounted. '6 months early' quantifies the abnormality precisely — this is not a minor deviation but a medically catastrophic one, placing both mother and child at severe risk. The compression of maximum jeopardy into eight words leaves no room for the listener's attention to rest anywhere except forward — the danger loop is open and only the script can close it. The absence of any named subject ('the baby,' not 'her baby' or 'Kimberly's baby') keeps the listener in an undifferentiated alert state, tracking threat before relationship.",
+      "pov": "Narrator",
+      "question": "Opens: Will this baby survive? What circumstances made this birth so dangerously premature?",
+      "listener_state": "The listener is placed directly inside a medical emergency with no established characters, no prior emotional investment, and no information about whose baby this is or why the birth is so early. The sentence works precisely because of what it withholds — the absence of 'whose' and 'why' forces the listener's brain to begin filling those gaps immediately, generating forward momentum before a single character has been introduced. The dominant emotional state is cold, pre-rational alarm: the premature birth of a baby activates a near-universal threat-detection response that does not require identification with a specific person to function. The listener is not being asked to empathize yet — they are being positioned as a witness to a crisis, which creates a different and more urgent kind of engagement. This witness-state is productive because it hooks attention without the friction of relationship-building, carrying the listener forward on a single urgent question. The listener arrives at the script body in a state of unresolved vigilance, primed to scan for the answer to whether this baby will survive."
+    }
+  ]
+}

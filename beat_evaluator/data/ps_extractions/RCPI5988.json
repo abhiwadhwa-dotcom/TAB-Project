@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5988",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "I set up a blind date between Alpha Damon and the evil pack princess… without realizing he'd already caught my scent.",
+      "psychological_move": "This sentence establishes the central dramatic irony of the entire PS in a single stroke. Talia is acting as the architect of her own romantic defeat — she is engineering a match between the Alpha and a rival while unknowingly already being selected by his wolf. The phrase 'without realizing' is the load-bearing mechanism: it signals to the listener that Talia is operating with incomplete information, creating dramatic irony that positions the listener above her. 'Evil pack princess' immediately codes Marcy as the antagonist, orienting the listener's sympathies before any suffering is described. 'Caught my scent' introduces wolf-mate biology as the genre's core engine — priming the listener for a romantic collision that Talia cannot yet see coming.",
+      "pov": "Talia",
+      "question": "Opens: Will Talia's plan to match Alpha Damon with Marcy succeed — and what happens when his claimed scent-bond collides with her scheme?",
+      "listener_state": "The listener is oriented in the story with one paradox already planted: Talia is working against her own fate. They sense she is making a mistake and feel a pleasurable suspense knowing more than she does. Curiosity is active."
+    },
+    {
+      "verbatim_text": "I lit candles and popped champagne so they would fall in love. And so I could finally escape my miserable life of torture.",
+      "psychological_move": "The first sentence continues the matchmaking setup with specific domestic details — candles, champagne — that make her effort feel earnest and almost pitiable. The pivot in the second sentence reframes the romantic gesture entirely as a survival strategy. The word 'finally' carries accumulated waiting — this is not a fresh plan but a long-held hope, suggesting months or years of endurance. 'Miserable life of torture' is an abrupt tonal shift from the warmth of candles and champagne, signaling that far darker details are about to surface. The listener understands that Talia's generosity toward the Alpha is actually desperation in disguise.",
+      "pov": "Talia",
+      "question": "Maintains: What is Talia's life of torture, and how bad is it?",
+      "listener_state": "The listener now understands that Talia's matchmaking is not selfless — it is a survival bid. The romantic setup gains a darker frame. They are leaning in, anticipating the reveal of what she is trying to escape."
+    },
+    {
+      "verbatim_text": "I'm an omega, trapped in an attic. I'm only let out to serve the pack, clean, and receive my daily beating from princess Marcy.",
+      "psychological_move": "These two sentences deliver the concrete architecture of Talia's captivity with deliberate specificity. 'Trapped in an attic' is physically claustrophobic — it locates suffering in a real, enclosed space rather than in abstraction. The list in the second sentence enacts a cruel escalation: the first two items ('serve the pack, clean') are mundane servitude, and the third ('receive my daily beating') is direct, ongoing violence — delivered at the same grammatical level, as if equally routine. The casualness of 'my daily beating' — as if it belongs on a to-do list — is the psychological key: it shows Talia has normalized horror. Princess Marcy is named as the source of violence, completing the antagonist introduction begun in the opening line.",
+      "pov": "Talia",
+      "question": "Maintains: How does Talia endure this — and will she ever escape?",
+      "listener_state": "The listener now holds the full picture of Talia's circumstances: physical confinement, servitude, and normalized daily violence. The matter-of-fact tone of 'daily beating' activates a protective instinct. They are fully aligned with her and want her out."
+    },
+    {
+      "verbatim_text": "I'm invisible. Worthless. I want nothing more than to run away.",
+      "psychological_move": "Three fragments in near-anaphoric rhythm — 'I'm... Worthless... I want' — enact psychological diminishment through their broken, staccato form. 'Invisible' and 'Worthless' are not descriptions of her situation but of her internalized self-belief: she has absorbed her oppressors' view of her as truth. This is the most psychologically precise move in the PS — it shows the deepest damage is not physical but identity-level. 'I want nothing more than to run away' then delivers the clearest statement of desire in the entire PS: a pure, uncomplicated wish. The simplicity of this want, stated so nakedly after so much suffering, maximizes the contrast that the final move will detonate.",
+      "pov": "Talia",
+      "question": "Maintains: Will she get to run? Will anyone see her?",
+      "listener_state": "The listener is emotionally aligned with Talia at her most vulnerable. They know she sees herself as worthless, and they instinctively want to contradict that. The clean desire to escape is entirely relatable, positioning them to feel maximum shock at the reversal that follows."
+    },
+    {
+      "verbatim_text": "So why is Alpha Damon banging on my door and screaming \"MINE!\"",
+      "psychological_move": "This final move is a rhetorical question that detonates the entire setup through collision. The word 'So' connects it to the preceding logic as if this should follow naturally — but it does the precise opposite, creating maximum narrative rupture. Talia has just established that she arranged a match for the Alpha with someone else; that she is invisible and worthless; that she wants nothing more than to run away. For the Alpha to be claiming her as his mate in this moment reverses every established expectation simultaneously. 'Banging on my door' introduces physical urgency and force — this is not a calm knock but a claim being pressed through a barrier. 'MINE!' in all-caps with an exclamation mark is the wolf-claim at maximum intensity, a single word that carries the entire weight of the mate-bond genre. The rhetorical question form ('So why is...') keeps the narrative anchored in Talia's confused POV — she does not understand what is happening either, which synchronizes the listener to her disorientation and makes the question genuinely shared rather than rhetorical in the ironic sense.",
+      "pov": "Talia",
+      "question": "Closes: Will Talia's matchmaking plan succeed? Opens: Why is Alpha Damon claiming Talia when she tried to redirect the bond to Marcy — and what happens the moment that door opens?",
+      "listener_state": "The listener is in a state of delighted, urgent suspense. All the accumulated suffering and self-erasure of the previous four moves has been upended in one line, and the contrast is maximally shocking — she called herself invisible and worthless, and the Alpha is at her door screaming his claim. The listener is experiencing Talia's disorientation as their own: they too do not know why this is happening, but unlike her, they want it to be true. The PS has delivered a complete emotional arc — hopeless setup, revealed suffering, shocking reversal — and left the listener with a burning question they can only answer by continuing to watch. The drive to keep going is at its peak."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3978",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Damon had seen plenty of death before…but not like this. Bodies shredded, the scent of blood thick in the dawn air.",
+      "psychological_move": "This move establishes Damon's credibility as a hardened Alpha — 'plenty of death before' signals that he is not someone easily shaken — then immediately detonates that credibility with 'but not like this.' The contrast function is precise: the listener needs to believe Damon is unshockable so that his being shocked carries weight. The ellipsis before 'but not like this' performs a beat of hesitation, mimicking cognitive dissonance in real time. 'Bodies shredded' sharpens the sensory register from abstract carnage to visceral specificity, and 'scent of blood thick in the dawn air' adds a synaesthetic layer — the scene is not just seen but smelled, which primes the listener for the scent-pivot in the next move.",
+      "pov": "Damon",
+      "question": "Opens: What is different about this death scene that could stop an Alpha who has seen everything?",
+      "listener_state": "Alert and slightly destabilized. The listener has been given a credibility anchor (an Alpha who has seen much) and then told that anchor is insufficient for this moment. They are tracking: what breaks a man like this?"
+    },
+    {
+      "verbatim_text": "And beneath it all…her. Freesia. Citrus. Something divine.",
+      "psychological_move": "This is a pivot move that performs tonal whiplash at maximum compression. The move drops from a blood-soaked death scene to a feminine scent in three words — 'And beneath it all…her' — using fragmented syntax to enact sensory overwhelm rather than describe it. The ellipsis enacts a pause of recognition, as if Damon's body has registered the scent before his mind has. The three noun phrases that follow ('Freesia. Citrus. Something divine.') are stripped of verbs entirely, mimicking how scent bypasses rational processing. 'Something divine' is the escalation that does the heavy lifting: it lifts the unnamed woman from person to force, from romantic interest to metaphysical presence, before the listener even knows who she is.",
+      "pov": "Damon",
+      "question": "Opens: Who is she?",
+      "listener_state": "Pulled forward, intrigued. The carnage has been eclipsed by curiosity about a woman not yet named. The listener is now in a dual-track state — the death scene recedes, the feminine scent advances."
+    },
+    {
+      "verbatim_text": "His wolf howled one word that shattered his world. \"Mate.\"",
+      "psychological_move": "This is the mate-recognition beat, and the verb choice is load-bearing: not 'stirred,' not 'moved,' but 'shattered his world.' The hyperbole is proportionate to the genre's stakes — the mate bond is irreversible, and the listener needs to feel the irreversibility immediately. The construction holds the word 'Mate.' in isolation after the sentence ends, making it function as both a spoken howl and a verdict. The period after 'Mate.' is definitive — a full stop, not an ellipsis — signaling that the Alpha's old world is permanently closed. The wolf as instrument of revelation (rather than Damon's rational mind) reinforces that this recognition is instinctive, not chosen, which raises the stakes: he cannot un-know this.",
+      "pov": "Damon",
+      "question": "Closes: Who is she? Opens: Who is this mate, and what will the mate bond cost him?",
+      "listener_state": "Heart-lift followed by forward lean. The romantic identification is immediate — the listener wants to know who the mate is and whether the bond will be fulfilled or blocked."
+    },
+    {
+      "verbatim_text": "But the force that scent belonged to… wasn't just a woman. It was something else. Silenced. Hidden. Waiting…",
+      "psychological_move": "This move performs a genre shift mid-PS: it reframes the romantic mate-recognition beat as something larger and more ominous. 'Wasn't just a woman' is an active denial of the listener's emerging romantic framework — the PS refuses to let the mate bond be simple. The triple anaphora of concealment ('Silenced. Hidden. Waiting…') works as a layered suppression motif: each word names a different dimension of the woman's concealed power (vocal, spatial, temporal). The fragmented sentences slow the tempo, enacting mystery rather than announcing it. The ellipsis at the end of 'Waiting…' is deliberate: it creates an open breath, a suspended state that the final move will resolve.",
+      "pov": "Narrator",
+      "question": "Opens: What is she — what power has been silenced and hidden?",
+      "listener_state": "Unsettled and curious. The romantic lift of the mate-recognition has been complicated by a supernatural undertone. The listener is now tracking two questions simultaneously: the romantic (who is his mate?) and the cosmic (what is she?)."
+    },
+    {
+      "verbatim_text": "And tonight was the first time it was forced to show its fangs.",
+      "psychological_move": "This is the promise move — the inciting-incident declaration that closes the PS. 'Forced to show its fangs' carries dual resonance: it signals both the awakening of the hidden power and the violence that provoked it, connecting back to the shredded bodies in Move 1 (the bodies were the power's first expression). The word 'forced' is critical: it establishes that the power was not willingly revealed, which creates moral complexity (the woman did not choose this) and narrative tension (what happens when it is forced again, but deliberately?). The structural return to the dawn crime scene creates a circular architecture that retrospectively explains Move 1's anomaly — the death that stopped even a hardened Alpha was the work of his fated mate's awakening power.",
+      "pov": "Narrator",
+      "question": "Maintains: What is she? Opens: What will happen when this power is fully unleashed — and what will the mate bond mean when one mate carries an ancient, suppressed force?",
+      "listener_state": "The listener exits this PS carrying two interlocked and mutually amplifying questions: the romantic (he found his mate) and the cosmic (his mate is an ancient power that has just announced itself through carnage). These are not parallel questions — they are fused. The mate bond is not just emotionally charged but cosmically loaded, which means the stakes of any obstacle to the bond are magnified. The listener is in a state of heightened anticipatory tension, pulled forward by both the intimacy of the mate dynamic and the supernatural scale of what his mate represents. The circular structure of the PS (death scene in Move 1, explained in Move 5) gives the listener the satisfaction of a completed loop while opening a larger question that only the script can answer."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "code": "RCPI5345",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"They say only Lunas can glimpse their fates in sacred fortune wells…\"",
+      "psychological_move": "This move opens with a world-rule stated as folk wisdom — the distancing phrase 'they say' grants it mythic authority without requiring proof. The rule itself creates an exclusive category (Lunas, i.e. wolves with rank and power) who alone may access fate-knowledge. By announcing who is supposed to see, the PS primes the listener to notice the violation that follows. The ellipsis holds the rule open rather than closing it, creating a beat of anticipation. The word 'sacred' elevates the stakes — this is not just a well, it is a consecrated threshold, and crossing it without permission will carry consequences.",
+      "pov": "Narrator",
+      "question": "Opens: Who belongs near the fortune well — and what happens when someone who doesn't belong gets close?",
+      "listener_state": "The listener is oriented into a world with clear hierarchies and forbidden thresholds. They are curious and slightly leaned-forward, aware that this rule is about to be broken — the phrasing creates an implicit 'but what if someone else does?'"
+    },
+    {
+      "verbatim_text": "So what happens when a wolfless, omega servant stands near that very well and sees the impossible?",
+      "psychological_move": "This move is a paradox-as-question that immediately subverts the rule just established. Three layered disqualifiers pile onto the protagonist — 'wolfless,' 'omega,' 'servant' — each one a deeper stratum of exclusion. The phrase 'that very well' bridges directly back to the sacred threshold named in Move 1, making the violation feel specific and immediate rather than abstract. 'Sees the impossible' withholds the content of the vision deliberately, creating an information gap the listener must lean into. The rhetorical-question format is not a real question — it is an invitation: keep listening and I will answer it. The accumulation of disqualifiers (wolfless + omega + servant) works by identification through maximum underdog framing.",
+      "pov": "Narrator",
+      "question": "Opens: What did she see? / Why did the well respond to her at all?",
+      "listener_state": "The listener is now hooked by the paradox — the least qualified person saw what only the most qualified are supposed to see. They are leaning in, wanting the vision revealed, and already rooting for the impossible underdog."
+    },
+    {
+      "verbatim_text": "Talia was never meant to get sacred signals. She had no wolf. No rank. No right. But the moment the magic well attracted her, a new fate awakened.",
+      "psychological_move": "This move performs two functions in sequence: first it hammers the exclusion into a tricolon ('no wolf. No rank. No right.') — three blunt, parallel negations that build cumulative weight and finalize Talia's low-status identity. Each denial is shorter than a normal sentence, creating a staccato rhythm that feels definitive and almost cruel. Then the pivot word 'But' reverses the trajectory entirely. The crucial mechanism here is that the well 'attracted her' — not that Talia sought the well or pushed past a boundary. Fate came to Talia; she did not reach for it. This absolves her of transgression and frames her as chosen rather than presumptuous. 'A new fate awakened' is an origin-story beat: the listener understands this moment is when the protagonist's hidden destiny activates.",
+      "pov": "Talia",
+      "question": "Maintains: What did she see? / What does it mean that fate chose her?",
+      "listener_state": "The listener feels the underdog's vulnerability first (tricolon of denial) and then the electric surprise of being chosen. They are emotionally invested in Talia as a protagonist who deserves something better — and hopeful that the vision will deliver it."
+    },
+    {
+      "verbatim_text": "Now Talia returns to the Red Moon pack, haunted by what she saw. Her stepsister, enraged and convinced her destiny was stolen, plots to make her pay.",
+      "psychological_move": "This move shifts from origin moment to present-tense consequence, creating narrative momentum. 'Haunted' is the precise word — it establishes that the vision was not comforting but destabilizing, a burden as much as a gift. The stepsister's entry as an antagonist works through a specific mechanism: she does not doubt the vision; she believes it fully and wants its gift for herself. This makes her a mirror-figure who validates Talia's experience even while threatening her. 'Convinced her destiny was stolen' is a key phrase — it implies the vision showed something the stepsister expected, which hints that the vision showed Talia as a Luna or an Alpha's mate. 'Plots to make her pay' introduces concrete danger and escalates the listener's protective concern for Talia.",
+      "pov": "Talia",
+      "question": "Maintains: What exactly did Talia see? Opens: What will the stepsister do? / Can Talia survive the pack's hostility?",
+      "listener_state": "The listener is now tracking two questions simultaneously — what the vision showed, and what the stepsister will do. Protective instinct toward Talia is activated. The threat feels credible because the stepsister's belief in the vision lends it weight."
+    },
+    {
+      "verbatim_text": "Far to the north, the realm's fiercest Alpha breathes in a scent his wolf refuses to forget.",
+      "psychological_move": "This move is a POV break that pivots to Damon for the first time. The physical distance marker ('far to the north') does two things: it establishes separation (the pair are not yet together) and signals that they exist in the same narrative world converging toward collision. 'The realm's fiercest Alpha' establishes Damon's power through superlative — not just an Alpha, but the fiercest; not just powerful, but the most powerful available. The mate-bond mechanic is introduced via sensory language: 'breathes in a scent his wolf refuses to forget.' The word 'refuses' is key — it is not that the wolf has not forgotten, but that it actively will not. This gives the bond a quality of inevitability driven by instinct beyond rational control.",
+      "pov": "Damon",
+      "question": "Opens: Is this Alpha Talia's fated mate? / Is this the same Alpha she saw in the well?",
+      "listener_state": "The listener feels the convergence beginning — two people on opposite ends of the world being pulled toward each other by forces neither chose. The power differential (realm's fiercest Alpha, wolfless omega servant) creates erotic tension through contrast."
+    },
+    {
+      "verbatim_text": "She's out there. His mate. And he'll cross any border to claim her.",
+      "psychological_move": "This is the closing promise, delivered in three short declarative sentences that build a rhythm of inevitability. 'She's out there' is an assertion of certainty — Damon does not doubt the bond exists. 'His mate' is a naming that confirms what the listener suspected from the well vision: Talia is the Alpha's destined mate. 'He'll cross any border to claim her' is the action-promise — a commitment to the listener that the Alpha is already in motion, that this story will deliver the convergence. The verb 'claim' carries weight: it is not 'find' or 'meet' but a word of ownership, power, and completion that resonates with the alpha-mate fantasy genre. These short sentences after the longer moves create a landing — a rhythmic closing that feels definitive.",
+      "pov": "Damon",
+      "question": "Closes: Is there a mate bond? Yes. Opens: When will they meet? / What will happen when the realm's fiercest Alpha arrives for a wolfless omega servant?",
+      "listener_state": "The listener is in a state of high anticipatory excitement. They have been given all the pieces: an underdog omega who was chosen by fate, a vision that shook her world, a stepsister who wants to destroy her for it, and the realm's most powerful Alpha already hunting for her by scent. The contrast between Talia's powerlessness and Damon's power is the core erotic/wish-fulfillment tension the genre runs on. The closing promise ('he'll cross any border') makes a commitment on behalf of the narrative — relief and rescue are coming. The listener is ready to start the script."
+    }
+  ]
+}

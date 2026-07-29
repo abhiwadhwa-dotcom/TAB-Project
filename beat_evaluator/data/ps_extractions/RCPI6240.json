@@ -1,0 +1,43 @@
+{
+  "code": "RCPI6240",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"You're so undeveloped, so boyish… I think you could pass for a man.\"",
+      "psychological_move": "This opening line is Marcy's contempt delivered as a casual aside — an insult so routine it carries no heat, which makes it more devastating. The mechanism is degradation-as-origin: Talia's entire mission was triggered not by her own agency but by being found useful precisely because of her inadequacy. 'Undeveloped' and 'boyish' strip Talia of femininity, which is her only possible currency in a world where being a she-wolf defines worth. Yet the PS structure inverts this immediately: the very quality intended as insult becomes the tool that places Talia in the same room as the most powerful Alpha alive. The listener registers steep hierarchy and casual cruelty before any plot has been established — and the cruelty's casualness signals this is routine, not exceptional.",
+      "pov": "Talia",
+      "question": "Opens: Who is this person speaking, and why is she in such a powerless position?",
+      "listener_state": "The listener is calibrating — a first-person narrator is recalling being insulted, and the insult is being delivered in someone else's voice. They are placed immediately into identification with Talia, sensing her humiliation without needing backstory. The casual tone of the quote signals rigid hierarchy where the speaker is very far down the ladder. The listener is already rooting for whoever is on the receiving end of this dismissal."
+    },
+    {
+      "verbatim_text": "That's what my princess told me before she sent me to spy on her future husband. I was there to watch him. Report back. Stay invisible.",
+      "psychological_move": "This move performs rapid context-setting through compressed mission parameters. 'My princess' signals ownership not affection — Talia belongs to Marcy the way a tool belongs to its owner, and the possessive framing shows Talia has internalized this. The three-beat mission structure (watch / report / stay invisible) reads as a directive absorbed deep into her operating system, not instructions she is actively choosing to follow. 'Stay invisible' does double duty: as tactical order and as confirmation of Talia's self-concept — she is supposed to be nothing, and being nothing is her survival strategy. The listener now has the full setup with dramatic irony already seeded: a servant girl dressed as a male, sent to spy on an Alpha on behalf of the woman he is supposed to marry. The mission's premise creates immediate anticipatory tension.",
+      "pov": "Talia",
+      "question": "Maintains: Who is this person? Opens: What happens when you try to stay invisible in a room full of Alphas?",
+      "listener_state": "The listener is tracking the mission setup with growing unease. They understand the stakes — discovery means catastrophic consequences for someone already at the bottom. They are invested in Talia succeeding at invisibility even as they sense, instinctively, that she will not."
+    },
+    {
+      "verbatim_text": "Wolfless. Forgettable. Nobody.",
+      "psychological_move": "This is the deepest wound in the PS, delivered in three staccato fragments that function as a self-eulogy. Each word is a separate dimension of deficiency: 'Wolfless' is supernatural lack (she cannot access the power that defines worth in this world), 'Forgettable' is social lack (she cannot be remembered, seen, or valued by others), 'Nobody' is existential lack (she has no identity beyond her absence). The rhythm is deliberate — no connective tissue, no verbs, just impact. The absence of verbs mirrors the absence of agency: these are states of being, not actions, not choices. This is the emotional floor of the PS, the most compressed and brutal articulation of Talia's self-concept, and its brevity makes it land harder than any full sentence could. The mechanism is maximum identification through minimum language.",
+      "pov": "Talia",
+      "question": "Maintains: What happens to a nobody in a room of Alphas?",
+      "listener_state": "The listener is at peak empathy — Talia has just defined herself in three words and each is a form of erasure. This moment creates a held breath, a hunger for inversion. The staccato rhythm feels like a door being closed. The listener most wants, right now, for something to break this pattern open."
+    },
+    {
+      "verbatim_text": "One drop of sweat hit the floor. The most powerful Alpha in the realm stopped mid-sentence.",
+      "psychological_move": "This is the paradox pivot — the most powerful narrative reversal in the PS, achieved in two sentences of perfect structural opposition. Move 3 established Talia as Wolfless / Forgettable / Nobody; this move delivers the inversion with surgical precision. A single drop of sweat — the smallest possible physical event, uncontrolled, involuntary, a product of terror rather than intention — causes the most powerful Alpha in the realm to stop speaking. The mechanism is extreme contrast: the listener has just been told Talia is nobody, and now nobody accidentally commands absolute power. The involuntary nature of the sweat is load-bearing: this is not Talia doing something heroic. She is so frightened that her body betrays her, and that betrayal becomes the event that changes everything. 'Stopped mid-sentence' delivers the satisfaction beat — the Alpha who was not supposed to notice has noticed.",
+      "pov": "Narrator",
+      "question": "Closes: Can a nobody remain invisible? Opens: Why did the Alpha stop — what did he sense?",
+      "listener_state": "The listener experiences the paradox jolt — the nothing-moment produces the everything-consequence. They are now fully alert and pulled forward. The question is open and urgent: what does the Alpha sense in a drop of sweat from a servant? The reversal rewards the listener's investment in Talia and converts it from sympathy to active curiosity."
+    },
+    {
+      "verbatim_text": "Marcy was dressed like a Luna downstairs, waiting to be chosen. But Alpha's attention was caught somewhere else.",
+      "psychological_move": "This closing move delivers the PS's structural irony through precise juxtaposition. Marcy represents everything that is supposed to matter in this world: positioned, prepared, visible, performing the role of future Luna with every surface detail correct. The word 'chosen' encodes the entire power structure — Alphas choose, women wait, and that is the order of things. 'But Alpha's attention was caught somewhere else' detonates the premise. Not by a rival Luna, not by political maneuvering — by a wolfless, forgettable nobody who was actively trying to disappear. The word 'caught' is the final precision: it was not directed or chosen, it was involuntary — a mirror to Talia's involuntary sweat. This symmetry (Talia's body betrays her / Alpha's attention betrays him) is the PS's spine. The hook is planted without resolution: neither character yet knows what this moment means, and that gap is what the story fills.",
+      "pov": "Narrator",
+      "question": "Opens: What will happen when the most powerful Alpha pursues the girl he was never supposed to notice? What does it mean for Talia — who does not know she has been seen — when power is involuntarily caught by her?",
+      "listener_state": "The listener is fully oriented and emotionally committed. They hold the complete premise: the wrong girl has caught the right Alpha's attention, and neither of them understands it yet. Marcy is prepared and irrelevant. Talia is invisible and, it turns out, the most significant person in the room. The emotional posture is hope-with-dread — hope that Talia will be seen and valued, dread of what consequences will follow when power notices a nobody. The open question pulls the listener forward with urgency: this story can only be resolved by finding out what happens next. The PS has done its full work — established a protagonist worth rooting for, rendered a world of cruel hierarchy, delivered a paradox reversal, and left the core question open in a way that demands continuation."
+    }
+  ]
+}

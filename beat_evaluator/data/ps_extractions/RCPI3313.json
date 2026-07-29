@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3313",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "The dead are whispering your name, Alpha Damon.",
+      "psychological_move": "This move places Damon at the center of cosmic attention before a single story event has occurred. By naming him directly — 'Alpha Damon' — the Seer establishes this warning as personal and inescapable, not a general prophecy but a message aimed at him specifically. The phrase 'the dead are whispering' evokes something older than ordinary threat: not enemies or rivals, but the dead — entities beyond agenda, beyond manipulation, with no reason to speak except when something is true and urgent. The whisper is specifically chosen rather than a shout or a command: it is close, quiet, intimate, the kind of sound that finds you even when you are trying not to hear it. This construction activates dread before any villain, danger, or conflict has appeared on screen.",
+      "pov": "Damon",
+      "question": "Opens: Why are the dead specifically calling Damon's name — what has he been chosen for?",
+      "listener_state": "The listener is immediately pulled into a posture of heightened attention. The dead do not waste their attention on the ordinary, so Damon is clearly marked as someone cosmically significant — which is compelling even before we know why. The word 'whispering' creates proximity rather than spectacle: this is not a grand proclamation, it is something being said specifically for Damon to hear. The listener wonders what cosmic machinery is in motion and why this particular Alpha is at its center."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "The Veil is thinning, and something ancient is crawling through.",
+      "psychological_move": "This move shifts the frame from personal (Damon's name is being called) to universal (the barrier between worlds is failing). The Veil invokes a membrane between the living and the dead, and its thinning signals institutional collapse — not a single threat but the failure of the fundamental boundary that has kept the world ordered. The deliberate vagueness of 'something ancient is crawling through' is a precise psychological construction: naming the threat would limit it, but leaving it as 'something ancient' forces the listener's imagination to populate the horror. 'Crawling' adds physical menace — this thing is bodily, patient, moving through a barrier that should be impenetrable, and it is doing so slowly and inevitably. The word 'ancient' positions the threat beyond any living frame of reference: it predates memory, predates the packs, predates any defense Damon could prepare.",
+      "pov": "Damon",
+      "question": "Opens: What ancient entity is breaching the Veil, and how does Damon's situation connect to this world-level breach?",
+      "listener_state": "The listener now holds two active questions simultaneously — why Damon was named, and what ancient thing is crossing into the world. The scale of threat has expanded from personal to existential in a single sentence, which multiplies the urgency without resolving it. The listener is alert and slightly displaced: this is not a normal rival or conflict, it is something operating on a different order of magnitude. They are leaning forward to understand how Damon is connected to something this large."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "If you don't find your mate, your soul will be the first to burn, and the rest of the wolf world will follow," the Seer warned.",
+      "psychological_move": "This move delivers the PS's central hook: the mate-finding imperative with fully apocalyptic stakes and a specific inversion that makes Damon immediately vulnerable rather than protected. The conditional structure ('if you don't') places complete agency on Damon — this is not a prophecy he watches unfold but a task he must perform or fail at. Critically, 'your soul will be the first to burn' establishes that Damon is not the last defender of the world but its first casualty if he fails — a direct inversion of the Alpha archetype, where the most powerful figure is usually the last to fall. This inversion creates genuine sympathy and stakes: the listener understands that Damon's power offers no protection here. The phrase 'and the rest of the wolf world will follow' then expands outward — his failure is not just personal ruin but collective destruction. The Seer's attribution at the end ('the Seer warned') grounds the entire PS as spoken prophecy, giving the words institutional weight.",
+      "pov": "Damon",
+      "question": "Opens: Who is Damon's mate, where is she, and can he find her before the world burns?",
+      "listener_state": "The listener enters Q1 fully oriented to the central dramatic question: Damon must find one specific person — his fated mate — or the world ends, starting with him. The inversion of Alpha invincibility into cosmic vulnerability has made Damon unexpectedly compelling: he is the most powerful being in his world and yet the most exposed if he fails this task. The listener carries both urgency on his behalf and curiosity about who this mate could be — what kind of person is cosmically necessary to prevent an apocalypse? The myth-scale framing (dead whispering, the Veil thinning, soul-burning) signals that this is not just a romance but a story with existential stakes, which elevates investment. The listener also registers the mate-finding as Damon's compulsion — he has no choice but to search, which means Q1 will show us who this world-altering person is before he knows she exists. This is a clean Damon-POV setup: fate acting on him, his soul at risk, his task driving the narrative."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "code": "RCPI6113",
+  "base": "mating_ball",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "I was never supposed to have a mate. Until Alpha Damon arrived for the Mating Ball.",
+      "psychological_move": "The move opens with a negation that immediately establishes Talia as excluded from the natural order — 'never supposed to have' functions as a wound statement, marking her as outside the category of the loveable or destined. The word 'Until' is the entire weight-bearing pivot: it promises reversal in a single syllable, signaling to the listener that everything the setup declared impossible is about to be undone. The juxtaposition of 'never' and 'Until' in two consecutive sentences creates a narrative slingshot — the listener is pulled back by the negation and released forward by the promise. The phrase 'arrived for the Mating Ball' is specific and ceremonial, conferring gravitas: this is not an ordinary encounter but a fated one happening inside a ritually sanctioned event.",
+      "pov": "Talia",
+      "question": "Opens: Why wasn't she supposed to have a mate, and what makes this arrival different?",
+      "listener_state": "The listener absorbs the sting of unfair exclusion from destiny, then immediately feels the pull of a promised reversal. They are leaning forward — curious and expectant, already tracking what 'until' means."
+    },
+    {
+      "verbatim_text": "I was a wolfless omega. A slave they kept locked in the dungeon. Beaten. Starved. Forgotten.",
+      "psychological_move": "This move deploys a suffering inventory using staccato fragments — each clause is short, declarative, and hammers a new layer of deprivation. The fragmented syntax enacts the rhythm of repeated blows: 'wolfless omega' strips identity, 'slave' strips agency, 'dungeon' strips freedom, 'beaten' strips bodily safety, 'starved' strips basic sustenance, 'forgotten' strips personhood entirely. The final word, 'Forgotten,' is the emotional apex — it implies not just physical suffering but the erasure of self, the worst category of harm in a social species. The accumulation works because each term is concrete and unambiguous, building an unignorable pile of injustice. This is identification by catastrophe: the listener cannot help but want this person rescued.",
+      "pov": "Talia",
+      "question": "Maintains: Why wasn't she supposed to have a mate?",
+      "listener_state": "The listener is now emotionally bonded to Talia through the weight of her suffering. They want rescue — not just as an abstract wish, but as a felt need. The deprivation is so starkly catalogued that the promised reversal feels both earned and urgent."
+    },
+    {
+      "verbatim_text": "Then Damon came. The most feared Alpha in the realm. Desired by every she-wolf. Promised to the cruel princess who wanted me dead.",
+      "psychological_move": "Damon's entrance is structured as a power cascade — each fragment amplifies his status and desirability before delivering a sting in the tail. 'Then Damon came' is a sentence fragment functioning as a narrative pivot: blunt, final, carrying cinematic weight. The three following noun phrases build upward ('most feared,' 'desired by every she-wolf') before the final phrase buries a paradox: the person who owns Damon's promised future is also the person who actively wants Talia dead. This triangle of power, desire, and mortal threat is compressed into a single clause. The word 'cruel' does double work — it characterizes the antagonist and elevates the stakes by making the rival explicitly dangerous rather than merely competitive. The listener now understands that the obstacle is not just hierarchical but life-threatening.",
+      "pov": "Talia",
+      "question": "Maintains: What makes this arrival transformative? Opens: Will Damon choose Talia over the princess who wants her dead?",
+      "listener_state": "The listener feels the full weight of impossibility — the most powerful man is promised to someone who actively wants the protagonist killed. The stakes feel personal and mortal, not merely romantic. Tension is high and the outcome seems foreclosed."
+    },
+    {
+      "verbatim_text": "But everything changed the night of the Mating Ball. The moment I walked in on Damon being pleasured by Princess Marcy... And his wolf caught my scent.",
+      "psychological_move": "This move is a double reversal that pays off every promise made in the prior three moves. 'But everything changed' delivers on the 'Until' pivot from Move 1 — the setup's negation finds its fulfilment. The specific mechanism — Talia accidentally walking in on Damon with Marcy — is scandalous and perfectly timed: she stumbles into the most intimate possible moment between her rival and the highest-status man. The ellipsis after 'Princess Marcy' creates a deliberate micro-pause that forces the listener's imagination to complete the scene before the final beat lands. 'And his wolf caught my scent' is the fulcrum of the entire PS: the word 'wolf' invokes the primal, involuntary bond — something no human arrangement can override. 'Caught' is active and involuntary on the wolf's part, signaling that this is not Damon's conscious choice but fate's claim. The contrast between 'being pleasured by Princess Marcy' (human social hierarchy in action) and 'his wolf caught my scent' (primal destined bond) makes the reversal feel both inevitable and delicious: the very moment of Marcy's claim is the moment she loses him.",
+      "pov": "Talia",
+      "question": "Closes: What makes this arrival transformative? [His wolf recognized her as mate despite every social arrangement]. Opens: What will Damon do with this recognition? What will happen to Talia when Marcy discovers it?",
+      "listener_state": "The listener is in a state of heightened narrative suspension — the lowest-status character has been chosen by the highest-status man in the most scandalous possible way, in the presence of the antagonist who wants her dead. The irony is sharp and satisfying: the very moment of Marcy's claimed triumph is the moment she loses Damon to the slave she tortures. The listener feels a rush of vicarious justice mixed with fear for Talia — the threat from Marcy is now both romantic and lethal, and the two pressures are fused. The question of what happens next is urgent and specific: not merely 'will they get together' but 'how will Talia survive long enough for this bond to matter.' The PS has done everything: established suffering, introduced the obstacle, promised reversal, and ended on a charged cliffhanger that makes continuation feel necessary."
+    }
+  ]
+}

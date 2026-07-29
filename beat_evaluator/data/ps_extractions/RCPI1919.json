@@ -1,0 +1,40 @@
+{
+  "code": "RCPI1919",
+  "base": "rof",
+  "ps_number": "PS 4",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "I never imagined an Alpha would fall for me, not while being pleasured by the princess.",
+      "psychological_move": "This first-person confession from Talia's voice creates immediate intimacy — the listener is positioned as a private confidant receiving a secret. The retrospective framing ('I never imagined') signals that Talia survived and transformed, providing emotional safety while simultaneously teasing an impossible outcome. The clause 'not while being pleasured by the princess' does double duty: it plants erotic and transgressive context (an Alpha mid-sex with a higher-status woman) while establishing the core contrast premise — the omega is somehow chosen over the more 'worthy' rival. This creates pleasurable cognitive dissonance: the listener is told the ending before the story begins, yet the circumstances make it feel impossible, which is precisely what makes it irresistible to understand.",
+      "pov": "Talia",
+      "question": "Opens: How could an Alpha fall for an omega he has never met, while physically intimate with a princess?",
+      "listener_state": "The listener is in a state of pleasurable disorientation — given the outcome (Alpha falls for Talia) before the story starts, yet the 'not while being pleasured' qualifier makes that outcome feel impossible and therefore compelling. They are holding two contradictions simultaneously: Alpha is with the princess, AND Alpha falls for the omega. The gap between these two facts is what drives them forward into the story."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
+      "psychological_move": "The shift from first-person to third-person narration here makes Talia's victimhood feel objective rather than self-pitying — this is not a complaint but a verified fact. Each descriptor ('beaten, starved, too weak to even shift') stacks suffering in rapid tricolon rhythm, building emotional accumulation with each beat. 'Too weak to even shift' is a world-building marker that places Talia below the minimum threshold of werewolf society — she cannot perform the most basic wolf function — which maximizes the social distance between her and any Alpha. This move anchors the sympathy engine that will make the Alpha's eventual choice feel miraculous.",
+      "pov": "Narrator",
+      "question": "Maintains: How does someone this utterly powerless capture an Alpha's attention?",
+      "listener_state": "The listener now has the full social distance mapped and locked in. Sympathy for Talia is activated; the contrast between 'most powerful Alpha in the realm' (Move 1) and 'lowest of the low — beaten, starved, can't even shift' is at its maximum. The listener is emotionally primed to root for Talia's transformation."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm.",
+      "psychological_move": "The phrase 'it was supposed to' is a dramatic irony marker that signals to the listener that the expected order is about to be disrupted — they know this marriage will not go as planned. 'Most powerful Alpha in the realm' reinforces the power stakes and makes his eventual choice of an omega even more improbable. 'Cruel princess' plants the antagonist frame before she is even named, preloading the listener with moral alignment against her. 'Unite an unstable realm' elevates the stakes beyond the personal to the geopolitical — meaning Talia's accidental interference will have consequences far beyond her own life.",
+      "pov": "Narrator",
+      "question": "Maintains: Something disrupted what was 'supposed to' happen — the disruption is coming and Talia is connected to it.",
+      "listener_state": "The listener now understands that this is a political alliance marriage, not a love match — which makes the Alpha's eventual deviation from the plan feel both dangerous and romantic. The word 'supposed to' has primed them to expect disruption. They understand Talia not just as a victim but as an unknowing catalyst for disrupting a realm-level arrangement."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Everything changed the moment Talia accidentally walked in on them…",
+      "psychological_move": "The phrase 'everything changed the moment' is the explicit inciting incident announcement — it tells the listener precisely where the story hinges, removing ambiguity and directing attention to what Q1 will reveal. The word 'accidentally' is load-bearing: it absolves Talia of agency or intent, maintaining her innocence while placing her in an explosive situation she did not choose. 'Walked in on them' deliberately leaves the scene unspecified — but Move 1 has already told the listener the Alpha was 'being pleasured by the princess,' so the visual completes itself automatically in the listener's mind. The ellipsis is the entry invitation: the story does not resolve here, it begins here, pulling the listener directly into Q1 to find out what happens next.",
+      "pov": "Narrator",
+      "question": "Opens: Q1 entry — what exactly did Talia see, how did the Alpha react, and what will happen to her now?",
+      "listener_state": "The listener carries several charged, incomplete pieces into Q1: they know an Alpha falls for an omega, they know Talia is beaten and powerless with no status, they know this happens in the context of a political marriage to a cruel princess, and they know Talia accidentally walked in on something explicitly sexual. The ellipsis makes the Q1 entry feel like the answer to a question already burning in the listener's mind. They enter Q1 emotionally invested in Talia's survival and transformation, already rooting for her against an Alpha who should by all logic never notice her, and primed by the scandal frame to expect something transgressive and irreversible to unfold. The impossible promise of the PS — omega chosen over princess, in the worst possible moment — is what holds them through the opening beats."
+    }
+  ]
+}

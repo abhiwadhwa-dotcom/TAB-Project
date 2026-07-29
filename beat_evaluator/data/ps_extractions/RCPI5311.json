@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5311",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Damon entered the psychic's shop, with his Beta close behind.",
+      "psychological_move": "This opening move establishes Damon as a figure of authority and intentionality — he enters with purpose, flanked by his Beta, signaling rank and dominance. The specificity of 'psychic's shop' immediately plants an unusual context: a powerful Alpha entering a mystical, liminal space. The listener is primed to ask why someone so powerful would seek out prophecy or the supernatural. The Beta's presence reinforces that this is not a casual errand — it carries weight.",
+      "pov": "Narrator",
+      "question": "Opens: Why is this Alpha in a psychic's shop?",
+      "listener_state": "The listener is oriented, placed in a scene of high-status movement. They sense that something is about to be revealed — an Alpha in a mystical space suggests urgency or a search."
+    },
+    {
+      "verbatim_text": "Something lingered in the air. Old. Powerful. Alive.",
+      "psychological_move": "Three fragments — 'Old. Powerful. Alive.' — function as a sensory ambush. The staccato rhythm forces the listener to receive each word as its own impact, building a crescendo of presence. 'Old' invokes deep time and mystery; 'Powerful' signals threat or destiny; 'Alive' is the twist — not a relic but something active and present. This move transforms the psychic's shop from a setting into an active force, and it does so without naming what the thing is, which is the source of the hook.",
+      "pov": "Narrator",
+      "question": "Maintains: What is this presence? What does it mean for Damon?",
+      "listener_state": "The listener is slightly unsettled, curious. They are tracking a nameless force and feel the scene has escalated beyond a simple visit."
+    },
+    {
+      "verbatim_text": "The mystic sensed nothing.",
+      "psychological_move": "This is an irony pivot — the person who should be most attuned to the supernatural detects nothing. By subverting the expected (the mystic sensing great power), the move implicitly elevates Damon's wolf above professional mysticism. The listener's expectation of 'the mystic will reveal something' is deliberately frustrated, shifting the source of perception from the external expert to the internal, animal instinct. The brevity — four words — amplifies the surprise.",
+      "pov": "Narrator",
+      "question": "Maintains: If the mystic senses nothing, what does Damon's wolf sense?",
+      "listener_state": "The listener feels the ironic gap — the expert is blind, the Alpha's wolf is awake. Attention sharpens."
+    },
+    {
+      "verbatim_text": "But inside Damon, his wolf rose—alert… hungry.",
+      "psychological_move": "This move transfers perception from the mystic's failure to Damon's internal animal instinct. 'Rose—alert… hungry' is a two-beat emotional escalation: alert is vigilance, hungry is desire or need. The ellipsis between them holds a breath — the listener feels the wolf's slow awakening. This is the first moment of want in the PS, and it is primal rather than intellectual. The hunger is unnamed, which makes it more powerful — the listener's own question ('hungry for what?') becomes the hook.",
+      "pov": "Damon",
+      "question": "Maintains: What is Damon's wolf hungry for?",
+      "listener_state": "The listener is leaning in. The animal hunger has been named but not explained. There is a sense of imminent revelation."
+    },
+    {
+      "verbatim_text": "\"Mate\".\n\nShe had been here.\n\nAnd now—she was gone.",
+      "psychological_move": "The single word 'Mate' delivered as its own sentence — preceded and followed by silence — functions as a recognition explosion. It answers the 'hungry for what?' question with maximum economy. The next two sentences execute a pursuit-and-loss structure: 'She had been here' confirms presence, 'And now—she was gone' delivers absence. This is the mate-just-missed pattern — one of the most tension-generating structures in romantic serial storytelling because it combines proof of existence with denial of fulfillment. The dash in 'And now—she was gone' performs the punctuation of inevitability: the pause before the loss lands harder than if it were a comma. The listener is left in a state of suspended chase — they know she exists, they know he wants her, and they know she has already slipped away.",
+      "pov": "Damon",
+      "question": "Opens: Who is she? Where did she go? Will Damon find her?",
+      "listener_state": "The listener is fully hooked. The PS has delivered a complete emotional arc in miniature — entry, atmosphere, ironic reversal, animal hunger, recognition, and loss — all in under 60 words. The final state is one of suspended pursuit: something precious was just missed, and the listener's desire to close that gap is exactly what carries them into the script. The Damon POV throughout means the listener is in a position of wanting on his behalf, which is a desire-proxy structure — they are rooting for a reunion they have not yet been told is possible."
+    }
+  ]
+}

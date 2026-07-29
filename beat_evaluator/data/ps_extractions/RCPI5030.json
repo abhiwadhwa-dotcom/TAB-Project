@@ -1,0 +1,56 @@
+{
+  "code": "RCPI5030",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Alpha Damon's mouth watered as she brought him the plate.",
+      "psychological_move": "This move opens by anchoring the listener directly inside Damon's physical sensation — not his thoughts, but his body responding involuntarily. 'Mouth watered' is a visceral, involuntary reflex, which immediately positions Damon not as a calculating alpha in control but as a creature being acted upon by desire. The vagueness of 'she' is intentional — the listener doesn't yet know who is bringing the plate, which creates an open question about the object of Damon's attention and delays disambiguation. By loading the first sentence with appetite and physical arousal, the PS bypasses cognitive engagement and installs a felt-sense of desire in the listener before any story context is established.",
+      "pov": "Damon",
+      "question": "Opens: Who is 'she'? What is the nature of this scene?",
+      "listener_state": "The listener has been dropped into a moment of sensory intimacy — they are inside Damon's experience before they know anything about context. There is a low-level arousal, a sense of something being wanted, and the open slot of 'she' creates an active curiosity about who the object is. The listener is leaning slightly forward, waiting for more information."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Marcy didn't know if he was reacting to the food, or to her.",
+      "psychological_move": "This move does something structurally clever: it names the ambiguity explicitly by giving it to a third character (Marcy) to observe and experience. The listener now learns there is a woman named Marcy who wants to be the object of Damon's desire — and who is uncertain whether she is. This simultaneously installs Marcy as a self-interested, desire-seeking character and makes the ambiguity of Damon's appetite into a dramatic question rather than a narrative gap. The framing through Marcy's uncertainty also subtly invites the listener to take a position — to root for or against her as the right object of Damon's attention. The food-vs-person ambiguity is now a structural tension, not merely a vague setup.",
+      "pov": "Narrator",
+      "question": "Maintains: What is Damon truly responding to — the food or the woman presenting it?",
+      "listener_state": "The listener now holds a triangular structure: Damon desiring something, Marcy wanting to be that something, and the unresolved question of whether she is right to hope. There is mild suspense about Marcy's position, and a faint sense that she may be wrong — because the PS has already seeded the possibility of another explanation through the food framing."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Damon's appetite extended far beyond the first course. And he wouldn't stop until she was full.",
+      "psychological_move": "These two sentences operate as a coupled innuendo unit that escalates from suggestion to near-explicitness. 'Far beyond the first course' layers sexual progression onto the food metaphor — this is no longer just hunger for food. 'He wouldn't stop until she was full' then performs a striking agency reversal: Damon's satisfaction is contingent on her satisfaction, which frames his desire as overwhelming and generous rather than merely selfish or predatory. This construction does important emotional work — it positions Damon as a dominant force whose desire expresses itself as consuming attention directed entirely at one woman, which is the core fantasy the base delivers. The 'she' remains unresolved, which means both Marcy and some unknown other remain possible candidates, sustaining suspense.",
+      "pov": "Damon",
+      "question": "Maintains: Who is the 'she' whose fullness Damon is pursuing? What kind of hunger is this, really?",
+      "listener_state": "The sexual framing is now clear and the listener is fully inside the romance register — this is a story about desire and consuming attention. The double meaning creates a mild complicity: the listener understands the subtext and feels invited into the story's coded language. Damon's relentlessness ('wouldn't stop') carries the emotional force of inevitable pursuit. The unresolved 'she' sustains forward pull."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "But when the realm's most powerful Alpha caught the scent of the dessert's real chef… Talia, the wolfless omega nobody…",
+      "psychological_move": "The 'but when' signals a full structural reversal — everything established so far (Damon reacting to Marcy, the woman bringing the plate) is about to be recontextualized. 'Realm's most powerful Alpha' elevates Damon's status to maximum at exactly the moment the contrast will land hardest — because the next phrase shatters the expected social logic. 'Scent of the dessert's real chef' introduces the revelation mechanism (scent as werewolf truth-detection) and implies a deception has occurred — someone other than Marcy made the dish. 'Talia, the wolfless omega nobody' performs the status-contrast reveal with three stacked diminishers: wolfless (deficient), omega (lowest rank), nobody (socially erased). The ellipses create suspended beats before each phrase, making the listener wait. The most powerful being in the realm is drawn not to the high-status woman who presented herself, but to the lowest-status woman who was hidden.",
+      "pov": "Narrator",
+      "question": "Opens: What will happen now that Damon has scented Talia? What does it mean that she is the real chef and she was hidden?",
+      "listener_state": "The listener has just experienced a significant reorientation. The expected object of Damon's desire (Marcy) is replaced by someone else — defined entirely by absence and low status. This status inversion is the core tension of the romance genre and the listener feels the mechanism click into place. There is also a mystery dimension: how did Talia come to make this dish secretly? Why was she hidden? What will Damon do with this knowledge?"
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "She awakened an insatiable hunger inside Alpha Damon that would leave him yearning for more.",
+      "psychological_move": "This move completes the causal chain: Talia is not simply the object of Damon's desire, she is the agent who activated it — 'she awakened' places the source of power with Talia, even though she has been framed as powerless. 'Insatiable hunger' connects back to the food metaphor while transforming it into something compulsive — this is not a preference, it is a need, which raises the emotional stakes significantly. 'Leave him yearning for more' installs an ongoing state of lack in the most powerful alpha — he will be perpetually incomplete without her. This is the key emotional promise of the fitp base: Talia has power she doesn't know she has, and Damon's compulsion is the visible expression of that hidden power acting on the world.",
+      "pov": "Narrator",
+      "question": "Closes: What the nature of what Talia does to Damon — she is the source of his compulsion.",
+      "listener_state": "The listener now holds both sides of the paradox simultaneously: Talia is powerless in social terms, but she has absolute power over Damon's desire. Damon, the all-powerful alpha, is in a state of perpetual wanting that only she can resolve. The emotional promise is clear — this story is about Talia's hidden power being discovered and actualized through Damon's compulsion driving him toward her."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "Only one question remained: What would Damon do to find her?",
+      "psychological_move": "This closing move performs a deliberate compression — 'only one question remained' signals that the PS has resolved all ambiguities and now hands the listener a single, clean, action-oriented question. The question is focused on what Damon will DO, not on what he feels, which creates urgency and forward momentum. It positions Damon as the active pursuer, which is the classic romance structure: a powerful man with overwhelming motivation hunting for the right woman. The question also implicitly promises consequences — finding her will change things, for both of them, and the listener knows enough about the power differential to feel the stakes. The PS does not answer this question, which means the only way to find out is to keep listening into Q1.",
+      "pov": "Narrator",
+      "question": "Opens: What action will Damon take to find Talia?",
+      "listener_state": "The listener exits the PS with a single active question that perfectly primes them for Q1 — what will this all-powerful, compulsion-driven alpha do to pursue the powerless woman who unknowingly awakened his deepest hunger? The emotional posture is anticipatory and invested: the listener believes in the stakes (Damon is the most powerful alpha in the realm and he will act) and is curious about the mechanism (how will he find her? Does he know anything about her beyond her scent?). They are watching for the first actions Damon takes in Q1 that indicate how seriously and how ruthlessly he will pursue this compulsion. There is also an active background question about Talia — what is her life like, and how will she react when this man comes for her? The listener carries the emotional contract of the status-inversion fantasy: a nobody who doesn't know she is everything, about to be found by the most powerful person in the world."
+    }
+  ]
+}

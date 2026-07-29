@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3621",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "They called it the Lion's Den.\n\nI call it my execution.",
+      "psychological_move": "Reframing through naming — Talia strips the official euphemism ('Lion's Den') and replaces it with brutal first-person clarity ('my execution'). The contrast between 'they called it' (collective, distancing, institutional) and 'I call it' (intimate, defiant, first-person) immediately positions Talia as the lone truth-teller against a deceptive power structure. 'My execution' is the first word in the PS to name the full stakes — not punishment, not a pit, but death. The bluntness of this two-sentence antithesis creates instant identification: the listener understands before any exposition that Talia is in mortal danger and is the only one willing to name reality honestly. The compression also performs defiance — she does not protest, she simply renames.",
+      "pov": "Talia",
+      "question": "Opens: What is happening to Talia, and will she survive her execution?",
+      "listener_state": "The listener is immediately oriented to mortal danger. The reframe pulls them in with the force of someone speaking plainly into a situation others are obscuring. They are tracking who put her here and already sense deep injustice — an innocent naming her own death while those around her use softer words."
+    },
+    {
+      "verbatim_text": "One kick.\n\nThat's all it took to send me into the pit.",
+      "psychological_move": "Compression of violence to mechanical minimum. 'One kick' reduces a brutal act of public execution to its barest physical fact — the fragment is almost dismissive in brevity, which amplifies horror rather than diminishing it. 'That's all it took' carries layered meaning: the ease with which power discards a person, the attacker's indifference, and Talia's vulnerability within an unequal power structure. The fragmented two-sentence syntax mimics the abruptness of the act itself — the listener experiences the speed of fall in the rhythm of the words. This creates a before/after rupture in the PS: Talia was standing, and now she is not, and the grammar performed that shift before the mind could resist.",
+      "pov": "Talia",
+      "question": "Maintains: What is happening to Talia, and will she survive?",
+      "listener_state": "The listener feels the shock of abrupt, casual violence. The brevity is disorienting — they are now inside the fall with Talia, barely processing what happened before the next threat arrives."
+    },
+    {
+      "verbatim_text": "Bones cracked. Dust burned my throat.\n\nFour starving WereLions circled.\n\nTheir eyes weren't just hungry—\n\nthey were cursed.",
+      "psychological_move": "Sensory immersion followed by double-escalation. The two sensory fragments ('bones cracked,' 'dust burned') ground the listener in Talia's physical suffering before the threat is even named — pain precedes danger, making the jeopardy visceral. Then the threat arrives in two steps: first, four starving WereLions (natural predator danger), and then the escalation — 'their eyes weren't just hungry— / they were cursed.' The em-dash creates a deliberate syntactic hold, a beat of anticipation before the worse information lands. 'Cursed' signals this is not natural predation but something supernatural and relentless — it cannot be reasoned with, outrun, or appeased. The three-level escalation (injury → natural threat → supernatural threat) is compact but complete.",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia survive — and what will it take?",
+      "listener_state": "The listener is inside the pit, feeling the pain, watching the circling beasts. 'Cursed' has added supernatural dread on top of physical fear. They are fully invested and have no exit logic — the situation seems entirely unwinnable."
+    },
+    {
+      "verbatim_text": "Alpha Edward shouted, \"This is what happens when you pray to the Moon Goddess, Talia.\"",
+      "psychological_move": "Antagonist crystallization through direct speech. The villain is named and given a voice — his words reveal both his power and his specific cruelty. The direct address ('Talia') is a humiliation tactic: he uses her name to make the punishment personal, to individualize her suffering while making her a collective lesson. 'This is what happens when you pray' frames religious faith as a crime punishable by death — this single quoted line does what exposition cannot: it establishes that the ruling power is theocratic and ideologically oppressive, persecuting the innocent for belief. The public nature ('shouted') confirms this is performance — Edward needs witnesses. The listener now has a villain with specific motivation and ideology, not just abstract cruelty.",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia survive — and will her faith be vindicated against this oppressor?",
+      "listener_state": "Rage and identification. The listener now has a named, speaking enemy whose cruelty is specific and ideological. Punishing someone for prayer triggers a deep sense of injustice that intensifies investment in Talia's survival and Edward's eventual fall."
+    },
+    {
+      "verbatim_text": "He thought this pit would be my grave.\n\nHe didn't know it would awaken my true power.",
+      "psychological_move": "Dramatic irony as survival promise and transformation hook. The speaker knows something the antagonist did not — 'He thought' / 'He didn't know' — and the past tense of both verbs positions Talia as having survived to narrate this story. This is a grammar-level survival guarantee delivered before any action has resolved it. 'Awaken my true power' converts the execution pit into an origin chamber — the villain's instrument of death becomes the hero's awakening site. The PS ends on ascent rather than fall, inverting the entire gravitational logic established by 'One kick' and 'my execution.' The listener is given a forward-pulling hook: something transformative is about to happen to Talia, and they must see what it is. The word 'awaken' carries both spiritual and physical resonance — it rhymes with the Moon Goddess invocations in PS 1 and PS 2, suggesting this was always the intended outcome.",
+      "pov": "Talia",
+      "question": "Closes: Will Talia survive her execution? Opens: What is Talia's true power, and how will it change everything?",
+      "listener_state": "The listener is pulled powerfully forward. The dread installed by 'cursed WereLions' and 'my execution' has been converted to anticipation — Talia is not just surviving, she is becoming something. The past-tense framing ('he didn't know') has functioned as a quiet reassurance that Talia lives long enough to tell this story, releasing enough tension for the listener to invest in transformation rather than mere survival anxiety. They are now tracking the awakening, hooked on a promise that the worst moment of Talia's life is actually the hinge of her power — and they need to see what that power is before they can stop watching."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6295",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "They killed the old Alpha who gave her a gift … and made her watch.",
+      "psychological_move": "This single sentence detonates the PS with layered horror before any context is established. The mechanism is shock-via-consequence-before-cause: the listener learns the outcome (death, forced witnessing) before knowing who 'she' is or why it matters. The phrase 'made her watch' transforms the killing from violence into deliberate cruelty — someone with power chose to inflict maximum psychological damage on a powerless observer. The ellipsis before 'and made her watch' is structural — it holds the listener in the moment of death before delivering the sadism. The word 'gift' creates a moral paradox that demands explanation: someone was executed for an act of generosity.",
+      "pov": "Narrator",
+      "question": "Opens: Who is she, and who was killed for giving her a gift?",
+      "listener_state": "The listener is in immediate disorientation — confronted with cruelty before context. Identification with the unnamed 'her' is instinctive because she is presented as a passive, powerless witness to violence. The listener is holding shock and moral outrage simultaneously."
+    },
+    {
+      "verbatim_text": "Talia was an orphan. A servant. The girl nobody claimed. While Marcy wore silk and jewels, she scrubbed floors and kept her eyes down.",
+      "psychological_move": "This move operates through accumulating negation — three declarations that strip Talia of name-recognition, status, and belonging before establishing any positive identity. 'The girl nobody claimed' is the psychological center: it goes beyond poverty into primal social rejection, the worst possible starting position in an honor-culture world. The syntactic fragmentation (short declarative sentences) creates a rhythm of inevitability — each fragment adds weight rather than movement. The Marcy contrast (silk/jewels vs. scrubbed floors) is executed with maximum efficiency: the listener instantly maps antagonist and victim without being told who is good or bad.",
+      "pov": "Narrator",
+      "question": "Maintains: Who gave her a gift, and why was he killed?",
+      "listener_state": "The listener has named the protagonist and activated deep class-based sympathy. They are now 'team Talia' without being recruited — identification happened automatically through the dispossession framing. Moral indignation at the injustice is building."
+    },
+    {
+      "verbatim_text": "The only kindness she ever received came from a visiting Alpha named Jacob — who placed a glowing dress across her shoulders with trembling hands and whispered something even he couldn't fully explain.",
+      "psychological_move": "This move introduces Jacob as the singular grace event in Talia's entire life — the superlative 'only' carries enormous weight because the listener already knows from move 1 that he dies for this act. The phrase 'trembling hands' signals that Jacob himself was registering something supernatural — a powerful Alpha rendered physically unsteady by proximity to Talia. 'Whispered something even he couldn't fully explain' introduces the inexplicable-recognition mechanism that is central to the ROF base: the universe acknowledging Talia's destiny before she can. The glowing dress functions as a fated-object marker. This move creates dramatic irony: the listener holds the dread of Jacob's death while watching the kindness that causes it.",
+      "pov": "Narrator",
+      "question": "Maintains: Why was Jacob killed? Opens: What did Jacob sense in Talia — what is the nature of her destiny?",
+      "listener_state": "The listener is holding a dual emotional state: tenderness toward the act of kindness and dread because they already know it costs Jacob his life. The mystical framing (glowing, trembling, inexplicable) has opened a destiny-question that demands resolution."
+    },
+    {
+      "verbatim_text": "Marcy saw it. Stole it. Then ran to her father with a lie.",
+      "psychological_move": "Three staccato sentences execute Marcy's betrayal with deliberate rhythmic brutality — the short, accelerating clauses (saw / stole / lied) mimic the speed of petty cruelty. There is no emotional elaboration because none is needed: the listener's moral architecture already mapped Marcy as antagonist in move 2. The brevity is psychologically precise — it refuses Marcy interiority or motivation, reducing her to pure function (obstacle/destroyer). 'Ran to her father with a lie' positions Marcy as a child weaponizing parental authority against someone who has no parent, no protector — Talia's orphan status from move 2 is now a structural vulnerability being actively exploited.",
+      "pov": "Narrator",
+      "question": "Maintains prior questions. Opens: What happens to Talia as a consequence?",
+      "listener_state": "Active moral outrage directed at Marcy. The listener is in a 'how could she' emotional state — the injustice is viscerally felt because the cost (Jacob's life) is already known."
+    },
+    {
+      "verbatim_text": "By morning, Jacob was dead. And Talia was thrown into the dungeon. Wolfless. Buried. Forgotten.",
+      "psychological_move": "This move delivers the consequence cascade — death, imprisonment, and total negation — in a rhythm that mirrors the Marcy staccato from move 4 but inverts the emotional valence from cruelty to loss. 'By morning' is a temporal horror: the wheels of injustice turned overnight, while Talia slept. The three terminal fragments ('Wolfless. Buried. Forgotten.') are the PS's emotional floor — each is a total negation of identity and future. 'Wolfless' removes supernatural agency and worth; 'Buried' removes visibility and voice; 'Forgotten' removes existence from social memory. Together they constitute an obliteration, not merely a punishment.",
+      "pov": "Narrator",
+      "question": "Closes: Why was Jacob killed? (he was framed by Marcy). Opens: Is there any possibility of rescue or recognition for Talia?",
+      "listener_state": "The listener is at maximum despair for Talia — the emotional trough is complete. Hope appears structurally impossible. The listener is holding grief, rage at injustice, and the open question of whether anything can reverse this. The stage is set for a reversal."
+    },
+    {
+      "verbatim_text": "But hundreds of miles away, the most feared Alpha in the realm … the one Marcy had been promised to … woke in the night with a scent burning through his lungs he couldn't explain. His wolf had never stirred like this. Not for anyone. He was riding toward Red Moon to claim his future Luna. Just not the one he expected.",
+      "psychological_move": "The structural 'But' after the lowest point activates the destiny-reversal mechanism — it is the universe's intervention. The synchronicity is the move's psychological engine: at the exact moment Talia is 'buried and forgotten,' the most powerful Alpha in the realm is being involuntarily drawn toward her. The phrasing 'a scent burning through his lungs he couldn't explain' intentionally echoes Jacob's 'trembling hands and something even he couldn't explain' from move 3 — this repetition creates a rhyme of fate: two powerful figures, hundreds of miles apart, both undone by something beyond explanation when Talia enters their field. 'His wolf had never stirred like this. Not for anyone.' elevates the claim: Talia is not merely special, she is unprecedented. The parenthetical 'the one Marcy had been promised to' is a calculated twist-setup — the antagonist's promised prize is actually the instrument of Talia's salvation. The final kicker 'Just not the one he expected' is the PS's payoff line — it converts the entire premise with four words, promises disruption of the established order, and engineers installation desire by withholding the resolution. The listener cannot sit with 'just not the one he expected' without needing to know what happens when fate arrives at Red Moon.",
+      "pov": "Narrator",
+      "question": "Opens: Will Damon find Talia? Will she be recognized and rescued by the mate the universe intended for her?",
+      "listener_state": "The listener has been carried from shock (move 1) through dispossession and tenderness and betrayal and despair — and arrives at this move in a state of maximum emotional investment in Talia's fate. The 'But' reversal delivers relief from the despair of move 5, and 'woke in the night with a scent burning through his lungs' activates anticipation. The listener is now holding two things simultaneously: the hope that Damon is coming for Talia specifically, and the dramatic irony that everyone in the story (Marcy, Edward, even Damon himself) believes he is coming for the wrong person. The final line 'Just not the one he expected' crystallizes the entire emotional promise — the buried, forgotten girl is the one fate chose. The listener is emotionally activated and cannot close the story without knowing if this reversal completes."
+    }
+  ]
+}

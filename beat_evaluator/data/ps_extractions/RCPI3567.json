@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3567",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\"",
+      "psychological_move": "This is a first-person confession delivered as a single sentence that fuses self-negation with sexual candor. The phrase 'not while being pleasured by the princess' does triple work simultaneously: it lowers the rival (the princess is in a submissive act, not a position of power), it signals that the narrator has witnessed something intimate and transgressive, and it frames the Alpha's eventual choice as even more remarkable because it happened despite this scene. The word 'pleasured' is deliberately explicit — it grabs attention through the voyeuristic charge before the listener has any other context. The mechanism is paradoxical identification: a woman who cannot imagine herself as desirable is apparently the object of maximum desire, and the listener is instantly pulled in by the gap between her self-assessment and the stated outcome.",
+      "pov": "Talia",
+      "question": "Opens: Why would an Alpha fall for someone this low? What happened when she walked in on them?",
+      "listener_state": "The listener is caught off-guard by the sexual candor and immediately hooked by the paradox. Someone who can't believe she would be chosen is apparently chosen. The question 'why her?' opens before the listener has any information about who she is."
+    },
+    {
+      "verbatim_text": "Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
+      "psychological_move": "This move establishes maximum abjection through stacked superlatives. 'Lowest of the low' is not merely low — it is the absolute floor of the social hierarchy. The tripartite degradation 'beaten, starved, too weak to even shift' layers physical violence, deprivation, and species-level disqualification. In this world, shifting is the baseline capability of any wolf; being unable to do it marks Talia as subhuman within her own species, worse than the weakest pack member. The mechanism is identification through suffering: the listener aligns with Talia as the maximally oppressed underdog, and the severity of her degradation directly inflates the stakes of the eventual reversal.",
+      "pov": "Narrator",
+      "question": "Maintains: Why would an Alpha fall for someone this low?",
+      "listener_state": "Sympathy is fully activated. The listener feels the concrete weight of Talia's degradation and is now invested in her survival and eventual elevation."
+    },
+    {
+      "verbatim_text": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm.",
+      "psychological_move": "This move sets up the political world and the Alpha's official purpose in a single sentence. 'Most powerful Alpha in the realm' elevates the male lead to maximum status, establishing the classic status-gap that drives romantic attraction. 'Cruel princess' pre-disqualifies the rival morally — she has power and beauty but not character, which signals to the listener she cannot be the right mate. 'It was supposed to unite an unstable realm' is the crucial word: 'supposed to' signals the official plan is wrong, that something else is destined to intervene. The mechanism is dramatic irony: the listener understands immediately that the plan will fail and that Talia is the real answer.",
+      "pov": "Narrator",
+      "question": "Maintains: What happened when Talia walked in? Will the Alpha choose correctly?",
+      "listener_state": "The three-party setup is now fully established: maximum-status Alpha, morally disqualified rival, degraded true mate. The listener is tracking whose side to be on and waiting for the intervention."
+    },
+    {
+      "verbatim_text": "Everything changed the moment Talia accidentally walked in on them.",
+      "psychological_move": "This is the pivot sentence and the highest-energy move in the PS despite being the shortest. 'Everything changed' is an absolute phrase that names the story's hinge point and promises that everything following flows from this event. 'Accidentally walked in on them' is deliberately ambiguous — it implies she witnessed the intimate scene from the hook, making her presence transgressive and potentially dangerous to her safety. The word 'accidentally' preserves her innocence and removes her agency: she did not seek this, she stumbled into her destiny. The mechanism is the inciting incident hook — the listener is catapulted from setup to action, and the ambiguity of 'everything changed' creates an urgent need to know what changed and how.",
+      "pov": "Narrator",
+      "question": "Closes: What is the setup? Opens: What exactly happened when she walked in, and what does 'everything changed' mean for her?",
+      "listener_state": "The listener is on high alert. The inciting event has been named but its consequences left entirely open. They are leaning forward."
+    },
+    {
+      "verbatim_text": "But the love story of Talia and her fated mate has been years in the making…Long ago, they were starcrossed lovers, fated mates—the Dark Alpha King and his Princess Bride of Light, chosen by the Moon Goddess herself to rule over all wolves.",
+      "psychological_move": "This final move performs a structural reframe that retroactively transforms everything the listener has been told. 'But' is a corrective pivot — it signals that the contemporary humiliation (omega, beaten, walking in on the wrong scene) is surface reality, not the deeper truth. 'Years in the making' expands the temporal scale from the present moment to something ancient and pre-ordained, repositioning the story from a chance encounter to an inevitable reunion. 'Starcrossed lovers, fated mates' imports the full romantic mythology of a love that survives all obstacles because it exists outside the characters' own control. The title pair — 'the Dark Alpha King and his Princess Bride of Light' — performs the most dramatic move in the PS: in a single phrase, Talia transforms from 'omega, beaten, starved' to Princess Bride of Light, and the Alpha from political visitor to cosmic king. 'Chosen by the Moon Goddess herself to rule over all wolves' is the maximal destiny statement — this is not romantic love, it is divine mandate. The mechanism is the destiny reframe: the PS opens with Talia at her lowest possible status and closes with her as cosmically ordained royalty. The listener exits holding an entirely different picture of who Talia is and what this story is about.",
+      "pov": "Narrator",
+      "question": "Opens: If they were destined and once together, why did they lose each other? Can something so destroyed be restored?",
+      "listener_state": "The listener has undergone a complete reorientation. They entered the PS believing this was a story of a humiliated slave girl and a visiting Alpha; they exit knowing it is a cosmic love story about two destined rulers separated by forces greater than either of them. The listener is now carrying the dramatic irony of knowing what the characters cannot yet know about themselves — that the degraded omega and the restless Alpha were once the most powerful bonded pair in the world. Every subsequent scene of degradation will be charged by this knowledge, making each indignity feel unbearable and every moment of recognition feel cosmically earned. The phrase 'Princess Bride of Light' will echo against every scene of servitude. The listener is primed with both grief for what was lost and certainty that it will be reclaimed."
+    }
+  ]
+}

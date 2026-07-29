@@ -1,0 +1,40 @@
+{
+  "code": "RCPI4013",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": ""Mirror, Mirror, touched by fate, Show the one that will be my mate."",
+      "psychological_move": "This is a ritualistic incantation that signals we are entering a world of ancient, operative magic — not metaphorical fate but fate as a force that can be summoned and commanded. The rhyming couplet structure mimics a spell or prayer, activating the listener's sense of the sacred and mystical before any character or scene is introduced. The phrase 'touched by fate' frames fate as physical, tactile, and active — something that has already made contact with reality and left a mark. The closing request 'Show the one that will be my mate' plants the central dramatic question of the entire story in its most compressed form before the script begins: who is the fated mate, and what will the mirror reveal?",
+      "pov": "Narrator",
+      "question": "Opens: Who is the fated mate that the mirror will reveal?",
+      "listener_state": "The listener has been placed inside a world governed by destined magic within the first sentence. The incantation creates a sense of entering sacred, ancient space — the listener is psychologically oriented toward revelation and mystery. They carry one active question forward: who will the mirror choose? The rhyming structure creates a mild pleasurable activation (it sounds like a real spell) that primes the listener to receive what follows as mythologically significant rather than merely narrative."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "The mirror was meant for noble Alphas… For future queens. For powerful wolves. Not for the wolfless omega sweeping ashes from the floor.",
+      "psychological_move": "This move builds the world's social hierarchy and then weaponizes it against the protagonist in a single sweep. The ascending list — noble Alphas, future queens, powerful wolves — creates a vivid picture of who matters in this world: the powerful, the titled, the complete. The ellipsis after 'noble Alphas' creates a brief pause that lets the image settle before expanding. Then 'Not for the wolfless omega sweeping ashes from the floor' delivers a sudden, concrete image of total exclusion — ashes, floor, sweeping — the lowest possible physical and social position, defined entirely by absence and servitude. The word 'wolfless' is the critical marker: in this world, lacking a wolf means lacking the fundamental proof of one's worth. The contrast is not subtle — it is designed to make the gap between the mirror's rightful users and Talia feel absolute and unbridgeable.",
+      "pov": "Narrator",
+      "question": "Maintains: Who is the fated mate? Establishes: the protagonist is excluded from this world's power structures by every available measure.",
+      "listener_state": "The listener now understands the stakes of the social hierarchy and feels the weight of the protagonist's exclusion. She is not merely low-status — she is the lowest, defined by what she lacks (no wolf) and what she does (sweeps ashes from the floor). This creates immediate sympathy and begins to generate anticipation: if the mirror is 'not meant' for her, what happens if it awakens for her anyway? The listener has been given the terms of the coming reversal without yet being shown the reversal — they are being set up to experience it as a violation of the established order."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Yet the Mirror awakened for her.",
+      "psychological_move": "This single sentence is the entire PS's pivot point and its most emotionally loaded unit. The word 'Yet' signals a direct, deliberate contradiction of everything just established — five words against the entire social order. 'The Mirror awakened' assigns agency to the mirror, not to Talia: the universe chose her, she did not choose it. This is a critical structural choice — it makes her elevation passive and fated rather than earned or desired, which insulates her from accusations of ambition or presumption. The brevity of the sentence amplifies its force: where the previous move used multiple clauses to build the hierarchy, this move demolishes it in half a breath. The gap between 'Not for her' and 'Yet the Mirror awakened for her' is the engine of the entire story.",
+      "pov": "Narrator",
+      "question": "Opens: Why did the mirror awaken for her? What does this reversal mean?",
+      "listener_state": "The listener experiences a small, pleasurable shock of reversal — the rules were just laid out and immediately broken. This confirms that the story will not follow expected social logic, which is satisfying. The listener is now asking WHY — not just who is the mate, but why this person who was explicitly excluded? The protagonist has been elevated without being shown to deserve it by the world's standards, which creates both wonder and the need to keep listening to understand how this can be."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Destiny doesn't bow to pack laws. Fate chooses who it will.",
+      "psychological_move": "This final move delivers the governing thematic principle the listener will carry into the entire script. 'Destiny doesn't bow to pack laws' explicitly positions fate as a force that operates above and beyond social hierarchy — it is not just that Talia happened to be chosen, but that fate itself overrides the pack's rules as a structural law of the story's universe. The second sentence 'Fate chooses who it will' is simultaneously a declaration and an implicit promise: fate chose her, and the story will show what that means and what it costs. This move also names the show's core emotional architecture: someone excluded, powerless, and dismissed by the world's social order was chosen by something larger than that order. Notably, the PS is entirely Narrator-voiced and Talia-framing — there are no Damon-POV moves, no compulsion moves, no moves depicting fate acting on him. The PS frames Talia as the chosen one, which makes her power the central fact rather than his desire — a framing that should be flagged as potentially diverging from the Damon-compulsion PS patterns associated with winners.",
+      "pov": "Narrator",
+      "question": "Closes: Whether the mirror's awakening was a mistake — it was not, it was fate. Opens: What will destiny require of her, and how will the pack hierarchy respond to what fate has ordained?",
+      "listener_state": "The listener enters the script with a complete emotional orientation: this is a story about someone who was excluded from power but chosen by fate — and the tension between those two realities will drive everything that follows. They feel both the injustice of the protagonist's position and the promise of reversal. The specific questions they are carrying into Q1: Who is her fated mate? Why did the mirror choose her specifically? What happens when her low status collides with her fated destiny? Will the pack hierarchy try to destroy what fate has ordained? Critically, the listener has been given Talia's story as the frame, not Damon's compulsion — the PS does not introduce Damon or his drive at all. This means the listener enters curious about Talia's fate rather than drawn by Damon's need, which is a distinct listener orientation from the Damon-compulsion PS architecture and warrants attention in evaluation."
+    }
+  ]
+}

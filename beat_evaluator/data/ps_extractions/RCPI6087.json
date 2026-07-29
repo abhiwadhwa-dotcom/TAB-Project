@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6087",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"I reject you, Princess Marcy! Get off of me, right now!\"",
+      "psychological_move": "This is a cold in-medias-res opening that drops the listener directly into a rejection already happening. The move works by immediate inversion of expectation: we hear an alpha rejecting a princess before we even know who he is, which forces the question 'why?' before the listener can even orient. The command 'Get off of me, right now!' is aggressive and physical — it carries contempt rather than indifference, signaling that Damon's rejection is active, not passive. By putting us inside Damon's POV with his first spoken words, the PS creates identification through action rather than description: we feel his will before we understand his world.",
+      "pov": "Damon",
+      "question": "Opens: Why is this alpha rejecting a princess?",
+      "listener_state": "The listener is jarred into attention — rejection of a princess is a status inversion that demands explanation. They feel Damon's contempt and power, and are immediately oriented toward him as someone who does not want what he is supposed to want. The first question is already alive: what is wrong with the princess, or what is wrong with him?"
+    },
+    {
+      "verbatim_text": "As the fiercest alpha in the realm, no she-wolf could ever satisfy me. Especially not the Red Moon princess.",
+      "psychological_move": "This move establishes Damon's impossible standard and escalates the paradox. The phrase 'no she-wolf could ever satisfy me' is not about the princess specifically — it is a categorical claim, positioning Damon as someone who is beyond ordinary desire. 'Especially not the Red Moon princess' narrows from the universal ('no she-wolf') to the specific with additional contempt, making the princess doubly inadequate. The move creates a mystery: if no she-wolf can satisfy the fiercest alpha, what could? The listener is being positioned to anticipate the exception — the one who will.",
+      "pov": "Damon",
+      "question": "Maintains: Why can't any she-wolf satisfy him? What or who could?",
+      "listener_state": "The listener is building Damon as exceptional and somehow isolated by his own power — beyond ordinary satisfaction. They are primed to want the exception to arrive, and are tracking the implied gap between what he has and what could possibly fill it."
+    },
+    {
+      "verbatim_text": "Alpha Damon is my name. The Dark Howlers are my pack. And my greatest enemy, Alpha Edward of Red Moon… Just offered me his daughter's hand in marriage.",
+      "psychological_move": "This is the world-construction move, but it is structured so that the key information arrives as a delayed reveal. The name ('Alpha Damon'), the pack ('The Dark Howlers'), and the enemy ('Alpha Edward of Red Moon') are delivered as three staccato declarations — confident, rhythmic, declarative — which gives Damon the quality of someone who speaks his identity as settled fact. The ellipsis and line break before 'Just offered me his daughter's hand in marriage' is deliberate structural suspense: the listener hears 'my greatest enemy' and pauses before receiving the surprising content of what the enemy did. An enemy offering marriage is inherently paradoxical and immediately suggests a trap or a calculated move, which the next sentence confirms.",
+      "pov": "Damon",
+      "question": "Maintains: What does Damon plan to do with the enemy's marriage offer?",
+      "listener_state": "The listener now has the political map: two rival alphas, an enemy offering peace through marriage. They feel the tension of a strategic situation and sense — from Damon's tone — that his answer will be calculated and ruthless. They are waiting to hear the plan."
+    },
+    {
+      "verbatim_text": "The Red Moon Alpha called it peace. I called it an opportunity. I planned to destroy their power, disgrace their pack princess, and walk away untouched.",
+      "psychological_move": "This move performs a two-step rhetorical contrast followed by a three-part declaration of ruthless intent. The first two sentences ('He called it peace. I called it an opportunity.') establish Damon as someone who sees through others' framing — he is cognitively dominant, not just physically. The three-part plan ('destroy their power, disgrace their pack princess, and walk away untouched') is villain-protagonist energy at full pitch: he is not a hero acting from love but a strategist acting from power. Crucially, 'walk away untouched' functions as dramatic irony — the listener already suspects this plan will fail because they know they are in a romance, not a war story. This phrase plants the first seed of anticipation for Damon's downfall.",
+      "pov": "Damon",
+      "question": "Opens: Will he actually walk away untouched? What will disrupt the plan?",
+      "listener_state": "The listener is leaning in with pleasure — they feel the dramatic irony of Damon's cold plan and already anticipate its disruption. There is a delicious tension between his certainty ('I planned') and the listener's sense that fate has other ideas. They are rooting for the disruption."
+    },
+    {
+      "verbatim_text": "Then, one wolfless omega stepped into my path… And I lost all interest in the princess I was meant to marry. The moment I smelled her scent, my wolf howled the words I never wanted to hear: \"My fated mate!\"",
+      "psychological_move": "This is the pivot move — the entire PS has been building structural pressure toward this release. The phrase 'wolfless omega' is maximally loaded: omega is the lowest social rank in werewolf hierarchy, and 'wolfless' marks her as even below that — she is the exact opposite of everything Damon values in power and status. Yet she overturns his entire plan. The contrast between Damon's cold three-part plan and the instant capitulation ('I lost all interest in the princess I was meant to marry') is the core paradox of the story: the fiercest alpha undone by the least powerful female. 'The words I never wanted to hear' is the most psychologically precise phrase in the PS — it tells us that the mate bond is not welcome to Damon, which is the engine of the story's conflict. The listener now understands this is not a simple love story but a story about a man at war with his own fate.",
+      "pov": "Damon",
+      "question": "Closes: Will the plan be disrupted? (Yes — the omega disrupts it). Opens: Who is this wolfless omega? Why does Damon not want a mate?",
+      "listener_state": "The listener has the hook they have been waiting for and the question driving them forward. They feel the shock and pleasure of the inversion — the fiercest alpha fated to the lowest-ranked she-wolf. They are emotionally positioned inside Damon's resistance: they want to know why he 'never wanted' a mate, who this omega is, and whether he will fight the bond or yield to it. The dramatic irony is complete: Damon planned to walk away untouched, and he has already lost."
+    },
+    {
+      "verbatim_text": "Princess Marcy thought I was her destiny. But fate had other plans.",
+      "psychological_move": "This closing move performs a narrative reframe in two sentences that functions as a thematic summation of the entire PS. 'Princess Marcy thought I was her destiny' dismisses the princess as a character who misread her own story — she thought she was the protagonist, but the PS has already shown us she is not. 'But fate had other plans' closes with cosmic scale: this is not just about Damon's choice but about fate overriding human will. The brevity is intentional — after the emotional escalation of Move 5, these two short sentences land with finality and leave the listener in a state of suspended anticipation. The word 'plans' (plural) implies that fate's scheme is larger than just a mate bond — there is more story to come. The rhythm of the final sentence ('But fate had other plans') is clean and cliffhanger-adjacent: it ends the PS without resolving anything, pointing forward into the narrative.",
+      "pov": "Damon",
+      "question": "Closes: What will become of the princess? Maintains: What exactly are fate's plans for Damon and the wolfless omega?",
+      "listener_state": "The listener is in a state of maximum engagement and forward lean. They have the full emotional architecture of the story: a powerful alpha who planned to be untouched, a fate that delivered the one person who could undo him, and a cosmic narrative framing that makes the story feel significant rather than merely romantic. They feel the dramatic tension between Damon's will and fate's plans, the paradox of power undone by powerlessness, and the promise of a story about a man who must choose between his control and his destiny. They carry the question 'what happens next?' as a genuine urgency rather than a passive curiosity. They are primed to install."
+    }
+  ]
+}

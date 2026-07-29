@@ -1,0 +1,24 @@
+{
+  "code": "RCPI2174",
+  "base": "rof",
+  "ps_number": "PS 4",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "A bloody stillborn baby was left to the wolves that night, and under strange moonlight I breathed my first breath after death!",
+      "psychological_move": "The listener is confronted with layered horror and miracle in a single sentence. 'Bloody stillborn baby' is viscerally corporeal — not metaphorical death but literal medical death, abandoned like refuse. Then 'under strange moonlight I breathed my first breath after death' inverts everything in a single clause: the narrator IS the dead baby. This construction forces an immediate recalibration — they are not hearing about a survivor of near-death, but someone who was actually dead and was restored. The first-person voice arriving in 'I breathed' mid-sentence is itself a resurrection — the narrator speaks herself into existence mid-image. 'Strange moonlight' signals supernatural intervention without explaining it, seeding an active question about what cosmic force acted here while also establishing that the natural order does not apply to her.",
+      "pov": "Talia",
+      "question": "Opens: What supernatural force brought her back to life — and what does that make her?",
+      "listener_state": "The listener is suspended in cognitive dissonance — a narrator who was born dead is speaking in first person as though this is simply her origin. The naturalness of the delivery signals this is not a traumatic aberration but a foundational fact of who she is. They are immediately curious about what she is rather than whether she survived — survival is already confirmed, so the live question is cosmological, not physical."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "The Wolves never chose me at all; they let me live because even monsters knew better than to abandon a powerful omen.",
+      "psychological_move": "This move reframes the wolf-sparing moment as not mercy or coincidence but recognition — and the distinction is psychologically load-bearing. 'The Wolves never chose me' strips away any sentimental interpretation and closes the door on luck or kindness as explanations. 'Even monsters knew better' is a remarkable construction: it places wolves — apex predators, the most dangerous creatures in this world — in the category of lesser beings who are subject to a higher law they did not decide to follow. 'Knew better' implies instinct or compulsion, not deliberate deference. 'Abandon a powerful omen' delivers the PS's thesis with blunt confidence: she is not a survivor, not a victim, not merely special — she is a cosmically significant marker that even the most dangerous creatures are wired to recognize and defer to. The word 'omen' carries prophetic weight without specifying a prophecy, leaving the nature of her destiny as an open, forward-pulling question.",
+      "pov": "Talia",
+      "question": "Maintains: What is her destiny as a powerful omen — and when will the world that mistreats her learn what the wolves already knew?",
+      "listener_state": "The listener carries two simultaneous frames into Q1: the image of a dead baby and the declaration of cosmic power. The wolves' instinctive recognition establishes an expectation that the world around Talia will keep responding this way — that her power is already real even if she does not know it yet. 'Even monsters knew better' creates a specific dramatic irony: the listener now knows she is an omen, but the pack that enslaves her apparently does not, which primes a question of recognition rather than survival. The PS ends not with vulnerability but with assertion — from the narrator's own voice — which means the listener enters Q1 not asking 'will she make it?' but 'when will the world learn what the wolves already knew?' This is a power-declaration PS rather than a suffering-invitation PS, which means the listener state is one of anticipation and latent awe rather than protective empathy or dread."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "RCPI6975",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war.",
+      "psychological_move": "This move opens with a macro-stakes frame before any personal story exists. By anchoring on 'world's most powerful Alpha' first, it establishes Damon's dominance at the civilizational level, not just the personal one. The 'unite packs or start a war' consequence then elevates the Luna selection from romance to world-altering consequence — the listener is being told that whoever Damon chooses will reshape political reality. This creates a gravity and weight that makes the subsequent entrance of any candidate feel fraught. The listener is primed to watch the selection as consequential, not merely romantic.",
+      "pov": "Narrator",
+      "question": "Opens: Who will Damon choose, and what will that choice set in motion?",
+      "listener_state": "The listener has been dropped into a high-stakes civilizational moment — the selection of a Luna with war or peace in the balance. Damon is enormous before he is personal: world's most powerful. The listener has no protagonist yet, only a powerful male figure at the center of a consequential choice. They are primed to watch carefully, with an underlying question of who could possibly be worthy — or unexpected enough to matter in a world like this."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies.",
+      "psychological_move": "This move defines the competition through a triple rhythm that ends in moral condemnation. 'Prettiest daughters / sharpest smiles / best lies' builds from surface appearance to strategic performance to outright deception — each step revealing that the candidates are not genuine but performing. The word 'lies' lands as the final beat, signaling to the listener that the entire selection field is corrupt. The grammatically parallel fragments create a sense of inevitability and pattern, as if this is simply how this world works. The listener now understands that whatever genuine mate-recognition Damon is capable of, it must cut through a field of artifice.",
+      "pov": "Narrator",
+      "question": "Maintains: Who will Damon choose among these performers and deceivers?",
+      "listener_state": "The listener now sees the competition as a pageant of lies. The implicit question is already forming: if everyone sent is performing and strategic, who is the real one? The triple-rhythm 'lies' ending creates a moral frame — the listener is rooting for someone genuine before that person has appeared. The field of competitors is pre-dismissed as artificial."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "No one sent me. I was the girl meant to pour wine and keep her eyes down.",
+      "psychological_move": "This is the pivot move that introduces our protagonist through contrast and humiliation. 'No one sent me' directly echoes 'the realm sent' from the previous move and inverts it — she is the absence, the un-sent, the one outside the frame entirely. 'The girl meant to pour wine and keep her eyes down' names a specific social assignment: servant-class, invisible by design, required to self-efface. The physical detail of 'eyes down' is not just social position — it is a practiced suppression of selfhood. This move creates the protagonist the listener can root for: the one who wasn't supposed to be here, assigned invisibility among a crowd of strategic competitors. The suffering is quiet and domestic rather than dramatic, which makes it land harder — this is her entire existence, not a single injustice.",
+      "pov": "Talia",
+      "question": "Opens: How does Talia get drawn into a selection she was never meant to enter?",
+      "listener_state": "The listener now has a protagonist — the low-status outsider whose entire existence has been defined by not mattering. She contrasts sharply with the 'prettiest daughters / sharpest smiles / best lies' of the prior move: she is not strategic, not performing, not sent. She is the servant who is supposed to disappear. The listener has immediate sympathy and moral investment — they want her seen."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Until my name was spoken….and Alpha Damon turned like he'd been waiting for it.",
+      "psychological_move": "This is the reversal-and-recognition move that ignites the central question. 'Until my name was spoken' flips the 'meant to be invisible' setup from move 3 — fate overrides the social assignment and her name enters the room anyway. The pause created by '….' holds the listener in suspense between the impossible event (her name) and its consequence. 'Alpha Damon turned like he'd been waiting for it' is the payload: not that he merely noticed her, but that his entire body-response implies preordination — 'like he'd been waiting.' The mate-recognition is implied without being named. The contrast between his civilizational power (move 1) and the specificity of his response to her name creates the core question the listener carries into Q1: why her, why like that, what does he know that she doesn't? The 'been waiting for it' framing also suggests Damon's interiority — fate has been drawing him toward something he didn't understand until this moment.",
+      "pov": "Talia",
+      "question": "Opens: Why did Damon turn like he'd been waiting for her name — what is the nature of the pull between them?",
+      "listener_state": "The listener has just witnessed the inciting recognition moment — the nobody's name was called, and the world's most powerful Alpha turned like fate had been pointing at her all along. The listener is in the grip of the central dramatic question: what does Damon's response mean, and how will she respond to being suddenly visible to the most powerful force in the room? The prior humiliation (eyes down, pour wine) makes this reversal enormous — she has gone from assigned invisibility to Alpha-recognition in a single sentence. The listener carries forward the specific question of Damon's 'like he'd been waiting' — it implies knowledge, fate, or wolf-pull that hasn't yet been explained, which creates forward momentum. They are entering Q1 with full emotional investment in both the practical stakes (who gets selected as Luna) and the intimate question (what is between Damon and this girl no one sent)."
+    }
+  ]
+}

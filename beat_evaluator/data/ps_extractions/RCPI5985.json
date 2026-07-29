@@ -1,0 +1,36 @@
+{
+  "code": "RCPI5985",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Damon howled to the moon as he learned the dark family secret that the ghost of his father, the former Dark Howler King, revealed to him from beyond the grave.",
+      "psychological_move": "The PS opens mid-reaction — Damon is already howling, already broken open. This entry-point choice is mechanically powerful: the listener arrives at the scene's emotional peak rather than its setup, creating immediate immersion without exposition. The phrase 'dark family secret' plants a withholding that compels forward motion (what was revealed?), while 'ghost of his father' and 'from beyond the grave' stack two layers of supernatural gravity on top of each other. The word 'howled' — an Alpha's most animalistic sound — signals that whatever was revealed has stripped Damon of his composure, making him temporarily prey-like in the listener's mental image. The move functions as a narrative hook via disruption-of-order: the most powerful man in the scene is undone by something we haven't yet seen.",
+      "pov": "Damon",
+      "question": "Opens: What dark secret did the ghost of his father reveal?",
+      "listener_state": "Listener is dropped into a scene of maximum emotional disruption. The howl signals shock or grief; the supernatural frame (ghost, grave) makes this feel mythic rather than mundane. Listener is curious and slightly unnerved, leaning forward to learn what could break an Alpha."
+    },
+    {
+      "verbatim_text": "\"But father - why should I believe in some fated mate?! And of all the werewolves in the realm, why the evil Princess of our greatest enemies, the Red Moon pack?\"",
+      "psychological_move": "This is the central premise delivery move. The dialogue form is critical — by placing the revelation in Damon's own protest, the writer lets the listener discover the conflict through Damon's resistance rather than through exposition. The protest structure ('why should I believe?') positions the listener alongside Damon's skepticism, creating identification. The phrase 'evil Princess of our greatest enemies' does double work: it names the forbidden pairing (Romeo and Juliet architecture) and signals that the fated mate is not a passive prize but a political and moral problem. The exclamation marks and the stacked rhetorical questions ('why should I believe... why the evil Princess...') recreate the emotional temperature of the scene — we feel Damon's disbelief, not just read it.",
+      "pov": "Damon",
+      "question": "Closes: What dark secret was revealed? Opens: Will Damon accept a fated mate from the enemy pack?",
+      "listener_state": "Listener now holds the core premise — fated mate, forbidden pairing, enemy blood. Damon's resistance activates the central tension: will he obey fate or fight it? The forbidden-love architecture is fully online. Listener is tracking both the external conflict (enemy pack) and internal conflict (Damon's disbelief), which doubles the investment."
+    },
+    {
+      "verbatim_text": "Alpha Damon was thrust into power at a young age, just like his father. He ruthlessly decapitated rival Alphas, just like his father. And he did it all on his own, without his Luna, without his fated mate. Just like his father.",
+      "psychological_move": "This is the anaphoric inheritance move. The four-beat repetition of 'just like his father' is the PS's most sophisticated formal choice: it conditions the listener's ear to the rhythm, then deploys the final echo as verdict. The sequence moves from external achievement (power, violence) to internal cost (no Luna, no fated mate), so each 'just like his father' escalates in weight. By the final beat, 'just like his father' is not a compliment — it is a prophecy of loneliness. The phrase 'without his Luna, without his fated mate' is positioned immediately after Damon's resistance to a fated mate, creating ironic resonance: he is already living the cost of what he is refusing. The anaphora also functions as a countdown — the pattern itself creates anticipation for when it will break.",
+      "pov": "Narrator",
+      "question": "Maintains: Will Damon accept his fated mate — or repeat his father's solitary path?",
+      "listener_state": "Listener is now tracking Damon as his father's mirror-image — powerful, brutal, and profoundly alone. The pattern has encoded a sense of predestined cycle. Listener is positioned to root for pattern-breakage, even though Damon has just expressed resistance. The cost of his path is visible before the story has even begun."
+    },
+    {
+      "verbatim_text": "Alpha Damon thought he had it all in control. But Alpha Damon was wrong.",
+      "psychological_move": "This is the control/collapse pivot — the PS's closing move and its most formally economical moment. 'Thought he had it all in control' establishes a maximum false-certainty frame: the word 'all' is absolute, and the word 'thought' is the tell. 'But Alpha Damon was wrong' is the two-word cliff: decisive in tone, maximally open in content (wrong about what?). The repetition of 'Alpha Damon' across both sentences is not accidental — it insists on his identity and title at the exact moment that identity's foundation is cracking. The pivot is amplified by the anaphora that precedes it: four 'just like his father' beats built the illusion of a controlled inheritance, and this move detonates the illusion. The brevity of the final sentence is mechanical — after the anaphoric rhythm, a short sentence lands like a period at the end of a long argument.",
+      "pov": "Narrator",
+      "question": "Maintains: Will Damon accept his fated mate? Implicit opens: What will force the reckoning he does not yet see coming?",
+      "listener_state": "The listener ends the PS with maximum forward pull across four simultaneous threads: they know there is a dark secret (Move 1), that it concerns a forbidden fated mate (Move 2), that Damon's path of control mirrors his father's loneliness (Move 3), and now that Damon's certainty is definitively wrong (Move 4). The 'wrong' verdict arrives before the script begins, which means the listener enters the story already knowing the map is broken — they watch a confident man about to collide with reality. The tone is ironic rather than tragic at this point: the listener is positioned slightly above Damon, seeing what he cannot. This creates a specific kind of engagement — not dread, but anticipatory curiosity about the collision. The PS succeeds not by making the listener fear for the protagonist, but by making them want to watch the protagonist's certainty dissolve."
+    }
+  ]
+}

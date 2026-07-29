@@ -1,0 +1,40 @@
+{
+  "code": "RCPI4093",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"You don't deserve to be here! You are a rat! You are powerless and weak. My father allowed a wolfless freak like you to attend school. But don't forget that you are just a slave.\"",
+      "psychological_move": "The staccato rhythm of short declarative insults creates an overwhelming assault — the listener doesn't process one before the next lands. 'You are a rat' is outright dehumanization; 'powerless and weak' is not a momentary slight but a categorical identity verdict delivered in public. The shift to 'My father allowed a wolfless freak like you' introduces a social-hierarchy marker — this cruelty is not just personal, it is endorsed by Alpha-level power, making resistance impossible. The final line, 'you are just a slave,' converts humiliation into a social-legal sentence: Talia is not a person being insulted but property being reminded of its category. The listener absorbs each blow in sequence from inside Talia's position, which generates immediate identification with her vulnerability and a protective injustice response before any world-building has been delivered.",
+      "pov": "Talia",
+      "question": "Opens: What has Talia done to deserve this? What is a 'wolfless freak' and what does it mean in this world? Is there any way out?",
+      "listener_state": "The listener is dropped mid-attack with no orientation — the first emotion is alarm and injustice rather than exposition. The word 'wolfless' signals a fantasy world with wolf-based social hierarchy, absorbed passively while the listener is emotionally engaged with the unfairness of the attack. The listener is asking why — why is this happening, what rules govern this world — and the sheer cruelty of the assault produces a protective instinct toward Talia before she has even been introduced by name. The listener is now sitting with indignation and active curiosity about what world makes this possible."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Marcy humiliated Talia in front of everyone at school, tearing her down like it was a game.",
+      "psychological_move": "The narrator steps back from the raw dialogue to label and frame what just happened, converting the listener's emotional experience into established social fact. 'In front of everyone' amplifies the wound from a private insult to a public spectacle — the witnesses who did nothing become part of the cruelty by omission. The phrase 'like it was a game' introduces a second layer of cruelty: Marcy does not hate Talia out of fear or rivalry but derives entertainment from destruction, which is harder to negotiate or survive than ordinary aggression. This move tells the listener that the world of the story normalized this — the humiliation is not an aberration but a routine, which raises the stakes from a single incident to an ongoing condition.",
+      "pov": "Narrator",
+      "question": "Maintains: How long has this been happening? Why does no one intervene? What does it cost Talia to endure this repeatedly?",
+      "listener_state": "The listener is now oriented in the world's social logic — a pack where wolf-hierarchy is law, where being wolfless means being unprotected, and where Talia's persecution is not only tolerated but performed publicly. The injustice has compounded: it is not a one-time event but sport, normalized by the crowd's silence. Curiosity about the world has converted into emotional investment in Talia's survival."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "But Talia was secretly the most powerful werewolf. Nobody knew it, not even Talia.",
+      "psychological_move": "The word 'But' functions as a complete tonal pivot — it cancels everything that preceded it by introducing an ironic reversal that mirrors the insult structure exactly: she was called powerless and weak, and the reversal is the most powerful. The superlative is maximally satisfying precisely because it echoes the insult's language back at it. The second sentence — 'Nobody knew it, not even Talia' — is what prevents this from feeling like a wish-fulfillment rescue: the power is real but inaccessible, which means the suffering continues even though the truth exists. This creates a dramatic-irony state where the listener holds knowledge the protagonist does not, which is one of the most engagement-generating cognitive postures in serial storytelling — the listener now wants to watch the gap close.",
+      "pov": "Narrator",
+      "question": "Opens: What is her true power and what form does it take? When and how will it emerge? What happens to Marcy when it does?",
+      "listener_state": "The listener has moved from suffering alongside Talia into a privileged observer position — they know what Talia does not, and that asymmetry is inherently pleasurable. They are no longer sitting in pure injustice; they are sitting in anticipation of a reversal. The question is not whether Talia will win but when and how, which is a far more comfortable and engagement-sustaining question to hold."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Little did she know that her powers would awaken soon and the most dangerous Alpha would choose her as his mate.",
+      "psychological_move": "This move expands the genre contract from internal (her own hidden power) to relational (being chosen by the most dangerous Alpha), doubling the promise the listener is being asked to believe. 'The most dangerous Alpha' amplifies the stakes — not just any mate but an extreme, hyperbolic one — which calibrates the magnitude of the coming reversal. The word 'choose' is load-bearing: in a world where Talia has been told she belongs to no one and is a slave, being chosen by the apex predator is a social inversion of the highest possible order and directly answers the servitude verdict of move 1. 'Little did she know' maintains the dramatic irony while 'soon' compresses the perceived time cost — the listener is told the payoff is near, which reduces the commitment threshold. This move closes the PS by crystallizing both activated questions into a single story promise: powerless girl, most dangerous Alpha, fated collision.",
+      "pov": "Narrator",
+      "question": "Opens: Who is this Alpha and why is he the most dangerous? What does being his mate mean for Talia's current enslaved status? What happens when Marcy — who expects to be his mate — finds out?",
+      "listener_state": "The listener has been moved through four distinct states in sequence: confusion and injustice (move 1), social context and normalized cruelty (move 2), dramatic irony and anticipation of reversal (move 3), and now genre-promise activation with compressed time horizon (move 4). They are holding two live questions simultaneously — when will her powers emerge, and who is this Alpha — and they understand the story will answer both. They carry the emotional residue of Talia's public humiliation, which means the coming reversal feels earned and satisfying rather than gratuitous. The specific cruelty of the 'slave' verdict makes the 'chosen as his mate' promise feel like a direct answer, closing a loop the listener didn't know was opened. The final listener posture is forward-leaning urgency: they need to see the girl who was called a rat become what the narrator says she already is."
+    }
+  ]
+}

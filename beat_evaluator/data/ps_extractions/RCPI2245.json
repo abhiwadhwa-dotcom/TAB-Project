@@ -1,0 +1,40 @@
+{
+  "code": "RCPI2245",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\"",
+      "psychological_move": "This move works through a double mechanism that hooks the listener in a single sentence. First, it deploys the future-voice device — Talia is speaking from after the events, confirming the outcome as fact ('an Alpha would fall for me'), which creates a paradoxical tension where the listener already knows the result yet is compelled to witness the journey. Second, the subordinate clause 'not while being pleasured by the princess' introduces a shocking sexual image mid-sentence that reframes everything — this is not a conventional romance opening but one seeded with transgression, voyeurism, and social impossibility. The construction 'I never imagined' positions Talia as humble and surprised by her own story, generating sympathy before her status is even established. The listener must hold two simultaneous truths at once: that the outcome is real, and that the circumstances make it seem impossible.",
+      "pov": "Talia",
+      "question": "Opens: How did an Alpha fall for the lowest omega while in an intimate act with the princess?",
+      "listener_state": "The listener enters with a question actively burning — not just 'what happens?' but 'how is this possible?' The juxtaposition of an Alpha's sexual encounter with a princess against the narrator's retrospective certainty creates voyeuristic pull. The listener is anchored to Talia as the speaking consciousness, establishing her as the primary POV through whom the story will unfold. There is already mild protective interest in her: she is speaking from survival, which means she made it through whatever happened next."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
+      "psychological_move": "This move functions as a status crash — the listener has just been told an Alpha fell for this person, and now learns exactly how impossible that is. The fragmented syntax ('An omega, beaten, starved, too weak to even shift') delivers a shame-stack in rapid sequence, each term a rung lower than the last. 'Too weak to even shift' is the final demolition: in a werewolf world, inability to shift is the ultimate mark of powerlessness, a failure that marks her as less than even the weakest pack member. The deliberate shift from first-person 'I' in Move 1 to third-person 'Talia' here creates a subtle narrative distancing — as if her suffering is being observed from outside, which paradoxically makes it feel more objective and therefore more real. The contrast with Move 1's confirmed outcome ('an Alpha fell for me') deepens the mystery rather than answering it.",
+      "pov": "Narrator",
+      "question": "Maintains: How did an Alpha fall for someone this powerless and broken?",
+      "listener_state": "The listener now has vivid specificity about Talia's degradation — not abstract lowness but beaten, starved, unable to shift. This specificity makes her suffering concrete and the coming reversal more emotionally satisfying to anticipate. The listener is in a state of protective attention: they want this person to be saved. The contrast between Move 1's confirmed outcome and this picture of Talia's condition has sharpened rather than resolved the central question."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm.",
+      "psychological_move": "This move introduces political stakes and deploys the 'supposed to' frame — telling the listener what should have happened signals implicitly that it didn't, setting up the disruption to come. 'The most powerful Alpha in the realm' amplifies the scale of his status, making his eventual interest in Talia even more improbable and the reversal more emotionally charged. 'The cruel princess' does rapid antagonist work with a single adjective, priming the listener to expect conflict and to root against her before she has appeared. 'Unstable realm' expands the canvas from personal to political, giving the story world-level stakes that raise the cost of whatever disruption is about to occur. The listener now understands that institutional forces are aligned against any connection between Talia and the Alpha.",
+      "pov": "Narrator",
+      "question": "Maintains: What disrupted the plan? How did Talia enter into a story that was supposed to be about two other people?",
+      "listener_state": "The listener now holds a fuller picture of the structural impossibility: the Alpha came with a purpose that had nothing to do with Talia, for reasons of state that extend beyond personal desire. The odds against her are even longer than Move 2 suggested. The 'supposed to' phrasing has created a gap between the plan and the reality that the listener is leaning forward to see filled."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Everything changed the moment Talia accidentally walked in on them…",
+      "psychological_move": "This is the ignition move — the pivot from setup to inciting incident. 'Everything changed' is a categorical declaration that collapses all prior stability, and 'the moment' creates a precise temporal arrow pointing forward into the script. 'Accidentally walked in on them' completes the loop from Move 1: 'them' refers back to the Alpha being pleasured by the princess, confirming the scene that was only implied in the opening line. This deliberate echo rewards listeners who held onto Move 1's subordinate clause. The ellipsis is the critical craft choice: it refuses to complete the sentence, leaving the inciting moment suspended, and forces the listener to enter the script to witness what happened. This is the classic PS terminal device — end on an open clause, not a resolution.",
+      "pov": "Narrator",
+      "question": "Opens: What exactly happened when Talia walked in? What did she see, and what did the Alpha do when he saw her?",
+      "listener_state": "The listener carries into Q1 a tightly wound coil of anticipation built from four distinct investments. They know the endpoint (an Alpha fell for Talia), they know the triggering event (she walked in on him with the princess), they understand why this is explosive (her extreme lowness against his extreme power), and they have a confirmed antagonist (the cruel princess). The primary emotional posture is voyeuristic curiosity — the listener wants to be present at the moment of impact. Alongside this is protective concern: Talia walked into danger without knowing it, and the listener is watching for what comes next. The dual tension of 'what does he do when he sees her?' and 'will she survive this encounter?' makes the entry into Q1 feel urgent rather than passive. The ellipsis has done its job: the listener is already inside the story before the script has officially begun."
+    }
+  ]
+}

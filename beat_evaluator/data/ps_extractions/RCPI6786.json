@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6786",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "The moment Alpha Damon smelled the omega, the mate bond he'd rejected came roaring back.",
+      "psychological_move": "This is a paradox-compression move that delivers the entire PS premise in one sentence. The word 'roaring' gives the bond animal agency — it is not recalled or recognized but surges back as a living force Damon cannot control. The past tense 'he'd rejected' compressed mid-sentence does double work: it establishes prior history AND immediately negates its relevance. The sensory trigger (smell) links fate to Damon's body before any backstory has been established, grounding the supernatural in the physical. The listener receives the core tension — a man who tried to escape fate cannot — without needing any explanation yet.",
+      "pov": "Narrator",
+      "question": "Opens: What did Damon reject, and why?",
+      "listener_state": "The listener is hooked by the paradox immediately. They understand the premise — a man who rejected fate is now facing it again — and are primed to want the backstory. Curiosity is active."
+    },
+    {
+      "verbatim_text": "Damon tried to reject his fated mate years ago. He begged the Moon Goddess to sever the bond.",
+      "psychological_move": "The word 'begged' is the heaviest single word in the entire PS. It transforms Damon from a powerful Alpha into a supplicant, reduced by emotional anguish to petition divinity. This move performs the character-sympathy function: Damon did not reject his mate from cruelty but from desperation significant enough to humble him before the Moon Goddess. The pairing of 'tried to reject' (active will) with 'begged the Moon Goddess' (utter desperation) shows the full scale of his internal conflict — he was simultaneously decisive and broken. The phrase 'fated mate' introduces the cosmological framework, telling the listener this is not merely a relationship but a divinely ordained bond.",
+      "pov": "Narrator",
+      "question": "Maintains: Why did he want to reject her badly enough to beg?",
+      "listener_state": "The listener now sees Damon as wounded rather than villainous. Empathy is established. They want to understand the source of pain that would drive an Alpha to beg."
+    },
+    {
+      "verbatim_text": "He'd spent years burying that truth under power, war, and the bodies of hungry she-wolves who wanted a taste of him.",
+      "psychological_move": "The triple-rhythm list (power, war, bodies) accumulates to show the full breadth of Damon's avoidance behavior — he used every external resource available to suppress the internal truth. 'Burying that truth' preserves the rejected bond as something alive and underground, not truly resolved. The phrase 'hungry she-wolves who wanted a taste of him' is the most charged in this move: it inverts the expected power dynamic — they desire him, but he is using them. The listener recognizes the 'damaged alpha' archetype: powerful on the surface, hollow underneath. The irony that Damon himself hungers for the one he rejected while being surrounded by she-wolves who hunger for him is felt without being stated.",
+      "pov": "Narrator",
+      "question": "Maintains: What truth is being buried? What happened that made rejection necessary?",
+      "listener_state": "The listener is constructing a psychological map of Damon — a man who performs dominance and desirability while suppressing a private devastation. Sympathy deepens."
+    },
+    {
+      "verbatim_text": "But mounting pressure from the pack demanded a cleaner reputation from their leader. Damon needed to take a Luna. So, he agreed to marry Marcy—the vicious princess of the Red Moon kingdom. A purely transactional arrangement to secure more power.",
+      "psychological_move": "This is the false-resolution setup move. The word 'but' marks a shift from Damon's private avoidance to external social coercion — blame transfers away from him, making the arranged marriage feel like something done to him rather than chosen. 'Cleaner reputation' is richly ironic given his womanizing history. 'Purely transactional' signals to the listener that this marriage is a lie — Damon is settling for a hollow arrangement against his nature, which primes the listener to want his real fate to disrupt it. The single word 'vicious' applied to Marcy is characterization shorthand — the listener knows she is an antagonist without meeting her. The move traps Damon in the wrong life so the right one can break through.",
+      "pov": "Narrator",
+      "question": "Closes: Why is Damon getting married? Opens: How will his real mate enter this false arrangement?",
+      "listener_state": "The listener understands the trap Damon is in. He is living a false life. Anticipation of disruption builds — the listener wants the arranged marriage to fail."
+    },
+    {
+      "verbatim_text": "But when he arrived at the Red Moon Palace, his real destiny walked in on him alone with the princess.",
+      "psychological_move": "The word 'but' performs a full reversal of the previous move's resigned tone — the settled wrongness of the Marcy arrangement is about to be upended. The phrase 'real destiny' is the most important in this sentence: it retroactively marks everything Damon has been doing as false and names what is about to happen as truth. 'Walked in on him alone with the princess' introduces the scene's dramatic irony: the omega will encounter Damon at the worst possible moment — in a compromising situation with another woman. The universe chose this specific moment for fate's collision. The sentence is compact but carries years of avoidance meeting unavoidable truth in a single clause.",
+      "pov": "Narrator",
+      "question": "Closes: How will his real mate enter? Opens: What happens the moment Damon encounters his real destiny?",
+      "listener_state": "The listener is leaning forward. The inevitability of fate's collision is palpable. Anticipation is at its peak before the final sentence delivers."
+    },
+    {
+      "verbatim_text": "The omega opened the door and her freesia scent took hold of him. And in that moment Damon felt the bond course violently through his veins.",
+      "psychological_move": "The phrase 'scent took hold of him' inverts the standard agency structure — normally a man takes hold of something; here, the omega's scent acts on Damon before he can choose. This linguistic inversion establishes the power dynamic before any spoken exchange: she commands him without knowing it. 'Freesia' is a specific, delicate scent — clean and floral — which creates contrast with the violence of the bond's return. The word 'violently' carries the entire weight of the PS's closing: it forecloses any possibility of resistance. The bond is not a gentle recognition but a physical assault. 'Course through his veins' makes the mate bond corporeal — not an emotion but a biological event happening to Damon's body. The PS closes exactly where the listener needs it to: Damon physically overwhelmed, the omega's response entirely unknown.",
+      "pov": "Narrator",
+      "question": "Closes: Will they recognize each other? Opens: What will Damon do now that the bond has returned — and does she feel it too?",
+      "listener_state": "The listener is at peak emotional investment. They have traveled the full arc of Damon's backstory — the rejection, the years of suppression, the false marriage — and have arrived at the moment of fate's collision described in explicitly physical terms. The scent-bond is rendered so bodily that the listener experiences it almost vicariously. Crucially, the PS ends with Damon overwhelmed and the omega's inner state entirely withheld — the question 'does she feel it too?' is urgent and unresolved. This gap is the mechanism that makes installation feel necessary. The PS has done its complete work: established empathy, built stakes through backstory compression, and closed at a moment of irreversible disruption with the most important question still open."
+    }
+  ]
+}

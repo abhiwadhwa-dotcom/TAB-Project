@@ -1,0 +1,43 @@
+{
+  "code": "RCPI4057",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Talia loved Alpha Damon. But her wolf thirsted for his death.",
+      "psychological_move": "This move establishes the central internal paradox of the PS in two short, blunt sentences. The juxtaposition of 'loved' and 'thirsted for his death' forces cognitive dissonance: the listener is told in the same breath that the protagonist's deepest feeling and her wolf's deepest drive point in opposite directions. The word 'thirsted' is critical — it is not neutral danger or uncontrolled wildness, it is active appetite, predatory hunger aimed at the beloved. This framing makes the wolf not merely a liability but an antagonist living inside the heroine. The listener cannot resolve the paradox; they must hold it open, which creates immediate emotional vertigo and investment.",
+      "pov": "Narrator",
+      "question": "Opens: How can Talia save Damon when her wolf actively wants him dead?",
+      "listener_state": "The listener is destabilized. They accept the love in the first sentence, then have it immediately threatened from within by the second. This creates anxious identification with Talia — we root for her while also fearing what she carries inside her."
+    },
+    {
+      "verbatim_text": "Torn between her beast and her fated mate, She had only one chance.",
+      "psychological_move": "This move translates the internal paradox established in Move 1 into a structural urgency by adding the constraint 'only one chance.' The word 'torn' validates the listener's emotional read — yes, this is a tearing conflict, not a simple dilemma. 'Only one chance' is a classic stakes-compression device that collapses all future possibilities into a single narrow path, which intensifies both anxiety and forward momentum. The phrase 'fated mate' grounds the supernatural conflict in romantic attachment, ensuring the listener knows the stakes are love, not abstraction.",
+      "pov": "Narrator",
+      "question": "Maintains: How can Talia save Damon when her wolf actively wants him dead?",
+      "listener_state": "Urgency begins to settle in. The 'only one chance' framing creates a countdown sensation — the story window is narrow, and the listener feels it."
+    },
+    {
+      "verbatim_text": "To turn back time. To uncover a dark secret of her past. *To save the love of her life.*",
+      "psychological_move": "The anaphoric triplet ('To... To... To...') creates a rhythmic escalation across three registers: the abstract and impossible (turn back time), the mysterious and investigative (uncover a dark secret), and the personal and emotional (save the love of her life). Each phrase opens a separate question-track in the listener's mind simultaneously. The italicization of the final line signals that it is the emotional truth subordinating everything else — the supernatural mechanism of time-reversal and the narrative mechanism of secret-uncovering exist only as servants to love. This structure ensures the listener is not merely tracking plot but is emotionally anchored before the plot resolves.",
+      "pov": "Narrator",
+      "question": "Opens: What dark secret from her past must she uncover? How does turning back time connect to saving Damon?",
+      "listener_state": "The listener is now holding three question threads simultaneously — time reversal, a hidden secret, and romantic stakes. This layered investment creates rich forward pull, as each thread is unresolved and each carries a different emotional texture."
+    },
+    {
+      "verbatim_text": "The clock was ticking. There was only one way out.",
+      "psychological_move": "This move delivers a double compression: temporal (the clock) and spatial/optionality (only one way out). Together they create a chokepoint in the listener's mental landscape, closing off escape routes before they can form. 'Clock was ticking' invokes the thriller register, signaling mortal urgency rather than romantic suspense alone. 'Only one way out' forecloses alternatives entirely — the listener cannot imagine a safer path because none is permitted. The cumulative effect is to push the listener toward the final image with no mental exit available; they must follow Talia to the waterfall.",
+      "pov": "Narrator",
+      "question": "Maintains: What is the one way out? (The listener senses it involves the waterfall introduced in the title.)",
+      "listener_state": "Urgency is now maximal. The listener is in a forward-leaning posture, sensing the climactic image is imminent. The double compression has eliminated any sense of latitude."
+    },
+    {
+      "verbatim_text": "She stood at the edge of the waterfall. A leap that no one had survived. She knew what she had to do to save him.",
+      "psychological_move": "The final move delivers the promised visual anchor — the waterfall edge, established as a death sentence ('a leap that no one had survived'), with Talia standing before it in full agency. The three sentences function as a closing bracket: setting image (she stood at the edge) → stakes statement (no one had survived) → character resolve (she knew what she had to do). The phrase 'no one had survived' transforms this from a difficult sacrifice into an apparent certain death, which in turn makes Talia's resolve into an act of pure love rather than calculated risk. Crucially, the PS closes on 'she knew' — not 'she was forced' or 'she had no choice' — which positions Talia as an active agent choosing sacrifice rather than a victim pushed to it. The entire PS has built to this moment of willing self-sacrifice, and the final sentence delivers it with quiet inevitability. The listener is positioned to enter the base script already inside Talia's moment of mortal choice, with the question of whether she will survive burning in real time.",
+      "pov": "Narrator",
+      "question": "Closes: What must Talia do? (She must leap from the waterfall.) Opens: Will she survive the leap? Will it awaken her wolf? Will Damon be saved?",
+      "listener_state": "The listener is suspended at the edge of the cliff alongside Talia, holding the full accumulated weight of the PS: the paradox (she loves him / her wolf wants him dead), the urgency (only one chance, clock ticking), and the sacrifice (a leap no one survived). They are in a state of suspended dread — not knowing whether Talia will live, but already emotionally committed to both her survival and Damon's. The visual of the waterfall edge is cinematic and immediate: the listener can see it, feel the height, hear the roar below. This entry state — suspended dread combined with love-stakes and the certainty of mortal risk — is a strong configuration for the fitp base, which opens on Talia already standing at that cliff. The PS has ensured the listener enters the base script without needing orientation; they are already inside the moment, already invested, already afraid."
+    }
+  ]
+}

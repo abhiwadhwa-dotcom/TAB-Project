@@ -1,0 +1,56 @@
+{
+  "code": "RCPI2157",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "My mom got pregnant when she was nineteen. My dad killed her when I was six.",
+      "psychological_move": "Two stripped-down declarative facts delivered in sequence, each a complete sentence. The first establishes the mother's vulnerability (young, unmarried pregnancy) and the second delivers immediate, undecorated violence — not 'she died' or 'she was taken from me' but 'my dad killed her.' The brutal brevity refuses the listener any protective softening: no cause of death, no detail, just the bare fact of a father's killing. This forces the listener to hold an image of a six-year-old child losing her mother to violence without emotional preparation. The starkness reads as authenticity — this is not theatrical setup but a real wound being reported by someone who has lived with it long enough to say it plainly.",
+      "pov": "Talia",
+      "question": "Opens: Who was Talia's mother and why did her father kill her?",
+      "listener_state": "The listener absorbs two facts delivered without melodrama, which makes them land harder than any emotional elaboration could. There is no cushion offered. The listener is already in Talia's pain and tracking backward — who was this mother, why was she killed — while simultaneously tracking forward into what happened to the six-year-old child left behind. A sense of moral alarm is active but held in suspension, waiting for context."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "He didn't marry her for love, he married her for her wealth. And once he had it, he got rid of her and abandoned me.",
+      "psychological_move": "This move provides the WHY behind Move 1's violence, but rather than satisfying the listener's need for context, it deepens the wound by revealing the killing was coldly mercenary rather than a crime of passion. The father's motive (wealth extraction) strips the mother of human dignity — she was a means to an end, to be disposed of once used. The pivot in the second sentence — 'and abandoned me' — extends the betrayal explicitly to Talia, making this personal rather than historical. The phrasing 'got rid of her' is deliberately casual, connoting disposal rather than grief, which spikes the listener's moral indignation. The listener now has a clearly drawn villain and understands the structural injustice Talia was born into.",
+      "pov": "Talia",
+      "question": "Maintains: Who is the father? What became of Talia after the abandonment?",
+      "listener_state": "The listener now has a villain framework (mercenary father) and a moral frame (wrongful death, abandoned child). The account is delivered clinically by Talia, which signals she has processed this through survivorship rather than ongoing grief — she is telling, not crying. The listener is beginning to track Talia's resilience even while absorbing the scale of damage done to her."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "So he didn't know about the promise I made to my mother on her deathbed: I will never reveal that I'm actually the heir to the Moon Goddess.",
+      "psychological_move": "This is the first major narrative payload — the secret. The word 'so' performs a crucial linking function: it implies that the father's greed and deliberate ignorance directly created the conditions for this secret to survive. The structure gives the listener a deathbed scene (emotional weight) followed by the verbatim promise (precision, solemnity, permanence), and then delivers the bombshell — 'the heir to the Moon Goddess' — in a subordinate clause, as if it were a supporting detail rather than an extraordinary claim. This grammatical understatement has a specific effect: Talia is not announcing power, she is sharing a burden she has been carrying alone. The listener receives the secret as a discovered treasure rather than a boast, which intensifies rather than diminishes its weight.",
+      "pov": "Talia",
+      "question": "Opens: What does it mean to be heir to the Moon Goddess? What power does this carry?",
+      "listener_state": "The listener now holds two simultaneous truths: Talia has concealed a monumental secret, and that secret is divine lineage. They are rooting for the secret's eventual revelation. The enemy (father) is confirmed as someone who cannot access this secret — his own mercenary shortsightedness made him blind to what he abandoned. The listener wants the concealment to eventually break open and for the world to recognize what it failed to protect."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "But keeping that promise meant that I was alone, without any help in the world.",
+      "psychological_move": "The word 'but' performs a precise reframe: the secret that is Talia's greatest potential power is simultaneously the source of her deepest suffering. She cannot declare what she is, and therefore cannot access the protection or recognition her lineage would command. This creates a structural dramatic irony — the listener knows Talia is extraordinary, but Talia must act ordinary or below ordinary to survive. The phrase 'without any help in the world' is total rather than qualified — not 'without much help' but utterly alone. This absolute construction deepens the listener's protectiveness toward Talia and creates the core dramatic engine: power concealed, isolation total, revelation deferred.",
+      "pov": "Talia",
+      "question": "Maintains: How long did Talia survive alone? What did the concealment cost her?",
+      "listener_state": "The listener is now sitting with a paradox — Talia is heir to the Moon Goddess and completely alone. They are tracking the gap between what she is and how the world treats her. The burden frame is fully set: the promise is not freedom, it is a form of imprisonment. The listener wants the cost accounted and the scales eventually balanced."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "When the powerful Alpha Edward came to adapt me into the Red Moon pack, it set me on a course to unlock more secrets that even I didn't know about. And it led me to the most powerful Alpha in the kingdom… Alpha Damon.",
+      "psychological_move": "This move shifts from backstory to forward momentum — the PS is now being framed retrospectively as a chain of consequences. 'Adapt me' (adopt) signals Talia's passivity in the early events; powerful forces are moving her rather than her choosing. The phrase 'secrets that even I didn't know about' is crucial: it extends the mystery beyond even Talia's own knowledge, signaling that her story will expand in directions she could not predict. This keeps the listener leaning in because omniscience belongs to no one yet. The ellipsis before 'Alpha Damon' is a deliberate narrative held-breath before the central male character is named. The superlative framing ('most powerful Alpha in the kingdom') establishes stakes and registers Damon as something to be reckoned with, not just encountered.",
+      "pov": "Talia",
+      "question": "Opens: Who is Alpha Damon and what does he represent in Talia's fate? What secrets remain to be unlocked?",
+      "listener_state": "The listener now has a trajectory: from orphaned girl with a concealed divine secret, through a series of escalating discoveries, to the most powerful Alpha in the kingdom. The destination is named but the journey is entirely unknown. The listener enters Q1 with a clear investment in Talia's survival, curiosity about Damon, and anticipation of the moment the concealed identity breaks open into full revelation."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "My name is Talia, and this is my story.",
+      "psychological_move": "This closing declaration performs a formal narrative handshake that works precisely because it arrives after the listener has already bonded with the narrator. Having absorbed five moves of Talia's trauma, divine lineage, and forward trajectory, the listener now receives her name — not as an introduction but as a confirmation. This reversal (naming after establishing rather than before) has a specific psychological effect: the listener has already committed emotional investment before the name arrives, so 'my name is Talia' lands as intimacy earned rather than identity announced. 'This is my story' asserts narrative ownership — Talia is not a victim being described by an external narrator, she is a person choosing to share her experience. This transfers agency and dignity back to someone who has had everything else taken from her.",
+      "pov": "Talia",
+      "question": "Closes: Who is the narrator? What frame governs this story? (Both answered)",
+      "listener_state": "The listener carries into Q1 a fully formed emotional investment in Talia built from five consecutive moves: the origin wound (father's mercenary killing of the mother), the divine secret she has been carrying alone since age six, the isolation that secrecy imposed, the chain of events that led to Damon, and now her name and her claim to narrative authority. They are watching for two things: the moment the secret breaks open — when the world discovers what it abandoned — and for Damon's role in that revelation. The dramatic paradox of extraordinary hidden power meeting absolute visible isolation is the lens through which every scene in Q1 will be interpreted. The listener is positioned as a witness to injustice who knows something Talia's world does not."
+    }
+  ]
+}

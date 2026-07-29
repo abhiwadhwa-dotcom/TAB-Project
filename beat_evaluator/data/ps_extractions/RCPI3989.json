@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3989",
+  "base": "rof",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\"",
+      "psychological_move": "This move opens in a first-person confessional voice that immediately establishes the narrator as an underdog who cannot believe she is the object of an Alpha's attention. The phrase 'not while being pleasured by the princess' drops a shocking sexual detail that stops the listener cold and creates dual curiosity: who is this self-doubting narrator, and what exactly is the scandalous situation she is describing? The self-deprecating frame ('I never imagined') sets up the destined-mate inversion — this is someone who expected to be invisible yet something happened that defied all expectation. The construction holds a completed past event ('would fall for me') inside an expression of prior disbelief, signaling to the listener that this story already has a resolution, which makes them want to trace how it arrived there.",
+      "pov": "Talia",
+      "question": "Opens: What caused an Alpha to fall for someone who considers herself unworthy, while he was already sexually engaged with the princess?",
+      "listener_state": "The listener is jolted into attention by the sexual frankness and immediately drawn in by the gap between the narrator's self-doubt and the implied reality that an Alpha did fall for her. Curiosity about the narrator's identity fires before any context is provided, which creates a pull to keep listening. The scandalous framing (Alpha + princess + someone else's POV) feels transgressive and intimate, making the listener feel they are being let in on a secret. The voice sounds like someone recounting a past event from safety, which creates a faint relief alongside the intrigue."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
+      "psychological_move": "This move shifts from first person to third, naming the narrator ('Talia') and providing rapid status coordinates that position her at the absolute bottom of the werewolf hierarchy. The tripling of degradations — beaten, starved, too weak to shift — creates cumulative weight and activates a welfare hook: the listener now knows this character has suffered in concrete, physical ways. 'Too weak to even shift' is a genre-specific marker of total powerlessness that lands with force for the paranormal romance audience, because shifting is the most basic wolven ability. The slight narrative distance (moving from 'I' to 'Talia was') suggests the narrator has some remove from this former self, making future transformation feel both possible and earned.",
+      "pov": "Talia",
+      "question": "Maintains: What circumstances reduced Talia to this state, and how can someone so powerless attract an Alpha's attention?",
+      "listener_state": "Sympathy and protectiveness activate now that the suffering has a name. The listener feels the injustice of Talia's condition and wants her to rise from it. The contrast between her status (lowest of the low) and the Alpha's attention described in Move 1 sharpens the destined-mate promise and makes the listener want to see the reversal."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them…",
+      "psychological_move": "This move executes the classic setup-and-disruption arc: it establishes the expected trajectory (Alpha plus princess equals political marriage and stability), then delivers the inciting rupture with 'everything changed.' The word 'accidentally' is load-bearing — it signals Talia's passivity and moral innocence, positioning her as fate's instrument rather than an aggressor or rival. The political context (an unstable realm, a strategic alliance) raises the stakes beyond personal romance into something with power-structure consequences, which deepens the listener's investment. The trailing ellipsis forces the listener to mentally complete the scene using the sexual detail from Move 1, generating active imaginative engagement and forward momentum that carries directly into Q1.",
+      "pov": "Narrator",
+      "question": "Opens: What does Talia walk in on, and how does that accidental intrusion change everything for both her and the Alpha?",
+      "listener_state": "The listener carries a fully-formed setup question into Q1: a powerless, beaten omega accidentally witnesses an Alpha in a sexually compromising moment with the princess, and something about that encounter changes the course of both their lives. The ellipsis leaves the scene incomplete, creating unresolved tension and an urgent need to hear the next beat. The combination of political stakes, forbidden attraction, and the underdog-witness frame positions the listener to root hard for Talia's transformation while anticipating how the Alpha reacts to having been seen. They are curious, sympathetic, and slightly breathless — the freesia-and-citrus scent reveal is the payoff they are now primed to receive. The Talia-POV framing ('I never imagined') means the listener enters Q1 already oriented to her suffering rather than Damon's compulsion, which sets the emotional floor for the listening experience."
+    }
+  ]
+}

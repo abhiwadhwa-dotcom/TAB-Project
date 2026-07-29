@@ -1,0 +1,56 @@
+{
+  "code": "RCPI4787",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "The pack princess stole my scent to claim my mate.",
+      "psychological_move": "This single sentence detonates three simultaneous reveals before the listener has time to orient: there is a princess, she committed an active theft, and the narrator already has a fated mate. The move works because it drops the listener into the middle of a crime already in progress — there is no setup, no 'here is the world,' just betrayal as a baseline fact. By naming Talia's mate as already established ('my mate'), the sentence asserts a bond the listener hasn't witnessed yet, which creates immediate tension between what has been claimed and what the listener suspects still needs to be won. It also frames the antagonist (the princess) as a thief rather than a rival — this is not fair competition, it is predatory theft — which primes the listener's moral sympathies for Talia before she has said a single word about herself.",
+      "pov": "Talia",
+      "question": "Opens: Who is this mate? How was the scent stolen, and what does the theft mean for the outcome of the Trials?",
+      "listener_state": "Dropped into a crime-in-progress frame with no runway. The listener is already tracking two unknowns simultaneously: who the mate is, and what the theft will cost Talia. There is no curiosity in the gentle sense — this is active, anxious tracking of a situation already unraveling. The listener is leaning forward with a sense that something unjust is happening and that they are about to watch it play out."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Today was the Luna Trials, when the most powerful Alpha in the realm chose his queen.",
+      "psychological_move": "This move performs two functions simultaneously: it anchors the story in a specific, singular, high-stakes moment ('Today'), and it escalates the stakes by identifying the prize. 'The most powerful Alpha in the realm' retroactively upgrades the mate from the previous sentence — if Talia's mate is THIS man, the scent theft is not merely personal betrayal, it is a power-level heist with realm-wide consequences. The word 'queen' rather than 'Luna' or 'mate' emphasizes social and political stakes alongside the romantic ones. The declarative past tense ('Today was') creates the feeling of a narrator speaking after the fact — she survived this, but barely, and is recounting it.",
+      "pov": "Narrator",
+      "question": "Maintains: Who will be chosen? The listener now knows the mate is the most powerful Alpha — the scent theft is revealed to be an attempted usurpation of the highest status.",
+      "listener_state": "Stakes have been dramatically upgraded. The listener now understands this is not a small-scale personal story — the scent theft is a bid for power over an entire realm. The urgency is compounded by 'Today,' which places the listener inside the moment rather than looking back at it. The listener feels the compression of time: everything is happening now, and there is no way to undo what has already been set in motion."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "I was never meant to stand before him. A wolfless omega. Beaten. Locked away.",
+      "psychological_move": "The fragmented syntax is doing load-bearing work here. Instead of a sentence that explains Talia's low status, the structure mimics the experience of that status — clipped, minimal, not permitted to take up space. Each fragment lands like a fist: 'wolfless omega' (structural powerlessness), 'beaten' (physical suffering, ongoing), 'locked away' (social erasure). The phrase 'never meant to stand before him' is key — it does not just say she is unqualified, it says she was categorically excluded from the possibility, which means her presence at all is already a transgression that will be punished. This move forces the listener to hold two realities at once: this woman has a fated bond with the most powerful Alpha in the realm AND she has nothing, no wolf, no status, no protection.",
+      "pov": "Talia",
+      "question": "Maintains: How can she possibly compete or survive, let alone be recognized?",
+      "listener_state": "The listener is now tracking Talia's extreme vulnerability alongside the knowledge that fate has named her as the Alpha's true mate. The gap between her lived reality (beaten, locked away, wolfless) and her destined identity (the Alpha's true mate) is maximally wide, and the listener feels that gap as tension. There is a kind of painful helplessness — the listener wants to intervene but cannot, and knows the unjust situation is about to get worse before it gets better."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "But when Alpha Damon caught my scent, his wolf howled, mate.",
+      "psychological_move": "The 'but' is doing enormous structural work — it is the hinge on which the entire PS turns. Everything before it was suffering and impossibility; everything after it is fate asserting itself over circumstance. The mechanism is precise: it is not Damon who recognizes her, it is his wolf — the primal, instinctual layer that cannot be manipulated by social structures or by stolen scents. The italics on 'mate' in the source text signal this as the wolf's voice, not Damon's conscious thought, which makes it the purest possible form of recognition. The listener experiences this as momentary relief — fate has worked as it should, the bond has fired, justice is in motion.",
+      "pov": "Damon",
+      "question": "Opens: Will the recognition be followed through? What happens next — does he turn toward Talia?",
+      "listener_state": "A brief, intense moment of hope and rightness. The listener experiences the mate-bond firing as a small triumph — despite everything, despite Talia's powerlessness, the universe has recognized her. But the structure of the PS has already told the listener there is a princess who stole a scent, so the listener's hope is already tinged with dread. The relief is not allowed to settle. The listener is suspended between hope and the foreknowledge of betrayal."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "Only he didn't turn toward me… He turned toward Princess Marcy.",
+      "psychological_move": "The ellipsis is the emotional gut-punch mechanism. 'Only he didn't turn toward me…' grants the listener a half-second to anticipate the correction, but the pause extends the wrong outcome rather than resolving it. Then 'He turned toward Princess Marcy' confirms what the first sentence of the PS promised — the theft worked. The scent misdirection functioned exactly as planned. The move is devastating because it closes the hope-loop that Move 4 opened. Damon's wolf howled 'mate' and his wolf was right, but his body followed the wrong scent. The listener experiences this as injustice made concrete — not abstract unfairness, but a specific, visible moment where everything went wrong.",
+      "pov": "Talia",
+      "question": "Opens: Will the truth ever emerge? Is Marcy's hold on Damon permanent?",
+      "listener_state": "The listener has been walked through hope and then had it removed in a single sentence. The emotional state is one of indignant, invested helplessness — the listener knows the truth (Talia is the real mate), Talia knows the truth, and yet the scene is playing out in the wrong direction. This is the precise emotional state that drives continued listening: the listener cannot walk away from injustice that is this visible and this close to being corrected."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "She thought my stolen scent would make him hers. She didn't know the secret in my blood. The power the Moon Goddess awakened the day my name was called.",
+      "psychological_move": "This closing move operates as a dramatic irony engine. 'She thought' signals that Marcy's plan is already doomed — she is acting on incomplete information. The move then reveals what Marcy doesn't know: there is a secret in Talia's blood, awakened by the Moon Goddess specifically at the moment the story begins ('the day my name was called' — which is the inciting incident of the main narrative). This construction does several things simultaneously: it promises that the injustice will be corrected through a mechanism that already exists within Talia, not through external rescue; it links Talia's hidden power directly to her supernatural destiny; and it positions the listener as holding more information than the antagonist, which creates pleasurable dramatic irony. The phrase 'the day my name was called' ties the power's awakening to the central mystery of the main story, which means continuing to listen will explain both the power and how it was triggered. The PS ends not on defeat but on the promise of an inevitable reversal — Marcy's victory is temporary, and the listener knows it before the story has even started.",
+      "pov": "Talia",
+      "question": "Opens: What is this power? When will it be deployed to correct the injustice? Will Marcy ever discover the secret before it is too late for her?",
+      "listener_state": "The listener exits the PS in a state of engaged, forward-leaning anticipation. They are holding three active questions simultaneously: what is the secret in Talia's blood, when will Damon discover the truth about the stolen scent, and how will Marcy's plan ultimately fail. Critically, the listener does not feel hopeless — the PS has ended on a promise of a hidden advantage, which transforms Talia from pure victim into a protagonist with latent power. The listener carries a sense of privileged knowledge (they know Marcy will be undone) combined with urgent curiosity about the mechanism of that undoing. The emotional posture is: invested, slightly breathless, and certain the next scene will begin to deliver on this promise."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3454",
+  "base": "extended_rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "The lion's jaws closed around my skull.",
+      "psychological_move": "This single sentence drops the listener directly into a scene of imminent death with no orientation, no preamble, and no safety. The jaws are not approaching — they are already closing, placing the listener inside the moment of annihilation rather than narrating toward it. The word 'skull' rather than 'throat' or 'body' makes it maximally visceral and intimate — this is not a generic predator attack, it is the specific mechanical destruction of a person. The in medias res construction ('closed around') activates the listener's threat-detection before the conscious mind has time to ask who is speaking or why. The psychological mechanism is pure alarm induction: the nervous system fires before identity or context is established, ensuring maximum attention capture at the cost of no information at all.",
+      "pov": "Talia",
+      "question": "Opens: Will Talia survive?",
+      "listener_state": "The listener is in a state of acute alarm — jolted into full attention by sheer physical danger with no context. They do not yet know who is speaking, why she is in a lion's den, or whether she survives. The only question driving them is survival urgency."
+    },
+    {
+      "verbatim_text": "They threw me into the lion's den.\nFor believing in The Goddess.\nFor believing in Love.\nI was meant to die.",
+      "psychological_move": "This move performs the persecution-for-virtue frame, which is among the most potent identification mechanisms in narrative. Talia is being executed not for a crime but for belief — specifically, belief in the Goddess and in Love, the two most sympathetic possible charges. The anaphora of 'For believing' repeats the injustice twice, accumulating moral outrage in the listener with each repetition: she deserves not punishment but protection. 'They threw me' uses passive-victim framing that positions an unnamed collective as perpetrators, keeping the focus on Talia's innocence rather than on the antagonists. 'I was meant to die' closes with a declarative that accepts the unjust sentence without self-pity, which paradoxically elevates Talia — a martyr who accepts their fate with dignity is more heroic, not less. The phrase also functions as a setup for the inversion that follows: 'I was meant to die' becomes, retroactively, the precondition for being chosen.",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia survive? Opens: Why was she condemned?",
+      "listener_state": "The listener has shifted from alarm to moral indignation. The injustice is now legible — Talia is being killed for faith and love. They are tracking her as a martyr figure and are emotionally primed for either rescue or revelation."
+    },
+    {
+      "verbatim_text": "A martyr for my faith.\nBut I was chosen.",
+      "psychological_move": "This is the pivot move of the PS, and the word 'But' carries maximum psychological weight. The first sentence completes and accepts the martyr frame established in Move 2, giving it full dignity — she is not struggling against the label, she owns it. Then 'But I was chosen' performs a sudden, total inversion of fate in five monosyllables. The brevity is the mechanism: after the longer martyr sentence, the shortness of the pivot lands like a revelation rather than a statement. 'Chosen' invokes divine election — it reframes the entire preceding persecution narrative: being thrown to the lions was not punishment, it was the precondition for being selected by a higher power. The move resonates with deep archetypal structures (Daniel in the lion's den; the elect who suffer before their calling is revealed). The listener's brain processes this as a story logic unlock: the injustice now has a purpose, which transforms dread into anticipation.",
+      "pov": "Talia",
+      "question": "Closes: Was Talia only a victim? (No — she was chosen). Opens: Chosen for what?",
+      "listener_state": "The listener experiences a sharp pivot from dread to curiosity. The martyr frame has been reversed. They are now tracking the question of Talia's destiny and leaning forward into the answer."
+    },
+    {
+      "verbatim_text": "Destined to claim my true mate.",
+      "psychological_move": "This move delivers the genre contract with maximum economy. 'Destined' is the fated-mate genre's highest-value word — it invokes inevitability, removes agency-anxiety (this will happen, the only question is how), and signals to in-genre listeners that they are in the right story. 'Claim my true mate' names the specific trope — the mate bond, the Alpha romance — and answers the question opened in Move 3 ('chosen for what?') immediately and cleanly. The use of 'claim' is a power assertion: Talia is not waiting to be chosen or discovered; she is the one who will do the claiming. This repositions her from passive martyr to active agent of destiny, which is a subtle but significant shift in the listener's understanding of her role in the story.",
+      "pov": "Talia",
+      "question": "Closes: Chosen for what? (To claim her true mate). Opens: Who is her true mate?",
+      "listener_state": "The listener has received genre confirmation. They know this is a fated-mate story with an assertive female protagonist. They are now curious about the mate's identity and what makes him worthy of the set-up."
+    },
+    {
+      "verbatim_text": "The fierce Alpha who never believed in God.\nUntil he met me.\nThe girl who survived the lions.",
+      "psychological_move": "This closing move performs three functions simultaneously. First, it characterizes the mate — 'the fierce Alpha who never believed in God' — establishing him as a hardened skeptic and non-believer, which immediately sets up the conversion arc as the story's central promise. A non-believer converted by love and miracle is a more compelling transformation than a believer who simply finds his mate. Second, 'Until he met me' delivers Talia's power claim in three words: she is so extraordinary that her existence alone converted a man who rejected the divine. The brevity produces a punch — three words doing the work of a transformation narrative, making the claim feel earned rather than stated. Third, 'The girl who survived the lions' closes by returning to the PS's opening image — the lion's jaws — but now as an identity declaration rather than a threat. The structural loop is the mechanism: the PS begins with jaws closing around Talia's skull and ends with her defining herself as the one who survived. The threat becomes her credential. The listener is left holding both the danger and the implied triumph, and the gap between them — how did she survive, what happened — is precisely the question the script body answers.",
+      "pov": "Talia",
+      "question": "Closes: Who is her true mate? (The fierce Alpha who did not believe, until he met her). Opens: How did she survive the lions? How did she convert the Alpha? What does their destiny together look like?",
+      "listener_state": "The listener is in a state of elevated curiosity and strong emotional investment. They have received a complete miniature narrative arc in eleven lines: danger, injustice, martyrdom, divine selection, destiny, and miracle. They are holding Talia as a figure of extraordinary power — a woman who survived the impossible and converted a hardened skeptic through her mere existence. The phrase 'the girl who survived the lions' functions as an identity declaration that the listener now wants to see proven: it makes the script body feel like evidence for a claim already made, not a story they are waiting to begin. The structural loop (jaws closing → girl who survived) creates a sense of satisfying circularity that signals craft and earns trust, priming the listener to continue with confidence that the story will deliver on what the PS promised."
+    }
+  ]
+}

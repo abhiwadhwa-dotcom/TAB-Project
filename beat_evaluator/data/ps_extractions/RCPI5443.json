@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5443",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Find a mate or die.",
+      "psychological_move": "This four-word imperative functions as a world-in-miniature, delivering the entire social order's brutality before any character exists. The extreme binary strips away middle ground — there is no alternative path, no mercy clause, no appeal. The word 'die' appears in the second half of the very first sentence, making mortality the baseline condition of this world. The imperative form ('Find...') creates the sense that an external authority — pack law, fate, the universe — is issuing this command, making the threat inescapable rather than personal. The compression is devastating: four words to establish a civilization built on existential threat.",
+      "pov": "Narrator",
+      "question": "Opens: Will she find a mate, or will she die?",
+      "listener_state": "The listener is seized by high stakes before they even know who they are listening to. The death stakes are immediate, external, and public — not abstract. They are primed for a survival story with no safe exits."
+    },
+    {
+      "verbatim_text": "The clock was ticking, and I thought I knew the outcome before the ceremony even began.",
+      "psychological_move": "This sentence introduces both temporal urgency and dramatic irony in a single breath. 'The clock was ticking' activates the countdown established in the opening — the binary is now measured in real time. The crucial phrase is 'I thought I knew the outcome,' spoken in past tense, which signals that the narrator is recounting this from a future vantage where something changed. This creates a subtle but powerful hook: the listener knows the narrator survived, but doesn't yet know how. The certainty about to be shattered is the implicit promise. The word 'ceremony' introduces a ritual context — exile is not just a practical outcome but a formalized, public social verdict.",
+      "pov": "Talia",
+      "question": "Maintains: Will she find a mate? Opens: What did she think would happen, and how was she wrong?",
+      "listener_state": "The listener is drawn into Talia's past-tense recounting with the understanding that something unexpected occurred. Curiosity activates — they want to know what she expected and how it was overturned."
+    },
+    {
+      "verbatim_text": "I would be exiled.",
+      "psychological_move": "This three-word sentence delivers Talia's expected fate with the weight of a court verdict. The passive construction — 'I would be exiled,' not 'I expected to fail' — positions exile as something done to her by external forces, reinforcing her powerlessness within the pack structure. The emotional register is resignation rather than panic, which is more affecting: she's not afraid, she has simply accepted it as inevitable. This move closes the question of what she expected while leaving the larger dramatic irony intact — the listener already knows she was wrong, so they are waiting for the turn.",
+      "pov": "Talia",
+      "question": "Closes: What did she think the outcome would be? Maintains: Will she actually be exiled?",
+      "listener_state": "Sympathy for Talia consolidates. The resignation is more affecting than panic, and the listener feels the full weight of her acceptance. They are now aligned with her and waiting for the reversal they know is coming."
+    },
+    {
+      "verbatim_text": "Dispossessed off, thrown in the gutter like trash, what didn't know was that the wolfless pathetic omega who didn't deserve a second glance, would attract the eyes of the most powerful Alpha alive.",
+      "psychological_move": "This move is the central paradox engine of the PS — it performs two operations simultaneously and in direct tension. First, it intensifies Talia's degradation to maximum: 'wolfless pathetic omega,' 'thrown in the gutter like trash,' 'didn't deserve a second glance' — stacking dismissals until the listener feels the full social weight of her erasure. Second, it delivers the genre promise in the same breath: 'would attract the eyes of the most powerful Alpha alive.' The word 'attract' is load-bearing — it is not about Talia performing, striving, or trying; the attraction happens despite her, or because of what she is. The superlative 'most powerful Alpha alive' maximizes the reward promised for investing in her humiliation. The contrast structure is classic fairy-tale logic: the one adjudged lowest will be valued by the highest.",
+      "pov": "Talia",
+      "question": "Opens: How does a wolfless omega attract the most powerful Alpha? What will happen when she does?",
+      "listener_state": "The paradox lands with genuine force. The listener has received the core promise of the entire narrative — the lowest will attract the highest. Investment in Talia's arc spikes because the gap between her current state and her promised state is maximally wide. They want to know how."
+    },
+    {
+      "verbatim_text": "Little did I know I would walk directly between him, and my pack's cruel princess.",
+      "psychological_move": "This move installs the triangle and introduces the antagonist in a single clause. 'My pack's cruel princess' is pre-coded as a villain without requiring evidence — 'cruel' does that work efficiently, loading the listener with anticipatory dread before the character has appeared. Talia is positioned not as a schemer or interloper but as someone who will unknowingly insert herself between the Alpha and his intended — 'walk directly between' has physical specificity that makes the conflict concrete and inevitable. 'Little did I know' sustains the dramatic irony established in Move 2: Talia didn't choose this, fate chose it for her. Ending on 'cruel princess' is the final hook — the listener now has a protagonist, a powerful love interest, and a dangerous antagonist, all established in five moves.",
+      "pov": "Talia",
+      "question": "Opens: What happens when Talia walks between the Alpha and the princess? Will the princess destroy her? Does the Alpha actually choose her?",
+      "listener_state": "The listener is now in a state of heightened anticipation and protective concern for Talia. All the elements of a classic underdog romance have been assembled in rapid succession: a powerless protagonist, a powerful love interest who will inexplicably choose her, and a dangerous rival who will try to prevent it. The survival stakes from Move 1, the core paradox from Move 4, and the triangle from Move 5 combine to create a forward-leaning posture of urgent curiosity. The past-tense narration has provided a quiet reassurance — Talia survived long enough to tell this story — transforming existential dread into suspense rather than aversion. The listener is hooked at the identity level: they are not merely curious about plot events, they are invested in whether someone as thoroughly dismissed as Talia can possibly be seen, chosen, and valued. The word 'cruel' has also planted a threat that the listener wants resolved — they want the princess to be wrong about Talia, and they want the Alpha to see what the pack cannot."
+    }
+  ]
+}

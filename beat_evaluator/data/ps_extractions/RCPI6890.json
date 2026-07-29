@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6890",
+  "base": "mating_ball",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "\"You broke the Crystal Ball that was supposed to show me my destiny!\nYou pathetic, wolfless omega!\"",
+      "psychological_move": "This move opens in medias res with Marcy's accusation, which performs two simultaneous functions: it marks Talia as guilty in Marcy's worldview while embedding the word 'destiny' — a concept that will be inverted against Marcy by the end of the PS. The phrase 'pathetic, wolfless omega' weaponizes social hierarchy to diminish the narrator before she can speak, creating immediate listener identification with Talia's humiliation. The mechanism is dramatic-irony seeding: the listener hears a furious accusation already knowing (or about to learn) that the truth is the opposite of what Marcy believes. The accusation carries the weight of an injustice that demands correction, priming the listener to root for vindication.",
+      "pov": "Talia",
+      "question": "Opens: What really happened at the Crystal Ball?",
+      "listener_state": "The listener is jolted into the scene — Marcy's rage lands as an attack on Talia before the listener has found their footing. They are positioned immediately as witnesses to injustice, feeling the sting of the false accusation alongside Talia. The word 'destiny' hooks them: whose destiny is really at stake here?"
+    },
+    {
+      "verbatim_text": "Princess Marcy never knew the truth.\nShe took me to the Seer's shop to confirm she was fated to Alpha Damon—the strongest Alpha in the werewolf realm.",
+      "psychological_move": "This move establishes dramatic irony through superior knowledge — the narrator and listener know what Marcy does not. The phrase 'Princess Marcy never knew the truth' immediately grants the listener insider status, bonding them with Talia against the aggressor. The apposition 'the strongest Alpha in the werewolf realm' escalates the stakes — this is not an ordinary mate but the apex figure in the world's hierarchy. The mechanism is dramatic irony layered with status contrast: a princess seeking celestial confirmation of her claim on the most powerful man in the realm, while the omega servant is the one who actually carries the truth. The grandeur of Damon's title amplifies the coming inversion.",
+      "pov": "Talia",
+      "question": "Maintains: What really happened at the Crystal Ball?",
+      "listener_state": "The listener feels elevated — they are in on the secret. They are tracking the gap between Marcy's perception and reality, and that gap creates pleasurable tension. They want to know when and how the truth will detonate."
+    },
+    {
+      "verbatim_text": "But the Crystal Ball stayed silent for her.\nInstead… It showed me fate.\nThen it shattered.",
+      "psychological_move": "This is the structural inversion — the single most load-bearing move in the PS. Three short declarative sentences perform a complete reversal: silence (rejection of Marcy) → revelation (fate choosing Talia) → destruction (the sacred object cannot contain this destiny). The word 'Instead' is the pivot; it redirects the entire premise of the scene against Marcy. 'It showed me fate' is deliberately compressed — 'me' carries all the weight; Talia did not seek fate, fate sought her. The shattering functions as both consequence and metaphor: the old order of hierarchy is broken by this revelation. The mechanism is anaphoric compression — three fragments, each escalating, building to the image of the crystal destroyed by the force of what it revealed.",
+      "pov": "Talia",
+      "question": "Closes: What really happened at the Crystal Ball? Opens: What does Talia's fate mean, and why did the crystal shatter?",
+      "listener_state": "The listener absorbs the shock of the inversion. They were primed for a reversal (from Move 2's dramatic irony setup) but the starkness of three fragments makes it land with clean force. They are now fully committed to Talia's story. The shattered crystal ball becomes a symbol they will carry through the rest of the PS."
+    },
+    {
+      "verbatim_text": "Marcy never knew what had happened.\nShe dismissed it as nothing more than a broken relic.",
+      "psychological_move": "This move deepens the dramatic irony by underscoring Marcy's deliberate blindness. 'She dismissed it as nothing more than a broken relic' is psychologically precise — Marcy's contempt and entitlement prevent her from recognizing the truth directly in front of her. The mechanism is dramatic irony as character indictment: Marcy's dismissal of the 'broken relic' mirrors her lifelong dismissal of Talia, and both dismissals are catastrophically wrong. The listener now has a clear emotional orientation — Marcy is not merely an aggressor but a fool whose pride will destroy her claim.",
+      "pov": "Talia",
+      "question": "Maintains: What does Talia's fate mean?",
+      "listener_state": "The listener feels satisfaction tinged with anticipation — Marcy's blindness guarantees a future collision. They understand the truth is hidden from the person it most concerns, and they are waiting for the moment of reckoning."
+    },
+    {
+      "verbatim_text": "At that very place, Alpha Damon caught a scent his wolf couldn't forget.\nA scent that never belonged to Marcy.",
+      "psychological_move": "This move introduces the male protagonist and anchors the romantic stakes with precision. 'At that very place' creates physical continuity — the Seer's shop is the convergence point of all three characters' fates. 'A scent his wolf couldn't forget' invokes the primal mate-bond mechanism: this is not rational recognition but instinctual, involuntary, impossible to override. The sentence 'A scent that never belonged to Marcy' performs a double function — it confirms Talia's claim while simultaneously annulling Marcy's. The phrase 'his wolf' personalizes Damon beyond title or status; his deepest nature is engaged. The mechanism is the double-function statement: one sentence that destroys one woman's destiny and reveals another's.",
+      "pov": "Talia",
+      "question": "Maintains: What does Talia's fate mean? Opens: What will happen when Damon follows the scent?",
+      "listener_state": "The listener now holds two interlocking questions: what will Talia's fate bring, and what will happen when Damon finds her? The romantic collision is no longer abstract — a specific, powerful man is following a specific, unacknowledged trail toward someone who does not yet know she is being sought."
+    },
+    {
+      "verbatim_text": "Now he's coming to the Red Moon Pack...\nchasing the scent that never belonged to her.",
+      "psychological_move": "This final move is a time-compression that collapses the gap between revelation and consequence. 'Now he's coming' shifts from past tense narration to present-tense urgency — the threat and the promise are no longer historical but imminent. The ellipsis after 'Red Moon Pack' is a deliberate structural pause, making the listener lean forward into the silence before the final line lands. 'Chasing the scent that never belonged to her' completes the reframe begun in Move 5: 'never belonged' is stronger than 'doesn't belong' — it retroactively annuls Marcy's entire claim, making her pursuit of Damon a fiction from the beginning. The mechanism is the closing loop: the PS opened with Marcy's accusation against Talia and closes with Marcy's displacement by fate. The listener is left in forward-drive — the story must continue. This PS has a tighter, more urgent structure than PS 1: the same core revelation, but delivered through Marcy's accusation as the opening frame, which makes the inversion feel more like a counter-attack than a confession.",
+      "pov": "Talia",
+      "question": "Maintains: What will happen when Damon follows the scent to Talia?",
+      "listener_state": "The listener is pulled forward into the story with urgency — the collision is not hypothetical but imminent. They are holding the question of what will happen when the strongest alpha in the realm arrives and finds not Princess Marcy but the wolfless omega he cannot name. They feel Talia's precarious position: she is simultaneously the chosen one by fate and the most endangered person in her pack by status. The contrast between her destiny and her current reality creates unbearable dramatic tension. The phrase 'never belonged to her' lands as quiet, definitive justice — permanently displacing Marcy's claim — and that satisfaction makes the listener urgently want to hear the story play out. The PS has moved the listener from being a witness to injustice (Move 1) to being an eager co-conspirator in fate's unfolding."
+    }
+  ]
+}

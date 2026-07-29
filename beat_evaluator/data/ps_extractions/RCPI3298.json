@@ -1,0 +1,48 @@
+{
+  "code": "RCPI3298",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "Talia's pack locked her in an attic, only releasing her to be hunted by wild rogues.",
+      "psychological_move": "This opening establishes absolute powerlessness through a two-part cruelty that compounds on itself: she is locked away (passive confinement, erasure from the world) and then actively deployed as prey (weaponization of her body). The specificity of 'hunted by wild rogues' signals organized, deliberate sadism — her pack isn't passively neglecting her, they are engineering her suffering as a recurring activity. The phrase 'her pack' carries a betrayal register because packs are supposed to be the primary source of protection; the listener immediately understands that the people most obligated to protect her are the ones destroying her.",
+      "pov": "Narrator",
+      "question": "Opens: Why does her own pack treat her as prey rather than as a member?",
+      "listener_state": "The listener is dropped into a world of total injustice. They absorb the baseline condition before any other context: Talia is imprisoned and hunted by the very people who should protect her. The moral wrongness is immediate and legible — no backstory is needed to register that this is monstrous. The listener is now watching a victim, instinctively beginning to feel protectiveness toward her, and holding the question of why her own pack would do this."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Covered in goat blood, she was forced to run for her life—nothing more than a ragdoll for their twisted entertainment.",
+      "psychological_move": "The goat blood detail is a precise sensory escalation — it's not just violence, it's theatrical dehumanization. Coating her in prey-scent turns her body itself into a lure, an instrument of her own torment. 'Nothing more than a ragdoll' strips her of personhood and replaces it with the language of an object. The word 'entertainment' is the most psychologically disturbing element: it communicates that her torturers are taking pleasure in this, which signals gleeful moral monstrousness rather than incidental cruelty. The listener's revulsion and empathy both sharpen simultaneously.",
+      "pov": "Narrator",
+      "question": "Maintains: Why is she treated this way? / Deepens the answer: the cruelty is deliberate sport, not neglect.",
+      "listener_state": "The cruelty is now viscerally concrete — the listener can picture the blood, the running, the watching pack. The word 'entertainment' is the pivot: this is not indifferent abuse but sadistic enjoyment, and that distinction matters emotionally. The listener is not yet hoping for rescue; they are still absorbing the scale of what is being done to Talia and calibrating the stakes."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "They whipped her, tortured her, treated her like a slave.",
+      "psychological_move": "The triple construction — whipped, tortured, treated like a slave — uses rhythmic accumulation to function as a summary verdict on Talia's entire existence, not just a single incident. Each item escalates: whipping is physical pain, torture is systematic pain, but 'treated like a slave' is identity erasure — it's a statement about her permanent social position, her daily reality, not merely what was done to her once. The brevity of the sentence gives it the weight of a fact that requires no elaboration, a thing so self-evident it needs only three phrases to establish.",
+      "pov": "Narrator",
+      "question": "Maintains: Why is she enslaved? What is her true identity?",
+      "listener_state": "The listener now has a complete picture of Talia's suffering — imprisoned, used as prey, whipped, enslaved. The scale is established and the listener is in a state of accumulated moral outrage. They are not yet asking 'what happens next?' — they are still processing 'how bad is it?' The answer is: as bad as it gets. This prepares the emotional ground for the pivot that follows."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Her will to live was only kept aflame because of a promise she made to her dying mother— a promise to hide her ancient bloodline, the blood of the Moon Goddess herself.",
+      "psychological_move": "This sentence performs a structural pivot from victim to protagonist: it reveals that Talia has not given up, and that her endurance is purposeful, not passive. 'Will to live only kept aflame' signals that the flame is barely alive — her vulnerability is maintained — but the fact that it is still burning at all marks her as someone with agency and inner strength. The second clause introduces an entirely new register: not just a suffering omega, but the secret heir of the Moon Goddess. The word 'herself' at the sentence's end lands like a revelation — this is the highest possible bloodline in a world of wolves. The promise to her dying mother makes the secret emotionally charged: it is an act of love and grief, not mere self-preservation.",
+      "pov": "Talia",
+      "question": "Opens: What is this secret bloodline? Why must it be hidden? Who would want it suppressed?",
+      "listener_state": "The listener experiences a sudden elevation of Talia's status. She was a ragdoll; she is now the secret descendant of the Moon Goddess, the being who created all wolves. This reframe does not erase her suffering — it makes it more tragic and more meaningful, because we now understand that she is royalty being treated as refuse. The question shifts from 'will she survive?' to 'when will the world discover what she truly is?' The listener now holds a secret that the people tormenting Talia do not know, which creates ironic tension and deepens emotional investment."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "She kept that secret safe… until the day her fated mate, the most powerful Alpha in the realm, came for her.",
+      "psychological_move": "The 'until' construction is a grammatical promise — everything before it describes the old state, and what follows signals the hinge moment when everything changes. The ellipsis before 'until' creates a deliberate micro-pause that amplifies the sense of threshold, of one era ending and another beginning. 'Her fated mate, the most powerful Alpha in the realm' answers the implicit question raised by the previous three moves: who could possibly challenge the pack that controls her? Only someone more powerful than all of them combined. The phrase 'came for her' is active and purposeful — he is not arriving incidentally, he is coming specifically for her, which positions Damon as a rescuer already in motion before the script even begins.",
+      "pov": "Narrator",
+      "question": "Closes: Will she ever escape? — The answer is yes, and he is already coming. Opens: What happens when the most powerful Alpha discovers her secret?",
+      "listener_state": "The listener exits the PS carrying two simultaneous emotional threads that create forward momentum into the script. The first is the full weight of Talia's accumulated suffering — attic imprisonment, goat blood hunts, whipping, slavery — which has been established across four moves and is now felt as a burden demanding relief. The second is the promise of the most powerful being in this world coming specifically for her, which positions the opening of the script as the moment these two forces collide. The listener is not passively curious — they are emotionally primed and invested. They also carry the knowledge that Talia holds a secret (Moon Goddess bloodline) that even her coming rescuer does not yet know, which adds a further layer of tension: will he find out? What changes when he does? The listener enters the script wanting the promise to be fulfilled and already afraid it might be complicated."
+    }
+  ]
+}

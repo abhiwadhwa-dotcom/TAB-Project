@@ -1,0 +1,40 @@
+{
+  "code": "RCPI3961",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "All the she-wolves fell for him… but the fiercest Alpha, Damon, defied them all.",
+      "psychological_move": "This sentence executes the classic 'exception to the rule' frame. By naming ALL the she-wolves as falling for Damon first, the listener enters a world where desire for him is the universal baseline — this makes the social landscape legible instantly. The 'but' pivot then introduces Damon as the one who stands apart, not from the women who desire him, but from desire itself. The word 'fiercest' front-loads his alpha status before his name is given, so when 'Damon' arrives the listener already carries his dominance as established fact. 'Defied them all' anthropomorphizes attraction as something to be opposed — he doesn't merely ignore desire, he actively resists it. This creates the core psychological hook: what force could possibly move someone for whom desire is something to be conquered?",
+      "pov": "Damon",
+      "question": "Opens: What will be powerful enough to break Damon's invulnerability to desire?",
+      "listener_state": "The listener is positioned as a narrator-level witness watching an exceptional figure from a distance. They register Damon as powerful, untouchable, and universally desired — which immediately makes him compelling as a protagonist. The 'defied them all' construction produces mild but live tension: the listener is set up to anticipate the one force that will finally crack this invulnerability. They are curious, not yet emotionally committed."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "He never bowed to beauty, never cared for desire— until fate placed a slave girl before him… as his fated mate.",
+      "psychological_move": "The double negative accumulation ('never bowed,' 'never cared') deepens Damon's imperviousness — but it also functions as a countdown the listener subconsciously tracks. The pivot word 'until' is the hinge of the entire PS: everything before it is negation, everything after is activation. 'Fate placed a slave girl before him' removes agency from both characters entirely — neither chose, fate acted. This is strategically critical because it removes the moral weight of the attraction: he is not choosing a slave girl, he is fated to her, which frames the pairing as destined rather than transgressive. The ellipsis before 'as his fated mate' functions as a deliberate micro-delay — the listener has a beat to register 'slave girl' before the mate label arrives, allowing the social contrast (most powerful Alpha, lowest status female) to land with full force.",
+      "pov": "Damon",
+      "question": "Opens: Who is this slave girl, and what does it mean that fate has bound the most powerful Alpha to her?",
+      "listener_state": "The listener experiences a release of the tension built in Move 1 — the invulnerability has broken — immediately followed by the opening of a new and larger question. The 'slave girl' designation creates maximum social contrast and activates the genre's core engine. The listener leans forward. They are now tracking two tracks simultaneously: Damon's compulsion toward this girl, and the identity/situation of the girl herself."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "A girl the whole pack humiliates. A girl no one protects.",
+      "psychological_move": "The shift to parallel fragment construction ('A girl who X') switches the register from narrative to dossier — the listener is no longer receiving a story, they are receiving evidence. 'The whole pack humiliates' is totalizing language: not some members, not most, but the whole pack. This establishes her social isolation as absolute and structural, not situational or correctable. 'A girl no one protects' deepens this by moving from active harm (humiliation) to passive abandonment (zero protection). The cumulative effect is that Talia is vulnerable from all directions simultaneously — attacked from above and abandoned from all sides. This construction generates anticipatory protectiveness in the listener: the documented absence of a protector begins to create emotional demand for one.",
+      "pov": "Narrator",
+      "question": "Opens: Why is this girl so completely unprotected? What forces have aligned to leave her so exposed?",
+      "listener_state": "The listener has pivoted from Damon's perspective to Talia's condition. The two fragments land like facts being submitted as evidence of injustice. There is an emerging emotional stance — this girl is wronged, and something needs to correct it. The listener is beginning to root for her without yet knowing her."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "A girl destined to shatter kingdoms.",
+      "psychological_move": "The final fragment executes the full power inversion. The listener has just absorbed two conditions of absolute powerlessness — humiliated by all, protected by none. Now the third entry in the exact same grammatical series delivers not a third condition of suffering but a prophecy of destruction. 'Destined to shatter kingdoms' does not say she will become powerful — it says she is already destined, meaning her current suffering is not her identity but merely her origin point. The word 'shatter' is kinetic and violent — not 'rise' or 'ascend' but shatter, implying active destruction of the hierarchies that currently hold her down. The contrast with the two preceding fragments is maximum: the same packs that humiliate and ignore her will have their kingdoms broken by her. This is the contract the PS makes with the listener: watch this suffering girl, because what is coming will invert everything you are about to see.",
+      "pov": "Narrator",
+      "question": "Opens: How will a humiliated, unprotected slave girl shatter kingdoms? What power is waiting inside her that the pack cannot see?",
+      "listener_state": "The listener is now holding two simultaneous emotional frames in productive tension: Talia's present suffering (just fully established) and her future power (just promised). This is the genre's core hook mechanism — the listener watches her suffer knowing she will prevail, which converts suffering scenes from despair-inducing into anticipation-building. They carry into Q1 both a protective instinct toward Talia and an orientation toward hidden power. Every humiliation scene they encounter in Q1 will be filtered through this promise of inversion. The PS has been primarily Damon-framed in its opening paragraph and Narrator-framed in the second — a balanced entry point that keeps both protagonists in view. The listener enters the script watching for the moment Damon's compulsion and Talia's hidden power will collide."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "RCPI5510",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "They said only a true Luna could survive the diadem. So when Princess Marcy stepped forward, no one questioned it.",
+      "psychological_move": "This move establishes a sacred rule as collective, unquestioned truth using the distancing construction 'they said' — invoking communal wisdom rather than a single authority, which makes the law feel older and more absolute. The follow-up 'no one questioned it' preemptively closes off dissent in the listener's mind: the hierarchy is so self-evident it doesn't require defense. The move is building a trap — loading the listener with assumptions that will be demolished. The more completely they accept the premise, the more devastating its reversal will be.",
+      "pov": "Narrator",
+      "question": "Opens: Who will the diadem choose, and what does that selection mean?",
+      "listener_state": "The listener is positioned as a passive observer of a world with settled rules and a clear winner already in place. Marcy is walking toward a foregone conclusion. The listener has no reason to expect otherwise and no emotional stake yet in the outcome — they are simply watching a ceremony begin. The opening is doing quiet, structural work: establishing the rule so it can be broken."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "She was powerful. Beautiful. Untouchable. And Talia was just the omega she used as her punching bag.",
+      "psychological_move": "This move performs a deliberate asymmetry: three stacked adjectives (powerful, beautiful, untouchable) elevate Marcy to near-mythic status, then a single sentence collapses Talia to the lowest possible social position — not even defined by her own traits, but by her function as Marcy's violence receptacle. The word 'just' is load-bearing: it signals that Talia's role in this world is already fixed, non-negotiable, barely worth mentioning. This move is designed to produce a specific kind of hopelessness in the listener — the feeling that the social order is immovable. That despair is the setup for the reversal's emotional maximum.",
+      "pov": "Narrator",
+      "question": "Maintains: Who will the diadem choose?",
+      "listener_state": "The listener now holds two characters in extreme contrast. Marcy owns the room — status, looks, power, destiny. Talia doesn't exist as a person in this world; she exists as a thing Marcy uses. The listener may feel sympathy for Talia but also resignation: the ceremony is about to confirm what everyone already knows. There is no visible reason for the outcome to be anything other than Marcy's coronation. The listener is waiting, not hoping."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "But the crown rejected Marcy. And when it touched Talia… It awakened something no one expected.",
+      "psychological_move": "The single word 'But' performs a full structural demolition of everything built in the prior two moves — the rule, the heir, the foregone conclusion all collapse in four words. The diadem's rejection of Marcy is swift and undebated, carrying the full weight of the sacred authority that was established in Move 1. Then the sentence pivots to Talia with a deliberate suspension ('And when it touched Talia…') that withholds the outcome for one beat before delivering the reversal. Critically, 'something no one expected' refuses to name what awakened — which is far more compelling than any specific answer. The move validates Talia's existence against every social force that denied it, but leaves the nature of that validation as an open question the listener must enter Q1 to answer.",
+      "pov": "Talia",
+      "question": "Closes: Who does the diadem choose (Marcy rejected). Opens: What exactly awakened in Talia, and what does it mean?",
+      "listener_state": "The listener experiences a sudden reversal of all their assumptions — and the reversal lands harder because the setup made it seem impossible. The most powerful arbiter in the realm — which carries the weight of sacred law, collective expectation, and status hierarchy — made its own independent judgment and chose the punching bag over the princess. The listener is now electrified by a specific question: what is this 'something'? The energy is high and forward-leaning. Whatever the scene Q1 opens on, the listener is primed to watch Talia through entirely new eyes."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Now Marcy wants her punished for stealing her future… And the Alpha she was meant to marry… Has already caught Talia's scent.",
+      "psychological_move": "This closing move introduces two simultaneous forces converging on Talia from opposite directions: Marcy's vengeance and Damon's compulsion. The framing of Damon as 'the Alpha she was meant to marry' is structurally critical — it positions his scent-recognition of Talia not just as fate but as theft from Marcy's perspective, instantly fusing the romantic and conflict stakes into a single knot. The phrase 'has already caught' is past-tense, fait accompli — Damon is not on his way, he is already moving. The listener is left with two forces in motion toward a protagonist who doesn't know either is coming, and who has no idea she is at the center of anything.",
+      "pov": "Damon",
+      "question": "Maintains: What awakened in Talia? Maintains: What will happen when Damon reaches her?",
+      "listener_state": "The listener carries a composite picture of converging danger and converging fate into Q1. Talia has been chosen by the most powerful artifact in the realm, marked for punishment by the most dangerous person in her immediate world, and already scented by an Alpha whose arrival is a matter of when, not if. The sensation is one of forces closing in around someone who doesn't know she's been seen. There is urgency — Marcy's threat is active and violent, Damon's pursuit is already underway — and there is a deep dramatic irony: the listener knows what Talia doesn't. The question 'what will happen when Damon arrives' is the dominant pull into the story, but the threat of Marcy's retribution gives the listener a reason to fear for Talia's survival before that meeting can even occur."
+    }
+  ]
+}

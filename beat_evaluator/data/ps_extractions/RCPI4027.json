@@ -1,0 +1,36 @@
+{
+  "code": "RCPI4027",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "They didn't just take Talia's wolf.",
+      "psychological_move": "This is a threshold-exceeding declaration that performs a pre-escalation function. The phrase 'didn't just' immediately signals to the listener that their expectations are about to be violated upward — whatever they imagined the harm to be, it is more. The word 'just' is quietly devastating: it makes the stripping of a wolf sound almost minor by comparison to what follows, recruiting the listener's imagination before the facts arrive. This move plants the expectation of an itemised list before the list arrives, making the subsequent blows land harder because the listener is already braced for more. The bluntness of the single short sentence creates a rhythmic arrest — the PS stops before it reveals, which forces the listener to wait.",
+      "pov": "Narrator",
+      "question": "Opens: What else did they take beyond Talia's wolf?",
+      "listener_state": "The listener is arrested and leaning forward. A short declarative sentence that refuses to complete its own thought creates a forward-pull gap — they are ready to receive the next piece of information and already expecting it to be worse than anticipated."
+    },
+    {
+      "verbatim_text": "They took her name. Her past. Her place beside a powerful Alpha.",
+      "psychological_move": "This is an anaphoric accumulation of stolen identity arranged in ascending emotional weight. The three fragments — name, past, place — represent distinct layers of selfhood: name (personal identity), past (continuity and history), place (relational dignity and social standing). The compression into fragments rather than a complete sentence makes each loss land as a separate blow, giving the listener time to absorb each deprivation before the next arrives. 'Her place beside a powerful Alpha' is the most loaded phrase: 'place' implies an earned, rightful position rather than a granted one; 'beside' signals equality and intimacy rather than subordination; 'a powerful Alpha' upgrades the loss from romantic love to stolen destiny and status. This move generates profound identification because name, past, and place are universal possessions — every listener has these things and can viscerally feel their removal. The injustice is not abstract; it is intimate.",
+      "pov": "Narrator",
+      "question": "Maintains: Who took these things and why? What is Talia's true identity?",
+      "listener_state": "The listener feels the accumulating weight of compounding injustice. Each fragment arrives as a separate small blow, and the final phrase — 'her place beside a powerful Alpha' — upgrades the emotional stakes from personal loss to stolen destiny, seeding the question of whether this position can ever be reclaimed."
+    },
+    {
+      "verbatim_text": "But when Damon steps into Red Moon territory… The wolf they buried starts fighting back.",
+      "psychological_move": "This is a structural reversal move that pivots from loss to latent power and introduces the central catalytic event. The conjunction 'But' performs a structural hinge: it promises that what was taken will not remain gone. Anchoring the awakening to the concrete, imminent action of Damon stepping into Red Moon territory creates forward anticipation — the trigger for everything is specific, locatable, and about to happen. The phrase 'the wolf they buried' reframes the earlier harm: the wolf was not destroyed — it was buried, suppressed, hidden — and buried things can surface. This reframing converts Talia from purely a subject of loss into a character with latent, recoverable power. 'Starts fighting back' introduces agency and resistance where there was only victimhood, giving the listener a hero-state to root for rather than only a victim-state to pity. The ellipsis after 'territory' creates a brief suspension — a held breath — before the payoff clause lands.",
+      "pov": "Narrator",
+      "question": "Maintains: What does the wolf's return mean? What will happen when Damon and Talia meet again?",
+      "listener_state": "The listener feels the pivot from grief to anticipation. The buried wolf fighting back provides emotional relief after the accumulation of loss in moves 1 and 2, and tying this awakening directly to Damon's arrival makes their reunion feel both fated and potentially explosive."
+    },
+    {
+      "verbatim_text": "It all began ten years ago…",
+      "psychological_move": "This is a temporal anchor and transition bridge that converts the PS promise into a story entry point. The phrase 'It all began' signals origin, completeness, and inevitability — there is a coherent backstory with a clear beginning, which implies there will be a satisfying arc with resolution. 'Ten years ago' specifies the scale of suffering: a decade, not days — making the injustice feel deep-rooted and the awakening feel long-overdue, which amplifies both the stakes and the emotional payoff waiting ahead. The ellipsis creates deliberate syntactic incompletion: the listener is given a partial sentence that refuses to resolve, functioning as a momentum transfer into the script body. This move introduces no new psychological content but performs essential structural engineering — it closes the PS frame while simultaneously opening the story gap, ensuring the listener's accumulated emotional investment flows directly into the opening scenes.",
+      "pov": "Narrator",
+      "question": "Closes: What was the full scope of what was taken from Talia? Opens: What exactly began ten years ago, and how did it lead to this moment?",
+      "listener_state": "The listener is in a state of compound investment and forward momentum. In four moves they have received: a victim (Talia), an injustice (wolf, name, past, place — all stolen), a catalyst (Damon's imminent arrival), a promise of reclamation (the buried wolf fighting back), and now a timestamp that turns the wrong from abstract to specific and datable. They feel indignant, hopeful, and pulled forward by the unfinished sentence. The ellipsis leaves the PS resonating as the listener enters the script — the incomplete clause becomes their momentum. They carry a clear central question: will Talia reclaim what was taken? Crucially, the PS has established her as the suffering POV anchor without reducing her to passive victimhood — the 'fighting back' line preserves latent agency, so the listener enters rooting for Talia rather than merely pitying her."
+    }
+  ]
+}

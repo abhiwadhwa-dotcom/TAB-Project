@@ -1,0 +1,43 @@
+{
+  "code": "RCPI5918",
+  "base": "mating_ball",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Damon pinned me to the door and said one word, \"MINE!\"",
+      "psychological_move": "Opens in medias res at the story's emotional climax — physical dominance (pinned to the door) paired with a single possessive word. The move performs narrative abduction: the listener is inside the scene before they have agreed to enter it, no context, no buildup. The word MINE operates as a paradox — a claim of belonging delivered to someone who owns nothing and belongs to no one. The physical constraint (pinned) combined with the verbal claim (you are mine) fuses threat and desire in the same instant, which is the precise emotional cocktail the alpha-mate genre runs on. The listener's first question is not 'who is he?' but 'why does she belong to him?' — which is a more intimate hook.",
+      "pov": "Talia",
+      "question": "Opens: Who is this man, and why is she his?",
+      "listener_state": "Listener is in shock-curiosity — dropped mid-scene with no anchor, pulse quickened by the physical intensity. They are asking 'what just happened?' and leaning forward to find out."
+    },
+    {
+      "verbatim_text": "I'm a wolfless omega. A lowly servant of the Red Moon Pack. I'm beaten daily, commanded to remain invisible, and ordered to keep my bruises hidden.",
+      "psychological_move": "Rapid identity compression delivers the full vulnerability stack in three sentences. 'Wolfless omega' establishes the lowest possible status in the werewolf hierarchy; 'lowly servant' doubles down on powerlessness. The third sentence escalates from status to ongoing physical suffering — 'beaten daily,' 'commanded to remain invisible,' 'ordered to keep my bruises hidden.' The three-part anaphoric rhythm (beaten / commanded / ordered) builds pressure and marks her suffering as institutional, not accidental. Crucially, the listener now knows they are tracking someone at the absolute bottom of the social order who has just been claimed by someone at the top. This inversion — most powerful wants the least powerful — is the core emotional engine of the PS. The bruises instruction is particularly loaded: she must hide her own suffering, which makes her doubly invisible.",
+      "pov": "Talia",
+      "question": "Maintains: Who is this man, and why is she his? Opens: What does the most powerful Alpha want with the most powerless woman?",
+      "listener_state": "Listener feels the weight of Talia's suffering and the injustice of her position. The combination with Move 1 creates cognitive dissonance — she's been claimed, but she's a servant beaten daily. The listener is now tracking both the desire-to-understand-the-claim and a protective instinct for Talia."
+    },
+    {
+      "verbatim_text": "I smelled the Alpha before I saw him. Dark chocolate and coffee. I broke the rules to follow his scent.",
+      "psychological_move": "Sensory specificity grounds the abstract mate-bond mythology in physical, bodily experience. 'Dark chocolate and coffee' is deliberately intimate — comfort smells, not threatening ones — which creates a soft paradox against the power-and-danger frame of Move 1. The scent arriving before sight establishes the supernatural mate-recognition mechanism without naming it, allowing the listener to feel the pull rather than be told about it. The admission that she 'broke the rules' is the first hint of Talia's agency: despite being utterly powerless, she chose to follow him. This plants a seed of autonomy and desire before the listener knows what she walked into. The move performs a mild irony — she broke rules to find him, but what she found may cost her everything.",
+      "pov": "Talia",
+      "question": "Maintains: What does the most powerful Alpha want with the most powerless woman? Opens: What did she find when she opened that door?",
+      "listener_state": "Listener is drawn closer — the sensory warmth of dark chocolate and coffee creates intimacy and safety, but rule-breaking raises stakes. They are moving toward the discovery alongside Talia, already emotionally invested in what she finds."
+    },
+    {
+      "verbatim_text": "When I opened the door I found him alone with my evil step-sister—down on her knees in front of him.",
+      "psychological_move": "The betrayal-of-blood move. The step-sister positioned submissively before the man Talia was drawn to performs a dual wound simultaneously: romantic jealousy and family betrayal. 'Evil step-sister' is a canonical fairy-tale archetype trigger — it instantly codes Marcy as antagonist and Talia as the Cinderella figure, activating a deeply familiar emotional script without requiring explanation. The phrase 'down on her knees in front of him' is sexually charged but deliberately ambiguous — it could be service, submission, or prayer — and this ambiguity holds the listener in tension, supplying their own worst reading. The word 'evil' is the only editorializing adjective in the entire PS, which signals that this betrayal has context, history, and pattern — it was not a surprise to Talia, even if she hoped otherwise.",
+      "pov": "Talia",
+      "question": "Closes: What did she find when she opened that door? Opens: Is Damon with the step-sister? Will Talia ever be claimed?",
+      "listener_state": "Listener feels the gut-punch of the discovery. The 'evil step-sister' framing activates the Cinderella pattern and the listener is now actively rooting for Talia against the antagonist. Stakes have sharpened — the claim from Move 1 now has a rival standing in the way."
+    },
+    {
+      "verbatim_text": "When he turned around to catch my scent, everything I knew about my worthless life shattered. I'm Talia, and this is my story…",
+      "psychological_move": "The final move performs a double function. The scent-catch is the mate-recognition moment — the supernatural claim made physical — and 'everything I knew about my worthless life shattered' is the narrative promise: this is a transformation story, and the transformation has already begun. The word 'worthless' deliberately echoes 'wolfless omega' from Move 2, closing the identity loop with precision; 'shattered' then ruptures it, signaling that the frame she lived inside is already broken. 'I'm Talia, and this is my story' is the narrator's contract — explicit first-person ownership, direct address to the listener, an invitation to follow. The word 'story' frames everything as already-happened (she survived it and is telling it), which creates safety for the listener to commit to the journey. The PS has performed a temporal loop: it opened at the climactic moment (MINE!) and now closes at the instant just before, making the listener need to understand how she arrived from 'worthless' to 'claimed.'",
+      "pov": "Talia",
+      "question": "Closes: Will Talia ever be claimed? Opens: What will she become now that her old life has shattered?",
+      "listener_state": "The listener exits the PS in suspended momentum — they have been given the climax (he claimed her), the context (she is the lowest-status wolf), the obstacle (the evil step-sister), and the rupture (her worthless life shattered). They are holding the question of transformation: if 'worthless' described her life until now, what does 'shattered' make possible? The first-person contract 'I'm Talia, and this is my story' creates intimacy — the listener feels personally invited by Talia to hear what happened next. There is unresolved tension around the step-sister: is she a rival? Does Damon want her? The listener is tracking multiple threads simultaneously. The PS has performed a full emotional loop — started at the highest moment and ended at the threshold before it — making the listener need to know how 'worthless' became 'claimed.'"
+    }
+  ]
+}

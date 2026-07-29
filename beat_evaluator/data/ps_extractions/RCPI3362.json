@@ -1,0 +1,56 @@
+{
+  "code": "RCPI3362",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "I'd never have pups of my own.",
+      "psychological_move": "This opens with a statement of irreversible deprivation before providing any context. The listener is placed inside an established loss in the very first breath. The certainty of 'never' collapses all possibility — it is not 'I feared I'd never' but 'I'd never,' treating the loss as already settled fact. This construction forces an immediate 'why?' without supplying any frame of reference, creating an urgent interpretive gap that pulls the listener forward before they have even met the speaker.",
+      "pov": "Talia",
+      "question": "Opens: Why can Talia never have pups? What happened to her?",
+      "listener_state": "The listener is stopped by a specific, primal deprivation — the denial of family — before knowing who Talia is. The certainty of the framing prevents the listener from softening it with hope; the speaker's own voice has already closed that door. They are positioned inside the loss rather than observing it from outside, which creates immediate empathic investment and a pull to understand."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Rejected by my mate. Broken by my pack.",
+      "psychological_move": "The fragmented sentence structure — two incomplete clauses — mirrors the psychological state of someone who has been shattered. Each fragment lands as a separate blow: first the intimate rejection (mate), then the communal rejection (pack). This is a two-vector loss that distinguishes Talia from a simple romantic tragedy; she has been excised from every layer of belonging simultaneously. The blunt brevity offers no elaboration, no softening — just the facts of the wound — which prevents the listener from finding a foothold of comfort.",
+      "pov": "Talia",
+      "question": "Closes: Why can't Talia have pups? (mate rejection answers it). Opens: What does 'broken by my pack' mean in practice? How severe is her isolation?",
+      "listener_state": "The listener receives both answers and new questions in rapid succession. The emotional texture is percussive — two hits with no pause between them. They now understand Talia has lost both intimate and social belonging, which doubles the isolation they feel on her behalf. The grammatical incompleteness of the fragments keeps them slightly off-balance, preventing settlement into passive sympathy."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "The pack pups were all I had.",
+      "psychological_move": "This reveals Talia's survival mechanism — denied her own family, she redirected her maternal capacity toward the pack's children. It recontextualizes Move 1: 'never have pups of my own' now reveals a woman who found a way to love despite loss. But 'all I had' simultaneously signals the extreme narrowness of her world — other people's children as her entire source of connection. This move balances suffering with resilience, and that balance is what transforms Talia from an object of pity into a subject worth following.",
+      "pov": "Talia",
+      "question": "Maintains: Is there any hope for Talia beyond this borrowed family? Will she ever have something truly her own?",
+      "listener_state": "The listener's portrait of Talia gains dimension. She is not passive in her suffering — she chose to love what she could access. This shifts the emotional register from pure empathy-for-a-victim to investment-in-a-person. Someone who still gives when she has almost nothing is someone the listener wants to see receive something in return. The narrowness of 'all I had' also quietly intensifies the stakes of anything that might threaten even this."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "My heart ached for a family I'd never see.",
+      "psychological_move": "After the resilience revealed in Move 3, this move re-anchors the abiding cost. The ache is named directly and given permanence — 'never see' treats the loss as a sealed verdict, not a wound that might heal. Structurally, this move completes the portrait: the cause is known (Move 2), the adaptation is known (Move 3), and now the residual pain is named (Move 4). Four moves all oriented around the same deprivation bring the listener to maximum empathic investment at exactly the moment before the pivot arrives.",
+      "pov": "Talia",
+      "question": "Maintains: Is the door truly sealed? Is there no other path available to her?",
+      "listener_state": "The listener reaches peak empathy loading. The word 'never' frames this not as an ongoing wound but as a closed verdict, which creates a particular weight: not that things are bad now but that they will never change. This is the darkest point of the PS — and it is precisely this darkness that makes the pivot in the next move land as relief rather than mere plot information. The listener is primed to feel the contrast."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "Then he came. The most powerful Alpha.",
+      "psychological_move": "The word 'then' functions as a structural hinge, collapsing the four prior moves into 'before' and signaling that everything is about to shift. The subject moves from Talia's interior world to an exterior arrival — the frame widens. Crucially, the sentence does not name him; it identifies him by status: 'The most powerful Alpha.' This sequencing (arrival → maximum status) ensures the listener registers his significance before registering him as a person, priming them to understand this arrival is not incidental but potentially world-altering. The two sentences are deliberately brief — no elaboration, just the fact and the weight.",
+      "pov": "Narrator",
+      "question": "Opens: Who is he? What does his arrival mean specifically for Talia?",
+      "listener_state": "The emotional gear shifts from suffering to anticipation. Four beats of loss have prepared the listener to want something good for Talia; now the potential change agent has arrived with the highest status signal the narrative can deploy. The contrast between her narrowed world and his maximum-status entrance is felt as relief even before the mechanism is explained. The brevity leaves the listener leaning forward rather than settling into comfort."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "He unlocked the hidden power coursing through my veins.",
+      "psychological_move": "This is the reframing move that retroactively transforms everything that came before. 'Hidden power' means the rejection, the breaking, and the ache were not the whole story — something was dormant in Talia all along. 'Coursing through my veins' locates the power as intrinsic and vital, not granted by him but revealed by him; he is the catalyst, not the source. This distinction is load-bearing: it preserves Talia's agency even while she is being acted upon, shifting the promise from 'broken woman rescued by powerful man' to 'latent warrior awakened by the right catalyst.' The PS closes with a kinetic, unresolved image — power in motion, not yet fully manifested.",
+      "pov": "Talia",
+      "question": "Closes: What does his arrival mean for her? (It awakens hidden power). Opens: What is this power? How was it unlocked? What happens when it fully manifests?",
+      "listener_state": "The listener enters Q1 holding two simultaneous questions — the romantic storyline (will they bond as mates?) and the power storyline (what is this hidden power and when does it fully wake?) — which makes Q1 more layered and harder to exit prematurely. The final image of power coursing through veins is kinetic and unresolved; the listener is in a state of energized curiosity rather than passive wondering. They understand that Talia is not merely a victim waiting to be claimed — she carries something extraordinary that the story has only begun to reveal. The PS has completed a full emotional arc: deprivation → cause → adaptation → abiding ache → arrival of catalyst → awakening. The listener enters Q1 having been through that entire journey in six sentences, which means the Q1 payoff of seeing Damon search for Talia lands against a fully established emotional context."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "RCPI3543",
+  "base": "rof",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "The most powerful Alpha in the North stood at my attic door – me, the pathetic, wolfless, runt. He had found me, cornered me, and now there was nowhere to run.",
+      "psychological_move": "This move establishes a radical power asymmetry through juxtaposition — 'the most powerful Alpha in the North' set directly against 'me, the pathetic, wolfless, runt.' The em-dash forces the listener to hold both identities in the same breath, making the gap feel vertiginous. The physical imagery of being cornered with no escape activates primal threat-response in the listener. 'Attic door' is a specific, contained image — it narrows the world to a single door, a single trapped body. The listener immediately inhabits Talia's helplessness.",
+      "pov": "Talia",
+      "question": "Opens: What will the most powerful Alpha do to a cornered, wolfless omega?",
+      "listener_state": "The listener is dropped into a state of physical dread — confined, outnumbered, outmatched. They are fully inside Talia's body, feeling the trapped-animal tension of no exit. The power contrast makes escape seem impossible."
+    },
+    {
+      "verbatim_text": "My fate changed the moment our eyes met, but I still could not understand why? Why did he hunt me? Why did he look at me as though I belonged to him?",
+      "psychological_move": "This move pivots from physical threat to metaphysical mystery. 'My fate changed' is a narrator-looking-back construction — it signals to the listener that this moment is load-bearing, the hinge on which everything turns. The double 'why' questions are the engine: they plant the core mystery of the PS. 'Belonged to him' is the most loaded phrase — it imports ownership, possession, destiny, and wrongness all at once. The listener is now tracking an unanswered question, not just a physical danger.",
+      "pov": "Talia",
+      "question": "Opens: Why does the most powerful Alpha hunt a wolfless omega? Why does he look at her as though she belongs to him?",
+      "listener_state": "Confusion gives way to fascination. The listener shifts from fear into active puzzle-tracking — why would an Alpha of this stature fixate on someone this powerless? The 'belonged to him' framing introduces a disturbing-yet-compelling ownership dynamic that pulls the listener forward."
+    },
+    {
+      "verbatim_text": "He was meant to marry Marcy, the perfect princess of the Red Moon Pack, and yet he hunted my scent like a mad man. Possessed, obsessed, unyielding.",
+      "psychological_move": "The contrast structure here — 'meant to marry Marcy, the perfect princess' vs. 'hunted my scent like a mad man' — dramatizes the irresistibility of whatever draws him to Talia. Marcy is named and titled ('perfect princess') to represent everything Talia is not: legitimacy, rank, desirability. And yet. The three-word triplet 'Possessed, obsessed, unyielding' is rhythmically percussive — each word escalating the intensity, each one stripping away the Alpha's rationality. The listener understands this as compulsion overriding will, which codes as destiny rather than choice.",
+      "pov": "Talia",
+      "question": "Maintains: Why does he pursue her despite having the 'correct' match in Marcy?",
+      "listener_state": "The listener feels the forbidden quality of this pull — wrong by all social logic, yet undeniable. The contrast with Marcy makes Talia's inexplicable magnetism feel cosmic rather than personal. Curiosity sharpens."
+    },
+    {
+      "verbatim_text": "Would he devour me? Or was it something more? Something ancient? Something carved in destiny by the moon goddess herself?",
+      "psychological_move": "This move performs an escalating pivot from predatory threat ('devour me') to sacred destiny ('carved by the moon goddess herself'). Each question rises in cosmic scale — from physical consumption to ancient design. The word 'devour' carries sexual and violent charge simultaneously; 'something ancient' signals that this exceeds individual lives; 'carved in destiny by the moon goddess' positions this encounter as divinely authored. The listener is carried from fear into wonder in four sentences, and the open-ended questions make them lean forward to have them answered.",
+      "pov": "Talia",
+      "question": "Opens: Is this predation — or divine destiny?",
+      "listener_state": "The listener oscillates between threat and awe. The 'devour me' question keeps danger alive, but the 'moon goddess' escalation tilts the emotional register toward the sacred. They are now holding both possibilities — danger and destiny — and urgently want to know which it is."
+    },
+    {
+      "verbatim_text": "Little did I know, his hunt began five hundred years before, little did I know we were the moon goddess' chosen, our bond severed by dark magic, and my wolf silenced to keep us apart…",
+      "psychological_move": "The anaphoric 'little did I know / little did I know' construction is a classic dramatic irony mechanism — the narrator knows, the in-story Talia doesn't, and the listener is positioned with the narrator, above the action. This superiority of knowledge creates investment: the listener now holds the secret alongside the narrator and watches Talia suffer from ignorance. 'Five hundred years before' makes the hunt ancient, inevitable, cosmic in scope. 'Bond severed by dark magic' reframes Talia's wolflessness — she is not broken by nature, she was broken by enemies with intent. 'My wolf silenced to keep us apart' is the most powerful phrase: her powerlessness is revealed as an act of oppression, not her essence. This reframes her entire identity retroactively and generates both sympathy and a burning desire to see her restored. The ellipsis holds the future open, refusing closure.",
+      "pov": "Talia",
+      "question": "Closes: Why is she wolfless? Opens: Can the five-hundred-year-old bond survive dark magic? Will she discover who she truly is?",
+      "listener_state": "The listener exits this PS in a state of elevated dramatic irony — they know what Talia doesn't, and this knowledge feels like a secret kept on her behalf. Her wolflessness has been reframed from weakness to suppression, which transforms her from a pitiful figure into a tragic heroine wronged by ancient forces. The 'silenced to keep us apart' framing activates protective instinct — the listener wants her to remember, to be restored, to reclaim what was taken. The ellipsis ensures forward momentum: this is not a closed story but an interrupted one, five hundred years in the making, now on the verge of resolution. The listener is fully invested in seeing the bond restored."
+    }
+  ]
+}

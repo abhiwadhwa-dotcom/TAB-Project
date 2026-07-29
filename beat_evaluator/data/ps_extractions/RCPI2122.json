@@ -1,0 +1,32 @@
+{
+  "code": "RCPI2122",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "The dress they buried me alive in was the prettiest thing I had ever worn.",
+      "psychological_move": "This sentence opens with a subordinate clause that drops 'buried me alive' before the listener can brace for it, then pivots immediately to 'the prettiest thing I had ever worn.' The two halves are emotionally incompatible — death and beauty, violation and aesthetic pleasure — which forces the listener into a state of cognitive arrest. The brain cannot reconcile them passively; it must actively seek the explanation, which compels forward attention. The past-tense narration also creates a subtle survivor frame: she is clearly alive to tell this story, which makes the horror safe enough to engage with while the paradox itself still dominates the listener's processing. The phrase 'ever worn' signals deprivation before the deprivation has been named — the listener senses a low comparative baseline and is already curious why.",
+      "pov": "Talia",
+      "question": "Opens: Why is a burial dress the prettiest thing she ever wore — what life circumstances produce that comparison?",
+      "listener_state": "The listener is arrested by paradox — two incompatible ideas forced into a single sentence. They feel surprise and an immediate need to resolve the contradiction, which locks them into the next sentence. There is also a faint survival signal in the past-tense narration that makes the horror slightly safe to engage with. The image of being 'buried alive in a dress' is tactile and vivid, creating a strong mental picture. The listener is curious, slightly unsettled, and leaning forward to understand the circumstances that created this moment."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "I've been wearing a filthy slave smock for as long as I could remember.",
+      "psychological_move": "This sentence resolves the paradox from Move 1 by revealing the comparative baseline: the 'prettiest thing ever worn' bar is set against a filthy slave garment worn for her entire remembered life. The resolution is a double blow — first the listener understands the sad arithmetic of the comparison, and second the word 'slave' drops Talia's social status into place with a single word. She is not just a girl in an unusual situation; she is owned, degraded, stripped of autonomy from childhood onward. The phrase 'as long as I could remember' amplifies the bleakness by making the suffering chronic rather than acute — this isn't a recent misfortune but the entirety of her conscious existence. The move transforms the listener's orientation from curious to invested: this character has been suffering for a long time, and they were just buried alive in the nicest thing they ever owned.",
+      "pov": "Talia",
+      "question": "Closes: Why the burial dress was 'the prettiest thing.' Maintains: Who has done this to her? What is her life like beyond the garment?",
+      "listener_state": "The listener now feels the full weight of Talia's deprivation — not just the immediate danger but a lifetime of subjugation behind it. The word 'slave' activates concern and likely outrage on Talia's behalf. The paradox from Move 1 is resolved but the emotional stakes are now higher: this is a character living in extreme, normalized suffering. The listener is newly invested in Talia's survival in a more complex way — not just 'what happens next' but 'please let something change for her.'"
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "It was my 18th birthday, but that wasn't the occasion... The dress was a ceremonial death garment used for rituals like this.",
+      "psychological_move": "The 18th birthday detail invokes a powerful cultural marker — the age of maturity, of transition, a milestone the listener associates with celebration and possibility. 'But that wasn't the occasion' is a deliberate cancellation move that holds the listener in suspension for a beat before completing with the truth. 'Ceremonial death garment' is clinically cold — the formality of the phrase makes it worse, because it implies an institution, a designed object, a practice with established procedures. It transforms the burial from a one-time act of cruelty into an institutionalized ritual with its own material culture. 'Used for rituals like this' is the most chilling phrase: the plural 'rituals like this' implies this is not aberrant but normalized — a world where people are routinely buried alive in specially designed garments. The listener's imagination is left to fill in the unnamed ritual, which is always more frightening than the named one. The PS closes on the word 'this,' a finger pointing back at the horror without explaining it.",
+      "pov": "Talia",
+      "question": "Opens: What is this death ritual? What does it involve? Will she survive it?",
+      "listener_state": "The listener enters Q1 carrying multiple active questions simultaneously: What is this ritual? Why is an 18-year-old being subjected to it? What has her life as a slave entailed? The birthday detail adds a layer of poignancy — this day that culturally marks transition to adulthood is instead a formalized death sentence. The listener feels the systemic cruelty of a world where such rituals are institutionalized enough to have specially designed garments. There is a dark fascination with this world's rules and strong desire to understand what the ritual involves. Talia's survival is uncertain in the immediate story-world even if she narrates it in retrospect, and the listener is primed to fear for her specifically because she has been established as someone who has endured long, chronic suffering. The final listener state is one of dread-anticipation: compelled to watch something terrible unfold for someone they have already begun to care about, in a world that has normalized that terror. The question of whether this birthday will finally bring change — release, death, or something else — is the engine pulling them into Q1."
+    }
+  ]
+}

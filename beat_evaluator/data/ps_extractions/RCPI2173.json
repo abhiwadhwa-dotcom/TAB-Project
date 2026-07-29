@@ -1,0 +1,24 @@
+{
+  "code": "RCPI2173",
+  "base": "rof",
+  "ps_number": "PS 4",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "A bloody stillborn baby was left to the wolves that night, and under strange moonlight I breathed my first breath after death!",
+      "psychological_move": "This sentence executes a deliberate POV ambush. It opens in third person — 'A bloody stillborn baby was left to the wolves' — presenting the scene as if narrating an external, ancient event. Then without warning, the pronoun snaps to first person: 'I breathed my first breath after death.' The listener has been following what sounds like a myth about someone else, and suddenly discovers they are hearing it from the protagonist's own mouth — she is that baby. This collapse of narrative distance makes the resurrection viscerally personal in a way that a straight first-person opening would not. The phrase 'first breath after death' reorders mortality: death is positioned as a prior state, already behind her, something she came through rather than something that defined her end. The moonlight is introduced as the only explanation — 'strange moonlight' — which is mysterious rather than reassuring; it does not justify why she was resurrected, only that something supernatural intervened. The listener is left holding wonder and unease simultaneously.",
+      "pov": "Talia",
+      "question": "Opens: What is she, and what does it mean that strange moonlight resurrected her?",
+      "listener_state": "The listener enters mid-shock — dead baby, wolves, moonlight, resurrection — and must recalibrate who they are listening to as the sentence closes. This is not a narrator telling a third party's story; this is the dead-and-resurrected woman speaking. The effect is destabilizing in a specific way: the listener now holds two simultaneous images of the speaker — as a discarded bloody infant and as the living voice narrating that moment from the other side of death. The question immediately active is not 'will she survive?' (that is already answered) but 'what is she?' The unexplained moonlight keeps unease alive alongside the wonder."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "The Wolves never chose me at all; they let me live because even monsters knew better than to abandon a powerful omen.",
+      "psychological_move": "This move performs a deliberate reframe of rescue as recognition — and refuses the more comforting reading. The first clause negates sentiment outright: 'The Wolves never chose me at all.' This strips away any possibility that the wolves had compassion or protective instinct; they are not her guardians. The second clause then completes the reframe: they deferred because 'even monsters knew better.' This construction is precise — it acknowledges the wolves as killers, which makes their restraint more significant, not less. The word 'omen' is doing structural weight: it does not say 'divine being' or 'chosen one' in any warm register. An omen is a sign, a portent, something that exists to signal events beyond itself. This positions Talia not as beloved or protected, but as a force that even predators recognize as something that must not be prematurely extinguished. The emotional register is colder and more serious than a fairy-tale origin — it carries weight rather than warmth.",
+      "pov": "Talia",
+      "question": "Closes: Why didn't the wolves kill her? — Because she is a powerful omen. Opens: What is the nature of this omen — blessing, burden, or both?",
+      "listener_state": "The listener ends PS 4 carrying an unusual and specifically unsettling emotional posture. Talia did not survive through luck, love, or compassion — she survived because even predators had no real choice in her presence. This is not a comforting origin. It positions her as someone who carries destiny the way an omen carries warning: unavoidably, and at cost. The question alive going into Q1 is not simply 'what happens to her' but 'what is she actually becoming, and what does this omen portend?' The deliberate refusal of comfort — the wolves didn't choose her, they had no choice — means the listener cannot relax into a fairy-tale frame. They are primed to watch for what this power costs her, not just what it grants. The word 'omen' is the dominant note carried forward: significant, foretold, but not yet revealed — and not clearly safe."
+    }
+  ]
+}

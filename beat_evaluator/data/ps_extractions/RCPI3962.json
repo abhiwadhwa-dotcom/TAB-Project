@@ -1,0 +1,32 @@
+{
+  "code": "RCPI3962",
+  "base": "fitp",
+  "ps_number": "PS 1",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "All the she-wolves fell for him… but the fiercest Alpha, Damon, defied them all.",
+      "psychological_move": "This move functions as a world-establishing paradox: the most desired alpha is the one who is immune to being desired. The 'all fell for him... but he defied them all' construction creates an inversion — his power over others is established precisely through his indifference to that power. The listener is immediately positioned to ask what force is large enough to breach someone who has never once yielded, which creates forward anticipatory tension before any character interaction begins. This is not an emotional hook but a structural setup: it primes the listener to receive the next revelation as consequential, because they have been told that whoever reaches Damon reaches someone who has never been reached.",
+      "pov": "Narrator",
+      "question": "Opens: [what or who could possibly override Damon's total imperviousness to desire?]",
+      "listener_state": "The listener holds a clean picture of Damon as universally wanted and universally unreachable. The question 'who or what could reach him?' is now live but not yet urgent — it is an anticipatory setup state, not an emotional investment state. They are positioned to receive an answer and ready for the pivot."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "He never bowed to beauty, never cared for desire— until fate placed a slave girl before him… as his fated mate.",
+      "psychological_move": "This move delivers the core FITP mechanism: fate as the active agent overriding Damon's resistance, not desire breaking through it. The verb 'placed' is deliberately passive with respect to Damon — he did not find her, did not choose her, fate positioned her in front of him, which means his legendary imperviousness is irrelevant because it was never engaged. This reframing is psychologically significant: it tells the listener that what is coming is not a love story that unfolds through attraction but a destiny that unfolds through inevitability. The simultaneous revelation of 'slave girl' and 'fated mate' creates a status-contrast shock — slave is the lowest hierarchical position in this world, fated mate is the highest relational destiny — and the listener must hold both at once without yet knowing how they are reconcilable, which plants a forward-pull question that the PS alone cannot answer.",
+      "pov": "Damon",
+      "question": "Closes: [who/what could reach Damon — answered: fate, not will or desire]. Opens: [who is this slave girl, and what does her being his fated mate mean for her and for him?]",
+      "listener_state": "The listener is now holding a high-tension double question: the slave-girl/fated-mate paradox is unresolved and irresolvable within the PS. The FITP framing tells them that whatever comes next is not driven by choice or emotion but by something inevitable, which replaces the 'will they like each other?' romantic tension with 'how does destiny unfold regardless of their circumstances?' — a stronger and more inescapable frame. The listener enters Move 3 curious about the girl who has been named without yet being described."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms.",
+      "psychological_move": "This move works through anaphoric rhythm — the triple 'A girl...' construction signals the listener to absorb each statement as a discrete fact rather than a flowing narrative. The first two facts establish Talia as maximally vulnerable (humiliated by the entire pack) and socially erased (protected by no one); the third reversal — 'destined to shatter kingdoms' — cannot be reconciled with the first two facts in the present moment, so the listener is left holding an irresolvable paradox. The irresolution is the move's psychological payload: the listener does not get to resolve the contradiction immediately, so they carry it forward as a vigil, watching the Q1 for any sign of how the third fact will override the first two. The power statement 'destined to shatter kingdoms' is Talia-facing rather than Damon-compulsion-facing — it anchors the listener's primary frame on her destiny rather than on his helplessness, which by pattern is a weaker orientation than Damon-compulsion PSes in this universe.",
+      "pov": "Talia",
+      "question": "Opens: [how does a girl who is humiliated and unprotected become the one who shatters kingdoms — this is the core show question the listener carries into Q1]",
+      "listener_state": "The listener enters Q1 holding two irreconcilable truths simultaneously: Talia is maximally victimized and socially erased, and she is destined for world-shaking power. These cannot both be true in the present moment, so the listener enters on a vigil — watching every scene for the first sign of her hidden power breaking through the surface of her suffering. The FITP framing from Move 2 remains active: Damon did not choose this, fate arranged it, which means the listener's primary question is not 'will they fall in love?' but 'how does destiny claim them both despite their circumstances?' The slave-girl paradox activates protective investment in Talia before the listener has witnessed a single scene of her suffering: knowing she will shatter kingdoms transforms her Q1 humiliation from despair into dramatic irony, which sustains forward pull through difficult material rather than creating audience fatigue. However, the 'destined to shatter kingdoms' power-statement is Talia-power-stated rather than Damon-compulsion-framed — the emotional anchor may be slightly weaker than PSes where Damon's inability to resist is the primary focal point, because the listener's vigilance is directed toward Talia's eventual rise rather than toward watching fate overwhelm a resistant Damon. The listener enters Q1 with high engagement on the paradox question but with Talia's destiny rather than Damon's helplessness as the dominant emotional frame."
+    }
+  ]
+}

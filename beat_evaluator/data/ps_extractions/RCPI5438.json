@@ -1,0 +1,56 @@
+{
+  "code": "RCPI5438",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "\"The weakest wolf in the realm shall wed the most powerful Alpha…\" Said the shining silver serpent to me, a wolfless omega servant.",
+      "psychological_move": "The PS opens with the serpent's prophecy delivered as a completed cosmic decree — not a wish or a possibility but a statement of fixed fate. The inversion at its core (weakest/most powerful) violates the expected social hierarchy so sharply that it creates immediate cognitive tension. The listener can't slot it into a normal frame, which forces attention. Crucially, the second sentence makes the prophecy intimate and witnessed: this is not something Talia heard about — the divine serpent spoke it directly to her, a 'wolfless omega servant.' The specificity of her lowly status ('wolfless, omega, servant' — three layers of subordination stacked) makes the inversion feel even more impossible, which is precisely what makes it arresting. The listener is now holding both facts simultaneously: she is the lowest, and she is chosen.",
+      "pov": "Talia",
+      "question": "Opens: Who is this most powerful Alpha and how can the weakest wolf in the realm be destined to wed him?",
+      "listener_state": "The listener is in a state of suspended disbelief — the prophecy is so inverted from what the social logic of this world permits that it lands as both thrilling and absurd. They are holding the question: is this real? Is this divine authority speaking, or is this a mistake? They believe Talia is genuinely lowly (wolfless, omega, servant) and they believe the serpent has genuine divine authority. They are watching to see what happens next, specifically how the world reacts to this impossible decree."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "I trembled beneath the glares of my cruel pack princess and alpha.",
+      "psychological_move": "This move converts the cosmic wonder of the prophecy into immediate social threat. Talia is not triumphant — she is trembling. The word 'trembled' tells the listener this prophecy does not feel like a gift; it feels like danger. The 'glares' from her cruel pack princess and alpha signal that these powerful people who control her life are now fixed on her with hostility. The listener understands that the serpent's decree has made Talia a target, not a victor. The move establishes the antagonist gaze before the antagonists speak — the listener feels the weight of that attention before it becomes action.",
+      "pov": "Talia",
+      "question": "Maintains: What will these powerful enemies do to her now that the serpent has spoken?",
+      "listener_state": "The listener is now alert to threat. They feel Talia's vulnerability — she has no wolf, no rank, no protection — and the people who have power over her are staring at her with hostility after a cosmic event has just named her above them. The listener is braced for punishment or confrontation."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Princess Marcy scowled. \"She's stealing my destiny!\" Alpha Edward spat, \"Throw her in the dungeon! NOW!\"",
+      "psychological_move": "The two antagonists' spoken reactions crystallize the stakes with maximum economy. Marcy naming Talia a 'thief of destiny' tells the listener that the pack princess had claimed this fate as her own — she believed this prophecy belonged to her, which makes her rage feel both real and pointed. Edward's 'Throw her in the dungeon! NOW!' converts Marcy's emotional reaction into immediate operational punishment — the exclamation marks and 'NOW' register as barely-contained rage. Together these two lines tell the listener: the prophecy that should empower Talia is, in this moment, being weaponized against her by the people with authority to harm her. The listener understands that what the serpent gave, the humans intend to take back.",
+      "pov": "Narrator",
+      "question": "Opens: Will she be thrown in the dungeon? Who or what will protect her from these two?",
+      "listener_state": "The listener is now in suspense about immediate physical consequence. They understand the power differential: Alpha Edward can and will act on his command. They are watching for what happens between the serpent's decree and Edward's violence — whether any force intervenes."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "I stood breathless, staring at the colossal snake. The anaconda's eyes glowed purple with power. With destiny. With fate. With the Moon Goddess herself.",
+      "psychological_move": "After the chaos of the antagonists' reactions, this move returns to Talia standing breathless before the snake — anchoring the scene back to the supernatural. The snake's eyes 'glowed purple with power' and then the staccato fragments — 'With destiny. With fate. With the Moon Goddess herself.' — create a building cascade of cosmic weight. Each fragment escalates the authority behind what is happening: power is a general quality, destiny is specific to Talia, fate encompasses all, and the Moon Goddess herself is the highest conceivable authority in this world. The fragmented rhythm mimics awe — short clauses when the mind is overwhelmed. The listener receives this as confirmation: whatever the antagonists want to do, the cosmic order is aligned against them.",
+      "pov": "Talia",
+      "question": "Maintains: What does this divine sanction mean — will it protect Talia, or is she still at risk?",
+      "listener_state": "The listener is holding two competing forces: the antagonists' earthly power to punish Talia, and the serpent's cosmic endorsement of her destiny. They feel the weight of the divine confirmation. They are watching for which force prevails. There is a sense of suspended time — the scene is paused in awe before action resumes."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "I had no clue what I'd awakened. I had no clue who was coming for me.",
+      "psychological_move": "The repeated 'I had no clue' construction does something specific and deliberate: it strips Talia of agency in what has just happened. She did not plan this, did not seek it, did not understand it — she is innocent of what is being set in motion. This framing protects her from the 'thief of destiny' accusation Marcy launched: she cannot steal what she didn't pursue. But the second clause — 'I had no clue who was coming for me' — plants a forward-facing question by acknowledging that someone is, in fact, in motion toward her. The phrasing implies the person coming has already been set in motion; the listener now leans in to find out who.",
+      "pov": "Talia",
+      "question": "Opens: Who exactly is coming for her — and how soon?",
+      "listener_state": "The listener is now leaning forward with a specific appetite: the identity of the person coming for Talia. The naivety framing makes Talia sympathetic — she is not scheming, she is being swept into a fate larger than herself. The listener wants to know what she doesn't yet know."
+    },
+    {
+      "move_number": 6,
+      "verbatim_text": "The realm's fiercest Alpha. Damon. My fated mate. I just had to survive the viper first.",
+      "psychological_move": "The reveal is structured as three descending fragments — title, then name, then relationship — each one landing separately before the next. This staggered delivery makes the identity feel earned rather than dumped. 'The realm's fiercest Alpha' is the stakes; 'Damon' is the person; 'My fated mate' is the bond. Together they answer the question planted in Move 5. Then 'I just had to survive the viper first' introduces the immediate obstacle: the 'viper' functions on two levels — the literal serpent situation they are in, and the metaphorical vipers (Edward, Marcy) who want to punish her. The word 'first' is load-bearing: it implies she will survive, that this is a precondition not an endpoint, which creates forward momentum rather than dread. The listener now holds both the promise (Damon, fated mate, fiercest Alpha coming for her) and the obstacle (she must survive what is immediately threatening her). The final listener state is one of active investment: the destination is named and desirable, the path is dangerous, and they want to know how she gets there.",
+      "pov": "Talia",
+      "question": "Opens: Will she survive the immediate danger? How will Damon find her, and what will happen when he does?",
+      "listener_state": "The listener exits the PS in a state of forward-leaning anticipation anchored to Talia's survival and eventual union with Damon. They know who Damon is — the realm's fiercest Alpha, her fated mate — which gives the coming encounter enormous stakes. They feel the immediate danger (Edward and Marcy are poised to punish her) and the cosmic promise (the Moon Goddess has endorsed this pairing through the serpent). The central tension they carry into Q1 is the gap between where Talia is now (wolfless, ordered to the dungeon, trembling) and where fate has decreed she will end up (bride of the most powerful Alpha). They are watching for how she survives long enough to reach that destiny, and they are already rooting for her because she did nothing to earn this danger except exist in the wrong place with the right soul."
+    }
+  ]
+}

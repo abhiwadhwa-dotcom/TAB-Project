@@ -1,0 +1,50 @@
+{
+  "code": "RCPI6180",
+  "base": "mating_ball",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Talia had no wolf. No rank. No mate. She wasn't even supposed to be at the Mating Ball.",
+      "psychological_move": "This move establishes the protagonist's triple absence — wolfless, rankless, mateless — and her fundamental social illegitimacy at the very event that defines every other character. The mechanism is anaphoric accumulation: 'No wolf. No rank. No mate.' layers three deficits in rapid succession, each stripping away another identity marker the wolf world recognizes as human. The closing sentence ('She wasn't even supposed to be at the Mating Ball') completes the exclusion not by adding another absence but by placing her outside the event's conceptual premise entirely — she doesn't just lack the right credentials, she lacks the right to be present. This creates instant identification with any listener who has ever been told they don't belong, while simultaneously raising the obvious question: if she wasn't supposed to be there, why is she?",
+      "pov": "Narrator",
+      "question": "Opens: Why is Talia at the Mating Ball if she wasn't supposed to be there?",
+      "listener_state": "The listener is immediately placed in identification with a character stripped of every social identity marker. The triple absence lands as cumulative weight — not just one disadvantage but a systematic exclusion from the entire framework of belonging. The curiosity of her presence despite her non-belonging pulls them forward."
+    },
+    {
+      "verbatim_text": "But the princess needed a servant. Someone to carry her wine, fix her dress, and take the blame if anything went wrong.",
+      "psychological_move": "This move introduces the antagonist relationship and its mechanism — the protagonist's presence is fully instrumentalized. The three-part list (carry wine, fix dress, take the blame) is the engine of this move: it begins with mundane servitude tasks and ends with something categorically different — being pre-assigned as a scapegoat. The escalation within the list itself is the trap. The listener registers that Talia isn't just a servant; she's a designated blame-receiver, meaning the princess has built failure into the arrangement from the start. This creates a specific form of dread: the listener knows something will go wrong, and they already know who will pay.",
+      "pov": "Narrator",
+      "question": "Maintains: Why is she there? (now answered) Opens: What will go wrong that she'll be blamed for?",
+      "listener_state": "The listener now has a structural understanding of the danger: not just servitude, but engineered expendability. A low, specific dread settles in — they're watching someone walk into a trap that was designed before she arrived."
+    },
+    {
+      "verbatim_text": "So when the princess locked the kitchen door and carved her initials into Talia's skin… Talia thought that was the worst the night could get.",
+      "psychological_move": "This is the betrayal-of-blood move — the antagonist crosses into literal ownership, carving her initials into Talia's skin. The act is visceral and extreme, escalating sharply past the established servitude frame into something that reads as branding. The specific detail of locking the kitchen door first is a containment signal — this was premeditated, not impulsive. The second clause ('Talia thought that was the worst the night could get') is the tension-injection mechanism: it adopts the protagonist's subjective ceiling as a setup for the next move. The listener simultaneously processes the horror of what just happened and the structural implication that something worse is coming.",
+      "pov": "Narrator",
+      "question": "Closes: What will go wrong? (something already did — she was carved). Opens: What could be worse than this?",
+      "listener_state": "The listener is jolted by the visceral horror of being carved and marked as property, then immediately suspended in anticipatory tension. The protagonist's own ceiling of suffering has been used as a structural irony marker — the listener is primed for escalation and already dreading what comes next."
+    },
+    {
+      "verbatim_text": "She was wrong.",
+      "psychological_move": "This is a two-word dramatic pivot functioning as pure compression. Its mechanism is exactly its brevity — after the specificity and length of the carving scene, this stripped-down declarative lands with the finality of a verdict. It doesn't describe what was worse; it simply confirms that worse is real. The gap this creates — between the listener's current position (already horrified) and the implied escalation (something worse) — is the hook. The sentence does not move the narrative forward; it leans the listener forward toward narrative they haven't received yet.",
+      "pov": "Narrator",
+      "question": "Maintains: What could be worse? — now sharpened into near-urgency",
+      "listener_state": "The listener is in a state of lean-forward anticipation. The compression of the confirmation paradoxically amplifies the tension — a shorter sentence creates a larger gap. They are waiting, primed."
+    },
+    {
+      "verbatim_text": "Because somewhere in the ballroom, the fiercest Alpha in the realm just caught a scent that made his wolf go still.",
+      "psychological_move": "This is the first introduction of Damon into the PS, and it is engineered with deliberate spatial distance ('somewhere in the ballroom'). His power is established through superlative framing ('fiercest Alpha in the realm'), but the emotional payload is in the wolf's response. Wolves in this world are restless, searching, reactive — so a wolf going still is an inversion of expected behavior, a signal of recognition rather than hunger. The word 'caught' implies the scent arrived unbidden and stopped him. The listener now has a dramatic irony edge over every character: they sense a mate-pull is happening, and they can cross-reference it against Talia's presence at the ball, but no character has made this connection yet.",
+      "pov": "Narrator",
+      "question": "Opens: Whose scent is it? Is it Talia's?",
+      "listener_state": "The listener registers the arrival of a powerful unknown and the mate-recognition signal embedded in the wolf's stillness. Dramatic irony begins to crystallize: the listener senses the connection before the characters do, which puts them in a position of suspended, curious dread — waiting for the moment of collision between Talia's danger and Damon's inexplicable pull."
+    },
+    {
+      "verbatim_text": "The princess thinks he's here for her.",
+      "psychological_move": "This closing move delivers the false-belief of the antagonist — the princess is confident she is Damon's target, casting herself as the story's central claimant. The word 'thinks' is doing all the work: it creates an immediate epistemic gap between what the princess believes and what the PS has implied through the wolf-stillness move. The listener, carrying the scent-recognition signal from the previous move, now holds two competing interpretations simultaneously: the princess's triumphant certainty, and the implication that the scent belongs to Talia. This is a structural irony close — the PS ends not on resolution but on a confident wrong belief, training the listener to anticipate its demolition. The phrase also echoes the PS's own internal grammar: 'She was wrong' was used earlier for Talia's false ceiling; now the same pattern of misread certainty is applied to the antagonist, suggesting the listener should expect another correction.",
+      "pov": "Narrator",
+      "question": "Maintains: Is it Talia's scent? Opens: What happens when the princess discovers she is wrong?",
+      "listener_state": "The listener is holding two competing truths simultaneously — the princess's confident false belief and the evidence of Damon's wolf-response that the PS has laid down. They are in a state of dramatic irony-driven suspense: they suspect the princess is catastrophically wrong, but confirmation has been withheld. Talia's accumulated dangers (carved initials, scapegoat role, Alpha Edward's death threat) are all in the air at once. The listener is pulled into the script carrying multiple active questions: Is it Talia's scent? What does Damon do when he finds her? What happens to Talia when the princess realizes? The PS has used the antagonist's arrogance as the final hook — the listener wants to watch that certainty collapse."
+    }
+  ]
+}
