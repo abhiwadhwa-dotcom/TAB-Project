@@ -570,10 +570,18 @@ a thin entry produces generic feedback that a writer cannot act on.
 
 ---
 
-**5B-4. PS template library**
+**5B-4. PS pattern library (winners + losers)**
 
-Synthesise PS move tables from all 62 winners. Identify what PS frames work, what PS frames
-fail, and critically — which PS pattern pairs with which Q1 template.
+Synthesise PS move tables from all 62 winners AND compare against 60 loser PS extractions.
+Two outputs: (A) named PS winning patterns — what PS frames work and which Q1 template each
+pairs with; (B) named PS failure signatures — where loser PSes break the listener entry state
+and why. Same depth requirement as 5B-3 — a thin PS failure entry produces generic feedback
+a writer cannot act on.
+
+**Data in:**
+- `beat_evaluator/data/ps_extractions/` — winner files (62) + loser files (60)
+- Winner patterns derive from winner extractions only
+- Failure signatures derive from loser extractions compared against winner patterns
 
 **PS extraction format — LOCKED 2026-07-29**
 
@@ -674,11 +682,91 @@ is at the end.
 Mode 3 uses this library to generate a PS alongside the Q1 — writer gets both, aligned.
 The tool selects the PS pattern matched to the Q1 template; writer can override.
 
-**PS extraction scope:** All 62 winners in inventory.json. Column AN → script document
-gives the winning PS number. If AN = Base, no PS was used — record as "Base (no PS)"
-with a note on what listener entry state the Q1 receives cold. PS data from the 10
-analyzed pairs in beat_learnings.md is the starting point — those 10 are already done,
-extract the remaining winners before Phase 2 synthesis begins.
+---
+
+**Output per PS failure signature (derived from loser PS extractions vs winner patterns):**
+
+Each named PS failure signature entry must contain:
+
+```
+PS Failure Signature — [Name]
+
+WHAT THIS FAILURE IS
+Full paragraph (3-4 sentences) explaining exactly what pattern of PS moves creates
+this failure. Not the label but the psychological mechanism — why does this specific
+sequence of moves deliver the wrong listener entry state? What is the writer usually
+trying to achieve with this PS approach, and why does it produce the opposite effect?
+Detailed enough that a writer recognises their own PS in this description.
+
+EARLY WARNING SIGNAL
+What do the first 1-2 moves of the PS look like that signal this failure is already
+developing — before the break move arrives? What specific patterns should the tool
+watch for that indicate this failure is coming? Concrete move-level descriptions, not
+abstract labels. 3-4 sentences minimum. The tool uses this to flag the PS before the
+writer has written the Q1.
+
+WHICH MOVE BREAKS IT
+
+Move type / position: [Which move in the PS sequence breaks the entry state]
+What the move is doing: [Specific description of the move's content and what the
+writer intended it to achieve]
+What it actually does to the listener: Full explanation of the mechanism of damage.
+What was the listener holding going into this move, what does this move do to that
+state, and why can't the remaining PS moves recover from it even if they try?
+4-5 sentences minimum.
+
+LISTENER STATE CHAIN THROUGH PS
+
+After move 1: [What state the listener is in after the first PS move — specifically,
+what question is open or closed. 2 sentences.]
+
+At the break: [What shifts and the precise mechanism — not just "listener loses
+interest" but what specifically changed, what question closed prematurely, and why
+this particular move caused it. 3-4 sentences.]
+
+At Q1 entry: [The exact state the listener arrives at the Q1's first beat with —
+not a label but a full concrete description of what they are holding, what they are
+NOT holding, and why this entry state means the Q1 is already working against the
+wrong listener posture. 3-4 sentences.]
+
+WHY THIS ENTRY STATE DAMAGES THE Q1
+Detailed paragraph connecting the wrong listener entry state to the Q1's first beat.
+What does the Q1's first beat assume the listener is holding? What is the listener
+actually holding instead? Why does that mismatch mean the Q1 has to work harder or
+fails to build the arc it needs to build? 4-5 sentences. This is what the tool
+explains to the writer — must be specific enough that a writer who has never read
+the corpus understands exactly what went wrong before the Q1 even started.
+
+HOW THE TOOL EXPLAINS THIS TO THE WRITER
+The exact framing the tool uses — plain language, no jargon, no corpus references the
+writer wouldn't know. Specific enough that a writer knows exactly which PS move broke
+their listener entry state and why changing it will change what the listener brings to
+the Q1's first beat. 2-3 sentences of example language the tool would actually output.
+
+SCRIPTS + EVIDENCE
+[Code — CPI — specific moves that triggered this failure, described precisely so the
+pattern is recognisable. Not just "the PS fails" but "Move 2 in RCPI5564 names
+Talia's wolf power directly — 'everyone knew she would be special' — closing the
+central question before the Q1 begins. The Q1 spends 18 beats trying to re-open a
+question the listener already considers answered ($9.21)."]
+
+STRUCTURAL FIX
+Can this failure be fixed by reordering or pruning the writer's existing PS moves?
+If yes: describe the specific fix — which move changes, what gets removed, and why
+that restores the entry state.
+If no: explain why the fix requires a different move type entirely — and what it
+needs to achieve, not what it should say (content is Mode 3).
+
+RELATED FAILURES
+Which other PS failure signatures does this one resemble or co-occur with? When both
+are present, which is the root cause? Which Q1 failure signatures (from 5B-3) does
+this PS failure tend to compound downstream? Cross-reference by name.
+```
+
+**PS extraction scope:** 62 winner extractions + 60 loser extractions in
+`beat_evaluator/data/ps_extractions/`. Winner patterns and loser failure signatures
+derive from this data. If AN = Base (no PS used), record as "Base (no PS)" with a
+note on what listener entry state the Q1 receives cold.
 
 *[Empty — derive in Phase 2]*
 
@@ -820,12 +908,19 @@ Continue reading beat pairs. Stop when learnings are confirmatory, not new.
 Target: enough ROF pairs that ROF patterns are as well-understood as FITP.
 
 **Phase 2 — Reference library construction**
-Three parallel workstreams, all must complete before Phase 3.
+Four workstreams, all must complete before Phase 3. Each is independent — they can run in any order or in parallel.
 **Data sources: see Section 5B DATA SOURCES block — mandatory reading before any Phase 2 agent is written.**
-1. **Winning pattern library (5B-1)** — read all winner `beat_tables/RCPI1234.json` files grouped by base; extract common beat structures; name winning templates per base.
-2. **Merge-point targets (5B-2)** — read each base's merge entry point from `script_cache/` at the q1_pct boundary in `inventory.json`; document required listener state per base.
-3. **Failure signature library + PS library (5B-3 + 5B-4)** — read all loser `beat_tables/` and winner `ps_extractions/` files; compare arcs; cluster failure patterns; build PS template library.
-Prerequisite for workstream 3: all loser PS extractions complete + sufficient loser coverage per base (target: 3–5 structurally distinct losers per base before synthesis).
+
+1. **Winning Q1 pattern library (5B-1)** — read all winner `beat_tables/` files grouped by base; find recurring beat structures, emotional arc shapes, listener state progressions; write named templates per base (ROF, FITP, Extended ROF).
+
+2. **Merge-point listener state targets (5B-2)** — read each base's merge entry point from `script_cache/` at the q1_pct boundary; document required listener state per base entry point format (5 sections per base, 3 bases). One-time read — not per-script.
+
+3. **Q1 failure signature library (5B-3)** — read all loser `beat_tables/` files; compare against winner tables within the same base; cluster Phase 1 failure instances with any new patterns; write named Q1 failure signatures.
+
+4. **PS pattern library — winners + losers (5B-4)** — read all winner `ps_extractions/` files for named PS winning patterns; read all loser `ps_extractions/` files for named PS failure signatures; map each PS pattern to its Q1 template pairing.
+
+Prerequisite for workstream 3: sufficient loser coverage per base (target: 3–5 structurally distinct losers per base).
+Prerequisite for workstream 4: all winner and loser PS extractions complete (status: 114 done, 1 pending RCPI6047 data error).
 
 **Phase 3 — Mode 1 build (LOCKED 2026-07-29)**
 
