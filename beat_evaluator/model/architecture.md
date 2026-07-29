@@ -34,6 +34,9 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 11 | **Mode 3 interaction loop: two-level response, two full tables.** During beat iteration, tool gives quick judgment + downstream check (not a full re-run) on each alternate beat. Full table re-runs exactly twice: (1) on original submission — diagnosis; (2) when arc fully passes — confirmation showing why each beat works. Nothing in between. | 2026-07-29 |
 | 12 | **Pre-workflow 7-point checklist (mandatory before every workflow launch).** Before starting any workflow, show the user all 7 points filled in for that specific workflow: (1) Exact scope — which scripts, how many, exclusions; (2) Agent structure — total agents, concurrency cap, tool call cap per agent, behaviour at cap; (3) What each agent does step by step — what is pre-computed vs fetched, what is written and where; (4) Failure handling — whether failed agents block others, what state is left, how failures surface; (5) Update/upload trigger — when inventory.json and sheet are updated, what happens if workflow crashes mid-phase; (6) Verification plan — file count check, how many scripts to spot-check and which; (7) What can go wrong — known failure modes and what manual follow-up looks like. Do NOT launch the workflow until the user gives explicit go-ahead after seeing these 7 points. | 2026-07-29 |
 | 13 | **Post-workflow verification: show full output for 2 scripts.** After every workflow completes, display the full output (complete JSON / extraction table) for 2 scripts — one from each group if the workflow had phases. This is mandatory, not optional. The user reviews these to confirm quality before the results are treated as done. | 2026-07-29 |
+| 14 | **Beat sequence representation: arc stages as structure, beat-level examples within each stage.** Templates use Opening / Midpoint / Pre-merge stages (not numbered positions) so they generalize across scripts with different beat counts. Within each stage, specific exemplar beats from real scripts show what achieves the required listener state. A writer checks: "by the end of my Opening stage, is my listener in this state?" — regardless of how many beats they used to get there. | 2026-07-29 |
+| 15 | **Phase 2 output: two files, organized by winner vs failure — not by workstream.** `winner_templates.md` = Q1 winning templates (5B-1) + winning merge targets (5B-2 success half) + PS winning patterns (5B-4 winner side). `failure_signatures.md` = Q1 failure signatures (5B-3) + wrong merge arrival states (5B-2 failure half) + PS failure signatures (5B-4 loser side). Both files need a table of contents — they will be long. Rationale: the tool reads one file when checking "does this arc succeed?" and the other when diagnosing "what broke?" — no cross-file lookups mid-evaluation. | 2026-07-29 |
+| 16 | **Phase 2 execution: grouped synthesis agents, one per base per workstream.** Each agent reads one base's files (not all bases at once) and produces output in the exact format specified in 5B-1/5B-2/5B-3/5B-4. Group size target: 10-20 scripts per agent. After each workstream completes, output is reviewed together before the next workstream starts. Total agents across all 4 workstreams: ~14. | 2026-07-29 |
 
 ---
 
@@ -911,16 +914,19 @@ Target: enough ROF pairs that ROF patterns are as well-understood as FITP.
 Four workstreams, all must complete before Phase 3. Each is independent — they can run in any order or in parallel.
 **Data sources: see Section 5B DATA SOURCES block — mandatory reading before any Phase 2 agent is written.**
 
-1. **Winning Q1 pattern library (5B-1)** — read all winner `beat_tables/` files grouped by base; find recurring beat structures, emotional arc shapes, listener state progressions; write named templates per base (ROF, FITP, Extended ROF).
+1. **Winning Q1 pattern library (5B-1) → `winner_templates.md`** — read all winner `beat_tables/` files grouped by base; find recurring beat structures using arc stages (Opening/Midpoint/Pre-merge) with beat-level exemplars within each stage; write named templates per base (ROF, FITP, Extended ROF). One synthesis agent per base.
 
-2. **Merge-point listener state targets (5B-2)** — read each base's merge entry point from `script_cache/` at the q1_pct boundary; document required listener state per base entry point format (5 sections per base, 3 bases). One-time read — not per-script.
+2. **Merge-point listener state targets (5B-2) → split across both files** — read each base's merge entry point from `script_cache/`; write the success half (required state + why it lands + diagnostic test) to `winner_templates.md`; write the failure half (wrong arrival states) to `failure_signatures.md`. One agent per base.
 
-3. **Q1 failure signature library (5B-3)** — read all loser `beat_tables/` files; compare against winner tables within the same base; cluster Phase 1 failure instances with any new patterns; write named Q1 failure signatures.
+3. **Q1 failure signature library (5B-3) → `failure_signatures.md`** — read all loser `beat_tables/` files; compare against winner tables within the same base; cluster Phase 1 failure instances with any new patterns; write named Q1 failure signatures. One synthesis agent per base.
 
-4. **PS pattern library — winners + losers (5B-4)** — read all winner `ps_extractions/` files for named PS winning patterns; read all loser `ps_extractions/` files for named PS failure signatures; map each PS pattern to its Q1 template pairing.
+4. **PS pattern library — winners + losers (5B-4) → split across both files** — PS winning patterns → `winner_templates.md`; PS failure signatures → `failure_signatures.md`. One agent for winner PS extractions, one agent for loser PS extractions.
+
+**Both output files require a table of contents at the top** — they will be long.
 
 Prerequisite for workstream 3: sufficient loser coverage per base (target: 3–5 structurally distinct losers per base).
 Prerequisite for workstream 4: all winner and loser PS extractions complete (status: 114 done, 1 pending RCPI6047 data error).
+Review output after each workstream before starting the next.
 
 **Phase 3 — Mode 1 build (LOCKED 2026-07-29)**
 
