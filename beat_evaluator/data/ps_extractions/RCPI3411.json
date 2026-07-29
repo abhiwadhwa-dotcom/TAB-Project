@@ -1,0 +1,48 @@
+{
+  "code": "RCPI3411",
+  "base": "rof",
+  "ps_number": "PS 3",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "My spirit wolf clawed her way from my chest. I was just a baby when they ripped her from me. Glowing, screaming, torn apart.",
+      "psychological_move": "This opening move delivers an image of extreme physical extraction — a spirit wolf being ripped from an infant's chest. The specificity of 'glowing, screaming, torn apart' is crucial: this is not metaphorical suffering but a literal act of magical violence against something intrinsic. By opening in medias res at the moment of the theft, the PS creates instant high-stakes context without biographical preamble. The listener's first impression is of a wrong being committed, not of a character's circumstances — the act of violation precedes everything else, which means the listener's first instinct is outrage before they even know who Talia is.",
+      "pov": "Talia",
+      "question": "Opens: What was ripped from her, and who did it?",
+      "listener_state": "The listener is placed inside an act of violence before they have any context. The visceral image — wolf clawing from chest, an infant at the center of it — creates immediate protective instinct. Talia's first-person voice ('my spirit wolf,' 'ripped her from me') puts the listener inside the experience rather than watching it from a distance. They are carrying a single sharp question: what happened to this baby and who would do this?"
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Alpha Edward watched, cruelty curling his lips. My own uncle.",
+      "psychological_move": "Two short sentences doing maximum damage. The first names the perpetrator and describes his emotional state as pleasure — he didn't merely allow this, he watched with cruelty curling his lips. The second sentence — 'My own uncle' — is a betrayal-of-blood statement. Its isolation as a complete sentence forces the listener to sit with the family relationship. The cruelty is not from an enemy or stranger but from the person in line to protect her after her parents. This transforms the act from 'danger' to 'betrayal,' which is a more emotionally corrosive harm — it closes off the natural escape route (family as safety) before the story even starts.",
+      "pov": "Talia",
+      "question": "Opens: Why would her own uncle do this to an infant?",
+      "listener_state": "The listener now carries two simultaneous reactions — the visceral wrong of Move 1 and the new horror of betrayal by blood. The brevity of 'My own uncle' functions as a gut punch precisely because it leaves no room for softening or explanation. The listener wants an answer to how family could do this."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "He stole my wolf so I could never rise, never claim my mate, never awaken the power buried in my blood.",
+      "psychological_move": "This is the motive declaration. The anaphora ('never... never... never...') enumerates three specific foreclosures in ascending order of narrative importance: social standing, romantic destiny, and latent power. The phrase 'power buried in my blood' is the most load-bearing — it reveals that she is not merely a victim but a suppressed force, someone with something large enough to be worth stealing. The motive structure reframes the violence of Move 1: the act was not random cruelty but calculated suppression. The uncle didn't steal her wolf out of malice — he stole it out of fear of what she could become.",
+      "pov": "Talia",
+      "question": "Opens: What power does she carry? Will she ever claim her mate?",
+      "listener_state": "The listener now understands the architecture of the story. The act in Move 1 wasn't senseless — it was strategic theft to prevent something larger. This makes Talia a protagonist with something to reclaim, not merely a victim to be rescued. The listener is now invested in the recovery arc across all three foreclosed futures: rise, mate, power."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "But my wolf never forgot. She returned to me in shadow and fog. A whisper, a warning.",
+      "psychological_move": "The 'but' performs a reversal: the wolf, though stolen, persisted. 'In shadow and fog' signals that the connection is diminished — she returned not in full power but as a ghost of herself — yet she returned. The progression 'a whisper, a warning' suggests the wolf has been communicating across the barrier of the theft, guiding without being able to act fully. This moves the narrative from pure tragedy to resistance — the stolen thing refuses to be entirely gone, and has been working from inside the theft the whole time.",
+      "pov": "Talia",
+      "question": "Opens: How will her wolf guide her to reclaim what was taken?",
+      "listener_state": "The listener gets the first note of hope. The wolf's persistence is the emotional fulcrum of the PS — it prevents the setup from feeling like pure victimhood. Something has been fighting back the whole time, even if only as a whisper. The listener is now holding the question of how a diminished, shadow-form wolf can help restore three foreclosed futures."
+    },
+    {
+      "move_number": 5,
+      "verbatim_text": "Only she could help reclaim what Edward stole. My mate, my power, my destiny. Only she could break the curse he cast upon my birth.",
+      "psychological_move": "This is the narrative contract. 'My mate, my power, my destiny' mirrors the triple foreclosure of Move 3 ('never claim my mate / never awaken the power / never rise') — each stolen thing is now named as something to be recovered. The symmetry is structural and satisfying: Move 3 listed what was taken, Move 5 lists what will be reclaimed. The final clause — 'the curse he cast upon my birth' — elevates the stakes to a cosmic level. The wolf theft is now framed as a curse cast at birth, which makes the restoration arc a story of breaking destiny's inversion — not merely escape from abuse but the undoing of a designed suppression.",
+      "pov": "Talia",
+      "question": "Closes: Why was her wolf stolen? (Confirmed — uncle's power-threat suppression.) Opens into Q1: How does her persisting wolf guide her toward her mate and the reclaiming of her power?",
+      "listener_state": "The listener enters Q1 carrying a clear recovery frame. The wolf theft is the central wound; the restoration arc — mate, power, destiny — is explicitly promised. They understand that Talia is not merely suffering but is the subject of a calculated suppression scheme against something large. The phrase 'the curse he cast upon my birth' leaves them wondering what made a newborn threatening enough to justify this — a specific question that Q1 will begin to answer. Emotional posture: invested in the restoration arc, carrying protective anger at the uncle, and curious about what made Talia powerful enough to threaten his reign before she could even speak."
+    }
+  ]
+}

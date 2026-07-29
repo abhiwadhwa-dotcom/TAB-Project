@@ -1,0 +1,40 @@
+{
+  "code": "RCPI3963",
+  "base": "fitp",
+  "ps_number": "PS 2",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "move_number": 1,
+      "verbatim_text": "They say only Lunas can glimpse their fates in the sacred mirror. So what happens when a wolfless, omega servant stands before that very mirror and sees the impossible?",
+      "psychological_move": "This move works by establishing a social rule and immediately weaponizing it as a setup for rupture. The first sentence is delivered as received wisdom ('They say') — an unchallengeable fact of the world. The second sentence is a rhetorical question rather than a narrated statement — it does not answer but invites. By framing Talia's situation as the question itself, the PS recruits the listener as a participant in the mystery rather than an observer of it. The word 'impossible' carries the structural weight: the mirror showed her something that by the laws of this world it should not have shown her, and the listener is being asked to care about what that was.",
+      "pov": "Narrator",
+      "question": "Opens: What does the wolfless servant see in the mirror?",
+      "listener_state": "The listener has been given the world's rule and its violation in two sentences. They are oriented into the hierarchy (Lunas vs. wolfless omega servants) and immediately confronted with its rupture. The rhetorical question format pulls them into active curiosity — they are not being told a story, they are being asked to follow the answer to a question they've been handed."
+    },
+    {
+      "move_number": 2,
+      "verbatim_text": "Talia was never meant to touch the mirror. She had no wolf. No rank. No right. But the moment her hand brushed the glass, a new fate awakened.",
+      "psychological_move": "The triple disqualification — 'no wolf, no rank, no right' — compresses her status into three blunt negations. Each one names a different dimension of exclusion: biological, social, moral. The staccato rhythm strips rank down to absence. The hard reversal — 'But the moment her hand brushed the glass, a new fate awakened' — is the pivot the entire PS is built on. The word 'awakened' works on two levels simultaneously: the mirror's magic activated (a literal awakening) and something in Talia herself was changed by the contact (a fatedness awakening). The listener can read both at once.",
+      "pov": "Talia",
+      "question": "Opens: What fate awakened? What did she see?",
+      "listener_state": "The listener is now fully inside the paradox: the least qualified person in this world touched the most powerful object in it, and something changed. 'A new fate awakened' is a promise with a before and an after. The listener is carrying the question of what the mirror showed her, and they understand that whatever it was, it has already altered the trajectory of her life."
+    },
+    {
+      "move_number": 3,
+      "verbatim_text": "Now Talia returns to the Red Moon pack, haunted by what she saw. Her stepsister, enraged and convinced her destiny was stolen, plots to make her pay.",
+      "psychological_move": "This move does two things simultaneously: it tells the listener the mirror encounter is in the past (Talia has already returned, the vision is already inside her), and it introduces an antagonist whose motive is jealousy framed as righteous dispossession. The stepsister's belief that 'her destiny was stolen' is a specific framing choice — it makes the rivalry a zero-sum fate competition, not arbitrary cruelty. If the mirror showed something to Talia, then by the stepsister's logic, that destiny belonged to her and Talia stole it. This gives the antagonist a coherent (if wrong) grievance, which makes her more dangerous than a bully motivated by mere dislike.",
+      "pov": "Narrator",
+      "question": "Maintains: What did Talia see? Opens: Will the stepsister destroy her before she can understand what the vision means?",
+      "listener_state": "The listener now holds present-tense danger alongside the unresolved mirror mystery. Talia is being hunted while she is still carrying an unexplained vision. The listener is tracking two threads simultaneously: the meaning of what the mirror showed and whether she'll survive long enough to act on it."
+    },
+    {
+      "move_number": 4,
+      "verbatim_text": "Far to the north, the realm's fiercest Alpha breathes in a scent his wolf refuses to forget. She's out there. His mate. And he'll cross any border to claim her.",
+      "psychological_move": "The POV shift to Damon is a structural reveal — the listener now holds information Talia doesn't have. Somewhere, the most powerful Alpha in the realm is already locked on to her scent. The phrase 'his wolf refuses to forget' is precise: the wolf's stubbornness makes the pursuit instinctive and therefore inevitable, not a choice Damon can override. The closing three sentences build in staccato to a declaration: 'She's out there. His mate. And he'll cross any border to claim her.' There is no qualifier, no 'might.' The word 'any' makes the pursuit absolute. This transforms the story's trajectory from reactive (Talia being hunted by a stepsister) to double-motion: one force threatening her, one force drawn to her — and they will converge.",
+      "pov": "Narrator",
+      "question": "Opens: When do they meet? When Damon finds the girl the scent belongs to, will it be Talia?",
+      "listener_state": "The listener enters Q1 carrying two approaching forces — the stepsister's threat and Damon's inevitable pursuit — plus the unresolved mirror vision. They know more than Talia knows (Damon is already tracking her scent), which creates dramatic irony: the listener is watching a convergence already in motion. Emotional posture: anticipatory tension, wanting the moment the three threads (mirror vision, stepsister's plot, Damon's tracking) collide. They are not wondering whether Damon will find her — they are waiting for when."
+    }
+  ]
+}
