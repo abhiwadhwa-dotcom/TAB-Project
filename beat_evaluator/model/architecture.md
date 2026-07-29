@@ -34,7 +34,7 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 11 | **Mode 3 interaction loop: two-level response, two full tables.** During beat iteration, tool gives quick judgment + downstream check (not a full re-run) on each alternate beat. Full table re-runs exactly twice: (1) on original submission — diagnosis; (2) when arc fully passes — confirmation showing why each beat works. Nothing in between. | 2026-07-29 |
 | 12 | **Pre-workflow 7-point checklist (mandatory before every workflow launch).** Before starting any workflow, show the user all 7 points filled in for that specific workflow: (1) Exact scope — which scripts, how many, exclusions; (2) Agent structure — total agents, concurrency cap, tool call cap per agent, behaviour at cap; (3) What each agent does step by step — what is pre-computed vs fetched, what is written and where; (4) Failure handling — whether failed agents block others, what state is left, how failures surface; (5) Update/upload trigger — when inventory.json and sheet are updated, what happens if workflow crashes mid-phase; (6) Verification plan — file count check, how many scripts to spot-check and which; (7) What can go wrong — known failure modes and what manual follow-up looks like. Do NOT launch the workflow until the user gives explicit go-ahead after seeing these 7 points. | 2026-07-29 |
 | 13 | **Post-workflow verification: show full output for 2 scripts.** After every workflow completes, display the full output (complete JSON / extraction table) for 2 scripts — one from each group if the workflow had phases. This is mandatory, not optional. The user reviews these to confirm quality before the results are treated as done. | 2026-07-29 |
-| 14 | **Arc stages as structure; required emotional outcomes at stage boundaries; beats are illustrative paths — not requirements.** Templates use Opening / Midpoint / Pre-merge stages (not numbered positions) so they generalize across scripts with different beat counts. Each stage specifies: (1) the required character emotional outcome at the END of that stage; (2) the required listener emotional outcome at the END of that stage; (3) why that state enables the next stage to work; (4) illustrative beat paths from winner scripts that commonly produce that state — examples, never requirements; (5) the stage transition signal — the emotional shift that marks the stage complete. The tool checks: "did this arc arrive at the required character and listener state by the end of each stage?" — not "did these specific beats appear?" A writer can achieve the required state through completely different beats than any winner script used. | 2026-07-29 |
+| 14 | **Arc stages as structure; PS Stage feeds Opening Entry; Entry/Progression/Exit per stage for both character and listener; beats are illustrative paths — not requirements.** Templates have a PS Stage (pre-Q1) plus three Q1 stages: Opening / Midpoint / Pre-merge. PS Stage captures: LISTENER entry state at Q1 beat 1 (from PS exit state) and CHARACTER entry state at Q1 beat 1 (from beat table beat 1 underlying_emotion). Each Q1 stage specifies CHARACTER ARC and LISTENER ARC, each with Entry / Progression / Exit: Entry chains from the previous stage's Exit (or from PS Stage for Opening); Progression is the specific emotional shift that amplifies stakes within the stage; Exit is the required state at stage end. Stages chain: Opening Exit → Midpoint Entry → Midpoint Exit → Pre-merge Entry → Pre-merge Exit = merge arrival state. Beat paths are illustrative (examples of what commonly produces the required state) — never requirements. The tool checks: "did this arc arrive at the required character and listener state at each stage boundary?" | 2026-07-29 |
 | 15 | **Phase 2 output: two files, organized by winner vs failure — not by workstream.** `winner_templates.md` = Q1 winning templates (5B-1) + winning merge targets (5B-2 success half) + PS winning patterns (5B-4 winner side). `failure_signatures.md` = Q1 failure signatures (5B-3) + wrong merge arrival states (5B-2 failure half) + PS failure signatures (5B-4 loser side). Both files need a table of contents — they will be long. Rationale: the tool reads one file when checking "does this arc succeed?" and the other when diagnosing "what broke?" — no cross-file lookups mid-evaluation. | 2026-07-29 |
 | 16 | **Phase 2 execution: grouped synthesis agents, one per base per workstream.** Each agent reads one base's files (not all bases at once) and produces output in the exact format specified in 5B-1/5B-2/5B-3/5B-4. Group size target: 10-20 scripts per agent. After each workstream completes, output is reviewed together before the next workstream starts. Total agents across all 4 workstreams: ~14. | 2026-07-29 |
 
@@ -348,105 +348,168 @@ arc shapes repeat, what beat sequences reliably deliver forward-lean urgency at 
 
 ```
 Template [Letter] — [Name]
+Scripts in this template: [list all codes]
 
 WHAT THIS TEMPLATE ACHIEVES
-Full paragraph (3-4 sentences) explaining the psychological mechanism. Not "it builds
-anticipation" but WHY this specific arc creates forward-lean urgency — what the listener
-is holding, what they are waiting for, and why arriving at the merge in that state makes
-the base moment land. Detailed enough that a writer can understand the principle, not
-just the pattern.
+Full paragraph (4-6 sentences) explaining the psychological mechanism precisely. Not
+"it builds anticipation" but WHY this specific arc creates forward-lean urgency — what
+the listener is holding, what they are waiting for, what specific irony or tension is
+being engineered, and why arriving at the merge in that state makes the base moment land.
+Detailed enough that a writer can understand the principle, not just the pattern.
+
+PS STAGE
+
+PS patterns present: [name the PS POV patterns and emotional frames that appear across
+scripts in this template — e.g. "Damon-compulsion frame (X scripts), fated-mate reveal
+(Y scripts)"]
+
+LISTENER entry state at Q1 beat 1 (from PS exit state): [4-5 sentences. What state does
+the PS deliver the listener into at Q1 beat 1? What specific question are they holding?
+What do they know vs. what are they uncertain about? What are they watching for in the Q1?
+Detailed enough to distinguish from a near-miss listener entry state.]
+
+CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion): [3-4 sentences.
+What emotional state is the character actually in when the story begins? What does she
+feel, know, believe, expect about her situation? What is her relationship to her
+circumstances — resigned, fighting, unaware? This is the character state the Q1 opening
+beats must work with.]
+
+Cold start — listener (Base scripts with no PS): [2-3 sentences. What does the listener
+enter with when there is no PS — no prior framing, starting from zero? If no Base scripts
+in this template, write "None in this template."]
+
+---
 
 ARC STAGES
 
 Opening Stage:
 
-REQUIRED CHARACTER OUTCOME: The specific emotional state the character must be in at the
-END of the Opening stage — not what happens during Opening but what state the character
-has arrived at. Detailed enough to distinguish from a near-miss state. 2-3 sentences.
+CHARACTER ARC:
+  Entry: [3-4 sentences. Chains from PS STAGE CHARACTER entry — this is where the
+  character begins. What specific emotional state is she in at Q1 beat 1? What does she
+  know, believe, expect? What is her relationship to her situation? Specific enough to
+  distinguish from similar-sounding states.]
 
-REQUIRED LISTENER OUTCOME: The specific emotional state (question held, what they are
-watching for, what they are leaning toward) the listener must be in at the END of the
-Opening stage. The tool checks every submitted arc against this. Detailed enough that
-two similar states (e.g. dread-irony vs resigned empathy) are clearly distinguishable.
-3-4 sentences minimum.
+  Progression: [4-5 sentences. The specific emotional shift that happens WITHIN Opening
+  that amplifies stakes. What triggers it? What was the character's state before this
+  shift, and what is it after? Why does this shift matter — what does it establish that
+  Midpoint needs?]
 
-WHY THIS ENABLES MIDPOINT: What does the Midpoint stage need from this Opening state
-to work? What would collapse in the Midpoint if the listener arrived in a different
-state? 2-3 sentences.
+  Exit: [3-4 sentences. The specific state the character must be in at the END of Opening.
+  Not what she does, but what she is. Detailed enough that a wrong exit state is clearly
+  distinguishable from the required one.]
 
-ILLUSTRATIVE PATHS: Beat patterns from winner scripts that commonly produce this state.
-These are examples of how winners achieved it — not requirements. A writer can produce
-the same state through entirely different beats. List 3-5 patterns with a brief
-explanation of what each does to the listener state and why it produces the required outcome.
+LISTENER ARC:
+  Entry: [4-5 sentences. Chains from PS STAGE LISTENER entry — what the PS delivered.
+  What specific question is the listener holding at Q1 beat 1? What do they know that the
+  character doesn't? What are they leaning toward? For cold-start scripts: what does beat 1
+  establish from nothing?]
 
-STAGE TRANSITION SIGNAL: The specific emotional shift in the listener that marks Opening
-complete and Midpoint beginning. Not a specific beat — an emotional event. 1-2 sentences.
+  Progression: [4-5 sentences. The specific knowledge or question shift that deepens the
+  listener's lean within Opening. What new information or signal arrives? What was the
+  listener's state before this shift, what is it after? What tension is now active that
+  wasn't at entry?]
+
+  Exit: [4-5 sentences. The specific state the listener must be in at the END of Opening.
+  What question are they holding? What are they watching for? What must NOT have been
+  resolved or closed? Detailed enough to distinguish from near-miss states.]
+
+WHY THIS ENABLES MIDPOINT: [3-4 sentences. What does Midpoint need from this Opening
+exit state to work? What would collapse in Midpoint if the listener and character arrived
+in different states?]
+
+ILLUSTRATIVE PATHS: [4-6 beat patterns from winner scripts that commonly produce the
+required Opening exit states. For EACH path: (1) describe the specific beat pattern;
+(2) explain what it does to both character and listener state and why it produces the
+required exit state; (3) note which scripts use this path. Minimum 4 sentences per path.
+These are examples — not requirements.]
+
+STAGE TRANSITION SIGNAL: [2-3 sentences. The specific emotional shift that marks Opening
+complete and Midpoint beginning. Not a beat — an emotional event.]
 
 ---
 
 Midpoint Stage:
 
-REQUIRED CHARACTER OUTCOME: [same structure as Opening stage]
+CHARACTER ARC:
+  Entry: [chains from Opening CHARACTER Exit — 3-4 sentences]
+  Progression: [4-5 sentences. What shifts within Midpoint for the character? What does
+  she receive, experience, or do that changes her state? What does this establish for
+  Pre-merge?]
+  Exit: [3-4 sentences. Required character state at Midpoint end.]
 
-REQUIRED LISTENER OUTCOME: What has shifted since Opening. What the listener is now
-holding that they weren't at the start. What specific question is now active and
-deepening. 3-4 sentences minimum.
+LISTENER ARC:
+  Entry: [chains from Opening LISTENER Exit — 3-4 sentences confirming the state carried in]
+  Progression: [4-5 sentences. What deepens the listener's forward lean within Midpoint?
+  What new tension, question, or knowledge arrives? What shifts in what they are waiting for?]
+  Exit: [4-5 sentences. Required listener state at Midpoint end — what they are carrying
+  into Pre-merge.]
 
-WHY THIS ENABLES PRE-MERGE: What does the Pre-merge stage need from this Midpoint state
-to work? What would collapse in the Pre-merge if the listener arrived in a different
-state? 2-3 sentences.
+WHY THIS ENABLES PRE-MERGE: [3-4 sentences. What does Pre-merge need from this Midpoint
+exit? Why is this state the right setup for the final beats before merge?]
 
-ILLUSTRATIVE PATHS: [same structure as Opening stage]
+ILLUSTRATIVE PATHS: [same depth as Opening — 4-6 paths, 4 sentences each]
 
-STAGE TRANSITION SIGNAL: [same structure as Opening stage]
+STAGE TRANSITION SIGNAL: [2-3 sentences. What marks Midpoint complete.]
 
 ---
 
 Pre-merge Stage:
 
-REQUIRED CHARACTER OUTCOME: [same structure]
+CHARACTER ARC:
+  Entry: [chains from Midpoint CHARACTER Exit — 3-4 sentences]
+  Progression: [4-5 sentences. What is the character doing/experiencing in the final beats
+  before merge? How does her state in these final beats set up the merge moment?]
+  Exit: [4-5 sentences. The character state at the EXACT moment of merge — what she knows
+  or doesn't know. This is the character state the base entry point receives.]
 
-REQUIRED LISTENER OUTCOME: Exactly what the listener is carrying into the merge — the
-specific open question, the specific emotional posture, the specific thing they need
-the base to answer. This is the state that 5B-2 defines as the merge-point target.
-4-5 sentences minimum.
+LISTENER ARC:
+  Entry: [chains from Midpoint LISTENER Exit — 3-4 sentences]
+  Progression: [4-5 sentences. How does forward lean intensify in the final beats? What
+  specific urgency is building?]
+  Exit: [5-6 sentences. The exact state the listener is in at merge — what specific question
+  are they holding, what are they leaning toward, what must the base answer? This is the
+  merge arrival state 5B-2 defines as the target. Detailed enough that the tool can check
+  any arc against it and know whether it delivers this state. Most important field in the
+  template.]
 
-WHY THIS STATE MAKES THE BASE LAND: What does the base entry point do to a listener
-who arrives in exactly this state? What does it deliver that they were waiting for?
-What is the mechanism connecting arrival state to the base moment's effect? 3-4 sentences.
+WHY THIS STATE MAKES THE BASE LAND: [4-5 sentences. What does the base entry point do
+to a listener who arrives in exactly this state? What does it deliver that they were
+waiting for? Why does this specific arrival state make the base moment feel inevitable?]
 
-ILLUSTRATIVE PATHS: [same structure — beat patterns from winner scripts that commonly
-build this arrival state, illustrative not prescriptive]
+ILLUSTRATIVE PATHS: [4-6 paths, 4 sentences each — beat patterns that commonly build
+this arrival state, illustrative not prescriptive]
+
+---
 
 UNDERLYING MECHANISM
-A full paragraph explaining WHY this sequence works at a psychological level. Not a
-summary of the beats but the principle behind them — what the listener's brain is
-doing as these beats unfold, why the specific ordering matters, why variation from
-this sequence produces a different (weaker) listener state. This is what the tool
-uses to justify to a writer why their arc is or isn't achieving the same effect.
+[6-8 sentences. The psychological principle behind why this entire arc works. Not a
+summary of the beats but what the listener's brain is doing as the arc unfolds. Why does
+this specific sequence of state changes create forward-lean urgency? What would happen if
+the order were different? What specific irony, tension, or question is being engineered,
+and how is it sustained from Opening Entry to Pre-merge Exit?]
 
 WHAT BREAKS THIS TEMPLATE
-Specific patterns that writers attempt when trying this template but fail — not generic
-errors but the precise mistakes that look like this template but aren't. 2-3 concrete
-patterns with brief explanation of what goes wrong in each.
+[For each of the 3 stages, name 1-2 specific wrong moves writers make when attempting this
+template that look structurally correct but break the required character or listener state.
+For each wrong move: (1) what the writer does; (2) why it looks like the right move;
+(3) what character/listener state it actually produces instead; (4) why that wrong state
+cannot be recovered from in subsequent stages. Minimum 4 sentences per wrong move.]
 
-EXEMPLAR SCRIPTS
+CANONICAL EXEMPLAR
+[1 script — code, CPI, and a full paragraph (6-8 sentences) on why this is the cleanest
+clearest instance of the template. What specifically does it demonstrate? What makes it
+the right reference when the tool says "compare this script"?]
 
-CANONICAL EXEMPLAR: [1-2 scripts — code, CPI, and a full note on what makes this the
-clearest, cleanest instance of the template with no noise. This is what the tool cites
-when giving feedback: "your arc diverges from this template at the Midpoint — compare
-[CODE] which is the canonical form." One paragraph minimum per canonical script.]
+SUPPORTING SCRIPTS
+[Each remaining script — code, CPI, 2-3 sentences on what specific aspect or sub-variant
+this script demonstrates.]
 
-SUPPORTING SCRIPTS: [Remaining scripts — code, CPI, one sentence on what specific
-variant or aspect of the template this script demonstrates]
-
-PAIRED PS PATTERN (from 5B-4)
-Which PS families align with this Q1 template and why — what the PS needs to establish
-before the Q1 starts, and how it sets up the listener to receive the Opening stage's
-required character and listener state correctly.
-Which PS families conflict with this template — what mismatch they create between
-the PS's delivered listener entry state and the Opening stage's required listener
-outcome, and why that gap breaks the arc before the Q1 begins.
+PAIRED PS PATTERN
+[4-5 sentences. Which PS families/POV patterns align with this Q1 template — what does
+the PS establish that the Opening Entry State requires? Which PS families conflict — what
+mismatch do they create between PS exit state and Opening Entry requirement, and why does
+that gap break the arc before the Q1 even begins?]
 ```
 
 This is the tool's primary reference: when a writer submits beats, the tool finds which
