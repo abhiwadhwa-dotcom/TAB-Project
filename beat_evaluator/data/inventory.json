@@ -3911,8 +3911,9 @@
     "cpi": 7.75,
     "spend": 155.0,
     "link": "https://drive.google.com/open?id=1HwK_UcBDG9Rs53FrKvJh9cIl02ybAWCHzjPKEn4_3Mo",
-    "ps_status": "Pending \u2014 data error",
-    "ps_note": "CSV column AN says PS 3 but document only has PS 00, PS1, PS2. Column AO text (Matilda narrative) matches none of them \u2014 likely references a different script. Needs human investigation."
+    "ps_status": "Base \u2014 no PS",
+    "ps_note": "Script ran as base (PS 00: Produce Base Script as is). CSV column AN says PS 3 \u2014 data error in CSV.",
+    "ps_number": "Base"
   },
   {
     "code": "RCPI6061",
