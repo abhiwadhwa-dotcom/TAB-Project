@@ -3381,7 +3381,9 @@
     "cpi": 8.13,
     "spend": 146.29,
     "link": "https://drive.google.com/open?id=1z3ONiCfvSy8wWPS9Q87CabXB081oXn61wpdLb-XHUKI",
-    "ps_status": "Pending"
+    "ps_status": "Done \u2014 PS extracted",
+    "ps_number": "PS 3",
+    "ps_note": "CSV column AN had typo \"PS 9\"; correct PS is PS 3 (confirmed by exact match with document text)"
   },
   {
     "code": "RCPI5435",
@@ -3909,7 +3911,8 @@
     "cpi": 7.75,
     "spend": 155.0,
     "link": "https://drive.google.com/open?id=1HwK_UcBDG9Rs53FrKvJh9cIl02ybAWCHzjPKEn4_3Mo",
-    "ps_status": "Pending"
+    "ps_status": "Pending \u2014 data error",
+    "ps_note": "CSV column AN says PS 3 but document only has PS 00, PS1, PS2. Column AO text (Matilda narrative) matches none of them \u2014 likely references a different script. Needs human investigation."
   },
   {
     "code": "RCPI6061",

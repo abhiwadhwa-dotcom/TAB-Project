@@ -1,0 +1,44 @@
+{
+  "code": "RCPI5430",
+  "base": "fitp",
+  "ps_number": "PS 3",
+  "ps_number_note": "CSV column AN says 'PS 9' — confirmed CSV typo. PS 3 text matches column AO exactly.",
+  "ps_status": "Done — PS extracted",
+  "moves": [
+    {
+      "verbatim_text": "Alpha Edward thinks I'm illiterate because I'm a wolfless omega nobody.\n\nHe has no clue I am fated to the most powerful alpha.",
+      "psychological_move": "This opening deploys a two-beat dramatic irony structure. The first sentence establishes the antagonist's contemptuous misread of Talia — 'illiterate' and 'wolfless omega nobody' are dehumanizing compound labels that tell us how the world sees her. 'Alpha Edward thinks' is the operative phrase: his certainty is the setup for the reversal. The second sentence fires the reversal immediately: 'He has no clue' — his certainty is exposed as ignorance, and 'fated to the most powerful alpha' is the secret the listener now shares with Talia. This creates an instant insider coalition: the listener knows what Edward does not, which generates protective investment and a pleasurable sense of privileged knowledge. The pairing of 'nobody' with 'fated to the most powerful alpha' is the PS's core paradox — maximum social worthlessness and maximum cosmic significance inhabiting the same person.",
+      "pov": "Talia",
+      "question": "Opens: What happens when Edward finds out? When will the fate be revealed?",
+      "listener_state": "The listener is immediately positioned as a secret-keeper alongside Talia. They feel the injustice of Edward's contempt and the pleasure of knowing he is wrong. The dramatic irony is active from sentence two — the listener is already rooting for Talia's hidden status to be revealed."
+    },
+    {
+      "verbatim_text": "Edward says I will serve till the day I die.\n\nPrincess Marcy promises she will kill me once she fulfills her destiny.",
+      "psychological_move": "This move escalates from social dismissal to explicit death threats, and does so through direct speech — both antagonists are quoted making active promises about Talia's fate. The shift from 'thinks' (Edward's arrogant assumption in Move 1) to 'says' and 'promises' (active declarations) converts contempt into explicit, stated threat. 'Till the day I die' frames Talia's entire future as servitude, while Marcy's promise makes that future even shorter. 'Once she fulfills her destiny' is the key phrase: it implies Marcy believes her destiny is already certain, and that Talia's death is a scheduled consequence of it. This locks two antagonists as active forces with stated intentions against Talia, maximizing threat before any resolution is offered.",
+      "pov": "Talia",
+      "question": "Maintains: Will Talia survive? How can she escape two antagonists with explicit kill intentions?",
+      "listener_state": "The listener has moved from insider pleasure (Move 1) to alarm. Two separate antagonists with two separate stated intentions to end Talia's life or freedom. The listener is now tracking both threats simultaneously and holding the dissonance between Talia's cosmic fate (Move 1) and her immediate mortal danger (this move)."
+    },
+    {
+      "verbatim_text": "Because this is her story. Not mine.",
+      "psychological_move": "This is the most formally compressed move in the PS — two fragments, five words total. 'Because this is her story' renders Marcy's logic in free indirect speech: Marcy believes she is the protagonist, the destined Luna, the main character. The devastating reply — 'Not mine' — is Talia speaking in her own defiant voice for the first time, but not to assert her own story; rather, to confirm that she currently has no story at all. The sentence does triple work: it shows Talia's self-awareness about her subordinate position, it names the central narrative competition of the show (whose story is this?), and it plants the implicit question that the entire script will answer. The minimalism of the construction makes it land like a blade — there is nothing extraneous here, just the essential contradiction.",
+      "pov": "Talia",
+      "question": "Maintains: Whose story is this really? When does Talia's story begin?",
+      "listener_state": "The listener feels the sharp pathos of Talia's self-erasure. 'Not mine' is not a complaint but a flat acceptance that is somehow more devastating than protest would be. This fragment plants the central question the show must answer: when does Talia claim her own story? The listener is now specifically tracking the inversion of the narrative hierarchy — when Marcy's certainty becomes Talia's triumph."
+    },
+    {
+      "verbatim_text": "So why did the Werewolf Tome of Secrets reveal its secrets to me?\n\nWhy did it show me a prophecy about a wolfless omega who is destined to marry Princess Marcy's fiance?",
+      "psychological_move": "This move introduces the inciting object — the Werewolf Tome of Secrets — and executes a rhetorical pivot from statement to question. Talia stops declaring and starts asking, which is a formal shift that marks the transition from established situation to active mystery. 'Tome of Secrets' is an explicit category of forbidden knowledge: a text that holds what others are not supposed to know. The fact that it 'revealed its secrets to me' — to the wolfless omega nobody — is the PS's central miracle, and Talia frames it as a genuine question rather than a triumphant fact. The second question makes the prophecy content explicit: 'a wolfless omega... destined to marry Princess Marcy's fiance.' The content of the prophecy is its own dramatic irony — the person the prophecy describes is obviously Talia, but she is presenting it as an external discovery rather than a self-identification, which is a more interesting and humble narrative stance.",
+      "pov": "Talia",
+      "question": "Opens: What does this prophecy mean for Talia? How did the Tome choose her? What will happen when Marcy finds out?",
+      "listener_state": "The listener experiences a double activation: the prophecy confirms what Move 1 hinted at (fated to the most powerful alpha) and now names the specific form of the fate (marriage). The rhetorical questions create forward pull — Talia is not explaining, she is wondering aloud, and the listener wonders with her. The stakes have escalated from personal survival to cosmic narrative."
+    },
+    {
+      "verbatim_text": "Alpha Damon.\n\nThe fiercest alpha the werewolf realm has ever known.",
+      "psychological_move": "This closing move names the show's central male figure for the first time, and does so across two lines in deliberate isolation. 'Alpha Damon.' stands alone — a single noun phrase, no verb, no qualifier — which gives it the weight of announcement. Then the follow-up line provides the superlative context: 'the fiercest alpha the werewolf realm has ever known.' The absolute superlative ('ever known,' not 'currently,' not 'among the most') establishes him at the maximum scale of the show's power hierarchy. The placement is calculated: it arrives after the prophecy's content has been revealed, so the listener now understands simultaneously who is coming AND that this specific person has been prophesied for Talia. The two-line structure mimics a drumroll and a reveal, converting the earlier abstract phrase 'most powerful alpha' into a specific named individual who is already en route. The PS closes on his name as the last word, orienting everything that follows toward his arrival.",
+      "pov": "Narrator",
+      "question": "Opens: When does Damon arrive? What happens when the prophecy meets reality?",
+      "listener_state": "The listener lands in a state of high anticipation and wish-fulfillment activation. The PS has established: Talia is cosmically destined for the most powerful alpha; that alpha is Damon; Damon is the fiercest in existence; and Talia currently has two antagonists threatening her survival. The prophecy creates a guarantee — not of comfort, but of narrative inevitability — and the listener's forward investment is fully primed. The contrast between 'wolfless omega nobody' (how the world sees Talia) and 'fated to the fiercest alpha the realm has ever known' (what the PS reveals) is the emotional engine: the listener knows the gap between these two realities must close, and they intend to stay until it does."
+    }
+  ]
+}
