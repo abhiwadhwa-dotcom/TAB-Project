@@ -956,9 +956,9 @@ Four workstreams, all must complete before Phase 3. Each is independent — they
 
 2. **Merge-point listener state targets (5B-2) → split across both files** — read each base's merge entry point from `script_cache/`; write the success half (required state + why it lands + diagnostic test) to `winner_templates.md`; write the failure half (wrong arrival states) to `failure_signatures.md`. One agent per base.
 
-3. **Q1 failure signature library (5B-3) → `failure_signatures.md`** — read all loser `beat_tables/` files; compare against winner tables within the same base; cluster Phase 1 failure instances with any new patterns; write named Q1 failure signatures. One synthesis agent per base.
+3. **Q1 failure signature library (5B-3) → `failure_signatures.md`** — read all loser `beat_tables/` files; for each failure signature, identify: at which stage boundary the arc failed to produce the required emotional state, what wrong state it produced instead, what the listener is holding (and not holding) at merge as a result, and why that wrong arrival state means the base moment cannot land; cluster Phase 1 failure instances with any new patterns from the full loser set; write named Q1 failure signatures. One synthesis agent per base.
 
-4. **PS pattern library — winners + losers (5B-4) → split across both files** — PS winning patterns → `winner_templates.md`; PS failure signatures → `failure_signatures.md`. One agent for winner PS extractions, one agent for loser PS extractions.
+4. **PS pattern library — winners + losers (5B-4) → split across both files** — winner PS patterns: identify what listener entry state each PS family delivers to the Q1 Opening stage, and which Opening stage required listener outcomes each pattern sets up correctly vs. conflicts with → `winner_templates.md`; loser PS failure signatures: identify what wrong listener entry state each failure pattern delivers, and why that entry state breaks the Opening stage's required listener outcome before the Q1 begins → `failure_signatures.md`. One agent for winner PS extractions, one agent for loser PS extractions.
 
 **Both output files require a table of contents at the top** — they will be long.
 
