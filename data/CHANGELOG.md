@@ -5,6 +5,37 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-30 — SESSION 3] — SESSION CLOSE — winner_templates.md quality pass complete (Tiers 4/5/6/7); now 2110 lines**
+
+Beat Evaluator session. 16-agent sequential workflow. Key outcomes:
+
+1. **Tier 4 — Illustrative Paths expanded across all templates:**
+   - ROF Templates A/C/D/E/F/G: Midpoint Paths expanded from 2 → 4-5 per template (RCPI-grounded, no invented paths). Each path traces to a distinct Q1 beat pattern observed in source beat tables.
+   - FITP T2/T3/T4: Opening+Midpoint+Pre-merge Paths expanded from 2 → 4 per stage (RCPI-grounded). T5 paths already at 3/3/4 — unchanged.
+
+2. **Tier 5 — Template E Pre-merge LISTENER ARC Progression:**
+   - Expanded from 3 generic sentences → 6 sentences with RCPI3213/RCPI5981/RCPI3313 variant-specific detail.
+   - Covers oracle-chant variant (ordinary servitude + unexplained bone-vibration), misdirected-mobilization variant (Talia still bleeding while Damon rides toward wrong woman), and countdown variant (30-day ticking clock + scent-activation tracking).
+
+3. **Tier 6 — ROF-F Opening LISTENER ARC expansion:**
+   - Entry/Progression/Exit expanded from 1-2 sentences → 3 full paragraphs each with RCPI5956/RCPI6370/RCPI6088 variant-specific content.
+   - Pre-merge LISTENER ARC Entry: 1 sentence → 3-4 sentences with per-variant specificity.
+
+4. **Tier 7 — ROF-G Opening LISTENER ARC expansion:**
+   - Entry/Exit: 1 sentence each → 3-4 sentences each, grounded in RCPI3256 (identity-mystery/necklace) and RCPI2470 (ring/15-year-theft).
+
+5. **FITP T2/T3/T4/T5 LISTENER ARC fields:**
+   - All 9 fields per template (Entry/Progression/Exit × 3 stages) expanded to RCPI-grounded paragraph depth matching T1 standard.
+
+**winner_templates.md line count progression:** 2042 → 2110 (+68 lines, 111 insertions / 43 replacements of thin fields).
+
+**Beat table state (3b):** 128/128, no mismatches. Clean.
+**Inventory status (3c):** Unchanged from session 2. 128 Done, 284 Pending, 173 SKIP.
+
+**Next session:** Phase 2 remaining workstreams — 5B-2 (Merge targets per template), 5B-3 (Failure signatures from 59 loser beat tables), 5B-4 (PS patterns from ps_extractions/).
+
+---
+
 **[2026-07-30 — SESSION 2] — SESSION CLOSE — winner_templates.md quality pass complete (Tiers 1–3); now 2042 lines**
 
 Beat Evaluator session (continuation of 2026-07-30 session 1). Key outcomes:
