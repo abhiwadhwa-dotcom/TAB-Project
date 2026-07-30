@@ -5,6 +5,25 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-30] — SESSION CLOSE — ROF winner Q1 template synthesis complete; winner_templates.md now ROF + FITP combined (1984 lines)**
+
+Beat Evaluator session. Key outcomes:
+
+1. **ROF winner Q1 templates built** — 7 templates (A–G) synthesised from 37 ROF winner scripts (30 PS + 7 Base). 25 distinct Q1 concepts (near-twin groups: RCPI2173/2174, RCPI1919/2245, RCPI2246/2325, RCPI2064/2157, RCPI3213/3313, RCPI6088/6975, RCPI3215/3251/3283). Templates: A (Myth-Birth + Sacred Act + Pre-Answered Prayer), B (PS-Only Ellipsis / Withheld Inciting Scene), C (In-Media-Res Inciting Collision + Damon Compulsion Trail), D (Accumulated Origin Arc + Passive Forced-Errand Convergence), E (Dual-POV Oracle/Prophecy Intercut), F (Damon-Compulsion / Dream-Scent Recognition Arc), G (Stolen Inheritance + Active Retrieval + Threshold Discovery).
+2. **FITP What Breaks sections expanded** — T2/T3/T4/T5 What Breaks expanded to full depth: 2 wrong moves per stage (6 per template), each with all 6 points (what writer does, why looks right, exact character state, exact listener state, cascade failure, why unrecoverable). T1 unchanged (already correct).
+3. **FITP structural fixes applied** — T3 CHARACTER ARC Opening Entry corrected (was describing Damon's state, now correctly describes Talia's); T4 Pre-merge Illustrative Paths added (T4-E through T4-H); T5 Pre-merge Illustrative Paths added (T5-G through T5-J); T3 Pre-merge "Same as T2" cross-reference replaced with T3-specific paths; T3/T4 Supporting Scripts expanded.
+4. **winner_templates.md now combined** — 1984 lines: 7 ROF templates (lines 34–1161) + 5 FITP templates + 2 variants (lines 1162–1984). Assembled manually via Python to bypass 32K agent output token limit.
+5. **Workflow infrastructure improvements** — Three critical failure patterns identified and resolved this session:
+   - **180s timeout** (single agent accumulating 37 scripts' response text): fixed with 4 parallel batch agents (~10 scripts each, cap 30 each). Validated — all 4 completed cleanly.
+   - **API connection drop mid-synthesis**: handled with clean resume (synthesis-only re-run); no data loss.
+   - **32K output token limit on assembly**: bypassed with Python `cat` assembly (reads both source files, writes combined output without LLM generation).
+6. **Phase 2 workstream 5B-1 complete** — Q1 winner templates done for both ROF and FITP. Remaining Phase 2 workstreams: 5B-2 (merge targets), 5B-3 (failure signatures), 5B-4 (PS patterns).
+
+**Beat table state (3b):** 128/128, no mismatches.
+**Inventory status (3c):** 128 Done total (53 Winner Pass + 59 Loser Pass + 16 pair entries), 284 Pending, 173 SKIP.
+
+---
+
 **[2026-07-29 — SESSION 2] — SESSION CLOSE — Loser PS extraction complete (60/62); RCPI3411 + RCPI3963 manually recovered; RCPI5430 CSV typo fixed; RCPI6047 data anomaly flagged**
 
 Beat Evaluator session. Key outcomes:

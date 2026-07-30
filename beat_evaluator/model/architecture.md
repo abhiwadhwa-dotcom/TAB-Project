@@ -1,7 +1,7 @@
 # TAB Beat Evaluator — Architecture
 
-**Status:** Phase 1 COMPLETE — 128 beat tables (62 winners, 66 losers). Moving to Phase 2.
-**Last updated:** 2026-07-28
+**Status:** Phase 2 IN PROGRESS — workstream 5B-1 (Q1 winner templates) COMPLETE: `winner_templates.md` 1984 lines, 7 ROF templates (A–G, 25 concepts) + 5 FITP templates + 2 variants (13 concepts). Remaining: 5B-2 (merge targets), 5B-3 (failure signatures), 5B-4 (PS patterns).
+**Last updated:** 2026-07-30
 **Location:** `beat_evaluator/model/` — separate from Diagnostic Tool in `diagnostic/model/`
 
 **PHASE START RULE (LOCKED 2026-07-28):** Before starting any phase, show the user the complete
