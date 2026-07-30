@@ -5,6 +5,28 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-07-30 — SESSION 2] — SESSION CLOSE — winner_templates.md quality pass complete (Tiers 1–3); now 2042 lines**
+
+Beat Evaluator session (continuation of 2026-07-30 session 1). Key outcomes:
+
+1. **Tier 1 — CPI values filled:** 17 `[CPI: N/A]` placeholders replaced with live CPI from inventory.json. 7 ROF exemplar annotations (format: `CANONICAL EXEMPLAR: RCPIXXXX [CPI: $X.XX]`); 10 FITP supporting script annotations (format: `RCPIXXXX [CPI: $X.XX]:`). T1 placeholder format had em-dash variant — required two separate regex patterns to catch both.
+
+2. **Tier 2 — ROF ARC field depth restored:** Templates E, F, G had compressed ARC fields (single-sentence entries instead of the 3–6 sentence, script-referenced standard set by Template A). Fixed via sequential workflow agents:
+   - Template F: 8 compressed fields expanded + Midpoint WM2 + Pre-merge WM2 added
+   - Template E: 5 compressed fields expanded + Midpoint WM2 added
+   - Template G: 4 compressed Midpoint ARC fields expanded
+
+3. **Tier 3 — FITP What Breaks expansion to full depth (6 WMs per template, 2 per stage):** All 5 FITP templates now have 6 wrong moves each. Pre-Tier 3 counts: T1=4 (brief 3–4 sentence WMs), T2=5, T3=4, T4=3, T5=4. Post-Tier 3: all at 6, all at T2 depth (200–400 word prose paragraphs, 5 dimensions per WM: writer mistake + why right, exact character state, exact listener state, cascade failure, why unrecoverable). T1 required both expansion of existing 4 WMs AND 2 new additions — existing WMs were 3–4 sentences vs the 200–400 word standard.
+
+4. **winner_templates.md line count progression:** 1984 (session 1 close) → 2010 (after Tier 2) → 2042 (after Tier 3).
+
+**Beat table state (3b):** 128/128, no mismatches. Clean.
+**Inventory status (3c):** 128 Done (53 Winner Pass + 59 Loser Pass + 16 pair entries), 284 Pending, 173 SKIP.
+
+**Remaining quality work (Tier 4):** Illustrative Paths — all ROF templates missing Pre-merge Paths (0 for all); Midpoint Paths undercounted (2 each); FITP T2/T3/T4 Opening Paths undercounted (2 each). All additions must be source-grounded from beat tables — no invented paths.
+
+---
+
 **[2026-07-30] — SESSION CLOSE — ROF winner Q1 template synthesis complete; winner_templates.md now ROF + FITP combined (1984 lines)**
 
 Beat Evaluator session. Key outcomes:
