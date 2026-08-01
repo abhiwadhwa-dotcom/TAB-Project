@@ -27,6 +27,11 @@
 - V1 — Fear Ritual / Extreme Compression (standalone observed variant)
 - V2 — Standalone observed variant
 
+### Merge Targets (base entry gates — 5B-2)
+- ROF — Kitchen Entry (Marcy slaps Talia)
+- ROF — Towel Delivery Entry (Talia finds Marcy with Damon)
+- FITP — Hospital Entry ("constant soft beeps are soothing")
+
 ---
 
 ## ROF WINNER TEMPLATES
@@ -2108,3 +2113,256 @@ Why it's the control case: RCPI3295 represents the baseline against which all ot
 
 *END OF FITP WINNER Q1 TEMPLATE LIBRARY*
 *ROF section: NOT PRESENT — rof_templates_raw.md was missing from scratchpad at assembly time. To be added when ROF synthesis is complete.*
+
+---
+
+## MERGE TARGETS
+
+*5B-2: Per-base merge entry gates. One entry per distinct base merge scene. This is the tool's pass/fail gate — did the writer's arc arrive in the state the base requires to land? Read alongside the Pre-merge LISTENER ARC Exit in each template (Q1-side view); this section is the base-side view.*
+
+*Note on file split (Locked Decision 15): Sections 1–6 and 8 of each entry belong here (winner_templates.md). Section 7 (WHAT WRONG ARRIVAL LOOKS LIKE) will be migrated to failure_signatures.md when 5B-3 is built.*
+
+---
+
+### ROF — Kitchen Entry (Marcy Slaps Talia)
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The ROF kitchen entry opens at the Royal Pack Kitchen, mid-day. The base reads:
+
+> *In the kitchen, on the other side of the estate, Talia froze mid-step. The bucket in her hand slipped, crashing to the ground. Water spread across the stone floor, but she didn't move. Her breath caught. Her fingers trembled. She didn't know why. But something inside her…something long buried…was waking up. A pulse. A whisper. A name without sound.*
+
+Then:
+
+> *Princess Marcy entered the room to see the mess that Talia had made, the floor covered in dirty mop water. Her jeweled hand cracked across Talia's face, carving a ring-shaped bruise into her cheek. Blood spilled from Talia's mouth and pooled onto the kitchen floor. "Clean it up," Marcy ordered.*
+
+This is the ROF base's earliest available entry point — the first directly witnessed act of physical cruelty against Talia inside the base itself, before the dinner scene, before Damon's full arrival at Red Moon, before the towel delivery. As a receiving vessel, the kitchen entry serves a specific function: it anchors the listener inside Talia's body-level reality at the exact moment when Damon has crossed Red Moon territory and something in her is stirring without her knowledge. The scene is not a romantic moment — it is a power demonstration (Marcy strikes without justification, at a slave with no recourse) and a cosmic signal that goes unnamed in Talia's experience. The slap is the base's moral keynote: this is what the world has been, and whatever the Q1 installed, the base will now begin answering it with the full weight of this world intact.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+At the kitchen merge, Talia must be in pure servant-mode — completing assigned tasks in the kitchen with willed ordinary endurance. She is scrubbing, cleaning, or moving through the domestic machinery of Red Moon Pack without expectation or strategic thought. Her body registers the pre-cognitive stirring (the dropped bucket, the frozen step, the pulse that has no name) but her conscious mind does not know what it means. What she must NOT know: that Damon has arrived, that she is connected to him, that her stirring is the bond trying to heal. She must not be in a state of anticipation about any Alpha or about any change in her circumstances. The more routine and involuntary her experience in the kitchen, the more explosive the slap lands as the first beat of something much larger beginning to move — because the listener reads her ordinary endurance against everything they are holding from Q1.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at the kitchen slap must be in forward-lean urgency — not grief, not resignation, and not diffuse empathy for Talia's suffering. The urgency must be directed toward a specific "watch for X" question or a forward-pointed irony, not a general hope that fate will eventually intervene. The specific forward thread can take several forms, but in every confirmed winner it resolves to one of two constructions: either the listener holds a mechanism (they know WHY Damon cannot stay away — the mate bond, a compulsion he cannot override) and is watching for the moment proximity makes it undeniable; or they hold a withheld outcome (they know Damon WILL fall for Talia in impossible circumstances) and are watching to see how. What must NOT already be in play: the listener cannot be holding grief as their primary emotional posture from a witnessed bond destruction (RCPI3191, $8.97 — the loser that lands at this entry carrying "fate never forgets" as its only forward signal after opening with bond severance). RCPI2325 ($3.87, kitchen entry, Q1=0.4%) confirms the required state through PS-only delivery: "even the strongest Alpha can't resist the pull of his true mate — no matter how forbidden." RCPI2246 ($3.67, kitchen entry, Q1=0.3%) confirms via the spoiler-frame variant: "I never imagined an Alpha would fall for me, not while being pleasured by the princess." JUN251355 ($2.87, kitchen entry, Q1=7.7%) confirms via a stolen-destiny arc that gives the listener a specific injustice thread and forward-lean question rather than a grief frame.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+A listener arriving in forward-lean urgency experiences the kitchen slap as the first beat of the cosmic machinery starting to move — not as more of the same cruelty. The slap is Marcy exerting dominance at the exact moment the listener knows (or suspects) that dominance is already cosmically forfeit. If the listener holds Damon's compulsion ("he can't resist the pull"), then Marcy striking Talia is charged with the listener's knowledge that this woman is striking the one person who will undo her. If the listener holds a withheld "how" question (outcome declared, mechanism withheld), the slap is the first scene of the story they need to see play out. The base's subsequent beats — Damon's arrival at dinner, the freesia scent reaching him, the towel delivery, the door opening on "Marcy on her knees" — arrive to a listener who is watching every beat as either confirmation or delay of the forward thread they are holding. Without forward-lean urgency at the kitchen entry, the base becomes a grief-confirmation sequence: the slap confirms cruelty, the dinner scene confirms power differentials, and the listener is carried along on a tide of witnessed injustice with no specific question pulling them forward. The difference between forward-lean and grief arrival determines whether the base reads as the answer to a question or as documentation of a problem.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The kitchen entry has a specific handover requirement: the final Q1 beat must not itself be an emotional descent. The kitchen slap is a shock event with no preparation in the scene — Marcy enters, strikes, leaves. The bridge from Q1 to base cannot rely on scene continuity; it relies entirely on the listener's orientation at the moment of cut. In PS-only scripts (RCPI2325, RCPI2246), the handover mechanism is the PS frame itself — the PS pre-loads the orientation and the kitchen slugline is the first line of base, so there is no Q1 beat to bridge. In scripts with substantive Q1s, the final Q1 beat must either (a) plant a specific forward question that the kitchen scene begins to answer, (b) deliver a fate-directed movement that makes Talia's presence in the kitchen feel like a placed piece, or (c) close on a signal that something cosmic is in motion — not on a grief or resignation beat. The specific requirement: the last Q1 emotional register the listener holds must be curiosity, urgency, or anticipation, not mourning. If the last Q1 beat is a hope-crushing cycle (RCPI6994) or an explicit power-destruction (RCPI3191), the slap lands into a grief container and does not receive the required urgency.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+The ROF base has two distinct entry points: kitchen (early entry) and towel (late entry — "There was Marcy. On her knees. Between Damon's legs."). The kitchen entry occurs before the dinner scene; the towel entry occurs after the full dinner arc, after Damon has been inside Red Moon Pack for hours. The primary signal for which variant a Q1 is targeting is Q1 content: a Q1 that ends before Damon's dinner scene, or that does not include Damon's movement through the pack toward Red Moon, is targeting the kitchen entry; a Q1 that runs through Damon's arrival, the dinner, and ends at a towel-delivery mechanism is targeting the towel entry. PS-only Q1s (Q1 at or near 0%) always target the kitchen entry — the base open is the first thing the listener sees after the PS. A Q1 accidentally targeting the wrong variant typically happens when the writer runs a full arrival arc in Q1 expecting a mid-base entry but writes Q1 to end at a kitchen-level beat rather than a towel-delivery beat; the listener then enters the base at the kitchen but with listener state engineered for the towel's more charged payoff and the kitchen's quieter cruelty reads as a letdown. The clean diagnostic: does the Q1's last beat assume a listener who knows Damon is physically present and already in the pack house, or one who knows only that he is on his way?
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+*[→ will migrate to failure_signatures.md in 5B-3]*
+
+**Wrong arrival type 1 — Grief frame (RCPI3191, $8.97):** The writer opens Q1 by showing Talia and Damon as adults already bonded, then has an Oracle sever the bond on screen — silver threads of light, Talia screams "No!", Damon roars "Talia!" The listener's first emotional experience is watching a love be destroyed before they have any investment in it. The forward signal is only abstract: "fate never forgets." At the kitchen entry, the listener is holding grief + muted hope with no specific forward thread. The slap confirms that Talia's world is cruel, but there is nothing specific to watch for — only a vague promise of reversal. Marcy striking Talia becomes one more beat in a pattern of loss rather than the beginning of a cosmic correction.
+
+**Wrong arrival type 2 — Survival/dread frame (RCPI5954, $14.28):** The writer opens with Talia near-dying in a rogue wolf attack engineered to force her wolf to awaken. The wolf test explicitly fails on screen. Talia is saved by an unrecognized Damon, then ordered to deliver towels while still recovering. Her dominant emotion at the merge point is dread: "Please don't let him be in his room." The listener is holding survival relief and disconnected curiosity about the mysterious black wolf. The kitchen slap — or in this case, the towel merge — lands into a listener whose last installed frame is compliance-and-hope-to-go-unnoticed. No mechanism has been established, no forward question has been planted; the listener watches Talia try to complete a task without incident.
+
+**Wrong arrival type 3 — Hope-crushing plan frame (RCPI6994, $7.61):** The writer builds a Q1 around Talia's plan to engineer Marcy's romance with Damon. The Q1 runs through multiple hope-crush cycles: Talia hopes, tries, gets punished, retreats to numbness, receives an unexpected opening, tries again. By the kitchen entry, the listener has watched her declare "hope is the most dangerous thing I can feel" and retreat to numbness. The final listener state is grief + muted hope with no specific mechanism or thread. The slap reads as another confirmation of the pattern, not as the opening beat of the answer. Despite a reasonably constructed PS (dramatic irony + plan), the Q1's repeated hope-crushing erases the PS's forward lean.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+The tool tests correct vs. near-miss arrival by examining the final two to three pre-merge beats for one signal: **is the listener holding a specific conditional question or a forward-pointed irony?** A conditional question has a trigger condition: "when Damon reads the letter," "when his wolf senses her scent," "when the compulsion fires at full proximity." A forward-pointed irony has a declared outcome and a withheld mechanism: "Damon will fall for her — how?" Both generate forward-lean urgency. Neither is present in grief arrival, plan arrival, or survival arrival. The secondary test is register: if the penultimate Q1 beat is a resignation beat, a hope-crushed beat, or a "choosing numbness as self-protection" beat, the listener cannot recover forward-lean urgency in one final beat — the register is already set. Correct arrival scripts consistently show either (a) the listener receiving a fate-directed movement in the final Q1 beat (Talia approaching a threshold she was compelled toward, not chosen), or (b) the listener arriving cold via a PS that pre-loaded the question, with the kitchen as the first story beat. Near-miss failure: a Q1 that delivers a forward-lean question at beat 8 but then runs two additional beats of grief or resignation — the listener exits Q1 in the register of the last beat, not the peak beat.
+
+*Kitchen entry confirmed winners: RCPI2325 ($3.87, Q1=0.4%), RCPI2246 ($3.67, Q1=0.3%), JUN251355 ($2.87, Q1=7.7%)*
+*Kitchen entry confirmed losers: RCPI3191 ($8.97, Q1=22.6%), RCPI6994 ($7.61, Q1=18.2%)*
+*Kitchen vs towel comparison: Pairs 5, 6, and 7 in beat_learnings.md*
+
+---
+
+### ROF — Towel Delivery Entry (Talia Finds Marcy with Damon)
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The towel delivery scene is the later, more charged of the two ROF base entry points. In RCPI3251, the setup is minimal and brutal: Anna forces the errand as a cruel joke — "You're going to deliver towels to Alpha Damon's room." Talia flinches, takes the towels, and walks. "Without another word, she took the towels and hurried off, every step dragging her closer to the Alpha's quarters and whatever fate awaited her behind that door." The discovery is immediate: "When Talia entered the room, she froze. Damon was in his room. But he wasn't alone. There was Marcy. On her knees. Between Damon's legs."
+
+In RCPI2173, the approach is more elaborate but the threshold moment is structurally identical: "She eased the cracked door open, clutching the towels like a shield, praying she could leave them and disappear unnoticed. But the moment her foot crossed the threshold, the world tilted."
+
+This scene achieves something the kitchen slap cannot: it delivers the mate-recognition shock inside an intimate, unguarded space. Talia has not arrived at a public dining hall where roles are performed; she has walked into Damon's private room at the exact moment of his most compromised, explicit entanglement with Marcy. The visual disclosure — Marcy's position, the candlelit guest suite, the political intimacy on display — is a maximum-contrast delivery device. The listener's question is not simply "what will Damon do when he sees her?" but "what does she do with what she sees?" The kitchen entry gives the base room to breathe; the towel entry drops the listener into the question at full force.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+Talia must arrive at the towel-delivery threshold in pure servant-mode: executing a forced errand with willed ordinary endurance, nothing more. She knows Damon is somewhere in the building; she does not know he is in this specific room, and she does not know Marcy is with him. The emotional state that must be active at the threshold is not anticipation, not romantic curiosity, and not dread specifically about this encounter — it is the undifferentiated dread of someone who has been sent somewhere she did not choose to go and wants only to complete the task without drawing attention. In RCPI3251: "every step dragging her closer." In RCPI2173: "praying she could leave them and disappear unnoticed."
+
+What must not be present: any specific expectation about what is behind the door. A Talia who suspects Damon and Marcy are together, or who has been told the Alpha has a female visitor, arrives at the threshold with prior framing — and the visual shock ("the world tilted") requires no prior framing at all. The coercive mechanism of the errand — she was pushed here by the people who have always tried to erase her — must not be converted into agency; she is not retrieving something, she is complying. This compliance posture is exactly what makes the visual shock land with maximum force: the universe delivers her to the most significant moment of her life through the mouth of a bully ordering her to carry towels.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener must arrive at the towel delivery holding one of two specific forward-lean structures, depending on the Q1 template: either the full accumulated weight of dramatic irony (knowing who is behind the door while Talia does not), or the active tracking of a compulsion they have watched build through Damon's POV. In both cases the listener's posture is forward-lean urgency focused on a specific "watch for" moment, not comfort or resolved safety.
+
+For irony-structured Q1s (Templates A, D): the listener knows that the omegas forcing the errand are accidentally delivering Talia to her destiny — "None of them realized they were serving a far greater purpose" (RCPI7000, beat 13). Their anticipation is almost unbearable because they know what Talia doesn't, and every step she takes toward the door is loaded with everything they have accumulated since the opening. RCPI7000 produces this correctly: the listener enters the towel approach carrying the full prophecy, the witch-severed bond, Edward's hubris, Damon's nightly freesia dreams — all of it focused on one final approach beat. RCPI3251 also arrives here correctly despite running no PS: the stolen-identity Q1 produces its own version of this irony through the deathbed necklace, and the listener carries the stolen-destiny ledger into the towel approach.
+
+For compulsion-structured Q1s (Templates C, F): the listener arrives having watched Damon's recognition fire at the moment Talia crossed his space, and they are tracking what the compulsion does when proximity becomes unavoidable. RCPI2173 delivers this: the listener has watched Damon's body respond to Talia's presence before the base, so the towel scene lands on a listener who has already seen the compulsion fire and is watching for the moment it cannot be managed.
+
+What must not be present in the listener: resignation, avoidance-mirroring, or the sense that the most dramatic thing has already happened.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+A listener who arrives at the towel delivery in the required forward-lean state receives the scene as the specific delivery of what their Q1 built toward. The visual — "Marcy. On her knees. Between Damon's legs." — is not simply shocking; it is the precise, ironic answer to the question the listener has been carrying. For irony-structured listeners, Talia is walking into the room where the man who is her cosmic answer is entangled with the woman who stole her destiny, and neither of them knows who she is. The visual shock fires inside that irony, which means it lands not as dismay but as the exact pivot the listener needed: the convergence is happening now, through the worst possible door, in the most charged possible way.
+
+The towel scene's specific psychological mechanism is threshold ambush: Talia crosses the door as a servant completing a task and the world tilts. The word "tilted" (RCPI2173) captures exactly what this does to a listener in the right state — not the smooth entry of a romantic meeting but a sudden, disorienting collision with something the story has been building toward. The candlelight and velvet and the position of Damon in the chair ("like a fallen king") make the space register as power-infused before Marcy is even visible. Then Marcy's position lands. Then Damon's eyes snap to Talia. The sequence operates in three beats that each arrive before the listener has processed the prior one.
+
+This is why the towel entry outperforms the kitchen entry for a Q1 that has properly built the listener's state: the kitchen gives the base more room but distributes the charge across a longer arc; the towel entry compresses it into one threshold crossing.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The last Q1 beat before the towel delivery must establish the errand-forcing as a coercive act — Talia did not choose to go; she was pushed. The specific element the final Q1 beat must deliver is the coercive mechanism made visible: Anna's cruelty, a superior's command, a cruel joke sending her toward the Alpha's quarters. This is not accidental detail. The coercive mechanism is what makes the irony complete: the people trying to suppress or humiliate Talia are the instrument that delivers her to her destiny's starting point.
+
+In RCPI3251, the bridge is beat 13: "Anna's lips twisted into a cruel smirk. 'You're going to deliver towels to Alpha Damon's room.'" The next beat is the threshold crossing. In RCPI7000, the bridge is explicit at the narrative level: "None of them realized they were serving a far greater purpose." The final Q1 beat names the coercive mechanism and allows the listener to feel the irony before the door opens.
+
+What the final Q1 beat must not do: allow Talia to choose the errand herself, or show her approaching the door with any specific foreknowledge about what she will find. If Talia volunteers, or if she has been told Damon is there, the coercive mechanism fails and the irony goes flat. The handover requires: (1) forced errand clearly established, (2) Talia in motion, (3) listener ahead of her by the maximum possible margin.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+The ROF base has two entry points: the kitchen slap (early entry — Anna's jeweled hand cracking across Talia's face, the standard base opening) and the towel delivery (late entry — the guest suite discovery). These are structurally different merge targets, and a Q1 is not free to claim the towel entry without earning it.
+
+The towel entry is the correct target when the Q1 has established a full coercive-errand mechanism that terminates at the guest suite: Talia has been sent somewhere specific, by a named agent of cruelty, with a defined object (towels), toward a room the listener knows is Damon's. The final Q1 beat must be the errand itself — not the kitchen, not the dining hall, but the corridor leading to the guest quarters. When the Q1's final location is the packhouse corridor or the servant staircase, the towel entry is the logical merge; when the final location is the kitchen or the dining hall, the kitchen slap is the target.
+
+A Q1 accidentally targets the kitchen entry when it builds its approach beats around the dinner scene, the public arrival of the Alpha, or Marcy's behavior at the feast — contexts that all belong to the kitchen-slap base opening, not the later towel scene. The risk of mismatch is highest in Q1s that establish Damon's presence in a public hall (Template F variants using grand hall convergence): if the Q1 closes with Damon and Talia in the same public space, the base's first kitchen scene is the natural extension; a Q1 that closes with Talia alone in a corridor holding towels is targeting the later entry.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+*[→ will migrate to failure_signatures.md in 5B-3]*
+
+**Wrong Arrival 1 — Altitude Collapse:** Q1 contains a genuine high-drama peak — rogue wolf attack, supernatural revelation, major confrontation — but then resolves to a three-day time-skip and the towel errand assigned as recovery chore. The errand follows the collapse rather than being the direct continuation of urgency. The listener arrives holding survival relief + emotional descent to mundane servant routine, not forward-lean urgency. The shock lands but cannot convert the listener's state — the base has to do all the work of re-establishing urgency that the Q1 gave up. (RCPI5954: high-drama rogue wolf peak → three-day hospital wing → towel errand → "Please don't let him be in his room." CPI $14.28.)
+
+**Wrong Arrival 2 — Avoidance State:** The Q1 makes Talia's hope for the errand explicit — she prays or hopes or wills that Damon will not be in the room. The listener mirrors Talia's posture at the threshold: hoping for absence rather than leaning toward collision. When Talia is hoping for absence, the listener enters the base hoping for absence — which is the exact opposite of the forward-lean state the visual shock requires. The base then delivers the opposite of what the listener was hoping for, and the shock registers as a disappointment of the wrong expectation rather than as the arrival of a charged moment the listener was leaning toward.
+
+**Wrong Arrival 3 — Pre-Framed Discovery:** A beat before the errand tells Talia (or shows the listener) that Damon and Marcy are together in the guest suite. Talia then approaches the door carrying that knowledge. The "world tilted" quality of the threshold crossing requires genuine no-foreknowledge on Talia's part; if she knows what she is walking toward, the door-opening is entry into an expected scene rather than a disorienting collision with the unexpected. The visual delivers correctly ("Marcy. On her knees.") but the threshold ambush has been pre-discharged.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+The tool should check three signals in the final two or three pre-merge beats to confirm correct arrival state:
+
+**Signal 1 — Errand-forcing agent is present and named.** The final pre-merge beats must show a specific other character (Anna, Luna Layla, a named superior) assigning the towel delivery as a command or cruel joke. If Talia chooses the errand herself — or no agent is named — the coercive mechanism is absent and the irony structure collapses.
+
+**Signal 2 — Talia's final emotional state is neutral compliance, not dread-of-encounter.** The Q1's last beat before the door must carry willed-ordinary-endurance, not the explicit hoping-for-absence pattern (no "please don't let him be there," no stated desire to avoid the encounter). Neutral compliance allows the base's visual shock to land as threshold ambush; dread-of-encounter converts the shock into confirmation of feared worst case.
+
+**Signal 3 — Listener state is forward-lean, not resolution or resignation.** The beat immediately before the door should carry the listener's most recent forward-lean cue — a narrator beat noting cosmic irony ("None of them realized they were serving a far greater purpose"), or the last confirmation of the compulsion trail (scent recognition still active), or the weight of the stolen-destiny ledger still unresolved. If the beat before the door is neutral world-building or descending-altitude servant routine with no forward-lean signal, the listener is in the wrong state regardless of what the rest of the Q1 built.
+
+A Q1 passes this gate when all three signals are present. A Q1 with Signal 2 absent (explicit avoidance state) fails the gate unconditionally — the final listener posture at the threshold is mirrored from Talia's, and avoidance cannot be converted by the visual alone.
+
+---
+
+### FITP — Hospital Entry ("constant soft beeps are soothing")
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The FITP base opens at the moment Talia regains consciousness after a near-fatal beating:
+
+> *[Interior, Pack Hospital, Hospital Room with bed and Machines, Day]*
+>
+> *The next conscious memory were the constant soft beeps…*
+>
+> *Edward's beating left me lying in the hospital, my body broken and spirit barely holding on.*
+>
+> *[Exterior, Pack Alley, a narrow stone corridor between pack quarters, dim torches flicker as footsteps echo in uneasy silence, Night]*
+>
+> *At the very same time, Alpha Damon was searching the entire pack. Searching for the girl whose face matched the one from his dreams. The girl he had seen in the cavern. The girl the Seer had spoken of in a prophecy long ago. He didn't know her name yet. But he knew his purpose. To find her. To save her from the humiliation she endured. And to fulfill the mission fate had brought him for.*
+>
+> *[Interior, Pack Hospital, Hospital Room with bed and Machines, Day]*
+>
+> *After four endless days, I slowly came back to my senses.*
+
+The base then continues: hospital discharge, a doctor's cryptic warning ("you might notice something different — it's not medical"), a mirror in the hallway where Talia sees a violet left eye and a silver streak in her hair, return to the dungeon where her room has been mysteriously cleaned and a new bed installed, and eventually Luna Layla assigning her to deliver fresh towels to Alpha Damon's room. Talia approaches that door with a single prayer: *"Please don't let him be in his room."*
+
+This sequence functions as the FITP base's psychological receiving vessel. It accepts listeners arriving in any state of high Q1-loaded urgency and channels that urgency into an extended ordinary-mode approach sequence. Every beat of the base — the hospital's calm, the doctor's gentleness, the transformed dungeon room, the coerced towel errand — operates as an irony amplifier for a listener who already holds something Talia does not: a specific, charged expectation about what this Alpha visit means. The ROF base enters at a different register — immediately placing Damon and Talia in the same room (kitchen or hall scene) — with far less ordinary runway before the collision. The FITP hospital entry deliberately delays that collision by routing through ordinary servant life, so that every step of the delay is charged with what the listener carries rather than what Talia feels.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+Talia at the hospital entry must be in a state of pure recovering survival: she is alive, she knows it with relief and faint disbelief, and her one active concern is leaving the hospital before "the Alpha finds me outside the dungeon." She has no awareness that Damon is searching the pack for her specifically. She does not know his name connects to the man whose wolf she may have glimpsed in a vision, or whose scent she may have caught in passing. She is not experiencing the hospital stay as the beginning of anything — she is experiencing it as an interruption in her endurance, and her mind is already planning how to return to work without being noticed.
+
+What Talia must NOT know or feel at this entry: any awareness that Damon recognized her (whether in a hall scene, through a scent moment, or from a dream); any positive anticipation about the Alpha's visit to the pack; any sense that the transformation evidence she discovers in the hospital mirror is connected to him or to her impending encounter. The transformation (violet eye, silver hair) is permissible — RCPI3793 and RCPI4488 include it as part of the base's own delivery — but Talia must experience it as an inexplicable personal phenomenon, not as a signal whose meaning she has decoded. Arriving with any of these states pre-installed collapses the base's recognition architecture before it can fire.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at "constant soft beeps" must hold one specific forward-lean question that the base will eventually answer, plus a dread-irony gap in which they carry information Talia does not. The exact question varies by template, but its structure is constant: something was set in motion in the Q1 that the base will be the space to complete, and the listener is the only person holding that knowledge.
+
+In T1 scripts (Prophetic Dream — RCPI3793, RCPI4488), the listener holds: *"How does this specific contemptuous man — who just dismissed Marcy, whose wolf just fired on a slave he cannot name — become what she prayed for?"* The dread-irony is maximum: Talia's hospital prayer ("I have to leave before the Alpha finds me") runs directly against the listener's knowledge that Damon is at that moment searching the pack for her. In T5 scripts (Structural Injustice — RCPI5761, $4.52), the listener holds a specific corrective urgency: the stolen scent gloves, the corrupted oracle verdict, the hijacked cosmic selection — the universe's mechanism chose correctly and the establishment stole the result. In T2/T3 scripts, the listener holds Sylvie mid-introduction — they entered the base with Sylvie's first words still unfinished, and they are watching the hospital and dungeon scenes to understand when Sylvie will speak again. In all five templates, the absolute requirement is that this forward-lean question is LIVE and UNRESOLVED at merge — nothing in the Q1's final beats answered or deflated it.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+For a listener in the required state, the hospital scene is not a passive transition — it is an irony amplifier. The calm of the hospital room (beeping machines, gentle doctor, clean sheets) collides with the listener's urgency to produce the specific emotional experience that makes dread-irony its most charged: Talia is in the most ordinary possible state while the listener holds knowledge at maximum pressure. The doctor's cryptic warning ("you'll notice something different — it's not medical") adds a thread the listener recognizes as consequential while Talia absorbs it as confusion. Her first instinct on waking — *"I have to leave before the Alpha finds me outside the dungeon"* — is heard by the listener as the most precise statement of irony the base could offer: the Alpha who is searching for her is the one she is trying to avoid, and the reason she fears him is the opposite of the reason the listener knows he is coming.
+
+The base's dread-irony is specifically dread rather than romantic anticipation because the listener knows Damon's compulsion, his power, and his current entanglement with Marcy, while Talia knows none of it and approaches the eventual encounter with pure compliance-dread. The towel dispatch mechanism (Luna Layla's errand, coercive approach, "Please don't let him be in his room") makes explicit what the hospital decompression established implicitly: Talia is being pushed toward her destiny by the same system that oppresses her, without knowing it. The base lands with full force because the listener watches the oppression machinery accidentally delivering Talia to its own undoing, beat by beat, in ordinary servant-mode.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The final Q1 beat must deliver Talia to her lowest narrative point without having established a direct Damon-Talia encounter. The Q1's climactic moment — whatever it is — must leave Talia in or near the dungeon, beaten or displaced, and the listener holding an unresolved question at maximum urgency. The base then picks up with Talia waking in the hospital, which is structurally coherent: the beating that ended the Q1 is what put her there. This narrative coherence is not decorative — it is how the base proves the Q1's events were real and consequential.
+
+The specific connection point is the listener's active forward-lean question meeting Talia's "I have to leave before the Alpha finds me" thought. The listener hears this thought as the perfect irony statement: she is trying to avoid the person whose compulsion or recognition or structural search the entire Q1 spent its runtime establishing. Every step the base takes from the hospital discharge onward — mirror, dungeon room, Luna Layla's errand, the approach to the door — is the listener tracking the approach of the event they've been waiting for, while Talia experiences each beat as ordinary servant endurance. For the handover to fire cleanly, the Q1's final beat must NOT include: any scene in which Talia and Damon occupy the same space and she is aware of his presence as significant; any beat in which she felt a specific pull toward the Alpha; any established awareness of who he is or why he is relevant to her. If any of these elements entered the Q1, the hospital's "Please don't let him be in his room" reads as dramatic understatement rather than the irony-loaded prayer it must be.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+FITP has one primary hospital merge entry point (unlike ROF, which has a kitchen entry and a mid-base towel-discovery entry at different narrative moments). What distinguishes a Q1 identifiably targeting FITP hospital entry from one targeting ROF is the state of the Damon-Talia encounter at Q1 close. ROF-targeting Q1s render some version of Damon and Talia in the same space — the kitchen scene, the hall recognition, a direct proximity event — and end at that encounter. FITP hospital-targeting Q1s end with Talia at her lowest point WITHOUT a direct Damon-Talia encounter having been rendered. Templates T2, T3, T4, and T5 almost always target FITP because their architectures require Damon's arrival at the base to be the FIRST external intervention Talia experiences. Template T1 can target either base: if the Q1 ends at the hall recognition (Damon sees Talia, wolf fires, Talia unaware), it typically merges at the earlier FITP hall entry rather than the hospital entry; if the Q1 ends before that recognition, the hospital entry is appropriate.
+
+A Q1 ambiguously fitting both bases: any T1 script that ends at Damon's acceptance of the Red Moon invitation but before he has arrived and encountered Talia in the pack. The discriminating signal is whether the Q1's thematic world is continuous with the hospital/dungeon base context (servitude, Edward, transformation) or with the Red Moon public-hall context (alliance politics, Marcy as bride). If the Q1 built its world through dungeon scenes, transformation evidence, and packhouse servitude, FITP hospital is the correct receiving vessel. If the Q1 built its world through Red Moon public events and Damon's contemptuous arrival, the earlier FITP entries or ROF entries may be more coherent.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+*[→ will migrate to failure_signatures.md in 5B-3]*
+
+**Wrong Arrival A — Premature Awareness:** Writer includes a beat where Talia observes Damon watching her in the hall, or the narrator reveals that Damon's recognition gaze fell specifically on her. Talia enters the hospital scene carrying the knowledge that a powerful Alpha paid attention to her. The irony gap collapses: the hospital's "I have to leave before the Alpha finds me" reads as evasion of an established connection rather than as the ironic misread of a convergence she cannot see. Luna Layla's towel errand is no longer the coercive delivery mechanism — it becomes an implicitly charged assignment that Talia is trying to dodge. The base's recognition beats arrive into a character who is already alert and watching rather than genuinely unknowing. *Failure type: PREMATURE AWARENESS — the dread-irony required by the base cannot fire because the information asymmetry has been partially collapsed in Q1.*
+
+**Wrong Arrival B — Closed Loop:** Q1 establishes Talia's suffering and then shows the power mechanism failing or being destroyed — power ritually sealed (RCPI3399), or wolf awakening test explicitly fails (RCPI5954). No hidden-power signal survives into the merge. The listener's last impression is absence or loss. The hospital scene is just more ordinary suffering; the cryptic doctor's warning and violet-eye mirror are received without a prior irony frame to attach them to. *Failure type: CLOSED LOOP — nothing was loaded for the base to discharge.*
+
+**Wrong Arrival C — Altitude Collapse (canonical example: RCPI5954):** Q1 peaks at a high-drama moment (rogue wolf battle, spectral rescue), then descends through routine servant beats before merge: three-day time skip, hospital wake-up with mundane errand, "Dark Howlers Pack has arrived — Alpha Damon needs fresh towels right now." The hospital and towel dispatch were placed INSIDE the Q1, draining the altitude before the merge fires. The listener arrives at the base's starting point in listlessness — urgency installed at the Q1's high-drama peak, then actively drained by the descent. *Failure type: ALTITUDE COLLAPSE — the Q1's climactic moment must be its LAST beat, not a beat from which the Q1 then descends to servant-compliance before merge.*
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+The tool detects correct vs. near-miss arrival by checking three signals in the final two to three pre-merge beats.
+
+**Signal 1 — Forward-lean question status.** Is there one specific unresolved question the listener carries into the base — a stolen cosmic choice, an unfired recognition, Sylvie's interrupted introduction, a prayer whose answer is en route? If yes, and if that question is specific enough for the base to answer it, arrival is correct. If the listener's last impression is absence, grief, or already-resolved, arrival is wrong.
+
+**Signal 2 — Talia's approach posture.** Is Talia's emotional state in the final pre-merge beats willed ordinary endurance — completing a task, recovering, enduring, with no awareness that this moment is different? Or is her state contaminated by specific awareness of Damon (dread-of-him specifically, anticipation of him, or prior explicit attention from him)? Willed ordinary endurance is correct; specific-dread-of-the-Alpha or specific-positive-anticipation are both wrong.
+
+**Signal 3 — Altitude maintenance.** Did the Q1's highest-drama beat occur at or near the merge, or did the Q1 peak earlier and descend through routine beats before reaching the merge point? The diagnostic check is: what is the emotional altitude of the LAST Q1 beat? If it is lower than the Q1's highest beat, an altitude collapse has occurred and the base will open into a spent listener.
+
+A confirmed correct arrival — forward-lean question live, Talia in ordinary endurance, altitude maintained — produces the specific listener posture the FITP hospital base requires: holding something charged while watching something ordinary, knowing the two will collide, and unable to stop watching.
