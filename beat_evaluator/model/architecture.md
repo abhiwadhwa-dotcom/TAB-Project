@@ -609,88 +609,161 @@ together with any new patterns found in the full loser set.
 
 **Entry format — each failure signature must be written at this level of detail:**
 
+**(Updated 2026-08-02: Added BEAT PATTERN SIGNATURE, BASE SCOPE, SEVERITY RANGE, PS CONTRIBUTION, CHARACTER STATE CHAIN, RECOVERY WINDOW, TEMPLATE NOTE. These are mandatory in all new entries.)**
+
 ```
 Failure Signature — [Name]
+
+BEAT PATTERN SIGNATURE
+The specific sequence of beat TYPES that constitutes this failure — written in abstract
+(beat types, not script-specific content) so the tool can recognize this pattern in
+any submitted beat plan. This is the tool's primary pattern detector.
+Example: "Establish hidden power signal → within 3-5 beats, show power destroyed on
+screen → continue arc with no remaining power signal active"
+2-3 sentences describing the beat type sequence at the level the tool will scan for.
+Must be generalized enough to match any writer's beats, not just scripts in the corpus.
+
+BASE SCOPE
+[ROF / FITP / Both] — is this failure base-specific or base-invariant?
+If base-invariant: note what changes between bases (the merge failure mode may differ
+even though the Q1 beat pattern is the same).
+1-2 sentences.
+
+SEVERITY RANGE
+What CPI range does this failure typically produce? (Low damage: $5-8 | Medium: $8-12 | High: $12+)
+Does it produce near-miss CPIs (the arc is worth fixing) or catastrophic CPIs (the arc is structurally broken)?
+2 sentences. Source from actual CPIs of scripts in this cluster — no placeholders.
 
 WHAT THIS FAILURE IS
 Full paragraph (3-4 sentences) explaining exactly what pattern of beats creates this
 failure. Not just the label but the psychological mechanism — why does this specific
-sequence of beats produce this specific listener state shift? What is the writer
-usually trying to achieve, and why does the way they've done it produce the opposite
-effect? Detailed enough that a writer recognises their own arc in this description.
+sequence of beats produce this specific character and listener state shift? What is the
+writer usually trying to achieve, and why does the way they've done it produce the
+opposite effect? Detailed enough that a writer recognises their own arc in this description.
+
+PS CONTRIBUTION
+What entry state does the PS typically deliver for scripts in this cluster?
+Does the PS set up conditions that make this failure more likely, or does a good PS
+fail to prevent a Q1 failure that starts in the beats?
+If the scripts have no PS (base scripts): note that the Q1 starts cold and the character
+and listener entry states derive from Q1 beat 1 alone.
+2-3 sentences. Sourced from actual PS extraction data for the scripts in this cluster.
+If this is primarily a PS failure (wrong entry state before Q1 begins, with Q1 beats
+structurally sound): flag explicitly as "PS-PRIMARY — see 5B-4 for full PS failure
+signature development."
 
 EARLY WARNING SIGNAL
-What do the early beats look like that signal this failure is already developing —
-before the break point arrives? What specific patterns should the tool watch for in
-beats 1-3 that indicate this failure is coming? Give concrete beat-level descriptions,
-not abstract labels. For example: not "the arc lacks energy" but "the first beat
-establishes suffering with no counter-signal — no hidden object, no cosmic response,
-no external force reacting to Talia — which means when the promise beat arrives, it
-has no foundation and the listener doesn't fully believe it." 4-5 sentences minimum.
-The tool uses this to flag the problem early, not just at the break point.
+What specific beat types in beats 1-3 signal this failure is already developing —
+before the break point arrives? Concrete beat-level descriptions, not abstract labels.
+Not "the arc lacks energy" but "the first beat establishes suffering with no counter-signal —
+no hidden object, no cosmic response, no external force reacting to Talia — which means
+when the promise beat arrives, it has no foundation."
+4-5 sentences minimum. The tool uses this for early flagging — the writer doesn't have to
+reach the break point before the tool warns them.
 
 WHERE IT BREAKS
 
+Arc stage: [Opening / Midpoint / Pre-merge]
 Beat type / position: [Which beat breaks the arc]
 What the beat is doing: [Specific description of the beat's content and what the
 writer intended it to achieve]
-What it actually does to the listener: Full explanation of the mechanism of damage.
-Not "it drops the listener into grief" but WHY this specific beat at this specific
-point in the arc creates that specific state shift. What was the listener holding
-going into this beat, what does this beat do to that state, and why can't the arc
-recover from it even if later beats try to course-correct? 4-5 sentences minimum.
+
+Character state impact: What was the character's state going into this beat?
+What does this beat do to the character's internal state — what she now believes,
+feels, or expects that she can't un-feel? Why can't subsequent beats restore the
+required character trajectory even if they try to course-correct? 3-4 sentences.
+
+Listener state impact: What was the listener holding going into this beat?
+What does this beat do to that state, and why can't the arc recover from it
+even if later beats try to course-correct? 4-5 sentences.
+
+CHARACTER STATE CHAIN
+
+Before break: [What character state was present going into the breaking beat —
+what she believed, felt, or expected about her situation. 2-3 sentences.]
+
+At the break: [The specific shift in the character's internal state — what she now
+believes or feels that she can't un-feel. Not what happens externally but what changes
+internally and why it cannot be undone by subsequent beats. 3-4 sentences.]
+
+Compounding: [Do subsequent beats deepen the wrong character state? Or is the damage
+already final? At what point in the remaining arc does the character state become
+unrecoverable? 2-3 sentences.]
+
+At merge: [The exact character state at the moment of merge — what she knows, doesn't
+know, feels, expects. Specific enough that the base entry point's effect on this character
+is predictable. 3-4 sentences.]
 
 LISTENER STATE CHAIN
 
-Before break: [What state the listener was in — specifically, what they were holding
-and waiting for — going into the beat that breaks the arc. 2-3 sentences.]
+Before break: [What state the listener was holding — specifically, what they were
+watching for and waiting for — going into the beat that breaks the arc. 2-3 sentences.]
 
-At the break: [What shifts and the precise mechanism — not just "listener feels grief"
-but what specifically changed, what question closed or what hope died, and why this
-particular beat caused it rather than just contributing to a general downward drift.
-3-4 sentences.]
+At the break: [What specifically changed, what question closed or what hope died,
+and why this particular beat caused it rather than just contributing to a general
+downward drift. 3-4 sentences.]
 
-Compounding: [Do subsequent beats make it worse? If yes, how — what does each
-subsequent beat do to an already-damaged listener state? If no — explain why the
-damage is already final even without compounding. 2-3 sentences.]
+Compounding: [Do subsequent beats make it worse? What does each subsequent beat do
+to an already-damaged listener state? If damage is already final without compounding,
+explain why. 2-3 sentences.]
 
 At merge: [The exact state the listener arrives in — not a label but a full concrete
 description of what they are holding, what they are NOT holding, and why arriving
 in this state means the base moment cannot land the way it needs to. 3-4 sentences.]
 
+RECOVERY WINDOW
+After the break point, is there an arc stage within which the damage is still
+recoverable with the right subsequent beats? Or is the damage terminal at the break point?
+If recoverable: name the specific beat type that can restore the trajectory, and the
+arc stage boundary it must appear before.
+If terminal: explain why no subsequent beat can restore the listener's forward-lean
+state once this break has occurred.
+2-3 sentences. This tells the tool: flag early and show fix (if recoverable) vs flag
+terminal and require structural restart (if not).
+
 WHY THIS STATE FAILS AT MERGE
-Detailed paragraph connecting the listener's arrival state to the specific base entry
-point. What does the base entry point require the listener to be feeling and holding?
-What is the listener actually feeling and holding instead? Why does that gap mean the
-base moment lands wrong — what does the listener experience when the base starts, and
-what should they have experienced? 4-5 sentences. This is the explanation the tool
-gives to the writer for why their arc fails — it must be specific enough that a writer
-who has never read the corpus understands exactly what went wrong.
+Detailed paragraph connecting both character AND listener arrival states to the specific
+base entry point. What does the base entry point require them to be feeling and holding?
+What are they actually feeling and holding instead? Why does that gap mean the base
+moment lands wrong — what does the listener experience when the base starts, and what
+should they have experienced? 4-5 sentences. Specific enough that a writer who has
+never read the corpus understands exactly what went wrong.
 
 HOW THE TOOL EXPLAINS THIS TO THE WRITER
 The exact framing the tool uses — plain language, no jargon, no corpus references the
 writer wouldn't know. Specific enough that a writer reading it knows exactly which beat
 broke their arc and why fixing it will change what the listener feels at the merge.
-2-3 sentences of example language the tool would actually output.
+2-3 sentences of actual tool output language.
 
 SCRIPTS + EVIDENCE
-[Code — CPI — specific beats that triggered this failure, described precisely so the
-pattern is recognisable. Not just "the arc fails" but "Beat 4 in RCPI3862 returns to
-suffering immediately after the Goddess promise in Beat 3 — the lift is created and
-cancelled in two consecutive beats, and the listener arrives at merge in resignation
-rather than anticipation ($9.73 vs winner $4.23)."]
+[Code — CPI — HOW the abstract beat pattern manifested in this script's specific beats]
+Not just "RCPI1234 fails" — show exactly how the abstract beat pattern appeared in practice.
+Example:
+"RCPI3399 ($8.97): Beat 3 establishes the power signal (silver thread bond sensation during
+the mark ceremony). Beat 6 destroys it on screen — oracle explicitly severs the bond,
+silver threads dissolve, Talia screams 'No!'. The power the listener was holding as
+active and real is visually destroyed. Nothing in the remaining 8 beats can restore
+what the listener watched disappear."
+Minimum 2 scripts, each showing the pattern's manifestation in its specific beats.
 
 STRUCTURAL FIX
 Can this failure be fixed by reordering or pruning the writer's existing beats?
-If yes: describe the specific structural fix — which beat moves where, what gets
-removed, and why that reordering restores the listener state.
-If no: explain why the fix requires a new beat (and what that beat needs to achieve,
-not what it should say — content is Mode 3).
+If yes: name which beat moves where and what that reordering restores for both
+character and listener state.
+If no: explain why the fix requires a new beat type entirely, and what it needs to
+achieve for both character and listener (not what it should say — content is Mode 3).
+
+TEMPLATE NOTE (soft annotation — omit entirely if not clearly applicable)
+Which winner template(s) do writers typically attempt when this failure occurs?
+At which arc stage does their arc diverge from the template's path?
+Include only when there is a clear and consistent relationship across multiple scripts
+in this cluster. Omit if this failure appears equally across all arc types or in arcs
+that resemble no winner template.
 
 RELATED FAILURES
-Which other failure signatures does this one resemble or co-occur with? When both
-are present, which is the root cause and which is the downstream effect? Cross-reference
-by name.
+Which other failure signatures does this one resemble or co-occur with?
+When both are present, which is the root cause and which is the downstream effect?
+≥1 cross-reference.
 ```
 
 This is the tool's diagnostic layer: when a writer's arc doesn't match a winning template,

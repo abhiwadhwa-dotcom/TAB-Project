@@ -2171,7 +2171,7 @@ The ROF base has two distinct entry points: kitchen (early entry) and towel (lat
 ---
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
-*[→ will migrate to failure_signatures.md in 5B-3]*
+*[→ Migrated to `beat_evaluator/model/failure_signatures.md` Seeds section (2026-08-02). Seeds will be expanded to full 5B-3 failure signatures. Content retained here temporarily as reference until full signatures are verified.]*
 
 **Wrong arrival type 1 — Grief frame (RCPI3191, $8.97)**
 
@@ -2282,7 +2282,7 @@ A Q1 accidentally targets the kitchen entry when it builds its approach beats ar
 ---
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
-*[→ will migrate to failure_signatures.md in 5B-3]*
+*[→ Migrated to `beat_evaluator/model/failure_signatures.md` Seeds section (2026-08-02). Content retained here temporarily as reference until full signatures are verified.]*
 
 **Wrong Arrival 1 — Altitude Collapse (RCPI5954, $14.28)**
 
@@ -2401,7 +2401,7 @@ A Q1 ambiguously fitting both bases: any T1 script that ends at Damon's acceptan
 ---
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
-*[→ will migrate to failure_signatures.md in 5B-3]*
+*[→ Migrated to `beat_evaluator/model/failure_signatures.md` Seeds section (2026-08-02). Content retained here temporarily as reference until full signatures are verified.]*
 
 **Wrong Arrival A — Premature Awareness**
 
