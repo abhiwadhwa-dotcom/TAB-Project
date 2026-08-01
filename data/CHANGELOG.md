@@ -5,6 +5,36 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-01] — SESSION CLOSE — 5B-2 Merge Targets complete; 3 permanent agent accuracy rules added**
+
+Beat Evaluator session. Key outcomes:
+
+1. **Refactor — workflow scripts moved to `beat_evaluator/workflows/`:**
+   - 10 `.js` workflow scripts moved from `beat_evaluator/tools/` to new `beat_evaluator/workflows/` folder for clarity.
+   - `beat_evaluator/tools/` now holds only Python utility scripts.
+
+2. **5B-2 Merge Targets complete — appended to `winner_templates.md`:**
+   - New `## MERGE TARGETS` section, 3 entries: ROF Kitchen, ROF Towel, FITP Hospital.
+   - Each entry: 8 sections (BASE ENTRY POINT / REQUIRED CHARACTER STATE / REQUIRED LISTENER STATE / WHY THIS STATE MAKES THE BASE LAND / THE HANDOVER MECHANISM / MERGE VARIANT SELECTION [ROF only] / WHAT WRONG ARRIVAL LOOKS LIKE / THE DIAGNOSTIC TEST).
+   - winner_templates.md: 2110 → 2438 lines.
+
+3. **Quality fix on 5B-2 — two issues corrected post-commit:**
+   - Factual error: ROF Towel Section 6 said "Anna's jeweled hand" (wrong character — should be Marcy). Fixed.
+   - Section 7 sub-structure: all three entries' wrong-arrival sections restored to explicit 4-label format (*Construction mistake / What the listener holds / What the base moment does / Failure type*). The committed version had compressed these to dense paragraphs, losing scannability.
+
+4. **3 permanent rules added — CLAUDE.md + architecture.md:**
+   - **Rule 1 — Character-action grounding:** Any synthesis agent prompt must include verbatim source text for any scene whose character-action pairings the agent will write.
+   - **Rule 2 — Cross-entry reference anchoring:** When an agent references a scene it is not primarily writing about, that scene's verbatim text must be provided in the prompt — not reconstructed from memory. Cross-entry references are the highest-risk category.
+   - **Rule 3 — Character-action final audit:** Every synthesis agent prompt must include a mandatory final-pass instruction: re-read output, verify every named character + action pairing against source text, fix before returning.
+   - Implemented in CLAUDE.md (standing rules) and architecture.md Section 5B (copy-paste prompt templates).
+   - Precedent logged: Anna/Marcy error in 5B-2 ROF Towel.
+
+**Inventory status (session close):** 284 Pending / 59 Done—Loser / 53 Done—Winner / 173 SKIP / 16 pair entries. Beat table cross-check: CLEAN (128 files = 128 Done).
+
+**Next session:** Plan and execute 5B-3 (failure signatures). User direction: plan first, then execute.
+
+---
+
 **[2026-07-30 — SESSION 3] — SESSION CLOSE — winner_templates.md quality pass complete (Tiers 4/5/6/7); now 2110 lines**
 
 Beat Evaluator session. 16-agent sequential workflow. Key outcomes:
