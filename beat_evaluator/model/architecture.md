@@ -338,6 +338,34 @@ read before synthesising so the agent builds on existing work rather than redisc
 
 ---
 
+**AGENT PROMPT ACCURACY REQUIREMENTS — mandatory for all Phase 2 synthesis agents (2026-08-01)**
+
+Three rules derived from a 5B-2 factual error (ROF Towel entry named "Anna's jeweled hand" instead of "Marcy's" in a cross-entry reference). Root cause: the agent was focused on the towel entry and reconstructed the kitchen slap scene from memory in a passing reference instead of quoting from source text. All three rules must be implemented in every synthesis agent prompt going forward.
+
+**Rule 1 — Character-action grounding**
+Any output that contains a named character performing a physical or consequential action must be grounded in verbatim source text provided in the prompt. The agent must not reconstruct character-action pairings from summary or memory.
+
+*Prompt implementation:* For every base scene whose characters and actions the agent will reference, include the verbatim scene text in the prompt under a clearly labeled heading (e.g. "BASE TEXT — ROF kitchen entry (use this verbatim):"). Do not rely on the agent reading it from a cached file mid-task — provide it directly in the prompt.
+
+**Rule 2 — Cross-entry reference anchoring**
+When an agent writes an entry that must reference a DIFFERENT scene in passing (e.g., ROF Towel entry describing the kitchen slap for contrast), that incidental reference must be sourced from text provided in the prompt — not synthesized from memory. Incidental references are the highest-risk category for factual error: the agent is not focused on verifying them.
+
+*Prompt implementation:* Identify every scene the agent will reference that is not the primary topic of its entry. Include the verbatim source text for each such scene in the prompt, explicitly labeling it as "cross-reference text." Example label: "CROSS-REFERENCE TEXT — ROF kitchen entry (for use in Section 6 variant comparison only):"
+
+**Rule 3 — Character-action final audit**
+Before the agent marks its output complete, it must explicitly verify every named character + action pairing in its output against the source text provided.
+
+*Prompt implementation:* Add this instruction verbatim at the end of every synthesis agent prompt:
+```
+FINAL AUDIT (mandatory before returning output):
+Re-read your complete output. For every sentence of the form "[Character] did / said / felt / [action] X", 
+confirm that pairing against the verbatim source text provided in this prompt.
+If you find any character-action pairing you cannot directly verify in the source text, 
+correct it before returning — do not flag it, fix it.
+```
+
+---
+
 **5B-1. Per-base winning Q1 pattern library**
 
 Synthesise all winner beat tables grouped by base (ROF, FITP, extended_rof, MTVA).
