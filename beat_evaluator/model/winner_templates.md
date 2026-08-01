@@ -2173,11 +2173,39 @@ The ROF base has two distinct entry points: kitchen (early entry) and towel (lat
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 *[→ will migrate to failure_signatures.md in 5B-3]*
 
-**Wrong arrival type 1 — Grief frame (RCPI3191, $8.97):** The writer opens Q1 by showing Talia and Damon as adults already bonded, then has an Oracle sever the bond on screen — silver threads of light, Talia screams "No!", Damon roars "Talia!" The listener's first emotional experience is watching a love be destroyed before they have any investment in it. The forward signal is only abstract: "fate never forgets." At the kitchen entry, the listener is holding grief + muted hope with no specific forward thread. The slap confirms that Talia's world is cruel, but there is nothing specific to watch for — only a vague promise of reversal. Marcy striking Talia becomes one more beat in a pattern of loss rather than the beginning of a cosmic correction.
+**Wrong arrival type 1 — Grief frame (RCPI3191, $8.97)**
 
-**Wrong arrival type 2 — Survival/dread frame (RCPI5954, $14.28):** The writer opens with Talia near-dying in a rogue wolf attack engineered to force her wolf to awaken. The wolf test explicitly fails on screen. Talia is saved by an unrecognized Damon, then ordered to deliver towels while still recovering. Her dominant emotion at the merge point is dread: "Please don't let him be in his room." The listener is holding survival relief and disconnected curiosity about the mysterious black wolf. The kitchen slap — or in this case, the towel merge — lands into a listener whose last installed frame is compliance-and-hope-to-go-unnoticed. No mechanism has been established, no forward question has been planted; the listener watches Talia try to complete a task without incident.
+*Construction mistake:* The writer opens Q1 by showing Talia and Damon as adults already bonded, then has an Oracle sever the bond on screen — silver threads of light, Talia screams "No!", Damon roars "Talia!" The only forward signal installed is abstract: "fate never forgets."
 
-**Wrong arrival type 3 — Hope-crushing plan frame (RCPI6994, $7.61):** The writer builds a Q1 around Talia's plan to engineer Marcy's romance with Damon. The Q1 runs through multiple hope-crush cycles: Talia hopes, tries, gets punished, retreats to numbness, receives an unexpected opening, tries again. By the kitchen entry, the listener has watched her declare "hope is the most dangerous thing I can feel" and retreat to numbness. The final listener state is grief + muted hope with no specific mechanism or thread. The slap reads as another confirmation of the pattern, not as the opening beat of the answer. Despite a reasonably constructed PS (dramatic irony + plan), the Q1's repeated hope-crushing erases the PS's forward lean.
+*What the listener holds:* Grief + muted hope with no specific forward thread. The listener's first emotional experience was watching a love destroyed before they had any investment in it.
+
+*What the base moment does:* The slap confirms that Talia's world is cruel, but there is nothing specific to watch for — only a vague promise of reversal. Marcy striking Talia lands as one more beat in a pattern of loss rather than the beginning of a cosmic correction.
+
+*Failure type:* GRIEF FRAME — an abstract forward signal exists but the listener's dominant register is grief, not urgency.
+
+---
+
+**Wrong arrival type 2 — Survival/dread frame (RCPI5954, $14.28)**
+
+*Construction mistake:* The writer opens with Talia near-dying in a rogue wolf attack engineered to force her wolf to awaken. The wolf test explicitly fails on screen. Talia is saved by an unrecognized Damon, then ordered to deliver towels while still recovering.
+
+*What the listener holds:* Survival relief + disconnected curiosity about the mysterious black wolf. No mechanism has been established, no forward question planted. The dominant frame is compliance-and-hope-to-go-unnoticed.
+
+*What the base moment does:* The kitchen slap — or in this case, the towel merge — lands into a listener watching Talia try to complete a task without incident. There is no cosmic reading available; the slap is just more cruelty.
+
+*Failure type:* SURVIVAL/DREAD FRAME — Q1 opened with danger and closed with dread; urgency was spent on survival, not redirected toward a forward question.
+
+---
+
+**Wrong arrival type 3 — Hope-crushing plan frame (RCPI6994, $7.61)**
+
+*Construction mistake:* The writer builds Q1 around Talia's plan to engineer Marcy's romance with Damon. The Q1 runs through multiple hope-crush cycles: Talia hopes, tries, gets punished, retreats to numbness, receives an unexpected opening, tries again.
+
+*What the listener holds:* By the kitchen entry, the listener has watched Talia declare "hope is the most dangerous thing I can feel" and retreat to numbness. The dominant state is grief + muted hope with no specific mechanism or thread.
+
+*What the base moment does:* The slap reads as another confirmation of the pattern, not as the opening beat of the answer. Despite a reasonably constructed PS (dramatic irony + plan), the Q1's repeated hope-crushing erases the PS's forward lean before the base begins.
+
+*Failure type:* PLAN/HOPE-CRUSH FRAME — a plan-based Q1 that cycles through hope and defeat leaves the listener in exhausted resignation, not forward-lean urgency.
 
 ---
 
@@ -2245,7 +2273,7 @@ What the final Q1 beat must not do: allow Talia to choose the errand herself, or
 
 #### 6. MERGE VARIANT SELECTION
 
-The ROF base has two entry points: the kitchen slap (early entry — Anna's jeweled hand cracking across Talia's face, the standard base opening) and the towel delivery (late entry — the guest suite discovery). These are structurally different merge targets, and a Q1 is not free to claim the towel entry without earning it.
+The ROF base has two entry points: the kitchen slap (early entry — Marcy's jeweled hand cracking across Talia's face, the standard base opening) and the towel delivery (late entry — the guest suite discovery). These are structurally different merge targets, and a Q1 is not free to claim the towel entry without earning it.
 
 The towel entry is the correct target when the Q1 has established a full coercive-errand mechanism that terminates at the guest suite: Talia has been sent somewhere specific, by a named agent of cruelty, with a defined object (towels), toward a room the listener knows is Damon's. The final Q1 beat must be the errand itself — not the kitchen, not the dining hall, but the corridor leading to the guest quarters. When the Q1's final location is the packhouse corridor or the servant staircase, the towel entry is the logical merge; when the final location is the kitchen or the dining hall, the kitchen slap is the target.
 
@@ -2256,11 +2284,39 @@ A Q1 accidentally targets the kitchen entry when it builds its approach beats ar
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 *[→ will migrate to failure_signatures.md in 5B-3]*
 
-**Wrong Arrival 1 — Altitude Collapse:** Q1 contains a genuine high-drama peak — rogue wolf attack, supernatural revelation, major confrontation — but then resolves to a three-day time-skip and the towel errand assigned as recovery chore. The errand follows the collapse rather than being the direct continuation of urgency. The listener arrives holding survival relief + emotional descent to mundane servant routine, not forward-lean urgency. The shock lands but cannot convert the listener's state — the base has to do all the work of re-establishing urgency that the Q1 gave up. (RCPI5954: high-drama rogue wolf peak → three-day hospital wing → towel errand → "Please don't let him be in his room." CPI $14.28.)
+**Wrong Arrival 1 — Altitude Collapse (RCPI5954, $14.28)**
 
-**Wrong Arrival 2 — Avoidance State:** The Q1 makes Talia's hope for the errand explicit — she prays or hopes or wills that Damon will not be in the room. The listener mirrors Talia's posture at the threshold: hoping for absence rather than leaning toward collision. When Talia is hoping for absence, the listener enters the base hoping for absence — which is the exact opposite of the forward-lean state the visual shock requires. The base then delivers the opposite of what the listener was hoping for, and the shock registers as a disappointment of the wrong expectation rather than as the arrival of a charged moment the listener was leaning toward.
+*Construction mistake:* Q1 contains a genuine high-drama peak — rogue wolf attack, supernatural revelation, major confrontation — but then resolves to a three-day time-skip and the towel errand assigned as a recovery chore. The errand follows the dramatic collapse rather than being the direct continuation of urgency.
 
-**Wrong Arrival 3 — Pre-Framed Discovery:** A beat before the errand tells Talia (or shows the listener) that Damon and Marcy are together in the guest suite. Talia then approaches the door carrying that knowledge. The "world tilted" quality of the threshold crossing requires genuine no-foreknowledge on Talia's part; if she knows what she is walking toward, the door-opening is entry into an expected scene rather than a disorienting collision with the unexpected. The visual delivers correctly ("Marcy. On her knees.") but the threshold ambush has been pre-discharged.
+*What the listener holds:* Survival relief from the drama peak, followed by emotional descent to mundane servant routine. RCPI5954 produces this exactly: Damon's black wolf crashes through brush to defeat the rogue (spectacular), then three-day hospital wing, Luna Layla ordering towels delivered. The listener has been walked from epic to resignation; Talia's final beat before the door is "Please don't let him be in his room" — pure avoidance.
+
+*What the base moment does:* The visual shock ("Marcy. On her knees.") arrives to a listener whose posture is avoidance-mirroring rather than forward-lean. The shock lands but cannot convert the state — the base must do all the work of re-establishing urgency that the Q1 gave up.
+
+*Failure type:* ALTITUDE COLLAPSE — the Q1's climactic moment must be its last beat, not a beat from which the Q1 then descends to servant-compliance before merge.
+
+---
+
+**Wrong Arrival 2 — Avoidance State**
+
+*Construction mistake:* The Q1 makes Talia's hope for the errand explicit — she prays or hopes or wills that Damon will not be in the room. Her last expressed desire is to complete the task without incident.
+
+*What the listener holds:* Avoidance-mirroring. When Talia is hoping for absence, the listener enters the base hoping for absence — the exact opposite of the forward-lean state the visual shock requires.
+
+*What the base moment does:* The base delivers the opposite of what the listener was hoping for. The shock registers as a disappointment of the wrong expectation rather than the arrival of a charged moment the listener was leaning toward. The mate-recognition beat that follows must reverse the listener's entire orientation inside the base itself — which is too late to function as the entry mechanism.
+
+*Failure type:* AVOIDANCE STATE — a Q1 that ends on Talia's explicit dread-of-encounter installs the wrong emotional posture at the threshold, regardless of what the earlier Q1 beats built.
+
+---
+
+**Wrong Arrival 3 — Pre-Framed Discovery**
+
+*Construction mistake:* A beat before the errand tells Talia (or shows the listener) that Damon and Marcy are together in the guest suite — a servant whispers, an Omega makes a joke, a scene cut shows Marcy already in position.
+
+*What the listener holds:* Anticipation of confirmation, not threshold ambush. If Talia knows what she is walking toward, the door-opening is entry into an expected scene rather than a disorienting collision.
+
+*What the base moment does:* The visual delivers correctly ("Marcy. On her knees.") but the threshold ambush has already been discharged. The "world tilted" beat cannot fire because the world was already tilted in the listener's mind. The mate-recognition sequence is received as continuation of a known setup rather than an unexpected pivot.
+
+*Failure type:* PRE-FRAMED DISCOVERY — the ambush quality of the threshold crossing is the towel entry's mechanism; pre-framing neutralizes it before the base begins.
 
 ---
 
@@ -2347,11 +2403,39 @@ A Q1 ambiguously fitting both bases: any T1 script that ends at Damon's acceptan
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 *[→ will migrate to failure_signatures.md in 5B-3]*
 
-**Wrong Arrival A — Premature Awareness:** Writer includes a beat where Talia observes Damon watching her in the hall, or the narrator reveals that Damon's recognition gaze fell specifically on her. Talia enters the hospital scene carrying the knowledge that a powerful Alpha paid attention to her. The irony gap collapses: the hospital's "I have to leave before the Alpha finds me" reads as evasion of an established connection rather than as the ironic misread of a convergence she cannot see. Luna Layla's towel errand is no longer the coercive delivery mechanism — it becomes an implicitly charged assignment that Talia is trying to dodge. The base's recognition beats arrive into a character who is already alert and watching rather than genuinely unknowing. *Failure type: PREMATURE AWARENESS — the dread-irony required by the base cannot fire because the information asymmetry has been partially collapsed in Q1.*
+**Wrong Arrival A — Premature Awareness**
 
-**Wrong Arrival B — Closed Loop:** Q1 establishes Talia's suffering and then shows the power mechanism failing or being destroyed — power ritually sealed (RCPI3399), or wolf awakening test explicitly fails (RCPI5954). No hidden-power signal survives into the merge. The listener's last impression is absence or loss. The hospital scene is just more ordinary suffering; the cryptic doctor's warning and violet-eye mirror are received without a prior irony frame to attach them to. *Failure type: CLOSED LOOP — nothing was loaded for the base to discharge.*
+*Construction mistake:* Writer includes a beat where Talia observes Damon watching her in the hall, or the narrator reveals that Damon's recognition gaze fell specifically on her. Talia enters the hospital scene carrying the knowledge that a powerful Alpha paid attention to her.
 
-**Wrong Arrival C — Altitude Collapse (canonical example: RCPI5954):** Q1 peaks at a high-drama moment (rogue wolf battle, spectral rescue), then descends through routine servant beats before merge: three-day time skip, hospital wake-up with mundane errand, "Dark Howlers Pack has arrived — Alpha Damon needs fresh towels right now." The hospital and towel dispatch were placed INSIDE the Q1, draining the altitude before the merge fires. The listener arrives at the base's starting point in listlessness — urgency installed at the Q1's high-drama peak, then actively drained by the descent. *Failure type: ALTITUDE COLLAPSE — the Q1's climactic moment must be its LAST beat, not a beat from which the Q1 then descends to servant-compliance before merge.*
+*What the listener holds:* Talia aware of Damon's attention → the irony gap is partially collapsed. The listener knows Talia knows, which removes the information asymmetry the base requires.
+
+*What the base moment does:* The hospital's "I have to leave before the Alpha finds me" reads as evasion of an established connection rather than the ironic misread of a convergence she cannot see. Luna Layla's towel errand becomes an implicitly charged assignment Talia is trying to dodge. The base's recognition beats arrive into a character who is already alert and watching rather than genuinely unknowing.
+
+*Failure type:* PREMATURE AWARENESS — the dread-irony required by the base cannot fire because the information asymmetry has been partially collapsed in Q1.
+
+---
+
+**Wrong Arrival B — Closed Loop (RCPI3399)**
+
+*Construction mistake:* Q1 establishes Talia's suffering and then shows the power mechanism failing or being destroyed — power ritually sealed (RCPI3399), or wolf awakening test explicitly fails on screen. No hidden-power signal survives into the merge.
+
+*What the listener holds:* The last impression is absence or loss — the power was tested and wasn't there, or it was shown and then destroyed. There is nothing specific to wait for.
+
+*What the base moment does:* The hospital scene is just more ordinary suffering. The cryptic doctor's warning and violet-eye mirror are received without a prior irony frame to attach them to — standalone mystery beats without a loaded question to answer. The towel errand and "Please don't let him be in his room" produce avoidance-posture rather than urgency because Talia's dread mirrors the listener's own flat state.
+
+*Failure type:* CLOSED LOOP — nothing was loaded for the base to discharge. The base delivers its first beats to a listener with no forward-lean question.
+
+---
+
+**Wrong Arrival C — Altitude Collapse (canonical example: RCPI5954, $14.28)**
+
+*Construction mistake:* Q1 peaks at a high-drama moment (rogue wolf battle, spectral rescue), then descends through routine servant beats before merge: three-day time skip, hospital wake-up, mundane towel errand. The hospital and towel dispatch were placed INSIDE the Q1, draining the altitude before the merge fires.
+
+*What the listener holds:* Urgency installed at the Q1's high-drama peak, then actively drained by the descent through three days of survival routine. The listener arrives at the base's starting point in listlessness — they remember the peak but the energy has been spent down to resignation.
+
+*What the base moment does:* The base opens into an already-spent emotional state. Even though the listener may technically know Damon is significant, the altitude drop has converted urgency to avoidance. The walking-in scene arrives without the listener's forward-lean to meet it — it is a new event rather than the discharge of a loaded question.
+
+*Failure type:* ALTITUDE COLLAPSE — the Q1's climactic moment must be its LAST beat. A Q1 that peaks and then descends to servant-compliance before merge cannot recover listener urgency at the door.
 
 ---
 
