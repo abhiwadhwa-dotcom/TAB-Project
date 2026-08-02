@@ -280,7 +280,8 @@ def detect_base_layered(body: str):
 
     Tier 1: Exact phrase probes (early + any groups).
     Tier 2: POV-variant probes (third-person reworks of base-specific events).
-    Tier 3: Beat-event probes (short conceptual fragments, wider net).
+    Tier 3: Claude-driven beat-sequence comparison (caller's responsibility).
+            Trigger when: base == 'unknown' OR returned q1_pct > 50%.
 
     Returns (base_id, merge_char_pos, match_counts, flags, tier_used).
     base_id: 'fitp' | 'rof' | 'extended_rof' | 'mating_ball' | 'mtva' | 'unknown'
@@ -320,11 +321,13 @@ def detect_base_layered(body: str):
         flags.append('pov_variant_detection')
         return best, merge_pos, pov_counts, flags, 2
 
-    # Tier 3 — Beat-sequence comparison (Claude-driven, not substring search).
-    # When Tier 1 + Tier 2 both fail, the SKILL layer reads BEAT_SEQUENCES
-    # and has Claude extract beats from the script body and match them against
-    # the known base scene breakdowns. This function's job ends here.
-    # Caller must perform Tier 3 and check overrides before asking the user.
+    # Tier 3 — Claude-driven beat-sequence comparison.
+    # Tier 1 + Tier 2 both failed. Caller must:
+    #   1. Check merge_detection_overrides.md (Tier 0) for a manual override.
+    #   2. If no override: spawn a Claude agent with the script body + BEAT_SEQUENCES
+    #      for the suspected base, ask it to identify where the base narrative begins,
+    #      and use the returned merge_text to compute q1_pct.
+    # Trigger condition (checked by caller): base == 'unknown' OR q1_pct > 50%.
     return 'unknown', None, {}, flags, 3
 
 

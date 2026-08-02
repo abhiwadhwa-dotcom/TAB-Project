@@ -24,3 +24,10 @@ venv/
 # Google Cloud SDK (downloaded locally, not project code)
 google-cloud-sdk/
 google-cloud-cli-darwin-arm.tar.gz
+
+# Beat Evaluator — generated/cached data (can be regenerated, not source code)
+beat_evaluator/data/script_cache/
+beat_evaluator/data/detection_results/
+beat_evaluator/data/detection_batches.json
+beat_evaluator/data/mini_batches.json
+beat_evaluator/data/retry_batch5.json

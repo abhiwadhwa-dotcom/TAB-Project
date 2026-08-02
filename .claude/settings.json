@@ -4,11 +4,21 @@
       "Bash(*)",
       "mcp__claude_ai_Google_Drive__*",
       "Read(//private/tmp/**)",
+      "Read(//Users/abhiwadhwa/**)",
+      "Write(/Users/abhiwadhwa/Documents/TAB-Project/**)",
+      "Edit(/Users/abhiwadhwa/Documents/TAB-Project/**)",
+      "mcp__claude_ai_Google_Drive__read_file_content",
+      "mcp__claude_ai_Google_Drive__search_files",
+      "Bash(rm /Users/abhiwadhwa/Documents/TAB-Project/.git/index.lock)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'docs: CHANGELOG — 2026-07-28 RCPI2122 winner beat table done, Phase 1 COMPLETE \\(128 tables, 62W+66L\\) *)",
+      "mcp__claude_ai_Google_Drive__get_file_metadata",
       "Read(//Users/abhiwadhwa/.claude/**)"
     ],
     "defaultMode": "bypassPermissions",
     "additionalDirectories": [
-      "/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data"
+      "/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data",
+      "/Users/abhiwadhwa/Documents/TAB-Project/.claude/skills"
     ]
   },
   "hooks": {

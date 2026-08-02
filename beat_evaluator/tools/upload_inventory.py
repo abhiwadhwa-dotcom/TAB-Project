@@ -15,7 +15,7 @@ from pathlib import Path
 
 WEBHOOK = (
     "https://script.google.com/macros/s/"
-    "AKfycbyOjbLGIwM5_X6_18j1_P8n6wfLY3HD64NJDBba24lf8Mwo7sPhzdcfqgdApE9gTgt2pw"
+    "AKfycbwj0QEFDfeYBwPNHyDRsV5rr_D-9JuYQTQdS3gDJATrfCQ-r9sQGNH4bCv4dFLX5WHRXQ"
     "/exec"
 )
 
