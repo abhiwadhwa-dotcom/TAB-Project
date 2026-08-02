@@ -31,7 +31,12 @@ Beat Evaluator session. Key outcomes:
 
 **Inventory status (session close):** 284 Pending / 59 Done—Loser / 53 Done—Winner / 173 SKIP / 16 pair entries. Beat table cross-check: CLEAN (128 files = 128 Done).
 
-**Next session:** Plan and execute 5B-3 (failure signatures). User direction: plan first, then execute.
+5. **5B-2 retrospective created — `beat_evaluator/workflows/5b2_merge_targets_retrospective.md`:**
+   - Follows WORKFLOW RETROSPECTIVE RULE and RETROSPECTIVE_TEMPLATE.md format. Show-agnostic.
+   - Documents: 8-section entry format, 3-agent parallel structure, confirmed failure modes (cross-entry character error, tool cap exceeded, Section 7 compression), reusable agent prompt patterns including FINAL AUDIT instruction, translation guide to 5B-3.
+   - Note: `5b3_failure_signatures.js` workflow script also exists in `beat_evaluator/workflows/` (authored in prior context).
+
+**Next session:** Plan and execute 5B-3 (failure signatures). User direction: plan first, then execute. `5b3_failure_signatures.js` already exists — review with user before running.
 
 ---
 
