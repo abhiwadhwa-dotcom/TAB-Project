@@ -40,6 +40,53 @@ Beat Evaluator session. Key outcomes:
 
 ---
 
+**[2026-08-02] — SESSION CLOSE — Workflow Retrospective Rule established; RETROSPECTIVE_TEMPLATE.md created; Phase 1 retrospectives written**
+
+Beat Evaluator session. No new data output. Focus: retrospective infrastructure and Phase 1 documentation.
+
+1. **WORKFLOW RETROSPECTIVE RULE added to CLAUDE.md (permanent):**
+   - Trigger: any workflow phase marked locked/done in architecture.md.
+   - Output: a `.md` file in `beat_evaluator/workflows/` before session close.
+   - Constraint: SHOW-AGNOSTIC only — no character names, script codes, or show-specific template names. Methodology level only, so any future show using the same data pipeline can replicate the workstream.
+   - Template: `beat_evaluator/workflows/RETROSPECTIVE_TEMPLATE.md`.
+   - Locked Decision #17 added to `architecture.md`.
+
+2. **`beat_evaluator/workflows/RETROSPECTIVE_TEMPLATE.md` created:**
+   - 7 mandatory sections: what the workstream produces / input data format / methodology that worked / confirmed failure modes / reusable agent prompt patterns / translation to next workstream / current state at close.
+   - Pre-filled with 3 universal failure modes (old_string mismatch, invented content, cross-reference character-action errors) that hit every synthesis workstream.
+   - 3 reusable agent prompt patterns (Pattern A: synthesis from source, Pattern B: clustering, Pattern C: quality/depth expansion).
+   - Mandatory `WHEN THE SHOW IS NEW` section template — covers what must be re-derived for a new IP vs. what transfers directly.
+
+3. **`beat_evaluator/workflows/5b1_winner_templates_retrospective.md` created (514 lines):**
+   - Documents how winner_templates.md was built: depth requirement, beat table JSON format, full methodology for reading beat table data to build synthesis documents, workflow approach, 5 confirmed failure modes, 3 representative agent prompts, translation guide to 5B-3.
+   - NOTE: contains show-specific content (RCPI codes, character names) — pre-dates the retrospective rule. Serves as historical record + methodology reference but NOT the generalized standard format.
+
+4. **Phase 1 retrospectives created (both show-agnostic, RETROSPECTIVE_TEMPLATE-compliant):**
+
+   `beat_evaluator/workflows/phase1a_pair_analysis_retrospective.md` (295 lines):
+   - Covers sequential winner/loser pair methodology: merge detection as primary comparison question, 3-column beat table reading, listener_state progression as the diagnostic column.
+   - WHEN THE SHOW IS NEW: winner/loser threshold and metric, base equivalents, PS equivalent, minimum 10 pairs before using learnings as evaluation rules.
+   - 5 confirmed failures: single-column beat tables, probe false-positive for merge detection, PS text column wrong in CSV, PS read stopped partway, invented learning content.
+   - 4 reusable agent prompt patterns.
+
+   `beat_evaluator/workflows/phase1b_data_pipeline_retrospective.md` (489 lines):
+   - Covers all three Phase 1 sub-workstreams: base detection (3-tier system), beat extraction (winner pass then loser pass), PS extraction (114 files).
+   - WHEN THE SHOW IS NEW: base markers (early/any/POV variants — need 2 early + 3 any per base before detection can run), base structure, script format assumptions (dividers, sluglines, PS numbering, Drive encoding), inventory schema (all required fields), PS number source verification.
+   - 7 confirmed failures: Drive API rate-limiting, probe false-positives for high-Q1% scripts, boundary scan for Q1%>50%, stringified JSON workflow args, PS wrong data source, CSV row typo, PS-only scripts misidentified.
+   - 4 reusable agent prompt patterns.
+
+5. **Commits this session:**
+   - `c041f3e` — 5B-1 workflow retrospective + agent prompts + break points + 5B-3 guide
+   - `471d67b` — 5B-3 scaffold (failure_signatures.md created, architecture.md format updated)
+   - `d370d78` — CHANGELOG 2026-08-01 entry
+   - `041f4f7` — CLAUDE.md + architecture.md agent synthesis accuracy rules
+   - `3875bce` — 5B-2 Marcy/Anna error fix + Section 7 sub-structure restored
+   - `c4836ff` — Phase 1 retrospectives (phase1a + phase1b)
+
+**Next session:** Plan and execute 5B-3 (failure signatures from 59 loser beat tables). `5b3_failure_signatures.js` already exists — review with user before running.
+
+---
+
 **[2026-07-30 — SESSION 3] — SESSION CLOSE — winner_templates.md quality pass complete (Tiers 4/5/6/7); now 2110 lines**
 
 Beat Evaluator session. 16-agent sequential workflow. Key outcomes:
