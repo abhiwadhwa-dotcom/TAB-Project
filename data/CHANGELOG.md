@@ -5,6 +5,23 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-02 — addendum] — Pipeline-only gate added to retrospective rule; phase1a deleted; PS extraction workflow created**
+
+Beat Evaluator session. Addendum to today's earlier close entry.
+
+1. **Retrospective pipeline-only gate added (permanent rule update):**
+   Updated in CLAUDE.md, architecture.md Locked Decision #17, and RETROSPECTIVE_TEMPLATE.md.
+   Gate question: "Does a Phase 2 agent or the tool read this workstream's output file as data?" If NO — do not write a retrospective. Exploratory steps whose output is not consumed by any workflow are excluded.
+
+2. **`phase1a_pair_analysis_retrospective.md` deleted:**
+   Pair analysis (beat_learnings.md) fails the gate — no Phase 2 synthesis agent reads beat_learnings.md. All Phase 2 agents read beat table JSON files directly. The retrospective was documenting a step that does not need to be replicated to build the tool on a new show.
+
+3. **`ps_extraction_workflow.js` created** — reusable workflow for PS extraction on any show. Takes `args=[{code, drive_link, ps_number, base}]`, one agent per script, 5-column move format, 20 tool call cap, PS FULL-READ RULE enforced, batch inventory update + Sheet upload phase.
+
+4. **`detect_script.py` and `recolor_inventory.py` committed** — both previously untracked utility scripts now in source control.
+
+---
+
 **[2026-08-01] — SESSION CLOSE — 5B-2 Merge Targets complete; 3 permanent agent accuracy rules added**
 
 Beat Evaluator session. Key outcomes:
