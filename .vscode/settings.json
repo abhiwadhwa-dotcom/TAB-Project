@@ -1,0 +1,6 @@
+{
+  // Only count tracked files with changes in the source control badge.
+  // Untracked and gitignored files (caches, generated data) are excluded.
+  // This keeps the badge meaningful — non-zero means "you have uncommitted code changes".
+  "git.countBadge": "tracked"
+}

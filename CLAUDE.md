@@ -67,6 +67,12 @@ until proven otherwise.
 
 ## SESSION END PROTOCOL (do this before closing every session, unprompted)
 
+0. **Git hygiene check — run first, takes 10 seconds:**
+   Run `git status --short`. If output has more than 5 lines:
+   - Any new directories created by workflows this session (caches, detection output, intermediate batches)? → add them to `.gitignore` now.
+   - Any new code files (scripts, skills, tools, workflows)? → commit them now.
+   Never close a session leaving untracked code files or un-gitignored generated data directories. Precedent: `google-cloud-sdk/` (14K files) and `script_cache/` accumulated unnoticed across multiple sessions.
+
 1. **Update `data/CHANGELOG.md`** — MANDATORY every session without exception.
    Write an entry if any of these happened:
    - A new permanent rule was established
