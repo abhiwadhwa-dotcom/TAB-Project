@@ -7,6 +7,19 @@
 
 ---
 
+## PIPELINE-ONLY GATE — READ BEFORE WRITING THIS FILE
+
+**Before filling in this template, answer this question:**
+
+> Does this workstream's output file get read DIRECTLY by a Phase 2 synthesis workflow or by the tool itself?
+
+- **YES** → proceed. This workstream is part of the tool-building pipeline.
+- **NO** → do NOT create this file. If the workstream was exploratory, informed a decision, or produced prose that no downstream workflow reads as data, it does not get a retrospective. Delete this file and do not commit it.
+
+**Precedent:** Pair analysis (beat_learnings.md) was correctly excluded — no Phase 2 synthesis agent reads beat_learnings.md. All Phase 2 agents read beat table JSON files directly. The pair analysis retrospective was written and then deleted as noise.
+
+---
+
 ## WHAT THIS FILE CONTAINS — AND WHAT IT DOES NOT
 
 **Contains:**
