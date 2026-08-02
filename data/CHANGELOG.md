@@ -5,6 +5,15 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-02 — addendum 2] — Git hygiene rule + VS Code badge fix**
+
+1. `.vscode/settings.json` created — `git.countBadge: "tracked"` so badge only counts uncommitted code, never untracked/generated files.
+2. `.gitignore` updated — `.vscode/settings.json` tracked; rest of `.vscode/` ignored.
+3. CLAUDE.md SESSION END PROTOCOL — step 0 added: run `git status --short` at start of every session close; gitignore new generated directories, commit new code files before closing.
+Precedent: `google-cloud-sdk/` (14K files) + `script_cache/` piled up unnoticed until badge hit 10K.
+
+---
+
 **[2026-08-02 — addendum] — Pipeline-only gate added to retrospective rule; phase1a deleted; PS extraction workflow created**
 
 Beat Evaluator session. Addendum to today's earlier close entry.
