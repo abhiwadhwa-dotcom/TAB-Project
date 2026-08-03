@@ -1743,3 +1743,51 @@ Sub-patterns added to Type 4 (Pair 10): altitude collapse before merge; in media
 - `.claude/skills/beat-pair/SKILL.md`:
   - Step 11 pair count update expanded from 1 pattern to 3 (`N pairs analyzed`, `N pairs done`, `all N pairs`)
   - All three phrases in architecture.md now auto-increment after every pair (commit 56729c8)
+
+---
+
+## 2026-08-03 — 5B-3 Phase 2 clustering complete (26 clusters, 53 scripts)
+
+### What was done
+
+**5B-3 Phase 2 clustering workflow built and run.**
+Output: `beat_evaluator/data/phase2_cluster_map.json` — 26 total clusters (11 ROF + 15 FITP) covering all 53 loser scripts (30 ROF + 23 FITP).
+
+**ROF clusters (11):** power_destroyed (6 scripts), altitude_collapse (8), self_cancellation (3), damon_pov_lockout (5), structural_constraint_early (2), grief_accumulation (1), premature_warmth_resolution (1), power_test_failure (1), avoidance_posture_lock (1), initiative_self_trap (1), antagonist_arc_dominance (1).
+
+**FITP clusters (15):** altitude_collapse (3), near_death_float (2), pure_victimhood_opening (2), altitude_collapse_grateful_retreat (2), altitude_collapse_defeat_after_peak (2), pure_victimhood_accumulated (2), thread_overload (2), power_destroyed (1), self_cancellation (1), violence_saturation (1), antagonist_pov_dominance (1), flashback_altitude_collapse (1), altitude_collapse_servant_montage (1), midpoint_antagonist_interruption (1), PS_primary (1).
+
+**5 critical corrections applied** by foreground correction agent reading beat tables directly (RCPI3454 → power_destroyed; RCPI5985 → altitude_collapse; RCPI3543 de-duped from power_destroyed; RCPI2130 de-duped from self_cancellation; RCPI6608 → damon_pov_lockout). All corrections are evidence-backed from actual beat table data.
+
+### Infrastructure / engineering learnings
+
+**32K output token limit architecture (documented for future workflows):**
+- Clustering agents at `effort: high` → hit 32K limit (thinking tokens ~25K + structured output = over limit)
+- Fix: switch to `effort: medium` + `maxItems: 3` hard cap on beat_evidence arrays
+- ROF (30 scripts) at medium effort → succeeded
+- FITP (23 scripts) at medium effort → still failed (FITP state chains are longer)
+- Fix: split FITP into FITP_A (12 scripts) + FITP_B (11 scripts) + merge agent → succeeded
+- ROF agent cache invalidation: a prompt-text change (`TOTAL SCRIPTS:` → `TOTAL SCRIPTS IN YOUR SCOPE:`) broke the resume cache key. Solution: hardcoded ROF result as a JS constant from the journal file.
+- **Rule of thumb established:** split batches into ≤12 scripts for clustering agents at medium effort.
+
+**Cache invalidation rule clarified:** Workflow resume caches by exact (prompt, opts) string. ANY wording change in the prompt string breaks the cache, even when the parameter is unused (e.g. adding an optional `scriptFilter` argument). When extending prompt-builder functions, do not change the base text for the non-filtered case.
+
+**phase1_subcluster_cache.json gitignored** — 185KB intermediate data, can be regenerated. Added to `.gitignore`.
+
+### Files created / committed
+
+- `beat_evaluator/workflows/5b3_phase2_clustering.js` — Phase 2 workflow (ROF hardcoded from journal; FITP split A+B; validation + save agents)
+- `beat_evaluator/data/phase2_cluster_map.json` — final cluster map (committed)
+- `beat_evaluator/workflows/5b3_phase1_batch5_fix.js` — mini workflow for 4 high-beat-count ROF scripts (committed this session, created in prior)
+
+### Beat table cross-check (3b)
+
+beat_tables/ files: 128 | Done in inventory: 128 | Mismatches: NONE
+
+### Inventory status (3c)
+
+284 Pending | 59 Done-Loser | 53 Done-Winner | 158 SKIP-Other | 15 SKIP-Short | 16 pair entries
+
+### What's next
+
+5B-3 Phase 3 — writing agents (one per cluster, 26 total). Plan is in the session plan file. Review with user before launching.
