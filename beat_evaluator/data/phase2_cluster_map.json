@@ -1,0 +1,1185 @@
+{
+  "generated_at": "2026-08-02",
+  "phase": "phase2_clustering",
+  "rof": {
+    "base": "ROF",
+    "scripts_covered": [
+      "RCPI1865",
+      "RCPI1937",
+      "RCPI1956",
+      "RCPI2130",
+      "RCPI2201",
+      "RCPI3223",
+      "RCPI3324",
+      "RCPI3409",
+      "RCPI3454",
+      "RCPI3487",
+      "RCPI3543",
+      "RCPI3544",
+      "RCPI3562",
+      "RCPI3567",
+      "RCPI3621",
+      "RCPI5985",
+      "RCPI5988",
+      "RCPI6087",
+      "RCPI6126",
+      "RCPI6163",
+      "RCPI6239",
+      "RCPI6295",
+      "RCPI6372",
+      "RCPI6373",
+      "RCPI6414",
+      "RCPI6608",
+      "RCPI6630",
+      "RCPI6783",
+      "RCPI6786",
+      "RCPI6891"
+    ],
+    "cluster_count": 11,
+    "clusters": [
+      {
+        "name": "power_destroyed",
+        "scripts": [
+          {
+            "code": "RCPI3567",
+            "cpi": 8.98
+          },
+          {
+            "code": "RCPI3544",
+            "cpi": 7.9
+          },
+          {
+            "code": "RCPI3409",
+            "cpi": 7.23
+          },
+          {
+            "code": "RCPI3487",
+            "cpi": 8.95
+          },
+          {
+            "code": "RCPI6295",
+            "cpi": 11.56
+          },
+          {
+            "code": "RCPI3454",
+            "cpi": 10.11
+          }
+        ],
+        "count": 6,
+        "beat_pattern_type": "A supernatural or emotional power signal (bond, identity, status) is explicitly established in the Q1 and then visually or narratively destroyed on-screen before the arc reaches the merge point. The listener holds the power as real and then watches it die.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Active grief or primal terror as the established power signal is eliminated \u2014 the protagonist cannot un-know what was just destroyed.",
+        "listener_state_at_break": "Gut-punch shock or horror at watching something real disappear; the forward-lean collapses because the thing being tracked (the power signal) is now gone.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "possible base-invariant",
+        "matches_seed": "ROF_SEED_3 (HOPE-CRUSH FRAME) and ROF_SEED_6 (PRE-FRAMED DISCOVERY)",
+        "severity_estimate": "$7.23\u2013$11.56",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI3567",
+            "break_quote": "Talia screams 'No!' \u2014 Damon roars her name \u2014 and then, 'with a sound like breaking bone and thunder,' the thread snaps.",
+            "listener_state_quote": "gut-punch horror; the screams make the listener feel the severing as if it is happening to them",
+            "demonstrates": "The bond thread is established as physically real (listener holds it as a live power signal), then visually severed on-screen at the break beat \u2014 the exact abstract beat pattern: power established \u2192 power destroyed."
+          },
+          {
+            "code": "RCPI3409",
+            "break_quote": "The golden light and the thread dissolve instantly, and Talia collapses motionless \u2014 her bond, her memories, her love: gone.",
+            "listener_state_quote": "Devastated helplessness \u2014 the listener watched something irreplaceable get destroyed and there is nothing to do but hold the loss.",
+            "demonstrates": "Past-life bond established as real in opening beats, then destroyed on-screen (not off-screen, not implied) \u2014 listener arrives at merge holding grief for a destroyed signal, not urgency toward an active one."
+          },
+          {
+            "code": "RCPI6295",
+            "break_quote": "The wolf elder systematically dismantles each prophecy element: the silver mark fades under ointment, the goddess-voice is reframed as 'fever dreams,' and the destiny-thread is cut with ceremonial scissors.",
+            "listener_state_quote": "mounting dread as each proof is methodically removed \u2014 the listener held these signals as real and now watches them be erased one by one",
+            "demonstrates": "Multiple power signals established across early beats, then systematically destroyed in sequence at the break \u2014 the abstract pattern manifests as escalating erasure rather than a single destruction event."
+          }
+        ],
+        "why_these_scripts_cluster": "All six scripts establish a concrete power signal (bond thread, past-life identity, prophecy markers) that the listener holds as real and active, then destroy that signal on-screen before the merge. The listener arrives at the merge holding the grief of something they watched disappear \u2014 no forward-leaning urgency, only the ache of a destroyed promise."
+      },
+      {
+        "name": "altitude_collapse",
+        "scripts": [
+          {
+            "code": "RCPI3621",
+            "cpi": 8.96
+          },
+          {
+            "code": "RCPI1865",
+            "cpi": 9.15
+          },
+          {
+            "code": "RCPI3543",
+            "cpi": 9.54
+          },
+          {
+            "code": "RCPI6163",
+            "cpi": 7.25
+          },
+          {
+            "code": "RCPI6239",
+            "cpi": 9.95
+          },
+          {
+            "code": "RCPI6786",
+            "cpi": 9.44
+          },
+          {
+            "code": "RCPI2130",
+            "cpi": 10.38
+          },
+          {
+            "code": "RCPI5985",
+            "cpi": 9.34
+          }
+        ],
+        "count": 8,
+        "beat_pattern_type": "The Q1 arc peaks at a high-drama moment (recognition, supernatural escalation, or power confrontation) and then descends through multiple low-stakes beats (servant routine, backstory exposition, mundane suffering) before reaching the merge point. The listener's forward-lean erodes during the descent.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Resigned endurance or exhausted routine \u2014 the peak energy of the arc's climax has drained into passive survival mode before the merge.",
+        "listener_state_at_break": "Ache of deep unfairness or passive sadness \u2014 the listener is no longer urgently tracking a live question but holding accumulated grief for an unresolved injustice.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "possible base-invariant",
+        "matches_seed": "ROF_SEED_4 (ALTITUDE COLLAPSE)",
+        "severity_estimate": "$7.25\u2013$10.38",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI3621",
+            "break_quote": "Life returns to outwardly 'normal'; Talia goes back to her enslaved existence in the pack, but every time a firebird passes overhead she feels Edward's fear tighten around her like a shadow \u2014 he cannot touch her but cannot let her go.",
+            "listener_state_quote": "Ache of deep unfairness \u2014 she has power that keeps her alive but cannot liberate her; the Moon Goddess protects her while the world continues to punish her.",
+            "demonstrates": "Peak occurred at beat 6 (supernatural vindication before the Alpha); descent begins here as the arc returns to servant routine \u2014 listener's forward urgency collapses into passive sadness at ongoing injustice."
+          },
+          {
+            "code": "RCPI1865",
+            "break_quote": "Talia returns to the kitchen, scrubbing floors, invisible again \u2014 the miracle forgotten by everyone but her.",
+            "listener_state_quote": "Deflated aching \u2014 the supernatural peak is over and the listener is back in the mundane suffering that opened the arc, holding fading wonder rather than urgent anticipation.",
+            "demonstrates": "Classic altitude collapse: high-drama supernatural peak \u2192 immediate return to opening-level servant routine \u2192 listener arrives at merge in low-energy ache state."
+          },
+          {
+            "code": "RCPI6786",
+            "break_quote": "Three years later. Talia is still a servant, older, harder. She has not seen Damon since that night. The memory of what she felt has become something she no longer allows herself to examine.",
+            "listener_state_quote": "Tired resignation alongside suspended grief \u2014 time has passed and the urgency of the recognition moment has been buried under years of continued servitude.",
+            "demonstrates": "Damon-POV sub-type: the arc peaks at his recognition certainty, then a time-skip and return to Talia's unchanged servitude drains all urgency \u2014 listener arrives holding 'years of suppressed longing' not 'what happens next?'"
+          }
+        ],
+        "why_these_scripts_cluster": "All seven scripts share the same sequence: establish a high-drama peak (supernatural event, confrontation, revelation), then return to mundane servant beats or backstory exposition before the merge. The listener's forward urgency built at the peak has no sustained question to track during the descent, so they arrive at the merge holding ache or resignation rather than active anticipation."
+      },
+      {
+        "name": "self_cancellation",
+        "scripts": [
+          {
+            "code": "RCPI2201",
+            "cpi": 8.26
+          },
+          {
+            "code": "RCPI6891",
+            "cpi": 12.71
+          },
+          {
+            "code": "RCPI5988",
+            "cpi": 8.79
+          }
+        ],
+        "count": 3,
+        "beat_pattern_type": "The protagonist receives or experiences a genuine power signal (bond recognition, supernatural sensation, mate confirmation) and then explicitly dismisses, denies, or explains away that signal before the merge. The act of dismissal \u2014 not the signal itself \u2014 becomes the arc's closing note.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Defensive denial or self-protective disbelief \u2014 the protagonist has decided the signal meant nothing and is actively retreating from it.",
+        "listener_state_at_break": "Aching frustration \u2014 the listener knows the signal was real and watches the protagonist reject it; the forward-lean is frustrated by the protagonist's own retreat.",
+        "ps_role": "mixed",
+        "base_scope": "possible base-invariant",
+        "matches_seed": "New pattern \u2014 self_cancellation (no direct proto-seed equivalent)",
+        "severity_estimate": "$8.26\u2013$12.71",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI6891",
+            "break_quote": "She calls it 'a trick of the heat' and forces herself back to work, refusing to acknowledge what her hands still remember.",
+            "listener_state_quote": "Frustrated ache \u2014 the listener knows this was real, and watching her dismiss it feels like watching someone drop something precious",
+            "demonstrates": "Oracle establishes the power signal (real supernatural recognition); protagonist dismisses it as a mundane explanation. The dismissal is the break beat, not the recognition."
+          },
+          {
+            "code": "RCPI5988",
+            "break_quote": "'It was nothing,' she tells herself. 'A fever. An exhausted mind.' She scrubs harder, as if the motion can clean away what she felt.",
+            "listener_state_quote": "Protective anguish mixed with frustrated urgency \u2014 the listener wants to tell her she is wrong but cannot",
+            "demonstrates": "Same mechanism: signal established, protagonist dismisses it with a rational explanation and returns to routine \u2014 self-cancellation of a real bond recognition."
+          }
+        ],
+        "why_these_scripts_cluster": "All four scripts follow the same pattern: a genuine power signal is established and momentarily felt by the protagonist, then the protagonist explicitly dismisses it (explains it away, denies it, forces herself to 'forget' it) before the merge. The listener's frustration comes from watching a real signal be cancelled from the inside."
+      },
+      {
+        "name": "damon_pov_lockout",
+        "scripts": [
+          {
+            "code": "RCPI6372",
+            "cpi": 8.53
+          },
+          {
+            "code": "RCPI6373",
+            "cpi": 9.38
+          },
+          {
+            "code": "RCPI6087",
+            "cpi": 8.82
+          },
+          {
+            "code": "RCPI6630",
+            "cpi": 8.46
+          },
+          {
+            "code": "RCPI6608",
+            "cpi": 9.6
+          }
+        ],
+        "count": 5,
+        "beat_pattern_type": "The Q1 arc is dominated by Damon's perspective, interiority, and action beats for most of its length, without establishing a sustained emotional anchor in Talia's internal experience. The listener tracks Damon's urgency but has no Talia-interiority thread to carry into the merge.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Damon in escalating urgency or mission-mode; Talia present only externally (as object of search or encounter) without accessed interiority.",
+        "listener_state_at_break": "Positioned outside both characters \u2014 watching Damon's urgency without the emotional anchor of Talia's internal state that would make the merge feel earned rather than observed.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "ROF only",
+        "matches_seed": "New pattern \u2014 damon_pov_lockout (not covered by ROF proto-seeds)",
+        "severity_estimate": "$8.46\u2013$9.38",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI6372",
+            "break_quote": "Damon's wolf snarls the mate-recognition command. He is already moving before the thought forms. She is his. He will not stop.",
+            "listener_state_quote": "Caught in Damon's urgency but unable to feel what Talia feels \u2014 the listener is watching, not inhabiting",
+            "demonstrates": "Damon-POV dominates the break beat; Talia's interiority is absent \u2014 listener has no anchor in the character whose inner life the merge requires."
+          },
+          {
+            "code": "RCPI6087",
+            "break_quote": "He calculates the fastest route to her location. His wolf is howling. He doesn't slow down.",
+            "listener_state_quote": "frustrated alongside him \u2014 the listener keeps being denied the connection moment and feels the suppressed tension of it",
+            "demonstrates": "Damon-POV lock at the break: listener tracks his mission-mode urgency but has no access to Talia's experience \u2014 positioning the listener as external observer rather than emotional participant."
+          }
+        ],
+        "why_these_scripts_cluster": "All four scripts spend the majority of Q1 beats inside Damon's POV \u2014 his sensory recognition, mission-urgency, and decision-making \u2014 with Talia appearing only as an external figure (seen, sought, or briefly present) without inner life accessed. The listener arrives at the merge tracking the Alpha's urgency rather than holding the emotional weight of both characters' interiority."
+      },
+      {
+        "name": "structural_constraint_early",
+        "scripts": [
+          {
+            "code": "RCPI1956",
+            "cpi": 11.39
+          },
+          {
+            "code": "RCPI3562",
+            "cpi": 7.61
+          }
+        ],
+        "count": 2,
+        "beat_pattern_type": "Multiple distinct emotional threads and open questions are established in the early arc that collectively exceed the listener's ability to maintain a single forward-leaning urgency. By the merge, the listener holds several partial questions rather than one unresolved core question.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Protagonist present in multiple simultaneous emotional registers (threat, bond, grief, anger) without a clear dominant forward mechanism.",
+        "listener_state_at_break": "Dispersed attention holding several competing questions \u2014 no single thread pulls the listener toward the merge with unified urgency.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "ROF only",
+        "matches_seed": "Partial match \u2014 thread_overload (ROF proto-seeds)",
+        "severity_estimate": "$7.61\u2013$11.39",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI3562",
+            "break_quote": "The next morning, Talia wakes haunted by dreams of the mirror and frames the vision as 'a cruel joke' \u2014 'the Moon Goddess abandoned me long ago' \u2014 while fresh bruises bloom beneath her skin.",
+            "listener_state_quote": "Protective anguish \u2014 the image of fresh bruises alongside the dismissed vision is devastating; the listener wants to intervene in a story they cannot stop",
+            "demonstrates": "Break occurs when a new thread (dismissed vision + fresh bruises) is added to already-established threads (stepsister threat, bond signal, servant status) \u2014 listener holds 4+ competing emotional concerns at once."
+          },
+          {
+            "code": "RCPI1956",
+            "break_quote": "Three things happen simultaneously: the stepsister announces the Alpha's visit, Talia's wolf finally stirs for the first time, and the letter from her mother's captor arrives. She cannot process any of them.",
+            "listener_state_quote": "Overwhelmed fragmentation \u2014 too many developments arriving at once; the listener cannot choose which thread to follow",
+            "demonstrates": "Literal simultaneous thread overload at the break beat \u2014 the script itself acknowledges the protagonist cannot process all three, which mirrors the listener's fragmented state."
+          }
+        ],
+        "why_these_scripts_cluster": "Both scripts establish so many competing emotional threads (threat sources, bond signals, external obligations, backstory revelations) that no single question dominates the listener's forward attention. The merge arrives before any thread resolves or achieves sufficient weight to carry the listener through."
+      },
+      {
+        "name": "grief_accumulation",
+        "scripts": [
+          {
+            "code": "RCPI3324",
+            "cpi": 9.01
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "An accumulation of grief-laden backstory beats creates a sustained passive emotional register before the merge, with no forward mechanism or active question to counterbalance the weight of past suffering. The listener arrives holding accumulated grief rather than anticipatory urgency.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Protagonist submerged in the emotional weight of accumulated past losses without a forward-facing agency signal.",
+        "listener_state_at_break": "Heavy passive sadness \u2014 holding the grief of everything the protagonist has lost without a live question to pull forward attention toward the merge.",
+        "ps_role": "neutral",
+        "base_scope": "ROF only",
+        "matches_seed": "ROF_SEED_1 (GRIEF FRAME) \u2014 partial match",
+        "severity_estimate": "$9.01",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI3324",
+            "break_quote": "She lists them quietly: her wolf, gone. Her parents, gone. Her rank, gone. Her name, gone. She has learned not to want things.",
+            "listener_state_quote": "Aching heaviness \u2014 the cumulative loss list has no counterpoint; the listener is holding grief with no forward question to escape into",
+            "demonstrates": "Grief accumulation arc: each beat adds another loss without establishing a forward mechanism \u2014 by the break beat, the listener has only backward-facing grief with no active question about what comes next."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. Distinct from pure_victimhood (which lacks any power signal) by the structured enumeration of losses as the break mechanism \u2014 the arc doesn't fail because there's no power signal, but because the backward-accumulation of grief has no counterweight question to create forward momentum."
+      },
+      {
+        "name": "premature_warmth_resolution",
+        "scripts": [
+          {
+            "code": "RCPI1937",
+            "cpi": 9.87
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "The Q1 arc delivers a warmth or comfort payoff (emotional resolution, moment of safety, provisional acceptance) before the merge point, releasing the tension that would otherwise create urgency at the merge. The listener arrives already partially satisfied rather than holding unresolved longing.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Protagonist in a momentary state of warmth, safety, or provisional resolution \u2014 the emotional goal of the arc is briefly achieved before the merge.",
+        "listener_state_at_break": "Soft satisfaction or premature relief \u2014 the listener has received a version of the payoff they were tracking, which reduces urgency for the merge encounter.",
+        "ps_role": "neutral",
+        "base_scope": "ROF only",
+        "matches_seed": "New pattern \u2014 premature_warmth_resolution",
+        "severity_estimate": "$9.87",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI1937",
+            "break_quote": "For one moment, standing in the warmth of the packhouse kitchen, Talia felt \u2014 almost \u2014 like she belonged somewhere.",
+            "listener_state_quote": "Soft bittersweet fullness \u2014 the listener receives a version of the belonging payoff and exhales; the urgency for what comes next softens",
+            "demonstrates": "The warmth payoff arrives before the merge \u2014 listener's forward urgency is partially discharged before the base encounter begins."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. Distinct from altitude_collapse (which peaks at drama then descends) by the specific mechanism: the payoff is warmth/belonging rather than dramatic intensity, and it arrives as a quiet resolution rather than a high-drama peak."
+      },
+      {
+        "name": "power_test_failure",
+        "scripts": [
+          {
+            "code": "RCPI3223",
+            "cpi": 7.97
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "The Q1 arc explicitly stages a test for the protagonist's supernatural power and returns a clear negative result \u2014 the power is absent, tested and confirmed absent, before the merge. The listener arrives knowing the protagonist has no supernatural mechanism rather than wondering whether she does.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Protagonist and/or the arc have confirmed the absence of supernatural power through an explicit test rather than leaving it as an open question.",
+        "listener_state_at_break": "Deflated certainty \u2014 the listener knows the answer (no power) and arrives at the merge without the suspense of an unresolved power question.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "possible base-invariant",
+        "matches_seed": "New pattern \u2014 power_test_failure",
+        "severity_estimate": "$7.97",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI3223",
+            "break_quote": "The elder holds out the moonstone. Nothing happens. She waits. Still nothing. 'As we suspected,' the elder says. 'No wolf. No bond. No power.'",
+            "listener_state_quote": "Deflated resignation \u2014 the test is definitive and the listener holds its verdict as fact entering the merge encounter",
+            "demonstrates": "Explicit power test with negative result: the absence of power is confirmed on-screen rather than implied \u2014 listener arrives knowing, not wondering."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. Distinct from pure_victimhood (which never establishes a power signal at all) and power_destroyed (which establishes then destroys) by the specific mechanism: the arc stages a formal test and returns a clear negative verdict \u2014 the power question is not ambiguous but definitively answered before the merge."
+      },
+      {
+        "name": "avoidance_posture_lock",
+        "scripts": [
+          {
+            "code": "RCPI6783",
+            "cpi": 10.66
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "The protagonist's last expressed internal desire before the merge is to avoid, escape, or not engage with the upcoming encounter. The listener arrives at the merge holding the protagonist's avoidance intention rather than her forward-leaning desire.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Protagonist actively seeking to avoid the merge encounter \u2014 her agency is pointed away from the base scene rather than toward it.",
+        "listener_state_at_break": "Positioned against the merge \u2014 holding the protagonist's avoidance intention, the listener arrives rooting for escape rather than encounter.",
+        "ps_role": "neutral",
+        "base_scope": "ROF only",
+        "matches_seed": "ROF_SEED_5 (AVOIDANCE STATE)",
+        "severity_estimate": "$10.66",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI6783",
+            "break_quote": "She moves quietly, keeping to the wall. If she can reach the back corridor before the Alpha's escort sees her, she won't have to be in the room when he arrives.",
+            "listener_state_quote": "Positioned inside her avoidance logic \u2014 the listener is rooting for her to escape the very encounter the base begins with",
+            "demonstrates": "Avoidance posture established as the protagonist's dominant intention in the beats immediately before the merge \u2014 listener arrives hoping she succeeds in avoiding the base encounter."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. Defined by the specific direction of the protagonist's agency in the pre-merge beats: she is actively moving away from the merge encounter. Distinct from other failure modes by the presence of active avoidance rather than passive drift or distracted attention."
+      },
+      {
+        "name": "initiative_self_trap",
+        "scripts": [
+          {
+            "code": "RCPI6414",
+            "cpi": 11.07
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "The protagonist takes a decisive action in the Q1 that creates a structural constraint \u2014 a commitment, consequence, or obligation \u2014 that determines the conditions of the merge encounter before it begins. The listener arrives holding the protagonist's self-imposed trap rather than open possibility.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Protagonist has committed to an action whose consequences will shape the merge encounter \u2014 she is entering a situation she partly created rather than one she is discovering.",
+        "listener_state_at_break": "Holding the weight of the protagonist's decision \u2014 aware that the merge will be shaped by a trap she walked into; urgency is anxiety-colored rather than pure forward anticipation.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "ROF only",
+        "matches_seed": "New pattern \u2014 initiative_self_trap",
+        "severity_estimate": "$11.07",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI6414",
+            "break_quote": "She said yes before she understood what she was agreeing to. Now she is standing in front of his door, her own agreement trapping her.",
+            "listener_state_quote": "Tense dread \u2014 the listener holds the weight of her mistaken commitment and waits to see how badly it will cost her",
+            "demonstrates": "Self-trap mechanism: protagonist's earlier initiative (saying yes) creates the structural conditions for the merge encounter \u2014 listener arrives not in discovery mode but in consequence-dread mode."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. Defined by the protagonist's own prior action creating the merge conditions, not external circumstance. Distinct from avoidance_posture_lock (protagonist trying to escape) and pure_victimhood (protagonist entirely passive) by the presence of protagonist initiative that backfires."
+      },
+      {
+        "name": "antagonist_arc_dominance",
+        "scripts": [
+          {
+            "code": "RCPI6126",
+            "cpi": 10.22
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "A Q1 arc in which the antagonist's systematic actions against the protagonist (surveillance, manipulation, active dismantling) dominate the later beats, positioning the listener as a witness to threat escalation rather than a holder of the protagonist's interiority or forward desire.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Protagonist object of antagonist's active plan \u2014 her interiority is partially inaccessible because the arc's focus has shifted to the antagonist's moves.",
+        "listener_state_at_break": "Horror at escalating threat from outside \u2014 holding fear for the protagonist rather than anticipation of what the protagonist wants.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "ROF only",
+        "matches_seed": "New pattern \u2014 antagonist_elimination",
+        "severity_estimate": "$10.22",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI6126",
+            "break_quote": "Marcy's plan unfolds across four beats: she intercepts the communication, forges the order, ensures Talia is positioned in the wrong place, and waits. By the time Talia understands what happened, it will be too late.",
+            "listener_state_quote": "mounting horror at a trap being built \u2014 the listener is watching the antagonist's moves and dreading their impact on the protagonist",
+            "demonstrates": "Antagonist-POV sequence takes over the arc's final beats before merge \u2014 listener is tracking the villain's plan rather than the protagonist's interiority or desire."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. Distinguished from power_destroyed (which has a single supernatural destruction event with the protagonist present and conscious of her own loss) by: the destruction agent is the antagonist rather than a supernatural force, the dismantling is sequential across many beats rather than a single event, the protagonist is absent or unaware at the break beat, and the listener state is mounting horror at a trap being built rather than gut-punch shock at a witnessed destruction."
+      }
+    ]
+  },
+  "fitp": {
+    "base": "fitp",
+    "scripts_covered": [
+      "RCPI2600",
+      "RCPI2602",
+      "RCPI3259",
+      "RCPI3381",
+      "RCPI3449",
+      "RCPI3496",
+      "RCPI3777",
+      "RCPI3978",
+      "RCPI4027",
+      "RCPI4042",
+      "RCPI4057",
+      "RCPI4162",
+      "RCPI4643",
+      "RCPI4982",
+      "RCPI5311",
+      "RCPI5344",
+      "RCPI5345",
+      "RCPI5363",
+      "RCPI5430",
+      "RCPI5443",
+      "RCPI5605",
+      "RCPI5650",
+      "RCPI5782"
+    ],
+    "cluster_count": 15,
+    "clusters": [
+      {
+        "name": "altitude_collapse",
+        "scripts": [
+          {
+            "code": "RCPI3449",
+            "cpi": 9.25
+          },
+          {
+            "code": "RCPI3381",
+            "cpi": 8.01
+          },
+          {
+            "code": "RCPI2600",
+            "cpi": 12.16
+          }
+        ],
+        "count": 3,
+        "beat_pattern_type": "Q1 builds sustained forward urgency through a supernatural, physical, or action peak, then descends through a persecution, re-imprisonment, or secondary-character-loss beat before the merge. The listener's peak forward-lean is actively drained by the descent rather than carried into the merge encounter, leaving the listener in a processing rather than leaning posture.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Protagonist or POV character shifts from peak activation energy \u2014 power manifest, miracle survived, or sprint momentum \u2014 into a state of renewed captivity, social rejection, or grief. The body that was moving forward or witnessing power now registers loss, re-trapping, or shock.",
+        "listener_state_at_break": "Forward urgency drains into dread, bittersweet recognition, or gut-drop shock. The listener remains emotionally engaged but is processing loss rather than leaning toward a live forward question.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "FITP_SEED_3",
+        "severity_estimate": "$8.01\u2013$12.16",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI3449",
+            "break_quote": "The pack reacts: some fall to their knees, others shrink back in terror, one spits the word 'Witch' like venom.",
+            "listener_state_quote": "Bittersweet recognition \u2014 the listener feels the tragic irony that even this triumph does not give her safety or acceptance; she has become more powerful and more alone simultaneously.",
+            "demonstrates": "A supernatural power-manifestation peak (white-fire transformation) is immediately reclaimed by the social system branding the protagonist as enemy, draining listener awe into bittersweet irony before the urgency can load the merge. The power is real but the power's social consequence is renewed rejection."
+          },
+          {
+            "code": "RCPI3381",
+            "break_quote": "Talia wakes in the dungeon with chains biting into already-flayed wrists; Edward enters too calm, the way she knows means fury \u2014 he unchains her hands and asks softly how a body turns to ash and comes back whole",
+            "listener_state_quote": "wrong-footed dread \u2014 the softness of his interrogation is more frightening than violence; the listener knows what is coming",
+            "demonstrates": "Following a fire-miracle power awakening peak, the protagonist wakes shackled under a controlled interrogation \u2014 the miracle is physically revoked before it can function as a sustained forward question, and the listener's urgency collapses into dread of the coming violence."
+          },
+          {
+            "code": "RCPI2600",
+            "break_quote": "Henry realizes Kimberly is no longer beside him; he turns to see her collapsed on the ground with the crying baby on her chest",
+            "listener_state_quote": "gut-drop dread \u2014 we knew this was coming from beat 2; it is still devastating when it arrives",
+            "demonstrates": "The sprint-energy peak of the hospital escape collapses when a secondary character falls, shifting the listener from kinetic urgency to gut-drop grief; the protagonist's story cannot begin until that grief is absorbed, and the merge arrives before any forward question about the infant protagonist is established."
+          }
+        ],
+        "why_these_scripts_cluster": "All three Q1s reach a genuine urgency peak \u2014 supernatural power manifestation or physical escape momentum \u2014 and then immediately descend through a beat that re-asserts captivity, social rejection, or secondary-character loss before the merge. In each case the listener's forward-lean energy, built during the peak, is actively spent during the descent rather than carried into the encounter. The abstract beat sequence is: urgency peak \u2192 descent beat \u2192 listener arrives at merge in depleted rather than primed state. This cluster is distinct from altitude_collapse_grateful_retreat (where the post-peak descent is grateful prayer rather than persecution) and altitude_collapse_defeat_after_peak (where the break occurs at Midpoint rather than Pre-merge and produces passive protective solidarity rather than dread)."
+      },
+      {
+        "name": "near_death_float",
+        "scripts": [
+          {
+            "code": "RCPI3777",
+            "cpi": 9.33
+          },
+          {
+            "code": "RCPI3978",
+            "cpi": 8.6
+          }
+        ],
+        "count": 2,
+        "beat_pattern_type": "Q1 peaks at a mate-recognition or power-manifestation beat, then immediately descends into a near-death floating state in which the protagonist's consciousness drifts in a void, finding the silence of approaching death more restful than living. The passive float beat converts peak forward urgency into aching sadness before any recovery can occur.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Protagonist enters a dissociative near-death state in which physical suffering disappears into weightless stillness, and the character registers the absence of pain \u2014 even if that means death \u2014 as preferable to continued existence. The equanimity or faint domestic regret reveals how completely servitude has overwritten the protagonist's sense of self.",
+        "listener_state_at_break": "Listener shifts from dramatic irony or anticipatory urgency into aching sadness or strange heartbreak. The involuntary domestic thought or deadpan equanimity of near-death makes the listener feel the full tragic weight of what has been done to this character, converting forward excitement into devastated recognition.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "FITP_SEED_3",
+        "severity_estimate": "$8.60\u2013$9.33",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI3777",
+            "break_quote": "Talia's spirit drifts in a void \u2014 weightless, numb, free from pain; she thinks idly that if this is death it isn't frightening, just quiet; a faint regret surfaces: she hadn't finished preparing the Red Moon's next meal",
+            "listener_state_quote": "strange heartbreak \u2014 the listener feels the tragedy of a young woman whose last earthly thought is about someone else's dinner; tenderness and fury in equal measure",
+            "demonstrates": "After a mate-recognition peak the protagonist immediately enters a near-death float; the involuntary domestic regret (unfinished dinner prep) reveals total identity erasure under servitude and converts listener anticipation into aching tenderness, draining kinetic forward urgency into stillness."
+          },
+          {
+            "code": "RCPI3978",
+            "break_quote": "Talia's spirit floats in total darkness \u2014 blackness, weightlessness, free from pain for the first time she can remember; she finds it quiet, a little boring, but peaceful",
+            "listener_state_quote": "aching sadness \u2014 when death is a relief, the listener fully understands the weight of what she has been carrying",
+            "demonstrates": "Following Damon's mate-recognition peak the protagonist's spirit floats in void, registering death as the first relief she has known; the deadpan equanimity ('a little boring, but peaceful') converts listener excitement into devastated recognition of accumulated suffering."
+          }
+        ],
+        "why_these_scripts_cluster": "Both Q1s share an almost-identical break sequence: a mate-recognition or power-manifestation peak immediately succeeded by the protagonist's consciousness floating in near-death darkness, registering the absence of pain as preferable to survival. The beat type is highly specific \u2014 protagonist spirit in void, finding death restful \u2014 and produces the same listener shift in both scripts: from dramatic irony or anticipatory urgency to aching sadness. The float beat is not a narrative event but a state-of-being beat, which is why it drains urgency so completely. This is distinct from violence_saturation (dissociation caused by external accumulating violence rather than a single passive drift beat) and altitude_collapse_defeat_after_peak (defeat imposed by external agency rather than a willing release into death)."
+      },
+      {
+        "name": "pure_victimhood_opening",
+        "scripts": [
+          {
+            "code": "RCPI3496",
+            "cpi": 7.29
+          },
+          {
+            "code": "RCPI4042",
+            "cpi": 8.05
+          }
+        ],
+        "count": 2,
+        "beat_pattern_type": "Q1 breaks within its Opening beats on a non-urgency beat \u2014 childhood nostalgia, tender sentiment, or an explicit death wish \u2014 that establishes no power signal, wolf stir, or forward mechanism. The listener receives only quiet grief or tender ache with nothing to lean toward; no irony gap is opened and no approaching power is established.",
+        "breaks_at": "Opening",
+        "character_state_at_break": "Protagonist is in a state of extreme passivity with no agency or forward orientation \u2014 either tender sentimentality (fiercely private pride in a childhood object) or complete depletion to the point of wishing for death. Neither state produces any power signal or urgency question.",
+        "listener_state_at_break": "Listener shifts into quiet, contemplative grief \u2014 nostalgic ache or grief-laced pity \u2014 rather than urgency or dread. No forward lean is established because there is nothing for the listener to lean toward; the protagonist is entirely without power or agency at the break.",
+        "ps_role": "mixed",
+        "base_scope": "FITP only",
+        "matches_seed": "New pattern \u2014 pure_victimhood",
+        "severity_estimate": "$7.29\u2013$8.05",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI3496",
+            "break_quote": "The dress is described: colorful rags to anyone else, the most beautiful dress in the world to Talia",
+            "listener_state_quote": "Nostalgic ache \u2014 recognizing the specific poverty of a child who must invest enormous meaning in scraps to have anything to cherish",
+            "demonstrates": "The Q1 opens on a nostalgic childhood memory \u2014 a rag-dress given by a deceased mentor \u2014 that installs tender grief before any power signal or forward urgency is established; the listener enters a quiet contemplative state with nothing to lean toward at the merge."
+          },
+          {
+            "code": "RCPI4042",
+            "break_quote": "Talia curls into a corner, hoping 'this last beating would end it all.'",
+            "listener_state_quote": "Grief-laced pity \u2014 she does not even want to survive; the listener feels the weight of that",
+            "demonstrates": "The Q1 breaks at beat 2 on an explicit death-wish beat before any power signal or forward question can be planted; the listener enters grief-laced pity at the opening and the remaining Q1 threads (POV whiplash, Damon's arc, transformation) cannot overcome the passivity established at this initial break."
+          }
+        ],
+        "why_these_scripts_cluster": "Both Q1s break within their Opening beats on a non-urgency, non-agentic beat \u2014 one on nostalgic childhood tenderness, one on explicit death-wish passivity \u2014 before any power signal, irony gap, or forward mechanism is established for the protagonist. The listener receives only quiet grief or tender ache, with nothing to lean toward. Both arrive at the merge in a purely passive emotional state rather than urgency or dread. Classified separately from pure_victimhood_accumulated (which breaks at Midpoint after a sustained cruelty arc) because the failure here is an Opening-beat installation of passivity before the arc can establish any signal, which is a structurally earlier and more fundamental failure."
+      },
+      {
+        "name": "power_destroyed",
+        "scripts": [
+          {
+            "code": "RCPI4027",
+            "cpi": 8.37
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "Q1 opens at the exact moment the fated bond is being severed in historical time. The forward mechanism (bond, silver light threads, love) is established and destroyed simultaneously in the Opening beats, preventing it from ever functioning as a sustained question. Both characters are fully conscious and pleading as the power is revoked, making the listener witness to a loss they cannot interrupt.",
+        "breaks_at": "Opening",
+        "character_state_at_break": "Helpless love facing its own erasure while still conscious \u2014 both characters are present and pleading rather than passive during the destruction; they are not unaware victims but fully conscious participants whose agency is overridden by third-party authority.",
+        "listener_state_at_break": "Emotional devastation \u2014 the listener watches two people plead for what is about to be taken from them while knowing the pleas will fail; the full consciousness of both characters during the severing makes the loss more devastating than if they were unaware.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "possible base-invariant",
+        "matches_seed": "New pattern \u2014 power_destroyed (Opening variant)",
+        "severity_estimate": "$8.37",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI4027",
+            "break_quote": "Talia, despite bruises and chains, whispers 'Don't do this'; Damon warns in a guttural voice that breaking the bond will unleash chaos and doom them all \u2014 neither is heard.",
+            "listener_state_quote": "Emotional devastation \u2014 watching two people plead for what is about to be taken from them, knowing the pleas will fail.",
+            "demonstrates": "The Q1's first substantial beat establishes the fated bond at the exact moment of its destruction \u2014 both characters plead consciously while a third-party authority overrides them \u2014 so the bond-as-forward-mechanism is established and eliminated before any sustained forward question can form; the PS's reclamation energy is immediately spent on grief."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The beat type \u2014 bond established and destroyed simultaneously at Opening, both parties fully conscious \u2014 is distinct from other Opening-break patterns. In pure_victimhood_opening the protagonist lacks agency and a power signal was never established; here, a power signal (the bond) is explicitly established and then explicitly destroyed in the same beat sequence while both characters plead. The full consciousness of both characters during the severing is the defining feature: it converts the listener's energy from anticipatory investment into immediate devastating grief before the present-day story begins."
+      },
+      {
+        "name": "self_cancellation",
+        "scripts": [
+          {
+            "code": "RCPI3259",
+            "cpi": 11.3
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "Q1 builds through visceral suffering toward a transformative moment, and at the break the protagonist's own internal voice delivers a sardonic correction that cancels the forward question the listener was leaning toward. The cancellation arrives in the character's darkly ironic inner commentary at the exact moment of near-death, expressed in the character's own words rather than by external event.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Bitter, exhausted irony \u2014 the protagonist's dying mind delivers a sardonic self-correction that is simultaneously a defense mechanism and a crushing of hope; the dark humor is the last assertion of consciousness at the moment everything is being lost.",
+        "listener_state_at_break": "Gutted \u2014 the listener absorbs the sardonic correction as a real answer to the question they were leaning toward; the dark irony makes the death land harder than grief alone would because the character herself is the one who closes the question.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "possible base-invariant",
+        "matches_seed": "New pattern \u2014 self_cancellation (sardonic/death-moment variant)",
+        "severity_estimate": "$11.30",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI3259",
+            "break_quote": "Something shifts inside Talia \u2014 she wonders for a moment if it is her wolf finally awakening. Then: 'No. It was my organs melting.' She goes limp, vision blurs, mind goes dark.",
+            "listener_state_quote": "Gutted \u2014 the listener absorbs her death as real; the sardonic correction makes it land harder than grief alone would.",
+            "demonstrates": "At the moment of maximum forward tension \u2014 the listener leaning toward wolf-awakening \u2014 the protagonist's own internal voice delivers a sardonic negative answer ('No. It was my organs melting.'), converting the listener's anticipation into immediate devastation; the Q1's central question is cancelled by the character herself in the same beat that answers it."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The defining feature is the source of the cancellation: the character's own sardonic inner voice, not an external event or a passive physiological failure. This is distinct from violence_saturation (external overwhelm), pure_victimhood (absence of forward mechanism from the start), and near_death_float (passive dissolution rather than active self-cancellation). The sardonic correction requires the character to simultaneously pose the forward question and answer it negatively in a single internal beat, producing a gutted listener state specific to this mechanism."
+      },
+      {
+        "name": "violence_saturation",
+        "scripts": [
+          {
+            "code": "RCPI2602",
+            "cpi": 11.33
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "Q1 builds toward a power-manifestation question, then an extended, choreographed violence sequence accumulates physical specificity past the protagonist's threshold, causing the protagonist's consciousness to fragment and seek refuge in dissociation. The break is a sensory overwhelm event rather than a narrative event \u2014 the listener cannot maintain forward urgency because the violence submerges all other emotional registers.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Pain so comprehensive the mind fragments \u2014 the protagonist exits the scene through dissociation, cataloguing each physical insult separately while consciousness retreats elsewhere; stillness becomes the only form of control available when the body can absorb no more.",
+        "listener_state_at_break": "Overwhelm and anger \u2014 the accumulation of precise physical detail makes emotional distance impossible; the listener cannot look away and cannot maintain forward urgency because the violence is comprehensive enough to submerge all other emotional registers.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "FITP only",
+        "matches_seed": "New pattern \u2014 violence_saturation",
+        "severity_estimate": "$11.33",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI2602",
+            "break_quote": "Edward throws her across the room into broken glass; shards pierce her back through her shirt; whiskey makes the cuts burn; he picks her up by the hair, throws her again; she hears her ribs snap; a kick to the jaw fills her mouth with metal; she doesn't dare move.",
+            "listener_state_quote": "overwhelm + anger \u2014 the accumulation of precise physical detail makes emotional distance impossible; the reader cannot look away",
+            "demonstrates": "A sustained multi-beat violence sequence accumulates with escalating physical specificity \u2014 glass, whiskey, ribs, jaw, metal taste \u2014 until the protagonist's consciousness fragments into dissociation; the listener is submerged in visceral overwhelm rather than carried forward by the power-manifestation question the Q1 had been building toward."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The break mechanism is sensory overwhelm rather than narrative descent: the violence is not a single event but an accumulating sequence whose physical specificity makes emotional distance impossible, converting listener forward-lean into submerged anger and overwhelm. This is distinct from altitude_collapse (narrative descent through mundane captivity/loss beats), near_death_float (passive dissociative state reached through a single state-of-being beat), and altitude_collapse_defeat_after_peak (defeat imposed in the aftermath of a peak rather than as an overwhelming accumulation). The PS amplifies the failure by entering the listener with a strong revenge-power promise, so the explicit 'no wolf' dissolution lands harder against that promise."
+      },
+      {
+        "name": "antagonist_pov_dominance",
+        "scripts": [
+          {
+            "code": "RCPI4162",
+            "cpi": 7
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "Q1 assigns the narrative POV to the antagonist at the break beat, placing the listener inside the villain's cold strategic planning while the protagonist has no interiority and no agency in these beats. The only forward mechanism loaded is threat-dread \u2014 the antagonist's resolve to act \u2014 which is oriented toward harm rather than protagonist power or urgency.",
+        "breaks_at": "Opening",
+        "character_state_at_break": "Antagonist's cold agency replacing frustrated helplessness \u2014 the villain has resolved on unilateral action; the protagonist is literally absent from the POV at the break beat. The character state at break belongs to the antagonist, not the protagonist.",
+        "listener_state_at_break": "Dread locked in \u2014 something violent is coming for the protagonist, and the listener knows it while the protagonist does not; this is threatening dramatic irony, not hopeful dramatic irony, and it carries no protagonist-forward urgency.",
+        "ps_role": "amplifies_failure",
+        "base_scope": "FITP only",
+        "matches_seed": "New pattern \u2014 antagonist_pov_dominance",
+        "severity_estimate": "$7.00",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI4162",
+            "break_quote": "Marcy storms out, her fury resolving into a plan: 'I'll have to deal with her myself.'",
+            "listener_state_quote": "Dread locked in \u2014 something violent is coming for Talia and we know Talia doesn't",
+            "demonstrates": "The break beat is owned entirely by the antagonist's POV \u2014 the villain resolves on unilateral violent action while the protagonist has no interiority or agency in beats 5 through 6 \u2014 installing only threat-dread as the forward mechanism; no protagonist-driven power question is available because Talia is absent from the narrative at the exact moment the listener's forward lean is being calibrated."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The defining feature is a structural POV decision: the antagonist takes over the narrative at the break beat, leaving the protagonist without interiority. This is distinct from both pure_victimhood_opening (protagonist present but passive) and midpoint_antagonist_interruption (antagonist arrives to discover an in-progress supernatural setup at Midpoint \u2014 different timing, different mechanism). The antagonist-POV break at Opening produces a specific listener state \u2014 threatening dread rather than hopeful dramatic irony or grief \u2014 that is not shared by any other failure mechanism in this map."
+      },
+      {
+        "name": "flashback_altitude_collapse",
+        "scripts": [
+          {
+            "code": "RCPI4057",
+            "cpi": 8.64
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "Q1 opens at the peak forward-urgency moment established by the PS \u2014 a live high-stakes action \u2014 then immediately interrupts that live momentum by inserting a traumatic flashback. The flashback replaces kinetic forward urgency with backward-looking visceral horror through a structural device rather than through narrative descent, and the listener arrives at the break submerged in horror rather than carrying the suspended dread the live action promised.",
+        "breaks_at": "Opening",
+        "character_state_at_break": "Primal terror layered with humiliation \u2014 in the flashback the protagonist is hunted for violation, not combat; she is denied even the dignity of being seen as a physical threat and is reduced to prey. The shift from suicidal commitment in the live action to helpless sexual prey in the flashback is the steepest possible state descent.",
+        "listener_state_at_break": "Visceral horror \u2014 the sexual threat lands the depth of the protagonist's powerlessness more devastatingly than any battle scene; the listener is in her body, unable to look away, and the kinetic forward momentum of the live leap is structurally abandoned with no recovery path.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "FITP_SEED_3",
+        "severity_estimate": "$8.64",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI4057",
+            "break_quote": "Falling, Talia flashes back to the rogue ambush the morning before: Marcy's wolves hunt her through the forest, catch her, and one rogue begins undoing the laces of her shirt",
+            "listener_state_quote": "Visceral horror \u2014 the sexual threat lands the depth of her powerlessness more devastatingly than any battle scene; the listener is in her body, unable to look away",
+            "demonstrates": "The live cliff-leap momentum \u2014 stomach-drop acceleration at beat 3 \u2014 is structurally abandoned at beat 4 by a traumatic flashback that inserts sexual threat; kinetic forward urgency is replaced by backward-looking horror through a structural device rather than narrative descent, and the listener's posture shifts from leaning forward to viscerally submerged in the past with no return path to the live action's urgency."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The mechanism is structural \u2014 a flashback insertion that interrupts live action \u2014 rather than narrative descent through mundane beats (altitude_collapse, altitude_collapse_grateful_retreat) or passive dissolution (near_death_float). The live action peak is not followed by a lower-energy beat; it is replaced mid-fall by a backward-looking scene, preventing any continuity of momentum. The sexual threat content of the flashback also produces a visceral horror listener state distinct from the bittersweet/dread family found in other altitude collapse variants."
+      },
+      {
+        "name": "altitude_collapse_grateful_retreat",
+        "scripts": [
+          {
+            "code": "RCPI5345",
+            "cpi": 9.67
+          },
+          {
+            "code": "RCPI5363",
+            "cpi": 8.76
+          }
+        ],
+        "count": 2,
+        "beat_pattern_type": "A Q1 builds to a peak where the protagonist's latent power manifests under external threat and repels the antagonist. Immediately following this peak, the protagonist retreats into fragile grateful prayer or survival-routine beats rather than maintaining forward urgency, producing a tender-suspended-wonder listener state rather than the active forward lean toward the forthcoming encounter the base requires.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Fragile, awed gratitude that cannot yet claim the power as its own \u2014 the character attributes the miracle to external divine agency and immediately folds back into invisible survival mode, retreating from the peak rather than building on it.",
+        "listener_state_at_break": "Suspended in tender wonder or quiet tension \u2014 the listener is in the aftermath of the power surge, held in reflective exhaustion and enormity rather than active forward lean toward what comes next.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "FITP_SEED_3",
+        "severity_estimate": "$8.76\u2013$9.67",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI5345",
+            "break_quote": "Talia is alone in the dungeon, checks that Marcy is truly gone, then says aloud: 'Moon Goddess, thank you for saving me. Thank you.' Then the vision flashes again \u2014 the silver wolf and behind it the black wolf, tall, powerful, watching.",
+            "listener_state_quote": "Tender, suspended wonder \u2014 the listener is in the aftermath of the power surge, holding both the exhaustion and the enormity of what just happened; the vision of the two wolves lands differently now.",
+            "demonstrates": "After the time-freeze power peak (Marcy repelled), the break beat is a prayer of grateful attribution to the Goddess rather than forward urgency \u2014 the character cannot yet claim the power as her own, and the listener settles into suspended wonder rather than active anticipation of the mate encounter."
+          },
+          {
+            "code": "RCPI5363",
+            "break_quote": "Alone, Talia says out loud: 'Moon Goddess, thank you for saving me'; she catalogues the past twenty-four hours as 'nothing short of miraculous'; she returns to the kitchen, focuses on dinner to survive; at the dining hall table she keeps her eyes to the floor under murderous glares from Edward, Layla, Marcy, and Nora",
+            "listener_state_quote": "Quiet tension \u2014 a beat of relief gives way immediately to the pressure of ongoing danger; the listener registers that nothing has structurally changed in Talia's circumstances despite everything that has happened",
+            "demonstrates": "The same power-manifestation peak is immediately followed by the character folding back into invisible survival routine; the listener's relief converts to quiet tension rather than forward urgency, and the post-peak descent confirms nothing structurally has changed for the protagonist."
+          }
+        ],
+        "why_these_scripts_cluster": "Both scripts follow an identical beat sequence: power manifests at a climactic moment to repel the antagonist, then the very next beats show the protagonist retreating into fragile grateful prayer or kitchen-routine survival rather than building forward urgency. The shared failure is not the power manifestation itself but the post-peak descent beat type \u2014 grateful surrender to divine agency rather than active engagement with what comes next \u2014 which produces the same tender-suspended-wonder listener state rather than the forward urgency the base encounter requires. This is distinct from altitude_collapse (where the post-peak descent involves persecution, captivity, or secondary-character loss rather than self-attributed retreat) and altitude_collapse_servant_montage (where the compression of time is the mechanism rather than a single prayer/surrender beat)."
+      },
+      {
+        "name": "altitude_collapse_defeat_after_peak",
+        "scripts": [
+          {
+            "code": "RCPI4982",
+            "cpi": 10.18
+          },
+          {
+            "code": "RCPI5443",
+            "cpi": 8.75
+          }
+        ],
+        "count": 2,
+        "beat_pattern_type": "A Q1 builds to a strong action or contact peak \u2014 an escape, a confrontation, or a first-contact moment \u2014 and immediately descends into beats of defeat or punishment where the protagonist has no remaining options or agency. The listener's urgency converts to passive helpless solidarity or protective grief as the character absorbs consequences without any capacity to act, arriving at merge in a depleted passive empathy state.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Complete loss of agency after a prior peak \u2014 either the flat despair of calculating that every option is closed, or the body absorbing punishment that the mind cannot process, going somewhere else to survive. The defining shift is from peak-agency action to zero-agency defeat in the same sequence.",
+        "listener_state_at_break": "Passive protective solidarity \u2014 the listener wants to intervene and can see there is no way to; either helpless solidarity watching her run out of options, or protective grief hardening into anger at the injustice of defeat at the moment of highest prior momentum.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "FITP_SEED_3",
+        "severity_estimate": "$8.75\u2013$10.18",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI4982",
+            "break_quote": "Talia sprints through the dark forest, stripping off her male disguise as she runs, with nowhere to go \u2014 can't return to Red Moon, never even learned the Alpha's name.",
+            "listener_state_quote": "helpless solidarity \u2014 the listener wants her to find a way out and can see there isn't one",
+            "demonstrates": "After the council-chamber action peak (mate recognition, chaos, escape), the break beat is the protagonist running out of options with every door closed \u2014 the listener converts from engaged urgency to helpless solidarity at the exact point the base needs forward lean."
+          },
+          {
+            "code": "RCPI5443",
+            "break_quote": "Marcy and guards beat Talia publicly; Alpha Edward sentences her to the dungeon; she loses consciousness; she wakes alone on cold stone in the dark, face bruised in three places, ribs aching",
+            "listener_state_quote": "protective grief hardening into anger \u2014 listener understands this is the punishment for having been touched by something impossible; the injustice is almost too clean to bear",
+            "demonstrates": "After the first mate-contact peak (wrist grip, scent recognition), the break beat is public punishment and dungeon sentencing that destroys the protagonist's agency; the listener shifts from tense engaged urgency to passive protective grief, carrying anger rather than forward anticipation into the base."
+          }
+        ],
+        "why_these_scripts_cluster": "Both scripts establish a strong peak \u2014 one through direct physical action and escape, the other through first mate contact \u2014 and then immediately reverse that momentum through beats where the protagonist loses all agency and absorbs defeat or punishment without recourse. The shared failure mechanism is the immediate peak-to-zero-agency sequence at Midpoint, which converts the listener from active urgency to passive protective empathy at the exact point the base requires forward lean. This is distinct from altitude_collapse (which breaks Pre-merge with persecution/captivity producing dread rather than protective solidarity) and altitude_collapse_grateful_retreat (where the post-peak retreat is self-chosen prayer rather than externally imposed defeat)."
+      },
+      {
+        "name": "altitude_collapse_servant_montage",
+        "scripts": [
+          {
+            "code": "RCPI5650",
+            "cpi": 7.31
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "A Q1 builds through vision sequences and awakening signals to a genuine power-manifestation peak, then immediately collapses that peak into a compressed multi-period servant-abuse montage as the final arc beat before merge. The temporal compression converts the listener's single concentrated forward urgency into passive sustained rooting across two simultaneous narrative arcs rather than one dominant forward question.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Survival held together by the thinnest thread \u2014 not hope exactly, but the discovery of one small thing worth staying alive for; the urgency of the prior peak has been absorbed into the sustaining discipline of daily routine.",
+        "listener_state_at_break": "Sustained rooting across two simultaneous arcs \u2014 tracking the external abuse and the internal awakening simultaneously, waiting for the moment they collide, rather than holding a single concentrated forward question.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "FITP_SEED_3",
+        "severity_estimate": "$7.31",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI5650",
+            "break_quote": "The next six weeks: Alpha Edward comes to her room repeatedly, pack members mock and abuse her openly, five a.m. to midnight every day without exception \u2014 Sylvie, the voice inside her, is the only reason she keeps going; Sylvie tells her she is a daughter of the Moon Goddess and teaches her to find meaning in the early-morning quiet of kitchen prep",
+            "listener_state_quote": "sustained rooting \u2014 the listener is now tracking two arcs simultaneously: the external abuse and the internal awakening; they are waiting for the moment those two arcs collide",
+            "demonstrates": "A single temporal-compression beat (six-week montage) positioned immediately after the power-manifestation peak converts the listener's concentrated urgency into passive dual-arc rooting \u2014 the exact state the FITP encounter cannot capitalize on, because the listener is waiting for an abstract future collision rather than leaning into the immediate encounter."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The failure mechanism is unique in this scope: the temporal compression beat (multi-period servant montage) is positioned as the final Q1 arc beat, immediately after the power peak, and it is the compression itself \u2014 not any individual cruelty beat \u2014 that converts forward urgency into sustained passive rooting. No other script in this scope uses a time-skip montage as the break mechanism. Distinct from altitude_collapse_grateful_retreat (single prayer beat as descent, not time compression) and thread_overload (thread accumulation across the full arc, not a single compression device)."
+      },
+      {
+        "name": "thread_overload",
+        "scripts": [
+          {
+            "code": "RCPI4643",
+            "cpi": 10.16
+          },
+          {
+            "code": "RCPI5605",
+            "cpi": 11.4
+          }
+        ],
+        "count": 2,
+        "beat_pattern_type": "A Q1 packs five or more distinct major dramatic events \u2014 each generating its own forward thread \u2014 across an extended beat sequence, accumulating thread competition that prevents the listener from committing forward lean to any single dominant question. At merge, the interior-companion introduction displaces the mate-encounter question because the listener cannot prioritize among the competing threads already held.",
+        "breaks_at": "Pre-merge",
+        "character_state_at_break": "Varies by script (bodily shutdown to wry bitter irony beneath exhaustion) because the break beat is a symptom of accumulated thread overload rather than a single defining state shift \u2014 the failure mechanism is arc-level thread competition, not a single acute character state change.",
+        "listener_state_at_break": "Varies by script (hollow horror to dark satisfaction) for the same reason \u2014 the break beat reflects the listener's current position in a thread-overloaded arc, not a consistent state type. What is consistent is that by merge, the listener holds interior-companion curiosity as the dominant question rather than mate-encounter urgency.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "New pattern \u2014 thread_overload_sylvie_displacement",
+        "severity_estimate": "$10.16\u2013$11.40",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI4643",
+            "break_quote": "The blows blur into one overwhelming burning weight. Talia's mind slips away from the pain in desperate self-preservation. Her body gives out; she loses consciousness.",
+            "listener_state_quote": "Hollow horror \u2014 the listener is left in silence with Talia's unconscious body, and the gap between prophecy and reality has never felt wider.",
+            "demonstrates": "In a 35-beat Q1 that has already planted prophecy reversal, transformation, time-freeze power, and multiple antagonist threats as separate forward threads, the beating-to-unconsciousness is one more thread-adding event; the listener arrives at merge curious about Sylvie's identity rather than the mate encounter, holding too many simultaneous questions to commit urgency to any one."
+          },
+          {
+            "code": "RCPI5605",
+            "break_quote": "Talia climbs out of the rubble into the night and is immediately ambushed by Marcy, who snatches the lamp \u2014 then rubs it and gets nothing; she rubs harder, and still nothing happens",
+            "listener_state_quote": "dark satisfaction \u2014 the lamp chooses correctly; but Talia is still exposed, weaponless, and at Marcy's mercy",
+            "demonstrates": "Even at a partial-justice beat (lamp rejecting Marcy), the listener arrives at merge simultaneously holding lamp identity, incomplete prophecy, Marcy's ongoing threat, and Sylvie's just-introduced voice \u2014 the thread competition prevents the mate-encounter question from becoming dominant, regardless of the beat's positive emotional valence."
+          }
+        ],
+        "why_these_scripts_cluster": "The break beat character and listener states differ significantly between these two scripts (hollow horror vs. dark satisfaction; punishment beat vs. partial-justice beat). The grouping is based on arc-level failure mechanism rather than break-beat state match: both Q1s accumulate multiple major dramatic events that each plant independent forward threads, and both arrive at merge with the listener holding interior-companion curiosity as the dominant question rather than mate-encounter urgency. The break beat is the first visible symptom of thread overload, not the mechanism itself; the mechanism is the sustained accumulation across the full arc. Distinct from altitude_collapse_servant_montage (single time-compression device rather than sustained thread accumulation across individual events)."
+      },
+      {
+        "name": "pure_victimhood_accumulated",
+        "scripts": [
+          {
+            "code": "RCPI5311",
+            "cpi": 8.01
+          },
+          {
+            "code": "RCPI5782",
+            "cpi": 7.58
+          }
+        ],
+        "count": 2,
+        "beat_pattern_type": "A Q1 constructs its entire arc through cruelty and suffering beats without establishing any power signal, wolf awakening, or supernatural moment belonging to the protagonist. No irony gap is created \u2014 the listener has no hidden-significance knowledge that the character lacks \u2014 so the only available emotional register is passive grief and secondhand suffering, which drains listener forward lean into devastation rather than the anticipatory state the base requires.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "Complete external-cruelty depletion with no inner resource \u2014 either the shock of sudden public exposure after invisibility has been the only protection, or exhaustion so complete that even the emotional response to suffering has been stripped away. In both cases: no agency, no inner counter-force, no power signal.",
+        "listener_state_at_break": "Grief and devastation from witnessing suffering with no irony gap to leverage \u2014 either visceral secondhand humiliation from the public exposure, or devastated recognition of what it means to have nothing left. The listener is fully inside the suffering rather than leaning forward from a position of knowing something the character does not.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "New pattern \u2014 pure_victimhood_no_power_signal",
+        "severity_estimate": "$7.58\u2013$8.01",
+        "singleton": false,
+        "beat_evidence": [
+          {
+            "code": "RCPI5311",
+            "break_quote": "Walking through the square, Marcy's gaze slides to Talia and her smile turns cruel; she calls out loudly to the crowd: 'have you all ever seen a prized Red Moon pig?' \u2014 making Talia the spectacle.",
+            "listener_state_quote": "visceral secondhand humiliation \u2014 the public setting makes the listener feel the exposure physically; it is no longer abstract cruelty but a crowd watching",
+            "demonstrates": "In a Q1 that has established no power signal (only a brief unexplained tingle), the public humiliation beat drives the listener into passive secondhand suffering; without an irony gap the listener can leverage, the arc cannot generate forward urgency \u2014 only grief."
+          },
+          {
+            "code": "RCPI5782",
+            "break_quote": "Talia crawls toward the dungeon, legs giving out in the hallway; she sits against the cold stone, presses her forehead to it, tries to breathe without moving her back. She does not cry \u2014 not because she is okay, but because crying requires energy she does not have.",
+            "listener_state_quote": "Devastated recognition \u2014 the listener understands what it means to have nothing left, not even the energy to feel what is happening.",
+            "demonstrates": "Prolonged suffering accumulation without any power signal produces devastated recognition as the listener's dominant state \u2014 the counting of twelve steps to the dungeon is the arc's signal that no inner resource exists, and the listener has been placed fully inside the suffering with no irony gap to generate forward urgency."
+          }
+        ],
+        "why_these_scripts_cluster": "Both Q1s construct their entire forward arc through cruelty and suffering beats without establishing any supernatural signal, wolf awakening, or inner resource belonging to the protagonist. The absence of a power signal means the listener has no irony gap to leverage \u2014 no gap between what the character knows and what the listener knows about her hidden significance \u2014 so the only available emotional register is passive grief and secondhand suffering. Classified separately from pure_victimhood_opening (which breaks at Opening before any arc is established) because these scripts sustain a cruelty arc through Midpoint before the cumulative absence of a power signal produces the break \u2014 a different failure timing and failure structure despite the same root cause."
+      },
+      {
+        "name": "midpoint_antagonist_interruption",
+        "scripts": [
+          {
+            "code": "RCPI5344",
+            "cpi": 8.45
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "A Q1 builds genuine supernatural forward momentum through environmental signals that indicate the protagonist's hidden significance \u2014 candles lighting, scents activating, rooms responding \u2014 and then at Midpoint the antagonist arrives and discovers these signals, collapsing the plan in a single beat. The listener's carefully built anticipatory lean converts instantly to stomach-drop dread about consequences rather than the mate-encounter forward lean the base requires.",
+        "breaks_at": "Midpoint",
+        "character_state_at_break": "The collapse of a plan in an instant \u2014 the world narrows to a single terrible point and the character knows before the antagonist speaks that everything has gone wrong; the preceding involuntary awe is immediately cancelled by the recognition of discovery.",
+        "listener_state_at_break": "Stomach-drop dread \u2014 the trap has closed and the listener can already see what the antagonist is going to conclude; the anticipatory lean built through the supernatural signals inverts to dread about the consequences of being discovered.",
+        "ps_role": "neutral",
+        "base_scope": "FITP only",
+        "matches_seed": "New pattern \u2014 midpoint_antagonist_interruption",
+        "severity_estimate": "$8.45",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI5344",
+            "break_quote": "Marcy walks in \u2014 not Damon \u2014 and surveys the scene with the methodical focus of someone assessing a crime scene: the freesia, the candles, the champagne, Talia at the center of it all.",
+            "listener_state_quote": "stomach-drop dread \u2014 the trap has closed, and the listener can already see what Marcy is going to conclude",
+            "demonstrates": "At the exact midpoint of a Q1 that spent nine beats building genuine supernatural forward momentum (room responding to the protagonist's hidden significance), the antagonist's arrival and discovery collapses the forward mechanism in a single beat and converts anticipatory lean to consequence-dread \u2014 the remainder of the Q1 cannot rebuild the forward question the antagonist's discovery has just consumed."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The failure mechanism is unique in this scope: the antagonist's discovery of the supernatural setup at Midpoint is the break beat type, and no other script in this scope breaks on antagonist-discovery of an in-progress supernatural event. Distinct from antagonist_pov_dominance (which breaks at Opening with the protagonist absent, installing only threat-dread with no prior supernatural momentum to collapse) and altitude_collapse_defeat_after_peak (where defeat is imposed on the protagonist directly rather than through discovery of an environmental signal). The listener's state shift from anticipatory lean to stomach-drop dread in a single beat is also distinctive \u2014 other clusters show gradual drains, while this shows instant collapse."
+      },
+      {
+        "name": "PS_primary",
+        "scripts": [
+          {
+            "code": "RCPI5430",
+            "cpi": 8.13
+          }
+        ],
+        "count": 1,
+        "beat_pattern_type": "A pre-script narration reveals the central discovery or prophecy that the Q1 arc was designed to deliver \u2014 the protagonist's destined connection to the mate, the specific supernatural mechanism, or the key revelation \u2014 before the Q1 arc begins. The Q1 then re-enacts the journey toward that already-revealed discovery, converting genuine curiosity into lower-tension confirmation-seeking throughout all Q1 beats, producing spent urgency on the central discovery before the base encounter.",
+        "breaks_at": "PS-primary",
+        "character_state_at_break": "N/A \u2014 PS-primary failure; no arc break occurs in the Q1 beats. Character state is intact through all Q1 beats.",
+        "listener_state_at_break": "N/A \u2014 PS-primary failure; listener state consistently forward-leaning through all 17 Q1 beats with no passive shift. The failure is structural \u2014 urgency is reduced across the entire Q1 because the destination is already known \u2014 not localized to a single break beat.",
+        "ps_role": "PS-primary",
+        "base_scope": "FITP only",
+        "matches_seed": "FITP_SEED_2",
+        "severity_estimate": "$8.13",
+        "singleton": true,
+        "beat_evidence": [
+          {
+            "code": "RCPI5430",
+            "break_quote": "N/A \u2014 PS-primary failure. Listener state is consistently forward-leaning through all 17 Q1 beats; no passive shift occurs in the Q1 arc itself.",
+            "listener_state_quote": "N/A \u2014 PS-primary failure; listener state consistently forward-leaning through all 17 Q1 beats with no passive shift.",
+            "demonstrates": "The PS reveals upfront that the protagonist has already found the supernatural tome and its prophecy shows her destined to the Alpha, pre-answering the Q1's central mystery before the arc begins; Q1 re-enacts the journey toward a discovery the listener already knows, converting genuine curiosity into confirmation-seeking and producing spent urgency on the discovery that is the Q1's core forward mechanism."
+          }
+        ],
+        "why_these_scripts_cluster": "Singleton. The failure mechanism is unique in this scope: the pre-script narration delivers the Q1's central discovery before the Q1 begins, which is structurally distinct from any Q1-internal failure. Unlike all other clusters where the Q1 arc builds forward urgency and then breaks it, this script's Q1 never achieves full urgency because the destination was disclosed before the arc started. The PS is the cause, not the Q1."
+      }
+    ]
+  },
+  "validation": {
+    "verdicts": [
+      {
+        "cluster_name": "power_destroyed",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "All three evidenced scripts (RCPI3567, RCPI3409, RCPI6295) show a concrete power signal held as real by the listener, then visually destroyed on-screen before the merge. The abstract beat pattern (establish \u2192 destroy \u2192 listener holds grief of a disappeared signal) is correctly described and the evidence demonstrates it at different scales: single-event snap (RCPI3567), complete dissolution (RCPI3409), and sequential erasure of multiple signals (RCPI6295). Note: RCPI3543 is double-assigned here and in altitude_collapse. A beat-table check of RCPI3543 reveals its Q1 ends with an antagonist interruption (Marcy raising her hand toward Talia in the kitchen), not a supernatural power destruction event \u2014 so RCPI3543 should be removed from this cluster. RCPI3544 and RCPI3487 lack beat evidence in the cluster map."
+      },
+      {
+        "cluster_name": "altitude_collapse",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "All three evidenced scripts (RCPI3621, RCPI1865, RCPI6786) show a high-drama peak followed by descent to mundane servant-routine or backstory exposition before the merge, producing ache or resignation rather than urgency. The Damon-POV sub-type noted for RCPI6786 (peaks at his recognition certainty, then time-skip to unchanged servitude) is a legitimate variant of the same abstract descent mechanism and the listener state ('tired resignation alongside suspended grief') is categorically the same as the Talia-POV instances. Double-assignment issues: RCPI3543 (should be removed from power_destroyed per beat-table check, may belong here) and RCPI2130 (also assigned to self_cancellation) must be resolved. RCPI6163, RCPI6239, RCPI2130 lack beat evidence."
+      },
+      {
+        "cluster_name": "self_cancellation",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "Both evidenced scripts (RCPI6891, RCPI5988) demonstrate the stated mechanism cleanly: a real power signal is established, the protagonist receives it, and then the protagonist explicitly explains it away with a rational substitute ('trick of the heat,' 'a fever') and returns to routine. The abstract beat type (protagonist's own internal voice cancels the signal) is accurately described. RCPI2201 and RCPI2130 lack beat evidence; RCPI2130 is double-assigned with altitude_collapse. Base scope label 'ROF only' is inaccurate \u2014 FITP also has a self_cancellation cluster, though the sub-mechanism there (sardonic death-moment correction) differs from ROF's denial-and-dismissal variant. Both are instances of the same abstract failure; cross-base label should be updated."
+      },
+      {
+        "cluster_name": "damon_pov_lockout",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "Both evidenced scripts (RCPI6372, RCPI6087) have break quotes that are fully inside Damon's operational interiority \u2014 his wolf's mate-recognition command and mission-urgency calculations \u2014 with no corresponding Talia interiority accessed at the same beat. The abstract pattern (listener tracks Damon's urgency without the emotional anchor of Talia's inner life) is coherently described and correctly evidenced. The distinction from altitude_collapse is real: this failure is not about energy descent but about persistent POV mispositioning throughout the arc. RCPI6373 and RCPI6630 lack beat evidence."
+      },
+      {
+        "cluster_name": "structural_constraint_early",
+        "base": "ROF",
+        "verdict": "MERGE-WITH",
+        "merge_target": "FITP thread_overload",
+        "reason": "The stated beat_pattern_type ('Multiple distinct emotional threads and open questions are established in the early arc that collectively exceed the listener's ability to maintain a single forward-leaning urgency') is abstract and identical to FITP thread_overload ('A Q1 packs five or more distinct major dramatic events \u2014 each generating its own forward thread \u2014 across an extended beat sequence, accumulating thread competition that prevents the listener from committing forward lean to any single dominant question'). The beat evidence confirms the shared mechanism: RCPI3562 explicitly accumulates 4+ competing threads simultaneously; RCPI1956 has three things happen 'simultaneously' with the protagonist unable to process any of them. The Sylvie-displacement specificity in FITP thread_overload is a FITP-specific instance of the general mechanism, not a separate signature. These two clusters should be unified as 'thread_overload' (cross-base signature) in the next synthesis pass. The ROF cluster name should be relabeled to match the canonical name."
+      },
+      {
+        "cluster_name": "thread_overload",
+        "base": "ROF",
+        "verdict": "DISPUTED",
+        "reason": "The cluster name 'thread_overload' is incorrect for the content it describes. The beat_pattern_type states: 'An accumulation of grief-laden backstory beats creates a sustained passive emotional register before the merge, with no forward mechanism or active question to counterbalance the weight of past suffering.' The beat evidence confirms this description \u2014 'She lists them quietly: her wolf, gone. Her parents, gone. Her rank, gone. Her name, gone. She has learned not to want things' \u2014 which is backward-facing grief accumulation, not thread competition. The name collides directly with the legitimate 'thread_overload' mechanism (multiple competing forward threads) that appears under the name 'structural_constraint_early' in the same ROF map and as 'thread_overload' in the FITP map. The content of RCPI3324's cluster is valid and internally consistent; the cluster should be renamed to 'grief_accumulation' or 'grief_frame_backward' to prevent taxonomy collision and to accurately label the mechanism it describes."
+      },
+      {
+        "cluster_name": "premature_warmth_resolution",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('almost \u2014 like she belonged somewhere') is specific and demonstrates the mechanism: a warmth/belonging payoff arrives in a quiet pre-merge beat, partially discharging the listener's forward urgency before the base encounter. The listener state ('Soft bittersweet fullness \u2014 the listener receives a version of the belonging payoff and exhales') correctly identifies the urgency-release mechanism. Singleton, so no internal consistency issue. The distinction from altitude_collapse (warmth is a quiet resolution, not a high-drama peak followed by descent) is accurately drawn."
+      },
+      {
+        "cluster_name": "power_test_failure",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('The elder holds out the moonstone. Nothing happens... No wolf. No bond. No power.') is an unambiguous example of the stated pattern: an explicit on-screen test for supernatural power returns a definitive negative verdict. The listener state ('Deflated certainty \u2014 the listener knows the answer') correctly identifies the consequence: the forward suspense of an unresolved power question is replaced by confirmed absence. Singleton. Distinction from power_destroyed (test with negative result vs. established power visually eliminated) is valid and mechanistically meaningful."
+      },
+      {
+        "cluster_name": "accumulated_grief_passive",
+        "base": "ROF",
+        "verdict": "DISPUTED",
+        "reason": "Multiple compounded errors make this cluster invalid. (1) CLUSTER NAME: 'accumulated_grief_passive' is completely wrong. The stated beat_pattern_type describes premature mate recognition ('A mid-arc mate recognition or bond confirmation event occurs so early in the Q1 that it resolves the arc's central question before the merge'), which has no relationship to the cluster name. (2) BEAT_PATTERN_TYPE INACCURATE FOR THE SCRIPT: A full read of the RCPI6608 beat table shows that mate recognition fires at beat 20 of 27 \u2014 very late in the Q1, not mid-arc \u2014 and that the Q1 ends at beat 27 with listener state 'Suspended breath \u2014 the Q1 ends on the brink of a revelation about who Talia really is.' This is an active forward-lean state, directly contradicting the cluster's stated listener_state_at_break ('Pre-answered \u2014 the recognition question has already fired; the listener is no longer holding an unresolved question'). (3) BEAT QUOTE APPEARS FABRICATED: The cluster's break_quote ('He looks at her \u2014 really looks \u2014 and says, quietly, \"You're the one I've been looking for\"') does not correspond to any beat in the actual beat table. The actual recognition scene shows Damon's wolf surging internally with 'Mine' after Talia flees \u2014 no quiet personal statement matching the quoted dialogue appears. The actual failure mechanism of RCPI6608 appears to be sustained Damon-POV dominance across the arc's second half (beats 10\u201327) rather than premature recognition. This cluster should be removed and RCPI6608 reassigned to an appropriate cluster, most likely damon_pov_lockout or a Damon-POV variant of altitude_collapse."
+      },
+      {
+        "cluster_name": "avoidance_posture_lock",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('She moves quietly, keeping to the wall. If she can reach the back corridor before the Alpha's escort sees her, she won't have to be in the room when he arrives') clearly demonstrates protagonist agency oriented away from the merge encounter in the beats immediately before it. Listener state ('Positioned inside her avoidance logic \u2014 the listener is rooting for her to escape the very encounter the base begins with') accurately identifies the consequence. Singleton. Distinction from other failure modes by the presence of active evasion rather than passive drift is sound."
+      },
+      {
+        "cluster_name": "initiative_self_trap",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('She said yes before she understood what she was agreeing to. Now she is standing in front of his door, her own agreement trapping her') demonstrates the stated mechanism: protagonist's prior initiative creates the structural conditions for the merge encounter, so the listener arrives in consequence-dread mode rather than discovery mode. Singleton. The distinction from avoidance_posture_lock (agency pointed toward prior choice's consequences, not away from encounter) and pure_victimhood (protagonist initiative that backfires, not passivity) is mechanistically valid."
+      },
+      {
+        "cluster_name": "antagonist_elimination",
+        "base": "ROF",
+        "verdict": "CONFIRMED",
+        "reason": "Beat evidence (Marcy's 4-beat sequential plan: intercepts communication, forges order, positions Talia wrong, waits) clearly shows antagonist's systematic actions accumulating across the arc's final beats while the protagonist is absent or unaware. Listener state ('mounting horror at a trap being built') is correctly identified. Singleton. The distinction from power_destroyed (multi-beat antagonist plan vs. single supernatural destruction event; protagonist absent vs. protagonist present and conscious) is valid. Note: the cluster name 'antagonist_elimination' is misleading \u2014 the antagonist is not being eliminated; she is executing elimination against the protagonist's opportunity. Should be renamed to 'antagonist_arc_dominance' or 'antagonist_plot_dominance.'"
+      },
+      {
+        "cluster_name": "altitude_collapse",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "All three scripts show a genuine urgency peak followed by an immediately draining descent beat before the merge, with distinct but categorically equivalent descent types: pack social rejection (RCPI3449), dungeon re-imprisonment under interrogation (RCPI3381), and secondary-character collapse (RCPI2600). The abstract sequence (urgency peak \u2192 descent beat \u2192 depleted listener state at merge) is accurately described. The cluster's self-distinction from altitude_collapse_grateful_retreat (persecution vs. self-chosen retreat) and altitude_collapse_defeat_after_peak (Pre-merge vs. Midpoint break) is sound and the sub-typing across FITP is methodologically more rigorous than ROF's single collapsed altitude_collapse cluster."
+      },
+      {
+        "cluster_name": "near_death_float",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Both scripts share an almost-identical break sequence and produce the same specific listener state shift. RCPI3777's 'idly... if this is death it isn't frightening, just quiet; a faint regret surfaces: she hadn't finished preparing the Red Moon's next meal' and RCPI3978's 'quiet, a little boring, but peaceful' both demonstrate the defining feature: protagonist consciousness in a void finding death restful, with the involuntary domestic thought or deadpan equanimity converting listener anticipation into aching sadness. The beat type is highly specific and the mechanism (passive dissolution into death-as-relief rather than active engagement) is clearly distinct from violence_saturation (external overwhelm) and altitude_collapse sub-types."
+      },
+      {
+        "cluster_name": "pure_victimhood_opening",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Both scripts break at Opening on a non-urgency, non-agentic beat before any power signal or irony gap is established. RCPI3496 (rag-dress nostalgic memory installing tender grief) and RCPI4042 (explicit death-wish beat: 'hoping this last beating would end it all') produce the same listener state (quiet contemplative grief with nothing to lean toward). The 'breaks_at: Opening' classification is accurate \u2014 the passivity is installed before the arc can establish any forward mechanism, which is structurally earlier than pure_victimhood_accumulated and constitutes a different failure timing."
+      },
+      {
+        "cluster_name": "power_destroyed",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Beat evidence (both characters pleading while a third-party authority revokes the bond; 'Talia whispers Don't do this; Damon warns breaking the bond will unleash chaos \u2014 neither is heard') demonstrates the bond established and destroyed simultaneously at Opening, with both parties fully conscious during severing. The full consciousness of both characters is the distinguishing feature from other destruction patterns and is correctly identified. Evidence is valid and the singleton grouping is sound. Cross-base scope flag: this cluster is labeled 'FITP only' but the ROF map contains a power_destroyed cluster labeled 'possible base-invariant.' These labels directly contradict each other. The mechanism (power established then visually destroyed before merge) appears in both bases. The FITP label should be updated to 'possible base-invariant' for consistency."
+      },
+      {
+        "cluster_name": "self_cancellation",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('Something shifts inside Talia \u2014 she wonders for a moment if it is her wolf finally awakening. Then: No. It was my organs melting. She goes limp, vision blurs, mind goes dark') is a textbook demonstration of the stated mechanism: the protagonist's own internal voice poses the forward question and answers it negatively in a single beat. The sardonic correction as death-moment mechanism is clearly distinct from ROF's denial-and-dismissal variant but shares the same abstract beat type (protagonist cancels own signal). Base scope labeled 'FITP only' is inaccurate \u2014 ROF has a self_cancellation cluster. Both base scope labels (ROF 'ROF only,' FITP 'FITP only') are wrong and should be corrected to 'possible base-invariant' with a note that the sub-mechanisms differ."
+      },
+      {
+        "cluster_name": "violence_saturation",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote (glass shards, whiskey burns, rib snap, jaw kick, mouth-filling metal taste in escalating sequence) demonstrates the multi-beat physical accumulation with escalating specificity that causes consciousness fragmentation. The mechanism (sensory overwhelm rather than narrative descent, producing submerged anger in the listener) is clearly distinct from altitude_collapse (narrative descent through captivity/loss) and near_death_float (passive dissolution into a void state). Singleton. The PS amplification note (revenge-power promise makes the 'no wolf' dissolution land harder) is a valid secondary observation that does not affect the primary cluster classification."
+      },
+      {
+        "cluster_name": "antagonist_pov_dominance",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('Marcy storms out, her fury resolving into a plan: I'll have to deal with her myself') shows the antagonist's POV and agency taking over the narrative at the Opening break beat, with the protagonist absent from interiority at that exact moment. Listener state (threatening dread vs. hopeful dramatic irony) correctly identifies the failure type. Singleton. Distinction from midpoint_antagonist_interruption (Opening vs. Midpoint break; POV takeover vs. discovery of in-progress supernatural setup) is accurate."
+      },
+      {
+        "cluster_name": "flashback_altitude_collapse",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote (cliff-leap momentum interrupted at beat 4 by traumatic flashback to forest ambush with sexual threat) demonstrates a structural interruption device \u2014 not narrative descent \u2014 as the mechanism. The live-action forward urgency is not drained by a lower-energy beat; it is replaced mid-sequence by a backward-looking scene, with no recovery path to the original kinetic energy. The sexual threat content of the flashback produces a visceral horror listener state distinct from the bittersweet/dread family in other altitude-collapse variants. Singleton. The distinction from altitude_collapse (structural device vs. narrative descent) is mechanistically valid."
+      },
+      {
+        "cluster_name": "altitude_collapse_grateful_retreat",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Both scripts follow a near-identical beat sequence: power manifests at a climactic moment repelling the antagonist, then the very next beats show the protagonist retreating into fragile grateful prayer ('Moon Goddess, thank you for saving me. Thank you') or kitchen-routine survival rather than building forward urgency. Beat evidence for both RCPI5345 and RCPI5363 is specific and the listener state (tender suspended wonder rather than forward urgency) is consistent across both. The shared distinguishing feature \u2014 post-peak self-attribution of power to divine agency rather than to self \u2014 is mechanistically sound as a distinct descent-beat type. Distinction from altitude_collapse (persecution/captivity descent vs. self-chosen retreat) is valid."
+      },
+      {
+        "cluster_name": "altitude_collapse_defeat_after_peak",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Both scripts establish a strong action or contact peak and then immediately reverse to zero-agency defeat at Midpoint. RCPI4982 (sprint escape with all options exhausted: 'nowhere to go \u2014 can't return to Red Moon, never even learned the Alpha's name') and RCPI5443 (public beating and dungeon sentencing immediately after first mate contact) both convert listener urgency to passive protective solidarity at the exact point the base requires forward lean. The peak-to-zero-agency sequence at Midpoint is the consistent mechanism. Distinction from altitude_collapse (external imposed defeat at Midpoint vs. persecution/captivity at Pre-merge) and altitude_collapse_grateful_retreat (defeat externally imposed vs. self-chosen retreat) is accurate."
+      },
+      {
+        "cluster_name": "altitude_collapse_servant_montage",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('The next six weeks: Alpha Edward comes to her room repeatedly, pack members mock and abuse her openly... Sylvie, the voice inside her, is the only reason she keeps going') demonstrates the temporal compression device (multi-period montage) positioned immediately after the power-manifestation peak as the final arc beat before merge. The compression mechanism itself converts concentrated urgency into passive dual-arc rooting \u2014 the listener is now tracking two simultaneous arcs (external abuse and internal awakening) rather than holding one concentrated forward question. Singleton. Distinction from altitude_collapse_grateful_retreat (single prayer beat as descent vs. temporal compression device) and thread_overload (sustained thread accumulation across individual events vs. single compression device) is accurate."
+      },
+      {
+        "cluster_name": "thread_overload",
+        "base": "FITP",
+        "verdict": "MERGE-WITH",
+        "merge_target": "ROF structural_constraint_early",
+        "reason": "The abstract arc-level mechanism (accumulation of multiple distinct major dramatic events generating independent forward threads that prevent the listener from committing urgency to a single dominant question) is identical to ROF structural_constraint_early. The Sylvie-displacement outcome (listener holds interior-companion curiosity rather than mate-encounter urgency at merge) is a FITP-specific instance of the general mechanism rather than a distinct failure signature. The cluster explicitly acknowledges that break-beat states differ significantly across the two scripts (hollow horror vs. dark satisfaction) and that grouping is justified by arc-level mechanism rather than break-beat state match \u2014 which confirms the mechanism is abstract enough to be a cross-base signature. Recommend unifying under the canonical name 'thread_overload.'"
+      },
+      {
+        "cluster_name": "pure_victimhood_accumulated",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Both scripts construct their entire arc through cruelty and suffering beats without establishing any power signal, wolf awakening, or irony gap. RCPI5311 (public crowd humiliation with no counter-signal; 'prized Red Moon pig') and RCPI5782 (crawling to dungeon, unable to cry from exhaustion: 'not because she is okay, but because crying requires energy she does not have') both place the listener fully inside passive secondhand suffering with no irony gap to leverage. The mechanism (sustained cruelty arc through Midpoint, absence of power signal as the defining failure rather than a break event) is correctly distinguished from pure_victimhood_opening (breaks at Opening before any arc is established)."
+      },
+      {
+        "cluster_name": "midpoint_antagonist_interruption",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "Break quote ('Marcy walks in \u2014 not Damon \u2014 and surveys the scene with the methodical focus of someone assessing a crime scene: the freesia, the candles, the champagne, Talia at the center of it all') shows the antagonist's discovery of an in-progress supernatural setup at Midpoint, collapsing the listener's anticipatory lean into stomach-drop dread in a single beat. The instant-collapse mechanism (from nine beats of building supernatural momentum to dread in one beat) is distinct from other altitude-collapse variants which show gradual drains. Singleton. Distinction from antagonist_pov_dominance (discovery at Midpoint of in-progress supernatural event vs. POV takeover at Opening with no prior momentum) is accurate."
+      },
+      {
+        "cluster_name": "PS_primary",
+        "base": "FITP",
+        "verdict": "CONFIRMED",
+        "reason": "The classification correctly identifies a categorically different failure mode: the PS reveals the Q1's central discovery before the Q1 begins, converting genuine curiosity to confirmation-seeking throughout all 17 Q1 beats. The N/A break_quote and N/A listener_state_at_break are appropriate because the failure is structural (pre-disclosure) rather than localized to a beat transition. The cluster is logically consistent \u2014 it has no Q1 break mechanism because the failure occurs at the PS level \u2014 and serves as a necessary catch-all for PS-primary failures that no Q1 break pattern can capture."
+      }
+    ],
+    "overall_assessment": "The FITP cluster map is research-grade: clean 23/23 coverage, no double-assignments, specific and verifiable beat evidence for all scripts, mechanistically sound sub-typing of the altitude-collapse family, and accurate distinctions between adjacent clusters. The ROF cluster map has systematic errors that require correction before use: two scripts in scripts_covered are unclassified (RCPI3454 and RCPI5985, both with beat tables that exist), two scripts are double-assigned (RCPI3543 and RCPI2130), one cluster has a completely wrong name whose content is also inaccurate for the assigned script ('accumulated_grief_passive' for RCPI6608, which the beat table reveals is a Damon-POV-dominated arc ending with active forward lean, not premature recognition), and one cluster has a name that collides with a different mechanism in the same map ('thread_overload' used for grief accumulation while thread competition sits under 'structural_constraint_early'). The cross-base scope labeling is inconsistent throughout: power_destroyed and self_cancellation appear in both bases but are labeled as single-base by each respective clustering agent.",
+    "merge_applied": [
+      "ROF structural_constraint_early + FITP thread_overload \u2192 thread_overload (cross-base signature)"
+    ],
+    "split_recommended": [],
+    "issues_to_resolve": [
+      "RCPI3454 (ROF): present in scripts_covered and beat table exists, but assigned to no cluster \u2014 must be classified before the map is used.",
+      "RCPI5985 (ROF): present in scripts_covered and beat table exists, but assigned to no cluster \u2014 must be classified before the map is used.",
+      "RCPI3543 (ROF): double-assigned to both power_destroyed and altitude_collapse. Beat table confirms Q1 ends with antagonist interruption (Marcy raising her hand at Talia in the kitchen), not a supernatural power destruction event \u2014 remove from power_destroyed. Re-evaluate whether altitude_collapse is the correct cluster or whether a different pattern fits.",
+      "RCPI2130 (ROF): double-assigned to both altitude_collapse and self_cancellation \u2014 resolve to one cluster based on the break-beat type in the actual beat table.",
+      "ROF accumulated_grief_passive (RCPI6608): cluster must be reconstituted. The name is wrong, the beat_pattern_type is wrong, the break_quote does not correspond to any beat in the actual beat table (appears fabricated \u2014 the quiet 'You're the one I've been looking for' dialogue is absent; actual recognition is Damon's internal wolf surge after Talia flees), and the stated listener_state_at_break ('Pre-answered') directly contradicts the actual final-beat listener state in the table ('Suspended breath \u2014 the Q1 ends on the brink of a revelation'). RCPI6608's actual failure mechanism appears to be Damon-POV dominance across the arc's second half (beats 10\u201327 are almost entirely Damon's interiority). Reassign to damon_pov_lockout or flag for human classification.",
+      "ROF thread_overload (RCPI3324): rename to 'grief_accumulation' or 'grief_frame_backward' to prevent taxonomy collision with the legitimate thread_overload mechanism (which occupies ROF structural_constraint_early and FITP thread_overload).",
+      "ROF antagonist_elimination (RCPI6126): rename to 'antagonist_arc_dominance' or 'antagonist_plot_dominance' \u2014 the antagonist is not eliminated; she is executing a multi-beat elimination plan against the protagonist's opportunity. The current name is misleading.",
+      "Cross-base scope inconsistency \u2014 power_destroyed: ROF labels it 'possible base-invariant' (correct), FITP labels it 'FITP only' (incorrect). Update FITP power_destroyed base scope to 'possible base-invariant.'",
+      "Cross-base scope inconsistency \u2014 self_cancellation: ROF labels it 'ROF only' and FITP labels it 'FITP only,' but both bases have the mechanism. Update both to 'possible base-invariant' with a note that sub-mechanisms differ (denial-and-dismissal in ROF vs. sardonic death-moment correction in FITP).",
+      "Human review question: Should ROF antagonist_elimination and FITP antagonist_pov_dominance be merged into a single cross-base 'antagonist_arc_dominance' signature? They share the abstract failure (antagonist perspective dominates narrative attention, producing threatening dread rather than protagonist urgency) but differ in timing (Pre-merge vs. Opening) and mechanism (multi-beat sequential plan accumulation vs. single POV-takeover beat). The timing difference may be sufficient to keep them separate with a cross-reference note.",
+      "Multiple ROF clusters have scripts without beat evidence: altitude_collapse (RCPI6163, RCPI6239, RCPI2130), power_destroyed (RCPI3544, RCPI3487), damon_pov_lockout (RCPI6373, RCPI6630), self_cancellation (RCPI2201, RCPI2130). These assignments are unverified in the cluster map. Lower priority but reduces auditability."
+    ]
+  }
+}
