@@ -5,6 +5,31 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-04 — addendum] — Beat Evaluator tool spec: evaluation flow locked, all gaps resolved**
+
+Beat Evaluator session. Significant architecture spec work — no pairs run, no Phase 3 agents launched. All changes to `beat_evaluator/model/architecture.md`.
+
+1. **No-pattern-match case resolved:** Beat trajectory analysis (Sub-step 2A) is always the foundation of evaluation — it runs for every arc regardless of pattern match. Pattern matching (Sub-step 2B) layers on top and adds named labels + validated fixes. Even with no template or failure signature match, the tool gives a conclusive verdict from trajectory analysis alone.
+
+2. **Step 2 split into Sub-step 2A + 2B (locked):**
+   - 2A: beat-by-beat trajectory analysis, always first. Reads every beat, tracks character and listener states, identifies the exact beat that caused any deviation.
+   - 2B: pattern matching, always second. Winner template check + failure signature check. Never replaces 2A — adds labels and corpus-validated fixes on top.
+
+3. **All 5 gaps locked:**
+   - Gap 1 (stage boundary detection): tool scans beats sequentially for when required exit states (character + listener both) are achieved. Required states are base-level. Never-achieved = stage failure.
+   - Gap 2 (singleton signatures): singleton cluster match gets "PROVISIONAL — based on 1 script only" flag. State diagnosis from 2A is always the definitive anchor.
+   - Gap 3 (novel construction verdict): clean PASS if 2A passes all boundaries — no ambiguity. Base-level required states apply to all arcs including novel constructions.
+   - Gap 4 (suggestion format): six-part mandatory format locked in 4C — character track what went wrong + why, character state needed + why, listener track what went wrong + why, listener state needed + why, structural fix on both tracks, corpus evidence (one loser + one winner, both tracks). Arc trajectory summary added to 4B (both states at every stage boundary, required vs. delivered). Overall arc flow field added to 4B (full arc shape narrative — sustained patterns, whether failure is surgical or structural reshape). Column 5 description restored to 4A.
+   - Gap 5 (ROF merge point): tool infers Kitchen vs Towel from errand beat type. If unclear: evaluates against both merge points and tells writer which their arc is better positioned for.
+
+4. **Step 1 character entry state note added:** consistency check stays for now. Post-5B-4 upgrade: compatibility check against 5B-4 `CHARACTER ENTRY STATE COMPATIBLE` field.
+
+5. **4B verdict field order locked:** arc trajectory summary → overall arc flow → trajectory diagnosis → template match → failure match → listener state at merge → character state at merge → pass/fail.
+
+Next: 5B-3 Phase 3 writing agents (26 agents, one per cluster).
+
+---
+
 **[2026-08-02 — addendum 2] — Git hygiene rule + VS Code badge fix**
 
 1. `.vscode/settings.json` created — `git.countBadge: "tracked"` so badge only counts uncommitted code, never untracked/generated files.
