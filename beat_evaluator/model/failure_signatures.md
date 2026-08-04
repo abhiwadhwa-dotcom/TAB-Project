@@ -1,7 +1,7 @@
 # TAB Beat Evaluator — Failure Signature Library
 
-**Date:** 2026-08-02
-**Status:** Phase 2 IN PROGRESS — 5B-3 build
+**Date:** 2026-08-04
+**Status:** Phase 2 IN PROGRESS — 5B-3 clustering COMPLETE (26 clusters). Phase 3 writing NEXT. Cluster map: `beat_evaluator/data/phase2_cluster_map.json`
 **Sources:** 30 ROF loser beat tables + 23 FITP loser beat tables + PS extractions
 **Purpose:** Q1 arc failure pattern detector. The tool scans a writer's submitted beat plan against these patterns — beat-first, not template-first.
 
@@ -9,19 +9,43 @@
 
 ## TABLE OF CONTENTS
 
-### ROF Failure Signatures
-*(to be populated — 5B-3 in progress)*
+### ROF Failure Signatures (11 clusters, 30 scripts)
+- **power_destroyed** — RCPI3567, 3544, 3409, 3487, 6295, 3454 (6 scripts) | Breaks at: Midpoint | ☐ to be written
+- **altitude_collapse** — RCPI3621, 1865, 3543, 6163, 6239, 6786, 2130, 5985 (8 scripts) | Breaks at: Pre-merge | ☐ to be written
+- **self_cancellation** — RCPI2201, 6891, 5988 (3 scripts) | Breaks at: Midpoint | ☐ to be written
+- **damon_pov_lockout** — RCPI6372, 6373, 6087, 6630, 6608 (5 scripts) | Breaks at: Midpoint | ☐ to be written
+- **structural_constraint_early** — RCPI1956, 3562 (2 scripts) | Breaks at: Midpoint | ☐ to be written
+- **grief_accumulation** ⚠️ singleton — RCPI3324 (1 script) | Breaks at: Pre-merge | ☐ to be written
+- **premature_warmth_resolution** ⚠️ singleton — RCPI1937 (1 script) | Breaks at: Pre-merge | ☐ to be written
+- **power_test_failure** ⚠️ singleton — RCPI3223 (1 script) | Breaks at: Midpoint | ☐ to be written
+- **avoidance_posture_lock** ⚠️ singleton — RCPI6783 (1 script) | Breaks at: Pre-merge | ☐ to be written
+- **initiative_self_trap** ⚠️ singleton — RCPI6414 (1 script) | Breaks at: Pre-merge | ☐ to be written
+- **antagonist_arc_dominance** ⚠️ singleton — RCPI6126 (1 script) | Breaks at: Pre-merge | ☐ to be written
 
-### FITP Failure Signatures
-*(to be populated — 5B-3 in progress)*
+### FITP Failure Signatures (15 clusters, 23 scripts)
+- **altitude_collapse** — RCPI3449, 3381, 2600 (3 scripts) | Breaks at: Pre-merge | ☐ to be written
+- **near_death_float** — RCPI3777, 3978 (2 scripts) | Breaks at: Midpoint | ☐ to be written
+- **pure_victimhood_opening** — RCPI3496, 4042 (2 scripts) | Breaks at: Opening | ☐ to be written
+- **altitude_collapse_grateful_retreat** — RCPI5345, 5363 (2 scripts) | Breaks at: Pre-merge | ☐ to be written
+- **altitude_collapse_defeat_after_peak** — RCPI4982, 5443 (2 scripts) | Breaks at: Midpoint | ☐ to be written
+- **thread_overload** — RCPI4643, 5605 (2 scripts) | Breaks at: Pre-merge | ☐ to be written
+- **pure_victimhood_accumulated** — RCPI5311, 5782 (2 scripts) | Breaks at: Midpoint | ☐ to be written
+- **power_destroyed** ⚠️ singleton — RCPI4027 (1 script) | Breaks at: Opening | ☐ to be written
+- **self_cancellation** ⚠️ singleton — RCPI3259 (1 script) | Breaks at: Pre-merge | ☐ to be written
+- **violence_saturation** ⚠️ singleton — RCPI2602 (1 script) | Breaks at: Midpoint | ☐ to be written
+- **antagonist_pov_dominance** ⚠️ singleton — RCPI4162 (1 script) | Breaks at: Opening | ☐ to be written
+- **flashback_altitude_collapse** ⚠️ singleton — RCPI4057 (1 script) | Breaks at: Opening | ☐ to be written
+- **altitude_collapse_servant_montage** ⚠️ singleton — RCPI5650 (1 script) | Breaks at: Pre-merge | ☐ to be written
+- **midpoint_antagonist_interruption** ⚠️ singleton — RCPI5344 (1 script) | Breaks at: Midpoint | ☐ to be written
+- **PS_primary** ⚠️ singleton — RCPI5430 (1 script) | Breaks at: PS-primary (structural) | ☐ to be written
 
 ### Seeds — Wrong Arrival Types (from 5B-2 Merge Targets)
-These 9 proto-signatures were written as part of 5B-2 merge target analysis. They name the failure types observed at the wrong-arrival level. Writing agents in 5B-3 will expand each into a full failure signature entry at 5B-3 depth, using loser beat tables and PS extractions as evidence.
+These proto-signatures were written as part of 5B-2 merge target analysis. Each will be expanded to full 5B-3 format depth by a writing agent using the actual loser beat tables and PS extractions for the scripts in each cluster.
 
 - GRIEF FRAME (ROF Kitchen)
 - SURVIVAL/DREAD FRAME (ROF Kitchen)
 - PLAN/HOPE-CRUSH FRAME (ROF Kitchen)
-- ALTITUDE COLLAPSE (ROF Towel + FITP Hospital — base-invariant, distinct merge failure per base)
+- ALTITUDE COLLAPSE (ROF Towel + FITP Hospital — base-invariant; will merge into one entry with BASE SCOPE = Both)
 - AVOIDANCE STATE (ROF Towel)
 - PRE-FRAMED DISCOVERY (ROF Towel)
 - PREMATURE AWARENESS (FITP Hospital)
@@ -31,13 +55,135 @@ These 9 proto-signatures were written as part of 5B-2 merge target analysis. The
 
 ## ROF FAILURE SIGNATURES
 
-*(to be populated by 5B-3 writing agents)*
+### ROF — power_destroyed
+*(to be written — Phase 3)*
+
+---
+
+### ROF — altitude_collapse
+*(to be written — Phase 3)*
+
+---
+
+### ROF — self_cancellation
+*(to be written — Phase 3)*
+
+---
+
+### ROF — damon_pov_lockout
+*(to be written — Phase 3)*
+
+---
+
+### ROF — structural_constraint_early
+*(to be written — Phase 3)*
+
+---
+
+### ROF — grief_accumulation ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### ROF — premature_warmth_resolution ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### ROF — power_test_failure ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### ROF — avoidance_posture_lock ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### ROF — initiative_self_trap ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### ROF — antagonist_arc_dominance ⚠️ singleton
+*(to be written — Phase 3)*
 
 ---
 
 ## FITP FAILURE SIGNATURES
 
-*(to be populated by 5B-3 writing agents)*
+### FITP — altitude_collapse
+*(to be written — Phase 3)*
+
+---
+
+### FITP — near_death_float
+*(to be written — Phase 3)*
+
+---
+
+### FITP — pure_victimhood_opening
+*(to be written — Phase 3)*
+
+---
+
+### FITP — altitude_collapse_grateful_retreat
+*(to be written — Phase 3)*
+
+---
+
+### FITP — altitude_collapse_defeat_after_peak
+*(to be written — Phase 3)*
+
+---
+
+### FITP — thread_overload
+*(to be written — Phase 3)*
+
+---
+
+### FITP — pure_victimhood_accumulated
+*(to be written — Phase 3)*
+
+---
+
+### FITP — power_destroyed ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### FITP — self_cancellation ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### FITP — violence_saturation ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### FITP — antagonist_pov_dominance ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### FITP — flashback_altitude_collapse ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### FITP — altitude_collapse_servant_montage ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### FITP — midpoint_antagonist_interruption ⚠️ singleton
+*(to be written — Phase 3)*
+
+---
+
+### FITP — PS_primary ⚠️ singleton
+*(to be written — Phase 3; structural failure — breaks at PS level, no Q1 arc break point)*
 
 ---
 
