@@ -107,7 +107,7 @@ leaning in — beat by beat, pair by pair. The tool grows stronger as more pairs
 |---|---|---|---|---|---|
 
 **Columns 1–3** = tool's read of each beat. Shows its work. Auditable — writer can
-see if the tool misread a beat before trusting the judgment.
+see if the tool misread a beat before trusting the judgment. Note: **"Underlying emotion" (col 2) = character state** — the character's internal emotional register at that beat. This feeds the CHARACTER ARC evaluation in Section 5C Step 2 and the CHARACTER entry state at Q1 beat 1 in the PS Stage (Locked Decision #14).
 
 **Column 4 (Problem)** = what this beat does wrong. Blank if clean. Specific, not
 generic — names the failure type. Exact labels derive from Phase 2 taxonomy.
@@ -120,9 +120,10 @@ listener is carrying. Tracked cumulatively.
 
 ### 4B. Overall Verdict (after the table)
 
-- **Listener state at merge** — the cumulative emotional posture delivered to the base
-- **Pattern match** — which winning template the Q1 resembles, or none
-- **Failure mode** — if failing, what specifically broke — in plain language for the writer
+- **Listener state at merge** — the cumulative emotional posture the listener delivers to the base: what question they are holding, what they are leaning toward, what they must NOT already know
+- **Character state at merge** — the character's internal emotional state at the exact merge moment: what she knows, doesn't know, feels, expects. The state the base entry point receives from the character side. Both listener and character states are required — neither alone is sufficient
+- **Pattern match** — which winning template (5B-1) the arc most closely resembles; OR, if failing, which failure signature (5B-3 / 5B-4) it matches. Not "none" for a failing arc — name the specific failure pattern
+- **Failure mode** — if failing, what specifically broke — in plain language for the writer, naming the stage and both character and listener state failures where present
 - **Pass / Fail** — single gate against the Phase 2 evaluation criterion
 
 ### 4C. Suggestion Format (locked)
@@ -579,6 +580,14 @@ they are leaning toward), and what they must NOT already know or feel. Detailed 
 that two states that feel similar (e.g. dread-anticipation vs. resigned-empathy) are
 clearly distinguishable. 4-5 sentences minimum.
 
+REQUIRED CHARACTER STATE AT MERGE
+The specific internal state the character must be in at the exact merge moment — what
+she knows, doesn't know, feels, and expects about her situation. Not what she does but
+what she is. Detailed enough to distinguish near-miss states (e.g., servant-mode
+endurance vs. conscious specific dread vs. resigned acceptance). This is the character
+state the base entry point receives — it must be compatible with the base's first beat.
+3-4 sentences minimum.
+
 WHY THIS STATE MAKES THE BASE LAND
 What does this base moment do to a listener who arrives in the required state?
 What specifically does it answer, escalate, or deliver? Why does arriving in exactly
@@ -588,10 +597,12 @@ psychological mechanism connecting the arrival state to the base moment's effect
 
 WHAT WRONG ARRIVAL LOOKS LIKE
 2-3 specific wrong arrival states — the ones losers actually produce — and what happens
-to the base moment when the listener arrives in each of those states instead. Be specific:
-not "the listener feels grief" but what exactly the listener is holding, and what the
-base moment then does (or fails to do) to a listener in that state. Each wrong arrival
-state should map to a named failure signature in 5B-3. 3-4 sentences per wrong state.
+to the base moment when the listener arrives in each of those states instead. For each
+wrong arrival state, specify BOTH the wrong listener posture AND the wrong character
+state it pairs with. Be specific: not "the listener feels grief" but what exactly the
+listener is holding, what the character is feeling, and what the base moment then does
+(or fails to do) when both arrive wrong. Each wrong arrival state must be named and
+linked to a specific failure signature in 5B-3. 3-4 sentences per wrong state.
 
 THE DIAGNOSTIC TEST
 How does the tool detect whether a writer's arc has delivered the required state?
@@ -867,6 +878,14 @@ What the listener believes, what they wonder, what they are watching for. Specif
 enough that you can check whether a writer's submitted PS is delivering this state
 or not. 4-5 sentences.
 
+CHARACTER ENTRY STATE COMPATIBLE
+What character state at Q1 beat 1 is consistent with this PS pattern — and what would
+constitute a continuity break? E.g.: "This PS pattern implies Talia in a state of
+endurance with hidden pride; a Q1 beat 1 showing her in terror or warmth would break
+continuity." This is a consistency gate, not a requirement — character entry state is
+sourced from Q1 beat 1 (underlying_emotion), not from the PS. The PS must not
+contradict it. 2-3 sentences.
+
 WHY THIS PATTERN WORKS
 The underlying psychological principle — why this sequence of POV choices and
 question-opening moves creates forward-lean urgency rather than passive observation.
@@ -918,10 +937,9 @@ WHICH MOVE BREAKS IT
 Move type / position: [Which move in the PS sequence breaks the entry state]
 What the move is doing: [Specific description of the move's content and what the
 writer intended it to achieve]
-What it actually does to the listener: Full explanation of the mechanism of damage.
-What was the listener holding going into this move, what does this move do to that
-state, and why can't the remaining PS moves recover from it even if they try?
-4-5 sentences minimum.
+What it actually does to the listener: Full explanation of the listener-side mechanism of damage. What was the listener holding going into this move, what does this move do to that state, and why can't the remaining PS moves recover from it even if they try? 4-5 sentences minimum.
+
+What it implies about the character state at Q1 entry: Does this move leave the character implied in a specific emotional state that would contradict a healthy Q1 beat 1 underlying_emotion? If yes — describe the contradiction: what state does the PS imply the character is in, and what state would Q1 beat 1 typically need instead. If this failure is purely a listener failure with no character state implication, write "Character state: no contradiction — Q1 beat 1 character state is unconstrained by this PS failure." 2-3 sentences.
 
 LISTENER STATE CHAIN THROUGH PS
 
@@ -936,6 +954,16 @@ At Q1 entry: [The exact state the listener arrives at the Q1's first beat with �
 not a label but a full concrete description of what they are holding, what they are
 NOT holding, and why this entry state means the Q1 is already working against the
 wrong listener posture. 3-4 sentences.]
+
+CHARACTER STATE IMPLIED AT Q1 ENTRY
+What character state does this PS pattern leave implied at the threshold of Q1 beat 1?
+Is this implied character state consistent with what a healthy Q1 beat 1 would establish?
+If the PS implies a character state that contradicts what Q1 beat 1 needs (e.g., PS ends
+with Talia in terror; Q1 beat 1 typically shows her in resigned endurance) — describe
+the continuity break explicitly: what the PS implies vs. what Q1 beat 1 requires. If
+this failure creates no character state contradiction and any Q1 beat 1 is compatible,
+write: "Character state: no constraint — Q1 beat 1 character state is unconstrained by
+this PS exit." 2-3 sentences.
 
 WHY THIS ENTRY STATE DAMAGES THE Q1
 Detailed paragraph connecting the wrong listener entry state to the Q1's first beat.
@@ -1066,7 +1094,7 @@ Does the arc deliver the required listener state at the merge point — forward-
 
 **Failure match:** Which failure signature(s) (5B-3 / 5B-4) does this arc trigger? If multiple: which is the root cause and which are downstream effects? (Per 5B-5 priority order, once derived.)
 
-**Merge arrival state:** The specific listener state this arc delivers to the merge. Concrete description — not a label. Name the failure state if it matches a known one in `failure_signatures.md`.
+**Merge arrival state:** The specific listener state AND character state this arc delivers to the merge. For listener: what they are holding, what question they are leaning toward, what they must not already know. For character: her internal emotional state at the exact merge moment — what she knows, doesn't know, expects. Write both explicitly. If either matches a named failure state in `failure_signatures.md`, name the match.
 
 **Pass / Fail:** Single gate — does the arc deliver forward-lean urgency at the merge? A named failure state = fail.
 
