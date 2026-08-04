@@ -111,6 +111,8 @@ see if the tool misread a beat before trusting the judgment. Note: **"Underlying
 
 **Column 4 (Problem)** = what this beat does wrong. Blank if clean. Must diagnose BOTH character state and listener state failures separately — not a label, a substantive description of what the beat produced on each track and why it is wrong at this position. If only one track fails, name which explicitly. Never diagnose listener state alone.
 
+**Column 5 (Suggestion + Why)** = mandatory six-part format per Section 4C. Covers both character and listener tracks, the structural fix, and corpus evidence (one loser + one winner, both tracks shown). A suggestion with fewer than all six parts is incomplete.
+
 Also tracked per beat: **open thread count** — how many unresolved questions the
 listener is actively carrying. Tracked cumulatively and displayed as an annotation
 inside the Listener state column (e.g., "…holding forward-lean urgency toward the
@@ -1096,7 +1098,7 @@ A PS that promises cosmic power revelation needs a base moment that delivers pow
 **Output of Step 1:** `PS EXIT STATE` — captures both entry states for Q1 beat 1. Write both out explicitly before proceeding to Step 2.
 
 - **LISTENER entry state** *(primary — from PS exit state):* The specific emotional posture, active question, and irony frame the listener carries into Q1 beat 1. This is the state that drives the Q1 arc check in Step 2.
-- **CHARACTER entry state** *(consistency check — from Q1 beat 1 underlying_emotion):* The character's emotional state at the threshold of Q1 beat 1, verified for continuity with what the PS implies. Flag any contradiction between PS-implied character state and Q1 beat 1 underlying_emotion as a continuity break.
+- **CHARACTER entry state** *(consistency check — from Q1 beat 1 underlying_emotion):* The character's emotional state at the threshold of Q1 beat 1, verified for continuity with what the PS implies. Flag any contradiction between PS-implied character state and Q1 beat 1 underlying_emotion as a continuity break. Note: this is a consistency check only — not a pattern match against the corpus. The PS does not deliver character state; Q1 beat 1 does (Locked Decision #14). **Post-5B-4 upgrade:** once 5B-4 is built with the `CHARACTER ENTRY STATE COMPATIBLE` field per PS pattern, this check upgrades to a compatibility check — verifying that the character state at Q1 beat 1 is compatible with this PS type according to the corpus, not just that it doesn't contradict it.
 
 *If no PS submitted:*
 - **LISTENER entry state** defaults to the cold-start value for the selected base — documented in winner templates (`winner_templates.md` 5B-1 section) under each Q1 template's "Cold start — listener (Base scripts)" field. Use the cold-start entry for the template the writer's arc most closely resembles; if no template match yet, use the base's default cold-start listener state.
