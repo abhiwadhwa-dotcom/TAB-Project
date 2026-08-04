@@ -127,8 +127,9 @@ posture looks correct.
 
 - **Listener state at merge** — the cumulative emotional posture the listener delivers to the base: what question they are holding, what they are leaning toward, what they must NOT already know
 - **Character state at merge** — the character's internal emotional state at the exact merge moment: what she knows, doesn't know, feels, expects. The state the base entry point receives from the character side. Both listener and character states are required — neither alone is sufficient
-- **Template match** — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If the arc fails and no winner template applies, write "No template match — see Failure match below."
-- **Failure match** — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. Never write "none" for a failing arc — if the arc fails, a named failure signature must be identified. Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.)
+- **Trajectory diagnosis** *(from Sub-step 2A — always present)* — which beat(s) caused the state deviation, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
+- **Template match** *(from Sub-step 2B)* — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "Novel construction — states correct, no named corpus precedent."
+- **Failure match** *(from Sub-step 2B)* — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.)
 - **Pass / Fail** — single gate against the Phase 2 evaluation criterion
 
 ### 4C. Suggestion Format (locked)
@@ -1079,39 +1080,61 @@ A PS that promises cosmic power revelation needs a base moment that delivers pow
 
 ### Step 2 — Q1 Arc Evaluation
 
-Using `PS EXIT STATE` as the starting state — listener entry state and character entry state — evaluate the Q1 beats across three arc stages. Currency at every stage boundary: **listener state, character state, and active question (open thread count)**. All three must be tracked; failing any one is a partial failure. A beat arc that delivers the correct emotional posture at a stage boundary but has dropped all open questions at that point is a forward-lean collapse — it fails even if the state labels look right.
+Two sub-steps, always in this order. Sub-step 2B never replaces Sub-step 2A — both always run.
+
+#### Sub-step 2A — Beat trajectory analysis *(always first)*
+
+Using `PS EXIT STATE` as the starting state — listener entry state and character entry state — read every beat in the submitted plan and track the state trajectory beat by beat. For each beat: read "What happens" (beat type), "Underlying emotion" (character state), "Listener state" (listener posture). Track running state across all beats and flag any beat that damages the trajectory. At each stage boundary below, record the delivered character and listener states; if states fail, identify the exact beat that caused the deviation.
+
+Currency at every stage boundary: **listener state, character state, and active question (open thread count)**. All three must be tracked; failing any one is a partial failure. A beat arc that delivers the correct emotional posture at a stage boundary but has dropped all open questions at that point is a forward-lean collapse — it fails even if the state labels look right.
 
 **Stage 1 — Opening (beats 1 → Opening Exit)**
 Three checks at Opening Exit:
 1. Character state: has the arc built the required character emotional state at Opening Exit?
 2. Listener state: has the arc built the required listener posture at Opening Exit?
 3. Active question: is at least one specific forward question still open and active? Was the question planted in Q1 beat 1 (or inherited from the PS) preserved or replaced by an equally specific new question?
-→ Check against winner templates (5B-1): required Opening Exit state (character + listener + question status).
-→ Check against failure signatures (5B-3): does this arc trigger a known Opening-stage failure?
 
 **Stage 2 — Midpoint (Opening Exit → Midpoint Exit)**
 Three checks at Midpoint Exit:
 1. Character state: did the arc produce the required emotional shift — stakes amplified, not resolved?
 2. Listener state: did the listener's posture intensify toward the question rather than settling?
 3. Active question: is the central question still open? A Midpoint that resolves the central question early is a forward-lean collapse even if the emotional posture looks correct.
-→ Check against winner templates (5B-1): required Midpoint Exit state (character + listener + question status).
-→ Check against failure signatures (5B-3): known Midpoint-stage failure?
 
 **Stage 3 — Pre-merge (Midpoint Exit → merge arrival)**
 Three checks at merge arrival:
 1. Character state: is the character's internal state at the exact merge moment compatible with the base entry point's REQUIRED CHARACTER STATE AT MERGE (5B-2)?
 2. Listener state: is the listener in forward-lean urgency — not grief, confusion, resignation, or relief-seeking?
 3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it? A listener holding zero questions or too many unfocused questions cannot forward-lean.
-→ Check against winner templates (5B-1): required merge arrival state for this base.
-→ Check against failure signatures (5B-3): known Pre-merge failure?
+
+Sub-step 2A produces: stage-by-stage verdict (pass/fail at each boundary) + the exact beat that caused any deviation. This is the diagnosis. Always present — not conditional on a pattern match being found.
+
+---
+
+#### Sub-step 2B — Pattern matching *(always second — runs regardless of 2A outcome)*
+
+After all three stage boundaries are mapped in Sub-step 2A, run both lookups:
+
+1. **Winner template check** — does this arc's overall shape match a named winner template (5B-1)? Compare delivered states at each stage boundary against template requirements.
+2. **Failure signature check** — does the failure pattern identified in 2A match a named failure signature (5B-3)? Match the specific stage and state failure against the signature library.
+
+Both lookups always run. Neither replaces Sub-step 2A's trajectory diagnosis — they add named labels and corpus-validated fixes on top of it.
+
+| 2A result | 2B result | Output |
+|---|---|---|
+| Pass | Winner template match | Arc delivers required states. Template [X] confirmed — corpus-validated. |
+| Pass | No template match | Arc delivers required states. Novel construction — states correct, no named corpus precedent. |
+| Fail | Failure signature match | Fails at [stage], beat [N]. Failure Signature [Y] — validated fix: [X]. |
+| Fail | No failure signature match | Fails at [stage], beat [N]. Novel failure — custom diagnosis from Sub-step 2A. |
 
 ---
 
 ### Step 3 — Verdict
 
-**Template match:** Which winner template (5B-1) does this arc most closely resemble? At which stage does it diverge from the template's required path?
+**Trajectory diagnosis** *(from Sub-step 2A — always present):* Which stage boundary failed? At which exact beat did the character or listener state deviate from the required path? State both character and listener state failures explicitly. If the arc passes all boundaries: confirm the delivered states at each boundary. This field is always present — it is not optional or conditional on a pattern match being found.
 
-**Failure match:** Which failure signature(s) (5B-3 / 5B-4) does this arc trigger? If multiple: which is the root cause and which are downstream effects? (Per 5B-5 priority order, once derived.)
+**Template match** *(from Sub-step 2B):* Which winner template (5B-1) does this arc most closely resemble? At which stage does it diverge from the template's required path? If arc passes but no template applies: write "Novel construction — states correct, no named corpus precedent."
+
+**Failure match** *(from Sub-step 2B):* Which failure signature(s) (5B-3 / 5B-4) does this arc trigger? If multiple: which is the root cause and which are downstream effects? (Per 5B-5 priority order, once derived.) If arc fails but no signature matches: write "Novel failure — see trajectory diagnosis above."
 
 **Merge arrival state:** The specific listener state AND character state this arc delivers to the merge. For listener: what they are holding, what question they are leaning toward, what they must not already know. For character: her internal emotional state at the exact merge moment — what she knows, doesn't know, expects. Write both explicitly. If either matches a named failure state in `failure_signatures.md`, name the match.
 
@@ -1136,7 +1159,7 @@ When both fail: explain the compounding effect. E.g.: "Your PS delivers a grief 
 | **Currency** | Listener state, forward question, irony type | Same |
 | **Data source** | 5B-4 PS patterns + PS failure signatures | 5B-1 Q1 templates + 5B-3 Q1 failure signatures |
 | **Output** | PS EXIT STATE: listener entry state (primary) + character entry state (consistency check) | Merge arrival state: listener state + character state the base receives |
-| **Checks** | 5 checks (PS_primary, listener+character entry state, forward question, irony, compatibility) | 3 stage boundaries × 3 dimensions (CHARACTER state + LISTENER state + active question at each) |
+| **Checks** | 5 checks (PS_primary, listener+character entry state, forward question, irony, compatibility) | Sub-step 2A: 3 stage boundaries × 3 dimensions (CHARACTER state + LISTENER state + active question); Sub-step 2B: winner template check + failure signature check (after all boundaries) |
 
 The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is a chained evaluation across three stages. They use the same diagnostic language and the same state currency. The PS evaluation output BECOMES the Q1 evaluation starting state — they are sequenced, not parallel.
 
