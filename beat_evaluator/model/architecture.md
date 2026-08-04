@@ -116,14 +116,19 @@ generic — names the failure type. Exact labels derive from Phase 2 taxonomy.
 The Why is mandatory — a suggestion without evidence is just an opinion.
 
 Also tracked per beat: **open thread count** — how many unresolved questions the
-listener is carrying. Tracked cumulatively.
+listener is actively carrying. Tracked cumulatively and displayed as an annotation
+inside the Listener state column (e.g., "…holding forward-lean urgency toward the
+ritual [threads: 2]"). This number feeds the active question check at each stage
+boundary in Section 5C Step 2 — a thread count that drops to zero mid-arc without
+a new thread opening is a forward-lean collapse, regardless of whether the emotional
+posture looks correct.
 
 ### 4B. Overall Verdict (after the table)
 
 - **Listener state at merge** — the cumulative emotional posture the listener delivers to the base: what question they are holding, what they are leaning toward, what they must NOT already know
 - **Character state at merge** — the character's internal emotional state at the exact merge moment: what she knows, doesn't know, feels, expects. The state the base entry point receives from the character side. Both listener and character states are required — neither alone is sufficient
-- **Pattern match** — which winning template (5B-1) the arc most closely resembles; OR, if failing, which failure signature (5B-3 / 5B-4) it matches. Not "none" for a failing arc — name the specific failure pattern
-- **Failure mode** — if failing, what specifically broke — in plain language for the writer, naming the stage and both character and listener state failures where present
+- **Template match** — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If the arc fails and no winner template applies, write "No template match — see Failure match below."
+- **Failure match** — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. Never write "none" for a failing arc — if the arc fails, a named failure signature must be identified. Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.)
 - **Pass / Fail** — single gate against the Phase 2 evaluation criterion
 
 ### 4C. Suggestion Format (locked)
@@ -601,8 +606,11 @@ to the base moment when the listener arrives in each of those states instead. Fo
 wrong arrival state, specify BOTH the wrong listener posture AND the wrong character
 state it pairs with. Be specific: not "the listener feels grief" but what exactly the
 listener is holding, what the character is feeling, and what the base moment then does
-(or fails to do) when both arrive wrong. Each wrong arrival state must be named and
-linked to a specific failure signature in 5B-3. 3-4 sentences per wrong state.
+(or fails to do) when both arrive wrong. Each wrong arrival state must be named (e.g. ALTITUDE COLLAPSE, GRIEF FRAME) and
+linked to its corresponding 5B-3 failure signature by exact library label once Phase 3
+writing is complete. Format: "→ See Failure Signature — [Name] in failure_signatures.md."
+If 5B-3 has not yet been written when 5B-2 is drafted, use the local name as a
+placeholder and annotate: "[link to be added post Phase 3]". 3-4 sentences per wrong state.
 
 THE DIAGNOSTIC TEST
 How does the tool detect whether a writer's arc has delivered the required state?
@@ -1063,26 +1071,37 @@ A PS that promises cosmic power revelation needs a base moment that delivers pow
 - **LISTENER entry state** *(primary — from PS exit state):* The specific emotional posture, active question, and irony frame the listener carries into Q1 beat 1. This is the state that drives the Q1 arc check in Step 2.
 - **CHARACTER entry state** *(consistency check — from Q1 beat 1 underlying_emotion):* The character's emotional state at the threshold of Q1 beat 1, verified for continuity with what the PS implies. Flag any contradiction between PS-implied character state and Q1 beat 1 underlying_emotion as a continuity break.
 
-*If no PS submitted:* both entry states default to the cold-start values for the selected base — documented in merge targets (`winner_templates.md` 5B-2 section) under each base's "Cold start — listener (Base scripts)" field.
+*If no PS submitted:*
+- **LISTENER entry state** defaults to the cold-start value for the selected base — documented in winner templates (`winner_templates.md` 5B-1 section) under each Q1 template's "Cold start — listener (Base scripts)" field. Use the cold-start entry for the template the writer's arc most closely resembles; if no template match yet, use the base's default cold-start listener state.
+- **CHARACTER entry state** does not have a separate cold-start value. Per Locked Decision #14, character entry state is always sourced from Q1 beat 1 `underlying_emotion` — whether or not there is a PS. No PS → no change to how character state is derived. The PS can only constrain or contradict beat 1; with no PS, beat 1 is unconstrained.
 
 ---
 
 ### Step 2 — Q1 Arc Evaluation
 
-Using `PS EXIT STATE` as the starting state — both listener entry state and character entry state — evaluate the Q1 beats across three arc stages. Currency at every stage boundary: listener state, character state, active question. Both must be tracked; failing only one is a partial failure.
+Using `PS EXIT STATE` as the starting state — listener entry state and character entry state — evaluate the Q1 beats across three arc stages. Currency at every stage boundary: **listener state, character state, and active question (open thread count)**. All three must be tracked; failing any one is a partial failure. A beat arc that delivers the correct emotional posture at a stage boundary but has dropped all open questions at that point is a forward-lean collapse — it fails even if the state labels look right.
 
 **Stage 1 — Opening (beats 1 → Opening Exit)**
-Does the arc build from `PS EXIT STATE` to the required Opening Exit state for this base?
-→ Check against winner templates (5B-1): required Opening Exit state.
+Three checks at Opening Exit:
+1. Character state: has the arc built the required character emotional state at Opening Exit?
+2. Listener state: has the arc built the required listener posture at Opening Exit?
+3. Active question: is at least one specific forward question still open and active? Was the question planted in Q1 beat 1 (or inherited from the PS) preserved or replaced by an equally specific new question?
+→ Check against winner templates (5B-1): required Opening Exit state (character + listener + question status).
 → Check against failure signatures (5B-3): does this arc trigger a known Opening-stage failure?
 
 **Stage 2 — Midpoint (Opening Exit → Midpoint Exit)**
-Does the arc pass through the Midpoint with the required emotional shift — the moment that amplifies stakes without resolving the central question?
-→ Check against winner templates (5B-1): required Midpoint Exit state.
+Three checks at Midpoint Exit:
+1. Character state: did the arc produce the required emotional shift — stakes amplified, not resolved?
+2. Listener state: did the listener's posture intensify toward the question rather than settling?
+3. Active question: is the central question still open? A Midpoint that resolves the central question early is a forward-lean collapse even if the emotional posture looks correct.
+→ Check against winner templates (5B-1): required Midpoint Exit state (character + listener + question status).
 → Check against failure signatures (5B-3): known Midpoint-stage failure?
 
 **Stage 3 — Pre-merge (Midpoint Exit → merge arrival)**
-Does the arc deliver the required listener state at the merge point — forward-lean urgency, not grief, confusion, resignation, or relief-seeking?
+Three checks at merge arrival:
+1. Character state: is the character's internal state at the exact merge moment compatible with the base entry point's REQUIRED CHARACTER STATE AT MERGE (5B-2)?
+2. Listener state: is the listener in forward-lean urgency — not grief, confusion, resignation, or relief-seeking?
+3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it? A listener holding zero questions or too many unfocused questions cannot forward-lean.
 → Check against winner templates (5B-1): required merge arrival state for this base.
 → Check against failure signatures (5B-3): known Pre-merge failure?
 
@@ -1117,7 +1136,7 @@ When both fail: explain the compounding effect. E.g.: "Your PS delivers a grief 
 | **Currency** | Listener state, forward question, irony type | Same |
 | **Data source** | 5B-4 PS patterns + PS failure signatures | 5B-1 Q1 templates + 5B-3 Q1 failure signatures |
 | **Output** | PS EXIT STATE: listener entry state (primary) + character entry state (consistency check) | Merge arrival state: listener state + character state the base receives |
-| **Checks** | 5 checks (PS_primary, listener+character entry state, forward question, irony, compatibility) | 3 stage boundaries × 2 arcs (CHARACTER + LISTENER at each) |
+| **Checks** | 5 checks (PS_primary, listener+character entry state, forward question, irony, compatibility) | 3 stage boundaries × 3 dimensions (CHARACTER state + LISTENER state + active question at each) |
 
 The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is a chained evaluation across three stages. They use the same diagnostic language and the same state currency. The PS evaluation output BECOMES the Q1 evaluation starting state — they are sequenced, not parallel.
 
@@ -1126,6 +1145,8 @@ The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is
 ## 6. In-Progress Features (not yet built, but actively being built toward)
 
 **PS pattern library (5B-4)** — PS winner patterns and PS failure signatures derive from Phase 2 (5B-4). The Mode 1 evaluation flow is specified in Section 5C above; 5B-4 provides the knowledge base the flow reads. Mode 3 generates Q1 + PS aligned, paired per the Q1→PS mapping in 5B-4.
+
+**PS promise compatibility mechanism (deferred to 5B-4)** — Section 5C Step 1 Check 5 requires the tool to verify that the PS's emotional promise matches what the selected base can deliver. This check is currently underspecified — it has illustrative examples but no lookup mechanism. When 5B-4 is built, the Q1 TEMPLATE PAIRING field in each PS winner pattern must be extended to include a **BASE COMPATIBILITY** field: which bases each PS promise type is compatible with and why. That field, combined with the 5B-2 merge targets, gives the tool a defined matching mechanism for Check 5 rather than open-ended judgment.
 
 **Merge readiness check** — Requires one-time base analysis (not per-script). Plan:
 read ROF kitchen, ROF towel, and FITP hospital merge entry points; document what specific
