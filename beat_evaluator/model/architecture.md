@@ -38,7 +38,7 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 15 | **Phase 2 output: two files, organized by winner vs failure — not by workstream.** `winner_templates.md` = Q1 winning templates (5B-1) + winning merge targets (5B-2 success half) + PS winning patterns (5B-4 winner side). `failure_signatures.md` = Q1 failure signatures (5B-3) + wrong merge arrival states (5B-2 failure half) + PS failure signatures (5B-4 loser side). Both files need a table of contents — they will be long. Rationale: the tool reads one file when checking "does this arc succeed?" and the other when diagnosing "what broke?" — no cross-file lookups mid-evaluation. | 2026-07-29 |
 | 16 | **Phase 2 execution: grouped synthesis agents, one per base per workstream.** Each agent reads one base's files (not all bases at once) and produces output in the exact format specified in 5B-1/5B-2/5B-3/5B-4. Group size target: 10-20 scripts per agent. After each workstream completes, output is reviewed together before the next workstream starts. Total agents across all 4 workstreams: ~14. | 2026-07-29 |
 | 18 | **Phase handoff correction (mandatory, 2026-08-04).** Before starting any new phase, audit the prior phase's output documents for stale text, script count mismatches, ToC placeholders that should now be filled, and structural gaps. Apply all corrections as part of the phase transition step — not deferred. This includes: replacing ToC placeholder sections with actual cluster/entry names; correcting rationale text where counts don't match final assigned scripts; adding named skeleton headers to output files before writing agents run. Corrections to prior phase output are the FIRST task of the next phase. Precedent: 5B-3 Phase 2 → Phase 3 handoff required updating failure_signatures.md ToC and fixing three stale "why cluster" count mismatches in phase2_cluster_map.json. | 2026-08-04 |
-| 19 | **Mode 1 evaluation sequence — locked (2026-08-04).** When a writer submits beats + optional PS + base selection, the tool evaluates in this fixed three-step sequence: (1) PS evaluation first if PS is present — five checks: PS_primary, listener entry state matched against winner patterns AND failure signatures, forward question quality, irony type, promise compatibility with base; outputs PS EXIT STATE which becomes Step 2's starting state; (2) Q1 arc evaluation using PS EXIT STATE — three arc stages (Opening / Midpoint / Pre-merge) checked against winner templates (5B-1) and failure signatures (5B-3); (3) verdict — template match, failure match, merge arrival state, Pass/Fail. PS failure and Q1 failure are independent diagnoses — surface both separately, never collapse them. If no PS submitted: PS EXIT STATE defaults to the cold-start entry state for the selected base. Full specification: Section 5C. | 2026-08-04 |
+| 19 | **Mode 1 evaluation sequence — locked (2026-08-04).** When a writer submits beats + optional PS + base selection, the tool evaluates in this fixed three-step sequence: (1) PS evaluation first if PS is present — five checks: PS_primary, listener entry state (primary, from PS exit) + character entry state (consistency check, from Q1 beat 1 underlying_emotion) matched against winner patterns AND failure signatures, forward question quality, irony type, promise compatibility with base; outputs PS EXIT STATE (listener state + character state entering Q1 beat 1); (2) Q1 arc evaluation using PS EXIT STATE as starting state — three arc stages (Opening / Midpoint / Pre-merge), each checked for both CHARACTER ARC and LISTENER ARC against winner templates (5B-1) and failure signatures (5B-3); (3) verdict — template match, failure match, merge arrival state (listener + character), Pass/Fail. PS failure and Q1 failure are independent diagnoses. If no PS submitted: use cold-start entry states for the selected base. Full specification: Section 5C. | 2026-08-04 |
 | 17 | **Workflow retrospective on phase lock (mandatory, pipeline-only gate added 2026-08-02).** When any Phase 2 workstream (or any major workflow phase) is marked complete and locked, a retrospective `.md` file must be created in `beat_evaluator/workflows/` before the session closes — but ONLY if the workstream's output is read directly by a downstream synthesis workflow or by the tool itself. Exploratory steps and research passes whose output is not consumed by any workflow are excluded. Gate question: "Does a Phase 2 agent or the tool read this output file as data?" If no → no retrospective. The retrospective is show-agnostic — methodology level only, no character names, no script codes, no show-specific content. It documents: (1) what the phase produced and why; (2) the working data methodology; (3) the workflow structure and agent prompt patterns that worked; (4) confirmed failure modes and their fixes (not abandoned approaches); (5) translation to the next workstream. Purpose: replication on a different show without reinventing the approach. Template: `beat_evaluator/workflows/RETROSPECTIVE_TEMPLATE.md`. Precedent for exclusion: pair analysis (beat_learnings.md) — no Phase 2 agent reads it, all read beat table JSON directly. Its retrospective was written and deleted as noise. | 2026-07-31 |
 
 ---
@@ -1003,11 +1003,17 @@ Run all five checks in order:
 Does the PS reveal the central question the Q1 is supposed to generate? E.g., directly names Talia's wolf power, shows a mate-recognition signal, answers the identity mystery before the Q1 begins.
 → If yes: flag `PS_primary` failure immediately. Continue evaluation — the Q1 arc may still be diagnosable and fixable separately.
 
-**Check 2 — Listener entry state**
-What specific emotional posture and active question does the PS exit state deliver to Q1 beat 1?
+**Check 2 — Listener + character entry state**
+The PS delivers two entry states to Q1 beat 1:
+
+*Listener entry state (primary — comes from PS exit state):*
+What specific emotional posture and active question does the PS exit state deliver to the listener at Q1 beat 1?
 → Match against **PS failure signatures** in `failure_signatures.md` — does this entry state match a known failure pattern?
 → Match against **PS winner patterns** in `winner_templates.md` — does this entry state match a known winning pattern?
 Name the pattern (winner or failure) if a match is found. Record the match or mismatch explicitly before proceeding.
+
+*Character entry state (consistency check — from Q1 beat 1 underlying_emotion):*
+What emotional state does the PS leave the character in at the threshold of Q1 beat 1? This is a consistency check: does the character state implied by the PS match the character state the writer established at Q1 beat 1 (the `underlying_emotion` of beat 1)? If the PS ends with Talia in terror and Q1 beat 1 shows her in numb resignation — that is a continuity break, independent of whether the listener entry state is correct. The PS does not uniquely determine the character entry state; Q1 beat 1 is the source. The PS must not contradict it.
 
 **Check 3 — Forward question quality**
 Is there ONE specific, shaped question the listener is actively tracking at PS exit?
@@ -1024,16 +1030,18 @@ What kind of information asymmetry does the PS install?
 Does the PS's emotional promise match what the selected base can deliver?
 A PS that promises cosmic power revelation needs a base moment that delivers power revelation — not just domestic cruelty. A PS that promises identity mystery needs a base that withholds the answer, not one that names it. Mismatch here means the arc is structurally incoherent even if all individual beats are correct.
 
-**Output of Step 1:** `PS EXIT STATE` — the specific listener state entering Q1 beat 1.
-Write it out in full before proceeding to Step 2. It becomes the starting state for the Q1 arc check.
+**Output of Step 1:** `PS EXIT STATE` — captures both entry states for Q1 beat 1. Write both out explicitly before proceeding to Step 2.
 
-*If no PS submitted:* `PS EXIT STATE` = the cold-start entry state for the selected base. Documented in merge targets (`winner_templates.md` 5B-2 section) under each base's "Cold start — listener (Base scripts)" field.
+- **LISTENER entry state** *(primary — from PS exit state):* The specific emotional posture, active question, and irony frame the listener carries into Q1 beat 1. This is the state that drives the Q1 arc check in Step 2.
+- **CHARACTER entry state** *(consistency check — from Q1 beat 1 underlying_emotion):* The character's emotional state at the threshold of Q1 beat 1, verified for continuity with what the PS implies. Flag any contradiction between PS-implied character state and Q1 beat 1 underlying_emotion as a continuity break.
+
+*If no PS submitted:* both entry states default to the cold-start values for the selected base — documented in merge targets (`winner_templates.md` 5B-2 section) under each base's "Cold start — listener (Base scripts)" field.
 
 ---
 
 ### Step 2 — Q1 Arc Evaluation
 
-Using `PS EXIT STATE` as the starting listener state, evaluate the Q1 beats across three arc stages. Same currency as PS evaluation: listener state, character state, active question.
+Using `PS EXIT STATE` as the starting state — both listener entry state and character entry state — evaluate the Q1 beats across three arc stages. Currency at every stage boundary: listener state, character state, active question. Both must be tracked; failing only one is a partial failure.
 
 **Stage 1 — Opening (beats 1 → Opening Exit)**
 Does the arc build from `PS EXIT STATE` to the required Opening Exit state for this base?
@@ -1080,8 +1088,8 @@ When both fail: explain the compounding effect. E.g.: "Your PS delivers a grief 
 | **Structure** | Entry-level: evaluates one stage output | Arc-level: three stage boundaries |
 | **Currency** | Listener state, forward question, irony type | Same |
 | **Data source** | 5B-4 PS patterns + PS failure signatures | 5B-1 Q1 templates + 5B-3 Q1 failure signatures |
-| **Output** | PS EXIT STATE (entry state Q1 receives) | Merge arrival state (state the base receives) |
-| **Checks** | 5 checks (PS_primary, entry state, forward question, irony, compatibility) | 3 stage boundaries |
+| **Output** | PS EXIT STATE: listener entry state (primary) + character entry state (consistency check) | Merge arrival state: listener state + character state the base receives |
+| **Checks** | 5 checks (PS_primary, listener+character entry state, forward question, irony, compatibility) | 3 stage boundaries × 2 arcs (CHARACTER + LISTENER at each) |
 
 The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is a chained evaluation across three stages. They use the same diagnostic language and the same state currency. The PS evaluation output BECOMES the Q1 evaluation starting state — they are sequenced, not parallel.
 
