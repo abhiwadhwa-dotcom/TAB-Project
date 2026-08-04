@@ -109,11 +109,7 @@ leaning in — beat by beat, pair by pair. The tool grows stronger as more pairs
 **Columns 1–3** = tool's read of each beat. Shows its work. Auditable — writer can
 see if the tool misread a beat before trusting the judgment. Note: **"Underlying emotion" (col 2) = character state** — the character's internal emotional register at that beat. This feeds the CHARACTER ARC evaluation in Section 5C Step 2 and the CHARACTER entry state at Q1 beat 1 in the PS Stage (Locked Decision #14).
 
-**Column 4 (Problem)** = what this beat does wrong. Blank if clean. Specific, not
-generic — names the failure type. Exact labels derive from Phase 2 taxonomy.
-
-**Column 5 (Suggestion + Why)** = one concrete fix + the corpus evidence behind it.
-The Why is mandatory — a suggestion without evidence is just an opinion.
+**Column 4 (Problem)** = what this beat does wrong. Blank if clean. Must diagnose BOTH character state and listener state failures separately — not a label, a substantive description of what the beat produced on each track and why it is wrong at this position. If only one track fails, name which explicitly. Never diagnose listener state alone.
 
 Also tracked per beat: **open thread count** — how many unresolved questions the
 listener is actively carrying. Tracked cumulatively and displayed as an annotation
@@ -125,25 +121,55 @@ posture looks correct.
 
 ### 4B. Overall Verdict (after the table)
 
+**Arc trajectory summary (always first — shown before all other verdict fields):**
+Both character state and listener state at every stage boundary — required vs. delivered. Writer sees the full cascade, not just isolated per-beat flags.
+
+```
+Opening Exit:
+  Character — Required: [state]. Delivered: [state]. [✓ / ✗]
+  Listener  — Required: [state]. Delivered: [state]. [✓ / ✗]
+
+Midpoint Exit:
+  Character — Required: [state]. Delivered: [state]. [✓ / ✗]
+  Listener  — Required: [state]. Delivered: [state]. [✓ / ✗]
+
+Merge Arrival:
+  Character — Required: [state]. Delivered: [state]. [✓ / ✗]
+  Listener  — Required: [state]. Delivered: [state]. [✓ / ✗]
+```
+
+If arc passes all boundaries: Required = Delivered, all marked ✓. If any boundary fails: mark ✗ and show how the failure propagated into downstream boundaries — writer sees the cascade, not just the first break point.
+
+- **Trajectory diagnosis** *(from Sub-step 2A — always present)* — which beat(s) caused the state deviation, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
+- **Template match** *(from Sub-step 2B)* — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "PASS — Novel construction. Required states delivered at all three boundaries. No named corpus template."
+- **Failure match** *(from Sub-step 2B)* — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.) If signature is a singleton cluster: append "PROVISIONAL — based on 1 script only. State failure diagnosis above is definitive regardless of pattern confidence."
 - **Listener state at merge** — the cumulative emotional posture the listener delivers to the base: what question they are holding, what they are leaning toward, what they must NOT already know
 - **Character state at merge** — the character's internal emotional state at the exact merge moment: what she knows, doesn't know, feels, expects. The state the base entry point receives from the character side. Both listener and character states are required — neither alone is sufficient
-- **Trajectory diagnosis** *(from Sub-step 2A — always present)* — which beat(s) caused the state deviation, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
-- **Template match** *(from Sub-step 2B)* — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "Novel construction — states correct, no named corpus precedent."
-- **Failure match** *(from Sub-step 2B)* — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.)
 - **Pass / Fail** — single gate against the Phase 2 evaluation criterion
 
-### 4C. Suggestion Format (locked)
+### 4C. Suggestion Format (locked — six mandatory parts for every flagged beat)
 
-Every suggestion must have two parts:
+A suggestion with fewer than all six parts is incomplete. Column 5 carries all six.
 
-**The fix:** concrete, one action — not "make it more emotional."
-e.g. "Replace the wolf-awakening test with a beat where Damon's wolf responds to her
-before they've met. The listener needs external proof, not a failed internal test."
+**Part 1 — Character track: what your beat produced and why it is wrong**
+What character state did this beat deliver — not the label, what it means for where the character is internally and what register she is now in. Why that state is wrong at this position: what it prevents downstream, what the base moment or the next stage requires that this state cannot deliver.
 
-**The Why:** reference the specific learning and corpus evidence.
-e.g. "Learning T (Pair 7, RCPI5954): every ROF winner proves hidden worth through what
-Damon can't control. When the test produces silence instead of proof, the listener
-accepts the absence as final."
+**Part 2 — Character track: what state is needed and why**
+What character state is required at this position. What it IS experientially — not just the label. Why it matters: what it enables downstream that the wrong state cannot.
+
+**Part 3 — Listener track: what your beat produced and why it is wrong**
+What listener state did this beat deliver — what it means for how the listener is engaging with the arc. Why that state is wrong: what it does to the forward lean, what the merge moment requires that this listener state cannot deliver.
+
+**Part 4 — Listener track: what state is needed and why**
+What listener state is required at this position. What it IS experientially. Why it matters at merge — what the base moment needs the listener to be holding for it to fire.
+
+**Part 5 — The fix**
+The structural change that delivers both correct states simultaneously. What beat type, what it achieves on character track and what it achieves on listener track. The mechanism — not just the principle but why this specific change works on both tracks at once.
+
+**Part 6 — Corpus evidence (both tracks, both scripts)**
+One failing script: what it did at this beat position, what character state resulted, what listener state resulted, CPI outcome.
+One winning script: what it did at the equivalent position, what character state resulted, what listener state resulted, CPI outcome.
+Both tracks shown for each script — never listener state only.
 
 ---
 
@@ -1086,6 +1112,8 @@ Two sub-steps, always in this order. Sub-step 2B never replaces Sub-step 2A — 
 
 Using `PS EXIT STATE` as the starting state — listener entry state and character entry state — read every beat in the submitted plan and track the state trajectory beat by beat. For each beat: read "What happens" (beat type), "Underlying emotion" (character state), "Listener state" (listener posture). Track running state across all beats and flag any beat that damages the trajectory. At each stage boundary below, record the delivered character and listener states; if states fail, identify the exact beat that caused the deviation.
 
+**Stage boundary detection:** The tool identifies stage boundaries by scanning beats sequentially and checking when the required exit states are achieved — not by beat position or count. Required exit states at each boundary are BASE-LEVEL (common across all winner templates for this base — templates differ in path, not in the state the path must deliver). When a beat's character state AND listener state both match the required Opening Exit conditions, that beat marks the Opening Exit boundary. Same process for Midpoint Exit. If the required exit state is never achieved across all submitted beats, that is itself a stage failure — the arc never properly exits that stage. This failure is stated explicitly and takes precedence over any per-beat flag within the stage.
+
 Currency at every stage boundary: **listener state, character state, and active question (open thread count)**. All three must be tracked; failing any one is a partial failure. A beat arc that delivers the correct emotional posture at a stage boundary but has dropped all open questions at that point is a forward-lean collapse — it fails even if the state labels look right.
 
 **Stage 1 — Opening (beats 1 → Opening Exit)**
@@ -1106,6 +1134,8 @@ Three checks at merge arrival:
 2. Listener state: is the listener in forward-lean urgency — not grief, confusion, resignation, or relief-seeking?
 3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it? A listener holding zero questions or too many unfocused questions cannot forward-lean.
 
+**ROF merge point detection:** ROF has two merge points (Kitchen and Towel) with different required states (5B-2). The tool infers which the writer is building toward from the Pre-merge beats — specifically the errand beat type: towel delivery → ROF Towel requirements; kitchen assignment → ROF Kitchen requirements. The tool states its inference explicitly before applying merge requirements: "Detected merge point: ROF [Kitchen/Towel] — based on [errand type] at beat [N]." If the errand is not identifiable from the submitted beats, the tool evaluates against BOTH ROF merge points and states which the writer's current arc is better positioned for, and what would need to change in the Pre-merge stage to target the other.
+
 Sub-step 2A produces: stage-by-stage verdict (pass/fail at each boundary) + the exact beat that caused any deviation. This is the diagnosis. Always present — not conditional on a pattern match being found.
 
 ---
@@ -1121,10 +1151,10 @@ Both lookups always run. Neither replaces Sub-step 2A's trajectory diagnosis —
 
 | 2A result | 2B result | Output |
 |---|---|---|
-| Pass | Winner template match | Arc delivers required states. Template [X] confirmed — corpus-validated. |
-| Pass | No template match | Arc delivers required states. Novel construction — states correct, no named corpus precedent. |
-| Fail | Failure signature match | Fails at [stage], beat [N]. Failure Signature [Y] — validated fix: [X]. |
-| Fail | No failure signature match | Fails at [stage], beat [N]. Novel failure — custom diagnosis from Sub-step 2A. |
+| Pass | Winner template match | **PASS.** Template [X] confirmed — corpus-validated, N winning scripts. |
+| Pass | No template match | **PASS — Novel construction.** Required states delivered at all three boundaries. No named template match — this construction has not appeared in the analyzed corpus, but state requirements are met. Required states are base-level (defined across all templates for this base); a novel path that delivers the correct states is a clean pass. |
+| Fail | Failure signature match | Fails at [stage], beat [N]. Failure Signature [Y] — validated fix from corpus. If singleton cluster: append "PROVISIONAL — based on 1 script only. The state failure diagnosed above is definitive regardless of pattern confidence." |
+| Fail | No failure signature match | Fails at [stage], beat [N]. Novel failure — no named signature match. Custom diagnosis from Sub-step 2A is the complete output. State failure is definitive regardless of pattern match status. |
 
 ---
 
