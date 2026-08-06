@@ -66,6 +66,9 @@ ROF (5 scripts: RCPI3567, RCPI3544, RCPI3409, RCPI3487, RCPI6295) and extended_r
 SEVERITY RANGE
 CPI range across this cluster: $7.23 (RCPI3409) to $11.56 (RCPI6295), with four of six scripts clustering between $8–$10. This is medium damage — expensive CPIs but not catastrophic; the arc structure is worth surgical fixing rather than abandonment. Notably, RCPI6295 at $11.56 carries the cluster's worst CPI despite its power signal (the silver shimmer, the dreams) surviving the destruction — suggesting that destroying the human anchor of a prophecy may be as damaging as destroying the power signal directly.
 
+FIX SCOPE
+Arc-level — the Q1 opening section is built around destruction of the power signal (bond severance, wolf extraction ritual, or protector murder); no single beat adjustment resolves the failure — the entire opening section must be reoriented so the power signal survives into the merge rather than arriving as a record of what was eliminated.
+
 WHAT THIS FAILURE IS
 This cluster contains three structural variants of the same root failure. Sub-group A (RCPI3567, RCPI3544, RCPI3409): the entire Q1 Opening is a past-life bond-severance scene; the silver-thread snap is the arc's emotional peak. Sub-group B (RCPI3487, RCPI3454): the Q1 opens in present-day or near-past origin story; a power signal (wolf manifesting, wolf spirit) is established then physically taken in a ritual. Sub-group C (RCPI6295): a human protector who validated Talia's power is murdered; the power signal itself survives but its only anchor is gone. All three variants produce the same merge failure: the listener arrives in retrospective grief rather than forward urgency.
 
@@ -162,6 +165,9 @@ ROF (all 8 scripts in this cluster). The cluster map flags this pattern as possi
 
 SEVERITY RANGE
 CPI range across this cluster: $7.25 (RCPI6163) to $10.38 (RCPI2130), with most scripts clustering in the $8.96–$9.95 range. Medium damage — the scripts are reaching a genuine peak, which means the story concept and the opening stakes are sound. The failure is structural timing rather than concept failure, making it worth fixing rather than abandoning.
+
+FIX SCOPE
+Arc-level — the Q1 reaches a genuine peak then continues through one or more descending stage sections; the fix requires structural surgery to end the Q1 at or immediately after the peak, not beat-level adjustments to the descent.
 
 WHAT THIS FAILURE IS
 This is not a failure of the peak. Every script in this cluster has a genuine high-stakes moment — a WereLion bowing in silence, a mate bond snapping "violent and cosmic" across a lakeside, a Moon Goddess naming Talia as divine blood, a rogue wolf backing down at a black wolf's roar. The peak works. The listener feels it. The failure is what happens after.
@@ -272,6 +278,11 @@ All three scripts are confirmed ROF (run-of-fate) — verified against the "base
 SEVERITY RANGE
 
 CPI ranges from $8.26 (RCPI2201) to $12.71 (RCPI6891), with RCPI5988 at $8.79. The range spans from poor to severely damaging — no script in this cluster approaches a borderline CPI. This suggests the self-cancellation mechanism produces consistently substantial failure rather than a marginal one. The spread also indicates that severity does not depend on whether the dismissal is verbalized or structural: both variants produce outcomes well above acceptable cost thresholds.
+
+---
+
+FIX SCOPE
+Beat-level — the dismissal is a specific post-signal beat; replacing that beat with a forward-lean response that leaves the supernatural question active and unresolved recovers the arc without structural changes to anything before or after.
 
 ---
 
@@ -478,6 +489,11 @@ ROF (run-of-fate) only. Verified from the "base" field in all five beat table JS
 ## SEVERITY RANGE
 
 $8.46–$9.60. The tight five-script band indicates the failure mechanism is uniform enough to resist incidental recovery. No script approaches the zone where improvements to pacing, PS sharpness, or antagonist characterization could compensate for the POV configuration problem. The scripts at the lower end of the range ($8.46, $8.53) do not show materially different Q1 architecture from those at the upper end — the damage is consistent across Q1 lengths ranging from 2.5% to 67.8% of script, which suggests the failure operates on structure rather than duration.
+
+---
+
+## FIX SCOPE
+Arc-level — the Midpoint and Pre-merge stage sections are built inside the male protagonist's perspective; restoring female protagonist interiority across these two stages is a section-level change that cannot be achieved by adjusting one or two beats.
 
 ---
 
@@ -726,6 +742,11 @@ ROF only. Both scripts confirmed: RCPI1956 base field = "rof"; RCPI3562 base fie
 ## SEVERITY RANGE
 
 $7.61 (RCPI3562) to $11.39 (RCPI1956). The range implies limited recoverability through surface editing alone — thread overload is a structural problem that requires beats to be removed or compressed, not adjusted. The $7.61 lower bound suggests some partial recoverability where the core arc contains one well-developed thread underneath the proliferation; the $11.39 upper bound suggests near-total dispersal, where no single thread ever achieved sufficient momentum to carry the listener forward.
+
+---
+
+## FIX SCOPE
+Arc-level — thread overload accumulates across the full Q1 arc; the fix requires removing or compressing entire preceding arc sections to reduce attentional load, not adjusting individual beats within those sections.
 
 ---
 
@@ -986,6 +1007,11 @@ Single script at $9.01 CPI. This sits approximately $4–6 above the ROF winner 
 
 ---
 
+**FIX SCOPE**
+Arc-level — the Midpoint and Pre-merge stages are dominated by a backward-facing arc of loss (mate rejection, years of aftermath) with no Damon-directed forward question; reorienting these stage sections to install one forward question requires structural reorganization across multiple beats.
+
+---
+
 **WHAT THIS FAILURE IS**
 
 The writer builds a long biographical arc across multiple life stages. The Q1 covers childhood trauma and years of dungeon imprisonment, the wolf's late awakening and forced concealment, years of identity suppression under whispered social cruelty, a first-mate recognition, a formal public rejection, the discovery that the rejection was politically engineered, and one year of emotional aftermath. The intent appears to be maximum emotional investment: give the listener Talia's complete history so that whatever mate encounter follows carries the weight of everything she has endured. The accumulation is structurally disciplined — each beat genuinely adds something specific to Talia's portrait, and the rejection sequence is emotionally precise.
@@ -1122,6 +1148,11 @@ ROF (run-of-fate). Confirmed by the `"base"` field in the RCPI1937 beat table JS
 ### SEVERITY RANGE
 
 CPI: $9.87 (single script). This is significantly above the ROF winner range, suggesting structural rather than marginal failure. A singleton cluster cannot establish a range, and recoverability cannot be assessed comparatively; the severity at this price point indicates the warmth delivery produces an urgency deficit severe enough to suppress conversion well below viable threshold.
+
+---
+
+### FIX SCOPE
+Beat-level — specific warmth payoff beats (public naming, physical tenderness, belonging confirmation) are delivered before the merge; removing those payoff beats resolves the urgency deficit without restructuring the arc's shape or reducing the Q1's emotional investment.
 
 ---
 
@@ -1286,6 +1317,11 @@ Single script: $7.97 CPI. This places the failure at the higher-cost end of Q1 f
 
 ---
 
+### FIX SCOPE
+Beat-level — the definitive negative verdict on the protagonist's power is delivered at one specific beat inside the fire ritual; restructuring that beat to leave the power question ambiguous (something stirred, but was it the wolf or dying?) rather than answered definitively resolves the forward-lean failure without changing anything else in the arc.
+
+---
+
 ### WHAT THIS FAILURE IS
 
 The writer's intent is ambitious. The design stages a crucible event — a fire ritual that tests the protagonist's supernatural nature at mortal stakes — so that the listener experiences the power question at maximum intensity before the mate enters. If her wolf was ever going to appear, it should appear here, while her body is literally being destroyed. The logic is structurally sound, and the beats through the ritual arc build genuine investment: humiliation, moral outrage, a planted seed of the mate's name, an involuntary physical response she cannot explain, a vision of the Alpha during near-death, and finally a deliberate choice to throw herself into the fire. The listener arrives at the ritual's climax fully caught and primed for transformation.
@@ -1431,6 +1467,9 @@ ROF. Confirmed from the "base" field in RCPI6783's beat table JSON: "rof". The f
 SEVERITY RANGE
 Single script at $10.66. For a singleton cluster, this is expensive enough to confirm a real directional failure — the avoidance posture is actively working against the merge — but the damage is not catastrophically structural. The Q1's individual beats through the midpoint are well-constructed; the failure is concentrated in the pre-merge direction of agency rather than in the full arc. Recoverability is moderate: a targeted restructuring of the final two beats can redirect the protagonist's agency without discarding the chase sequence that precedes them.
 
+FIX SCOPE
+Beat-level — the failure is concentrated in the final one or two pre-merge beats where the protagonist's agency is pointed entirely away from encounter; redirecting those specific beats from escape-seeking to willed compliance moving toward the merge resolves the direction failure without changing the chase sequence that precedes them.
+
 WHAT THIS FAILURE IS
 The Q1 is set entirely within a ritual forest hunt — a life-or-death event in which the protagonist is one of ten servants released into the woods to be chased by drunk, moon-crazed wolves. Servants caught never come back; the last one taken suffers "something even worse" than the others. The story device produces genuine listener engagement: the stakes are concrete and escalating, the sensory beats are specific, and the protagonist's fragile idea (the beat immediately before the wolf closes in) gives the listener a moment of forward lean. The problem is not tonal — it is structural and directional.
 
@@ -1538,6 +1577,9 @@ ROF only. The beat table JSON for RCPI6414 confirms base: "rof."
 SEVERITY RANGE
 
 Single script: $11.07. This severity level represents a substantially impaired Q1 — well above standard performance targets. The gap between this script's CPI and typical ROF benchmarks suggests the Q1's anxiety-dread exit state is causing meaningful drop-off before the base's emotional machinery has time to engage.
+
+FIX SCOPE
+Beat-level — a specific errand assignment beat reveals that the protagonist already knows (or suspects) she will enter the Alpha's space, converting routine task into consciously loaded approach; withholding destination information at that beat so she approaches as an ordinary task resolves the anxiety-dread exit without restructuring the arc.
 
 
 WHAT THIS FAILURE IS
@@ -1674,6 +1716,11 @@ ROF only. The beat table JSON for RCPI6126 has `"base": "rof"` — confirmed. No
 ## SEVERITY RANGE
 
 $10.22 (single script). At this CPI level, the script performs significantly worse than ROF winners (Template A exemplars: $3.83–$5.03). The severity suggests the listener state mismatch at merge is substantial enough to suppress both completion and conversion — not a marginal miss but a fundamental misalignment in what the listener is tracking when the ROF base opens.
+
+---
+
+## FIX SCOPE
+Arc-level — six or more post-revelation beats are occupied by the antagonist's response, punishment, and orchestration sequence; compressing that section and restoring protagonist interiority across those beats is a section-level change across the Midpoint and Pre-merge stages, not a one-beat fix.
 
 ---
 
@@ -1840,6 +1887,9 @@ ROF. Theoretical — the pattern is structurally incompatible with ROF base entr
 SEVERITY RANGE
 Theoretical — CPI not yet quantified from a confirmed ROF loser script. From FITP confirming scripts (pure_victimhood_opening: 2 scripts, pure_victimhood_accumulated: 2 scripts), the pattern produces CPIs in the higher range of the loser distribution. Recoverability is moderate: a single well-placed supernatural identity beat can install the forward question the merge needs, without dismantling the oppression arc.
 
+FIX SCOPE
+Beat-level — a single supernatural identity signal beat is absent from the arc; inserting one well-placed beat anywhere in the Q1 installs the forward question the merge needs without restructuring the oppression arc that surrounds it.
+
 WHAT THIS FAILURE IS
 The writer's intent is to maximize listener empathy for the protagonist before the Alpha encounter begins. The instinct is correct — a listener who deeply cares about Talia will feel the mate recognition more forcefully when it arrives. The failure is that empathy and anticipation are distinct listener states, and the ROF merge needs anticipation, not only empathy.
 
@@ -1940,6 +1990,9 @@ ROF. Theoretical — the pattern is structurally incompatible with the ROF base'
 
 SEVERITY RANGE
 Theoretical — CPI not yet quantified from a confirmed ROF loser script. The structural mechanism (wrong irony direction) is one of the most fundamental failures in the library: it inverts the base's designed emotional architecture at the listener level. Severity is likely high. Recoverability is moderate: the fix is not to remove female interiority (which is an asset) but to reorient its direction from comfort-toward-encounter to dread-toward-encounter.
+
+FIX SCOPE
+Beat-level — specific interiority beats orient the protagonist toward the encounter with warmth, attraction, or positive anticipation; reorienting those beats from comfort-seeking to avoidance-seeking (protagonist trying to stay invisible, not approaching the encounter willingly) resolves the irony direction without removing female interiority.
 
 WHAT THIS FAILURE IS
 The ROF base's dramatic irony runs in a specific direction: the listener knows Damon is Talia's fated mate before Talia does. The emotional valence of this irony must be dread, not comfort. Dread-irony means: the listener watches a protagonist who has no idea that the powerful, dangerous Alpha whose world is about to intersect with hers IS cosmically bound to her — and this knowledge fills the listener with anticipatory tension, not happiness. The listener is not rooting for a romance; they are watching a cosmic event arrive for a protagonist who is not ready for it.
