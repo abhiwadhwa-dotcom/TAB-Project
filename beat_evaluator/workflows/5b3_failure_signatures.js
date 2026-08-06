@@ -191,6 +191,16 @@ FAILURE SIGNATURE ENTRY FORMAT — include ALL sections, meet ALL minimum senten
 **SEVERITY RANGE**
 [2 sentences: CPI range from actual scripts in this cluster (cite specific CPIs). Does this failure produce near-miss ($7-10) or catastrophic ($11+) outcomes?]
 
+**FIX SCOPE**
+[One sentence beginning with the bucket label, then a rationale sentence. MANDATORY — never omit. Three buckets only:]
+Beat-level — [The concept and arc structure are sound. The fix targets 1–3 specific beats. Explain which beat and why it is identifiable and targeted.]
+  — OR —
+Arc-level — [The story concept is salvageable but requires restructuring a multi-beat section. Explain which section and why it requires section-level change, not a beat-level fix.]
+  — OR —
+Concept-level — [The story premise is incompatible with the base mechanics. Both character and listener channels fail from the opening through all three stage boundaries. Explain why no execution adjustment resolves it.]
+
+Derivation: classify based on the two-channel failure pattern identified in your CHARACTER STATE CHAIN and LISTENER STATE CHAIN sections — both channels failing throughout all boundaries → concept-level; both failing from a specific multi-beat section onward → arc-level; one channel or a localized single beat → beat-level.
+
 **WHAT THIS FAILURE IS**
 [3-4 sentences: the psychological mechanism — why does this specific beat sequence produce this specific state damage? What was the writer usually trying to achieve, and why does it produce the opposite effect in this configuration?]
 
@@ -632,6 +642,7 @@ For each entry, check every section against these criteria:
 | BEAT PATTERN SIGNATURE | Beat type sequence, abstract (not script-specific), 2+ sentences | Script-specific only, or fewer than 2 sentences |
 | BASE SCOPE | Scope stated, 1-2 sentences | Missing |
 | SEVERITY RANGE | Actual script CPIs cited, 2 sentences | Placeholder, generic range, or missing |
+| FIX SCOPE | One of three buckets stated (Beat-level / Arc-level / Concept-level) + rationale sentence. Must be derivable from CHARACTER STATE CHAIN and LISTENER STATE CHAIN | Bucket label only with no rationale, or MISSING — a missing FIX SCOPE is always THIN regardless of other section quality |
 | WHAT THIS FAILURE IS | Psychological mechanism, 3+ sentences | Label only, or 1-2 sentences |
 | PS CONTRIBUTION | Sourced from actual PS data, 2+ sentences | Generic, unreferenced, or missing |
 | EARLY WARNING SIGNAL | Specific beat types, 4+ sentences | Abstract, or fewer than 3 sentences |
@@ -675,6 +686,7 @@ STEPS:
 DEPTH REQUIREMENTS FOR ${section.toUpperCase()}:
 ${section === 'BEAT PATTERN SIGNATURE' ? '2-3 sentences: abstract beat type sequence (not script-specific). The tool will scan for this pattern in writer submissions.' : ''}
 ${section === 'SEVERITY RANGE' ? '2 sentences: cite actual script CPIs from SCRIPTS + EVIDENCE section. No placeholder ranges.' : ''}
+${section === 'FIX SCOPE' ? 'One sentence with bucket label (Beat-level / Arc-level / Concept-level) + one rationale sentence. Derive from CHARACTER STATE CHAIN and LISTENER STATE CHAIN: both channels failing throughout all boundaries → concept-level; both failing from a specific multi-beat section → arc-level; one channel or localized single beat → beat-level.' : ''}
 ${section === 'WHAT THIS FAILURE IS' ? '3-4 sentences: psychological mechanism. Why does this beat sequence produce this state damage? What was the writer trying to achieve and why did it fail?' : ''}
 ${section === 'PS CONTRIBUTION' ? '2-3 sentences: sourced from PS exit state data in the entry. Not generic.' : ''}
 ${section === 'EARLY WARNING SIGNAL' ? '4-5 sentences: specific beat types in beats 1-3. Concrete enough for the tool to detect early.' : ''}
