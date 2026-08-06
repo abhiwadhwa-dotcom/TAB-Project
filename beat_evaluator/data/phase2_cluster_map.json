@@ -33,7 +33,10 @@
       "RCPI6630",
       "RCPI6783",
       "RCPI6786",
-      "RCPI6891"
+      "RCPI6891",
+      "RCPI3191",
+      "RCPI5954",
+      "RCPI6240"
     ],
     "cluster_count": 11,
     "clusters": [
@@ -63,6 +66,10 @@
           {
             "code": "RCPI3454",
             "cpi": 10.11
+          },
+          {
+            "code": "RCPI3191",
+            "cpi": 8.97
           }
         ],
         "count": 6,
@@ -267,6 +274,14 @@
           {
             "code": "RCPI3562",
             "cpi": 7.61
+          },
+          {
+            "code": "RCPI5954",
+            "cpi": 14.28
+          },
+          {
+            "code": "RCPI6240",
+            "cpi": 14.44
           }
         ],
         "count": 2,
@@ -462,6 +477,13 @@
           }
         ],
         "why_these_scripts_cluster": "Singleton. Distinguished from power_destroyed (which has a single supernatural destruction event with the protagonist present and conscious of her own loss) by: the destruction agent is the antagonist rather than a supernatural force, the dismantling is sequential across many beats rather than a single event, the protagonist is absent or unaware at the break beat, and the listener state is mounting horror at a trap being built rather than gut-punch shock at a witnessed destruction."
+      }
+    ],
+    "unassigned": [
+      {
+        "code": "RCPI6994",
+        "cpi": null,
+        "reason": "complicit_scheme_irony \u2014 unique pattern; Talia writes letter as Marcy, mate bond activates via letter scent; does not fit any existing ROF cluster; documented as unresolved in failure_signatures.md appendix"
       }
     ]
   },
