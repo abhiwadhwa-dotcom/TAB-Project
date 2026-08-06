@@ -147,6 +147,13 @@ If arc passes all boundaries: Required = Delivered, all marked ✓. If any bound
 - **Trajectory diagnosis** *(from Sub-step 2A — always present)* — which specific beat(s) caused the state deviation identified in the overall arc flow, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
 - **Template match** *(from Sub-step 2B)* — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "PASS — Novel construction. Required states delivered at all three boundaries. No named corpus template."
 - **Failure match** *(from Sub-step 2B)* — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.) If signature is a singleton cluster: append "PROVISIONAL — based on 1 script only. State failure diagnosis above is definitive regardless of pattern confidence."
+- **Fix scope** *(authoritative from matched failure signature; falls back to Sub-step 2A two-channel signal when no signature matches)* — one of three buckets. Must always be stated — never omit, never vague:
+  - **BEAT-LEVEL**: The arc concept and structure are sound. The fix targets 1–3 specific beats. The writer does not need to restructure any section or change the story premise — targeted beat adjustments resolve the trajectory failure.
+  - **ARC-LEVEL**: The story concept is salvageable but one multi-beat section needs to be restructured — moved, compressed, removed, or reordered within the Q1. Not a single-beat change; a section-level change across a stage. The underlying story idea works if the arc shape is corrected.
+  - **CONCEPT-LEVEL**: The story premise is incompatible with the base mechanics. No beat or arc adjustment resolves the trajectory failure — both channels fail from the opening and remain wrong throughout all three stage boundaries. A different starting premise is required. *[Note: No confirmed CONCEPT-LEVEL instance in the current ROF corpus. Classification exists for future cases.]*
+
+  **Derivation fallback (used only when no failure signature is matched):** From Sub-step 2A two-channel pattern — (a) both character AND listener channels fail from the opening and stay wrong through all three boundaries → CONCEPT-LEVEL signal; (b) both channels on track through at least one boundary, then both fail from a specific beat forward across a multi-beat section → ARC-LEVEL signal; (c) one channel fails at a specific localized beat OR both channels fail at a single identifiable beat → BEAT-LEVEL signal.
+
 - **Listener state at merge** — the cumulative emotional posture the listener delivers to the base: what question they are holding, what they are leaning toward, what they must NOT already know
 - **Character state at merge** — the character's internal emotional state at the exact merge moment: what she knows, doesn't know, feels, expects. The state the base entry point receives from the character side. Both listener and character states are required — neither alone is sufficient
 - **Pass / Fail** — single gate against the Phase 2 evaluation criterion
@@ -154,6 +161,14 @@ If arc passes all boundaries: Required = Delivered, all marked ✓. If any bound
 ### 4C. Suggestion Format (locked — six mandatory parts for every flagged beat)
 
 A suggestion with fewer than all six parts is incomplete. Column 5 carries all six.
+
+**Scope-sensitive opening (always the first line of every suggestion — before the six parts):**
+Based on FIX SCOPE from the verdict, open with exactly one of these three sentences:
+- If **BEAT-LEVEL**: *"Your arc concept is sound — the following specific beat requires adjustment."*
+- If **ARC-LEVEL**: *"Your story concept is salvageable, but this requires structural reorganization of [stage name] — not a single-beat fix. The following describes the section-level change needed."*
+- If **CONCEPT-LEVEL**: *"This Q1's core premise is incompatible with the base mechanics — no beat or arc adjustment will resolve the trajectory failure. The following describes what the replacement premise needs to deliver."*
+
+This opening line sets the writer's expectations before any technical content. A writer who reads "beat-level" knows they can iterate on what they have. A writer who reads "arc-level" knows they need to restructure. A writer who reads "concept-level" knows they need to start from a different idea. Never omit, never soften, never blend the buckets — the writer needs an unambiguous signal before reading the fix details.
 
 **Part 1 — Character track: what your beat produced and why it is wrong**
 What character state did this beat deliver — not the label, what it means for where the character is internally and what register she is now in. Why that state is wrong at this position: what it prevents downstream, what the base moment or the next stage requires that this state cannot deliver.
@@ -1140,7 +1155,15 @@ Three checks at merge arrival:
 
 **ROF merge point detection:** ROF has two merge points (Kitchen and Towel) with different required states (5B-2). The tool infers which the writer is building toward from the Pre-merge beats — specifically the errand beat type: towel delivery → ROF Towel requirements; kitchen assignment → ROF Kitchen requirements. The tool states its inference explicitly before applying merge requirements: "Detected merge point: ROF [Kitchen/Towel] — based on [errand type] at beat [N]." If the errand is not identifiable from the submitted beats, the tool evaluates against BOTH ROF merge points and states which the writer's current arc is better positioned for, and what would need to change in the Pre-merge stage to target the other.
 
-Sub-step 2A produces: stage-by-stage verdict (pass/fail at each boundary) + the exact beat that caused any deviation. This is the diagnosis. Always present — not conditional on a pattern match being found.
+Sub-step 2A produces: stage-by-stage verdict (pass/fail at each boundary) + the exact beat that caused any deviation + a FIX SCOPE signal. This is the diagnosis. Always present — not conditional on a pattern match being found.
+
+**FIX SCOPE derivation from the two-channel analysis:**
+The character state channel and listener state channel are tracked independently. Their combined failure pattern determines FIX SCOPE:
+- **CONCEPT-LEVEL signal**: Both character AND listener channels fail from the opening beats and remain wrong through all three stage boundaries. No beat in Q1 achieves the required state on either channel. The story premise itself may be incompatible with the base mechanics regardless of execution quality.
+- **ARC-LEVEL signal**: Both channels are on track through at least one stage boundary, then both fail from a specific beat forward — a multi-beat section is producing the wrong trajectory. Restructuring that section (moving it, compressing it, removing it) is the intervention, not fixing one beat.
+- **BEAT-LEVEL signal**: One channel fails at a specific identifiable beat while the other is on track, OR both channels fail at a single beat that is clearly localized. A targeted adjustment to 1–3 beats resolves the trajectory.
+
+FIX SCOPE from Sub-step 2A is a diagnostic signal. When a failure signature is matched in Sub-step 2B, the signature's own FIX SCOPE classification is authoritative and overrides the 2A signal if they differ.
 
 ---
 
