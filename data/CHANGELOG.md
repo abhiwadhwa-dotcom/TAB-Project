@@ -5,6 +5,50 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-06] — Beat Evaluator 5B-3: ROF quality pass complete, all 11 ROF entries resolved**
+
+Beat Evaluator session. No FITP work — full session devoted to bringing 11 ROF failure signature entries to "perfectly resolved" state before FITP generation.
+
+**Changes to `beat_evaluator/model/failure_signatures.md`:**
+
+1. **3 quality fixes (committed separately, prior session):**
+   - `grief_accumulation` EARLY WARNING SIGNAL: added primary routing signal (Damon-absence scan) as Signal 1
+   - `avoidance_posture_lock` STRUCTURAL FIX: added TEMPLATE NOTE section with winning arc model
+   - `antagonist_arc_dominance` RELATED FAILURES: replaced placeholder with 3 proper diagnostic entries
+
+2. **2 new theoretical entries written:**
+   - `ROF — pure_victimhood`: 0 confirming ROF scripts; confirmed in FITP (pure_victimhood_opening + pure_victimhood_accumulated). Full 15-section entry covering routing signal, structural fix, TEMPLATE NOTE. Upgrade to evidence-based when confirming ROF script found.
+   - `ROF — comfort_irony`: 0 confirming ROF scripts; closest ROF instance (RCPI1937) already assigned to premature_warmth_resolution. Full 15-section entry with comfort vs. dread distinction protocol. Upgrade when confirming script found independent of premature_warmth_resolution.
+
+3. **RELATED FAILURES references fixed — 3 existing entries updated:**
+   - `damon_pov_lockout`: `comfort_irony` reference updated to point to new entry; `early_recognition_discharge` reference updated with note that no entry exists and routing to premature_warmth_resolution / comfort_irony
+   - `power_test_failure`: `pure_victimhood` reference updated to point to new entry
+   - `initiative_self_trap`: `pure_victimhood` reference updated to point to new entry
+   - (Note: 3 other referenced patterns — premature_mate_recognition, character_economy_overload, premature_core_question_resolution — do not appear in the current file; session summary referenced them but they are absent; no action taken)
+
+4. **3 unassigned ROF losers assigned to clusters (out of 4 unassigned):**
+   - RCPI3191 ($8.97, medium confidence) → `power_destroyed` (sub-group A: past-life bond severance prologue)
+   - RCPI5954 ($14.28, low confidence) → `structural_constraint_early` (new sub-group C: sequential arc overload)
+   - RCPI6240 ($14.44, low confidence) → `structural_constraint_early` (new sub-group C: sequential arc overload)
+   - Sub-group C structural fix added to `structural_constraint_early` for both scripts
+   - `phase2_cluster_map.json` updated: 3 scripts added to scripts_covered and respective cluster script lists
+
+5. **RCPI6994 — Unresolved pattern documented:**
+   - Pattern: "complicit scheme irony" — Talia writes letter as Marcy; mate bond activates via letter scent; listener holds inverted dramatic irony
+   - Does not fit any existing cluster (confirmed against all 11)
+   - Added to new `## ROF — UNRESOLVED PATTERNS` appendix section in failure_signatures.md
+   - `phase2_cluster_map.json` updated with `unassigned` field noting RCPI6994 reason
+
+**ROF coverage status after this session:**
+- 11 ROF failure signature entries: all quality issues resolved, all entries complete
+- 33 ROF losers: 32 assigned to clusters, 1 unresolved (RCPI6994)
+- 2 new theoretical entries added: pure_victimhood, comfort_irony
+- All RELATED FAILURES broken references fixed
+
+**Next: FITP Phase 3 — 15 FITP failure signature entries (generation workflow).**
+
+---
+
 **[2026-08-04 — addendum] — Beat Evaluator tool spec: evaluation flow locked, all gaps resolved**
 
 Beat Evaluator session. Significant architecture spec work — no pairs run, no Phase 3 agents launched. All changes to `beat_evaluator/model/architecture.md`.
