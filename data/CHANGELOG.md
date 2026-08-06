@@ -5,6 +5,32 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-06 — addendum] — Beat Evaluator 5B-3: FIX SCOPE classification added to all ROF entries + architecture**
+
+Beat Evaluator session. Continued from ROF quality pass. Design discussion + implementation of FIX SCOPE — a new output field that tells writers the scope of intervention required (beat-level, arc-level, or concept-level) before they read the specific fix.
+
+**Architecture changes (`beat_evaluator/model/architecture.md`):**
+1. **Sub-step 2A**: Added FIX SCOPE derivation logic — how the two-channel (character + listener) trajectory analysis produces a scope signal. Three patterns: both channels fail throughout all boundaries (concept-level signal); both fail from a specific beat forward (arc-level signal); one channel or one localized beat (beat-level signal). When a failure signature matches, the signature's classification is authoritative.
+2. **Step 4B**: Added FIX SCOPE as a required output field with three buckets:
+   - BEAT-LEVEL: concept and arc sound; adjust 1–3 specific beats
+   - ARC-LEVEL: concept salvageable; restructure a multi-beat section
+   - CONCEPT-LEVEL: premise incompatible with base; redesign required (no confirmed instance in current ROF corpus)
+3. **Step 4C**: Added scope-sensitive opening sentence before the six-part format. Writers see unambiguously whether they should iterate, restructure, or redesign before reading the technical fix.
+
+**Failure signatures changes (`beat_evaluator/model/failure_signatures.md`):**
+FIX SCOPE section added to all 13 ROF entries (11 confirmed + 2 theoretical), placed between SEVERITY RANGE and WHAT THIS FAILURE IS.
+
+Classifications:
+- **Arc-level (6)**: power_destroyed, altitude_collapse, damon_pov_lockout, structural_constraint_early, grief_accumulation, antagonist_arc_dominance
+- **Beat-level (7)**: self_cancellation, premature_warmth_resolution, power_test_failure, avoidance_posture_lock, initiative_self_trap, pure_victimhood (theoretical), comfort_irony (theoretical)
+- **Concept-level (0)**: No confirmed concept-level failure in current ROF corpus. Classification exists for future cases.
+
+Key design note: concept-level signals from Step 2A (both channels failing throughout) exist as a diagnostic possibility but no currently-tested ROF script hits this threshold — every failure pattern has a recoverable arc or beat-level fix. The concept-level bucket is available for future novel scripts.
+
+**Next: FITP Phase 3 — 15 FITP failure signature entries.**
+
+---
+
 **[2026-08-06] — Beat Evaluator 5B-3: ROF quality pass complete, all 11 ROF entries resolved**
 
 Beat Evaluator session. No FITP work — full session devoted to bringing 11 ROF failure signature entries to "perfectly resolved" state before FITP generation.
