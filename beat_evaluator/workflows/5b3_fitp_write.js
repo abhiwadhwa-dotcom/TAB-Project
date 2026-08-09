@@ -2,11 +2,9 @@ export const meta = {
   name: '5b3-fitp-write',
   description: 'Write 15 FITP failure signature entries from confirmed cluster assignments — skips clustering phase',
   phases: [
-    { title: 'Data prep', detail: '4 parallel agents: 3 FITP batch reads + 1 FITP context extraction' },
-    { title: 'Write', detail: '15 parallel writing agents — one per confirmed FITP cluster' },
-    { title: 'Consolidate', detail: '1 agent — replaces 15 stubs in failure_signatures.md' },
-    { title: 'Review', detail: '1 depth reviewer checks all new FITP entries' },
-    { title: 'Fix', detail: 'Targeted fix agents for THIN sections' },
+    { title: 'Context', detail: '1 agent — extracts FITP winner templates + merge targets + seeds' },
+    { title: 'Write', detail: '15 parallel writing agents — each reads own beat files directly, writes individual entry JSON' },
+    { title: 'Collect', detail: '1 agent — reads 15 individual entry files → writes 5b3_fitp_generation_output.json' },
   ],
 }
 
@@ -337,29 +335,6 @@ RCPI5782 ($7.58): Prolonged suffering accumulation without any power signal prod
 ]
 // === HELPERS ===
 
-function chunk(arr, n) {
-  const out = []
-  for (let i = 0; i < arr.length; i += n) out.push(arr.slice(i, i + n))
-  return out
-}
-
-function extractScriptEntries(bundleStr, codes) {
-  if (!bundleStr) return codes.map(c => `=== ${c} | [BUNDLE ENTRY NOT FOUND] ===`).join('\n\n')
-  const result = []
-  for (const code of codes) {
-    const marker = '=== ' + code + ' |'
-    const start = bundleStr.indexOf(marker)
-    if (start === -1) {
-      result.push('=== ' + code + ' | [NOT FOUND IN BUNDLE — check batch agent output] ===')
-      continue
-    }
-    const nextStart = bundleStr.indexOf('\n=== ', start + 1)
-    const entry = nextStart === -1 ? bundleStr.slice(start) : bundleStr.slice(start, nextStart)
-    result.push(entry.trimEnd())
-  }
-  return result.join('\n\n')
-}
-
 // Build cluster entry text from FITP_CLUSTERS data for writing agent prompt
 function buildClusterEntry(cluster) {
   const singletonNote = cluster.singleton
@@ -419,36 +394,6 @@ const CONTEXT_SCHEMA = {
     seeds: {type: 'string', description: 'FITP Hospital wrong arrival type seeds from failure_signatures.md'},
   },
   required: ['winner_templates', 'merge_targets', 'seeds'],
-}
-
-const REVIEW_SCHEMA = {
-  type: 'object',
-  properties: {
-    entries: {
-      type: 'array',
-      items: {
-        type: 'object',
-        properties: {
-          signature_name: {type: 'string'},
-          overall: {type: 'string', enum: ['PASS', 'THIN']},
-          thin_sections: {
-            type: 'array',
-            items: {
-              type: 'object',
-              properties: {
-                section: {type: 'string'},
-                issue: {type: 'string'},
-              },
-              required: ['section', 'issue'],
-            },
-          },
-        },
-        required: ['signature_name', 'overall', 'thin_sections'],
-      },
-    },
-    overall_summary: {type: 'string'},
-  },
-  required: ['entries', 'overall_summary'],
 }
 
 // === FORMAT SPEC (plain caps section headers — matches existing ROF entry format) ===
@@ -524,9 +469,6 @@ RECOVERY WINDOW
 WHY THIS STATE FAILS AT MERGE
 [4-5 sentences: connect BOTH character AND listener arrival states to the FITP Hospital scene — "constant soft beeps are soothing" / the moment Damon sits beside her. What the base moment requires them to be holding; what they are actually holding; why the gap means the base moment lands wrong.]
 
-HOW THE TOOL EXPLAINS THIS TO THE WRITER
-[2-3 sentences: exact plain language the tool uses — no jargon, no corpus references. Specific enough that a writer knows exactly which beat broke their arc]
-
 SCRIPTS + EVIDENCE
 [For each script in this cluster — show HOW the abstract pattern from BEAT PATTERN SIGNATURE manifested in THIS script's specific beats. NOT just citation — show the manifestation.]
 RCPIXXXX ($X.XX): [3-4 sentences quoting specific beat content from the source data and explaining exactly which beats embody the abstract pattern and why they produce the stated mechanism]
@@ -534,13 +476,8 @@ RCPIXXXX ($X.XX): [3-4 sentences quoting specific beat content from the source d
 STRUCTURAL FIX
 [Can this failure be fixed by reordering or pruning existing beats? If yes: name which beat moves where and what that reordering restores. If no: explain why a new beat type is required and what psychological function it must serve — not what it should say]
 
-ARC TYPE
-TEMPLATE-ADJACENT [T1 / T2 / T3 / T4 / T5]: Writers attempting this template's arc diverge at [stage] when [specific beat type]. The tool can redirect them back to the template's correct path.
-— OR —
-NOVEL ARC: This beat approach has no established winning path in the corpus. Writers using this arc type are in uncharted territory. The tool flags both the structural failure AND the absence of any proven winner using this approach.
-
 TEMPLATE NOTE
-[Template-adjacent only — at which specific stage does the arc diverge from the named template's path, and what does the template require at that stage that this arc fails to deliver? Omit entirely for NOVEL ARC entries.]
+[Template-adjacent only — at which specific stage does the arc diverge from the named FITP template's path, and what does the template require at that stage that this arc fails to deliver? Omit entirely if no template match.]
 
 RELATED FAILURES
 [At least 1 cross-reference: which other failure signature this resembles or co-occurs with, and which is root cause vs downstream effect. WAIVED for PROVISIONAL / singleton entries — write "PROVISIONAL — insufficient corpus for cross-reference" instead]
@@ -560,45 +497,6 @@ Re-read your complete output. For every sentence of the form "[Character] did / 
 `
 
 // === PROMPT BUILDERS ===
-
-function batchPrompt(scripts) {
-  const codeLines = scripts.map(s => `  ${s.code} | CPI: $${s.cpi} | Spend: $${Math.round(s.spend)}`).join('\n')
-  return `You are a data extraction agent for the TAB Beat Evaluator project.
-
-TASK: Read beat table and PS extraction JSON files for the ${scripts.length} FITP scripts below. Format them into a data bundle. This is pure extraction — copy verbatim, do not analyze or summarize.
-
-SCRIPTS (${scripts.length}):
-${codeLines}
-
-FILE PATHS:
-- Beat tables: ${BT_DIR}/RCPIXXXX.json
-  Fields: {code, base, q1_pct, ps, beats: [{what_happens, underlying_emotion, listener_state}]}
-- PS extractions: ${PS_DIR}/RCPIXXXX.json
-  Fields: {code, base, ps_number, moves: [{move_number, verbatim_text, psychological_move, pov, question, listener_state}]}
-
-For each script, produce EXACTLY this format (preserve the === markers):
-
-=== RCPIXXXX | Base: fitp | CPI: $X.XX | Spend: $NNN | PS: [beats[0].ps field value] ===
-PS exit state: [moves[last_index].listener_state from PS extraction file]
-CHARACTER entry state at Q1 beat 1: [beats[0].underlying_emotion]
-Beat 1: [beats[0].what_happens] | [beats[0].underlying_emotion] | [beats[0].listener_state]
-Beat 2: [beats[1].what_happens] | [beats[1].underlying_emotion] | [beats[1].listener_state]
-[... all beats ...]
-Total beats: [beats.length]
-
-[one blank line between scripts]
-
-ACCURACY RULES:
-- Copy ALL beat content VERBATIM from JSON fields — no paraphrase, no reconstruction
-- PS exit state = the listener_state field of the LAST element in moves[] (index -1)
-- CHARACTER entry state = beats[0].underlying_emotion, verbatim
-- PS value in header = the "ps" field from the beat table JSON (may be a number or "Base")
-
-TOOL CALL LIMIT: 20. You have ${scripts.length} scripts × 2 files = ${scripts.length * 2} reads maximum needed. This is well within the limit.
-If you run out of tool calls before finishing, note at the end: "NOTE: [N] scripts not processed: [code list]"
-
-Return the complete formatted bundle for all ${scripts.length} scripts.`
-}
 
 function fitpContextPrompt() {
   return `You are a context extraction agent for the TAB Beat Evaluator project.
@@ -624,7 +522,7 @@ Preserve all formatting, headers, and line breaks exactly as in the source files
 TOOL CALL LIMIT: 10. You are reading 2 files — this is well within the limit.`
 }
 
-function writingPrompt(cluster, filteredBundle, ctx) {
+function writingPrompt(cluster, beatPaths, psPaths, ctx, outputPath) {
   const isProvisional = cluster.singleton
   const provNote = isProvisional
     ? '\n\n⚠️ PROVISIONAL ENTRY: This is a singleton cluster (1 script). Label the entry PROVISIONAL in the name. The RELATED FAILURES cross-reference requirement is waived — write "PROVISIONAL — insufficient corpus for cross-reference" instead.'
@@ -632,25 +530,40 @@ function writingPrompt(cluster, filteredBundle, ctx) {
   const psPrimaryNote = cluster.name === 'PS_primary'
     ? '\n\n⚠️ PS-PRIMARY ROUTING: This cluster represents a PS failure, not a Q1 arc failure. Include "PS-PRIMARY — see 5B-4" in the BEAT PATTERN SIGNATURE. Q1 sections (CHARACTER STATE CHAIN, LISTENER STATE CHAIN, etc.) still apply — they document how the PS failure affects the Q1 entry state.'
     : ''
+  const altitudeVariantNote = cluster.name !== 'altitude_collapse' && cluster.name.startsWith('altitude_collapse_')
+    ? `\n\n⚠️ ALTITUDE COLLAPSE VARIANT: Write ONLY for cluster "${cluster.name}" (scripts: ${cluster.scripts.join(', ')}). Do NOT use beat data or draw content from other altitude_collapse variants. Each variant is a distinct sub-pattern with its own entry.`
+    : ''
   const clusterEntry = buildClusterEntry(cluster)
+  const beatReadLines = beatPaths.map(p => `  - ${p}`).join('\n')
+  const psReadLines = psPaths.map(p => `  - ${p}`).join('\n')
+  const minCalls = beatPaths.length + psPaths.length + 1
   return `You are a failure signature writing agent for the TAB Beat Evaluator project.
 
-YOUR TASK: Write ONE complete failure signature entry for the FITP cluster below.
+YOUR TASK: Write ONE complete failure signature entry for the FITP cluster below, then save it as a JSON file.
 
-This is the loser-side knowledge base for a pre-script beat evaluation tool. Writers submit beat plans; the tool scans for known failure patterns. Your entry must be precise enough that the tool can recognize this failure pattern in any new submission — not just in the scripts you analyze here.${provNote}${psPrimaryNote}
+This is the loser-side knowledge base for a pre-script beat evaluation tool. Writers submit beat plans; the tool scans for known failure patterns. Your entry must be precise enough that the tool can recognize this failure pattern in any new submission — not just in the scripts you analyze here.${provNote}${psPrimaryNote}${altitudeVariantNote}
 
 === YOUR CLUSTER (write the failure signature for this cluster ONLY) ===
 ${clusterEntry}
 === END CLUSTER ===
 
 EXACT HEADER LINE FOR YOUR ENTRY: ${stubHeader(cluster)}
-Start your output with this exact header line, followed by a blank line, then the first section.
+Start your entry with this exact header line, followed by a blank line, then the first section.
 
-=== BEAT SOURCE DATA (verbatim from beat tables — use this as your primary evidence) ===
-${filteredBundle}
-=== END BEAT SOURCE DATA ===
+STEP 1 — READ YOUR BEAT TABLE FILES
+Read each of these files using your Read tool:
+${beatReadLines}
+Fields in each: {code, base, q1_pct, ps, beats: [{what_happens, underlying_emotion, listener_state}]}
 
-=== REFERENCE: FITP WINNER TEMPLATES (use for ARC TYPE section — determine TEMPLATE-ADJACENT vs NOVEL ARC) ===
+STEP 2 — READ YOUR PS EXTRACTION FILES
+Read each of these files using your Read tool:
+${psReadLines}
+Fields in each: {code, base, ps_number, moves: [{move_number, verbatim_text, psychological_move, pov, question, listener_state}]}
+
+STEP 3 — WRITE THE FAILURE SIGNATURE
+Using the beat data you just read (plus the KEY BEAT EVIDENCE in your cluster block above), write the complete failure signature entry. The key beat evidence contains verbatim quotes from clustering — use those exact quotes in SCRIPTS + EVIDENCE.
+
+=== REFERENCE: FITP WINNER TEMPLATES (use for TEMPLATE NOTE section) ===
 ${ctx.winner_templates}
 === END WINNER TEMPLATES ===
 
@@ -662,245 +575,135 @@ ${ctx.merge_targets}
 ${ctx.seeds}
 === END PROTO-SEEDS ===
 
-Now write the complete failure signature using the format below. Meet ALL minimum sentence counts.
+Write the complete failure signature using the format below. Meet ALL minimum sentence counts.
 
 ${FORMAT_SPEC}
 
-${ACCURACY_RULES}`
-}
-
-function buildConsolidatePrompt(clusterSignatureMap) {
-  const entryCount = Object.keys(clusterSignatureMap).length
-  const replacementList = Object.entries(clusterSignatureMap).map(([name, content], i) => {
-    const cluster = FITP_CLUSTERS.find(c => c.name === name)
-    const header = stubHeader(cluster)
-    const placeholder = stubPlaceholder(cluster)
-    return `--- REPLACEMENT ${i + 1}: ${name} ---
-FIND EXACTLY (2 lines):
-${header}
-${placeholder}
-
-REPLACE WITH (full entry starting from the header):
-${content}`
-  }).join('\n\n')
-
-  return `You are a file-writing agent for the TAB Beat Evaluator project.
-
-YOUR TASK: Insert ${entryCount} FITP failure signature entries into failure_signatures.md by replacing placeholder stubs.
-
-FILE: ${FAILURE_SIGS_PATH}
-
-INSTRUCTIONS:
-1. Read the current failure_signatures.md
-2. For each of the ${entryCount} replacements below: find the exact 2-line stub (header + placeholder) and replace it with the full entry content
-3. The FULL ENTRY already includes the header line — replace BOTH the stub header AND placeholder lines together
-4. Preserve all other content exactly (ROF entries, TOC, Seeds section, all separators and spacing)
-5. After all replacements, write the updated file
-
-IMPORTANT:
-- Do NOT change any ROF entries
-- Do NOT change the TOC section
-- Do NOT change the Seeds section
-- Add a blank line between the header line and the first section of each entry
-- Preserve the --- separators between entries
-
-${replacementList}
-
-TOOL CALL LIMIT: 10. Read file (1 call) + write file (1 call) = 2 calls.`
-}
-
-function reviewPrompt() {
-  return `You are a depth reviewer for the TAB Beat Evaluator project.
-
-YOUR TASK: Read failure_signatures.md and check ONLY the FITP failure signature entries against the depth checklist. Skip all ROF entries.
-
-READ: ${FAILURE_SIGS_PATH}
-
-Focus on entries under "## FITP FAILURE SIGNATURES" only.
-
-For each FITP entry, check every section against these criteria:
-
-| Section | PASS criteria | THIN criteria |
-|---|---|---|
-| BEAT PATTERN SIGNATURE | Beat type sequence, abstract (not script-specific), 2+ sentences | Script-specific only, or fewer than 2 sentences |
-| BASE SCOPE | Scope stated, 1-2 sentences | Missing |
-| SEVERITY RANGE | Actual script CPIs cited, 2 sentences | Placeholder, generic range, or missing |
-| FIX SCOPE | One of three buckets (Beat-level / Arc-level / Concept-level) + rationale sentence. Derivable from CHARACTER STATE CHAIN + LISTENER STATE CHAIN | Bucket label only with no rationale, or MISSING |
-| WHAT THIS FAILURE IS | Psychological mechanism, 3+ sentences | Label only, or 1-2 sentences |
-| PS CONTRIBUTION | Sourced from actual PS data, 2+ sentences | Generic, unreferenced, or missing |
-| EARLY WARNING SIGNAL | Specific beat types, 4+ sentences | Abstract, or fewer than 3 sentences |
-| WHERE IT BREAKS — Character | 3+ sentences, unrecoverable path explained | Just "character feels X" with no mechanism |
-| WHERE IT BREAKS — Listener | 4+ sentences, unrecoverable path explained | Just "listener feels X" with no mechanism |
-| CHARACTER STATE CHAIN | All 4 sub-parts present, each 2+ sentences | Any sub-part missing or under 2 sentences |
-| LISTENER STATE CHAIN | All 4 sub-parts present, each 2+ sentences | Any sub-part missing or under 2 sentences |
-| RECOVERY WINDOW | States recoverable or terminal, 2+ sentences | Missing or vague |
-| WHY THIS STATE FAILS AT MERGE | Character + listener + named FITP Hospital merge point, 4+ sentences | Generic or fewer than 3 sentences |
-| HOW TOOL EXPLAINS | Plain language, 2-3 sentences, no jargon | Jargon, or restates mechanism |
-| SCRIPTS + EVIDENCE | Pattern manifestation shown (not just cited), 3+ sentences per script | Citations only or single script with insufficient detail |
-| STRUCTURAL FIX | Specific reorder/prune OR named new beat type | "Fix the arc" generics |
-| RELATED FAILURES | 1+ cross-reference OR "PROVISIONAL" note for singletons | Missing for non-provisional entries |
-| CPI values | No placeholder CPIs, actual values cited | Any [CPI: N/A] placeholder |
-
-Return structured results for every FITP entry. For each THIN section, describe the specific issue.
-
-TOOL CALL LIMIT: 10.`
-}
-
-function fixPrompt(signatureName, section, issue) {
-  return `You are a targeted fix agent for the TAB Beat Evaluator project.
-
-YOUR TASK: Fix ONE specific section of ONE FITP failure signature entry in failure_signatures.md.
-
-Target entry: "${signatureName}"
-Target section: ${section}
-Issue identified by reviewer: ${issue}
-Base: FITP
-
-FILE TO READ AND EDIT: ${FAILURE_SIGS_PATH}
-
-STEPS:
-1. Read failure_signatures.md
-2. Find the entry "${signatureName}"
-3. Find the section "${section}" within that entry
-4. Rewrite ONLY that section to meet the depth requirement listed below
-5. Source all character-action claims from the beat data already in the entry's SCRIPTS + EVIDENCE section
-6. Do NOT change any other section
-7. Edit failure_signatures.md with the fix
-
-DEPTH REQUIREMENT FOR ${section.toUpperCase()}:
-${section === 'BEAT PATTERN SIGNATURE' ? '2-3 sentences: abstract beat type sequence (not script-specific). The tool will scan for this pattern in writer submissions.' : ''}
-${section === 'BASE SCOPE' ? '1-2 sentences: state whether FITP only or base-invariant.' : ''}
-${section === 'SEVERITY RANGE' ? '2 sentences: cite actual script CPIs from SCRIPTS + EVIDENCE section. No placeholder ranges.' : ''}
-${section === 'FIX SCOPE' ? 'One sentence with bucket label (Beat-level / Arc-level / Concept-level) + one rationale sentence. Derive from CHARACTER STATE CHAIN and LISTENER STATE CHAIN: both channels failing throughout all boundaries → concept-level; both failing from a specific multi-beat section → arc-level; one channel or localized single beat → beat-level.' : ''}
-${section === 'WHAT THIS FAILURE IS' ? '3-4 sentences: psychological mechanism. Why does this beat sequence produce this state damage? What was the writer trying to achieve and why did it fail?' : ''}
-${section === 'PS CONTRIBUTION' ? '2-3 sentences: sourced from PS exit state data in the entry. Not generic.' : ''}
-${section === 'EARLY WARNING SIGNAL' ? '4-5 sentences: specific beat types in beats 1-3. Concrete enough for the tool to detect early.' : ''}
-${section.includes('Character state impact') ? '3-4 sentences: character state before the break; what the beat does to her internal state; why she cannot un-feel it; why subsequent beats cannot restore trajectory.' : ''}
-${section.includes('Listener state impact') ? '4-5 sentences: listener state before the break; what this beat does; WHY the arc cannot recover; the specific mechanism of state damage.' : ''}
-${section.includes('CHARACTER STATE CHAIN') ? 'All 4 sub-parts (Before break / At the break / Compounding / At merge), each 2-3 sentences minimum.' : ''}
-${section.includes('LISTENER STATE CHAIN') ? 'All 4 sub-parts (Before break / At the break / Compounding / At merge), each 2-3 sentences minimum.' : ''}
-${section === 'RECOVERY WINDOW' ? '2-3 sentences: states whether recoverable (with specific beat type + stage boundary) or terminal (with explanation).' : ''}
-${section === 'WHY THIS STATE FAILS AT MERGE' ? '4-5 sentences: both character AND listener arrival states connected to the FITP Hospital merge point. What base moment requires vs what they actually hold.' : ''}
-${section === 'HOW THE TOOL EXPLAINS THIS TO THE WRITER' ? '2-3 sentences: plain language, no jargon, specific enough that a writer knows exactly which beat broke their arc.' : ''}
-${section === 'SCRIPTS + EVIDENCE' ? 'Each script must show HOW the abstract pattern manifested — not just citation. 3-4 sentences per script with verbatim beat quotes.' : ''}
-${section === 'STRUCTURAL FIX' ? 'Specific reorder/prune that restores trajectory, OR explanation of what new beat type is required and what function it serves. Not "fix the arc."' : ''}
-${section === 'RELATED FAILURES' ? '1+ cross-reference naming which other failure signature this resembles and which is root cause vs downstream effect. For PROVISIONAL entries: write "PROVISIONAL — insufficient corpus for cross-reference."' : ''}
-
 ${ACCURACY_RULES}
 
-TOOL CALL LIMIT: 10. Read the file, make the edit — that is 2 tool calls.`
+STEP 4 — SAVE YOUR OUTPUT AS JSON
+After completing the entry, write it to this exact path:
+${outputPath}
+
+JSON structure (escape all double quotes and newlines inside the entry string):
+{
+  "cluster": "${cluster.name}",
+  "singleton": ${cluster.singleton},
+  "entry": "<YOUR FULL ENTRY TEXT — starting from the header line>",
+  "sub_groups_found": [],
+  "template_note_included": <true if you wrote a TEMPLATE NOTE section, false if omitted>
+}
+
+If you identify distinct sub-groups within this cluster while reading the beat data, list them in sub_groups_found.
+
+TOOL CALL LIMIT: 20 total. Minimum needed: ${minCalls} (${beatPaths.length} beat reads + ${psPaths.length} PS reads + 1 write). You have ample budget — use remaining calls to re-read the beat data for accuracy checks.
+If you exhaust tool calls before saving, return the full entry text in your response prefixed with "UNSAVED ENTRY:" so it can be recovered.`
+}
+
+function collectPrompt(clusterNames) {
+  const DATA_DIR = '/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data'
+  const outputPath = `${DATA_DIR}/5b3_fitp_generation_output.json`
+  const filePaths = clusterNames.map(name => `${DATA_DIR}/5b3_fitp_entry_${name}.json`).join('\n')
+  return `You are a collect agent for the TAB Beat Evaluator project.
+
+YOUR TASK: Read 15 individual FITP failure signature entry files and combine them into one generation output JSON file.
+
+STEP 1 — READ ALL 15 ENTRY FILES
+Read each of these files using your Read tool:
+${filePaths}
+
+STEP 2 — CLASSIFY AS PASSED OR FLAGGED
+For each file:
+- PASSED: the "entry" field is non-empty AND contains at least 10 of the 16 required section headers (BEAT PATTERN SIGNATURE, BASE SCOPE, SEVERITY RANGE, FIX SCOPE, WHAT THIS FAILURE IS, PS CONTRIBUTION, EARLY WARNING SIGNAL, WHERE IT BREAKS, CHARACTER STATE CHAIN, LISTENER STATE CHAIN, RECOVERY WINDOW, WHY THIS STATE FAILS AT MERGE, SCRIPTS + EVIDENCE, STRUCTURAL FIX, TEMPLATE NOTE, RELATED FAILURES)
+- FLAGGED: file could not be read, entry is empty, or fewer than 10 section headers present — set flag_reason to "entry file not found" or "entry incomplete: only N/16 sections present"
+
+STEP 3 — WRITE COMBINED OUTPUT
+Write the following JSON to: ${outputPath}
+
+{
+  "summary": {
+    "total": 15,
+    "passed": <count of passed entries>,
+    "flagged": <count of flagged entries>,
+    "singletons": 8,
+    "generated_at": "2026-08-09"
+  },
+  "passed": [
+    { "cluster": "...", "singleton": true/false, "entry": "...", "sub_groups_found": [...], "template_note_included": true/false }
+  ],
+  "flagged": [
+    { "cluster": "...", "singleton": true/false, "entry": "...", "sub_groups_found": [...], "template_note_included": true/false, "flag_reason": "..." }
+  ]
+}
+
+Copy all fields from each individual entry file verbatim. Do not modify or summarize entry text.
+
+TOOL CALL LIMIT: 20. Minimum needed: 15 reads + 1 write = 16 calls. This is within your budget.`
 }
 
 // === MAIN WORKFLOW ===
 
-phase('Data prep')
-log('Launching 4 parallel agents: 3 FITP batch reads + 1 FITP context extraction')
+// Phase 3a: generation only → 5b3_fitp_generation_output.json
+// Phase 3b (depth enrichment) and Phase 3c (consolidation to failure_signatures.md) are separate workflows.
 
-const fitpBatches = chunk(FITP_LOSERS, 8)  // 3 batches: [8, 8, 7]
-log(`FITP batches: ${fitpBatches.length} (sizes: ${fitpBatches.map(b => b.length).join(', ')})`)
+phase('Context')
+log('Launching context agent — extracting FITP winner templates + merge targets + seeds')
 
-const prepAgents = [
-  ...fitpBatches.map((scripts, i) => () =>
-    agent(batchPrompt(scripts), {label: `batch:fitp:${i + 1}`, phase: 'Data prep', effort: 'low'})
-  ),
-  () => agent(fitpContextPrompt(), {label: 'context:fitp', schema: CONTEXT_SCHEMA, phase: 'Data prep', effort: 'low'}),
-]
-
-const prepResults = await parallel(prepAgents)
-
-const fitpBatchResults = prepResults.slice(0, fitpBatches.length).filter(Boolean)
-const fitpCtx = prepResults[fitpBatches.length]
+const fitpCtx = await agent(
+  fitpContextPrompt(),
+  {label: 'context:fitp', schema: CONTEXT_SCHEMA, phase: 'Context'}
+)
 
 if (!fitpCtx) {
-  log('ERROR: Context agent failed. Cannot proceed without FITP context data.')
-  return {error: 'Context agent failed', fitpBatchResults}
+  log('ERROR: Context agent failed — cannot proceed without FITP reference data.')
+  return {error: 'Context agent failed'}
 }
 
-const fitpBundle = fitpBatchResults.join('\n\n')
-log(`FITP bundle assembled: ${fitpBundle.length} chars from ${fitpBatchResults.length}/${fitpBatches.length} batches`)
-log(`FITP context: winner_templates=${fitpCtx.winner_templates.length} chars, merge_targets=${fitpCtx.merge_targets.length} chars, seeds=${fitpCtx.seeds.length} chars`)
+log(`Context ready: winner_templates=${fitpCtx.winner_templates.length} chars, merge_targets=${fitpCtx.merge_targets.length} chars, seeds=${fitpCtx.seeds.length} chars`)
 
-// === WRITING AGENTS (15 in parallel — one per confirmed FITP cluster) ===
+// === WRITING AGENTS (15 in parallel — each reads own beat files directly) ===
 phase('Write')
-log(`Launching ${FITP_CLUSTERS.length} writing agents in parallel — one per FITP cluster`)
+log(`Launching ${FITP_CLUSTERS.length} writing agents in parallel — each reads own beat files`)
 log('Singletons: ' + FITP_CLUSTERS.filter(c => c.singleton).map(c => c.name).join(', '))
 log('Multi-script: ' + FITP_CLUSTERS.filter(c => !c.singleton).map(c => c.name).join(', '))
 
-const signatures = await parallel(
+const DATA_DIR = '/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data'
+
+const writeResults = await parallel(
   FITP_CLUSTERS.map(cluster => () => {
-    const filteredBundle = extractScriptEntries(fitpBundle, cluster.scripts)
+    const beatPaths = cluster.scripts.map(code => `${BT_DIR}/${code}.json`)
+    const psPaths = cluster.scripts.map(code => `${PS_DIR}/${code}.json`)
+    const outputPath = `${DATA_DIR}/5b3_fitp_entry_${cluster.name}.json`
     return agent(
-      writingPrompt(cluster, filteredBundle, fitpCtx),
+      writingPrompt(cluster, beatPaths, psPaths, fitpCtx, outputPath),
       {label: `write:${cluster.name.slice(0, 30)}`, phase: 'Write'}
     )
   })
 )
 
-const writtenSignatures = signatures.filter(Boolean)
-log(`${writtenSignatures.length}/${FITP_CLUSTERS.length} signatures written`)
-
-// Build map: cluster_name → written content
-const clusterSignatureMap = {}
+const successCount = writeResults.filter(Boolean).length
+log(`Write phase complete: ${successCount}/${FITP_CLUSTERS.length} agents returned a result`)
 FITP_CLUSTERS.forEach((cluster, i) => {
-  if (signatures[i]) {
-    clusterSignatureMap[cluster.name] = signatures[i]
-  } else {
-    log(`WARNING: No signature produced for cluster: ${cluster.name}`)
-  }
+  if (!writeResults[i]) log(`WARNING: No result for cluster: ${cluster.name}`)
 })
 
-// === CONSOLIDATION ===
-phase('Consolidate')
-log(`Consolidating ${Object.keys(clusterSignatureMap).length} entries into failure_signatures.md`)
+// === COLLECT ===
+phase('Collect')
+log('Launching collect agent — reading 15 individual entry files → 5b3_fitp_generation_output.json')
 
-const consolidationResult = await agent(
-  buildConsolidatePrompt(clusterSignatureMap),
-  {label: 'consolidate-write', phase: 'Consolidate'}
-)
-log('Consolidation: ' + (consolidationResult || '[no result]').slice(0, 150))
-
-// === REVIEW ===
-phase('Review')
-log('Launching depth reviewer — checking FITP entries only')
-
-const review = await agent(reviewPrompt(), {label: 'reviewer', schema: REVIEW_SCHEMA, phase: 'Review'})
-
-if (!review) {
-  log('ERROR: Reviewer agent failed')
-  return {error: 'Review failed', signaturesWritten: writtenSignatures.length}
-}
-
-log(`Review complete: ${review.overall_summary}`)
-const thinEntries = review.entries.filter(e => e.overall === 'THIN')
-log(`THIN entries: ${thinEntries.length} | PASS entries: ${review.entries.length - thinEntries.length}`)
-
-// === TARGETED FIX AGENTS ===
-phase('Fix')
-const thinSections = thinEntries.flatMap(e =>
-  e.thin_sections.map(s => ({signatureName: e.signature_name, section: s.section, issue: s.issue}))
+const clusterNames = FITP_CLUSTERS.map(c => c.name)
+const collectResult = await agent(
+  collectPrompt(clusterNames),
+  {label: 'collect', phase: 'Collect'}
 )
 
-if (thinSections.length === 0) {
-  log('No THIN sections — all FITP entries passed depth review')
-} else {
-  log(`Launching ${thinSections.length} targeted fix agent(s)`)
-  await parallel(
-    thinSections.map(ts => () => agent(
-      fixPrompt(ts.signatureName, ts.section, ts.issue),
-      {label: `fix:${ts.signatureName.slice(0, 20)}:${ts.section.slice(0, 15)}`, phase: 'Fix'}
-    ))
-  )
-  log('Fix agents complete')
-}
+log('Collect: ' + (collectResult || '[no result]').slice(0, 200))
 
 return {
-  totalSignatures: writtenSignatures.length,
+  totalClusters: FITP_CLUSTERS.length,
   singletons: FITP_CLUSTERS.filter(c => c.singleton).length,
-  review: {
-    total: review.entries.length,
-    pass: review.entries.filter(e => e.overall === 'PASS').length,
-    thin: thinEntries.length,
-    thinFixed: thinSections.length,
-  },
-  summary: review.overall_summary,
+  writeAgentsReturned: successCount,
+  collectComplete: !!collectResult,
+  outputFile: `${DATA_DIR}/5b3_fitp_generation_output.json`,
+  nextStep: 'Run 5b3_fitp_depth_enrichment.js (Phase 3b) once generation output is verified',
 }
