@@ -567,41 +567,39 @@ function collectPrompt(clusterNames) {
   const DATA_DIR = '/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data'
   const outputPath = `${DATA_DIR}/5b3_fitp_generation_output.json`
   const filePaths = clusterNames.map(name => `${DATA_DIR}/5b3_fitp_entry_${name}.json`).join('\n')
+  const SECTIONS = ['BEAT PATTERN SIGNATURE','BASE SCOPE','SEVERITY RANGE','FIX SCOPE','WHAT THIS FAILURE IS',
+    'PS CONTRIBUTION','EARLY WARNING SIGNAL','WHERE IT BREAKS','CHARACTER STATE CHAIN',
+    'LISTENER STATE CHAIN','RECOVERY WINDOW','WHY THIS STATE FAILS AT MERGE',
+    'SCRIPTS + EVIDENCE','STRUCTURAL FIX','TEMPLATE NOTE','RELATED FAILURES']
   return `You are a collect agent for the TAB Beat Evaluator project.
 
-YOUR TASK: Read 15 individual FITP failure signature entry files and combine them into one generation output JSON file.
+YOUR TASK: Read 15 individual FITP entry files, validate each, and write a MANIFEST-ONLY combined output.
+CRITICAL: Do NOT include entry text in your response or in the output JSON. Entry text stays in individual files.
+The output file is a manifest only — metadata per entry, no prose content.
 
 STEP 1 — READ ALL 15 ENTRY FILES
 Read each of these files using your Read tool:
 ${filePaths}
 
 STEP 2 — CLASSIFY AS PASSED OR FLAGGED
-For each file:
-- PASSED: the "entry" field is non-empty AND contains at least 10 of the 16 required section headers (BEAT PATTERN SIGNATURE, BASE SCOPE, SEVERITY RANGE, FIX SCOPE, WHAT THIS FAILURE IS, PS CONTRIBUTION, EARLY WARNING SIGNAL, WHERE IT BREAKS, CHARACTER STATE CHAIN, LISTENER STATE CHAIN, RECOVERY WINDOW, WHY THIS STATE FAILS AT MERGE, SCRIPTS + EVIDENCE, STRUCTURAL FIX, TEMPLATE NOTE, RELATED FAILURES)
-- FLAGGED: file could not be read, entry is empty, or fewer than 10 section headers present — set flag_reason to "entry file not found" or "entry incomplete: only N/16 sections present"
+Required section headers (16 total): ${SECTIONS.join(', ')}
+- PASSED: "entry" field non-empty AND ≥10 section headers present
+- FLAGGED: file unreadable, entry empty, or <10 section headers — set flag_reason
 
-STEP 3 — WRITE COMBINED OUTPUT
-Write the following JSON to: ${outputPath}
+STEP 3 — WRITE MANIFEST OUTPUT (NO ENTRY TEXT)
+Write this JSON to: ${outputPath}
 
 {
-  "summary": {
-    "total": 15,
-    "passed": <count of passed entries>,
-    "flagged": <count of flagged entries>,
-    "singletons": 8,
-    "generated_at": "2026-08-09"
-  },
-  "passed": [
-    { "cluster": "...", "singleton": true/false, "entry": "...", "sub_groups_found": [...], "template_note_included": true/false }
-  ],
-  "flagged": [
-    { "cluster": "...", "singleton": true/false, "entry": "...", "sub_groups_found": [...], "template_note_included": true/false, "flag_reason": "..." }
+  "summary": { "total": 15, "passed": N, "flagged": N, "singletons": 8, "generated_at": "2026-08-09" },
+  "manifest": [
+    { "cluster": "...", "singleton": true/false, "sections_found": N, "missing_sections": [...], "entry_length": N, "template_note_included": true/false, "status": "passed"/"flagged", "flag_reason": "..." }
   ]
 }
 
-Copy all fields from each individual entry file verbatim. Do not modify or summarize entry text.
+IMPORTANT: The "manifest" array contains ONLY metadata fields — NO "entry" field, NO prose content.
+After writing, return ONLY: { "written": true, "passed": N, "flagged": N }
 
-TOOL CALL LIMIT: 20. Minimum needed: 15 reads + 1 write = 16 calls. This is within your budget.`
+TOOL CALL LIMIT: 20. Minimum: 15 reads + 1 write = 16 calls.`
 }
 
 // === MAIN WORKFLOW ===
