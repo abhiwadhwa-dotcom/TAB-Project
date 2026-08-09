@@ -1,3 +1,4 @@
+// DEPRECATED — batch aggregation architecture that never successfully ran. Use 5b3_fitp_write.js (or equivalent per-base write workflow) instead. See 5b3_phase3a_failure_sig_generation_retrospective.md for the working approach.
 export const meta = {
   name: '5b3-failure-signatures',
   description: 'Build failure_signatures.md from 30 ROF + 23 FITP loser beat tables via clustering, validation, and per-signature writing agents',

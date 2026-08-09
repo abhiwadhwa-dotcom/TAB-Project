@@ -1,3 +1,4 @@
+// HISTORICAL INSTANCE — one-off batch 5 fix run for TAB Phase 1 sub-clustering. Not reusable. See 5b3_phase1_subcluster.js for the reusable version.
 export const meta = {
   name: '5b3-phase1-batch5-fix',
   description: 'Re-run ROF batch 5 as 2×2 scripts — RCPI5988/6087 and RCPI6126/6163 hit 32K token limit in 4-script batch',

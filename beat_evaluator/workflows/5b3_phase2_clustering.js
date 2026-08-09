@@ -1,9 +1,9 @@
 export const meta = {
   name: '5b3-phase2-clustering',
-  description: 'Phase 2: Merge Phase 1 sub-cluster results into validated cross-batch cluster map. ROF cached, FITP split into 2 batches + merge.',
+  description: 'Phase 2: Merge Phase 1 sub-cluster results into validated cross-base cluster map. Configure BASE_A, BASE_B, and script lists in CONFIG block below.',
   phases: [
-    { title: 'Cluster', detail: 'ROF (cached) + FITP-A (12 scripts) + FITP-B (11 scripts) run in parallel' },
-    { title: 'Merge FITP', detail: '1 agent merges FITP-A and FITP-B partial maps into one unified FITP cluster map' },
+    { title: 'Cluster', detail: 'Base A (from cache) + Base B split into 2 batches, run in parallel' },
+    { title: 'Merge Base B', detail: '1 agent merges Base B partial maps into one unified cluster map' },
     { title: 'Validate', detail: '1 adversarial agent checks every cluster across both bases' },
     { title: 'Save', detail: 'Write final cluster map to phase2_cluster_map.json' },
   ],
@@ -13,7 +13,26 @@ const CACHE_PATH = '/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data/
 const BT_DIR   = '/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data/beat_tables'
 const OUT_PATH = '/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/data/phase2_cluster_map.json'
 
-// FITP scripts split into 2 batches to stay under 32K output token limit
+// ═══════════════════════════════════════════════════════════════
+// SHOW-SPECIFIC CONFIG — change these for each new show
+// ═══════════════════════════════════════════════════════════════
+// BASE_A: the base whose Phase 1 results are already cached in CACHE_PATH
+// BASE_B: the base to cluster fresh (split into two batches if > 15 scripts)
+// KNOWN_ISSUES: paste the Phase 1 sub-cluster output for BASE_B here before running
+//   (this comes from 5b3_phase1_subcluster.js output — the named cluster hypotheses)
+// ═══════════════════════════════════════════════════════════════
+// HOW TO USE FOR A NEW SHOW:
+// 1. Run 5b3_phase1_subcluster.js for your new show's loser scripts
+// 2. Copy the Phase 1 sub-cluster names/hypotheses output into the knownIssues
+//    section inside the validation agent prompt (search for 'knownIssues' in this file)
+// 3. Set BASE_B_SCRIPTS_A and BASE_B_SCRIPTS_B to your new show's script codes
+//    (split into 2 batches of ~12 each to stay under output token limit)
+// 4. Run — BASE_A reads from CACHE_PATH (existing ROF cache), BASE_B runs fresh
+// ═══════════════════════════════════════════════════════════════
+
+// TAB historical instance — BASE_A = ROF (cached), BASE_B = FITP (fresh)
+// For a new show: replace FITP_A and FITP_B with the new show's script codes
+// Split into 2 batches to stay under 32K output token limit
 const FITP_A = ['RCPI2600','RCPI2602','RCPI3259','RCPI3381','RCPI3449','RCPI3496','RCPI3777','RCPI3978','RCPI4027','RCPI4042','RCPI4057','RCPI4162']
 const FITP_B = ['RCPI4643','RCPI4982','RCPI5311','RCPI5344','RCPI5345','RCPI5363','RCPI5430','RCPI5443','RCPI5605','RCPI5650','RCPI5782']
 
@@ -113,6 +132,9 @@ function buildClusterPrompt(base, scriptCount, scriptFilter) {
     ? `\nIMPORTANT — SCOPE LIMIT: Only analyze these ${scriptFilter.length} specific scripts from the ${baseUpper} base:\n  ${scriptFilter.join(', ')}\nIgnore ALL other ${baseUpper} scripts in the cache. They are handled by a separate agent.\n`
     : ''
 
+  // ── SHOW-SPECIFIC: knownIssues below come from Phase 1 sub-cluster output ──
+  // For a new show: replace the cluster names and RCPI codes with your Phase 1 findings
+  // ────────────────────────────────────────────────────────────────────────────
   const knownIssues = base === 'rof' ? `
 === KNOWN LABEL INCONSISTENCIES TO RESOLVE (ROF) ===
 

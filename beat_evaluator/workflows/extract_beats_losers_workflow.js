@@ -1,3 +1,4 @@
+// HISTORICAL INSTANCE — TAB loser beat extraction run (specific script list). For new shows use extract_beats_workflow.js with args instead.
 export const meta = {
   name: 'extract-beats-losers',
   description: 'Extract Q1 beat tables for 46 Group A loser scripts (Q1% <= 50%), reading directly from Google Drive',

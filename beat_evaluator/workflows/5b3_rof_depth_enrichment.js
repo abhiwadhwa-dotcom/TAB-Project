@@ -1,6 +1,6 @@
 export const meta = {
-  name: '5b3-rof-depth-enrichment',
-  description: 'Depth-check ROF failure signature entries, enrich weak sections, AI-approve enrichments',
+  name: '5b3-depth-enrichment',
+  description: 'Phase 3b: Depth-check failure signature entries for one base, enrich weak sections, AI-approve enrichments. Set BASE_NAME and GENERATION_OUTPUT in config block below.',
   phases: [
     { title: 'Augment entries' },
     { title: 'Depth checks' },
@@ -8,6 +8,19 @@ export const meta = {
     { title: 'Quality approval' },
   ]
 }
+
+// ═══════════════════════════════════════════════════════════════
+// SHOW-SPECIFIC CONFIG — change these values for each new show/base
+// ═══════════════════════════════════════════════════════════════
+const BASE_NAME = 'rof'   // change to the base being processed (e.g. 'fitp', 'rof', 'new_base')
+const GENERATION_OUTPUT = 'beat_evaluator/data/5b3_rof_generation_output.json'  // Phase 3a output for this base
+// ═══════════════════════════════════════════════════════════════
+// HOW TO USE FOR A NEW SHOW
+// ═══════════════════════════════════════════════════════════════
+// 1. Set BASE_NAME to the base you processed in Phase 3a (e.g. 'fitp')
+// 2. Set GENERATION_OUTPUT to the Phase 3a output file for that base
+// 3. Run — no other changes needed
+// ═══════════════════════════════════════════════════════════════
 
 // No args needed — cluster list is hardcoded; entries read from disk:
 //   beat_evaluator/data/5b3_rof_generation_output.json
@@ -84,7 +97,7 @@ const QUALITY_CHECK_SCHEMA = {
 
 phase('Augment entries')
 
-var ENTRY_SOURCE = 'beat_evaluator/data/5b3_rof_generation_output.json'
+var ENTRY_SOURCE = GENERATION_OUTPUT
 
 // Cluster list hardcoded — all 9 ROF entries from the generation workflow
 // singleton=true entries auto-pass Check B (no sub-group conflict possible)
@@ -104,7 +117,7 @@ const allEntries = [
 log('Processing ' + allEntries.length + ' ROF entries')
 
 const clusterMeta = await agent(
-  'Read beat_evaluator/data/phase2_cluster_map.json. Return ALL rof.clusters — for each cluster return name, scripts (code + cpi array), and beat_evidence array. Include power_destroyed and altitude_collapse. If not done within 5 tool calls return what you have.',
+  `Read beat_evaluator/data/phase2_cluster_map.json. Return ALL ${BASE_NAME}.clusters — for each cluster return name, scripts (code + cpi array), and beat_evidence array. Include power_destroyed and altitude_collapse. If not done within 5 tool calls return what you have.`,
   { schema: CLUSTER_META_SCHEMA, label: 'load:cluster-meta', phase: 'Augment entries' }
 )
 

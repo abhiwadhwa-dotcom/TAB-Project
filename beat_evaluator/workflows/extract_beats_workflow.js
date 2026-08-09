@@ -1,11 +1,28 @@
 export const meta = {
   name: 'extract-beats',
-  description: 'Extract Q1 beat tables for 18 missing TAB scripts',
+  description: 'Extract Q1 beat tables for a batch of scripts. Pass script list as args, or edit SCRIPTS array below.',
   phases: [
     { title: 'Extract Beats', detail: 'One agent per script, 20 tool call cap, 3-column format' },
     { title: 'Update Inventory', detail: 'Update inventory.json + upload Google Sheet' },
   ],
 }
+
+// ═══════════════════════════════════════════════════════════════
+// HOW TO USE FOR A NEW SHOW
+// ═══════════════════════════════════════════════════════════════
+// Option A — pass script list as args at launch (no file edit needed):
+//   Workflow({ scriptPath: '...', args: [
+//     { code: 'SHOW001', base: 'base_name', q1_pct: 22.0, ps: 'PS 1' },
+//     { code: 'SHOW002', base: 'base_name', q1_pct: 15.5, ps: 'Base' },
+//   ]})
+//
+// Option B — edit the SCRIPTS array below (clear TAB data, paste new show's data)
+//
+// Data source for new show: beat_evaluator/data/inventory.json
+//   Filter: status = 'TBD' or 'Pending beat extraction'
+//   Required fields per script: code (string), base (string), q1_pct (float), ps (string)
+//   Note: scripts must already be in beat_evaluator/data/script_cache/ (use /fetch-script first)
+// ═══════════════════════════════════════════════════════════════
 
 const BEAT_SCHEMA = {
   type: 'object',
@@ -18,7 +35,8 @@ const BEAT_SCHEMA = {
   required: ['code', 'success'],
 }
 
-const SCRIPTS = [
+const SCRIPTS = (args && args.length > 0) ? args : [
+  // ── TAB (The Alpha's Bride) historical instance — replace with new show's data ──
   { code: 'JUN251355', base: 'extended_rof', q1_pct: 7.7,  ps: 'Base'  },
   { code: 'RCPI2246',  base: 'rof',          q1_pct: 0.3,  ps: 'PS 1'  },
   { code: 'RCPI2325',  base: 'rof',          q1_pct: 0.4,  ps: 'PS 2'  },

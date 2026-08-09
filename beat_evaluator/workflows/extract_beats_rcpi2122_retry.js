@@ -1,3 +1,4 @@
+// HISTORICAL INSTANCE — one-off retry for RCPI2122. Not reusable. For new shows use extract_beats_workflow.js with args instead.
 export const meta = {
   name: 'extract-beats-rcpi2122-retry',
   description: 'Retry RCPI2122 beat extraction using known merge text (FITP probe absorbed into Q1)',

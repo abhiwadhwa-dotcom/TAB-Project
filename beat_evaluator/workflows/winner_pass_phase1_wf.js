@@ -1,21 +1,32 @@
 export const meta = {
   name: 'winner-pass-phase1',
-  description: 'Extract Q1 beat tables from 39 remaining winner scripts (Phase 1 of winner pass)',
+  description: 'Extract Q1 beat tables from winner scripts via Drive. Pass script list as args, or edit SCRIPTS array below.',
   phases: [
-    { title: 'Batch 1' },
-    { title: 'Batch 2' },
-    { title: 'Batch 3' },
-    { title: 'Batch 4' },
-    { title: 'Batch 5' },
-    { title: 'Batch 6' },
-    { title: 'Batch 7' },
-    { title: 'Batch 8' },
-    { title: 'Sync' },
+    { title: 'Extract', detail: 'One agent per script, reads from Drive, 3-column beat table format' },
+    { title: 'Sync', detail: 'Update inventory.json + upload Google Sheet' },
   ]
 }
 
+// ═══════════════════════════════════════════════════════════════
+// HOW TO USE FOR A NEW SHOW
+// ═══════════════════════════════════════════════════════════════
+// Option A — pass script list as args at launch (no file edit needed):
+//   Workflow({ scriptPath: '...', args: [
+//     { code: 'SHOW001', base: 'base_name', q1_pct: 22.0, ps: 'PS 1', file_id: 'DRIVE_FILE_ID' },
+//     { code: 'SHOW002', base: 'base_name', q1_pct: 15.5, ps: 'Base', file_id: 'DRIVE_FILE_ID' },
+//   ]})
+//
+// Option B — edit the SCRIPTS array below (clear TAB data, paste new show's data)
+//
+// Data source for new show: beat_evaluator/data/inventory.json
+//   Filter: status = 'Done — Winner' or equivalent for your show
+//   Required fields: code, base, q1_pct, ps, file_id (Google Drive file ID)
+//   Get file_id from: the TAB Final Script Data CSV column D, or from /fetch-script
+// ═══════════════════════════════════════════════════════════════
+
 // ── HARDCODED LIST — 39 remaining scripts (10 already Done are excluded) ──────
-const SCRIPTS = [
+const SCRIPTS = (args && args.length > 0) ? args : [
+  // ── TAB (The Alpha's Bride) historical instance — replace with new show's data ──
   {code:'RCPI3249', base:'fitp', q1_pct:26.2, ps:'PS 3', file_id:'1C1EyoiT6DxLls0wsG2SLrcnq-3P9HEIeit33N5izqXM'},
   {code:'RCPI3964', base:'fitp', q1_pct:13.7, ps:'PS 2', file_id:'1k3jPjJzHQgszDlzHp-5_wD-QuaUHn2oiVSWren6ikwI'},
   {code:'RCPI4787', base:'fitp', q1_pct:29.2, ps:'PS 3', file_id:'1W1LVV0B-mv1xoh-yPIJWM6C-57rEFO3XIAinYuP19fs'},

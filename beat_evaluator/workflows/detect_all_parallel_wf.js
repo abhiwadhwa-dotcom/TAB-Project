@@ -1,11 +1,27 @@
 export const meta = {
   name: 'detect-all-parallel',
-  description: 'Base detection for 199 TBD TAB scripts — all in one parallel() call, Workflow engine caps concurrency automatically',
+  description: 'Base detection for a batch of scripts. Pass script list as args, or edit scripts array below. Workflow engine caps concurrency automatically.',
   phases: [
-    { title: 'Detect', detail: '199 agents in parallel; Workflow engine caps concurrency at ~10 automatically' },
+    { title: 'Detect', detail: 'N agents in parallel (one per script); Workflow engine caps concurrency at ~10 automatically' },
     { title: 'Update', detail: 'Merge results into inventory.json and re-upload Google Sheet' }
   ]
 }
+
+// ═══════════════════════════════════════════════════════════════
+// HOW TO USE FOR A NEW SHOW
+// ═══════════════════════════════════════════════════════════════
+// Option A — pass script list as args at launch (no file edit needed):
+//   Workflow({ scriptPath: '...', args: [
+//     { "code": "SHOW001", "file_id": "GOOGLE_DRIVE_FILE_ID" },
+//     { "code": "SHOW002", "file_id": "GOOGLE_DRIVE_FILE_ID" },
+//   ]})
+//
+// Option B — edit the scripts array below (clear TAB data, paste new show's data)
+//
+// Data source for new show: inventory.json, status = 'TBD'
+//   Required fields per script: code (string), file_id (Google Drive file ID string)
+//   Get file_id from: the show's script CSV column D or equivalent
+// ═══════════════════════════════════════════════════════════════
 
 const SINGLE_RESULT_SCHEMA = {
   type: 'object',
@@ -17,7 +33,8 @@ const SINGLE_RESULT_SCHEMA = {
   required: ['code', 'base', 'q1_pct']
 }
 
-const scripts = [
+const scripts = (args && args.length > 0) ? args : [
+  // ── TAB (The Alpha's Bride) historical instance — replace with new show's data ──
   {"code":"RCPI1905","file_id":"1j9owK2Gyvnt-aBWyCRmufy6tim9Z28yZpy0gGCC53H0"},
   {"code":"RCPI1906","file_id":"1z-qj6EniX-xeulEzOQTKym6Yk4DbQGZr785ED174IfA"},
   {"code":"RCPI1937","file_id":"18e9Te4092Y-ZgKrSZM1sfUEoHq-zRJljp_tLMHMcOHE"},

@@ -1,3 +1,4 @@
+// HISTORICAL INSTANCE — TAB loser group B beat extraction run. For new shows use extract_beats_workflow.js with args instead.
 export const meta = {
   name: 'extract-beats-losers-groupb',
   description: 'Extract Q1 beat tables for 13 Group B loser scripts — 4 use manual merge text, 9 use verified Q1%, all Drive-direct',

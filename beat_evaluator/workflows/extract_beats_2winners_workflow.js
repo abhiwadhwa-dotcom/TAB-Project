@@ -1,3 +1,4 @@
+// HISTORICAL INSTANCE — TAB 2-winner beat extraction run. For new shows use extract_beats_workflow.js with args instead.
 export const meta = {
   name: 'extract-beats-2winners',
   description: 'Extract Q1 beat tables for RCPI2122 (FITP, detect Q1% via probes) and RCPI3294 (unknown base, detect inline)',
