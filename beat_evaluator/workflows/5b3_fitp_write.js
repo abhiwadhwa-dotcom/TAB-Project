@@ -1,9 +1,8 @@
 export const meta = {
   name: '5b3-fitp-write',
-  description: 'Write 15 FITP failure signature entries from confirmed cluster assignments — skips clustering phase',
+  description: 'Write 15 FITP failure signature entries from confirmed cluster assignments — no context agent, each writer reads reference files directly',
   phases: [
-    { title: 'Context', detail: '1 agent — extracts FITP winner templates + merge targets + seeds' },
-    { title: 'Write', detail: '15 parallel writing agents — each reads own beat files directly, writes individual entry JSON' },
+    { title: 'Write', detail: '15 parallel writing agents — each reads own beat/PS/reference files directly, writes individual entry JSON' },
     { title: 'Collect', detail: '1 agent — reads 15 individual entry files → writes 5b3_fitp_generation_output.json' },
   ],
 }
@@ -384,18 +383,6 @@ function stubPlaceholder(cluster) {
   return '*(to be written — Phase 3)*'
 }
 
-// === SCHEMAS ===
-
-const CONTEXT_SCHEMA = {
-  type: 'object',
-  properties: {
-    winner_templates: {type: 'string', description: 'FITP winner template entries T1-T5 from winner_templates.md'},
-    merge_targets: {type: 'string', description: 'FITP Hospital merge target entry from failure_signatures.md'},
-    seeds: {type: 'string', description: 'FITP Hospital wrong arrival type seeds from failure_signatures.md'},
-  },
-  required: ['winner_templates', 'merge_targets', 'seeds'],
-}
-
 // === FORMAT SPEC (plain caps section headers — matches existing ROF entry format) ===
 
 const FORMAT_SPEC = `
@@ -498,31 +485,7 @@ Re-read your complete output. For every sentence of the form "[Character] did / 
 
 // === PROMPT BUILDERS ===
 
-function fitpContextPrompt() {
-  return `You are a context extraction agent for the TAB Beat Evaluator project.
-
-TASK: Extract specific sections from two files for FITP (First-In-The-Pack) base analysis.
-
-FILE 1: ${WINNER_TEMPLATES_PATH}
-Extract:
-(a) All content for Templates T1 through T5 (FITP-T1 through FITP-T5) — full entries including all sub-sections, verbatim
-(b) The MERGE TARGET section for FITP Hospital — the full entry including all sub-sections
-
-FILE 2: ${FAILURE_SIGS_PATH}
-Extract:
-(c) All SEED entries under "FITP Hospital — Wrong Arrival Types" — the full seed text including construction mistake, what listener holds, failure type, evidence
-
-Return these as three separate fields:
-- winner_templates: content from (a) — the full T1-T5 entries
-- merge_targets: content from (b) — the full FITP Hospital merge target entry
-- seeds: content from (c) — the full FITP Hospital seed entries
-
-Preserve all formatting, headers, and line breaks exactly as in the source files.
-
-TOOL CALL LIMIT: 10. You are reading 2 files — this is well within the limit.`
-}
-
-function writingPrompt(cluster, beatPaths, psPaths, ctx, outputPath) {
+function writingPrompt(cluster, beatPaths, psPaths, outputPath) {
   const isProvisional = cluster.singleton
   const provNote = isProvisional
     ? '\n\n⚠️ PROVISIONAL ENTRY: This is a singleton cluster (1 script). Label the entry PROVISIONAL in the name. The RELATED FAILURES cross-reference requirement is waived — write "PROVISIONAL — insufficient corpus for cross-reference" instead.'
@@ -536,7 +499,7 @@ function writingPrompt(cluster, beatPaths, psPaths, ctx, outputPath) {
   const clusterEntry = buildClusterEntry(cluster)
   const beatReadLines = beatPaths.map(p => `  - ${p}`).join('\n')
   const psReadLines = psPaths.map(p => `  - ${p}`).join('\n')
-  const minCalls = beatPaths.length + psPaths.length + 1
+  const minCalls = beatPaths.length + psPaths.length + 2 + 1  // beats + PS + 2 ref reads + 1 write
   return `You are a failure signature writing agent for the TAB Beat Evaluator project.
 
 YOUR TASK: Write ONE complete failure signature entry for the FITP cluster below, then save it as a JSON file.
@@ -558,22 +521,22 @@ Fields in each: {code, base, q1_pct, ps, beats: [{what_happens, underlying_emoti
 STEP 2 — READ YOUR PS EXTRACTION FILES
 Read each of these files using your Read tool:
 ${psReadLines}
-Fields in each: {code, base, ps_number, moves: [{move_number, verbatim_text, psychological_move, pov, question, listener_state}]}
+Fields in each: {code, base, ps_number, moves: [{verbatim_text, psychological_move, pov, question, listener_state}]}
 
-STEP 3 — WRITE THE FAILURE SIGNATURE
-Using the beat data you just read (plus the KEY BEAT EVIDENCE in your cluster block above), write the complete failure signature entry. The key beat evidence contains verbatim quotes from clustering — use those exact quotes in SCRIPTS + EVIDENCE.
+STEP 3 — READ REFERENCE FILES
+Read the FITP winner templates (for TEMPLATE NOTE section):
+  File: ${WINNER_TEMPLATES_PATH}
+  Read with offset=0, limit=2000 to get FITP-T1 through FITP-T5 templates (they appear in the first half of the file).
+  If the FITP templates are not in the first 2000 lines, do a second read with offset=2000.
 
-=== REFERENCE: FITP WINNER TEMPLATES (use for TEMPLATE NOTE section) ===
-${ctx.winner_templates}
-=== END WINNER TEMPLATES ===
+Read the FITP merge target + seeds (for WHY THIS STATE FAILS AT MERGE and RELATED FAILURES sections):
+  File: ${FAILURE_SIGS_PATH}
+  Search for "FITP Hospital" section — read with offset=0, limit=2000 first.
+  If not found, read with offset=2000, limit=2000.
+  Extract: (a) the MERGE TARGET entry for FITP Hospital, (b) the SEED entries under "FITP Hospital — Wrong Arrival Types"
 
-=== REFERENCE: FITP HOSPITAL MERGE TARGET (use for WHY THIS STATE FAILS AT MERGE section) ===
-${ctx.merge_targets}
-=== END MERGE TARGET ===
-
-=== REFERENCE: FITP HOSPITAL PROTO-SEEDS (expand if this cluster matches a seed) ===
-${ctx.seeds}
-=== END PROTO-SEEDS ===
+STEP 4 — WRITE THE FAILURE SIGNATURE
+Using the beat data from Steps 1-2 and the reference data from Step 3 (plus the KEY BEAT EVIDENCE in your cluster block above), write the complete failure signature entry. The key beat evidence contains verbatim quotes from clustering — use those exact quotes in SCRIPTS + EVIDENCE.
 
 Write the complete failure signature using the format below. Meet ALL minimum sentence counts.
 
@@ -581,7 +544,7 @@ ${FORMAT_SPEC}
 
 ${ACCURACY_RULES}
 
-STEP 4 — SAVE YOUR OUTPUT AS JSON
+STEP 5 — SAVE YOUR OUTPUT AS JSON
 After completing the entry, write it to this exact path:
 ${outputPath}
 
@@ -596,7 +559,7 @@ JSON structure (escape all double quotes and newlines inside the entry string):
 
 If you identify distinct sub-groups within this cluster while reading the beat data, list them in sub_groups_found.
 
-TOOL CALL LIMIT: 20 total. Minimum needed: ${minCalls} (${beatPaths.length} beat reads + ${psPaths.length} PS reads + 1 write). You have ample budget — use remaining calls to re-read the beat data for accuracy checks.
+TOOL CALL LIMIT: 20 total. Minimum needed: ${minCalls} (${beatPaths.length} beat reads + ${psPaths.length} PS reads + 2 reference reads + 1 write). You have ample budget — use remaining calls to re-read data for accuracy checks.
 If you exhaust tool calls before saving, return the full entry text in your response prefixed with "UNSAVED ENTRY:" so it can be recovered.`
 }
 
@@ -645,25 +608,10 @@ TOOL CALL LIMIT: 20. Minimum needed: 15 reads + 1 write = 16 calls. This is with
 
 // Phase 3a: generation only → 5b3_fitp_generation_output.json
 // Phase 3b (depth enrichment) and Phase 3c (consolidation to failure_signatures.md) are separate workflows.
+// No context agent — each writing agent reads winner_templates.md + failure_signatures.md directly (avoids 32K output token limit).
 
-phase('Context')
-log('Launching context agent — extracting FITP winner templates + merge targets + seeds')
-
-const fitpCtx = await agent(
-  fitpContextPrompt(),
-  {label: 'context:fitp', schema: CONTEXT_SCHEMA, phase: 'Context'}
-)
-
-if (!fitpCtx) {
-  log('ERROR: Context agent failed — cannot proceed without FITP reference data.')
-  return {error: 'Context agent failed'}
-}
-
-log(`Context ready: winner_templates=${fitpCtx.winner_templates.length} chars, merge_targets=${fitpCtx.merge_targets.length} chars, seeds=${fitpCtx.seeds.length} chars`)
-
-// === WRITING AGENTS (15 in parallel — each reads own beat files directly) ===
 phase('Write')
-log(`Launching ${FITP_CLUSTERS.length} writing agents in parallel — each reads own beat files`)
+log(`Launching ${FITP_CLUSTERS.length} writing agents in parallel — each reads own beat/PS/reference files directly`)
 log('Singletons: ' + FITP_CLUSTERS.filter(c => c.singleton).map(c => c.name).join(', '))
 log('Multi-script: ' + FITP_CLUSTERS.filter(c => !c.singleton).map(c => c.name).join(', '))
 
@@ -675,7 +623,7 @@ const writeResults = await parallel(
     const psPaths = cluster.scripts.map(code => `${PS_DIR}/${code}.json`)
     const outputPath = `${DATA_DIR}/5b3_fitp_entry_${cluster.name}.json`
     return agent(
-      writingPrompt(cluster, beatPaths, psPaths, fitpCtx, outputPath),
+      writingPrompt(cluster, beatPaths, psPaths, outputPath),
       {label: `write:${cluster.name.slice(0, 30)}`, phase: 'Write'}
     )
   })
