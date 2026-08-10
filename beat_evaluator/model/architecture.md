@@ -845,7 +845,7 @@ a thin entry produces generic feedback that a writer cannot act on.
 
 **5B-4. PS pattern library (winners + losers)**
 
-Synthesise PS move tables from 106 PS extractions (59 ROF + 47 FITP) to produce:
+Synthesise PS move tables from 108 PS extractions (59 ROF + 49 FITP) to produce:
 (A) named PS winning patterns — how successful PSes are written, what listener exit state
 each delivers to the Q1 Opening stage entry, and which Q1 templates each is compatible with;
 (B) named PS failure signatures — where loser PSes break the listener exit state, how each
@@ -853,7 +853,7 @@ damages the Q1 Opening stage arc, and how writers fix it. Same depth requirement
 thin entries produce generic feedback a writer cannot act on.
 
 **Data in:**
-- `beat_evaluator/data/ps_extractions/` — 114 PS extraction JSONs; 106 in scope (59 ROF + 47 FITP); 8 extended_rof/mating_ball set aside — insufficient for pattern derivation
+- `beat_evaluator/data/ps_extractions/` — 114 PS extraction JSONs; 108 in scope (59 ROF + 49 FITP); 6 extended_rof/mating_ball set aside; 4 JSON parse errors fixed (RCPI3213, RCPI3313 ROF; RCPI3798, RCPI4013 FITP)
 - `beat_evaluator/data/beat_tables/` — matched beat table JSONs for beat 1 + Opening stage beat verification
 - `beat_evaluator/model/winner_templates.md` — Opening stage LISTENER ENTRY STATE, PROGRESSION, and EXIT fields pre-extracted verbatim and injected into depth agent prompts
 - Winner/loser label: CPI from `inventory.json` — median CPI per base as threshold
@@ -886,8 +886,9 @@ Derived from reading 22 PSes across both bases. Embedded in WRITING GUIDANCE (wi
 
 Phase 1 and Phase 2 agents must NOT read raw source files individually. Pre-computation scripts build consolidated input files locally before any workflow runs. Agents read one file → use ~1-3 tool calls for reading, leaving ~17-19 for analysis and writing.
 
-- Phase 1: `beat_evaluator/workflows/5b4_precompute_phase1.py` → `beat_evaluator/data/5b4_rof_agent_input.json` and `beat_evaluator/data/5b4_fitp_agent_input.json`
-- Phase 2: `beat_evaluator/workflows/5b4_precompute_phase2.py` → `beat_evaluator/data/5b4_[base]_cluster_input_[id].json` per cluster (runs after Phase 1 cluster maps are reviewed and approved)
+- Phase 1 pre-computation: `beat_evaluator/workflows/5b4_precompute_phase1.py` → `beat_evaluator/data/5b4_rof_agent_input.json` (59 scripts, 2217 lines) and `beat_evaluator/data/5b4_fitp_agent_input.json` (49 scripts, 1775 lines)
+- Phase 1 clustering: `beat_evaluator/workflows/5b4_phase1_clustering.js` → `beat_evaluator/data/5b4_rof_cluster_map.json` and `beat_evaluator/data/5b4_fitp_cluster_map.json` (2 parallel agents, one per base; reviewed together before Phase 2 launches)
+- Phase 2 pre-computation: `beat_evaluator/workflows/5b4_precompute_phase2.py` → `beat_evaluator/data/5b4_[base]_cluster_input_[id].json` per cluster (runs after Phase 1 cluster maps are reviewed and approved)
 
 **PS extraction format — LOCKED 2026-07-29**
 
@@ -1081,8 +1082,8 @@ failure signatures (from 5B-3) does this PS failure tend to compound downstream?
 Cross-reference by name.
 ```
 
-**PS extraction scope:** 59 ROF + 47 FITP = 106 scripts in scope. 8 extended_rof/mating_ball
-scripts noted in ToC as "insufficient data — manual review." If AN = Base (no PS used),
+**PS extraction scope:** 59 ROF + 49 FITP = 108 scripts in scope. 6 extended_rof/mating_ball
+scripts set aside as insufficient for pattern derivation. If AN = Base (no PS used),
 record as "Base (no PS)" with a note on what listener entry state the Q1 receives cold.
 
 *[Empty — derive in Phase 2]*

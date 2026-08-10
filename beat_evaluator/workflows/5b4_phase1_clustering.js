@@ -1,0 +1,380 @@
+export const meta = {
+  name: '5b4-phase1-clustering',
+  description: 'Cluster PS exit states into winner patterns and failure signatures for 5B-4 — ROF and FITP in parallel',
+  phases: [
+    { title: 'Clustering', detail: 'ROF and FITP agents cluster scripts by PS exit state pattern' },
+  ],
+}
+
+const CLUSTER_MAP_SCHEMA = {
+  type: 'object',
+  required: ['base', 'clusters', 'unclusterable'],
+  properties: {
+    base: { type: 'string' },
+    clusters: {
+      type: 'array',
+      items: {
+        type: 'object',
+        required: ['cluster_id', 'cluster_name', 'exit_state_characterization', 'ps_structurally_sound', 'failure_mode_if_applicable', 'members'],
+        properties: {
+          cluster_id: { type: 'string' },
+          cluster_name: { type: 'string' },
+          exit_state_characterization: { type: 'string' },
+          ps_structurally_sound: { type: 'boolean' },
+          ps_structurally_sound_reason: { type: 'string' },
+          failure_mode_if_applicable: { type: 'string' },
+          members: {
+            type: 'array',
+            items: {
+              type: 'object',
+              required: ['code', 'label', 'cpi'],
+              properties: {
+                code: { type: 'string' },
+                label: { type: 'string', enum: ['winner', 'loser'] },
+                cpi: { type: 'number' },
+              }
+            }
+          }
+        }
+      }
+    },
+    unclusterable: {
+      type: 'array',
+      items: {
+        type: 'object',
+        required: ['code', 'reason'],
+        properties: {
+          code: { type: 'string' },
+          reason: { type: 'string' },
+        }
+      }
+    }
+  }
+}
+
+// ─── ROF AGENT PROMPT ────────────────────────────────────────────────────────
+
+const ROF_PROMPT = [
+  'You are a PS pattern analyst for a story ad tool.',
+  'Task: read one pre-built JSON file and cluster 59 ROF scripts by PS exit state pattern.',
+  '',
+  'TOOL CALL LIMIT: maximum 20 tool calls.',
+  'Expected use: 2 reads (file is 2217 lines) + 1 structured output return = ~3 calls.',
+  'If you cannot complete within 20, return success=false, reason=tool_limit_reached,',
+  'and include whatever partial clusters you have formed.',
+  '',
+  '## Context',
+  '',
+  'A Pre-Story (PS) is a 3-5 move scene before the main Q1 story content.',
+  'This workstream (5B-4) builds a PS pattern library for a writer-facing tool.',
+  'Phase 1 task: cluster all scripts by the listener exit state the PS delivers.',
+  'Exit state = what emotional posture and active question the listener carries into Q1.',
+  '',
+  '## Five PS writing rules (LOCKED -- use these to evaluate exit state quality)',
+  '',
+  'These define what a structurally sound PS looks like.',
+  'A winner PS follows all five. A failing PS violates one or more.',
+  'Use these in Step 3 to evaluate exit state quality independently of the CPI label.',
+  '',
+  '  Rule 1 -- Drop inside, not outside:',
+  '    First line drops listener mid-thought / mid-scene, not establishing context from outside.',
+  '',
+  '  Rule 2 -- Deepen, don\'t explain:',
+  '    Setup makes the gap MORE impossible -- never starts bridging toward resolution.',
+  '',
+  '  Rule 3 -- Open and maintain:',
+  '    Central question opens in move 1, stays open at Q1 entry. Never answered inside the PS.',
+  '',
+  '  Rule 4 -- Watch-for final line:',
+  '    Last line installs a specific moment to watch for -- not a declaration, not a rhetorical question.',
+  '',
+  '  Rule 5 -- The gap rule (overarching):',
+  '    PS is setup half; Q1 is payoff half. Closing the gap inside the PS is the root cause',
+  '    of every failure type.',
+  '',
+  '## Step 1 -- Read input file (2 tool calls -- file is 2217 lines)',
+  '',
+  'The Read tool defaults to 2000 lines. You must read in two batches:',
+  '  Batch 1: Read beat_evaluator/data/5b4_rof_agent_input.json (lines 1-2000)',
+  '  Batch 2: Read beat_evaluator/data/5b4_rof_agent_input.json with offset=2000 (remaining 217 lines)',
+  '',
+  'Load ALL records before forming any clusters.',
+  '',
+  'Each record in the "records" array has:',
+  '  - code: script identifier',
+  '  - cpi: raw CPI in dollars (lower = better ad performance)',
+  '  - label: "winner" or "loser" -- assigned by median CPI ($5.99)',
+  '    NOTE: NOT a guaranteed judgment on PS quality -- some losers have sound PSes',
+  '  - exit_state_text: verbatim listener_state from the final PS move (PRIMARY clustering field)',
+  '  - exit_question: verbatim question from the final PS move (confirmation signal)',
+  '  - beat1_what_happens, beat1_underlying_emotion, beat1_listener_state: Q1 beat 1 data',
+  '    NOTE: 8 scripts have empty beat1 fields (no beat table) -- data gap, not a PS quality signal',
+  '  - opening_beats: first 3-5 Q1 beats (may be empty for same 8 scripts)',
+  '',
+  '## Step 2 -- Cluster by exit state type',
+  '',
+  'PRIMARY dimension: exit_state_text',
+  '',
+  'Group scripts whose exit states share the same fundamental structure.',
+  'Key questions for each script:',
+  '  - Is the listener holding ONE directed question or MULTIPLE simultaneous threads?',
+  '  - Is the listener UNRESOLVED (open, forward-pulling) or RESOLVED (settled, premise delivered)?',
+  '  - Is the active question about CHARACTER IDENTITY/MOTIVATION or about EVENT/SITUATION?',
+  '  - What emotional register: urgency / dread / anticipation / confusion / investment?',
+  '',
+  'Apply the five writing rules as a quality lens:',
+  '  - Winner exit states reflect Rule 3 (question open and maintained) and Rule 4 (watching for something specific)',
+  '  - Loser exit states often violate Rule 5 (gap closed inside the PS -- premise fully delivered)',
+  '    or Rule 2 (listener is told too much -- explained instead of deepened)',
+  '',
+  'Secondary confirmation: exit_question + beat1_what_happens (does beat 1 pick up what the PS delivered?)',
+  'Scripts with empty beat1 fields: cluster on exit_state_text and exit_question only.',
+  '',
+  'Target: 4-7 clusters total. Each cluster = one distinct EXIT STATE TYPE.',
+  'Not a distinct PS subject or setting -- the exit STATE TYPE is what matters.',
+  '',
+  '## Step 3 -- CRITICAL: ps_structurally_sound detection',
+  '',
+  'The "loser" label means CPI above $5.99. It does NOT mean the PS is broken.',
+  'Some losers have well-written PSes -- failure is in Q1 or Q1-PS coupling, not the PS.',
+  '',
+  'For every cluster, evaluate exit state QUALITY independently of the CPI label.',
+  'Use the five writing rules as the standard:',
+  '',
+  '  Check Rule 3: Is the central question still open at the exit state (not resolved inside the PS)?',
+  '  Check Rule 4: Is the listener watching for something specific, or settled and informed?',
+  '  Check Rule 5: Did the PS close the gap (deliver the full premise) before Q1 can pay it off?',
+  '  Check Rule 2: Did the PS explain instead of deepen -- listener knows too much?',
+  '',
+  'If a cluster\'s loser exit states satisfy Rules 3 and 4 and appear as unresolved and',
+  'tension-rich as the winner exit states:',
+  '  -> set ps_structurally_sound: true',
+  '  -> write ps_structurally_sound_reason: which rules the loser exit states satisfy,',
+  '     and why the failure appears to be Q1-side or Q1-PS coupling',
+  '  -> write failure_mode_if_applicable: "PS structurally sound -- failure is Q1-side"',
+  '  -> Phase 2 will NOT write a failure signature for this cluster',
+  '',
+  'If the loser exit states violate the five rules in a systematic way:',
+  '  -> set ps_structurally_sound: false',
+  '  -> name which rules are violated in failure_mode_if_applicable',
+  '  -> describe what the loser exit states deliver vs what winner exit states deliver',
+  '',
+  '## Step 4 -- Name and characterize each cluster',
+  '',
+  'For each cluster:',
+  '  cluster_id: "RW1", "RW2", "RW3" etc.',
+  '  cluster_name: 3-5 words describing the exit state TYPE',
+  '    (e.g. "Single Directed Recognition Question", "Dual Image Held Open")',
+  '  exit_state_characterization: 4-6 sentences',
+  '    -- what shared listener state does this cluster deliver?',
+  '    -- what question is active and unresolved?',
+  '    -- what emotional register?',
+  '    -- which of the five rules does it exemplify?',
+  '  failure_mode_if_applicable:',
+  '    if ps_structurally_sound=false: name which rules are violated, describe the loser vs winner difference',
+  '    if ps_structurally_sound=true: "PS structurally sound -- failure is Q1-side"',
+  '',
+  '## Output',
+  '',
+  'Return structured JSON. Every script must appear in exactly one cluster OR in unclusterable.',
+  'No script left unaccounted.',
+  'Unclusterable = scripts whose exit state genuinely fits no cluster. Will be reviewed manually.',
+].join('\n')
+
+// ─── FITP AGENT PROMPT ───────────────────────────────────────────────────────
+
+const FITP_PROMPT = [
+  'You are a PS pattern analyst for a story ad tool.',
+  'Task: read one pre-built JSON file and cluster 49 FITP scripts by PS exit state pattern.',
+  '',
+  'TOOL CALL LIMIT: maximum 20 tool calls.',
+  'Expected use: 1 read (file is 1775 lines, fits in one call) + 1 structured output return = ~2 calls.',
+  'If you cannot complete within 20, return success=false, reason=tool_limit_reached,',
+  'and include whatever partial clusters you have formed.',
+  '',
+  '## Context',
+  '',
+  'A Pre-Story (PS) is a 3-5 move scene before the main Q1 story content.',
+  'This workstream (5B-4) builds a PS pattern library for a writer-facing tool.',
+  'Phase 1 task: cluster all scripts by the listener exit state the PS delivers.',
+  'Exit state = what emotional posture and active question the listener carries into Q1.',
+  '',
+  'The FITP base (Fated In The Pain) differs from ROF: Talia is a slave in a supernatural world,',
+  'and the base Q1 begins with her in servitude. PSes on this base establish a tension between',
+  'who she is (hidden power / destiny) and where we first see her (lowest status).',
+  'Cluster accordingly -- the exit state types will reflect this specific premise tension.',
+  '',
+  '## Five PS writing rules (LOCKED -- use these to evaluate exit state quality)',
+  '',
+  'These define what a structurally sound PS looks like.',
+  'A winner PS follows all five. A failing PS violates one or more.',
+  'Use these in Step 3 to evaluate exit state quality independently of the CPI label.',
+  '',
+  '  Rule 1 -- Drop inside, not outside:',
+  '    First line drops listener mid-thought / mid-scene, not establishing context from outside.',
+  '',
+  '  Rule 2 -- Deepen, don\'t explain:',
+  '    Setup makes the gap MORE impossible -- never starts bridging toward resolution.',
+  '',
+  '  Rule 3 -- Open and maintain:',
+  '    Central question opens in move 1, stays open at Q1 entry. Never answered inside the PS.',
+  '',
+  '  Rule 4 -- Watch-for final line:',
+  '    Last line installs a specific moment to watch for -- not a declaration, not a rhetorical question.',
+  '',
+  '  Rule 5 -- The gap rule (overarching):',
+  '    PS is setup half; Q1 is payoff half. Closing the gap inside the PS is the root cause',
+  '    of every failure type.',
+  '',
+  '## Step 1 -- Read input file (1 tool call)',
+  '',
+  'Read: beat_evaluator/data/5b4_fitp_agent_input.json',
+  '(1775 lines -- fits in one Read call)',
+  '',
+  'Each record in the "records" array has:',
+  '  - code: script identifier',
+  '  - cpi: raw CPI in dollars (lower = better ad performance)',
+  '  - label: "winner" or "loser" -- assigned by median CPI ($7.29)',
+  '    NOTE: NOT a guaranteed judgment on PS quality -- some losers have sound PSes',
+  '  - exit_state_text: verbatim listener_state from the final PS move (PRIMARY clustering field)',
+  '  - exit_question: verbatim question from the final PS move (confirmation signal)',
+  '  - beat1_what_happens, beat1_underlying_emotion, beat1_listener_state: Q1 beat 1 data',
+  '    NOTE: 10 scripts have empty beat1 fields (no beat table) -- data gap, not a PS quality signal',
+  '  - opening_beats: first 3-5 Q1 beats (may be empty for same 10 scripts)',
+  '',
+  '## Step 2 -- Cluster by exit state type',
+  '',
+  'PRIMARY dimension: exit_state_text',
+  '',
+  'Group scripts whose exit states share the same fundamental structure.',
+  'Key questions for each script:',
+  '  - Is the listener holding ONE directed question or MULTIPLE simultaneous threads?',
+  '  - Is the listener UNRESOLVED (open, forward-pulling) or RESOLVED (settled, premise delivered)?',
+  '  - Is the active question about CHARACTER IDENTITY/MOTIVATION or about EVENT/SITUATION?',
+  '  - What emotional register: urgency / dread / anticipation / confusion / investment?',
+  '',
+  'Apply the five writing rules as a quality lens:',
+  '  - Winner exit states reflect Rule 3 (question open and maintained) and Rule 4 (watching for something specific)',
+  '  - Loser exit states often violate Rule 5 (gap closed inside the PS -- premise fully delivered)',
+  '    or Rule 2 (listener is told too much -- explained instead of deepened)',
+  '',
+  'Secondary confirmation: exit_question + beat1_what_happens (does beat 1 pick up what the PS delivered?)',
+  'Scripts with empty beat1 fields: cluster on exit_state_text and exit_question only.',
+  '',
+  'Target: 4-7 clusters total. Each cluster = one distinct EXIT STATE TYPE.',
+  'Not a distinct PS subject or setting -- the exit STATE TYPE is what matters.',
+  '',
+  '## Step 3 -- CRITICAL: ps_structurally_sound detection',
+  '',
+  'The "loser" label means CPI above $7.29. It does NOT mean the PS is broken.',
+  'Some losers have well-written PSes -- failure is in Q1 or Q1-PS coupling, not the PS.',
+  '',
+  'For every cluster, evaluate exit state QUALITY independently of the CPI label.',
+  'Use the five writing rules as the standard:',
+  '',
+  '  Check Rule 3: Is the central question still open at the exit state (not resolved inside the PS)?',
+  '  Check Rule 4: Is the listener watching for something specific, or settled and informed?',
+  '  Check Rule 5: Did the PS close the gap (deliver the full premise) before Q1 can pay it off?',
+  '  Check Rule 2: Did the PS explain instead of deepen -- listener knows too much?',
+  '',
+  'If a cluster\'s loser exit states satisfy Rules 3 and 4 and appear as unresolved and',
+  'tension-rich as the winner exit states:',
+  '  -> set ps_structurally_sound: true',
+  '  -> write ps_structurally_sound_reason: which rules the loser exit states satisfy,',
+  '     and why the failure appears to be Q1-side or Q1-PS coupling',
+  '  -> write failure_mode_if_applicable: "PS structurally sound -- failure is Q1-side"',
+  '  -> Phase 2 will NOT write a failure signature for this cluster',
+  '',
+  'If the loser exit states violate the five rules in a systematic way:',
+  '  -> set ps_structurally_sound: false',
+  '  -> name which rules are violated in failure_mode_if_applicable',
+  '  -> describe what the loser exit states deliver vs what winner exit states deliver',
+  '',
+  '## Step 4 -- Name and characterize each cluster',
+  '',
+  'For each cluster:',
+  '  cluster_id: "FW1", "FW2", "FW3" etc.',
+  '  cluster_name: 3-5 words describing the exit state TYPE',
+  '    (e.g. "Dual Image Held Open", "Fate Claimed Unresolved", "Identity Tension Maintained")',
+  '  exit_state_characterization: 4-6 sentences',
+  '    -- what shared listener state does this cluster deliver?',
+  '    -- what question is active and unresolved?',
+  '    -- what emotional register?',
+  '    -- which of the five rules does it exemplify?',
+  '  failure_mode_if_applicable:',
+  '    if ps_structurally_sound=false: name which rules are violated, describe the loser vs winner difference',
+  '    if ps_structurally_sound=true: "PS structurally sound -- failure is Q1-side"',
+  '',
+  '## Output',
+  '',
+  'Return structured JSON. Every script must appear in exactly one cluster OR in unclusterable.',
+  'No script left unaccounted.',
+  'Unclusterable = scripts whose exit state genuinely fits no cluster. Will be reviewed manually.',
+].join('\n')
+
+// ─── WORKFLOW BODY ────────────────────────────────────────────────────────────
+
+phase('Clustering')
+log('ROF: 59 scripts | 2217 lines | median CPI $5.99 | 30W / 29L | needs 2-batch read')
+log('FITP: 49 scripts | 1775 lines | median CPI $7.29 | 25W / 24L | single read')
+log('Both agents reading pre-built input files — no raw source reads needed.')
+
+const results = await parallel([
+  function() {
+    return agent(ROF_PROMPT, {
+      label: 'cluster:rof',
+      phase: 'Clustering',
+      schema: CLUSTER_MAP_SCHEMA,
+    })
+  },
+  function() {
+    return agent(FITP_PROMPT, {
+      label: 'cluster:fitp',
+      phase: 'Clustering',
+      schema: CLUSTER_MAP_SCHEMA,
+    })
+  },
+])
+
+const rofResult = results[0]
+const fitpResult = results[1]
+
+if (!rofResult || !fitpResult) {
+  log('ERROR: one or both clustering agents returned null')
+  return { success: false, rof: rofResult, fitp: fitpResult }
+}
+
+log('ROF clusters formed: ' + rofResult.clusters.length)
+log('FITP clusters formed: ' + fitpResult.clusters.length)
+log('ROF unclusterable: ' + rofResult.unclusterable.length)
+log('FITP unclusterable: ' + fitpResult.unclusterable.length)
+
+return {
+  success: true,
+  rof_cluster_map: rofResult,
+  fitp_cluster_map: fitpResult,
+  summary: {
+    rof: rofResult.clusters.map(function(c) {
+      return {
+        id: c.cluster_id,
+        name: c.cluster_name,
+        ps_structurally_sound: c.ps_structurally_sound,
+        members: c.members.length,
+        winners: c.members.filter(function(m) { return m.label === 'winner' }).length,
+        losers: c.members.filter(function(m) { return m.label === 'loser' }).length,
+      }
+    }),
+    fitp: fitpResult.clusters.map(function(c) {
+      return {
+        id: c.cluster_id,
+        name: c.cluster_name,
+        ps_structurally_sound: c.ps_structurally_sound,
+        members: c.members.length,
+        winners: c.members.filter(function(m) { return m.label === 'winner' }).length,
+        losers: c.members.filter(function(m) { return m.label === 'loser' }).length,
+      }
+    }),
+    rof_unclusterable: rofResult.unclusterable.length,
+    fitp_unclusterable: fitpResult.unclusterable.length,
+  }
+}
