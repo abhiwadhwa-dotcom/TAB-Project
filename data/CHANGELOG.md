@@ -5,6 +5,28 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-10] — Beat Evaluator 5B-3 COMPLETE: FITP Phase 3b (depth enrichment) + Phase 3c (consolidation) done**
+
+Beat Evaluator session. Completed the final two phases of the 5B-3 FITP failure signature pipeline.
+
+**Phase 3b — Depth enrichment (72 agents, 0 errors):**
+- 3 depth checks per entry: A (cluster map delta — did the entry cite beats beyond the 3-quote cluster map seed?), B (sub-group stress test — do multi-script entries correctly account for structural variants?), C (structural fix actionability — can a writer answer the 3 who/what/cut questions from the fix alone?)
+- Results: 2/15 approved clean, 9/15 approved enriched (all STRUCTURAL FIX strengthened), 4/15 manually fixed post-quality-rejection
+- Dominant pattern: Check C failed most frequently — STRUCTURAL FIX sections were the weakest output of Phase 3a writing agents across both bases. Depth enrichment is structurally important for this section.
+- Manual fixes applied: altitude_collapse (2 beat-numbering contradictions exposed by enrichment), altitude_collapse_defeat_after_peak (RECOVERY WINDOW contaminated with foreign cluster content — "Kimberly's death" belonged to a different cluster), thread_overload (mirror beat ordering error: "follows" → "precedes"), PS_primary (beat 17 → beat 18 numbering error)
+- 2 entries retroactively received TEMPLATE NOTE (antagonist_pov_dominance, flashback_altitude_collapse) — omitted by Phase 3a writing agents
+
+**Phase 3c — Consolidation:**
+- All 15 FITP entries written into `failure_signatures.md`
+- All 26 ToC entries (11 ROF + 15 FITP) updated from ☐ to ☑
+- Document: 3,586 lines, 0 pending placeholders
+
+**Deferred to future session:** Cross-reference enrichment pass — RELATED FAILURES sections across all 26 entries reviewed and grounded after seeing the full document. Best done as a single sweep now that both bases are in one place.
+
+**5B-3 workstream status: COMPLETE** (both ROF and FITP). `failure_signatures.md` is tool-ready for Phase 3 (Mode 1) evaluation. Next: 5B-4 (PS failure signatures) or Phase 3 tool build, per plan.
+
+---
+
 **[2026-08-06 — addendum] — Beat Evaluator 5B-3: FIX SCOPE classification added to all ROF entries + architecture**
 
 Beat Evaluator session. Continued from ROF quality pass. Design discussion + implementation of FIX SCOPE — a new output field that tells writers the scope of intervention required (beat-level, arc-level, or concept-level) before they read the specific fix.

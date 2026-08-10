@@ -1,7 +1,7 @@
 # TAB Beat Evaluator — Architecture
 
-**Status:** Phase 2 IN PROGRESS — workstream 5B-1 (Q1 winner templates) COMPLETE: `winner_templates.md` 1984 lines, 7 ROF templates (A–G, 25 concepts) + 5 FITP templates + 2 variants (13 concepts). Remaining: 5B-2 (merge targets), 5B-3 (failure signatures), 5B-4 (PS patterns).
-**Last updated:** 2026-08-04
+**Status:** Phase 2 IN PROGRESS — 5B-1 COMPLETE (winner_templates.md, 2438 lines). 5B-2 COMPLETE (merge targets in winner_templates.md). 5B-3 COMPLETE (failure_signatures.md, 3586 lines, 26 entries: 11 ROF + 15 FITP). Remaining: 5B-4 (PS patterns). Next: 5B-4 or Phase 3 tool build.
+**Last updated:** 2026-08-10
 **Location:** `beat_evaluator/model/` — separate from Diagnostic Tool in `diagnostic/model/`
 
 **PHASE START RULE (LOCKED 2026-07-28):** Before starting any phase, show the user the complete
