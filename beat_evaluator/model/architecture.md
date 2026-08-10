@@ -1064,10 +1064,76 @@ note on what listener entry state the Q1 receives cold.
 
 **5B-5. Suggestion priority order**
 
-When a Q1 has multiple failure signatures, which does the tool surface first?
-Derives from Phase 2 clustering — which failures are root causes vs downstream effects.
+When Sub-step 2B Lookup 2 matches multiple failure signatures simultaneously, apply the following rules in sequence. Stop at the first rule that resolves the tie.
 
-*[Empty — derive in Phase 2]*
+---
+
+**Pre-rule — Cross-base disambiguation (routing error, not a priority question)**
+
+A writer always declares one base (ROF or FITP). ROF and FITP failure signatures are mutually exclusive routing paths — they never co-occur in the same evaluation. If the beat table appears to match patterns from both bases, re-check the declared base and route to that base's signatures only. This applies to all cross-base analogues: ROF `altitude_collapse` vs. FITP `altitude_collapse` and its sub-types; ROF `pure_victimhood` vs. FITP `pure_victimhood_opening` / `pure_victimhood_accumulated`. A cross-base apparent match is a routing error to correct, not a tie to resolve.
+
+---
+
+**Rule 1 — Sub-type beats parent**
+
+If both a specific sub-type and its parent signature are matched, drop the parent. Surface the sub-type only. The sub-type is a more precise diagnosis with a more targeted fix; the parent is implied.
+
+Confirmed sub-type / parent pairs:
+- `altitude_collapse_defeat_after_peak` matched → drop `altitude_collapse`
+- `altitude_collapse_servant_montage` matched → drop `altitude_collapse`
+- `flashback_altitude_collapse` matched → drop `altitude_collapse`
+
+If multiple sub-types of the same parent are matched simultaneously, treat them as independent co-occurring mechanisms and proceed to Rule 4.
+
+---
+
+**Rule 2 — Root cause beats downstream effect**
+
+If a confirmed root cause / downstream pair are both matched, surface the root cause as primary. Include a consequence note in the output: *"This failure produces a downstream [name] pattern — resolving the root cause typically resolves both."* Do not surface the downstream effect as a separate diagnosis.
+
+Confirmed pairs (root cause → downstream effect):
+- `power_destroyed` + `altitude_collapse` → primary: `power_destroyed`
+- `power_destroyed` + `grief_accumulation` → primary: `power_destroyed` *(diagnostic check: if there is no single acute break beat and the collapse is genuinely gradual across 5+ beats, route to `grief_accumulation` alone — not a co-occurrence)*
+- `pure_victimhood_opening` + `pure_victimhood_accumulated` → primary: `pure_victimhood_opening`
+- `midpoint_antagonist_interruption` + `altitude_collapse` → primary: `midpoint_antagonist_interruption`
+- `near_death_float` + `altitude_collapse_defeat_after_peak` → primary: `near_death_float`
+
+---
+
+**Rule 3 — Higher confidence beats lower confidence**
+
+When Rules 1 and 2 do not resolve the tie (failures are at equal scope and are not in a root/downstream relationship), a higher-confidence signature ranks above a lower-confidence one.
+
+Confidence tiers (from Section 5B):
+- 3+ confirming scripts → **Confirmed** — primary eligible
+- 2 scripts → **Provisional** — secondary, noted as provisional
+- 1 script → **Singleton** — surfaces last; always appended with *"PROVISIONAL — based on 1 script only"*
+
+A singleton is never primary when a confirmed or provisional signature is also matched.
+
+---
+
+**Rule 4 — Arc-level beats beat-level; earlier onset beats later**
+
+When failures are genuinely independent mechanisms at different scope levels, surface arc-level as primary. If both are arc-level, earlier onset (the stage at which the first deviation occurs) determines primary.
+
+Arc-level: failure spans or disrupts a full stage boundary (Opening, Midpoint, or Pre-merge)
+Beat-level: failure is localized to one specific beat or a 1–3 beat sequence
+
+**Exception — different Q1 dimensions:** When two failures address genuinely different dimensions of Q1 architecture (e.g., `thread_overload` addressing question specificity vs. `altitude_collapse` addressing emotional energy level; `structural_constraint_early` addressing thread dispersion vs. `grief_accumulation` addressing emotional numbness from repetition), they cannot be ranked against each other — fixing one does not fix the other. Surface both as **co-primary**, ordered by arc onset, with an explicit note: *"Two independent mechanisms detected — both require resolution. Start with [earlier-onset failure]."*
+
+---
+
+**Output format when multiple signatures survive the rules:**
+
+| Result after applying rules | Output format |
+|---|---|
+| One signature remaining | Full 6-part output |
+| Root cause + downstream pair | Root cause: full 6-part output. Downstream: 1-sentence consequence note only |
+| Two co-primary independent mechanisms | Both at full 6-part output, ordered by arc onset. Explicit note: "Two independent mechanisms — start with [first]" |
+| Singleton only (no confirmed/provisional match) | Full output with PROVISIONAL flag appended |
+
+Never surface three simultaneous primaries.
 
 ---
 
@@ -1167,14 +1233,26 @@ FIX SCOPE from Sub-step 2A is a diagnostic signal. When a failure signature is m
 
 ---
 
-#### Sub-step 2B — Pattern matching *(always second — runs regardless of 2A outcome)*
+#### Sub-step 2B — Pattern matching *(always second)*
 
-After all three stage boundaries are mapped in Sub-step 2A, run both lookups:
+After all three stage boundaries are mapped in Sub-step 2A, run the lookup that corresponds to 2A's result. The two lookups are path-conditional — they do not both apply to the same arc.
 
-1. **Winner template check** — does this arc's overall shape match a named winner template (5B-1)? Compare delivered states at each stage boundary against template requirements.
-2. **Failure signature check** — does the failure pattern identified in 2A match a named failure signature (5B-3)? Match the specific stage and state failure against the signature library.
+**If 2A passes (all stage boundaries delivered required states):**
+Run **Lookup 1 — Winner template check** only.
+Does the arc's overall shape match a named winner template (5B-1)? Compare delivered states at each stage boundary against template requirements. A novel arc that delivers all required states but matches no named template is still a clean pass — required states are base-level, not template-level.
 
-Both lookups always run. Neither replaces Sub-step 2A's trajectory diagnosis — they add named labels and corpus-validated fixes on top of it.
+**If 2A fails (one or more stage boundaries not delivered):**
+Run **Lookup 2 — Failure signature check** only.
+Does the failure pattern identified in 2A match a named BEAT PATTERN SIGNATURE in the failure signature library (5B-3)? Match the specific stage and state failure against the library.
+
+If a named failure signature is matched:
+→ Read the signature's **TEMPLATE NOTE** field. If it maps to a winner template, show where the submitted arc diverged from that template at the relevant stage boundary. This is not a separate lookup — the template reference is pre-written inside the matched failure signature entry.
+→ If the TEMPLATE NOTE indicates a concept-level failure with no applicable template, surface the failure diagnosis only. No template comparison.
+
+If no failure signature matches:
+→ Novel failure — custom diagnosis from Sub-step 2A is the complete output.
+
+Neither lookup replaces Sub-step 2A's trajectory diagnosis — they add named labels and corpus-validated fixes on top of it. When multiple failure signatures are matched in Lookup 2, apply the priority rules in **5B-5** to determine which is primary.
 
 | 2A result | 2B result | Output |
 |---|---|---|
