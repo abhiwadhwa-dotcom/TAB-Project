@@ -845,16 +845,49 @@ a thin entry produces generic feedback that a writer cannot act on.
 
 **5B-4. PS pattern library (winners + losers)**
 
-Synthesise PS move tables from all 62 winners AND compare against 60 loser PS extractions.
-Two outputs: (A) named PS winning patterns — what PS frames work and which Q1 template each
-pairs with; (B) named PS failure signatures — where loser PSes break the listener entry state
-and why. Same depth requirement as 5B-3 — a thin PS failure entry produces generic feedback
-a writer cannot act on.
+Synthesise PS move tables from 106 PS extractions (59 ROF + 47 FITP) to produce:
+(A) named PS winning patterns — how successful PSes are written, what listener exit state
+each delivers to the Q1 Opening stage entry, and which Q1 templates each is compatible with;
+(B) named PS failure signatures — where loser PSes break the listener exit state, how each
+damages the Q1 Opening stage arc, and how writers fix it. Same depth requirement as 5B-3 —
+thin entries produce generic feedback a writer cannot act on.
 
 **Data in:**
-- `beat_evaluator/data/ps_extractions/` — winner files (62) + loser files (60)
-- Winner patterns derive from winner extractions only
-- Failure signatures derive from loser extractions compared against winner patterns
+- `beat_evaluator/data/ps_extractions/` — 114 PS extraction JSONs; 106 in scope (59 ROF + 47 FITP); 8 extended_rof/mating_ball set aside — insufficient for pattern derivation
+- `beat_evaluator/data/beat_tables/` — matched beat table JSONs for beat 1 + Opening stage beat verification
+- `beat_evaluator/model/winner_templates.md` — Opening stage LISTENER ENTRY STATE, PROGRESSION, and EXIT fields pre-extracted verbatim and injected into depth agent prompts
+- Winner/loser label: CPI from `inventory.json` — median CPI per base as threshold
+
+**Clustering approach — LOCKED 2026-08-11:**
+
+Base-separate (ROF first, FITP second). Within each base, winners and losers clustered together — the failure signature IS the deviation from the winning pattern; clustering them together surfaces the contrast directly.
+
+Primary clustering dimension: **PS exit state** — what emotional posture and active question the listener carries into Q1 beat 1. Group scripts whose final move `listener_state` field describes the same posture and question. Do not group by POV or first-line hook type — those are secondary observations after exit state groups are formed.
+
+Secondary dimensions (checked within each exit state group):
+1. Q1 Opening stage compatibility — verified against beat table beat 1 + Opening stage beats
+2. First-line hook type — drop-inside / immunity-opener / grief-accumulation / paradox / crisis
+3. Question trajectory — open arc (winner) / pre-resolved arc / over-elaborated arc
+4. Base alignment — does the emotional promise match the base's merge point
+
+Note: If loser scripts in a cluster all have structurally sound PSes (no move breaks the exit state), do NOT write a failure signature for that cluster. Flag `ps_structurally_sound: true` in the cluster map and write: "Losers in this cluster appear to have structurally sound PSes — failure appears to be Q1-side. Winner pattern entry only."
+
+**Five writing rules — LOCKED 2026-08-11:**
+
+Derived from reading 22 PSes across both bases. Embedded in WRITING GUIDANCE (winner patterns) and THE FIX (failure signatures) — not a separate document. Each rule maps to a specific failure type.
+
+- **Rule 1 — Drop inside, not outside:** First line drops listener mid-thought / mid-scene, not establishing context from outside.
+- **Rule 2 — Deepen, don't explain:** Setup makes the gap MORE impossible — never starts bridging toward resolution.
+- **Rule 3 — Open and maintain:** Central question opens in move 1, stays open at Q1 entry. Never answered inside the PS.
+- **Rule 4 — Watch-for final line:** Last line installs a specific moment to watch for — not a declaration, not a rhetorical question.
+- **Rule 5 — The gap rule (overarching):** PS is setup half; Q1 is payoff half. Closing the gap inside the PS is the root cause of every failure type.
+
+**Pre-computation requirement — MANDATORY before workflow launch:**
+
+Phase 1 and Phase 2 agents must NOT read raw source files individually. Pre-computation scripts build consolidated input files locally before any workflow runs. Agents read one file → use ~1-3 tool calls for reading, leaving ~17-19 for analysis and writing.
+
+- Phase 1: `beat_evaluator/workflows/5b4_precompute_phase1.py` → `beat_evaluator/data/5b4_rof_agent_input.json` and `beat_evaluator/data/5b4_fitp_agent_input.json`
+- Phase 2: `beat_evaluator/workflows/5b4_precompute_phase2.py` → `beat_evaluator/data/5b4_[base]_cluster_input_[id].json` per cluster (runs after Phase 1 cluster maps are reviewed and approved)
 
 **PS extraction format — LOCKED 2026-07-29**
 
@@ -908,7 +941,7 @@ final row.
 
 ---
 
-**Output per pattern (derived from the move tables across all 62 winners):**
+**Output per winner pattern — LOCKED 2026-08-11:**
 
 Each named PS pattern entry must contain:
 
@@ -916,48 +949,63 @@ Each named PS pattern entry must contain:
 PS Pattern — [Name]
 
 WHAT THIS PATTERN IS
-Full paragraph (3-4 sentences) explaining the psychological mechanism. Not the label
-but why this specific sequence of moves creates the specific listener entry state it
-does. What is the pattern doing that other patterns don't?
+Full paragraph (4 sentences) explaining the psychological mechanism. Not the label
+but why this specific sequence of moves creates this specific exit state. What is
+this pattern doing that other patterns don't?
 
-MOVE SEQUENCE
-The sequence of move types that define this pattern — with the POV of each move,
-the question each opens or maintains, and the cumulative effect. Not a restatement
-of one script's moves but the abstracted sequence that appears across multiple scripts
-using this pattern. 
+FIRST LINE TYPE
+What the opening move establishes and why it drops the listener inside rather than
+outside. Which of the five writing rules it applies. 2-3 sentences.
 
-LISTENER ENTRY STATE DELIVERED
-Full detailed description of the emotional posture this pattern delivers to the Q1.
-What the listener believes, what they wonder, what they are watching for. Specific
-enough that you can check whether a writer's submitted PS is delivering this state
-or not. 4-5 sentences.
+HOW IT BUILDS
+How the middle moves deepen the impossibility without explaining the resolution.
+Question trajectory: what opens in move 1, how it deepens without closing, what
+remains open at Q1 entry. 3-4 sentences.
+
+FINAL LINE DELIVERY
+What the last line does — the specific watch-for moment it installs, and why that
+creates directed forward lean rather than passive curiosity. 2-3 sentences.
+
+PS EXIT STATE
+The exact listener posture entering Q1 beat 1. What question is active, what the
+listener believes vs still wonders, what they are watching for. 5 sentences minimum.
+This is the most important field — never write it as a label.
+
+Q1 COMPATIBILITY (OPENING STAGE)
+
+  Beat 1 check: Does beat 1 immediately pick up the active question the PS delivered?
+  What beat 1 assumes the listener is holding vs what this PS actually delivers.
+  2-3 sentences.
+
+  Opening stage arc check: What the Opening stage exit requires (quote verbatim from
+  winner_templates.md). Whether this PS exit state points toward that exit — or why
+  a deviation from this pattern fails to reach it. 3-4 sentences.
 
 CHARACTER ENTRY STATE COMPATIBLE
-What character state at Q1 beat 1 is consistent with this PS pattern — and what would
-constitute a continuity break? E.g.: "This PS pattern implies Talia in a state of
-endurance with hidden pride; a Q1 beat 1 showing her in terror or warmth would break
-continuity." This is a consistency gate, not a requirement — character entry state is
-sourced from Q1 beat 1 (underlying_emotion), not from the PS. The PS must not
-contradict it. 2-3 sentences.
+What character state at Q1 beat 1 is consistent with this PS pattern — and what
+constitutes a continuity break. 2-3 sentences.
+
+BASE ALIGNMENT
+Which base(s) this pattern is compatible with, why, and what breaks if used with the
+other base. 2-3 sentences.
 
 WHY THIS PATTERN WORKS
-The underlying psychological principle — why this sequence of POV choices and
-question-opening moves creates forward-lean urgency rather than passive observation.
-What would happen if the order were reversed or a move were changed.
+The underlying psychological principle — why this sequence creates forward-lean urgency
+rather than passive observation. What breaks if order changes or a move is altered.
+3-4 sentences.
 
-Q1 TEMPLATE PAIRING
-Which Q1 template(s) this PS pattern is confirmed to pair with, and why — what the
-PS establishes that the Q1's first beat depends on being true. What happens to the
-arc when this PS is paired with a mismatched Q1 template.
-
-EXEMPLAR SCRIPTS
-[Code — CPI — one sentence on what specifically this script's PS demonstrates about
-the pattern]
+WRITING GUIDANCE
+Construction instruction, second person. Which of the five rules apply here, what the
+first line must establish, how the setup must move, what the final line must withhold.
+Concrete enough to check move by move. 4-5 sentences.
 
 LOSING CONTRAST
-The PS pattern that superficially resembles this one but fails — what the surface
-difference is, what the mechanism difference is, and what the listener state difference
-is at the end.
+The superficially similar pattern that delivers the wrong exit state. Surface
+difference, mechanism difference, exit state difference at Q1 entry. 3-4 sentences.
+
+EXEMPLAR SCRIPTS
+[Code — CPI — one sentence on what this script's PS specifically demonstrates about
+the pattern]
 ```
 
 Mode 3 uses this library to generate a PS alongside the Q1 — writer gets both, aligned.
@@ -965,7 +1013,7 @@ The tool selects the PS pattern matched to the Q1 template; writer can override.
 
 ---
 
-**Output per PS failure signature (derived from loser PS extractions vs winner patterns):**
+**Output per PS failure signature — LOCKED 2026-08-11:**
 
 Each named PS failure signature entry must contain:
 
@@ -973,90 +1021,69 @@ Each named PS failure signature entry must contain:
 PS Failure Signature — [Name]
 
 WHAT THIS FAILURE IS
-Full paragraph (3-4 sentences) explaining exactly what pattern of PS moves creates
-this failure. Not the label but the psychological mechanism — why does this specific
-sequence of moves deliver the wrong listener entry state? What is the writer usually
-trying to achieve with this PS approach, and why does it produce the opposite effect?
-Detailed enough that a writer recognises their own PS in this description.
+Full paragraph (4 sentences). Psychological mechanism — why this sequence delivers
+the wrong exit state. What the writer was trying to achieve and why it produces the
+opposite effect. Detailed enough that a writer recognises their own PS.
 
 EARLY WARNING SIGNAL
-What do the first 1-2 moves of the PS look like that signal this failure is already
-developing — before the break move arrives? What specific patterns should the tool
-watch for that indicate this failure is coming? Concrete move-level descriptions, not
-abstract labels. 3-4 sentences minimum. The tool uses this to flag the PS before the
-writer has written the Q1.
+What the first 1-2 moves look like when this failure is already developing — before
+the break move arrives. Concrete move-level descriptions. 3-4 sentences. The tool
+uses this to flag the PS before the writer has written any Q1.
 
 WHICH MOVE BREAKS IT
 
-Move type / position: [Which move in the PS sequence breaks the entry state]
-What the move is doing: [Specific description of the move's content and what the
-writer intended it to achieve]
-What it actually does to the listener: Full explanation of the listener-side mechanism of damage. What was the listener holding going into this move, what does this move do to that state, and why can't the remaining PS moves recover from it even if they try? 4-5 sentences minimum.
+  Move type / position: [which move in the PS sequence breaks the exit state]
+  What the move is doing: [what the writer intended]
+  What it actually does to the listener: Full mechanism of damage — what the listener
+  was holding going into this move, what this move does to that state, and why
+  remaining PS moves cannot recover even if they try. 4-5 sentences minimum.
 
-What it implies about the character state at Q1 entry: Does this move leave the character implied in a specific emotional state that would contradict a healthy Q1 beat 1 underlying_emotion? If yes — describe the contradiction: what state does the PS imply the character is in, and what state would Q1 beat 1 typically need instead. If this failure is purely a listener failure with no character state implication, write "Character state: no contradiction — Q1 beat 1 character state is unconstrained by this PS failure." 2-3 sentences.
+WRONG EXIT STATE DELIVERED
+The exact listener posture delivered to Q1 beat 1 — the incorrect handoff. What
+question is active (or absent), what the listener believes vs needs to still wonder,
+what is missing that the Opening stage requires. 4 sentences.
 
-LISTENER STATE CHAIN THROUGH PS
+Q1 OPENING STAGE DAMAGE
 
-After move 1: [What state the listener is in after the first PS move — specifically,
-what question is open or closed. 2 sentences.]
+  Beat 1 check: What beat 1 assumes the listener is holding vs what the listener is
+  actually holding. Why that mismatch means beat 1 is working against the wrong
+  posture from its first moment. 2-3 sentences.
 
-At the break: [What shifts and the precise mechanism — not just "listener loses
-interest" but what specifically changed, what question closed prematurely, and why
-this particular move caused it. 3-4 sentences.]
+  Opening stage arc check: What the Opening stage exit requires (quote verbatim from
+  winner_templates.md). Why the wrong exit state means the listener cannot reach that
+  exit — what trajectory the wrong exit state implies and why it diverges from what
+  the Opening stage needs to build toward. 3-4 sentences.
 
-At Q1 entry: [The exact state the listener arrives at the Q1's first beat with —
-not a label but a full concrete description of what they are holding, what they are
-NOT holding, and why this entry state means the Q1 is already working against the
-wrong listener posture. 3-4 sentences.]
+BASE MISALIGNMENT (if applicable)
+Whether the exit state is also incompatible with the base's merge point, and why.
+If not implicated: "Base alignment: not implicated — failure is listener exit state
+only, not base compatibility."
+
+THE FIX
+Which of the five writing rules this failure violates. What the writer should change —
+which specific move to rewrite and what it should do instead. Second person, specific
+to this failure type, not generic. 3 sentences.
 
 CHARACTER STATE IMPLIED AT Q1 ENTRY
-What character state does this PS pattern leave implied at the threshold of Q1 beat 1?
-Is this implied character state consistent with what a healthy Q1 beat 1 would establish?
-If the PS implies a character state that contradicts what Q1 beat 1 needs (e.g., PS ends
-with Talia in terror; Q1 beat 1 typically shows her in resigned endurance) — describe
-the continuity break explicitly: what the PS implies vs. what Q1 beat 1 requires. If
-this failure creates no character state contradiction and any Q1 beat 1 is compatible,
-write: "Character state: no constraint — Q1 beat 1 character state is unconstrained by
-this PS exit." 2-3 sentences.
-
-WHY THIS ENTRY STATE DAMAGES THE Q1
-Detailed paragraph connecting the wrong listener entry state to the Q1's first beat.
-What does the Q1's first beat assume the listener is holding? What is the listener
-actually holding instead? Why does that mismatch mean the Q1 has to work harder or
-fails to build the arc it needs to build? 4-5 sentences. This is what the tool
-explains to the writer — must be specific enough that a writer who has never read
-the corpus understands exactly what went wrong before the Q1 even started.
-
-HOW THE TOOL EXPLAINS THIS TO THE WRITER
-The exact framing the tool uses — plain language, no jargon, no corpus references the
-writer wouldn't know. Specific enough that a writer knows exactly which PS move broke
-their listener entry state and why changing it will change what the listener brings to
-the Q1's first beat. 2-3 sentences of example language the tool would actually output.
+What character state does this PS pattern leave implied at Q1 beat 1? Consistent with
+what a healthy Q1 beat 1 establishes, or a contradiction? If no contradiction: "Character
+state: no constraint — Q1 beat 1 character state is unconstrained by this PS exit."
+2-3 sentences.
 
 SCRIPTS + EVIDENCE
 [Code — CPI — specific moves that triggered this failure, described precisely so the
-pattern is recognisable. Not just "the PS fails" but "Move 2 in RCPI5564 names
-Talia's wolf power directly — 'everyone knew she would be special' — closing the
-central question before the Q1 begins. The Q1 spends 18 beats trying to re-open a
-question the listener already considers answered ($9.21)."]
-
-STRUCTURAL FIX
-Can this failure be fixed by reordering or pruning the writer's existing PS moves?
-If yes: describe the specific fix — which move changes, what gets removed, and why
-that restores the entry state.
-If no: explain why the fix requires a different move type entirely — and what it
-needs to achieve, not what it should say (content is Mode 3).
+pattern is recognisable. Not just "the PS fails" but which move, what it said, what
+it closed prematurely, and what the Q1 then had to work against.]
 
 RELATED FAILURES
-Which other PS failure signatures does this one resemble or co-occur with? When both
-are present, which is the root cause? Which Q1 failure signatures (from 5B-3) does
-this PS failure tend to compound downstream? Cross-reference by name.
+Which other PS failure signatures does this resemble or co-occur with? Which Q1
+failure signatures (from 5B-3) does this PS failure tend to compound downstream?
+Cross-reference by name.
 ```
 
-**PS extraction scope:** 62 winner extractions + 60 loser extractions in
-`beat_evaluator/data/ps_extractions/`. Winner patterns and loser failure signatures
-derive from this data. If AN = Base (no PS used), record as "Base (no PS)" with a
-note on what listener entry state the Q1 receives cold.
+**PS extraction scope:** 59 ROF + 47 FITP = 106 scripts in scope. 8 extended_rof/mating_ball
+scripts noted in ToC as "insufficient data — manual review." If AN = Base (no PS used),
+record as "Base (no PS)" with a note on what listener entry state the Q1 receives cold.
 
 *[Empty — derive in Phase 2]*
 
