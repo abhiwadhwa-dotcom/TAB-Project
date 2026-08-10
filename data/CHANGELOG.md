@@ -5,6 +5,41 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-10 — session 2] — Beat Evaluator: cross-reference enrichment + 5B-5 priority order + Sub-step 2B clarification**
+
+Beat Evaluator session. Three completed items, all pre-tool-build gaps.
+
+**Cross-reference enrichment pass (failure_signatures.md):**
+- All 26 RELATED FAILURES sections reviewed and upgraded to 4-part quality standard: shared mechanism → distinguishing mechanism → diagnostic question → fix implication
+- 13 targeted edits across Group A (3 entries: unnamed pattern references named), Group B (2 entries: cross-base ROF parent added to FITP pure_victimhood variants), Group C (8 FITP singletons: "PROVISIONAL" placeholders replaced with pattern-level analogues)
+- Commit: `2cbe9df`
+
+**Sub-step 2B clarification (architecture.md):**
+- "Both lookups always run" replaced with explicit path-conditional structure: 2A pass → Lookup 1 (winner template only); 2A fail → Lookup 2 (failure signature) + TEMPLATE NOTE for template context
+- Eliminates ambiguity about what Lookup 1 does on a failing arc — Lookup 1 is meaningful only in the passing path
+- Commit: `104f28a`
+
+**5B-5 — Suggestion priority order (architecture.md, was empty):**
+- Pre-rule: cross-base disambiguation (routing error, not a priority question)
+- Rule 1: sub-type beats parent — drop altitude_collapse when a confirmed sub-type is matched
+- Rule 2: root cause beats downstream — 5 confirmed root cause/downstream pairs with diagnostic checks
+- Rule 3: confidence tier — singleton never primary when confirmed signature also matched
+- Rule 4: arc-level beats beat-level — co-primary exception for genuinely different Q1 dimensions (thread_overload + altitude_collapse; structural_constraint_early + grief_accumulation)
+- Output format table for all co-occurrence scenarios
+- Commit: `104f28a`
+
+**Gap status update:**
+- Gap 5 (base detection): resolved by design decision (base = required input)
+- Gap 3 (matching logic): resolved — 5B-5 + Sub-step 2B path-conditional
+- Gap 4 (template mapping): resolved by architecture decision — hybrid LLM + deterministic rules; TEMPLATE NOTE + winner_templates.md sufficient for LLM-based matching; structured JSON only needed for deterministic matching (which the semantic nature of beat pattern matching rules out)
+- Gaps 1 (singleton confidence) + 2 (PS signatures / 5B-4): remain; both non-blocking
+
+**Architecture decision locked:** Tool is hybrid — LLM layer for semantic interpretation (trajectory analysis, pattern matching), deterministic layer for post-match logic (5B-5 priority rules, output formatting, confidence tiers).
+
+**Next session: 5B-4 — PS failure signatures** (same 3-phase pipeline as 5B-3; PS extraction data exists — 114 extractions done).
+
+---
+
 **[2026-08-10] — Beat Evaluator 5B-3 COMPLETE: FITP Phase 3b (depth enrichment) + Phase 3c (consolidation) done**
 
 Beat Evaluator session. Completed the final two phases of the 5B-3 FITP failure signature pipeline.
