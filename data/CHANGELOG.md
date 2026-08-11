@@ -5,6 +5,44 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-11] — Beat Evaluator: 5B-4 PS Pattern Library COMPLETE — Phase 2 COMPLETE**
+
+Beat Evaluator session. 5B-4 PS pattern library Phase 2 complete. Phase 2 (all four workstreams) is now fully done.
+
+**5B-4 Phase 2 — Depth writing (12 agents, one per cluster):**
+- All 12 cluster input files pre-computed (5b4_precompute_phase2.py) with full PS verbatim text + Q1 Opening stage arc sections
+- 12 agents ran in parallel; each re-verified ps_structurally_sound from verbatim PS text before writing entries
+- **4 ps_structurally_sound corrections total** (2 manual before Phase 2, 2 from Phase 2 DISAGREES):
+  - RW5: True→False (manual) — central question closed mid-arc; payoff revealed inside PS
+  - FW3: True→False (manual) — losers confirm cosmic selection inside PS; winners only allude
+  - RW4: True→False (Phase 2 DISAGREES) — gap rule violated; losers deliver the reversal event or recognition as completed fact inside PS; winners pre-declare destination category only, withhold all mechanism
+  - FW1: True→False (Phase 2 DISAGREES) — drop-inside rule violated; both losers open from outside Damon's perspective (fairy tale narrator / Talia POV) rather than inside his world; losers also explain rather than deepen and close with declarations rather than watch-for moments
+- Field audit: all 12 winner patterns + 5 failure signatures passed (zero [INCOMPLETE] fields)
+- Commit: `5611030`
+
+**Consolidation:**
+- 12 PS winner patterns (7 ROF: RW1–RW7 + 5 FITP: FW1–FW5) appended to winner_templates.md (3,160 lines total)
+- 5 PS failure signatures (RW4, RW5, FW1, FW3, FW5) appended to failure_signatures.md (3,946 lines total)
+- 7 clusters with ps_structurally_sound=True: no failure signature needed (loser failures Q1-side)
+- ToC updated in both model files
+- Commit: `5611030`
+
+**Architecture.md updated:** Status line updated to Phase 2 COMPLETE.
+
+**Key structural rule established this session (permanent, 2026-08-11):**
+Five PS writing rules are now LOCKED by description (not number) for all entries in winner_templates.md and failure_signatures.md. In entries: referenced by description only, never by rule number. Rules appear only in WRITING GUIDANCE (winner patterns) and THE FIX (failure signatures). All other content uses listener-experience language.
+
+**Rules (locked names):**
+1. Drop inside, not outside — first line drops listener mid-scene
+2. Deepen, don't explain — each move makes gap MORE impossible
+3. Open and maintain — central question stays open at Q1 entry
+4. Watch-for final line — last line installs a moment to watch for
+5. The gap rule (overarching) — PS is setup half; Q1 is payoff half; closing the gap inside PS = root failure
+
+**Phase 2 status: COMPLETE.** All four workstreams done: 5B-1 (Q1 winner templates), 5B-2 (merge targets), 5B-3 (Q1 failure signatures), 5B-4 (PS patterns). Next session: Phase 3 tool build.
+
+---
+
 **[2026-08-10 — session 2] — Beat Evaluator: cross-reference enrichment + 5B-5 priority order + Sub-step 2B clarification**
 
 Beat Evaluator session. Three completed items, all pre-tool-build gaps.
