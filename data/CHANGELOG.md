@@ -5,6 +5,28 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-11 — session 6] — Beat Evaluator: 19 wrong hospital references fixed in non-core sections across 5 FITP clusters**
+
+Beat Evaluator session. Session 5 corrected all 6 merge-sensitive sections per cluster. This session found and corrected wrong "FITP hospital" references that remained in non-core sections: WHAT THIS FAILURE IS, WHERE IT BREAKS, LISTENER STATE CHAIN Compounding, BEAT PATTERN SIGNATURE, STRUCTURAL FIX, FIX SCOPE, SCRIPTS + EVIDENCE, PS CONTRIBUTION, RELATED FAILURES.
+
+**PROBLEM FIXED:**
+
+After session 5's merge point corrections, 19 stale "hospital" references remained in non-core sections of 5 clusters, all of which target FITP-D or FITP-F/G (not FITP-A):
+
+- `altitude_collapse_defeat_after_peak` (FITP-D + FITP-F/G): 6 fixes in WHAT THIS FAILURE IS, WHERE IT BREAKS, LISTENER STATE CHAIN Compounding, STRUCTURAL FIX × 2
+- `thread_overload` (FITP-D): 3 fixes in WHAT THIS FAILURE IS × 2 + RELATED FAILURES
+- `power_destroyed` (FITP-D): 3 fixes in BEAT PATTERN SIGNATURE, STRUCTURAL FIX × 2
+- `flashback_altitude_collapse` (FITP-F/G): 4 fixes in FIX SCOPE, SCRIPTS + EVIDENCE × 2, STRUCTURAL FIX
+- `antagonist_pov_dominance` (FITP-F/G): 3 fixes in WHAT THIS FAILURE IS × 2, PS CONTRIBUTION
+
+Wrong references replaced with correct FITP-D language (dungeon threshold past midnight, Sylvie's threshold-ambush naming mechanism) or FITP-F/G language (ordinary task-completion approach, suite door, dread-irony witness position) as appropriate.
+
+**COMMIT:** `53fa64a`
+
+**Verification:** Final awk scan confirmed no remaining wrong hospital claims in merge-point-sensitive contexts across all non-FITP-A clusters.
+
+---
+
 **[2026-08-11 — session 5] — Beat Evaluator: All 15 FITP failure cluster merge points corrected**
 
 Beat Evaluator session. All 15 FITP failure cluster entries in `failure_signatures.md` now reference their correct merge point (FITP-A/D/E/F/G) in all 6 merge-sensitive sections.
