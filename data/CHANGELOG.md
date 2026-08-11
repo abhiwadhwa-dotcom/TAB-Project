@@ -5,6 +5,29 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-11 — session 2] — Beat Evaluator: PS routing layer — tool-build pre-work complete**
+
+Beat Evaluator session. Pre-tool-build gaps resolved. Phase 3 (tool build) can now begin.
+
+**DETECTION SIGNALS added to all 12 PS patterns (winner_templates.md):**
+- Each PS pattern entry now has a DETECTION SIGNALS field: 4-5 bullet points specifying the concrete signals a tool agent uses to match a submitted PS to this cluster
+- Each entry also has an explicit Disambiguation note for similar-looking cluster pairs (RW4 vs RW7, RW5 vs RW6, FW1 vs FW3, etc.)
+- Commit: `35a1a9b`
+
+**ps_q1_mapping.md (new file) — tool routing reference:**
+- Section 1: PS pattern → Q1 template compatibility table (all 12 patterns × compatible/incompatible Q1 templates with reasons)
+- Section 2: 5-rule standalone diagnostic — universal fallback for any submitted PS; check order (drop-inside → open-and-maintain → deepen-don't-explain → watch-for final line → gap rule); failure indicators and fix guidance per rule
+- Section 3: "No match" routing — 3 sub-paths: (A) no match + all rules pass → novel winner pattern; (B) no match + rule violations → 5-rule diagnostic IS the diagnosis; (C) ambiguous match → partial note + 5-rule as primary
+- Section 4: Tool build notes for Gaps 2 (disambiguation), 4 (5-rule diagnostic), 5 (FW5 provisional routing)
+- Section 5: Architecture.md reference links
+- Commit: `35a1a9b`
+
+**Architecture.md updated:** Section 6 documents 5-step PS evaluation routing with file references; no-match sub-paths documented; PS→Q1 compatibility mechanism marked resolved.
+
+**Pre-tool-build status: all gaps resolved or documented.**
+
+---
+
 **[2026-08-11] — Beat Evaluator: 5B-4 PS Pattern Library COMPLETE — Phase 2 COMPLETE**
 
 Beat Evaluator session. 5B-4 PS pattern library Phase 2 complete. Phase 2 (all four workstreams) is now fully done.
