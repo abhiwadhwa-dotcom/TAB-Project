@@ -5,6 +5,38 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-11 — session 3] — Beat Evaluator: Document quality audit — fabricated base scenes removed**
+
+Beat Evaluator session. Full audit of `failure_signatures.md` and `winner_templates.md` completed. All fabricated base scene references removed and incorrect cross-base content corrected.
+
+**ROOT CAUSE IDENTIFIED:**
+Synthesis agents (Phase 2, 5B-3) fabricated a scene "Damon sits beside Talia in the hospital" that does not exist in either base:
+- In FITP: Talia wakes ALONE in hospital; Damon is shown in a SEPARATE intercut (Pack Alley exterior), never in the hospital room
+- ROF-I (attic encounter — "Let me prove it to you") is the only scene where Damon sits beside Talia, and it applies only to 2 ROF scripts
+
+Agents also placed ROF towel errand content (ROF-D: Anna assigns Talia to deliver towels to Damon's room; Talia's prayer "Please don't let him be in his room") in multiple FITP failure signature entries where it does not apply.
+
+**DOCUMENTS CORRECTED:**
+
+`failure_signatures.md` — 31 targeted edits across 13 failure signature entries:
+- Removed "Damon sitting beside Talia in the hospital" from: altitude_collapse, near_death_float, violence_saturation, antagonist_pov_dominance, altitude_collapse_servant_montage, midpoint_antagonist_interruption, PS_primary, FITP Hospital seed entries
+- Removed ROF towel errand from FITP entries: pure_victimhood_opening, altitude_collapse_grateful_retreat, thread_overload, pure_victimhood_accumulated, self_cancellation, antagonist_pov_dominance, flashback_altitude_collapse
+- Removed ROF prayer "Please don't let him be in his room" from FITP entries, replacing with correct FITP hospital thought "I have to leave before the Alpha finds me"
+- Corrected merge point descriptions where entries had FITP-D (Sylvie) merge but WHY sections described FITP-Hospital as if Damon was present
+
+`winner_templates.md` — 6 edits to FITP Hospital merge target section:
+- Removed "Luna Layla assigning her to deliver fresh towels to Alpha Damon's room" from base continuation description
+- Removed ROF prayer "Please don't let him be in his room" from FITP context
+- Replaced with correct FITP base sequence: Sylvie first contact → servant life → delegation week → suite encounter
+
+**GROUND TRUTH REFERENCE:** `beat_evaluator/model/base_scene_map.md` — verified directly from original base scripts (Google Drive, 2026-08-11). This file is the canonical authority for base scene content.
+
+**AGENT ACCURACY RULES (CLAUDE.md) APPLY:** The three agent accuracy rules (character-action grounding, cross-entry reference anchoring, character-action final audit) added 2026-08-01 would have prevented these errors if applied. All future synthesis agents working on FITP failure entries must receive the verbatim FITP base text before writing.
+
+**Commit:** `2df77e4`
+
+---
+
 **[2026-08-11 — session 2] — Beat Evaluator: PS routing layer — tool-build pre-work complete**
 
 Beat Evaluator session. Pre-tool-build gaps resolved. Phase 3 (tool build) can now begin.
