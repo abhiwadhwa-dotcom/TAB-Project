@@ -39,9 +39,9 @@
       "cluster_name": "Vindication Pre-Declared Reversal",
       "dominant_hook_type": "mixed",
       "question_trajectory": "pre_resolved",
-      "ps_structurally_sound": true,
-      "ps_structurally_sound_reason": "Outcome pre-declaration appears equally in winner and loser exits; loser exits do not look systematically worse and failures appear Q1-side.",
-      "failure_rule_violated": "",
+      "ps_structurally_sound": false,
+      "ps_structurally_sound_reason": "Phase 2 agent re-verified from verbatim PS text: losers systematically deliver the central reversal event, mate recognition, or transformation mechanism inside the PS itself (RCPI3223 burning + confirmed arrival; RCPI6414 'his wolf howled, mate' + identity confirmation; RCPI1865 betrayal-to-queendom arc named; RCPI2201 'the world would burn' prophecy; RCPI3487 Alpha as comprehensive solution declared). Winners pre-declare only the destination category (vindication is coming) and withhold all mechanism — Phase 1 agent saw only exit summaries and missed this structural distinction.",
+      "failure_rule_violated": "Rule 5 — gap closed inside PS; losers deliver the reversal event or recognition as a completed fact, removing the forward-lean question the PS was supposed to install; Rule 3 — central question (how does vindication arrive?) partially or fully answered inside the PS",
       "brief_note": "Listener travels from humiliation through a cosmic reversal that pre-declares triumph. Outcome is known; mechanism is open. The question is process only: how does vindication arrive, not whether it will.",
       "member_codes": ["RCPI1865", "RCPI2064", "RCPI2201", "RCPI2470", "RCPI3223", "RCPI3411", "RCPI3487", "RCPI3676", "RCPI6176", "RCPI6414"]
     },

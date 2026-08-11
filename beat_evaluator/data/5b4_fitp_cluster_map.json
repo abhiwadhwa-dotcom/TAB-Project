@@ -6,9 +6,9 @@
       "cluster_name": "Untameable Alpha Fate-Bound",
       "dominant_hook_type": "immunity_opener",
       "question_trajectory": "open_arc",
-      "ps_structurally_sound": true,
-      "ps_structurally_sound_reason": "Loser PSes maintain the immunity paradox fully open; failure is in Q1 content, not PS architecture.",
-      "failure_rule_violated": "",
+      "ps_structurally_sound": false,
+      "ps_structurally_sound_reason": "Phase 2 agent re-verified from verbatim PS text: both loser PSes (RCPI4042, RCPI5430) commit three systematic failures absent in all 7 winners — (1) open from outside Damon's perspective (fairy tale narrator frame or Talia's POV) rather than from inside his world; (2) explain the obstacle mechanism rather than deepening the impossibility; (3) close with arc declarations ('little did he know', identity revealed in move 1) rather than watch-for moments. Phase 1 agent saw only exit state summaries and missed these structural breaks in the verbatim text.",
+      "failure_rule_violated": "Rule 1 — drop inside violated; both losers open from outside Damon's experience, positioning the listener as observer receiving summary rather than witness inside his world; Rule 2 — explain rather than deepen; Rule 4 — declarations rather than watch-for final lines",
       "brief_note": "Damon's absolute immunity established; fate designates the most powerless girl as his mate. Listener enters from his vantage watching for the moment resistance becomes impossible. Paradox of untameable and powerless is the engine.",
       "member_codes": [
         "RCPI3793",
