@@ -2487,6 +2487,15 @@ A confirmed correct arrival — forward-lean question live, Talia in ordinary en
 
 ### PS PATTERN — Latent Omen Power Frame
 
+**DETECTION SIGNALS**
+- Move 1: infant or newborn abandoned to death or predators — a birth or abandonment scene at the world's lowest edge
+- Survival mechanism: apex predators defer instinctively — not through mercy or rescue, but through recognition they had no choice about
+- Possible POV collapse: narration begins in third person and snaps to first person mid-sentence ("she survived — I survived")
+- The surviving fact is named as an OMEN or PROPHECY — a sign of something approaching, never a specific promise
+- Listener exit question is "what IS she?" (nature/identity) — not "will she survive?" or "will she be loved?"
+
+*Disambiguation: distinguished from RW7 (Listener Above Both Characters) — RW1 installs awe-dread about Talia's unknown nature; RW7 installs dramatic irony where two characters are simultaneously wrong about each other. In RW1 the listener's question is cosmological; in RW7 it is situational.*
+
 **WHAT THIS PATTERN IS**
 
 The Latent Omen Power Frame drops the listener into a founding myth of extreme abandonment and rescues them from victim-sympathy before the PS ends. The psychological engine is a two-step identity reframe: Move 1 establishes Talia as a dead or dying infant discarded at the world's lowest edge — protective instinct fires before the listener understands who they are listening to. Move 2 then strips that victim frame and replaces it with something colder and more threatening: she survived not through grace or mercy but through instinctive recognition by predators who had no real choice, as in RCPI2173 and RCPI2174 — "The Wolves never chose me at all; they let me live because even monsters knew better than to abandon a powerful omen." What this pattern produces that others do not is an exit state of awe-dread rather than protective sympathy — the listener ends the PS not asking "will she be alright?" but "what is she, and what does her survival mean for everyone around her?" In RCPI2173 and RCPI2174, this is achieved through a mid-sentence POV ambush that makes the listener discover mid-image that they are hearing a founding myth from the protagonist's own mouth.
@@ -2565,6 +2574,15 @@ The superficially similar pattern that delivers the wrong exit state is the pres
 
 ### PS PATTERN — Severed Starcrossed Bond
 
+**DETECTION SIGNALS**
+- Prior-life, past-existence, or prior-relationship framing — "we were everything to each other" before now
+- The bond was deliberately severed: betrayal, curse, memory erasure, or external force broke what existed
+- Both characters are alive in the present but carry no memory of the prior bond
+- Listener is the ONLY consciousness holding knowledge of what was lost — neither character knows
+- Listener exit: watching for restoration of a severed bond — forward question is "will they find what they had?" not "will they meet?"
+
+*Disambiguation: distinguished from RW5 (Alpha Seeking Pre-Contact) — RW2's seeking is driven by a lost bond from a prior existence, not a biological compulsion in the current timeline. In RW5 the seeking is a current-timeline urgency; in RW2 it is a restoration question across a break in memory or existence.*
+
 **WHAT THIS PATTERN IS**
 The Severed Starcrossed Bond pattern works through a double-frame construction: the listener simultaneously holds an immediate survival drama and a cosmic destiny frame, and the irresolvable tension between them is the engine of engagement. The mechanism is tragic irony at full pressure — the listener knows Talia is a Moon Goddess-chosen Princess Bride of Light while every character in the scene believes she is sub-human, and this gap generates the specific dread-plus-hope register that drives forward lean. What distinguishes this pattern from a standard "impossible romance" setup is that the cosmic reveal in the final move DEEPENS the impossibility rather than resolving it: revealing a 500-year divine bond makes the question of recognition and reunion more urgent, not less. RCPI3328 demonstrates this through its three-move architecture: "Everything changed the moment Talia accidentally walked in on them" names a hinge the PS never shows, and "chosen by the Moon Goddess herself to rule over all wolves" transforms that withheld hinge into a cosmically freighted event the listener must watch the story resolve.
 
@@ -2607,6 +2625,15 @@ RCPI3328 — CPI $4.88 — demonstrates the canonical three-move arc: retroactiv
 ---
 
 ### PS PATTERN — Witnessed Moment Single Question
+
+**DETECTION SIGNALS**
+- PS covers a specific incident in real-time — not compressed backstory, not a historical arc
+- ONE specific event occurs: an accidental intrusion, a recognition beat, or a threshold the listener watches cross
+- Single clean forward question — not a multi-thread impossibility or accumulated injustice arc
+- All members of this cluster are winners — no PS-level failure pattern applies here; failures for this cluster are Q1-side
+- Listener exit: watching for what THIS specific witnessed moment means, not a general arc or outcome
+
+*Disambiguation: distinguished from RW4 (Vindication Pre-Declared Reversal) — RW3 plants one specific event-question; RW4 builds an entire injustice arc and plants a co-conspirator position around a hidden identity. RW3 is event-first; RW4 is arc-first.*
 
 **WHAT THIS PATTERN IS**
 
@@ -2679,6 +2706,15 @@ The superficially similar failing pattern announces the witnessed moment and the
 
 ### PS PATTERN — Vindication Pre-Declared Reversal
 
+**DETECTION SIGNALS**
+- Move 1: inside a wound, act of cruelty, or scene of degradation already in progress — never from outside
+- Middle moves: compound injustice AND plant a hidden identity or secret the characters cannot see (listener gets this as exclusive knowledge)
+- Destination of triumph is explicitly DECLARED — "from slave to bride," "about to be chosen," "the world would burn"
+- HOW the destination is reached: completely withheld in every move — no mechanism, no reversal event, no recognition fires inside the PS
+- Listener exit: co-conspirator holding exclusive knowledge (the hidden identity/secret) PLUS a declared destination, with zero mechanism — the forward lean is "how does the impossible gap close?"
+
+*Disambiguation: distinguished from RW7 (Listener Above Both Characters) — in RW4 the listener holds ONE secret on Talia's side directed at a declared destination; in RW7 the listener holds BOTH sides of a mutual unknowing between two characters simultaneously. RW4 is vindication-directed; RW7 is collision-anticipated. Distinguished from RW5 (Alpha Seeking) — RW4 is about Talia's undeclared power/identity; RW5 is about the Alpha's current-timeline seeking before first contact.*
+
 **WHAT THIS PATTERN IS**
 The Vindication Pre-Declared Reversal pattern works by establishing a complete emotional contract in three stages: compounding injustice delivered as lived wound, a hidden identity or secret power planted as the listener's exclusive knowledge, and the destination of triumph explicitly declared while every element of mechanism is withheld. The psychological mechanism is telescoped inevitability — the listener knows where the story goes before Q1 begins, which redirects their attention from "will she win?" to "how does an impossible gap close?" — the more active and forward-leaning question. What this pattern does that others do not: it enlists the listener as a co-conspirator holding information no character in the story possesses, then uses the declared destination to make accumulated outrage feel directed rather than diffuse. The listener watches Q1 beats not to discover the destination but to see the machinery of an impossible reversal begin to move.
 
@@ -2726,6 +2762,15 @@ The superficially similar losing pattern delivers the reversal event, mate recog
 
 ### PS PATTERN — Alpha Seeking Pre-Contact
 
+**DETECTION SIGNALS**
+- Alpha has been activated by compulsion, prophecy, bond signal, or cosmic ultimatum — he is SEEKING
+- First contact between Alpha and mate has NOT occurred yet — PS closes before they meet
+- Double asymmetry: Alpha is oriented toward Talia (or will be); Talia is completely unaware
+- Final move: pursuit is in motion but arrival is withheld — the listener's forward question is WHEN, not WHETHER
+- Listener exit: watching for the specific moment of first contact from an urgency-elevated position; both vectors (seeker's compulsion + sought's ignorance) active simultaneously
+
+*Disambiguation: distinguished from RW6 (Mate-Bond Recognition Fired) — in RW5 the recognition has NOT yet happened and the PS closes before first contact; in RW6 the recognition has ALREADY fired and the listener is inside its aftermath. Distinguished from RW2 (Severed Starcrossed Bond) — RW5's seeking is a current-timeline biological/cosmic compulsion, not a restoration of a prior-life severed bond.*
+
 **WHAT THIS PATTERN IS**
 The Alpha Seeking Pre-Contact pattern places the Alpha in active cosmic pursuit — whether driven by prophecy, a severed bond whose residue persists, or a biological compulsion he cannot override — while withholding the first contact moment entirely for Q1. The psychological mechanism is double-layered: the listener simultaneously holds urgency for the seeker (Damon must find her or catastrophe follows, or a witch has blocked what fate declared) and anticipatory investment in the found (Talia is completely unaware that the most powerful force in her world is oriented toward her). In RCPI3213, "if you don't find your mate, your soul will be the first to burn" makes the seeking into a life-or-death ultimatum without naming the mate; in RCPI7000, "she couldn't stop Talia's scent from reaching Alpha Damon…" makes the contact a physical inevitability that has not yet produced an encounter. What distinguishes this pattern from all other ROF PS structures is its temporal placement: the PS closes before the collision, not after it or inside it — the Alpha is seeking; the mate is unaware; Q1 is the space in which those two vectors converge.
 
@@ -2772,6 +2817,15 @@ RCPI7000 — CPI $4.58 — Demonstrates the severed-bond / scent-residue variant
 ---
 
 ### PS PATTERN — Mate-Bond Recognition Fired
+
+**DETECTION SIGNALS**
+- Mate-bond recognition has ALREADY activated at or before Move 1 — the listener enters the PS already inside its disruption
+- Damon is undone, disrupted, or compelled by the recognition — not seeking pre-contact, already affected
+- Central question is NOT "will they meet?" but "what does this compulsion mean and what will Talia do when she understands it?"
+- Middle moves show the aftermath or the compulsion's escalation — not the build-up to recognition
+- Listener exit: inside the aftermath of a fired recognition; the forward question is Talia's response and the bond's consequence
+
+*Disambiguation: distinguished from RW5 (Alpha Seeking Pre-Contact) — in RW6 the recognition has already happened and the listener is in its wake; in RW5 the recognition hasn't happened yet and the listener is waiting for it. The test: has Damon's wolf already responded to Talia? RW6 = yes. RW5 = not yet.*
 
 **WHAT THIS PATTERN IS**
 
@@ -2829,6 +2883,15 @@ The superficially similar pattern that delivers the wrong exit state closes the 
 
 ### PS PATTERN — Listener Above Both Characters
 
+**DETECTION SIGNALS**
+- Listener holds information NEITHER character possesses — true structural dramatic irony, not just co-conspirator knowledge
+- Typically: Talia doesn't know her own power or identity AND Damon doesn't know Talia is his mate — both characters are wrong simultaneously
+- Pleasurable anticipatory knowing — the listener can see the collision coming that no character can see
+- Final line: crystallizes the gap between what the listener knows and what each character believes — leaves the collision unresolved
+- Listener exit: elevated above the story, watching two wrong assumptions converge toward an inevitable correction they cannot stop
+
+*Disambiguation: distinguished from RW4 (Vindication Pre-Declared Reversal) — in RW4 the listener holds ONE secret on Talia's side (hidden identity directed at a declared destination); in RW7 the listener holds BOTH sides of a mutual unknowing where two characters are wrong in complementary ways. RW4 produces co-conspirator urgency toward vindication; RW7 produces pleasurable dread-anticipation of a mutual collision. Distinguished from RW1 — in RW1 the forward question is about Talia's nature (cosmological); in RW7 the forward question is about when the wrong assumptions collapse (situational).*
+
 **WHAT THIS PATTERN IS**
 The "Listener Above Both Characters" pattern works by building a bilateral information asymmetry: the listener exits the PS holding truths about BOTH Talia and Damon that neither character possesses. This is not one-sided dramatic irony (listener knows something Damon doesn't, while Talia also knows it) — it is two-sided, where the listener simultaneously holds Talia's concealed significance (identity secret, divine lineage, hidden power, a pain Damon is already sensing remotely) and Damon's wrong assumption or misdirected compulsion (he is riding toward the wrong woman, he believes his certainty is solid, he cannot name the source of the pull already overriding him). The psychological mechanism is that bilateral irony doubles the listener's tracking load — they are following two simultaneous information gaps rather than one — which produces a specific engagement that no single-sided irony matches: not just "I know something you don't" but "I can see the collision both of you are stumbling toward without knowing the other is in motion." In RCPI5981, this is made explicit by construction: moves 1–4 establish Damon's confident, specific charge toward Red Moon, and move 5 detonates it — "He just didn't know he was riding toward the wrong woman" — which means the listener exits holding Damon's wrong certainty AND knowledge that a Talia at Red Moon is unaware of him, positioning the listener as the only consciousness tracking both trajectories simultaneously.
 
@@ -2880,6 +2943,15 @@ The superficially similar losing pattern creates listener-above-one-character ir
 
 ### PS PATTERN — Untameable Alpha Fate-Bound
 
+**DETECTION SIGNALS**
+- Move 1: drops INSIDE Damon's world or experience — not Talia's POV, not a narrator frame from outside
+- Multiple accumulating moves build his immunity: mass rejection → constitutional incapacity ("too untameable for love") → explicit elimination of conventional triggers (beauty, lust, desire as mechanisms)
+- Fate pivot: frames the cosmic force as an OVERRIDE of Damon's resistance — not an attraction; his immunity is preserved even as fate acts on him
+- Power-inversion paradox in final moves: most powerful (Damon) fated to most powerless (Talia)
+- Listener exit: inside Damon's story watching for how an untameable being gets overridden by something even he cannot resist
+
+*Disambiguation: distinguished from FW3 (Cosmic Selection Dramatic Irony) — FW1's central structure is Damon's immunity being bypassed; FW3's central structure is a completed cosmic SELECTION (the Moon Goddess has chosen). In FW1 the listener watches Damon's resistance; in FW3 the listener holds the Goddess's completed act as dramatic irony. In FW1 the POV is inside Damon; in FW3 the listener typically knows something neither character does.*
+
 **WHAT THIS PATTERN IS**
 The Untameable Alpha Fate-Bound pattern operates through a specific three-stage mechanism: build Damon's immunity as ontological fact (not behavioral preference), frame fate as a force that overrides rather than attracts, then deliver the power-inversion paradox without explaining how it will resolve. What this pattern does that other patterns do not is earn the fate pivot — by spending multiple moves making Damon's resistance progressively more airtight before the "until fate" hinge, the cosmic override arrives with narrative weight rather than convenience. The paradox (most powerful Alpha in the realm, fated to the most powerless girl in it) is the engine: the listener holds two irreconcilable facts simultaneously and has no path to resolution except to enter Q1 and watch. In RCPI3964, by Move 3 the listener has absorbed mass rejection, constitutional immunity ("never even tempted — too powerful, too vicious, too untameable for love"), and the elimination of beauty as a mechanism ("beauty never swayed him — only lust and blood"), which makes fate the only narratively credible force left; when it acts, the listener does not feel contrivance but inevitability. The pattern positions the listener inside Damon's story watching it reach her — not inside her story watching it reach him — which is what makes the compulsion mechanism in Q1 land as disruption of something the listener holds rather than something they were told about.
 
@@ -2926,6 +2998,15 @@ The superficially similar pattern is the fairy tale narrator frame: "There once 
 ---
 
 ### PS PATTERN — Slave Holds Hidden Power
+
+**DETECTION SIGNALS**
+- Move 1: inside Talia's degradation as slave, omega, or maximally low-status character — her suffering is the entry condition
+- Irreconcilable dual identity established across moves: maximally victimized AND holding a hidden power or destiny she cannot access herself
+- Hidden power is known to the LISTENER; Talia herself is unaware she carries it
+- Middle moves deepen the impossibility of her dual status — not bridging toward power, but making the gap wider
+- Listener exit: on vigil, watching for the hidden nature to break through the surface of her suffering; holding what she doesn't know about herself
+
+*Disambiguation: distinguished from RW4 (Vindication Pre-Declared Reversal) — RW4 is ROF-specific and declares a destination of triumph; FW2 is FITP-specific and the hidden power has no declared destination — the listener is watching for the emergence, not a named outcome. Distinguished from FW3 — FW2's hidden power is internal to Talia; FW3's selection is external (the Goddess has acted). In FW2 Talia is unknowingly powerful; in FW3 the Goddess has already selected but characters may not yet understand what that means.*
 
 **WHAT THIS PATTERN IS**
 
@@ -2983,6 +3064,15 @@ RCPI3777 executes the same concept — wolf killed to survive witnessed grief, h
 ---
 
 ### PS PATTERN — Cosmic Selection Dramatic Irony
+
+**DETECTION SIGNALS**
+- Moon Goddess or equivalent cosmic authority has made a SPECIFIC SELECTION — a particular person chosen for a particular role or fate
+- Winner PSes: the selection is ALLUDED TO but not confirmed — the listener infers it without it being stated as a closed fact ("the stars have aligned" not "the Goddess has spoken")
+- Failure signal: selection EXPLICITLY CONFIRMED inside PS — "The Goddess has chosen," "Is there a mate bond? Yes" — closes the forward question before Q1
+- Dramatic irony position: listener knows or strongly infers the selection; character(s) do not understand its full implications
+- Listener exit: holding the selection as a live forward-pointing fact, watching for its consequences and costs to cascade through Q1
+
+*Disambiguation: distinguished from FW1 (Untameable Alpha Fate-Bound) — FW3's core structure is a completed cosmic CHOICE (the Goddess has selected Talia for something); FW1's core is Damon's immunity being OVERRIDDEN by fate. In FW3, Talia is the focus of the cosmic act; in FW1, Damon's resistance is the structural engine. Distinguished from FW2 — in FW3 the selection is external (cosmic authority has acted); in FW2 the power is internal (Talia carries something hidden inside herself).*
 
 **WHAT THIS PATTERN IS**
 
@@ -3046,6 +3136,15 @@ RCPI5510 — CPI $5.87 — shows that convergence-in-motion ("has already caught
 
 ### PS PATTERN — Forces Converging on Talia
 
+**DETECTION SIGNALS**
+- Multiple active forces closing in simultaneously from DIFFERENT directions — not one threat but two or more converging vectors
+- Typically: an internal threat (antagonist, captor, pack authority) PLUS an external force approaching (Alpha, cosmic event, biological trigger)
+- Convergence is IMMINENT — the listener can see the collision forming and cannot be stopped
+- All forces remain in active tension at PS exit — none is resolved, none is deferred; all are live simultaneously
+- Listener exit: urgent anticipation of an imminent multi-force collision; the question is not WHETHER but WHAT HAPPENS WHEN
+
+*Disambiguation: distinguished from RW5 (Alpha Seeking Pre-Contact) — in FW4 multiple forces converge simultaneously; in RW5 there is one dominant seeking force and one unknowing target. FW4 produces urgency from the convergence itself; RW5 produces urgency from the asymmetry of awareness. Distinguished from FW5 (Distinctive/Aberrant) — FW4 has specific named forces in defined tension; FW5 is a residual cluster for exit states that don't fit FW1-FW4.*
+
 **WHAT THIS PATTERN IS**
 
 This pattern works by establishing two or more forces simultaneously in motion before the listener hears a single Q1 beat — one external force (an approaching Alpha or cosmic mandate already locked on to Talia) and one internal force (a past wound with a named perpetrator, an antagonist's active plot, or a sacred revelation already living inside Talia) — such that the listener enters Q1 as a knowing witness to a convergence already in progress. The psychological mechanism is dramatic irony at scale: the listener holds a map of forces that no single character holds, which produces active forward-lean rather than passive curiosity. In RCPI3963, this is explicit: "Her stepsister, enraged and convinced her destiny was stolen, plots to make her pay" is established while simultaneously "Far to the north, the realm's fiercest Alpha breathes in a scent his wolf refuses to forget. She's out there. His mate. And he'll cross any border to claim her" — the listener holds both approaching forces while Talia holds neither; in RCPI3798, the Seer's ultimatum ("if you don't find your mate, your soul will be the first to burn, and the rest of the wolf world will follow") arrives alongside the cosmological context ("The Veil is thinning, and something ancient is crawling through"), installing twin threads of personal obligation and world-level crisis before the mate has even been identified. What this pattern does that other patterns do not is install the listener in a surveillance posture: they are not wondering whether something will happen but watching for when already-moving pieces collide, which is a more urgent and embodied form of investment than single-mystery curiosity.
@@ -3105,6 +3204,15 @@ RCPI3496 — CPI $7.29 — demonstrates the personal wound plus inherited destin
 ---
 
 ### PS PATTERN — Distinctive or Aberrant Exit States
+
+**DETECTION SIGNALS**
+- PS exit state does NOT fit any of FW1–FW4's standard FITP patterns after applying detection signals for all four
+- May involve: wrong-character POV opening (not Damon, not Talia as omega/slave), mid-story content, unusual hook mechanism (food-based mate recognition, fated object, dream-state framing)
+- Mechanism of exit state is clear but was produced by a non-standard route not represented in the four main clusters
+- **PROVISIONAL ROUTING — mandatory rule:** always supplement with the 5-rule diagnostic when routing here; never treat FW5 as a confident primary match
+- Individual script evidence (from SCRIPTS + EVIDENCE) is more reliable than the cluster pattern for guidance when routing to FW5
+
+*Disambiguation: if a submitted PS almost fits FW1, FW2, FW3, or FW4 but not quite — route to the closest of those four and note the deviation, rather than routing to FW5. FW5 is a last resort when none of FW1-FW4 fits at all.*
 
 **WHAT THIS PATTERN IS**
 All three winner PSes in this cluster — RCPI2122 (burial dress paradox), RCPI4397 (dangerous Alpha + food weakness), RCPI4907 (food-based mate recognition) — use a frame-break redirect structure: they pull the listener into a specific initial orientation (visceral horror, predatory portrait, or sensory immersion), pressure-build within that frame until it feels totalizing, then deploy a final move that breaks or pivots the frame in a way that simultaneously closes a subordinate question and opens a larger, more specific one. The distinctive feature of this pattern is that the pivot does not close the central gap — it redirects the listener from a general curiosity to a targeted mechanism they are now watching to activate. RCPI2122 opens "why is a burial dress the prettiest thing she ever owned?" and pivots to deliver the slave-context answer while opening the larger question "what does this institutionalized death ritual require?"; RCPI4397 opens by building a portrait of a man who destroys every woman he touches, then pivots to reveal his improbable vulnerability ("His stomach"), redirecting the listener from dread to directed curiosity about how food becomes access; RCPI4907 opens with Damon's extraordinary sensory experience of tasting, then delivers "Mate!" as a premise-reveal, redirecting the listener from "what is this dish?" to "who made it, and does she know?" In each case, what looks like a revelation is actually a setup — it closes one question to open a more specific, driveable one. What this pattern does that standard FITP PSes do not: rather than building directly toward the recognition premise from the front, it approaches the FITP territory obliquely — through ritual horror, predatory history, or sensory mate-signaling — and uses the pivot to redirect the listener from the oblique angle toward the core question with greater specificity than a direct approach would produce.

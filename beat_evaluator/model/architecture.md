@@ -1330,9 +1330,17 @@ The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is
 
 ## 6. In-Progress Features (not yet built, but actively being built toward)
 
-**PS pattern library (5B-4)** — PS winner patterns and PS failure signatures derive from Phase 2 (5B-4). The Mode 1 evaluation flow is specified in Section 5C above; 5B-4 provides the knowledge base the flow reads. Mode 3 generates Q1 + PS aligned, paired per the Q1→PS mapping in 5B-4.
+**PS pattern library (5B-4) — COMPLETE.** PS winner patterns (12) and PS failure signatures (5) are in `winner_templates.md` and `failure_signatures.md`. The routing logic, PS→Q1 compatibility table, 5-rule standalone diagnostic, disambiguation rules, and "no match" paths are in `beat_evaluator/model/ps_q1_mapping.md`. Read that file before building any PS evaluation logic.
 
-**PS promise compatibility mechanism (deferred to 5B-4)** — Section 5C Step 1 Check 5 requires the tool to verify that the PS's emotional promise matches what the selected base can deliver. This check is currently underspecified — it has illustrative examples but no lookup mechanism. When 5B-4 is built, the Q1 TEMPLATE PAIRING field in each PS winner pattern must be extended to include a **BASE COMPATIBILITY** field: which bases each PS promise type is compatible with and why. That field, combined with the 5B-2 merge targets, gives the tool a defined matching mechanism for Check 5 rather than open-ended judgment.
+**PS evaluation routing — mandatory reference for Phase 3 build:**
+
+1. **Pattern matching:** Use DETECTION SIGNALS in each PS pattern entry as the first-pass matching signal. Then confirm with the full pattern entry. Apply Disambiguation notes for boundary cases.
+2. **Compatibility check:** After matching, verify the PS pattern is compatible with the declared Q1 template using the table in `ps_q1_mapping.md` Section 1.
+3. **5-rule diagnostic:** Always run regardless of match confidence — `ps_q1_mapping.md` Section 2. Check order: drop-inside (Move 1) → open-and-maintain (any move) → deepen-don't-explain (middle moves) → watch-for final line (final move) → gap rule (synthesis check).
+4. **No match routing:** Three sub-paths in `ps_q1_mapping.md` Section 3: (A) no match + all rules pass → novel winner pattern, route to Q1 template compatibility check; (B) no match + rule violations → 5-rule diagnostic IS the diagnosis; (C) ambiguous match → partial match note + 5-rule diagnostic as primary.
+5. **FW5 routing:** Always PROVISIONAL — always co-run with 5-rule diagnostic. Never use as a primary confident match.
+
+**PS→Q1 compatibility mechanism (resolved 2026-08-11):** Section 5C Step 1 Check 5 is now specified. The lookup is in `ps_q1_mapping.md` Section 1. Base compatibility is encoded in each PS pattern's BASE ALIGNMENT field in `winner_templates.md`.
 
 **Merge readiness check** — Requires one-time base analysis (not per-script). Plan:
 read ROF kitchen, ROF towel, and FITP hospital merge entry points; document what specific
