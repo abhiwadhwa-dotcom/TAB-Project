@@ -5,6 +5,47 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-11 — session 4] — Beat Evaluator: Merge target coverage complete — 6 new entries written**
+
+Beat Evaluator session. All merge target entries now written for both bases.
+
+**MERGE TARGETS COMPLETED (winner_templates.md):**
+
+Three entries already existed (ROF Kitchen, ROF Towel Delivery, FITP Hospital). Six new entries written this session using a 6-agent parallel workflow, each reading verbatim base text from `base_verbatim_extracts.md` (new companion file created this session):
+
+| Merge Point | Base | Scripts | Entry |
+|---|---|---|---|
+| FITP-D Sylvie First Contact | FITP | 17 (dominant) | FITP — Sylvie First Contact Entry ("Hello!") |
+| FITP-E Servant Life | FITP | 6 | FITP-E — Servant Life (the six weeks) |
+| FITP-F/G Delegation/Suite | FITP | 6 | FITP — Delegation Week / Suite Encounter |
+| ROF-F Kitchen Midnight | ROF | 4 | ROF — Kitchen Midnight Encounter |
+| ROF-G/H Damon Searches | ROF | 4 | ROF — Damon Searches / Marcy Humiliation Arc |
+| ROF-I Attic | ROF | 2 | ROF — Attic Encounter ("Let me prove it to you") |
+
+Each entry has 8 sections (base entry point, required character state, required listener state, why this state makes the base land, handover mechanism, merge variant selection, wrong arrival summary, diagnostic test). Character-action accuracy verified against `base_verbatim_extracts.md` (verbatim base quotes used throughout).
+
+**SEEDS COMPLETED (failure_signatures.md):**
+
+Seeds section expanded from placeholder bullet list to full wrong-arrival seed entries. Three seeds per merge point for all 6 new entries (plus the 3 prior entries already had seeds in the Merge Targets section). Each seed: construction mistake → what listener holds → what base moment does → failure type label.
+
+**NEW FILE CREATED:**
+
+`beat_evaluator/model/base_verbatim_extracts.md` — verbatim opening passages from both base scripts for all merge scenes. Ground truth for any future agent writing base scene content for these merge points. All agents must read this file before writing any content that includes verbatim quotes from the bases.
+
+**DOCUMENT STATE (post-session):**
+
+| File | Lines | Notes |
+|---|---|---|
+| `winner_templates.md` | ~3,874 | 9 merge target entries (3 existing + 6 new). COMPLETE coverage. |
+| `failure_signatures.md` | ~4,176 | Seeds section fully populated (9 merge points × 3 seeds). |
+| `base_verbatim_extracts.md` | ~new | Verbatim base passages for all merge points. Ground truth. |
+
+**PRE-MERGE STATE CORRECTLY DOCUMENTED:** Each entry specifies what changes per merge point — Talia's character state, listener's required state, dread-irony structure, handover mechanism, diagnostic signals. The tool can now correctly diagnose which merge point a submitted Q1 is targeting and what pre-merge conditions must hold.
+
+**Commit:** `d9db374`
+
+---
+
 **[2026-08-11 — session 3] — Beat Evaluator: Document quality audit — fabricated base scenes removed**
 
 Beat Evaluator session. Full audit of `failure_signatures.md` and `winner_templates.md` completed. All fabricated base scene references removed and incorrect cross-base content corrected.
