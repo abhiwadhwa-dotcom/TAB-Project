@@ -2413,7 +2413,7 @@ A Q1 ambiguously fitting both bases: any T1 script that ends at Damon's acceptan
 
 *What the listener holds:* Talia aware of Damon's attention → the irony gap is partially collapsed. The listener knows Talia knows, which removes the information asymmetry the base requires.
 
-*What the base moment does:* The hospital's "I have to leave before the Alpha finds me" reads as evasion of an established connection rather than the ironic misread of a convergence she cannot see. Luna Layla's towel errand becomes an implicitly charged assignment Talia is trying to dodge. The base's recognition beats arrive into a character who is already alert and watching rather than genuinely unknowing.
+*What the base moment does:* The hospital's "I have to leave before the Alpha finds me" reads as evasion of an established connection rather than the ironic misread of a convergence she cannot see. The party-night pantry restocking that eventually brings Talia to the Alpha's suite becomes an implicitly charged errand she is already trying to avoid. The base's recognition beats arrive into a character who is already alert and watching rather than genuinely unknowing.
 
 *Failure type:* PREMATURE AWARENESS — the dread-irony required by the base cannot fire because the information asymmetry has been partially collapsed in Q1.
 
