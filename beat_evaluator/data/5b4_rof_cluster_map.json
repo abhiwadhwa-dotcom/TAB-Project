@@ -1,0 +1,83 @@
+{
+  "base": "rof",
+  "clusters": [
+    {
+      "cluster_id": "RW1",
+      "cluster_name": "Latent Omen Power Frame",
+      "dominant_hook_type": "drop_inside",
+      "question_trajectory": "open_arc",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Loser exits maintain a genuinely open awe-dread question about Talia's nature; the omen frame is well-constructed and failure appears Q1-side.",
+      "failure_rule_violated": "",
+      "brief_note": "Listener exits in awe-dread, not protective sympathy. Talia is a latent dangerous omen the world failed to contain. Question is about her nature — what is she — not what happens to her.",
+      "member_codes": ["RCPI1626", "RCPI2130", "RCPI2173", "RCPI2174", "RCPI3621"]
+    },
+    {
+      "cluster_id": "RW2",
+      "cluster_name": "Severed Starcrossed Bond",
+      "dominant_hook_type": "drop_inside",
+      "question_trajectory": "open_arc",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Loser exits hold a genuinely open restoration question; the bond-destruction frame is structurally sound and loser failures appear Q1-side.",
+      "failure_rule_violated": "",
+      "brief_note": "Listener holds knowledge of a deliberately severed past-life bond. Two people who were everything to each other now have no memory of it. Question = will the bond be restored.",
+      "member_codes": ["RCPI3328", "RCPI3409", "RCPI3543", "RCPI3544", "RCPI3567"]
+    },
+    {
+      "cluster_id": "RW3",
+      "cluster_name": "Witnessed Moment Single Question",
+      "dominant_hook_type": "immunity_opener",
+      "question_trajectory": "open_arc",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "All six members are winners; exits carry a clean single forward-directed question with no secondary threads resolved inside PS.",
+      "failure_rule_violated": "",
+      "brief_note": "Listener exits holding one event-specific question about a witnessed moment — accidental intrusion or recognition beat. Clean single forward lean. The event has occurred; the question is what it means.",
+      "member_codes": ["RCPI1919", "RCPI2245", "RCPI2246", "RCPI3989", "RCPI6088", "RCPI6975"]
+    },
+    {
+      "cluster_id": "RW4",
+      "cluster_name": "Vindication Pre-Declared Reversal",
+      "dominant_hook_type": "mixed",
+      "question_trajectory": "pre_resolved",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Outcome pre-declaration appears equally in winner and loser exits; loser exits do not look systematically worse and failures appear Q1-side.",
+      "failure_rule_violated": "",
+      "brief_note": "Listener travels from humiliation through a cosmic reversal that pre-declares triumph. Outcome is known; mechanism is open. The question is process only: how does vindication arrive, not whether it will.",
+      "member_codes": ["RCPI1865", "RCPI2064", "RCPI2201", "RCPI2470", "RCPI3223", "RCPI3411", "RCPI3487", "RCPI3676", "RCPI6176", "RCPI6414"]
+    },
+    {
+      "cluster_id": "RW5",
+      "cluster_name": "Alpha Seeking Pre-Contact",
+      "dominant_hook_type": "mixed",
+      "question_trajectory": "mixed",
+      "ps_structurally_sound": false,
+      "ps_structurally_sound_reason": "",
+      "failure_rule_violated": "Rule 3 — central question closed mid-arc; Rule 5 — payoff revealed inside PS",
+      "brief_note": "Listener exits with Alpha in active pursuit before first contact. Winners close only tactical questions (survival, destruction) in final move; losers close the core question (wolf awakening, mate identity, central mystery) mid-arc or reveal the payoff itself.",
+      "member_codes": ["RCPI3213", "RCPI3313", "RCPI3294", "RCPI3298", "RCPI3562", "RCPI5954", "RCPI6239", "RCPI6783", "RCPI6994", "RCPI7000"]
+    },
+    {
+      "cluster_id": "RW6",
+      "cluster_name": "Mate-Bond Recognition Fired",
+      "dominant_hook_type": "mixed",
+      "question_trajectory": "mixed",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Most loser exits carry a genuinely open question about Talia's response or the pull's meaning; RCPI2325 is an anomaly with an explicitly pre-resolved bond question (pattern_flag: move_4).",
+      "failure_rule_violated": "",
+      "brief_note": "Listener exits inside or immediately after mate-bond detonation. Alpha's pull has already fired and disrupted his reality. Question = what this compulsion means and whether Talia will accept it. Damon is already undone.",
+      "member_codes": ["RCPI2325", "RCPI5988", "RCPI6087", "RCPI6091", "RCPI6370", "RCPI6372", "RCPI6373", "RCPI6630", "RCPI6786"]
+    },
+    {
+      "cluster_id": "RW7",
+      "cluster_name": "Listener Above Both Characters",
+      "dominant_hook_type": "mixed",
+      "question_trajectory": "open_arc",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Loser exits maintain open dramatic-irony questions; the privileged-knowledge frame is structurally sound and loser failures appear Q1-side.",
+      "failure_rule_violated": "",
+      "brief_note": "Listener exits positioned above both characters, holding truths neither possesses. Pleasurable anticipatory knowing — the listener can see the collision coming that the characters cannot. Question = when does the wrong assumption collapse?",
+      "member_codes": ["RCPI2157", "RCPI3190", "RCPI3256", "RCPI3388", "RCPI5956", "RCPI5981", "RCPI5985", "RCPI6126", "RCPI6163", "RCPI6240", "RCPI6295", "RCPI6390", "RCPI6608", "RCPI6891"]
+    }
+  ],
+  "unclusterable": []
+}

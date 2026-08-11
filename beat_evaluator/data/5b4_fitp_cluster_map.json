@@ -1,0 +1,115 @@
+{
+  "base": "fitp",
+  "clusters": [
+    {
+      "cluster_id": "FW1",
+      "cluster_name": "Untameable Alpha Fate-Bound",
+      "dominant_hook_type": "immunity_opener",
+      "question_trajectory": "open_arc",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Loser PSes maintain the immunity paradox fully open; failure is in Q1 content, not PS architecture.",
+      "failure_rule_violated": "",
+      "brief_note": "Damon's absolute immunity established; fate designates the most powerless girl as his mate. Listener enters from his vantage watching for the moment resistance becomes impossible. Paradox of untameable and powerless is the engine.",
+      "member_codes": [
+        "RCPI3793",
+        "RCPI3961",
+        "RCPI3962",
+        "RCPI3964",
+        "RCPI4080",
+        "RCPI4220",
+        "RCPI4488",
+        "RCPI4162",
+        "RCPI4042",
+        "RCPI5030",
+        "RCPI5430"
+      ]
+    },
+    {
+      "cluster_id": "FW2",
+      "cluster_name": "Slave Holds Hidden Power",
+      "dominant_hook_type": "drop_inside",
+      "question_trajectory": "open_arc",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Loser exit states preserve the hidden-power question without resolving it; the vigil carries into Q1 intact.",
+      "failure_rule_violated": "",
+      "brief_note": "Talia carries irreconcilable dual identity: maximally victimized AND holding hidden power or destiny she cannot access. Listener on vigil watching for the hidden nature to break through the surface of her suffering.",
+      "member_codes": [
+        "RCPI2602",
+        "RCPI3249",
+        "RCPI3362",
+        "RCPI3713",
+        "RCPI3777",
+        "RCPI3978",
+        "RCPI4787",
+        "RCPI5605"
+      ]
+    },
+    {
+      "cluster_id": "FW3",
+      "cluster_name": "Cosmic Selection Dramatic Irony",
+      "dominant_hook_type": "mixed",
+      "question_trajectory": "mixed",
+      "ps_structurally_sound": false,
+      "ps_structurally_sound_reason": "",
+      "failure_rule_violated": "Rule 3 — losers confirm the cosmic selection inside PS (explicit close: 'The Goddess has spoken,' 'Is there a mate bond? Yes'); winners only allude to divine designation while keeping all consequence questions open",
+      "brief_note": "Winners allude to divine selection without confirming it — all questions about meaning, arrival, and consequence stay open. Losers explicitly confirm the selection inside PS and close the core question before Q1. Failure is PS-side for losers.",
+      "member_codes": [
+        "RCPI3381",
+        "RCPI3399",
+        "RCPI3449",
+        "RCPI3862",
+        "RCPI4013",
+        "RCPI4093",
+        "RCPI4272",
+        "RCPI5345",
+        "RCPI5363",
+        "RCPI5438",
+        "RCPI5510",
+        "RCPI5564",
+        "RCPI5782"
+      ]
+    },
+    {
+      "cluster_id": "FW4",
+      "cluster_name": "Forces Converging on Talia",
+      "dominant_hook_type": "crisis",
+      "question_trajectory": "open_arc",
+      "ps_structurally_sound": true,
+      "ps_structurally_sound_reason": "Loser exit states hold all convergent forces in active tension without resolving the collision; the urgency is a structural strength, not a violation.",
+      "failure_rule_violated": "",
+      "brief_note": "Multiple active forces closing in simultaneously: internal threat from antagonist, approaching Alpha from outside. Listener in urgent anticipation of an imminent collision they can already see forming but cannot stop.",
+      "member_codes": [
+        "RCPI3496",
+        "RCPI3798",
+        "RCPI3963",
+        "RCPI4027",
+        "RCPI4643",
+        "RCPI4982",
+        "RCPI5311",
+        "RCPI5344",
+        "RCPI5443",
+        "RCPI5761"
+      ]
+    },
+    {
+      "cluster_id": "FW5",
+      "cluster_name": "Distinctive or Aberrant Exit States",
+      "dominant_hook_type": "mixed",
+      "question_trajectory": "mixed",
+      "ps_structurally_sound": false,
+      "ps_structurally_sound_reason": "",
+      "failure_rule_violated": "Rule 5 (RCPI3259, RCPI4057 — gap closed inside PS); Rule 1 (RCPI2600 — wrong POV, not FITP premise); Rule 3 (RCPI5650 — exit question vague/undefined at Q1 entry)",
+      "brief_note": "Exit states that don't fit the four main patterns: wrong character POV, mid-story content, gap closed inside PS, or genuinely unusual hooks including food-based mate recognition and fated object.",
+      "member_codes": [
+        "RCPI2122",
+        "RCPI2600",
+        "RCPI3259",
+        "RCPI4057",
+        "RCPI4397",
+        "RCPI4907",
+        "RCPI5650"
+      ]
+    }
+  ],
+  "unclusterable": []
+}
