@@ -5,6 +5,31 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-11 — session 5] — Beat Evaluator: All 15 FITP failure cluster merge points corrected**
+
+Beat Evaluator session. All 15 FITP failure cluster entries in `failure_signatures.md` now reference their correct merge point (FITP-A/D/E/F/G) in all 6 merge-sensitive sections.
+
+**PROBLEM FIXED:**
+
+All 15 FITP cluster entries were originally written assuming FITP-A (Hospital) as the merge point — using "constant soft beeps are soothing" and hospital-scene framing throughout. The correct merge points vary by cluster (17 scripts target FITP-D, 6 target FITP-E, 6 target FITP-F/G). This misalignment affected: BASE SCOPE, WHY THIS STATE FAILS AT MERGE, CHARACTER STATE CHAIN > At merge paragraph, LISTENER STATE CHAIN > At merge paragraph, TEMPLATE NOTE, RECOVERY WINDOW.
+
+**METHOD:**
+
+1. Merge points verified from actual beat table last beats for all 12 affected clusters.
+2. 12-agent parallel workflow generated replacement content for all clusters, with full FITP-D/E/F/G verbatim context embedded in prompts. All 3 agent accuracy rules applied.
+3. Python script applied 67 of 72 section replacements.
+4. 5 remaining sections fixed manually (thread_overload CHARACTER/LISTENER STATE CHAIN At merge, antagonist_pov_dominance CHARACTER/LISTENER STATE CHAIN At merge + TEMPLATE NOTE — these had formatting variants the script could not match).
+
+**SECTIONS CORRECTED PER CLUSTER:**
+
+12 clusters via workflow + 2 clusters with manual edits (thread_overload, antagonist_pov_dominance). Each cluster had all 6 merge-sensitive sections updated to match the correct FITP entry point.
+
+**COMMIT:** `6ddd3a0`
+
+**Beat table cross-check:** 128/128, no mismatches.
+
+---
+
 **[2026-08-11 — session 4] — Beat Evaluator: Merge target coverage complete — 6 new entries written**
 
 Beat Evaluator session. All merge target entries now written for both bases.
