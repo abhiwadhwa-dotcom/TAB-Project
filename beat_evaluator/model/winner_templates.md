@@ -30,7 +30,13 @@
 ### Merge Targets (base entry gates — 5B-2)
 - ROF — Kitchen Entry (Marcy slaps Talia)
 - ROF — Towel Delivery Entry (Talia finds Marcy with Damon)
+- ROF — Kitchen Midnight Entry (post-discovery private contact)
+- ROF — Damon Searches Entry (Nora / Marcy humiliation / omega buildings)
+- ROF — Attic Entry ("Let me prove it to you")
 - FITP — Hospital Entry ("constant soft beeps are soothing")
+- FITP — Sylvie First Contact Entry ("Hello!")
+- FITP — Servant Life Entry (the six weeks)
+- FITP — Delegation Week / Suite Encounter Entry
 
 ### PS Pattern Library (pre-story patterns — 5B-4)
 **ROF PS Patterns:** RW1 Latent Omen Power Frame | RW2 Severed Starcrossed Bond | RW3 Witnessed Moment Single Question | RW4 Vindication Pre-Declared Reversal | RW5 Alpha Seeking Pre-Contact | RW6 Mate-Bond Recognition Fired | RW7 Listener Above Both Characters
@@ -2455,6 +2461,607 @@ The tool detects correct vs. near-miss arrival by checking three signals in the 
 
 A confirmed correct arrival — forward-lean question live, Talia in ordinary endurance, altitude maintained — produces the specific listener posture the FITP hospital base requires: holding something charged while watching something ordinary, knowing the two will collide, and unable to stop watching.
 
+
+---
+
+### FITP — Sylvie First Contact Entry ("Hello!")
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The FITP-D entry point is the dungeon room, well after midnight, after Talia has returned from the hospital and survived the first day of her slave assignment. The base reads:
+
+> *It is well after midnight when I flop down on my bed and close my eyes. … I'm almost asleep when I hear a woman's voice. "Hello!" I quickly scramble to my feet, looking everywhere for who it could be. I'm the only one in the room. I peek into the hallway and look around but no one is there either. "Hello?" I whisper loudly down the hallway. "Ugh, Talia. This is no way for a warrior to behave. Get yourself together," the voice chides. I realize the voice is coming from inside my head. "Who.. who are you?" I ask hesitantly, worried that I've gone insane. "I am the messenger of the Moon Goddess. The whisperer of the moon. But I like you, so I'll let you call me Sylvie."*
+
+Sylvie's first orientation beat delivers the naming that transforms all the unexplained evidence the listener has been carrying:
+
+> *"I'm here now, Talia. Don't worry. You are a child of the Moon Goddess, you are a warrior. Which means you are strong. You will get through this."*
+
+This is the dominant FITP merge point — 17 of the FITP scripts bypass the hospital entirely, with their Q1s ending before or during the dungeon stay. For these scripts, the transformation sequence has already passed: the violet eye visible in a mirror, the silver streak in Talia's hair, the time-freeze event in which Marcy's hands were burned. The base opens here, at the dungeon, past midnight, when none of that evidence has been explained. The listener carries the power signal; Talia carries the wound; the meaning of what happened is an open container. Sylvie's "Hello!" is the arrival of the entity who fills it.
+
+As a receiving vessel, this entry point achieves something the hospital entry cannot: a threshold ambush in total isolation. The hospital surrounds Talia with doctors, nurses, and clinical activity. The delegation week fills the packhouse with Dark Howlers wolves. The Sylvie scene arrives into a room Talia believes is completely empty. She scrambles up, checks the hallway, finds no one — the voice is inside her head. Her first interpretation is that she has gone insane. This is the base's most psychologically loaded entry point because it requires the listener to carry an explanation Talia does not have: the voice is real, it is Sylvie, and it is arriving to name what the power means. A listener who holds the live power question receives Sylvie's self-introduction as the specific answer they have been waiting for. A listener in any other state receives it as strange supernatural information with nothing to anchor it to.
+
+For Q1s that showed Damon's POV during the hospital base intercut — "At the very same time, Alpha Damon was searching the entire pack. Searching for the girl whose face matched the one from his dreams" — the entry also sets the dread-irony construct at maximum. Damon is searching while Talia scrambles around her dungeon room worrying she has lost her mind. The listener watching Talia's isolation knows it is the precise wrong-direction moment: the man whose wolf is searching for her is drawing closer while she believes she is entirely alone hearing voices in her head.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+At the FITP-D merge point, Talia must be in exhausted post-trauma isolation: she has survived the hospital, discovered the transformation (violet eye, silver hair), endured the Edward confrontation in which she was assigned slave labor for life ("You'll work in the packhouse until you pay it back every cent. For the rest of your life if necessary. No more school"), and experienced the power activation in which Marcy's hands were burned after the time-freeze event. She is back in her dungeon room, past midnight, trying to cross into unconsciousness. The base text confirms the specific physical detail: she is almost asleep when the voice arrives. She is not alert, not watching, not expecting anything.
+
+What Talia must be in: exhausted physical collapse, maximum isolation (she believes she has no ally, no one who sees her, no recourse), and genuine bewilderment about the power that fired. The transformation is visible to her — she has seen the violet eye, the silver streak — but its meaning is unexplained. When Sylvie's voice arrives, the base text confirms Talia's response is alarm and then specific fear: "worried that I've gone insane." This is not supernatural readiness — it is isolation so complete that the first internal voice is read as breakdown rather than ally.
+
+What must NOT be present: any prior awareness of Sylvie or any supernatural figure who might speak to her. The voice must arrive as Talia's first contact with an internal entity. If Q1 already showed Sylvie speaking, or if Talia knows she has a guardian or messenger, then the scramble ("I quickly scramble to my feet, looking everywhere") and the fear ("worried that I've gone insane") both collapse — they require complete prior ignorance of what is happening.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at Sylvie's "Hello!" must be holding a live, unresolved power question: something changed in Talia — the listener has seen the evidence without receiving an explanation for any of it. The power signal must be planted and forward-facing rather than answered or closed. The specific forward-lean construct varies by Q1 template, but in every correctly arriving script it resolves to: *something awakened in Talia, something she cannot explain, and the listener is waiting to understand what it means.*
+
+In scripts where the transformation and power activation appeared inside the Q1 — the violet eye in the mirror, the time-freeze event, Marcy's hands burned — the listener carries a maximum-urgency version of the question. They witnessed the power firing in real time, with Talia's face showing incomprehension. The unanswered question is specific and live: "What is this power? Where does it come from? What does it mean that Talia can freeze time?" Sylvie's "I am the messenger of the Moon Goddess" fires directly into that question as the named answer.
+
+In scripts where Damon's POV was also shown during the Q1, the listener holds a layered construct: the power question plus the irony of Talia's isolation. She believes she is alone, possibly losing her mind. The listener knows she is not — knows that a voice is coming that is real, and that the man searching the pack is drawing closer. The dread-irony fires at maximum: the listener watches Talia scramble around her empty dungeon room thinking she has gone insane while holding the knowledge that her insane experience is the most real thing happening to her.
+
+What must NOT be present in the listener: any pre-disclosure of Sylvie's identity or the Moon Goddess connection; any romantic-tracking state as the dominant forward question — if Damon's recognition of Talia as his mate was the primary Q1 conclusion, the listener's attention is on the Damon thread, and Sylvie's arrival reads as a detour; any altitude-collapsed grief or resignation state in which the listener has no active urgency, since the voice must arrive into active forward-lean, not exhausted listlessness.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+The psychological mechanism at FITP-D is the naming function under isolation. Talia has experienced power she cannot explain — the time freeze, her hands glowing, the burned skin on Marcy's hands — and has been carrying that experience without any interpretive frame. She has no wolf, no pack, no allies. The transformation is visible in mirrors. The power has fired once. But the meaning of all of it is an open container.
+
+A listener holding the live power question experiences Sylvie's arrival as threshold delivery: the entity who can name the experience arrives at the exact moment of maximum isolation. Talia's scramble around the room, her whisper down the empty hallway, her fear that she has gone insane — all of these are heard by the listener as the wrong-direction move of someone who does not yet know what they are. "I quickly scramble to my feet, looking everywhere for who it could be. I'm the only one in the room." The listener knows what Talia does not: the voice is real. And then the voice speaks: "I am the messenger of the Moon Goddess." For the listener holding the power question, this is not mysterious supernatural information — it is the specific frame that makes the violet eye, the time freeze, and the burned hands retroactively legible. The power becomes a signal of identity. Talia, who has been assigned to slave labor for life, is a child of the Moon Goddess. The listener watches her receive this information in a state of bewildered fear — "worried that I've gone insane" — while the listener already knows it is the truest thing that has happened to her.
+
+This gap — between Talia's fear-response and the listener's knowledge — is what makes the base land with charge rather than flatness. A listener in any other state receives the naming as redundant, interrupting, or too late to energize. The mechanism requires the question to be live and the answer to be arriving now, not confirming something already known.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The final Q1 beat must deliver Talia to a specific terminal condition at the dungeon: isolated, post-trauma, carrying an unresolved power signal, with no supernatural ally yet contacted. The base's opening — "It is well after midnight when I flop down on my bed and close my eyes" — requires the Q1 to have already moved through the transformation evidence and the power activation, without having named or explained them. The handover is not a single dramatic beat but a terminal condition: the Q1 must end with the power question live and Talia at her lowest narrative point without external explanation.
+
+The specific handover requirement is that the final Q1 beat does NOT resolve the power question. If the Q1 includes the transformation (violet eye, silver hair) or the power activation (Marcy's hands burned), that evidence must remain semantically open — shown but not interpreted. A Q1 that ends with a narrator voice explaining what the power means, or with any character naming Talia's supernatural identity, has pre-empted Sylvie's naming function. The "Hello!" that follows becomes confirmation of information rather than threshold revelation.
+
+What the final Q1 beat must deliver: either (a) the power activation itself as the terminal dramatic beat, with Talia's face showing incomprehension and the listener holding the open question; or (b) return to the dungeon at exhausted maximum-isolation, with the transformation visible but unexplained, and the listener holding all the visual evidence without a frame. Both options maintain the live forward-lean question at the altitude the base requires. What the final Q1 beat must not do: resolve the power question, show Sylvie, allow any external character to name the transformation, or descend through multiple routine beats after the power activation — the altitude of the power event must not be walked down through servant-compliance to resignation before merge.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+FITP-D is the dominant FITP merge point precisely because most FITP Q1s end before or during the dungeon stay, where the transformation has happened and the power has fired but nothing has been explained. These scripts bypass the hospital entirely: their Q1s end at the power-activation beat or the dungeon-return beat, and the base opens with Sylvie's "Hello!"
+
+The distinction from FITP-Hospital (the other confirmed FITP entry point) is the state of the transformation at merge. At FITP-Hospital merge, Talia is waking in the hospital: the transformation has not yet happened — the violet eye will be discovered in the hospital bathroom mirror, the silver streak noticed on day 2. The listener arrives with a power question that has not yet produced any evidence; the base delivers the evidence. At FITP-D merge, the transformation is complete and the power has already fired: the listener has already watched the time-freeze event, has already seen the violet eye, has already registered that Marcy's hands were burned. The listener at FITP-D is not waiting for the power to appear — they are waiting for it to be named.
+
+A Q1 correctly targets FITP-D when: the transformation appears in the Q1 (directly shown or implied by the dungeon-return context), the power activation is at or near the terminal Q1 beats, and no supernatural figure has been introduced to explain the power. A Q1 that overruns the FITP-D merge — showing Sylvie inside the Q1, or running past the first-contact scene into weeks of servant life — is targeting a later base entry (FITP-E or beyond).
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+
+*[→ Full seeds in `beat_evaluator/model/failure_signatures.md` Seeds section — FITP-D entries. Three wrong-arrival patterns:]*
+
+**Wrong arrival type 1 — POWER DISCLOSED:** Q1 already showed Sylvie's voice or named Talia as Moon Goddess's daughter before merge. Sylvie's "Hello!" is then confirmation of known information, not threshold ambush.
+
+**Wrong arrival type 2 — ALTITUDE COLLAPSE INTO DUNGEON:** Q1 peaked at the beating or hospital, then descended through dungeon return to servant-routine resignation. Sylvie's voice lands into a spent, listless listener state without forward urgency.
+
+**Wrong arrival type 3 — ROMANTIC TRACKING OVERRIDE:** Q1 established Damon's recognition of Talia so prominently that the listener's dominant forward question is romantic ("when does Damon find her?"), not power-oriented. Sylvie's arrival reads as a detour from the romantic thread rather than the primary revelation.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+The tool checks three signals in the final two to three pre-merge beats to confirm correct versus wrong arrival.
+
+**Signal 1 — Is the power signal live and unresolved?** The final pre-merge beats must include at least one piece of power evidence — visible transformation, activation event, burned skin on Marcy's hands — without any explanatory frame having been supplied. If the Q1 shows the violet eye or the time-freeze event but then immediately provides a character or narrator who explains what it means, the power question has been answered and Sylvie's naming function is redundant. Correct arrival: evidence visible, meaning unexplained, listener holding the open question. Wrong arrival: evidence explained before merge, question already closed.
+
+**Signal 2 — Is Talia's isolation at maximum?** The base requires Talia to believe she has no ally and no one who sees her. A Q1 that ends with Talia having received comfort, a protective gesture, or a named ally who acknowledged her transformation reduces isolation below the required level. The scramble — "I quickly scramble to my feet, looking everywhere for who it could be. I'm the only one in the room" — fires correctly only if Talia genuinely believes she is completely alone. Correct arrival: Talia has no human ally in the dungeon. Wrong arrival: any character acknowledged what they saw of the transformation.
+
+**Signal 3 — Is the listener's forward question power-oriented, not romantic?** If the Q1's terminal beats established Damon's recognition of Talia so prominently that the romantic convergence became the Q1's primary conclusion, the listener enters the base tracking the Damon thread. Sylvie's "Hello!" arrives as a supernatural detour from the question the listener is actually holding. Correct arrival: the listener's dominant forward question is about the power — what it is, what it means for Talia — with Damon's POV, if shown at all, framed as background urgency (the intercut search) rather than the primary tracking thread.
+
+A Q1 passes this gate when all three signals are present: power question live and unresolved, Talia's isolation at maximum, listener's forward question power-oriented.
+
+---
+
+### FITP-E — Servant Life (the six weeks)
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The FITP-E base opens on the first sentence of the six-week servant sequence:
+
+> *The next month and a half are the worst of my life. Thank Goddess for Sylvie. She keeps me going.*
+
+This opening sentence does not introduce Sylvie — it confirms her. The construction presupposes that the listener already knows who Sylvie is, what she does for Talia, and why her absence would be catastrophic. For a listener who entered the Q1 before Sylvie's introduction and watched her arrive — "I am the messenger of the Moon Goddess. The whisperer of the moon. But I like you, so I'll let you call me Sylvie" — the opening line is a continuity beat: the alliance is still holding. For a listener who did not watch that introduction, the same sentence names an unknown character as the reason Talia survives the worst period of her life, with no established basis for that trust.
+
+The base continues with the texture of Talia's daily servitude:
+
+> *Any motivation I ever had is gone now. Instead of just breakfast and dinner, now I make lunch too and I'm still on pantry duty. Every moment of my day is filled with work from the time I wake up, Sylvie convinces me to enjoy the time that she and I get to spend together, which is when I'm cooking meals.*
+
+And then the pattern of sustained abuse:
+
+> *Everything else in my life is complete misery. Alpha Edward allows pack members to bully me and verbally mock me and they take full advantage at every opportunity. He comes to my room multiple times a week to harm me and berate me for imaginary offenses I haven't committed. Sometimes Marcy comes and watches.*
+
+The base escalates through three incidents that each test the power-and-alliance structure the listener is holding. The George incident is the first escalation — the power fires a second time, now with Sylvie taking full bodily control:
+
+> *George comes charging into the kitchen. He makes a beeline at me, grabbing me by the throat, and pinning me against the wall. … "Let her go!" The voice comes from me, but it isn't my voice. It's Sylvie. … I watch helplessly, as my hands glow violet and grab George's wrists. … He quickly releases my neck and we both fall to the ground. "I'm a warrior child of the Moon Goddess. If you tell anyone what has happened here today, I WILL MAKE YOU SUFFER."*
+
+The second escalation is the suicidal ideation sequence on the roof:
+
+> *I have gone to the roof several times contemplating my existence. Each time, I stand with my toes at the edge and stare down from the four-story building. I can't bring myself to do anything except cry and go back to my room. I can't do it to Sylvie. I can't take her life because I want to take mine.*
+
+The third escalation is the hallway confrontation with Marcy — the first moment Talia explicitly holds her ground:
+
+> *Marcy grabs me by the arm. She extends her claws into my bicep, drawing blood. "Talia, if you tell anyone and I mean anyone what you saw in George's office, I will make you suffer again." … I lift my hat and let my violet eyes look directly at her. She gasps at the unusual sight. "Marcy, it would be a relief and I would welcome it."*
+
+As a receiving vessel, FITP-E accepts a listener for whom the alliance already exists — it uses the six-week sequence not to introduce but to stress-test. Each incident (George, roof, Marcy hallway) escalates the listener's stake in a mechanism and a relationship they are already holding. Without that prior knowledge, the base delivers six weeks of compounding cruelty with no frame for what is being tested or why any of it is leading somewhere.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+At the FITP-E merge, Talia must be in a state of Sylvie-supported endurance — operating under the daily weight of servitude and abuse with Sylvie as her only active motivation to continue. What must be true: Talia knows Sylvie by name, has heard her voice from inside her own mind, and has registered that the power in her hands is real. She has experienced at least one power-activation event. The base's roof sequence makes the Sylvie bond explicit: "I can't do it to Sylvie. I can't take her life because I want to take mine." This line functions only if the listener understands that Talia experiences the power as sharing her body with Sylvie — Sylvie's life is at stake when Talia's is.
+
+What must NOT be present: any sense that the power has already been deployed in a full-body confrontation at the scale of the George incident. If Talia enters the six-week sequence having already experienced Sylvie speaking through her voice and physically restraining a named aggressor who then released her, the George incident in the base arrives as repetition rather than escalation. The power's status at FITP-E entry must be confirmed but still growing — a first activation, not a demonstrated full deployment.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at FITP-E must hold two active, unresolved threads simultaneously.
+
+**Thread 1 — The alliance.** The listener knows Sylvie is real, named, and oriented toward Talia's survival. They have heard the FITP-D opening — "I am the messenger of the Moon Goddess. The whisperer of the moon. But I like you, so I'll let you call me Sylvie" — and Sylvie's first orientation: "I'm here now, Talia. Don't worry. You are a child of the Moon Goddess, you are a warrior. Which means you are strong. You will get through this." The listener carries Sylvie as an established character whose role is to hold Talia together when nothing else can. Forward question for Thread 1: what does Sylvie push Talia toward? What is the endgame Sylvie can see and Talia cannot?
+
+**Thread 2 — The power.** The listener has seen the power fire at least once in a confirmed but non-climactic context — time freezes, Talia pulls Marcy's hands away from her face, Talia's hands glow purple, "the tops of her hands where my hands were touching her were burnt." The listener carries this as a confirmed mechanism with an unresolved forward question: what else does this power do? When does it fire next? How far can it grow?
+
+The compound forward question: how do the Sylvie alliance and the power mechanism hold against six weeks of daily destruction?
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+For a listener holding both threads live at FITP-E, every base beat operates differently than it would for a listener without those threads.
+
+The domestic detail of the six weeks — "Sylvie convinces me to enjoy the time that she and I get to spend together, which is when I'm cooking meals" — is charged for this listener because they know what Sylvie is doing inside it. The listener sees Sylvie operating strategically: converting the most routine and abusive context into the space where the relationship is built.
+
+The George incident lands as a double-thread escalation. When Sylvie's voice takes over Talia's body — "Let her go! The voice comes from me, but it isn't my voice. It's Sylvie" — the listener receives it as Thread 1 confirmation (the alliance has a full-body activation dimension neither Talia nor the listener had seen before) and Thread 2 escalation (the power fires in a life-threatening context at a scale that answers the listener's forward question about what it can do).
+
+The roof sequence delivers dread-irony at maximum pressure. The listener holds Sylvie as the reason Talia is still going. Then the base shows Talia standing with her toes at the edge of a four-story building — and the reason she goes back to her room is that she cannot take Sylvie's life by taking her own. For a listener who holds Sylvie as a named, specific character inside Talia's body, this line carries its full weight.
+
+The Marcy hallway confrontation is the capstone. When Talia lifts her hat and lets her violet eyes look directly at Marcy — "Marcy, it would be a relief and I would welcome it" — the listener receives it as the product of the full six-week arc: a specific hardness that the power and the alliance made possible through six weeks of sustained destruction.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The final Q1 beat before FITP-E must end at or near the close of Sylvie's first conversation with Talia — both threads established, neither resolved. The canonical Q1 closing sequence for FITP-E merge is FITP-D (Sylvie First Contact): Sylvie has introduced herself by name, identified herself as the Moon Goddess's messenger, and delivered her first orientation: "I'm here now, Talia. Don't worry. You are a child of the Moon Goddess, you are a warrior. Which means you are strong. You will get through this." The listener exits Q1 with the alliance named and active.
+
+What the final Q1 beat must NOT do: include a confrontation in which Sylvie fires the power at the scale of the George incident — speaking through Talia's voice, controlling Talia's body to physically restrain and threaten a named aggressor, with that aggressor releasing Talia and backing down. If the Q1 delivers a George-incident-level power event, the base's George incident arrives as the second instance of the same event structure.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+The primary diagnostic is Sylvie's status in the listener's memory at Q1 close. If the listener exits Q1 having just heard Sylvie's first words without the relationship yet established as durable — the introduction is new and its reality still uncertain — the Q1 is targeting FITP-D; the base will continue building the relationship. If the listener exits Q1 with Sylvie's first full conversation completed, her role as ally confirmed by name and orientation, and the power confirmed in at least one prior activation event, the Q1 is targeting FITP-E; the base delivers the six-week pressure test. If the listener exits Q1 with the servant-life sequence implicitly past and a delegation or arrival event as the last major beat, the Q1 is targeting FITP-F.
+
+The secondary diagnostic is power scale. A Q1 that ends with the power at wrist-contact scale (first activation, aggressor startled and withdrawing) is correctly targeting FITP-E. A Q1 that ends with the power at George-incident scale has pre-empted a base beat.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+
+*[→ Full seeds in `beat_evaluator/model/failure_signatures.md` Seeds section — FITP-E entries.]*
+
+**Wrong arrival type 1 — SYLVIE UNKNOWN:** Q1 ended before Sylvie's introduction; the base's "Thank Goddess for Sylvie" names a character the listener has never met.
+
+**Wrong arrival type 2 — POWER SPENT:** Q1 showed the power firing at George-incident scale (Sylvie speaking through Talia's body to threaten a named aggressor); the base's George incident arrives as repetition rather than escalation.
+
+**Wrong arrival type 3 — HOPE DESTROYED:** Q1 explicitly showed both Talia's will to survive extinguished AND Sylvie's sustaining function failing; the base's "Sylvie keeps me going" has no traction.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+**Signal 1 — Is Sylvie established as a known, named ally?** The base opens with "Thank Goddess for Sylvie. She keeps me going" — a statement that presupposes Sylvie as a recognized character. The tool checks whether Sylvie has been named and her nature established in Q1 content. The roof scene's "I can't do it to Sylvie. I can't take her life because I want to take mine" requires Sylvie to be a specific known entity whose life is understood to be bound up with Talia's body.
+
+**Signal 2 — Is the power signal live and growing?** The tool checks whether the Q1 contains at least one confirmed power event treated as a first confirmation rather than a climactic conclusion. A wrist-contact-scale event passes this signal: the mechanism is confirmed, its limits are unknown. A George-incident-level event fails this signal: the base's George incident cannot escalate past a Q1 that already ran the same event at the same or greater scale.
+
+**Signal 3 — Does the listener hold forward-urgency about what comes after the six weeks?** The six-week sequence is only charged if the listener knows something larger is approaching: the Dark Howlers delegation, Damon's Tuesday arrival, the suite encounter. The tool checks whether the listener's Q1 provides any specific signal that the six weeks are the pressure-test before a charged convergence.
+
+A Q1 passes this gate when all three signals are present. Signal 1 absent (Sylvie unknown) is an unconditional fail.
+
+---
+
+### FITP — Delegation Week / Suite Encounter (FITP-F/G)
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+This entry covers the two latest and most charged FITP merge points, grouped because they share a critical structural requirement: by the time the Q1 ends, the listener has already run through significant FITP base content — hospital, transformation, Sylvie, and/or servant life — and the remaining base runway runs directly to the cosmic collision.
+
+**FITP-F entry point — Delegation arrival (Monday):**
+
+The base picks up the week before Damon arrives. Edward has briefed Talia:
+
+> *"Talia, we have a delegation coming from the Dark Howlers Pack next week. Twenty wolves in total… They must be treated with the utmost respect and courtesy. Bring lunches to the conference room every day and make a formal dinner every day next week, keep their pantries stocked, and stay out of the way. Got it?" … "Everyone will be here on Monday. Except for the Alpha, who is coming Tuesday. We'll be having a party after dinner to welcome him."*
+
+From here the base delivers: Maya calling Talia over ("You there, omega"), Maya's evening check-in where she grabs Talia's chin to inspect her bruises and warns that "Alpha Damon does not tolerate seeing injuries like that," and then Damon's Tuesday arrival seen by Talia from a distance only: "In the distance, I don't recognize him, it must be the Alpha from Dark Howlers. He is too far away for me to see his actual features though. All I can see is a tall figure with dark hair and a suit. It smells like… but I swear it smells like coffee too... or dark chocolate. This guy was a mocha drinker? I laugh to myself at the thought of the big bad Alpha of Dark Howlers sipping on a mochaccino." Then the party night and the suite door.
+
+**FITP-G entry point — Party night pantry restocking:**
+
+The base opens in the immediate approach:
+
+> *It was almost midnight, by the time I was wrapping up, and everyone was still in the ballroom. I closed the door to the Beta's suite and moved on to the Alpha's suite door. It's the last room left. He must be at the party too, but I knocked before entering just in case. I put my ear against the door and heard nothing, so I slipped my key in the lock and opened the door, but the moment I looked inside, my heart stopped, and I froze.*
+
+The suite encounter fires immediately: an icy blonde with her hands undoing Damon's belt; the smell of coffee and dark chocolate filling the air; two piercing blue eyes staring back; "Stop!" He shouted. Damon lunges forward and roughly pins Talia against the floor outside the room, placing both hands on her shoulders, putting his face against her neck, and inhaling deeply. "Mine," he growled. Then chaos: Marcy staring daggers from over his shoulder, Alpha Damon snarling and snapping Marcy's wrist as she reaches for Talia, Alpha Edward roaring "How dare you! This is war!" Talia crawling away and slinking down the stairs. Then from above: "WHERE IS MY MATE?!"
+
+Both entry points accept a listener already carrying maximum pressure from Q1 content and provide the final descent into the collision. The difference is whether the distance-arrival moment (Tuesday, coffee/dark chocolate, the mochaccino laugh) belongs to the base or was already absorbed by the Q1.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+At both FITP-F and FITP-G, Talia must be in pure servant-compliance mode with no personal stakes in the Alpha's arrival. At FITP-G, Talia is finishing the final item on her task list — approaching the Alpha's suite door as ordinary pantry-stocking work, assuming he is at the party. She knocks, listens, hears nothing, and slips her key in the lock. Her posture is task-oriented and non-anticipatory throughout.
+
+What Talia must NOT carry at either entry point: any awareness that Damon is personally significant to her; any recognition that the coffee/dark chocolate scent connects to something beyond ordinary curiosity; any specific dread of this door beyond general avoidance-of-authority. The Tuesday distance observation — laughing at the thought of "the big bad Alpha of Dark Howlers sipping on a mochaccino" — is the maximum permissible awareness. It is lightness, not recognition.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+By the time a Q1 merges at FITP-F or FITP-G, the listener must be holding forward-lean pressure at its maximum sustainable altitude. The specific construction the listener must hold is: Damon's significance to Talia is established, the mechanism of the eventual collision is known, and the only remaining open question is when proximity makes it undeniable.
+
+In compulsion-driven Q1s, the listener has watched the mate bond or a fate-directed compulsion establish Talia's significance to Damon, and is now tracking the approach of proximity that makes the compulsion undeniable. In prophetically-linked Q1s, the listener knows Talia is the one the seer spoke of, and watches for Damon's recognition to fire without his knowing her name. In contempt-structured Q1s, the listener holds Damon established as contemptuous of weakness, and carries the question of how this specific man falls.
+
+What must be absent: grief as the primary register; any prior direct encounter between Damon and Talia that the listener has already witnessed. The Tuesday distance observation is permitted — it is distance-only, non-mutual, and Talia's response is lightness rather than recognition. Anything that went beyond that distance fails this requirement.
+
+At FITP-G specifically, the listener arrives knowing Damon has been physically in the building all week and that Talia has been near him without realizing what it means. Every step of the pantry approach carries that accumulated weight.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+A listener in the required state experiences the midnight pantry restocking as a loaded approach — not a chore. The psychological mechanism is dread-irony at maximum compression: Talia is doing exactly what an obedient servant does (knocking, listening, unlocking, entering), while the listener watches every action as the final steps toward the moment they have been waiting for since the Q1 opened.
+
+The base's irony architecture works in three layers.
+
+**Layer 1 — the task as cosmic instrument.** The midnight timing, the closed ballroom, the assumption that "he must be at the party too" — all of this is Talia applying ordinary-servant logic to a situation the listener recognizes as anything but ordinary. Every element of her task-oriented approach (knocking, putting her ear to the door, hearing nothing, slipping the key in the lock) is charged with what the listener is holding.
+
+**Layer 2 — scent recognition at the threshold.** The smell of coffee and dark chocolate fills the air at the moment Talia opens the door. When it registers in the suite doorway, it carries everything the listener has been holding. Talia's mind goes hazy. The listener recognizes what Talia cannot.
+
+**Layer 3 — the confirmation sequence.** "Stop!" He shouted. Before Talia can move, Damon lunges forward and roughly pins her against the floor outside the room, placing both hands on her shoulders and putting his face against her neck. Then: "Mine," he growled. This sequence arrives to a listener who has been waiting for it.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The final Q1 beat before a FITP-F or FITP-G merge has one non-negotiable requirement: it must not include a direct Damon-Talia encounter of any kind. The suite encounter is the first-contact guarantee — the first time their paths cross directly — and that guarantee is irreversible once broken.
+
+At FITP-G, the final Q1 beat must deliver altitude, not descent. It typically closes at the delegation week's most charged moment. The listener must exit the Q1 in the same emotional register as the Q1's highest beat, not a lower one. A Q1 that peaks at the power-activation or the Sylvie revelation and then descends through several beats of servant routine before ending at the FITP-G merge point has drained the altitude the pantry approach requires.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+**A Q1 targets FITP-F when:** It has run through some combination of hospital, transformation, Sylvie, and servant life content, and ends at or just before the delegation arriving on Monday. The listener is watching for Damon to arrive — they have not yet seen him.
+
+**A Q1 targets FITP-G when:** It has run through delegation week content including Damon's Tuesday arrival, and ends at or just before the party night. The listener has already watched Talia observe Damon from a distance all week; they arrive at the midnight pantry scene knowing every step toward the Alpha's suite door is the delivery of what they have been holding.
+
+**The clean diagnostic between FITP-F and FITP-G:** Does the Tuesday distance observation (tall figure, dark hair, coffee/dark chocolate at distance, the mochaccino laugh) appear in the Q1 or in the base? If it appears in the Q1, the merge is FITP-G. If the listener has not yet seen Damon arrive, the merge is FITP-F.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+
+*[→ Full seeds in `beat_evaluator/model/failure_signatures.md` Seeds section — FITP-F/G entries.]*
+
+**Wrong arrival type 1 — PREMATURE ENCOUNTER:** The Q1 already rendered a direct Damon-Talia contact scene; the suite encounter reads as a second meeting, not first contact.
+
+**Wrong arrival type 2 — ALTITUDE COLLAPSE:** The Q1 peaked at a high-drama beat then descended through servant-routine before the merge; the pantry restocking reads as one more chore rather than the loaded approach.
+
+**Wrong arrival type 3 — AWARENESS CONTAMINATION:** The Q1 showed Talia learning that Damon is specifically significant to her, collapsing the ordinary-servant-task irony the suite encounter requires.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+**Signal 1 — First-contact guarantee intact.** Have Damon and Talia occupied the same space with any mutual awareness in the Q1? The permitted limit is the Tuesday distance observation: a tall figure with dark hair, coffee and dark chocolate at a distance, Talia's internal laugh about a mochaccino — non-mutual, distance-only. Anything beyond this boundary fails this signal.
+
+**Signal 2 — Talia's approach posture is ordinary-servant compliance.** At the pantry approach, Talia's internal state must be task-oriented and non-anticipatory. The check is specific: does Talia's internal monologue at or near the suite door carry any awareness that this particular door is different from the others? If she has registered the coffee/dark chocolate scent as personally relevant, the approach posture has been contaminated.
+
+**Signal 3 — Listener altitude at maximum.** The listener's emotional altitude at the final Q1 beat must equal the Q1's highest beat. The check: what is the register of the last Q1 beat? If it is a grief beat, a resignation beat, or a routine servant-life observation with no forward-lean charge, altitude has collapsed and the pantry approach cannot recover it.
+
+---
+
+### ROF — Kitchen Midnight Encounter (Post-Discovery Private Contact)
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The ROF midnight kitchen scene opens in Damon's packhouse quarters at two in the morning, after the ROF-E suite discovery has already occurred. The base reads:
+
+> *The clock struck two. Damon lay restless, tension coiled in his muscles, his thoughts tangled in a torment he refused to name. The oppressive stillness of the Red Moon packhouse suffocated him. He needed air. Control. Escape. He moved silently, intent on a midnight run—until it hit him. Freesia. That intoxicating scent. Sweet citrus and wild temptation. His pulse pounded, his body moving before his mind caught up, drawn to the scent like a predator to prey. His hunt led him to the kitchen, shadow pooling in the corner, the hum of the refrigerator filling the quiet.*
+
+Then:
+
+> *And there she was. A small figure bathed in the cold glow of the open fridge, unaware of the danger lurking just behind her. Damon closed the distance. Too close. Close enough that his heat ghosted over her nape, close enough that he could imagine how she'd feel beneath him. Soft. His. "Mhm." His voice came unbidden, dark, possessive. Talia gasped, jerking back—right into him.*
+
+This entry point is structurally distinct from every other ROF merge scene because it is the base's first private encounter — no witnesses, no Marcy, no guards, no public performance. The ROF-E suite discovery occurred with Marcy present, a guard audible, and Alpha Edward nearby. ROF-F strips all of that away. Damon reached the kitchen because his body moved before his mind decided: "his pulse pounded, his body moving before his mind caught up." Talia reached the kitchen because she was hungry — "a small figure bathed in the cold glow of the open fridge, unaware of the danger lurking just behind her." The asymmetry the scene is built on is contained in that contrast: one of them is irresistibly compelled; the other is getting a midnight snack.
+
+The base then sequences: chin cup — sparks and wildfire up his arm ("His wolf howled, triumphant. Mate.") — the ring bruise seen for the first time ("It was shaped like—a ring. Marcy. His wolf roared inside him, demanding blood.") — Talia's lie ("I—I fell") — Damon's two-word response ("Lies.") — and then her flight and his pursuit into the garden, losing her scent in the hydrangeas. "Shit!" he cursed. "I lost her."
+
+The ring bruise recognition is the scene's moral payload: Damon sees physical evidence of what was done to Talia and immediately names the source. His wolf demands blood. This is the first moment in the base where the mate compulsion generates not just recognition and pursuit, but protective rage with a specific, named target.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+At the ROF-F kitchen merge, Talia must be in ordinary-task mode — a hunger-driven midnight kitchen visit, nothing more. The base describes her as "a small figure bathed in the cold glow of the open fridge, unaware of the danger lurking just behind her." She is not fleeing, not hiding, not strategically positioned. She does not know Damon is in the packhouse at two in the morning; she does not know he has been searching for her.
+
+What must NOT be present in Talia at this merge: any awareness that the Alpha is specifically looking for her. A Talia who has been warned by another omega, or who is moving through the packhouse with evasive intent, compromises the "unaware of the danger" quality. The surprise registered in "Talia gasped, jerking back—right into him" is genuine — her body produces the response before her mind processes who is behind her.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at the ROF-F midnight kitchen scene must hold one specific forward-lean construct: the compulsion mechanism is established and live, and the listener is tracking when that mechanism produces a first private, unwitnessed reckoning between Damon and Talia.
+
+The compulsion mechanism is what separates this forward-lean question from the one the listener held at ROF-E. At ROF-E, the listener watched the recognition fire in public. ROF-F's question is "what does the compulsion do when there are no witnesses and his body is moving before his mind can stop it?" — a specific, live, unresolved question.
+
+The exact components the listener must hold at merge:
+- Damon's internal recognition from ROF-E: "'Mate.' His wolf howled in confirmation. … His wolf growled inside him. 'Find her!'"
+- The compulsion is not a choice: his body moves before his mind catches up
+- Talia's unawareness is absolute: she fled in terror from the ROF-E scene and does not know she is Damon's mate
+
+What must NOT be the listener's dominant register at merge: resignation, grief, or the sense that the most charged moment has already occurred and is receding.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+For a listener holding the compulsion as an active, unresolved mechanism, the ROF-F midnight scene arrives as the first private discharge of everything the ROF-E encounter loaded. The opening beat — "Freesia. That intoxicating scent. Sweet citrus and wild temptation. His pulse pounded, his body moving before his mind caught up" — is the exact confirmation of the compulsion the listener was tracking.
+
+The scene's psychological mechanism is asymmetry and dread-irony working in tandem. The listener holds the full weight of what this encounter means while Talia holds zero. She is reaching into a refrigerator. His "Mhm" — "his voice came unbidden, dark, possessive" — arrives to the listener as an involuntary compulsion signal, not a predatory choice.
+
+The chin cup beat is where the scene's emotional payload concentrates most intensely. The base reads: "He cupped her chin, tilting her face toward the light. Sparks. A wildfire licked up his arm, searing through his vein. His wolf howled, triumphant. Mate." Then the bruise: "His thumb ghosted over the mark on her cheek. It was shaped like—a ring. Marcy. His wolf roared inside him, demanding blood." The listener, who already knows the ring bruise came from Marcy, watches Damon's realization arrive in real time. The listener is one step ahead of Damon's rage — a perfect dread-irony information gap.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The final Q1 beat before ROF-F must deliver exactly one thing: the compulsion established and live, with no private Damon-Talia contact having yet occurred. The specific requirement is that the Q1's last confirmed event must show Damon's recognition ("Mate") or his wolf's imperative ("Find her") as an active, unsatisfied drive.
+
+What the final Q1 beat must NOT do: show Damon finding Talia in any private context before the base begins. If the Q1 renders an early midnight kitchen visit, a corridor encounter with just the two of them, or any scene in which Damon and Talia are alone together before the base, the ROF-F scene reads as a second private encounter rather than the first.
+
+The Q1's final beat must also not carry Talia into strategic awareness. If the last Q1 beat shows Talia being warned about the Alpha's search, the "unaware of the danger lurking just behind her" requirement is compromised before the base begins.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+ROF has three relevant entry points across this arc: ROF-E (the suite discovery — Talia walks in on Marcy with Damon, Damon's recognition fires), ROF-F (the kitchen midnight encounter), and ROF-G/H (the Nora interlude, Marcy humiliation, and the omega buildings search). A Q1 correctly targets ROF-F when it has run through the ROF-E discovery scene and ended at that scene's resolution, before any ROF-F content appears.
+
+The primary diagnostic signal is what the Q1's last confirmed event is. If the last rendered event is the suite discovery — Talia bolting from the room, Damon's internal "Mate" recognition, his wolf's "Find her" imperative — the Q1 is targeting ROF-F. If the last rendered event is Talia receiving the towel errand (ROF-D boundary) without yet showing the discovery scene, the Q1 is targeting ROF-E itself. If the Q1 runs past ROF-F content — past the midnight kitchen scene, past the garden chase — it is targeting ROF-G/H or later.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+
+*[→ Full seeds in `beat_evaluator/model/failure_signatures.md` Seeds section — ROF-F entries.]*
+
+**Wrong arrival type 1 — COMPULSION NOT ESTABLISHED:** Q1 showed the ROF-E discovery but Damon's internal "Mate" recognition was cut or omitted; the midnight pursuit reads as coincidence rather than irresistible compulsion.
+
+**Wrong arrival type 2 — PRIOR SEARCH SHOWN (REDUNDANCY):** Q1 ran past ROF-E into the ROF-G/H omega buildings search arc, then ended there; the base's midnight kitchen scene reads as continuation of a failed search rather than the compulsion's breakthrough private moment.
+
+**Wrong arrival type 3 — TALIA FOREWARNED:** Q1 showed Talia warned that the Alpha is specifically looking for her; she approaches the kitchen in evasion mode rather than ordinary-task mode, compromising the "unaware of the danger lurking just behind her" quality.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+**Signal 1 — Compulsion mechanism established and live.** Did the Q1 render Damon's internal recognition — specifically the "Mate" howl and/or his wolf's "Find her" imperative — as a live, unresolved drive? If the recognition was cut off before it fired, implied rather than shown, or shown but then narratively redirected, Signal 1 fails — the base's "his body moving before his mind caught up" beat cannot function as payoff for a mechanism the Q1 did not establish.
+
+**Signal 2 — Talia in ordinary-task mode at merge.** Is Talia's state at the end of the Q1 consistent with ordinary-task mode — hunger-driven, unsuspecting, unaware she is sought? The discriminating check is whether any character in the Q1's final beats informed Talia that the Alpha is looking for her.
+
+**Signal 3 — Forward-lean question live and unresolved.** Is the listener holding a specific, unresolved "when does the compulsion produce private contact?" question? The test: does the listener's forward question have a specific trigger condition (private contact, no witnesses, the scent pulling him before choice) that the ROF-F kitchen scene directly answers?
+
+All three signals must pass for confirmed correct arrival.
+
+---
+
+### ROF — Damon Searches / Marcy Humiliation Arc (ROF-G/H)
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The ROF-G/H entry is the base's most extended continuous arc — covering the aftermath of the kitchen midnight garden chase through the attic tip. The entry opens immediately after Damon loses Talia's scent in the garden:
+
+> *Nora was already there, draped across his bed like she belonged, wearing nothing but a wicked smirk. "I figured you'd need company," she purred. … Damon exhaled hard, his fists clenching at his sides. The girl's scent was still in his head, citrus and freesia, clinging like a curse. But Nora smelled of want. Willing. Available. A distraction. … "Shut up," he growled. Then he grabbed her.*
+
+The Nora scene resolves immediately into its own failure:
+
+> *Damon sat on the edge of the bed later, running a hand through his damp hair. The shower hadn't washed away the frustration, nor the bitter aftertaste of what just happened. "You're a damn fool." His wolf's voice slithered into his mind, thick with disgust. "Did that make you forget her? Did she feel like our mate?" Damon clenched his jaw. No.*
+
+The base then moves through the Caden morning conversation — "How did you feel when you met Maya? … What if Maya was in danger because of you? Would you pick her safety over your happiness?" — to the Marcy humiliation: "Undress. … Smack! [SFX: SHARP SLAP] … he walked to the bathroom, washed his hands as if cleansing himself of her, and left without looking back. Marcy stood there, naked, humiliated. He. Just. Left." From there, the systematic search: "Take me to where Omegas stay. … Three buildings later, Damon lost hope that he would find the mysterious copper haired girl. Not a single whiff of freesia appeared." And finally: "The attic. There is a girl living in the attic."
+
+As a receiving vessel, ROF-G/H achieves something structurally distinct from the two earlier ROF entry points. It places the listener inside Damon's active, escalating, increasingly undignified search — through scenes that document every false substitute he has tried and discarded. The Nora scene fails. The Marcy humiliation fails to discharge into anything except her humiliation and his disgust. Four omega buildings yield nothing. The base's logic is cumulative and directional: each scene is another step the compulsion has forced Damon to take, and each step fails to produce what only Talia can produce.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+At the ROF-G/H merge, Talia is entirely absent from the entering scenes — she does not appear in the Nora scene, the Caden conversation, the Marcy humiliation, or the omega building search. Her absence is structural: the listener is watching Damon search for someone who does not know she is being searched for. Talia must be in the attic, unaware, in ordinary servant endurance. No Q1 beat may have placed Talia in a state of active awareness that Damon is looking for her specifically.
+
+More critically, Talia's state in the Q1 must have held the compulsion's direction as one-sided and unrecognized from her end. What must NOT be present: any Q1 beat in which Talia consciously understands she is relevant to the Alpha.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at ROF-G/H must hold the accumulated weight of two failed Damon-Talia contacts — both witnessed in the Q1. These are not equivalent contacts; they are sequenced. The listener must have seen BOTH ROF-E (the suite encounter: Damon's wolf recognizes her, Talia bolts in terror) AND ROF-F (the kitchen midnight encounter: Damon tracks the freesia scent, finds Talia at the open refrigerator, cups her chin, sees the ring bruise, and loses her in the garden — "I lost her").
+
+A listener who holds both contacts arrives at the Nora scene carrying a specific layered understanding: the compulsion fired twice, Talia fled twice, Damon lost her twice. The forward question the listener must be carrying is not simple curiosity but patterned urgency: "How many more failed contacts and failed substitutes before the compulsion produces an encounter that neither flight nor avoidance can break?"
+
+Without two prior contacts, the listener holds only curiosity. Without the pattern, Damon's desperation in the search arc reads as surprising rather than inevitable.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+A listener holding two prior failed contacts and a patterned forward question experiences the ROF-G/H arc as the compulsion's peak pressure before resolution. Each scene in the arc lands differently for a listener in this state versus a listener who arrived with only partial preparation.
+
+The Nora scene lands as explicit mechanical documentation: "Did that make you forget her? No" confirms what the listener already knew from two failures. The Marcy humiliation lands as misdirected displacement rage that fails completely — for a listener carrying the compulsion-as-mechanism frame, the handwashing confirms the displacement: she was a failed substitute. The search arc — four buildings, the oblique questions, "it was like the girl simply disappeared" — lands as the compulsion's most exposed moment yet: an Alpha has reorganized his morning to systematically search for a slave girl whose name he does not know. The attic tip lands as the pattern's inflection point: the listener knows resolution is one arc away.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The final Q1 beat before ROF-G/H must deliver the kitchen midnight encounter in full, ending at the garden failure. Damon's garden chase ends with "Shit! I lost her" — fists clenching, scent lost in the hydrangeas and roses. The base then opens with the Nora scene as the immediate consequence of that failure.
+
+The specific requirement: the Q1 must end at the garden-loss beat, not at the chin-cup contact that immediately precedes it. If the Q1 ends at the chin-cup moment — sparks, the wolf's howl, the mate-recognition heat — the listener is holding the compulsion's peak charge at merge; the Nora scene reads as a degradation of a charged moment just experienced. If the Q1 ends at the garden loss — "I lost her" — the listener is holding the compulsion's frustration and failure, which is exactly the state the Nora scene requires.
+
+What the final Q1 beat must NOT do: resolve the compulsion's forward pressure by having Damon consciously name or accept the mate bond. The base's Caden conversation requires that Damon still be obliquely circling what the compulsion means rather than confirming a decision already made.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+ROF-G/H is the correct target when a Q1 has run through both ROF-E AND ROF-F and ends at the garden failure. The primary diagnostic signal is the Q1's final scene location: if the last Q1 beat is Damon outdoors at night, nostrils flaring, having just failed to locate Talia's scent, the base's Nora scene is the direct and coherent continuation.
+
+ROF-G/H is distinguished from the two earlier ROF entry points by the quantity of prior base material the Q1 has consumed. Kitchen entry (ROF-A) requires zero prior base content; towel delivery (ROF-E) requires only the kitchen and dinner arc; ROF-G/H requires the kitchen, dinner, towel delivery, suite encounter, and kitchen midnight scenes all to have been rendered in Q1.
+
+The most common miscalibration: a Q1 that ran through only ROF-E (one contact) and targets ROF-G/H as if two contacts had been accumulated. The listener then enters a search arc calibrated for pattern-urgency while holding only single-contact curiosity; Damon's desperation reads as disproportionate.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+
+*[→ Full seeds in `beat_evaluator/model/failure_signatures.md` Seeds section — ROF-G/H entries.]*
+
+**Wrong arrival type 1 — SINGLE PRIOR CONTACT:** Q1 ran through ROF-E but not ROF-F; listener enters the search arc holding only one failed contact, making Damon's desperation feel sudden rather than the inevitable third step in an established pattern.
+
+**Wrong arrival type 2 — COMPULSION RESOLUTION PRE-SHOWN:** Q1 included a beat where Damon explicitly named or accepted the mate bond; the base's oblique Caden morning conversation and systematic search arc then read as Damon following a known plan rather than being driven by a mechanism he is still resisting.
+
+**Wrong arrival type 3 — ALTITUDE SPENT ON MARCY HUMILIATION OR NORA SCENE:** Q1 built its highest-drama beat around the Marcy humiliation or the Nora scene, rendering those scenes before merge; the base's equivalent scenes then land as repetition with no new information.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+**Signal 1 — Two prior contact accumulation.** Did the Q1 render both ROF-E (suite encounter — Marcy's position, Damon's wolf recognizes the mate, Talia's first bolt) and ROF-F (kitchen midnight — freesia tracking, chin-cup, ring bruise seen, garden chase and loss) before the merge? If only one contact was rendered, the listener's urgency is insufficient for the search arc's desperation register.
+
+**Signal 2 — Compulsion is still unnamed and unaccepted at Q1 close.** Is Damon's final Q1 state one of frustrated, irresistible pull — not chosen pursuit, not conscious mate-bond acceptance? The base's Caden conversation requires that Damon be obliquely probing what the compulsion means, not acting on a decision already made.
+
+**Signal 3 — Marcy humiliation and Nora scene are still unfired from the base.** The Q1 must not have directly shown either the Nora scene or the Marcy humiliation. Both function in the base as evidence of what Damon has tried and failed — they deliver diagnostic information about the compulsion's exclusivity. If either was shown in Q1, the base's version is repetition.
+
+A Q1 passes this gate when all three signals confirm. A Q1 failing Signal 1 unconditionally cannot be corrected by Signal 2 or Signal 3.
+
+---
+
+### ROF — Attic Encounter ("Let me prove it to you")
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The ROF-I entry opens with Damon's arrival at the top of the packhouse — the culmination of a search arc that has run through every prior ROF-G/H beat. The base reads:
+
+> *Damon climbed to the attic faster than the wind and his lips curved into a smile when he inhaled the scent of freesia he was craving for. The girl was there. He stared at the closed door in front of him and took a moment to compose himself.*
+
+As the door opens:
+
+> *The dawn gave barely any light through the small windows, but Damon's Alpha sight was enough for him to see the scarce furniture and the girl sitting on the edge of the futon, in the corner, hugging her knees and looking at him with her big doe-like eyes. Damon stood at the door frozen, locked in some kind of a staring contest with Talia, overwhelmed by his emotions that were amplified by the joy of his wolf.*
+
+The opening exchange:
+
+> *"Hi…" Damon said awkwardly. "You are probably wondering why I'm here." … "Please, leave." She said in a shaky voice.*
+
+What follows:
+
+> *Without a word, Damon sat on the futon next to Talia and wrapped her in his arms, pulling her to lean on his chest. … Talia froze. She was not used to physical contact of any kind. … "Shh… Can I hold you like this, just for a minute?"*
+
+The attic encounter is structurally unique among all ROF merge points. The kitchen slap (ROF-A) opens with violence at social distance. The towel delivery (ROF-D/E) produces a threshold shock followed by immediate flight — Talia bolted from the room. The attic breaks that pattern entirely: Damon finds Talia, she asks him to leave, and he stays. He sits beside her. He wraps his arm around her. There is no flight.
+
+The base's first sustained physical contact between Damon and Talia — the sparks that fire when he sits beside her, the lick of her wounded hand ("Don't you know that our saliva has analeptic properties? I'm helping your wound heal"), the offer ("Come with me. I am the Alpha of the Dark Howlers Pack. Come with me to my pack… I will make sure you have a room, better than the ones downstairs…") — arrives after sustained physical contact, not before it. The closing exchange — "How do I know that you are not tricking me?" followed by Damon standing and extending his hand palm up: "Let me prove it to you" — is the structural close of the ROF search arc.
+
+As a receiving vessel, this entry achieves something no earlier ROF merge can achieve: it requires the listener to have accumulated the full weight of the search arc before the attic's intimacy lands with its proper emotional charge. A listener arriving without the search arc behind them receives an Alpha making a recruitment offer to a frightened omega. A listener who carried every prior search beat into this room receives the first moment where Damon's compulsion has nowhere to hide.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+At the ROF-I merge, Talia must be in a state of isolated wariness: alone in the attic, unwarned of Damon's approach, experiencing his arrival as an intrusion she did not invite and does not want. The base confirms her posture exactly — "sitting on the edge of the futon, in the corner, hugging her knees" — and her first spoken words are "Please, leave," delivered "in a shaky voice." When Damon sits beside her, "Talia froze. She was not used to physical contact of any kind." Her wariness about the offer is grounded in her lived experience: "How do I know that you are not tricking me?"
+
+This is active, grounded distrust of this specific Alpha — not generic omega submissiveness. The fear has a specific object: an Alpha of a foreign pack, alone with her in the attic, making an offer she cannot evaluate.
+
+What must NOT be present: any awareness, however partial, that Damon means her well. If a narrator intrusion, a Sylvie guidance beat, or Maya's explicit assurance has told Talia that the Dark Howlers Alpha is different or safe, her "Please, leave" reads as token resistance rather than genuine dread. Similarly, Talia must not have had any prior moment of warmth or safety in Damon's physical presence. The base specifies: "Talia froze. She was not used to physical contact of any kind." Any prior sparks-moment in Q1 eliminates the threshold-crossing quality the attic scene requires.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at the ROF-I merge must hold the full accumulated weight of the ROF search arc. This is not a condition about narrative information alone — it is a condition about emotional accumulation. The listener must have been present for, and emotionally engaged with, each prior search beat in sequence.
+
+From the base's ROF-G/H passage: the midnight kitchen encounter (ROF-F); the Nora scene and post-Nora regret ("Did that make you forget her? Did she feel like our mate?" — "No"); the Caden conversation; the Marcy humiliation; the systematic search of three omega buildings across which "not a single whiff of freesia appeared" and "Damon lost hope"; and the attic tip: "The attic. There is a girl living in the attic."
+
+Without this accumulation, the listener cannot feel the attic as the end of something. The forward question the listener must hold at merge is specific: what happens when the compulsion finally produces a sustained encounter rather than a flight? Every prior ROF contact ended with Talia gone. The attic is the scene where she cannot go.
+
+The dread-irony at this merge is at maximum. The listener knows that Damon's entire reason for sitting beside Talia is the mate-bond compulsion — they have watched him fail to suppress it across every prior search beat. Talia sees only an Alpha who has no business in her attic.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+A listener carrying the accumulated search arc experiences the attic's extended intimacy as earned rather than arbitrary. Every element of the scene arrives on top of what the listener has already paid attention through.
+
+Freesia is the scent that "Damon climbed to the attic faster than the wind" for, and the smile that his lips curved into when he inhaled it is the release of a sustained failed search. The listener knows this because they watched him lose that scent in the garden, and watched the night in the Nora aftermath, and watched three empty omega buildings pass.
+
+When Damon says "Hi..." awkwardly, the listener experiences that awkwardness as the collision of an Alpha's practiced authority with a compulsion that has stripped him of scripted certainty — because they watched him maintain authority everywhere else. He dismissed Marcy from his room by washing his hands and leaving without looking back. He interrogated three omega buildings with composure. He could not compose himself at the attic door.
+
+The seated proximity — "Without a word, Damon sat on the futon next to Talia and wrapped her in his arms" — lands as the first time the compulsion is expressed physically without interruption. The kitchen midnight produced sparks from the chin cup but ended when Talia ran. The attic produces sparks and "Talia froze" — and the listener is watching the first moment where the compulsion cannot be interrupted by flight.
+
+"Let me prove it to you" is the compulsion finding words. For a listener who arrives without the search arc's weight, the same scene is an Alpha making a recruitment pitch.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+The final Q1 beat before the ROF-I merge must deliver the attic tip — the moment when the search has been given a specific direction after the systematic search of the omega buildings found nothing. The Q1's last pre-merge beat must resolve to: the listener holds the specific knowledge that Damon now knows where she is and is on his way. This is the handover state that makes "Damon climbed to the attic faster than the wind" land as arrival rather than coincidence.
+
+What the final Q1 beat must NOT do:
+
+- End at a beat earlier than the attic tip: any endpoint that leaves the search unresolved at merge means the attic arrival lands without the accumulated frustration. Ending at the midnight kitchen encounter is the most common mismatch — the listener holds the right emotional register but the wrong forward question, because the base must then run Nora, Caden, Marcy, the buildings, and the tip inside itself, far too late for those beats to accumulate weight.
+
+- Show any prior intimate contact between Damon and Talia: the attic's "he sat beside her and wrapped her in his arms" is the first sustained physical contact. If the Q1 included any prior touching or physical proximity without immediate flight, the attic cannot be the threshold-crossing moment.
+
+- Establish that Talia knows Damon is coming: the "Please, leave" requires that his arrival is unexpected.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+ROF has three distinct merge points: the kitchen slap (ROF-A), the towel delivery and suite encounter (ROF-D/E), and the attic encounter (ROF-I). The primary signal distinguishing a Q1 targeting ROF-I from one targeting an earlier ROF entry is the presence and completion of the full search arc in the Q1.
+
+A Q1 targeting ROF-I must have run Damon through at minimum: the initial recognition fire (the ROF-E moment), the subsequent systematic failure to locate her by scent across multiple locations, and the attic tip as the final Q1 beat.
+
+The diagnostic question: has the Q1's Damon already searched and failed before arriving at the attic? If yes — at least two prior failed contacts established, and the attic tip the closing discovery — the Q1 is targeting ROF-I. If no prior search has been established, the Q1 has not earned this merge point.
+
+The clearest wrong variant selection: a Q1 that runs through the kitchen midnight encounter (ROF-F) only and ends there, expecting to arrive at the attic. The base would then need to carry Nora, Caden, Marcy, the omega buildings, and the tip inside itself — routing the listener through nearly a full ROF arc after merge with the Q1's forward thread already half-spent and the listener in no particular urgency about the attic specifically.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+
+*[→ Full seeds in `beat_evaluator/model/failure_signatures.md` Seeds section — ROF-I entries.]*
+
+**Wrong arrival type 1 — SEARCH ARC INSUFFICIENT:** Q1 ended before the full search arc accumulated (e.g., at the towel delivery or kitchen midnight only). The base's attic arrival has no accumulated weight — Damon's presence at Talia's door reads as opportunistic rather than the end of a sustained, increasingly desperate search.
+
+**Wrong arrival type 2 — TALIA'S FEAR DEFLATED:** Q1 showed Talia receiving information that Damon means her well (a narrator intrusion, Sylvie's guidance, or Maya's assurance). Talia arrives at the attic already believing Damon is safe. The base's "Please, leave" reads as token resistance, collapsing the tension the extended attic negotiation requires.
+
+**Wrong arrival type 3 — INTIMACY PRE-SHOWN:** Q1 showed a prior intimate moment between Damon and Talia (a touch that produced sparks, a held gaze, a physical proximity without flight). The attic's "he sat beside her and wrapped her in his arms" is then a second intimate moment, not the first.
+
+---
+
+#### 8. THE DIAGNOSTIC TEST
+
+**Signal 1 — Search arc depth.** Has the Q1 accumulated at minimum two prior failed contacts or search passes — the systematic omega building search that found no freesia, plus at least one earlier proximity that ended in flight — along with the attic tip as the final Q1 beat? The base confirms the failed search's texture: "Three buildings later, Damon lost hope that he would find the mysterious copper haired girl. Not a single whiff of freesia appeared." A Q1 that jumps from the towel discovery directly to "Alpha found her" fails this signal unconditionally.
+
+**Signal 2 — Talia's fear is intact and grounded.** Is Talia's wariness of Damon rooted in her lived experience of him as a powerful Alpha she has reason to avoid? The diagnostic check: does the Q1 contain any beat in which Talia was told, shown, or allowed to sense that the Dark Howlers Alpha means her no harm? If yes — if Sylvie, Maya, or a narrator gave her reassurance — the signal fails.
+
+**Signal 3 — First sustained contact integrity.** Is this Talia and Damon's first physically close scene with no flight? The attic's core mechanism — he sits beside her, wraps her in his arms, sparks fire, she freezes — requires that this is the first time the mate bond has expressed itself through sustained physical contact. The test is whether any prior Q1 scene placed Damon and Talia in physical proximity that generated a sparks response or that the narrative treated as a significant contact moment without flight.
 
 ---
 
