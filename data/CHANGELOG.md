@@ -5,6 +5,44 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-12 — session 8] — Beat Evaluator: Pre-tool-build audit fixes — P1/P3/P4/P8 (failure_signatures.md) + P2/P7 (winner_templates.md)**
+
+Beat Evaluator session. Continued after context compaction. Addressed all outstanding pre-tool-build blocking issues from the 31-issue audit (P1-P8). Items verified clean in current file state: P5 (hospital references accurate), P6 (no STRUCTURAL FIX contradictions), P7-Kitchen (ring sequence accurate to base verbatim). Changes made:
+
+**PROBLEM FIXED — failure_signatures.md:**
+
+1. **P1 (4 edits) — Phantom Damon at ROF-A kitchen slap:** Removed "Damon present" language from 4 locations across `power_destroyed` and `grief_accumulation` clusters. The ROF-A kitchen slap (Marcy strikes Talia) does not include Damon. Also corrected one conflation of ROF-A (kitchen slap) with ROF-E (suite encounter) in `power_destroyed` WHY section.
+
+2. **P3 (3 edits) — Fabricated Sylvie verbatim:** Replaced invented Sylvie opening lines ("You are more than Marcy's plaything... You are more than a slave...") with verified base verbatim from base_verbatim_extracts.md (FITP-D section): "Hello!" → "Ugh, Talia. This is no way for a warrior to behave. Get yourself together" → "I am the messenger of the Moon Goddess. The whisperer of the moon. But I like you, so I'll let you call me Sylvie." Three locations in `altitude_collapse_defeat_after_peak` BASE SCOPE and CHARACTER STATE CHAIN.
+
+3. **P8 (46 new lines) — TEMPLATE NOTE missing from 4 ROF clusters:** Added TEMPLATE NOTE sections to all 4 clusters that lacked them:
+   - `ROF — altitude_collapse`: template-agnostic (spans multiple templates); includes RCPI6163-specific guidance (28-beat arc needs 50-60% cut) and Opening Device → template matching guide
+   - `ROF — grief_accumulation` (RCPI3324): James arc must be compressed to backstory before Q1; first live-drama beat must be Damon-directed
+   - `ROF — premature_warmth_resolution` (RCPI1937): warmth beats must register as vertigo rather than receipt; beat-by-beat guidance (beat 19 highest priority: cut Damon's reassurance)
+   - `ROF — power_test_failure` (RCPI3223): internal check at climax must be made ambiguous; PS mechanism ("burning awakens the beast") is also a fix target — less explicit contract
+
+**COMMITS:** `d57a156` (P1/P3/P4), `19d66bd` (P8)
+
+**PROBLEM FIXED — winner_templates.md:**
+
+4. **P4 (1 edit, committed in d57a156) — Fabricated ROF Kitchen Entry verbatim:** Removed two-part fabricated BASE ENTRY POINT verbatim (bucket/pulse paragraph from RCPI3190 Q1 + wrong Marcy intro text). Replaced with verified ROF-A verbatim from base_verbatim_extracts.md: "Princess Marcy's jeweled hand cracked across Talia's face, carving a ring-shaped bruise into her cheek..."
+
+5. **P2 (3 edits) — "Hand extended" wrongly described as ROF base first moments:** Removed "the hand extended" from three locations in Template A and Template D WHAT THIS TEMPLATE ACHIEVES, LISTENER ARC Exit, and WHY THIS STATE MAKES THE BASE LAND sections. The hand-extended scene is from ROF-I (attic, late base), not the ROF-E entry these templates target. Replaced with "the kitchen scene, the suite encounter" in all three locations.
+
+6. **P7 (1 edit) — T3 wrong stage label:** Template T3 WHAT THIS TEMPLATE ACHIEVES said "Damon's wolf responds to Talia's cooking in Midpoint" — corrected to "in the Opening Stage" (wolf fires at Beat 8 of Opening Stage, not during Midpoint search arc).
+
+7. **P3 (1 edit, committed in d57a156) — Fabricated Sylvie verbatim in winner_templates.md:** FITP-T2 Pre-merge Exit "Yikes, that dress will never do" → corrected to "Hello!" (actual Sylvie base opening).
+
+**COMMITS:** `db15a20` (P2/P7)
+
+**STATUS:** All 31 blocking issues from the pre-tool-build audit resolved or verified clean. failure_signatures.md and winner_templates.md are now accuracy-verified for Phase 3 tool build.
+
+**Beat table cross-check (session close):** beat_tables/ files: 128. Done in inventory: 128. MISMATCH: []. No changes to beat tables this session.
+
+**Inventory status (unchanged):** 284 Pending, 158 SKIP (Other IP), 59 Done — Loser Pass, 53 Done — Winner Pass, 15 SKIP (Short), 20 Done — Pair variants.
+
+---
+
 **[2026-08-12 — session 7] — Beat Evaluator: FITP-pre-A merge point corrections — failure_signatures.md (3 clusters) + winner_templates.md (FITP-T1 + Template G + new FITP-pre-A merge target entry)**
 
 Beat Evaluator session. Context compaction resumed from session mid-point. Work covered:
