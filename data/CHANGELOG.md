@@ -5,6 +5,41 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-12 — session 7] — Beat Evaluator: FITP-pre-A merge point corrections — failure_signatures.md (3 clusters) + winner_templates.md (FITP-T1 + Template G + new FITP-pre-A merge target entry)**
+
+Beat Evaluator session. Context compaction resumed from session mid-point. Work covered:
+
+**PROBLEM FIXED — failure_signatures.md (3 clusters):**
+
+Three clusters had wrong merge point assignments requiring full 6-section correction (BASE SCOPE, CHARACTER STATE CHAIN At merge, LISTENER STATE CHAIN At merge, WHY THIS STATE FAILS AT MERGE, RECOVERY WINDOW, TEMPLATE NOTE):
+
+1. `altitude_collapse` (RCPI2600): Corrected from FITP-A to FITP-pre-A. Split BASE SCOPE between RCPI2600 (FITP-pre-A: wolfsbane beating) and RCPI3381/RCPI3449 (FITP-A: hospital). Updated all 6 mandatory sections to reflect that RCPI2600's Q1 ends at dungeon bracing state (pre-beating), not at hospital.
+
+2. `pure_victimhood_opening` (RCPI3496): Corrected from FITP-D to FITP-pre-A. RCPI3496's Q1 ends at 11:30pm dungeon door slam entry state. Full Sylvie threshold-ambush mechanism in all 6 sections replaced with wolfsbane beating mechanism.
+
+3. `power_destroyed` (RCPI4027): FITP-D retained as intended merge label, but **temporal inversion** added as Mechanism 1 throughout. Q1 covers Damon's arrival at Red Moon Pack (beats 14–18, FITP-F territory) before the FITP-D merge — listener arrives at FITP-D having already seen post-FITP-D events. WHY THIS STATE FAILS AT MERGE restructured: Mechanism 1 (temporal inversion) + Mechanism 2 (wrong psychological state / three signals). RECOVERY WINDOW updated: pre-merge fix requires cutting beats 14-18 (not just 18-24), since beat 17 itself is FITP-F content. TEMPLATE NOTE: three structural divergences added (Opening Stage + pre-merge content boundary + pre-merge stage).
+
+Also added FITP-pre-A verbatim section to `base_verbatim_extracts.md` (sourced from RCPI3793/RCPI4488 beat tables).
+
+**COMMITS:** `8b26152`
+
+**PROBLEM FIXED — winner_templates.md:**
+
+1. **FITP-T1 (Prophetic Dream — RCPI3793, 3961, 3962, 3964, 4080, 4220, 4488):** Corrected merge point from "hospital/public-cruelty + Damon's arrival" to FITP-pre-A:
+   - Pre-merge LISTENER ARC Exit: corrected forward question from "what will Damon DO when he sees her suffering in front of him" (implies Damon present) to "will Damon find her before she is destroyed?" (Damon not present at FITP-pre-A)
+   - WHY THIS STATE MAKES THE BASE LAND: replaced "public cruelty + Damon's arrival" with FITP-pre-A description (11:30pm wolfsbane beating, private, Damon not present)
+   - MERGE TARGETS hospital entry: updated T1 references in Section 3 (T1 targets FITP-pre-A, not hospital; hospital prayer remains the dread-irony moment T1 listeners encounter within the hospital section) and Section 6 (T1 targets FITP-pre-A, not hospital entry)
+
+2. **New FITP-pre-A merge target entry:** Full 6-section entry added before the hospital entry in MERGE TARGETS. Confirms T1 (Prophetic Dream) as the only template targeting this entry. References altitude_collapse + pure_victimhood_opening as confirmed failure signatures.
+
+3. **Template G (RCPI3256, RCPI2470):** Corrected merge point from fabricated "Damon in the kitchen, the hand extended" composite to ROF-E (suite encounter) — recognition fires, "Mine", Talia's flight or curtain-reveal.
+
+**NOTE — 31 blocking issues (P1-P8) NOT addressed:** These were identified in a pre-tool-build audit in a prior session but the audit document was not found in any file. They remain unresolved. Next session should search for the audit document or request that the user re-specify these issues.
+
+**COMMIT:** `b6b65e6`
+
+---
+
 **[2026-08-11 — session 6] — Beat Evaluator: 19 wrong hospital references fixed in non-core sections across 5 FITP clusters**
 
 Beat Evaluator session. Session 5 corrected all 6 merge-sensitive sections per cluster. This session found and corrected wrong "FITP hospital" references that remained in non-core sections: WHAT THIS FAILURE IS, WHERE IT BREAKS, LISTENER STATE CHAIN Compounding, BEAT PATTERN SIGNATURE, STRUCTURAL FIX, FIX SCOPE, SCRIPTS + EVIDENCE, PS CONTRIBUTION, RELATED FAILURES.
