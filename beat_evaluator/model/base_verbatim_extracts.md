@@ -7,6 +7,37 @@ entries in winner_templates.md must quote from this file — never paraphrase.
 
 ## FITP BASE — Verbatim Scene Openings
 
+### FITP-pre-A — Edward's Wolfsbane Beating
+
+**Opening (11:30 pm):**
+> *It's eleven-thirty p.m. when I hear the dungeon door slam open.*
+
+> *Alpha Edward is an alcoholic… it takes enough liquor to drop a bull just for him to feel anything. Which means he fought with Luna Layla. Which means she locked him out. Which means he came looking for me.*
+
+> *A whiskey bottle explodes against the wall beside my head.*
+
+**The attack:**
+> *Before I can breathe, his hands close around my throat, lifting me off the floor. My vision blurs. Darkness creeps in as I claw helplessly at his fingers.*
+
+> *I hit the wall so hard the glass shards sink through my shirt into my back. The burn of whiskey in the cuts nearly steals my voice. Then his boot crushes my ribs… another snap… another scream swallowed.*
+
+**The declaration:**
+> *"My daughter, Marcy, deserves Damon," he said coldly. "No one else has the right to catch his attention."*
+
+**Wolfsbane whip:**
+> *With these words, he returns with the whip dripping wolfsbane. Each lash tears through skin and glass.*
+
+> *Pain becomes static. The world fades.*
+
+**Blackout:**
+> *I must have passed out after that. My body couldn't take more of it. Everything went blurry… then black.*
+
+> *I don't know what happened after Edward left the room.*
+
+Transition to FITP-A: The hospital begins immediately after — "The constant soft beeps are soothing. I don't know how long I've been dead…"
+
+---
+
 ### FITP-Hospital
 > *The constant soft beeps are soothing. I don't know how long I've been dead, but I feel like I want to open my eyes, ready to take on the afterlife. After what seems like forever, I'm able to open my eyes and find I'm alone in soft comfort in a brightly lit, clean room. This is the afterlife? Maybe this is some sort of waiting area, but where's the lobby? Is there a receptionist? My mind slowly becomes more clear and I realize I'm not dead. I'm in the pack hospital. I need to leave before the Alpha finds me outside the dungeon.*
 
