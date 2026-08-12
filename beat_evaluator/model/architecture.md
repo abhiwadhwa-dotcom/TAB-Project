@@ -103,11 +103,11 @@ leaning in — beat by beat, pair by pair. The tool grows stronger as more pairs
 
 ### 4A. Beat Table (5 columns — fixed format)
 
-| # | What happens | Underlying emotion | Listener state | Problem | Suggestion + Why |
+| # | What happens | Underlying emotion (character state) | Listener state | Problem | Suggestion + Why |
 |---|---|---|---|---|---|
 
 **Columns 1–3** = tool's read of each beat. Shows its work. Auditable — writer can
-see if the tool misread a beat before trusting the judgment. Note: **"Underlying emotion" (col 2) = character state** — the character's internal emotional register at that beat. This feeds the CHARACTER ARC evaluation in Section 5C Step 2 and the CHARACTER entry state at Q1 beat 1 in the PS Stage (Locked Decision #14).
+see if the tool misread a beat before trusting the judgment. **Col 2 "Underlying emotion (character state)"** = the character's internal emotional register at that beat. Both terms are intentional: "underlying emotion" is the writer-facing label (what the character is feeling beneath the action); "character state" is the evaluation label (what the tool tracks to assess CHARACTER ARC in Section 5C Step 2 and CHARACTER entry state at Q1 beat 1 in the PS Stage — Locked Decision #14). Same data, two labels for two audiences. This column format applies identically in Mode 1 (beat plan) and Mode 2 (finished script, Phase 4) — both modes produce the same beat table output.
 
 **Column 4 (Problem)** = what this beat does wrong. Blank if clean. Must diagnose BOTH character state and listener state failures separately — not a label, a substantive description of what the beat produced on each track and why it is wrong at this position. If only one track fails, name which explicitly. Never diagnose listener state alone.
 
