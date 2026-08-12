@@ -1247,7 +1247,21 @@ Three checks at merge arrival:
 2. Listener state: is the listener in forward-lean urgency — not grief, confusion, resignation, or relief-seeking?
 3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it? A listener holding zero questions or too many unfocused questions cannot forward-lean.
 
-**ROF merge point detection:** ROF has two merge points (Kitchen and Towel) with different required states (5B-2). The tool infers which the writer is building toward from the Pre-merge beats — specifically the errand beat type: towel delivery → ROF Towel requirements; kitchen assignment → ROF Kitchen requirements. The tool states its inference explicitly before applying merge requirements: "Detected merge point: ROF [Kitchen/Towel] — based on [errand type] at beat [N]." If the errand is not identifiable from the submitted beats, the tool evaluates against BOTH ROF merge points and states which the writer's current arc is better positioned for, and what would need to change in the Pre-merge stage to target the other.
+**Merge point detection (ROF and FITP — updated 2026-08-13):** There are 9 documented merge points across the two bases (5 ROF + 4 FITP). The tool auto-detects which one the writer is building toward by reading the Pre-merge beats for content signals. It states its inference explicitly before applying merge requirements: "Detected merge point: [label] — based on [signal] at beat [N]." If the signal is ambiguous — multiple merge points are plausible or no clear signal is present — the tool asks: "I can't determine which base entry point your arc is heading toward. Is your Q1 ending at [Option A] or [Option B]?" before proceeding.
+
+**ROF detection signals (5 merge points):**
+- **ROF-A — Kitchen Entry (Marcy slaps Talia):** Pre-merge beats involve kitchen assignment or domestic duty directed by Marcy. Q1 ends with Talia heading to or arriving at the kitchen under Marcy's orders.
+- **ROF-E — Towel Delivery Entry (Talia finds Marcy with Damon):** Pre-merge beats include an errand involving towel/laundry delivery to Damon's suite. Q1 ends with Talia walking in on an encounter between Damon and Marcy.
+- **ROF-F — Kitchen Midnight Entry (post-discovery private contact):** Pre-merge beats occur after the towel-delivery discovery. Q1 ends with a private late-night encounter between Talia and Damon in the kitchen — Talia alone, Damon seeking her out.
+- **ROF-GH — Damon Searches Entry (Nora/Marcy humiliation/omega buildings):** Pre-merge beats show Damon actively moving through omega territory or humiliation scenes (Nora taunt, omega buildings). Q1 ends with Damon searching for or converging on Talia's location.
+- **ROF-I — Attic Entry ("Let me prove it to you"):** Pre-merge beats build to a private confrontation or revelation in the attic. Q1 ends just before or at Damon's "Let me prove it to you" moment.
+
+**FITP detection signals (4 merge points):**
+- **FITP-pre-A — Wolfsbane Beating Entry (dungeon, 11:30pm):** Pre-merge beats involve Talia imprisoned in Edward's dungeon, approaching or bracing for the wolfsbane beating. Q1 ends with Talia in the dungeon before the beating — Damon not present.
+- **FITP-A — Hospital Entry ("constant soft beeps"):** Pre-merge beats follow the wolfsbane beating; Q1 ends with Talia waking in the hospital / hospital arrival state.
+- **FITP-D — Sylvie First Contact Entry ("Hello!"):** Pre-merge beats build toward a supernatural or prophetic encounter. Q1 ends at the threshold of Sylvie's first appearance.
+- **FITP-E — Servant Life Entry (the six weeks):** Pre-merge beats establish Talia being assigned servant duties. Q1 ends at the beginning of a six-week servitude arc.
+- **FITP-FG — Delegation Week / Suite Encounter Entry:** Pre-merge beats involve delegation events or Damon's suite context. Q1 ends at the suite encounter / recognition moment.
 
 Sub-step 2A produces: stage-by-stage verdict (pass/fail at each boundary) + the exact beat that caused any deviation + a FIX SCOPE signal. This is the diagnosis. Always present — not conditional on a pattern match being found.
 
