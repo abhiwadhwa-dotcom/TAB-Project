@@ -1161,7 +1161,7 @@ LISTENER ARC:
   Exit: The listener arrives at the merge holding the gasp — suspended inside Talia's discovery moment, desperate to know what she sees. The specific quality of this exit state is different from all other templates: it is not irony (the listener knows something Talia doesn't) but co-discovery (the listener and Talia are discovering the threshold content at the same time, and neither knows exactly what has been found). In RCPI2470, the suspended-threshold variant produces a different exit state: the listener knows Damon is in the room (they watched him arrive), but they do not know what happens when he pulls back the curtain. The ROF base's first moments are the threshold discovery — Talia's first sight of what is behind the door, which the listener and Talia receive together.
 
 WHY THIS STATE MAKES THE BASE LAND:
-The ROF base's entry lands on a listener who has watched Talia pay the cost of an active choice (grief-driven courage, active retrieval, punishment accepted) and arrive at the specific threshold that the PS established as meaningful. The base's first scene — Damon in the kitchen, the hand extended — is the content of the threshold discovery. The listener receives it not as a romantic setup but as the revelation that the door Talia opened for her mother's legacy is the door that begins to correct everything that was stolen from her. The maternal grief that drove the approach is the engine that makes the base's first beat feel like the beginning of a justified reckoning.
+The ROF base's entry point is ROF-E (the suite encounter). Talia has opened the door and the base's first beat is the discovery — for RCPI3256, the gasp when she enters and finds the room's contents; for RCPI2470, the curtain pulled back to reveal Damon's presence and recognition. The suite encounter fires: Damon's recognition ("Mine" — the wolf identifies her immediately); Talia's flight or frozen state; the chaos that follows. A listener who has watched Talia pay the cost of an active choice (grief-driven courage, active retrieval, punishment accepted) experiences the suite encounter not as a romantic setup but as the consequence of everything she chose and paid for — the door she opened for her mother's legacy is the door that delivers the convergence. The "Mine" recognition does not land as a stranger's inexplicable fixation on a servant; it lands as the universe's first direct answer to a girl who risked everything for a stolen inheritance, with the Alpha who was the PS-established keeper of the secret being the one whose recognition fires. The maternal grief that drove the approach is the engine that makes the base's suite encounter feel like the beginning of a justified reckoning — not a romantic encounter happening to a passive participant, but the first consequence of a girl's own active choice to take back what was hers.
 
 ---
 
@@ -1340,9 +1340,9 @@ Entry: Holding the full dread-irony structure: Damon's wolf has recognized his m
 
 Progression: Talia's removal (by Marcy) or the violence done in Damon's awareness adds a second layer of irony: not only does Talia not know she was recognized, but Damon is watching her suffer and cannot act without revealing that he knows who she is. The gap between his knowledge and his action (or inaction) is its own kind of tension. The listener is watching two people who are already bound by fate be separated by the exact social machinery that defines their world.
 
-Exit: The listener arrives at the FITP base carrying the complete dread-irony payload: Damon has found his mate and knows it; Talia is being hurt and doesn't know she was seen; the recognition is suspended in Damon's knowledge alone, waiting for the base entry point to give him the first opportunity to act on it. The specific question they are holding is not "will they meet?" but "what will Damon DO now that he knows, when he sees her suffering in front of him?" — which is exactly what the FITP base's Alpha Edward cruelty scene is designed to answer.
+Exit: The listener arrives at the FITP base carrying the complete dread-irony payload: Damon has found his mate and knows it; Talia doesn't know she was seen; the recognition is suspended in Damon's knowledge alone, with no opportunity to act on it yet. The specific question they are holding is not "will they meet?" but "what will happen to Talia now that Damon has recognized her and cannot yet act — will he find her before she is destroyed?" — which is exactly what the FITP base's wolfsbane beating and hospital arc are built to sustain.
 
-**WHY THIS STATE MAKES THE BASE LAND:** The FITP base begins with Alpha Edward's public cruelty toward Talia and Damon's arrival. A listener who arrives at the base knowing Damon has already recognized Talia as his mate (from this Q1 template's Pre-merge delivery) experiences Damon's intervention not as a stranger's unusual interest in a servant but as the fulfillment of a compulsion they have been watching build across the entire Q1. The base moment feels inevitable — fate completing what Q1 put in motion — rather than coincidental. The "why is he protecting her?" question, which would be a distraction for a cold-start listener, is already answered before the base scene begins; the listener can feel the full weight of the moment rather than puzzle over the mechanism.
+**WHY THIS STATE MAKES THE BASE LAND:** The FITP base begins at FITP-pre-A: Alpha Edward arrives drunk at 11:30pm, the dungeon door slams open, and the wolfsbane beating begins — throat grab, wall slam, glass shards in back, boot to ribs, wolfsbane whip — until Talia loses consciousness. Damon is not present at this merge point. A listener who arrives at FITP-pre-A knowing Damon has already recognized Talia as his mate experiences the wolfsbane beating not as ordinary pack violence but as violence happening to someone the listener knows has been recognized — the full weight of what Damon found and cannot yet act on lands against the reality of what she is enduring right now, alone, without him. The base moment charges the beating with dread-irony rather than pure suffering: the listener holds a private knowledge that the wolfsbane whip cannot reach — Damon's recognition — while watching Talia receive violence that has no witness, no protector, no recourse. The specific forward-lean question the base amplifies is "will Damon find her before she is destroyed?" — which is exactly the urgency the base's hospital scenes, dungeon return, and eventual delegation-week approach sequence are built to sustain as the listener watches Talia move through the ordinary machinery of her servitude toward the eventual collision neither she nor Damon can yet see coming.
 
 **ILLUSTRATIVE PATHS:**
 
@@ -2344,6 +2344,79 @@ A Q1 passes this gate when all three signals are present. A Q1 with Signal 2 abs
 
 ---
 
+### FITP — FITP-pre-A Entry (Edward's Wolfsbane Beating)
+
+#### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
+
+The FITP-pre-A entry opens at 11:30pm in Talia's dungeon room, immediately before the wolfsbane beating that sends her to the hospital. The base reads:
+
+> *It's eleven-thirty p.m. when I hear the dungeon door slam open.*
+> *Alpha Edward is an alcoholic… it takes enough liquor to drop a bull just for him to feel anything. Which means he fought with Luna Layla. Which means she locked him out. Which means he came looking for me.*
+> *A whiskey bottle explodes against the wall beside my head.*
+
+Then the attack:
+
+> *Before I can breathe, his hands close around my throat, lifting me off the floor. My vision blurs. Darkness creeps in as I claw helplessly at his fingers.*
+> *I hit the wall so hard the glass shards sink through my shirt into my back. The burn of whiskey in the cuts nearly steals my voice. Then his boot crushes my ribs… another snap… another scream swallowed.*
+
+The declaration and wolfsbane whip:
+
+> *"My daughter, Marcy, deserves Damon," he said coldly. "No one else has the right to catch his attention."*
+> *With these words, he returns with the whip dripping wolfsbane. Each lash tears through skin and glass.*
+> *Pain becomes static. The world fades.*
+
+The blackout and transition to hospital:
+
+> *I must have passed out after that. My body couldn't take more of it. Everything went blurry… then black.*
+> *I don't know what happened after Edward left the room.*
+
+The hospital begins immediately after ("The constant soft beeps are soothing. I don't know how long I've been dead…"). Damon is not present at FITP-pre-A. This is a wholly private, nocturnal event — no witnesses, no intervention, no allies.
+
+As a receiving vessel, FITP-pre-A achieves something the hospital entry cannot: it installs terror-forward urgency from the first moment of the base rather than calm recovery. The dungeon door slam is threshold violence — the listener recognizes it as an escalation of everything the Q1 established about Talia's danger, and the wolfsbane whip reveals the severity of Edward's intent (wolfsbane is anti-wolf torture, not mere cruelty). The blackout is the base's delivery of Talia to the hospital — the listener does not need to be told what happened; they watched it happen and now watch the consequences unfold through the hospital arc. Every subsequent base beat — hospital calm, doctor's cryptic warning, mirror transformation, Sylvie's arrival, six weeks of servant life, delegation arrival — is charged by what the listener witnessed here.
+
+---
+
+#### 2. REQUIRED CHARACTER STATE
+
+Talia at FITP-pre-A must be in exhausted-but-present survival mode: she is alone in her dungeon room at 11:30pm, finishing her homework or lying down, alert enough to hear the dungeon door when it opens. She must NOT be in hollow dissociation, grief-paralysis, or a state of despair so total that the dungeon door slam registers as continuation rather than initiation. The beating functions as threshold violence only if Talia arrives carrying present-tense survival alertness — her claw attempt at Edward's hands confirms she is still fighting, still reflexively defending, not yet collapsed into passive surrender. Her specific antagonist knowledge (Edward after a fight with Layla means Marcy locked him out means he came looking for me) must be active, not numbed — the causal chain she reads from the door slam is the Q1's evidence that her intelligence and pattern-recognition are intact. What she must NOT know or feel: any awareness that Damon recognized her; any sense that the recognition she may have glimpsed is connected to this night's violence; any positive anticipation about the Alpha's presence in the pack. The beating must land as ordinary-life violence escalated past its normal stopping point, not as fate's deliberate staging of her lowest moment.
+
+---
+
+#### 3. REQUIRED LISTENER STATE
+
+The listener arriving at the dungeon door slam must hold one specific forward-lean question — not grief, not resignation, not diffuse empathy — directed toward a "watch for X" urgency. The primary template targeting this entry is T1 (Prophetic Dream). In T1 scripts, the listener arrives holding Damon's recognition of Talia as his mate (established in the Midpoint and Pre-merge stages of the Q1) and watching her enter the base without that knowledge herself. The specific forward question is: *"Will Damon find her before she is destroyed?"* — held at maximum pressure because the listener knows the recognition happened (the Q1 established it) while watching the wolfsbane whip demonstrate what her daily reality looks like without any intervention. The dread-irony is charged by the juxtaposition: Damon's recognition is a private fact the listener holds, and the wolfsbane beating is the world that exists in its absence. The listener cannot act on what they know; the recognition exists only in Damon's wolf and the listener's knowledge, and the beating fires into the gap between what the Q1 established and what the base immediately delivers.
+
+What must NOT already be in play: the listener cannot be in grief as their primary emotional posture (a witnessed bond destruction, a foreclosed forward question). Grief orientation at FITP-pre-A converts the wolfsbane beating from threshold violence into compounded suffering — the beating confirms a world already thoroughly established as hopeless, and the listener's forward urgency is not installed to sustain the hospital arc.
+
+---
+
+#### 4. WHY THIS STATE MAKES THE BASE LAND
+
+A listener arriving in forward-lean urgency (holding Damon's recognition) experiences the wolfsbane beating not as ordinary pack violence but as violence happening to someone who has already been cosmically recognized — the beating lands into the gap between what the Q1 established and what the base delivers. The specific mechanism: the listener holds private knowledge (Damon's recognition) that the wolfsbane whip cannot touch; Edward's declaration ("My daughter Marcy deserves Damon — no one else has the right to catch his attention") lands as dramatic irony rather than as simple cruelty, because the listener knows exactly what attention Talia has already received without Edward knowing. The blackout that closes FITP-pre-A and delivers Talia to the hospital carries the listener's urgency forward — the question is no longer only "will they meet?" but "will she survive long enough for Damon to act on what he already knows?" This urgency sustains every hospital beat, every dungeon return beat, every delegation-week beat, because the listener watches ordinary servant life carry Talia toward the suite encounter while knowing that the recognition that set it in motion predates all of it.
+
+Without forward-lean urgency at FITP-pre-A, the beating is pure suffering documentation: the wolfsbane whip confirms cruelty at maximum intensity but has no forward question to charge. The hospital scenes that follow land as recovery from witnessed violence rather than as irony amplification of what the listener is holding, and the base's extended ordinary-mode sequence — dungeon return, servant life, delegation arrival — reads as a grief-sustained approach sequence rather than a forward-urgency approach sequence.
+
+---
+
+#### 5. THE HANDOVER MECHANISM
+
+FITP-pre-A's handover has a specific structural requirement: the final Q1 beat must not be a descending-altitude grief beat or an explicit hope-extinguishment. The dungeon door slam is the base's first line — it arrives without preparation or scene-setting, a direct acoustic initiation. The Q1's final beat must carry the listener in a forward-urgency orientation so that the door slam arrives as dramatic initiation rather than as confirmation of a world already fully established as hopeless. The specific test: does the listener's final Q1 emotional state make the dungeon door slam feel like the beginning of something (threshold violence, fate's next pressure point) or like the continuation of something (more suffering in a series of suffered events)? A forward-lean Q1 exit makes the door slam feel like the beginning; a grief or resignation exit makes it feel like continuation.
+
+The narrative coherence between Q1 and FITP-pre-A is structural: the Q1 ends with Talia in the dungeon (scrubbing, finishing homework, lying down), and FITP-pre-A begins in the same physical space 11:30pm. The Q1's world and the base's world are the same world — no scene-break rupture, no shift in physical reality, only the door slamming open to escalate what was already present.
+
+---
+
+#### 6. MERGE VARIANT SELECTION
+
+FITP-pre-A is the confirmed merge point for Template T1 (Prophetic Dream) scripts: RCPI3793, RCPI3961, RCPI3962, RCPI3964, RCPI4080, RCPI4220, RCPI4488. T1 Q1s end with Talia in the dungeon in passive unremarkable endurance (the recognition happened from Damon's side only, she carries no awareness of it), and the base begins at the 11:30pm door-slam. What distinguishes a Q1 targeting FITP-pre-A from one targeting FITP-A (hospital entry) is the Q1's thematic world: FITP-pre-A targeting Q1s build their world through dungeon suffering and packhouse servitude, and end with Talia physically in or near the dungeon in a passive endurance state; FITP-A targeting Q1s typically include a T2/T3/T4/T5 arc that ends with Talia already beaten or mid-transformation, and the hospital entry picks up after that beat. T1 is the only confirmed template targeting FITP-pre-A because T1's architecture specifically ends with Talia in pre-beating dungeon endurance — the beating belongs to the base, not the Q1.
+
+---
+
+#### 7. WHAT WRONG ARRIVAL LOOKS LIKE
+*[→ Migrated to `beat_evaluator/model/failure_signatures.md` failure clusters. altitude_collapse (RCPI2600) and pure_victimhood_opening (RCPI3496) are the confirmed failure signatures for wrong arrival at FITP-pre-A.]*
+
+---
+
 ### FITP — Hospital Entry ("constant soft beeps are soothing")
 
 #### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
@@ -2382,7 +2455,7 @@ What Talia must NOT know or feel at this entry: any awareness that Damon recogni
 
 The listener arriving at "constant soft beeps" must hold one specific forward-lean question that the base will eventually answer, plus a dread-irony gap in which they carry information Talia does not. The exact question varies by template, but its structure is constant: something was set in motion in the Q1 that the base will be the space to complete, and the listener is the only person holding that knowledge.
 
-In T1 scripts (Prophetic Dream — RCPI3793, RCPI4488), the listener holds: *"How does this specific contemptuous man — who just dismissed Marcy, whose wolf just fired on a slave he cannot name — become what she prayed for?"* The dread-irony is maximum: Talia's hospital prayer ("I have to leave before the Alpha finds me") runs directly against the listener's knowledge that Damon is at that moment searching the pack for her. In T5 scripts (Structural Injustice — RCPI5761, $4.52), the listener holds a specific corrective urgency: the stolen scent gloves, the corrupted oracle verdict, the hijacked cosmic selection — the universe's mechanism chose correctly and the establishment stole the result. In T2/T3 scripts, the listener holds Sylvie mid-introduction — they entered the base with Sylvie's first words still unfinished, and they are watching the hospital and dungeon scenes to understand when Sylvie will speak again. In all five templates, the absolute requirement is that this forward-lean question is LIVE and UNRESOLVED at merge — nothing in the Q1's final beats answered or deflated it.
+T1 scripts (Prophetic Dream — RCPI3793, RCPI3961, RCPI3962, RCPI3964, RCPI4080, RCPI4220, RCPI4488) target FITP-pre-A as their primary merge entry, not this hospital entry — see the FITP-pre-A section for their merge-level listener state. T1 listeners pass through the hospital after merge, and Talia's hospital prayer ("I have to leave before the Alpha finds me") remains the key dread-irony moment within the hospital section for T1 listeners: the forward question the listener holds — "will Damon find her before she is destroyed?" — fires at maximum charge when Talia's first waking thought is to avoid the man whose recognition the entire Q1 established. In T5 scripts (Structural Injustice — RCPI5761, $4.52), the listener holds a specific corrective urgency: the stolen scent gloves, the corrupted oracle verdict, the hijacked cosmic selection — the universe's mechanism chose correctly and the establishment stole the result. In T2/T3 scripts, the listener holds Sylvie mid-introduction — they entered the base with Sylvie's first words still unfinished, and they are watching the hospital and dungeon scenes to understand when Sylvie will speak again. In all five templates, the absolute requirement is that this forward-lean question is LIVE and UNRESOLVED at merge — nothing in the Q1's final beats answered or deflated it.
 
 ---
 
@@ -2404,9 +2477,7 @@ The specific connection point is the listener's active forward-lean question mee
 
 #### 6. MERGE VARIANT SELECTION
 
-FITP has one primary hospital merge entry point (unlike ROF, which has a kitchen entry and a mid-base towel-discovery entry at different narrative moments). What distinguishes a Q1 identifiably targeting FITP hospital entry from one targeting ROF is the state of the Damon-Talia encounter at Q1 close. ROF-targeting Q1s render some version of Damon and Talia in the same space — the kitchen scene, the hall recognition, a direct proximity event — and end at that encounter. FITP hospital-targeting Q1s end with Talia at her lowest point WITHOUT a direct Damon-Talia encounter having been rendered. Templates T2, T3, T4, and T5 almost always target FITP because their architectures require Damon's arrival at the base to be the FIRST external intervention Talia experiences. Template T1 can target either base: if the Q1 ends at the hall recognition (Damon sees Talia, wolf fires, Talia unaware), it typically merges at the earlier FITP hall entry rather than the hospital entry; if the Q1 ends before that recognition, the hospital entry is appropriate.
-
-A Q1 ambiguously fitting both bases: any T1 script that ends at Damon's acceptance of the Red Moon invitation but before he has arrived and encountered Talia in the pack. The discriminating signal is whether the Q1's thematic world is continuous with the hospital/dungeon base context (servitude, Edward, transformation) or with the Red Moon public-hall context (alliance politics, Marcy as bride). If the Q1 built its world through dungeon scenes, transformation evidence, and packhouse servitude, FITP hospital is the correct receiving vessel. If the Q1 built its world through Red Moon public events and Damon's contemptuous arrival, the earlier FITP entries or ROF entries may be more coherent.
+FITP has one primary hospital merge entry point (unlike ROF, which has a kitchen entry and a mid-base towel-discovery entry at different narrative moments). What distinguishes a Q1 identifiably targeting FITP hospital entry from one targeting ROF is the state of the Damon-Talia encounter at Q1 close. ROF-targeting Q1s render some version of Damon and Talia in the same space — the kitchen scene, the hall recognition, a direct proximity event — and end at that encounter. FITP hospital-targeting Q1s end with Talia at her lowest point WITHOUT a direct Damon-Talia encounter having been rendered. Templates T2, T3, T4, and T5 almost always target FITP because their architectures require Damon's arrival at the base to be the FIRST external intervention Talia experiences. Template T1 targets FITP-pre-A (the wolfsbane beating that immediately precedes the hospital) — see FITP-pre-A entry. T1 Q1s end with Talia in the dungeon in passive unremarkable endurance (the recognition happened from Damon's side only), and the base begins at the 11:30pm door-slam rather than at the hospital consciousness-return. The hospital section that follows is not the T1 merge point but the base's second act; T1 listeners experience it as irony amplification of the recognition they are already holding.
 
 ---
 
