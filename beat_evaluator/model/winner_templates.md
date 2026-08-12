@@ -1504,7 +1504,7 @@ Entry: Talia in the suspended moment after the involuntary power has fired — M
 
 Progression: The warmth or presence in her chest intensifies — Sylvie beginning to manifest. The first hint of a voice or a presence that is not Talia's own thought. She reaches for it tentatively, or it reaches for her.
 
-Exit: Sylvie speaks for the first time. The Q1 cuts at or just after Sylvie's first words — "Yikes, that dress will never do" or equivalent opening greeting — leaving Talia suspended between disbelief and the fragile beginning of hope. She doesn't yet know what Sylvie is, what this means for her survival, or what comes next.
+Exit: Sylvie speaks for the first time. The Q1 cuts at or just after Sylvie's first words — "Hello!" (her actual opening in the base, per base_verbatim_extracts.md FITP-D) — leaving Talia suspended between disbelief and the fragile beginning of hope. She doesn't yet know what Sylvie is, what this means for her survival, or what comes next.
 
 **LISTENER ARC:**
 
@@ -2138,13 +2138,9 @@ Why it's the control case: RCPI3295 represents the baseline against which all ot
 
 #### 1. BASE ENTRY POINT + WHAT IT ACHIEVES
 
-The ROF kitchen entry opens at the Royal Pack Kitchen, mid-day. The base reads:
+The ROF kitchen entry opens at the Royal Pack Kitchen. The base reads:
 
-> *In the kitchen, on the other side of the estate, Talia froze mid-step. The bucket in her hand slipped, crashing to the ground. Water spread across the stone floor, but she didn't move. Her breath caught. Her fingers trembled. She didn't know why. But something inside her…something long buried…was waking up. A pulse. A whisper. A name without sound.*
-
-Then:
-
-> *Princess Marcy entered the room to see the mess that Talia had made, the floor covered in dirty mop water. Her jeweled hand cracked across Talia's face, carving a ring-shaped bruise into her cheek. Blood spilled from Talia's mouth and pooled onto the kitchen floor. "Clean it up," Marcy ordered.*
+> *Princess Marcy's jeweled hand cracked across Talia's face, carving a ring-shaped bruise into her cheek. Talia was resigned to the abuse. An omega, a lowly servant, an orphaned she-wolf too weak to shift. Blood spilled from Talia's mouth and pooled onto the kitchen floor. "Clean it up," Marcy ordered.*
 
 This is the ROF base's earliest available entry point — the first directly witnessed act of physical cruelty against Talia inside the base itself, before the dinner scene, before Damon's full arrival at Red Moon, before the towel delivery. As a receiving vessel, the kitchen entry serves a specific function: it anchors the listener inside Talia's body-level reality at the exact moment when Damon has crossed Red Moon territory and something in her is stirring without her knowledge. The scene is not a romantic moment — it is a power demonstration (Marcy strikes without justification, at a slave with no recourse) and a cosmic signal that goes unnamed in Talia's experience. The slap is the base's moral keynote: this is what the world has been, and whatever the Q1 installed, the base will now begin answering it with the full weight of this world intact.
 
