@@ -490,6 +490,20 @@ If after your peak, your script fills multiple beats with backstory, Damon's POV
 
 A practical check: count the beats between your highest-stakes moment and the merge scene. The two-beat descent in this cluster (RCPI6239) produced the best CPI at $9.95. The eleven-beat descent (RCPI6163) produced the worst at $7.25. Three beats is the outer limit; one external trigger beat is the target.
 
+---
+
+TEMPLATE NOTE
+
+Scripts in this cluster do not share a single template they are attempting. The altitude collapse failure pattern — a genuine peak beat followed by a multi-beat descent — is template-agnostic: it can occur in any arc that builds real urgency, because the instinct to dramatize aftermath, establish stakes, or clarify character after a climactic moment naturally drives beat count upward after the peak.
+
+The winning version of whichever template a script is attempting will reach its peak beat and then move through at most three beats of decreasing intensity before the merge arrives. In the two-beat descent (RCPI6239, $9.95), the descent functions as external trigger: the world moves before the protagonist can process what just happened, and the listener is carried into the merge still leaning forward. In the eleven-beat descent (RCPI6163, $7.25), the arc runs through multiple lower-urgency beats that progressively discharge the urgency the peak generated.
+
+To identify the correct template for a script in this cluster: match its Opening Device and PS mechanism to the winner template with the same entry point and PS type. If the Opening Device is a compulsion-signal or scent-response driving Damon toward Talia before she knows, the target template is Template E. If the Opening Device is a prophecy, cosmic origin, or birth-marking, the target template is Template A or B. If the Opening Device is a stolen destiny or injustice frame, the target template is Template D. If the Opening Device is a past-life bond, the target template is Template A. Once the correct template is identified, apply that template's MERGE TARGET routing — and then apply the pacing constraint from this cluster's STRUCTURAL FIX on top: regardless of template, the descent from peak to merge must be ≤3 beats, and the final pre-merge beat must be an external trigger rather than an internal resolution or processing beat.
+
+For RCPI6163 specifically ($7.25, worst CPI in cluster): the arc's Q1 runs 28 beats — approximately twice the length of Template E's successful instances. Once the correct template is identified and its merge target routing is applied, the arc needs a 50–60% cut, retaining only the beats from the peak forward, with the descent honored at ≤3 beats and ≤1 external trigger beat before the collision. The additional beats in a 28-beat arc are almost always context and aftermath — each one erodes the urgency the peak built.
+
+---
+
 RELATED FAILURES
 power_destroyed — both patterns involve a dramatic peak followed by a collapse in listener urgency, but the mechanisms differ. In power_destroyed, a single destruction event definitively closes the listener's active question. In altitude_collapse, there is no single closing event — the urgency erodes gradually across multiple descent beats. If a script has both a destruction event and a long post-peak descent, power_destroyed is the root cause; altitude_collapse is the downstream effect. Treat power_destroyed first.
 grief_accumulation — altitude_collapse requires a genuine peak FOLLOWED by descent. Grief_accumulation is a sustained flat or declining emotional register without a preceding high-altitude moment. If the script never reaches a real peak before the merge — if it opens at a moderate register and stays there or descends steadily — it is grief_accumulation. The diagnostic question: did the listener's urgency have anywhere to fall from? If yes and it fell, altitude_collapse. If it never rose, grief_accumulation.
@@ -1358,6 +1372,16 @@ This fix requires structural surgery: the James rejection arc (beats 21–29) mu
 
 ---
 
+TEMPLATE NOTE
+
+RCPI3324 attempts a story shape built on the emotional truth of prior rejection and its aftermath: Talia held a first-mate bond, was abandoned without explanation, and spent a year in suspended grief. The story logic is that this history makes the incoming mate encounter feel earned — the listener understands exactly what safety and recognition would mean for someone who has been through this specific loss. This is a coherent story shape. The failure is structural rather than conceptual.
+
+In the winning version of this story shape, the James arc is backstory before the Q1 begins — the listener knows it happened and carries its weight, but the live question driving the Q1 is already Damon-directed. The closest winning templates for this shape are Template D (stolen destiny — a protagonist defined by something wrongly taken, now being returned in a form she does not yet recognize) or Template A (the protagonist's internal question at the arc's opening is Damon-directed, and everything that follows is the arc moving toward answering that question). In both templates, the James material operates as emotional context that makes the Damon encounter feel weighty — not as the Q1's primary live dramatic question.
+
+The practical change for RCPI3324: move the James rejection arc (beats 21–29) to compressed backstory narration at the Q1's opening — two beats, narrated — and let the first live-drama beat of the Q1 generate a Damon-directed question. The listener should carry James's weight as a completed-story backdrop, not as the active forward question they are still waiting to resolve. The diagnostic rule: if a listener's most urgent question at any point before the merge is about James rather than Damon, the arc has its priority order inverted. Apply the STRUCTURAL FIX above first, then confirm that every live beat from the compression forward is generating or sustaining a Damon-directed question, not a James-directed one.
+
+---
+
 **RELATED FAILURES**
 
 power_destroyed: Both clusters produce a listener arriving at the merge in grief rather than urgency. The diagnostic distinction: power_destroyed has a single acute break event — a bond snap, a physical destruction on screen — that closes the listener's forward question within one beat; grief_accumulation has no single break event but a progressive emotional descent across many beats, each adding another loss layer without any one moment producing definitive closure. The question to ask: is there a beat where the listener's forward lean definitively collapses in real time, witnessed? If yes, power_destroyed. If the collapse is gradual and distributed across five or more beats, grief_accumulation.
@@ -1525,6 +1549,16 @@ For the compounding warmth beats in the flashback (beats 13, 15): register-adjus
 
 ---
 
+TEMPLATE NOTE
+
+RCPI1937 attempts a story shape built on sanctuary: Talia has been placed inside physical safety before the Q1 begins, and the arc's emotional logic is that a protagonist who knows she is protected will make the base's cruelty feel more devastating — the listener understands exactly what is at stake. This is a coherent story shape — several winner templates open with Talia inside Damon's protection before the base reveals its complications. The failure is in the register of the safety beats, not in the choice of the sanctuary frame.
+
+In the winning version of a sanctuary story, every beat the listener might read as warmth is coded instead as the vertigo of unfamiliar, untrustworthy, first-time safety. The protagonist has no framework for being safe. She does not know if it can be taken away — and she is right to be uncertain, because the base is about to begin complicating it. Every "warmth" beat is held in dual register: being sheltered is warmth and also the terror of someone who has survived by not trusting it. The listener holds both registers simultaneously — warmth and the dread of its loss — rather than warmth received. The closest winning template for this shape is Template D (stolen destiny), where the protagonist's forward question is "was this the right choice?" rather than "am I safe now?" — the latter closes the forward lean; the former holds it open.
+
+The practical change for RCPI1937: re-read every beat whose listener state annotation contains "warmth," "elevation," "acceptance," or "relief" and rewrite the listener state to "vertigo of unfamiliar safety — she has no framework for this and no way yet to know if it can be trusted" or "dread of loss rather than receipt." Beat 19 (Damon's reassurance after the phone-call threat) is the highest-priority target: the reassurance discharges the threat the phone call introduced, delivering warmth in direct answer to a fear that should remain alive. Cut the reassurance and replace it with an external trigger — Damon going into a harder register — that holds the phone-call fear in suspension. Beat 21 (Caden naming her Luna Talia) is the second priority: belonging publicly conferred cannot be received by the listener before the base delivers its complications; cut it or compress it to narration. Beats 23–26 are already in the correct register (forward-lean listener states: "suspended tension," "sensory pull," "intimate tension," "held breath") and require no changes. The result: the listener arrives at the ROF base entry holding warmth suspended at the edge of being snatched away — the correct forward-lean state for the kitchen slap or towel delivery to land on.
+
+---
+
 ### RELATED FAILURES
 
 **Altitude collapse:** In altitude collapse, the arc builds to a defined dramatic peak and then descends through beats of lower intensity — the listener feels the drop from high stakes to resolution. In premature warmth resolution, there is no single dominant peak followed by descent; warmth accumulates softly across multiple beats without a climactic rise-and-fall structure. The diagnostic signal: if the beat table shows a sustained dramatic peak followed by clearly lighter beats, that is altitude collapse. If it shows progressive warmth accumulation with no dominant peak and a warmth-payoff beat as the final pre-merge beat, that is premature warmth resolution.
@@ -1681,6 +1715,18 @@ The listener enters beat 11 primed for transformation — she chose the fire del
 **Collision** = the ROF base entry (kitchen or towel delivery). With an external trigger that was not explained during the Q1, the listener arrives at the merge still holding the open question of what responded when she burned. When Damon enters or they encounter each other in the base, the listener's active hypothesis ("his wolf felt it at a distance") is available to charge the encounter with significance that extends beyond the social-romantic conflict. The connection between what happened at the pyre and what is about to happen in the base gives the collision a supernatural dimension the Q1 currently closes rather than transfers.
 
 The governing principle: the power question must not be answered by the protagonist's internal check during the climax. It must remain open through the climax and into the survival beats, carried forward as an external mystery the merge encounter will resolve. The answer — if it comes — should arrive through the world's response, deferred to the merge.
+
+---
+
+TEMPLATE NOTE
+
+RCPI3223 attempts a story shape built on sacrificial certainty: the protagonist has been seized by a pull she cannot name, has concluded that burning for Damon is simultaneously the most terrifying and the most right act she can perform, and throws herself voluntarily into the fire as an offering. The PS commits to this mechanism explicitly: "The only way to awaken the beast inside me was to burn for him." This is a powerful story shape — an arc that builds real urgency toward a crucible moment at maximum stakes. The failure is a single beat inside the climax.
+
+In the winning version of a crucible-sacrifice arc, the moment when the protagonist wonders if her wolf is awakening never resolves. She registers something she cannot name. The question is there — she is desperate to know — but the answer does not arrive from inside. What arrives instead is something external: a sound, a shift in the fire, a physical response she cannot attribute to her own body. The listener holds the question open alongside her. Neither she nor the listener knows the answer. The question is still active at the merge.
+
+The PS is also a target for revision when this structure is attempted. "The only way to awaken the beast inside me was to burn for him" is an explicit mechanism contract: burning causes awakening. When the arc stages burning and the awakening does not appear on-screen, the listener holds the PS's promise and the Q1's negative verdict simultaneously — two incompatible pieces of information that produce confusion rather than productive irony. A less mechanically specific PS — one that holds fire as clarification or surrender rather than as the stated activating trigger — leaves the listener less anchored to a specific expected outcome, so the Q1's ambiguous result registers as the beginning of an answer rather than a broken contract.
+
+The two-part fix for RCPI3223: (1) rewrite the internal-check beat to leave the question open — something shifts, she cannot identify what it is, it might be her wolf or it might be death, and she goes dark before she knows — and (2) revise the PS so the mechanism is held in the language of surrender and premonition rather than stated cause-and-effect. Both changes together convert the Q1's climax from a definitive negative verdict delivered with ironic force to an open question delivered at maximum stakes, which is the correct forward-lean state for the listener to carry into the ROF base and the mate-recognition encounter.
 
 ---
 
