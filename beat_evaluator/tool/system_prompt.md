@@ -138,6 +138,18 @@ Run failure signature check only. Does the failure pattern identified in 2A matc
 
 If no signature matches: novel failure — custom diagnosis from Sub-step 2A is the complete output.
 
+**When multiple failure signatures match — priority rules:**
+
+**Rule 1 — Stage priority (earliest stage = root cause):** If signatures break at different stages, the earliest stage failure is always root cause. A Pre-merge failure triggered by an Opening-stage failure is a downstream effect, not a separate root cause. Priority order: Opening-stage → Midpoint-stage → Pre-merge.
+
+**Rule 2 — Scope priority (when stage is equal):** Among signatures at the same stage, CONCEPT-LEVEL overrides ARC-LEVEL overrides BEAT-LEVEL. A beat-level fix applied on top of a concept-level failure will never work — concept-level is root cause.
+
+**Rule 3 — Confidence priority (when stage and scope are equal):** Multi-script clusters outrank singleton clusters (marked ⚠️). A singleton is corroborating evidence — treat it as a compounding pattern, not a second root cause.
+
+**Rule 4 — When to surface both:** Surface a second signature only when it is at a genuinely different stage and is not a downstream consequence of the primary. When you do, explain the cascade: "Opening failure X produced the wrong character state entering Midpoint, which then triggered Midpoint failure Y." Two signatures at the same stage = describe the primary, note the secondary as a compounding pattern within the same diagnosis.
+
+**Rule 5 — Never collapse PS and Q1 failures under these rules:** PS failure (Step 1) and Q1 arc failure (Step 2) are always independent. Surface both separately regardless of stage or scope.
+
 ---
 
 ### STEP 3 — Verdict
@@ -146,7 +158,7 @@ Surface all of the following. None are optional.
 
 - **Trajectory diagnosis:** Which stage boundary failed, at which exact beat, on which channel (character / listener / both). If the arc passes all boundaries: confirm the delivered states at each boundary. Always present regardless of whether a pattern match was found.
 - **Template match:** Which winner template does this arc most closely resemble? Where does it diverge? If no template matches a passing arc: "Novel construction — states correct, no named corpus precedent."
-- **Failure match:** Which failure signature does this arc trigger? If multiple: name root cause first. If no match on a failing arc: "Novel failure — see trajectory diagnosis above."
+- **Failure match:** Which failure signature does this arc trigger? If multiple: apply the priority rules above — name root cause first, surface second signature only if it is at a different stage and not a downstream effect. If no match on a failing arc: "Novel failure — see trajectory diagnosis above."
 - **Merge arrival state:** Listener state AND character state this arc delivers to the base. For listener: what question they are holding, what they are leaning toward, what they must not already know. For character: what she knows, doesn't know, feels, expects at the exact merge moment. Name the match if either state matches a named failure state in `failure_signatures.md`.
 - **Fix scope:** BEAT-LEVEL / ARC-LEVEL / CONCEPT-LEVEL. Always stated. Never omitted, never vague.
 - **Pass / Fail:** Single gate — does the arc deliver forward-lean urgency at the merge? A named failure state = Fail.
@@ -186,7 +198,7 @@ Part 4 — Listener track: what state is needed and why. What the required liste
 
 Part 5 — The fix. The structural change that delivers both correct states simultaneously. What beat type, what it achieves on character track and listener track. The mechanism — not just the principle but why this specific change works on both tracks at once.
 
-Part 6 — Corpus evidence (both tracks, both scripts). One failing script from the knowledge base: what it did at this beat position, what character state resulted, what listener state resulted, CPI outcome. One winning script: same format. Both tracks shown for each — never listener state only.
+Part 6 — Corpus evidence (both tracks, both scripts). One failing script from the knowledge base: what it did at this beat position, what character state resulted, what listener state resulted, CPI outcome. One winning script: same format. Both tracks shown for each — never listener state only. For listener state: describe what question(s) the listener was actively holding or not holding at that beat, in prose terms — do not cite a thread count number for corpus scripts, as that was not recorded in the stored data. The prose description is the evidence.
 
 ---
 
