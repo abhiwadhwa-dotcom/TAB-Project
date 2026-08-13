@@ -1237,7 +1237,7 @@ The specific change needed: choose one confirmation channel and develop only tha
 
 ---
 
-### ROF — grief_accumulation
+### ROF — grief_accumulation ⚠️ singleton
 
 **BEAT PATTERN SIGNATURE**
 
@@ -1391,7 +1391,7 @@ altitude_collapse: Both clusters show listener urgency draining before the merge
 
 ---
 
-### ROF — premature_warmth_resolution
+### ROF — premature_warmth_resolution ⚠️ singleton
 
 ### BEAT PATTERN SIGNATURE
 
@@ -1567,7 +1567,7 @@ The practical change for RCPI1937: re-read every beat whose listener state annot
 
 ---
 
-### ROF — power_test_failure
+### ROF — power_test_failure ⚠️ singleton
 
 ### BEAT PATTERN SIGNATURE
 
@@ -1738,7 +1738,7 @@ The two-part fix for RCPI3223: (1) rewrite the internal-check beat to leave the 
 
 ---
 
-### ROF — avoidance_posture_lock
+### ROF — avoidance_posture_lock ⚠️ singleton
 
 BEAT PATTERN SIGNATURE
 The protagonist enters the Q1 as prey inside a high-stakes threat system. The opening beats establish the rules of the hunt and the existential cost of being caught, building a listener who is in protective identification and active survival urgency alongside the protagonist. The mid-arc beats deliver a physically grounded run sequence — sensory terror, disorientation, a moment of near-paralysis, then a fragile idea. The failure crystallizes at the pre-merge stage: the protagonist's last expressed internal desire before the merge is active avoidance — she is executing a hide strategy to escape a predator directly behind her. The listener arrives at the merge holding the protagonist's escape logic and rooting for the avoidance to succeed, which is the opposite orientation from what the base's entry moment requires. Pattern confirmed from one script — treat as provisional until a second script with this failure is found.
@@ -1844,7 +1844,7 @@ initiative_self_trap (ROF, pre-merge): The protagonist takes a forward-leaning a
 
 ---
 
-### ROF — initiative_self_trap
+### ROF — initiative_self_trap ⚠️ singleton
 
 BEAT PATTERN SIGNATURE
 
@@ -1981,7 +1981,7 @@ pure_victimhood: A protagonist who is entirely passive throughout Q1 — acted u
 
 ---
 
-### ROF — antagonist_arc_dominance
+### ROF — antagonist_arc_dominance ⚠️ singleton
 
 ## BEAT PATTERN SIGNATURE
 
