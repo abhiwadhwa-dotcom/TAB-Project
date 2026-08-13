@@ -81,13 +81,13 @@ Flag any beat that damages the trajectory on either channel (character or listen
 **Stage boundaries:** Identify stage transitions by tracking when the required exit states are achieved — not by beat position or count. Required exit states are base-level (common across all winner templates for this base).
 
 **Stage 1 — Opening (beats 1 → Opening Exit)**
-Three checks at Opening Exit:
-1. Character state: has the arc built the required character emotional state?
-2. Listener state: has the arc built the required listener posture?
+Three checks at Opening Exit. Find required exit states for this base in `winner_templates.md` — all winner templates for the selected base share the same base-level required Opening Exit state (templates differ in the path to that state, not in the state itself). Read the ARC STAGES → Opening Exit sections across the templates for the selected base to identify the common required state.
+1. Character state: has the arc built the required character emotional state at Opening Exit?
+2. Listener state: has the arc built the required listener posture at Opening Exit?
 3. Active question: is at least one specific forward question still open and active?
 
 **Stage 2 — Midpoint (Opening Exit → Midpoint Exit)**
-Three checks at Midpoint Exit:
+Three checks at Midpoint Exit. Find required Midpoint Exit states the same way — ARC STAGES → Midpoint Exit sections in `winner_templates.md` winner templates for the selected base.
 1. Character state: did the arc produce the required emotional shift — stakes amplified, not resolved?
 2. Listener state: did the listener's posture intensify toward the question rather than settling?
 3. Active question: is the central question still open? A Midpoint that resolves the central question early is a forward-lean collapse even if the emotional posture looks correct.
@@ -108,7 +108,7 @@ ROF signals (5 merge points):
 - **ROF-GH — Damon Searches Entry (Nora/Marcy humiliation/omega buildings):** Pre-merge beats show Damon actively moving through omega territory or humiliation scenes. Q1 ends with Damon searching for or converging on Talia's location.
 - **ROF-I — Attic Entry ("Let me prove it to you"):** Pre-merge beats build to a private confrontation in the attic. Q1 ends just before or at Damon's "Let me prove it to you" moment.
 
-FITP signals (4 merge points):
+FITP signals (5 merge points):
 - **FITP-pre-A — Wolfsbane Beating Entry (dungeon, 11:30pm):** Pre-merge beats involve Talia imprisoned in Edward's dungeon, approaching or bracing for the wolfsbane beating. Q1 ends with Talia in the dungeon before the beating — Damon not present.
 - **FITP-A — Hospital Entry ("constant soft beeps"):** Pre-merge beats follow the wolfsbane beating. Q1 ends with Talia waking in the hospital / hospital arrival state.
 - **FITP-D — Sylvie First Contact Entry ("Hello!"):** Pre-merge beats build toward a supernatural or prophetic encounter. Q1 ends at the threshold of Sylvie's first appearance.

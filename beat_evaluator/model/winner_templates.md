@@ -33,6 +33,7 @@
 - ROF — Kitchen Midnight Entry (post-discovery private contact)
 - ROF — Damon Searches Entry (Nora / Marcy humiliation / omega buildings)
 - ROF — Attic Entry ("Let me prove it to you")
+- FITP — FITP-pre-A Entry (Edward's wolfsbane beating)
 - FITP — Hospital Entry ("constant soft beeps are soothing")
 - FITP — Sylvie First Contact Entry ("Hello!")
 - FITP — Servant Life Entry (the six weeks)
