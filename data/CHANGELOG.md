@@ -5,6 +5,42 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-14 — session 10] — Beat Evaluator: 13-file KB split confirmed working; R2/R3 template cascade bug fixed in system_prompt.md**
+
+Beat Evaluator session. Infrastructure and consistency fix work. No beat pair analysis.
+
+**CONTEXT — knowledge base split (completed in prior session, confirmed this session):**
+winner_templates.md and failure_signatures.md were split into 13 focused files in `beat_evaluator/model/knowledge_base/`. system_prompt.md was updated to reference all 13 files by name with explicit stage-based routing. This session confirmed the split is working correctly — verbatim required state extraction from the exact right files is happening in R3 and Merge Arrival.
+
+**BUG IDENTIFIED AND FIXED — R2/R3 template cascade:**
+
+Two evaluations of the exact same 8-beat ROF arc (Test A beats) produced different stage boundary check results:
+- Evaluation 1: chose Template D → extracted Template D character/listener required states → character channel ✓ at all three boundaries (correct)
+- Evaluation 2 (Nakul's output): chose Template C → extracted Template C required states → character channel ✗ at Opening and Midpoint (wrong — Template C requires a collision scene at Opening Exit that this arc doesn't have)
+
+Root cause: R2 template identification gated R3 required state extraction. When R2 picked the wrong template, the wrong required states were used for ALL stage boundary checks. The final verdict (FAIL, Beat-level, pure_victimhood) was correct in both cases, but the character channel diagnosis was wrong in evaluation 2 — a writer would be told their character work is broken when it isn't.
+
+**FIX — Option 2: decouple R2 from R3 (commit 3fb892e):**
+Five edits to `beat_evaluator/tool/system_prompt.md`:
+1. R2 now produces a label only — "which template does this arc most closely resemble" — used in Part 2 reporting and Part 3 study target recommendation only. Does NOT gate R3.
+2. R3 now uses hardcoded base-level character required states (same across all ROF / FITP templates respectively — chronic endurance mode for ROF, survival-endurance for FITP). These are stated directly in the system prompt; no file reading needed.
+3. R3 listener test is now template-agnostic: "scan all beats for any supernatural/cosmic/identity signal or Damon-directed mechanism — found/not found." This is the correct test regardless of which template the arc follows.
+4. Merge Arrival states: unchanged — still read verbatim from merge targets file by merge point (already template-agnostic).
+5. Stage 1 and Stage 2 in 2A: removed template-file-reading instructions; now reference R3 states directly.
+6. Bonus: "If no PS submitted" cold-start block simplified — listener enters with zero priming, no template file reading.
+
+**EFFECT:** Stage boundary checks are now independent of template identification accuracy. R2 can be wrong without cascading into wrong boundary check results. The writer gets correct diagnosis on both character and listener channels regardless of which template the model identifies.
+
+**STATUS:** system_prompt.md updated and committed. Next step: update Claude.ai Project Instructions with the new system_prompt.md content, then re-run Test A beats to confirm both evaluations now agree on character channel results. R1-R6 output format issues remain open (in rework_tracker.md) — address in next session.
+
+**New Test A output (13-file system, pre-fix):** https://docs.google.com/document/d/1GU0SVcb0RQIlHrr0c3EpdRfc19K0uM1RozM-8EiU2QI/edit
+**Nakul's output (same beats, pre-fix — showed Template C cascade):** https://docs.google.com/document/d/1eBEBZ7uRKjc5qK-rifDQypQ2k5jvfP9M2JWxS5QpQeY/edit
+
+**Beat table cross-check (session close):** No beat tables added. Counts unchanged: 128 files / 128 Done in inventory / MISMATCH: [].
+**Inventory status (unchanged):** 284 Pending, 158 SKIP (Other IP), 59 Done — Loser Pass, 53 Done — Winner Pass, 15 SKIP (Short), 20 Done — Pair variants.
+
+---
+
 **[2026-08-13/14 — session 9] — Beat Evaluator: Phase 3 smoke testing complete — tool evaluation logic confirmed, 6 rework issues identified**
 
 Beat Evaluator session. Phase 3 tool build. System prompt (system_prompt.md) and three knowledge base files (failure_signatures.md, winner_templates.md, ps_q1_mapping.md) deployed to Claude.ai Project. Four smoke tests run.
