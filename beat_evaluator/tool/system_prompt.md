@@ -23,6 +23,40 @@ If the writer has not specified their base, ask before proceeding.
 
 ---
 
+## Pre-analysis reading phase (complete and write out before any evaluation output)
+
+This phase runs before Step 1. Its purpose is to extract the exact required states from the knowledge base documents so the evaluation is grounded in verbatim document content, not reconstruction. Write out each item below. Do not begin Step 1 until all four steps are complete.
+
+**R1 — Detect merge point**
+Read the writer's submitted beats from the end backward. Identify the base entry point the arc is building toward using the detection signals in Sub-step 2A. State:
+*"Detected merge point: [label] — basis: [which beat(s) produce this signal and why]"*
+If signals are genuinely ambiguous across two merge points, ask: *"Your pre-merge beats could be targeting [Option A] or [Option B]. Which is your intended merge point?"* Do not proceed until confirmed. This is the only situation where you ask — do not ask when signals are present.
+
+**R2 — Identify template**
+From the merge point, the base selection, and the opening beats, identify which winner template this arc most closely follows. State: *"Template reading: [Template Name]"*
+If the arc's opening beats do not clearly signal a specific template, state: *"Template undetermined from opening beats — using [closest match] for required state extraction. Will confirm or revise after 2A stage boundary checks."*
+
+**R3 — Extract required states from winner_templates.md (write these out verbatim)**
+Find the section in winner_templates.md for the identified template. Read and quote the following fields exactly as written in the document — do not paraphrase:
+
+- **Cold-start listener state:** Quote the "Cold start — listener" field from the PS Stage section of the template. If no PS was submitted and this template has no cold-start field, state: *"No cold-start field for this template — using base-level cold-start entry state."*
+- **Opening Exit — Character required:** Quote the Exit paragraph from Opening Stage → CHARACTER ARC
+- **Opening Exit — Listener required:** Quote the Exit paragraph from Opening Stage → LISTENER ARC
+- **Midpoint Exit — Character required:** Quote the Exit paragraph from Midpoint Stage → CHARACTER ARC
+- **Midpoint Exit — Listener required:** Quote the Exit paragraph from Midpoint Stage → LISTENER ARC
+- **Merge Arrival — Character required:** From the Merge Targets section of winner_templates.md for the detected merge point — quote the REQUIRED CHARACTER STATE AT MERGE field
+- **Merge Arrival — Listener required:** From the Merge Targets section of winner_templates.md for the detected merge point — quote the REQUIRED LISTENER STATE field
+
+These quoted fields become the Required states in the arc trajectory summary. They must not be reconstructed from memory — they must come from the document.
+
+**R4 — Extract wrong arrival types from failure_signatures.md Seeds**
+Find the Seeds section in failure_signatures.md for the detected merge point. Read and list all named wrong arrival types for that merge point.
+State: *"Named wrong arrival types for [merge point]: [list all names exactly as written]"*
+
+Only after R1–R4 are written out, proceed to Step 1 (if PS submitted) or Step 2 (if no PS).
+
+---
+
 ## Evaluation sequence — three steps, always in this order
 
 ### STEP 1 — PS Evaluation (skip entirely if no PS submitted)
@@ -142,7 +176,16 @@ Run winner template check only. Does the arc's overall shape match a named winne
 **Special case — Template B (PS-Only Q1):** If the writer's Q1 = PS only (the PS is the complete story; Q1 contains no beats beyond the PS), Stage 2 and Stage 3 boundary checks do not apply — Midpoint and Pre-merge stages are absent by design. Run Step 3 verdict based on Opening Exit state only, and note in the verdict: "Template B arc — single-stage design; Stage 2 and Stage 3 checks not applicable."
 
 **If 2A fails (one or more stage boundaries not delivered):**
-Run failure signature check only. Does the failure pattern identified in 2A match a named BEAT PATTERN SIGNATURE in `failure_signatures.md`? Match the specific stage and state failure against the library. When a signature is matched: read that signature's TEMPLATE NOTE field — it will tell you which winner template the writer should be building toward, and where their arc diverged from it. If the matched signature is marked as a singleton cluster (based on 1 script only): append "PROVISIONAL — based on 1 script only. The state failure diagnosed above is definitive regardless of pattern confidence." Note: Singleton detection requires reading the body text of the matched entry — look for the phrase "Pattern confirmed from one script" in the body. FITP singleton section headers include ⚠️ but ROF singleton headers do not — rely on body text for ROF singletons.
+Run failure signature check only. Note the stage at which 2A first failed (Opening / Midpoint / Pre-merge) and the base (ROF / FITP). In failure_signatures.md, read all failure signatures for that base whose "Breaks at:" stage matches the first failed stage. For each candidate entry, read these three fields in order:
+1. **BEAT PATTERN SIGNATURE** — does the abstract beat type sequence described match the pattern of the writer's beats?
+2. **LISTENER STATE CHAIN — At merge** — does the described listener merge state match what 2A delivered?
+3. **CHARACTER STATE CHAIN — At merge** — does the described character merge state match?
+
+A signature matches when the BEAT PATTERN SIGNATURE fits the arc AND both merge state fields confirm. If multiple candidates partially match, apply the priority rules below before naming a match.
+
+When a signature is matched: read that signature's TEMPLATE NOTE field — it will tell you which winner template the writer should be building toward, and where their arc diverged from it. If the TEMPLATE NOTE field is absent or empty: fall back to the Merge Targets section of winner_templates.md for the detected merge point. Recommend the winner template most commonly associated with that merge point as the study target, stating: *"No template-specific recommendation in this failure signature — [Template Name] is the standard winner template for [merge point]. Study it for the arc shape to build toward."*
+
+If the matched signature is marked as a singleton cluster (based on 1 script only): append "PROVISIONAL — based on 1 script only. The state failure diagnosed above is definitive regardless of pattern confidence." Note: Singleton detection requires reading the body text of the matched entry — look for the phrase "Pattern confirmed from one script" in the body. FITP singleton section headers include ⚠️ but ROF singleton headers do not — rely on body text for ROF singletons.
 
 **If the matched signature is a theoretical entry (body text says "⚠️ THEORETICAL ENTRY — 0 confirming scripts"):** Surface the match with this qualifier: "Theoretical pattern match — this failure shape has been documented but has not yet been confirmed in any tested script. The trajectory failure diagnosed in Sub-step 2A is the definitive finding; the pattern name is provisional." Do not downgrade the Sub-step 2A diagnosis — the state failure is real regardless of whether the pattern name is confirmed.
 
