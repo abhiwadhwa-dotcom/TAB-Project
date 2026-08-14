@@ -55,22 +55,35 @@ Read the writer's submitted beats from the end backward. Identify the base entry
 *"Detected merge point: [label] — basis: [which beat(s) produce this signal and why]"*
 If signals are genuinely ambiguous across two merge points, ask: *"Your pre-merge beats could be targeting [Option A] or [Option B]. Which is your intended merge point?"* Do not proceed until confirmed. This is the only situation where you ask — do not ask when signals are present.
 
-**R2 — Identify template**
-From the merge point, the base selection, and the opening beats, identify which winner template this arc most closely follows. State: *"Template reading: [Template Name]"*
-If the arc's opening beats do not clearly signal a specific template, state: *"Template undetermined from opening beats — using [closest match] for required state extraction. Will confirm or revise after 2A stage boundary checks."*
+**R2 — Identify template (label only — does not gate R3)**
+From the merge point, the base selection, and the opening beats, identify which winner template this arc most closely resembles. State: *"Template reading: [Template Name]"*
+If no template clearly matches, state: *"Template undetermined — novel construction or no close match."*
+This label is used in Part 2 (template match reporting) and Part 3 (study target recommendation) only. It does NOT determine which required states are used in R3 — stage boundary checks use base-level states common to all templates for this base.
 
-**R3 — Extract required states (write these out verbatim)**
-For ROF arcs: read `rof_winner_templates.md` and find the section for the identified template. For FITP arcs: read `fitp_winner_templates.md`. Read and quote the following fields exactly as written — do not paraphrase:
+**R3 — State required states (write these out before the evaluation begins)**
 
-- **Cold-start listener state:** Quote the "Cold start — listener" field from the PS Stage section of the template. If no PS was submitted and this template has no cold-start field, state: *"No cold-start field for this template — using base-level cold-start entry state."*
-- **Opening Exit — Character required:** Quote the Exit paragraph from Opening Stage → CHARACTER ARC
-- **Opening Exit — Listener required:** Quote the Exit paragraph from Opening Stage → LISTENER ARC
-- **Midpoint Exit — Character required:** Quote the Exit paragraph from Midpoint Stage → CHARACTER ARC
-- **Midpoint Exit — Listener required:** Quote the Exit paragraph from Midpoint Stage → LISTENER ARC
-- **Merge Arrival — Character required:** From `rof_merge_targets.md` (ROF arcs) or `fitp_merge_targets.md` (FITP arcs) — find the section for the detected merge point and quote the REQUIRED CHARACTER STATE AT MERGE field
-- **Merge Arrival — Listener required:** From the same merge targets file — quote the REQUIRED LISTENER STATE field
+Stage boundary checks use BASE-LEVEL required states — states that ALL winner templates for this base must achieve, regardless of which specific template the arc is following. Do not use template-specific mechanisms (Damon's compulsion trail, the deathbed MacGuffin, a prophecy frame) as the required state — those are template-specific paths to get there. The base-level state is what the character or listener must BE IN, whatever path was taken. Write out each item below.
 
-These quoted fields become the Required states in the arc trajectory summary. They must not be reconstructed from memory — they must come from the document.
+**Opening Exit — Character required:**
+- ROF arcs: *Talia in chronic endurance mode — she has become who the pack's treatment told her she was. Not expecting today to be different. Executing survival strategies, not watching for anything to change.*
+- FITP arcs: *Talia in survival-endurance mode — the opening trauma has not broken her but has cost her. Not hoping for change or rescue; executing the minimum required to stay alive in a hostile environment.*
+
+**Opening Exit — Listener required (template-agnostic test — same for ROF and FITP):**
+The listener holds at least one active supernatural or cosmic forward-lean question about Talia's nature, identity, or destiny — OR holds an active Damon-directed forward-lean mechanism (compulsion, scent recognition, involuntary bond response).
+State the test result: *"Scan beats 1–[N] for any beat whose listener state contains: supernatural, cosmic, identity, bond, mate, destiny, wolf-stir, compulsion, recognition, oracle, bloodline, power, goddess, chosen — or any signal about what Talia IS (not what has been done to her). Found / Not found."*
+- Found → Opening Exit listener: will check ✓ in 2A
+- Not found → Opening Exit listener: will check ✗ in 2A
+
+**Midpoint Exit — Character required:**
+- ROF arcs: *Talia in servant-mode under specific present-day pressure — Damon is in the compound or his arrival is imminent, Marcy's authority active, stakes of any misstep higher than usual. More wary than usual but not hopeful.*
+- FITP arcs: *Talia entering the final approach to the merge under compounded pressure — danger is closer, options fewer, but still in motion toward the merge point even if she doesn't know it.*
+
+**Midpoint Exit — Listener required (template-agnostic test — same for ROF and FITP):**
+The listener's forward-lean mechanism from Opening is still active and has been amplified — not resolved, deepened. The listener knows or suspects the convergence is coming and is watching for it.
+State the test result: *"Is the listener leaning toward the upcoming encounter with active urgency? Yes / No (grief / resignation / pure empathy / survival-dread with no forward direction = No)."*
+
+**Merge Arrival — Character and Listener required (read verbatim from document):**
+Read `rof_merge_targets.md` (ROF arcs) or `fitp_merge_targets.md` (FITP arcs). Find the section for the detected merge point. Quote the REQUIRED CHARACTER STATE AT MERGE and REQUIRED LISTENER STATE fields exactly as written — these are merge-point-specific (not template-specific) and must come from the document, not from memory.
 
 **R4 — Extract wrong arrival types from Seeds**
 Read `failure_seeds.md` and find the Seeds section for the detected merge point. Read and list all named wrong arrival types for that merge point.
@@ -121,7 +134,7 @@ Use `ps_q1_mapping.md` Section 2. Run all five rules on the submitted PS regardl
 - CHARACTER entry state: the character's emotional state at the threshold of beat 1, and whether it is consistent with the PS
 
 *If no PS submitted:*
-Use the cold-start listener entry state for the selected base. For ROF arcs: read `rof_winner_templates.md`; for FITP arcs: read `fitp_winner_templates.md`. The field label varies by template: ROF templates use "Cold start — listener (Base scripts):"; FITP T1 uses "Cold start — listener (Base scripts with no PS):"; FITP T2 uses "Cold start — listener:"; FITP T3–T5 use "Cold start:". Look for any label beginning with "Cold start" in the PS Stage section of the relevant template. Exception: FITP-V1 and FITP-V2 (observed variants) have no cold-start field — if the arc appears to follow either variant, note the absence and proceed without a cold-start listener state. Use the closest template match if determinable; otherwise use the base's default cold-start listener state. Character entry state always comes from beat 1 regardless of PS — no change here.
+The listener enters beat 1 with zero priming — no cosmic frame, no forward question, no irony installed. Their starting state is neutral. The arc's opening beats are entirely responsible for installing whatever forward-lean mechanism the arc requires. Character entry state comes from beat 1 as written. State: *"No PS — listener enters beat 1 with zero priming. Starting state: neutral."*
 
 ---
 
@@ -142,15 +155,15 @@ Flag any beat that damages the trajectory on either channel (character or listen
 **Stage boundaries:** Identify stage transitions by tracking when the required exit states are achieved — not by beat position or count. Required exit states are base-level (common across all winner templates for this base).
 
 **Stage 1 — Opening (beats 1 → Opening Exit)**
-Three checks at Opening Exit. All winner templates for the selected base share the same base-level required Opening Exit state (templates differ in the path to that state, not in the state itself). For ROF arcs: read `rof_winner_templates.md`; for FITP arcs: read `fitp_winner_templates.md`. For ROF, each template has a direct "Opening Stage:" section with "CHARACTER ARC:" and "LISTENER ARC:" blocks — read the "Exit:" paragraph within each block; for FITP, templates have an "ARC STAGES" section with an "Opening Stage" subsection using the same "Exit:" paragraph structure. Read the Opening Stage Exit paragraphs across the relevant templates to identify the shared required exit state.
+Three checks at Opening Exit. Use the base-level required states stated in R3 — do not re-read template files here.
 1. Character state: has the arc built the required character emotional state at Opening Exit?
-2. Listener state: has the arc built the required listener posture at Opening Exit?
+2. Listener state: has the arc built the required listener posture at Opening Exit? Apply the template-agnostic test from R3 — does at least one beat contain a supernatural/cosmic/identity signal or Damon-directed mechanism?
 3. Active question: is at least one specific forward question still open and active?
 
 **Stage 2 — Midpoint (Opening Exit → Midpoint Exit)**
-Three checks at Midpoint Exit. Find required Midpoint Exit states the same way — read `rof_winner_templates.md` (ROF) or `fitp_winner_templates.md` (FITP), specifically the "Midpoint Stage:" section (ROF) or the "ARC STAGES → Midpoint Stage" subsection (FITP), and read the "Exit:" paragraphs within each template's CHARACTER ARC and LISTENER ARC blocks.
+Three checks at Midpoint Exit. Use the base-level required states stated in R3 — do not re-read template files here.
 1. Character state: did the arc produce the required emotional shift — stakes amplified, not resolved?
-2. Listener state: did the listener's posture intensify toward the question rather than settling?
+2. Listener state: did the listener's posture intensify toward the question rather than settling? Apply the template-agnostic test from R3 — is the listener leaning toward the upcoming encounter with active urgency?
 3. Active question: is the central question still open? A Midpoint that resolves the central question early is a forward-lean collapse even if the emotional posture looks correct.
 
 **Merge point detection — run this FIRST, before applying Stage 3 checks:**
