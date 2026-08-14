@@ -5,6 +5,51 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-13/14 — session 9] — Beat Evaluator: Phase 3 smoke testing complete — tool evaluation logic confirmed, 6 rework issues identified**
+
+Beat Evaluator session. Phase 3 tool build. System prompt (system_prompt.md) and three knowledge base files (failure_signatures.md, winner_templates.md, ps_q1_mapping.md) deployed to Claude.ai Project. Four smoke tests run.
+
+**INFRASTRUCTURE:**
+- Created `beat_evaluator/tool/rework_tracker.md` — running log of issues found during testing. Commit: `62bb4ae`.
+
+**SMOKE TEST RESULTS:**
+
+**Test A — ROF, no PS, 8-beat plan (clean winning arc design):**
+Verdict: FAIL (correct — test plan had an unintentional structural gap: no supernatural identity signal in beats 1-2). Tool correctly: (1) detected ROF-A Kitchen Entry merge point, (2) matched Template D cold-start variant with correct corpus citations, (3) matched ROF — pure_victimhood failure signature with correct THEORETICAL ENTRY qualifier, (4) assigned Beat-level fix scope, (5) named SURVIVAL/DREAD FRAME wrong arrival state from Seeds section. All evaluation logic firing correctly.
+
+**Test B — FITP, with PS, 9-beat plan (altitude_collapse target):**
+Verdict: FAIL (correct). Tool correctly: (1) ran all 5 PS evaluation checks; correctly flagged Gap rule failure ("Mine" delivered inside PS), 5-rule standalone diagnostic with 2 PASS / 3 FAIL; (2) detected FITP-pre-A merge point from kitchen/stone floor + Edward violence pattern; (3) matched FITP altitude_collapse family with accurate nuance (descent mechanism novel within documented sub-patterns); (4) assigned Arc-level fix scope; (5) correctly identified cascade starting at beat 8 not at Opening or Midpoint; (6) surfaced a secondary finding not asked for (Q1 never develops the Damon recognition thread the PS installed).
+
+**Test C — ROF, no PS, 7-beat plan (Pre-merge approach only):**
+Verdict: FAIL (correct — arc submitted only Pre-merge beats, no Opening or Midpoint stages built). Tool correctly: (1) auto-detected ROF-D/E Towel Delivery from explicit towel signals (did NOT ask — correct, because signals were unambiguous); (2) identified Template D as the target even without a match; (3) failed all three stage boundaries correctly; (4) identified beat 6 as a beat-level PRE-FRAMED DISCOVERY seed match within an Arc-level failure; (5) named correct beat TYPES missing for Opening and Midpoint stages; (6) named RCPI3251 as the canonical exemplar.
+
+**Test C-2 — ROF, no PS, 6-beat plan (genuine ambiguity test, no errand/destination named):**
+Verdict: FAIL (correct — avoidance-orientation installed at beat 3, sustained to merge). Tool correctly: (1) auto-detected ROF-D/E from contextual signals (east wing + Damon in residence + door posture) even with no explicit errand named — did NOT ask; (2) matched ROF — avoidance_posture_lock (PROVISIONAL, 1 script) as primary; (3) correctly noted initiative_self_trap as compounding; (4) correctly upgraded fix scope from Beat-level (documented in signature) to Arc-level (because avoidance orientation installed at beat 3-4, not just the final beat); (5) correctly identified beat 6 as the strongest beat to keep.
+
+**KEY FINDING — ambiguity detection:** Tool consistently detects and proceeds rather than asking. This is likely the correct design — even vague beats carry enough contextual signals for a reasonable merge point inference. The "ask before proceeding" behavior may not be needed in practice. Tool transparently states detection basis, giving writer opportunity to correct if wrong.
+
+**6 REWORK ISSUES IDENTIFIED (in rework_tracker.md):**
+- R1 (High): Beat-level suggestions too long — 6 parts each, ~5,000+ words for a clean arc
+- R2 (High): PS evaluation adds ~1,500 words before the beat table even begins
+- R3 (Medium): "Novel mechanism" research language appears in writer-facing output
+- R4 (Medium): No template recommendation when no named template matches
+- R5 (Low): Ambiguity detection never fired — detect-and-proceed may be better design
+- R6 (Medium): No named failure signature for truncated arc (writer submits only Pre-merge beats)
+
+**STATUS:** Smoke testing complete. Tool evaluation logic confirmed working across all 4 tests. No evaluation errors found. All 6 issues are about output format/length, not evaluation accuracy. Next session: discuss R1-R6 one by one and decide fixes.
+
+**Test output documents (Google Drive — needed for next session's rework discussion):**
+- Test A: https://docs.google.com/document/d/19a9oNiV69yi3Chi_-S1iTaq-C25ONNNh_3vuMzonO1s/edit
+- Test B: https://docs.google.com/document/d/1aUbL3UKxPz5FvVaWWI4R-W4UwUrVXrG_4TDZ2MMoQj4/edit
+- Test C: https://docs.google.com/document/d/1xp9M759Hn4AtgGd8SH5_UeqNs6Gc-vKBRXt9zn-aAwk/edit
+- Test C-2: https://docs.google.com/document/d/1XTtPLGH72UzF2zPv8fvmG2gbZ0ntAtG6U7m3yyrbT64/edit
+
+**Beat table cross-check (session close):** No beat tables added this session. Counts unchanged from session 8: beat_tables/ files: 128, Done in inventory: 128, MISMATCH: [].
+
+**Inventory status (unchanged):** 284 Pending, 158 SKIP (Other IP), 59 Done — Loser Pass, 53 Done — Winner Pass, 15 SKIP (Short), 20 Done — Pair variants.
+
+---
+
 **[2026-08-12 — session 8] — Beat Evaluator: Pre-tool-build audit fixes — P1/P3/P4/P8 (failure_signatures.md) + P2/P7 (winner_templates.md)**
 
 Beat Evaluator session. Continued after context compaction. Addressed all outstanding pre-tool-build blocking issues from the 31-issue audit (P1-P8). Items verified clean in current file state: P5 (hospital references accurate), P6 (no STRUCTURAL FIX contradictions), P7-Kitchen (ring sequence accurate to base verbatim). Changes made:
