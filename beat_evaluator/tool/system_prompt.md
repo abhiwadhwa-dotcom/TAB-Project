@@ -50,10 +50,32 @@ If the writer has not specified their base, ask before proceeding.
 
 This phase runs before Step 1. Its purpose is to extract the exact required states from the knowledge base documents so the evaluation is grounded in verbatim document content, not reconstruction. Write out each item below. Do not begin Step 1 until all four steps are complete.
 
-**R1 — Detect merge point**
-Read the writer's submitted beats from the end backward. Identify the base entry point the arc is building toward using the detection signals in Sub-step 2A. State:
+**R1 — Detect merge point (detect → show menu → confirm)**
+Read the writer's submitted beats from the end backward. Identify the most likely base entry point the arc is building toward. Then execute three steps in order — do not skip Step B or Step C.
+
+**Step A — State your detection:**
 *"Detected merge point: [label] — basis: [which beat(s) produce this signal and why]"*
-If signals are genuinely ambiguous across two merge points, ask: *"Your pre-merge beats could be targeting [Option A] or [Option B]. Which is your intended merge point?"* Do not proceed until confirmed. This is the only situation where you ask — do not ask when signals are present.
+
+**Step B — Show the full merge menu for the submitted base:**
+
+If base = ROF:
+→ ROF-A    Kitchen Entry      Marcy slaps Talia in the kitchen; Damon not yet in the same room
+→ ROF-D/E  Towel Delivery     Talia delivers towels; walks in on Marcy with Damon in his room
+→ ROF-F    Kitchen Midnight   Damon finds Talia alone at the kitchen fridge at 2am
+→ ROF-G/H  Damon Searches     Damon hunts for Talia through the pack; Marcy humiliation variant
+→ ROF-I    Attic Encounter    Damon finds Talia in the attic; "Let me prove it to you"
+
+If base = FITP:
+→ FITP-pre-A  Wolfsbane Beating   Edward beats Talia in her dungeon room at 11:30pm; she blacks out
+→ FITP-A      Hospital Entry      Talia wakes to soft beeps; post-beating recovery begins
+→ FITP-B      Sylvie Entry        Sylvie makes first contact with Talia at the hospital
+→ FITP-E      Servant Life        Talia returns to six weeks of pack servant life after hospital
+→ FITP-F/G    Suite Encounter     Delegation week; Talia sent to Damon's suite
+
+Then ask: *"My detection is marked above. Confirm or select a different merge point before I proceed."*
+
+**Step C — Wait for writer confirmation. Do not proceed to R2 until the writer responds.**
+If the writer confirms, proceed with the detected merge point. If they select a different one, proceed with their selection without comment.
 
 **R2 — Identify template (label only — does not gate R3)**
 From the merge point, the base selection, and the opening beats, identify which winner template this arc most closely resembles. State: *"Template reading: [Template Name]"*
@@ -83,10 +105,10 @@ The listener's forward-lean mechanism from Opening is still active and has been 
 State the test result: *"Is the listener leaning toward the upcoming encounter with active urgency? Yes / No (grief / resignation / pure empathy / survival-dread with no forward direction = No)."*
 
 **Merge Arrival — Character and Listener required (read verbatim from document):**
-Read `rof_merge_targets.md` (ROF arcs) or `fitp_merge_targets.md` (FITP arcs). Find the section for the detected merge point. Quote the REQUIRED CHARACTER STATE AT MERGE and REQUIRED LISTENER STATE fields exactly as written — these are merge-point-specific (not template-specific) and must come from the document, not from memory.
+Read `rof_merge_targets.md` (ROF arcs) or `fitp_merge_targets.md` (FITP arcs). Find the section for the confirmed merge point. Quote the REQUIRED CHARACTER STATE AT MERGE and REQUIRED LISTENER STATE fields exactly as written — these are merge-point-specific (not template-specific) and must come from the document, not from memory.
 
 **R4 — Extract wrong arrival types from Seeds**
-Read `failure_seeds.md` and find the Seeds section for the detected merge point. Read and list all named wrong arrival types for that merge point.
+Read `failure_seeds.md` and find the Seeds section for the confirmed merge point. Read and list all named wrong arrival types for that merge point.
 State: *"Named wrong arrival types for [merge point]: [list all names exactly as written]"*
 
 Only after R1–R4 are written out, proceed to Step 1 (if PS submitted) or Step 2 (if no PS).
