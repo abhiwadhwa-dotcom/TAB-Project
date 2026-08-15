@@ -5,6 +5,40 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-15 — session 11] — Beat Evaluator: R1 merge point confirmation menu built; merge-point-mismatch root cause identified**
+
+Beat Evaluator session. No beat pair analysis. One feature build.
+
+**ROOT CAUSE IDENTIFIED — beats ≠ actual script:**
+
+User submitted 8 beats (origin backstory: celestial mark, Edward's suppression, gift scene at age 5, collar/leash, feeding trough, Damon arrives) with a ROF PS for blind expert analysis, then shared the tool's output for comparison. The tool gave FAIL; the script actually performed well (CPI $6, CTR×CTI 0.52%, ThruPlay 29%). Apparent paradox resolved: the submitted beats described a conceptual arc that does NOT appear in the actual script. The real script has a present-day attic Q1 merging at ROF-D/E (towel delivery), not an origin backstory arc merging at ROF-A (kitchen entry). The tool correctly evaluated the beats it received; the beats were a misleading description. Systematic risk: writers can submit planning-level descriptions that diverge from the actual script execution. The merge point confirmation feature (below) partially mitigates this by surfacing the mismatch between the writer's stated merge point and what the beats suggest — but the deeper problem (beats not accurately describing the actual script) has no tool-level fix.
+
+**ANALYSIS — independent beat analysis vs. tool output:**
+
+Independent expert analysis was run blind (no system prompt), then compared against the tool's output. The tool was correct on every major dimension; the independent analysis was wrong on: (1) PS verdict — called PASS, tool correctly called FAIL (RW5: "his omega" possessive claim pre-delivers recognition); (2) all three stage boundary checks; (3) overall verdict — called CONDITIONAL PASS, tool correctly called FAIL. Root causes of independent analysis errors documented in session transcript: wrong Opening Exit test question (asked "does this deepen investment?" instead of "does this open or answer the identity question?"), missed the "no present-day scene" failure at Midpoint Exit entirely, underweighted grief accumulation by crediting beat 8's kinetic energy as overriding four preceding grief beats.
+
+**FEATURE BUILT — R1 merge point confirmation menu (commit f1f0b55):**
+
+Old R1 behavior: auto-detect merge point, ask only if signals are genuinely ambiguous. Problem: if the tool detects the wrong merge point (e.g. ROF-A when the writer intends ROF-D/E), the entire downstream analysis — R3 required states, R4 wrong arrival types, Merge Arrival character/listener checks — is calibrated to the wrong entry point. The writer gets GRIEF FRAME diagnosis for a towel-delivery arc, which is incorrect.
+
+New R1 behavior (detect → show menu → confirm):
+- Step A: State the detected merge point with basis
+- Step B: Show the full merge menu for the submitted base (ROF: 5 options, FITP: 5 options) with one-line descriptions
+- Step C: Wait for writer confirmation before proceeding to R2. If writer confirms, proceed with detection. If writer overrides, proceed with their selection without comment.
+
+No discrepancy flag — by user decision. The override is silent; the writer takes responsibility for their selection.
+
+R3 and R4 updated: "detected merge point" → "confirmed merge point" throughout.
+
+**IMPACT:** Writers can now correct the tool's merge point detection before any downstream analysis runs. The merge menu also surfaces what each merge point IS (one-line description), which functions as a sanity check: if the writer's intended merge point doesn't match what the beats suggest, they may revise the beats or reconsider the arc design before committing to a full script.
+
+**STATUS:** system_prompt.md committed (f1f0b55). Claude.ai Project Instructions NOT YET updated with new content — must be done before next test. R1-R6 output format issues still open (rework_tracker.md) — no progress this session.
+
+**Beat table cross-check (session close):** No beat tables added. Counts unchanged: 128 files / 128 Done in inventory / MISMATCH: [].
+**Inventory status (unchanged):** 284 Pending, 158 SKIP (Other IP), 59 Done — Loser Pass, 53 Done — Winner Pass, 15 SKIP (Short), 20 Done — Pair variants.
+
+---
+
 **[2026-08-14 — session 10] — Beat Evaluator: 13-file KB split confirmed working; R2/R3 template cascade bug fixed in system_prompt.md**
 
 Beat Evaluator session. Infrastructure and consistency fix work. No beat pair analysis.
