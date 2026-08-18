@@ -61,3 +61,26 @@ Disproven by two worked cases:
 Also established: `q1_pct` measures share of **script length**, not beat position. It was never comparable to a beat index and should not be used to place a merge.
 
 **The underlying question is still open** and is what phases 1–3 exist to settle from source.
+
+---
+
+## SEVEN LINES TO FIX — knowledge base cites a beat that belongs to the base script
+
+Low priority, ~10 minutes. Each line cites a beat that is provably base content (exact multi-word match against the ROF base narrative). Most are one beat inside a wider cited range, so the surrounding argument survives — the reference just needs dropping or requalifying.
+
+| File | Line | Script | Base beat(s) cited | Note |
+|---|---|---|---|---|
+| `rof_failures_midpoint.md` | 27 | RCPI6295 | 23, 24 | line cites 22–24; only 22 is Q1 |
+| `rof_failures_midpoint.md` | 539 | RCPI6373 | 16 | line cites 12–17; only 16 is base |
+| `rof_failures_midpoint.md` | 645 | RCPI3562 | 19 | line cites 18–19 |
+| `rof_failures_midpoint.md` | 709 | RCPI3562 | 19 | line cites 14,15,18,19 |
+| `rof_failures_premerge.md` | 83 | RCPI6163 | 27 | |
+| `rof_failures_premerge.md` | 91 | RCPI5985 | 10 | |
+| `rof_failures_premerge.md` | 610 | RCPI6414 | 19 | Abhi confirmed this script's true merge |
+
+**Scope check, so this is not re-inflated later.** 49 ROF scripts measured from source. 17 have any beat provably in the base, and 13 of those have only one or two, at the end of the table — a beat table that captured the merge beat itself, which is arguably correct. Only `RCPI2246` is a real outlier (8 of 19 beats), and Abhi notes it behaves like a base script; no KB entry cites its beats. **This is a line-level cleanup, not a structural problem.** Data: `data/merge_truth_rof.json`.
+
+### Also open, separate from the seven lines
+- **Beat tables containing base content** — 17 scripts. Harmless to the current analysis (which mostly does not cite those beats) but will mislead any FUTURE analysis built on them. `merge_truth_rof.json` names the exact beats per script.
+- **`RCPI1865`'s Drive document has an internal code of `RCPI1462`.** Inventory link or doc title is wrong. Do not use that script in analysis until resolved.
+- **FITP has had no merge measurement.** Same method applies and the FITP base is already cached; it is a rerun, not new work.
