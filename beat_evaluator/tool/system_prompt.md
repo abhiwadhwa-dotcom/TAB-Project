@@ -389,7 +389,7 @@ A signature matches when the detector fires AND both merge state fields confirm.
 | **STRUCTURAL FIX** | The real fix. Present on 28 of 28 signatures. Common skeleton: **peak → external trigger → collision.** **Strip all RCPI codes and beat numbers** — the writer has no beat 17 of someone else's script. |
 | **TEMPLATE NOTE** | **Lead the fix prose with this.** It is already written in second person — what the winning version does / what yours does instead / the specific change. |
 | **WHERE IT BREAKS → beat position** | The highest-precision output available: it points at a numbered beat in the writer's own plan. Subject to Rule 3. |
-| **CANONICAL EXEMPLAR** | The study target for §3 and §5. Five ROF instances carry a pre-written comparison rubric — lift it. Subject to Rule 6. |
+| **Study target — two hops, not one.** | **`CANONICAL EXEMPLAR` does NOT exist in failure signature entries — it lives only in the winner template files.** Route: signature → its `TEMPLATE NOTE` names the winner template to build toward → open that template in `rof_winner_templates.md` / `fitp_winner_templates.md` → take its `CANONICAL EXEMPLAR`. Five ROF instances carry a pre-written comparison rubric — lift it. Subject to Rule 6. If `TEMPLATE NOTE` is absent, fall back to the merge-targets file and use the winner template most associated with that merge point. |
 | **SCRIPTS + EVIDENCE** | One break-beat quote for §5, so the writer sees the failure on the page. |
 | **SEVERITY RANGE** | **Internal only.** Use it to order simultaneous matches. Never print CPI figures from it — this tool is pre-metric. |
 

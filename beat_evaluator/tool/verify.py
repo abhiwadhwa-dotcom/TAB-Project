@@ -134,7 +134,110 @@ for fn in rof_files:
 # Base quotes must be sourced from the ground-truth file.
 check('prompt names base_verbatim_extracts as sole base-quote source',
       'base_verbatim_extracts.md' in P and 'only permitted source' in P.lower(),
-      'Rule 1 missing or unenforced')
+      '' if ('base_verbatim_extracts.md' in P) else 'Rule 1 missing or unenforced')
+
+# =========================================================== 5. SEMANTIC SYNC
+# Structural checks above prove things are PRESENT. These prove they are CORRECT
+# — that what the prompt tells the tool matches what the files actually contain.
+
+def sections(fn, pat=r'^### (?:ROF|FITP)'):
+    return [l.strip() for l in open(os.path.join(KB, fn)) if re.match(pat, l)]
+
+# --- 5a. Merge menu must match the merge target files, entry for entry.
+# A menu naming a scene the files do not document sends the writer somewhere the
+# tool cannot evaluate. This is how the menu once offered a FITP hospital scene
+# that the base renders completely differently.
+for base, fn, count in [('ROF', 'rof_merge_targets.md', 5), ('FITP', 'fitp_merge_targets.md', 5)]:
+    secs = sections(fn)
+    menu = re.findall(r'^→ (\S+)\s+(.+?)\s{2,}', P, re.M)
+    menu_base = [m for m in menu if m[0].startswith(base if base == 'ROF' else 'FITP')]
+    check(f'{base} merge menu size matches file', len(secs) == count == len(menu_base),
+          f'file has {len(secs)} sections, menu offers {len(menu_base)}, expected {count}')
+
+# --- 5b. Every merge point carries all eight numbered fields.
+# A missing field means the tool silently loses a required state or its pass/fail test.
+MERGE_FIELDS = ['1. BASE ENTRY POINT', '2. REQUIRED CHARACTER STATE', '3. REQUIRED LISTENER STATE',
+                '4. WHY THIS STATE MAKES THE BASE LAND', '5. THE HANDOVER MECHANISM',
+                '6. MERGE VARIANT SELECTION', '7. WHAT WRONG ARRIVAL LOOKS LIKE',
+                '8. THE DIAGNOSTIC TEST']
+for fn in ['rof_merge_targets.md', 'fitp_merge_targets.md']:
+    txt = open(os.path.join(KB, fn)).read()
+    entries = re.split(r'\n(?=### (?:ROF|FITP))', txt)[1:]
+    bad = []
+    for e in entries:
+        name = e.split('\n')[0][4:40].strip()
+        missing = [f for f in MERGE_FIELDS if f not in e]
+        if missing:
+            bad.append(f'{name}:{len(missing)} missing')
+    check(f'all 8 merge fields present in every {fn} entry', not bad, '; '.join(bad))
+
+# --- 5c. Every failure signature carries the fix fields the prompt promises.
+# If these are missing the tool must degrade rather than invent; this counts how
+# often that will happen so the number is known in advance, not discovered live.
+CORE_FIX = ['STRUCTURAL FIX', 'TEMPLATE NOTE', 'RECOVERY WINDOW', 'EARLY WARNING SIGNAL', 'FIX SCOPE']
+sig_total, sig_incomplete = 0, []
+for fn in [f for f in kb_files if 'failures' in f]:
+    txt = open(os.path.join(KB, fn)).read()
+    for part in re.split(r'\n(?=### (?:ROF|FITP) [—-] )', txt)[1:]:
+        m = re.match(r'### (?:ROF|FITP) [—-] ([^\n⚠]+)', part)
+        if not m: continue
+        sig_total += 1
+        missing = [f for f in CORE_FIX if f not in part]
+        if missing:
+            sig_incomplete.append(f'{m.group(1).strip()}({",".join(missing)})')
+check('every failure signature has all core fix fields', not sig_incomplete,
+      f'{sig_total - len(sig_incomplete)}/{sig_total} complete' +
+      (f' — INCOMPLETE: {sig_incomplete}' if sig_incomplete else f' ({sig_total} signatures)'))
+
+# --- 5d. Field-source correctness: a field the prompt tells the tool to read from
+# a file group must actually exist in that group. This check exists because the
+# prompt once instructed reading CANONICAL EXEMPLAR from failure signatures, where
+# it does not appear at all — it lives only in the winner template files.
+GROUPS = {
+    'failures':       [f for f in kb_files if 'failures' in f],
+    'merge_targets':  [f for f in kb_files if 'merge_targets' in f],
+    'winner_templates': [f for f in kb_files if 'winner_templates' in f],
+    'ps':             [f for f in kb_files if f.startswith('ps_')],
+}
+def in_group(field, group):
+    return any(field in open(os.path.join(KB, f)).read() for f in GROUPS[group])
+
+EXPECTED_SOURCE = {
+    'EARLY WARNING SIGNAL': 'failures',   'STRUCTURAL FIX':   'failures',
+    'RECOVERY WINDOW':      'failures',   'TEMPLATE NOTE':    'failures',
+    'SUB-GROUPS':           'failures',   'BASE SCOPE':       'failures',
+    'THE HANDOVER MECHANISM':  'merge_targets',
+    'THE DIAGNOSTIC TEST':     'merge_targets',
+    'WHAT WRONG ARRIVAL LOOKS LIKE': 'merge_targets',
+    'CANONICAL EXEMPLAR':      'winner_templates',
+    'STAGE TRANSITION SIGNAL': 'winner_templates',
+    'WHAT THIS TEMPLATE ACHIEVES': 'winner_templates',
+    'DETECTION SIGNALS':   'ps',  'PS EXIT STATE':  'ps',
+    'LOSING CONTRAST':     'ps',  'FIRST LINE TYPE': 'ps',
+    'CHARACTER ENTRY STATE COMPATIBLE': 'ps',
+}
+wrong = [f'{fl} not in {grp}' for fl, grp in EXPECTED_SOURCE.items() if not in_group(fl, grp)]
+check('every field is read from a file that contains it', not wrong, '; '.join(wrong))
+
+# --- 5e. Base symmetry: both bases need all three stage files with real signatures.
+for base in ['rof', 'fitp']:
+    stages = [f'{base}_failures_{s}.md' for s in ['opening', 'midpoint', 'premerge']]
+    missing = [f for f in stages if f not in kb_files]
+    empty = [f for f in stages if f in kb_files and
+             not re.search(r'### (?:ROF|FITP) [—-] ', open(os.path.join(KB, f)).read())]
+    check(f'{base.upper()} has all three stage files with signatures', not missing and not empty,
+          f'missing={missing} empty={empty}')
+
+# --- 5f. Worksheet traceability: every slot names a source that really exists.
+slot_rows = re.findall(r'^\| \d+ \| ([^|]+)\| ([^|]+)\|', P, re.M)
+all_kb = ' '.join(open(os.path.join(KB, f)).read() for f in kb_files)
+unresolved = []
+for label, src in slot_rows:
+    for fld in re.findall(r'`([A-Z][^`]{4,45})`', src):
+        base_fld = re.sub(r'^\d+\.\s*', '', fld).strip()
+        if base_fld not in all_kb:
+            unresolved.append(f'{label.strip()} -> {fld}')
+check('every worksheet slot resolves to a real field', not unresolved, '; '.join(unresolved))
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
