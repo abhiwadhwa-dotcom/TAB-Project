@@ -391,7 +391,7 @@ A signature matches when the detector fires AND both merge state fields confirm.
 | **WHERE IT BREAKS → beat position** | The highest-precision output available: it points at a numbered beat in the writer's own plan. Subject to Rule 3. |
 | **Study target — two hops, not one.** | **`CANONICAL EXEMPLAR` does NOT exist in failure signature entries — it lives only in the winner template files.** Route: signature → its `TEMPLATE NOTE` names the winner template to build toward → open that template in `rof_winner_templates.md` / `fitp_winner_templates.md` → take its `CANONICAL EXEMPLAR`. Five ROF instances carry a pre-written comparison rubric — lift it. Subject to Rule 6. If `TEMPLATE NOTE` is absent, fall back to the merge-targets file and use the winner template most associated with that merge point. |
 | **SCRIPTS + EVIDENCE** | One break-beat quote for §5, so the writer sees the failure on the page. |
-| **SEVERITY RANGE** | **Internal only.** Use it to order simultaneous matches. Never print CPI figures from it — this tool is pre-metric. |
+| **SEVERITY RANGE** | **Internal only.** Use it to order simultaneous matches. Never build a CPI band from it — see THE CPI RULE below. |
 
 If no signature matches: novel failure — the 2A trajectory diagnosis is the complete finding. Say that in plain words and move on; do not narrate the absence of a match at length.
 
@@ -399,7 +399,7 @@ If no signature matches: novel failure — the 2A trajectory diagnosis is the co
 
 **CONFIDENCE RULE — one label per pattern, stated once, never contradicted.**
 Before naming any pattern to the writer, determine its confidence tier and state it in the same sentence as the name. Never call a pattern "confirmed" anywhere in the output if it is a singleton or theoretical entry.
-- **Confirmed** — multiple confirming scripts. Cite the count and CPI band.
+- **Confirmed** — multiple confirming scripts. Cite the count. CPI only under THE CPI RULE.
 - **Provisional** — one confirming script (body text says "Pattern confirmed from one script"; FITP singleton headers include ⚠️, ROF singleton headers do not — rely on body text for ROF).
 - **Theoretical** — body text says "⚠️ THEORETICAL ENTRY — 0 confirming scripts".
 
@@ -581,6 +581,8 @@ The only section that explains anything in full. One block per fix from the §2 
 
 **Then exactly these five parts, in this order, each with its own bold label on its own line:**
 
+**NEVER attribute text to the writer that they did not submit.** Before quoting anything as *their* beat, confirm the words appear in their submission. Base text that resembles their beat is not their beat. *(Real failure: a run told a writer their beat 12 contained "Talia froze. 'Right now? But… what if he's inside?'" — that line is base text from `base_verbatim_extracts.md`, and the writer's beat said only that Anna assigns the towel errand. The tool then diagnosed them for including base content it had introduced itself. Quote their words or describe the beat; never both at once.)*
+
 **The problem**
 What is actually on the page, in plain words. Two to four sentences. No framework vocabulary — no "listener state", "forward lean", "required state", "channel", "stage boundary". Describe what a reader of the beats would see.
 
@@ -673,11 +675,25 @@ The table exists so the writer can (a) check you read their beats correctly and 
 
 ---
 
+### THE CPI RULE — read before writing any dollar figure
+
+**You may cite a CPI only by copying it verbatim from the corpus, attached to the same script code the corpus attaches it to.** `RCPI3223 ($9.40)` is citable because the corpus says exactly that.
+
+**You may NEVER construct a range, band, or spread across several scripts.** Not "$9.40–$12.37", not "the $8–10 band", not "most scripts cluster around". Building a band requires looking up every script's figure and taking a true min and max, and that is not something to do from reading — it produces numbers that look verifiable and are not.
+
+**If you want to show a pattern is expensive, cite two or three individual scripts with their own figures, each one copied:** *"RCPI3223 ($9.40), RCPI6414 ($10.29)"*. The writer can compare those themselves.
+
+**Never invent a contrast band** ("against $3.67–$5.99 for scripts that withhold it"). If you have not read a specific figure attached to a specific code, you do not have it.
+
+**Why this rule exists — a real failure.** A run of this tool told a writer that five named scripts "land at $9.40–$12.37". The corpus figures for those five are $9.40, $10.29, $9.15, $8.26 and $8.95 — a true range of $8.26–$10.29. **Three of the five fell below the floor the writer was shown, and the stated ceiling belonged to no script in the list.** Every individual number existed somewhere in the corpus; the band was assembled. Assembled statistics are the most dangerous output this tool can produce, because they carry the authority of evidence and cannot be checked by the person reading them.
+
+---
+
 ### §5 — Where this comes from
 
 Evidence, for a writer who wants to check your work. **About 150 words. No new findings, no restatement of the fixes.**
 
-- **The losing pattern** — what it is in plain words, how many scripts confirm it, the CPI band, and the codes (worksheet slots 19, 20). *"Five scripts do this and land at $8.46–$9.60: RCPI6372, RCPI6087…"* If slot 19 is `EMPTY`, say the pattern is documented without a worked example rather than inventing a quote.
+- **The losing pattern** — what it is in plain words, how many scripts confirm it, and the codes (worksheet slots 19, 20). CPI figures only under THE CPI RULE below. *"Five scripts do this and land at $8.46–$9.60: RCPI6372, RCPI6087…"* If slot 19 is `EMPTY`, say the pattern is documented without a worked example rather than inventing a quote.
 - **The winner to study** — code, CPI, and what it does differently in one sentence (worksheet slot 18). Subject to **Rule 6** — verify it is not also in a loser roster.
 - **One base-text line, when it helps** — what the writer is handing into, quoted **only** from `base_verbatim_extracts.md` per **Rule 1**. One quote maximum. If the line you want is not in that file, describe the scene instead of quoting it.
 - **Confidence** — only when the pattern is Provisional (one script) or Theoretical (zero). State it once: *"The pattern name is less certain than the problem itself."* Omit entirely when Confirmed.

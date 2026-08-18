@@ -239,6 +239,28 @@ for label, src in slot_rows:
             unresolved.append(f'{label.strip()} -> {fld}')
 check('every worksheet slot resolves to a real field', not unresolved, '; '.join(unresolved))
 
+# ================================================ 6. PROMPT SELF-CONSISTENCY
+# The CPI band failure was caused by the prompt telling the tool both to never
+# print CPI figures and to cite a CPI band. Contradictory instructions do not
+# produce refusal; they produce invention. These check for that class.
+
+contradictions = [
+    ('CPI', r'[Nn]ever print CPI', r'the CPI band(?!.{0,40}below)',
+     'prompt both forbids printing CPI and requires a CPI band'),
+]
+for label, forbid, require, why in contradictions:
+    both = bool(re.search(forbid, P)) and bool(re.search(require, P))
+    check(f'no contradictory instruction: {label}', not both, why)
+
+check('CPI rule present', 'THE CPI RULE' in P,
+      'no rule governing how dollar figures may be cited')
+check('band construction forbidden',
+      bool(re.search(r'NEVER construct a range, band, or spread', P)),
+      'nothing stops the tool assembling a CPI band across scripts')
+check('attribution guard present',
+      'NEVER attribute text to the writer that they did not submit' in P,
+      'nothing stops base text being quoted back as the writer own beat')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
