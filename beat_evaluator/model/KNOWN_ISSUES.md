@@ -8,6 +8,33 @@
 
 A contradiction here means: the corpus states two things that cannot both be true. Stylistic inconsistency, duplication and verbosity are excluded.
 
+
+---
+
+## RELIABILITY OF THIS REGISTER — MEASURED 2026-08-18, READ BEFORE USING IT
+
+**This register is unvalidated agent output. A five-item sample was mechanically checked. One survived intact.**
+
+| Sampled item | Result |
+|---|---|
+| `power_destroyed` one-beat conflict (S2, midpoint) | **CONFIRMED** — both sides quote verbatim and genuinely conflict |
+| `altitude_collapse` beat threshold (S2, premerge) | **STALE** — already fixed 2026-08-18; register never updated |
+| SEVERITY "four of six scripts $8–$10" | **MISFILED** — it is 3 of 6 strictly, 4 if $10.11 rounds down. Cosmetic, not Severity 2 |
+| Template D "three scripts rostered elsewhere" | **UNRESOLVABLE as written** — line numbers drifted, needs re-derivation |
+| RW6 Move-1 vs close | **MIS-CITED** — the cited line does not say what the register claims |
+
+**Precedent that forced this check:** a headline finding produced by the same audit — *"16 scripts / 36 citations diagnose base content"* — was **withdrawn** after Abhi supplied RCPI6414's true merge text. The agents had matched beat summaries against base scene *descriptions*: resemblance, not proof. It was never a real issue.
+
+**The three classes in here are not equally reliable, and the register presents them as if they were:**
+
+1. **Verified against a source of truth** (S1-A, S1-B — checked against the Drive base). These held up. Trust them.
+2. **Both sides quoted verbatim from one file** (S2-1). Mechanically checkable in seconds. Mostly trustworthy.
+3. **Agent inference over prose** (the withdrawn merge finding; S2-4; S2-5). **This class produced the one finding known to be false.** Do not act on it without independent verification.
+
+**Line numbers decay.** Several items above could not be resolved because the files were edited after the sweep. Anchor by quoted string, never by line number.
+
+**Do not treat item counts here as findings.** The "~120" is a count of agent assertions, not of confirmed defects.
+
 ---
 
 ## WHY THESE EXIST
@@ -41,7 +68,7 @@ Fixing 83+ items individually is impractical and risks propagating errors — du
 ### S1-B — FIXED 2026-08-18. Fabricated base verbatim: FITP hospital opening
 `fitp_merge_targets.md` carried a "verbatim" hospital opening with sluglines and a line beginning "The next conscious memory were the constant soft beeps". Verified against the Drive source: that phrase and "After four endless days" return ZERO matches, and the base contains no sluglines at all. Warning block inserted; `base_verbatim_extracts.md` is authoritative.
 
-### S1-C — OPEN. `damon_pov_lockout` instructs writers to rewrite base content
+### S1-C — OPEN (class 3 — inference-based, unverified against source). `damon_pov_lockout` instructs writers to rewrite base content
 `rof_failures_midpoint.md` L551, L553. The entry lists beats 22–30 as Q1 gaps — "Damon searches the packhouse, the kitchen encounter at 2am, Nora in his bed, the conversation with Caden" — all of which are base scenes (ROF-F, ROF-G, ROF-H). It then instructs: *"the kitchen encounter (beat 24): when Damon cups her chin … the writer should enter her experience of that moment."* That scene is fixed base text. RCPI6608's actual merge is quoted in the same entry at L525 as the ROF-E suite encounter — roughly ten beats earlier.
 **Same defect for RCPI6373** at L539 (merge placed at beat 19, seven beats past its own ROF-E quote at L495).
 **Handled by rule 2.** A proper fix requires resetting both merge points and recomputing the cut prescriptions.
