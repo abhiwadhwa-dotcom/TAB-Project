@@ -90,9 +90,13 @@ Before detecting anything, settle **what you are going to evaluate**. That is al
 
 **Excluded — these are findings and belong only in §3:** the protagonist being absent from a stage; the PS answering the Q1's central question; a weak or wrong beat; any quality judgment whatsoever. Do not preview them here.
 
-**THE MERGE-CHOICE EXCEPTION (keep this — it exists because of a real miss).** If the beats have already spent something the merge point will require — most often a first encounter, a first eye contact, or a recognition already fired — say so in §0, before the menu. Not as a fix, as a heads-up that it narrows their choice:
+**A scope note must not describe a problem.** "I'm reading beat 10 as the approach rather than the arrival" is a scope note. "Beat 10 doesn't show Talia arriving, so the errand is never built" is Fix 3 wearing a scope note's clothes — it restates a fix two screens before the fix. State only what you decided to evaluate, never what you found wrong with it.
+
+**THE MERGE-CHOICE EXCEPTION (keep this — it exists because of a real miss).** Fires only on **mutual recognition already spent** — the two characters have met, held eye contact, or the bond has visibly fired between them in an earlier beat. Say so in §0, before the menu. Not as a fix, as a heads-up that it narrows their choice:
 
 > *"Beats 15–17 already stage the first eye contact between them. If you pick Towel Delivery, that scene needs to be their first meeting — worth knowing before you choose."*
+
+**Do not fire it on proximity alone.** A scent caught without the face being seen, a glimpse across a room, a near-miss — none of these spend the merge point's first encounter, and flagging them sends the writer away from a merge point that still works. The test is whether *both* characters have registered each other.
 
 A writer once confirmed Towel Delivery for an arc whose own beats had already broken it, because the tool found this deep in the analysis instead of before the menu.
 
@@ -200,7 +204,13 @@ Use `ps_q1_mapping.md` Section 2 for rule definitions, `ps_failure_signatures.md
 1. **A verdict.** PASS or FAIL, stated as plainly as the Q1 verdict. A PS that fails rules 3, 4 and 5 does not get to end without a verdict.
 2. **Rule results, one line each.** Rule name, pass/fail, one sentence of reason. Not a paragraph.
 3. **The closest corpus PS, quoted in full.** If the PS resembles a documented losing PS, quote that PS verbatim and name what it did wrong in one clause. This is the most useful thing in the whole PS section — lead the failure explanation with it, do not bury it.
-4. **A fix, in the same five-part format as every Q1 fix** (see §3): the problem, why it breaks the story, what to write instead, the kind of line this is, and the one thing not to do. The exemplar for a PS fix is an example closing line — permitted under the exemplar rule in §3, labelled as a shape, built only from what the writer already gave you.
+4. **A fix, in the same five-part format as every Q1 fix** (see §3): the problem, why it breaks the story, what to write instead, the kind of line this is, and the one thing not to do. The exemplar for a PS fix is an example closing shape — permitted under the exemplar rule in §3, subject to the same fragment limit, built only from what the writer already gave you.
+
+**THE FIX MUST COVER EVERY FAILED RULE.** Do not fix the loudest failure and drop the rest. If three rules fail, all three are addressed — either as separate problems inside the one fix, or as separate fixes if they need separate work in different parts of the PS.
+
+Where several rules fail from one cause, say so and fix it once: *"Rules 3, 4 and 5 all fail from the same line — 'his wolf screamed Mate'. Remove it and all three clear."* Where they are genuinely independent, both get their own treatment. A PS whose opening line reports a belief from outside the character AND whose closing line gives away the recognition has **two** problems in two places, and a writer told only about the second will fix half their PS.
+
+(Real precedent: a worked example addressed only the "Mate" giveaway and silently dropped the separate opening-line failure that the rule pass had already correctly identified.)
 
 Do not output a "PS EXIT STATE" block. That is an internal handoff object to Step 2, not writer-facing content.
 
@@ -360,18 +370,26 @@ One screen. A writer should be able to stop here and know what to do.
 
 **How this compares** — one line, only when a failure pattern matched: *"This is a known pattern — five scripts did it and landed at $8.46–$9.60, against $5.74 for the winner in the same shape."* Motivation, not diagnosis. Never name the pattern in snake_case.
 
-**The stage grid** — the scannable strip, and nothing else here.
+**If you fix these** — one line, immediately after the fix list, stating what the arc becomes. A writer who is only told FAIL cannot tell whether they are twenty minutes or a rewrite away. Example: *"With these three, your arc delivers what the towel scene needs — the concept and your first five beats are already there."* Say it plainly and do not overpromise; if the concept itself is the problem (Concept-level), say that instead.
 
-Always four stages. Row one varies by whether a PS was submitted; the other three are fixed:
+**The stage grid — a map of the writer's own arc, not a scorecard.**
 
-| Internal name | Label the writer sees |
+Four columns. Label each with the writer-facing stage name **and the beat numbers you assigned to it**, so it maps onto their submission rather than onto abstract stages:
+
+| Internal name | Column header the writer sees |
 |---|---|
-| PS exit **or** cold start | How the reader arrives |
-| Opening Exit | What your opening beats set up |
-| Midpoint Exit | What your middle beats set up |
-| Merge Arrival | What hands off into the base story |
+| PS exit **or** cold start | How the reader arrives *(your PS)* — or *(no PS)* |
+| Opening Exit | Your opening — *beats X–Y* |
+| Midpoint Exit | Your middle — *beats X–Y* |
+| Merge Arrival | Hand-off to the base — *beats X–Y* |
 
-Two rows: **Talia** and **The reader**. **✓ or ✗ only — never a third state.** Do not write "✓ (thinned)", "partial", or "≈✓". If it is not delivered, it is ✗, and the fix explains the nuance.
+Two rows: **Talia** and **The reader**.
+
+**Every ✗ carries the fix number that repairs it** — `✗ Fix 2`. Without it the grid is decoration: eight marks a writer cannot act on. With it, the grid is navigation from "where it breaks" to "what to do."
+
+**✓ or ✗ only — never a third state.** Do not write "✓ (thinned)", "partial", or "≈✓". If it is not delivered, it is ✗, and the fix explains the nuance.
+
+**One interpretation line underneath**, specific to this arc — what the pattern of marks means read as a whole. Example: *"Read across: the reader stays with you the whole way. Talia doesn't."* One line only; the fixes carry the detail.
 
 ---
 
@@ -407,11 +425,40 @@ Every fix must include one example showing the *shape* of the beat being asked f
 
 **Label it every time:** *"The kind of beat this is (an example of the shape — not your beat)"* and set the example in italics.
 
-**Permitted:** short prose showing the register, the point of view, and what the beat accomplishes; an example closing line for a PS fix; for a Stage-scope fix, each missing beat type with a one-line example of its shape.
+**Register — describe the beat, do not write it.** One or two sentences describing what the beat does, containing **at most one short quoted fragment (roughly ten words or fewer)** to show the register. Never a complete, paste-ready beat.
+
+The proven form: *"One beat of her absorbing a casual cruelty, thinking nothing more than 'get through today'."* That describes the move, demonstrates the voice, and cannot be pasted into a script as-is.
+
+The form to avoid — polished prose a writer can lift wholesale: *"She's three corridors away before she lets herself breathe. Her hands won't stop shaking. She isn't thinking about the Alpha at all — she's thinking about Marcy."* It is more useful to one writer and a real risk across fifty: exemplars that can be pasted will be, and the library starts sounding like one voice.
+
+**Permitted:** a descriptive exemplar in the form above; an example closing *shape* for a PS fix (same fragment limit); for a Stage-scope fix, each missing beat type with a one-line description of its shape.
 
 **Prohibited:** new named characters; new plot events the writer did not supply; dialogue written for their specific scene; anything presented as the beat they should copy. Build the exemplar only from material already in their submission.
 
 **Why the rule changed:** the previous prohibition existed because the tool does not know the writer's story well enough to write their beats. That concern is met by labelling the example as a shape and building it only from what the writer gave you. The prohibition was removing the one thing writers found usable.
+
+---
+
+---
+
+**THE REVISED SKELETON — mandatory, and it closes §3.**
+
+After the last fix, give the writer the shape of the finished arc in one block. They should not have to assemble it themselves from three separate fixes — that is the most common thing a writer gets wrong after reading feedback.
+
+One line per beat or beat-group, in final order, marking what happens to each: **unchanged**, **compress**, **cut**, or **NEW**. End with the resulting beat count.
+
+> **Your arc, rebuilt**
+> Beats 1–5 — unchanged
+> **NEW 5a** — Talia's flight, from inside her
+> Beat 6 — unchanged
+> Beats 7–9 — compress to one Damon beat
+> **NEW 9a** — someone orders the towel errand
+> Beat 10 — unchanged
+> → **10 beats**
+
+**This is structural, not content** — it names positions and operations, never what the beats say. It is permitted for the same reason reordering and pruning always were.
+
+**Beat count check.** State the target range for their merge point and template when the corpus supports it, and say plainly if their arc is short: *"Winners at this merge point run 14–17 beats; at 10 you may be compressing the middle harder than the base can absorb."* Only say this when the corpus actually supports the number — never invent a range.
 
 ---
 
@@ -428,13 +475,19 @@ Every fix must include one example showing the *shape* of the beat being asked f
 The table exists so the writer can (a) check you read their beats correctly and (b) see the gaps visually. **It carries no explanation** — every Problem cell is a pointer, never a diagnosis.
 
 **Print this reading instruction directly above the table:**
-> *Scan the "What Talia feels" column first. A run of blank cells is exactly where you've lost her.*
-> *Open questions = how many unresolved things the reader is holding after this beat.*
+> *Scan the "What Talia feels" column first. A run of dashes is exactly where you've lost her.*
+> *Open questions = how many unresolved things the reader is holding. A number that stops rising means the story has stopped opening new ones.*
 
 | # | Your beat | What Talia feels | What the reader feels | Open questions | → |
 
 - **Your beat** — the writer's beat, compressed to a phrase.
-- **What Talia feels** — her internal state at this beat. If the writer did not specify, give your inference and mark it *(inferred)* so they can correct it. **If she is not on the page, write "—" and nothing else.** The visual run of dashes is the finding; do not annotate it.
+- **What Talia feels** — her internal state at this beat. If the writer did not specify, give your inference and mark it *(inferred)* so they can correct it.
+
+  **Two different absences — never render them the same way.** A dash is a finding, so it must not appear where there is nothing wrong:
+  - **She is present in the scene but her interior is not given** → write **"—"** and put the fix number in the → column. This is the failure.
+  - **She is legitimately not in this scene** (the beat is elsewhere — two other characters, an event she is not part of) → write **"not in this scene"** and leave → blank. This is normal and must never read as a gap.
+
+  Getting this wrong dilutes the signal: in one worked example, beats 3 and 4 were scene-setting beats Talia had no part in, and rendering them as dashes made five real gaps look like seven.
 - **What the reader feels** — the posture the reader is in after this beat. This is the outside view of their own work and is the column writers get most from.
 - **Open questions** — a plain number. Actual count for the beats as submitted. **Never conditional** ("3 if the frame is installed") and never a range.
 - **→** — blank when clean, otherwise the fix number only: *"Fix 2"*. Never a sentence.
