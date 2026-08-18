@@ -5,6 +5,77 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-19 — session 13] — Beat Evaluator: knowledge base repaired, prompt rebuilt on field binding, verification harness built, first live run**
+
+Beat Evaluator session, spanning 2026-08-18 into 2026-08-19. No beat pair analysis, no extraction. Nine commits. The session began as a knowledge base audit and ended with the tool's deepest architectural defect found and fixed. **The mandatory close checks are clean: git tree clean, beat tables 128/128 matched to inventory, inventory statuses consistent.**
+
+---
+
+**PART 1 — KNOWLEDGE BASE REPAIRS**
+
+- **`base_verbatim_extracts.md` moved into `knowledge_base/`** (commit `ded1043`). Precedence rule 1 names it the sole permitted source for base quotes, but it lived one directory up and was never in the 15-file upload set — the tool could not have complied. Same defect class as `ps_q1_mapping.md` last session. **KB is now 15 files.**
+- **S1-J fixed** (`a65a5b2`): the FITP merge entry was described in five places across templates T1, T2 and T4 as occurring "in Damon's presence", with "Damon's witness of it" and "Damon's eventual intervention". Verified against ground truth: **he is absent.** Edward names him as the *cause* of the beating ("My daughter, Marcy, deserves Damon"), and the base gives Damon a parallel intercut explicitly marked "Talia does NOT see this." Four false claims corrected, including "public cruelty" (it is private — dungeon, 11:30pm, Edward alone). T1's argument was rebuilt on the intercut, which carries its prophetic-dream mechanism verbatim; T4's "collision of both threads" corrected to parallel threads held only by the listener.
+- **`comfort_irony` DISPROVEN banner added to `rof_failures_midpoint.md`** — it was bannered in the opening file only, and could still have produced a ROF verdict from midpoint.
+
+**KNOWN_ISSUES register — reliability measured, and it is low** (`50993d4`). A five-item sample was mechanically checked: **one survived intact.** One was already fixed and never updated, one was misfiled severity, two were unresolvable as written (line numbers drift on first edit). The register's own evidence for S1-J — "Damon's first mention is at 84%" — is itself false; he is named in the base's first scene. **Real defect, wrong evidence.** Register now split into three reliability classes and marked as a smoke detector, not a work list. Decision: **no further sweeps.** The precedence rules were designed so it does not block the tool.
+
+---
+
+**PART 2 — THE PROMPT REBUILD**
+
+**Root cause of the tool using ~10% of the knowledge base: the prompt named 6 of 24 fields.** The files were all in context; nothing directed the model to the fields. `STRUCTURAL FIX` (31 documented fixes) appeared zero times in 520 lines, as did `EARLY WARNING SIGNAL`, `RECOVERY WINDOW`, `THE DIAGNOSTIC TEST`.
+
+Four mechanisms added (`ad2d490`): field binding at every consuming step, a 25-slot extraction worksheet filled before any output, degradation rules with four absence codes, and the six precedence rules as hard constraints.
+
+**Then a second audit found the first one was wrong** (`247e0a9`). "32/32 bound" had been measured against a hand-written list, not the files. A mechanical sweep found 60 distinct field headers and **26 unbound**, including:
+- `STAGE TRANSITION SIGNAL` (11x) — an observable documented event marking each stage boundary, while the prompt was telling the tool to infer boundaries
+- `THE HANDOVER MECHANISM` (10x) — what the FINAL Q1 BEAT must do; the most actionable field in either merge target file
+- `FIRST LINE TYPE` / `HOW IT BUILDS` (12x each) — per-pattern versions of generic PS rules 1 and 2, which override them
+
+Also: PS evaluation order inverted to **pattern-match-first**, with the five generic rules demoted to an explicit fallback. This closes the "Mate" bug at its source.
+
+---
+
+**PART 3 — THE VERIFICATION HARNESS (`beat_evaluator/tool/verify.py`)**
+
+Built after Abhi escalated on repeated self-contradiction (`e5b8207`, extended `60f1bf2`). Four completeness claims this session were wrong, all caught by him, none by me. **The pattern: measuring against something I generated, then reporting it as fact.**
+
+The harness enumerates fields FROM the files rather than from any list, and checks file set, field binding, structural invariants, single merge detection, known-defect regressions, merge-menu-to-file sync, per-entry field completeness, field-source correctness, base symmetry, worksheet traceability, and prompt self-contradiction. **50/50 passing.**
+
+It earned its place immediately: it found the missing `comfort_irony` banner, and building its correctness checks found a live bug — the prompt instructed reading `CANONICAL EXEMPLAR` from failure signatures, where it appears in **zero of 28**. It exists only in the winner templates. Corrected to the real two-hop route: signature → `TEMPLATE NOTE` → that template's `CANONICAL EXEMPLAR`.
+
+Calibration surfaced a real distinction: **ROF-E's base says "Mate." FITP-G's says "Mine,"** — the same word is a fabrication in one base and correct in the other.
+
+---
+
+**PART 4 — FIRST LIVE RUN, AND THE DEEPEST DEFECT**
+
+Abhi ran a real 13-beat ROF submission with a dream-prophecy PS. **What worked:** 15 files loaded, Rule 2 fired and stopped the tool prescribing changes to base content, the R1 hard gate held, merge detection was correct, "what's working" was preserved. **What broke, and the fixes:**
+
+1. **Fabricated CPI band** (`7bba899`) — told the writer five named scripts "land at $9.40–$12.37". Corpus figures: $9.40, $10.29, $9.15, $8.26, $8.95. **Three of five below the stated floor; the ceiling belonged to no script in the list.** Cause was mine: the prompt said "Never print CPI figures" in one place and "cite the CPI band" in two others. **Contradictory instructions do not produce refusal, they produce invention** — the same mechanism as the undefined "fix scope" last session. Fixed with THE CPI RULE: copy a figure verbatim attached to its script code; constructing any range is forbidden.
+
+2. **Attribution failure** (`7bba899`) — told the writer their beat 12 contained "Talia froze. 'Right now? But... what if he's inside?'". That is base text; their beat said only that Anna assigns the errand. The tool imported base text, then diagnosed them for including base content it had introduced itself.
+
+3. **PS routing** (`0a17348`) — the tool concluded "nothing matched, so this suggests a losing pattern", rejected RW4 twice, then applied RW4's failure signature anyway, against `ps_q1_mapping.md` sub-path B rule 4 which it had read. It then told the writer to cut the dream-wolf eye-match — the one image making the PS work — while missing the two real weaknesses (outside-in opening line, mood-declaring final line). Rule 3 was also judged against the wrong question. **This is the mirror of the Mate bug: non-match read as failure.**
+
+4. **THE ZERO-FINDING PATH** (`f8e04e3`) — **the cause behind all of the above.** "no fixes needed" appeared **zero times** in 700+ lines, while the machinery presumed findings throughout (§2 defined as "naming what is wrong", length calibrated for "3 fixes", §3 "one block per fix"). The tool therefore MUST produce fixes; where the corpus supplies grounds it reports them, where it does not it generates them. Fixed with an explicit PASS shape that writes no §3 at all, a required-state test answerable in one sentence before any fix, and five named symptoms of a manufactured finding. Also fixed: 2A began "Start from the PS exit state", so a wrong PS verdict propagated into the Q1 — now a starting condition only.
+
+5. **FIXES ARE DELIVERED FROM THE CORPUS, NOT COMPOSED** (`61a1153`) — **the deepest defect of the session.** Field binding made the tool READ 55 fields; nothing made it USE their content. The pipeline was: field → model reads it → model writes new prose → output. Worked comparison: the corpus prescribes *"After the peak beat, the very next beat must show the female protagonist's survival decision in her own interiority."* The tool delivered *"give her one beat of her own calculation"*, aimed at a five-beat range. On this arc the corpus fit exactly — beat 11 is the peak, beat 12 should be her survival decision, and beat 12 is instead Anna assigning an errand. **The corpus had the right fix and the tool paraphrased it away.** This explains the rest: fixes that sound plausible but cannot be traced, sourced findings vanishing before output, and manufactured findings being indistinguishable from real ones — because both are model prose.
+
+`What to write instead` is now a four-step delivery (name the peak in their beats → carry the corpus's operative sentence in its own verb and object → apply it to their beat numbers → show the corpus's worked instance with its code), backed by an anti-paraphrase test.
+
+---
+
+**Q1 AUDIT — done only after Abhi pointed out it had been taken on trust.** `THE DIAGNOSTIC TEST` for ROF-D/E was never run. Signal 2 requires "neutral compliance, not dread-of-encounter" and states a Q1 missing it "fails the gate unconditionally". The writer's own beat 12 says "raising **dread** rather than romance". **That is the finding for this arc, and the tool surfaced it in reasoning and discarded it.** Its Fix 2 (interiority, beats 9–13) is an artifact of the tool inferring Talia's state for beats 1–8 and writing "—" for 9–13 from identical input quality. Correct output: **one fix at one beat** — beat 11 fires the recognition and cancels it, causing both the dead recognition and the Signal 2 failure.
+
+---
+
+**PERMANENT RULE ESTABLISHED — verify before claiming.** No completeness claim about this tool may be stated unless it came from `verify.py` output. New defect classes get a new check, not a paragraph. Mechanical and judgment claims must be labelled differently. Saved to memory as `feedback-verify-before-claiming` and `feedback-findings-before-validation`.
+
+**NEXT SESSION — the tool has never been run with the current prompt.** Everything in Parts 2–4 is unverified against real output. First action: re-upload the 15 KB files and `system_prompt.md`, then re-run the same 13 beats three times.
+
+---
+
 **[2026-08-18 — session 12] — Beat Evaluator: output architecture rework; tool found NOT REPRODUCIBLE and root causes fixed**
 
 Beat Evaluator session. No beat pair analysis, no extraction. One large rework of `beat_evaluator/tool/system_prompt.md` grounded in evidence, plus corrections to `architecture.md` and `rework_tracker.md`. Commit `54a89d0`.
