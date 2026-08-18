@@ -85,6 +85,16 @@ The FITP base opens at the moment Talia regains consciousness after a near-fatal
 
 > *[Interior, Pack Hospital, Hospital Room with bed and Machines, Day]*
 >
+
+> **⚠️ TEXT VERIFICATION FAILURE — flagged 2026-08-18. Do not quote the passage below as base text.**
+> The block quoted here does not appear in the FITP base script. Verified directly against the Drive source
+> (doc `1VJCJXWvfep3H0B7XnuTQiQNszBr6Ov5Adl863m_Z4YU`): the phrases "The next conscious memory were the constant
+> soft beeps" and "After four endless days" return ZERO matches, and the base contains NO sluglines anywhere.
+> This is a promo-script rendering mislabelled as base narration.
+> **The verified base opening is:** *"The constant soft beeps are soothing. I don't know how long I've been dead,
+> but I feel like I want to open my eyes, ready to take on the afterlife."*
+> Authoritative source: `base_verbatim_extracts.md` FITP-Hospital, which matches the Drive script exactly.
+
 > *The next conscious memory were the constant soft beeps…*
 >
 > *Edward's beating left me lying in the hospital, my body broken and spirit barely holding on.*

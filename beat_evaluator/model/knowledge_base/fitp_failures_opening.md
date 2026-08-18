@@ -191,7 +191,9 @@ RELATED FAILURES
 
 ### FITP — antagonist_pov_dominance ⚠️ singleton
 
-*PROVISIONAL — single script in cluster. Pattern classification supported by one script (RCPI4162). Cross-reference to related failures waived pending corpus expansion.*
+*PROVISIONAL — single script in cluster. Pattern classification supported by one script (RCPI4162).*
+
+*(Corrected 2026-08-18: the previous wording said "Cross-reference to related failures waived pending corpus expansion" — but this entry carries three fully written cross-references in RELATED FAILURES below. The waiver was stale.)*
 
 ---
 
@@ -333,10 +335,10 @@ Beats 10–12 (the accusation, the crowd's eruption, and the flight) are Talia's
 
 ---
 
-**TEMPLATE NOTE
+**TEMPLATE NOTE**
 RCPI4162 targets the FITP-F/G Delegation Week / Suite Encounter entry points. A Q1 targeting FITP-F/G requires the listener to hold Damon's significance as external knowledge — visible through a compulsion frame, a fate mechanism, or a prophetic link — while Talia's interiority remains the narrative anchor throughout. The compulsion-PS pattern used here (Damon's thunderous roar, his drive through the dark forest following a scent he cannot comprehend, his mate-bond detonation) is a valid entry frame for an FITP-F/G-targeting Q1: the PS installs Damon's compulsion as known context before Q1 beat 1. The structural error is in the Q1's final beats: the Gideon and Damon arc (beats 20–21) and the wolf-recognition sequence ("Freesia. Smoke. Silver rain." / "Mate. Mate. Mate." / "This is absurd. You think our mate did this?") deliver Damon's interiority as the Q1's exit state rather than closing on Talia's inner voice. A valid FITP-F/G execution would use the same fate-mechanism concept but close with Talia as the narrative anchor — her experience during delegation week, her approach to the suite as ordinary task completion — leaving the listener holding Damon's significance as superior knowledge against Talia's obliviousness rather than inside Damon's compulsion itself. PROVISIONAL — confirm template alignment against the Delegation Week / Suite Encounter winner templates in winner_templates.md.
 
-RELATED FAILURES**
+**RELATED FAILURES**
 
 **ROF — damon_pov_lockout** (cross-base analogue for non-protagonist POV displacement): Both patterns involve the listener spending Q1 inside the wrong character's perspective. In damon_pov_lockout, the female protagonist's interiority is absent and replaced by the male protagonist's — the listener holds Damon's urgency and arrives at the merge already knowing what Damon knows. In FITP antagonist_pov_dominance, the listener holds the antagonist's strategic knowledge and arrives carrying the antagonist's scheme as their primary emotional load. Both fail to deliver the base's required dread-irony gap built from the female protagonist's interiority. Diagnostic distinction: which character has replaced the female protagonist? → Damon (→ damon_pov_lockout). → Antagonist (→ antagonist_pov_dominance). Fix implication: both require returning narrative focus to the female protagonist's interiority, but the specific intervention differs — damon_pov_lockout requires cutting or reorienting Damon beats; antagonist_pov_dominance requires cutting the cold-agency declaration and the antagonist execution beats that follow it.
 

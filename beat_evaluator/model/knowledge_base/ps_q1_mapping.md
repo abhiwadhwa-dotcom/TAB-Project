@@ -6,13 +6,15 @@
 2. 5-rule standalone diagnostic — universal fallback for any submitted PS (Gap 4)
 3. "No match" routing path — what the tool does when a submitted PS doesn't match any pattern
 
-Read this file before building any PS evaluation logic. The entries in `winner_templates.md` and `failure_signatures.md` contain the full pattern content; this file contains the routing logic and compatibility lookups the tool needs to navigate between them.
+Read this file before building any PS evaluation logic. The entries in `ps_winner_patterns.md` and `ps_failure_signatures.md` contain the full pattern content; this file contains the routing logic and compatibility lookups the tool needs to navigate between them.
 
 ---
 
 ## 1. PS PATTERN → Q1 TEMPLATE COMPATIBILITY TABLE
 
 **How to use:** The tool checks the writer's declared Q1 template against the PS pattern matched. If the combination is not in this table's "Compatible" column, flag a compatibility warning — the PS exit state will not correctly set up the Q1 template the writer chose.
+
+**EXCEPTION (added 2026-08-18) — do not warn on RW7 or FW5.** RW7's Reason column reads "None confirmed incompatible — widest compatibility" yet its Compatible column lists only three templates; FW5's reads "Determine per script — no reliable cluster-level pairing" with no cluster-level list at all. Applied literally, the rule above fires a false warning on every unlisted template for the most flexible pattern in the corpus, and on every possible combination for FW5. Where the Reason column states no confirmed incompatibility or per-script determination, the absence of a template from the Compatible column carries no information — suppress the warning.
 
 ### ROF Patterns
 
@@ -86,7 +88,7 @@ The five rules are listed by description only (never by number in output). Each 
 
 **Failure indicators:**
 - The question planted in Move 1 is answered inside the PS ("will her wolf awaken?" → "it did")
-- A later move closes the mate bond question before Q1 ("his wolf howled, 'mate'")
+- A later move closes the mate bond question before Q1 ("his wolf howled, 'mate'") — **only when no pattern matched.** In RW6 this is the pattern's defining requirement, not a failure.
 - The final move confirms both the question and its resolution ("and so she became…")
 - Secondary questions planted in middle moves are answered inside the PS, even if the primary question stays open — each closed loop reduces the listener's forward-lean count
 
@@ -115,15 +117,19 @@ The five rules are listed by description only (never by number in output). Each 
 **What it requires:** PS is the setup half; Q1 is the payoff half. Any move inside the PS that delivers the payoff Q1 was supposed to carry violates this rule — regardless of whether it also violates any of the four rules above.
 
 **Diagnostic check for the tool:** Does any move inside the PS deliver:
-- The mate recognition (Alpha's wolf responding to Talia)
+- The mate recognition (Alpha's wolf responding to Talia) — **only counts as a violation when no pattern matched.** RW6, FW1 and FW5 require or permit this.
 - The power awakening or transformation completing
 - The cosmic selection being explicitly confirmed
 - The vindication arriving (mate choosing her, world recognizing her, reversal completing)
 
-If yes, the gap rule is violated — even if the final line is a watch-for, even if the question stays nominally open, even if individual rules above pass.
+**PATTERN-CONDITIONAL (corrected 2026-08-18).** This check applies ONLY when no PS pattern matched. If a pattern matched, the gap rule is judged by that pattern's own FINAL LINE DELIVERY and LOSING CONTRAST fields in `ps_winner_patterns.md` — not by the list above.
+
+Why this changed: the previous wording read "the gap rule is violated — even if the final line is a watch-for, even if the question stays nominally open, even if individual rules above pass." Combined with the "mate recognition" bullet above, that made three documented WINNING patterns structurally unpassable: RW6 (Mate-Bond Recognition Fired), whose detection signal REQUIRES "recognition has ALREADY activated at or before Move 1"; FW5, whose exemplar RCPI4907 ($4.93) ends on the wolf howling "Mate!"; and FW1, whose winning final lines include "My fated mate" (RCPI4220) and "Alpha Damon's fated mate" (RCPI3964, RCPI4488). `ps_failure_signatures.md` lines 13-18 independently certify RW6 as `ps_structurally_sound=true`. The tool was failing PSes its own knowledge base certifies as sound.
+
+Proof that no lexical rule can work here: the sentence "She's out there. His mate. And he'll cross any border to claim her" is a WINNING element in RCPI3963 ($5.13) and the cited BREAKING move in RCPI5345 ($9.67) and RCPI3562 ($7.61). Identical words, opposite verdicts. The verdict is pattern-conditional, never string-conditional.
 
 **Failure indicators:**
-- "His wolf howled, 'mate'" inside the PS
+- "His wolf howled, 'mate'" inside the PS — **only when no pattern matched.** This exact construction appears in winning exemplars.
 - "So I did. Naked. Screaming. On fire. / And now he's coming." — transformation completed + arrival confirmed
 - "The Goddess has spoken" — cosmic selection confirmed, not alluded to
 - Any variant of "and he chose her" / "and she became" inside the PS
@@ -183,7 +189,7 @@ These are documented here so the Phase 3 build doesn't forget them.
 
 ### Gap 2 — Cross-cluster disambiguation (addressed in DETECTION SIGNALS)
 
-The disambiguation is built into each DETECTION SIGNALS field in `winner_templates.md` via the `*Disambiguation:*` note. Key pairs that need active disambiguation during matching:
+The disambiguation is built into each DETECTION SIGNALS field in `ps_winner_patterns.md` via the `*Disambiguation:*` note. Key pairs that need active disambiguation during matching:
 
 | Pair | Key distinguishing signal |
 |---|---|
@@ -198,7 +204,14 @@ If the submitted PS sits on a boundary between two pairs, run the disambiguation
 
 ### Gap 4 — 5-rule diagnostic (addressed in Section 2 above)
 
-The 5-rule diagnostic in Section 2 of this file is the tool's universal fallback. It must run on every submitted PS — matched or unmatched. Build it as a checklist the matching agent runs BEFORE assigning a pattern label, so that any rule violation is caught even when the pattern match is confident.
+**ORDERING — CORRECTED 2026-08-18. Match FIRST, then judge.**
+
+1. Run DETECTION SIGNALS from `ps_winner_patterns.md` to identify the pattern.
+2. **If a pattern matched:** evaluate against THAT pattern's FINAL LINE DELIVERY, PS EXIT STATE and LOSING CONTRAST. The 5 rules do not override a matched pattern.
+3. **If no pattern matched:** the 5 rules become the primary diagnosis — Section 3 sub-paths A/B/C.
+4. The 5 rules may still be reported as supplementary observations on a matched PS, but they cannot produce a FAIL that the matched pattern's own criteria would pass.
+
+The previous instruction read: "Build it as a checklist the matching agent runs BEFORE assigning a pattern label, so that any rule violation is caught even when the pattern match is confident." That ordering guaranteed the tool condemned a legitimate mate-declaration before it knew which pattern legitimised it. It also contradicted line 43 ("supplements the pattern-level guidance") and line 220 ("DETECTION SIGNALS ... as the first-pass matching signal") — three different orderings in one file.
 
 **Implementation note:** The 5 rules are ordered from highest to lowest severity for output purposes (gap rule first), but they should be CHECKED in this order: drop-inside (Move 1 only), open-and-maintain (any move), deepen-don't-explain (middle moves), watch-for final line (final move only), gap rule (any move — the final synthesis check). This order minimizes re-reading: each check applies to a different part of the PS.
 
@@ -217,6 +230,6 @@ FW5 is documented explicitly in its DETECTION SIGNALS as PROVISIONAL. The tool b
 The tool evaluation flow in architecture.md Section 5C references PS pattern matching. When building the PS layer (Mode 1, Check 5 and Check 6):
 
 - **Check 5 (PS→Q1 compatibility):** Use Section 1 of this file (the compatibility table) to verify the declared Q1 template is in the matched PS pattern's compatible list.
-- **PS matching:** Use DETECTION SIGNALS in each `winner_templates.md` PS pattern entry as the first-pass matching signal, then read the full pattern entry for confirmation.
+- **PS matching:** Use DETECTION SIGNALS in each `ps_winner_patterns.md` PS pattern entry as the first-pass matching signal, then read the full pattern entry for confirmation.
 - **Universal diagnostic:** Always run Section 2 (5-rule check) alongside the pattern match — even if the match is confident.
 - **No-match routing:** Follow Section 3 of this file.

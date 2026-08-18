@@ -127,7 +127,7 @@ If base = ROF:
 If base = FITP:
 → FITP-pre-A  Wolfsbane Beating   Edward beats Talia in her dungeon room at 11:30pm; she blacks out
 → FITP-A      Hospital Entry      Talia wakes to soft beeps; post-beating recovery begins
-→ FITP-B      Sylvie Entry        Sylvie makes first contact with Talia at the hospital
+→ FITP-D      Sylvie Entry        Sylvie's voice reaches Talia in her dungeon room, well after midnight
 → FITP-E      Servant Life        Talia returns to six weeks of pack servant life after hospital
 → FITP-F/G    Suite Encounter     Delegation week; Talia sent to Damon's suite
 

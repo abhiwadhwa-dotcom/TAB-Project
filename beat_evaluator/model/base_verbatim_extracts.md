@@ -1,7 +1,7 @@
 # Base Verbatim Extracts — FITP & ROF
 **Source:** Full base scripts fetched from Google Drive 2026-08-11.
 **Purpose:** Verbatim opening passages for every merge scene. All merge target
-entries in winner_templates.md must quote from this file — never paraphrase.
+entries in `rof_merge_targets.md` and `fitp_merge_targets.md` must quote from this file — never paraphrase. (Path corrected 2026-08-18; previously pointed at the pre-split `winner_templates.md`.)
 
 ---
 

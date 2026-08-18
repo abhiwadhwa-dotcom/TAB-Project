@@ -154,7 +154,7 @@ Damon stands, extends his hand toward Talia, palm up.
 | FITP-Hospital | Talia wakes in hospital ("constant soft beeps") | 1 |
 | FITP-B/C | Post-hospital / transformation / Edward confrontation | ~2 |
 | FITP-D | Sylvie first contact ("Hello!") | 17 |
-| FITP-E (transformation variant) | Transformation discovery / mirror | 6 |
+| FITP-B (transformation variant) | Transformation discovery / mirror | 6 |
 | FITP-F/G (late merge) | Near or at Damon encounter | 6 |
 
 **Key finding:** The dominant FITP merge point is FITP-D (Sylvie first contact) at 17 scripts. Most FITP scripts skip the hospital scene in the Q1 entirely — the hospital is already past by the time the Q1 ends.

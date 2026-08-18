@@ -896,7 +896,7 @@ Why it's the control case: RCPI3295 represents the baseline against which all ot
 ---
 
 *END OF FITP WINNER Q1 TEMPLATE LIBRARY*
-*ROF section: NOT PRESENT — rof_templates_raw.md was missing from scratchpad at assembly time. To be added when ROF synthesis is complete.*
+*(Assembly note removed 2026-08-18. It previously read "ROF section: NOT PRESENT — rof_templates_raw.md was missing from scratchpad at assembly time." The ROF templates are complete and live in `rof_winner_templates.md`, all seven of them.)*
 
 ---
 
