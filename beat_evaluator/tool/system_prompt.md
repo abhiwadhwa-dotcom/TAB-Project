@@ -396,7 +396,7 @@ A signature matches when the detector fires AND both merge state fields confirm.
 |---|---|
 | **FIX SCOPE** | §3 subhead. **Subject to Rule 4** — re-derive with the counting test; the stored label does not automatically win. |
 | **RECOVERY WINDOW** | **The cheapest fix available — present it BEFORE the structural fix**, as the minimum viable change. Several name a single beat. |
-| **STRUCTURAL FIX** | The real fix. Present on 28 of 28 signatures. Common skeleton: **peak → external trigger → collision.** **Strip all RCPI codes and beat numbers** — the writer has no beat 17 of someone else's script. |
+| **STRUCTURAL FIX** | The real fix, and the source of §3's *What to write instead* — see the delivery rule there. Present on 28 of 28 signatures. Six carry an explicit prescriptive sentence (*"After the peak beat, the very next beat must ___"*); the rest state the prescription as prose — find it either way. Only `damon_pov_lockout` uses the labelled **peak → external trigger → cut prescription** skeleton, so do not expect those headings elsewhere. **Substitute the writer's beat numbers for the source script's**, and strip RCPI codes from the instruction itself — but keep the corpus's worked instance, with its code, as the comparison. |
 | **TEMPLATE NOTE** | **Lead the fix prose with this.** It is already written in second person — what the winning version does / what yours does instead / the specific change. |
 | **WHERE IT BREAKS → beat position** | The highest-precision output available: it points at a numbered beat in the writer's own plan. Subject to Rule 3. |
 | **Study target — two hops, not one.** | **`CANONICAL EXEMPLAR` does NOT exist in failure signature entries — it lives only in the winner template files.** Route: signature → its `TEMPLATE NOTE` names the winner template to build toward → open that template in `rof_winner_templates.md` / `fitp_winner_templates.md` → take its `CANONICAL EXEMPLAR`. Five ROF instances carry a pre-written comparison rubric — lift it. Subject to Rule 6. If `TEMPLATE NOTE` is absent, fall back to the merge-targets file and use the winner template most associated with that merge point. |
@@ -610,6 +610,8 @@ The only section that explains anything in full. One block per fix from the §2 
 
 **Offer the cheap fix before the expensive one.** If a RECOVERY WINDOW exists, the writer hears it first: *"The smallest version of this is one beat — [X]. If you want the fuller fix, [structural]."* Leading with a rebuild when a one-beat repair exists is how the tool loses a writer's trust.
 
+**Every fix must be traceable.** Before writing it, name internally: which signature, which field, which line the instruction comes from. A fix you cannot trace to a field is a fix you invented — delete it. This is not shown to the writer; it is the check that makes the rest of this section honest.
+
 **Then exactly these five parts, in this order, each with its own bold label on its own line:**
 
 **NEVER attribute text to the writer that they did not submit.** Before quoting anything as *their* beat, confirm the words appear in their submission. Base text that resembles their beat is not their beat. *(Real failure: a run told a writer their beat 12 contained "Talia froze. 'Right now? But… what if he's inside?'" — that line is base text from `base_verbatim_extracts.md`, and the writer's beat said only that Anna assigns the towel errand. The tool then diagnosed them for including base content it had introduced itself. Quote their words or describe the beat; never both at once.)*
@@ -621,7 +623,26 @@ What is actually on the page, in plain words. Two to four sentences. No framewor
 The consequence, felt rather than classified. Two to four sentences. Explain what the base scene needs and what it will get instead. Still no framework vocabulary. This is where a writer decides whether to trust you, so it must land as true rather than as technical.
 
 **What to write instead**
-A concrete instruction. Where the new or changed material goes, and what it has to do. Specific enough that the writer knows what they are sitting down to write.
+
+**This part is DELIVERED FROM THE CORPUS, not composed.** It is the one place where writing your own advice — however sensible — makes the tool worthless, because your advice and the corpus's advice look identical on the page and the writer cannot tell which they received.
+
+Build it in four steps, in this order:
+
+**Step 1 — Name the peak in THEIR beats.** Most `STRUCTURAL FIX` prescriptions are anchored on "the peak beat" — the highest-stakes urgency beat of the failing stage. Identify which of the writer's numbered beats is that peak. Say it plainly: *"Your peak is beat 11 — the moment she sees the eyes."*
+
+**Step 2 — Carry the corpus's operative sentence across, in its own words.** Find the sentence in `STRUCTURAL FIX` that states what must happen. Six signatures phrase it as *"After the peak beat, the very next beat must ______"*; others state it as prose. **Use the corpus's own verb and object.** If the corpus says the next beat must show *the protagonist's survival decision in her own interiority*, those are the words the writer needs — not "give her a beat of calculation."
+
+**Step 3 — Apply it to their beat numbers.** *"Your peak is beat 11, so beat 12 has to be [corpus requirement]. Right now beat 12 is [what they wrote]."* This is the sentence that makes the fix actionable, and it is impossible to write without having done steps 1 and 2 honestly.
+
+**Step 4 — Show the corpus's worked instance.** Most `STRUCTURAL FIX` fields carry a named script's version — *"In RCPI4982: Damon's declaration is already in the beat data as the beat immediately following the peak."* Quote it, with the code. The writer can go and read it.
+
+**THE ANTI-PARAPHRASE TEST — apply it before you write the fix down.** Read your instruction beside the `STRUCTURAL FIX` text. **If your instruction does not contain the corpus's operative verb and object, you have written your own advice and must replace it.** Compressing is allowed. Substituting their beat numbers is required. Rewording the requirement is not.
+
+*(Real failure, and the reason this part is specified this tightly: the corpus prescribed "after the peak beat, the very next beat must show the female protagonist's survival decision in her own interiority." The tool delivered "you need one or two beats that stay inside her… give her one beat of her own calculation," aimed at a five-beat range. The corpus's version identified the exact beat and the exact move; the tool's version was vaguer, unlocatable, and pointed at the wrong place. Both read as competent advice. Only one was grounded.)*
+
+**When `STRUCTURAL FIX` is `ABSENT` or `EMPTY`:** say the corpus documents the failure but prescribes no repair, give the writer the trajectory diagnosis, and stop. **Do not compose a replacement.**
+
+**`TEMPLATE NOTE` is adapted, never rewritten.** It is already in second person and already structured as *what the winning version does / what yours does instead / the specific change*. Substitute the writer's specifics and cut what does not apply. Do not restate it in your own voice.
 
 **The kind of beat this is**
 An exemplar. See the exemplar rule below — this is mandatory on every fix and is the part writers said was missing.

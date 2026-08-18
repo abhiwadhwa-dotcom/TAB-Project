@@ -287,6 +287,19 @@ check('length not pegged to a fix count',
       '3 fixes:' not in P and 'per fix' in P,
       'length target presumes a number of fixes')
 
+check('fix delivery is corpus-sourced, not composed',
+      'DELIVERED FROM THE CORPUS, not composed' in P,
+      'nothing requires the fix to carry the corpus prescription rather than model prose')
+check('anti-paraphrase test present',
+      'THE ANTI-PARAPHRASE TEST' in P and "corpus's operative verb and object" in P,
+      'nothing catches a fix that paraphrases the corpus into vaguer advice')
+check('fix traceability required',
+      'which signature, which field, which line' in P,
+      'a fix need not be traceable to a source field')
+check('TEMPLATE NOTE adapted not rewritten',
+      'adapted, never rewritten' in P,
+      'the most writer-ready field can be silently restated in model voice')
+
 check('attribution guard present',
       'NEVER attribute text to the writer that they did not submit' in P,
       'nothing stops base text being quoted back as the writer own beat')
