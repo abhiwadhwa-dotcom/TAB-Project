@@ -1,6 +1,6 @@
 # Pending Work — built but NOT yet in the source files
 
-**Updated 2026-08-18.** Delete an entry only when it has been applied and committed.
+**Updated 2026-08-19.** Delete an entry only when it has been applied and committed. An item that was deliberately abandoned is marked CLOSED with its reason — never deleted silently, so a future session does not reopen it.
 
 ---
 
@@ -20,14 +20,20 @@ Everything that sat here has been folded into the knowledge base:
 
 ## STILL OPEN
 
+### Blocking the tool being useful
+
+- **The current `system_prompt.md` is not in Claude.ai Project Instructions.** 766 lines. The one live run on 2026-08-19 confirmed the *previous* version had landed, so the PS "Mate" fix is live — but none of the five defect fixes from that run are (`7bba899` CPI rule + attribution guard, `0a17348` non-match/force-match guards, `ef1aa60` repetition non-rule guard, `f8e04e3` zero-finding path, `61a1153` corpus-delivered fixes). Paste the whole file.
+- **The knowledge base upload needs a whole-set replace, not a top-up.** The folder holds **15 files**; several changed on 2026-08-19. `base_verbatim_extracts.md` and `ps_q1_mapping.md` were both historically outside the upload set — `ps_q1_mapping.md` holds the entire PS rubric. Replace all 15 rather than reconciling counts; the project-side count cannot be verified from the repo.
+- **The reproducibility test has never been run.** Three runs of one identical submission, checked for agreement. Blocked on a saved fixture — see below.
+- **No test input is saved in the repo.** The 13-beat ROF submission used on 2026-08-19 exists only in that Claude.ai conversation. A reproducibility test needs a byte-identical input across all three runs; if it is retyped or paraphrased, disagreement between runs is not attributable. Save it under `beat_evaluator/tool/test_inputs/` before running.
+
 ### Not blocking, low priority
+
 - **17 beat tables contain base-script content.** Harmless to the current analysis (which mostly does not cite those beats) but will mislead any FUTURE analysis built on them. `data/merge_truth_rof.json` names the exact beats per script.
 - **`RCPI1865`'s Drive document carries an internal code of `RCPI1462`.** Inventory link or doc title is wrong. Do not use that script in analysis until resolved.
 - **FITP has had no merge measurement.** Same method as `merge_truth_rof.json`; the FITP base is already cached, so it is a rerun rather than new work.
-- **~120 contradictions** remain recorded in `KNOWN_ISSUES.md`. Most are now mechanically resolvable using the beat tables, which are in the repo.
-- **Three files never swept for contradictions:** `fitp_merge_targets.md`, `rof_merge_targets.md`, `failure_seeds.md`.
 
-### Blocking the tool being useful
-- **`system_prompt.md` is not in Claude.ai Project Instructions.** Five sessions of committed work, none of it live for writers — including the PS "Mate" fix.
-- **The knowledge base upload is one file behind.** The project has 13; the folder has 14. `ps_q1_mapping.md` is the missing one and it holds the entire PS rubric.
-- **The reproducibility test has never been run.**
+### CLOSED — deliberately abandoned, do not reopen
+
+- **~120 contradictions recorded in `KNOWN_ISSUES.md`** — CLOSED 2026-08-19. The register's reliability was measured: of a five-item sample, **one survived intact** — the rest were stale, misfiled, unresolvable, or mis-cited, and one headline finding from the same audit was withdrawn outright. It is a smoke detector, not a work list. Severity-2/3 items are abandoned. Read the reliability section at the top of `KNOWN_ISSUES.md` before treating anything in it as a task.
+- **Three files never swept for contradictions** — `fitp_merge_targets.md`, `rof_merge_targets.md`, `failure_seeds.md`. CLOSED 2026-08-19, same reason — sweeps were not producing reliable findings. (Two unrelated staleness defects in `rof_merge_targets.md` were fixed directly on 2026-08-19: an orphaned PS Pattern Library heading + ToC with no content beneath it, and a pre-split note pointing at the non-uploaded `winner_templates.md`.)

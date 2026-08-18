@@ -8,8 +8,6 @@
 
 *5B-2: Per-base merge entry gates. One entry per distinct base merge scene. This is the tool's pass/fail gate — did the writer's arc arrive in the state the base requires to land? Read alongside the Pre-merge LISTENER ARC Exit in each template (Q1-side view); this section is the base-side view.*
 
-*Note on file split (Locked Decision 15): Sections 1–6 and 8 of each entry belong here (winner_templates.md). Section 7 (WHAT WRONG ARRIVAL LOOKS LIKE) will be migrated to failure_signatures.md when 5B-3 is built.*
-
 ---
 
 ### ROF — Kitchen Entry (Marcy Slaps Talia)
@@ -524,29 +522,3 @@ The clearest wrong variant selection: a Q1 that runs through the kitchen midnigh
 **Signal 3 — First sustained contact integrity.** Is this Talia and Damon's first physically close scene with no flight? The attic's core mechanism — he sits beside her, wraps her in his arms, sparks fire, she freezes — requires that this is the first time the mate bond has expressed itself through sustained physical contact. The test is whether any prior Q1 scene placed Damon and Talia in physical proximity that generated a sparks response or that the narrative treated as a significant contact moment without flight.
 
 ---
-
-## PS PATTERN LIBRARY (5B-4)
-
-**Date added:** 2026-08-11
-**Purpose:** Pre-story (PS) winner patterns — the structural templates for how the PS must set up Q1. One entry per cluster. Each entry covers the psychological mechanism, the listener exit state the PS must deliver, and the Q1 opening stage it is compatible with.
-
-### TABLE OF CONTENTS — PS PATTERN LIBRARY
-
-**ROF PS Patterns (7 clusters)**
-- RW1 — Latent Omen Power Frame
-- RW2 — Severed Starcrossed Bond
-- RW3 — Witnessed Moment Single Question
-- RW4 — Vindication Pre-Declared Reversal
-- RW5 — Alpha Seeking Pre-Contact
-- RW6 — Mate-Bond Recognition Fired
-- RW7 — Listener Above Both Characters
-
-**FITP PS Patterns (5 clusters)**
-- FW1 — Untameable Alpha Fate-Bound
-- FW2 — Slave Holds Hidden Power
-- FW3 — Cosmic Selection Dramatic Irony
-- FW4 — Forces Converging on Talia
-- FW5 — Distinctive or Aberrant Exit States
-
----
-
