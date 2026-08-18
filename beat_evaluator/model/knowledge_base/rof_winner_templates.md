@@ -1187,6 +1187,94 @@ RCPI2470: Demonstrates the template's most harrowing version — a five-day fore
 PAIRED PS PATTERN:
 The PS families most aligned with this template are those that establish the inherited object as an identity carrier rather than simply as backstory property — the "identity-mystery" frame (PS says the necklace holds the truth of who she is and Damon knew it), the "dying-mother's-secret" frame (PS establishes the specific significance of what was left behind), or the "three-active-questions" frame (PS establishes the hidden power, the legacy, the secret as multiple active questions). PSs that establish the mate-bond outcome as the primary forward lean (retrospective "I never imagined" or comfort-irony mate-bond mechanism) are misaligned because they orient the listener toward romantic outcome rather than toward identity recovery. The template's mechanism requires the listener to be watching for what the inherited object reveals rather than for when the mate bond fires — the mate bond's activation is an unexpected consequence of the identity-pursuit, not the primary goal the listener is tracking.
 
+---
+
+## APPENDIX: ROF TEMPLATE ROUTER
+
+*Added 2026-08-18. Built to close a structural asymmetry: `fitp_winner_templates.md` ends with a summary table that lets a submitted beat plan be routed to a template by reading one row, while ROF required reading seven 100+ word prose paragraphs. Every cell below is compressed from content already in this file — nothing here is new analysis. Columns with no ROF equivalent were dropped rather than guessed: Q1% range (recorded for exactly one script in this file, so no per-template range exists) and the FITP "Sylvie at Q1 cut" column.*
+
+### The routing table
+
+| Template | Scripts | Concepts | Q1 POV at beat 1 | Signature Q1 spine (route on this first) | Damon's presence in Q1 | Approach to merge (agency) | Merge point / base entry | PS type | Cold start allowed? | Exemplar [CPI] |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **A** — Myth-Birth + Sacred Act + Pre-Answered Prayer | 3 | 2 | Talia, in myth-register (carries her own origin legend consciously) | POV-ambush myth-birth → 19-year compression → Blood Moon chase → temple prayer → narrator intrusion: Damon already sent | Reported only — narrator intrusion delivers his contemptuous verbatim voice; **no encounter, no Damon POV** | Forced errand (Anna / towels / pack serving structure) — pushed, not chosen | Kitchen scene / suite encounter; base's **hand-extended** scene = omen's activation | Identity-as-power close ("omen", "prophecy"); POV-ambush; explicitly *not* mate-discovery | No — all 3 scripts have a PS | RCPI2173 [$5.03] |
+| **B** — PS-Only Ellipsis / Withheld Inciting Scene | 3 | 2 | Retrospective first-person voice (no dramatized body) | **No Q1 story content.** PS = entire Q1: retrospective hook → status tricolon → political stakes → "was supposed to" → ellipsis | Absent — named in the PS as the Alpha, never dramatized | N/A — merge arrives immediately after the PS ends | Base opening *is* the payoff: it delivers the withheld walk-in scene | Retrospective irony-first / outcome-declared, closing on ellipsis withhold | No — all 3 scripts have a PS | RCPI1919 [$3.83] |
+| **C** — In-Media-Res Inciting Collision + Damon Compulsion Trail | 4 | 3 | Talia, resigned numbness under routine violence (ring-slap / wedding panic) | Routine injustice → errand → **walk-in on Damon + princess** → Damon-POV involuntary recognition → pursuit → Talia hides/barricades | **On-screen collision + Damon POV.** His wolf fires and he pursues, inside Q1 | Already collided; Talia in strategic withdrawal, cannot stay hidden | Base's kitchen or towel scene; **hand-extended** moment = compulsion at full proximity | Irony-first/outcome-declared (2246, 3388); mate-bond-mechanism-pre-declared (2325); one cold start (1835) | **Yes** — RCPI1835 | RCPI2246 [$3.67] |
+| **D** — Accumulated Origin Arc + Passive Forced-Errand Convergence | 14 | ~8 | Talia as a **child** at her mother's deathbed — sacred terror + desperate love | Deathbed MacGuffin handoff (ring / envelope) → theft of birthright → years of abuse → Marcy-as-Luna stakes → **Anna's forced towel errand** → threshold | Absent from the spine; one variant only (RCPI6091) runs a covert Damon-wolf Midpoint track | Forced errand — coercive, zero agency; the people who stole her destiny deliver her to it | Base entry point; Talia crossing a threshold with towels; Damon **extends his hand** | Full range — divine-lineage, dramatic-paradox, explicit-contract, wolf-restoration, co-conspirator. Mechanism is PS-independent | **Yes** — 6 base scripts (JUN251355, RCPI2458, RCPI3215, RCPI3251, RCPI3283, RCPI6061) | RCPI3251 [$3.31] |
+| **E** — Dual-POV Oracle/Prophecy Intercut | 5 | 4 | Talia, humiliation + habituated pain — **but Q1 runs two arcs simultaneously** | Talia beaten/punished ‖ Damon blood ritual / oracle / prophecy → **supernatural connection fires across distance** → parallel despair → convergence imminent | Parallel POV thread throughout — but **no encounter**; the two arcs meet only supernaturally | Neither approaches; Damon arrives at the location where Talia is, both unaware | First moment the two occupy the **same physical space** (Damon enters Red Moon Pack) | Cosmic-ultimatum / starcrossed-centuries / misdirection — cosmic context set before Q1's parallel structure | No — all 5 scripts have a PS | RCPI3213 [$4.91] |
+| **F** — Damon-Compulsion / Dream-Scent Recognition Arc | 6 | 4 | **Damon** — self-characterized invulnerability / control he is about to lose | Recurring dream of a bruised golden-eyed girl → unplaceable scent → seer's prophecy → compulsion escalates with no identifiable object | **Damon is the Q1 protagonist.** Compulsion is the whole arc; no direct encounter shown | Damon arrives on a **stated agenda** (political formality, feast) — compulsion fires as ambush, not as search conclusion | Base's first scenes = first proximity to the compulsion's source (grand hall, packhouse) | Damon-POV compulsion / dramatic-irony / co-conspirator — listener holds a knowledge advantage over Damon | No — all 6 scripts have a PS | RCPI5956 [$5.74] |
+| **G** — Stolen Inheritance + Active Retrieval + Threshold Discovery | 2 | 2 | Talia, bitter contempt + wry observer's voice (active, not numb) | PS names the secret → Talia **actively pursues** the stolen ring/necklace → accepts punishment risk → threshold (door / curtain) → discovery | PS-established as keeper of the secret; revealed at the threshold ("Mine") | **Chosen** — grief-driven courage; she risks punishment to go | **ROF-E — the suite encounter** (only template with an explicitly named ROF merge label) | Identity-mystery (3256) / three-active-questions (2470) — object as identity carrier | No — both scripts have a PS | RCPI3256 [$4.41] |
+
+**Totals: 37 scripts across 7 templates; ~25 distinct concepts.**
+
+### Fastest routing sequence (use the columns in this order)
+
+1. **Is there any Q1 story content?** No → **B**.
+2. **Whose POV opens Q1?** Damon → **F**.
+3. **Do Talia and Damon collide *inside* Q1?** Yes → **C**.
+4. **Does Q1 intercut two arcs joined by a supernatural signal (oracle / prophecy / pain across distance)?** Yes → **E**.
+5. **Does Talia choose to go, or is she sent?** Chose (retrieving a stolen object) → **G**; sent (forced errand) → **A** or **D**.
+6. **A vs D:** myth-birth origin + temple prayer + narrator-delivered Damon → **A**; deathbed MacGuffin handoff + no Damon material → **D**.
+
+---
+
+### Discriminator sentences — tiebreak when the table is ambiguous
+
+Each compressed from that template's `WHAT THIS TEMPLATE ACHIEVES` field, under 25 words.
+These replace the FITP table's "Primary Mechanism" column — see DROPPED COLUMNS.
+
+- **A** (src L14) — The listener knows Damon was sent before Talia prayed, and his character is the exact opposite of what she asked for.
+- **B** (src L195) — Outcome declared, means withheld: there is no Q1 story content, the PS is the whole arc, and the ellipsis is the mechanism.
+- **C** (src L293) — The listener sits inside Damon's involuntary response — wolf recognises, body moves — before Talia has any awareness he has noticed her.
+- **D** (src L478) — The people who stole her birthright accidentally deliver her to it: the forced errand pushes her toward Damon with no agency.
+- **E** (src L671) — Two parallel arcs connect supernaturally — oracle, prophecy, shared pain — before either character can see it; only the listener can.
+- **F** (src L850) — Damon's compulsion is built from dream, scent and prophecy before any encounter: an Alpha subjected to an omega who doesn't know he exists.
+- **G** (src L1026) — Talia chooses the risk: active retrieval of her mother's stolen object carries her to a threshold whose discovery she has already paid for.
+
+---
+
+### Known ambiguity — read before trusting a routing result
+
+### Primary collision: **A vs D**
+
+These two rows agree on five of eleven columns and near-agree on a sixth:
+
+| | A | D |
+|---|---|---|
+| Q1 POV at beat 1 | Talia | Talia |
+| Damon in Q1 | effectively absent (reported only) | effectively absent |
+| Approach to merge | forced errand, towels, Anna | forced errand, towels, Anna |
+| Merge point | door / hand-extend | door / hand-extend |
+| Pre-merge Talia state | "willed ordinary endurance" (L110) | "willed ordinary endurance" (L576) — *verbatim identical phrase* |
+| PS type | narrow (identity-as-power) | wide open (any frame) — so D's PS column excludes nothing |
+
+Only the **Signature Q1 spine** column actually separates them. A submitted plan with an
+orphan-suffering origin and a forced towel errand, but with *neither* a myth-birth/temple
+prayer *nor* a deathbed MacGuffin, sits between the two rows with nothing to break the tie.
+
+**Additional signal that would separate them:** *what unresolved item the listener is
+carrying into the base.* A = a **promise already answered but undisclosed** (the prayer was
+answered before it was spoken; the listener holds an incompatibility to be closed, L120).
+D = a **ledger of theft awaiting correction** (the listener holds a stolen-destiny account
+that Talia herself cannot access, L586). That is a single question — "is the listener holding
+a pre-answered promise or an unpaid debt?" — and it resolves the pair cleanly. If this router
+is extended, that becomes the eleventh column: **Listener's carried item at merge.**
+
+### Secondary collision: **D vs G**
+
+Both are built on a maternal-legacy object (ring / necklace) and both end at a door. The
+**Approach to merge** column separates them (sent vs chose), but a plan in which Talia is
+*ordered* to a room she *also* wants to enter for the object reads as both.
+
+**Additional signal:** whether the object is still *unretrieved at the merge point*. In D the
+MacGuffin has been carried since childhood and is not the reason for the approach (L576); in
+G the object is the sole reason for the approach and the retrieval is unfinished when the
+door opens (L1126). "Is the object the errand, or is the errand somebody else's?" resolves it.
+
+### Non-collisions (confirmed distinct on a single column)
+
+B (no Q1 content), F (Damon POV at beat 1), C (collision inside Q1), E (dual intercut with
+cross-distance supernatural signal) each separate from all others on one column alone.
 
 ---
 

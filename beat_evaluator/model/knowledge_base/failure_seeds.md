@@ -290,3 +290,202 @@ These seeds document wrong-arrival failure modes for each base merge point. Full
 
 ---
 
+
+---
+
+## SEEDS MIGRATED FROM fitp_failures_premerge.md (2026-08-18)
+
+*These twelve seeds were indexed in this file's table of contents but their bodies lived in `fitp_failures_premerge.md`. That is why the index promised thirty seeds and the body held eighteen. Moved here verbatim — no content changed. Four of the twelve have no confirming script anywhere in the knowledge base and are marked THEORETICAL below.*
+
+**Evidence caution:** RCPI5954 ($14.28) is cited as the confirming script for three of these seeds — ROF Kitchen SURVIVAL/DREAD FRAME, ROF Towel ALTITUDE COLLAPSE, and FITP Hospital ALTITUDE COLLAPSE. Under the distinct-Q1-concept counting rule that is ONE data point, not three.
+
+**Known duplicate:** the two ALTITUDE COLLAPSE seeds are the same failure. The source says so twice — *"treat as one entry with BASE SCOPE = Both"*. They are kept separate here pending that merge.
+
+## Seeds — Wrong Arrival Types (from 5B-2 Merge Targets)
+
+These entries are **proto-signatures** — written at 5B-2 depth (3-4 sentences describing the construction mistake and arrival state). They are SEEDS, not complete entries. Each will be expanded to full 5B-3 format depth by a writing agent using the actual loser beat tables and PS extractions for the scripts in each cluster.
+
+Status: SEED (will be expanded)
+
+---
+
+### ROF Kitchen — Wrong Arrival Types
+
+---
+
+**SEED: GRIEF FRAME**
+
+*Construction mistake:* The writer opens Q1 by showing Talia and Damon as adults already bonded, then has an Oracle sever the bond on screen — silver threads of light, Talia screams "No!", Damon roars "Talia!" The only forward signal installed is abstract: "fate never forgets."
+
+*What the listener holds:* Grief + muted hope with no specific forward thread. The listener's first emotional experience was watching a love destroyed before they had any investment in it.
+
+*What the base moment does:* The slap confirms that Talia's world is cruel, but there is nothing specific to watch for — only a vague promise of reversal. Marcy striking Talia lands as one more beat in a pattern of loss rather than the beginning of a cosmic correction.
+
+*Failure type:* GRIEF FRAME — an abstract forward signal exists but the listener's dominant register is grief, not urgency.
+
+*Evidence: RCPI3191 ($8.97)*
+
+---
+
+**SEED: SURVIVAL/DREAD FRAME**
+
+*Construction mistake:* The writer opens with Talia near-dying in a rogue wolf attack engineered to force her wolf to awaken. The wolf test explicitly fails on screen. Talia is saved by an unrecognized Damon, then ordered to deliver towels while still recovering.
+
+*What the listener holds:* Survival relief + disconnected curiosity about the mysterious black wolf. No mechanism has been established, no forward question planted. The dominant frame is compliance-and-hope-to-go-unnoticed.
+
+*What the base moment does:* The kitchen slap — or in this case, the towel merge — lands into a listener watching Talia try to complete a task without incident. There is no cosmic reading available; the slap is just more cruelty.
+
+*Failure type:* SURVIVAL/DREAD FRAME — Q1 opened with danger and closed with dread; urgency was spent on survival, not redirected toward a forward question.
+
+*Evidence: RCPI5954 ($14.28)*
+
+---
+
+**SEED: PLAN/HOPE-CRUSH FRAME**
+
+*Construction mistake:* The writer builds Q1 around Talia's plan to engineer Marcy's romance with Damon. The Q1 runs through multiple hope-crush cycles: Talia hopes, tries, gets punished, retreats to numbness, receives an unexpected opening, tries again.
+
+*What the listener holds:* By the kitchen entry, the listener has watched Talia declare "hope is the most dangerous thing I can feel" and retreat to numbness. The dominant state is grief + muted hope with no specific mechanism or thread.
+
+*What the base moment does:* The slap reads as another confirmation of the pattern, not as the opening beat of the answer. Despite a reasonably constructed PS (dramatic irony + plan), the Q1's repeated hope-crushing erases the PS's forward lean before the base begins.
+
+*Failure type:* PLAN/HOPE-CRUSH FRAME — a plan-based Q1 that cycles through hope and defeat leaves the listener in exhausted resignation, not forward-lean urgency.
+
+*Evidence: RCPI6994 ($7.61)*
+
+---
+
+### ROF Towel — Wrong Arrival Types
+
+---
+
+**SEED: ALTITUDE COLLAPSE (ROF Towel)**
+
+*Construction mistake:* Q1 contains a genuine high-drama peak — rogue wolf attack, supernatural revelation, major confrontation — but then resolves to a three-day time-skip and the towel errand assigned as a recovery chore. The errand follows the dramatic collapse rather than being the direct continuation of urgency.
+
+*What the listener holds:* Survival relief from the drama peak, followed by emotional descent to mundane servant routine. RCPI5954 produces this exactly: Damon's black wolf crashes through brush to defeat the rogue (spectacular), then three-day hospital wing, Luna Layla ordering towels delivered. The listener has been walked from epic to resignation; Talia's final beat before the door is "Please don't let him be in his room" — pure avoidance.
+
+*What the base moment does:* The visual shock ("Marcy. On her knees.") arrives to a listener whose posture is avoidance-mirroring rather than forward-lean. The shock lands but cannot convert the state — the base must do all the work of re-establishing urgency that the Q1 gave up.
+
+*Failure type:* ALTITUDE COLLAPSE — the Q1's climactic moment must be its last beat, not a beat from which the Q1 then descends to servant-compliance before merge.
+
+*Evidence: RCPI5954 ($14.28)*
+
+*Note: ALTITUDE COLLAPSE also appears in FITP Hospital wrong arrivals. The Q1 beat pattern that creates this failure is base-invariant. The merge failure manifests differently per base (ROF Towel: avoidance-mirror arrival; FITP Hospital: spent urgency arrival). When expanded to a full failure signature, treat as one entry with BASE SCOPE = Both.*
+
+---
+
+**SEED: AVOIDANCE STATE**
+
+*Construction mistake:* The Q1 makes Talia's hope for the errand explicit — she prays or hopes or wills that Damon will not be in the room. Her last expressed desire is to complete the task without incident.
+
+*What the listener holds:* Avoidance-mirroring. When Talia is hoping for absence, the listener enters the base hoping for absence — the exact opposite of the forward-lean state the visual shock requires.
+
+*What the base moment does:* The base delivers the opposite of what the listener was hoping for. The shock registers as a disappointment of the wrong expectation rather than the arrival of a charged moment the listener was leaning toward. The mate-recognition beat that follows must reverse the listener's entire orientation inside the base itself — which is too late to function as the entry mechanism.
+
+*Failure type:* AVOIDANCE STATE — a Q1 that ends on Talia's explicit dread-of-encounter installs the wrong emotional posture at the threshold, regardless of what the earlier Q1 beats built.
+
+---
+
+**SEED: PRE-FRAMED DISCOVERY**
+
+*Construction mistake:* A beat before the errand tells Talia (or shows the listener) that Damon and Marcy are together in the guest suite — a servant whispers, an Omega makes a joke, a scene cut shows Marcy already in position.
+
+*What the listener holds:* Anticipation of confirmation, not threshold ambush. If Talia knows what she is walking toward, the door-opening is entry into an expected scene rather than a disorienting collision.
+
+*What the base moment does:* The visual delivers correctly ("Marcy. On her knees.") but the threshold ambush has already been discharged. The "world tilted" beat cannot fire because the world was already tilted in the listener's mind. The mate-recognition sequence is received as continuation of a known setup rather than an unexpected pivot.
+
+*Failure type:* PRE-FRAMED DISCOVERY — the ambush quality of the threshold crossing is the towel entry's mechanism; pre-framing neutralizes it before the base begins.
+
+---
+
+### FITP-pre-A — Wrong Arrival Types (Wolfsbane Beating Entry)
+
+---
+
+**Wrong Arrival Type 1 — GRIEF DESCENT PAST PEAK**
+
+*Construction mistake:* The Q1 builds to a genuine kinetic or emotional peak — a hospital escape sprint, a power activation, a moment of supernatural vindication — and then continues through a secondary-character death or sustained origin-story grief sequence before arriving at the dungeon. The writer uses the peak as a mid-arc climax and then descends through grief beats (a cherished figure collapsing, a sacrifice completed, fifteen years of bitter disillusionment with a failed prophecy) before establishing the present-day dungeon context. The Q1 arrives at Talia's dungeon room at 11:30 pm having spent its accumulated urgency across the grief descent.
+
+*What the listener holds:* Hollow shock or processed grief. The listener remembers the peak moment but the energy has been drained through the descent. The most recent emotional register is retrospective — absorbing loss, processing sacrifice, sitting in bitter disillusionment with what the prophecy promised — not forward-facing urgency about Talia's present-moment survival. The dominant impression is not "what happens next" but "how much has already been destroyed."
+
+*What the base moment does:* The dungeon door slams open at 11:30 pm. FITP-pre-A requires the listener to arrive holding terror-forward orientation about Talia's survival so the immediate violence (throat grab, wall slam, glass shards through her shirt, boot to ribs, then the wolfsbane whip until she loses consciousness) lands as the highest-danger moment before something changes. A listener in hollow shock or processed grief receives the same violence as compounded suffering — not "the moment before transformation" but "the system continues to destroy her." Edward's declaration ("My daughter Marcy deserves Damon — no one else has the right to catch his attention") cannot land as dramatic irony; without the listener holding Damon's recognition as private forward-lean, the declaration reads as ordinary pack jealousy rather than as the charged gap between what Damon's wolf already knows and what Edward does not. The hospital that follows cannot land as the beginning of transformation when the listener is still absorbing the origin story's grief — the soft beeps, doctor's examination, and cryptic mirror hint register as medical recovery from witnessed violence rather than as cosmically charged threshold entry.
+
+*Failure type:* GRIEF DESCENT PAST PEAK — the Q1's kinetic urgency is a live state that drains against a lower register within two to three beats; a peak followed by a secondary-character death or sustained grief descent cannot recover listener urgency at the dungeon door.
+
+*Evidence: RCPI2600 ($12.16) — the highest-cost script in the FITP altitude_collapse cluster. Q1 peaks at beat 10 (Kimberly tears out her IV tubes, hospital escape sprint begins — "sprint energy"). Beat 11: Kimberly collapses. Beat 12: Kimberly dies. Beats 13–21: Henry runs without mourning, weeks of hiding, Henry abandons baby Talia in the forest, hunters tear Henry apart, Edward captures the infant, "that child was me" reveal, fifteen years of dungeon captivity, Talia concludes the prophecy is lies. Listener at merge: hollow shock and grief processing. Wolfsbane beating reads as compounded suffering rather than threshold violence. CPI $12.16.*
+
+---
+
+**Wrong Arrival Type 2 — RETROSPECTIVE GRIEF FOUNDATION**
+
+*Construction mistake:* The Q1's foundational emotional register — installed in the Opening Stage before any power signal, antagonist pressure, or urgency mechanism is established — is nostalgic grief: a cherished figure (a mentor, a mother-figure, a deceased protector) is introduced and then lost, with the grief arc running through the Opening and Midpoint stages before the forward-lean mechanism fires. The writer's intent is to establish emotional stakes before building urgency, but because the grief foundation is installed first and urgency arrives as a recovery attempt on top of it, the grief becomes the Q1's dominant register. Last-beat urgency recovery (a door slam, a prophecy line, a time-jump) sits on top of the grief foundation but cannot overwrite it in a single beat.
+
+*What the listener holds:* Sorrowing observer mode. The listener is in sympathetic distance — feeling for Talia rather than with her, oriented toward the relational past (the lost figure's sacrifice, the promise made to a dead woman) rather than toward the approaching danger. A last-beat tense anticipation at the door slam cannot bridge the gap between eighteen beats of grief accumulation and the terror-forward urgency FITP-pre-A requires. The dominant register entering the base is "patient, sorrowing witness" rather than "alive to Talia's present-moment danger."
+
+*What the base moment does:* The dungeon door slam arrives to a listener in grief-observer mode. The wolfsbane beating reads as confirmation of the cycle the Q1 already thoroughly established as tragic background: the system is cruel, Talia endures, the promise to the lost figure sustains her — and that is the register the base receives, not the terror-forward urgency that makes the threshold violence land as "the charged moment before everything changes." What FITP-pre-A requires — terror-forward co-experience, the listener bracing alongside Talia — cannot be delivered to a listener who has spent the entire Q1 watching Talia's suffering from sympathetic distance. The listener cannot convert to urgent co-presence in the single beat of the dungeon door slam; the sorrow and the observer position are too established. The hospital that follows reads as medical recovery from documented cruelty rather than as the cosmically charged threshold the base is designed to open.
+
+*Failure type:* RETROSPECTIVE GRIEF FOUNDATION — the grief register is installed before any urgency mechanism is established; because it is the Q1's foundational emotional register, subsequent urgency-generating beats cannot overwrite it within the remaining runtime, and the listener arrives at the dungeon door in sorrowing observer mode rather than terror-forward urgency.
+
+*Evidence: RCPI3496 ($7.29). Beat 1: eight-year-old Talia in the dungeon room with Matilda's dress (warm curiosity). Beat 3: "The dress is colorful rags to anyone else, the most beautiful dress in the world to Talia" — listener state: "nostalgic ache, recognizing the poverty of a child who must invest enormous meaning in scraps." Beats 4–18: Matilda's burned face, her martyrdom, Luna Layla forcing Talia to watch the beating, Matilda's death ("One day, one day..."). Beats 19–21: self-blame, bow discovery, promise to survive long enough to fulfill Matilda's dream. Beat 22: "It is 11:30 pm, the dungeon door slams open" — listener state: thin tense anticipation sitting on top of eighteen beats of grief accumulation. Wolfsbane beating reads as compounded suffering rather than threshold violence. CPI $7.29.*
+
+---
+
+**Wrong Arrival Type 3 — RECOGNITION ABSENT**
+
+*Construction mistake:* The Q1 establishes Talia's suffering and the packhouse's cruelty but does not include a Damon POV sequence in which his wolf recognizes Talia as his mate — or includes only an ambiguous near-miss (Damon sensing a scent, a wordless disturbance) without confirming the recognition as specific, named, and directed at Talia. The Q1 ends at the dungeon with Talia's suffering established and the listener holding forward concern for her survival, but no private listener knowledge about Damon's recognition. The writer assumes the base's wolfsbane beating will generate its own urgency without a prior dread-irony frame loaded by the Q1.
+
+*What the listener holds:* Sympathy for Talia's suffering, but no dread-irony charge. The listener does not hold the private knowledge that Damon's wolf has already named her as his mate — the recognition exists only in the base's sequence (where it becomes the driver of the hospital convergence, the transformation significance, and every base beat that follows), not in the listener's prior knowledge from the Q1. There is no gap between what the Q1 established and what the base immediately delivers, because the Q1 established only suffering, not the recognition that is supposed to be the listener's private forward-lean at the dungeon door.
+
+*What the base moment does:* The wolfsbane beating cannot carry dread-irony. Edward's declaration — "My daughter Marcy deserves Damon. No one else has the right to catch his attention" — reads as ordinary pack jealousy rather than as the devastating irony of a man asserting control over exactly the attention his Luna's captive has already received without his knowledge. The wolfsbane whip is brutal, but it is brutal in a vacuum: the listener holds no private knowledge projecting forward onto the violence, nothing that makes the beating land as violence happening to someone who has already been cosmically recognized. Every subsequent base beat carries the same deficiency — the hospital's soft beeps, the cryptic doctor's warning, and the transformation reveal all deliver information the listener has no irony frame to receive. The base's designed mechanism — dread amplified by the gap between Damon's private recognition and Talia's unknowing — cannot fire because the recognition was never established in the Q1 for the listener to carry.
+
+*Failure type:* RECOGNITION ABSENT — the wolfsbane beating's irony charge requires the listener to hold Damon's mate recognition as established private knowledge from the Q1; without it, the base delivers irony beats to a listener without the irony frame, and the violence reads as ordinary cruelty rather than as threshold escalation in the gap between what is privately known and what has not yet converged.
+
+---
+
+### FITP Hospital — Wrong Arrival Types
+
+---
+
+**SEED: PREMATURE AWARENESS**
+
+*Construction mistake:* Writer includes a beat where Talia observes Damon watching her in the hall, or the narrator reveals that Damon's recognition gaze fell specifically on her. Talia enters the hospital scene carrying the knowledge that a powerful Alpha paid attention to her.
+
+*What the listener holds:* Talia aware of Damon's attention → the irony gap is partially collapsed. The listener knows Talia knows, which removes the information asymmetry the base requires.
+
+*What the base moment does:* The hospital's "I have to leave before the Alpha finds me" reads as evasion of an established connection rather than the ironic misread of a convergence she cannot see. The base's cryptic doctor's warning and transformation discovery arrive into a character who is already alert and watching rather than genuinely unknowing — the information asymmetry is already partially collapsed before the base's irony architecture can fire.
+
+*Failure type:* PREMATURE AWARENESS — the dread-irony required by the base cannot fire because the information asymmetry has been partially collapsed in Q1.
+
+---
+
+**SEED: CLOSED LOOP**
+
+*Construction mistake:* Q1 establishes Talia's suffering and then shows the power mechanism failing or being destroyed — power ritually sealed (RCPI3399), or wolf awakening test explicitly fails on screen. No hidden-power signal survives into the merge.
+
+*What the listener holds:* The last impression is absence or loss — the power was tested and wasn't there, or it was shown and then destroyed. There is nothing specific to wait for.
+
+*What the base moment does:* The hospital scene is just more ordinary suffering. The cryptic doctor's warning and violet-eye mirror are received without a prior irony frame to attach them to — standalone mystery beats without a loaded question to answer. The hospital's "I have to leave before the Alpha finds me" and the base's approach sequence produce avoidance-posture rather than urgency because Talia's dread mirrors the listener's own flat state.
+
+*Failure type:* CLOSED LOOP — nothing was loaded for the base to discharge. The base delivers its first beats to a listener with no forward-lean question.
+
+*Evidence: RCPI3399*
+
+---
+
+**SEED: ALTITUDE COLLAPSE (FITP Hospital)**
+
+*Construction mistake:* Q1 peaks at a high-drama moment (rogue wolf battle, spectral rescue), then descends through routine servant beats before merge: three-day time skip, hospital wake-up, dungeon return. The high-drama peak and its aftermath were placed INSIDE the Q1, draining the altitude before the merge fires.
+
+*What the listener holds:* Urgency installed at the Q1's high-drama peak, then actively drained by the descent through three days of survival routine. The listener arrives at the base's starting point in listlessness — they remember the peak but the energy has been spent down to resignation.
+
+*What the base moment does:* The base opens into an already-spent emotional state. Even though the listener may technically know Damon is significant, the altitude drop has converted urgency to avoidance. The walking-in scene arrives without the listener's forward-lean to meet it — it is a new event rather than the discharge of a loaded question.
+
+*Failure type:* ALTITUDE COLLAPSE — the Q1's climactic moment must be its LAST beat. A Q1 that peaks and then descends to servant-compliance before merge cannot recover listener urgency at the door.
+
+*Evidence: RCPI5954 ($14.28) — canonical example for both ROF Towel and FITP Hospital.*
+
+*Note: See ALTITUDE COLLAPSE seed in ROF Towel section. These two seeds will be merged into ONE full failure signature entry with BASE SCOPE = Both.*
+
+
+---
