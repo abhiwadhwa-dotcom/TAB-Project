@@ -1,6 +1,8 @@
 # TAB Beat Evaluator — Architecture
 
-**Status:** Phase 2 COMPLETE. Phase 3 (tool build) COMPLETE — system_prompt.md deployed to Claude.ai Project. Knowledge base split into 13 focused files (see Locked Decision #15 update below) in `beat_evaluator/model/knowledge_base/`. Smoke testing complete (4 tests — A, B, C, C-2 — all evaluation logic confirmed correct). 6 output format rework issues logged in `beat_evaluator/tool/rework_tracker.md`.
+**Status:** Phase 2 COMPLETE. Phase 3 (tool build) COMPLETE — system_prompt.md deployed to Claude.ai Project. Knowledge base split into 13 focused files (see Locked Decision #15 update below) in `beat_evaluator/model/knowledge_base/`. Smoke testing complete (4 tests — A, B, C, C-2 — all evaluation logic confirmed correct).
+
+**Output format rework COMPLETE (2026-08-18).** All 6 original rework issues (R1–R6) resolved, plus 8 further issues found during a full review of 8 real tool outputs (3 distinct submissions, one run 5 times). See `beat_evaluator/tool/rework_tracker.md` for per-issue resolutions and Sections 4A–4E below for the revised format. Two defects found in this file and corrected: the beat table had drifted to 6 columns against Locked Decision #7, and fix scope was never actually defined. **The critical finding was reproducibility, not format** — five runs of one submission produced five different diagnoses, including opposite instructions on the same beat. Root causes (duplicate merge point detection; pipeline order affecting diagnosis; undefined fix scope) are fixed; **re-run verification is the next required step and has not yet been done.**
 **Last updated:** 2026-08-14
 **Location:** `beat_evaluator/model/` — separate from Diagnostic Tool in `diagnostic/model/`
 
@@ -39,6 +41,7 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 16 | **Phase 2 execution: grouped synthesis agents, one per base per workstream.** Each agent reads one base's files (not all bases at once) and produces output in the exact format specified in 5B-1/5B-2/5B-3/5B-4. Group size target: 10-20 scripts per agent. After each workstream completes, output is reviewed together before the next workstream starts. Total agents across all 4 workstreams: ~14. | 2026-07-29 |
 | 18 | **Phase handoff correction (mandatory, 2026-08-04).** Before starting any new phase, audit the prior phase's output documents for stale text, script count mismatches, ToC placeholders that should now be filled, and structural gaps. Apply all corrections as part of the phase transition step — not deferred. This includes: replacing ToC placeholder sections with actual cluster/entry names; correcting rationale text where counts don't match final assigned scripts; adding named skeleton headers to output files before writing agents run. Corrections to prior phase output are the FIRST task of the next phase. Precedent: 5B-3 Phase 2 → Phase 3 handoff required updating failure_signatures.md ToC and fixing three stale "why cluster" count mismatches in phase2_cluster_map.json. | 2026-08-04 |
 | 19 | **Mode 1 evaluation sequence — locked (2026-08-04).** When a writer submits beats + optional PS + base selection, the tool evaluates in this fixed three-step sequence: (1) PS evaluation first if PS is present — five checks: PS_primary, listener entry state (primary, from PS exit) + character entry state (consistency check, from Q1 beat 1 underlying_emotion) matched against winner patterns AND failure signatures, forward question quality, irony type, promise compatibility with base; outputs PS EXIT STATE (listener state + character state entering Q1 beat 1); (2) Q1 arc evaluation using PS EXIT STATE as starting state — three arc stages (Opening / Midpoint / Pre-merge), each checked for both CHARACTER ARC and LISTENER ARC against winner templates (5B-1) and failure signatures (5B-3); (3) verdict — template match, failure match, merge arrival state (listener + character), Pass/Fail. PS failure and Q1 failure are independent diagnoses. If no PS submitted: use cold-start entry states for the selected base. Full specification: Section 5C. | 2026-08-04 |
+| 20 | **Mode 1 output architecture — locked (2026-08-18).** The tool has TWO orders and they are never the same: an internal **working** order (pre-analysis R1–R4, then Steps 1/2/3 — never shown to the writer) and a **published** order of six sections, §0 Before we start → §1 Confirm the merge point → §2 The verdict → §3 What to fix → §4 Your beats line by line → §5 Why. Verdict and fixes precede all evidence; the beat table sits below the fixes. **The merge point is determined in exactly one place (§1), with a hard gate** — a second auto-detection block inside Sub-step 2A was found and deleted; it had been silently defeating the §1 confirmation added in `f1f0b55`. **Fix scope is defined by the counting test** — the beats the writer must CHANGE, never the beats displaying the symptom (Section 4B). **Suggestions carry a scope** — Beat / Pattern / Stage — and Pattern scope writes one suggestion plus a conversion list rather than one per affected beat (Section 4C). **Reading order is fixed** — beats → boundaries → pattern → verdict → suggestions → table — because committing to per-beat judgments before the boundary checks changes the diagnosis. Grounds: a full review of 8 real tool outputs found the tool was not reproducible (five runs of one submission → five different diagnoses, including opposite instructions on the same beat). Sections 4A–4E carry the full specification. | 2026-08-18 |
 | 17 | **Workflow retrospective on phase lock (mandatory, pipeline-only gate added 2026-08-02).** When any Phase 2 workstream (or any major workflow phase) is marked complete and locked, a retrospective `.md` file must be created in `beat_evaluator/workflows/` before the session closes — but ONLY if the workstream's output is read directly by a downstream synthesis workflow or by the tool itself. Exploratory steps and research passes whose output is not consumed by any workflow are excluded. Gate question: "Does a Phase 2 agent or the tool read this output file as data?" If no → no retrospective. The retrospective is show-agnostic — methodology level only, no character names, no script codes, no show-specific content. It documents: (1) what the phase produced and why; (2) the working data methodology; (3) the workflow structure and agent prompt patterns that worked; (4) confirmed failure modes and their fixes (not abandoned approaches); (5) translation to the next workstream. Purpose: replication on a different show without reinventing the approach. Template: `beat_evaluator/workflows/RETROSPECTIVE_TEMPLATE.md`. Precedent for exclusion: pair analysis (beat_learnings.md) — no Phase 2 agent reads it, all read beat table JSON directly. Its retrospective was written and deleted as noise. | 2026-07-31 |
 
 ---
@@ -103,15 +106,15 @@ leaning in — beat by beat, pair by pair. The tool grows stronger as more pairs
 
 ### 4A. Beat Table (5 columns — fixed format)
 
-| # | What happens | Underlying emotion (character state) | Listener state | Problem | Suggestion + Why |
-|---|---|---|---|---|---|
+| # | What happens | Underlying emotion (character state) | Listener state [threads] | Problem |
+|---|---|---|---|---|
+
+> **Corrected 2026-08-18.** This section previously showed a SIXTH column, `Suggestion + Why`, contradicting both its own "5 columns" heading and Locked Decision #7 (2026-07-24), which locked a 5-column table. The 6th column was drift. It is removed: suggestions now live in output section §3 as anchored blocks, never inside a table cell. Evidence: across 8 reviewed tool outputs, the six-column format produced 600–700 word table cells and was the single largest source of reader fatigue. Suggestion *length* is not the problem and is not being cut — suggestion *location* was.
 
 **Columns 1–3** = tool's read of each beat. Shows its work. Auditable — writer can
 see if the tool misread a beat before trusting the judgment. **Col 2 "Underlying emotion (character state)"** = the character's internal emotional register at that beat. Both terms are intentional: "underlying emotion" is the writer-facing label (what the character is feeling beneath the action); "character state" is the evaluation label (what the tool tracks to assess CHARACTER ARC in Section 5C Step 2 and CHARACTER entry state at Q1 beat 1 in the PS Stage — Locked Decision #14). Same data, two labels for two audiences. This column format applies identically in Mode 1 (beat plan) and Mode 2 (finished script, Phase 4) — both modes produce the same beat table output.
 
-**Column 4 (Problem)** = what this beat does wrong. Blank if clean. Must diagnose BOTH character state and listener state failures separately — not a label, a substantive description of what the beat produced on each track and why it is wrong at this position. If only one track fails, name which explicitly. Never diagnose listener state alone.
-
-**Column 5 (Suggestion + Why)** = mandatory six-part format per Section 4C. Covers both character and listener tracks, the structural fix, and corpus evidence (one loser + one winner, both tracks shown). A suggestion with fewer than all six parts is incomplete.
+**Column 4 (Problem)** = **a short label only** (revised 2026-08-18). Blank if clean. If not clean: name which channel fails in a few words and point to where the reasoning lives — e.g. *"Character absent — see Fix 1"*. The substantive diagnosis of both tracks still happens, and is still mandatory, but it lives in the §3 suggestion block, not in this cell. Never diagnose listener state alone. Repeating the same short label across consecutive beats is correct and expected — each beat gets its own row and its own read.
 
 Also tracked per beat: **open thread count** — how many unresolved questions the
 listener is actively carrying. Tracked cumulatively and displayed as an annotation
@@ -120,6 +123,8 @@ ritual [threads: 2]"). This number feeds the active question check at each stage
 boundary in Section 5C Step 2 — a thread count that drops to zero mid-arc without
 a new thread opening is a forward-lean collapse, regardless of whether the emotional
 posture looks correct.
+
+**Thread count rules (added 2026-08-18):** the count must be an actual number reflecting the beats as submitted. Conditional counts (`[threads: 3 if the frame is installed; 1 if not]`) and ranges (`[threads: 0–1]`) are prohibited — the tool counts what the writer wrote, not what they might write after a fix. A legend line is printed directly above every beat table: *"[threads: N] = how many unresolved questions the reader is actively holding after this beat."*
 
 ### 4B. Overall Verdict (after the table)
 
@@ -147,22 +152,55 @@ If arc passes all boundaries: Required = Delivered, all marked ✓. If any bound
 - **Trajectory diagnosis** *(from Sub-step 2A — always present)* — which specific beat(s) caused the state deviation identified in the overall arc flow, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
 - **Template match** *(from Sub-step 2B)* — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "PASS — Novel construction. Required states delivered at all three boundaries. No named corpus template."
 - **Failure match** *(from Sub-step 2B)* — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.) If signature is a singleton cluster: append "PROVISIONAL — based on 1 script only. State failure diagnosis above is definitive regardless of pattern confidence."
-- **Fix scope** *(authoritative from matched failure signature; falls back to Sub-step 2A two-channel signal when no signature matches)* — one of three buckets. Must always be stated — never omit, never vague:
+- **Fix scope** *(derived by the counting test below — revised 2026-08-18)* — one of three buckets. Must always be stated — never omit, never vague:
+
+  **THE COUNTING TEST (load-bearing — read exactly).** Fix scope counts **the beats the writer must CHANGE**. It never counts the beats that display the symptom. A single missing beat can leave every beat in the arc reading wrong; that is still a one-beat fix. Test: *"After the writer makes this change, how many beats have different words in them?"*
+
+  This replaces the previous rule ("the matched signature's FIX SCOPE is authoritative and overrides the 2A signal"). That rule was resolved inconsistently in practice — one reviewed output followed it and one overrode it, on the same kind of conflict. The real defect was that fix scope was never defined: both outputs were confusing symptom spread with change count. Under the counting test both cases resolve correctly without either source needing precedence. **When the 2A reading and a matched signature's stored scope disagree, re-apply the counting test rather than deferring to either; state the scope you derived, and note the divergence from the signature in one clause.**
   - **BEAT-LEVEL**: The arc concept and structure are sound. The fix targets 1–3 specific beats. The writer does not need to restructure any section or change the story premise — targeted beat adjustments resolve the trajectory failure.
   - **ARC-LEVEL**: The story concept is salvageable but one multi-beat section needs to be restructured — moved, compressed, removed, or reordered within the Q1. Not a single-beat change; a section-level change across a stage. The underlying story idea works if the arc shape is corrected.
   - **CONCEPT-LEVEL**: The story premise is incompatible with the base mechanics. No beat or arc adjustment resolves the trajectory failure — both channels fail from the opening and remain wrong throughout all three stage boundaries. A different starting premise is required. *[Note: No confirmed CONCEPT-LEVEL instance in the current ROF corpus. Classification exists for future cases.]*
 
-  **Derivation fallback (used only when no failure signature is matched):** From Sub-step 2A two-channel pattern — (a) both character AND listener channels fail from the opening and stay wrong through all three boundaries → CONCEPT-LEVEL signal; (b) both channels on track through at least one boundary, then both fail from a specific beat forward across a multi-beat section → ARC-LEVEL signal; (c) one channel fails at a specific localized beat OR both channels fail at a single identifiable beat → BEAT-LEVEL signal.
+  **Two-channel signal (supporting evidence for the counting test, not a substitute for it):** (a) both character AND listener channels fail from the opening and stay wrong through all three boundaries → CONCEPT-LEVEL signal; (b) both channels on track through at least one boundary, then both fail from a specific beat forward across a multi-beat section → ARC-LEVEL signal; (c) one channel fails at a specific localized beat OR both channels fail at a single identifiable beat → BEAT-LEVEL signal. Where this signal and the counting test disagree, the counting test wins — it is the one the writer experiences.
+
+- **Writer-facing effort tag** *(added 2026-08-18 — accompanies every individual fix, distinct from the arc's overall fix scope)* — **Decision** (a choice, no writing — e.g. retargeting the merge point), **One beat** (write or revise a single beat), **Rebuild** (a stage needs new beats). Fixes are numbered by **dependency, not severity**: if fixing beat 1 converts beats 3–8 for free, beat 1 is Fix 1. A Decision-tagged fix is never buried in a sub-bullet — in a reviewed output, a near-free "retarget the merge point, no rewrite required" option was hidden inside a suggestion's fifth part.
+
+- **What's working** *(added 2026-08-18 — MANDATORY on every failing arc)* — name the specific beats that are correct and must be preserved, and why. Previously this was requested only on passing arcs, so a writer receiving a FAIL got pure deficit and no idea what to protect. It appeared in 2 of 8 reviewed outputs, both times buried at the bottom.
 
 - **Listener state at merge** — the cumulative emotional posture the listener delivers to the base: what question they are holding, what they are leaning toward, what they must NOT already know
 - **Character state at merge** — the character's internal emotional state at the exact merge moment: what she knows, doesn't know, feels, expects. The state the base entry point receives from the character side. Both listener and character states are required — neither alone is sufficient
 - **Pass / Fail** — single gate against the Phase 2 evaluation criterion
 
-### 4C. Suggestion Format (locked — six mandatory parts for every flagged beat)
+### 4C. Suggestion Format (revised 2026-08-18 — scope-driven, four parts, outside the table)
 
-A suggestion with fewer than all six parts is incomplete. Column 5 carries all six.
+Suggestions live in output section §3 as anchored blocks. They are **not** a table column. They may be long — depth is what gives the writer a real solution — but they are never trapped in a cell.
 
-**Scope-sensitive opening (always the first line of every suggestion — before the six parts):**
+**SUGGESTION SCOPE — pick one per fix. This determines how the suggestion is organised.** (New — previously suggestions were written per flagged beat with no grouping rule, which produced heavy duplication: one reviewed output wrote eight separate suggestions for a single missing mechanism, five of them saying only "the fix is upstream.")
+
+| Scope | When | Header form | What it contains |
+|---|---|---|---|
+| **Beat** | One beat produces the failure; fixing it resolves the failure. | *"Beat N — [plain-language problem name]"* | One suggestion. |
+| **Pattern** | One root cause whose symptom appears across a range of beats. | *"Beats X–Y (starts at beat X) — [plain-language problem name]"* | **ONE** suggestion at the root beat, plus a **"Then free"** conversion list naming the beats that fix themselves. Never one suggestion per affected beat. |
+| **Stage** | An entire stage is missing or misbuilt; new beats must be written. | *"Your [stage name] — [what's missing]"* | Beat types needed, in order, plus an approximate total beat count for the rebuilt arc. |
+
+Pattern scope is the mechanism that prevents the output ballooning.
+
+**The four parts (replacing the previous six):**
+
+1. **What's wrong** — what the beat or range currently produces on both channels, and why that is wrong at this position. One or two paragraphs. Both character and listener tracks — never listener alone.
+2. **What's needed** — the required state described experientially, as something the writer can picture. Not framework vocabulary.
+3. **The constraint block** — five fields, exactly these: **Where** (beat position, or between which beats) · **Talia ends** (the state she must be in when the beat ends) · **Reader ends** (what the reader must be holding when the beat ends) · **Never** (the specific mistake this beat exists to avoid) · **Then free** (Pattern scope only — which beats convert with no rewrite).
+4. **Corpus evidence** — one losing script and one winning script, both tracks for each, never listener alone. Prose descriptions of listener state; do not cite thread counts for corpus scripts, as those were not recorded.
+
+The old Parts 1–4 (character produced / character needed / listener produced / listener needed) are compressed into new Parts 1–2. Old Part 5 (the fix) becomes the constraint block, which is stricter: it specifies what a beat must *achieve and avoid*, never what it says or depicts. Old Part 6 is retained as new Part 4.
+
+**STRUCTURAL ONLY — NO NEW BEAT CONTENT.** Unchanged and reaffirmed. The constraint-block format exists specifically to deliver depth without crossing into Mode 3: every field is a constraint, none is content. Writing an example line, sample dialogue, or a described moment is out of scope.
+
+**Study target — always name one** (resolves R4). Every failing arc gets a named winner template to study, including when no template matched cleanly: *"No exact match — study [Template] for the arc shape closest to what you're building."*
+
+**Script codes — always paired with a reason to read them.** Codes are retained (writers can look them up) but a bare `RCPI5956` is inert. Give code, CPI, and the one thing to look for.
+
+**Scope-sensitive opening (always the first line of every suggestion — before the four parts):**
 Based on FIX SCOPE from the verdict, open with exactly one of these three sentences:
 - If **BEAT-LEVEL**: *"Your arc concept is sound — the following specific beat requires adjustment."*
 - If **ARC-LEVEL**: *"Your story concept is salvageable, but this requires structural reorganization of [stage name] — not a single-beat fix. The following describes the section-level change needed."*
@@ -170,25 +208,43 @@ Based on FIX SCOPE from the verdict, open with exactly one of these three senten
 
 This opening line sets the writer's expectations before any technical content. A writer who reads "beat-level" knows they can iterate on what they have. A writer who reads "arc-level" knows they need to restructure. A writer who reads "concept-level" knows they need to start from a different idea. Never omit, never soften, never blend the buckets — the writer needs an unambiguous signal before reading the fix details.
 
-**Part 1 — Character track: what your beat produced and why it is wrong**
-What character state did this beat deliver — not the label, what it means for where the character is internally and what register she is now in. Why that state is wrong at this position: what it prevents downstream, what the base moment or the next stage requires that this state cannot deliver.
+*(The former Parts 1–6 are superseded by the four parts specified above. Retained here for provenance: Part 1 character-produced, Part 2 character-needed, Part 3 listener-produced, Part 4 listener-needed, Part 5 the fix, Part 6 corpus evidence. Parts 1–4 are now compressed into new Parts 1–2; Part 5 is now the constraint block; Part 6 is now Part 4.)*
 
-**Part 2 — Character track: what state is needed and why**
-What character state is required at this position. What it IS experientially — not just the label. Why it matters: what it enables downstream that the wrong state cannot.
+---
 
-**Part 3 — Listener track: what your beat produced and why it is wrong**
-What listener state did this beat deliver — what it means for how the listener is engaging with the arc. Why that state is wrong: what it does to the forward lean, what the merge moment requires that this listener state cannot deliver.
+### 4D. Output order (added 2026-08-18 — six sections, fixed)
 
-**Part 4 — Listener track: what state is needed and why**
-What listener state is required at this position. What it IS experientially. Why it matters at merge — what the base moment needs the listener to be holding for it to fire.
+**Two orders exist and must never be confused.** The tool's *working* order (pre-analysis R1–R4, then Steps 1/2/3) is internal scaffolding the writer never sees. The *output* order below is what gets written, and it is not the same sequence.
 
-**Part 5 — The fix**
-The structural change that delivers both correct states simultaneously. What beat type, what it achieves on character track and what it achieves on listener track. The mechanism — not just the principle but why this specific change works on both tracks at once.
+Writers read to answer three questions in order: **is it working**, **how big is the job**, **what exactly do I do**. Evidence comes after all three. The previous output ran evidence → diagnosis → verdict → fix, which is the reverse, and real writers reported information overload and could not tell what to fix.
 
-**Part 6 — Corpus evidence (both tracks, both scripts)**
-One failing script: what it did at this beat position, what character state resulted, what listener state resulted, CPI outcome.
-One winning script: what it did at the equivalent position, what character state resulted, what listener state resulted, CPI outcome.
-Both tracks shown for each script — never listener state only.
+| § | Section | Contains |
+|---|---|---|
+| **§0** | Before we start | Structural flags (Class A/B/C), or the explicit no-flags statement. Cap 4. No verdict, no fix. |
+| **§1** | Confirm the merge point | Detect → menu → confirm. **Hard gate** — no further output until the writer replies. |
+| **§2** | The verdict | Pass/Fail, fix scope, **what's working**, the numbered fix list with effort tags, the stage grid strip. One screen. |
+| **§3** | What to fix | Suggestions at Beat / Pattern / Stage scope, each with the constraint block. |
+| **§4** | Your beats, line by line | The 5-column table. Reference, not narrative. |
+| **§5** | Why | Arc flow, trajectory diagnosis, detailed stage grid, template match, failure match, merge arrival state. |
+
+The beat table sits **below** the fixes deliberately: a writer does not need a table to understand "Talia is absent from beats 3–14" — they wrote the beats.
+
+**Stage grid labels (writer-facing).** Always four stages; row one varies by whether a PS was submitted. Rows are **Talia** and **The reader**. Ticks and crosses retained — the objectivity is the clearest signal in the output.
+
+| Internal name | Writer sees |
+|---|---|
+| PS exit **or** cold start | How the reader arrives |
+| Opening Exit | What your opening beats set up |
+| Midpoint Exit | What your middle beats set up |
+| Merge Arrival | What hands off into the base story |
+
+The "Needed" column must be written as an experience the writer can picture — *"the reader feels her ordinary day of survival, flat and resigned"* — never as framework vocabulary such as "chronic endurance mode." One "why this matters" line per stage, not per row.
+
+### 4E. Writer-facing language (added 2026-08-18)
+
+Internal machinery was shipping to writers in 5 of 8 reviewed outputs. **Never show the writer:** step labels (`R1`–`R4`, `Step 1`, `Sub-step 2A/2B`, `Check 1`); knowledge base file names; snake_case signature labels as bare names; process narration ("Let me read…", "Searched project for…", "Loaded tools", "Viewed a file"); a closing file inventory with line counts; or uncertainty about the tool's own taxonomy. Output begins at §0 — the first character the writer sees is the first line of §0.
+
+**CONFIDENCE RULE.** One label per pattern — **Confirmed** (multiple scripts; cite count and CPI band), **Provisional** (one script), **Theoretical** (zero confirming scripts) — stated once in the same sentence as the pattern name and never contradicted elsewhere in the output. One reviewed output headlined a signature as "CONFIRMED MATCH" and described the same signature as theoretical three paragraphs later. For Provisional and Theoretical, append the qualifier once: *"The trajectory problem diagnosed above is definitive regardless — the pattern name is the less certain part."*
 
 ---
 
@@ -1271,7 +1327,7 @@ The character state channel and listener state channel are tracked independently
 - **ARC-LEVEL signal**: Both channels are on track through at least one stage boundary, then both fail from a specific beat forward — a multi-beat section is producing the wrong trajectory. Restructuring that section (moving it, compressing it, removing it) is the intervention, not fixing one beat.
 - **BEAT-LEVEL signal**: One channel fails at a specific identifiable beat while the other is on track, OR both channels fail at a single beat that is clearly localized. A targeted adjustment to 1–3 beats resolves the trajectory.
 
-FIX SCOPE from Sub-step 2A is a diagnostic signal. When a failure signature is matched in Sub-step 2B, the signature's own FIX SCOPE classification is authoritative and overrides the 2A signal if they differ.
+**Superseded 2026-08-18.** This previously read: *"FIX SCOPE from Sub-step 2A is a diagnostic signal. When a failure signature is matched in Sub-step 2B, the signature's own FIX SCOPE classification is authoritative and overrides the 2A signal if they differ."* That rule was resolved inconsistently in practice and is replaced by the **counting test** in Section 4B: fix scope counts the beats the writer must CHANGE, never the beats displaying the symptom. When the 2A reading and a matched signature's stored scope disagree, re-apply the counting test rather than deferring to either; state the derived scope and note the divergence in one clause.
 
 ---
 

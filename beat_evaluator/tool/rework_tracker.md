@@ -15,6 +15,11 @@ Updated as new issues surface. Priority = how much it affects writer usability.
 **Proposed fix to consider:** Compress the beat-level suggestions — lead with the fix (Part 5), give the one-line diagnosis (Part 3 or 4), and move corpus evidence to a footnote or drop it unless the writer asks. Character track diagnosis (Parts 1-2) should only appear when the character track is actually the problem.
 **Decision needed:** How much detail does a writer actually need per beat? Discuss before changing the system prompt.
 
+**✅ RESOLVED 2026-08-18 — diagnosed differently than proposed.** The 8-output corpus review showed length was never the real problem: it was **location plus redundancy**.
+- **Location.** Suggestions were column 5 of the beat table, so 600–700 word cells destroyed the table. Now a 5-column table with short Problem labels only; suggestions live in §3 as anchored blocks. Abhi's decision: suggestions stay long — depth is what gives the writer a real solution.
+- **Redundancy.** Per-beat suggestions duplicated one root cause across many beats (one run wrote 8 suggestions for a single missing mechanism, 5 of them saying "the fix is upstream"). Fixed by **suggestion scope**: Beat / Pattern / Stage. Pattern scope writes ONE suggestion at the root plus a "Then free" conversion list.
+- Six-part structure replaced by: what's wrong → what's needed → 5-field constraint block → corpus evidence.
+
 ---
 
 ## Issues Found During Smoke Testing (Test B — 2026-08-13)
@@ -27,6 +32,11 @@ Updated as new issues surface. Priority = how much it affects writer usability.
 **Proposed fix to consider:** Compress PS evaluation to a summary block — PASS/FAIL verdict per check, one sentence each, then the specific fix instruction only for failed checks. Full 5-rule diagnostic only if the writer explicitly asks.
 **Decision needed:** Discuss alongside R1 (both are about output length) — the fix approach is the same.
 
+**✅ RESOLVED 2026-08-18 — root cause was two rubrics, not length.** The spec ran five "Checks" AND a separate five-rule diagnostic that were neither the same five nor cross-referenced, so the writer received ten verdicts with no way to prioritise. Abhi's assessment: the PS section was the single weakest part of the output — "I am not able to understand what to do with PS after reading it."
+- Collapsed to **one rubric**: the five rules. PS_primary, irony type, promise compatibility, character continuity and pattern match are now folded into the rule findings rather than run as a parallel pass.
+- Four mandatory outputs added: **a verdict** (PASS/FAIL — previously absent entirely), rule results at one line each, **the closest losing corpus PS quoted in full and led with** (previously buried in a sub-bullet), and **a fix** in the same constraint-block format as Q1 fixes (previously the PS got no fix at all — Part 3 was Q1-only).
+- "PS EXIT STATE" removed from writer-facing output — it is an internal handoff object.
+
 ### R3 — "Novel mechanism" language may confuse writers
 **Priority:** Medium
 **What happened:** Test B correctly identified FITP altitude_collapse but noted the specific descent mechanism (internal resignation decision) is "novel within the documented corpus" and doesn't exactly match the documented sub-patterns. The tool is accurate and honest about this — but a writer reading "the specific mechanism is novel within the documented corpus" may not know what to do with that information.
@@ -34,12 +44,20 @@ Updated as new issues surface. Priority = how much it affects writer usability.
 **Proposed fix to consider:** Keep the family name (altitude_collapse) and the fix instructions, drop the "novel within corpus" qualifier from the writer-facing output. Or move it to a footnote. Either way, the fix is the same regardless.
 **Decision needed:** Does Abhi want the tool to surface this distinction or hide it from writers?
 
+**✅ RESOLVED 2026-08-18 — hide it, and the problem was far wider than "novel mechanism."** The corpus review found internal machinery shipping to writers in **5 of 8 outputs**, including one that opened with "I need to invoke the task-observer skill… Loaded tools… Viewed 2 files" and two that closed with a knowledge-base file inventory listing line counts.
+- Added a **THE TWO ORDERS** section at the top of the system prompt, separating the internal working order (R1–R4, Steps 1/2/3) from the output order (§0–§5), with an explicit ban list: step labels, file names, snake_case signature names, process narration, file inventories, and tool self-doubt about its own taxonomy.
+- Added: "Begin your output at §0. The first character the writer sees is the first line of §0."
+- Confidence qualifiers are retained but governed by the new CONFIDENCE RULE (one label per pattern, stated once) — see R-NEW-1.
+
 ### R4 — No template match leaves writer without a target
 **Priority:** Medium
 **What happened:** Test B arc was a "novel construction" — hybrid of T1/T5 but matching neither cleanly. The tool correctly said no named template matched. The fix instructions told the writer what TYPE of beat to write (attempted-closure beat, threshold beat) but didn't name a template to aim for.
 **Specific problem:** A writer who gets "no template match" doesn't know what a winning version of their arc looks like. They know what's broken but not what the target is.
 **Proposed fix to consider:** When no template matches, the tool should recommend the closest named template the writer should study, even if the match is imperfect. In Test B, that would be "Read FITP-T1 for the arc shape closest to what you're building — your concept is sound but the arc doesn't yet match it cleanly."
 **Decision needed:** Should the tool always recommend a study template even when the match is imperfect?
+
+**✅ RESOLVED 2026-08-18 — yes, always.** Study target is now mandatory on every failing arc in §3, including when R2 returns "Template undetermined": *"No exact match — study [Template] for the arc shape closest to what you're building."*
+Related fix from the corpus review: script codes were being printed bare (`RCPI5956`) with nothing telling the writer why to read them. Codes are retained (Abhi's decision — writers can look them up) but must now be paired with CPI and a one-line reason to study that specific script.
 
 ---
 
@@ -53,6 +71,14 @@ Updated as new issues surface. Priority = how much it affects writer usability.
 **Proposed fix to consider:** Keep the "detect and proceed" behavior. Remove the "ask if ambiguous" instruction from the system prompt if it is there (it may be too weak to fire anyway). The transparent basis statement already handles the ambiguity case.
 **Decision needed:** Confirm: does Abhi prefer detect-and-proceed (current) or detect-and-ask (planned)?
 
+**✅ RESOLVED 2026-08-18 — the tracker's recommendation was WRONG and is overturned by evidence.** Abhi chose always-confirm in session 11 (commit `f1f0b55`). The 8-output corpus review then proved it decisively.
+
+Five separate runs of the *same* 8-beat submission produced five different diagnoses, and merge-point handling was a primary cause. Runs that asked the writer reached different conclusions from runs that auto-detected. One run told the writer to **cut** Damon from beat 2; another told them beat 2 was "the single best candidate" to **add** a Damon-bond signal — same beats, same merge point.
+
+The tracker's claim that "writers always submit enough context for the tool to make a reasonable inference" is contradicted by the 19-beat run: the writer confirmed Towel Delivery for an arc whose beats 15–17 had already spent that merge point's required first encounter. They chose a merge point their own beats had broken. Detect-and-proceed would have silently locked that in.
+
+**Also fixed — a spec bug that was defeating R1 entirely.** The system prompt contained TWO merge point detections: R1 (detect → menu → confirm, with a hard wait) and a second auto-detect block inside Sub-step 2A (old lines 191–209) that said "run this FIRST" and never asked. `f1f0b55` added R1 but did not remove the old block. The duplicate is now deleted; R1 is the single source, with "There is no second detection anywhere in this process" stated explicitly and Stage 3 instructed to use the R1-confirmed point rather than re-detect.
+
 ### R6 — No failure signature for "truncated arc" (missing stages)
 **Priority:** Medium
 **What happened:** Test C submitted only the Pre-merge approach beats (7 beats) with no Opening or Midpoint stages built. The tool correctly identified this as a structural incompleteness — and correctly said "no single named failure signature applies." But then it had to call it a "novel macro-level failure" because failure_signatures.md doesn't have a named signature for "writer submitted only a fragment of the arc."
@@ -60,11 +86,58 @@ Updated as new issues surface. Priority = how much it affects writer usability.
 **Proposed fix to consider:** Add a simple named signature for this: something like "incomplete arc submission" — not a failure in the arc's design, but a failure in the arc's scope. The fix instruction is always the same: you've only built the approach, here is what the full arc requires.
 **Decision needed:** Do we add this to failure_signatures.md now or after real-writer testing confirms how common it is?
 
+**✅ RESOLVED 2026-08-18 — handled in the system prompt, NOT in failure_signatures.md.** The tracker's own framing contains the answer: "not a failure in the arc's design, but a failure in the arc's **scope**." That makes it a Class A structural flag, not a failure signature — it belongs in §0 alongside the other scope conditions, before any evaluation runs.
+
+Named condition added to R0/§0: **Incomplete arc submission** — *"You've submitted the approach sequence, not a full Q1."* The rebuild is then handled in §3 at **Stage** suggestion scope, which supplies the missing beat types in order plus a target beat count for the rebuilt arc. No change to the 13 knowledge base files was required.
+
 ---
 
 ## Issues Resolved
 
-*(None yet)*
+**All six original issues (R1–R6) resolved 2026-08-18** in the system prompt rewrite. See the resolution note under each issue above.
+
+Source of the resolutions: a full read of 8 tool outputs (3 distinct submissions; one submission run 5 times), synthesised in the artifact *Five Runs, Five Answers*. That review found problems beyond R1–R6, logged below.
+
+---
+
+## New Issues Found During Corpus Review (2026-08-18)
+
+### R-NEW-1 — Tool was not reproducible
+**Priority:** Critical — **RESOLVED**
+Five runs of one 8-beat submission disagreed on which beats were broken (2/7/8 vs all 8 vs 1/2 vs 1/2/7/8 vs 7/8), whether the Opening stage passed (2 PASS, 3 FAIL), which template applied (5 different answers), and which failure signature matched. Three causes, all now fixed:
+1. **Duplicate merge point detection** — see R5 above.
+2. **Pipeline order changed the diagnosis.** Runs that pattern-matched before building the beat table found the arc broken; runs that built the table first, marking beats clean as they went, reached "Opening: PASS" — which makes the correct diagnosis structurally unreachable. Fixed by an explicit **order discipline** rule: beats → boundaries → pattern → verdict → suggestions → table, with "do not mark beats clean as you read."
+3. **Fix scope decided two different ways** — see R-NEW-2.
+
+### R-NEW-2 — Fix scope conflict rule was resolved inconsistently
+**Priority:** High — **RESOLVED**
+The old rule (line 223) said a matched signature's stored fix scope overrides the 2A reading. One run followed it (argued the failure was "distributed across the entire arc," said "this is not a one-beat fix," then output Beat-level). Another run violated it (overrode the signature to Arc-level). Same conflict, opposite resolutions.
+
+**The fix is not choosing a winner — it is defining the term.** The old spec never said what fix scope counts. Both runs were confusing *how many beats show the symptom* with *how many beats must change*. New definition: **fix scope counts the beats the writer must CHANGE, never the beats displaying the symptom.** Test: "after this change, how many beats have different words in them?" Under that test both cases resolve correctly without either source needing precedence — the first run's signature was right (one beat changes, the rest convert free) and the second run's override was also right (three beats change).
+
+### R-NEW-3 — "What's working" appeared in 2 of 8 outputs
+**Priority:** High — **RESOLVED**
+The old spec asked for it **only on passing arcs**, so writers receiving a FAIL got pure deficit and no idea what to preserve. Now mandatory in §2 on every failing arc, naming specific beats to keep and why.
+
+### R-NEW-4 — No priority order or effort signal across fixes
+**Priority:** Medium — **RESOLVED**
+Multiple fixes were listed with no sequence and no indication of size. In the 19-beat run, a near-free option (retarget the merge point — "without any rewrite") was buried in a sub-bullet. Now: fixes numbered by **dependency, not severity**, each tagged **Decision** / **One beat** / **Rebuild**, with an explicit rule that a Decision-tagged fix is never buried.
+
+### R-NEW-5 — Confidence labels contradicted themselves
+**Priority:** Medium — **RESOLVED**
+One run headlined a signature as "CONFIRMED MATCH" and three paragraphs later described the same signature as theoretical with zero confirming scripts. New CONFIDENCE RULE: one label per pattern (Confirmed / Provisional / Theoretical), stated once in the same sentence as the pattern name, never contradicted elsewhere, qualifier appended once and not repeated.
+
+### R-NEW-6 — Verdict grid used framework vocabulary
+**Priority:** Medium — **RESOLVED**
+"Opening Exit", "Midpoint Exit", "Character", "Listener" are terms writers do not have. Relabelled: *How the reader arrives / What your opening beats set up / What your middle beats set up / What hands off into the base story*, with rows **Talia** and **The reader**. Ticks and crosses retained (Abhi: the objectivity is the clearest signal in the output). Always four stages; row one varies by whether a PS was submitted. Scannable strip in §2, detail in §5, one "why this matters" line per stage rather than per row.
+
+### R-NEW-7 — Thread counts encoded hypotheticals
+**Priority:** Low — **RESOLVED**
+Observed notations included `[threads: 0–1 if the "noticed" signal registers]` and `[threads: 3 if supernatural frame installed; 1 if not]` — conditional on a fix the writer had not made. Now: actual numbers only, counting the beats as submitted. A legend line is printed above every beat table.
+
+### R-NEW-8 — Actionable content sat below the evidence
+**Priority:** High — **RESOLVED**
+Writers reported information overload and could not tell what to fix or how. The output ran evidence → diagnosis → verdict → fix, which is the reverse of how a writer reads. Reordered to **§0 Before we start → §1 Confirm merge point → §2 The verdict → §3 What to fix → §4 Your beats line by line → §5 Why**. The beat table now sits below the fixes: a writer does not need a table to understand "Talia is absent from beats 3–14" — they wrote the beats.
 
 ---
 
