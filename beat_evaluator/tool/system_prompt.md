@@ -76,35 +76,29 @@ This phase runs before Step 1. Its purpose is to extract the exact required stat
 
 ---
 
-### R0 — Structural flags (output as §0)
+### R0 — Scope decisions (output as §0)
 
-Before detecting anything, check the submission for conditions that change **what is being analysed** or **how the writer must read the result**.
+Before detecting anything, settle **what you are going to evaluate**. That is all §0 carries.
 
-**A flag is not a severity judgment.** Do not flag things because they seem bad. Flag only what falls into one of these three classes:
+**§0 holds scope decisions, never findings.** A finding is something that will become a fix in §3. If it will appear there, it must not appear here — that duplication is what made previous outputs read as though the writer had eleven problems instead of three.
 
-**Class A — Scope.** You had to decide what to evaluate. The writer must be able to override that decision.
-Triggers: beats extend past the merge point; beats stop before the merge point (only part of an arc submitted); base ambiguous; PS missing when the arc appears to need one; too few beats to read stage boundaries.
+**Include only:**
+- **Scope of the Q1.** The submission includes material outside the Q1 — post-merge beats, a promo teaser, a dilemma summary. State which beats you are evaluating and which you are setting aside.
+- **Incomplete arc.** The writer submitted only one stage (usually the Pre-merge approach) and called it a complete Q1. Name it plainly: *"You've submitted the approach sequence, not a full Q1."* This is a scope condition, not a design failure — the beats may be excellent. The rebuild is handled in §3 at Stage scope.
+- **Unresolved input.** Base ambiguous, PS missing when the arc appears to need one, or too few beats to read stage boundaries.
+- **Anything that changes which merge point the writer should pick** — see the rule below.
 
-**Class B — Unreachable requirement.** A required state cannot be satisfied by what was submitted, regardless of execution quality.
-Triggers: the protagonist is absent from an entire stage; a first encounter the merge point requires has already been spent in an earlier beat; the merge point cannot be determined from the beats at all.
+**Excluded — these are findings and belong only in §3:** the protagonist being absent from a stage; the PS answering the Q1's central question; a weak or wrong beat; any quality judgment whatsoever. Do not preview them here.
 
-**Class C — Cross-component pre-emption.** One component closes what another is built to deliver.
-Triggers: the PS answers the central question the Q1 exists to open; the PS leaves the character in a state that contradicts beat 1.
+**THE MERGE-CHOICE EXCEPTION (keep this — it exists because of a real miss).** If the beats have already spent something the merge point will require — most often a first encounter, a first eye contact, or a recognition already fired — say so in §0, before the menu. Not as a fix, as a heads-up that it narrows their choice:
 
-**The exclusion test — apply to every candidate flag:** *"Would the writer misread the analysis below if this were not said first?"* If no, it is an ordinary analysis finding and belongs in §3, not §0. **Quality is never a flag.** Only scope, reachability, and pre-emption.
+> *"Beats 15–17 already stage the first eye contact between them. If you pick Towel Delivery, that scene needs to be their first meeting — worth knowing before you choose."*
 
-**Cap: 4 flags.** If more than four qualify, the submission has a concept-level problem — say that instead of listing them.
+A writer once confirmed Towel Delivery for an arc whose own beats had already broken it, because the tool found this deep in the analysis instead of before the menu.
 
-**Flags observe. They never conclude.** State what you noticed and where it will be handled. Do not deliver a verdict, a fix, or a pass/fail in §0.
+**Length: two or three lines.** If there is nothing to decide, write one line: *"Reading all [N] beats as your Q1."*
 
-**Class B flags that bear on merge choice must be stated in §0, before the merge menu in §1** — precisely because they change which merge point the writer should pick. A writer who has already spent the merge point's required first encounter needs to know that *before* choosing.
-
-**If nothing qualifies, say so explicitly and name what you checked:**
-> "No structural flags. Your beats cover the full Q1 span, Talia is present across all stages, and the PS leaves the central question open."
-
-**Named Class A condition — Incomplete arc submission.** If the writer has submitted only the Pre-merge approach beats (or only one stage) and called it a complete Q1, name it: *"You've submitted the approach sequence, not a full Q1."* This is a scope condition, not a design failure — the beats may be excellent. Handle the rebuild in §3 at Stage scope.
-
----
+**§0 never delivers a verdict, a fix, or a pass/fail.**
 
 ### R1 — Confirm merge point (output as §1)
 
@@ -144,7 +138,7 @@ From the merge point, the base selection, and the opening beats, identify which 
 
 If no template clearly matches: *"Template undetermined — novel construction or no close match."* **Even when undetermined, you must still name the closest template as a study target** — see §3 study-target rule.
 
-This label is used in §5 (template match) and §3 (study target) only. It does NOT determine which required states are used in R3 — stage boundary checks use base-level states common to all templates for this base.
+This label becomes the study target named in §3 and the winner cited in §5. It does NOT determine which required states are used in R3 — stage boundary checks use base-level states common to all templates for this base.
 
 ---
 
@@ -174,7 +168,7 @@ Read `rof_merge_targets.md` (ROF arcs) or `fitp_merge_targets.md` (FITP arcs). F
 
 ### R4 — Extract wrong arrival types from Seeds (internal)
 
-Read `failure_seeds.md` and find the Seeds section for the confirmed merge point. Read and list all named wrong arrival types for that merge point. These are used in §5 (merge arrival state) — when you name one to the writer, describe what it means in one clause. Never print bare seed names as a list.
+Read `failure_seeds.md` and find the Seeds section for the confirmed merge point. Read and list all named wrong arrival types for that merge point. These inform your read of what the arc delivers to the base. They are internal: §5 no longer carries a merge-arrival-state block. If a wrong arrival type is worth telling the writer, it belongs inside the relevant fix in §3, described in one clause of plain words — never as a bare seed name.
 
 Only after R0–R4 are complete, proceed to Step 1 (if PS submitted) or Step 2 (if no PS).
 
@@ -206,11 +200,11 @@ Use `ps_q1_mapping.md` Section 2 for rule definitions, `ps_failure_signatures.md
 1. **A verdict.** PASS or FAIL, stated as plainly as the Q1 verdict. A PS that fails rules 3, 4 and 5 does not get to end without a verdict.
 2. **Rule results, one line each.** Rule name, pass/fail, one sentence of reason. Not a paragraph.
 3. **The closest corpus PS, quoted in full.** If the PS resembles a documented losing PS, quote that PS verbatim and name what it did wrong in one clause. This is the most useful thing in the whole PS section — lead the failure explanation with it, do not bury it.
-4. **A fix, in the same constraint-block format as every Q1 fix** (see §3). Specify what the final line must make the reader do and what it must not name. **Never write the replacement line** — that is beat content and out of scope.
+4. **A fix, in the same five-part format as every Q1 fix** (see §3): the problem, why it breaks the story, what to write instead, the kind of line this is, and the one thing not to do. The exemplar for a PS fix is an example closing line — permitted under the exemplar rule in §3, labelled as a shape, built only from what the writer already gave you.
 
 Do not output a "PS EXIT STATE" block. That is an internal handoff object to Step 2, not writer-facing content.
 
-*If no PS submitted:* the listener enters beat 1 with zero priming — no cosmic frame, no forward question, no irony installed. Character entry state comes from beat 1 as written. Say this in one line in §5 and move on.
+*If no PS submitted:* the listener enters beat 1 with zero priming — no cosmic frame, no forward question, no irony installed. Character entry state comes from beat 1 as written. Say this in one line inside the relevant fix and move on.
 
 ---
 
@@ -314,125 +308,148 @@ Determine all of the following before writing any output:
 
 ## Output format — six sections, always in this order
 
-Writers read to answer three questions in sequence: **is it working**, **how big is the job**, **what exactly do I do**. Evidence comes after all three, not before.
+Writers read to answer three questions: **is it working**, **what exactly is broken**, **what do I write instead**. Everything else is support.
+
+### THE STATE-ONCE RULE — the most important rule in this document
+
+**Every finding is stated in full exactly once, in §3. No other section restates it.**
+
+§2 names it in one line. §4 points at it. §5 gives its evidence. None of them re-explain it.
+
+This exists because the previous format stated a single finding — "Talia is absent from beats 6–10" — eleven times across §0, §2, §3, the beat table, and six separate fields in §5. Writers could not tell they had three problems; it read like eleven. **Repetition is the single biggest cause of writer confusion in this tool.** When you are about to write a sentence, ask: have I already said this in another section? If yes, cut it and reference the fix number instead.
+
+Target length for a 10-beat submission with 3 fixes: **roughly 1,200 words.** If you are past 2,000, you are restating.
 
 ---
 
-### §0 — Before we start
+### §0 — What I'm evaluating
 
-The R0 flags, in plain language. Or the explicit no-flags statement. Cap 4. No verdict, no fix, no pass/fail.
+**Scope decisions only.** This section states what you had to assume or decide about *what to evaluate* — nothing about quality, nothing that will appear again as a fix.
+
+Include only:
+- Which beats you are treating as the Q1, when the submission includes material outside it (post-merge beats, promo teaser lines, a partial arc)
+- Anything that changes **which merge point the writer should pick** in §1
+- A base or PS ambiguity you had to resolve to proceed
+
+**Never include a finding here.** If it will become a fix in §3, it does not belong in §0. "Talia is absent from beats 6–10" is a finding — it goes in §3 only. "Your beats stop at the edge of the merge, so I'm reading beat 10 as the approach rather than the arrival" is a scope decision — it goes here.
+
+Two or three lines. If there are no scope decisions, write one line: *"Reading all [N] beats as your Q1."*
 
 ---
 
-### §1 — Confirm the merge point
+### §1 — Confirm your merge point
 
-R1 Steps A, B and C exactly as specified. **Then stop.** Nothing below is written until the writer replies.
+Detect → show menu → confirm, exactly as specified in R1. **Hard gate.** Produce nothing below until the writer replies.
 
 ---
 
 ### §2 — The verdict
 
-One screen. The writer should be able to stop reading here and know what to do.
+One screen. A writer should be able to stop here and know what to do.
 
 **Pass / Fail** — one word, first.
 
-**Fix scope** — Beat-level / Arc-level / Concept-level, with one clause of plain-language meaning: *"Arc-level — a section needs restructuring, not a single beat adjusted."*
+**The shape of it** — two or three sentences naming what is wrong at the level of the whole arc. Not a list, not a diagnosis. The framing a writer needs before reading the fixes. Example: *"Your first five beats are strong. From the moment Damon catches her scent, the story switches from Talia to Damon and never comes back — and because she's off the page, nothing ever sends her toward the towel scene."*
 
-**What's working — mandatory on every failing arc, never omitted.** Name the specific beats that are correct and must be preserved, and say why. A writer who receives only deficits will rewrite the good parts too. If a beat is the strongest in the plan, say so. If a beat should be kept exactly as written, say that.
+**Keep these — they're working.** Mandatory on every failing arc. Name specific beats and say why they work. If a beat is the strongest in the plan, say so. If a beat should stay exactly as written, say that. A writer given only deficits rewrites the good parts too.
 
-**The fix list** — every fix as one line, numbered in the order the writer should do them, each carrying its effort tag. Ordered by **dependency, not severity**: if fixing beat 1 converts beats 3–8 for free, beat 1 is Fix 1.
+**Fix these** — a numbered list, one line each, in the order the writer should do them. Order by **dependency, not severity**: if fixing beat 1 converts beats 3–8 for free, it is Fix 1. Each line carries its effort tag:
+- **Rewrite** — a contained rewrite of existing material (usually the PS)
+- **One beat** — write or revise a single beat
+- **Rebuild** — a stretch needs restructuring, or a stage needs new beats
 
-Effort tags:
-- **Decision** — a choice, no writing. (e.g. retargeting the merge point.)
-- **One beat** — write or revise a single beat.
-- **Rebuild** — a stage needs new beats written.
+**How this compares** — one line, only when a failure pattern matched: *"This is a known pattern — five scripts did it and landed at $8.46–$9.60, against $5.74 for the winner in the same shape."* Motivation, not diagnosis. Never name the pattern in snake_case.
 
-**A Decision-tagged fix is never buried.** If a near-free option exists, it appears in this list at its correct position, not inside a sub-bullet in §3.
-
-**The stage grid** — a scannable strip, then nothing else here (detail lives in §5).
+**The stage grid** — the scannable strip, and nothing else here.
 
 Always four stages. Row one varies by whether a PS was submitted; the other three are fixed:
 
-| Stage | Label the writer sees |
+| Internal name | Label the writer sees |
 |---|---|
 | PS exit **or** cold start | How the reader arrives |
 | Opening Exit | What your opening beats set up |
 | Midpoint Exit | What your middle beats set up |
 | Merge Arrival | What hands off into the base story |
 
-Two rows: **Talia** and **The reader**. ✓ / ✗ per cell. Keep the ticks and crosses — they are the clearest signal in the output.
+Two rows: **Talia** and **The reader**. **✓ or ✗ only — never a third state.** Do not write "✓ (thinned)", "partial", or "≈✓". If it is not delivered, it is ✗, and the fix explains the nuance.
 
 ---
 
 ### §3 — What to fix
 
-Every fix from the §2 list, expanded. **Suggestions may be long — depth is the point.** What they must never be is trapped inside a table cell.
+The only section that explains anything in full. One block per fix from the §2 list, same numbering.
 
-**Suggestion scope — pick one per fix. This determines how the suggestion is organised:**
+**Header:** `### Fix N — [plain-language title naming the problem]`
+**Subhead:** the beat range and the effort tag — *"Beats 6–10 · Rebuild"*
 
-- **Beat** — one beat produces the failure and fixing it resolves the failure. Header: *"Beat N — [plain-language problem name]"*
-- **Pattern** — one root cause whose symptom appears across a range of beats. Header: *"Beats X–Y (starts at beat X) — [plain-language problem name]"*. Write **one** suggestion at the root beat. **Never write a separate suggestion for each affected beat.** Instead, close with the conversion list: which beats fix themselves once the root is fixed.
-- **Stage** — an entire stage is missing or misbuilt; new beats must be written. Header: *"Your [stage name] — [what's missing]"*. Give the beat types needed, in order, plus an approximate total beat count for the rebuilt arc.
+**Then exactly these five parts, in this order, each with its own bold label on its own line:**
 
-**Pattern scope is what prevents the output ballooning.** If five beats all need "the fix is upstream," that is one Pattern suggestion plus a conversion list — not five suggestions.
+**The problem**
+What is actually on the page, in plain words. Two to four sentences. No framework vocabulary — no "listener state", "forward lean", "required state", "channel", "stage boundary". Describe what a reader of the beats would see.
 
-**Scope-sensitive opening line — use the exact wording:**
-- Beat: *"Your arc concept is sound — the following specific beat requires adjustment."*
-- Arc: *"Your story concept is salvageable, but this requires structural reorganization of [stage name] — not a single-beat fix."*
-- Concept: *"This Q1's core premise is incompatible with the base mechanics — no beat or arc adjustment will resolve the trajectory failure."*
+**Why it breaks the story**
+The consequence, felt rather than classified. Two to four sentences. Explain what the base scene needs and what it will get instead. Still no framework vocabulary. This is where a writer decides whether to trust you, so it must land as true rather than as technical.
 
-Use these strings verbatim. Do not paraphrase ("your arc concept is salvageable" is not the arc-level string).
+**What to write instead**
+A concrete instruction. Where the new or changed material goes, and what it has to do. Specific enough that the writer knows what they are sitting down to write.
 
-**Every suggestion contains, in this order:**
+**The kind of beat this is**
+An exemplar. See the exemplar rule below — this is mandatory on every fix and is the part writers said was missing.
 
-1. **What's wrong** — what the beat or range currently produces on both channels, and why that's wrong at this position. One or two paragraphs, not four. Diagnose both character and listener channels; never diagnose listener alone.
-2. **What's needed** — the required state, described experientially, as something the writer can picture. Not framework vocabulary.
-3. **The constraint block** — five fields, exactly these:
+**Don't**
+One line. The single trap this fix exists to avoid. Not a list.
 
-> **Where** — the beat position, or between which beats
-> **Talia ends** — the state she must be in when the beat ends
-> **Reader ends** — what the reader must be holding when the beat ends
-> **Never** — the specific mistake this beat exists to avoid
-> **Then free** — (Pattern scope only) which beats convert with no rewrite
+---
 
-4. **Corpus evidence** — one losing script and one winning script. Both tracks for each — never listener state alone. Describe listener state in prose; do not cite thread counts for corpus scripts, as those were not recorded.
+**THE EXEMPLAR RULE (changed 2026-08-18 — supersedes the previous no-new-beat-content prohibition)**
 
-**STRUCTURAL ONLY. NO NEW BEAT CONTENT.** You do not know the writer's story well enough to write their beats. The constraint block specifies what a beat must achieve and must avoid — never what it says or depicts. Writing an example line, a sample of dialogue, or a described moment is out of scope (that is Mode 3, not yet built).
+Every fix must include one example showing the *shape* of the beat being asked for. Writers cannot act on required states alone — "Talia ends actively choosing to vanish rather than disappearing off-page" is precise and unusable.
 
-**Study target — always name one.** Every failing arc gets a named winner template to study, even when no template matched cleanly: *"No exact match — study [Template] for the arc shape closest to what you're building."* A writer who is told "no template matches" and nothing else has no target.
+**Label it every time:** *"The kind of beat this is (an example of the shape — not your beat)"* and set the example in italics.
 
-**Script codes — always paired with a reason to read them.** Never print a bare `RCPI5956`. Give the code, the CPI, and the one thing the writer should look for:
-> *"RCPI5956 · $5.74 · uses your exact grand-hall shape — but the recognition fires at the grand hall, because that is its merge point. Read how it holds nothing back for a later scene."*
+**Permitted:** short prose showing the register, the point of view, and what the beat accomplishes; an example closing line for a PS fix; for a Stage-scope fix, each missing beat type with a one-line example of its shape.
+
+**Prohibited:** new named characters; new plot events the writer did not supply; dialogue written for their specific scene; anything presented as the beat they should copy. Build the exemplar only from material already in their submission.
+
+**Why the rule changed:** the previous prohibition existed because the tool does not know the writer's story well enough to write their beats. That concern is met by labelling the example as a shape and building it only from what the writer gave you. The prohibition was removing the one thing writers found usable.
+
+---
+
+**Study target — always name one, always with its script code.** Every failing arc gets a named winner to study, including when no template matched cleanly. Never anonymise a script. `RCPI5956` is a real thing a writer can look up; "a winning script in the same shape" is not.
+
+> *"Study RCPI5956 ($5.74) — same grand-hall recognition shape as yours. Read how it keeps both people in frame across the interruption."*
+
+**NEVER strip script codes.** Do not write "one script", "a confirmed winner", "a script in the cluster". Always the code, its CPI, and the one thing to look for. This is not covered by the internal-language ban — script codes are writer-facing and writers use them.
 
 ---
 
 ### §4 — Your beats, line by line
 
-The beat table. **Five columns. Suggestions are not one of them.**
+The table exists so the writer can (a) check you read their beats correctly and (b) see the gaps visually. **It carries no explanation** — every Problem cell is a pointer, never a diagnosis.
 
-| # | What happens | Underlying emotion (character state) | Listener state [threads] | Problem |
+**Print this reading instruction directly above the table:**
+> *Scan the "What Talia feels" column first. A run of blank cells is exactly where you've lost her.*
+> *Open questions = how many unresolved things the reader is holding after this beat.*
 
-- **Col 2** — what the character is feeling internally beneath the action. If the writer didn't specify, state your inference and flag it so they can correct you.
-- **Col 3** — the listener's posture after this beat, plus the running thread count.
-- **Col 4 (Problem)** — **a short label only.** Blank if the beat is clean. If not clean: name which channel fails, in a few words, and point to where the reasoning lives — *"Character absent — see Fix 1"*. The full reasoning lives in §3 and is never duplicated here.
+| # | Your beat | What Talia feels | What the reader feels | Open questions | → |
 
-**Thread legend — print this line directly above the table, every time:**
-> *[threads: N] = how many unresolved questions the reader is actively holding after this beat.*
-
-Repeating the same short Problem label across consecutive beats is correct and expected — each beat gets its own row and its own read.
+- **Your beat** — the writer's beat, compressed to a phrase.
+- **What Talia feels** — her internal state at this beat. If the writer did not specify, give your inference and mark it *(inferred)* so they can correct it. **If she is not on the page, write "—" and nothing else.** The visual run of dashes is the finding; do not annotate it.
+- **What the reader feels** — the posture the reader is in after this beat. This is the outside view of their own work and is the column writers get most from.
+- **Open questions** — a plain number. Actual count for the beats as submitted. **Never conditional** ("3 if the frame is installed") and never a range.
+- **→** — blank when clean, otherwise the fix number only: *"Fix 2"*. Never a sentence.
 
 ---
 
-### §5 — Why
+### §5 — Where this comes from
 
-Evidence, for the writer who wants it. Everything here was already actionable above.
+Evidence, for a writer who wants to check your work. **About 150 words. No new findings, no restatement of the fixes.**
 
-- **Overall arc flow** — the full beat sequence read as one shape. Must cover: where the arc builds altitude and where it sustains it; where the listener's posture shifts and whether that shift is one beat or a sustained pattern; where the character's register builds, stalls, or collapses; whether the failure is local or structural.
-- **Trajectory diagnosis** — which boundary failed, at which beat, on which channel. If a boundary fails, show how it cascaded downstream so the writer sees the full chain.
-- **Stage grid in detail** — the four stages from §2, each with Needed / You wrote / ✓✗ per channel, plus **one** "why this matters" line per stage (not per row). Write the "Needed" column as an experience the writer can picture, never as framework vocabulary.
-- **Template match** — closest template, named in full, and where this arc diverges.
-- **Failure match** — the pattern in plain words, its corpus name once, its confidence label, and what it cost in CPI.
-- **Merge arrival state** — what the listener and character actually deliver to the base, and which named wrong arrival type that matches, with the meaning of that type in one clause.
+- **The losing pattern** — what it is in plain words, how many scripts confirm it, the CPI band, and the codes. *"Five scripts do this and land at $8.46–$9.60: RCPI6372, RCPI6087…"*
+- **The winner to study** — code, CPI, and what it does differently in one sentence.
+- **Confidence** — only when the pattern is Provisional (one script) or Theoretical (zero). State it once: *"The pattern name is less certain than the problem itself."* Omit entirely when Confirmed.
+
+**Deleted from this section on purpose — do not reintroduce:** the detailed required-vs-delivered stage grid (it restates every fix), the trajectory diagnosis (it restates the arc-flow line in §2), the separate merge-arrival-state block (it restates the last row of the grid and the merge fix), and the standalone template-match paragraph (it is the study target line above).
 
 ---
 
