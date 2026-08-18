@@ -341,25 +341,72 @@ check('unconditional-fail clause is decisive',
       'that gate settles §2 by itself' in P,
       'an unconditional fail can be averaged against gates that passed')
 
-check('gate verdicts are the only finding source',
-      'These verdicts are the complete set of findings. There is no other source.' in P,
-      'a finding may arrive from somewhere the corpus does not name')
+check('every finding must reach the writer',
+      'Every finding in every register must reach the writer' in P,
+      'a real finding can be dropped before output')
 
-check('every NOT DELIVERED must be reported',
-      'Every `NOT DELIVERED` is a finding' in P,
-      'a real gate failure can be dropped before output')
+check('no fix without a finding in a register',
+      'Nothing outside the three registers may become a fix' in P,
+      'a fix can be composed from an impression the corpus does not name')
 
-check('no fix without a failed gate',
-      'Nothing that is not a `NOT DELIVERED` verdict may become a fix' in P,
-      'a fix can be composed from an impression no gate names')
+check('section 3 fixes bind to a register finding',
+      'Every fix begins as a finding in one of THE THREE FINDING REGISTERS' in P,
+      'a fix block need not answer any named finding')
 
-check('section 3 fixes bind to a failed gate',
-      'Every fix begins as a `NOT DELIVERED` gate verdict' in P,
-      'a fix block need not answer any gate')
-
-check('all-delivered routes to the pass path',
-      'Every gate `DELIVERED` is the pass path' in P,
+check('all-clean routes to the pass path',
+      'When all three registers are clean, that is the pass path' in P,
       'a clean arc has no defined route to a no-fix output')
+
+# ------------------------------------------ 8. FINDING REGISTERS + THE PASS RULE
+# The first gate-verdict design named the merge gates as the ONLY finding source.
+# That was too narrow in two directions and a real run broke on it: it passed
+# every gate, found a confirmed Opening-stage signature, and published PASS
+# alongside a Rebuild. A separate leak sent a failed PS rule to the writer as a
+# tick. Findings live in three registers, not one; these checks guard that.
+
+check('three finding registers defined',
+      'THE THREE FINDING REGISTERS' in P,
+      'merge gates are treated as the only place a finding can come from')
+
+check('stage signatures are a finding register',
+      'Stage failure signatures' in P,
+      'an Opening or Midpoint failure has no route to the writer')
+
+check('PS rules are a finding register',
+      'PS rules' in P and 'when the five rules are the primary diagnosis' in P,
+      'a failed PS rule has no route to the writer')
+
+check('PS rule precedence taken from the corpus',
+      'may not produce a FAIL that the matched pattern' in P,
+      'the five rules can override a matched PS pattern, which the corpus forbids')
+
+check('matched-vs-unmatched case must be stated',
+      'State which case you are in before reporting any PS result' in P,
+      'the PS verdict can be given without saying which diagnosis path applied')
+
+check('a register finding may never be ticked',
+      'may never be marked ✓' in P,
+      'a stage holding a finding can still be shown as clean in the grid')
+
+check('pre-publish reconciliation across registers',
+      'walk the three registers and confirm every finding in them is present' in P,
+      'nothing forces a stated finding to survive into the output')
+
+check('PASS requires all three registers clean',
+      'requires **all three registers clean**' in P,
+      'PASS can be given while a register holds a finding')
+
+check('PASS and a fix are mutually exclusive',
+      '`PASS` and a §3 fix cannot both appear in one output' in P,
+      'the verdict can contradict the fix list, as it did on 2026-08-19')
+
+check('signals need one written line each',
+      'each on its own written line' in P,
+      'signals can be folded into prose and counted as tested')
+
+check('untested signal must be declared',
+      'A signal you did not write a line for was not tested' in P,
+      'a skipped signal can be implied to have passed')
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)

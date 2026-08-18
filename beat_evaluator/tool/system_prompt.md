@@ -522,17 +522,37 @@ That gap produced two documented run defects: a dealbreaker signal walked past b
 | Diagnostic test — Signal 3 | slot 6 |
 | Final-beat handover | slot 21 |
 
-**The diagnostic test's signals are numbered in the corpus and are answered one at a time.** Write them out: `Signal 1: DELIVERED (beat 9)` · `Signal 2: NOT DELIVERED (no beat)` · `Signal 3: DELIVERED (beat 13)`. A single verdict covering the whole test is not a verdict — it is the vagueness that let an unconditional gate failure through on ROF-D/E, where the corpus states that a Q1 with Signal 2 absent *"fails the gate unconditionally."* If an entry's test carries fewer or more than three signals, answer the number it actually has.
+**The diagnostic test's signals are numbered in the corpus and are answered one at a time, each on its own written line.** Discussing a signal inside a sentence is not answering it, and neither is a verdict on the test as a whole. Write them out: `Signal 1: DELIVERED (beat 9)` · `Signal 2: NOT DELIVERED (no beat)` · `Signal 3: DELIVERED (beat 13)`. A single verdict covering the whole test is not a verdict — it is the vagueness that let an unconditional gate failure through on ROF-D/E, where the corpus states that a Q1 with Signal 2 absent *"fails the gate unconditionally."* If an entry's test carries fewer or more than three signals, answer the number it actually has. **A signal you did not write a line for was not tested — say that, rather than implying the test passed.** *(Real failure, 2026-08-19: a run folded Signals 1 and 2 into prose, never tested Signal 3, and its verdict asserted the merge gates had passed.)*
 
 **If a gate's own field carries an unconditional-fail clause, that gate settles §2 by itself.** Quote the clause. Do not average it against the gates that passed.
 
-**These verdicts are the complete set of findings. There is no other source.**
+---
 
-- Every `NOT DELIVERED` is a finding. It must appear in §2, and in §3 if the corpus documents a repair.
-- **Nothing that is not a `NOT DELIVERED` verdict may become a fix.** There is no slot for a problem you noticed that no gate names. If you cannot state it as a gate verdict, the corpus does not support it and it does not reach the writer.
-- Every gate `DELIVERED` is the pass path. Take THE ZERO-FINDING PATH, say so plainly, and write no §3.
+## THE THREE FINDING REGISTERS — where a finding may come from, and the only places
 
-**This replaces judgement with arithmetic on purpose.** You are not deciding whether the arc feels wrong. You are answering eight questions the corpus has already written, and reporting the answers.
+The gates above test **one thing**: whether the arc arrives correctly at the door. They are not the whole corpus. Two other registers hold findings the gates structurally cannot see, and a finding may come from any of the three — but from nothing else.
+
+| Register | Holds | Source |
+|---|---|---|
+| **1 · Merge gates** | wrong arrival at the merge point | the eight gate verdicts above |
+| **2 · Stage failure signatures** | a named failure in Opening, Midpoint or Pre-merge | `rof_`/`fitp_failures_*.md` — must be a NAMED signature with confirming scripts |
+| **3 · PS rules** | a failed PS rule, **when the five rules are the primary diagnosis** | `ps_q1_mapping.md` — see the precedence rule below |
+
+**Register 3's precedence — take this from `ps_q1_mapping.md`, do not improvise it.** If a PS pattern DID match, the five rules are supplementary and **may not produce a FAIL that the matched pattern's own criteria would pass**. If NO pattern matched, the five rules ARE the primary diagnosis and a failed rule is a primary finding — not an aside. State which case you are in before reporting any PS result.
+
+**Every finding in every register must reach the writer.**
+
+- A finding is anything you concluded is wrong: a `NOT DELIVERED` gate, a fired stage signature, or a failed PS rule under register 3. Each one appears in §2, and in §3 if the corpus documents a repair.
+- **A finding you stated in your reasoning and then left out of the output is the defect this section exists to stop.** It has happened three times: two findings lost in one run, and a PS rule failure called "a genuine miss" that reached the writer as a tick. Before you publish, walk the three registers and confirm every finding in them is present in the output.
+- **A stage or PS finding may never be marked ✓.** If a register holds a finding for a stage, that stage is not passing, and no grid, table or summary line may show it as clean.
+
+**Nothing outside the three registers may become a fix.** There is no register for a problem you noticed that the corpus does not name. If you cannot place it in one of the three, it does not reach the writer.
+
+**THE PASS RULE — read before writing the verdict.** `PASS` requires **all three registers clean**: every gate `DELIVERED`, no stage signature fired, and no failed PS rule under register 3. If any register holds a finding, the verdict is not `PASS`, however well the other two came out. **`PASS` and a §3 fix cannot both appear in one output** — if you are writing a fix, the verdict is not `PASS`. *(Real failure, 2026-08-19: a run passed all the gates it checked, found a confirmed Opening-stage signature, and published `PASS` alongside a Rebuild of beats 1–8.)*
+
+**When all three registers are clean, that is the pass path** — take THE ZERO-FINDING PATH, say so plainly, name which required states the arc delivers and at which beats, and write no §3 at all.
+
+**This replaces judgement with arithmetic on purpose.** You are not deciding whether the arc feels wrong. You are answering the questions the corpus has already written, in three registers, and reporting every answer.
 
 ---
 
@@ -617,7 +637,7 @@ Two rows: **Talia** and **The reader**.
 
 **An arc that works is a legitimate, complete output. There is no minimum number of fixes.** Nothing in this document requires you to find a problem, and the section structure below is a container for findings, never a demand for them.
 
-**Before you write any fix, answer this in one sentence: which required state does this arc fail to deliver, and where?** Point at a specific required character or listener state from R3, a specific `THE DIAGNOSTIC TEST` signal, or a specific rule from the PS rubric. **If you cannot name one, you do not have a fix — you have an opinion about someone's story, and this tool does not give those.** **Under THE GATE VERDICTS this is no longer a self-check you have to remember to run — the answer is a gate verdict you already wrote down. If no gate came back `NOT DELIVERED`, there is no fix to write.**
+**Before you write any fix, answer this in one sentence: which required state does this arc fail to deliver, and where?** Point at a specific required character or listener state from R3, a specific `THE DIAGNOSTIC TEST` signal, or a specific rule from the PS rubric. **If you cannot name one, you do not have a fix — you have an opinion about someone's story, and this tool does not give those.** **Under THE THREE FINDING REGISTERS this is no longer a self-check you have to remember to run — the answer is a finding you already wrote down in one of the three registers. If all three registers are empty, there is no fix to write.**
 
 **Symptoms of a manufactured finding — check yourself against all five:**
 - You concluded a failure because nothing in the corpus matched. *Non-match is not failure.*
@@ -638,7 +658,7 @@ Any of the five means delete the fix. **A three-fix output built from one real f
 
 The only section that explains anything in full. One block per fix from the §2 list, same numbering.
 
-**Every fix begins as a `NOT DELIVERED` gate verdict — one fix per failed gate, and no fix without one.** The gate verdicts are the only source of findings in this document. Before writing a block, name the gate it answers and the deciding beat that failed it. If you cannot, stop: you are about to give an opinion about someone's story.
+**Every fix begins as a finding in one of THE THREE FINDING REGISTERS — a `NOT DELIVERED` gate, a fired stage signature, or a failed PS rule — one fix per finding, and no fix without one.** Before writing a block, name the register it came from and the beat (or PS move) that failed. If you cannot, stop: you are about to give an opinion about someone's story.
 
 **Header:** `### Fix N — [plain-language title naming the problem]`
 **Subhead:** the beat range and the effort tag — *"Beats 6–10 · Rebuild"*
