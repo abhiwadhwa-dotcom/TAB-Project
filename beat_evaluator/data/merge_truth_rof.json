@@ -1,0 +1,407 @@
+{
+ "method": "first 140-char window of promo script also present in ROF base script; base beats = >=2 distinct raw 6-word windows present in base",
+ "base_source": "Drive 1ZO4O2vw08h8uoz1EG8NXUP5dqrOgRPAp",
+ "generated": "2026-08-18",
+ "scripts": [
+  {
+   "code": "RCPI2246",
+   "merge_pct_measured": 0.1,
+   "beat_count": 19,
+   "base_beats": [
+    2,
+    3,
+    5,
+    8,
+    13,
+    14,
+    16,
+    17
+   ],
+   "merge_passage": "magined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, "
+  },
+  {
+   "code": "RCPI5985",
+   "merge_pct_measured": 20.4,
+   "beat_count": 24,
+   "base_beats": [
+    10,
+    11,
+    23,
+    24
+   ],
+   "merge_passage": "it his veins like a spark of kindling, igniting something primal within him. Could it be? His inner wolf howled the truth within him, again "
+  },
+  {
+   "code": "RCPI6087",
+   "merge_pct_measured": 15.9,
+   "beat_count": 15,
+   "base_beats": [
+    12,
+    13,
+    14
+   ],
+   "merge_passage": "n Garden Courtyard, nighttime, Snow-covered formal gardens with iron gates, bare tree branches outlined in white, moonlight reflecting off p"
+  },
+  {
+   "code": "RCPI6608",
+   "merge_pct_measured": 25.2,
+   "beat_count": 30,
+   "base_beats": [
+    20,
+    23,
+    27
+   ],
+   "merge_passage": "oyal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area wi"
+  },
+  {
+   "code": "RCPI6630",
+   "merge_pct_measured": 26.9,
+   "beat_count": 39,
+   "base_beats": [
+    22,
+    31,
+    33
+   ],
+   "merge_passage": "'s mother, Luna Layla, noticed the heat in Nora's stare\u2026 and the flicker of fury in her daughter's eyes. \"Marcy,\" Layla said, too sweetly, \""
+  },
+  {
+   "code": "RCPI3191",
+   "merge_pct_measured": 9.5,
+   "beat_count": 26,
+   "base_beats": [
+    16,
+    17
+   ],
+   "merge_passage": "ast piece of a life stolen long ago. She knew fairytales didn't come true. Not for her. Her inner wolf had gone silent years ago, snuffed ou"
+  },
+  {
+   "code": "RCPI6240",
+   "merge_pct_measured": 31.0,
+   "beat_count": 29,
+   "base_beats": [
+    27,
+    29
+   ],
+   "merge_passage": " behind her like hyenas. Anna's lips twisted into a cruel smirk. \"You're going to deliver towels to Alpha Damon's room.\" Talia froze. \"Right"
+  },
+  {
+   "code": "RCPI6295",
+   "merge_pct_measured": 22.5,
+   "beat_count": 25,
+   "base_beats": [
+    23,
+    24
+   ],
+   "merge_passage": "behind her like hyenas. Anna's lips twisted into a cruel smirk. \"You're going to deliver towels to Alpha Damon's room.\" Talia froze. \"Right "
+  },
+  {
+   "code": "RCPI6373",
+   "merge_pct_measured": 30.3,
+   "beat_count": 19,
+   "base_beats": [
+    7,
+    16
+   ],
+   "merge_passage": "You came here to seduce Marcy, ruin Alpha Edward's plans, and leave. What changed? You want to apologize for being an ass and take her out f"
+  },
+  {
+   "code": "RCPI6414",
+   "merge_pct_measured": 11.0,
+   "beat_count": 19,
+   "base_beats": [
+    16,
+    19
+   ],
+   "merge_passage": "he Dark Howlers, fiercest pack in the realm. He was the most powerful Alpha in all of North America. Women threw themselves at him. Rulers f"
+  },
+  {
+   "code": "JUN251355",
+   "merge_pct_measured": 6.9,
+   "beat_count": 14,
+   "base_beats": [
+    13
+   ],
+   "merge_passage": "er wolf had gone silent years ago, snuffed out by malnutrition, abuse, and pain. Without it, she was nothing more than a human in a world of"
+  },
+  {
+   "code": "RCPI2201",
+   "merge_pct_measured": 41.0,
+   "beat_count": 27,
+   "base_beats": [
+    24
+   ],
+   "merge_passage": " meet his eye, her lip caught between her teeth\u2014a sight that shouldn't send heat curling in his gut, but damn it, it did. He cupped her chin"
+  },
+  {
+   "code": "RCPI2325",
+   "merge_pct_measured": 3.6,
+   "beat_count": 30,
+   "base_beats": [
+    23
+   ],
+   "merge_passage": " \"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten"
+  },
+  {
+   "code": "RCPI3454",
+   "merge_pct_measured": 25.4,
+   "beat_count": 27,
+   "base_beats": [
+    25
+   ],
+   "merge_passage": "t up,\" Marcy ordered. The princess was always cruel, but with whispers of a powerful guest's arrival, her temper burned hotter than ever. Ta"
+  },
+  {
+   "code": "RCPI3562",
+   "merge_pct_measured": 30.3,
+   "beat_count": 24,
+   "base_beats": [
+    19
+   ],
+   "merge_passage": "at down in the dining hall, its gaudy opulence a reflection of Red Moon's inflated ego. Marcy arrived fashionably late, every detail of her "
+  },
+  {
+   "code": "RCPI3676",
+   "merge_pct_measured": 20.9,
+   "beat_count": 22,
+   "base_beats": [
+    21
+   ],
+   "merge_passage": "hionably late, every detail of her appearance sharpened like a blade. Shimmering blond hair, a sculpted figure. She was the type of girl who"
+  },
+  {
+   "code": "RCPI6163",
+   "merge_pct_measured": 30.9,
+   "beat_count": 28,
+   "base_beats": [
+    27
+   ],
+   "merge_passage": "ost powerful Alpha in all of North America. Women threw themselves at him. Rulers feared him. He could seduce a she-wolf with a glance, or t"
+  },
+  {
+   "code": "RCPI6891",
+   "merge_pct_measured": 29.1,
+   "beat_count": 24,
+   "base_beats": [
+    24
+   ],
+   "merge_passage": "giggled behind her like hyenas. Anna's lips twisted into a cruel smirk. \"You're going to deliver towels to Alpha Damon's room.\" Talia froze."
+  },
+  {
+   "code": "RCPI1626",
+   "merge_pct_measured": 43.8,
+   "beat_count": 20,
+   "base_beats": [],
+   "merge_passage": "he clock struck two. Damon lay restless, tension coiled in his muscles, his thoughts tangled in a torment he refused to name. The oppressive"
+  },
+  {
+   "code": "RCPI1865",
+   "merge_pct_measured": 47.3,
+   "beat_count": 22,
+   "base_beats": [],
+   "merge_passage": "ily on her backside as Damon shoved her away, his expression thunderous and unreadable. \"Who was that girl?\" he demanded, hastily buttoning "
+  },
+  {
+   "code": "RCPI1937",
+   "merge_pct_measured": 17.9,
+   "beat_count": 28,
+   "base_beats": [],
+   "merge_passage": "er with canopied bed, gilded furniture, crystal chandelier, silk tapestries depicting pack history, private sitting area with velvet furnish"
+  },
+  {
+   "code": "RCPI1956",
+   "merge_pct_measured": 54.9,
+   "beat_count": 21,
+   "base_beats": [],
+   "merge_passage": "an until she reached the attic, shoving the cabinet against the door before collapsing in the corner, struggling to quiet her frantic breath"
+  },
+  {
+   "code": "RCPI2064",
+   "merge_pct_measured": 40.0,
+   "beat_count": 22,
+   "base_beats": [],
+   "merge_passage": "lf howled in confirmation. He had never expected to hear that word. Never wanted to. And yet, the moment Talia entered the room, something i"
+  },
+  {
+   "code": "RCPI2130",
+   "merge_pct_measured": 47.6,
+   "beat_count": 32,
+   "base_beats": [],
+   "merge_passage": " meet his eye, her lip caught between her teeth\u2014a sight that shouldn't send heat curling in his gut, but damn it, it did. He cupped her chin"
+  },
+  {
+   "code": "RCPI2157",
+   "merge_pct_measured": 34.6,
+   "beat_count": 17,
+   "base_beats": [],
+   "merge_passage": "wolf howled in confirmation. He had never expected to hear that word. Never wanted to. And yet, the moment Talia entered the room, something"
+  },
+  {
+   "code": "RCPI2173",
+   "merge_pct_measured": 51.1,
+   "beat_count": 22,
+   "base_beats": [],
+   "merge_passage": "to meet his eye, her lip caught between her teeth\u2014a sight that shouldn't send heat curling in his gut, but damn it, it did. He cupped her ch"
+  },
+  {
+   "code": "RCPI2174",
+   "merge_pct_measured": 57.3,
+   "beat_count": 21,
+   "base_beats": [],
+   "merge_passage": " meet his eye, her lip caught between her teeth\u2014a sight that shouldn't send heat curling in his gut, but damn it, it did. He cupped her chin"
+  },
+  {
+   "code": "RCPI2458",
+   "merge_pct_measured": 37.6,
+   "beat_count": 26,
+   "base_beats": [],
+   "merge_passage": " His wolf howled in confirmation. He had never expected to hear that word. Never wanted to. And yet, the moment Talia entered the room, some"
+  },
+  {
+   "code": "RCPI2470",
+   "merge_pct_measured": 51.9,
+   "beat_count": 19,
+   "base_beats": [],
+   "merge_passage": "d in confirmation. He had never expected to hear that word. Never wanted to. And yet, the moment Talia entered the room, something inside hi"
+  },
+  {
+   "code": "RCPI3215",
+   "merge_pct_measured": 10.4,
+   "beat_count": 14,
+   "base_beats": [],
+   "merge_passage": "ce of a life stolen long ago. She knew fairytales didn't come true. Not for her. Her inner wolf had gone silent years ago, snuffed out by ma"
+  },
+  {
+   "code": "RCPI3223",
+   "merge_pct_measured": 41.2,
+   "beat_count": 28,
+   "base_beats": [],
+   "merge_passage": "lock struck two. Damon lay restless, tension coiled in his muscles, his thoughts tangled in a torment he refused to name. The oppressive sti"
+  },
+  {
+   "code": "RCPI3251",
+   "merge_pct_measured": 14.6,
+   "beat_count": 13,
+   "base_beats": [],
+   "merge_passage": "urviving. Her nights were spent curled on a moldy mattress with a tattered copy of Cinderella, the last piece of a life stolen long ago. She"
+  },
+  {
+   "code": "RCPI3256",
+   "merge_pct_measured": 3.4,
+   "beat_count": 20,
+   "base_beats": [],
+   "merge_passage": "ven shift. When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Ev"
+  },
+  {
+   "code": "RCPI3409",
+   "merge_pct_measured": 0.0,
+   "beat_count": 26,
+   "base_beats": [],
+   "merge_passage": "magined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, "
+  },
+  {
+   "code": "RCPI3487",
+   "merge_pct_measured": 27.6,
+   "beat_count": 19,
+   "base_beats": [],
+   "merge_passage": "ark Howlers, fiercest pack in the realm. He was the most powerful Alpha in all of North America. Women threw themselves at him. Rulers feare"
+  },
+  {
+   "code": "RCPI3543",
+   "merge_pct_measured": 17.7,
+   "beat_count": 18,
+   "base_beats": [],
+   "merge_passage": "ack in the realm. He was the most powerful Alpha in all of North America. Women threw themselves at him. Rulers feared him. He could seduce "
+  },
+  {
+   "code": "RCPI3567",
+   "merge_pct_measured": 0.0,
+   "beat_count": 31,
+   "base_beats": [],
+   "merge_passage": "magined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, "
+  },
+  {
+   "code": "RCPI3621",
+   "merge_pct_measured": 16.9,
+   "beat_count": 17,
+   "base_beats": [],
+   "merge_passage": " fiercest pack in the realm. He was the most powerful Alpha in all of North America. Women threw themselves at him. Rulers feared him. He co"
+  },
+  {
+   "code": "RCPI5954",
+   "merge_pct_measured": 20.0,
+   "beat_count": 21,
+   "base_beats": [],
+   "merge_passage": "s room. But he wasn't alone. There was Marcy. On her knees. Between Damon's legs. Marcy whipped around, her eyes blazing with fury as they l"
+  },
+  {
+   "code": "RCPI5981",
+   "merge_pct_measured": 16.5,
+   "beat_count": 12,
+   "base_beats": [],
+   "merge_passage": " had no way of knowing her fate was about to change, no way of knowing that Alpha Damon, the most powerful pack leader in the realm, would s"
+  },
+  {
+   "code": "RCPI5988",
+   "merge_pct_measured": 23.7,
+   "beat_count": 23,
+   "base_beats": [],
+   "merge_passage": "er burned hotter than ever. Talia scrubbed the floor, the bruises on her knees mirroring those across her body. She had no way of knowing he"
+  },
+  {
+   "code": "RCPI6091",
+   "merge_pct_measured": 8.9,
+   "beat_count": 13,
+   "base_beats": [],
+   "merge_passage": "Dark Howlers, fiercest pack in the realm. He was the most powerful Alpha in all of North America. Women threw themselves at him. Rulers fear"
+  },
+  {
+   "code": "RCPI6126",
+   "merge_pct_measured": 31.9,
+   "beat_count": 27,
+   "base_beats": [],
+   "merge_passage": "the flicker of fury in her daughter's eyes. \"Marcy,\" Layla said, too sweetly, \"Why don't you show Alpha Damon to his room so you two can\u2026 ta"
+  },
+  {
+   "code": "RCPI6239",
+   "merge_pct_measured": 20.7,
+   "beat_count": 19,
+   "base_beats": [],
+   "merge_passage": "was gone, bolting from the room, too terrified to look back. What Talia didn't know, what she couldn't have known, is that in that moment, D"
+  },
+  {
+   "code": "RCPI6372",
+   "merge_pct_measured": 9.0,
+   "beat_count": 12,
+   "base_beats": [],
+   "merge_passage": "king laughter of Anna and the others, Talia ran until she reached the attic, shoving the cabinet against the door before collapsing in the c"
+  },
+  {
+   "code": "RCPI6783",
+   "merge_pct_measured": 32.3,
+   "beat_count": 13,
+   "base_beats": [],
+   "merge_passage": " dining hall, its gaudy opulence a reflection of Red Moon's inflated ego. Marcy arrived fashionably late, every detail of her appearance sha"
+  },
+  {
+   "code": "RCPI6786",
+   "merge_pct_measured": 26.2,
+   "beat_count": 18,
+   "base_beats": [],
+   "merge_passage": "ion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furn"
+  },
+  {
+   "code": "RCPI6994",
+   "merge_pct_measured": 30.4,
+   "beat_count": 18,
+   "base_beats": [],
+   "merge_passage": "on Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furni"
+  },
+  {
+   "code": "RCPI7000",
+   "merge_pct_measured": 27.9,
+   "beat_count": 28,
+   "base_beats": [],
+   "merge_passage": "Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area w"
+  }
+ ]
+}

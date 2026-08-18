@@ -36,3 +36,4 @@ beat_evaluator/data/phase1_subcluster_cache.json
 beat_evaluator/data/5b3_*_entry_*.json
 beat_evaluator/data/5b3_*_pilot_generation_output.json
 beat_evaluator/data/5b4_*_input.json
+beat_evaluator/data/base_cache/
