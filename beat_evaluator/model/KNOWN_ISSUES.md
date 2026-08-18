@@ -2,7 +2,9 @@
 
 **Created 2026-08-18.** Produced by a systematic audit: six field-inventory agents covering all 8,989 lines of the knowledge base (coverage proven by contiguous line-range tiling, verified arithmetically), followed by four contradiction sweeps.
 
-**83 internal contradictions found across four of six dense files.** Two files (`fitp_failures_opening.md`, `fitp_failures_midpoint.md`, `fitp_merge_targets.md`, `rof_merge_targets.md`) were not swept — expect a similar density.
+**~120 internal contradictions found across all six dense files.** All six dense files were eventually swept. `fitp_merge_targets.md`, `rof_merge_targets.md` and `failure_seeds.md` were not — expect a similar density there.
+
+**Caution on concurrent edits:** one sweep agent observed `fitp_winner_templates.md` change from 902 to 1080 lines while it was reading (the schema normalisation in commit 0c1581c). It re-anchored its line numbers correctly, but roughly 178 lines of that restructure were not re-read verbatim. If any line number below does not resolve, re-locate by quoted string.
 
 A contradiction here means: the corpus states two things that cannot both be true. Stylistic inconsistency, duplication and verbosity are excluded.
 
@@ -61,6 +63,28 @@ Fixing 83+ items individually is impractical and risks propagating errors — du
 
 ### S1-I — OPEN. ROF base described as both first-contact and post-meeting architecture
 `ps_winner_patterns.md` L220/L339/L402 describe ROF as delivering first contact; L583/L720/L790 describe ROF as presupposing the meeting already happened. Every ROF-cluster entry says the former; every FITP entry's "why not ROF" paragraph says the latter. The former is correct.
+
+### S1-J — OPEN, WIDEST INSTANCE. Damon placed in FITP base scenes he is not in
+`fitp_winner_templates.md` L178, L186, L389, L396, L707, L753, L949 describe the FITP base entry as *"Alpha Edward's public cruelty toward Talia in Damon's presence"*, with *"Damon's witness of it"* and *"Damon's eventual intervention"*. L119 of the same file states correctly: *"Damon is not present at this merge point."*
+
+**Verified against the Drive source** (`1VJCJXWvfep3H0B7XnuTQiQNszBr6Ov5Adl863m_Z4YU`): Damon's FIRST mention in the entire FITP base is at 84% of the script, and it is a name spoken by another character, not a presence. He is absent from the wolfsbane beating and from the hospital sequence (which the base renders as Talia waking alone).
+
+Multiple templates' `WHY THIS STATE MAKES THE BASE LAND` reasoning is therefore built on a character who is not in the scene. Every affected template's base-landing rationale must be re-derived without him.
+
+---
+
+## THE PATTERN THESE THREE SHARE
+
+S1-A ("Mine" for "Mate"), S1-B (the FITP hospital text), and S1-J (Damon at the FITP entry) are the same failure: **synthesis agents wrote base content from memory instead of from the source.**
+
+This was already known. `base_scene_map.md` L9-12 records it:
+
+> *"'Damon sits beside Talia in the hospital' — this scene does not exist in FITP. It was fabricated by synthesis agents."*
+
+That instance was found and corrected in 2026-08-11. **This audit found three more.** The problem is systemic, not isolated, and there is no reason to assume these three are the last.
+
+**This is why precedence rule 1 is not optional.** No amount of correcting individual instances protects against the ones still undiscovered. The only durable defence is: the tool quotes base text from `base_verbatim_extracts.md` and nowhere else, and treats base descriptions in any other file as unreliable.
+
 
 ---
 
