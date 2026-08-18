@@ -271,6 +271,22 @@ check('PS/Q1 repetition non-rule guard present',
       'REPETITION BETWEEN PS AND Q1 IS NOT A DOCUMENTED FAILURE' in P,
       'nothing stops inventing a repetition rule the corpus does not contain')
 
+check('zero-finding path exists',
+      'THE ZERO-FINDING PATH' in P and 'There is no minimum number of fixes' in P,
+      'no described output for an arc that works — forces manufactured findings')
+check('required-state test before any fix',
+      'which required state does this arc fail to deliver' in P,
+      'nothing forces a fix to name the state it fails')
+check('manufactured-finding symptoms listed',
+      'Symptoms of a manufactured finding' in P,
+      'no self-check against inventing findings')
+check('PS verdict cannot colour Q1 read',
+      'never the PS verdict' in P,
+      'a wrong PS verdict can propagate into the Q1 diagnosis')
+check('length not pegged to a fix count',
+      '3 fixes:' not in P and 'per fix' in P,
+      'length target presumes a number of fixes')
+
 check('attribution guard present',
       'NEVER attribute text to the writer that they did not submit' in P,
       'nothing stops base text being quoted back as the writer own beat')

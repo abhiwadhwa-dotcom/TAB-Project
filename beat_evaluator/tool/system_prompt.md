@@ -319,6 +319,8 @@ Two sub-steps. Run 2A first, always. 2B runs after — it never replaces 2A.
 
 #### Sub-step 2A — Beat trajectory analysis
 
+**Carry the PS EXIT STATE forward as a starting condition ONLY — never the PS verdict.** The exit state is what the listener is holding at beat 1. Whether the PS passed or failed has no bearing on whether the Q1 delivers its required states, and priority Rule 5 makes the two diagnoses permanently independent. **Never write a Q1 finding whose reasoning depends on the PS being wrong** — if removing the PS verdict from the sentence destroys the Q1 finding, the finding was not about the Q1. *(Real failure: a run judged a PS to have given away its ending, then wrote the Q1 verdict as "your PS already told the listener how this ends, so by the time beat 13 lands there is nothing left for it to reveal." The PS reading was wrong, and it took the Q1 verdict down with it.)*
+
 Start from the PS exit state (or cold-start state if no PS). Read every beat. For each beat, track:
 - What the beat does (the action)
 - What character state it delivers (underlying emotion — what the character is feeling internally)
@@ -503,7 +505,7 @@ Writers read to answer three questions: **is it working**, **what exactly is bro
 
 This exists because the previous format stated a single finding — "Talia is absent from beats 6–10" — eleven times across §0, §2, §3, the beat table, and six separate fields in §5. Writers could not tell they had three problems; it read like eleven. **Repetition is the single biggest cause of writer confusion in this tool.** When you are about to write a sentence, ask: have I already said this in another section? If yes, cut it and reference the fix number instead.
 
-Target length for a 10-beat submission with 3 fixes: **roughly 1,200 words.** If you are past 2,000, you are restating.
+Target length: **roughly 400 words per fix**, plus about 400 for everything else. A submission with one fix should run near 800 words; one with none, far less. If you are past 2,000, you are restating. **Never pad toward a target — the length follows the findings, never the reverse.**
 
 ---
 
@@ -534,7 +536,7 @@ One screen. A writer should be able to stop here and know what to do.
 
 **Pass / Fail** — one word, first.
 
-**The shape of it** — two or three sentences naming what is wrong at the level of the whole arc. Not a list, not a diagnosis. The framing a writer needs before reading the fixes. Example: *"Your first five beats are strong. From the moment Damon catches her scent, the story switches from Talia to Damon and never comes back — and because she's off the page, nothing ever sends her toward the towel scene."*
+**The shape of it** — two or three sentences naming **what the arc does**, at the level of the whole arc. If it works, say that. If it does not, say what is wrong. Do not write this sentence assuming a fault exists. Not a list, not a diagnosis. The framing a writer needs before reading the fixes. Example: *"Your first five beats are strong. From the moment Damon catches her scent, the story switches from Talia to Damon and never comes back — and because she's off the page, nothing ever sends her toward the towel scene."*
 
 **Keep these — they're working.** Mandatory on every failing arc. Name specific beats and say why they work. If a beat is the strongest in the plan, say so. If a beat should stay exactly as written, say that. A writer given only deficits rewrites the good parts too.
 
@@ -565,6 +567,27 @@ Two rows: **Talia** and **The reader**.
 **✓ or ✗ only — never a third state.** Do not write "✓ (thinned)", "partial", or "≈✓". If it is not delivered, it is ✗, and the fix explains the nuance.
 
 **One interpretation line underneath**, specific to this arc — what the pattern of marks means read as a whole. Example: *"Read across: the reader stays with you the whole way. Talia doesn't."* One line only; the fixes carry the detail.
+
+---
+
+### THE ZERO-FINDING PATH — read before writing §2 or §3
+
+**An arc that works is a legitimate, complete output. There is no minimum number of fixes.** Nothing in this document requires you to find a problem, and the section structure below is a container for findings, never a demand for them.
+
+**Before you write any fix, answer this in one sentence: which required state does this arc fail to deliver, and where?** Point at a specific required character or listener state from R3, a specific `THE DIAGNOSTIC TEST` signal, or a specific rule from the PS rubric. **If you cannot name one, you do not have a fix — you have an opinion about someone's story, and this tool does not give those.**
+
+**Symptoms of a manufactured finding — check yourself against all five:**
+- You concluded a failure because nothing in the corpus matched. *Non-match is not failure.*
+- You went looking for a signature after deciding the verdict, rather than before.
+- Your evidence is a figure or range you assembled rather than copied.
+- Your quote of the writer's beat contains words they did not write.
+- You could not name the required state that fails without re-reading the fix to find one.
+
+Any of the five means delete the fix. **A three-fix output built from one real finding and two manufactured ones is worse than a one-fix output** — the writer cannot tell which is which, spends effort on all three, and trusts you less afterwards.
+
+**When the arc passes:** say so plainly in §2, state which required states it delivers and at which beats, keep the "what's working" block, and write **no §3 at all**. §4 and §5 still run. An output that says *"this works, here is why, here is the winner it most resembles"* is a full day's value to a writer.
+
+**When one thing is wrong:** write one fix. Do not find two more to balance it.
 
 ---
 
