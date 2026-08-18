@@ -67,6 +67,8 @@ invariants = {
     'CONFIDENCE RULE':                    'one confidence label per pattern',
     'THE EXTRACTION WORKSHEET':           'accountable slot list',
     'THE SIX PRECEDENCE RULES':           'contradiction resolution',
+    '## THE GATE VERDICTS — reading the corpus is not judging the arc':
+                                          'reading-vs-judging separation',
 }
 for k, why in invariants.items():
     check(f'invariant: {why}', k in P, f'missing marker: {k!r}')
@@ -303,6 +305,61 @@ check('TEMPLATE NOTE adapted not rewritten',
 check('attribution guard present',
       'NEVER attribute text to the writer that they did not submit' in P,
       'nothing stops base text being quoted back as the writer own beat')
+
+# ------------------------------------------- 7. GATE VERDICTS (reading vs judging)
+# The worksheet only ever proved the tool READ the corpus. Two run defects came
+# from the missing half: a summarised checklist walked past an unconditional
+# fail, and findings surfaced in reasoning never reached the page. A finding that
+# is an impression can evaporate; a verdict on a named required state cannot.
+# These checks guard the mechanism that closes that gap.
+
+check('verdict is three parts, not a label',
+      all(k in P for k in ('**Requirement**', '**Verdict**', '**Deciding beat**')),
+      'a verdict can be given without the beat that decides it')
+
+check('NOT DELIVERED is a stated verdict value',
+      'NOT DELIVERED' in P and 'DELIVERED' in P,
+      'no vocabulary for a failed gate')
+
+check('no-beat counts as a failure, not a gap',
+      '`no beat` is a NOT DELIVERED verdict' in P,
+      'a required state no beat addresses can be left blank')
+
+n_gates = len(re.findall(r'^\| [^|]+ \| slot \d+ \|$', P, re.M))
+check('every required-state gate is listed', n_gates >= 8,
+      f'found {n_gates} gates, expected at least 8 (4 merge states + 3 signals + handover)')
+
+check('diagnostic test answered per signal',
+      'Diagnostic test — Signal 1' in P and 'Diagnostic test — Signal 3' in P,
+      'the checklist can be summarised in one line, as it was on ROF-D/E')
+
+check('single summary verdict forbidden',
+      'A single verdict covering the whole test is not a verdict' in P,
+      'nothing stops one vague line standing in for three signals')
+
+check('unconditional-fail clause is decisive',
+      'that gate settles §2 by itself' in P,
+      'an unconditional fail can be averaged against gates that passed')
+
+check('gate verdicts are the only finding source',
+      'These verdicts are the complete set of findings. There is no other source.' in P,
+      'a finding may arrive from somewhere the corpus does not name')
+
+check('every NOT DELIVERED must be reported',
+      'Every `NOT DELIVERED` is a finding' in P,
+      'a real gate failure can be dropped before output')
+
+check('no fix without a failed gate',
+      'Nothing that is not a `NOT DELIVERED` verdict may become a fix' in P,
+      'a fix can be composed from an impression no gate names')
+
+check('section 3 fixes bind to a failed gate',
+      'Every fix begins as a `NOT DELIVERED` gate verdict' in P,
+      'a fix block need not answer any gate')
+
+check('all-delivered routes to the pass path',
+      'Every gate `DELIVERED` is the pass path' in P,
+      'a clean arc has no defined route to a no-fix output')
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)

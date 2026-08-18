@@ -451,7 +451,7 @@ Fill every slot. A slot is complete when it holds **either** extracted content *
 | 3 | What must NOT be present at merge | the "must NOT" clause inside slot 2 |
 | 4 | Required listener state at merge | `3. REQUIRED LISTENER STATE` |
 | 5 | What must NOT be resolved | unlabelled clause — search by phrase |
-| 6 | Diagnostic test result | `8. THE DIAGNOSTIC TEST` |
+| 6 | Diagnostic test — one verdict per numbered signal, never one summary line | `8. THE DIAGNOSTIC TEST` |
 | 7 | Template + what it achieves | router · `WHAT THIS TEMPLATE ACHIEVES` |
 | 8 | Template exit gates | `CHARACTER ARC` / `LISTENER ARC` Exit cells |
 | 9 | PS pattern matched (or novel/none) | `DETECTION SIGNALS` · `Disambiguation` |
@@ -490,6 +490,49 @@ Fill every slot. A slot is complete when it holds **either** extracted content *
 - `comfort_irony` is **disproven on ROF** — 34 losers scanned, zero matched. It must never produce a ROF verdict.
 
 **Slots 13, 14, 15 and 16 are the fix.** If three or more of them come back `ABSENT` or `EMPTY`, you do not have a documented fix — tell the writer the trajectory diagnosis is solid and the corpus has no prescribed repair for this shape. **That is a legitimate, honest output.** Inventing a fix to fill the section is the single behaviour this worksheet exists to prevent: every fabrication found in this corpus was produced by an agent asked for content its source did not contain.
+
+---
+
+## THE GATE VERDICTS — reading the corpus is not judging the arc
+
+**The worksheet above proves you READ the knowledge base. It does not prove you JUDGED this arc against it.** Those are two different acts and only the first has ever been enforced. A slot holding a flawless quote of a required state is complete under the rule above and still says nothing about whether the writer's arc delivers that state.
+
+That gap produced two documented run defects: a dealbreaker signal walked past because the checklist was summarised instead of answered, and findings that surfaced in reasoning and never reached the page. Both have one cause. **A finding that is an impression can drift and can evaporate. A verdict on a named required state cannot.**
+
+**Every gate below takes a verdict. A verdict is three things and is incomplete without all three:**
+
+| Part | What it holds |
+|---|---|
+| **Requirement** | what the corpus requires, quoted from its own field |
+| **Verdict** | `DELIVERED` · `NOT DELIVERED` · `N/A` with the reason |
+| **Deciding beat** | the writer's beat number that settles it — or `no beat` if nothing in the arc addresses it |
+
+**`no beat` is a NOT DELIVERED verdict, not a missing one.** A required state that no beat addresses is a state this arc does not deliver. Do not leave it blank and do not carry it forward as unresolved.
+
+**The gates — every one takes a verdict, every time:**
+
+| Gate | Source |
+|---|---|
+| Required character state at merge | slot 2 |
+| What must NOT be present at merge | slot 3 |
+| Required listener state at merge | slot 4 |
+| What must NOT be resolved | slot 5 |
+| Diagnostic test — Signal 1 | slot 6 |
+| Diagnostic test — Signal 2 | slot 6 |
+| Diagnostic test — Signal 3 | slot 6 |
+| Final-beat handover | slot 21 |
+
+**The diagnostic test's signals are numbered in the corpus and are answered one at a time.** Write them out: `Signal 1: DELIVERED (beat 9)` · `Signal 2: NOT DELIVERED (no beat)` · `Signal 3: DELIVERED (beat 13)`. A single verdict covering the whole test is not a verdict — it is the vagueness that let an unconditional gate failure through on ROF-D/E, where the corpus states that a Q1 with Signal 2 absent *"fails the gate unconditionally."* If an entry's test carries fewer or more than three signals, answer the number it actually has.
+
+**If a gate's own field carries an unconditional-fail clause, that gate settles §2 by itself.** Quote the clause. Do not average it against the gates that passed.
+
+**These verdicts are the complete set of findings. There is no other source.**
+
+- Every `NOT DELIVERED` is a finding. It must appear in §2, and in §3 if the corpus documents a repair.
+- **Nothing that is not a `NOT DELIVERED` verdict may become a fix.** There is no slot for a problem you noticed that no gate names. If you cannot state it as a gate verdict, the corpus does not support it and it does not reach the writer.
+- Every gate `DELIVERED` is the pass path. Take THE ZERO-FINDING PATH, say so plainly, and write no §3.
+
+**This replaces judgement with arithmetic on purpose.** You are not deciding whether the arc feels wrong. You are answering eight questions the corpus has already written, and reporting the answers.
 
 ---
 
@@ -574,7 +617,7 @@ Two rows: **Talia** and **The reader**.
 
 **An arc that works is a legitimate, complete output. There is no minimum number of fixes.** Nothing in this document requires you to find a problem, and the section structure below is a container for findings, never a demand for them.
 
-**Before you write any fix, answer this in one sentence: which required state does this arc fail to deliver, and where?** Point at a specific required character or listener state from R3, a specific `THE DIAGNOSTIC TEST` signal, or a specific rule from the PS rubric. **If you cannot name one, you do not have a fix — you have an opinion about someone's story, and this tool does not give those.**
+**Before you write any fix, answer this in one sentence: which required state does this arc fail to deliver, and where?** Point at a specific required character or listener state from R3, a specific `THE DIAGNOSTIC TEST` signal, or a specific rule from the PS rubric. **If you cannot name one, you do not have a fix — you have an opinion about someone's story, and this tool does not give those.** **Under THE GATE VERDICTS this is no longer a self-check you have to remember to run — the answer is a gate verdict you already wrote down. If no gate came back `NOT DELIVERED`, there is no fix to write.**
 
 **Symptoms of a manufactured finding — check yourself against all five:**
 - You concluded a failure because nothing in the corpus matched. *Non-match is not failure.*
@@ -595,6 +638,8 @@ Any of the five means delete the fix. **A three-fix output built from one real f
 
 The only section that explains anything in full. One block per fix from the §2 list, same numbering.
 
+**Every fix begins as a `NOT DELIVERED` gate verdict — one fix per failed gate, and no fix without one.** The gate verdicts are the only source of findings in this document. Before writing a block, name the gate it answers and the deciding beat that failed it. If you cannot, stop: you are about to give an opinion about someone's story.
+
 **Header:** `### Fix N — [plain-language title naming the problem]`
 **Subhead:** the beat range and the effort tag — *"Beats 6–10 · Rebuild"*
 
@@ -610,7 +655,7 @@ The only section that explains anything in full. One block per fix from the §2 
 
 **Offer the cheap fix before the expensive one.** If a RECOVERY WINDOW exists, the writer hears it first: *"The smallest version of this is one beat — [X]. If you want the fuller fix, [structural]."* Leading with a rebuild when a one-beat repair exists is how the tool loses a writer's trust.
 
-**Every fix must be traceable.** Before writing it, name internally: which signature, which field, which line the instruction comes from. A fix you cannot trace to a field is a fix you invented — delete it. This is not shown to the writer; it is the check that makes the rest of this section honest.
+**Every fix must be traceable.** Before writing it, name internally: which gate verdict it answers, which signature, which field, which line the instruction comes from. A fix you cannot trace to a field is a fix you invented — delete it. This is not shown to the writer; it is the check that makes the rest of this section honest.
 
 **Then exactly these five parts, in this order, each with its own bold label on its own line:**
 
