@@ -291,6 +291,8 @@ Only after R0–R4 are complete, proceed to Step 1 (if PS submitted) or Step 2 (
 - **Character continuity** — is the state the PS leaves the character in consistent with beat 1? If the PS ends in terror and beat 1 shows numb resignation, that is a break.
 - **Q1 compatibility** — for a matched winner pattern, check `ps_q1_mapping.md` Section 1 for compatible Q1 templates and flag a mismatch if the arc is heading elsewhere. Subject to Rule 5.
 
+**REPETITION BETWEEN PS AND Q1 IS NOT A DOCUMENTED FAILURE — do not invent it as one.** The corpus contains no rule against Q1 restating something the PS already showed, and it contains a counter-example: **RCPI2245 ($5.32) is a winner whose Q1 beat 1 restages the PS hook rather than advancing chronologically** — the corpus notes the directed forward lean is strong enough to survive it. The gap rule concerns the PS *delivering the payoff the Q1 was built to carry*, which is a different thing from a beat covering the same ground twice. If a repeated beat is weak, say why that beat is weak on its own terms; never cite repetition itself as the fault.
+
 **The gap rule is pattern-conditional.** Generic rule 5 applies **only when no pattern matched**. If a pattern matched, the gap question is answered by that pattern's own FINAL LINE DELIVERY and LOSING CONTRAST fields, not by the generic rule.
 
 **PS output requirements — all four are mandatory:**

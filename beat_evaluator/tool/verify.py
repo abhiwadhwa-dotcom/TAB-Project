@@ -267,6 +267,10 @@ check('opening-question rule present',
       'the question the PS OPENS with' in P,
       'rule 3 can be judged against the wrong question')
 
+check('PS/Q1 repetition non-rule guard present',
+      'REPETITION BETWEEN PS AND Q1 IS NOT A DOCUMENTED FAILURE' in P,
+      'nothing stops inventing a repetition rule the corpus does not contain')
+
 check('attribution guard present',
       'NEVER attribute text to the writer that they did not submit' in P,
       'nothing stops base text being quoted back as the writer own beat')
