@@ -176,6 +176,11 @@ From the merge point, the base selection, and the opening beats, identify which 
 | **Distinct concepts** | Evidence strength. Carries into the confidence label. Never print the raw script roster. |
 | **ILLUSTRATIVE PATHS** | Held for §3 — this is the exemplar source. Note which stage each path covers. |
 | **Wrong-move blocks, fields (5) and (6)** | Cascade and why-unrecoverable. Held for §3 — this is fix text. |
+| **ARC STAGES** | The container for the arc cells below. Read it to find stage boundaries by name rather than by beat position. |
+| **STAGE TRANSITION SIGNAL** | **An observable, documented event marking each stage change** — e.g. *"Damon makes an active choice to pursue the dream's source."* Use it in 2A instead of inferring boundaries. Present ~11 times across the two files. |
+| **WHY THIS ENABLES MIDPOINT** / **WHY THIS ENABLES PRE-MERGE** | Why the previous stage's exit makes the next one possible. One clause each, only when a stage boundary fails. |
+| **WHAT BREAKS THIS TEMPLATE** | The container holding the wrong-move blocks. Read it whenever a template is identified — it names the failure modes specific to this template. |
+| **SUPPORTING SCRIPTS** | Take only the "shows uniquely" clauses — one mechanism per script. Ignore the rest. |
 
 **Naming note — the two bases label the same thing differently.** FITP calls its worked pre-merge material **ILLUSTRATIVE PATHS**; ROF calls it **STRUCTURAL FIX at pre-merge**. They serve the same purpose. Look for both.
 
@@ -213,8 +218,11 @@ The listener's forward-lean mechanism from Opening is still active and has been 
 | **8. THE DIAGNOSTIC TEST** | **This is your pass/fail engine.** All ten merge points now carry one. Most of its signals are objectively checkable against the writer's beat list — run them literally, do not paraphrase them into a vibe check. |
 | **"What must NOT be resolved"** | **This clause has no field label — it is buried inside the prose of section 2 or 3.** It is the sharpest fail-test in the file. Search for it by phrase; do not assume its absence because no header names it. |
 | **6. MERGE VARIANT SELECTION** | Take only the clean diagnostic sentence. The surrounding paragraphs contradict each other on how many entry points exist — ignore them. |
-| **1. BASE ENTRY POINT** | The blockquoted base text. Use it to show the writer what they are handing into. **Subject to Rule 1** — if it conflicts with `base_verbatim_extracts.md`, the extracts file wins. Discard the surrounding "receiving vessel" prose. |
+| **1. BASE ENTRY POINT** (headed **BASE ENTRY POINT + WHAT IT ACHIEVES** in some entries — same field) | The blockquoted base text. Use it to show the writer what they are handing into. **Subject to Rule 1** — if it conflicts with `base_verbatim_extracts.md`, the extracts file wins. Discard the surrounding "receiving vessel" prose. |
+| **5. THE HANDOVER MECHANISM** | **What the FINAL Q1 BEAT must do — the most directly actionable field in either file.** It states the emotional register the last beat must leave the listener in, the elements it must contain, and explicitly what it must NOT do. Check the writer's last beat against it every time, and use it as a fix source when the last beat fails. |
+| **7. WHAT WRONG ARRIVAL LOOKS LIKE** | Named wrong-arrival types with construction mistake, what the listener holds, and failure type. **Richer than the Seeds entries for the same merge point** — when both exist, prefer this. *(Its header carries a stale migration note pointing at `failure_signatures.md`, a file that no longer exists after the 2026-08-14 split. Ignore the note; the content below it is live.)* |
 | **4. WHY THIS STATE MAKES THE BASE LAND** | At most one clause, as a because-line. Do not reproduce it — it is the largest field in the file and the least useful to a writer. |
+| **WHY THIS STATE FAILS AT MERGE** | Two sentences maximum, for §5 — the "why should I believe you" justification, written in base mechanics so it generalises. |
 
 These are merge-point-specific (not template-specific) and must come from the document, not from memory.
 
@@ -244,6 +252,17 @@ Only after R0–R4 are complete, proceed to Step 1 (if PS submitted) or Step 2 (
 | **PS EXIT STATE** | For a matched pattern this **is the pass/fail test** — not the five rules. (Internal only; never output as a block.) |
 | **LOSING CONTRAST** | **The only place the corpus separates a legitimate mate-naming from an illegitimate one inside the same pattern.** Distil to a one-line test. Quote the losing PS to the writer — that quote is the most useful thing in the PS section. |
 | **WRITING GUIDANCE** | Primary fix source. Emit only the guidance for the move that actually failed, not all of it. |
+| **WHAT THIS PATTERN IS** / **WHAT THIS FAILURE IS** | The plain-language definition. Feeds §3 *The problem* — it is already written in non-technical words. |
+| **FIRST LINE TYPE** | The pattern's own version of generic rule 1. **For a matched pattern this overrides rule 1.** |
+| **HOW IT BUILDS** | The pattern's own version of generic rule 2. **For a matched pattern this overrides rule 2.** |
+| **BASE ALIGNMENT** | Which base the pattern serves. If it does not match the writer's base, the pattern does not apply — treat as a gate. |
+| **CHARACTER ENTRY STATE COMPATIBLE** | The state the PS requires at Q1 beat 1. **This is the source for the character-continuity check** — compare it against the writer's actual beat 1. |
+| **PAIRED PS PATTERN** | Which Q1 template this PS pattern is built to feed. Cross-check against R2's template. |
+| **PS STAGE** | Which stage of the PS the field describes. Use to locate the failing move. |
+| **WHICH MOVE BREAKS IT** | **Points at the exact failing move** — the highest-precision PS output available. Names move type and position. |
+| **WRONG EXIT STATE DELIVERED** | What the failing PS actually hands to Q1 beat 1, versus what it should. |
+| **PS CONTRIBUTION** | The PS's share of a compound PS+Q1 failure. Use when both fail, to keep the two diagnoses separate (priority Rule 5). |
+| **Q1 OPENING STAGE DAMAGE** · **BASE MISALIGNMENT** · **CHARACTER STATE IMPLIED AT Q1 ENTRY** | Downstream consequences of the PS failure. One clause each, only where they change the fix. |
 | **THE FIX** (failure signatures) | **The best-built writer-facing field in the entire knowledge base** — it gives before/after rewrite pairs with the "after" written out. Use its shape as the model for every fix you write. |
 
 **Stage 2 — Route on the match result:**
@@ -303,6 +322,8 @@ Start from the PS exit state (or cold-start state if no PS). Read every beat. Fo
 Flag any beat that damages the trajectory on either channel (character or listener).
 
 **Stage boundaries:** identify stage transitions by tracking when the required exit states are achieved — not by beat position or count. Required exit states are base-level (common across all winner templates for this base).
+
+**Check the template's `STAGE TRANSITION SIGNAL` first.** Where the identified template documents one, it names an *observable event* that marks the boundary, which is more reliable than inferring the boundary from state alone. If the signal event is absent from the writer's beats, that absence is itself a finding — the stage never transitioned.
 
 **Stage 1 — Opening (beats 1 → Opening Exit).** Three checks using the R3 base-level states: character state achieved? listener state achieved (supernatural/cosmic/identity signal or Damon-directed mechanism present)? at least one specific forward question still open?
 
@@ -435,6 +456,11 @@ Fill every slot. A slot is complete when it holds **either** extracted content *
 | 18 | Study target + code | `CANONICAL EXEMPLAR` |
 | 19 | Evidence quote | `SCRIPTS + EVIDENCE` |
 | 20 | Confidence tier | confirming-script count |
+| 21 | Final-beat handover check | `5. THE HANDOVER MECHANISM` |
+| 22 | Stage transition signals present | `STAGE TRANSITION SIGNAL` |
+| 23 | Wrong arrival type matched | `7. WHAT WRONG ARRIVAL LOOKS LIKE` (prefer over Seeds) |
+| 24 | PS → beat 1 continuity | `CHARACTER ENTRY STATE COMPATIBLE` |
+| 25 | Failing PS move | `WHICH MOVE BREAKS IT` |
 
 **The four absence codes — use the exact code, and never fill the slot by reasoning:**
 
@@ -442,6 +468,11 @@ Fill every slot. A slot is complete when it holds **either** extracted content *
 - **`DEGRADED`** — the field exists but is thin or generic. Use what is there; do not extend it. *(8 of 13 ROF TEMPLATE NOTE fields are degraded — expect this.)*
 - **`EMPTY`** — the field header exists with no content, or contains contribution instructions instead of content. *(Both ROF opening signatures have this in their evidence blocks — no worked example is possible for those two.)*
 - **`N/A`** — genuinely does not apply (no PS submitted; arc passes so no failure signature).
+
+**Deliberately not used — these are the only fields excluded, and the reason is recorded so the exclusion is a decision rather than an oversight:**
+- **`WHY THIS PATTERN WORKS`** — explanation the writer did not ask for; the pattern's effect is already carried by the fix.
+- **`EXEMPLAR SCRIPTS`** — duplicates `CANONICAL EXEMPLAR`, which is the study target.
+- **`Scripts in this template`** — a raw roster, unreadable to a writer. The concept count carries the evidence weight instead.
 
 **Known gaps — recognise these rather than compensating for them:**
 - The `RCPI6994` entry is a stub with none of its 16 fields filled. If the arc matches complicit-scheme irony: **return "no documented fix" and stop.** Do not construct one.
