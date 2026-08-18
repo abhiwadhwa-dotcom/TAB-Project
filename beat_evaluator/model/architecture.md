@@ -1404,7 +1404,7 @@ The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is
 
 ## 6. In-Progress Features (not yet built, but actively being built toward)
 
-**PS pattern library (5B-4) — COMPLETE.** PS winner patterns (12) and PS failure signatures (5) are in `winner_templates.md` and `failure_signatures.md`. The routing logic, PS→Q1 compatibility table, 5-rule standalone diagnostic, disambiguation rules, and "no match" paths are in `beat_evaluator/model/ps_q1_mapping.md`. Read that file before building any PS evaluation logic.
+**PS pattern library (5B-4) — COMPLETE.** PS winner patterns (12) and PS failure signatures (5) are in `winner_templates.md` and `failure_signatures.md`. The routing logic, PS→Q1 compatibility table, 5-rule standalone diagnostic, disambiguation rules, and "no match" paths are in `beat_evaluator/model/knowledge_base/ps_q1_mapping.md` (moved into the knowledge base 2026-08-18 — it had been left outside the folder during the 13-file split and was therefore missing from the uploaded project). Read that file before building any PS evaluation logic.
 
 **PS evaluation routing — mandatory reference for Phase 3 build:**
 
