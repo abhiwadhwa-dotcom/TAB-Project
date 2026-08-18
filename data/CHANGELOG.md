@@ -5,6 +5,67 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-18 — session 12] — Beat Evaluator: output architecture rework; tool found NOT REPRODUCIBLE and root causes fixed**
+
+Beat Evaluator session. No beat pair analysis, no extraction. One large rework of `beat_evaluator/tool/system_prompt.md` grounded in evidence, plus corrections to `architecture.md` and `rework_tracker.md`. Commit `54a89d0`.
+
+**METHOD — 8 real tool outputs read end to end.** Abhi supplied 8 Google Docs of actual tool output covering 3 distinct submissions. Critically, **one 8-beat cold-start ROF submission had been run 5 separate times**, which made a comparison possible that no single output could have revealed. Full synthesis published as an artifact ("Five Runs, Five Answers").
+
+**CRITICAL FINDING — the tool was not reproducible.** Five runs of the identical 8 beats produced five different diagnoses:
+- **Beat 2:** run 1 said *cut it* ("keep her scanning the dais, but for Marcy, not him"); runs 2/3/4 said *amplify it* ("the single best candidate to deliver the supernatural signal"); run 5 said it was clean. Same beats, same confirmed merge point (ROF-A), opposite instructions.
+- **Beat 1:** root cause in three runs, unflagged in one, "✓ clean" in another.
+- **Opening stage:** 2 PASS, 3 FAIL.
+- **Template match:** five runs, five different answers (JUN251355 / Template D / Template C-or-none / Template D / Template A).
+- **Failure match:** novel / pure_victimhood "CONFIRMED" / theoretical / theoretical / never reached.
+
+This is not ambiguity in the beats. Presentation work on an unreproducible tool would have made the instability harder to detect, not easier — so the reproducibility causes were fixed first.
+
+**ROOT CAUSE 1 — duplicate merge point detection (spec bug).** `system_prompt.md` contained TWO merge point detections: R1 (detect → menu → confirm, with a hard wait, added in `f1f0b55` last session) and a second auto-detect block inside Sub-step 2A (old lines 191–209) that read "Merge point detection — run this FIRST" and never asked the writer. Commit `f1f0b55` added R1 but did not remove the superseded block. Runs that took the 2A path never showed the menu. **The duplicate is deleted.** R1 is now the single source, stated as "There is no second detection anywhere in this process," and Stage 3 is instructed to use the R1-confirmed point rather than re-detect.
+
+**ROOT CAUSE 2 — pipeline order changed the diagnosis.** Runs that pattern-matched before building the beat table found the arc broken. The run that built the table first, marking beats "✓ clean" as it went, reached "Opening: PASS" — which makes the correct diagnosis structurally unreachable. Once the tool names a failure every beat becomes evidence for it; once it marks beats clean it can no longer see the pattern. Fixed with an explicit **order discipline** rule: beats → boundaries → pattern → verdict → suggestions → table, plus "do not mark beats clean as you read and then run the boundary checks against that judgment."
+
+**ROOT CAUSE 3 — fix scope was never defined.** The old rule (line 223) made a matched signature's stored fix scope authoritative over the 2A reading. One run followed it (argued at length that the failure was "distributed across the entire arc," wrote "this is not a one-beat fix," then output Beat-level); another run overrode it to Arc-level with reasoning. Same conflict, opposite resolutions.
+
+The fix is **not** choosing a winner — an initial recommendation to make reasoning authoritative was withdrawn on re-reading the evidence, because in the first case the signature was *right* (that run's own Part 3 says "Not a word of beats 3 through 8 needs to change"). Both runs were conflating **how many beats show the symptom** with **how many beats must change**. New definition, now load-bearing in both `system_prompt.md` and `architecture.md`:
+
+> **Fix scope counts the beats the writer must CHANGE. It never counts the beats that display the symptom.** Test: "After the writer makes this change, how many beats have different words in them?"
+
+Under that test both disputed cases resolve correctly with neither source needing precedence.
+
+**OUTPUT REORDERED — six sections.** Writers reported information overload and could not tell what to fix or how. The output ran evidence → diagnosis → verdict → fix, the reverse of how a writer reads. New order: **§0 Before we start → §1 Confirm the merge point → §2 The verdict → §3 What to fix → §4 Your beats line by line → §5 Why.** The beat table now sits *below* the fixes — a writer does not need a table to understand "Talia is absent from beats 3–14," they wrote the beats.
+
+**BEAT TABLE — restored to 5 columns.** Section 4A of `architecture.md` was headed "5 columns" but showed six, and Locked Decision #7 (2026-07-24) locked a 5-column table. The `Suggestion + Why` sixth column was drift, and it produced 600–700 word table cells in 6 of 8 reviewed outputs. Suggestions move to §3 as anchored blocks. **Suggestion length is not the problem and was not cut** — Abhi's decision: depth is what gives the writer a real solution. Location was the problem.
+
+**SUGGESTION SCOPE — new concept (Beat / Pattern / Stage).** No rule previously governed how suggestions were grouped, producing heavy duplication: one run wrote 8 separate suggestions for what it itself called a single missing mechanism, 5 of them saying only "the fix is upstream." That same run then wrote the correct compressed version in Part 3. **Pattern scope** now writes ONE suggestion at the root beat plus a "Then free" conversion list naming the beats that fix themselves.
+
+**SUGGESTION FORMAT — six parts → four.** New Part 3 is a **five-field constraint block** (Where / Talia ends / Reader ends / Never / Then free). This was designed specifically to deliver more actionable depth *without* violating the locked "STRUCTURAL ONLY — NO NEW BEAT CONTENT" rule: every field is a constraint, none is content. An earlier proposal to include concrete structural descriptions was withdrawn for crossing into Mode 3.
+
+**PS SECTION REBUILT — it was the weakest part of the output.** Abhi: "I am not able to understand what to do with PS after reading it." Only 1 of 8 outputs had a PS at all. Problems found: two overlapping rubrics (five "Checks" plus a separate five-rule diagnostic, neither the same five nor cross-referenced — ten verdicts with no priority); **no fix anywhere** (three rules could FAIL and Part 3 covered Q1 beats only); **no verdict** (Q1 got PASS/FAIL, PS got nothing); and the single most actionable item — the closest documented losing PS, quoted — buried in a sub-bullet. Now: one rubric, a mandatory verdict, the losing PS quoted and *led with*, and a fix in the same constraint-block format. "PS EXIT STATE" removed from writer-facing output as an internal handoff object.
+
+**ALL 6 ORIGINAL REWORK ISSUES RESOLVED (R1–R6),** plus 8 new issues logged and resolved (R-NEW-1 through R-NEW-8) in `rework_tracker.md`. Notable:
+- **R5 overturned.** The tracker had recommended keeping detect-and-proceed and *removing* the ask behaviour, on the reasoning that "writers always submit enough context." The corpus disproves this: in the 19-beat run the writer confirmed Towel Delivery for an arc whose beats 15–17 had already spent that merge point's required first encounter. They chose a merge point their own beats had broken. Always-confirm is correct and is now evidence-backed.
+- **R6 resolved without touching the knowledge base.** "Truncated arc" is a *scope* condition, not a design failure — so it became a named Class A structural flag ("Incomplete arc submission") in §0 rather than a new failure signature. No change to the 13 KB files.
+- **"What's working" now mandatory on failing arcs.** The old spec asked for it only on *passing* arcs, so a writer receiving a FAIL got pure deficit and no idea what to preserve. It appeared in 2 of 8 outputs, both buried at the bottom.
+- **Priority + effort tags.** Fixes numbered by **dependency, not severity**, each tagged Decision / One beat / Rebuild. A near-free "retarget the merge point, no rewrite required" option had been buried in a sub-bullet.
+
+**WRITER-FACING LANGUAGE — internal machinery shipped in 5 of 8 outputs.** One output opened with "I need to invoke the task-observer skill… Loaded tools… Viewed 2 files"; two closed with a knowledge-base file inventory listing line counts; several exposed `R1`–`R4` and `Sub-step 2A/2B` as headers. New **THE TWO ORDERS** section at the top of the system prompt separates the internal working order from the published order and carries an explicit ban list. Output now begins at §0.
+
+**CONFIDENCE RULE.** One run headlined `pure_victimhood: CONFIRMED MATCH` and described the same signature as theoretical with zero confirming scripts three paragraphs later. Now: one label per pattern (Confirmed / Provisional / Theoretical), stated once in the same sentence as the pattern name, qualifier appended once and never repeated or contradicted.
+
+**Other fixes:** thread counts must be actual numbers (conditional counts like `[threads: 3 if the frame is installed; 1 if not]` and ranges are prohibited) with a legend printed above every table; verdict grid relabelled into writer language across four stages with ticks and crosses retained; script codes retained (Abhi's decision) but always paired with CPI and a reason to read that script; study target mandatory even when no template matches.
+
+**GASTOWN — evaluated and rejected as not applicable.** Abhi suggested `github.com/gastownhall/gastown` as a possible structuring framework. It is a multi-agent workspace manager for coordinating AI coding agents across git repos — no documentation or output-structure framework in it.
+
+**DOCS UPDATED:** `system_prompt.md` (374 → 448 lines, substantially rewritten), `rework_tracker.md` (97 → 170 lines, all issues resolved + 8 new), `architecture.md` (Sections 4A–4E revised, **Locked Decision #20** added, the 5C fix-scope override rule superseded).
+
+**NOT YET DONE — the next session must do this first:**
+1. `system_prompt.md` is **still not in Claude.ai Project Instructions.** It now carries three sessions of uncommitted-to-production change: R2/R3 decoupling (`3fb892e`), the R1 menu (`f1f0b55`), and this rework (`54a89d0`).
+2. **Reproducibility has not been re-verified.** After updating Project Instructions, re-run one submission three times and confirm the diagnoses match. This is the acceptance test for this session's work and it has not been run.
+
+**Closing checks (both clean):** beat_tables 128 / Done in inventory 128 / no mismatches. Inventory: 284 Pending, 158 SKIP (Other IP), 59 Done — Loser Pass, 53 Done — Winner Pass, 15 SKIP (Short), 20 Done — Pair variants. Total 585. Unchanged from session 11.
+
+---
+
 **[2026-08-15 — session 11] — Beat Evaluator: R1 merge point confirmation menu built; merge-point-mismatch root cause identified**
 
 Beat Evaluator session. No beat pair analysis. One feature build.
