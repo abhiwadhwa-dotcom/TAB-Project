@@ -257,6 +257,16 @@ check('CPI rule present', 'THE CPI RULE' in P,
 check('band construction forbidden',
       bool(re.search(r'NEVER construct a range, band, or spread', P)),
       'nothing stops the tool assembling a CPI band across scripts')
+check('non-match-is-not-failure guard present',
+      'NON-MATCH IS NOT EVIDENCE OF FAILURE' in P,
+      'nothing stops the tool inferring failure from absence of a corpus match')
+check('force-match prohibition present',
+      'NEVER force-match a failure signature' in P,
+      'nothing stops returning to a rejected signature to justify a verdict')
+check('opening-question rule present',
+      'the question the PS OPENS with' in P,
+      'rule 3 can be judged against the wrong question')
+
 check('attribution guard present',
       'NEVER attribute text to the writer that they did not submit' in P,
       'nothing stops base text being quoted back as the writer own beat')

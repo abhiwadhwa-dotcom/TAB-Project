@@ -269,12 +269,18 @@ Only after R0–R4 are complete, proceed to Step 1 (if PS submitted) or Step 2 (
 
 - **A pattern matched** → judge the PS by that pattern's FINAL LINE DELIVERY, PS EXIT STATE and LOSING CONTRAST. Apply the five rules only where the pattern is silent. Under **Rule 5**, if `ps_q1_mapping.md`'s compatibility table disagrees with the entry, the entry wins.
 - **No pattern matched, and the PS is sound** → this is a **novel winner**, not a failure. `ps_q1_mapping.md` Section 3 sub-path A covers it. **Do not issue a failure diagnosis for a PS whose only fault is matching nothing.**
-- **No pattern matched, and the PS is not sound** → fall through to the five rules below as the rubric.
+- **No pattern matched, and the PS is not sound** → fall through to the five rules below as the rubric. **Diagnose at rule level and stop there.**
+
+**NON-MATCH IS NOT EVIDENCE OF FAILURE — this is the most common way this tool goes wrong.** The corpus holds 12 patterns drawn from a finite set of past winners. A PS built on a concept nobody has tried yet will match none of them, and that says nothing whatever about its quality. Reasoning of the form *"nothing matched, so this is probably a loser"* is invalid. Judge an unmatched PS **only** on the five rules, on its own text.
+
+**NEVER force-match a failure signature.** If you considered a pattern and rejected it, it stays rejected — you may not return to its failure signature to justify a verdict you have already formed. `ps_q1_mapping.md` sub-path B states this directly: *"Do NOT attempt to force-match to a failure signature if the fit is weak — a rule-level diagnosis is more accurate and more actionable than a weak pattern match."* A rule-level diagnosis is the better output, not the fallback.
+
+*(Real failure: a dream-prophecy PS matched none of the seven ROF patterns. The tool inferred it must therefore be losing, rejected RW4 twice in its own reasoning, then returned and applied RW4's failure signature anyway — and told the writer to cut the one image that made the PS work.)*
 
 **The five rules (fallback — unmatched PS only):**
 1. **Drop inside, not outside** — does the PS open inside a voice or moment, with no narrator framing?
 2. **Deepen, don't explain** — do the middle moves escalate specificity rather than clarify?
-3. **Open and maintain** — is the central question the PS opens still open when the PS ends?
+3. **Open and maintain** — **first write down, in one sentence, the question the PS OPENS with.** Take it from the PS's own first moves, not from its ending and not from what you expect the Q1 to be about. Then ask whether *that* question is still open at the close. A PS may answer a small question in its final line while its central question stays wide open — that is a pass, not a fail. *(Real failure: a PS opened on "darkness swallowed everything before Talia could learn the truth" and closed on a character recognising a pair of eyes. The tool treated the eye-match as the central question, called it answered, and failed a PS whose actual opening mystery was untouched.)*
 4. **Watch-for final line** — does the last line install a specific future moment to watch for, rather than declaring a conclusion?
 5. **The gap rule (overarching)** — does the PS leave the Q1 something to discover, or does it deliver the conclusion the Q1's own beats are built to reach?
 
