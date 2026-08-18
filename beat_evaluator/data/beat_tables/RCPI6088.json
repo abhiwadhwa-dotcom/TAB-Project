@@ -1,103 +1,104 @@
 {
-  "code": "RCPI6088",
-  "base": "rof",
-  "q1_pct": 36.3,
-  "winning_ps": "PS 2",
-  "ps_full_text": "The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war. So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies. No one sent me. I was the girl meant to pour wine and keep her eyes down. Until my name was spoken….and Alpha Damon turned like he'd been waiting for it.",
-  "ps_frames": "Opening (~30 words): \"The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs… or start a war. So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies.\" | Closing (~30 words, PS is short so this overlaps the opening): \"No one sent me. I was the girl meant to pour wine and keep her eyes down. Until my name was spoken….and Alpha Damon turned like he'd been waiting for it.\"",
-  "q1_boundary_text": "...sweat stung her eyes. All she could dream of was the scraps she might scavenge when the feast was over.",
-  "beat_count": 15,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "The herald calls Talia's name for the Luna Trials, even though omegas are strictly forbidden from entering on pain of death.",
-      "underlying_emotion": "Terror that being singled out is a death sentence, not an honor.",
-      "listener_state": "Alarmed curiosity — who entered her name, and why?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Princess Marcy and her clique corner Talia in the hallway, beat her, tear her dress, and smear her own blood across her cheek 'like blush.'",
-      "underlying_emotion": "Humiliation and helplessness at being physically overpowered with no wolf to defend herself.",
-      "listener_state": "Outrage on Talia's behalf — visceral urge to see her fight back or escape."
-    },
-    {
-      "n": 3,
-      "what_happens": "Alone in the attic, a warmth blooms in Talia's chest and a new voice speaks: her long-dormant inner wolf, Sylvie, waking for the first time.",
-      "underlying_emotion": "Startled wonder cutting through despair — the first hint she is more than what everyone says.",
-      "listener_state": "Intrigue — what is this power, and why now?"
-    },
-    {
-      "n": 4,
-      "what_happens": "Sylvie tells Talia there is 'a power within you, greater than you know' that will soon be revealed, without explaining what it is.",
-      "underlying_emotion": "Fragile, unearned hope layered under continued fear of the coming Trials.",
-      "listener_state": "Anticipation — a live question (what is the power?) planted but left open."
-    },
-    {
-      "n": 5,
-      "what_happens": "On the last night before the Trials, Sylvie conjures a midnight-blue silk gown and gloves from an old trunk for Talia to wear.",
-      "underlying_emotion": "Wonder and a stolen taste of self-worth — 'For the first time in my life, I looked... beautiful.'",
-      "listener_state": "Hope rising — rooting for her small transformation to matter."
-    },
-    {
-      "n": 6,
-      "what_happens": "Just as Talia lets herself imagine Damon might choose her, Sylvie's presence weakens and fades entirely, gone before the Trials even begin.",
-      "underlying_emotion": "Panic and abandonment — losing her only ally at the worst possible moment.",
-      "listener_state": "Tension — the timing feels cruelly engineered, stripping her support right when she needs it most."
-    },
-    {
-      "n": 7,
-      "what_happens": "At the Trials, Talia watches one desperate she-wolf after another paraded before Damon and sent away in tears, while she waits her turn in silence.",
-      "underlying_emotion": "Mounting dread, bracing herself for her own destruction.",
-      "listener_state": "Suspense — building toward her inevitable turn."
-    },
-    {
-      "n": 8,
-      "what_happens": "Right before Talia's turn, Marcy publicly accuses her of theft, then has guards tear off Talia's gown and steal her gloves in front of the crowd.",
-      "underlying_emotion": "Fresh humiliation and violation, watching her one good possession stripped away publicly.",
-      "listener_state": "Fury and protectiveness — the injustice deepens the instant before contact with Damon."
-    },
-    {
-      "n": 9,
-      "what_happens": "Guards drag Talia away in disgrace — until Damon's voice cuts through the chaos: 'Wait.'",
-      "underlying_emotion": "A desperate flare of hope that he has finally noticed her.",
-      "listener_state": "Sharp lean-in — is this the moment?"
-    },
-    {
-      "n": 10,
-      "what_happens": "Damon strides toward Talia and hope surges — then he walks past her straight to Marcy, drawn by Talia's own stolen scent now clinging to Marcy's glove.",
-      "underlying_emotion": "Crushing whiplash from hope to devastation as the 'recognition' lands on the wrong woman.",
-      "listener_state": "Dread-irony — the listener knows the truth neither character can see; ache at the mistaken-identity injustice."
-    },
-    {
-      "n": 11,
-      "what_happens": "Damon breathes 'It's... it's you' to Marcy and kisses her gloved hand while the crowd crowns her his likely Luna; Talia is dragged back to the attic.",
-      "underlying_emotion": "Grief and invisibility — her one moment of possibility stolen through literal theft.",
-      "listener_state": "Injustice-driven investment — rooting hard for the truth to surface."
-    },
-    {
-      "n": 12,
-      "what_happens": "The narration reveals that beneath the celebration, the scent Damon kissed 'would not leave him in peace' and his wolf 'had not stopped searching.'",
-      "underlying_emotion": "Damon's unease and unresolved hunger beneath his outward acceptance of Marcy.",
-      "listener_state": "Dread-irony — knowing this apparent resolution is built on a lie that must break."
-    },
-    {
-      "n": 13,
-      "what_happens": "The next morning, Talia wakes bruised and reaches for Sylvie's voice, finding only silence — her wolf is gone again.",
-      "underlying_emotion": "Hollow grief and self-doubt at losing her only source of comfort and possible power.",
-      "listener_state": "Sympathy and worry — will Sylvie return, and when?"
-    },
-    {
-      "n": 14,
-      "what_happens": "Damon returns to the packhouse uneasy, privately certain 'no one in the Red Moon Pack could be trusted,' while the pack throws a feast celebrating Marcy's presumed win.",
-      "underlying_emotion": "Private suspicion masked beneath a public performance of acceptance.",
-      "listener_state": "Quiet unease — the celebration everyone else believes is a lie only Damon (and the listener) can sense."
-    },
-    {
-      "n": 15,
-      "what_happens": "Marcy's mother pushes her to take Damon to his room alone 'to talk,' and the scene cuts to Talia back in the kitchens, exhausted and dreaming only of scraps, unaware of what is about to happen.",
-      "underlying_emotion": "Talia's numb resignation to servitude, set against the audience's dramatic-irony awareness of what is brewing upstairs.",
-      "listener_state": "Tension and curiosity — the cut sets up the coming collision between Talia and the Damon/Marcy scene."
-    }
-  ],
-  "observations": "Base=rof (Return-of-Fated-style base): the Q1 concept is a Cinderella/mistaken-identity merge (writer's intention explicitly states 'Mistaken Identity. Keeping Sylvie.') layered onto the ROF trials structure. The arc shape is a rise-fall-rise-fall double gut-punch: (1) Sylvie gives Talia a taste of hope and beauty, then abandons her right before the Trials; (2) Damon's 'Wait' gives a second false hope-spike that resolves into the worst possible outcome — he claims Marcy, wearing Talia's own stolen scent. This is a stronger dread-irony engine than most rof merges because the mistaken-identity device lets the audience hold information (it's Talia's scent, not Marcy's) that both leads lack, generating irony without needing POV-switching. The live question planted and NOT resolved by the Q1 cutoff is double: (a) what is Sylvie's 'greater power,' and (b) how/when will Damon discover the scent belongs to Talia, not Marcy. The Q1 cutoff itself lands mid-scene (not at a natural act break) — inside the transition from the feast/engagement setup directly into Talia's kitchen labor, right before the towel-delivery scene where Talia will walk in on Damon and Marcy. This is consistent with the CLAUDE.md note that Q1% is a computed character-count boundary, not necessarily a scene boundary."
+ "code": "RCPI6088",
+ "base": "rof",
+ "q1_pct": 36.3,
+ "winning_ps": "PS 2",
+ "ps_full_text": "The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs\u2026 or start a war. So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies. No one sent me. I was the girl meant to pour wine and keep her eyes down. Until my name was spoken\u2026.and Alpha Damon turned like he'd been waiting for it.",
+ "ps_frames": "Opening (~30 words): \"The world's most powerful Alpha was hand-selecting his Luna. A single choice that could unite packs\u2026 or start a war. So the realm sent their prettiest daughters. Their sharpest smiles. Their best lies.\" | Closing (~30 words, PS is short so this overlaps the opening): \"No one sent me. I was the girl meant to pour wine and keep her eyes down. Until my name was spoken\u2026.and Alpha Damon turned like he'd been waiting for it.\"",
+ "q1_boundary_text": "...sweat stung her eyes. All she could dream of was the scraps she might scavenge when the feast was over.",
+ "beat_count": 15,
+ "observations": "Base=rof (Return-of-Fated-style base): the Q1 concept is a Cinderella/mistaken-identity merge (writer's intention explicitly states 'Mistaken Identity. Keeping Sylvie.') layered onto the ROF trials structure. The arc shape is a rise-fall-rise-fall double gut-punch: (1) Sylvie gives Talia a taste of hope and beauty, then abandons her right before the Trials; (2) Damon's 'Wait' gives a second false hope-spike that resolves into the worst possible outcome \u2014 he claims Marcy, wearing Talia's own stolen scent. This is a stronger dread-irony engine than most rof merges because the mistaken-identity device lets the audience hold information (it's Talia's scent, not Marcy's) that both leads lack, generating irony without needing POV-switching. The live question planted and NOT resolved by the Q1 cutoff is double: (a) what is Sylvie's 'greater power,' and (b) how/when will Damon discover the scent belongs to Talia, not Marcy. The Q1 cutoff itself lands mid-scene (not at a natural act break) \u2014 inside the transition from the feast/engagement setup directly into Talia's kitchen labor, right before the towel-delivery scene where Talia will walk in on Damon and Marcy. This is consistent with the CLAUDE.md note that Q1% is a computed character-count boundary, not necessarily a scene boundary.",
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "The herald calls Talia's name for the Luna Trials, even though omegas are strictly forbidden from entering on pain of death.",
+   "underlying_emotion": "Terror that being singled out is a death sentence, not an honor.",
+   "listener_state": "Alarmed curiosity \u2014 who entered her name, and why?"
+  },
+  {
+   "n": 2,
+   "what_happens": "Princess Marcy and her clique corner Talia in the hallway, beat her, tear her dress, and smear her own blood across her cheek 'like blush.'",
+   "underlying_emotion": "Humiliation and helplessness at being physically overpowered with no wolf to defend herself.",
+   "listener_state": "Outrage on Talia's behalf \u2014 visceral urge to see her fight back or escape."
+  },
+  {
+   "n": 3,
+   "what_happens": "Alone in the attic, a warmth blooms in Talia's chest and a new voice speaks: her long-dormant inner wolf, Sylvie, waking for the first time.",
+   "underlying_emotion": "Startled wonder cutting through despair \u2014 the first hint she is more than what everyone says.",
+   "listener_state": "Intrigue \u2014 what is this power, and why now?"
+  },
+  {
+   "n": 4,
+   "what_happens": "Sylvie tells Talia there is 'a power within you, greater than you know' that will soon be revealed, without explaining what it is.",
+   "underlying_emotion": "Fragile, unearned hope layered under continued fear of the coming Trials.",
+   "listener_state": "Anticipation \u2014 a live question (what is the power?) planted but left open."
+  },
+  {
+   "n": 5,
+   "what_happens": "On the last night before the Trials, Sylvie conjures a midnight-blue silk gown and gloves from an old trunk for Talia to wear.",
+   "underlying_emotion": "Wonder and a stolen taste of self-worth \u2014 'For the first time in my life, I looked... beautiful.'",
+   "listener_state": "Hope rising \u2014 rooting for her small transformation to matter."
+  },
+  {
+   "n": 6,
+   "what_happens": "Just as Talia lets herself imagine Damon might choose her, Sylvie's presence weakens and fades entirely, gone before the Trials even begin.",
+   "underlying_emotion": "Panic and abandonment \u2014 losing her only ally at the worst possible moment.",
+   "listener_state": "Tension \u2014 the timing feels cruelly engineered, stripping her support right when she needs it most."
+  },
+  {
+   "n": 7,
+   "what_happens": "At the Trials, Talia watches one desperate she-wolf after another paraded before Damon and sent away in tears, while she waits her turn in silence.",
+   "underlying_emotion": "Mounting dread, bracing herself for her own destruction.",
+   "listener_state": "Suspense \u2014 building toward her inevitable turn."
+  },
+  {
+   "n": 8,
+   "what_happens": "Right before Talia's turn, Marcy publicly accuses her of theft, then has guards tear off Talia's gown and steal her gloves in front of the crowd.",
+   "underlying_emotion": "Fresh humiliation and violation, watching her one good possession stripped away publicly.",
+   "listener_state": "Fury and protectiveness \u2014 the injustice deepens the instant before contact with Damon."
+  },
+  {
+   "n": 9,
+   "what_happens": "Guards drag Talia away in disgrace \u2014 until Damon's voice cuts through the chaos: 'Wait.'",
+   "underlying_emotion": "A desperate flare of hope that he has finally noticed her.",
+   "listener_state": "Sharp lean-in \u2014 is this the moment?"
+  },
+  {
+   "n": 10,
+   "what_happens": "Damon strides toward Talia and hope surges \u2014 then he walks past her straight to Marcy, drawn by Talia's own stolen scent now clinging to Marcy's glove.",
+   "underlying_emotion": "Crushing whiplash from hope to devastation as the 'recognition' lands on the wrong woman.",
+   "listener_state": "Dread-irony \u2014 the listener knows the truth neither character can see; ache at the mistaken-identity injustice."
+  },
+  {
+   "n": 11,
+   "what_happens": "Damon breathes 'It's... it's you' to Marcy and kisses her gloved hand while the crowd crowns her his likely Luna; Talia is dragged back to the attic.",
+   "underlying_emotion": "Grief and invisibility \u2014 her one moment of possibility stolen through literal theft.",
+   "listener_state": "Injustice-driven investment \u2014 rooting hard for the truth to surface."
+  },
+  {
+   "n": 12,
+   "what_happens": "The narration reveals that beneath the celebration, the scent Damon kissed 'would not leave him in peace' and his wolf 'had not stopped searching.'",
+   "underlying_emotion": "Damon's unease and unresolved hunger beneath his outward acceptance of Marcy.",
+   "listener_state": "Dread-irony \u2014 knowing this apparent resolution is built on a lie that must break."
+  },
+  {
+   "n": 13,
+   "what_happens": "The next morning, Talia wakes bruised and reaches for Sylvie's voice, finding only silence \u2014 her wolf is gone again.",
+   "underlying_emotion": "Hollow grief and self-doubt at losing her only source of comfort and possible power.",
+   "listener_state": "Sympathy and worry \u2014 will Sylvie return, and when?"
+  },
+  {
+   "n": 14,
+   "what_happens": "Damon returns to the packhouse uneasy, privately certain 'no one in the Red Moon Pack could be trusted,' while the pack throws a feast celebrating Marcy's presumed win.",
+   "underlying_emotion": "Private suspicion masked beneath a public performance of acceptance.",
+   "listener_state": "Quiet unease \u2014 the celebration everyone else believes is a lie only Damon (and the listener) can sense."
+  },
+  {
+   "n": 15,
+   "what_happens": "Marcy's mother pushes her to take Damon to his room alone 'to talk,' and the scene cuts to Talia back in the kitchens, exhausted and dreaming only of scraps, unaware of what is about to happen.",
+   "underlying_emotion": "Talia's numb resignation to servitude, set against the audience's dramatic-irony awareness of what is brewing upstairs.",
+   "listener_state": "Tension and curiosity \u2014 the cut sets up the coming collision between Talia and the Damon/Marcy scene."
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18"
 }

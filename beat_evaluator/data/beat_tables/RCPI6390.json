@@ -1,126 +1,127 @@
 {
-  "script_code": "RCPI6390",
-  "base": "rof",
-  "q1_pct": 33.2,
-  "winning_ps": "PS 1",
-  "ps_ony": false,
-  "ps_frames": {
-    "opening_30_words": "\"How dare you stand before the sacred diadem?\" Marcy's scream echoed through the temple. \"You're a wolfless omega, Talia. You don't even deserve to look at it!\" Talia lowered her head instantly.",
-    "closing_30_words": "...a scent… he froze. It has to be Marcy. But fate had already made a different choice. And when the truth finally surfaced… the entire kingdom would burn for it."
+ "script_code": "RCPI6390",
+ "base": "rof",
+ "q1_pct": 33.2,
+ "winning_ps": "PS 1",
+ "ps_ony": false,
+ "ps_frames": {
+  "opening_30_words": "\"How dare you stand before the sacred diadem?\" Marcy's scream echoed through the temple. \"You're a wolfless omega, Talia. You don't even deserve to look at it!\" Talia lowered her head instantly.",
+  "closing_30_words": "...a scent\u2026 he froze. It has to be Marcy. But fate had already made a different choice. And when the truth finally surfaced\u2026 the entire kingdom would burn for it."
+ },
+ "q1_boundary_text": "...if word got out that Marcy had been pleasuring Damon before he'd even proposed... she'd be humiliated. A laughing stock. Her reputation would be in shreds. Marcy's jaw clenched with fury. She should've done more than just beat the gir[l this morning]",
+ "total_story_chars": 58055,
+ "q1_cutoff_chars": 19274,
+ "beat_count": 18,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "World-building: Crescent City's sacred diadem is introduced as the arbiter of who is worthy to be Luna \u2014 judged by the Moon Goddess, not by rank or men.",
+   "underlying_emotion": "n/a (narrator establishing mythic stakes, no POV character yet)",
+   "listener_state": "orienting curiosity \u2014 what test is this, and who will be judged by it?"
   },
-  "q1_boundary_text": "...if word got out that Marcy had been pleasuring Damon before he'd even proposed... she'd be humiliated. A laughing stock. Her reputation would be in shreds. Marcy's jaw clenched with fury. She should've done more than just beat the gir[l this morning]",
-  "total_story_chars": 58055,
-  "q1_cutoff_chars": 19274,
-  "beat_count": 18,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "World-building: Crescent City's sacred diadem is introduced as the arbiter of who is worthy to be Luna — judged by the Moon Goddess, not by rank or men.",
-      "underlying_emotion": "n/a (narrator establishing mythic stakes, no POV character yet)",
-      "listener_state": "orienting curiosity — what test is this, and who will be judged by it?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Talia is introduced kneeling at Marcy and Edward's feet in the sled, used as a literal footrest, and is named 'a mistake, the shame of the Red Moon Pack.'",
-      "underlying_emotion": "learned worthlessness — she has fully internalized that she deserves this treatment",
-      "listener_state": "protective anger on Talia's behalf — instant sympathy for the underdog"
-    },
-    {
-      "n": 3,
-      "what_happens": "Marcy slams her heel into Talia's spine and mocks her; Talia grunts and answers only 'Yes, Princess,' swallowing the pain.",
-      "underlying_emotion": "practiced self-suppression — surviving by making herself small and silent",
-      "listener_state": "tension building — how much more can she take before something breaks?"
-    },
-    {
-      "n": 4,
-      "what_happens": "Marcy reveals the real stakes: Edward is brokering an alliance with Alpha Damon of the Dark Howlers, contingent on the diadem confirming her as worthy Luna.",
-      "underlying_emotion": "Marcy's entitled certainty that the ritual will simply confirm what she already believes she deserves",
-      "listener_state": "plot-tracking — noting the political stakes riding on this ritual"
-    },
-    {
-      "n": 5,
-      "what_happens": "At the temple steps, Talia feels an inexplicable sense of being watched and judged by the veiled Luna nuns, though she cannot see their faces.",
-      "underlying_emotion": "unnamed unease — a flicker of significance she has no framework to explain",
-      "listener_state": "dramatic-irony seeding — the audience senses this unease is not nothing"
-    },
-    {
-      "n": 6,
-      "what_happens": "Inside the sanctum, Talia looks up at murals of ancient Alphas and Lunas — wolves, crowns, flames — and for a second forgets to look down, feeling an eerie familiarity she can't justify given she has no wolf.",
-      "underlying_emotion": "quiet, confused recognition against a lifetime of being told she is nothing",
-      "listener_state": "curiosity sharpening — a specific clue planted (why would a wolfless girl feel 'familiar' with wolf iconography?)"
-    },
-    {
-      "n": 7,
-      "what_happens": "Marcy places the diadem on her own head, fully confident, and waits for the expected glow and confirmation of her worthiness.",
-      "underlying_emotion": "smug entitlement curdling toward the first flicker of doubt",
-      "listener_state": "anticipation — will the ritual go as expected, or subvert it?"
-    },
-    {
-      "n": 8,
-      "what_happens": "The diadem stays cold and lifeless on Marcy's head; the silence stretches until her composure cracks and she demands to know why it isn't working.",
-      "underlying_emotion": "panic breaking through fury as her identity as 'chosen' collapses in public",
-      "listener_state": "satisfaction at the reversal, plus rising suspense — if not Marcy, then who?"
-    },
-    {
-      "n": 9,
-      "what_happens": "Marcy accuses Talia of 'contaminating the ritual' with her wolfless presence; Mother Mira calmly removes the diadem and pronounces Marcy 'Unworthy,' and Marcy flees the chamber in tears with Edward chasing after her.",
-      "underlying_emotion": "Marcy's humiliation converting into blame-displacement onto the nearest powerless target",
-      "listener_state": "relief at the public comeuppance, tension rising for what Talia will pay for it"
-    },
-    {
-      "n": 10,
-      "what_happens": "Left alone and unnoticed in the emptied chamber, Talia feels an unexplainable pull toward the still-warm diadem on its pedestal.",
-      "underlying_emotion": "helpless curiosity overriding her trained instinct to stay invisible",
-      "listener_state": "lean-in suspense — she shouldn't touch it, but she's going to"
-    },
-    {
-      "n": 11,
-      "what_happens": "Talia quietly asks the diadem, 'Is there a future for me?' and touches it herself, expecting nothing because she believes she was 'born unworthy.'",
-      "underlying_emotion": "fragile, half-suppressed hope she is ashamed to even admit to herself",
-      "listener_state": "held breath — the emotional low point about to invert"
-    },
-    {
-      "n": 12,
-      "what_happens": "The diadem glows warmly for her — the only reaction it has given all day — and shows a vision of a silver wolf and a dark, powerful wolf standing behind it, pulsing like a heartbeat, before the pedestal cracks and the diadem falls to the floor.",
-      "underlying_emotion": "disorienting awe colliding with the terror of an unasked-for revelation",
-      "listener_state": "peak intrigue — first hard evidence Talia is not what everyone says she is"
-    },
-    {
-      "n": 13,
-      "what_happens": "Marcy storms back in, sees Talia standing over the fallen diadem, and beats her — striking her face and kicking her ribs — screaming that Talia tried to humiliate her.",
-      "underlying_emotion": "Talia's terror and reflexive self-blame ('I'm sorry, I didn't mean to') even though she did nothing wrong",
-      "listener_state": "anger at the injustice — she's being punished for the one moment she mattered"
-    },
-    {
-      "n": 14,
-      "what_happens": "Edward drags Talia away by the collar while Mother Mira watches her with a look Talia reads as recognition rather than anger, though nothing is said aloud.",
-      "underlying_emotion": "Talia's confusion at being looked at like she matters, for the first time",
-      "listener_state": "planted mystery — what does Mother Mira know that she isn't saying?"
-    },
-    {
-      "n": 15,
-      "what_happens": "On the ride home, Talia turns the vision over in her mind — silver wolf, dark wolf, together — and briefly wonders if she could have a fated mate, before dismissing the idea as impossible.",
-      "underlying_emotion": "hope she immediately smothers, trained by a lifetime of disappointment",
-      "listener_state": "dramatic irony — the audience now suspects what Talia won't let herself believe"
-    },
-    {
-      "n": 16,
-      "what_happens": "Cut to Alpha Damon arriving at the same temple later that night; his wolf catches a faint scent of citrus and freesia clinging to the pedestal and immediately declares 'That is the one. Our fated mate,' though Damon dismisses it as nonsense.",
-      "underlying_emotion": "Damon's guarded skepticism straining against his wolf's absolute certainty",
-      "listener_state": "convergence excitement — the two storylines are visibly about to collide"
-    },
-    {
-      "n": 17,
-      "what_happens": "Mother Mira tells Damon only Alpha Edward, Princess Marcy, and an unnamed servant girl were present; Damon concludes the scent must belong to Marcy and resolves to attend the Moon Ceremony to pursue her as his fated mate — a conclusion the audience knows is wrong.",
-      "underlying_emotion": "Damon's mounting certainty built entirely on a false premise",
-      "listener_state": "dread-irony — the audience is ahead of Damon and dreads the coming misdirection"
-    },
-    {
-      "n": 18,
-      "what_happens": "Mother Mira murmurs a prophecy — 'when the diadem chooses the unchosen, fate itself begins to bleed' — as a crack spreads across the pedestal, marking the MERGE into the base episode; post-merge, Edward learns Damon is coming to Red Moon and threatens his household with death for any imperfection, then Talia is degraded further by the omega Anna and sent to deliver towels to Damon's room, where she walks in on Marcy and Damon together, flees in terror, and Damon reacts to her scent in person for the first time before the Q1 boundary cuts off mid-sentence as he shoves Marcy away demanding to know who the girl was.",
-      "underlying_emotion": "Talia's dread of punishment colliding with Damon's involuntary, uncontrollable physical recognition of her as his mate",
-      "listener_state": "maximum suspense at the cutoff — the two leads have now physically collided, but neither has spoken his identity aloud, and the audience is left mid-turn on whether Damon will trace the scent back to her"
-    }
-  ],
-  "structural_observations": "Classic ROF-base Q1 pattern: cold-open mythic ritual (diadem) establishes an objective, external 'worthiness' test that the entitled antagonist (Marcy) fails publicly, immediately followed by the humiliated protagonist (Talia) passing it in secret/unwitnessed — creating a live dramatic-irony engine (audience knows Talia is chosen; no character who matters yet does). Mate-recognition is split across two POVs: Talia gets a symbolic/vision-based hint (silver + dark wolf) she suppresses as 'impossible,' while Damon gets a literal scent-based certainty he misattributes to the wrong woman (Marcy) — this misattribution is the live planted question carried past the merge. Physical violence (Marcy's beating of Talia) immediately punishes Talia's one moment of specialness, reinforcing suffering-onset before any comfort arrives. The merge lands on a prophecy line that explicitly reframes the ritual failure as the inciting fate-mechanism, then the post-merge base content plants a second convergence (Talia catches Marcy with Damon) that produces Damon's first in-person scent-confirmation — but the Q1 cuts off before he can act on it, preserving the core question (does Damon realize Talia, not Marcy, is his mate?) fully into the base."
+  {
+   "n": 2,
+   "what_happens": "Talia is introduced kneeling at Marcy and Edward's feet in the sled, used as a literal footrest, and is named 'a mistake, the shame of the Red Moon Pack.'",
+   "underlying_emotion": "learned worthlessness \u2014 she has fully internalized that she deserves this treatment",
+   "listener_state": "protective anger on Talia's behalf \u2014 instant sympathy for the underdog"
+  },
+  {
+   "n": 3,
+   "what_happens": "Marcy slams her heel into Talia's spine and mocks her; Talia grunts and answers only 'Yes, Princess,' swallowing the pain.",
+   "underlying_emotion": "practiced self-suppression \u2014 surviving by making herself small and silent",
+   "listener_state": "tension building \u2014 how much more can she take before something breaks?"
+  },
+  {
+   "n": 4,
+   "what_happens": "Marcy reveals the real stakes: Edward is brokering an alliance with Alpha Damon of the Dark Howlers, contingent on the diadem confirming her as worthy Luna.",
+   "underlying_emotion": "Marcy's entitled certainty that the ritual will simply confirm what she already believes she deserves",
+   "listener_state": "plot-tracking \u2014 noting the political stakes riding on this ritual"
+  },
+  {
+   "n": 5,
+   "what_happens": "At the temple steps, Talia feels an inexplicable sense of being watched and judged by the veiled Luna nuns, though she cannot see their faces.",
+   "underlying_emotion": "unnamed unease \u2014 a flicker of significance she has no framework to explain",
+   "listener_state": "dramatic-irony seeding \u2014 the audience senses this unease is not nothing"
+  },
+  {
+   "n": 6,
+   "what_happens": "Inside the sanctum, Talia looks up at murals of ancient Alphas and Lunas \u2014 wolves, crowns, flames \u2014 and for a second forgets to look down, feeling an eerie familiarity she can't justify given she has no wolf.",
+   "underlying_emotion": "quiet, confused recognition against a lifetime of being told she is nothing",
+   "listener_state": "curiosity sharpening \u2014 a specific clue planted (why would a wolfless girl feel 'familiar' with wolf iconography?)"
+  },
+  {
+   "n": 7,
+   "what_happens": "Marcy places the diadem on her own head, fully confident, and waits for the expected glow and confirmation of her worthiness.",
+   "underlying_emotion": "smug entitlement curdling toward the first flicker of doubt",
+   "listener_state": "anticipation \u2014 will the ritual go as expected, or subvert it?"
+  },
+  {
+   "n": 8,
+   "what_happens": "The diadem stays cold and lifeless on Marcy's head; the silence stretches until her composure cracks and she demands to know why it isn't working.",
+   "underlying_emotion": "panic breaking through fury as her identity as 'chosen' collapses in public",
+   "listener_state": "satisfaction at the reversal, plus rising suspense \u2014 if not Marcy, then who?"
+  },
+  {
+   "n": 9,
+   "what_happens": "Marcy accuses Talia of 'contaminating the ritual' with her wolfless presence; Mother Mira calmly removes the diadem and pronounces Marcy 'Unworthy,' and Marcy flees the chamber in tears with Edward chasing after her.",
+   "underlying_emotion": "Marcy's humiliation converting into blame-displacement onto the nearest powerless target",
+   "listener_state": "relief at the public comeuppance, tension rising for what Talia will pay for it"
+  },
+  {
+   "n": 10,
+   "what_happens": "Left alone and unnoticed in the emptied chamber, Talia feels an unexplainable pull toward the still-warm diadem on its pedestal.",
+   "underlying_emotion": "helpless curiosity overriding her trained instinct to stay invisible",
+   "listener_state": "lean-in suspense \u2014 she shouldn't touch it, but she's going to"
+  },
+  {
+   "n": 11,
+   "what_happens": "Talia quietly asks the diadem, 'Is there a future for me?' and touches it herself, expecting nothing because she believes she was 'born unworthy.'",
+   "underlying_emotion": "fragile, half-suppressed hope she is ashamed to even admit to herself",
+   "listener_state": "held breath \u2014 the emotional low point about to invert"
+  },
+  {
+   "n": 12,
+   "what_happens": "The diadem glows warmly for her \u2014 the only reaction it has given all day \u2014 and shows a vision of a silver wolf and a dark, powerful wolf standing behind it, pulsing like a heartbeat, before the pedestal cracks and the diadem falls to the floor.",
+   "underlying_emotion": "disorienting awe colliding with the terror of an unasked-for revelation",
+   "listener_state": "peak intrigue \u2014 first hard evidence Talia is not what everyone says she is"
+  },
+  {
+   "n": 13,
+   "what_happens": "Marcy storms back in, sees Talia standing over the fallen diadem, and beats her \u2014 striking her face and kicking her ribs \u2014 screaming that Talia tried to humiliate her.",
+   "underlying_emotion": "Talia's terror and reflexive self-blame ('I'm sorry, I didn't mean to') even though she did nothing wrong",
+   "listener_state": "anger at the injustice \u2014 she's being punished for the one moment she mattered"
+  },
+  {
+   "n": 14,
+   "what_happens": "Edward drags Talia away by the collar while Mother Mira watches her with a look Talia reads as recognition rather than anger, though nothing is said aloud.",
+   "underlying_emotion": "Talia's confusion at being looked at like she matters, for the first time",
+   "listener_state": "planted mystery \u2014 what does Mother Mira know that she isn't saying?"
+  },
+  {
+   "n": 15,
+   "what_happens": "On the ride home, Talia turns the vision over in her mind \u2014 silver wolf, dark wolf, together \u2014 and briefly wonders if she could have a fated mate, before dismissing the idea as impossible.",
+   "underlying_emotion": "hope she immediately smothers, trained by a lifetime of disappointment",
+   "listener_state": "dramatic irony \u2014 the audience now suspects what Talia won't let herself believe"
+  },
+  {
+   "n": 16,
+   "what_happens": "Cut to Alpha Damon arriving at the same temple later that night; his wolf catches a faint scent of citrus and freesia clinging to the pedestal and immediately declares 'That is the one. Our fated mate,' though Damon dismisses it as nonsense.",
+   "underlying_emotion": "Damon's guarded skepticism straining against his wolf's absolute certainty",
+   "listener_state": "convergence excitement \u2014 the two storylines are visibly about to collide"
+  },
+  {
+   "n": 17,
+   "what_happens": "Mother Mira tells Damon only Alpha Edward, Princess Marcy, and an unnamed servant girl were present; Damon concludes the scent must belong to Marcy and resolves to attend the Moon Ceremony to pursue her as his fated mate \u2014 a conclusion the audience knows is wrong.",
+   "underlying_emotion": "Damon's mounting certainty built entirely on a false premise",
+   "listener_state": "dread-irony \u2014 the audience is ahead of Damon and dreads the coming misdirection"
+  },
+  {
+   "n": 18,
+   "what_happens": "Mother Mira murmurs a prophecy \u2014 'when the diadem chooses the unchosen, fate itself begins to bleed' \u2014 as a crack spreads across the pedestal, marking the MERGE into the base episode; post-merge, Edward learns Damon is coming to Red Moon and threatens his household with death for any imperfection, then Talia is degraded further by the omega Anna and sent to deliver towels to Damon's room, where she walks in on Marcy and Damon together, flees in terror, and Damon reacts to her scent in person for the first time before the Q1 boundary cuts off mid-sentence as he shoves Marcy away demanding to know who the girl was.",
+   "underlying_emotion": "Talia's dread of punishment colliding with Damon's involuntary, uncontrollable physical recognition of her as his mate",
+   "listener_state": "maximum suspense at the cutoff \u2014 the two leads have now physically collided, but neither has spoken his identity aloud, and the audience is left mid-turn on whether Damon will trace the scent back to her"
+  }
+ ],
+ "structural_observations": "Classic ROF-base Q1 pattern: cold-open mythic ritual (diadem) establishes an objective, external 'worthiness' test that the entitled antagonist (Marcy) fails publicly, immediately followed by the humiliated protagonist (Talia) passing it in secret/unwitnessed \u2014 creating a live dramatic-irony engine (audience knows Talia is chosen; no character who matters yet does). Mate-recognition is split across two POVs: Talia gets a symbolic/vision-based hint (silver + dark wolf) she suppresses as 'impossible,' while Damon gets a literal scent-based certainty he misattributes to the wrong woman (Marcy) \u2014 this misattribution is the live planted question carried past the merge. Physical violence (Marcy's beating of Talia) immediately punishes Talia's one moment of specialness, reinforcing suffering-onset before any comfort arrives. The merge lands on a prophecy line that explicitly reframes the ritual failure as the inciting fate-mechanism, then the post-merge base content plants a second convergence (Talia catches Marcy with Damon) that produces Damon's first in-person scent-confirmation \u2014 but the Q1 cuts off before he can act on it, preserving the core question (does Damon realize Talia, not Marcy, is his mate?) fully into the base.",
+ "code": "RCPI6390"
 }

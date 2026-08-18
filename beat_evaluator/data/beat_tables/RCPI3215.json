@@ -1,95 +1,98 @@
 {
-  "code": "RCPI3215",
-  "success": true,
-  "ps_only": false,
-  "ps_frames": "Base — no PS",
-  "q1_boundary_text": "and hurried off, every step dragging her closer to the Alpha's quarters and whatever fate awaited her behind that door.",
-  "beat_count": 14,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "On her deathbed, Talia's mother gives 6-year-old Talia a sealed envelope written in an ancient language and makes her promise never to reveal she is heir to the moon goddess, telling her only her fated Alpha mate can read it.",
-      "underlying_emotion": "Talia: desperate love and fear of losing her mother; the mother: urgent dread that the secret must survive her.",
-      "listener_state": "hooked curiosity — what's in the envelope, and why does it matter so much?"
-    },
-    {
-      "n": 2,
-      "what_happens": "The heart monitor blares and Talia's mother dies; before Talia can even say goodbye, a hospital worker takes her straight to a brutal orphanage.",
-      "underlying_emotion": "Talia: raw grief compounded by the cruelty of being denied a final moment.",
-      "listener_state": "sympathy ache — rooting for this child already, dread building for what's next."
-    },
-    {
-      "n": 3,
-      "what_happens": "Another orphan, Marcy, discovers Talia praying over her pillow, steals the hidden envelope, and mocks her when Talia begs for it back.",
-      "underlying_emotion": "Talia: violated panic at losing the last piece of her mother; Marcy: gleeful cruelty and entitlement.",
-      "listener_state": "protective anger on Talia's behalf — a clear villain is forming."
-    },
-    {
-      "n": 4,
-      "what_happens": "When an orphanage worker intervenes, Marcy lies and claims the envelope is hers, accusing Talia of being 'a liar and a thief.'",
-      "underlying_emotion": "Talia: helpless injustice at not being believed; Marcy: calculated self-preservation.",
-      "listener_state": "frustration/tension — will the truth come out, or will the injustice stand?"
-    },
-    {
-      "n": 5,
-      "what_happens": "A powerful visiting Alpha examines the envelope, declares Marcy 'the girl fated to be the bride of the most powerful Alpha in the realm,' and privately plans to use her to control that Alpha and dominate every pack.",
-      "underlying_emotion": "The Alpha: naked ambition and greed; Marcy (unspoken): triumphant seizing of a destiny that isn't hers.",
-      "listener_state": "dramatic-irony dread — the listener knows the destiny was stolen, and the wrong girl is about to be elevated."
-    },
-    {
-      "n": 6,
-      "what_happens": "Talia tries to protest that they have the wrong girl but is seized by two workers, dragged to a dungeon, and whipped until her back bleeds, while she watches Marcy ride off in a limousine with the Alpha.",
-      "underlying_emotion": "Talia: physical agony layered over the deeper wound of watching her stolen destiny drive away.",
-      "listener_state": "visceral outrage — the injustice is now total; listener wants retribution for Talia."
-    },
-    {
-      "n": 7,
-      "what_happens": "A year later, Talia is 'adopted' by the very same Alpha — not as a daughter, but as a servant, becoming a common house slave in the Red Moon Pack; the abuse only worsens, and she is shoved into the attic like trash.",
-      "underlying_emotion": "Talia: numb resignation to a cruelty that keeps compounding.",
-      "listener_state": "helpless pity, mounting need to see her rescued from this specific cruelty."
-    },
-    {
-      "n": 8,
-      "what_happens": "Talia's inner wolf has gone completely silent from years of malnutrition and abuse, leaving her defenseless in a world of predators; she no longer believes fairy tales — or escape — are real for her.",
-      "underlying_emotion": "Talia: quiet despair and self-erasure — she has stopped hoping.",
-      "listener_state": "aching investment — the listener now wants exactly what she's stopped believing in: rescue."
-    },
-    {
-      "n": 9,
-      "what_happens": "Word spreads through the pack that Alpha Damon — leader of the Dark Howlers, the most feared and desired Alpha in North America, who has rejected every political match offered to him — is coming to visit.",
-      "underlying_emotion": "Damon (as described): scorn for love, pride in being untamable.",
-      "listener_state": "anticipatory curiosity — a powerful new figure is entering Talia's world; will he be another predator or something else?"
-    },
-    {
-      "n": 10,
-      "what_happens": "Damon arrives at the Red Moon Pack with his mated Betas Caden and Maya; his wolf immediately senses something is wrong and he silently concludes no one here can be trusted.",
-      "underlying_emotion": "Damon: instinctive suspicion and unease beneath his commanding exterior.",
-      "listener_state": "suspense-building — the listener now suspects the Red Moon Pack's rot will surface, priming a collision with Talia."
-    },
-    {
-      "n": 11,
-      "what_happens": "At the welcome feast, Marcy makes her entrance to secure Damon as her match, while her friend Nora openly lusts after him despite Marcy being the intended bride, and Marcy's mother needles the tension between them.",
-      "underlying_emotion": "Marcy: possessive determination to win Damon; Nora: reckless desire and rivalry.",
-      "listener_state": "social-tension curiosity — a love triangle is forming among people we already distrust."
-    },
-    {
-      "n": 12,
-      "what_happens": "In the kitchen, exhausted and starving, Talia is cornered by Anna, the cruel ringleader of the other Omegas, who mocks her as 'slave' while the others laugh.",
-      "underlying_emotion": "Talia: dread and shrinking self-protection; Anna: casual, performative cruelty for status.",
-      "listener_state": "renewed protective anger — another bully closing in on Talia."
-    },
-    {
-      "n": 13,
-      "what_happens": "Anna orders Talia to deliver towels to Alpha Damon's room; when Talia hesitates and asks what if he's inside, Anna raises her hand to strike her for questioning the order.",
-      "underlying_emotion": "Talia: fear of both the punishment and the unknown danger of the errand itself.",
-      "listener_state": "tightening suspense — the listener senses this errand is the hinge point that will collide Talia and Damon."
-    },
-    {
-      "n": 14,
-      "what_happens": "Defenseless without her wolf, Talia takes the towels without another word and walks toward the Alpha's quarters, every step dragging her closer to whatever fate awaits her behind that door.",
-      "underlying_emotion": "Talia: resigned obedience masking mounting dread of the unknown.",
-      "listener_state": "peak anticipation at the cut — the listener is walking down that hallway with her, desperate to know what's behind the door."
-    }
-  ],
-  "observations": "Q1 is a full flashback/backstory Q1 (rof base) that runs the entire origin chain in one unbroken block: mother's death and secret envelope, the theft-of-destiny swap with Marcy, a full year-plus timeskip through orphanage abuse into servitude at Red Moon Pack, then a second timeskip into Damon's arrival. It plants two live questions before the merge scene even starts: (1) what does the envelope actually say / why can only a fated Alpha read it, and (2) will Marcy succeed in claiming Damon as her mate. The cut at 20% lands cleanly at the end of a sentence ('...behind that door') right before Talia opens Damon's door mid-tryst with Marcy — a textbook tension-injection cliff-edge for the Q1 slice itself, positioned just before first contact. This is a same-orphanage secret-identity/switched-destiny opening, distinct in shape from single-scene present-day rof Q1s — most of the runtime is compressed narration/backstory rather than played-out scene, with only the final kitchen/Anna beat unfolding in real dialogue-scene time."
+ "code": "RCPI3215",
+ "success": true,
+ "ps_only": false,
+ "ps_frames": "Base \u2014 no PS",
+ "q1_boundary_text": "and hurried off, every step dragging her closer to the Alpha's quarters and whatever fate awaited her behind that door.",
+ "beat_count": 14,
+ "observations": "Q1 is a full flashback/backstory Q1 (rof base) that runs the entire origin chain in one unbroken block: mother's death and secret envelope, the theft-of-destiny swap with Marcy, a full year-plus timeskip through orphanage abuse into servitude at Red Moon Pack, then a second timeskip into Damon's arrival. It plants two live questions before the merge scene even starts: (1) what does the envelope actually say / why can only a fated Alpha read it, and (2) will Marcy succeed in claiming Damon as her mate. The cut at 20% lands cleanly at the end of a sentence ('...behind that door') right before Talia opens Damon's door mid-tryst with Marcy \u2014 a textbook tension-injection cliff-edge for the Q1 slice itself, positioned just before first contact. This is a same-orphanage secret-identity/switched-destiny opening, distinct in shape from single-scene present-day rof Q1s \u2014 most of the runtime is compressed narration/backstory rather than played-out scene, with only the final kitchen/Anna beat unfolding in real dialogue-scene time.",
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "On her deathbed, Talia's mother gives 6-year-old Talia a sealed envelope written in an ancient language and makes her promise never to reveal she is heir to the moon goddess, telling her only her fated Alpha mate can read it.",
+   "underlying_emotion": "Talia: desperate love and fear of losing her mother; the mother: urgent dread that the secret must survive her.",
+   "listener_state": "hooked curiosity \u2014 what's in the envelope, and why does it matter so much?"
+  },
+  {
+   "n": 2,
+   "what_happens": "The heart monitor blares and Talia's mother dies; before Talia can even say goodbye, a hospital worker takes her straight to a brutal orphanage.",
+   "underlying_emotion": "Talia: raw grief compounded by the cruelty of being denied a final moment.",
+   "listener_state": "sympathy ache \u2014 rooting for this child already, dread building for what's next."
+  },
+  {
+   "n": 3,
+   "what_happens": "Another orphan, Marcy, discovers Talia praying over her pillow, steals the hidden envelope, and mocks her when Talia begs for it back.",
+   "underlying_emotion": "Talia: violated panic at losing the last piece of her mother; Marcy: gleeful cruelty and entitlement.",
+   "listener_state": "protective anger on Talia's behalf \u2014 a clear villain is forming."
+  },
+  {
+   "n": 4,
+   "what_happens": "When an orphanage worker intervenes, Marcy lies and claims the envelope is hers, accusing Talia of being 'a liar and a thief.'",
+   "underlying_emotion": "Talia: helpless injustice at not being believed; Marcy: calculated self-preservation.",
+   "listener_state": "frustration/tension \u2014 will the truth come out, or will the injustice stand?"
+  },
+  {
+   "n": 5,
+   "what_happens": "A powerful visiting Alpha examines the envelope, declares Marcy 'the girl fated to be the bride of the most powerful Alpha in the realm,' and privately plans to use her to control that Alpha and dominate every pack.",
+   "underlying_emotion": "The Alpha: naked ambition and greed; Marcy (unspoken): triumphant seizing of a destiny that isn't hers.",
+   "listener_state": "dramatic-irony dread \u2014 the listener knows the destiny was stolen, and the wrong girl is about to be elevated."
+  },
+  {
+   "n": 6,
+   "what_happens": "Talia tries to protest that they have the wrong girl but is seized by two workers, dragged to a dungeon, and whipped until her back bleeds, while she watches Marcy ride off in a limousine with the Alpha.",
+   "underlying_emotion": "Talia: physical agony layered over the deeper wound of watching her stolen destiny drive away.",
+   "listener_state": "visceral outrage \u2014 the injustice is now total; listener wants retribution for Talia."
+  },
+  {
+   "n": 7,
+   "what_happens": "A year later, Talia is 'adopted' by the very same Alpha \u2014 not as a daughter, but as a servant, becoming a common house slave in the Red Moon Pack; the abuse only worsens, and she is shoved into the attic like trash.",
+   "underlying_emotion": "Talia: numb resignation to a cruelty that keeps compounding.",
+   "listener_state": "helpless pity, mounting need to see her rescued from this specific cruelty."
+  },
+  {
+   "n": 8,
+   "what_happens": "Talia's inner wolf has gone completely silent from years of malnutrition and abuse, leaving her defenseless in a world of predators; she no longer believes fairy tales \u2014 or escape \u2014 are real for her.",
+   "underlying_emotion": "Talia: quiet despair and self-erasure \u2014 she has stopped hoping.",
+   "listener_state": "aching investment \u2014 the listener now wants exactly what she's stopped believing in: rescue."
+  },
+  {
+   "n": 9,
+   "what_happens": "Word spreads through the pack that Alpha Damon \u2014 leader of the Dark Howlers, the most feared and desired Alpha in North America, who has rejected every political match offered to him \u2014 is coming to visit.",
+   "underlying_emotion": "Damon (as described): scorn for love, pride in being untamable.",
+   "listener_state": "anticipatory curiosity \u2014 a powerful new figure is entering Talia's world; will he be another predator or something else?"
+  },
+  {
+   "n": 10,
+   "what_happens": "Damon arrives at the Red Moon Pack with his mated Betas Caden and Maya; his wolf immediately senses something is wrong and he silently concludes no one here can be trusted.",
+   "underlying_emotion": "Damon: instinctive suspicion and unease beneath his commanding exterior.",
+   "listener_state": "suspense-building \u2014 the listener now suspects the Red Moon Pack's rot will surface, priming a collision with Talia."
+  },
+  {
+   "n": 11,
+   "what_happens": "At the welcome feast, Marcy makes her entrance to secure Damon as her match, while her friend Nora openly lusts after him despite Marcy being the intended bride, and Marcy's mother needles the tension between them.",
+   "underlying_emotion": "Marcy: possessive determination to win Damon; Nora: reckless desire and rivalry.",
+   "listener_state": "social-tension curiosity \u2014 a love triangle is forming among people we already distrust."
+  },
+  {
+   "n": 12,
+   "what_happens": "In the kitchen, exhausted and starving, Talia is cornered by Anna, the cruel ringleader of the other Omegas, who mocks her as 'slave' while the others laugh.",
+   "underlying_emotion": "Talia: dread and shrinking self-protection; Anna: casual, performative cruelty for status.",
+   "listener_state": "renewed protective anger \u2014 another bully closing in on Talia."
+  },
+  {
+   "n": 13,
+   "what_happens": "Anna orders Talia to deliver towels to Alpha Damon's room; when Talia hesitates and asks what if he's inside, Anna raises her hand to strike her for questioning the order.",
+   "underlying_emotion": "Talia: fear of both the punishment and the unknown danger of the errand itself.",
+   "listener_state": "tightening suspense \u2014 the listener senses this errand is the hinge point that will collide Talia and Damon."
+  },
+  {
+   "n": 14,
+   "what_happens": "Defenseless without her wolf, Talia takes the towels without another word and walks toward the Alpha's quarters, every step dragging her closer to whatever fate awaits her behind that door.",
+   "underlying_emotion": "Talia: resigned obedience masking mounting dread of the unknown.",
+   "listener_state": "peak anticipation at the cut \u2014 the listener is walking down that hallway with her, desperate to know what's behind the door."
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "base": "rof",
+ "_base_note": "filled from inventory.json 2026-08-18"
 }

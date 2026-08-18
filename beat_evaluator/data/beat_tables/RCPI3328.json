@@ -1,107 +1,110 @@
 {
-  "code": "RCPI3328",
-  "success": true,
-  "ps_only": false,
-  "ps_frames": "Opens: \"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift. Closes: Five hundred years ago, they were starcrossed lovers, fated mates—the Dark Alpha King and his Princess Bride of Light, chosen by the Moon Goddess herself to rule over all wolves.",
-  "q1_boundary_text": "ancient pull dragging them back together, as if the universe itself demanded their reunion. What will happen when Talia and Damon finally meet again? Will their wolves rem[ember—cut mid-word at 27.4% boundary]",
-  "beat_count": 16,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "In a legend-frame prologue, a Council of aging Alphas orders the Oracle Cassandra to sever the fated mating bond between chained prisoners Damon and Talia, whom the Moon Goddess herself chose to rule.",
-      "underlying_emotion": "The Council: naked greed and fear of losing control to a couple stronger than themselves; Talia and Damon: caged helplessness.",
-      "listener_state": "dread — a sacred, goddess-blessed bond is about to be violently destroyed by corrupt power."
-    },
-    {
-      "n": 2,
-      "what_happens": "Cassandra protests that severing a destiny-blessed bond will 'come at a price' and invite ruin; the Council threatens to strip her gifts and exile her if she refuses to comply.",
-      "underlying_emotion": "Cassandra: moral horror warring with fear of losing her identity and place; the Council: cold, procedural menace.",
-      "listener_state": "tension — will she defy them, or will fear win?"
-    },
-    {
-      "n": 3,
-      "what_happens": "Under threat, Cassandra performs the ritual; silver threads of light emerge from Damon's and Talia's chests and twist together in the air like reaching lovers before the bond is torn apart with a sound 'like breaking bone and thunder.'",
-      "underlying_emotion": "Talia and Damon: screaming terror and grief at losing everything mid-ritual; Cassandra: anguished complicity.",
-      "listener_state": "heartbreak — watching a literal, visualized love get physically ripped apart."
-    },
-    {
-      "n": 4,
-      "what_happens": "Both Damon and Talia collapse motionless, their memories, bond, and love erased; the Council President declares 'It is done' with satisfied relief.",
-      "underlying_emotion": "Damon and Talia: total blank loss (unconscious, unaware of what's been stolen); the Council: smug triumph.",
-      "listener_state": "outrage — the injustice is now complete and unpunished."
-    },
-    {
-      "n": 5,
-      "what_happens": "Even after the ritual is finished, the Council picks up Talia's frail, barely-breathing body and throws her from the tower window over Damon's anguished howls — an act the text frames as against their own laws.",
-      "underlying_emotion": "The Council: gratuitous, lawless cruelty beyond what was even required; Damon (unconscious): helpless howling grief.",
-      "listener_state": "shock and anger — this cruelty exceeds the setup, raising the stakes for eventual justice."
-    },
-    {
-      "n": 6,
-      "what_happens": "A century later, Talia is reborn into the Red Moon Pack as a wolfless omega slave — beaten, starved, scrubbing floors barefoot, clutching a tattered copy of Cinderella as her only comfort at night.",
-      "underlying_emotion": "Talia: quiet resignation to a degraded, nameless existence.",
-      "listener_state": "sympathy/pity, with a knowing wink at the fairy-tale parallel — the listener senses her true worth even though she doesn't."
-    },
-    {
-      "n": 7,
-      "what_happens": "A young she-wolf shoves Talia, spilling her laundry basket, and other Omegas mock her as having 'no mate, no wolf, no power' and being 'just a burden.'",
-      "underlying_emotion": "Talia: humiliation absorbed silently, no expectation of help.",
-      "listener_state": "indignation on her behalf — wanting to see her rise against this pack."
-    },
-    {
-      "n": 8,
-      "what_happens": "Despite the abuse, something stirs faintly in Talia's chest — a faint echo, a thread of memory she can't name, and a pair of golden eyes haunting her dreams — hinting she is secretly the most powerful Luna the universe has known.",
-      "underlying_emotion": "Talia: confusion shot through with an unnamed flicker of hope she doesn't trust.",
-      "listener_state": "dramatic-irony curiosity — the listener (from beat 1) knows exactly what she's forgotten; anticipation for the reveal."
-    },
-    {
-      "n": 9,
-      "what_happens": "Cut to Damon: now the fearsome, untouchable Alpha of the Dark Howlers, the most powerful Alpha in North America, who has scorned love and rejected every proposed political bride because none 'call to his wolf.'",
-      "underlying_emotion": "Damon: hollow restlessness beneath his dominance; contempt for love as a weakness that tames.",
-      "listener_state": "curiosity — what kind of woman could actually break through this level of defended power?"
-    },
-    {
-      "n": 10,
-      "what_happens": "The Council pressures Damon to finally take a mate for political stability; he refuses to be forced, while his wolf silently keeps searching every stranger's scent and eyes for someone unnamed, 'waiting for it to be certain.'",
-      "underlying_emotion": "Damon: suppressed, unexplainable longing beneath his refusal; the wolf: patient certainty Damon himself lacks.",
-      "listener_state": "dramatic irony — the listener already suspects who the wolf is searching for, creating a gap between what Damon knows and what we know."
-    },
-    {
-      "n": 11,
-      "what_happens": "The Council specifically directs Damon to travel to the Red Moon Pack to meet a 'Luna-worthy girl,' while privately recalling 'the last time' a bonded pair's power grew too dangerous.",
-      "underlying_emotion": "The Council: calculated wariness masking their own guilt/history; Damon: guarded suspicion of being managed.",
-      "listener_state": "anticipatory tension — the two converging storylines (Talia's pack, Damon's assignment) are now visibly on a collision path."
-    },
-    {
-      "n": 12,
-      "what_happens": "Back at Red Moon Pack, Talia stands alone in the rain, touches a mysterious scar near her collarbone, and wonders why she's never shifted and why her dreams are haunted by faces she cannot place.",
-      "underlying_emotion": "Talia: private, aching loneliness and low-grade fear that something is wrong with her.",
-      "listener_state": "poignant curiosity — wanting her to find the answer only the listener already has."
-    },
-    {
-      "n": 13,
-      "what_happens": "Whispers spread through the pack that a visitor is coming — Alpha Damon — and the narration confirms he is Talia's fated mate across lifetimes, though neither of them remembers it.",
-      "underlying_emotion": "The pack: electric anticipation; Talia (unknowing): ordinary curiosity about a visiting Alpha, unaware of the stakes.",
-      "listener_state": "rising anticipation — the reunion is now imminent and the listener is the only one who fully understands what's coming."
-    },
-    {
-      "n": 14,
-      "what_happens": "It's revealed Alpha Edward intends to marry Damon to his cruel daughter Princess Marcy for political gain, and Marcy gloats in front of her servant Talia about 'winning' the most powerful Alpha in the realm.",
-      "underlying_emotion": "Marcy: smug entitlement and possessive triumph; Talia: quiet dread of being caught in the middle of a rival's ambition.",
-      "listener_state": "rooting against Marcy, protective of Talia — wanting the 'wrong' match to fail."
-    },
-    {
-      "n": 15,
-      "what_happens": "As Damon crosses into Red Moon Pack territory with his Betas Caden and Maya, an eerie stillness sweeps the air; his wolf instantly distrusts everyone there before he has even seen Talia.",
-      "underlying_emotion": "Damon: primal unease and instinctive suspicion beneath his composed arrival.",
-      "listener_state": "foreboding — the reunion is close, and tension is compounding scene by scene."
-    },
-    {
-      "n": 16,
-      "what_happens": "At the exact same moment, in the kitchen, Talia freezes mid-step, drops her water bucket, and feels an inexplicable pulse and 'a name without sound' stir in her chest — the Q1 cuts on the double question of whether their wolves will finally remember each other.",
-      "underlying_emotion": "Talia: startled, unnamed anticipation — instinctive recognition surfacing beneath conscious awareness.",
-      "listener_state": "peak suspense at the cut — the two parallel stirrings have converged in time but not yet in space; the listener is left mid-breath on 'will their wolves rem[ember]...'"
-    }
-  ],
-  "observations": "Base = rof (Red Moon Pack / Alpha Damon / Betas Caden+Maya / servant Talia / cruel princess Marcy template). This Q1 is unusually front-loaded with a full mythic prologue (beats 1-5) — a goddess-blessed bond violently and unjustly severed by a corrupt Council a full 500 years before the main timeline — before ever reaching the present-day rof-base material (beats 6+). This is a reincarnation/past-life frame layered onto the standard rof servant-Cinderella opening, distinct from single-timeline rof Q1s. Two live questions are planted before the merge scene starts: (1) will Talia's silenced wolf/memory awaken, and (2) will Marcy succeed in claiming Damon before the fated bond reasserts itself. The Q1 cuts mid-sentence, mid-word ('rem[ember]') at the 27.4% boundary, directly on the rhetorical double-question 'What will happen when Talia and Damon finally meet again? Will their wolves rem-' — landing at the exact moment their independent, unexplained bodily reactions (his wolf's distrust, her dropped bucket and inner pulse) synchronize for the first time, without them yet being in the same room. This is a dramatic-irony-heavy Q1: the listener holds full knowledge (the prologue) that neither protagonist has, generating suspense purely from the gap between listener and character knowledge rather than from withheld plot information."
+ "code": "RCPI3328",
+ "success": true,
+ "ps_only": false,
+ "ps_frames": "Opens: \"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift. Closes: Five hundred years ago, they were starcrossed lovers, fated mates\u2014the Dark Alpha King and his Princess Bride of Light, chosen by the Moon Goddess herself to rule over all wolves.",
+ "q1_boundary_text": "ancient pull dragging them back together, as if the universe itself demanded their reunion. What will happen when Talia and Damon finally meet again? Will their wolves rem[ember\u2014cut mid-word at 27.4% boundary]",
+ "beat_count": 16,
+ "observations": "Base = rof (Red Moon Pack / Alpha Damon / Betas Caden+Maya / servant Talia / cruel princess Marcy template). This Q1 is unusually front-loaded with a full mythic prologue (beats 1-5) \u2014 a goddess-blessed bond violently and unjustly severed by a corrupt Council a full 500 years before the main timeline \u2014 before ever reaching the present-day rof-base material (beats 6+). This is a reincarnation/past-life frame layered onto the standard rof servant-Cinderella opening, distinct from single-timeline rof Q1s. Two live questions are planted before the merge scene starts: (1) will Talia's silenced wolf/memory awaken, and (2) will Marcy succeed in claiming Damon before the fated bond reasserts itself. The Q1 cuts mid-sentence, mid-word ('rem[ember]') at the 27.4% boundary, directly on the rhetorical double-question 'What will happen when Talia and Damon finally meet again? Will their wolves rem-' \u2014 landing at the exact moment their independent, unexplained bodily reactions (his wolf's distrust, her dropped bucket and inner pulse) synchronize for the first time, without them yet being in the same room. This is a dramatic-irony-heavy Q1: the listener holds full knowledge (the prologue) that neither protagonist has, generating suspense purely from the gap between listener and character knowledge rather than from withheld plot information.",
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "In a legend-frame prologue, a Council of aging Alphas orders the Oracle Cassandra to sever the fated mating bond between chained prisoners Damon and Talia, whom the Moon Goddess herself chose to rule.",
+   "underlying_emotion": "The Council: naked greed and fear of losing control to a couple stronger than themselves; Talia and Damon: caged helplessness.",
+   "listener_state": "dread \u2014 a sacred, goddess-blessed bond is about to be violently destroyed by corrupt power."
+  },
+  {
+   "n": 2,
+   "what_happens": "Cassandra protests that severing a destiny-blessed bond will 'come at a price' and invite ruin; the Council threatens to strip her gifts and exile her if she refuses to comply.",
+   "underlying_emotion": "Cassandra: moral horror warring with fear of losing her identity and place; the Council: cold, procedural menace.",
+   "listener_state": "tension \u2014 will she defy them, or will fear win?"
+  },
+  {
+   "n": 3,
+   "what_happens": "Under threat, Cassandra performs the ritual; silver threads of light emerge from Damon's and Talia's chests and twist together in the air like reaching lovers before the bond is torn apart with a sound 'like breaking bone and thunder.'",
+   "underlying_emotion": "Talia and Damon: screaming terror and grief at losing everything mid-ritual; Cassandra: anguished complicity.",
+   "listener_state": "heartbreak \u2014 watching a literal, visualized love get physically ripped apart."
+  },
+  {
+   "n": 4,
+   "what_happens": "Both Damon and Talia collapse motionless, their memories, bond, and love erased; the Council President declares 'It is done' with satisfied relief.",
+   "underlying_emotion": "Damon and Talia: total blank loss (unconscious, unaware of what's been stolen); the Council: smug triumph.",
+   "listener_state": "outrage \u2014 the injustice is now complete and unpunished."
+  },
+  {
+   "n": 5,
+   "what_happens": "Even after the ritual is finished, the Council picks up Talia's frail, barely-breathing body and throws her from the tower window over Damon's anguished howls \u2014 an act the text frames as against their own laws.",
+   "underlying_emotion": "The Council: gratuitous, lawless cruelty beyond what was even required; Damon (unconscious): helpless howling grief.",
+   "listener_state": "shock and anger \u2014 this cruelty exceeds the setup, raising the stakes for eventual justice."
+  },
+  {
+   "n": 6,
+   "what_happens": "A century later, Talia is reborn into the Red Moon Pack as a wolfless omega slave \u2014 beaten, starved, scrubbing floors barefoot, clutching a tattered copy of Cinderella as her only comfort at night.",
+   "underlying_emotion": "Talia: quiet resignation to a degraded, nameless existence.",
+   "listener_state": "sympathy/pity, with a knowing wink at the fairy-tale parallel \u2014 the listener senses her true worth even though she doesn't."
+  },
+  {
+   "n": 7,
+   "what_happens": "A young she-wolf shoves Talia, spilling her laundry basket, and other Omegas mock her as having 'no mate, no wolf, no power' and being 'just a burden.'",
+   "underlying_emotion": "Talia: humiliation absorbed silently, no expectation of help.",
+   "listener_state": "indignation on her behalf \u2014 wanting to see her rise against this pack."
+  },
+  {
+   "n": 8,
+   "what_happens": "Despite the abuse, something stirs faintly in Talia's chest \u2014 a faint echo, a thread of memory she can't name, and a pair of golden eyes haunting her dreams \u2014 hinting she is secretly the most powerful Luna the universe has known.",
+   "underlying_emotion": "Talia: confusion shot through with an unnamed flicker of hope she doesn't trust.",
+   "listener_state": "dramatic-irony curiosity \u2014 the listener (from beat 1) knows exactly what she's forgotten; anticipation for the reveal."
+  },
+  {
+   "n": 9,
+   "what_happens": "Cut to Damon: now the fearsome, untouchable Alpha of the Dark Howlers, the most powerful Alpha in North America, who has scorned love and rejected every proposed political bride because none 'call to his wolf.'",
+   "underlying_emotion": "Damon: hollow restlessness beneath his dominance; contempt for love as a weakness that tames.",
+   "listener_state": "curiosity \u2014 what kind of woman could actually break through this level of defended power?"
+  },
+  {
+   "n": 10,
+   "what_happens": "The Council pressures Damon to finally take a mate for political stability; he refuses to be forced, while his wolf silently keeps searching every stranger's scent and eyes for someone unnamed, 'waiting for it to be certain.'",
+   "underlying_emotion": "Damon: suppressed, unexplainable longing beneath his refusal; the wolf: patient certainty Damon himself lacks.",
+   "listener_state": "dramatic irony \u2014 the listener already suspects who the wolf is searching for, creating a gap between what Damon knows and what we know."
+  },
+  {
+   "n": 11,
+   "what_happens": "The Council specifically directs Damon to travel to the Red Moon Pack to meet a 'Luna-worthy girl,' while privately recalling 'the last time' a bonded pair's power grew too dangerous.",
+   "underlying_emotion": "The Council: calculated wariness masking their own guilt/history; Damon: guarded suspicion of being managed.",
+   "listener_state": "anticipatory tension \u2014 the two converging storylines (Talia's pack, Damon's assignment) are now visibly on a collision path."
+  },
+  {
+   "n": 12,
+   "what_happens": "Back at Red Moon Pack, Talia stands alone in the rain, touches a mysterious scar near her collarbone, and wonders why she's never shifted and why her dreams are haunted by faces she cannot place.",
+   "underlying_emotion": "Talia: private, aching loneliness and low-grade fear that something is wrong with her.",
+   "listener_state": "poignant curiosity \u2014 wanting her to find the answer only the listener already has."
+  },
+  {
+   "n": 13,
+   "what_happens": "Whispers spread through the pack that a visitor is coming \u2014 Alpha Damon \u2014 and the narration confirms he is Talia's fated mate across lifetimes, though neither of them remembers it.",
+   "underlying_emotion": "The pack: electric anticipation; Talia (unknowing): ordinary curiosity about a visiting Alpha, unaware of the stakes.",
+   "listener_state": "rising anticipation \u2014 the reunion is now imminent and the listener is the only one who fully understands what's coming."
+  },
+  {
+   "n": 14,
+   "what_happens": "It's revealed Alpha Edward intends to marry Damon to his cruel daughter Princess Marcy for political gain, and Marcy gloats in front of her servant Talia about 'winning' the most powerful Alpha in the realm.",
+   "underlying_emotion": "Marcy: smug entitlement and possessive triumph; Talia: quiet dread of being caught in the middle of a rival's ambition.",
+   "listener_state": "rooting against Marcy, protective of Talia \u2014 wanting the 'wrong' match to fail."
+  },
+  {
+   "n": 15,
+   "what_happens": "As Damon crosses into Red Moon Pack territory with his Betas Caden and Maya, an eerie stillness sweeps the air; his wolf instantly distrusts everyone there before he has even seen Talia.",
+   "underlying_emotion": "Damon: primal unease and instinctive suspicion beneath his composed arrival.",
+   "listener_state": "foreboding \u2014 the reunion is close, and tension is compounding scene by scene."
+  },
+  {
+   "n": 16,
+   "what_happens": "At the exact same moment, in the kitchen, Talia freezes mid-step, drops her water bucket, and feels an inexplicable pulse and 'a name without sound' stir in her chest \u2014 the Q1 cuts on the double question of whether their wolves will finally remember each other.",
+   "underlying_emotion": "Talia: startled, unnamed anticipation \u2014 instinctive recognition surfacing beneath conscious awareness.",
+   "listener_state": "peak suspense at the cut \u2014 the two parallel stirrings have converged in time but not yet in space; the listener is left mid-breath on 'will their wolves rem[ember]...'"
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "base": "rof",
+ "_base_note": "filled from inventory.json 2026-08-18"
 }

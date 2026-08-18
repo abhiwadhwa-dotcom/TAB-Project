@@ -77,6 +77,29 @@ FITP-pre-A is the confirmed merge point for Template T1 (Prophetic Dream) script
 
 ---
 
+#### 8. THE DIAGNOSTIC TEST
+
+The tool checks three signals — one across the Q1 as a whole, two in the final two to three pre-merge beats — to confirm correct versus wrong arrival at the dungeon door.
+
+**Signal 1 — Damon's mate recognition rendered, and rendered from Damon's side only.** Does the Q1 contain a Damon POV sequence in which his wolf recognizes Talia specifically as his mate — named, specific, and directed at Talia? An ambiguous near-miss fails this signal: a scent Damon cannot place, a wordless disturbance, an unattributed pull. The discriminating check is whether the listener exits the Q1 holding the recognition as a private fact Talia does not share. This is the entire irony engine of FITP-pre-A: Edward's declaration ("My daughter, Marcy, deserves Damon. No one else has the right to catch his attention") lands as dramatic irony only against a listener who already knows what attention Talia has received. Correct arrival: recognition established, specific, held by the listener. Wrong arrival: no Damon POV recognition sequence, or recognition implied but never confirmed as directed at Talia.
+
+**Signal 2 — Talia's approach posture is present-tense survival alertness in the dungeon, uncontaminated by Damon.** Two checks, both against the final pre-merge beats. First, location and alertness: is Talia physically in or near her dungeon room, and is she alert and oriented — registering her surroundings, reasoning about her situation — rather than in hollow dissociation, grief-paralysis, or unconsciousness? The base's first line is an acoustic initiation with no scene-setting; a Talia who is not present enough to hear a door open cannot receive it as threshold violence. Second, contamination: does any final beat show Talia aware that Damon recognized her, connecting a glimpsed recognition to her situation, or holding positive anticipation about the Alpha's presence in the pack? Any of the three fails this signal. Correct arrival: Talia in or near the dungeon, alert, knowing nothing of Damon. Wrong arrival: dissociated or collapsed, relocated out of the dungeon world, or carrying Damon-awareness.
+
+**Signal 3 — Exit register carries no grief descent and no grief foundation.** The check runs at two scopes. Local scope: is the final Q1 beat a descending-altitude grief beat or an explicit hope-extinguishment — a secondary character's death, a completed sacrifice, a stated conclusion that the prophecy was lies? If the Q1 peaks and then runs two or more beats of grief or resignation before the dungeon, the listener exits in the register of the last beat, not the peak. Global scope: was the Q1's foundational emotional register — installed in the Opening Stage, before any power signal, antagonist pressure, or urgency mechanism — nostalgic grief for a lost figure? A grief foundation cannot be overwritten by a last-beat urgency recovery; the listener arrives in sorrowing observer mode regardless of what the final beat attempts. Correct arrival: no grief descent past the peak, and no grief installed ahead of the urgency mechanism. Wrong arrival: either scope failing.
+
+A Q1 passes this gate when all three signals are present: recognition established and Talia-unaware, Talia present and alert in the dungeon, exit register free of grief at both scopes. A Q1 failing Signal 1 fails the gate unconditionally — the dread-irony frame is the mechanism every FITP-pre-A beat and every subsequent base beat depends on, and no strength on Signals 2 or 3 can supply it.
+
+*FITP-pre-A confirmed attributions (Template T1): RCPI3793, RCPI3961, RCPI3962, RCPI3964, RCPI4080, RCPI4220, RCPI4488*
+*FITP-pre-A confirmed wrong arrivals: RCPI2600 ($12.16, altitude_collapse), RCPI3496 ($7.29, pure_victimhood_opening)*
+
+---
+
+*[Section 8 added 2026-08-18. FITP-pre-A was the only merge point of ten with no diagnostic test, while carrying seven attributed scripts — the tool had no pass/fail gate for it. Every signal above is derived from this entry's own sections 2/3/5/6 and its three named wrong-arrival types in `failure_seeds.md`; nothing is invented. 8 of the 10 checks are strictly binary.
+
+**Known limitation, recorded deliberately:** Signal 1 is the unconditional fail, and it derives from RECOGNITION ABSENT — the only one of the three wrong-arrival types with no attributed script and no CPI. The harshest rule in this gate rests on derivation rather than an observed failure. Kept because section 4 states categorically that without the held recognition the beating is pure suffering documentation, and a gate that cannot fail on a missing recognition is not a gate.
+
+**Deliberately excluded:** a fourth grounded check — *has the Q1 already rendered the beating, the hospital, or the transformation?* — belongs to merge-point SELECTION, not this arrival gate. A Q1 failing it is arriving at a different merge point, not arriving wrongly at this one.]*
+
 ### FITP — Hospital Entry ("constant soft beeps are soothing")
 
 #### 1. BASE ENTRY POINT + WHAT IT ACHIEVES

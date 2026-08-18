@@ -121,6 +121,45 @@ The ROF base's entry point lands on a listener carrying 19 years of accumulated 
 
 ---
 
+ILLUSTRATIVE PATHS:
+
+Path 1 — Coercive errand as delivery mechanism [W] (RCPI1626, RCPI2173, RCPI2174): Talia's
+approach to the merge point is forced by circumstance — the errand, Anna's direction, the
+pack's serving structure — and not chosen. She is being pushed toward her destiny by the
+people who are trying to prevent it. What it does: the antagonists become the unwitting
+delivery device for the convergence, which means every step of the approach carries the
+irony of Marcy's household hand-delivering Talia to the answer they have spent 19 years
+denying her. Her emotional state stays willed ordinary endurance, not anticipation.
+
+Path 2 — Threshold arrival in maximum ordinariness [W] (RCPI1626, RCPI2173, RCPI2174): At
+the merge point Talia is standing before a door, carrying towels, about to enter a space
+she has been assigned to enter, knowing nothing about who is on the other side. What it
+does: the required exit state is specific and narrow — not frightened anticipation (which
+would imply she knows something), not nervous hope (which would imply she is expecting
+something), but willed ordinary endurance colliding invisibly with the machinery of 19
+years of omen. The more routine her approach, the more explosive the eventual recognition.
+
+Path 3 — Listener watching for the first crack in contempt [W] (RCPI1626, RCPI2173,
+RCPI2174): The final beats are constructed so the listener is watching Damon for an
+involuntary response — his wolf moving before his mind, his control breaking — rather than
+watching Talia for a reaction. What it does: the base's opening behavior, however
+contemptuous or Marcy-entangled, is received not as a romantic scene but as the first
+movement of an incompatible man being overridden by something larger than himself. The
+listener is not watching for warmth; they are watching for the first crack in contempt.
+
+Path 4 — External trigger between the peak and the door [F] (fix-derived; no winner
+instance observed): The beat immediately after the arc's highest-stakes moment does not
+show Talia processing it or returning to routine — it shows the world moving before she
+can settle: an order given ("Take these towels to the Alpha's room"), a name announced
+through the pack ("Alpha Damon is coming"), a commotion from the floor above that forces
+her into motion. What it does: the trigger puts Talia in motion toward the Alpha before her
+activated state has time to drain, and makes the collision feel inevitable rather than
+coincidental. Derived from the altitude_collapse and grief_accumulation structural fixes,
+both of which route to Template A or D; it describes a correction to failing scripts, not
+an observed Template A beat.
+
+*[Equivalence note: weaker than FITP's equivalent. These largely restate the CHARACTER/LISTENER ARC text a few lines above — they add presentation, not new information.]*
+
 UNDERLYING MECHANISM:
 This arc produces forward-lean urgency through pre-answered irony: the listener knows the answer to Talia's prayer before she finishes praying, and the answer's character — contemptuous, brutal, entangled with the princess — is the maximum possible distance from what she asked for. This irony is dread-irony rather than comfort-irony because knowing the outcome is not comforting; the listener genuinely needs to understand how this specific man becomes capable of what she needs, and no beat in Q1 answers that question. The entire Q1 functions as a preparation for the listener's double awareness: inside Talia's sincerity (19 years of omen-carrying, one genuine prayer) and outside it (knowing the answer was already dispatched, knowing the answer is this man). The depth of forward lean is proportional to the gap between prayer and answer — the worse Damon's character is established, the more urgent the question. What would collapse this template is any premature warmth: a Damon beat that shows softness, capacity for love, or attraction to Talia before the base would dissolve the irony that drives everything. The sequence works because the gap between prayer and answer is maintained at maximum through Q1's end, and the listener enters the base holding the specific tension of an incompatibility they need the story to begin resolving.
 
@@ -402,6 +441,40 @@ The ROF base's kitchen or towel scene lands on a listener who has watched Damon'
 
 ---
 
+ILLUSTRATIVE PATHS:
+
+Path 1 — Forced presence in the space she cannot escape [W] (RCPI2246, RCPI2325, RCPI3388,
+RCPI1835): Talia is in the kitchen errand, the towel delivery, or a continued presence in
+Damon's space she has no way to avoid, trying to complete the task quickly and invisibly so
+as to stay below the threshold of the Alpha's full attention. What it does: her strategy is
+withdrawal, which reads to the listener as competence rather than passivity — and the
+listener knows the withdrawal is futile, because his attention has already locked on her.
+
+Path 2 — Controlled wariness, not anticipation [W] (RCPI2246, RCPI2325, RCPI3388,
+RCPI1835): In the approach beats Talia is aware the Alpha is nearby but unaware she is the
+object of his focused compulsion. She is managing risk, not seeking a moment. What it does:
+the asymmetry stays at full width — the listener holds the compulsion trail and she holds
+only a generic threat-assessment, so the gap between her strategic withdrawal and his
+involuntary pursuit is the engine driving the final beats.
+
+Path 3 — Concealment fails at the merge point [W] (RCPI2246, RCPI2325, RCPI3388, RCPI1835):
+At the exact merge she is no longer successfully hidden and Damon is present — she may be
+in the kitchen, may have just delivered the towels, may have walked into a room. She knows
+he is the Alpha; she does not know she is his mate; she does not know why he is looking at
+her. What it does: the base opens on a girl completing a task who has walked into the full
+force of a compulsion she cannot see, rather than on two people who know they are aware of
+each other.
+
+Path 4 — Listener watching for the override to become undeniable to both [W] (RCPI2246,
+RCPI2325, RCPI3388, RCPI1835): The final beats narrow the space between the compulsion and
+the reckoning — she is approaching his space, he knows she is near, his wolf is responding
+before his mind. What it does: the listener's question is not whether the convergence
+happens (they watched it happen in miniature at the walk-in) but whether his control breaks
+openly, and whether she responds to what she feels without understanding it. They are
+watching for the moment the involuntary override is too visible to manage.
+
+*[PROVISIONAL — not equivalent to FITP's pre-merge paths. All four derive from the same five sentences, no script attribution, and no failure cluster routes to this template. Included so the field exists everywhere, but a writer failing at Template C pre-merge should be given the STRUCTURAL FIX text from the matched failure signature instead. Closable: beat tables exist for both Template C scripts.]*
+
 UNDERLYING MECHANISM:
 This template produces forward-lean urgency by delivering the mate-bond recognition from Damon's POV while Talia remains unaware. The listener exits Q1 holding an information advantage over Talia that is specifically different from Template A's advantage (knowing the answer to her prayer) and Template B's advantage (knowing the outcome): in Template C, the listener has watched the compulsion activate in real time and is holding the question of what happens when it produces an unavoidable reckoning. The key psychological principle is compulsion-irony: Damon is the most powerful Alpha in the realm, and he is subject to an involuntary force he cannot override. The power differential the PS established is reversed inside Damon's own consciousness, and the listener is the only one who knows that yet. Talia is trying to avoid a danger she perceives as threatening; the listener knows she is actually the source of his compulsion and the only person who cannot escape his attention. This specific irony — her strategic withdrawal against his involuntary pursuit — is the engine. What would break this template is any premature resolution of the asymmetry: if Talia learns about Damon's compulsion before the base, or if Damon suppresses his compulsion so completely that the listener loses confidence it is real, the forward lean weakens into generic anticipation.
 
@@ -586,6 +659,63 @@ WHY THIS STATE MAKES THE BASE LAND:
 The ROF base's entry point lands on a listener carrying the full weight of the stolen-destiny ledger. Every action Damon takes in the base's opening moments is watched by a listener who knows exactly what Talia is carrying and exactly what Damon's recognition would mean. Damon extending his hand, Damon noticing her, Damon's wolf stirring in her presence — each beat is received as a potential first beat of correction, and the listener cannot look away because they have been holding the stolen-destiny ledger since the deathbed scene in beat 1. The coercive mechanism of the approach (she was pushed here by people who stole her destiny) makes every voluntary action Damon takes feel doubly significant: the people who wronged her sent her to her salvation.
 
 ---
+
+ILLUSTRATIVE PATHS:
+
+Path 1 — Corridor approach as routine task [W] (template-wide): Talia carries towels through
+the pack's serving corridors, executing a routine task under protest or under compulsion or
+simply as one more errand in a life built of errands. She moves through the corridor, she
+reaches the door, she knocks or opens or is about to knock. What it does: everything about
+the approach is routine from her perspective, so the extraordinary quality of what is about
+to happen exists entirely in the listener's awareness. The most important walk of her life
+is executed as a chore.
+
+Path 2 — Threshold crossing while carrying the unrecognised MacGuffin [W] (template-wide):
+At the merge she is crossing a threshold she did not choose to cross, carrying something
+(towels, an errand delivery) that justified the approach, with no knowledge that the man on
+the other side is her fated mate and that the object she has carried since childhood is the
+correction to a theft that has shaped every day of her life. What it does: two ironies fire
+at once — she does not know who is behind the door, and she does not know what she is
+already carrying. The stolen-destiny ledger reaches its delivery point invisibly to her.
+
+Path 3 — Listener watching for the first beat of the correction [W] (template-wide): The
+final beats are constructed so the listener's question at the merge is specific and
+forensic: will his wolf respond, will something in him recognize what she carries, will the
+MacGuffin become visible. What it does: the base's entry is received as the first beat of
+the ledger beginning to balance rather than as a romantic scene, and the listener is
+compelled by nineteen years of accumulated injustice they personally witnessed.
+
+Path 4 — Destination withheld at the moment the errand is assigned [F] (fix-derived; no
+winner instance observed): The order names a room number or a wing — "the east wing guest
+quarters," "room four" — rather than "Alpha Damon's room," so Talia begins moving without
+the awareness that would let her dread the destination. The coercive quality of the order
+remains; only the information content of the destination changes. What it does: it holds
+the information asymmetry the template requires. If the errand is named explicitly, Talia
+vocalizes the danger and freezes, the listener learns alongside her, and the exit state
+converts from dread-irony forward lean to shared consequence-dread. Derived from the
+initiative_self_trap structural fix, which routes explicitly to this template's shape.
+
+Path 5 — Gap between the order and the door contains only movement [F] (fix-derived; no
+winner instance observed): No beat between the errand assignment and the door arrival shows
+Talia calculating who might be inside, connecting the visiting Alpha to her destination,
+voicing fear, or reprocessing the prior scene. She arrives with her mind still on the
+scraps she has not eaten. What it does: the collision happens before she can prepare for or
+dread it, which is what the base requires — not a character who approached knowingly and
+fearfully, but one who walked into her destiny mid-errand. Derived from the
+initiative_self_trap structural fix.
+
+Path 6 — Warmth held conditional rather than delivered [F] (fix-derived; no winner instance
+observed): In arcs where Talia reaches physical safety before the merge, the pre-merge beats
+hold that safety as threatened rather than received — a second call Damon answers in a
+clipped alpha register she cannot fully hear; a pack scout approaching the vehicle at the
+gates with news that requires him to harden before the welcome can happen; an atmosphere of
+controlled tension among the pack that tells her this household is not the safety she hoped
+for. What it does: the listener arrives holding warmth suspended at the edge of being
+snatched away rather than warmth banked, which is the forward-lean state the base's kitchen
+slap or towel delivery needs to land on. Derived from the premature_warmth_resolution
+structural fix, which routes explicitly to Template D.
+
+*[Equivalence note: richest source material of the six and the most actionable text — but no script attribution across this template's 14 scripts, and half these paths are prescription drawn from failure-signature fixes rather than observed winner behaviour.]*
 
 UNDERLYING MECHANISM:
 This template produces forward-lean urgency by building a full accounting of what was stolen, compressing the years of consequence into accumulated listener-outrage, naming the explicit stakes of the wrong destiny remaining in place, and then delivering the convergence through the specific irony of the coercive mechanism: the people who stole Talia's destiny accidentally deliver her to it. The listener's forward lean is not romantic anticipation — it is justice-anticipation: they have watched a theft, counted the years of consequence, been told the specific cost of the wrong destiny remaining (death sentence), and they are watching for the first beat of the correction. The psychological principle is the accountability ledger: a listener who has witnessed an injustice, accumulated its costs, and been given a clear mechanism for its potential correction cannot stop watching until the correction begins. What would collapse this template is any premature correction — if Talia discovers her real identity before the merge, or if the MacGuffin is revealed to the wrong people, the ledger is partially discharged and the forced-errand's urgency weakens. The template requires the full weight of the unliquidated ledger to be carrying into the merge.
@@ -772,6 +902,52 @@ The ROF base lands on a listener who watched a supernatural connection fire acro
 
 ---
 
+ILLUSTRATIVE PATHS:
+
+Path 1 — Return to ordinary servitude carrying an unreadable mark [W] (RCPI3213): After the
+oracle's chant reached her bones in the catacombs, Talia returns to the ordinary assignment
+of her days — the pack-house errands, the willed endurance of someone who has completed a
+thousand such tasks and expects a thousand more. She felt a shiver in her chest, but it is
+not a premonition to her, only an inexplicable physical sensation; it has not changed her
+posture or her awareness. Meanwhile Damon navigates toward Red Moon Pack with no sensory
+confirmation yet. What it does: the listener watches an ordinary day unfold around a girl
+who is physically marked by a supernatural signal she cannot read, and tracks every beat
+for the involuntary pause or pull that would fire before Damon consciously arrives at the
+right location.
+
+Path 2 — Misdirected approach while the suffering continues [W] (RCPI5981): Talia is at the
+immediate mercy of fresh cruelty — Marcy kicking her awake at dawn, threatening more lashes
+if the blood is not cleaned from the attic floor — while Damon, mobilized by the pain he
+felt during the whipping, is riding toward the Red Moon Pack but toward Marcy's betrothal
+rather than toward the space where Talia is. What it does: the listener holds the gap
+between Damon's correct response (the pain was real, his wolf recognized his mate's) and
+the structurally useless direction of his ride. Each beat of Talia's renewed suffering
+while he is in motion toward the wrong woman is compressive tracking rather than neutral
+watching, because the convergence is physically happening and the misdirection has not yet
+been corrected.
+
+Path 3 — Named activation condition on a clock, not yet fired [W] (RCPI3313): Cassandra has
+told Damon he will recognize his mate only by scent. Both characters are at the two-week
+mark of parallel despair — Talia still mocked and enslaved, her private hope in the
+prophecy nearly extinguished; Damon returning from every allied pack empty-handed — and the
+30-day countdown is ticking. What it does: it gives the listener a specific thing to watch
+for. Every near-miss on Red Moon Pack territory becomes a potential scent-activation that
+hasn't yet fired, so the listener is waiting for an involuntary biological signal that
+cannot be willed or predicted by anyone in the story.
+
+Path 4 — World-recognition beat, compressed threat, involuntary resurfacing [F]
+(fix-derived; no winner instance observed): After the oracle peak, a secondary character's
+trembling, unreadable recognition response lands as the world confirming that what just
+happened was real and large; the antagonist's threat that follows compresses to a single
+stated beat rather than an extended punishment sequence; and one further beat shows the
+oracle vision resurfacing involuntarily against the protagonist's survival-mode, because
+she cannot suppress it. What it does: the oracle's promise is carried into the merge rather
+than buried under the punishment sequence, so the listener arrives holding the oracle's
+unresolved question and the dramatic-irony gap simultaneously — two forward-lean engines
+aimed at the merge point — rather than tracking the trap. Derived from the
+antagonist_arc_dominance structural fix, whose TEMPLATE NOTE describes "the winning version
+of a dual-POV oracle story," i.e. this template.
+
 UNDERLYING MECHANISM:
 This template produces forward-lean urgency by giving the listener visible evidence of a supernatural connection before any physical encounter occurs. The listener is positioned as the only witness to something both characters will eventually need to discover, and the distance between what the listener knows and what the characters can see is the forward-lean engine. The key psychological principle is confirmation-before-encounter: the listener's certainty that these two people are connected does not need to be maintained by suspense (it has already been confirmed by a supernatural beat) but by the sustained gap between their certainty and the characters' unawareness. This gap widens through Midpoint's parallel-despair and narrows only when the characters begin to approach each other, producing a sustained forward lean that builds rather than plateaus.
 
@@ -947,6 +1123,50 @@ WHY THIS STATE MAKES THE BASE LAND:
 The ROF base lands on a listener who has watched Damon's compulsion fire at distance (through dreams, through a scent, through a seer's warning) and is now watching it fire in proximity for the first time. Every beat of the base where Damon registers Talia — a pause, a held breath, a moment where his stated purpose falters — is received as the compulsion operating without misattribution for the first time. The listener knows what his body is responding to; he may not yet know. This sustained knowledge advantage makes even small involuntary signals in the base land with full force.
 
 ---
+
+ILLUSTRATIVE PATHS:
+
+Path 1 — Stated-agenda arrival + dropped jug at the eye-lock [W] (RCPI5956): Damon moves
+through the Red Moon Pack grand hall with the political marriage summons as his stated
+agenda — he has accepted the match as a meaningless formality and his attention is on
+discharging it efficiently. Talia is present in the hall as a serving girl, executing her
+assigned work; she drops a jug at Damon's sudden presence (beat 10 — a reflexive shock at
+an unexpected arrival, not recognition of significance), and when she lifts her face their
+eyes lock. What it does: the political formality he dismissed as irrelevant is revealed to
+the listener as the exact delivery mechanism his months-long search required, and the
+listener is the only consciousness in the scene who knows it. Her startled response, not a
+hopeful one, is the first thing his compulsion registers in full proximity.
+
+Path 2 — Stalled investigation and escalating antagonist, jaw tightening at the cut [W]
+(RCPI6370): Damon is in the packhouse with a stalled investigation — Caden and Maya report
+no leverage on Marcy, just whispers — and an escalating external threat: Marcy is under her
+father's orders to "fix" the situation by any means necessary. His jaw tightens mid-reaction
+as the Q1 closes. He is not moving toward Talia but toward the political problem; Talia is
+within proximity only as the consequence of him staying in enemy territory for her sake, a
+fact he will not fully name. What it does: the listener enters the merge knowing Damon has
+no remaining suppression mechanism and no remaining strategic cover, with Marcy's escalating
+desperation converging on a man who has run out of options in both directions.
+
+Path 3 — Public performance over a private misattribution [W] (RCPI6088): Talia wakes
+bruised in the attic (beat 13), Sylvie is gone again, and she is returned to the kitchens —
+"dreaming only of scraps" — while Damon moves through the feast privately suspicious but
+publicly performing acceptance of Marcy, and Marcy's mother begins engineering the situation
+to put Damon alone with Marcy. The listener holds the glove theft they watched in real time
+(beat 8) and the narration confirming his wolf "had not stopped searching" (beat 12). What
+it does: the listener holds the false resolution Damon has accepted and the certainty his
+wolf has never been satisfied by it, and watches the distance between those two facts about
+to collapse — proximity to the real source approaching without the mediation of stolen
+fabric for the first time.
+
+Path 4 — Compulsion at maximum underneath a stated purpose [W] (template-wide requirement,
+instanced in RCPI5956 and RCPI6088): At the exact merge point Damon is executing a
+stated-agenda action, and the compulsion built through the whole Q1 arc is at maximum
+intensity underneath that agenda rather than at the surface of his attention — he is not
+consciously tracking the dream-image or the scent in this specific moment. What it does: the
+first full-proximity firing arrives as an ambush rather than as a confirmation. What must
+not happen: Talia must not develop any forward-facing awareness that this Alpha has been
+affected by her presence or scent, and Damon must not arrive at any pre-merge beat with the
+correct identification of the compulsion's source in conscious reach.
 
 UNDERLYING MECHANISM:
 This template produces forward-lean urgency by establishing Damon's compulsion through absence — through the pre-encounter signals (dream, scent, seer's warning, plan-dismantlement) that fire before direct proximity. The listener's knowledge advantage is not about the story's outcome but about the compulsion's source: they know whose dream-image he keeps seeing, whose scent he can't stop tracking, whose pain he felt across distance. The specific psychological principle is source-irony: the most powerful Alpha in the realm is being systematically overridden by a force generated by an omega whose name he may not yet know. The listener watches this override as confirmation of the PS's establishment of Talia's cosmic significance — and they watch for the moment of full proximity when the compulsion can no longer be managed, explained away, or misdirected. What would collapse this template is premature proximity without established compulsion: if Damon and Talia are in the same space before the compulsion's pre-encounter signals have been established, there is no source-irony — just a meeting between two characters. The template requires the compulsion to be documented through distance before proximity arrives.
@@ -1124,6 +1344,42 @@ WHY THIS STATE MAKES THE BASE LAND:
 The ROF base's entry point is ROF-E (the suite encounter). Talia has opened the door and the base's first beat is the discovery — for RCPI3256, the gasp when she enters and finds the room's contents; for RCPI2470, the curtain pulled back to reveal Damon's presence and recognition. The suite encounter fires: Damon's recognition — the wolf's involuntary mate-recognition [base verbatim: *"His inner wolf howled the truth within him, again and again. 'Mate.'"*; corrected 2026-08-18, this file previously quoted the word as "Mine", which appears nowhere in the base]; Talia's flight or frozen state; the chaos that follows. A listener who has watched Talia pay the cost of an active choice (grief-driven courage, active retrieval, punishment accepted) experiences the suite encounter not as a romantic setup but as the consequence of everything she chose and paid for — the door she opened for her mother's legacy is the door that delivers the convergence. The mate-recognition does not land as a stranger's inexplicable fixation on a servant; it lands as the universe's first direct answer to a girl who risked everything for a stolen inheritance, with the Alpha who was the PS-established keeper of the secret being the one whose recognition fires. The maternal grief that drove the approach is the engine that makes the base's suite encounter feel like the beginning of a justified reckoning — not a romantic encounter happening to a passive participant, but the first consequence of a girl's own active choice to take back what was hers.
 
 ---
+
+ILLUSTRATIVE PATHS:
+
+Path 1 — Single-beat threshold discovery [W] (RCPI3256): The approach beats are minimal —
+she is already at the threshold, the decision has been made, the cost has been paid. The
+final beats are "she turns the knob, enters, gasps at what she sees." The discovery happens
+in a single beat and the Q1 ends there. What it does: the gasp is the listener's moment of
+maximum forward lean — the door is open, Talia is gasping, and what she sees has not yet
+been described. The listener cannot stop, because the door is open and the question is
+unresolved.
+
+Path 2 — Suspended threshold: caught inside the room [W] (RCPI2470): Instead of a single
+entry beat, the threshold quality is stretched — Talia is hiding behind a curtain, already
+inside the room, waiting. She has recovered the ring, but she is then caught inside the room
+when Damon arrives, and the "discovery" is the moment his presence is fully confirmed. What
+it does: it produces a different exit state from Path 1 — the listener knows Damon is in the
+room because they watched him arrive, but does not know what happens when he pulls back the
+curtain. Suspense replaces co-discovery while the threshold structure is preserved.
+
+Path 3 — Pursuit still unresolved at the moment of collision [W] (RCPI3256, RCPI2470): The
+active retrieval is not complete when the merge fires. In RCPI3256 Talia has not yet
+recovered the necklace when she opens the door; in RCPI2470 she has recovered the ring but
+is caught before she can leave with it. What it does: the discovery is the collision between
+an ongoing pursuit and an unexpected presence, which is only available while the pursuit is
+still running. If the retrieval has already succeeded, the forward lean generated by "will
+she recover it?" has been discharged and the threshold discovery becomes a second separate
+event rather than the culmination of the retrieval sequence.
+
+Path 4 — Co-discovery rather than dramatic irony as the exit state [W] (RCPI3256): The
+listener and Talia receive the threshold content at the same moment, and neither knows
+exactly what has been found. What it does: this is the only ROF template whose merge exit
+state is not irony. The base's suite encounter is received as the consequence of everything
+Talia chose and paid for — the door she opened for her mother's legacy is the door that
+delivers the convergence — so Damon's recognition lands as the universe's first direct
+answer to a girl who risked everything, not as a stranger's inexplicable fixation on a
+servant.
 
 UNDERLYING MECHANISM:
 This template produces forward-lean urgency through active agency rather than through irony or compulsion: Talia chooses to go, pays the cost of going, and arrives at a threshold she does not know will deliver something beyond the stolen object she sought. The key psychological principle is grief-powered agency: the listener cannot stop watching a character who is risking everything for her mother's memory, because the cost is visible and real and the decision to pay it is a character act that creates investment. The threshold discovery is the template's payoff — the moment where Talia's maternal-grief-driven choice accidentally delivers her to the convergence. The irony is retrospective rather than dramatic: the listener does not know, at the moment Talia decides to go, that the door she is going to open will deliver the convergence — they are watching her grief-driven courage, not watching irony. The surprise of the threshold discovery is shared between listener and Talia rather than being the listener's exclusive knowledge. What would collapse this template is any premature resolution of the identity question (the necklace/ring significance is explained before the threshold discovery) or any reduction of Talia's agency (the active retrieval is replaced by a forced errand). Template G is the only ROF template where the merge is fully earned through Talia's own choice.

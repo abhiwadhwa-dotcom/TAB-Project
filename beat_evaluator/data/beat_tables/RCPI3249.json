@@ -1,113 +1,114 @@
 {
-  "script_code": "RCPI3249",
-  "base": "fitp",
-  "q1_pct": 26.2,
-  "winning_ps": "PS 3",
-  "ps_full_text": "I'd never have pups of my own.\n\nRejected by my mate. Broken by my pack.\n\nThe pack pups were all I had.\n\nMy heart ached for a family I'd never see.\n\nThen he came. The most powerful Alpha.\n\nHe unlocked the hidden power coursing through my veins.",
-  "ps_frames": {
-    "opening_~30_words": "I'd never have pups of my own. Rejected by my mate. Broken by my pack. The pack pups were all I had. My heart ached for a family I'd never see.",
-    "closing_~30_words": "The pack pups were all I had. My heart ached for a family I'd never see. Then he came. The most powerful Alpha. He unlocked the hidden power coursing through my veins."
+ "script_code": "RCPI3249",
+ "base": "fitp",
+ "q1_pct": 26.2,
+ "winning_ps": "PS 3",
+ "ps_full_text": "I'd never have pups of my own.\n\nRejected by my mate. Broken by my pack.\n\nThe pack pups were all I had.\n\nMy heart ached for a family I'd never see.\n\nThen he came. The most powerful Alpha.\n\nHe unlocked the hidden power coursing through my veins.",
+ "ps_frames": {
+  "opening_~30_words": "I'd never have pups of my own. Rejected by my mate. Broken by my pack. The pack pups were all I had. My heart ached for a family I'd never see.",
+  "closing_~30_words": "The pack pups were all I had. My heart ached for a family I'd never see. Then he came. The most powerful Alpha. He unlocked the hidden power coursing through my veins."
+ },
+ "ps_only": false,
+ "q1_boundary_last_20_words": "is like? It's peaceful, but a little bit boring. At least I don't have to feed the pack tomorrow. The",
+ "beat_count": 16,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Talia arrives in the packhouse kitchen and is swarmed by adoring pups who call out her name and rush to hug her.",
+   "underlying_emotion": "Quiet, aching joy borrowed from children she will never have of her own.",
+   "listener_state": "Warm curiosity \u2014 who is this beloved but clearly lower-status woman?"
   },
-  "ps_only": false,
-  "q1_boundary_last_20_words": "is like? It's peaceful, but a little bit boring. At least I don't have to feed the pack tomorrow. The",
-  "beat_count": 16,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "Talia arrives in the packhouse kitchen and is swarmed by adoring pups who call out her name and rush to hug her.",
-      "underlying_emotion": "Quiet, aching joy borrowed from children she will never have of her own.",
-      "listener_state": "Warm curiosity — who is this beloved but clearly lower-status woman?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Narration establishes Talia is an unranked, wolfless pack member who is ostracized and bullied for it.",
-      "underlying_emotion": "Resigned shame at being seen as lesser, buried under practiced indifference.",
-      "listener_state": "Sympathy building — sensing an underdog setup."
-    },
-    {
-      "n": 3,
-      "what_happens": "Flashback: Talia's arranged mate James meets her for the first time and immediately rejects her, cruelly listing her inadequacies as 'average' and wolfless.",
-      "underlying_emotion": "Humiliation and physical agony of the rejection bond-snap layered over the emotional wound.",
-      "listener_state": "Outrage on her behalf — visceral injustice hook."
-    },
-    {
-      "n": 4,
-      "what_happens": "Two weeks later James marries Marcy, Talia's lifelong childhood tormentor, as his new Luna.",
-      "underlying_emotion": "Quiet resignation, a wound salted by watching her enemy win everything.",
-      "listener_state": "Anticipation of comeuppance — waiting for the tables to turn."
-    },
-    {
-      "n": 5,
-      "what_happens": "Five years pass; Talia settles into cooking, cleaning, and caring for the pack's children, treated as a glorified pup-sitter.",
-      "underlying_emotion": "Numb acceptance masking suppressed longing for more.",
-      "listener_state": "Patient investment — waiting to see what disrupts this stasis."
-    },
-    {
-      "n": 6,
-      "what_happens": "Talia secretly witnesses Marcy having an affair with an unidentified man in the forest and barely escapes being caught.",
-      "underlying_emotion": "Shock and fear, laced with the illicit thrill of possessing dangerous knowledge.",
-      "listener_state": "Conspiratorial lean-in — she now holds a secret that could matter later."
-    },
-    {
-      "n": 7,
-      "what_happens": "Cut to Damon, Alpha of the Dark Howlers, riding toward Red Moon, still unmated after visiting six other packs in search of his fated mate.",
-      "underlying_emotion": "Gnawing loneliness and frustration at his wolf's unanswered instinct.",
-      "listener_state": "Anticipatory curiosity — the two threads are clearly about to collide."
-    },
-    {
-      "n": 8,
-      "what_happens": "The instant Damon sets foot on Red Moon territory, his wolf reacts violently, sensing his mate is near before he has seen her.",
-      "underlying_emotion": "Electric shock of long-awaited recognition, disbelief that the search might be over.",
-      "listener_state": "Sharp anticipation — who is she, and will he find her?"
-    },
-    {
-      "n": 9,
-      "what_happens": "At the welcome party, Damon catches Talia's distinctive freesia scent, then watches her step onto the patio and is instantly transfixed by her eyes.",
-      "underlying_emotion": "Overwhelming, involuntary infatuation edged with confusion at how strong it is.",
-      "listener_state": "Romantic suspense — the mate-recognition moment listeners are primed to want."
-    },
-    {
-      "n": 10,
-      "what_happens": "Marcy publicly snaps at Talia in front of Damon and orders her away with the pups, treating her as beneath notice.",
-      "underlying_emotion": "Talia's practiced swallowing of humiliation; Damon's private frown of disapproval at Marcy's cruelty.",
-      "listener_state": "Frustration and tension — the obstacle to their connection is instantly visible."
-    },
-    {
-      "n": 11,
-      "what_happens": "Damon admits to his Beta Caden that he feels an undeniable pull to Talia but cannot feel the mate-bond, leaving him baffled about what she is to him.",
-      "underlying_emotion": "Confusion and unease at a connection that defies every rule he knows about mates.",
-      "listener_state": "Puzzle-hook curiosity — why doesn't the bond register if the pull is this strong?"
-    },
-    {
-      "n": 12,
-      "what_happens": "Marcy intercepts Damon with flattery to keep him from following Talia, then later corners him alone in his guest room and tries to seduce him, revealing her scheme to become his Luna.",
-      "underlying_emotion": "Marcy's cold, calculating ambition versus Damon's private revulsion and refusal.",
-      "listener_state": "Satisfaction as Damon rebuffs her, mixed with wariness of her as a rising antagonist."
-    },
-    {
-      "n": 13,
-      "what_happens": "In the woods, Marcy seduces her own husband James mid-affair, then slashes his throat and lies to the pack that he is merely sick in his quarters.",
-      "underlying_emotion": "Cold, remorseless calculation — murder as a stepping stone to power.",
-      "listener_state": "Shock and dread — the stakes just escalated from social cruelty to lethal violence."
-    },
-    {
-      "n": 14,
-      "what_happens": "Alone in his room, Damon firmly throws Marcy out, his mind still fixed only on the copper-haired stranger.",
-      "underlying_emotion": "Irritation at the distraction, deepening fixation on his true, unidentified mate.",
-      "listener_state": "Reassurance and rooting-interest — he isn't falling for the villain, so hope for Talia grows."
-    },
-    {
-      "n": 15,
-      "what_happens": "The scene cuts to Talia's dungeon cell, where a drunken Alpha Edward (Marcy's father) beats her with a bottle and a wolfsbane-dipped whip until she is bloodied and broken.",
-      "underlying_emotion": "Terror and helpless endurance — pain she has learned to simply survive in silence.",
-      "listener_state": "Horrified urgency — desperate for rescue or change, right at the edge of unbearable."
-    },
-    {
-      "n": 16,
-      "what_happens": "As she loses consciousness, Talia's detached inner voice muses that death might feel peaceful — 'Is this what being dead is like?' — and Q1 cuts here mid-thought.",
-      "underlying_emotion": "Numb dissociation — a coping mechanism worn thin, teetering at the edge of surrender.",
-      "listener_state": "Suspended dread — is this the end for her, or the threshold before everything changes?"
-    }
-  ],
-  "observations": "This is a fitp (Found-in-the-Pack) merge with a Second Chance Luna Q1 grafted on — the Q1 runs Talia's full origin arc (James's public rejection, Marcy's rise via murder, five years of abuse) in parallel with Damon's arrival and instant mate-recognition, before cutting away from Damon entirely to close on Talia's near-death beating. The live question planted at the Q1 boundary is physical/survival ('is she going to die from this beating right as her mate has just arrived?') layered under the already-open romantic question ('why can't Damon feel the bond?'). Structurally the Q1 alternates POV in tight blocks (Talia block, Damon block, Talia block) rather than a single unbroken thread, and ends on a suffering/cliffhanger beat rather than a romantic one — the merge point into the FITP base evidently resumes with Talia's transformation/violet-eyes reveal, which sits just past this 26.2% cutoff."
+  {
+   "n": 2,
+   "what_happens": "Narration establishes Talia is an unranked, wolfless pack member who is ostracized and bullied for it.",
+   "underlying_emotion": "Resigned shame at being seen as lesser, buried under practiced indifference.",
+   "listener_state": "Sympathy building \u2014 sensing an underdog setup."
+  },
+  {
+   "n": 3,
+   "what_happens": "Flashback: Talia's arranged mate James meets her for the first time and immediately rejects her, cruelly listing her inadequacies as 'average' and wolfless.",
+   "underlying_emotion": "Humiliation and physical agony of the rejection bond-snap layered over the emotional wound.",
+   "listener_state": "Outrage on her behalf \u2014 visceral injustice hook."
+  },
+  {
+   "n": 4,
+   "what_happens": "Two weeks later James marries Marcy, Talia's lifelong childhood tormentor, as his new Luna.",
+   "underlying_emotion": "Quiet resignation, a wound salted by watching her enemy win everything.",
+   "listener_state": "Anticipation of comeuppance \u2014 waiting for the tables to turn."
+  },
+  {
+   "n": 5,
+   "what_happens": "Five years pass; Talia settles into cooking, cleaning, and caring for the pack's children, treated as a glorified pup-sitter.",
+   "underlying_emotion": "Numb acceptance masking suppressed longing for more.",
+   "listener_state": "Patient investment \u2014 waiting to see what disrupts this stasis."
+  },
+  {
+   "n": 6,
+   "what_happens": "Talia secretly witnesses Marcy having an affair with an unidentified man in the forest and barely escapes being caught.",
+   "underlying_emotion": "Shock and fear, laced with the illicit thrill of possessing dangerous knowledge.",
+   "listener_state": "Conspiratorial lean-in \u2014 she now holds a secret that could matter later."
+  },
+  {
+   "n": 7,
+   "what_happens": "Cut to Damon, Alpha of the Dark Howlers, riding toward Red Moon, still unmated after visiting six other packs in search of his fated mate.",
+   "underlying_emotion": "Gnawing loneliness and frustration at his wolf's unanswered instinct.",
+   "listener_state": "Anticipatory curiosity \u2014 the two threads are clearly about to collide."
+  },
+  {
+   "n": 8,
+   "what_happens": "The instant Damon sets foot on Red Moon territory, his wolf reacts violently, sensing his mate is near before he has seen her.",
+   "underlying_emotion": "Electric shock of long-awaited recognition, disbelief that the search might be over.",
+   "listener_state": "Sharp anticipation \u2014 who is she, and will he find her?"
+  },
+  {
+   "n": 9,
+   "what_happens": "At the welcome party, Damon catches Talia's distinctive freesia scent, then watches her step onto the patio and is instantly transfixed by her eyes.",
+   "underlying_emotion": "Overwhelming, involuntary infatuation edged with confusion at how strong it is.",
+   "listener_state": "Romantic suspense \u2014 the mate-recognition moment listeners are primed to want."
+  },
+  {
+   "n": 10,
+   "what_happens": "Marcy publicly snaps at Talia in front of Damon and orders her away with the pups, treating her as beneath notice.",
+   "underlying_emotion": "Talia's practiced swallowing of humiliation; Damon's private frown of disapproval at Marcy's cruelty.",
+   "listener_state": "Frustration and tension \u2014 the obstacle to their connection is instantly visible."
+  },
+  {
+   "n": 11,
+   "what_happens": "Damon admits to his Beta Caden that he feels an undeniable pull to Talia but cannot feel the mate-bond, leaving him baffled about what she is to him.",
+   "underlying_emotion": "Confusion and unease at a connection that defies every rule he knows about mates.",
+   "listener_state": "Puzzle-hook curiosity \u2014 why doesn't the bond register if the pull is this strong?"
+  },
+  {
+   "n": 12,
+   "what_happens": "Marcy intercepts Damon with flattery to keep him from following Talia, then later corners him alone in his guest room and tries to seduce him, revealing her scheme to become his Luna.",
+   "underlying_emotion": "Marcy's cold, calculating ambition versus Damon's private revulsion and refusal.",
+   "listener_state": "Satisfaction as Damon rebuffs her, mixed with wariness of her as a rising antagonist."
+  },
+  {
+   "n": 13,
+   "what_happens": "In the woods, Marcy seduces her own husband James mid-affair, then slashes his throat and lies to the pack that he is merely sick in his quarters.",
+   "underlying_emotion": "Cold, remorseless calculation \u2014 murder as a stepping stone to power.",
+   "listener_state": "Shock and dread \u2014 the stakes just escalated from social cruelty to lethal violence."
+  },
+  {
+   "n": 14,
+   "what_happens": "Alone in his room, Damon firmly throws Marcy out, his mind still fixed only on the copper-haired stranger.",
+   "underlying_emotion": "Irritation at the distraction, deepening fixation on his true, unidentified mate.",
+   "listener_state": "Reassurance and rooting-interest \u2014 he isn't falling for the villain, so hope for Talia grows."
+  },
+  {
+   "n": 15,
+   "what_happens": "The scene cuts to Talia's dungeon cell, where a drunken Alpha Edward (Marcy's father) beats her with a bottle and a wolfsbane-dipped whip until she is bloodied and broken.",
+   "underlying_emotion": "Terror and helpless endurance \u2014 pain she has learned to simply survive in silence.",
+   "listener_state": "Horrified urgency \u2014 desperate for rescue or change, right at the edge of unbearable."
+  },
+  {
+   "n": 16,
+   "what_happens": "As she loses consciousness, Talia's detached inner voice muses that death might feel peaceful \u2014 'Is this what being dead is like?' \u2014 and Q1 cuts here mid-thought.",
+   "underlying_emotion": "Numb dissociation \u2014 a coping mechanism worn thin, teetering at the edge of surrender.",
+   "listener_state": "Suspended dread \u2014 is this the end for her, or the threshold before everything changes?"
+  }
+ ],
+ "observations": "This is a fitp (Found-in-the-Pack) merge with a Second Chance Luna Q1 grafted on \u2014 the Q1 runs Talia's full origin arc (James's public rejection, Marcy's rise via murder, five years of abuse) in parallel with Damon's arrival and instant mate-recognition, before cutting away from Damon entirely to close on Talia's near-death beating. The live question planted at the Q1 boundary is physical/survival ('is she going to die from this beating right as her mate has just arrived?') layered under the already-open romantic question ('why can't Damon feel the bond?'). Structurally the Q1 alternates POV in tight blocks (Talia block, Damon block, Talia block) rather than a single unbroken thread, and ends on a suffering/cliffhanger beat rather than a romantic one \u2014 the merge point into the FITP base evidently resumes with Talia's transformation/violet-eyes reveal, which sits just past this 26.2% cutoff.",
+ "code": "RCPI3249"
 }

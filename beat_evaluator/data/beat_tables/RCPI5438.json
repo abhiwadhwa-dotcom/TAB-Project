@@ -1,110 +1,111 @@
 {
-  "code": "RCPI5438",
-  "base": "fitp",
-  "q1_pct": 24.2,
-  "winning_ps": "PS 2",
-  "success": true,
-  "ps_only": false,
-  "ps_frames": "Opening (~30 words): “The weakest wolf in the realm shall wed the most powerful Alpha…” Said the shining silver serpent to me, a wolfless omega servant. I trembled beneath the glares of my cruel pack princess and alpha. Princess Marcy scowled. | Closing (~30 words): I had no clue what I’d awakened. I had no clue who was coming for me. The realm’s fiercest Alpha. Damon. My fated mate. I just had to survive the viper first.",
-  "q1_boundary_text": "the pack. Oh dang, I didn't get a chance to turn in that English essay. It was a good one",
-  "beat_count": 16,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "A mythic prologue establishes the ancient Divine Serpent who judges wolves by the 'silver tongue' — those unworthy who approach her die.",
-      "underlying_emotion": "N/A — impersonal world-establishing narration, no character interiority yet",
-      "listener_state": "ominous intrigue — what test is coming, and who will fail it?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Talia is introduced riding in the limo as a nameless, disposable omega servant to Alpha Edward and Princess Marcy; Marcy slaps her without provocation.",
-      "underlying_emotion": "habituated fear and reflexive self-erasure — she doesn't fight back or react with surprise",
-      "listener_state": "pity for the underdog, immediate anger at the abuser"
-    },
-    {
-      "n": 3,
-      "what_happens": "Alpha Edward, feigning gentleness ('Don't beat the omega too much'), asks Talia's name — revealing they have never once bothered to learn it.",
-      "underlying_emotion": "humiliation at her own invisibility, fear at even speaking her own name",
-      "listener_state": "growing indignation on her behalf, curiosity about who she really is"
-    },
-    {
-      "n": 4,
-      "what_happens": "Internal narration reveals Talia was brought to the pack as an infant with no memory of her real family, past, or power — only Edward's cruelty.",
-      "underlying_emotion": "quiet grief over a stolen, unknown identity",
-      "listener_state": "curiosity hook planted — who is she really, and what power was taken from her?"
-    },
-    {
-      "n": 5,
-      "what_happens": "Edward explains the trip's purpose: Marcy must win the serpent's blessing to marry the feared Alpha Damon, and jokes Talia will be 'snake food' if anything goes wrong.",
-      "underlying_emotion": "dread and powerlessness — a bystander to plans that treat her as expendable",
-      "listener_state": "anticipation of the ritual and the danger it poses to Talia specifically"
-    },
-    {
-      "n": 6,
-      "what_happens": "They reach the sacred clearing and see the fifty-foot Divine Serpent, its eyes burning violet, radiating real menace.",
-      "underlying_emotion": "private awe overtaking her habitual numbness",
-      "listener_state": "wonder and tension — what will this creature do?"
-    },
-    {
-      "n": 7,
-      "what_happens": "Marcy strides forward confidently to claim the blessing, but the serpent declares her 'Unworthy' and attacks, hoisting her into the air to kill her.",
-      "underlying_emotion": "Marcy's shock and humiliation; Talia's private shock at the reversal",
-      "listener_state": "vicarious satisfaction — the cruel princess is finally being punished"
-    },
-    {
-      "n": 8,
-      "what_happens": "Without meaning to, Talia understands the serpent's words and blurts its judgment out loud to Edward — instantly revealing a forbidden gift no wolfless omega should possess.",
-      "underlying_emotion": "bewildered disbelief at her own body and abilities ('Did I have the silver tongue?! Impossible!')",
-      "listener_state": "sharp curiosity spike — this is the pivot where 'who is she' begins to answer itself"
-    },
-    {
-      "n": 9,
-      "what_happens": "Terrified and enraged, Edward throws Talia bodily at the serpent, hoping it will kill her in Marcy's place.",
-      "underlying_emotion": "raw terror of imminent death at the hands of the man who raised her",
-      "listener_state": "tension spike — will she die here, seconds after we started rooting for her?"
-    },
-    {
-      "n": 10,
-      "what_happens": "The serpent instead releases Marcy, bows before Talia, and names her 'Worthy… Daughter' — the true fated mate of the realm's most powerful Alpha — in front of her stunned masters.",
-      "underlying_emotion": "disbelieving euphoria — the first taste of being valued after a lifetime of being nothing",
-      "listener_state": "elation and vindication — the story's central promise (worthless girl is secretly chosen) lands early and hard"
-    },
-    {
-      "n": 11,
-      "what_happens": "The serpent tells her she is 'the silver wolf... and much, much more,' instructs her to find 'the black wolf' who will reveal who she really is, then chants an incantation aimed not at Talia but at something dormant inside her.",
-      "underlying_emotion": "disorientation curdling into fear of an unknown power inside her own body",
-      "listener_state": "mystery deepens — what is inside her, and who is the black wolf she must find?"
-    },
-    {
-      "n": 12,
-      "what_happens": "Talia's body reacts violently — racing heart, dilating eyes — and an unfamiliar voice cries 'Daughter of the Goddess... Awaken!' as she blacks out.",
-      "underlying_emotion": "helpless overwhelm as something beyond her control seizes her body",
-      "listener_state": "suspense — has something just been unleashed inside her?"
-    },
-    {
-      "n": 13,
-      "what_happens": "Jealous that the serpent ignored her, Marcy drags Talia's unconscious body away; when the serpent lunges to protect Talia, Edward shifts into his wolf and slaughters the sacred serpent outright.",
-      "underlying_emotion": "Edward's rage is possessive/territorial, not protective of Talia; the serpent's death removes the one being who validated her",
-      "listener_state": "dismay — the ally who just crowned her worthy is dead within moments"
-    },
-    {
-      "n": 14,
-      "what_happens": "Edward orders Marcy to silently claim the blessing as her own, then turns his full attention — and fury — onto Talia.",
-      "underlying_emotion": "Talia's rising dread, sensing punishment is coming and knowing she cannot stop it",
-      "listener_state": "anticipatory dread — we already know what's coming for her"
-    },
-    {
-      "n": 15,
-      "what_happens": "Back at the limo, Edward and Marcy assault Talia — dragging her, slapping her, then Edward whips her repeatedly, demanding to know how she 'stole' the silver tongue and rejecting every denial.",
-      "underlying_emotion": "confusion and terror at being blamed and brutalized for something she never chose or understood",
-      "listener_state": "outrage at the injustice, urgent worry — how much more can she survive?"
-    },
-    {
-      "n": 16,
-      "what_happens": "Talia collapses and is ordered into the trunk and dungeon; she blacks out into a void, finds an unexpected peace in what she believes is death, then sees two piercing blue eyes resolve into a massive black wolf — beautiful and terrifying — right as Q1 ends.",
-      "underlying_emotion": "numb relief at escaping her suffering, curdling into awestruck fear at what's emerging in the dark",
-      "listener_state": "cliffhanger curiosity — is the black wolf her rescuer, her fated mate, or a new threat?"
-    }
-  ],
-  "observations": "This is a fitp-base script with a distinctive double-cold-open structure: Q1 opens on a mythic/impersonal frame (the Divine Serpent's law) before dropping into Talia's first-person POV, then the whole Q1 is itself framed as a flash-forward/vision or extended prologue relative to the 'real' timeline implied by the topsheet's cooking-competition base content seen later in the document (Writer's Intention notes Q1 was rewritten to POV1 over a V5 base). The arc shape is a fast double-reversal: Marcy (the entitled favorite) is declared unworthy and nearly killed, then Talia (the discarded nobody) is declared worthy and the true fated mate — all within the same single scene, front-loading the core 'secret chosen one' promise almost immediately rather than deferring it. This is immediately followed by brutal retaliatory violence from the two people she serves, which resets stakes back to abject powerlessness before the Q1 cut. The live question planted at the boundary is not 'is she the mate' (already answered by the serpent) but 'who/what is the black wolf, and is this her rescue or a second threat' — the serpent's prophecy ('find the black wolf... he is coming') is explicitly seeded as unresolved. A second dangling thread is the nature of 'what is sleeping inside' Talia, which the serpent addresses directly but never explains within Q1. Both threads are preserved past the Q1 cutoff, consistent with a 'core question preserved' pattern."
+ "code": "RCPI5438",
+ "base": "fitp",
+ "q1_pct": 24.2,
+ "winning_ps": "PS 2",
+ "success": true,
+ "ps_only": false,
+ "ps_frames": "Opening (~30 words): \u201cThe weakest wolf in the realm shall wed the most powerful Alpha\u2026\u201d Said the shining silver serpent to me, a wolfless omega servant. I trembled beneath the glares of my cruel pack princess and alpha. Princess Marcy scowled. | Closing (~30 words): I had no clue what I\u2019d awakened. I had no clue who was coming for me. The realm\u2019s fiercest Alpha. Damon. My fated mate. I just had to survive the viper first.",
+ "q1_boundary_text": "the pack. Oh dang, I didn't get a chance to turn in that English essay. It was a good one",
+ "beat_count": 16,
+ "observations": "This is a fitp-base script with a distinctive double-cold-open structure: Q1 opens on a mythic/impersonal frame (the Divine Serpent's law) before dropping into Talia's first-person POV, then the whole Q1 is itself framed as a flash-forward/vision or extended prologue relative to the 'real' timeline implied by the topsheet's cooking-competition base content seen later in the document (Writer's Intention notes Q1 was rewritten to POV1 over a V5 base). The arc shape is a fast double-reversal: Marcy (the entitled favorite) is declared unworthy and nearly killed, then Talia (the discarded nobody) is declared worthy and the true fated mate \u2014 all within the same single scene, front-loading the core 'secret chosen one' promise almost immediately rather than deferring it. This is immediately followed by brutal retaliatory violence from the two people she serves, which resets stakes back to abject powerlessness before the Q1 cut. The live question planted at the boundary is not 'is she the mate' (already answered by the serpent) but 'who/what is the black wolf, and is this her rescue or a second threat' \u2014 the serpent's prophecy ('find the black wolf... he is coming') is explicitly seeded as unresolved. A second dangling thread is the nature of 'what is sleeping inside' Talia, which the serpent addresses directly but never explains within Q1. Both threads are preserved past the Q1 cutoff, consistent with a 'core question preserved' pattern.",
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "A mythic prologue establishes the ancient Divine Serpent who judges wolves by the 'silver tongue' \u2014 those unworthy who approach her die.",
+   "underlying_emotion": "N/A \u2014 impersonal world-establishing narration, no character interiority yet",
+   "listener_state": "ominous intrigue \u2014 what test is coming, and who will fail it?"
+  },
+  {
+   "n": 2,
+   "what_happens": "Talia is introduced riding in the limo as a nameless, disposable omega servant to Alpha Edward and Princess Marcy; Marcy slaps her without provocation.",
+   "underlying_emotion": "habituated fear and reflexive self-erasure \u2014 she doesn't fight back or react with surprise",
+   "listener_state": "pity for the underdog, immediate anger at the abuser"
+  },
+  {
+   "n": 3,
+   "what_happens": "Alpha Edward, feigning gentleness ('Don't beat the omega too much'), asks Talia's name \u2014 revealing they have never once bothered to learn it.",
+   "underlying_emotion": "humiliation at her own invisibility, fear at even speaking her own name",
+   "listener_state": "growing indignation on her behalf, curiosity about who she really is"
+  },
+  {
+   "n": 4,
+   "what_happens": "Internal narration reveals Talia was brought to the pack as an infant with no memory of her real family, past, or power \u2014 only Edward's cruelty.",
+   "underlying_emotion": "quiet grief over a stolen, unknown identity",
+   "listener_state": "curiosity hook planted \u2014 who is she really, and what power was taken from her?"
+  },
+  {
+   "n": 5,
+   "what_happens": "Edward explains the trip's purpose: Marcy must win the serpent's blessing to marry the feared Alpha Damon, and jokes Talia will be 'snake food' if anything goes wrong.",
+   "underlying_emotion": "dread and powerlessness \u2014 a bystander to plans that treat her as expendable",
+   "listener_state": "anticipation of the ritual and the danger it poses to Talia specifically"
+  },
+  {
+   "n": 6,
+   "what_happens": "They reach the sacred clearing and see the fifty-foot Divine Serpent, its eyes burning violet, radiating real menace.",
+   "underlying_emotion": "private awe overtaking her habitual numbness",
+   "listener_state": "wonder and tension \u2014 what will this creature do?"
+  },
+  {
+   "n": 7,
+   "what_happens": "Marcy strides forward confidently to claim the blessing, but the serpent declares her 'Unworthy' and attacks, hoisting her into the air to kill her.",
+   "underlying_emotion": "Marcy's shock and humiliation; Talia's private shock at the reversal",
+   "listener_state": "vicarious satisfaction \u2014 the cruel princess is finally being punished"
+  },
+  {
+   "n": 8,
+   "what_happens": "Without meaning to, Talia understands the serpent's words and blurts its judgment out loud to Edward \u2014 instantly revealing a forbidden gift no wolfless omega should possess.",
+   "underlying_emotion": "bewildered disbelief at her own body and abilities ('Did I have the silver tongue?! Impossible!')",
+   "listener_state": "sharp curiosity spike \u2014 this is the pivot where 'who is she' begins to answer itself"
+  },
+  {
+   "n": 9,
+   "what_happens": "Terrified and enraged, Edward throws Talia bodily at the serpent, hoping it will kill her in Marcy's place.",
+   "underlying_emotion": "raw terror of imminent death at the hands of the man who raised her",
+   "listener_state": "tension spike \u2014 will she die here, seconds after we started rooting for her?"
+  },
+  {
+   "n": 10,
+   "what_happens": "The serpent instead releases Marcy, bows before Talia, and names her 'Worthy\u2026 Daughter' \u2014 the true fated mate of the realm's most powerful Alpha \u2014 in front of her stunned masters.",
+   "underlying_emotion": "disbelieving euphoria \u2014 the first taste of being valued after a lifetime of being nothing",
+   "listener_state": "elation and vindication \u2014 the story's central promise (worthless girl is secretly chosen) lands early and hard"
+  },
+  {
+   "n": 11,
+   "what_happens": "The serpent tells her she is 'the silver wolf... and much, much more,' instructs her to find 'the black wolf' who will reveal who she really is, then chants an incantation aimed not at Talia but at something dormant inside her.",
+   "underlying_emotion": "disorientation curdling into fear of an unknown power inside her own body",
+   "listener_state": "mystery deepens \u2014 what is inside her, and who is the black wolf she must find?"
+  },
+  {
+   "n": 12,
+   "what_happens": "Talia's body reacts violently \u2014 racing heart, dilating eyes \u2014 and an unfamiliar voice cries 'Daughter of the Goddess... Awaken!' as she blacks out.",
+   "underlying_emotion": "helpless overwhelm as something beyond her control seizes her body",
+   "listener_state": "suspense \u2014 has something just been unleashed inside her?"
+  },
+  {
+   "n": 13,
+   "what_happens": "Jealous that the serpent ignored her, Marcy drags Talia's unconscious body away; when the serpent lunges to protect Talia, Edward shifts into his wolf and slaughters the sacred serpent outright.",
+   "underlying_emotion": "Edward's rage is possessive/territorial, not protective of Talia; the serpent's death removes the one being who validated her",
+   "listener_state": "dismay \u2014 the ally who just crowned her worthy is dead within moments"
+  },
+  {
+   "n": 14,
+   "what_happens": "Edward orders Marcy to silently claim the blessing as her own, then turns his full attention \u2014 and fury \u2014 onto Talia.",
+   "underlying_emotion": "Talia's rising dread, sensing punishment is coming and knowing she cannot stop it",
+   "listener_state": "anticipatory dread \u2014 we already know what's coming for her"
+  },
+  {
+   "n": 15,
+   "what_happens": "Back at the limo, Edward and Marcy assault Talia \u2014 dragging her, slapping her, then Edward whips her repeatedly, demanding to know how she 'stole' the silver tongue and rejecting every denial.",
+   "underlying_emotion": "confusion and terror at being blamed and brutalized for something she never chose or understood",
+   "listener_state": "outrage at the injustice, urgent worry \u2014 how much more can she survive?"
+  },
+  {
+   "n": 16,
+   "what_happens": "Talia collapses and is ordered into the trunk and dungeon; she blacks out into a void, finds an unexpected peace in what she believes is death, then sees two piercing blue eyes resolve into a massive black wolf \u2014 beautiful and terrifying \u2014 right as Q1 ends.",
+   "underlying_emotion": "numb relief at escaping her suffering, curdling into awestruck fear at what's emerging in the dark",
+   "listener_state": "cliffhanger curiosity \u2014 is the black wolf her rescuer, her fated mate, or a new threat?"
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18"
 }

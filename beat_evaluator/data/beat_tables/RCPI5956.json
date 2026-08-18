@@ -1,88 +1,90 @@
 {
-  "script_code": "RCPI5956",
-  "base": "rof",
-  "q1_pct": 11.6,
-  "winning_ps": "PS 1",
-  "ps_full_text": "All the she-wolves fell for him… but the fiercest Alpha, Damon, defied them all. He never bowed to beauty, never cared for desire— until fate placed a slave girl before him… as his fated mate. A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms.",
-  "ps_frames": {
-    "opening_30_words": "All the she-wolves fell for him… but the fiercest Alpha, Damon, defied them all. He never bowed to beauty, never cared for desire— until fate placed a slave girl before",
-    "closing_30_words": "desire— until fate placed a slave girl before him… as his fated mate. A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms."
+ "script_code": "RCPI5956",
+ "base": "rof",
+ "q1_pct": 11.6,
+ "winning_ps": "PS 1",
+ "ps_full_text": "All the she-wolves fell for him\u2026 but the fiercest Alpha, Damon, defied them all. He never bowed to beauty, never cared for desire\u2014 until fate placed a slave girl before him\u2026 as his fated mate. A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms.",
+ "ps_frames": {
+  "opening_30_words": "All the she-wolves fell for him\u2026 but the fiercest Alpha, Damon, defied them all. He never bowed to beauty, never cared for desire\u2014 until fate placed a slave girl before",
+  "closing_30_words": "desire\u2014 until fate placed a slave girl before him\u2026 as his fated mate. A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms."
+ },
+ "ps_only": false,
+ "q1_boundary_text": "\u2026She grabbed Talia's arm and dragged her into the kitchen. Meanwhile, Damon stood frozen\u2026 unable to process what he had just seen. Those eyes\u2026 they were the same ones that haunted his dreams. That face\u2026 the one that h[cut]",
+ "beat_count": 12,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Damon is introduced as an untouchable Alpha who has never bowed to beauty or desire, though every she-wolf wants him.",
+   "underlying_emotion": "Damon: pride in his own invulnerability, a defensive armor built from never having been moved by anyone.",
+   "listener_state": "curiosity \u2014 what could possibly crack a man this hardened?"
   },
-  "ps_only": false,
-  "q1_boundary_text": "…She grabbed Talia's arm and dragged her into the kitchen. Meanwhile, Damon stood frozen… unable to process what he had just seen. Those eyes… they were the same ones that haunted his dreams. That face… the one that h[cut]",
-  "beat_count": 12,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "Damon is introduced as an untouchable Alpha who has never bowed to beauty or desire, though every she-wolf wants him.",
-      "underlying_emotion": "Damon: pride in his own invulnerability, a defensive armor built from never having been moved by anyone.",
-      "listener_state": "curiosity — what could possibly crack a man this hardened?"
-    },
-    {
-      "n": 2,
-      "what_happens": "She-wolves flirt with Damon in the courtyard, hoping for his attention; he flatly rejects one who asks him to join her run.",
-      "underlying_emotion": "Damon: contempt/boredom at attention he doesn't want; the she-wolves: hopeful longing quickly deflated.",
-      "listener_state": "confirmation-seeking — is he really this cold to everyone, no exceptions?"
-    },
-    {
-      "n": 3,
-      "what_happens": "Alone in his chambers, Damon collapses onto his bed exhausted, only to jolt awake from a recurring dream of a barefoot, bruised girl with golden eyes.",
-      "underlying_emotion": "Damon: private fear and disorientation at a vulnerability he cannot control, hidden the moment he's alone.",
-      "listener_state": "surprise — the cold mask has a crack; what is this dream doing to him?"
-    },
-    {
-      "n": 4,
-      "what_happens": "The dream girl whispers \"Mate... please... help me...\" and Damon wakes muttering, unable to explain why she keeps appearing to him.",
-      "underlying_emotion": "Damon: helpless dread — something is happening to him that logic can't dismiss.",
-      "listener_state": "lean-in intrigue — who is she, and why does she call him mate?"
-    },
-    {
-      "n": 5,
-      "what_happens": "His Beta notices his distraction during a council meeting; Damon snaps that he's fine while inwardly the dream keeps clawing at him.",
-      "underlying_emotion": "Damon: shame at losing composure in front of his own pack, masked by irritation.",
-      "listener_state": "tension-building — the secret is starting to leak into his public life."
-    },
-    {
-      "n": 6,
-      "what_happens": "On the night of the Blood Moon, Damon catches a familiar scent while patrolling and a wounded silver wolf with the same honey-gold eyes stumbles out and collapses in front of him.",
-      "underlying_emotion": "Damon: startled disbelief that the dream might be bleeding into reality.",
-      "listener_state": "escalating suspense — the dream just became physical; something real is happening."
-    },
-    {
-      "n": 7,
-      "what_happens": "The wolf leads Damon deeper into the woods to a mystic seer, who tells him he is dreaming of his true mate — a girl humiliated, beaten, and hidden in a pack that fears her power — before she and the wolf vanish, leaving only the prophecy.",
-      "underlying_emotion": "Damon: urgency and frustrated hunger for a name/answer that is deliberately withheld.",
-      "listener_state": "planted mystery — the core question (who is she, and why is she suffering) is now explicit and unresolved."
-    },
-    {
-      "n": 8,
-      "what_happens": "Damon tears through territories and packs searching for the girl with the impossible eyes, finding no trace of her.",
-      "underlying_emotion": "Damon: mounting obsession and frustration at repeated failure.",
-      "listener_state": "impatient anticipation — when and where will he finally find her?"
-    },
-    {
-      "n": 9,
-      "what_happens": "Damon is summoned to the Red Moon Pack for a political alliance marriage to Princess Marcy, which he accepts coldly as a meaningless formality.",
-      "underlying_emotion": "Damon: indifference — this detour feels irrelevant to what's actually consuming him.",
-      "listener_state": "dramatic irony — the listener senses this 'meaningless' trip will collide with his search."
-    },
-    {
-      "n": 10,
-      "what_happens": "In the grand hall, servant girl Talia drops a jug in shock at Damon's sudden presence and sinks to her knees; when she lifts her face, their eyes lock and Damon recognizes her golden eyes from his dreams and the silver wolf.",
-      "underlying_emotion": "Damon: breathless recognition and a visceral, uncontrollable pull; Talia: pure startled fear of a powerful stranger's stare.",
-      "listener_state": "peak payoff — the planted question (who is she) is answered for the audience, creating a gap between what Damon knows and what Talia doesn't."
-    },
-    {
-      "n": 11,
-      "what_happens": "Talia misreads Damon's intense stare as anger and braces for punishment, lowering her head, while internally Damon is flooded with protective rage on her behalf, not at her.",
-      "underlying_emotion": "Talia: learned fear and self-erasure from constant abuse; Damon: foreign, fierce protectiveness he's never felt before.",
-      "listener_state": "aching dramatic irony — the listener wants to shout the truth across the gap between the two characters' perceptions."
-    },
-    {
-      "n": 12,
-      "what_happens": "Marcy notices Damon's attention drifting to Talia, flares with jealousy, and drags Talia away into the kitchen, leaving Damon standing frozen, unable to process what he just saw.",
-      "underlying_emotion": "Marcy: possessive jealousy and threat; Damon: stunned paralysis, consumed by the memory of Talia's eyes.",
-      "listener_state": "lean-in dread — will Marcy's jealousy turn violent, and will Damon act before it's too late?"
-    }
-  ]
+  {
+   "n": 2,
+   "what_happens": "She-wolves flirt with Damon in the courtyard, hoping for his attention; he flatly rejects one who asks him to join her run.",
+   "underlying_emotion": "Damon: contempt/boredom at attention he doesn't want; the she-wolves: hopeful longing quickly deflated.",
+   "listener_state": "confirmation-seeking \u2014 is he really this cold to everyone, no exceptions?"
+  },
+  {
+   "n": 3,
+   "what_happens": "Alone in his chambers, Damon collapses onto his bed exhausted, only to jolt awake from a recurring dream of a barefoot, bruised girl with golden eyes.",
+   "underlying_emotion": "Damon: private fear and disorientation at a vulnerability he cannot control, hidden the moment he's alone.",
+   "listener_state": "surprise \u2014 the cold mask has a crack; what is this dream doing to him?"
+  },
+  {
+   "n": 4,
+   "what_happens": "The dream girl whispers \"Mate... please... help me...\" and Damon wakes muttering, unable to explain why she keeps appearing to him.",
+   "underlying_emotion": "Damon: helpless dread \u2014 something is happening to him that logic can't dismiss.",
+   "listener_state": "lean-in intrigue \u2014 who is she, and why does she call him mate?"
+  },
+  {
+   "n": 5,
+   "what_happens": "His Beta notices his distraction during a council meeting; Damon snaps that he's fine while inwardly the dream keeps clawing at him.",
+   "underlying_emotion": "Damon: shame at losing composure in front of his own pack, masked by irritation.",
+   "listener_state": "tension-building \u2014 the secret is starting to leak into his public life."
+  },
+  {
+   "n": 6,
+   "what_happens": "On the night of the Blood Moon, Damon catches a familiar scent while patrolling and a wounded silver wolf with the same honey-gold eyes stumbles out and collapses in front of him.",
+   "underlying_emotion": "Damon: startled disbelief that the dream might be bleeding into reality.",
+   "listener_state": "escalating suspense \u2014 the dream just became physical; something real is happening."
+  },
+  {
+   "n": 7,
+   "what_happens": "The wolf leads Damon deeper into the woods to a mystic seer, who tells him he is dreaming of his true mate \u2014 a girl humiliated, beaten, and hidden in a pack that fears her power \u2014 before she and the wolf vanish, leaving only the prophecy.",
+   "underlying_emotion": "Damon: urgency and frustrated hunger for a name/answer that is deliberately withheld.",
+   "listener_state": "planted mystery \u2014 the core question (who is she, and why is she suffering) is now explicit and unresolved."
+  },
+  {
+   "n": 8,
+   "what_happens": "Damon tears through territories and packs searching for the girl with the impossible eyes, finding no trace of her.",
+   "underlying_emotion": "Damon: mounting obsession and frustration at repeated failure.",
+   "listener_state": "impatient anticipation \u2014 when and where will he finally find her?"
+  },
+  {
+   "n": 9,
+   "what_happens": "Damon is summoned to the Red Moon Pack for a political alliance marriage to Princess Marcy, which he accepts coldly as a meaningless formality.",
+   "underlying_emotion": "Damon: indifference \u2014 this detour feels irrelevant to what's actually consuming him.",
+   "listener_state": "dramatic irony \u2014 the listener senses this 'meaningless' trip will collide with his search."
+  },
+  {
+   "n": 10,
+   "what_happens": "In the grand hall, servant girl Talia drops a jug in shock at Damon's sudden presence and sinks to her knees; when she lifts her face, their eyes lock and Damon recognizes her golden eyes from his dreams and the silver wolf.",
+   "underlying_emotion": "Damon: breathless recognition and a visceral, uncontrollable pull; Talia: pure startled fear of a powerful stranger's stare.",
+   "listener_state": "peak payoff \u2014 the planted question (who is she) is answered for the audience, creating a gap between what Damon knows and what Talia doesn't."
+  },
+  {
+   "n": 11,
+   "what_happens": "Talia misreads Damon's intense stare as anger and braces for punishment, lowering her head, while internally Damon is flooded with protective rage on her behalf, not at her.",
+   "underlying_emotion": "Talia: learned fear and self-erasure from constant abuse; Damon: foreign, fierce protectiveness he's never felt before.",
+   "listener_state": "aching dramatic irony \u2014 the listener wants to shout the truth across the gap between the two characters' perceptions."
+  },
+  {
+   "n": 12,
+   "what_happens": "Marcy notices Damon's attention drifting to Talia, flares with jealousy, and drags Talia away into the kitchen, leaving Damon standing frozen, unable to process what he just saw.",
+   "underlying_emotion": "Marcy: possessive jealousy and threat; Damon: stunned paralysis, consumed by the memory of Talia's eyes.",
+   "listener_state": "lean-in dread \u2014 will Marcy's jealousy turn violent, and will Damon act before it's too late?"
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "code": "RCPI5956"
 }

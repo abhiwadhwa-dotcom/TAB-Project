@@ -1,90 +1,91 @@
 {
-  "script_code": "RCPI3713",
-  "base": "fitp",
-  "q1_pct": 27.4,
-  "winning_ps": "PS 2",
-  "ps_text_full": "I wasn’t invited to the Luna Trials. I was bait. A mistake Princess Marcy set on display, just to watch me break. But the moment I entered the hall, something shifted… Alpha Damon turned, and his icy eyes locked onto mine. The room disappeared. My lungs forgot how to work. And an unknown voice arose within me, whispering like a wolf…. “He knows.”",
-  "ps_frames": {
-    "opening_~30_words": "I wasn’t invited to the Luna Trials. I was bait. A mistake Princess Marcy set on display, just to watch me break. But the moment I entered the hall, something shifted…",
-    "closing_~30_words": "Alpha Damon turned, and his icy eyes locked onto mine. The room disappeared. My lungs forgot how to work. And an unknown voice arose within me, whispering like a wolf…. “He knows.”",
-    "note": "PS is very short (~65 words); opening and closing frames overlap almost entirely — no register shift mid-PS. Frame is consistent throughout: forced/set-up entry into the trials, followed by an instant recognition-jolt with Damon."
+ "script_code": "RCPI3713",
+ "base": "fitp",
+ "q1_pct": 27.4,
+ "winning_ps": "PS 2",
+ "ps_text_full": "I wasn\u2019t invited to the Luna Trials. I was bait. A mistake Princess Marcy set on display, just to watch me break. But the moment I entered the hall, something shifted\u2026 Alpha Damon turned, and his icy eyes locked onto mine. The room disappeared. My lungs forgot how to work. And an unknown voice arose within me, whispering like a wolf\u2026. \u201cHe knows.\u201d",
+ "ps_frames": {
+  "opening_~30_words": "I wasn\u2019t invited to the Luna Trials. I was bait. A mistake Princess Marcy set on display, just to watch me break. But the moment I entered the hall, something shifted\u2026",
+  "closing_~30_words": "Alpha Damon turned, and his icy eyes locked onto mine. The room disappeared. My lungs forgot how to work. And an unknown voice arose within me, whispering like a wolf\u2026. \u201cHe knows.\u201d",
+  "note": "PS is very short (~65 words); opening and closing frames overlap almost entirely \u2014 no register shift mid-PS. Frame is consistent throughout: forced/set-up entry into the trials, followed by an instant recognition-jolt with Damon."
+ },
+ "ps_only": false,
+ "q1_boundary_text": "trust me.\u201d* I tried to hold on to those words while Edward\u2019s anger kept coming in waves, punishment meant to",
+ "beat_count": 12,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Every girl in the Red Moon Pack gathers to hear the Luna Trials name-list, dreaming of becoming Alpha Damon's Luna, while Talia \u2014 a lowly, wolfless omega \u2014 prays she isn't picked, since omegas who enter are executed on sight.",
+   "underlying_emotion": "Dread and self-erasure \u2014 the wish to be invisible inside a crowd built on desperate hope.",
+   "listener_state": "Immediate curiosity about the stakes just established \u2014 why does this rule exist, and who will it catch?"
   },
-  "ps_only": false,
-  "q1_boundary_text": "trust me.”* I tried to hold on to those words while Edward’s anger kept coming in waves, punishment meant to",
-  "beat_count": 12,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "Every girl in the Red Moon Pack gathers to hear the Luna Trials name-list, dreaming of becoming Alpha Damon's Luna, while Talia — a lowly, wolfless omega — prays she isn't picked, since omegas who enter are executed on sight.",
-      "underlying_emotion": "Dread and self-erasure — the wish to be invisible inside a crowd built on desperate hope.",
-      "listener_state": "Immediate curiosity about the stakes just established — why does this rule exist, and who will it catch?"
-    },
-    {
-      "n": 2,
-      "what_happens": "The herald calls out \"Talia\" in front of the entire courtyard, and she realizes someone has entered her name — dooming her either way: death for defying the summons, or death for daring to appear before Damon.",
-      "underlying_emotion": "Sheer panic and disorientation — an inescapable death sentence she never chose.",
-      "listener_state": "Lean-in dread — who did this to her, and how could she possibly survive either option?"
-    },
-    {
-      "n": 3,
-      "what_happens": "Princess Marcy and her clique corner Talia in the hallway, taunt her about the mysterious entry, then physically beat her — tearing her dress and smearing her own blood on her face as mock \"blush.\"",
-      "underlying_emotion": "Humiliation and helplessness — a victim who cannot defend herself even when innocent.",
-      "listener_state": "Protective anger on Talia's behalf — waiting for a reversal, a moment she fights back."
-    },
-    {
-      "n": 4,
-      "what_happens": "Alone and broken in the attic, Talia begs the Moon Goddess for help, and a warmth blooms in her chest — a voice answers from inside her, introducing itself as her wolf, Sylvie.",
-      "underlying_emotion": "Astonishment breaking through despair — the first crack of hope in an otherwise hopeless life.",
-      "listener_state": "Genre-signal intrigue — a supernatural turn arrives; what is she, really?"
-    },
-    {
-      "n": 5,
-      "what_happens": "Sylvie tells Talia there is \"a power within you, greater than you know\" tied to the Moon Goddess, but refuses to explain further, only promising answers will come.",
-      "underlying_emotion": "Confusion and disbelief — unable to reconcile \"chosen\" language with her slave reality.",
-      "listener_state": "Planted mystery — the central open question of the arc (\"what IS she?\") is seeded here, unresolved."
-    },
-    {
-      "n": 6,
-      "what_happens": "On the eve of the trials, Sylvie guides Talia to a hidden trunk holding a midnight-blue silk gown; Talia stitches it through the night and, dressed in it, sees herself as beautiful for the first time — she lets herself imagine Damon choosing her.",
-      "underlying_emotion": "Fragile, unfamiliar hope — daring to want something after a lifetime of denial.",
-      "listener_state": "Warm rooting interest, braced for the fairy-tale beat to be undercut."
-    },
-    {
-      "n": 7,
-      "what_happens": "Damon arrives at the courtyard amid a crowd of desperate she-wolves; Talia watches candidate after candidate paraded before him and sent away in tears, judged \"too skinny, too stupid, too hairy.\"",
-      "underlying_emotion": "Mounting terror — each rejection is a preview of the humiliation awaiting her own turn.",
-      "listener_state": "Suspense build — counting down to Talia's turn, wondering just how brutal Damon really is."
-    },
-    {
-      "n": 8,
-      "what_happens": "Marcy spots Talia's gown, accuses her of stealing it, and violently rips it apart in front of the crowd just before Talia's turn, destroying her one moment of hope and dignity.",
-      "underlying_emotion": "Fresh humiliation compounding old trauma — hope punished the instant it appeared.",
-      "listener_state": "Injustice and frustration — willing the tables to turn now that the worst has happened."
-    },
-    {
-      "n": 9,
-      "what_happens": "Torn and trembling, Talia steps onto the stage in her shredded gown and finally raises her eyes to look directly at Damon.",
-      "underlying_emotion": "Resigned courage — bracing for destruction with nothing left to lose.",
-      "listener_state": "Held breath — the long-delayed confrontation has finally arrived."
-    },
-    {
-      "n": 10,
-      "what_happens": "Damon freezes as their eyes meet, staring at her \"as if he'd been struck,\" and murmurs, \"It can't be... You...\" while the entire room falls silent.",
-      "underlying_emotion": "Shock and instinctive recognition — something in him responds to her before either understands why.",
-      "listener_state": "Sharp payoff-curiosity — he recognizes her, from where? Is this the mate bond?"
-    },
-    {
-      "n": 11,
-      "what_happens": "Before Damon can act, a Red Moon guard violently yanks Talia off the stage, hoods her, and drags her away while the crowd — Marcy loudest of all — laughs at her disgrace.",
-      "underlying_emotion": "Whiplash terror — the one moment of possible salvation is physically ripped away.",
-      "listener_state": "Outrage and urgency — the connection was interrupted, not resolved; will he come after her?"
-    },
-    {
-      "n": 12,
-      "what_happens": "Thrown into the packhouse dungeon, Talia is beaten by Alpha Edward while Sylvie, helpless, can only whisper \"Be brave... trust me\" as the assault continues — the text cuts off mid-beating.",
-      "underlying_emotion": "Pain layered with helplessness, and Sylvie's own anguish at being powerless to protect her.",
-      "listener_state": "Raw tension held open — the cliffhanger of ongoing violence, unresolved, demanding the next segment."
-    }
-  ],
-  "observations": "Base = fitp (forced-into-the-pack / trials-style base). Q1 (27.4%) covers: name-call setup -> Marcy's first assault -> Sylvie's introduction (wolf-voice awakening) -> the magic-gown mini-arc -> the Luna Trials gauntlet -> Marcy's public sabotage of the gown -> the Damon recognition-freeze (\"It can't be... You\") -> forcible removal before contact can develop -> dungeon beating by Alpha Edward, cut off mid-assault. The live question planted early (Lens 5-equivalent) is Sylvie's identity/power (\"what IS she\") plus who entered Talia's name (Marcy self-reveals this only after Q1, so it stays open inside Q1). The merge/cliffhanger at the literal Q1% cutoff is NOT the Damon-recognition beat (which occurs a bit earlier, ~beat 10) — the boundary lands mid-violence, inside the Edward beating scene, well past the recognition beat. This is a suffering-onset-heavy Q1 (dual antagonists: Marcy assaults twice, Edward escalates to third assault) with the mate-recognition beat placed roughly 80% through Q1, then immediately withdrawn (guard drags her away) rather than paid off — classic tension-injection/interruption pattern rather than a soft hand-extend."
+  {
+   "n": 2,
+   "what_happens": "The herald calls out \"Talia\" in front of the entire courtyard, and she realizes someone has entered her name \u2014 dooming her either way: death for defying the summons, or death for daring to appear before Damon.",
+   "underlying_emotion": "Sheer panic and disorientation \u2014 an inescapable death sentence she never chose.",
+   "listener_state": "Lean-in dread \u2014 who did this to her, and how could she possibly survive either option?"
+  },
+  {
+   "n": 3,
+   "what_happens": "Princess Marcy and her clique corner Talia in the hallway, taunt her about the mysterious entry, then physically beat her \u2014 tearing her dress and smearing her own blood on her face as mock \"blush.\"",
+   "underlying_emotion": "Humiliation and helplessness \u2014 a victim who cannot defend herself even when innocent.",
+   "listener_state": "Protective anger on Talia's behalf \u2014 waiting for a reversal, a moment she fights back."
+  },
+  {
+   "n": 4,
+   "what_happens": "Alone and broken in the attic, Talia begs the Moon Goddess for help, and a warmth blooms in her chest \u2014 a voice answers from inside her, introducing itself as her wolf, Sylvie.",
+   "underlying_emotion": "Astonishment breaking through despair \u2014 the first crack of hope in an otherwise hopeless life.",
+   "listener_state": "Genre-signal intrigue \u2014 a supernatural turn arrives; what is she, really?"
+  },
+  {
+   "n": 5,
+   "what_happens": "Sylvie tells Talia there is \"a power within you, greater than you know\" tied to the Moon Goddess, but refuses to explain further, only promising answers will come.",
+   "underlying_emotion": "Confusion and disbelief \u2014 unable to reconcile \"chosen\" language with her slave reality.",
+   "listener_state": "Planted mystery \u2014 the central open question of the arc (\"what IS she?\") is seeded here, unresolved."
+  },
+  {
+   "n": 6,
+   "what_happens": "On the eve of the trials, Sylvie guides Talia to a hidden trunk holding a midnight-blue silk gown; Talia stitches it through the night and, dressed in it, sees herself as beautiful for the first time \u2014 she lets herself imagine Damon choosing her.",
+   "underlying_emotion": "Fragile, unfamiliar hope \u2014 daring to want something after a lifetime of denial.",
+   "listener_state": "Warm rooting interest, braced for the fairy-tale beat to be undercut."
+  },
+  {
+   "n": 7,
+   "what_happens": "Damon arrives at the courtyard amid a crowd of desperate she-wolves; Talia watches candidate after candidate paraded before him and sent away in tears, judged \"too skinny, too stupid, too hairy.\"",
+   "underlying_emotion": "Mounting terror \u2014 each rejection is a preview of the humiliation awaiting her own turn.",
+   "listener_state": "Suspense build \u2014 counting down to Talia's turn, wondering just how brutal Damon really is."
+  },
+  {
+   "n": 8,
+   "what_happens": "Marcy spots Talia's gown, accuses her of stealing it, and violently rips it apart in front of the crowd just before Talia's turn, destroying her one moment of hope and dignity.",
+   "underlying_emotion": "Fresh humiliation compounding old trauma \u2014 hope punished the instant it appeared.",
+   "listener_state": "Injustice and frustration \u2014 willing the tables to turn now that the worst has happened."
+  },
+  {
+   "n": 9,
+   "what_happens": "Torn and trembling, Talia steps onto the stage in her shredded gown and finally raises her eyes to look directly at Damon.",
+   "underlying_emotion": "Resigned courage \u2014 bracing for destruction with nothing left to lose.",
+   "listener_state": "Held breath \u2014 the long-delayed confrontation has finally arrived."
+  },
+  {
+   "n": 10,
+   "what_happens": "Damon freezes as their eyes meet, staring at her \"as if he'd been struck,\" and murmurs, \"It can't be... You...\" while the entire room falls silent.",
+   "underlying_emotion": "Shock and instinctive recognition \u2014 something in him responds to her before either understands why.",
+   "listener_state": "Sharp payoff-curiosity \u2014 he recognizes her, from where? Is this the mate bond?"
+  },
+  {
+   "n": 11,
+   "what_happens": "Before Damon can act, a Red Moon guard violently yanks Talia off the stage, hoods her, and drags her away while the crowd \u2014 Marcy loudest of all \u2014 laughs at her disgrace.",
+   "underlying_emotion": "Whiplash terror \u2014 the one moment of possible salvation is physically ripped away.",
+   "listener_state": "Outrage and urgency \u2014 the connection was interrupted, not resolved; will he come after her?"
+  },
+  {
+   "n": 12,
+   "what_happens": "Thrown into the packhouse dungeon, Talia is beaten by Alpha Edward while Sylvie, helpless, can only whisper \"Be brave... trust me\" as the assault continues \u2014 the text cuts off mid-beating.",
+   "underlying_emotion": "Pain layered with helplessness, and Sylvie's own anguish at being powerless to protect her.",
+   "listener_state": "Raw tension held open \u2014 the cliffhanger of ongoing violence, unresolved, demanding the next segment."
+  }
+ ],
+ "observations": "Base = fitp (forced-into-the-pack / trials-style base). Q1 (27.4%) covers: name-call setup -> Marcy's first assault -> Sylvie's introduction (wolf-voice awakening) -> the magic-gown mini-arc -> the Luna Trials gauntlet -> Marcy's public sabotage of the gown -> the Damon recognition-freeze (\"It can't be... You\") -> forcible removal before contact can develop -> dungeon beating by Alpha Edward, cut off mid-assault. The live question planted early (Lens 5-equivalent) is Sylvie's identity/power (\"what IS she\") plus who entered Talia's name (Marcy self-reveals this only after Q1, so it stays open inside Q1). The merge/cliffhanger at the literal Q1% cutoff is NOT the Damon-recognition beat (which occurs a bit earlier, ~beat 10) \u2014 the boundary lands mid-violence, inside the Edward beating scene, well past the recognition beat. This is a suffering-onset-heavy Q1 (dual antagonists: Marcy assaults twice, Edward escalates to third assault) with the mate-recognition beat placed roughly 80% through Q1, then immediately withdrawn (guard drags her away) rather than paid off \u2014 classic tension-injection/interruption pattern rather than a soft hand-extend.",
+ "code": "RCPI3713"
 }

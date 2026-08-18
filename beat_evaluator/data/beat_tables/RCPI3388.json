@@ -1,101 +1,103 @@
 {
-  "script_code": "RCPI3388",
-  "base": "rof",
-  "q1_pct": 40.8,
-  "winning_ps": "PS 1",
-  "ps_only": false,
-  "ps_frames": {
-    "opening_30w": "The Alpha knew my secret before I did. I was a worthless omega. Beaten, berated, and starved. Even my own wolf abandoned me. But somehow I managed to catch the most powerful Alpha's eye.",
-    "closing_30w": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment I accidentally walked in on them."
+ "script_code": "RCPI3388",
+ "base": "rof",
+ "q1_pct": 40.8,
+ "winning_ps": "PS 1",
+ "ps_only": false,
+ "ps_frames": {
+  "opening_30w": "The Alpha knew my secret before I did. I was a worthless omega. Beaten, berated, and starved. Even my own wolf abandoned me. But somehow I managed to catch the most powerful Alpha's eye.",
+  "closing_30w": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment I accidentally walked in on them."
+ },
+ "total_story_chars_stripped": 36294,
+ "q1_cutoff_chars": 14807,
+ "q1_boundary_text": "find some much-needed liquid relief. I hadn't meant to leave such a trail. But my scent betrayed me, dragging him",
+ "beat_count": 14,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Talia, a servant and Omega, gets ready alone in her attic room for Marcy's engagement party, calling herself 'too skinny' in the mirror and wishing for another life.",
+   "underlying_emotion": "self-loathing and shame at her own body and low status",
+   "listener_state": "orienting curiosity \u2014 who is this girl, what world does she live in"
   },
-  "total_story_chars_stripped": 36294,
-  "q1_cutoff_chars": 14807,
-  "q1_boundary_text": "find some much-needed liquid relief. I hadn't meant to leave such a trail. But my scent betrayed me, dragging him",
-  "beat_count": 14,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "Talia, a servant and Omega, gets ready alone in her attic room for Marcy's engagement party, calling herself 'too skinny' in the mirror and wishing for another life.",
-      "underlying_emotion": "self-loathing and shame at her own body and low status",
-      "listener_state": "orienting curiosity — who is this girl, what world does she live in"
-    },
-    {
-      "n": 2,
-      "what_happens": "Talia touches her mother's broken-set-to-be necklace, her only possession, on the anniversary of her mother's death, forced to attend the party instead of visiting the grave.",
-      "underlying_emotion": "grief compounded by obligation she has no power to refuse",
-      "listener_state": "sympathy — rooting for the underdog before any conflict even starts"
-    },
-    {
-      "n": 3,
-      "what_happens": "Marcy corners Talia at the party and demands to 'borrow' the necklace for her wedding dress.",
-      "underlying_emotion": "protective dread over the one keepsake she has left of her mother",
-      "listener_state": "tension — will Talia be allowed to keep the one thing she loves"
-    },
-    {
-      "n": 4,
-      "what_happens": "Talia refuses; Marcy has her servants force Talia to her knees and rips the necklace off her neck, breaking the chain and scattering the gems.",
-      "underlying_emotion": "violation and helpless rage at being physically overpowered",
-      "listener_state": "outrage on Talia's behalf — wanting someone to intervene"
-    },
-    {
-      "n": 5,
-      "what_happens": "Marcy beats Talia — striking her face, dragging her by the hair, slapping her again — while mocking the necklace as 'cheap' and 'pathetic', leaving Talia bloodied and bruised on the floor.",
-      "underlying_emotion": "humiliation and suppressed fury she cannot act on",
-      "listener_state": "anger and discomfort — is anyone going to stop this cruelty"
-    },
-    {
-      "n": 6,
-      "what_happens": "While crawling to gather the scattered gems, Talia looks up and locks eyes with Alpha Damon watching silently from the shadows; the moment feels like the world goes silent between them.",
-      "underlying_emotion": "startled awe shot through with fear — an inexplicable pull she doesn't understand",
-      "listener_state": "anticipation — is this the mate-spark moment the genre promises"
-    },
-    {
-      "n": 7,
-      "what_happens": "Panicked at being seen, Talia flees into the crowd and collides with Marcy, who notices Damon still staring at Talia.",
-      "underlying_emotion": "fresh terror layered on top of existing pain and shame",
-      "listener_state": "suspense — has she just made things catastrophically worse for herself"
-    },
-    {
-      "n": 8,
-      "what_happens": "Marcy grabs Talia's wrist and hisses a threat: stay away from Damon or 'you'll simply vanish, and no one will even ask where you went.'",
-      "underlying_emotion": "cold fear of a concrete, specific danger now hanging over her",
-      "listener_state": "dread — a ticking-clock threat has been planted"
-    },
-    {
-      "n": 9,
-      "what_happens": "Anna, Marcy's enforcer, drags Talia away by the hair and forces her back to work delivering towels despite her exhaustion and injuries.",
-      "underlying_emotion": "worn-down submission, resigned to having no agency over her own body or time",
-      "listener_state": "mounting frustration on her behalf — when does the mistreatment let up"
-    },
-    {
-      "n": 10,
-      "what_happens": "Delivering towels to a guest room, Talia opens the door and freezes: Alpha Damon is there with Marcy on her knees between his legs.",
-      "underlying_emotion": "shock and instant dread of the punishment this discovery will bring",
-      "listener_state": "shock/cringe — the collision the setup has been building toward finally lands"
-    },
-    {
-      "n": 11,
-      "what_happens": "Damon barks 'Stop!' and Talia bolts in terror without looking back — not realizing her scent has just hit him 'like a spark of kindling,' and his wolf is now howling that she is his fated mate.",
-      "underlying_emotion": "Talia: raw terror of being caught and punished; Damon (revealed to listener only): a primal, involuntary recognition he can't yet explain",
-      "listener_state": "dramatic irony — the listener now knows something Talia doesn't, and waits for the gap to close"
-    },
-    {
-      "n": 12,
-      "what_happens": "Damon shoves Marcy off him and demands to know who the girl was, then orders his betas to 'find her,' all while his wolf keeps howling 'Mate' and he can't stop replaying her scent.",
-      "underlying_emotion": "obsessive confusion — torn between denial and an instinct he's never felt before",
-      "listener_state": "curiosity pulling forward — will he find her, and what happens when he does"
-    },
-    {
-      "n": 13,
-      "what_happens": "Alone that night, Damon paces the packhouse hunting for Talia's freesia-and-citrus scent, arguing with his own wolf about why she ran from him.",
-      "underlying_emotion": "frustrated yearning and wounded pride at being refused for the first time in his life",
-      "listener_state": "tension building toward an inevitable reunion"
-    },
-    {
-      "n": 14,
-      "what_happens": "Marcy comes to Damon's room to seduce him back into her favor, but he uses her coldly, then throws her out — his mind fixed only on the mystery servant girl — and near dawn catches her scent again as Talia sneaks to the kitchen to drink away her grief over the broken necklace.",
-      "underlying_emotion": "Damon: disgust toward Marcy, obsession toward Talia; Talia: grief for her mother, self-medicating with wine while unaware he is closing in",
-      "listener_state": "suspense — the two are about to collide again, this time alone"
-    }
-  ]
+  {
+   "n": 2,
+   "what_happens": "Talia touches her mother's broken-set-to-be necklace, her only possession, on the anniversary of her mother's death, forced to attend the party instead of visiting the grave.",
+   "underlying_emotion": "grief compounded by obligation she has no power to refuse",
+   "listener_state": "sympathy \u2014 rooting for the underdog before any conflict even starts"
+  },
+  {
+   "n": 3,
+   "what_happens": "Marcy corners Talia at the party and demands to 'borrow' the necklace for her wedding dress.",
+   "underlying_emotion": "protective dread over the one keepsake she has left of her mother",
+   "listener_state": "tension \u2014 will Talia be allowed to keep the one thing she loves"
+  },
+  {
+   "n": 4,
+   "what_happens": "Talia refuses; Marcy has her servants force Talia to her knees and rips the necklace off her neck, breaking the chain and scattering the gems.",
+   "underlying_emotion": "violation and helpless rage at being physically overpowered",
+   "listener_state": "outrage on Talia's behalf \u2014 wanting someone to intervene"
+  },
+  {
+   "n": 5,
+   "what_happens": "Marcy beats Talia \u2014 striking her face, dragging her by the hair, slapping her again \u2014 while mocking the necklace as 'cheap' and 'pathetic', leaving Talia bloodied and bruised on the floor.",
+   "underlying_emotion": "humiliation and suppressed fury she cannot act on",
+   "listener_state": "anger and discomfort \u2014 is anyone going to stop this cruelty"
+  },
+  {
+   "n": 6,
+   "what_happens": "While crawling to gather the scattered gems, Talia looks up and locks eyes with Alpha Damon watching silently from the shadows; the moment feels like the world goes silent between them.",
+   "underlying_emotion": "startled awe shot through with fear \u2014 an inexplicable pull she doesn't understand",
+   "listener_state": "anticipation \u2014 is this the mate-spark moment the genre promises"
+  },
+  {
+   "n": 7,
+   "what_happens": "Panicked at being seen, Talia flees into the crowd and collides with Marcy, who notices Damon still staring at Talia.",
+   "underlying_emotion": "fresh terror layered on top of existing pain and shame",
+   "listener_state": "suspense \u2014 has she just made things catastrophically worse for herself"
+  },
+  {
+   "n": 8,
+   "what_happens": "Marcy grabs Talia's wrist and hisses a threat: stay away from Damon or 'you'll simply vanish, and no one will even ask where you went.'",
+   "underlying_emotion": "cold fear of a concrete, specific danger now hanging over her",
+   "listener_state": "dread \u2014 a ticking-clock threat has been planted"
+  },
+  {
+   "n": 9,
+   "what_happens": "Anna, Marcy's enforcer, drags Talia away by the hair and forces her back to work delivering towels despite her exhaustion and injuries.",
+   "underlying_emotion": "worn-down submission, resigned to having no agency over her own body or time",
+   "listener_state": "mounting frustration on her behalf \u2014 when does the mistreatment let up"
+  },
+  {
+   "n": 10,
+   "what_happens": "Delivering towels to a guest room, Talia opens the door and freezes: Alpha Damon is there with Marcy on her knees between his legs.",
+   "underlying_emotion": "shock and instant dread of the punishment this discovery will bring",
+   "listener_state": "shock/cringe \u2014 the collision the setup has been building toward finally lands"
+  },
+  {
+   "n": 11,
+   "what_happens": "Damon barks 'Stop!' and Talia bolts in terror without looking back \u2014 not realizing her scent has just hit him 'like a spark of kindling,' and his wolf is now howling that she is his fated mate.",
+   "underlying_emotion": "Talia: raw terror of being caught and punished; Damon (revealed to listener only): a primal, involuntary recognition he can't yet explain",
+   "listener_state": "dramatic irony \u2014 the listener now knows something Talia doesn't, and waits for the gap to close"
+  },
+  {
+   "n": 12,
+   "what_happens": "Damon shoves Marcy off him and demands to know who the girl was, then orders his betas to 'find her,' all while his wolf keeps howling 'Mate' and he can't stop replaying her scent.",
+   "underlying_emotion": "obsessive confusion \u2014 torn between denial and an instinct he's never felt before",
+   "listener_state": "curiosity pulling forward \u2014 will he find her, and what happens when he does"
+  },
+  {
+   "n": 13,
+   "what_happens": "Alone that night, Damon paces the packhouse hunting for Talia's freesia-and-citrus scent, arguing with his own wolf about why she ran from him.",
+   "underlying_emotion": "frustrated yearning and wounded pride at being refused for the first time in his life",
+   "listener_state": "tension building toward an inevitable reunion"
+  },
+  {
+   "n": 14,
+   "what_happens": "Marcy comes to Damon's room to seduce him back into her favor, but he uses her coldly, then throws her out \u2014 his mind fixed only on the mystery servant girl \u2014 and near dawn catches her scent again as Talia sneaks to the kitchen to drink away her grief over the broken necklace.",
+   "underlying_emotion": "Damon: disgust toward Marcy, obsession toward Talia; Talia: grief for her mother, self-medicating with wine while unaware he is closing in",
+   "listener_state": "suspense \u2014 the two are about to collide again, this time alone"
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "code": "RCPI3388"
 }

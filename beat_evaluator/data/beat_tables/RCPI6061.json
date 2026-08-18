@@ -1,117 +1,118 @@
 {
-  "script_code": "RCPI6061",
-  "base": "rof",
-  "q1_pct": 20.7,
-  "winning_ps": "Base",
-  "ps_frames": "Base — no PS",
-  "ps_only": false,
-  "total_story_chars": 48145,
-  "q1_char_cutoff": 9966,
-  "q1_word_count": 1671,
-  "q1_boundary_text": "Anna raised her hand, ready to strike. “Are you questioning me?” Talia flinched, her heart pounding. Without her wolf, she",
-  "beat_count": 17,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "Cosmic prologue establishes that Damon and Talia were destined since birth to rule together, born under a celestial alignment that hadn't occurred in five hundred years.",
-      "underlying_emotion": "none (omniscient mythic framing) — awe at the scale of the fate being described",
-      "listener_state": "curious wonder — why would anyone dare oppose something written in the stars?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Elder Alpha Edward refuses to accept the prophecy and decides to force his own daughter Marcy onto the throne instead, resolving to erase fate itself.",
-      "underlying_emotion": "Edward's cold, controlling ambition — refusal to be subordinate to destiny",
-      "listener_state": "unease — a powerful man is plotting against something sacred; dread of what he'll do"
-    },
-    {
-      "n": 3,
-      "what_happens": "Edward hires a banished rogue witch to sever the sacred mate bond between the infants, dismissing her warning that the bond is celestial, not something wolves can undo.",
-      "underlying_emotion": "the witch's uneasy caution against Edward's flat, remorseless resolve (\"Then break it.\")",
-      "listener_state": "dread — will something this sacred actually be broken by human cruelty?"
-    },
-    {
-      "n": 4,
-      "what_happens": "The severance spell tears the bond violently instead of cleanly cutting it — baby Damon screams across the continent, the witch is thrown back by the recoil, and Talia's wolf and prophecy mark are stripped from her.",
-      "underlying_emotion": "helpless infant trauma inflicted by adults' schemes — violence visited on those who cannot fight back",
-      "listener_state": "horror and sympathy — two innocent babies are being irreversibly harmed before they can ever choose anything"
-    },
-    {
-      "n": 5,
-      "what_happens": "The witch relocates baby Damon thousands of miles away to the Dark Howlers pack, manipulating territory lines so the fated mates can never find each other.",
-      "underlying_emotion": "cold calculation — erasing a child's entire life path as an afterthought",
-      "listener_state": "tension — the separation feels total and irreversible; how could they ever reunite?"
-    },
-    {
-      "n": 6,
-      "what_happens": "The witch carries baby Talia to a half-frozen lake and throws her into the icy water to die, declaring \"No wolf. No future.\"",
-      "underlying_emotion": "pure malice against a defenseless infant",
-      "listener_state": "alarm and visceral fear — will the baby actually die? a gut-punch stakes-raiser inside Q1 itself"
-    },
-    {
-      "n": 7,
-      "what_happens": "Red Moon wolves ice fishing nearby hear her cry, pull the freezing infant from the broken ice alive, and quietly decide to use her survival as leverage (\"They did not see a miracle. They saw opportunity\") rather than an act of mercy.",
-      "underlying_emotion": "their calculating opportunism replacing any real warmth — she is instantly recast as an asset, not a person",
-      "listener_state": "dread confirmed — the 'rescue' is the start of exploitation, not the end of danger"
-    },
-    {
-      "n": 8,
-      "what_happens": "Talia grows up enslaved in the Red Moon palace — worked from the moment she could walk, starved, mocked, chained at night to prevent escape — told she owes a lifelong debt for being 'saved.'",
-      "underlying_emotion": "quiet, suppressed suffering — survival learned as invisibility, no room left for anger",
-      "listener_state": "building sympathy and anger on her behalf — a child punished endlessly for simply existing"
-    },
-    {
-      "n": 9,
-      "what_happens": "Alpha Edward 'gifts' Talia to his daughter Marcy as a personal plaything, explicitly wanting to watch Marcy grow stronger as Talia grows weaker.",
-      "underlying_emotion": "Talia's frozen fear at being handed over like property; Marcy's immediate cruel delight",
-      "listener_state": "revulsion — the abuse becomes personal and sanctioned, not just systemic neglect"
-    },
-    {
-      "n": 10,
-      "what_happens": "Marcy's abuse escalates over years into specific violent rituals: shoving Talia down staircases, forcing her to kneel on broken glass with salt rubbed into the wounds, locking her in a boiler room, and paraded for visiting nobles' amusement.",
-      "underlying_emotion": "Talia's physical agony and shame endured in silence; Marcy's performative cruelty staged for an audience",
-      "listener_state": "mounting outrage — how much longer can this continue before something breaks?"
-    },
-    {
-      "n": 11,
-      "what_happens": "It's revealed that Talia's bond and wolf were destroyed completely and left dormant, but Damon's side of the bond was never fully erased — something primal in him kept searching.",
-      "underlying_emotion": "asymmetric grief — her side extinguished into silence, his side left in unresolved yearning",
-      "listener_state": "hope reignited — the door isn't fully closed after all; a live question is planted"
-    },
-    {
-      "n": 12,
-      "what_happens": "Fifteen years later, adult Damon — now a feared six-foot-seven Alpha of the Dark Howlers — suffers unexplained restlessness: a phantom ache in his chest, the ghost scent of freesia, and flashes of a crying girl he can't identify.",
-      "underlying_emotion": "confusion and unacknowledged longing, dismissed by him as an inconvenience rather than understood as a bond",
-      "listener_state": "dramatic (dread) irony — the listener suspects what Damon doesn't yet know, creating pull toward the reveal"
-    },
-    {
-      "n": 13,
-      "what_happens": "Damon rejects every woman brought to his bed because they all 'smell wrong' (sour milk) to his wolf — establishing he has been unknowingly faithful to a mate he's never met.",
-      "underlying_emotion": "restless dissatisfaction he can't name or explain to himself",
-      "listener_state": "curiosity — what would it actually take to satisfy that wolf? anticipation of the eventual match"
-    },
-    {
-      "n": 14,
-      "what_happens": "Under political pressure from his elders, Damon agrees to marry Princess Marcy as a purely strategic alliance, believing 'it meant nothing' — unknowingly walking toward his real mate's tormentor.",
-      "underlying_emotion": "his emotional detachment and indifference toward the marriage",
-      "listener_state": "heightened dramatic-irony tension — the listener knows he is about to enter the very house where his real mate is enslaved"
-    },
-    {
-      "n": 15,
-      "what_happens": "Damon arrives at the Red Moon Palace with his Betas Caden and Maya; his wolf instantly stirs uneasily and he senses that no one in the pack can be trusted.",
-      "underlying_emotion": "instinctive unease and protective vigilance beneath his controlled exterior",
-      "listener_state": "anticipation — his wolf is already sensing what his conscious mind hasn't connected yet"
-    },
-    {
-      "n": 16,
-      "what_happens": "At the welcome dinner, Marcy postures as the perfect bride-to-be while her friend Nora openly eyes Damon with desire, and Marcy's mother maneuvers to get the couple alone together.",
-      "underlying_emotion": "performative desire and social rivalry among the women; Damon a largely passive object of it",
-      "listener_state": "a lighter, socially-tense breather beat — mild curiosity about palace politics before the real collision"
-    },
-    {
-      "n": 17,
-      "what_happens": "Back in the kitchens, exhausted Talia is bullied by fellow omega Anna, who threatens her into personally delivering towels to Alpha Damon's room — sending her unknowingly toward her fated mate for the first time.",
-      "underlying_emotion": "Talia's dread and powerlessness — too afraid of punishment to refuse an order she doesn't want to obey",
-      "listener_state": "sharp anticipatory tension — the listener knows the two fated mates are about to collide, before either character does"
-    }
-  ]
+ "script_code": "RCPI6061",
+ "base": "rof",
+ "q1_pct": 20.7,
+ "winning_ps": "Base",
+ "ps_frames": "Base \u2014 no PS",
+ "ps_only": false,
+ "total_story_chars": 48145,
+ "q1_char_cutoff": 9966,
+ "q1_word_count": 1671,
+ "q1_boundary_text": "Anna raised her hand, ready to strike. \u201cAre you questioning me?\u201d Talia flinched, her heart pounding. Without her wolf, she",
+ "beat_count": 17,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Cosmic prologue establishes that Damon and Talia were destined since birth to rule together, born under a celestial alignment that hadn't occurred in five hundred years.",
+   "underlying_emotion": "none (omniscient mythic framing) \u2014 awe at the scale of the fate being described",
+   "listener_state": "curious wonder \u2014 why would anyone dare oppose something written in the stars?"
+  },
+  {
+   "n": 2,
+   "what_happens": "Elder Alpha Edward refuses to accept the prophecy and decides to force his own daughter Marcy onto the throne instead, resolving to erase fate itself.",
+   "underlying_emotion": "Edward's cold, controlling ambition \u2014 refusal to be subordinate to destiny",
+   "listener_state": "unease \u2014 a powerful man is plotting against something sacred; dread of what he'll do"
+  },
+  {
+   "n": 3,
+   "what_happens": "Edward hires a banished rogue witch to sever the sacred mate bond between the infants, dismissing her warning that the bond is celestial, not something wolves can undo.",
+   "underlying_emotion": "the witch's uneasy caution against Edward's flat, remorseless resolve (\"Then break it.\")",
+   "listener_state": "dread \u2014 will something this sacred actually be broken by human cruelty?"
+  },
+  {
+   "n": 4,
+   "what_happens": "The severance spell tears the bond violently instead of cleanly cutting it \u2014 baby Damon screams across the continent, the witch is thrown back by the recoil, and Talia's wolf and prophecy mark are stripped from her.",
+   "underlying_emotion": "helpless infant trauma inflicted by adults' schemes \u2014 violence visited on those who cannot fight back",
+   "listener_state": "horror and sympathy \u2014 two innocent babies are being irreversibly harmed before they can ever choose anything"
+  },
+  {
+   "n": 5,
+   "what_happens": "The witch relocates baby Damon thousands of miles away to the Dark Howlers pack, manipulating territory lines so the fated mates can never find each other.",
+   "underlying_emotion": "cold calculation \u2014 erasing a child's entire life path as an afterthought",
+   "listener_state": "tension \u2014 the separation feels total and irreversible; how could they ever reunite?"
+  },
+  {
+   "n": 6,
+   "what_happens": "The witch carries baby Talia to a half-frozen lake and throws her into the icy water to die, declaring \"No wolf. No future.\"",
+   "underlying_emotion": "pure malice against a defenseless infant",
+   "listener_state": "alarm and visceral fear \u2014 will the baby actually die? a gut-punch stakes-raiser inside Q1 itself"
+  },
+  {
+   "n": 7,
+   "what_happens": "Red Moon wolves ice fishing nearby hear her cry, pull the freezing infant from the broken ice alive, and quietly decide to use her survival as leverage (\"They did not see a miracle. They saw opportunity\") rather than an act of mercy.",
+   "underlying_emotion": "their calculating opportunism replacing any real warmth \u2014 she is instantly recast as an asset, not a person",
+   "listener_state": "dread confirmed \u2014 the 'rescue' is the start of exploitation, not the end of danger"
+  },
+  {
+   "n": 8,
+   "what_happens": "Talia grows up enslaved in the Red Moon palace \u2014 worked from the moment she could walk, starved, mocked, chained at night to prevent escape \u2014 told she owes a lifelong debt for being 'saved.'",
+   "underlying_emotion": "quiet, suppressed suffering \u2014 survival learned as invisibility, no room left for anger",
+   "listener_state": "building sympathy and anger on her behalf \u2014 a child punished endlessly for simply existing"
+  },
+  {
+   "n": 9,
+   "what_happens": "Alpha Edward 'gifts' Talia to his daughter Marcy as a personal plaything, explicitly wanting to watch Marcy grow stronger as Talia grows weaker.",
+   "underlying_emotion": "Talia's frozen fear at being handed over like property; Marcy's immediate cruel delight",
+   "listener_state": "revulsion \u2014 the abuse becomes personal and sanctioned, not just systemic neglect"
+  },
+  {
+   "n": 10,
+   "what_happens": "Marcy's abuse escalates over years into specific violent rituals: shoving Talia down staircases, forcing her to kneel on broken glass with salt rubbed into the wounds, locking her in a boiler room, and paraded for visiting nobles' amusement.",
+   "underlying_emotion": "Talia's physical agony and shame endured in silence; Marcy's performative cruelty staged for an audience",
+   "listener_state": "mounting outrage \u2014 how much longer can this continue before something breaks?"
+  },
+  {
+   "n": 11,
+   "what_happens": "It's revealed that Talia's bond and wolf were destroyed completely and left dormant, but Damon's side of the bond was never fully erased \u2014 something primal in him kept searching.",
+   "underlying_emotion": "asymmetric grief \u2014 her side extinguished into silence, his side left in unresolved yearning",
+   "listener_state": "hope reignited \u2014 the door isn't fully closed after all; a live question is planted"
+  },
+  {
+   "n": 12,
+   "what_happens": "Fifteen years later, adult Damon \u2014 now a feared six-foot-seven Alpha of the Dark Howlers \u2014 suffers unexplained restlessness: a phantom ache in his chest, the ghost scent of freesia, and flashes of a crying girl he can't identify.",
+   "underlying_emotion": "confusion and unacknowledged longing, dismissed by him as an inconvenience rather than understood as a bond",
+   "listener_state": "dramatic (dread) irony \u2014 the listener suspects what Damon doesn't yet know, creating pull toward the reveal"
+  },
+  {
+   "n": 13,
+   "what_happens": "Damon rejects every woman brought to his bed because they all 'smell wrong' (sour milk) to his wolf \u2014 establishing he has been unknowingly faithful to a mate he's never met.",
+   "underlying_emotion": "restless dissatisfaction he can't name or explain to himself",
+   "listener_state": "curiosity \u2014 what would it actually take to satisfy that wolf? anticipation of the eventual match"
+  },
+  {
+   "n": 14,
+   "what_happens": "Under political pressure from his elders, Damon agrees to marry Princess Marcy as a purely strategic alliance, believing 'it meant nothing' \u2014 unknowingly walking toward his real mate's tormentor.",
+   "underlying_emotion": "his emotional detachment and indifference toward the marriage",
+   "listener_state": "heightened dramatic-irony tension \u2014 the listener knows he is about to enter the very house where his real mate is enslaved"
+  },
+  {
+   "n": 15,
+   "what_happens": "Damon arrives at the Red Moon Palace with his Betas Caden and Maya; his wolf instantly stirs uneasily and he senses that no one in the pack can be trusted.",
+   "underlying_emotion": "instinctive unease and protective vigilance beneath his controlled exterior",
+   "listener_state": "anticipation \u2014 his wolf is already sensing what his conscious mind hasn't connected yet"
+  },
+  {
+   "n": 16,
+   "what_happens": "At the welcome dinner, Marcy postures as the perfect bride-to-be while her friend Nora openly eyes Damon with desire, and Marcy's mother maneuvers to get the couple alone together.",
+   "underlying_emotion": "performative desire and social rivalry among the women; Damon a largely passive object of it",
+   "listener_state": "a lighter, socially-tense breather beat \u2014 mild curiosity about palace politics before the real collision"
+  },
+  {
+   "n": 17,
+   "what_happens": "Back in the kitchens, exhausted Talia is bullied by fellow omega Anna, who threatens her into personally delivering towels to Alpha Damon's room \u2014 sending her unknowingly toward her fated mate for the first time.",
+   "underlying_emotion": "Talia's dread and powerlessness \u2014 too afraid of punishment to refuse an order she doesn't want to obey",
+   "listener_state": "sharp anticipatory tension \u2014 the listener knows the two fated mates are about to collide, before either character does"
+  }
+ ],
+ "code": "RCPI6061"
 }

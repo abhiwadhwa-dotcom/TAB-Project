@@ -1,84 +1,85 @@
 {
-  "script_code": "RCPI3989",
-  "base": "rof",
-  "q1_pct": 0.1,
-  "winning_ps": "PS 1",
-  "ps_full_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift. When the most powerful Alpha in the realm came to marry the pack’s cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them…",
-  "ps_only": true,
-  "q1_boundary_text": "PS-only — no story content in Q1. Q1% = 0.1% means the base begins virtually immediately after the PS; the entire Q1 IS the PS text quoted above.",
-  "beat_count": 12,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "Talia's voice opens the PS with a retrospective confession: she never imagined an Alpha could fall for her.",
-      "underlying_emotion": "Disbelief at her own perceived unworthiness — she is speaking from a place of internalized low status.",
-      "listener_state": "Immediate hook — an Alpha falling for HER? Curiosity about the mismatch between her status and this claim."
-    },
-    {
-      "n": 2,
-      "what_happens": "The same opening line's second clause reveals the shocking circumstance: this happened \"not while being pleasured by the princess\" — i.e., in the same moment the princess was sexually servicing him.",
-      "underlying_emotion": "Scandal-tinged disbelief — the impossible, illicit timing of the moment being described.",
-      "listener_state": "Shock/salacious intrigue — how does an Alpha's interest ignite AT that exact moment? Pulled in immediately."
-    },
-    {
-      "n": 3,
-      "what_happens": "Narration establishes Talia's social rank as \"the lowest of the low.\"",
-      "underlying_emotion": "Resigned, internalized worthlessness about her place in the hierarchy.",
-      "listener_state": "Underdog sympathy beginning to form."
-    },
-    {
-      "n": 4,
-      "what_happens": "Talia is specifically identified as an omega — the bottom wolf-rank in pack society.",
-      "underlying_emotion": "Shame at her caste; no illusions about her standing.",
-      "listener_state": "Orienting curiosity — learning the rules of this world and what they mean for her."
-    },
-    {
-      "n": 5,
-      "what_happens": "Talia is described as beaten, establishing ongoing physical abuse as a baseline condition of her life.",
-      "underlying_emotion": "Helplessness and resignation to violence she cannot escape.",
-      "listener_state": "Protective concern — an urge to see her rescued from this."
-    },
-    {
-      "n": 6,
-      "what_happens": "Talia is also described as starved, compounding the abuse with chronic deprivation.",
-      "underlying_emotion": "A body and spirit worn down by ongoing neglect.",
-      "listener_state": "Deepening sympathy and outrage at her mistreatment."
-    },
-    {
-      "n": 7,
-      "what_happens": "Talia is revealed to be too weak to even shift into her wolf form — the most basic supernatural ability of her kind.",
-      "underlying_emotion": "Shame at her own broken body; alienation from her own nature.",
-      "listener_state": "Mystery-curiosity — why can't she shift? What happened to her wolf?"
-    },
-    {
-      "n": 8,
-      "what_happens": "The narration pivots outward: the most powerful Alpha in the realm is arriving.",
-      "underlying_emotion": "A tonal shift toward anticipation/dread as an outside force enters Talia's contained world.",
-      "listener_state": "Anticipation — a powerful figure is about to collide with her small, brutal life."
-    },
-    {
-      "n": 9,
-      "what_happens": "The Alpha's visit is explained as an arranged marriage to the pack's cruel princess.",
-      "underlying_emotion": "Implied dread that Talia's tormentor is about to gain even more power over her.",
-      "listener_state": "Rooting against the union — hoping something disrupts this marriage."
-    },
-    {
-      "n": 10,
-      "what_happens": "The marriage is framed as politically necessary, meant to unite an unstable realm.",
-      "underlying_emotion": "A sense of gravity — forces larger than personal feeling are now in play.",
-      "listener_state": "Stakes widening — this isn't just personal, it's political and world-level."
-    },
-    {
-      "n": 11,
-      "what_happens": "The turning point lands: \"Everything changed the moment Talia accidentally walked in on them\" — she stumbles onto the Alpha and princess together.",
-      "underlying_emotion": "Shock and fear of consequence at witnessing something forbidden and dangerous to have seen.",
-      "listener_state": "Peak curiosity — what exactly did she see, and what happens because of it?"
-    },
-    {
-      "n": 12,
-      "what_happens": "The PS cuts off mid-thought on a trailing ellipsis, withholding what Talia witnessed or its immediate fallout before the base begins.",
-      "underlying_emotion": "Suspended dread — the moment is frozen right before consequence lands.",
-      "listener_state": "Cliffhanger tension — compelled to keep watching to find out what \"everything changed\" means."
-    }
-  ]
+ "script_code": "RCPI3989",
+ "base": "rof",
+ "q1_pct": 0.1,
+ "winning_ps": "PS 1",
+ "ps_full_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift. When the most powerful Alpha in the realm came to marry the pack\u2019s cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them\u2026",
+ "ps_only": true,
+ "q1_boundary_text": "PS-only \u2014 no story content in Q1. Q1% = 0.1% means the base begins virtually immediately after the PS; the entire Q1 IS the PS text quoted above.",
+ "beat_count": 12,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Talia's voice opens the PS with a retrospective confession: she never imagined an Alpha could fall for her.",
+   "underlying_emotion": "Disbelief at her own perceived unworthiness \u2014 she is speaking from a place of internalized low status.",
+   "listener_state": "Immediate hook \u2014 an Alpha falling for HER? Curiosity about the mismatch between her status and this claim."
+  },
+  {
+   "n": 2,
+   "what_happens": "The same opening line's second clause reveals the shocking circumstance: this happened \"not while being pleasured by the princess\" \u2014 i.e., in the same moment the princess was sexually servicing him.",
+   "underlying_emotion": "Scandal-tinged disbelief \u2014 the impossible, illicit timing of the moment being described.",
+   "listener_state": "Shock/salacious intrigue \u2014 how does an Alpha's interest ignite AT that exact moment? Pulled in immediately."
+  },
+  {
+   "n": 3,
+   "what_happens": "Narration establishes Talia's social rank as \"the lowest of the low.\"",
+   "underlying_emotion": "Resigned, internalized worthlessness about her place in the hierarchy.",
+   "listener_state": "Underdog sympathy beginning to form."
+  },
+  {
+   "n": 4,
+   "what_happens": "Talia is specifically identified as an omega \u2014 the bottom wolf-rank in pack society.",
+   "underlying_emotion": "Shame at her caste; no illusions about her standing.",
+   "listener_state": "Orienting curiosity \u2014 learning the rules of this world and what they mean for her."
+  },
+  {
+   "n": 5,
+   "what_happens": "Talia is described as beaten, establishing ongoing physical abuse as a baseline condition of her life.",
+   "underlying_emotion": "Helplessness and resignation to violence she cannot escape.",
+   "listener_state": "Protective concern \u2014 an urge to see her rescued from this."
+  },
+  {
+   "n": 6,
+   "what_happens": "Talia is also described as starved, compounding the abuse with chronic deprivation.",
+   "underlying_emotion": "A body and spirit worn down by ongoing neglect.",
+   "listener_state": "Deepening sympathy and outrage at her mistreatment."
+  },
+  {
+   "n": 7,
+   "what_happens": "Talia is revealed to be too weak to even shift into her wolf form \u2014 the most basic supernatural ability of her kind.",
+   "underlying_emotion": "Shame at her own broken body; alienation from her own nature.",
+   "listener_state": "Mystery-curiosity \u2014 why can't she shift? What happened to her wolf?"
+  },
+  {
+   "n": 8,
+   "what_happens": "The narration pivots outward: the most powerful Alpha in the realm is arriving.",
+   "underlying_emotion": "A tonal shift toward anticipation/dread as an outside force enters Talia's contained world.",
+   "listener_state": "Anticipation \u2014 a powerful figure is about to collide with her small, brutal life."
+  },
+  {
+   "n": 9,
+   "what_happens": "The Alpha's visit is explained as an arranged marriage to the pack's cruel princess.",
+   "underlying_emotion": "Implied dread that Talia's tormentor is about to gain even more power over her.",
+   "listener_state": "Rooting against the union \u2014 hoping something disrupts this marriage."
+  },
+  {
+   "n": 10,
+   "what_happens": "The marriage is framed as politically necessary, meant to unite an unstable realm.",
+   "underlying_emotion": "A sense of gravity \u2014 forces larger than personal feeling are now in play.",
+   "listener_state": "Stakes widening \u2014 this isn't just personal, it's political and world-level."
+  },
+  {
+   "n": 11,
+   "what_happens": "The turning point lands: \"Everything changed the moment Talia accidentally walked in on them\" \u2014 she stumbles onto the Alpha and princess together.",
+   "underlying_emotion": "Shock and fear of consequence at witnessing something forbidden and dangerous to have seen.",
+   "listener_state": "Peak curiosity \u2014 what exactly did she see, and what happens because of it?"
+  },
+  {
+   "n": 12,
+   "what_happens": "The PS cuts off mid-thought on a trailing ellipsis, withholding what Talia witnessed or its immediate fallout before the base begins.",
+   "underlying_emotion": "Suspended dread \u2014 the moment is frozen right before consequence lands.",
+   "listener_state": "Cliffhanger tension \u2014 compelled to keep watching to find out what \"everything changed\" means."
+  }
+ ],
+ "code": "RCPI3989"
 }

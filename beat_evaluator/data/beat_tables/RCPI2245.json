@@ -1,78 +1,79 @@
 {
-  "script_code": "RCPI2245",
-  "base": "rof",
-  "q1_pct": 0.5,
-  "winning_ps": "PS 2",
-  "ps_only": true,
-  "ps_full_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\"\n\nTalia was the lowest of the low. An omega, beaten, starved, too weak to even shift. When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them…",
-  "ps_frames": {
-    "opening_~30_words": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
-    "closing_~30_words": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them…"
+ "script_code": "RCPI2245",
+ "base": "rof",
+ "q1_pct": 0.5,
+ "winning_ps": "PS 2",
+ "ps_only": true,
+ "ps_full_text": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\"\n\nTalia was the lowest of the low. An omega, beaten, starved, too weak to even shift. When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them\u2026",
+ "ps_frames": {
+  "opening_~30_words": "\"I never imagined an Alpha would fall for me, not while being pleasured by the princess.\" Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift.",
+  "closing_~30_words": "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them\u2026"
+ },
+ "q1_boundary_text": "PS-only \u2014 no story content in Q1. Q1 cutoff = end of PS 2 text: \"...it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them\u2026\"",
+ "beat_count": 10,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Narrator (Talia, first person) opens with a retrospective confession: an Alpha fell for her while she was in the room during his sexual encounter with the princess.",
+   "underlying_emotion": "disbelief at her own story \u2014 she still can't quite believe it happened to someone like her",
+   "listener_state": "instant hook-confusion \u2014 how does an Alpha fall for someone while being 'pleasured by the princess'? Wants the mechanics of that sentence explained"
   },
-  "q1_boundary_text": "PS-only — no story content in Q1. Q1 cutoff = end of PS 2 text: \"...it was supposed to unite an unstable realm. Everything changed the moment Talia accidentally walked in on them…\"",
-  "beat_count": 10,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "Narrator (Talia, first person) opens with a retrospective confession: an Alpha fell for her while she was in the room during his sexual encounter with the princess.",
-      "underlying_emotion": "disbelief at her own story — she still can't quite believe it happened to someone like her",
-      "listener_state": "instant hook-confusion — how does an Alpha fall for someone while being 'pleasured by the princess'? Wants the mechanics of that sentence explained"
-    },
-    {
-      "n": 2,
-      "what_happens": "The frame shifts from Talia's voice to narration, naming her and flatly stating her rank: 'the lowest of the low.'",
-      "underlying_emotion": "internalized worthlessness — she has accepted her status as fact, not complaint",
-      "listener_state": "pity forming — primed to root for someone starting from the very bottom"
-    },
-    {
-      "n": 3,
-      "what_happens": "First concrete abuse detail is named: she is an omega who is beaten.",
-      "underlying_emotion": "resigned physical fear — violence is routine, not a shocking exception",
-      "listener_state": "wincing sympathy — the abuse is stated as fact, which makes it feel more real than if dramatized"
-    },
-    {
-      "n": 4,
-      "what_happens": "Second abuse detail: she is starved.",
-      "underlying_emotion": "chronic deprivation — hunger as a constant, not a single bad day",
-      "listener_state": "sympathy deepening — stacking specifics builds a fuller picture of how low 'lowest of the low' really goes"
-    },
-    {
-      "n": 5,
-      "what_happens": "Third, most severe detail: she is too weak to even shift into her wolf form.",
-      "underlying_emotion": "shame at losing the one thing that should define her as a wolf — her wolf-self has been beaten out of her",
-      "listener_state": "curiosity spike — in this genre a wolf who can't shift is a red flag; something must be broken or suppressed, and the listener wants to know why"
-    },
-    {
-      "n": 6,
-      "what_happens": "A new figure is introduced: the most powerful Alpha in the realm, arriving at the pack.",
-      "underlying_emotion": "(narration, no direct character emotion yet) — sets up scale and threat/promise of his power",
-      "listener_state": "anticipation — a powerful outsider entering a cruel household signals imminent disruption"
-    },
-    {
-      "n": 7,
-      "what_happens": "His purpose for arriving is stated: he has come to marry the pack's cruel princess.",
-      "underlying_emotion": "(implied dread, via the word 'cruel' attached to the princess) — this marriage is framed as unwelcome/ominous rather than romantic",
-      "listener_state": "rooting against the match before it even happens — listener is primed to want this marriage to fail"
-    },
-    {
-      "n": 8,
-      "what_happens": "The stated stakes of the marriage are raised: it is meant to unite an unstable realm, i.e., a political alliance, not a love match.",
-      "underlying_emotion": "(implied resignation from Talia's world) — the marriage is bigger than any one person's feelings, a done deal from the top down",
-      "listener_state": "tension — a big political outcome riding on this marriage makes any disruption to it feel higher-stakes"
-    },
-    {
-      "n": 9,
-      "what_happens": "The pivot beat: 'Everything changed the moment Talia accidentally walked in on them' — Talia stumbles into the Alpha and princess together.",
-      "underlying_emotion": "sudden, unplanned exposure to something forbidden — accidental transgression, not deliberate defiance",
-      "listener_state": "sharp lean-in — the sentence promises a scene-changing collision is coming, and the listener wants to see it play out"
-    },
-    {
-      "n": 10,
-      "what_happens": "PS ends on an open ellipsis ('...walked in on them…') with no resolution of what happens next — the cliffhanger drops directly into the base script's opening scene.",
-      "underlying_emotion": "(withheld — the PS deliberately stops before consequence lands)",
-      "listener_state": "maximum unresolved curiosity — what did she see, what happens to her for seeing it, and will the Alpha notice her — all three questions open at once, forcing a click/listen to resolve"
-    }
-  ],
-  "observations": "This is a PS-only Q1 (Q1%=0.5%), so the entire 'Q1' for beat-alignment purposes is the ~70-word PS 2 text itself; the base script proper (rof) begins immediately after with Marcy beating Talia in the kitchen. PS 2 is structured as a 2-sentence hook-quote + 1 short paragraph, compressing status (lowest of the low / beaten / starved / can't shift), the political stakes of the Alpha-princess marriage, and the inciting collision (Talia walking in on them) into a single short beat-block that ends on an unresolved ellipsis. All narrative tension in this PS comes from stacking abuse specifics before introducing the disruptive arrival, then cutting away at the exact moment of the accidental discovery — the classic 'freeze at the collision, don't show the consequence' PS pattern.",
-  "beat_table_markdown": "| # | What Happens | Underlying Emotion | Listener State |\n|---|---|---|---|\n| 1 | Narrator (Talia) opens with a retrospective confession: an Alpha fell for her while she was in the room during his encounter with the princess. | Disbelief at her own story — still can't believe it happened to someone like her | Instant hook-confusion — how does that sentence even work? Wants the mechanics explained |\n| 2 | Narration names her and flatly states her rank: 'the lowest of the low.' | Internalized worthlessness — accepted as fact, not complaint | Pity forming — primed to root for someone starting at the very bottom |\n| 3 | First abuse detail: she is an omega who is beaten. | Resigned physical fear — violence is routine | Wincing sympathy — stated as fact, which makes it feel more real |\n| 4 | Second abuse detail: she is starved. | Chronic deprivation — hunger as a constant | Sympathy deepening — specifics stack up the picture of how low she's fallen |\n| 5 | Third, worst detail: she is too weak to even shift. | Shame at losing her wolf-self | Curiosity spike — a wolf who can't shift is a genre red flag; why? |\n| 6 | The most powerful Alpha in the realm is introduced, arriving at the pack. | (narration — sets scale/threat) | Anticipation — a powerful outsider signals imminent disruption |\n| 7 | His purpose is stated: he's come to marry the pack's cruel princess. | Implied dread via 'cruel' | Rooting against the match before it happens |\n| 8 | Stakes raised: the marriage is meant to unite an unstable realm — politics, not love. | Implied resignation — bigger than any one person's feelings | Tension — high political stakes make any disruption feel bigger |\n| 9 | Pivot: 'Everything changed the moment Talia accidentally walked in on them.' | Sudden, unplanned exposure to something forbidden | Sharp lean-in — a scene-changing collision is coming |\n| 10 | PS ends on an open ellipsis with no resolution — cuts straight into the base script's opening scene. | (withheld — PS stops before consequence lands) | Maximum unresolved curiosity — three open questions at once, forcing a listen to resolve |"
+  {
+   "n": 2,
+   "what_happens": "The frame shifts from Talia's voice to narration, naming her and flatly stating her rank: 'the lowest of the low.'",
+   "underlying_emotion": "internalized worthlessness \u2014 she has accepted her status as fact, not complaint",
+   "listener_state": "pity forming \u2014 primed to root for someone starting from the very bottom"
+  },
+  {
+   "n": 3,
+   "what_happens": "First concrete abuse detail is named: she is an omega who is beaten.",
+   "underlying_emotion": "resigned physical fear \u2014 violence is routine, not a shocking exception",
+   "listener_state": "wincing sympathy \u2014 the abuse is stated as fact, which makes it feel more real than if dramatized"
+  },
+  {
+   "n": 4,
+   "what_happens": "Second abuse detail: she is starved.",
+   "underlying_emotion": "chronic deprivation \u2014 hunger as a constant, not a single bad day",
+   "listener_state": "sympathy deepening \u2014 stacking specifics builds a fuller picture of how low 'lowest of the low' really goes"
+  },
+  {
+   "n": 5,
+   "what_happens": "Third, most severe detail: she is too weak to even shift into her wolf form.",
+   "underlying_emotion": "shame at losing the one thing that should define her as a wolf \u2014 her wolf-self has been beaten out of her",
+   "listener_state": "curiosity spike \u2014 in this genre a wolf who can't shift is a red flag; something must be broken or suppressed, and the listener wants to know why"
+  },
+  {
+   "n": 6,
+   "what_happens": "A new figure is introduced: the most powerful Alpha in the realm, arriving at the pack.",
+   "underlying_emotion": "(narration, no direct character emotion yet) \u2014 sets up scale and threat/promise of his power",
+   "listener_state": "anticipation \u2014 a powerful outsider entering a cruel household signals imminent disruption"
+  },
+  {
+   "n": 7,
+   "what_happens": "His purpose for arriving is stated: he has come to marry the pack's cruel princess.",
+   "underlying_emotion": "(implied dread, via the word 'cruel' attached to the princess) \u2014 this marriage is framed as unwelcome/ominous rather than romantic",
+   "listener_state": "rooting against the match before it even happens \u2014 listener is primed to want this marriage to fail"
+  },
+  {
+   "n": 8,
+   "what_happens": "The stated stakes of the marriage are raised: it is meant to unite an unstable realm, i.e., a political alliance, not a love match.",
+   "underlying_emotion": "(implied resignation from Talia's world) \u2014 the marriage is bigger than any one person's feelings, a done deal from the top down",
+   "listener_state": "tension \u2014 a big political outcome riding on this marriage makes any disruption to it feel higher-stakes"
+  },
+  {
+   "n": 9,
+   "what_happens": "The pivot beat: 'Everything changed the moment Talia accidentally walked in on them' \u2014 Talia stumbles into the Alpha and princess together.",
+   "underlying_emotion": "sudden, unplanned exposure to something forbidden \u2014 accidental transgression, not deliberate defiance",
+   "listener_state": "sharp lean-in \u2014 the sentence promises a scene-changing collision is coming, and the listener wants to see it play out"
+  },
+  {
+   "n": 10,
+   "what_happens": "PS ends on an open ellipsis ('...walked in on them\u2026') with no resolution of what happens next \u2014 the cliffhanger drops directly into the base script's opening scene.",
+   "underlying_emotion": "(withheld \u2014 the PS deliberately stops before consequence lands)",
+   "listener_state": "maximum unresolved curiosity \u2014 what did she see, what happens to her for seeing it, and will the Alpha notice her \u2014 all three questions open at once, forcing a click/listen to resolve"
+  }
+ ],
+ "observations": "This is a PS-only Q1 (Q1%=0.5%), so the entire 'Q1' for beat-alignment purposes is the ~70-word PS 2 text itself; the base script proper (rof) begins immediately after with Marcy beating Talia in the kitchen. PS 2 is structured as a 2-sentence hook-quote + 1 short paragraph, compressing status (lowest of the low / beaten / starved / can't shift), the political stakes of the Alpha-princess marriage, and the inciting collision (Talia walking in on them) into a single short beat-block that ends on an unresolved ellipsis. All narrative tension in this PS comes from stacking abuse specifics before introducing the disruptive arrival, then cutting away at the exact moment of the accidental discovery \u2014 the classic 'freeze at the collision, don't show the consequence' PS pattern.",
+ "beat_table_markdown": "| # | What Happens | Underlying Emotion | Listener State |\n|---|---|---|---|\n| 1 | Narrator (Talia) opens with a retrospective confession: an Alpha fell for her while she was in the room during his encounter with the princess. | Disbelief at her own story \u2014 still can't believe it happened to someone like her | Instant hook-confusion \u2014 how does that sentence even work? Wants the mechanics explained |\n| 2 | Narration names her and flatly states her rank: 'the lowest of the low.' | Internalized worthlessness \u2014 accepted as fact, not complaint | Pity forming \u2014 primed to root for someone starting at the very bottom |\n| 3 | First abuse detail: she is an omega who is beaten. | Resigned physical fear \u2014 violence is routine | Wincing sympathy \u2014 stated as fact, which makes it feel more real |\n| 4 | Second abuse detail: she is starved. | Chronic deprivation \u2014 hunger as a constant | Sympathy deepening \u2014 specifics stack up the picture of how low she's fallen |\n| 5 | Third, worst detail: she is too weak to even shift. | Shame at losing her wolf-self | Curiosity spike \u2014 a wolf who can't shift is a genre red flag; why? |\n| 6 | The most powerful Alpha in the realm is introduced, arriving at the pack. | (narration \u2014 sets scale/threat) | Anticipation \u2014 a powerful outsider signals imminent disruption |\n| 7 | His purpose is stated: he's come to marry the pack's cruel princess. | Implied dread via 'cruel' | Rooting against the match before it happens |\n| 8 | Stakes raised: the marriage is meant to unite an unstable realm \u2014 politics, not love. | Implied resignation \u2014 bigger than any one person's feelings | Tension \u2014 high political stakes make any disruption feel bigger |\n| 9 | Pivot: 'Everything changed the moment Talia accidentally walked in on them.' | Sudden, unplanned exposure to something forbidden | Sharp lean-in \u2014 a scene-changing collision is coming |\n| 10 | PS ends on an open ellipsis with no resolution \u2014 cuts straight into the base script's opening scene. | (withheld \u2014 PS stops before consequence lands) | Maximum unresolved curiosity \u2014 three open questions at once, forcing a listen to resolve |",
+ "code": "RCPI2245"
 }

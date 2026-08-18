@@ -1,78 +1,79 @@
 {
-  "script_code": "RCPI3213",
-  "base": "rof",
-  "q1_pct": 6.9,
-  "winning_ps": "PS 1",
-  "ps_full_text": "\"The dead are whispering your name, Alpha Damon. The Veil is thinning, and something ancient is crawling through. If you don't find your mate, your soul will be the first to burn, and the rest of the wolf world will follow,\" the Seer warned.",
-  "ps_only": false,
-  "q1_boundary_text": "her chest, as though the stone itself were humming. Words she could not hear, yet somehow echoed through her bones.",
-  "beat_count": 11,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "Princess Marcy backhands Talia across the face hard enough to draw blood, and Talia is dismissively labeled \"The Orphan\" — no wolf, no family, no value.",
-      "underlying_emotion": "Humiliation and dull, habituated pain from an abuse she has grown numb to.",
-      "listener_state": "Shock at the sudden violence, immediate protective sympathy — who is this girl, and why does no one stop this?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Narration lists the ongoing abuse pattern: Talia is starved, whipped, and made to scrub blood off the pack-house floors.",
-      "underlying_emotion": "Talia's internalized worthlessness — the ache of being treated as subhuman, invisible property.",
-      "listener_state": "Mounting outrage on Talia's behalf; curiosity about what being wolfless means for a girl in this world."
-    },
-    {
-      "n": 3,
-      "what_happens": "After Talia dares to snarl back following a kick to the ribs, Marcy beats her harder and spits \"filthy reject\" at her.",
-      "underlying_emotion": "A flicker of rage breaking through Talia's despair; Marcy's cruelty sharpened by contempt for weakness.",
-      "listener_state": "Tension — will Talia keep resisting, or will this defiance cost her everything?"
-    },
-    {
-      "n": 4,
-      "what_happens": "Talia spits blood at Marcy's boots, an open act of defiance despite the beating.",
-      "underlying_emotion": "A spark of pride and rebellion surviving underneath the beaten-down exterior.",
-      "listener_state": "Quiet admiration — rooting for the underdog's small, costly act of resistance."
-    },
-    {
-      "n": 5,
-      "what_happens": "The defiance becomes Marcy's pretext to have Talia thrown into the catacombs; narration reveals this exact moment is the first thread of an ancient prophecy waking.",
-      "underlying_emotion": "Talia's dread of an unknown punishment, layered under dramatic irony — she has no idea fate itself just engaged.",
-      "listener_state": "Intrigue hook — the listener now knows something larger is starting that Talia herself cannot see."
-    },
-    {
-      "n": 6,
-      "what_happens": "Scene cuts across the realm to Alpha Damon in a hidden oracle's chamber, where — mirroring Talia's bloodied mouth — his fated mate is said to have \"bled for the first time.\"",
-      "underlying_emotion": "An ominous, fated pull that neither character consciously registers yet.",
-      "listener_state": "Pattern-recognition thrill — connecting Talia's blood to Damon's, sensing the two threads are one story."
-    },
-    {
-      "n": 7,
-      "what_happens": "The Seer Cassandra demands Damon's hand and, without warning, slashes his palm open with a knife.",
-      "underlying_emotion": "Damon's genuine shock and affront at being physically violated, masking a deeper unease he refuses to name.",
-      "listener_state": "A jolt of surprise at the sudden violence — is this oracle dangerous, or a fraud to be dismissed?"
-    },
-    {
-      "n": 8,
-      "what_happens": "Cassandra drips Damon's blood onto a crystal ball, which darkens to crimson, and she begins chanting a riddling binding-spell verse.",
-      "underlying_emotion": "Damon's irritation curdling into an unease he won't admit to feeling.",
-      "listener_state": "Mystical anticipation — what does the riddle mean, and who is it describing?"
-    },
-    {
-      "n": 9,
-      "what_happens": "Cut back to the catacombs: Talia curls up alone in the dark and cries, wishing she were dead, unaware that a bond is being forged around her at that very moment.",
-      "underlying_emotion": "Despair tipping into suicidal hopelessness — rock bottom.",
-      "listener_state": "Heartbreak sharpened by irony only the audience can see — she isn't as alone as she believes, and can't know it yet."
-    },
-    {
-      "n": 10,
-      "what_happens": "Back in the oracle's chamber, Damon shouts \"You maniac!\" at Cassandra, more startled than hurt, and she hushes him so she can keep chanting.",
-      "underlying_emotion": "Damon's bravado papering over vulnerability he hasn't acknowledged.",
-      "listener_state": "Comic-tinged tension that keeps the pace brisk heading into the payoff."
-    },
-    {
-      "n": 11,
-      "what_happens": "In the catacombs, Talia staggers to her feet and feels a shiver down her spine and a vibration in her chest; the exact words of Cassandra's spell echo through her bones though she never heard them spoken.",
-      "underlying_emotion": "Confusion and fear at sensing something ancient waking inside her that she cannot explain.",
-      "listener_state": "A chill of confirmation — the two threads have now visibly, uncannily connected; the Q1 ends on this supernatural hook."
-    }
-  ]
+ "script_code": "RCPI3213",
+ "base": "rof",
+ "q1_pct": 6.9,
+ "winning_ps": "PS 1",
+ "ps_full_text": "\"The dead are whispering your name, Alpha Damon. The Veil is thinning, and something ancient is crawling through. If you don't find your mate, your soul will be the first to burn, and the rest of the wolf world will follow,\" the Seer warned.",
+ "ps_only": false,
+ "q1_boundary_text": "her chest, as though the stone itself were humming. Words she could not hear, yet somehow echoed through her bones.",
+ "beat_count": 11,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Princess Marcy backhands Talia across the face hard enough to draw blood, and Talia is dismissively labeled \"The Orphan\" \u2014 no wolf, no family, no value.",
+   "underlying_emotion": "Humiliation and dull, habituated pain from an abuse she has grown numb to.",
+   "listener_state": "Shock at the sudden violence, immediate protective sympathy \u2014 who is this girl, and why does no one stop this?"
+  },
+  {
+   "n": 2,
+   "what_happens": "Narration lists the ongoing abuse pattern: Talia is starved, whipped, and made to scrub blood off the pack-house floors.",
+   "underlying_emotion": "Talia's internalized worthlessness \u2014 the ache of being treated as subhuman, invisible property.",
+   "listener_state": "Mounting outrage on Talia's behalf; curiosity about what being wolfless means for a girl in this world."
+  },
+  {
+   "n": 3,
+   "what_happens": "After Talia dares to snarl back following a kick to the ribs, Marcy beats her harder and spits \"filthy reject\" at her.",
+   "underlying_emotion": "A flicker of rage breaking through Talia's despair; Marcy's cruelty sharpened by contempt for weakness.",
+   "listener_state": "Tension \u2014 will Talia keep resisting, or will this defiance cost her everything?"
+  },
+  {
+   "n": 4,
+   "what_happens": "Talia spits blood at Marcy's boots, an open act of defiance despite the beating.",
+   "underlying_emotion": "A spark of pride and rebellion surviving underneath the beaten-down exterior.",
+   "listener_state": "Quiet admiration \u2014 rooting for the underdog's small, costly act of resistance."
+  },
+  {
+   "n": 5,
+   "what_happens": "The defiance becomes Marcy's pretext to have Talia thrown into the catacombs; narration reveals this exact moment is the first thread of an ancient prophecy waking.",
+   "underlying_emotion": "Talia's dread of an unknown punishment, layered under dramatic irony \u2014 she has no idea fate itself just engaged.",
+   "listener_state": "Intrigue hook \u2014 the listener now knows something larger is starting that Talia herself cannot see."
+  },
+  {
+   "n": 6,
+   "what_happens": "Scene cuts across the realm to Alpha Damon in a hidden oracle's chamber, where \u2014 mirroring Talia's bloodied mouth \u2014 his fated mate is said to have \"bled for the first time.\"",
+   "underlying_emotion": "An ominous, fated pull that neither character consciously registers yet.",
+   "listener_state": "Pattern-recognition thrill \u2014 connecting Talia's blood to Damon's, sensing the two threads are one story."
+  },
+  {
+   "n": 7,
+   "what_happens": "The Seer Cassandra demands Damon's hand and, without warning, slashes his palm open with a knife.",
+   "underlying_emotion": "Damon's genuine shock and affront at being physically violated, masking a deeper unease he refuses to name.",
+   "listener_state": "A jolt of surprise at the sudden violence \u2014 is this oracle dangerous, or a fraud to be dismissed?"
+  },
+  {
+   "n": 8,
+   "what_happens": "Cassandra drips Damon's blood onto a crystal ball, which darkens to crimson, and she begins chanting a riddling binding-spell verse.",
+   "underlying_emotion": "Damon's irritation curdling into an unease he won't admit to feeling.",
+   "listener_state": "Mystical anticipation \u2014 what does the riddle mean, and who is it describing?"
+  },
+  {
+   "n": 9,
+   "what_happens": "Cut back to the catacombs: Talia curls up alone in the dark and cries, wishing she were dead, unaware that a bond is being forged around her at that very moment.",
+   "underlying_emotion": "Despair tipping into suicidal hopelessness \u2014 rock bottom.",
+   "listener_state": "Heartbreak sharpened by irony only the audience can see \u2014 she isn't as alone as she believes, and can't know it yet."
+  },
+  {
+   "n": 10,
+   "what_happens": "Back in the oracle's chamber, Damon shouts \"You maniac!\" at Cassandra, more startled than hurt, and she hushes him so she can keep chanting.",
+   "underlying_emotion": "Damon's bravado papering over vulnerability he hasn't acknowledged.",
+   "listener_state": "Comic-tinged tension that keeps the pace brisk heading into the payoff."
+  },
+  {
+   "n": 11,
+   "what_happens": "In the catacombs, Talia staggers to her feet and feels a shiver down her spine and a vibration in her chest; the exact words of Cassandra's spell echo through her bones though she never heard them spoken.",
+   "underlying_emotion": "Confusion and fear at sensing something ancient waking inside her that she cannot explain.",
+   "listener_state": "A chill of confirmation \u2014 the two threads have now visibly, uncannily connected; the Q1 ends on this supernatural hook."
+  }
+ ],
+ "code": "RCPI3213"
 }

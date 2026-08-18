@@ -1,112 +1,114 @@
 {
-  "script_code": "RCPI3313",
-  "base": "rof",
-  "q1_pct": 21.2,
-  "winning_ps": "PS 1",
-  "ps_full_text": "\"The dead are whispering your name, Alpha Damon. The Veil is thinning, and something ancient is crawling through. If you don’t find your mate, your soul will be the first to burn, and the rest of the wolf world will follow,\" the Seer warned.",
-  "ps_note": "PS 1 is a single ~44-word quote (below the ~30-word opening/closing split threshold) — opening and closing frames are the same statement, read in full above.",
-  "ps_only": false,
-  "q1_boundary_text": "is slipping through my fingers like sand.” An omega appeared at his door. *“The elders want to see you… ”",
-  "total_story_chars_stripped": 44163,
-  "q1_char_cutoff": 9362,
-  "beat_count": 16,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "Talia is beaten by Princess Marcy and demeaned as \"The Orphan\" — starved, whipped, and told she has \"no wolf, no worth.\"",
-      "underlying_emotion": "humiliation, buried under a flicker of defiance she can't fully suppress",
-      "listener_state": "protective anger on her behalf — will she break, or fight back?"
-    },
-    {
-      "n": 2,
-      "what_happens": "When Talia snarls back and spits blood at Marcy's boots, Marcy beats her harder and has her dragged down into the pack's ancient catacombs.",
-      "underlying_emotion": "defiant fury paid for in escalating pain",
-      "listener_state": "dread for what's waiting in the catacombs — punishment, or something else?"
-    },
-    {
-      "n": 3,
-      "what_happens": "Across the realm, Alpha Damon stands in the Seer Cassandra's candlelit chamber, refusing on principle to take orders from anyone — even here.",
-      "underlying_emotion": "prickling unease masked by practiced arrogance",
-      "listener_state": "curiosity — why would an untouchable Alpha submit to this at all?"
-    },
-    {
-      "n": 4,
-      "what_happens": "Cassandra slashes Damon's palm without warning, drawing blood he never agreed to give.",
-      "underlying_emotion": "startled violation, more shock than pain",
-      "listener_state": "jolt of surprise — this ritual is physically real, not just talk"
-    },
-    {
-      "n": 5,
-      "what_happens": "Thrown alone into the catacombs, Talia curls up and cries, wishing she could die — unaware a prophecy about her is being cast at that exact moment.",
-      "underlying_emotion": "total despair and self-erasure",
-      "listener_state": "dramatic-irony ache — the audience knows something she doesn't, and wants her to find out"
-    },
-    {
-      "n": 6,
-      "what_happens": "Cassandra drips Damon's blood onto a crystal ball and chants a binding rhyme (\"With blood I bind, with fate I play...\").",
-      "underlying_emotion": "dread rising in Damon beneath his bravado",
-      "listener_state": "eerie anticipation — is this real magic, or a con?"
-    },
-    {
-      "n": 7,
-      "what_happens": "In the catacombs, Talia feels the exact same chanted rhyme vibrate through her bones, with no way she could have heard it.",
-      "underlying_emotion": "awe curdling into terror at something waking inside her she can't name",
-      "listener_state": "goosebump payoff — the parallel-prophecy hook lands: \"something was waking, and it was inside her too\""
-    },
-    {
-      "n": 8,
-      "what_happens": "Damon dismisses the ritual as \"riddles\" and insists he fears nothing; Cassandra tells him he's terrified of what's breaking inside him.",
-      "underlying_emotion": "defensive denial masking real vulnerability",
-      "listener_state": "watching the crack in his armor — when will he admit it?"
-    },
-    {
-      "n": 9,
-      "what_happens": "Despite feeling nothing but fear, Talia is pulled deeper into the tunnels toward a black, rune-carved door, and shoves it open.",
-      "underlying_emotion": "compulsion overriding conscious terror",
-      "listener_state": "suspense — what's behind the door?"
-    },
-    {
-      "n": 10,
-      "what_happens": "Cassandra tells Damon his mate is \"a child of the moon goddess\" — he recoils, calling it impossible, his chest tightening.",
-      "underlying_emotion": "disbelief cracking into dread",
-      "listener_state": "stakes escalate — this isn't an ordinary mate-bond, it's cosmic"
-    },
-    {
-      "n": 11,
-      "what_happens": "Inside the rune chamber, Talia sees a vision of a storm-eyed man in a black mirror, then a voice not her own pours from her mouth reciting the prophecy (\"If she loves him, the packs survive... if she does not, the wolf world burns\") before she collapses.",
-      "underlying_emotion": "possession-like terror and confusion over her own identity",
-      "listener_state": "peak intrigue — she is becoming the prophecy's literal vessel; who IS she?"
-    },
-    {
-      "n": 12,
-      "what_happens": "Cassandra warns Damon plainly: if the girl doesn't fall in love with him by the next blood moon, the wolf world will devolve into civil war.",
-      "underlying_emotion": "mounting dread he can't argue his way out of",
-      "listener_state": "ticking-clock tension is now made explicit and literal"
-    },
-    {
-      "n": 13,
-      "what_happens": "Alone again, Talia reflects that she has no name, no wolf, no family — total invisibility — yet something inside her burns as if someone far away is calling her name.",
-      "underlying_emotion": "aching loneliness shot through with an unexplained flicker of destiny",
-      "listener_state": "sympathy fused with curiosity about her hidden identity"
-    },
-    {
-      "n": 14,
-      "what_happens": "Cassandra tells Damon he'll recognize his mate only by scent, and warns that if she doesn't choose him, darkness will swallow him and the packs will turn on each other until none survive.",
-      "underlying_emotion": "dawning helplessness against a fate bigger than his own will",
-      "listener_state": "dread building toward an inevitable confrontation"
-    },
-    {
-      "n": 15,
-      "what_happens": "Standing outside under a sliver moon, Damon counts down aloud: only 30 days until the next blood moon, and he doesn't even know who he's searching for.",
-      "underlying_emotion": "urgency and frustration at hunting a ghost",
-      "listener_state": "the clock is now concrete — the 30-day countdown becomes the engine of Q1"
-    },
-    {
-      "n": 16,
-      "what_happens": "Over the following two weeks, Talia — still mocked and enslaved — privately whispers that the prophecy might have been a lie, while Damon, having searched every allied pack and returned empty-handed, is suddenly summoned by an omega to see the Elders.",
-      "underlying_emotion": "Talia: hope curdling toward hopelessness, refusing to fully die; Damon: exhaustion tipping into resignation, jolted by the summons",
-      "listener_state": "mirrored-despair beat on both leads, snapped by a new plot hook — what do the Elders want?"
-    }
-  ],
-  "observations": "Base=rof, but this is a dual-prophecy/blood-bond opening (not the standard slave/Alpha-arrival rof Q1) — Q1 alternates strictly between Talia's catacombs POV and Damon's oracle-chamber POV in short, tightly-mirrored intercut scenes, with the Cassandra ritual functioning as the PS's literal payoff (PS1's 'dead are whispering your name... if you don't find your mate' promise is delivered almost verbatim inside Q1 itself, not deferred to a later act). Live question planted and preserved past the Q1 cutoff: 'who is Talia, and will Damon find her before the 30-day/blood-moon deadline?' — Damon has NOT yet met Talia in person as of the Q1 boundary; the mate-recognition/first-contact beat is confirmed to occur after the cutoff (per the fuller script read), which keeps the core question intact through the boundary. Dread-irony dominates throughout (audience knows the parallel-prophecy truth before either lead does). No PS/Q1 contract break detected — PS's threat register is Damon-suffering-if-he-fails, and Q1 keeps that exact frame alive via Cassandra's repeated warnings."
+ "script_code": "RCPI3313",
+ "base": "rof",
+ "q1_pct": 21.2,
+ "winning_ps": "PS 1",
+ "ps_full_text": "\"The dead are whispering your name, Alpha Damon. The Veil is thinning, and something ancient is crawling through. If you don\u2019t find your mate, your soul will be the first to burn, and the rest of the wolf world will follow,\" the Seer warned.",
+ "ps_note": "PS 1 is a single ~44-word quote (below the ~30-word opening/closing split threshold) \u2014 opening and closing frames are the same statement, read in full above.",
+ "ps_only": false,
+ "q1_boundary_text": "is slipping through my fingers like sand.\u201d An omega appeared at his door. *\u201cThe elders want to see you\u2026 \u201d",
+ "total_story_chars_stripped": 44163,
+ "q1_char_cutoff": 9362,
+ "beat_count": 16,
+ "observations": "Base=rof, but this is a dual-prophecy/blood-bond opening (not the standard slave/Alpha-arrival rof Q1) \u2014 Q1 alternates strictly between Talia's catacombs POV and Damon's oracle-chamber POV in short, tightly-mirrored intercut scenes, with the Cassandra ritual functioning as the PS's literal payoff (PS1's 'dead are whispering your name... if you don't find your mate' promise is delivered almost verbatim inside Q1 itself, not deferred to a later act). Live question planted and preserved past the Q1 cutoff: 'who is Talia, and will Damon find her before the 30-day/blood-moon deadline?' \u2014 Damon has NOT yet met Talia in person as of the Q1 boundary; the mate-recognition/first-contact beat is confirmed to occur after the cutoff (per the fuller script read), which keeps the core question intact through the boundary. Dread-irony dominates throughout (audience knows the parallel-prophecy truth before either lead does). No PS/Q1 contract break detected \u2014 PS's threat register is Damon-suffering-if-he-fails, and Q1 keeps that exact frame alive via Cassandra's repeated warnings.",
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Talia is beaten by Princess Marcy and demeaned as \"The Orphan\" \u2014 starved, whipped, and told she has \"no wolf, no worth.\"",
+   "underlying_emotion": "humiliation, buried under a flicker of defiance she can't fully suppress",
+   "listener_state": "protective anger on her behalf \u2014 will she break, or fight back?"
+  },
+  {
+   "n": 2,
+   "what_happens": "When Talia snarls back and spits blood at Marcy's boots, Marcy beats her harder and has her dragged down into the pack's ancient catacombs.",
+   "underlying_emotion": "defiant fury paid for in escalating pain",
+   "listener_state": "dread for what's waiting in the catacombs \u2014 punishment, or something else?"
+  },
+  {
+   "n": 3,
+   "what_happens": "Across the realm, Alpha Damon stands in the Seer Cassandra's candlelit chamber, refusing on principle to take orders from anyone \u2014 even here.",
+   "underlying_emotion": "prickling unease masked by practiced arrogance",
+   "listener_state": "curiosity \u2014 why would an untouchable Alpha submit to this at all?"
+  },
+  {
+   "n": 4,
+   "what_happens": "Cassandra slashes Damon's palm without warning, drawing blood he never agreed to give.",
+   "underlying_emotion": "startled violation, more shock than pain",
+   "listener_state": "jolt of surprise \u2014 this ritual is physically real, not just talk"
+  },
+  {
+   "n": 5,
+   "what_happens": "Thrown alone into the catacombs, Talia curls up and cries, wishing she could die \u2014 unaware a prophecy about her is being cast at that exact moment.",
+   "underlying_emotion": "total despair and self-erasure",
+   "listener_state": "dramatic-irony ache \u2014 the audience knows something she doesn't, and wants her to find out"
+  },
+  {
+   "n": 6,
+   "what_happens": "Cassandra drips Damon's blood onto a crystal ball and chants a binding rhyme (\"With blood I bind, with fate I play...\").",
+   "underlying_emotion": "dread rising in Damon beneath his bravado",
+   "listener_state": "eerie anticipation \u2014 is this real magic, or a con?"
+  },
+  {
+   "n": 7,
+   "what_happens": "In the catacombs, Talia feels the exact same chanted rhyme vibrate through her bones, with no way she could have heard it.",
+   "underlying_emotion": "awe curdling into terror at something waking inside her she can't name",
+   "listener_state": "goosebump payoff \u2014 the parallel-prophecy hook lands: \"something was waking, and it was inside her too\""
+  },
+  {
+   "n": 8,
+   "what_happens": "Damon dismisses the ritual as \"riddles\" and insists he fears nothing; Cassandra tells him he's terrified of what's breaking inside him.",
+   "underlying_emotion": "defensive denial masking real vulnerability",
+   "listener_state": "watching the crack in his armor \u2014 when will he admit it?"
+  },
+  {
+   "n": 9,
+   "what_happens": "Despite feeling nothing but fear, Talia is pulled deeper into the tunnels toward a black, rune-carved door, and shoves it open.",
+   "underlying_emotion": "compulsion overriding conscious terror",
+   "listener_state": "suspense \u2014 what's behind the door?"
+  },
+  {
+   "n": 10,
+   "what_happens": "Cassandra tells Damon his mate is \"a child of the moon goddess\" \u2014 he recoils, calling it impossible, his chest tightening.",
+   "underlying_emotion": "disbelief cracking into dread",
+   "listener_state": "stakes escalate \u2014 this isn't an ordinary mate-bond, it's cosmic"
+  },
+  {
+   "n": 11,
+   "what_happens": "Inside the rune chamber, Talia sees a vision of a storm-eyed man in a black mirror, then a voice not her own pours from her mouth reciting the prophecy (\"If she loves him, the packs survive... if she does not, the wolf world burns\") before she collapses.",
+   "underlying_emotion": "possession-like terror and confusion over her own identity",
+   "listener_state": "peak intrigue \u2014 she is becoming the prophecy's literal vessel; who IS she?"
+  },
+  {
+   "n": 12,
+   "what_happens": "Cassandra warns Damon plainly: if the girl doesn't fall in love with him by the next blood moon, the wolf world will devolve into civil war.",
+   "underlying_emotion": "mounting dread he can't argue his way out of",
+   "listener_state": "ticking-clock tension is now made explicit and literal"
+  },
+  {
+   "n": 13,
+   "what_happens": "Alone again, Talia reflects that she has no name, no wolf, no family \u2014 total invisibility \u2014 yet something inside her burns as if someone far away is calling her name.",
+   "underlying_emotion": "aching loneliness shot through with an unexplained flicker of destiny",
+   "listener_state": "sympathy fused with curiosity about her hidden identity"
+  },
+  {
+   "n": 14,
+   "what_happens": "Cassandra tells Damon he'll recognize his mate only by scent, and warns that if she doesn't choose him, darkness will swallow him and the packs will turn on each other until none survive.",
+   "underlying_emotion": "dawning helplessness against a fate bigger than his own will",
+   "listener_state": "dread building toward an inevitable confrontation"
+  },
+  {
+   "n": 15,
+   "what_happens": "Standing outside under a sliver moon, Damon counts down aloud: only 30 days until the next blood moon, and he doesn't even know who he's searching for.",
+   "underlying_emotion": "urgency and frustration at hunting a ghost",
+   "listener_state": "the clock is now concrete \u2014 the 30-day countdown becomes the engine of Q1"
+  },
+  {
+   "n": 16,
+   "what_happens": "Over the following two weeks, Talia \u2014 still mocked and enslaved \u2014 privately whispers that the prophecy might have been a lie, while Damon, having searched every allied pack and returned empty-handed, is suddenly summoned by an omega to see the Elders.",
+   "underlying_emotion": "Talia: hope curdling toward hopelessness, refusing to fully die; Damon: exhaustion tipping into resignation, jolted by the summons",
+   "listener_state": "mirrored-despair beat on both leads, snapped by a new plot hook \u2014 what do the Elders want?"
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "code": "RCPI3313"
 }

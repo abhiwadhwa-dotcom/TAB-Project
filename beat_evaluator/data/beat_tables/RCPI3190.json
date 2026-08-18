@@ -1,97 +1,99 @@
 {
-  "script_code": "RCPI3190",
-  "base": "rof",
-  "q1_pct": 22.6,
-  "winning_ps": "PS 3",
-  "ps_verbatim": "“Marcy whipped and beat me every day, and I just walked in on her pleasuring my fated mate.” Talia was a lowly Omega who had been tortured so much her inner wolf had been silenced. She didn’t know she was actually fated to be with Damon, the most powerful Alpha in the kingdom, When Talia walked in on her evil stepsister with her head in between his legs, Damon knew this broken Omega slave was his true destiny, and their love was centuries in the making.",
-  "ps_frames": {
-    "opening_30_words": "Marcy whipped and beat me every day, and I just walked in on her pleasuring my fated mate. Talia was a lowly Omega who had been tortured so much her inner wolf had been silenced.",
-    "closing_30_words": "in on her evil stepsister with her head in between his legs, Damon knew this broken Omega slave was his true destiny, and their love was centuries in the making."
+ "script_code": "RCPI3190",
+ "base": "rof",
+ "q1_pct": 22.6,
+ "winning_ps": "PS 3",
+ "ps_verbatim": "\u201cMarcy whipped and beat me every day, and I just walked in on her pleasuring my fated mate.\u201d Talia was a lowly Omega who had been tortured so much her inner wolf had been silenced. She didn\u2019t know she was actually fated to be with Damon, the most powerful Alpha in the kingdom, When Talia walked in on her evil stepsister with her head in between his legs, Damon knew this broken Omega slave was his true destiny, and their love was centuries in the making.",
+ "ps_frames": {
+  "opening_30_words": "Marcy whipped and beat me every day, and I just walked in on her pleasuring my fated mate. Talia was a lowly Omega who had been tortured so much her inner wolf had been silenced.",
+  "closing_30_words": "in on her evil stepsister with her head in between his legs, Damon knew this broken Omega slave was his true destiny, and their love was centuries in the making."
+ },
+ "story_content_total_chars": 49571,
+ "q1_char_boundary": 11203,
+ "q1_boundary_last_20_words": "the room to see the mess that Talia had made, the floor covered in dirty mop water. Her jeweled hand",
+ "beat_count": 13,
+ "observations": "Base=rof. Q1 (22.6%) is a prologue-heavy standalone architecture: it opens with a full mythic flashback (the curse/bond-severing ritual, ~19% of the Q1 text alone) before ever reaching the present-day Talia/Damon introductions \u2014 unusually front-loaded lore for a rof Q1. Notably, the specific inciting incident promised by the winning PS 3 ('I just walked in on her pleasuring my fated mate') has NOT occurred by the 22.6% boundary at all \u2014 Q1 ends on parallel-cut dread (Marcy about to strike Talia) with the walk-in-on-Marcy-and-Damon scene still ahead. This is a slow-burn PS\u2192Q1 contract: the PS's hook line is a preview of a scene deferred past Q1, with Q1 instead doing heavy dual-POV setup (both leads' misery/restlessness) and a fate-reawakening motif as the live planted question ('will their bond heal before Marcy claims him / before Talia is discovered'). Sluglines (bracketed INT/EXT headers) were stripped per protocol; SFX/MUSIC cues were left in place as they are inline story cues, not scene headers.",
+ "q1_boundary_context_note": "Q1 boundary falls mid-sentence, immediately before Marcy's hand strikes Talia's face \u2014 the beat table's final beat (13) captures the moment right up to that cut.",
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "A council of Alpha elders forces the Oracle Cassandra to sever the fated bond between Talia and Damon and erase their memories of each other.",
+   "underlying_emotion": "Cassandra's guilt and dread at being coerced into defying sacred law; Talia and Damon's helpless desperation as chained prisoners of the ritual.",
+   "listener_state": "shocked orientation \u2014 why is the story destroying the very bond it should be building toward? curiosity about who is responsible and why."
   },
-  "story_content_total_chars": 49571,
-  "q1_char_boundary": 11203,
-  "q1_boundary_last_20_words": "the room to see the mess that Talia had made, the floor covered in dirty mop water. Her jeweled hand",
-  "beat_count": 13,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "A council of Alpha elders forces the Oracle Cassandra to sever the fated bond between Talia and Damon and erase their memories of each other.",
-      "underlying_emotion": "Cassandra's guilt and dread at being coerced into defying sacred law; Talia and Damon's helpless desperation as chained prisoners of the ritual.",
-      "listener_state": "shocked orientation — why is the story destroying the very bond it should be building toward? curiosity about who is responsible and why."
-    },
-    {
-      "n": 2,
-      "what_happens": "The binding ritual completes: a visible thread of silver light connecting Damon and Talia snaps, and both collapse unconscious, their bond and memories destroyed.",
-      "underlying_emotion": "violent grief encoded in the physical rupture; Cassandra's horror at what she has just done.",
-      "listener_state": "visceral flinch at the loss — dread that something irreversible has happened, which seeds the 'will it be undone' arc."
-    },
-    {
-      "n": 3,
-      "what_happens": "A century passes; the narration insists the bond was never truly gone and that prophecy always finds its way back.",
-      "underlying_emotion": "narrative reassurance and destiny-certainty layered over the preceding tragedy.",
-      "listener_state": "reassured curiosity — a promise is planted that this will eventually be undone, which keeps the listener watching for how."
-    },
-    {
-      "n": 4,
-      "what_happens": "Talia is introduced in the present day as a beaten, starved Omega servant in the Red Moon Pack whose inner wolf has gone silent from years of abuse.",
-      "underlying_emotion": "numb resignation — a hopelessness she has stopped fighting because fairytales 'don't come true, not for her.'",
-      "listener_state": "sympathetic ache — protective instinct toward a visibly wronged underdog."
-    },
-    {
-      "n": 5,
-      "what_happens": "Other she-wolves mock Talia, deliberately knock her laundry basket to the ground, and taunt her for having no mate and no wolf.",
-      "underlying_emotion": "humiliation and helplessness at being an easy target with no one to defend her.",
-      "listener_state": "indignation on her behalf — wanting to see her vindicated or rescued."
-    },
-    {
-      "n": 6,
-      "what_happens": "Despite her broken state, Talia feels an unexplained pulse in her chest and recalls dreaming of a pair of golden eyes she can't place.",
-      "underlying_emotion": "a flicker of buried hope she doesn't understand or trust enough to name.",
-      "listener_state": "dramatic-irony intrigue — the listener, primed by the prologue, recognizes this as the bond stirring before Talia does."
-    },
-    {
-      "n": 7,
-      "what_happens": "Alpha Damon is introduced across the realm as the most powerful, untouchable Alpha alive, who has rejected every political match offered to him.",
-      "underlying_emotion": "hollow restlessness beneath his commanding exterior; a private discontent with power he can't name or fix.",
-      "listener_state": "contrast-building curiosity — the powerful man and the powerless girl are both incomplete; the listener senses they belong to each other."
-    },
-    {
-      "n": 8,
-      "what_happens": "The Council pressures Damon to finally take a mate; he refuses to be forced, but they reveal they have handpicked a 'Luna-worthy girl' from the Red Moon Pack.",
-      "underlying_emotion": "Damon's defiance and suppressed frustration at being controlled by the Council.",
-      "listener_state": "anticipatory tension — the listener already suspects who that girl secretly is and wants to see the two threads collide."
-    },
-    {
-      "n": 9,
-      "what_happens": "Back at the Red Moon Pack, Talia stands out in the rain, sensing something has changed, while pack whispers spread that Alpha Damon is arriving.",
-      "underlying_emotion": "quiet foreboding and anticipation she can't explain to herself.",
-      "listener_state": "mounting suspense — the reunion feels imminent."
-    },
-    {
-      "n": 10,
-      "what_happens": "It's revealed Alpha Edward is parading his cruel daughter, Princess Marcy, as a match for Damon, and Marcy gloats to her servant Talia about becoming his Luna.",
-      "underlying_emotion": "Marcy's smug entitlement set against Talia's private dread of what that union would mean.",
-      "listener_state": "dislike of Marcy paired with anticipation of conflict — rooting against her before she's done anything yet worse."
-    },
-    {
-      "n": 11,
-      "what_happens": "Damon crosses into Red Moon Pack territory with his Betas Caden and Maya; the sky and air shift ominously, and his wolf instinctively distrusts everyone there.",
-      "underlying_emotion": "primal unease and heightened vigilance masking a deeper, unnamed recognition.",
-      "listener_state": "atmospheric dread — the sense that something old and buried is about to be reawakened."
-    },
-    {
-      "n": 12,
-      "what_happens": "At the exact moment Damon sets foot on Red Moon soil, Talia — elsewhere in the kitchen — freezes, drops a bucket, and feels an inexplicable pulse and whisper inside her.",
-      "underlying_emotion": "startled, unbidden yearning she has no source for; the reader knows it is her broken bond trying to heal itself.",
-      "listener_state": "dramatic-irony payoff — the listener knows what she doesn't, which sharpens the pull toward their literal meeting."
-    },
-    {
-      "n": 13,
-      "what_happens": "Moments later, Princess Marcy storms into the kitchen and discovers the mess from the dropped bucket, closing in on Talia in anger just as the boundary cuts.",
-      "underlying_emotion": "Talia's instinctive bracing for punishment against Marcy's building fury.",
-      "listener_state": "held-breath dread — violence is about to land on Talia in the very moment the two fated leads are finally under the same roof."
-    }
-  ],
-  "observations": "Base=rof. Q1 (22.6%) is a prologue-heavy standalone architecture: it opens with a full mythic flashback (the curse/bond-severing ritual, ~19% of the Q1 text alone) before ever reaching the present-day Talia/Damon introductions — unusually front-loaded lore for a rof Q1. Notably, the specific inciting incident promised by the winning PS 3 ('I just walked in on her pleasuring my fated mate') has NOT occurred by the 22.6% boundary at all — Q1 ends on parallel-cut dread (Marcy about to strike Talia) with the walk-in-on-Marcy-and-Damon scene still ahead. This is a slow-burn PS→Q1 contract: the PS's hook line is a preview of a scene deferred past Q1, with Q1 instead doing heavy dual-POV setup (both leads' misery/restlessness) and a fate-reawakening motif as the live planted question ('will their bond heal before Marcy claims him / before Talia is discovered'). Sluglines (bracketed INT/EXT headers) were stripped per protocol; SFX/MUSIC cues were left in place as they are inline story cues, not scene headers.",
-  "q1_boundary_context_note": "Q1 boundary falls mid-sentence, immediately before Marcy's hand strikes Talia's face — the beat table's final beat (13) captures the moment right up to that cut."
+  {
+   "n": 2,
+   "what_happens": "The binding ritual completes: a visible thread of silver light connecting Damon and Talia snaps, and both collapse unconscious, their bond and memories destroyed.",
+   "underlying_emotion": "violent grief encoded in the physical rupture; Cassandra's horror at what she has just done.",
+   "listener_state": "visceral flinch at the loss \u2014 dread that something irreversible has happened, which seeds the 'will it be undone' arc."
+  },
+  {
+   "n": 3,
+   "what_happens": "A century passes; the narration insists the bond was never truly gone and that prophecy always finds its way back.",
+   "underlying_emotion": "narrative reassurance and destiny-certainty layered over the preceding tragedy.",
+   "listener_state": "reassured curiosity \u2014 a promise is planted that this will eventually be undone, which keeps the listener watching for how."
+  },
+  {
+   "n": 4,
+   "what_happens": "Talia is introduced in the present day as a beaten, starved Omega servant in the Red Moon Pack whose inner wolf has gone silent from years of abuse.",
+   "underlying_emotion": "numb resignation \u2014 a hopelessness she has stopped fighting because fairytales 'don't come true, not for her.'",
+   "listener_state": "sympathetic ache \u2014 protective instinct toward a visibly wronged underdog."
+  },
+  {
+   "n": 5,
+   "what_happens": "Other she-wolves mock Talia, deliberately knock her laundry basket to the ground, and taunt her for having no mate and no wolf.",
+   "underlying_emotion": "humiliation and helplessness at being an easy target with no one to defend her.",
+   "listener_state": "indignation on her behalf \u2014 wanting to see her vindicated or rescued."
+  },
+  {
+   "n": 6,
+   "what_happens": "Despite her broken state, Talia feels an unexplained pulse in her chest and recalls dreaming of a pair of golden eyes she can't place.",
+   "underlying_emotion": "a flicker of buried hope she doesn't understand or trust enough to name.",
+   "listener_state": "dramatic-irony intrigue \u2014 the listener, primed by the prologue, recognizes this as the bond stirring before Talia does."
+  },
+  {
+   "n": 7,
+   "what_happens": "Alpha Damon is introduced across the realm as the most powerful, untouchable Alpha alive, who has rejected every political match offered to him.",
+   "underlying_emotion": "hollow restlessness beneath his commanding exterior; a private discontent with power he can't name or fix.",
+   "listener_state": "contrast-building curiosity \u2014 the powerful man and the powerless girl are both incomplete; the listener senses they belong to each other."
+  },
+  {
+   "n": 8,
+   "what_happens": "The Council pressures Damon to finally take a mate; he refuses to be forced, but they reveal they have handpicked a 'Luna-worthy girl' from the Red Moon Pack.",
+   "underlying_emotion": "Damon's defiance and suppressed frustration at being controlled by the Council.",
+   "listener_state": "anticipatory tension \u2014 the listener already suspects who that girl secretly is and wants to see the two threads collide."
+  },
+  {
+   "n": 9,
+   "what_happens": "Back at the Red Moon Pack, Talia stands out in the rain, sensing something has changed, while pack whispers spread that Alpha Damon is arriving.",
+   "underlying_emotion": "quiet foreboding and anticipation she can't explain to herself.",
+   "listener_state": "mounting suspense \u2014 the reunion feels imminent."
+  },
+  {
+   "n": 10,
+   "what_happens": "It's revealed Alpha Edward is parading his cruel daughter, Princess Marcy, as a match for Damon, and Marcy gloats to her servant Talia about becoming his Luna.",
+   "underlying_emotion": "Marcy's smug entitlement set against Talia's private dread of what that union would mean.",
+   "listener_state": "dislike of Marcy paired with anticipation of conflict \u2014 rooting against her before she's done anything yet worse."
+  },
+  {
+   "n": 11,
+   "what_happens": "Damon crosses into Red Moon Pack territory with his Betas Caden and Maya; the sky and air shift ominously, and his wolf instinctively distrusts everyone there.",
+   "underlying_emotion": "primal unease and heightened vigilance masking a deeper, unnamed recognition.",
+   "listener_state": "atmospheric dread \u2014 the sense that something old and buried is about to be reawakened."
+  },
+  {
+   "n": 12,
+   "what_happens": "At the exact moment Damon sets foot on Red Moon soil, Talia \u2014 elsewhere in the kitchen \u2014 freezes, drops a bucket, and feels an inexplicable pulse and whisper inside her.",
+   "underlying_emotion": "startled, unbidden yearning she has no source for; the reader knows it is her broken bond trying to heal itself.",
+   "listener_state": "dramatic-irony payoff \u2014 the listener knows what she doesn't, which sharpens the pull toward their literal meeting."
+  },
+  {
+   "n": 13,
+   "what_happens": "Moments later, Princess Marcy storms into the kitchen and discovers the mess from the dropped bucket, closing in on Talia in anger just as the boundary cuts.",
+   "underlying_emotion": "Talia's instinctive bracing for punishment against Marcy's building fury.",
+   "listener_state": "held-breath dread \u2014 violence is about to land on Talia in the very moment the two fated leads are finally under the same roof."
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "code": "RCPI3190"
 }

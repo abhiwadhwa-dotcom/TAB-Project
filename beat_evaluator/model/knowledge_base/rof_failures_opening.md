@@ -6,6 +6,20 @@
 
 ### ROF — pure_victimhood
 
+> **STATUS CHANGED 2026-08-18: theoretical → PROVISIONAL, one confirming ROF script.**
+> A scan of all 34 ROF losers found exactly one match: **RCPI6783 (CPI $10.13**, versus a ROF loser
+> median of $8.97). All 13 of its beats were read by hand — every `listener_state` describes what is
+> done to Talia ("immediate threat activation", "sick dread", "protective identification", "outrage
+> on Talia's behalf", "helpless identification", "suspended breath"). No wolf-stir, no bond, no
+> bloodline, no Goddess anywhere in the Q1. Damon is named once, as *Marcy's* objective.
+> **N=1 is one data point** under the distinct-Q1-concept rule — do not present this as a confirmed
+> ROF cluster. One divergence from the predicted shape is recorded honestly: the final-beat listener
+> question is active-urgent, not the passive "when will this change?" this entry predicts; the forward
+> lean exists but is survival-directed rather than Damon-directed.
+> **Unresolved:** RCPI6783 is already the sole member of `avoidance_posture_lock`. Whether
+> pure_victimhood is a distinct ROF pattern or a facet of that one cannot be settled from one script.
+
+
 BEAT PATTERN SIGNATURE
 ⚠️ THEORETICAL ENTRY — 0 confirming ROF scripts in current dataset. This pattern is confirmed in FITP (see FITP entries: pure_victimhood_opening, pure_victimhood_accumulated — two scripts each). In ROF, every script in the current loser dataset retains some supernatural identity signal; pure_victimhood as a zero-signal arc has not yet been confirmed from a tested ROF script. This entry documents the failure mechanism from first principles so the tool can route writers who submit Q1s matching this pattern. Upgrade to evidence-based when a confirming ROF loser script is identified.
 
@@ -34,7 +48,11 @@ When no PS is used (base script), the first beat of Q1 must carry the entire fra
 
 EARLY WARNING SIGNAL
 
-Primary routing signal: Scan the full beat table. Find any beat whose listener_state or underlying_emotion annotation contains any of the following: wolf, bond, mate, supernatural, power, destiny, chosen, bloodline, goddess, recognition, cosmic, oracle, silver, or any variant suggesting the protagonist has a hidden nature that the world has not yet seen. If no such beat exists in the entire Q1 — if listener_state annotations contain only suffering, empathy, outrage at injustice, protective identification, grief, and patience — the Q1 is pure_victimhood regardless of how compelling the individual beats are.
+Primary routing signal: **[KEYWORD TEST RETIRED 2026-08-18 — IT CANNOT FIRE ON ROF. Use the semantic test below instead.]**
+
+The former primary signal read: *"Scan the full beat table. Find any beat whose listener_state or underlying_emotion annotation contains any of the following: wolf, bond, mate, supernatural, power, destiny, chosen, bloodline, goddess, recognition, cosmic, oracle, silver."* Measured against the corpus, **all 67 ROF beat tables contain at least one of those terms** — that vocabulary saturates a werewolf-pack setting regardless of whether any beat positions Talia's identity as a question. A test that clears 100% of its population carries no information, and it cleared the one script that genuinely matches this pattern.
+
+**USE THIS INSTEAD — the semantic test.** Read every beat's `listener_state` and `underlying_emotion` and ask: does any of them position Talia's *identity* as an open question — something she IS that the world has not seen — as opposed to describing what is being *done to* her? Presence of the word "wolf" in a threat description is not an identity signal. If no beat raises the question of what she is, the Q1 matches this pattern regardless of how compelling the individual beats are, or any variant suggesting the protagonist has a hidden nature that the world has not yet seen. If no such beat exists in the entire Q1 — if listener_state annotations contain only suffering, empathy, outrage at injustice, protective identification, grief, and patience — the Q1 is pure_victimhood regardless of how compelling the individual beats are.
 
 Supplementary signals identifiable from the beat table:
 
@@ -112,6 +130,17 @@ power_destroyed (ROF, pre-merge): power_destroyed establishes a genuine power si
 ---
 
 ### ROF — comfort_irony
+
+> **⚠️ DISPROVEN ON ROF — 2026-08-18. Do not route to this signature.**
+> All 34 ROF loser scripts were scanned against this entry's own detection test. **Zero matched.**
+> Twelve candidates were examined by hand: four had the comfort belonging to Damon rather than Talia
+> (all `damon_pov_lockout`), four had comfort aimed at pups / James / Alpha Jacob / Marcy rather than
+> Damon, one (RCPI3562) ends its final pre-merge beat on "raw, wordless fear… bolts from the room in
+> pure terror", and one (RCPI1937) is genuine comfort **delivered as payoff** — which this knowledge
+> base already classifies as `premature_warmth_resolution`.
+> The pattern is confirmed on FITP. It does not occur on ROF in the tested corpus.
+> Retained for the record and for FITP cross-reference; **it must not produce a ROF verdict.**
+
 
 BEAT PATTERN SIGNATURE
 ⚠️ THEORETICAL ENTRY — 0 confirming ROF scripts in current dataset as a distinct pattern. The closest confirmed ROF instance (RCPI1937) is assigned to premature_warmth_resolution, which captures the version where warmth is delivered as a completed payoff beat before the merge. comfort_irony as a distinct pattern — female protagonist's interiority present and active throughout Q1, but oriented toward warmth, trust, or positive anticipation of the encounter rather than dread — has not yet been confirmed from a tested ROF script independent of premature_warmth_resolution. This entry documents the failure mechanism from first principles. Upgrade to evidence-based when a confirming ROF loser script is identified that meets the pattern definition without being classifiable as premature_warmth_resolution.

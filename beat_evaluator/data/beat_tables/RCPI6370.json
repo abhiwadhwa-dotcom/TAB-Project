@@ -1,112 +1,114 @@
 {
-  "script_code": "RCPI6370",
-  "base": "rof",
-  "q1_pct": 36,
-  "winning_ps": "PS 1",
-  "ps_text_full": "“I reject you, Princess Marcy! Get off of me, right now!”\n\nAs the fiercest alpha in the realm, no she-wolf could ever satisfy me. Especially not the Red Moon princess.\n\nAlpha Damon is my name. The Dark Howlers are my pack. And my greatest enemy, Alpha Edward of Red Moon…\n\nJust offered me his daughter’s hand in marriage.\n\nThe Red Moon Alpha called it peace. I called it an opportunity.\n\nI planned to destroy their power, disgrace their pack princess, and walk away untouched.\n\nThen, one wolfless omega stepped into my path… And I lost all interest in the princess I was meant to marry.\n\nThe moment I smelled her scent, my wolf howled the words I never wanted to hear:\n\n“My fated mate!”\n\nPrincess Marcy thought I was her destiny. But fate had other plans.",
-  "ps_frames": {
-    "opening_30w": "\"I reject you, Princess Marcy! Get off of me, right now!\" As the fiercest alpha in the realm, no she-wolf could ever satisfy me. Especially not the Red Moon princess. Alpha Damon is my name. The Dark Howlers are my pack.",
-    "closing_30w": "I planned to destroy their power, disgrace their pack princess, and walk away untouched. Then, one wolfless omega stepped into my path… And I lost all interest in the princess I was meant to marry. The moment I smelled her scent, my wolf howled: \"My fated mate!\" Princess Marcy thought I was her destiny. But fate had other plans."
+ "script_code": "RCPI6370",
+ "base": "rof",
+ "q1_pct": 36,
+ "winning_ps": "PS 1",
+ "ps_text_full": "\u201cI reject you, Princess Marcy! Get off of me, right now!\u201d\n\nAs the fiercest alpha in the realm, no she-wolf could ever satisfy me. Especially not the Red Moon princess.\n\nAlpha Damon is my name. The Dark Howlers are my pack. And my greatest enemy, Alpha Edward of Red Moon\u2026\n\nJust offered me his daughter\u2019s hand in marriage.\n\nThe Red Moon Alpha called it peace. I called it an opportunity.\n\nI planned to destroy their power, disgrace their pack princess, and walk away untouched.\n\nThen, one wolfless omega stepped into my path\u2026 And I lost all interest in the princess I was meant to marry.\n\nThe moment I smelled her scent, my wolf howled the words I never wanted to hear:\n\n\u201cMy fated mate!\u201d\n\nPrincess Marcy thought I was her destiny. But fate had other plans.",
+ "ps_frames": {
+  "opening_30w": "\"I reject you, Princess Marcy! Get off of me, right now!\" As the fiercest alpha in the realm, no she-wolf could ever satisfy me. Especially not the Red Moon princess. Alpha Damon is my name. The Dark Howlers are my pack.",
+  "closing_30w": "I planned to destroy their power, disgrace their pack princess, and walk away untouched. Then, one wolfless omega stepped into my path\u2026 And I lost all interest in the princess I was meant to marry. The moment I smelled her scent, my wolf howled: \"My fated mate!\" Princess Marcy thought I was her destiny. But fate had other plans."
+ },
+ "q1_boundary_text": "Caden and Maya exchanged a look. \"She's been careful,\" Caden admitted. \"No photos. No proof of her messing around. Just whispers.\" My jaw [cutoff mid-word: \"tigh-\"]",
+ "beat_count": 16,
+ "observations": "PS1 is a full Damon-POV hook built entirely around the rejection-of-the-princess opening line and the 'My fated mate!' reveal \u2014 the closing frame plants the PS's only live question ('fate had other plans') rather than answering it, so the contract stays open past the hook. Q1 (36% of story body) is dense and event-heavy for a rof base: it compresses mate-recognition, injury-discovery, a full secrecy debate, a Nora-distraction detour, and an Edward confrontation into one act, all still inside Damon's head (full Damon POV per the writer's stated intention 'Rework Damon's Attic ROF V1 with edited ROF base, full Damon POV'). Notable structural feature: the emotional beat sequencing does NOT move monotonically toward comfort \u2014 beat 3's romantic payoff (mate-spark) is immediately undercut by beat 4 (bruises), and beat 14-15's Nora detour is a deliberate anti-romantic swerve before returning to the central pursuit, keeping dread/irony dominant rather than settling into comfort-irony. The live open question at the Q1 boundary is double-stacked: (1) who is silencing/abusing the copper-haired omega and why, and (2) whether Damon's team can find leverage on Marcy before Marcy, under her father's threat, acts first \u2014 the text cuts mid-sentence on the second thread, which is the classic tension-injection structure rather than a soft hand-extend.",
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Alone in his enemy's guest bedroom, Damon throws open the window for air, consumed by an inexplicable hunger for a woman he can't stop thinking about, while his wolf urges him to go find her and he refuses.",
+   "underlying_emotion": "shame and disorientation at losing control over his own body and instincts, which he experiences as betrayal by himself",
+   "listener_state": "curious unease \u2014 why is the realm's fiercest alpha unraveling over one scent?"
   },
-  "q1_boundary_text": "Caden and Maya exchanged a look. \"She's been careful,\" Caden admitted. \"No photos. No proof of her messing around. Just whispers.\" My jaw [cutoff mid-word: \"tigh-\"]",
-  "beat_count": 16,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "Alone in his enemy's guest bedroom, Damon throws open the window for air, consumed by an inexplicable hunger for a woman he can't stop thinking about, while his wolf urges him to go find her and he refuses.",
-      "underlying_emotion": "shame and disorientation at losing control over his own body and instincts, which he experiences as betrayal by himself",
-      "listener_state": "curious unease — why is the realm's fiercest alpha unraveling over one scent?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Unable to sleep, at 2am Damon catches her scent drifting through the halls and, without deciding to, follows it straight to the kitchen.",
-      "underlying_emotion": "compulsive yearning that overrides his pride and self-command",
-      "listener_state": "forward pull — the chase is on, who is she?"
-    },
-    {
-      "n": 3,
-      "what_happens": "He finds her bent into the dark kitchen fridge; when he steps close and lifts her chin, sparks confirm she is his fated mate.",
-      "underlying_emotion": "sudden euphoric recognition, an instinct he cannot fight",
-      "listener_state": "romantic payoff — the mate reveal lands"
-    },
-    {
-      "n": 4,
-      "what_happens": "In the same instant, the fridge light reveals a split lip, a shadowed eye, and finger marks on her throat.",
-      "underlying_emotion": "the joy of the mate-find instantly curdling into rage at seeing her hurt",
-      "listener_state": "whiplash — the reveal is immediately poisoned by alarm"
-    },
-    {
-      "n": 5,
-      "what_happens": "He demands to know who hurt her; she flinches, begs to be let go, and refuses to answer, and he then notices an oval, ring-shaped bruise on her cheek matching Marcy's ring.",
-      "underlying_emotion": "her fear-driven self-protective silence set against his barely-contained fury",
-      "listener_state": "dread — the abuser is someone close to Damon, and she's too afraid to name her"
-    },
-    {
-      "n": 6,
-      "what_happens": "While he is still overwhelmed, she slips away; he loses her scent in the garden wind and realizes, with a jolt, that he cannot sense her wolf at all.",
-      "underlying_emotion": "panic and disorientation as his instincts fail him along with his composure",
-      "listener_state": "mystery hook — why would a fated mate be wolfless?"
-    },
-    {
-      "n": 7,
-      "what_happens": "That night he dreams of her trapped behind an invisible wall while shadows beat and choke her, unable to reach her no matter how hard he throws himself at it.",
-      "underlying_emotion": "helpless guilt bleeding from his subconscious into waking obsession",
-      "listener_state": "sympathy building — his composure is cracking involuntarily, not by choice"
-    },
-    {
-      "n": 8,
-      "what_happens": "By dawn he summons his beta Caden and asks how it felt to find his own mate; Caden says it made his life make sense and that you protect a mate, you don't run from her.",
-      "underlying_emotion": "quiet envy and confusion at feeling rage and panic instead of the peace Caden describes",
-      "listener_state": "contrast-driven curiosity — his reaction is wrong compared to the norm, why?"
-    },
-    {
-      "n": 9,
-      "what_happens": "When Caden asks if they're still leaving after breakfast, Damon hesitates and says they may stay longer, quietly overriding his own plan to leave enemy territory.",
-      "underlying_emotion": "internal conflict between his instinct to dominate/control and an unfamiliar pull toward loyalty he never wanted",
-      "listener_state": "curiosity — he's choosing to stay for a girl he's barely spoken to"
-    },
-    {
-      "n": 10,
-      "what_happens": "Damon confronts Alpha Edward directly, describing an omega he saw freshly bruised; Edward deflects with a polished denial of abuse and only begrudgingly promises to investigate.",
-      "underlying_emotion": "restrained contempt for Edward's smooth lies, weighed against the risk of exposing his real motive",
-      "listener_state": "tension — he's tipped his hand without revealing why he cares, has he put her in more danger?"
-    },
-    {
-      "n": 11,
-      "what_happens": "Alone that night, Damon argues with his wolf over whether to reject her to keep her safe, and concludes that if Edward ever learns she's his mate, she becomes a hostage to be used against him.",
-      "underlying_emotion": "fear disguised as strategic control, protectiveness he refuses to call love",
-      "listener_state": "stakes-raising — secrecy is now the rule, and one slip could get her hurt"
-    },
-    {
-      "n": 12,
-      "what_happens": "Searching the halls in growing desperation, Damon replays the night everything started: she walked in on him with Marcy, fled in terror, and was beaten twice afterward — once for seeing it, once as fallout from his own comment to Edward.",
-      "underlying_emotion": "guilt at realizing his own actions have repeatedly triggered her punishment",
-      "listener_state": "emotional gut-punch — the 'hero' has been the accidental cause of her suffering"
-    },
-    {
-      "n": 13,
-      "what_happens": "His wolf reveals she isn't a wolfless human but a she-wolf whose inner wolf has been unnaturally silenced, possibly through abuse, starvation, or something darker.",
-      "underlying_emotion": "horror at the implied cruelty done to her and helplessness at not knowing who did it",
-      "listener_state": "deepening mystery — a new, darker question is planted: who silenced her wolf, and why?"
-    },
-    {
-      "n": 14,
-      "what_happens": "Telling himself to forget her and move on, Damon storms to his room, throws open the door, and finds Nora waiting naked in his bed; he sleeps with her as a deliberate distraction.",
-      "underlying_emotion": "self-disgust masked as indifference, using Nora to numb a hunger he won't admit is real",
-      "listener_state": "uncomfortable friction — will betraying the bond backfire on him?"
-    },
-    {
-      "n": 15,
-      "what_happens": "Afterward, hollow and unsatisfied, his wolf mocks him for the empty encounter and insists only the copper-haired girl can ever truly satisfy them; he admits to himself that it's true.",
-      "underlying_emotion": "shame at how little Nora meant compared to the ache for his real mate",
-      "listener_state": "confirmation-seeking — the bond is undeniable now, even to Damon himself"
-    },
-    {
-      "n": 16,
-      "what_happens": "The next day, his spies report that Alpha Edward furiously ordered Marcy to 'fix' the situation with Damon 'by any means necessary'; later Marcy corners Damon, apologizes, and offers herself to him, and he coldly commands her to undress, only to leave the moment she is most exposed, humiliating her. He then rejoins Caden and Maya, who report they've found no leverage against Marcy — no photos, no proof, just whispers — and his jaw begins to tighten in response as the excerpt cuts off mid-reaction.",
-      "underlying_emotion": "cold calculation and contempt toward Marcy giving way to frustration at his own team's dead end",
-      "listener_state": "suspense at the cliff — a countdown clock on Marcy's desperation collides with a stalled search, right as the text cuts"
-    }
-  ],
-  "observations": "PS1 is a full Damon-POV hook built entirely around the rejection-of-the-princess opening line and the 'My fated mate!' reveal — the closing frame plants the PS's only live question ('fate had other plans') rather than answering it, so the contract stays open past the hook. Q1 (36% of story body) is dense and event-heavy for a rof base: it compresses mate-recognition, injury-discovery, a full secrecy debate, a Nora-distraction detour, and an Edward confrontation into one act, all still inside Damon's head (full Damon POV per the writer's stated intention 'Rework Damon's Attic ROF V1 with edited ROF base, full Damon POV'). Notable structural feature: the emotional beat sequencing does NOT move monotonically toward comfort — beat 3's romantic payoff (mate-spark) is immediately undercut by beat 4 (bruises), and beat 14-15's Nora detour is a deliberate anti-romantic swerve before returning to the central pursuit, keeping dread/irony dominant rather than settling into comfort-irony. The live open question at the Q1 boundary is double-stacked: (1) who is silencing/abusing the copper-haired omega and why, and (2) whether Damon's team can find leverage on Marcy before Marcy, under her father's threat, acts first — the text cuts mid-sentence on the second thread, which is the classic tension-injection structure rather than a soft hand-extend."
+  {
+   "n": 2,
+   "what_happens": "Unable to sleep, at 2am Damon catches her scent drifting through the halls and, without deciding to, follows it straight to the kitchen.",
+   "underlying_emotion": "compulsive yearning that overrides his pride and self-command",
+   "listener_state": "forward pull \u2014 the chase is on, who is she?"
+  },
+  {
+   "n": 3,
+   "what_happens": "He finds her bent into the dark kitchen fridge; when he steps close and lifts her chin, sparks confirm she is his fated mate.",
+   "underlying_emotion": "sudden euphoric recognition, an instinct he cannot fight",
+   "listener_state": "romantic payoff \u2014 the mate reveal lands"
+  },
+  {
+   "n": 4,
+   "what_happens": "In the same instant, the fridge light reveals a split lip, a shadowed eye, and finger marks on her throat.",
+   "underlying_emotion": "the joy of the mate-find instantly curdling into rage at seeing her hurt",
+   "listener_state": "whiplash \u2014 the reveal is immediately poisoned by alarm"
+  },
+  {
+   "n": 5,
+   "what_happens": "He demands to know who hurt her; she flinches, begs to be let go, and refuses to answer, and he then notices an oval, ring-shaped bruise on her cheek matching Marcy's ring.",
+   "underlying_emotion": "her fear-driven self-protective silence set against his barely-contained fury",
+   "listener_state": "dread \u2014 the abuser is someone close to Damon, and she's too afraid to name her"
+  },
+  {
+   "n": 6,
+   "what_happens": "While he is still overwhelmed, she slips away; he loses her scent in the garden wind and realizes, with a jolt, that he cannot sense her wolf at all.",
+   "underlying_emotion": "panic and disorientation as his instincts fail him along with his composure",
+   "listener_state": "mystery hook \u2014 why would a fated mate be wolfless?"
+  },
+  {
+   "n": 7,
+   "what_happens": "That night he dreams of her trapped behind an invisible wall while shadows beat and choke her, unable to reach her no matter how hard he throws himself at it.",
+   "underlying_emotion": "helpless guilt bleeding from his subconscious into waking obsession",
+   "listener_state": "sympathy building \u2014 his composure is cracking involuntarily, not by choice"
+  },
+  {
+   "n": 8,
+   "what_happens": "By dawn he summons his beta Caden and asks how it felt to find his own mate; Caden says it made his life make sense and that you protect a mate, you don't run from her.",
+   "underlying_emotion": "quiet envy and confusion at feeling rage and panic instead of the peace Caden describes",
+   "listener_state": "contrast-driven curiosity \u2014 his reaction is wrong compared to the norm, why?"
+  },
+  {
+   "n": 9,
+   "what_happens": "When Caden asks if they're still leaving after breakfast, Damon hesitates and says they may stay longer, quietly overriding his own plan to leave enemy territory.",
+   "underlying_emotion": "internal conflict between his instinct to dominate/control and an unfamiliar pull toward loyalty he never wanted",
+   "listener_state": "curiosity \u2014 he's choosing to stay for a girl he's barely spoken to"
+  },
+  {
+   "n": 10,
+   "what_happens": "Damon confronts Alpha Edward directly, describing an omega he saw freshly bruised; Edward deflects with a polished denial of abuse and only begrudgingly promises to investigate.",
+   "underlying_emotion": "restrained contempt for Edward's smooth lies, weighed against the risk of exposing his real motive",
+   "listener_state": "tension \u2014 he's tipped his hand without revealing why he cares, has he put her in more danger?"
+  },
+  {
+   "n": 11,
+   "what_happens": "Alone that night, Damon argues with his wolf over whether to reject her to keep her safe, and concludes that if Edward ever learns she's his mate, she becomes a hostage to be used against him.",
+   "underlying_emotion": "fear disguised as strategic control, protectiveness he refuses to call love",
+   "listener_state": "stakes-raising \u2014 secrecy is now the rule, and one slip could get her hurt"
+  },
+  {
+   "n": 12,
+   "what_happens": "Searching the halls in growing desperation, Damon replays the night everything started: she walked in on him with Marcy, fled in terror, and was beaten twice afterward \u2014 once for seeing it, once as fallout from his own comment to Edward.",
+   "underlying_emotion": "guilt at realizing his own actions have repeatedly triggered her punishment",
+   "listener_state": "emotional gut-punch \u2014 the 'hero' has been the accidental cause of her suffering"
+  },
+  {
+   "n": 13,
+   "what_happens": "His wolf reveals she isn't a wolfless human but a she-wolf whose inner wolf has been unnaturally silenced, possibly through abuse, starvation, or something darker.",
+   "underlying_emotion": "horror at the implied cruelty done to her and helplessness at not knowing who did it",
+   "listener_state": "deepening mystery \u2014 a new, darker question is planted: who silenced her wolf, and why?"
+  },
+  {
+   "n": 14,
+   "what_happens": "Telling himself to forget her and move on, Damon storms to his room, throws open the door, and finds Nora waiting naked in his bed; he sleeps with her as a deliberate distraction.",
+   "underlying_emotion": "self-disgust masked as indifference, using Nora to numb a hunger he won't admit is real",
+   "listener_state": "uncomfortable friction \u2014 will betraying the bond backfire on him?"
+  },
+  {
+   "n": 15,
+   "what_happens": "Afterward, hollow and unsatisfied, his wolf mocks him for the empty encounter and insists only the copper-haired girl can ever truly satisfy them; he admits to himself that it's true.",
+   "underlying_emotion": "shame at how little Nora meant compared to the ache for his real mate",
+   "listener_state": "confirmation-seeking \u2014 the bond is undeniable now, even to Damon himself"
+  },
+  {
+   "n": 16,
+   "what_happens": "The next day, his spies report that Alpha Edward furiously ordered Marcy to 'fix' the situation with Damon 'by any means necessary'; later Marcy corners Damon, apologizes, and offers herself to him, and he coldly commands her to undress, only to leave the moment she is most exposed, humiliating her. He then rejoins Caden and Maya, who report they've found no leverage against Marcy \u2014 no photos, no proof, just whispers \u2014 and his jaw begins to tighten in response as the excerpt cuts off mid-reaction.",
+   "underlying_emotion": "cold calculation and contempt toward Marcy giving way to frustration at his own team's dead end",
+   "listener_state": "suspense at the cliff \u2014 a countdown clock on Marcy's desperation collides with a stalled search, right as the text cuts"
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "code": "RCPI6370"
 }

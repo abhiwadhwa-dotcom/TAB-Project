@@ -1,98 +1,99 @@
 {
-  "script_code": "RCPI4787",
-  "base": "fitp",
-  "q1_pct": 29.2,
-  "winning_ps": "PS 3",
-  "ps_full_text": "The pack princess stole my scent to claim my mate.\nToday was the Luna Trials,\nwhen the most powerful Alpha in the realm chose his queen.\nI was never meant to stand before him.\nA wolfless omega.\nBeaten. Locked away.\nBut when Alpha Damon caught my scent,\nhis wolf howled, mate.\nOnly he didn't turn toward me…\nHe turned toward Princess Marcy.\nShe thought my stolen scent would make him hers.\nShe didn't know the secret in my blood.\nThe power the Moon Goddess awakened\nthe day my name was called.",
-  "ps_opening_frame": "The pack princess stole my scent to claim my mate. Today was the Luna Trials, when the most powerful Alpha in the realm chose his queen. I was never meant to stand before him. A wolfless omega. Beaten. Locked away.",
-  "ps_closing_frame": "Only he didn't turn toward me… He turned toward Princess Marcy. She thought my stolen scent would make him hers. She didn't know the secret in my blood. The power the Moon Goddess awakened the day my name was called.",
-  "q1_boundary_text": "...stirring somewhere far away as if my body belonged to someone else. SFX: CARDIAC MONITOR BEEP Is this what being dead is like? (cutoff falls mid-word inside the next SFX line — 'CARDIAC MO[NITOR]' — landing exactly as Talia loses consciousness after Alpha Edward's beating, right before the hospital/black-void transition)",
-  "beat_count": 14,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "Every eligible she-wolf in the Red Moon Pack gathers to hear the Luna Trials name-list read aloud, each dreaming of catching Alpha Damon's favor — except Talia, a beaten, wolfless omega who wants only to disappear.",
-      "underlying_emotion": "shame at her own worthlessness and a longing to be invisible, not chosen",
-      "listener_state": "mild curiosity — who is this girl who wants the opposite of what everyone else wants?"
-    },
-    {
-      "n": 2,
-      "what_happens": "The herald calls Talia's name for the Trials — an omega entering is a capital crime, and she has no idea who entered her.",
-      "underlying_emotion": "sheer terror at an unchosen death sentence, and bewilderment at being framed",
-      "listener_state": "hooked — who set her up, and will showing up get her killed?"
-    },
-    {
-      "n": 3,
-      "what_happens": "Princess Marcy and her friends corner Talia, beat her, tear her dress, and smear her own blood across her face as mock 'blush.'",
-      "underlying_emotion": "humiliation and physical terror at casual, gleeful cruelty",
-      "listener_state": "protective anger toward Talia — sympathy hardening into a wish to see Marcy punished"
-    },
-    {
-      "n": 4,
-      "what_happens": "Alone that night, Talia prays to the Moon Goddess and feels a strange warmth bloom inside her; a voice reveals itself as her own dormant wolf, Sylvie.",
-      "underlying_emotion": "shock softening into fragile wonder — the first non-cruel thing that has happened to her",
-      "listener_state": "intrigue — a supernatural companion has arrived; what does this mean for her?"
-    },
-    {
-      "n": 5,
-      "what_happens": "Sylvie tells Talia she is 'more than she knows' and that a hidden power will soon be revealed, but for now only offers comfort as the days count down to the Trials.",
-      "underlying_emotion": "cautious hope threaded through ongoing dread of the looming execution-trial",
-      "listener_state": "anticipation — a promise has been planted that the listener wants to see pay off"
-    },
-    {
-      "n": 6,
-      "what_happens": "The night before the Trials, Sylvie leads Talia to an old trunk holding a midnight-blue silk gown and matching gloves; Talia sews through the night and, once dressed, feels beautiful for the first time in her life.",
-      "underlying_emotion": "wonder, and a fragile, almost-forbidden hope of being seen and chosen",
-      "listener_state": "rooting for her — classic transformation beat, wanting to see her walk in radiant"
-    },
-    {
-      "n": 7,
-      "what_happens": "At the Trials, Damon rejects one desperate, preening she-wolf after another with open contempt while Talia watches, terrified, from the back of the line.",
-      "underlying_emotion": "escalating dread, having just watched proof of how ruthless and dismissive Damon is",
-      "listener_state": "tension building toward the inevitability of Talia's own turn"
-    },
-    {
-      "n": 8,
-      "what_happens": "Damon's Beta, Caden, notices Talia hiding at the back and orders her into the line despite her not belonging there.",
-      "underlying_emotion": "panic at being exposed as an omega who could be executed on the spot",
-      "listener_state": "alarm — will her secret unravel before she even reaches Damon?"
-    },
-    {
-      "n": 9,
-      "what_happens": "Just as her turn comes, Marcy confronts her, mocks the gown as stolen, then physically rips it apart and yanks off the scented gloves in front of the crowd.",
-      "underlying_emotion": "violation and despair — her one moment of dignity destroyed publicly",
-      "listener_state": "outrage at the injustice, wanting immediate reversal or rescue"
-    },
-    {
-      "n": 10,
-      "what_happens": "Guards seize Talia to drag her away, but Damon's voice cuts through the chaos — he stops mid-stride, scents something, and strides toward her with dawning recognition ('That scent…').",
-      "underlying_emotion": "a wild, desperate flare of hope that he is finally seeing her",
-      "listener_state": "peak anticipation — is this the mate-recognition moment?"
-    },
-    {
-      "n": 11,
-      "what_happens": "Damon walks past Talia and goes straight to Marcy instead, lifts her glove-covered hand (the glove that touched Talia's skin and scent) to his nose, inhales, and declares 'It's you' — claiming Marcy as his mate.",
-      "underlying_emotion": "crushing devastation and confusion as hope inverts into public humiliation",
-      "listener_state": "frustration and dramatic irony — the listener suspects the stolen-scent truth the characters don't see, and wants the mistake corrected"
-    },
-    {
-      "n": 12,
-      "what_happens": "Talia is dragged back down to the dungeon as the courtyard erupts, crowning Marcy Luna 'in a stolen scent.'",
-      "underlying_emotion": "hollow grief and isolation, watching another claim what should have been hers",
-      "listener_state": "sympathetic ache, waiting for the injustice to be reversed"
-    },
-    {
-      "n": 13,
-      "what_happens": "Alpha Edward comes to her cell and beats her, demanding to know how her name got entered into the Trials, refusing to believe her denials.",
-      "underlying_emotion": "physical terror and helplessness under her tormentor's escalating violence",
-      "listener_state": "horror and urgency, willing someone to intervene"
-    },
-    {
-      "n": 14,
-      "what_happens": "Under a barrage of blows, with Sylvie's voice urging her to hold on, Talia's vision blurs and she loses consciousness, drifting into blackness — Q1 ends suspended between life and death, right as a cardiac monitor's beep signals the hospital scene to come.",
-      "underlying_emotion": "surrender and numbness as her body gives out",
-      "listener_state": "suspended dread — is she dead? What happens next? (cliffhanger into the Q2 transformation reveal)"
-    }
-  ],
-  "observations": "Base=fitp with a Mistaken Identity / Cinderluna merge angle (per topsheet: 'Merge of Cinderluna onto FITP Base'). Q1 runs unusually deep into the fitp base's own suffering arc before any twist: the entire Q1 is beaten-omega abuse plus a false mate-recognition (Damon scents Talia's stolen scent on Marcy's glove and claims HER instead) — a stolen-identity variant on the standard fitp merge, ending not at the classic 'hand-extend' cliffhanger but on a physical-peril cliffhanger (Talia beaten unconscious by Alpha Edward, drifting toward the black void). The live question planted and NOT resolved by the Q1 cutoff: whose scent did Damon actually catch, and will Talia survive/wake up to have it corrected? Secondary live thread: Sylvie's repeated promise ('you are more than you know... a fated mate is coming') is still fully unresolved. The supernatural-power subplot (glowing purple hands, time-stop, violet eyes/silver hair growing in) is introduced via Sylvie's voice inside Q1 as foreshadowing but its visible payoff (the hospital transformation) sits just past the 29.2% cutoff line."
+ "script_code": "RCPI4787",
+ "base": "fitp",
+ "q1_pct": 29.2,
+ "winning_ps": "PS 3",
+ "ps_full_text": "The pack princess stole my scent to claim my mate.\nToday was the Luna Trials,\nwhen the most powerful Alpha in the realm chose his queen.\nI was never meant to stand before him.\nA wolfless omega.\nBeaten. Locked away.\nBut when Alpha Damon caught my scent,\nhis wolf howled, mate.\nOnly he didn't turn toward me\u2026\nHe turned toward Princess Marcy.\nShe thought my stolen scent would make him hers.\nShe didn't know the secret in my blood.\nThe power the Moon Goddess awakened\nthe day my name was called.",
+ "ps_opening_frame": "The pack princess stole my scent to claim my mate. Today was the Luna Trials, when the most powerful Alpha in the realm chose his queen. I was never meant to stand before him. A wolfless omega. Beaten. Locked away.",
+ "ps_closing_frame": "Only he didn't turn toward me\u2026 He turned toward Princess Marcy. She thought my stolen scent would make him hers. She didn't know the secret in my blood. The power the Moon Goddess awakened the day my name was called.",
+ "q1_boundary_text": "...stirring somewhere far away as if my body belonged to someone else. SFX: CARDIAC MONITOR BEEP Is this what being dead is like? (cutoff falls mid-word inside the next SFX line \u2014 'CARDIAC MO[NITOR]' \u2014 landing exactly as Talia loses consciousness after Alpha Edward's beating, right before the hospital/black-void transition)",
+ "beat_count": 14,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Every eligible she-wolf in the Red Moon Pack gathers to hear the Luna Trials name-list read aloud, each dreaming of catching Alpha Damon's favor \u2014 except Talia, a beaten, wolfless omega who wants only to disappear.",
+   "underlying_emotion": "shame at her own worthlessness and a longing to be invisible, not chosen",
+   "listener_state": "mild curiosity \u2014 who is this girl who wants the opposite of what everyone else wants?"
+  },
+  {
+   "n": 2,
+   "what_happens": "The herald calls Talia's name for the Trials \u2014 an omega entering is a capital crime, and she has no idea who entered her.",
+   "underlying_emotion": "sheer terror at an unchosen death sentence, and bewilderment at being framed",
+   "listener_state": "hooked \u2014 who set her up, and will showing up get her killed?"
+  },
+  {
+   "n": 3,
+   "what_happens": "Princess Marcy and her friends corner Talia, beat her, tear her dress, and smear her own blood across her face as mock 'blush.'",
+   "underlying_emotion": "humiliation and physical terror at casual, gleeful cruelty",
+   "listener_state": "protective anger toward Talia \u2014 sympathy hardening into a wish to see Marcy punished"
+  },
+  {
+   "n": 4,
+   "what_happens": "Alone that night, Talia prays to the Moon Goddess and feels a strange warmth bloom inside her; a voice reveals itself as her own dormant wolf, Sylvie.",
+   "underlying_emotion": "shock softening into fragile wonder \u2014 the first non-cruel thing that has happened to her",
+   "listener_state": "intrigue \u2014 a supernatural companion has arrived; what does this mean for her?"
+  },
+  {
+   "n": 5,
+   "what_happens": "Sylvie tells Talia she is 'more than she knows' and that a hidden power will soon be revealed, but for now only offers comfort as the days count down to the Trials.",
+   "underlying_emotion": "cautious hope threaded through ongoing dread of the looming execution-trial",
+   "listener_state": "anticipation \u2014 a promise has been planted that the listener wants to see pay off"
+  },
+  {
+   "n": 6,
+   "what_happens": "The night before the Trials, Sylvie leads Talia to an old trunk holding a midnight-blue silk gown and matching gloves; Talia sews through the night and, once dressed, feels beautiful for the first time in her life.",
+   "underlying_emotion": "wonder, and a fragile, almost-forbidden hope of being seen and chosen",
+   "listener_state": "rooting for her \u2014 classic transformation beat, wanting to see her walk in radiant"
+  },
+  {
+   "n": 7,
+   "what_happens": "At the Trials, Damon rejects one desperate, preening she-wolf after another with open contempt while Talia watches, terrified, from the back of the line.",
+   "underlying_emotion": "escalating dread, having just watched proof of how ruthless and dismissive Damon is",
+   "listener_state": "tension building toward the inevitability of Talia's own turn"
+  },
+  {
+   "n": 8,
+   "what_happens": "Damon's Beta, Caden, notices Talia hiding at the back and orders her into the line despite her not belonging there.",
+   "underlying_emotion": "panic at being exposed as an omega who could be executed on the spot",
+   "listener_state": "alarm \u2014 will her secret unravel before she even reaches Damon?"
+  },
+  {
+   "n": 9,
+   "what_happens": "Just as her turn comes, Marcy confronts her, mocks the gown as stolen, then physically rips it apart and yanks off the scented gloves in front of the crowd.",
+   "underlying_emotion": "violation and despair \u2014 her one moment of dignity destroyed publicly",
+   "listener_state": "outrage at the injustice, wanting immediate reversal or rescue"
+  },
+  {
+   "n": 10,
+   "what_happens": "Guards seize Talia to drag her away, but Damon's voice cuts through the chaos \u2014 he stops mid-stride, scents something, and strides toward her with dawning recognition ('That scent\u2026').",
+   "underlying_emotion": "a wild, desperate flare of hope that he is finally seeing her",
+   "listener_state": "peak anticipation \u2014 is this the mate-recognition moment?"
+  },
+  {
+   "n": 11,
+   "what_happens": "Damon walks past Talia and goes straight to Marcy instead, lifts her glove-covered hand (the glove that touched Talia's skin and scent) to his nose, inhales, and declares 'It's you' \u2014 claiming Marcy as his mate.",
+   "underlying_emotion": "crushing devastation and confusion as hope inverts into public humiliation",
+   "listener_state": "frustration and dramatic irony \u2014 the listener suspects the stolen-scent truth the characters don't see, and wants the mistake corrected"
+  },
+  {
+   "n": 12,
+   "what_happens": "Talia is dragged back down to the dungeon as the courtyard erupts, crowning Marcy Luna 'in a stolen scent.'",
+   "underlying_emotion": "hollow grief and isolation, watching another claim what should have been hers",
+   "listener_state": "sympathetic ache, waiting for the injustice to be reversed"
+  },
+  {
+   "n": 13,
+   "what_happens": "Alpha Edward comes to her cell and beats her, demanding to know how her name got entered into the Trials, refusing to believe her denials.",
+   "underlying_emotion": "physical terror and helplessness under her tormentor's escalating violence",
+   "listener_state": "horror and urgency, willing someone to intervene"
+  },
+  {
+   "n": 14,
+   "what_happens": "Under a barrage of blows, with Sylvie's voice urging her to hold on, Talia's vision blurs and she loses consciousness, drifting into blackness \u2014 Q1 ends suspended between life and death, right as a cardiac monitor's beep signals the hospital scene to come.",
+   "underlying_emotion": "surrender and numbness as her body gives out",
+   "listener_state": "suspended dread \u2014 is she dead? What happens next? (cliffhanger into the Q2 transformation reveal)"
+  }
+ ],
+ "observations": "Base=fitp with a Mistaken Identity / Cinderluna merge angle (per topsheet: 'Merge of Cinderluna onto FITP Base'). Q1 runs unusually deep into the fitp base's own suffering arc before any twist: the entire Q1 is beaten-omega abuse plus a false mate-recognition (Damon scents Talia's stolen scent on Marcy's glove and claims HER instead) \u2014 a stolen-identity variant on the standard fitp merge, ending not at the classic 'hand-extend' cliffhanger but on a physical-peril cliffhanger (Talia beaten unconscious by Alpha Edward, drifting toward the black void). The live question planted and NOT resolved by the Q1 cutoff: whose scent did Damon actually catch, and will Talia survive/wake up to have it corrected? Secondary live thread: Sylvie's repeated promise ('you are more than you know... a fated mate is coming') is still fully unresolved. The supernatural-power subplot (glowing purple hands, time-stop, violet eyes/silver hair growing in) is introduced via Sylvie's voice inside Q1 as foreshadowing but its visible payoff (the hospital transformation) sits just past the 29.2% cutoff line.",
+ "code": "RCPI4787"
 }

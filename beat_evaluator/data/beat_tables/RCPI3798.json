@@ -1,114 +1,115 @@
 {
-  "script_code": "RCPI3798",
-  "base": "fitp",
-  "q1_pct": 34.8,
-  "winning_ps": "PS 2",
-  "ps_full_text": "\"The dead are whispering her name,\" the Seer warned Alpha Damon. \"The copper-haired slave with no wolf, no worth. The Veil is thinning—and if she does not accept you as her mate, the Blood Moon will rise, and the wolf world will fall.\"",
-  "ps_note": "PS 2 is short (~45 words, single continuous speech) — quoted here in full since opening and closing frame are the same block. It names Talia by descriptor (\"copper-haired slave, no wolf, no worth\") rather than PS1's generic 'your mate,' and adds the Blood Moon deadline + wolf-world-ending stakes as the explicit contract.",
-  "q1_boundary_last_20_words": "the corners of her eyes as her arms shook uncontrollably. “Surgery and hospital stays aren’t cheap, Talia,” Alpha Edward sneered",
-  "beat_count": 17,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "PS: The Seer tells Alpha Damon that a copper-haired, wolfless slave is his mate, and that if she doesn't accept him before the Blood Moon, the wolf world will fall.",
-      "underlying_emotion": "The Seer's grim certainty vs. the implied dread this plants in Damon before we ever see him react on-page",
-      "listener_state": "immediate stakes-hook — who is this slave, and can a slave really hold the fate of the wolf world?"
-    },
-    {
-      "n": 2,
-      "what_happens": "Talia is backhanded across the face by Princess Marcy and labeled 'The Orphan' — established as having no wolf, no family, no value, routinely starved and whipped.",
-      "underlying_emotion": "learned resignation — the beating registers as routine, not shocking, to her",
-      "listener_state": "protective outrage — wanting her to fight back or escape"
-    },
-    {
-      "n": 3,
-      "what_happens": "Talia spits blood at Marcy's boots in defiance instead of submitting, and is dragged off to be thrown into the catacombs as punishment.",
-      "underlying_emotion": "flash of defiant pride breaking through her fear",
-      "listener_state": "tension — she just made it worse for herself; what happens next?"
-    },
-    {
-      "n": 4,
-      "what_happens": "Cut to Damon in Cassandra the Seer's chamber; Cassandra demands his hand and slashes it with a knife to draw blood for the ritual.",
-      "underlying_emotion": "Damon's suppressed irritation and refusal to show he's rattled, masking real unease",
-      "listener_state": "curiosity — two separate worlds are being intercut; how do they connect?"
-    },
-    {
-      "n": 5,
-      "what_happens": "Cassandra drips Damon's blood onto the crystal ball and begins chanting a riddle-verse ('With blood I bind, with fate I play...') while, simultaneously, Talia in the catacombs feels the exact same words vibrate through her bones without hearing them spoken.",
-      "underlying_emotion": "Talia's disoriented awe as something ancient stirs inside her she can't name",
-      "listener_state": "goosebumps-level intrigue — the two POVs are now confirmed linked; the bond is real and physical"
-    },
-    {
-      "n": 6,
-      "what_happens": "Damon dismisses the prophecy as riddles and denies being afraid; Cassandra accuses him of being terrified of what's breaking inside him.",
-      "underlying_emotion": "Damon's defensive anger masking real vulnerability he refuses to admit",
-      "listener_state": "leaning toward Damon's internal conflict — is his bravado cracking?"
-    },
-    {
-      "n": 7,
-      "what_happens": "Talia, still afraid, limps deeper into the catacombs and finds a burnt-black rune-carved door pulsing with heat; after hesitating, she pushes it open.",
-      "underlying_emotion": "fear warring with an inexplicable pull she can't resist",
-      "listener_state": "suspense — classic 'don't open the door' dread, but also anticipation of revelation"
-    },
-    {
-      "n": 8,
-      "what_happens": "Cassandra tells Damon plainly that his mate 'is a child of the moon goddess'; Damon freezes and calls it impossible.",
-      "underlying_emotion": "disbelief colliding with a dawning, unwanted recognition that this might be true",
-      "listener_state": "escalating curiosity — the stakes just got mythic, not just personal"
-    },
-    {
-      "n": 9,
-      "what_happens": "Inside the hidden chamber, Talia sees a black-stone mirror show a vision of a broad-shouldered man with storm-blue eyes, and a voice not her own recites through her lips: 'The Wolf King is broken. The Moon's child will mend him... or end him.'",
-      "underlying_emotion": "loss of control over her own body/voice, terror at being possessed by destiny she never chose",
-      "listener_state": "chills — the prophecy is no longer abstract, it's now literally speaking through her"
-    },
-    {
-      "n": 10,
-      "what_happens": "Cassandra delivers Damon the deadline: if his mate doesn't fall in love with him by the next Blood Moon, the wolf world burns and packs turn on each other.",
-      "underlying_emotion": "Damon's mounting dread as an impossible burden is placed on him with no control over the outcome",
-      "listener_state": "ticking-clock urgency — a concrete deadline now frames every future scene"
-    },
-    {
-      "n": 11,
-      "what_happens": "Alone in the catacombs, Talia despairs over having no name, no wolf, no parents — nothing that marks her as real — while sensing something is finally 'demanding her name.'",
-      "underlying_emotion": "shame at her own invisibility fighting a first flicker of hope that she might matter",
-      "listener_state": "sympathy and rooting interest — wanting her worthlessness narrative to be proven wrong"
-    },
-    {
-      "n": 12,
-      "what_happens": "Cassandra tells Damon he'll recognize his mate by scent alone and warns him to pray she chooses him; Damon storms out into the night and counts down '30 days until the next blood moon.'",
-      "underlying_emotion": "Damon's frustrated helplessness at being handed a fate he can't control or verify",
-      "listener_state": "anticipation — waiting for the moment the two threads physically collide"
-    },
-    {
-      "n": 13,
-      "what_happens": "Time-jump montage: for two weeks, Talia is worked and mocked as a punching bag and privately whispers doubt that the prophecy was ever real, while Damon visits every allied pack and returns empty-handed each time.",
-      "underlying_emotion": "Talia's exhausted hope curdling toward despair; Damon's mounting frustration and fear of failure",
-      "listener_state": "dramatic irony — listener knows they're the same prophecy, but neither character has connected the dots yet"
-    },
-    {
-      "n": 14,
-      "what_happens": "The Elders inform Damon he must marry Marcy, princess of the Red Moon Pack, within two weeks as a political alliance; Damon agrees out of sheer exhaustion, not knowing Marcy is the very woman abusing his real fated mate.",
-      "underlying_emotion": "Damon's numb resignation, having given up fighting fate for the day",
-      "listener_state": "dread anticipation — a collision course is now locked in, and the listener can see the trap the characters can't"
-    },
-    {
-      "n": 15,
-      "what_happens": "That same night, a drunk Alpha Edward bursts into Talia's room, strangles her, throws her into broken glass, and whips her back with a wolfsbane-soaked lash until she blacks out to the sound of the chant.",
-      "underlying_emotion": "Talia's terror giving way to a strange, numb peace as she loses consciousness",
-      "listener_state": "visceral distress — this is the suffering-onset peak, pulling maximum sympathy and outrage"
-    },
-    {
-      "n": 16,
-      "what_happens": "Talia wakes in the pack hospital; the doctor describes the surgery (glass shards, reset ribs, wolfsbane transfusion) and cryptically warns her that she'll notice something 'different' in the mirror, without saying what.",
-      "underlying_emotion": "Talia's wary confusion, unused to being treated with any gentleness or care",
-      "listener_state": "curiosity hook — what is the doctor not saying? something is about to be revealed"
-    },
-    {
-      "n": 17,
-      "what_happens": "In the bathroom mirror, Talia discovers her left eye has turned violet and, two days later, a streak of silver has appeared in her hair — visible proof her wolf/power is awakening; days later Alpha Edward and Marcy corner her in her room over the hospital stay's cost, the scene cutting off mid-confrontation as Edward sneers about the expense.",
-      "underlying_emotion": "Talia's private wonder at her own transformation curdling instantly back into fear the moment Edward appears",
-      "listener_state": "cliff-edge suspense — the transformation is public knowledge now within the room; will Edward or Marcy notice her eyes before the scene resolves?"
-    }
-  ]
+ "script_code": "RCPI3798",
+ "base": "fitp",
+ "q1_pct": 34.8,
+ "winning_ps": "PS 2",
+ "ps_full_text": "\"The dead are whispering her name,\" the Seer warned Alpha Damon. \"The copper-haired slave with no wolf, no worth. The Veil is thinning\u2014and if she does not accept you as her mate, the Blood Moon will rise, and the wolf world will fall.\"",
+ "ps_note": "PS 2 is short (~45 words, single continuous speech) \u2014 quoted here in full since opening and closing frame are the same block. It names Talia by descriptor (\"copper-haired slave, no wolf, no worth\") rather than PS1's generic 'your mate,' and adds the Blood Moon deadline + wolf-world-ending stakes as the explicit contract.",
+ "q1_boundary_last_20_words": "the corners of her eyes as her arms shook uncontrollably. \u201cSurgery and hospital stays aren\u2019t cheap, Talia,\u201d Alpha Edward sneered",
+ "beat_count": 17,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "PS: The Seer tells Alpha Damon that a copper-haired, wolfless slave is his mate, and that if she doesn't accept him before the Blood Moon, the wolf world will fall.",
+   "underlying_emotion": "The Seer's grim certainty vs. the implied dread this plants in Damon before we ever see him react on-page",
+   "listener_state": "immediate stakes-hook \u2014 who is this slave, and can a slave really hold the fate of the wolf world?"
+  },
+  {
+   "n": 2,
+   "what_happens": "Talia is backhanded across the face by Princess Marcy and labeled 'The Orphan' \u2014 established as having no wolf, no family, no value, routinely starved and whipped.",
+   "underlying_emotion": "learned resignation \u2014 the beating registers as routine, not shocking, to her",
+   "listener_state": "protective outrage \u2014 wanting her to fight back or escape"
+  },
+  {
+   "n": 3,
+   "what_happens": "Talia spits blood at Marcy's boots in defiance instead of submitting, and is dragged off to be thrown into the catacombs as punishment.",
+   "underlying_emotion": "flash of defiant pride breaking through her fear",
+   "listener_state": "tension \u2014 she just made it worse for herself; what happens next?"
+  },
+  {
+   "n": 4,
+   "what_happens": "Cut to Damon in Cassandra the Seer's chamber; Cassandra demands his hand and slashes it with a knife to draw blood for the ritual.",
+   "underlying_emotion": "Damon's suppressed irritation and refusal to show he's rattled, masking real unease",
+   "listener_state": "curiosity \u2014 two separate worlds are being intercut; how do they connect?"
+  },
+  {
+   "n": 5,
+   "what_happens": "Cassandra drips Damon's blood onto the crystal ball and begins chanting a riddle-verse ('With blood I bind, with fate I play...') while, simultaneously, Talia in the catacombs feels the exact same words vibrate through her bones without hearing them spoken.",
+   "underlying_emotion": "Talia's disoriented awe as something ancient stirs inside her she can't name",
+   "listener_state": "goosebumps-level intrigue \u2014 the two POVs are now confirmed linked; the bond is real and physical"
+  },
+  {
+   "n": 6,
+   "what_happens": "Damon dismisses the prophecy as riddles and denies being afraid; Cassandra accuses him of being terrified of what's breaking inside him.",
+   "underlying_emotion": "Damon's defensive anger masking real vulnerability he refuses to admit",
+   "listener_state": "leaning toward Damon's internal conflict \u2014 is his bravado cracking?"
+  },
+  {
+   "n": 7,
+   "what_happens": "Talia, still afraid, limps deeper into the catacombs and finds a burnt-black rune-carved door pulsing with heat; after hesitating, she pushes it open.",
+   "underlying_emotion": "fear warring with an inexplicable pull she can't resist",
+   "listener_state": "suspense \u2014 classic 'don't open the door' dread, but also anticipation of revelation"
+  },
+  {
+   "n": 8,
+   "what_happens": "Cassandra tells Damon plainly that his mate 'is a child of the moon goddess'; Damon freezes and calls it impossible.",
+   "underlying_emotion": "disbelief colliding with a dawning, unwanted recognition that this might be true",
+   "listener_state": "escalating curiosity \u2014 the stakes just got mythic, not just personal"
+  },
+  {
+   "n": 9,
+   "what_happens": "Inside the hidden chamber, Talia sees a black-stone mirror show a vision of a broad-shouldered man with storm-blue eyes, and a voice not her own recites through her lips: 'The Wolf King is broken. The Moon's child will mend him... or end him.'",
+   "underlying_emotion": "loss of control over her own body/voice, terror at being possessed by destiny she never chose",
+   "listener_state": "chills \u2014 the prophecy is no longer abstract, it's now literally speaking through her"
+  },
+  {
+   "n": 10,
+   "what_happens": "Cassandra delivers Damon the deadline: if his mate doesn't fall in love with him by the next Blood Moon, the wolf world burns and packs turn on each other.",
+   "underlying_emotion": "Damon's mounting dread as an impossible burden is placed on him with no control over the outcome",
+   "listener_state": "ticking-clock urgency \u2014 a concrete deadline now frames every future scene"
+  },
+  {
+   "n": 11,
+   "what_happens": "Alone in the catacombs, Talia despairs over having no name, no wolf, no parents \u2014 nothing that marks her as real \u2014 while sensing something is finally 'demanding her name.'",
+   "underlying_emotion": "shame at her own invisibility fighting a first flicker of hope that she might matter",
+   "listener_state": "sympathy and rooting interest \u2014 wanting her worthlessness narrative to be proven wrong"
+  },
+  {
+   "n": 12,
+   "what_happens": "Cassandra tells Damon he'll recognize his mate by scent alone and warns him to pray she chooses him; Damon storms out into the night and counts down '30 days until the next blood moon.'",
+   "underlying_emotion": "Damon's frustrated helplessness at being handed a fate he can't control or verify",
+   "listener_state": "anticipation \u2014 waiting for the moment the two threads physically collide"
+  },
+  {
+   "n": 13,
+   "what_happens": "Time-jump montage: for two weeks, Talia is worked and mocked as a punching bag and privately whispers doubt that the prophecy was ever real, while Damon visits every allied pack and returns empty-handed each time.",
+   "underlying_emotion": "Talia's exhausted hope curdling toward despair; Damon's mounting frustration and fear of failure",
+   "listener_state": "dramatic irony \u2014 listener knows they're the same prophecy, but neither character has connected the dots yet"
+  },
+  {
+   "n": 14,
+   "what_happens": "The Elders inform Damon he must marry Marcy, princess of the Red Moon Pack, within two weeks as a political alliance; Damon agrees out of sheer exhaustion, not knowing Marcy is the very woman abusing his real fated mate.",
+   "underlying_emotion": "Damon's numb resignation, having given up fighting fate for the day",
+   "listener_state": "dread anticipation \u2014 a collision course is now locked in, and the listener can see the trap the characters can't"
+  },
+  {
+   "n": 15,
+   "what_happens": "That same night, a drunk Alpha Edward bursts into Talia's room, strangles her, throws her into broken glass, and whips her back with a wolfsbane-soaked lash until she blacks out to the sound of the chant.",
+   "underlying_emotion": "Talia's terror giving way to a strange, numb peace as she loses consciousness",
+   "listener_state": "visceral distress \u2014 this is the suffering-onset peak, pulling maximum sympathy and outrage"
+  },
+  {
+   "n": 16,
+   "what_happens": "Talia wakes in the pack hospital; the doctor describes the surgery (glass shards, reset ribs, wolfsbane transfusion) and cryptically warns her that she'll notice something 'different' in the mirror, without saying what.",
+   "underlying_emotion": "Talia's wary confusion, unused to being treated with any gentleness or care",
+   "listener_state": "curiosity hook \u2014 what is the doctor not saying? something is about to be revealed"
+  },
+  {
+   "n": 17,
+   "what_happens": "In the bathroom mirror, Talia discovers her left eye has turned violet and, two days later, a streak of silver has appeared in her hair \u2014 visible proof her wolf/power is awakening; days later Alpha Edward and Marcy corner her in her room over the hospital stay's cost, the scene cutting off mid-confrontation as Edward sneers about the expense.",
+   "underlying_emotion": "Talia's private wonder at her own transformation curdling instantly back into fear the moment Edward appears",
+   "listener_state": "cliff-edge suspense \u2014 the transformation is public knowledge now within the room; will Edward or Marcy notice her eyes before the scene resolves?"
+  }
+ ],
+ "code": "RCPI3798"
 }

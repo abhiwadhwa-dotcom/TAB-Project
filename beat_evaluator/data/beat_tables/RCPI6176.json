@@ -1,92 +1,93 @@
 {
-  "script_code": "RCPI6176",
-  "base": "rof",
-  "q1_pct": 23.7,
-  "winning_ps": "PS 1",
-  "ps_text_full": "\"You can't pleasure a male wolf. Can't satisfy the bond. Can't be what any real she-wolf is. No one will ever choose you. Not tonight. Not ever.\" They didn't give me a flower crown. They gave me a pig. Dressed it up with a bouquet of freesia and shoved it into my cell. Told me to make do. That was the closest thing to a mating gift I'd ever get. I was Talia. Wolfless. Can't shift. Can't go into heat like a real she-wolf should. In the Red Moon Pack, that made me nothing. But something happened that night. Because when the most feared Alpha in the realm arrived…. his wolf caught a scent it had never encountered before. Something raw. Something it couldn't name. Something that had nothing to do with the princess waiting downstairs in silk and perfume. He was certain it was Marcy. And I was still locked in a cell with a pig and a bouquet of flowers. But fate doesn't ask permission. And the girl they said no Alpha would ever want… Is about to find out exactly what it feels like to be chosen.",
-  "ps_opening_frame": "\"You can't pleasure a male wolf. Can't satisfy the bond. Can't be what any real she-wolf is. No one will ever choose you. Not tonight. Not ever.\" They didn't give me a flower crown. They gave me a pig.",
-  "ps_closing_frame": "But fate doesn't ask permission. And the girl they said no Alpha would ever want… Is about to find out exactly what it feels like to be chosen.",
-  "q1_boundary_last_20_words": "wasn't alone. There was Marcy. On her knees. Between Damon's legs. Marcy whipped around, her eyes blazing with fury as",
-  "merge_note": "Q1 boundary lands within one sentence of the '← ROF BASE BEGINS →' marker in the source doc — the 23.7% cut is essentially the actual merge scene (Talia walks in on Damon with Marcy). Consistent with base=rof.",
-  "beat_count": 13,
-  "beats": [
-    {
-      "n": 1,
-      "what_happens": "World-building establishes mating season as a hierarchy ritual in the Red Moon Pack — fertile she-wolves braid flower crowns to prove their worth, and Princess Marcy sits at the top of it, groomed since birth to become Luna to the realm's most feared Alpha, Damon.",
-      "underlying_emotion": "collective anticipation and status-hunger among the pack's she-wolves; Marcy's sense of entitled destiny",
-      "listener_state": "orienting curiosity — establishing the stakes and social ladder before meeting the protagonist"
-    },
-    {
-      "n": 2,
-      "what_happens": "Talia is introduced from the outside: a wolfless omega with no rank, standing in the servant yard, smelling the fertile girls' floral oils and knowing she will never be one of them.",
-      "underlying_emotion": "quiet, chronic shame at being permanently excluded from her own species' most basic rite",
-      "listener_state": "sympathy forming for an underdog — sensing this is the story's real center despite the Marcy-focused opening"
-    },
-    {
-      "n": 3,
-      "what_happens": "Talia reaches out and brushes a single freesia petal along the garden wall, just to feel what the other girls get to wear in their hair.",
-      "underlying_emotion": "a small, forbidden longing to feel normal, immediately undercut by self-awareness that she shouldn't want this",
-      "listener_state": "tension-anticipation — a small transgression in a world with harsh rules, bracing for consequence"
-    },
-    {
-      "n": 4,
-      "what_happens": "Marcy catches her, accuses her of trying to steal a fertility flower, and slaps her hard enough to draw blood to the surface and knock her basket to the ground.",
-      "underlying_emotion": "Talia: shock and physical pain layered over old, practiced fear; Marcy: gleeful cruelty at having a target beneath her",
-      "listener_state": "anger on Talia's behalf — the injustice lands as visceral and undeserved"
-    },
-    {
-      "n": 5,
-      "what_happens": "Marcy escalates verbally in front of her friends — calling Talia a 'freak,' declaring no Alpha will ever choose her, then yanking her hair to force submission before sweeping off.",
-      "underlying_emotion": "Marcy: performative dominance for an audience; Talia: humiliation she has learned to swallow rather than fight",
-      "listener_state": "mounting indignation — wanting to see this cruelty answered, not just absorbed"
-    },
-    {
-      "n": 6,
-      "what_happens": "That night in the dungeon, Marcy returns with a fake-gentle apology, then has her friends drag in a pig with a mocking bouquet tied around its neck as Talia's 'mating gift,' threatening twenty lashes if there are no piglets by morning.",
-      "underlying_emotion": "Marcy: theatrical, escalating sadism disguised as generosity; Talia: dawning horror as she realizes the 'kindness' is a trap",
-      "listener_state": "disgust and protective anger — this crosses from cruelty into outright degradation"
-    },
-    {
-      "n": 7,
-      "what_happens": "Left alone in the cell, Talia crawls to the pig, unties the bouquet from its neck, and buries her face in the flowers — inhaling the scent as if it were the first gift she's ever actually received.",
-      "underlying_emotion": "grief so deep it has gone numb, finding comfort in the only softness available even though it arrived as an act of mockery",
-      "listener_state": "aching tenderness — the emotional low point, wanting relief for her more than ever"
-    },
-    {
-      "n": 8,
-      "what_happens": "Talia whispers into the petals, asking the Moon Goddess to save her, give her a mate, and let her know what it feels like to fall in love.",
-      "underlying_emotion": "raw, unguarded yearning — the one moment she allows herself to want something for herself instead of just surviving",
-      "listener_state": "the wish is now explicitly planted — listener knows this prayer is the promise the plot must pay off"
-    },
-    {
-      "n": 9,
-      "what_happens": "Time collapses into a montage of Talia's grinding daily survival — cook, serve, clean — until whispers spread that Alpha Damon, the most feared Alpha in the realm, is coming to Red Moon to claim Marcy as his future Luna.",
-      "underlying_emotion": "Talia: resigned invisibility, trying not to think or hope; the pack at large: excited dread of Damon's power",
-      "listener_state": "narrative acceleration — sensing the machinery of the plot (Damon's arrival) is about to intersect with Talia's isolated world"
-    },
-    {
-      "n": 10,
-      "what_happens": "The Dark Howlers delegation arrives; Talia glimpses the tattooed, feared wolves from the kitchen doorway, including Damon's mated Betas Caden and Maya, while Damon himself stays out of sight in meetings.",
-      "underlying_emotion": "Talia's cautious, distant fascination with a world she has no claim to; a pressure-change sense of danger arriving",
-      "listener_state": "curiosity about the unseen Alpha — his absence from the page builds anticipation for the eventual reveal"
-    },
-    {
-      "n": 11,
-      "what_happens": "At dinner, Marcy's mother Layla maneuvers Marcy toward Damon's room 'to talk,' while Talia watches from the sidelines, telling herself none of this is her world.",
-      "underlying_emotion": "Marcy: sharpened opportunism at the engineered opening; Talia: deliberate self-erasure, refusing to let herself care",
-      "listener_state": "dramatic irony building — listener suspects Talia's disinterest won't hold given the PS's promise"
-    },
-    {
-      "n": 12,
-      "what_happens": "The cruel omega ringleader Anna corners Talia and orders her to deliver towels to Alpha Damon's room immediately, striking a threatening pose when Talia hesitates.",
-      "underlying_emotion": "Talia: fresh spike of fear on top of chronic powerlessness — no wolf, no ability to refuse or defend herself",
-      "listener_state": "dread-anticipation — sending the powerless protagonist directly into the room where Marcy and Damon are alone"
-    },
-    {
-      "n": 13,
-      "what_happens": "Talia opens the door to Damon's room and freezes: Damon is not alone — Marcy is on her knees between his legs — and Marcy whips around, eyes blazing with fury at being seen, just as the Q1 cuts.",
-      "underlying_emotion": "Talia: instant paralyzing fear of retribution; Marcy: rage and exposure at being caught mid-act",
-      "listener_state": "peak tension-injection cliffhanger — new, dangerous information (a witnessed compromising scene, an enraged Marcy) freezes the moment with no resolution, exactly at the base's merge point"
-    }
-  ]
+ "script_code": "RCPI6176",
+ "base": "rof",
+ "q1_pct": 23.7,
+ "winning_ps": "PS 1",
+ "ps_text_full": "\"You can't pleasure a male wolf. Can't satisfy the bond. Can't be what any real she-wolf is. No one will ever choose you. Not tonight. Not ever.\" They didn't give me a flower crown. They gave me a pig. Dressed it up with a bouquet of freesia and shoved it into my cell. Told me to make do. That was the closest thing to a mating gift I'd ever get. I was Talia. Wolfless. Can't shift. Can't go into heat like a real she-wolf should. In the Red Moon Pack, that made me nothing. But something happened that night. Because when the most feared Alpha in the realm arrived\u2026. his wolf caught a scent it had never encountered before. Something raw. Something it couldn't name. Something that had nothing to do with the princess waiting downstairs in silk and perfume. He was certain it was Marcy. And I was still locked in a cell with a pig and a bouquet of flowers. But fate doesn't ask permission. And the girl they said no Alpha would ever want\u2026 Is about to find out exactly what it feels like to be chosen.",
+ "ps_opening_frame": "\"You can't pleasure a male wolf. Can't satisfy the bond. Can't be what any real she-wolf is. No one will ever choose you. Not tonight. Not ever.\" They didn't give me a flower crown. They gave me a pig.",
+ "ps_closing_frame": "But fate doesn't ask permission. And the girl they said no Alpha would ever want\u2026 Is about to find out exactly what it feels like to be chosen.",
+ "q1_boundary_last_20_words": "wasn't alone. There was Marcy. On her knees. Between Damon's legs. Marcy whipped around, her eyes blazing with fury as",
+ "merge_note": "Q1 boundary lands within one sentence of the '\u2190 ROF BASE BEGINS \u2192' marker in the source doc \u2014 the 23.7% cut is essentially the actual merge scene (Talia walks in on Damon with Marcy). Consistent with base=rof.",
+ "beat_count": 13,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "World-building establishes mating season as a hierarchy ritual in the Red Moon Pack \u2014 fertile she-wolves braid flower crowns to prove their worth, and Princess Marcy sits at the top of it, groomed since birth to become Luna to the realm's most feared Alpha, Damon.",
+   "underlying_emotion": "collective anticipation and status-hunger among the pack's she-wolves; Marcy's sense of entitled destiny",
+   "listener_state": "orienting curiosity \u2014 establishing the stakes and social ladder before meeting the protagonist"
+  },
+  {
+   "n": 2,
+   "what_happens": "Talia is introduced from the outside: a wolfless omega with no rank, standing in the servant yard, smelling the fertile girls' floral oils and knowing she will never be one of them.",
+   "underlying_emotion": "quiet, chronic shame at being permanently excluded from her own species' most basic rite",
+   "listener_state": "sympathy forming for an underdog \u2014 sensing this is the story's real center despite the Marcy-focused opening"
+  },
+  {
+   "n": 3,
+   "what_happens": "Talia reaches out and brushes a single freesia petal along the garden wall, just to feel what the other girls get to wear in their hair.",
+   "underlying_emotion": "a small, forbidden longing to feel normal, immediately undercut by self-awareness that she shouldn't want this",
+   "listener_state": "tension-anticipation \u2014 a small transgression in a world with harsh rules, bracing for consequence"
+  },
+  {
+   "n": 4,
+   "what_happens": "Marcy catches her, accuses her of trying to steal a fertility flower, and slaps her hard enough to draw blood to the surface and knock her basket to the ground.",
+   "underlying_emotion": "Talia: shock and physical pain layered over old, practiced fear; Marcy: gleeful cruelty at having a target beneath her",
+   "listener_state": "anger on Talia's behalf \u2014 the injustice lands as visceral and undeserved"
+  },
+  {
+   "n": 5,
+   "what_happens": "Marcy escalates verbally in front of her friends \u2014 calling Talia a 'freak,' declaring no Alpha will ever choose her, then yanking her hair to force submission before sweeping off.",
+   "underlying_emotion": "Marcy: performative dominance for an audience; Talia: humiliation she has learned to swallow rather than fight",
+   "listener_state": "mounting indignation \u2014 wanting to see this cruelty answered, not just absorbed"
+  },
+  {
+   "n": 6,
+   "what_happens": "That night in the dungeon, Marcy returns with a fake-gentle apology, then has her friends drag in a pig with a mocking bouquet tied around its neck as Talia's 'mating gift,' threatening twenty lashes if there are no piglets by morning.",
+   "underlying_emotion": "Marcy: theatrical, escalating sadism disguised as generosity; Talia: dawning horror as she realizes the 'kindness' is a trap",
+   "listener_state": "disgust and protective anger \u2014 this crosses from cruelty into outright degradation"
+  },
+  {
+   "n": 7,
+   "what_happens": "Left alone in the cell, Talia crawls to the pig, unties the bouquet from its neck, and buries her face in the flowers \u2014 inhaling the scent as if it were the first gift she's ever actually received.",
+   "underlying_emotion": "grief so deep it has gone numb, finding comfort in the only softness available even though it arrived as an act of mockery",
+   "listener_state": "aching tenderness \u2014 the emotional low point, wanting relief for her more than ever"
+  },
+  {
+   "n": 8,
+   "what_happens": "Talia whispers into the petals, asking the Moon Goddess to save her, give her a mate, and let her know what it feels like to fall in love.",
+   "underlying_emotion": "raw, unguarded yearning \u2014 the one moment she allows herself to want something for herself instead of just surviving",
+   "listener_state": "the wish is now explicitly planted \u2014 listener knows this prayer is the promise the plot must pay off"
+  },
+  {
+   "n": 9,
+   "what_happens": "Time collapses into a montage of Talia's grinding daily survival \u2014 cook, serve, clean \u2014 until whispers spread that Alpha Damon, the most feared Alpha in the realm, is coming to Red Moon to claim Marcy as his future Luna.",
+   "underlying_emotion": "Talia: resigned invisibility, trying not to think or hope; the pack at large: excited dread of Damon's power",
+   "listener_state": "narrative acceleration \u2014 sensing the machinery of the plot (Damon's arrival) is about to intersect with Talia's isolated world"
+  },
+  {
+   "n": 10,
+   "what_happens": "The Dark Howlers delegation arrives; Talia glimpses the tattooed, feared wolves from the kitchen doorway, including Damon's mated Betas Caden and Maya, while Damon himself stays out of sight in meetings.",
+   "underlying_emotion": "Talia's cautious, distant fascination with a world she has no claim to; a pressure-change sense of danger arriving",
+   "listener_state": "curiosity about the unseen Alpha \u2014 his absence from the page builds anticipation for the eventual reveal"
+  },
+  {
+   "n": 11,
+   "what_happens": "At dinner, Marcy's mother Layla maneuvers Marcy toward Damon's room 'to talk,' while Talia watches from the sidelines, telling herself none of this is her world.",
+   "underlying_emotion": "Marcy: sharpened opportunism at the engineered opening; Talia: deliberate self-erasure, refusing to let herself care",
+   "listener_state": "dramatic irony building \u2014 listener suspects Talia's disinterest won't hold given the PS's promise"
+  },
+  {
+   "n": 12,
+   "what_happens": "The cruel omega ringleader Anna corners Talia and orders her to deliver towels to Alpha Damon's room immediately, striking a threatening pose when Talia hesitates.",
+   "underlying_emotion": "Talia: fresh spike of fear on top of chronic powerlessness \u2014 no wolf, no ability to refuse or defend herself",
+   "listener_state": "dread-anticipation \u2014 sending the powerless protagonist directly into the room where Marcy and Damon are alone"
+  },
+  {
+   "n": 13,
+   "what_happens": "Talia opens the door to Damon's room and freezes: Damon is not alone \u2014 Marcy is on her knees between his legs \u2014 and Marcy whips around, eyes blazing with fury at being seen, just as the Q1 cuts.",
+   "underlying_emotion": "Talia: instant paralyzing fear of retribution; Marcy: rage and exposure at being caught mid-act",
+   "listener_state": "peak tension-injection cliffhanger \u2014 new, dangerous information (a witnessed compromising scene, an enraged Marcy) freezes the moment with no resolution, exactly at the base's merge point"
+  }
+ ],
+ "code": "RCPI6176"
 }

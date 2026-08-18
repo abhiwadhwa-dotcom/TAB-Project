@@ -1,107 +1,109 @@
 {
-  "script_code": "RCPI4220",
-  "base": "fitp",
-  "q1_pct": 13.5,
-  "winning_ps": "PS 2",
-  "ps_only": false,
-  "ps_frames": {
-    "opening": "I, Alpha Damon, rejected all the hordes of she-wolves throwing themselves at me, begging me to their beds. I was never even tempted. I was too powerful, too vicious, too untameable for love.",
-    "closing": "Beauty never swayed me. Only lust and blood. Until something even more powerful than me changed everything by showing me my fate. A lowly, wolfless, powerless slave girl. My fated mate."
+ "script_code": "RCPI4220",
+ "base": "fitp",
+ "q1_pct": 13.5,
+ "winning_ps": "PS 2",
+ "ps_only": false,
+ "ps_frames": {
+  "opening": "I, Alpha Damon, rejected all the hordes of she-wolves throwing themselves at me, begging me to their beds. I was never even tempted. I was too powerful, too vicious, too untameable for love.",
+  "closing": "Beauty never swayed me. Only lust and blood. Until something even more powerful than me changed everything by showing me my fate. A lowly, wolfless, powerless slave girl. My fated mate."
+ },
+ "q1_boundary_text": "doesn't take much. Alpha Edward is an alcoholic\u2026 It takes enough liquor to drop a bull just for him to",
+ "beat_count": 15,
+ "observations": "This is a POV1 (Damon) opening for roughly the first ~45% of Q1, then transitions into a POV switch (per topsheet, 'POV SWITCH ON PAGE 4 - SALLY') to Talia's first-person voice for the merge/mate-recognition sequence and Talia's abuse backstory. The arc is a clean three-act Q1: (1) Damon's cold-Alpha establishing shot + recurring prophetic dream, (2) forest/seer sequence that converts the dream into an explicit fated-mate prophecy and gives him active purpose (the search), (3) the marriage-summons pretext delivers the in-person recognition/merge at the Red Moon Pack, immediately followed by Marcy's retaliatory violence and a hard pivot into Talia's own suffering history. The live question planted and deliberately left open past the Q1 cutoff is not 'will they meet' (already answered mid-Q1) but 'what happens to Talia now that Marcy and Edward know Damon is drawn to her' -- the Q1 ends on the start of a beating, not on the recognition beat itself, so tension is carried past the meeting rather than resolved by it. Base=fitp fits: the mate-recognition/merge occurs within Q1 itself (found in the pack), consistent with 'found in the pack' rather than an extended off-pack search.",
+ "success": true,
+ "beats": [
+  {
+   "n": 1,
+   "what_happens": "Damon (POV1) introduces himself as the untouchable Alpha of the Dark Howlers -- he has never let a woman near his heart, though every she-wolf wants him.",
+   "underlying_emotion": "guarded pride in his own invulnerability; contempt for weakness/desire",
+   "listener_state": "curiosity about why this cold, powerful man is being framed this way -- waiting for the crack"
   },
-  "q1_boundary_text": "doesn't take much. Alpha Edward is an alcoholic… It takes enough liquor to drop a bull just for him to",
-  "beat_count": 15,
-  "beat_table": [
-    {
-      "n": 1,
-      "what_happens": "Damon (POV1) introduces himself as the untouchable Alpha of the Dark Howlers -- he has never let a woman near his heart, though every she-wolf wants him.",
-      "underlying_emotion": "guarded pride in his own invulnerability; contempt for weakness/desire",
-      "listener_state": "curiosity about why this cold, powerful man is being framed this way -- waiting for the crack"
-    },
-    {
-      "n": 2,
-      "what_happens": "In the courtyard, she-wolves flirt and one asks him to join their evening run; he brushes past her and flatly says 'Not interested.'",
-      "underlying_emotion": "boredom and total indifference toward romantic pursuit",
-      "listener_state": "intrigue at his untouchable persona -- anticipation for the 'but' that will break this pattern"
-    },
-    {
-      "n": 3,
-      "what_happens": "Alone in his chambers, his cold facade cracks: he jolts awake from a recurring dream of a barefoot, bruised girl with ruby-red eyes whispering 'Mate... please... help me...'",
-      "underlying_emotion": "private vulnerability and dread he cannot explain or control",
-      "listener_state": "hook of mystery -- who is she, and why does this cold Alpha dream of her nightly?"
-    },
-    {
-      "n": 4,
-      "what_happens": "He mutters 'Who are you? Why do I keep seeing you?' and tries to convince himself it's nothing, but the dream returns every night.",
-      "underlying_emotion": "denial fighting a growing instinct he can't rationalize away",
-      "listener_state": "lean-in tension -- the repetition signals something supernatural is building"
-    },
-    {
-      "n": 5,
-      "what_happens": "During council, his Beta notices his distraction and asks what's wrong; Damon snaps 'I said I'm fine,' masking the turmoil clawing at his chest.",
-      "underlying_emotion": "irritation covering suppressed anxiety and helplessness",
-      "listener_state": "dramatic irony -- the listener knows what he's hiding and wants someone to see through it"
-    },
-    {
-      "n": 6,
-      "what_happens": "On Blood Moon patrol he catches a familiar bleeding scent; a silver wolf stumbles out and collapses in front of him with the same ruby-red eyes from his dream.",
-      "underlying_emotion": "shock and disbelief -- 'this can't be real'",
-      "listener_state": "sharp spike of excitement -- the dream is manifesting into physical reality"
-    },
-    {
-      "n": 7,
-      "what_happens": "Instead of fleeing, the wounded wolf leads him deeper into the forest, pausing to make sure he follows; something in his chest drags him forward without resistance.",
-      "underlying_emotion": "involuntary compulsion, surrender to a pull he's never felt before",
-      "listener_state": "suspense -- where is this leading, and what will he find at the end of it?"
-    },
-    {
-      "n": 8,
-      "what_happens": "A seer in a mystic cavern tells him he is dreaming of his fated mate -- a girl humiliated, hidden, and feared for her power, known 'by her eyes... that hold divinity' -- then she and the wolf vanish, leaving only the prophecy.",
-      "underlying_emotion": "awe curdling into fierce new purpose",
-      "listener_state": "mythic escalation -- stakes are raised and the listener is now invested in the eventual reveal of 'her'"
-    },
-    {
-      "n": 9,
-      "what_happens": "For weeks he tears through territories and packs hunting for the girl with the impossible eyes but finds no trace, no wolf, no girl.",
-      "underlying_emotion": "obsessive frustration curdling toward desperation",
-      "listener_state": "mounting anticipation for the payoff -- when will the search finally end?"
-    },
-    {
-      "n": 10,
-      "what_happens": "He is summoned to the Red Moon Pack for an arranged alliance marriage to Marcy, Alpha Edward's daughter, and accepts coldly as empty politics.",
-      "underlying_emotion": "resigned indifference -- going through the motions, mate-search seemingly shelved",
-      "listener_state": "dramatic irony -- the listener senses this summons is about to collide with his quest, though he can't see it coming"
-    },
-    {
-      "n": 11,
-      "what_happens": "The instant he enters the grand hall, a servant girl drops a water jug at his sudden presence and sinks to her knees; when she lifts her face their eyes lock and his breath stops -- hers are the same ruby eyes from his dreams.",
-      "underlying_emotion": "shattering recognition, the ground shifting beneath him, his wolf roaring inside",
-      "listener_state": "peak payoff -- 'it's her' -- the central hook of the episode lands"
-    },
-    {
-      "n": 12,
-      "what_happens": "Talia flinches under his stare and lowers her head, reading his intensity as anger and bracing for punishment, while he is actually flooded with a foreign, protective rage on her behalf that he's never felt before.",
-      "underlying_emotion": "her: learned terror and self-erasure; his: fierce protective fury he can't yet name",
-      "listener_state": "tension from the mismatch -- the listener knows the truth neither character says aloud and wants her fear corrected"
-    },
-    {
-      "n": 13,
-      "what_happens": "Marcy's jealousy flares as Damon ignores her greeting and keeps staring at the kneeling servant girl -- 'a slave, an omega, a girl everyone ignored' -- so she drags Talia into the kitchen while Luna Layla ushers Damon away to rest.",
-      "underlying_emotion": "Marcy's threatened pride and jealousy; Damon's helpless fixation he doesn't yet understand",
-      "listener_state": "worry shifts to Talia -- the collision is about to have consequences for her, not him"
-    },
-    {
-      "n": 14,
-      "what_happens": "In the kitchen, Marcy strikes Talia hard enough to draw blood, orders her to clean it up, and warns her never to let the Alpha see her face again.",
-      "underlying_emotion": "Talia's humiliation and pain; Marcy's vicious, wounded pride",
-      "listener_state": "outrage and protectiveness -- primed for the reveal of just how routine this abuse is"
-    },
-    {
-      "n": 15,
-      "what_happens": "Narration shifts into Talia's backstory -- years buried in the packhouse dungeon enduring Alpha Edward's routine nightly beatings -- and 'tonight would be no different' as the dungeon door slams open right at the Q1 cutoff.",
-      "underlying_emotion": "numbed dread and resignation to expected violence",
-      "listener_state": "braced anticipation -- dropped mid-beat right as another beating begins, a cliffhanger-style Q1 cutoff"
-    }
-  ],
-  "observations": "This is a POV1 (Damon) opening for roughly the first ~45% of Q1, then transitions into a POV switch (per topsheet, 'POV SWITCH ON PAGE 4 - SALLY') to Talia's first-person voice for the merge/mate-recognition sequence and Talia's abuse backstory. The arc is a clean three-act Q1: (1) Damon's cold-Alpha establishing shot + recurring prophetic dream, (2) forest/seer sequence that converts the dream into an explicit fated-mate prophecy and gives him active purpose (the search), (3) the marriage-summons pretext delivers the in-person recognition/merge at the Red Moon Pack, immediately followed by Marcy's retaliatory violence and a hard pivot into Talia's own suffering history. The live question planted and deliberately left open past the Q1 cutoff is not 'will they meet' (already answered mid-Q1) but 'what happens to Talia now that Marcy and Edward know Damon is drawn to her' -- the Q1 ends on the start of a beating, not on the recognition beat itself, so tension is carried past the meeting rather than resolved by it. Base=fitp fits: the mate-recognition/merge occurs within Q1 itself (found in the pack), consistent with 'found in the pack' rather than an extended off-pack search.",
-  "success": true
+  {
+   "n": 2,
+   "what_happens": "In the courtyard, she-wolves flirt and one asks him to join their evening run; he brushes past her and flatly says 'Not interested.'",
+   "underlying_emotion": "boredom and total indifference toward romantic pursuit",
+   "listener_state": "intrigue at his untouchable persona -- anticipation for the 'but' that will break this pattern"
+  },
+  {
+   "n": 3,
+   "what_happens": "Alone in his chambers, his cold facade cracks: he jolts awake from a recurring dream of a barefoot, bruised girl with ruby-red eyes whispering 'Mate... please... help me...'",
+   "underlying_emotion": "private vulnerability and dread he cannot explain or control",
+   "listener_state": "hook of mystery -- who is she, and why does this cold Alpha dream of her nightly?"
+  },
+  {
+   "n": 4,
+   "what_happens": "He mutters 'Who are you? Why do I keep seeing you?' and tries to convince himself it's nothing, but the dream returns every night.",
+   "underlying_emotion": "denial fighting a growing instinct he can't rationalize away",
+   "listener_state": "lean-in tension -- the repetition signals something supernatural is building"
+  },
+  {
+   "n": 5,
+   "what_happens": "During council, his Beta notices his distraction and asks what's wrong; Damon snaps 'I said I'm fine,' masking the turmoil clawing at his chest.",
+   "underlying_emotion": "irritation covering suppressed anxiety and helplessness",
+   "listener_state": "dramatic irony -- the listener knows what he's hiding and wants someone to see through it"
+  },
+  {
+   "n": 6,
+   "what_happens": "On Blood Moon patrol he catches a familiar bleeding scent; a silver wolf stumbles out and collapses in front of him with the same ruby-red eyes from his dream.",
+   "underlying_emotion": "shock and disbelief -- 'this can't be real'",
+   "listener_state": "sharp spike of excitement -- the dream is manifesting into physical reality"
+  },
+  {
+   "n": 7,
+   "what_happens": "Instead of fleeing, the wounded wolf leads him deeper into the forest, pausing to make sure he follows; something in his chest drags him forward without resistance.",
+   "underlying_emotion": "involuntary compulsion, surrender to a pull he's never felt before",
+   "listener_state": "suspense -- where is this leading, and what will he find at the end of it?"
+  },
+  {
+   "n": 8,
+   "what_happens": "A seer in a mystic cavern tells him he is dreaming of his fated mate -- a girl humiliated, hidden, and feared for her power, known 'by her eyes... that hold divinity' -- then she and the wolf vanish, leaving only the prophecy.",
+   "underlying_emotion": "awe curdling into fierce new purpose",
+   "listener_state": "mythic escalation -- stakes are raised and the listener is now invested in the eventual reveal of 'her'"
+  },
+  {
+   "n": 9,
+   "what_happens": "For weeks he tears through territories and packs hunting for the girl with the impossible eyes but finds no trace, no wolf, no girl.",
+   "underlying_emotion": "obsessive frustration curdling toward desperation",
+   "listener_state": "mounting anticipation for the payoff -- when will the search finally end?"
+  },
+  {
+   "n": 10,
+   "what_happens": "He is summoned to the Red Moon Pack for an arranged alliance marriage to Marcy, Alpha Edward's daughter, and accepts coldly as empty politics.",
+   "underlying_emotion": "resigned indifference -- going through the motions, mate-search seemingly shelved",
+   "listener_state": "dramatic irony -- the listener senses this summons is about to collide with his quest, though he can't see it coming"
+  },
+  {
+   "n": 11,
+   "what_happens": "The instant he enters the grand hall, a servant girl drops a water jug at his sudden presence and sinks to her knees; when she lifts her face their eyes lock and his breath stops -- hers are the same ruby eyes from his dreams.",
+   "underlying_emotion": "shattering recognition, the ground shifting beneath him, his wolf roaring inside",
+   "listener_state": "peak payoff -- 'it's her' -- the central hook of the episode lands"
+  },
+  {
+   "n": 12,
+   "what_happens": "Talia flinches under his stare and lowers her head, reading his intensity as anger and bracing for punishment, while he is actually flooded with a foreign, protective rage on her behalf that he's never felt before.",
+   "underlying_emotion": "her: learned terror and self-erasure; his: fierce protective fury he can't yet name",
+   "listener_state": "tension from the mismatch -- the listener knows the truth neither character says aloud and wants her fear corrected"
+  },
+  {
+   "n": 13,
+   "what_happens": "Marcy's jealousy flares as Damon ignores her greeting and keeps staring at the kneeling servant girl -- 'a slave, an omega, a girl everyone ignored' -- so she drags Talia into the kitchen while Luna Layla ushers Damon away to rest.",
+   "underlying_emotion": "Marcy's threatened pride and jealousy; Damon's helpless fixation he doesn't yet understand",
+   "listener_state": "worry shifts to Talia -- the collision is about to have consequences for her, not him"
+  },
+  {
+   "n": 14,
+   "what_happens": "In the kitchen, Marcy strikes Talia hard enough to draw blood, orders her to clean it up, and warns her never to let the Alpha see her face again.",
+   "underlying_emotion": "Talia's humiliation and pain; Marcy's vicious, wounded pride",
+   "listener_state": "outrage and protectiveness -- primed for the reveal of just how routine this abuse is"
+  },
+  {
+   "n": 15,
+   "what_happens": "Narration shifts into Talia's backstory -- years buried in the packhouse dungeon enduring Alpha Edward's routine nightly beatings -- and 'tonight would be no different' as the dungeon door slams open right at the Q1 cutoff.",
+   "underlying_emotion": "numbed dread and resignation to expected violence",
+   "listener_state": "braced anticipation -- dropped mid-beat right as another beating begins, a cliffhanger-style Q1 cutoff"
+  }
+ ],
+ "_schema_note": "key renamed from beat_table to beats, 2026-08-18",
+ "code": "RCPI4220"
 }
