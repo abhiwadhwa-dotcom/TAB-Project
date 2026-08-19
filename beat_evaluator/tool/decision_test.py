@@ -36,6 +36,9 @@ REVERTS = [
  (10, 'spec',   'name one on every failing arc',         'always name one (resolves R4).'),
  (11, 'spec',   'Read the irony frame',                  '- **Dread irony:** listener knows something threatening'),
  (12, 'spec',   'Merge point detection — NONE HERE',     'The tool auto-detects which one the writer is building toward'),
+ (13, 'spec',   'stored `FIX SCOPE` is authoritative',   'Fix scope counts **the beats the writer must CHANGE**'),
+ (14, 'spec',   'THE PS HAS A NAMED HOME',               'The PS needs no section of its own'),
+ (15, 'spec',   'Removal and relocation are changes',    'Only rewritten beats count'),
 ]
 
 tmp = tempfile.mkdtemp(prefix='be_decision_')

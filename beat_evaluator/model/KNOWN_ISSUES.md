@@ -54,7 +54,7 @@ Fixing 83+ items individually is impractical and risks propagating errors — du
 1. **Ground truth for base text.** `base_verbatim_extracts.md` is verified against the Drive source and is the ONLY permitted source for base quotes. Base text quoted anywhere else that conflicts with it is wrong.
 2. **Base content is never a fix target.** Check any beat named in a fix against the base scene map. If it is base content, drop the instruction — the merge point is likely mis-set.
 3. **Never cite a beat number that appears differently in two fields.** Describe the beat instead.
-4. **When a signature's fields disagree on fix scope, the counting test decides** (how many beats must the writer CHANGE).
+4. **When a signature's fields disagree on fix scope, the widest stored scope decides** *(revised 2026-08-20 — the counting test that stood here is retired; see `architecture.md` §4B THE SCOPE PROCEDURE)*.
 5. **When the PS compatibility table and a pattern entry disagree, the entry wins** — entries cite named scripts and CPIs; the table cites nothing.
 6. **Never cite a script as a clean exemplar if it also appears in a loser roster.**
 

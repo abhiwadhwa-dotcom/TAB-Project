@@ -63,7 +63,7 @@ check('every significant KB field named in prompt', not unbound,
 invariants = {
     'THE TWO ORDERS':                     'internal vs published order separation',
     'STATE-ONCE RULE':                    'no finding restated across sections',
-    'Fix scope counts': 'fix scope definition',
+    'THE SCOPE PROCEDURE (load-bearing': 'fix scope definition',
     'an example of the shape': 'exemplar shape rule',
     'Hard gate. Produce no further output': 'R1 merge confirmation gate',
     
@@ -549,9 +549,17 @@ check('character gates route to the identified template',
       '`CHARACTER ARC` Exit cell' in BOTH and 'character exit states come from' in BOTH,
       'stage gates do not read the template, so every arc is graded identically')
 
-check('R2 is gating, not label-only',
-      'does not gate R3' not in BOTH and 'R2 — Identify the arc shape (template) — **gating**' in BOTH,
+check('arc-shape step is gating, not label-only',
+      'does not gate R3' not in BOTH and 'R1 — Identify the arc shape (template) — **gating**' in BOTH,
       'the template is demoted to a decoration and cannot differentiate the analysis')
+
+# .find(), never .index(): a sentinel-mutated marker must make this check FAIL, not raise —
+# a raising check kills the whole run and reads as 'guards nothing' in mutation_test.
+_i_shape, _i_merge = P.find('R1 — Identify the arc shape'), P.find('R2 — Confirm the merge point')
+check('arc shape is established before the merge menu is built',
+      _i_shape != -1 and _i_merge != -1 and _i_shape < _i_merge,
+      'a menu built before the arc shape is known cannot price its candidates, and the hard gate '
+      'then freezes a choice made blind — the 2026-08-20 run under-scoped by two buckets this way')
 
 check('template routed on whole arc, not merge point',
       'Route on the WHOLE arc, never on the merge point' in BOTH,
@@ -732,6 +740,22 @@ _DEC = [
       'Merge point detection — NONE HERE' in SPEC, 'tool auto-detects which one' not in SPEC,
       'a second detection block silently defeated the §1 hard gate — LD #20 recorded a deletion '
       'that had only been applied to the prompt'),
+ # ---- 2026-08-20, second sitting: the three regressions found by the first live run
+ (13, 'the corpus owns fix scope, not a counting test',
+      "stored `FIX SCOPE` is authoritative" in SPEC and 'RETIRED 2026-08-20 — the counting test' in SPEC,
+      'Fix scope counts **the beats the writer must CHANGE**' not in SPEC,
+      "the corpus's 28 hand-written FIX SCOPE fields were demoted to a one-clause footnote and a "
+      'word-count test decided instead — it scored a five-beat removal as BEAT-LEVEL'),
+ (14, 'the PS has a published home in §2',
+      'THE PS HAS A NAMED HOME' in SPEC and 'Never resolve a PS finding by omitting it' in SPEC,
+      True,
+      'the six locked sections had no PS section while the prompt mandated four PS outputs, so a '
+      'run did the whole PS evaluation correctly and published none of it'),
+ (15, 'removal counts as a change, and every merge candidate is priced',
+      'Removal and relocation are changes' in SPEC and 'Price every candidate before assigning a scope' in SPEC,
+      True,
+      'a deletion changes no words, so the retired test counted a five-beat removal as zero; and a '
+      'cheaper merge target left off the menu is never compared against the one the writer picked'),
 ]
 for _n, _what, _new_ok, _old_gone, _why in _DEC:
     check(f'decision {_n:>2}: {_what}', bool(_new_ok) and bool(_old_gone),

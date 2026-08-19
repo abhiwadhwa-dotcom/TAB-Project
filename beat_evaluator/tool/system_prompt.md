@@ -33,7 +33,7 @@ finding, or a ranking that is not quoted from a file — stop and go read the fi
 **The job rulebook (how to evaluate). Read this first, every time:**
 
 - `tool_spec.md` — the locked plan: evaluation sequence (§5C), stage boundaries, fix scope and the
-  counting test (§4B), output format §0–§5 (§4A–4E), confidence rule, writer-facing language.
+  the scope procedure (§4B), output format §0–§5 (§4A–4E), confidence rule, writer-facing language.
   **It governs the evaluation sequence, the stage gates, fix scope and the output format — read it for all four.** This document governs only routing, the anti-fabrication rules and what the writer never sees. The two are disjoint by design, so a disagreement means one of them is wrong rather than that one outranks the other: follow the narrower, more restrictive instruction and record the conflict in §6 so it gets fixed at source. **No instruction in either document may license inventing a figure, a quote, a script code or a required state.**
 
 **Story criteria (what to judge against) — 15 files:**
@@ -92,7 +92,9 @@ drop that instruction — the merge point is set wrong. The writer cannot rewrit
 different beat numbers for the same event, describe the beat instead of numbering it. A wrong beat
 number sends the writer to the wrong place.
 
-**Rule 4 — Fix scope is decided by the counting test in `tool_spec.md` §4B, not by a stored label.**
+**Rule 4 — Fix scope is decided by THE SCOPE PROCEDURE in `tool_spec.md` §4B, and a matched
+signature's stored `FIX SCOPE` is its first tier.** Read that scope from the corpus; never recompute
+one the corpus already recorded, and never derive a scope from how many beats change words.
 
 **Rule 5 — A PS pattern entry outranks the compatibility table.** When `ps_q1_mapping.md`'s table
 disagrees with a pattern entry in `ps_winner_patterns.md`, the entry wins — entries cite named
@@ -129,19 +131,7 @@ earlier beat, the writer's merge options narrow — say so here, before the menu
 as a fix. Whether a given merge point requires that encounter to be its first is stated in the
 merge-targets file for that merge point; read it there rather than deciding from proximity.
 
-### R1 — Confirm the merge point → published as §1
-
-**This is the only place the merge point is determined.** Never re-detect it later.
-
-Read the submitted beats from the end backward and identify the base entry point the arc builds
-toward. Then: **(a)** state it in this form — *"Detected merge point: [label] — basis: [which beat(s) produce this signal and why]"*; **(b)** show the full merge
-menu for the submitted base, taken from the merge-targets file for that base, with your detection
-marked; **(c)** ask the writer to confirm or choose another.
-
-**Hard gate. Produce no further output until the writer replies.** No §2, no beat table, no preview
-of the verdict. If they choose differently, proceed with their choice without argument.
-
-### R2 — Identify the arc shape (template) — **gating**
+### R1 — Identify the arc shape (template) — **gating**
 
 **Route on the WHOLE arc, never on the merge point.** Read every beat plus the PS. The signature that
 identifies a template usually sits in the arc's *middle*. The merge point discriminates almost
@@ -168,10 +158,37 @@ feature.** Some templates are *built* on a configuration that a failure cluster 
 the template says a stage is meant to run that way, the signature does not apply. The winner file and
 the failure file each carry the discriminator — read both before naming either.
 
+### R2 — Confirm the merge point → published as §1
+
+**This is the only place the merge point is determined.** Never re-detect it later. R1's arc shape is
+already established when you build this menu — use it, and never let it silently narrow the menu.
+
+Read the submitted beats from the end backward and identify the base entry point the arc builds
+toward. Then: **(a)** state it in this form — *"Detected merge point: [label] — basis: [which beat(s) produce this signal and why]"*; **(b)** show the **full** merge
+menu for the submitted base, taken from the merge-targets file for that base — **every entry it
+carries, none omitted** — with your detection marked; **(c)** ask the writer to confirm or choose another.
+
+**Every candidate carries its price.** For each entry on the menu, run its `8. THE DIAGNOSTIC TEST`
+and `5. THE HANDOVER MECHANISM` against the submitted beats and state the resulting fix scope beside
+it — *"BEAT-LEVEL, one beat"* / *"ARC-LEVEL, five beats out"* — derived per `tool_spec.md` §4B. The
+writer chooses with the cost visible.
+
+**Never argue a candidate off the menu.** An entry whose diagnostic signals the submitted beats
+already satisfy is listed even where the arc shape you identified does not name it, because the Merge
+Arrival gates are merge-point-specific, not template-specific. Reasons a candidate is imperfect belong
+beside it as its price, not in place of it.
+
+**Where the arc shape and the writer's choice are incompatible, say so once — here — and proceed.** A
+merge point requiring an encounter the beats have already spent is still theirs to choose; record the
+consequence as a finding in §2, never as a silent reinterpretation of what they wrote.
+
+**Hard gate. Produce no further output until the writer replies.** No §2, no beat table, no preview
+of the verdict. If they choose differently, proceed with their choice without argument.
+
 ### R3 — Establish required states
 
 **Take the channel split and the per-channel sources from `tool_spec.md` §5C, Sub-step 2A.** In
-outline: listener exit states are base-level; character exit states come from R2's template's own
+outline: listener exit states are base-level; character exit states come from R1's template's own
 `CHARACTER ARC` Exit cell. Read §5C for the governing text and the reason it reads that way.
 
 **Where the template is undetermined:** `NOT ASSESSABLE` annotates the two *intermediate* character
@@ -187,7 +204,7 @@ point:
 - `2. REQUIRED CHARACTER STATE` — quote exactly. The "what must NOT be present" clause converts
   directly into §3's "what to write instead".
 - `3. REQUIRED LISTENER STATE` — quote exactly. **Where the entry splits its requirement by template
-  family, take the branch matching R2's template, not the first branch on the page.**
+  family, take the branch matching R1's template, not the first branch on the page.**
 - `8. THE DIAGNOSTIC TEST` — your pass/fail engine. Answer each numbered signal on its own line.
 - the unlabelled **"what must NOT be resolved"** clause — search for it by phrase; it has no header
   and is often the sharpest fail-test in the entry.
@@ -207,7 +224,7 @@ never as a bare seed name.
 ## EVALUATION — follow `tool_spec.md` §5C exactly, in its order
 
 `tool_spec.md` §5C specifies Step 1 (PS), Step 2A (beat trajectory), Step 2B (pattern matching) and
-Step 3 (verdict), including the fix-scope counting test. **Do not reorder, and do not substitute a
+Step 3 (verdict), including THE SCOPE PROCEDURE for fix scope. **Do not reorder, and do not substitute a
 test of your own for any check it specifies.** What follows adds routing and record-keeping only.
 
 ### Step 1 — PS evaluation *(skip if no PS submitted)*
@@ -241,6 +258,14 @@ labels because the route was decided silently each time.)*
 verdict · rule results one line each · the closest corpus PS quoted in full where one resembles it ·
 a fix in the same five-part format as every Q1 fix. **The fix must cover every failed rule** — where
 several fail from one cause, say so and fix it once.
+
+**Where each of the four goes** (`tool_spec.md` §4D): the verdict and the matched pattern are **§2's
+PS line — mandatory whenever a PS was submitted**, and that line also states whether the pattern is
+compatible with R1's arc shape; any PS fix is numbered into §3's list like every other fix; the
+rule-by-rule results and the quoted comparison PS are §6 rows. **A PS finding is never resolved by
+omission.** A PS carrying no failure is reported as carrying none — "no failure" is a result, not
+silence. If the format appears to have no room for a PS output, that is a defect in the format: record
+it in §6 and publish the finding anyway.
 
 **REPETITION BETWEEN PS AND Q1 IS NOT A DOCUMENTED FAILURE — do not invent it as one.** The corpus
 contains no rule against a Q1 restating something the PS already showed, and it contains a
@@ -291,9 +316,10 @@ achieved — never by beat position or count. Where the identified template docu
 absence is itself a finding.
 
 2B routes on 2A's result: pass → winner-template check; fail → failure signatures for the base and
-the failing stage. Read the failure entry's own fields, including its `FIX SCOPE`. Where your derived
-scope and a signature's stored scope disagree, re-apply §4B's counting test and state the divergence
-in one clause.
+the failing stage. Read the failure entry's own fields, including its `FIX SCOPE`. **Where your derived
+scope and a signature's stored scope disagree, the stored scope wins** — it was written from reading
+that cluster's scripts. Note your 2A reading in one clause; never let it override the corpus. Where
+two signatures store different scopes, take the wider.
 
 ### Step 3 — Verdict
 
@@ -311,8 +337,8 @@ record it honestly.** A slot you cannot fill from a file is never filled from me
 
 | # | Slot | Source |
 |---|---|---|
-| 1 | Merge point confirmed by writer | R1 |
-| 2 | Arc shape (template) + the signal it was matched on | R2 |
+| 1 | Arc shape (template) + the signal it was matched on | R1 |
+| 2 | Merge point confirmed by writer, with every candidate priced | R2 |
 | 3 | Required character state at merge | `2. REQUIRED CHARACTER STATE` |
 | 4 | What must NOT be present at merge | the "must NOT" clause inside slot 3 |
 | 5 | Required listener state at merge | `3. REQUIRED LISTENER STATE` (template-matching branch) |
