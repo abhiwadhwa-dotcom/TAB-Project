@@ -20,14 +20,17 @@ def check(name, ok, detail=''):
     results.append((name, ok, detail))
 
 P = open(PROMPT_PATH).read()
+SPEC_PATH = os.path.join(KB, 'tool_spec.md')
+SPEC = open(SPEC_PATH).read() if os.path.exists(SPEC_PATH) else ''
+BOTH = P + '\n' + SPEC   # a rule satisfied in either place — prompt for process, spec for story
 kb_files = sorted(f for f in os.listdir(KB) if f.endswith('.md'))
 
 # ---------------------------------------------------------------- 1. FILE SET
-EXPECTED = 15
+EXPECTED = 16   # 15 story files + tool_spec.md (the job rulebook)
 check('KB file count', len(kb_files) == EXPECTED,
       f'{len(kb_files)} files (expected {EXPECTED})')
 
-for required in ['base_verbatim_extracts.md', 'ps_q1_mapping.md']:
+for required in ['base_verbatim_extracts.md', 'ps_q1_mapping.md', 'tool_spec.md']:
     check(f'critical file present: {required}', required in kb_files,
           'MISSING — was outside the upload set historically')
 
@@ -36,7 +39,7 @@ m = re.search(r'You have (\d+) files in your knowledge base', P)
 check('prompt declares correct file count', bool(m) and int(m.group(1)) == len(kb_files),
       f'prompt says {m.group(1) if m else "?"}, folder has {len(kb_files)}')
 
-unlisted = [f for f in kb_files if f not in P]
+unlisted = [f for f in kb_files if f not in BOTH]
 check('every KB file named in prompt', not unlisted, f'unlisted: {unlisted}')
 
 # ------------------------------------------------------- 2. FIELD COVERAGE
@@ -51,7 +54,7 @@ for fn in kb_files:
             fields[f] += 1
 
 significant = [(f, c) for f, c in fields.items() if c >= 3]
-unbound = [(f, c) for f, c in significant if f not in P]
+unbound = [(f, c) for f, c in significant if f not in BOTH]
 check('every significant KB field named in prompt', not unbound,
       f'{len(significant)-len(unbound)}/{len(significant)} bound' +
       (f' — UNBOUND: {[f for f,_ in unbound]}' if unbound else ''))
@@ -71,7 +74,7 @@ invariants = {
                                           'reading-vs-judging separation',
 }
 for k, why in invariants.items():
-    check(f'invariant: {why}', k in P, f'missing marker: {k!r}')
+    check(f'invariant: {why}', k in BOTH, f'missing marker: {k!r}')
 
 n_rules = len(re.findall(r'^\*\*Rule [1-6] —', P, re.M))
 check('all six precedence rules present', n_rules >= 6, f'found {n_rules}')
@@ -135,8 +138,8 @@ for fn in rof_files:
 
 # Base quotes must be sourced from the ground-truth file.
 check('prompt names base_verbatim_extracts as sole base-quote source',
-      'base_verbatim_extracts.md' in P and 'only permitted source' in P.lower(),
-      '' if ('base_verbatim_extracts.md' in P) else 'Rule 1 missing or unenforced')
+      'base_verbatim_extracts.md' in BOTH and 'only permitted source' in BOTH.lower(),
+      '' if ('base_verbatim_extracts.md' in BOTH) else 'Rule 1 missing or unenforced')
 
 # =========================================================== 5. SEMANTIC SYNC
 # Structural checks above prove things are PRESENT. These prove they are CORRECT
@@ -254,56 +257,56 @@ for label, forbid, require, why in contradictions:
     both = bool(re.search(forbid, P)) and bool(re.search(require, P))
     check(f'no contradictory instruction: {label}', not both, why)
 
-check('CPI rule present', 'THE CPI RULE' in P,
+check('CPI rule present', 'THE CPI RULE' in BOTH,
       'no rule governing how dollar figures may be cited')
 check('band construction forbidden',
       bool(re.search(r'NEVER construct a range, band, or spread', P)),
       'nothing stops the tool assembling a CPI band across scripts')
 check('non-match-is-not-failure guard present',
-      'NON-MATCH IS NOT EVIDENCE OF FAILURE' in P,
+      'NON-MATCH IS NOT EVIDENCE OF FAILURE' in BOTH,
       'nothing stops the tool inferring failure from absence of a corpus match')
 check('force-match prohibition present',
-      'NEVER force-match a failure signature' in P,
+      'NEVER force-match a failure signature' in BOTH,
       'nothing stops returning to a rejected signature to justify a verdict')
 check('opening-question rule present',
-      'the question the PS OPENS with' in P,
+      'the question the PS OPENS with' in BOTH,
       'rule 3 can be judged against the wrong question')
 
 check('PS/Q1 repetition non-rule guard present',
-      'REPETITION BETWEEN PS AND Q1 IS NOT A DOCUMENTED FAILURE' in P,
+      'REPETITION BETWEEN PS AND Q1 IS NOT A DOCUMENTED FAILURE' in BOTH,
       'nothing stops inventing a repetition rule the corpus does not contain')
 
 check('zero-finding path exists',
-      'THE ZERO-FINDING PATH' in P and 'There is no minimum number of fixes' in P,
+      'THE ZERO-FINDING PATH' in BOTH and 'There is no minimum number of fixes' in BOTH,
       'no described output for an arc that works — forces manufactured findings')
 check('required-state test before any fix',
-      'which required state does this arc fail to deliver' in P,
+      'which required state does this arc fail to deliver' in BOTH,
       'nothing forces a fix to name the state it fails')
 check('manufactured-finding symptoms listed',
-      'Symptoms of a manufactured finding' in P,
+      'Symptoms of a manufactured finding' in BOTH,
       'no self-check against inventing findings')
 check('PS verdict cannot colour Q1 read',
-      'never the PS verdict' in P,
+      'never the PS verdict' in BOTH,
       'a wrong PS verdict can propagate into the Q1 diagnosis')
 check('length not pegged to a fix count',
-      '3 fixes:' not in P and 'per fix' in P,
+      '3 fixes:' not in BOTH and 'per fix' in BOTH,
       'length target presumes a number of fixes')
 
 check('fix delivery is corpus-sourced, not composed',
-      'DELIVERED FROM THE CORPUS, not composed' in P,
+      'DELIVERED FROM THE CORPUS, not composed' in BOTH,
       'nothing requires the fix to carry the corpus prescription rather than model prose')
 check('anti-paraphrase test present',
-      'THE ANTI-PARAPHRASE TEST' in P and "corpus's operative verb and object" in P,
+      'THE ANTI-PARAPHRASE TEST' in BOTH and "corpus's operative verb and object" in BOTH,
       'nothing catches a fix that paraphrases the corpus into vaguer advice')
 check('fix traceability required',
-      'which signature, which field, which line' in P,
+      'which signature, which field, which line' in BOTH,
       'a fix need not be traceable to a source field')
 check('TEMPLATE NOTE adapted not rewritten',
-      'adapted, never rewritten' in P,
+      'adapted, never rewritten' in BOTH,
       'the most writer-ready field can be silently restated in model voice')
 
 check('attribution guard present',
-      'NEVER attribute text to the writer that they did not submit' in P,
+      'NEVER attribute text to the writer that they did not submit' in BOTH,
       'nothing stops base text being quoted back as the writer own beat')
 
 # ------------------------------------------- 7. GATE VERDICTS (reading vs judging)
@@ -314,15 +317,15 @@ check('attribution guard present',
 # These checks guard the mechanism that closes that gap.
 
 check('verdict is three parts, not a label',
-      all(k in P for k in ('**Requirement**', '**Verdict**', '**Deciding beat**')),
+      all(k in BOTH for k in ('**Requirement**', '**Verdict**', '**Deciding beat**')),
       'a verdict can be given without the beat that decides it')
 
 check('NOT DELIVERED is a stated verdict value',
-      'NOT DELIVERED' in P and 'DELIVERED' in P,
+      'NOT DELIVERED' in BOTH and 'DELIVERED' in BOTH,
       'no vocabulary for a failed gate')
 
 check('no-beat counts as a failure, not a gap',
-      '`no beat` is a NOT DELIVERED verdict' in P,
+      '`no beat` is a NOT DELIVERED verdict' in BOTH,
       'a required state no beat addresses can be left blank')
 
 n_gates = len(re.findall(r'^\| [^|]+ \| slot \d+ \|$', P, re.M))
@@ -330,31 +333,31 @@ check('every required-state gate is listed', n_gates >= 8,
       f'found {n_gates} gates, expected at least 8 (4 merge states + 3 signals + handover)')
 
 check('diagnostic test answered per signal',
-      'Diagnostic test — Signal 1' in P and 'Diagnostic test — Signal 3' in P,
+      'Diagnostic test — Signal 1' in BOTH and 'Diagnostic test — Signal 3' in BOTH,
       'the checklist can be summarised in one line, as it was on ROF-D/E')
 
 check('single summary verdict forbidden',
-      'A single verdict covering the whole test is not a verdict' in P,
+      'A single verdict covering the whole test is not a verdict' in BOTH,
       'nothing stops one vague line standing in for three signals')
 
 check('unconditional-fail clause is decisive',
-      'that gate settles §2 by itself' in P,
+      'that gate settles §2 by itself' in BOTH,
       'an unconditional fail can be averaged against gates that passed')
 
 check('every finding must reach the writer',
-      'Every finding in every register must reach the writer' in P,
+      'Every finding in every register must reach the writer' in BOTH,
       'a real finding can be dropped before output')
 
 check('no fix without a finding in a register',
-      'Nothing outside the three registers may become a fix' in P,
+      'Nothing outside the three registers may become a fix' in BOTH,
       'a fix can be composed from an impression the corpus does not name')
 
 check('section 3 fixes bind to a register finding',
-      'Every fix begins as a finding in one of THE THREE FINDING REGISTERS' in P,
+      'Every fix begins as a finding in one of THE THREE FINDING REGISTERS' in BOTH,
       'a fix block need not answer any named finding')
 
 check('all-clean routes to the pass path',
-      'When all three registers are clean, that is the pass path' in P,
+      'When all three registers are clean, that is the pass path' in BOTH,
       'a clean arc has no defined route to a no-fix output')
 
 # ------------------------------------------ 8. FINDING REGISTERS + THE PASS RULE
@@ -365,47 +368,47 @@ check('all-clean routes to the pass path',
 # tick. Findings live in three registers, not one; these checks guard that.
 
 check('three finding registers defined',
-      'THE THREE FINDING REGISTERS' in P,
+      'THE THREE FINDING REGISTERS' in BOTH,
       'merge gates are treated as the only place a finding can come from')
 
 check('stage signatures are a finding register',
-      'Stage failure signatures' in P,
+      'Stage failure signatures' in BOTH,
       'an Opening or Midpoint failure has no route to the writer')
 
 check('PS rules are a finding register',
-      'PS rules' in P and 'when the five rules are the primary diagnosis' in P,
+      'PS rules' in BOTH and 'when the five rules are the primary diagnosis' in BOTH,
       'a failed PS rule has no route to the writer')
 
 check('PS rule precedence taken from the corpus',
-      'may not produce a FAIL that the matched pattern' in P,
+      'may not produce a FAIL that the matched pattern' in BOTH,
       'the five rules can override a matched PS pattern, which the corpus forbids')
 
 check('matched-vs-unmatched case must be stated',
-      'State which case you are in before reporting any PS result' in P,
+      'State which case you are in before reporting any PS result' in BOTH,
       'the PS verdict can be given without saying which diagnosis path applied')
 
 check('a register finding may never be ticked',
-      'may never be marked ✓' in P,
+      'may never be marked ✓' in BOTH,
       'a stage holding a finding can still be shown as clean in the grid')
 
 check('pre-publish reconciliation across registers',
-      'walk the three registers and confirm every finding in them is present' in P,
+      'walk the three registers and confirm every finding in them is present' in BOTH,
       'nothing forces a stated finding to survive into the output')
 
 check('PASS requires all three registers clean',
-      'requires **all three registers clean**' in P,
+      'requires **all three registers clean**' in BOTH,
       'PASS can be given while a register holds a finding')
 
 check('PASS and a fix are mutually exclusive',
-      '`PASS` and a §3 fix cannot both appear in one output' in P,
+      '`PASS` and a §3 fix cannot both appear in one output' in BOTH,
       'the verdict can contradict the fix list, as it did on 2026-08-19')
 
 check('signals need one written line each',
-      'each on its own written line' in P,
+      'each on its own written line' in BOTH,
       'signals can be folded into prose and counted as tested')
 
 check('untested signal must be declared',
-      'A signal you did not write a line for was not tested' in P,
+      'A signal you did not write a line for was not tested' in BOTH,
       'a skipped signal can be implied to have passed')
 
 # --------------------------------------------------- 9. THE §6 EVIDENCE BLOCK
@@ -416,35 +419,35 @@ check('untested signal must be declared',
 # an honest NOT_READ code so the requirement cannot pressure a fabricated quote.
 
 check('evidence block section exists',
-      '### §6 — The evidence block' in P,
+      '### §6 — The evidence block' in BOTH,
       'no printed evidence; every claim rests on the run own confidence')
 
 check('quotes must be copied not retyped',
-      'Copy, never retype from memory' in P,
+      'Copy, never retype from memory' in BOTH,
       'an approximate quote can pass as a sourced one')
 
 check('NOT READ is an allowed honest verdict',
-      '`NOT READ` is a legitimate verdict' in P,
+      '`NOT READ` is a legitimate verdict' in BOTH,
       'the quote requirement becomes pressure to fabricate a quote')
 
 check('fabricating a quote is named worst-case',
-      'Never invent a quote to fill a row' in P,
+      'Never invent a quote to fill a row' in BOTH,
       'nothing stops a row being filled with invented text')
 
 check('source file must be one of the fifteen',
-      'Name one real file' in P,
+      'Name one real file' in BOTH,
       'a row can cite a file that does not exist')
 
 check('unrowed claims are not claims',
-      'with no row here is not a claim' in P,
+      'with no row here is not a claim' in BOTH,
       'prose can assert what the block does not support')
 
 check('figures and codes must be sourceable',
-      'must appear in a row' in P and 'THE CPI RULE made checkable' in P,
+      'must appear in a row' in BOTH and 'THE CPI RULE made checkable' in BOTH,
       'a dollar figure can be printed with no route back to the corpus')
 
 check('verdict must agree with the block',
-      'The verdict must agree with this block' in P,
+      'The verdict must agree with this block' in BOTH,
       'the verdict can contradict its own evidence rows')
 
 # ------------------------------------------- 10. THE THREE NO-MATCH ROUTES
@@ -455,31 +458,31 @@ check('verdict must agree with the block',
 # are base-agnostic: ROF and FITP have always shared them.
 
 check('all three no-match routes present',
-      all(k in P for k in ('Route 1 ·', 'Route 2 ·', 'Route 3 ·')),
+      all(k in BOTH for k in ('Route 1 ·', 'Route 2 ·', 'Route 3 ·')),
       'a no-match outcome has no prescribed output')
 
 check('partial match is its own route',
-      'this is its own route, not a weaker version' in P,
+      'this is its own route, not a weaker version' in BOTH,
       'a partial match degrades into full-match or no-match silently')
 
 check('partial match must name both sides',
-      "which ones don't fit" in P,
+      "which ones don't fit" in BOTH,
       'a partial match can harden into a full one unchallenged')
 
 check('novel sound PS is logged for corpus growth',
-      'Log it as a candidate new pattern' in P,
+      'Log it as a candidate new pattern' in BOTH,
       'an unmatched sound PS is evidence thrown away')
 
 check('failed-rule priority order is the corpus order',
-      'This ordering is the corpus' in P,
+      'This ordering is the corpus' in BOTH,
       'multiple failed rules get re-ranked by which feels loudest')
 
 check('route must be declared',
-      'State which route you took before reporting any PS result' in P,
+      'State which route you took before reporting any PS result' in BOTH,
       'the route is decided silently, which is how one PS got three labels')
 
 check('no-match rules are base-agnostic',
-      'base-agnostic and apply identically to ROF and FITP' in P,
+      'base-agnostic and apply identically to ROF and FITP' in BOTH,
       'ROF may be treated as lacking rules it has always had')
 
 # ---------------------------------------------- TEMPLATE ROUTING / CONTAMINATION
@@ -541,19 +544,19 @@ check('no R3 criterion is one template\'s Exit cell (contamination detector)',
       ' | '.join(_bad) if _bad else 'a template Exit cell relabelled as a base-level state')
 
 check('character gates route to the identified template',
-      'CHARACTER ARC` Opening `Exit:' in P and 'CHARACTER ARC` Midpoint `Exit:' in P,
+      'CHARACTER ARC` Opening `Exit:' in BOTH and 'CHARACTER ARC` Midpoint `Exit:' in BOTH,
       'stage gates do not read the template, so every arc is graded identically')
 
 check('R2 is gating, not label-only',
-      'does not gate R3' not in P and 'R2 — Identify template (**gating' in P,
+      'does not gate R3' not in BOTH and 'R2 — Identify template (**gating' in BOTH,
       'the template is demoted to a decoration and cannot differentiate the analysis')
 
 check('template routed on whole arc, not merge point',
-      'Route on the WHOLE arc, never on the merge point' in P,
+      'Route on the WHOLE arc, never on the merge point' in BOTH,
       'merge point cannot discriminate: 4 of 7 ROF templates share one base entry')
 
 check('router has an explicit no-match exit',
-      'state which positive signal put it there' in P,
+      'state which positive signal put it there' in BOTH,
       'the router tree funnels unmatched arcs into the A/D sink by default')
 
 check('template is shown to the writer in §1',
@@ -561,20 +564,20 @@ check('template is shown to the writer in §1',
       'a wrong template is invisible to the only person who can catch it')
 
 check('winner-template vs failure-signature collision rule present',
-      'Never name a failure signature whose defining feature is the identified' in P,
+      'Never name a failure signature whose defining feature is the identified' in BOTH,
       'Damon-dominant Midpoint is Template F winning AND damon_pov_lockout failing')
 
 # PS_primary: the invented list had 0% corpus provenance and contradicted a winner pattern
 check('PS_primary invented content-list removed',
-      'naming Talia\'s power, showing mate-recognition, answering the identity mystery' not in P,
+      'naming Talia\'s power, showing mate-recognition, answering the identity mystery' not in BOTH,
       'a 0%-provenance list of three items became the finding on every PS')
 
 check('PS_primary tests function not presence',
-      'the bond\'s FUNCTION, never its presence' in P and 'PREMISE' in P and 'PAYOFF' in P,
+      'the bond\'s FUNCTION, never its presence' in BOTH and 'PREMISE' in BOTH and 'PAYOFF' in BOTH,
       'any PS mentioning the bond is failed, contradicting the Mate-Bond Recognition Fired winner')
 
 check('Mate-Bond Recognition Fired named as a winner in the prompt',
-      'Mate-Bond Recognition Fired' in P,
+      'Mate-Bond Recognition Fired' in BOTH,
       'the prompt must state that a fired bond in a PS can be a winner')
 
 # ------------------------------------------------------------------ REPORT

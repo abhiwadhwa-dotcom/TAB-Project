@@ -1236,8 +1236,20 @@ When a writer submits a beat plan (+ optional PS + base selection), the tool eva
 Run all five checks in order:
 
 **Check 1 — PS_primary** *(first, before anything else)*
-Does the PS reveal the central question the Q1 is supposed to generate? E.g., directly names Talia's wolf power, shows a mate-recognition signal, answers the identity mystery before the Q1 begins.
-→ If yes: flag `PS_primary` failure immediately. Continue evaluation — the Q1 arc may still be diagnosable and fixable separately.
+
+**CORRECTED 2026-08-20 — supersedes the example list and the automatic failure.** This previously read: *"Does the PS reveal the central question the Q1 is supposed to generate? E.g., directly names Talia's wolf power, shows a mate-recognition signal, answers the identity mystery before the Q1 begins. → If yes: flag `PS_primary` failure immediately."* The PS corpus built afterwards (5B-4) disproves it. Locked Decision #2 anticipated exactly this: evaluation content derives *after* the pairs are read, and this check was written 2026-08-04, before the PS patterns existed.
+
+**Why it was wrong.** `ps_failure_signatures.md` certifies **five of the seven ROF PS patterns as `ps_structurally_sound=true`** — RW1, RW2, RW3, RW6, RW7 — meaning they cannot carry a PS-side failure at all; their losers fail on the Q1 side. And three winner patterns *require or permit* the mate-recognition this check auto-failed: **RW6** (Mate-Bond Recognition Fired), whose detection signal requires recognition to have "ALREADY activated at or before Move 1"; **FW1**, whose winning final lines include "My fated mate" (RCPI4220, $5.17) and "Alpha Damon's fated mate" (RCPI3964, $4.48); and **FW5**, whose exemplar RCPI4907 ($4.93) closes on the wolf howling "Mate!". `ps_q1_mapping.md` recorded the same correction on 2026-08-18: *"The tool was failing PSes its own knowledge base certifies as sound."* Copied into `system_prompt.md`, this check made every ROF PS that touched the mate bond a failure.
+
+**How the check now runs.** The question is never whether the bond, Talia's power, or the identity answer *appears* in the PS — it is what that element is *doing*, and each pattern draws that line differently. There is no single axis: the ten PS patterns discriminate on ten different axes, so any axis stated here would flatten them.
+
+1. Match the PS against `ps_winner_patterns.md` and `ps_failure_signatures.md` first.
+2. **Matched, and it is one of the five `ps_structurally_sound=true` clusters → the PS carries no PS-side failure. State that plainly.** Any problem is Q1-side.
+3. **Matched to a failure signature → judge on that pattern's own `LOSING CONTRAST`, `PS EXIT STATE`, `FINAL LINE DELIVERY` and `WHICH MOVE BREAKS IT`.** Never import an axis from another pattern; never generalise one.
+4. **No pattern matched → the five-rule diagnostic in `ps_q1_mapping.md` Section 2**, where the gap rule already carries the correct conditional: mate recognition inside the PS *"only counts as a violation when no pattern matched."*
+5. Never force-match a failure signature to justify a verdict already formed.
+
+Continue evaluation regardless of the result — the Q1 arc is a separate, independent diagnosis.
 
 **Check 2 — Listener + character entry state**
 The PS delivers two entry states to Q1 beat 1:
@@ -1285,7 +1297,17 @@ Two sub-steps, always in this order. Sub-step 2B never replaces Sub-step 2A — 
 
 Using `PS EXIT STATE` as the starting state — listener entry state and character entry state — read every beat in the submitted plan and track the state trajectory beat by beat. For each beat: read "What happens" (beat type), "Underlying emotion" (character state), "Listener state" (listener posture). Track running state across all beats and flag any beat that damages the trajectory. At each stage boundary below, record the delivered character and listener states; if states fail, identify the exact beat that caused the deviation.
 
-**Stage boundary detection:** The tool identifies stage boundaries by scanning beats sequentially and checking when the required exit states are achieved — not by beat position or count. Required exit states at each boundary are BASE-LEVEL (common across all winner templates for this base — templates differ in path, not in the state the path must deliver). When a beat's character state AND listener state both match the required Opening Exit conditions, that beat marks the Opening Exit boundary. Same process for Midpoint Exit. If the required exit state is never achieved across all submitted beats, that is itself a stage failure — the arc never properly exits that stage. This failure is stated explicitly and takes precedence over any per-beat flag within the stage.
+**Stage boundary detection:** The tool identifies stage boundaries by scanning beats sequentially and checking when the required exit states are achieved — not by beat position or count.
+
+**REQUIRED EXIT STATES ARE SPLIT BY CHANNEL (corrected 2026-08-20 — supersedes the base-level rule).** This previously read: *"Required exit states at each boundary are BASE-LEVEL (common across all winner templates for this base — templates differ in path, not in the state the path must deliver)."* That holds on the listener channel and is false on the character channel, and it was never accompanied by the base-level text it required.
+
+- **LISTENER exit states are BASE-LEVEL** — common across all winner templates for a base. The original rule stands here: templates differ in path, not in what the listener must be holding.
+- **CHARACTER exit states are PER-TEMPLATE** — read from the identified template's own `CHARACTER ARC` Exit cell (Locked Decision #14). The templates require genuinely different states, not different paths to one state: ROF Template D's Midpoint runs through Talia under present-day pressure, while ROF Template F's runs through Damon and does not require Talia on the page at all.
+- **If the template cannot be determined, the CHARACTER gate is `NOT ASSESSABLE` — never a failure, and never graded against a substitute state.** Any base-level character state is necessarily some one template's state and will fail every other template by construction. Report the listener result, state that the character gate was not assessable because the arc shape could not be determined, and ask the writer to confirm the shape.
+
+**Grounds (2026-08-20).** The base-level rule asserted a state that was never written down anywhere, and the gap was filled in `system_prompt.md` with Template D's Opening and Pre-merge `CHARACTER ARC` Exit cells, condensed and relabelled universal — a 22.7% trigram match to Template D against 4.5% for the next-nearest section, with D's Pre-merge cell installed as the Midpoint gate. Every ROF arc was therefore graded against Template D, so any arc running its middle through Damon failed the Midpoint character gate by construction; with `damon_pov_lockout` the only live ROF Midpoint POV failure cluster (`comfort_irony` disproven, `early_recognition_discharge` unwritten), the tool returned "the female protagonist is absent" on arc after arc regardless of the beats submitted. One writer was told to rewrite three beats that were correct for the template their arc was actually running.
+
+When a beat's character state AND listener state both match the required Opening Exit conditions, that beat marks the Opening Exit boundary. Same process for Midpoint Exit. If the required exit state is never achieved across all submitted beats, that is itself a stage failure — the arc never properly exits that stage. This failure is stated explicitly and takes precedence over any per-beat flag within the stage.
 
 Currency at every stage boundary: **listener state, character state, and active question (open thread count)**. All three must be tracked; failing any one is a partial failure. A beat arc that delivers the correct emotional posture at a stage boundary but has dropped all open questions at that point is a forward-lean collapse — it fails even if the state labels look right.
 
@@ -1341,7 +1363,7 @@ After all three stage boundaries are mapped in Sub-step 2A, run the lookup that 
 
 **If 2A passes (all stage boundaries delivered required states):**
 Run **Lookup 1 — Winner template check** only.
-Does the arc's overall shape match a named winner template (5B-1)? Compare delivered states at each stage boundary against template requirements. A novel arc that delivers all required states but matches no named template is still a clean pass — required states are base-level, not template-level.
+Does the arc's overall shape match a named winner template (5B-1)? Compare delivered states at each stage boundary against template requirements. A novel arc that delivers all required states but matches no named template is still a clean pass. *(Corrected 2026-08-20: listener exit states are base-level, so a novel path that delivers them passes on that channel. Character exit states are per-template — if no template was identified in R2, the character gate is `NOT ASSESSABLE` and is reported as not assessed rather than passed or failed.)*
 
 **If 2A fails (one or more stage boundaries not delivered):**
 Run **Lookup 2 — Failure signature check** only.
@@ -1359,7 +1381,7 @@ Neither lookup replaces Sub-step 2A's trajectory diagnosis — they add named la
 | 2A result | 2B result | Output |
 |---|---|---|
 | Pass | Winner template match | **PASS.** Template [X] confirmed — corpus-validated, N winning scripts. |
-| Pass | No template match | **PASS — Novel construction.** Required states delivered at all three boundaries. No named template match — this construction has not appeared in the analyzed corpus, but state requirements are met. Required states are base-level (defined across all templates for this base); a novel path that delivers the correct states is a clean pass. |
+| Pass | No template match | **PASS — Novel construction.** Required states delivered at all three boundaries. No named template match — this construction has not appeared in the analyzed corpus, but state requirements are met. Listener exit states are base-level (defined across all templates for this base), so a novel path that delivers them is a clean pass on that channel; the character gate is reported `NOT ASSESSABLE` when no template was identified. *(Corrected 2026-08-20.)* |
 | Fail | Failure signature match | Fails at [stage], beat [N]. Failure Signature [Y] — validated fix from corpus. If singleton cluster: append "PROVISIONAL — based on 1 script only. The state failure diagnosed above is definitive regardless of pattern confidence." |
 | Fail | No failure signature match | Fails at [stage], beat [N]. Novel failure — no named signature match. Custom diagnosis from Sub-step 2A is the complete output. State failure is definitive regardless of pattern match status. |
 
