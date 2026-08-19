@@ -629,6 +629,25 @@ check('prompt routes process questions to tool_spec.md',
       P.count('tool_spec.md') >= 6,
       f'only {P.count("tool_spec.md")} references — the spec governs sequence, fix scope and output format')
 
+
+# g) NEW 2026-08-20: no template-level story claim in the prompt OR the spec.
+# The gap this closes: the purity checks above inspected only the prompt, and a framed
+# rule ("Template D's Midpoint runs through Talia, Template F's runs through Damon") was
+# written into architecture.md and reached the tool through tool_spec.md instead. Moving a
+# criterion from the prompt into the spec does not remove it — the tool reads both.
+_PS_ = P + '\n' + SPEC
+_claims = re.findall(
+    r'Template\s+[A-Z0-9-]{1,7}[^.\n]{0,90}?\b(?:Talia|Damon|Marcy|Anna|Sylvie|Edward)\b[^.\n]{0,40}',
+    _PS_)
+check('no template-level story claim in prompt or spec', not _claims,
+      f'{[c[:80] for c in _claims][:2]} — say WHICH CELL to read, never what a template requires; '
+      'a claim here replaces the cell it was copied from and nobody can tell')
+
+# h) the reverse: the routing instruction must actually be present
+check('character exit states are routed to the template cell',
+      'CHARACTER ARC` Exit cell' in _PS_,
+      'nothing tells the tool where per-template character states come from')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
