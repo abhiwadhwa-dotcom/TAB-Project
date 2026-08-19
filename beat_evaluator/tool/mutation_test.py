@@ -55,7 +55,7 @@ def markers_from_source():
                     and isinstance(sub.left, ast.Constant)
                     and isinstance(sub.left.value, str)
                     and isinstance(sub.comparators[0], ast.Name)
-                    and sub.comparators[0].id == 'P'):
+                    and sub.comparators[0].id in ('P', 'BOTH', 'SPEC')):
                 found.append(sub.left.value)
             # all(k in P for k in ('a', 'b')) — mutating any one must trip it
             elif isinstance(sub, ast.Tuple):
@@ -63,7 +63,7 @@ def markers_from_source():
                         if isinstance(e, ast.Constant) and isinstance(e.value, str)]
                 if vals and any(
                     isinstance(a, ast.Compare) and isinstance(a.ops[0], ast.In)
-                    and isinstance(a.comparators[0], ast.Name) and a.comparators[0].id == 'P'
+                    and isinstance(a.comparators[0], ast.Name) and a.comparators[0].id in ('P', 'BOTH', 'SPEC')
                     for a in ast.walk(node) if isinstance(a, ast.Compare) and a.ops
                 ):
                     found.extend(vals)
@@ -116,7 +116,10 @@ def main():
     try:
         os.makedirs(os.path.join(tmp, 'beat_evaluator', 'model'))
         os.makedirs(os.path.join(tmp, 'beat_evaluator', 'tool'))
-        os.symlink(KB, os.path.join(tmp, 'beat_evaluator', 'model', 'knowledge_base'))
+        tmp_kb = os.path.join(tmp, 'beat_evaluator', 'model', 'knowledge_base')
+        shutil.copytree(KB, tmp_kb)   # copied, not symlinked: rules now also live in tool_spec.md
+        tmp_spec = os.path.join(tmp_kb, 'tool_spec.md')
+        spec_pristine = open(tmp_spec).read() if os.path.exists(tmp_spec) else ''
         shutil.copy(VERIFY, os.path.join(tmp, 'beat_evaluator', 'tool', 'verify.py'))
         tmp_verify = os.path.join(tmp, 'beat_evaluator', 'tool', 'verify.py')
         tmp_prompt = os.path.join(tmp, 'beat_evaluator', 'tool', 'system_prompt.md')
@@ -129,11 +132,15 @@ def main():
         toothless, missing_anchor = [], []
         w = max(len(n) for n, _ in derivable)
         for name, marker in derivable:
-            if marker not in pristine:
+            in_prompt, in_spec = marker in pristine, marker in spec_pristine
+            if not (in_prompt or in_spec):
                 missing_anchor.append((name, marker))
-                print(f'  n/a   {name:<{w}}  marker absent from prompt — check already FAILS')
+                print(f'  n/a   {name:<{w}}  marker absent from prompt AND spec — check already FAILS')
                 continue
-            open(tmp_prompt, 'w').write(pristine.replace(marker, SENTINEL))
+            # break the marker wherever it actually lives; restore the other file each round
+            open(tmp_prompt, 'w').write(pristine.replace(marker, SENTINEL) if in_prompt else pristine)
+            if spec_pristine:
+                open(tmp_spec, 'w').write(spec_pristine.replace(marker, SENTINEL) if in_spec else spec_pristine)
             out = subprocess.run([sys.executable, tmp_verify],
                                  capture_output=True, text=True).stdout
             caught = any(l.strip().startswith('FAIL') and name in l

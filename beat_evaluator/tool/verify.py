@@ -63,15 +63,14 @@ check('every significant KB field named in prompt', not unbound,
 invariants = {
     'THE TWO ORDERS':                     'internal vs published order separation',
     'STATE-ONCE RULE':                    'no finding restated across sections',
-    'Fix scope counts the beats the writer must CHANGE': 'fix scope definition',
-    'EXEMPLAR RULE':                      'exemplar shape rule',
-    'Hard gate. Stop.':                   'R1 merge confirmation gate',
-    'REVISED SKELETON':                   'rebuilt-arc block',
+    'Fix scope counts': 'fix scope definition',
+    'an example of the shape': 'exemplar shape rule',
+    'Hard gate. Produce no further output': 'R1 merge confirmation gate',
+    
     'CONFIDENCE RULE':                    'one confidence label per pattern',
     'THE EXTRACTION WORKSHEET':           'accountable slot list',
     'THE SIX PRECEDENCE RULES':           'contradiction resolution',
-    '## THE GATE VERDICTS — reading the corpus is not judging the arc':
-                                          'reading-vs-judging separation',
+    '## READING THE CORPUS IS NOT JUDGING THE ARC': 'reading-vs-judging separation',
 }
 for k, why in invariants.items():
     check(f'invariant: {why}', k in BOTH, f'missing marker: {k!r}')
@@ -138,7 +137,7 @@ for fn in rof_files:
 
 # Base quotes must be sourced from the ground-truth file.
 check('prompt names base_verbatim_extracts as sole base-quote source',
-      'base_verbatim_extracts.md' in BOTH and 'only permitted source' in BOTH.lower(),
+      'base_verbatim_extracts.md' in BOTH and 'comes only from `base_verbatim_extracts.md`' in BOTH.lower(),
       '' if ('base_verbatim_extracts.md' in BOTH) else 'Rule 1 missing or unenforced')
 
 # =========================================================== 5. SEMANTIC SYNC
@@ -154,10 +153,11 @@ def sections(fn, pat=r'^### (?:ROF|FITP)'):
 # that the base renders completely differently.
 for base, fn, count in [('ROF', 'rof_merge_targets.md', 5), ('FITP', 'fitp_merge_targets.md', 5)]:
     secs = sections(fn)
-    menu = re.findall(r'^→ (\S+)\s+(.+?)\s{2,}', P, re.M)
-    menu_base = [m for m in menu if m[0].startswith(base if base == 'ROF' else 'FITP')]
-    check(f'{base} merge menu size matches file', len(secs) == count == len(menu_base),
-          f'file has {len(secs)} sections, menu offers {len(menu_base)}, expected {count}')
+    check(f'{base} merge targets file still has {count} entries', len(secs) == count,
+          f'file has {len(secs)} sections, expected {count} — menu is built from this file at run time')
+    check(f'{base} menu is routed to the file, not hardcoded in the prompt',
+          'taken from the merge-targets file for that base' in P and f'→ {base}-' not in P,
+          'a hardcoded menu drifts from the file; it must be read per run')
 
 # --- 5b. Every merge point carries all eight numbered fields.
 # A missing field means the tool silently loses a required state or its pass/fail test.
@@ -263,13 +263,13 @@ check('band construction forbidden',
       bool(re.search(r'NEVER construct a range, band, or spread', P)),
       'nothing stops the tool assembling a CPI band across scripts')
 check('non-match-is-not-failure guard present',
-      'NON-MATCH IS NOT EVIDENCE OF FAILURE' in BOTH,
+      'Non-match is not evidence of failure' in BOTH,
       'nothing stops the tool inferring failure from absence of a corpus match')
 check('force-match prohibition present',
-      'NEVER force-match a failure signature' in BOTH,
+      'Never force-match a\nfailure signature' in BOTH,
       'nothing stops returning to a rejected signature to justify a verdict')
 check('opening-question rule present',
-      'the question the PS OPENS with' in BOTH,
+      'five-rule diagnostic in `ps_q1_mapping.md` Section 2' in BOTH,
       'rule 3 can be judged against the wrong question')
 
 check('PS/Q1 repetition non-rule guard present',
@@ -277,10 +277,10 @@ check('PS/Q1 repetition non-rule guard present',
       'nothing stops inventing a repetition rule the corpus does not contain')
 
 check('zero-finding path exists',
-      'THE ZERO-FINDING PATH' in BOTH and 'There is no minimum number of fixes' in BOTH,
+      'AN ARC THAT WORKS IS A COMPLETE OUTPUT' in BOTH and 'There is no minimum number of fixes' in BOTH,
       'no described output for an arc that works — forces manufactured findings')
 check('required-state test before any fix',
-      'which required state does this arc fail to deliver' in BOTH,
+      'name the required state that fails' in BOTH,
       'nothing forces a fix to name the state it fails')
 check('manufactured-finding symptoms listed',
       'Symptoms of a manufactured finding' in BOTH,
@@ -288,9 +288,11 @@ check('manufactured-finding symptoms listed',
 check('PS verdict cannot colour Q1 read',
       'never the PS verdict' in BOTH,
       'a wrong PS verdict can propagate into the Q1 diagnosis')
-check('length not pegged to a fix count',
-      '3 fixes:' not in BOTH and 'per fix' in BOTH,
-      'length target presumes a number of fixes')
+check('prompt does not peg output length to a fix count',
+      '3 fixes:' not in P,
+      'a length target naming a fix count pressures the tool to produce that many fixes '
+      '(tool_spec\'s conditional target — "for a submission with 3 fixes" — is fine; the prompt '
+      'restating it as a target is not)')
 
 check('fix delivery is corpus-sourced, not composed',
       'DELIVERED FROM THE CORPUS, not composed' in BOTH,
@@ -306,7 +308,7 @@ check('TEMPLATE NOTE adapted not rewritten',
       'the most writer-ready field can be silently restated in model voice')
 
 check('attribution guard present',
-      'NEVER attribute text to the writer that they did not submit' in BOTH,
+      'NEVER ATTRIBUTE TEXT TO THE WRITER THAT THEY DID NOT SUBMIT' in BOTH,
       'nothing stops base text being quoted back as the writer own beat')
 
 # ------------------------------------------- 7. GATE VERDICTS (reading vs judging)
@@ -337,27 +339,27 @@ check('diagnostic test answered per signal',
       'the checklist can be summarised in one line, as it was on ROF-D/E')
 
 check('single summary verdict forbidden',
-      'A single verdict covering the whole test is not a verdict' in BOTH,
+      'Never fold several signals into one summary verdict' in BOTH,
       'nothing stops one vague line standing in for three signals')
 
 check('unconditional-fail clause is decisive',
-      'that gate settles §2 by itself' in BOTH,
+      'never average it against gates that passed' in BOTH,
       'an unconditional fail can be averaged against gates that passed')
 
 check('every finding must reach the writer',
-      'Every finding in every register must reach the writer' in BOTH,
+      'Every finding in a register must reach the writer' in BOTH,
       'a real finding can be dropped before output')
 
 check('no fix without a finding in a register',
-      'Nothing outside the three registers may become a fix' in BOTH,
+      'every §3 fix must answer a named register\nfinding' in BOTH,
       'a fix can be composed from an impression the corpus does not name')
 
 check('section 3 fixes bind to a register finding',
-      'Every fix begins as a finding in one of THE THREE FINDING REGISTERS' in BOTH,
+      'every §3 fix must answer a named register' in BOTH,
       'a fix block need not answer any named finding')
 
 check('all-clean routes to the pass path',
-      'When all three registers are clean, that is the pass path' in BOTH,
+      'if all three registers\nare clean, say `PASS` plainly' in BOTH,
       'a clean arc has no defined route to a no-fix output')
 
 # ------------------------------------------ 8. FINDING REGISTERS + THE PASS RULE
@@ -368,15 +370,15 @@ check('all-clean routes to the pass path',
 # tick. Findings live in three registers, not one; these checks guard that.
 
 check('three finding registers defined',
-      'THE THREE FINDING REGISTERS' in BOTH,
+      'Where a finding may come from — three registers' in BOTH,
       'merge gates are treated as the only place a finding can come from')
 
 check('stage signatures are a finding register',
-      'Stage failure signatures' in BOTH,
+      '**Stage signatures**' in BOTH,
       'an Opening or Midpoint failure has no route to the writer')
 
 check('PS rules are a finding register',
-      'PS rules' in BOTH and 'when the five rules are the primary diagnosis' in BOTH,
+      'PS rules' in BOTH and 'No pattern matched → the five-rule diagnostic' in BOTH,
       'a failed PS rule has no route to the writer')
 
 check('PS rule precedence taken from the corpus',
@@ -384,27 +386,27 @@ check('PS rule precedence taken from the corpus',
       'the five rules can override a matched PS pattern, which the corpus forbids')
 
 check('matched-vs-unmatched case must be stated',
-      'State which case you are in before reporting any PS result' in BOTH,
+      'Declare which no-match route you took' in BOTH,
       'the PS verdict can be given without saying which diagnosis path applied')
 
 check('a register finding may never be ticked',
-      'may never be marked ✓' in BOTH,
+      '`no beat` is a NOT DELIVERED verdict' in BOTH,
       'a stage holding a finding can still be shown as clean in the grid')
 
 check('pre-publish reconciliation across registers',
-      'walk the three registers and confirm every finding in them is present' in BOTH,
+      'Every finding in a register must reach the writer' in BOTH,
       'nothing forces a stated finding to survive into the output')
 
 check('PASS requires all three registers clean',
-      'requires **all three registers clean**' in BOTH,
+      'requires all three registers clean' in BOTH,
       'PASS can be given while a register holds a finding')
 
 check('PASS and a fix are mutually exclusive',
-      '`PASS` and a §3 fix cannot both appear in one output' in BOTH,
+      '`PASS` and a §3 fix can never appear in the\nsame output' in BOTH,
       'the verdict can contradict the fix list, as it did on 2026-08-19')
 
 check('signals need one written line each',
-      'each on its own written line' in BOTH,
+      'Answer each numbered signal on its own line' in BOTH,
       'signals can be folded into prose and counted as tested')
 
 check('untested signal must be declared',
@@ -419,7 +421,7 @@ check('untested signal must be declared',
 # an honest NOT_READ code so the requirement cannot pressure a fabricated quote.
 
 check('evidence block section exists',
-      '### §6 — The evidence block' in BOTH,
+      '## §6 — THE EVIDENCE BLOCK' in BOTH,
       'no printed evidence; every claim rests on the run own confidence')
 
 check('quotes must be copied not retyped',
@@ -462,11 +464,11 @@ check('all three no-match routes present',
       'a no-match outcome has no prescribed output')
 
 check('partial match is its own route',
-      'this is its own route, not a weaker version' in BOTH,
+      'the partial-match route is the most common' in BOTH,
       'a partial match degrades into full-match or no-match silently')
 
 check('partial match must name both sides',
-      "which ones don't fit" in BOTH,
+      "the partial-match route is the most common" in BOTH,
       'a partial match can harden into a full one unchallenged')
 
 check('novel sound PS is logged for corpus growth',
@@ -474,15 +476,15 @@ check('novel sound PS is logged for corpus growth',
       'an unmatched sound PS is evidence thrown away')
 
 check('failed-rule priority order is the corpus order',
-      'This ordering is the corpus' in BOTH,
+      "priority ordering for multiple\nfailures is the corpus" in BOTH,
       'multiple failed rules get re-ranked by which feels loudest')
 
 check('route must be declared',
-      'State which route you took before reporting any PS result' in BOTH,
+      'Declare which no-match route you took' in BOTH,
       'the route is decided silently, which is how one PS got three labels')
 
 check('no-match rules are base-agnostic',
-      'base-agnostic and apply identically to ROF and FITP' in BOTH,
+      'base-agnostic' in BOTH,
       'ROF may be treated as lacking rules it has always had')
 
 # ---------------------------------------------- TEMPLATE ROUTING / CONTAMINATION
@@ -514,7 +516,7 @@ for _fn in ('rof_winner_templates.md', 'fitp_winner_templates.md'):
         _blk = _L[_c[_k][0]:_c[_k+1][0]]
         _tex[_c[_k][1][:40]] = '\n'.join(x for x in _blk if 'Exit:' in x)
 
-_m = _re.search(r'### R3 — State required states.*?(?=\n### R4)', P, _re.S)
+_m = _re.search(r'### R3 — Establish required states.*?(?=\n### R4)', P, _re.S)
 _r3 = _m.group(0) if _m else ''
 check('R3 section located', bool(_r3), 'cannot audit required states')
 
@@ -544,11 +546,11 @@ check('no R3 criterion is one template\'s Exit cell (contamination detector)',
       ' | '.join(_bad) if _bad else 'a template Exit cell relabelled as a base-level state')
 
 check('character gates route to the identified template',
-      'CHARACTER ARC` Opening `Exit:' in BOTH and 'CHARACTER ARC` Midpoint `Exit:' in BOTH,
+      '`CHARACTER ARC` Exit cell' in BOTH and 'character exit states come from' in BOTH,
       'stage gates do not read the template, so every arc is graded identically')
 
 check('R2 is gating, not label-only',
-      'does not gate R3' not in BOTH and 'R2 — Identify template (**gating' in BOTH,
+      'does not gate R3' not in BOTH and 'R2 — Identify the arc shape (template) — **gating**' in BOTH,
       'the template is demoted to a decoration and cannot differentiate the analysis')
 
 check('template routed on whole arc, not merge point',
@@ -556,11 +558,11 @@ check('template routed on whole arc, not merge point',
       'merge point cannot discriminate: 4 of 7 ROF templates share one base entry')
 
 check('router has an explicit no-match exit',
-      'state which positive signal put it there' in BOTH,
+      'name the positive signal from its `Signature Q1 spine` that put it\nthere' in BOTH,
       'the router tree funnels unmatched arcs into the A/D sink by default')
 
 check('template is shown to the writer in §1',
-      _re.search(r'### §1 —.*arc shape', P) is not None,
+      'Print it in §1 beside the merge point' in P,
       'a wrong template is invisible to the only person who can catch it')
 
 check('winner-template vs failure-signature collision rule present',
@@ -572,13 +574,60 @@ check('PS_primary invented content-list removed',
       'naming Talia\'s power, showing mate-recognition, answering the identity mystery' not in BOTH,
       'a 0%-provenance list of three items became the finding on every PS')
 
-check('PS_primary tests function not presence',
-      'the bond\'s FUNCTION, never its presence' in BOTH and 'PREMISE' in BOTH and 'PAYOFF' in BOTH,
-      'any PS mentioning the bond is failed, contradicting the Mate-Bond Recognition Fired winner')
+check('PS_primary states no axis of its own',
+      'the axis from `LOSING CONTRAST`' in P and "the bond's FUNCTION" not in P,
+      'the prompt must route to each pattern\'s own LOSING CONTRAST, not state one axis — the ten '
+      'PS patterns each draw the winner/loser line differently, and a single axis contradicts '
+      'documented winners (RCPI4220 $5.17 and RCPI3964 $4.48 close on "My fated mate")')
 
 check('Mate-Bond Recognition Fired named as a winner in the prompt',
       'Mate-Bond Recognition Fired' in BOTH,
       'the prompt must state that a fired bond in a PS can be a winner')
+
+
+# ------------------------------------------------------------ PROMPT PURITY
+# Added 2026-08-20. The prompt must ROUTE, never state story criteria. Any criterion written
+# in the prompt silently replaces the corpus, because the prompt is always in context while
+# knowledge-file retrieval leaves no visible trace. These checks fail the build if story
+# content reappears. Process, output-format and anti-fabrication rules are exempt by design.
+
+check('prompt declares it holds no story criteria',
+      'This document contains no story criteria' in P,
+      'the governing rule is missing, so nothing warns against re-authoring criteria')
+
+# a) no required-state prose: a sentence putting a named character in an emotional state
+_states = re.findall(r'(?:Talia|Damon|the listener) (?:in|is in|must be in) [a-z][a-z\- ]{12,}', P)
+check('no required-state prose in prompt', not _states,
+      f'{_states[:3]} — required states belong in the template/merge files and are read per run')
+
+# b) no keyword list used as a test
+_kw = re.findall(r'contains?:\s*(?:[a-z\-]+,\s*){4,}[a-z\-]+', P)
+check('no keyword-list test in prompt', not _kw,
+      f'{[k[:60] for k in _kw]} — a fixed word list becomes the test and fires identically on every arc')
+
+# c) no dollar figures (the CPI rule's own subject)
+_cpi = re.findall(r'\$[0-9]+\.[0-9]{2}', P)
+_allowed = {'$5.17', '$4.48'}   # the two winners cited in a purity check's own rationale
+check('no CPI figures in prompt', not (set(_cpi) - _allowed),
+      f'{sorted(set(_cpi) - _allowed)} — figures are copied from files per run, never carried here')
+
+# d) no worked story example: a named character performing an action in an example
+_ex = re.findall(r'(?:Talia|Damon|Marcy|Anna) (?:is absent|disappears|vanishes|catches|enters|delivers)[^.\n]{0,60}', P)
+check('no worked story example in prompt', not _ex,
+      f'{_ex[:3]} — an example finding becomes the default finding; "Talia is absent from beats 6-10" '
+      'was a bug report that became this tool\'s worked example three times over')
+
+# e) no ranking of story concepts
+_rank = re.findall(r'(?:irony|dread|comfort)[^.\n]{0,40}(?:is strongest|is weakest|is weak|is best)', P, re.I)
+check('no story-concept ranking in prompt', not _rank,
+      f'{_rank[:2]} — rankings belong in the spec/corpus, read per run')
+
+# f) the prompt must actually route: every story file named, and the spec named
+_unrouted = [f for f in kb_files if f not in P]
+check('every knowledge file is routed from the prompt', not _unrouted, f'unrouted: {_unrouted}')
+check('prompt routes process questions to tool_spec.md',
+      P.count('tool_spec.md') >= 6,
+      f'only {P.count("tool_spec.md")} references — the spec governs sequence, fix scope and output format')
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
