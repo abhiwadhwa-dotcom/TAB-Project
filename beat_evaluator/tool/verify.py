@@ -397,8 +397,8 @@ check('pre-publish reconciliation across registers',
       'Every finding in a register must reach the writer' in BOTH,
       'nothing forces a stated finding to survive into the output')
 
-check('PASS requires all three registers clean',
-      'requires all three registers clean' in BOTH,
+check('the Q1 verdict is decided by the gate and signature registers',
+      'decided by registers 1 and 2 only' in BOTH,
       'PASS can be given while a register holds a finding')
 
 check('PASS and a fix are mutually exclusive',
@@ -580,9 +580,12 @@ check('PS_primary states no axis of its own',
       'PS patterns each draw the winner/loser line differently, and a single axis contradicts '
       'documented winners (RCPI4220 $5.17 and RCPI3964 $4.48 close on "My fated mate")')
 
-check('Mate-Bond Recognition Fired named as a winner in the prompt',
-      'Mate-Bond Recognition Fired' in BOTH,
-      'the prompt must state that a fired bond in a PS can be a winner')
+check('prompt names no specific PS pattern',
+      not re.findall(r'Mate-Bond Recognition Fired|Latent Omen|Severed Starcrossed|Witnessed Moment|'
+                     r'Vindication Pre-Declared|Alpha Seeking Pre-Contact|Listener Above Both|'
+                     r'Untameable Alpha|Slave Holds Hidden|Cosmic Selection|Forces Converging', P),
+      'naming a pattern in the prompt lets it be matched without opening ps_winner_patterns.md — '
+      'this check previously REQUIRED such a name, which was the same defect in the guard itself')
 
 
 # ------------------------------------------------------------ PROMPT PURITY
@@ -647,6 +650,40 @@ check('no template-level story claim in prompt or spec', not _claims,
 check('character exit states are routed to the template cell',
       'CHARACTER ARC` Exit cell' in _PS_,
       'nothing tells the tool where per-template character states come from')
+
+
+# i) 2026-08-20: the purity checks above inspected the PROMPT only. tool_spec.md is read by the
+# tool too, and an audit found the rebuild had MOVED bias into it rather than removing it: the
+# canned example finding, six CPI figures, three retired rules quoted verbatim, an unsourced
+# story-concept ranking, and a duplicated merge-detection block. These run the same tests on both.
+for _label, _txt in (('prompt', P), ('spec', SPEC)):
+    _t = [
+      ('no retired rule quoted verbatim',
+       r'previously read: \*"|previously carried two|Retained here for provenance',
+       'a quoted retired rule sits in context at full attention; the negation around it is weaker '
+       'than the statement inside it — describe it, never reproduce it'),
+      ('no CPI figures',
+       r'\$[0-9]+[\.,][0-9]{2}',
+       'figures are copied from a file per run; a figure here is one the tool will reach for'),
+      ('no assembled CPI band required',
+       r'CPI band',
+       'the CPI rule forbids constructing a range, so no section may require one'),
+      ('no story-concept ranking',
+       r'(?:irony|dread|comfort)[^.\n]{0,40}(?:is strongest|is weakest|Best —|Weak —|Weakest —)',
+       'rankings belong in the corpus and are read per run'),
+      ('no second merge-point detection',
+       r'tool auto-detects which one the writer is building toward',
+       'a second detection block silently defeats the hard gate at §1 — the defect LD #20 records'),
+      ('no orphaned workstream label',
+       r'\b5B-[1-5]\b',
+       'a label the tool cannot resolve to a filename is a dead route'),
+      ('no route to a pre-split file',
+       r'`(?:failure_signatures|winner_templates)\.md`',
+       'these were split on 2026-08-14; a dead route makes the tool stop or improvise'),
+    ]
+    for _name, _pat, _why in _t:
+        _h = re.findall(_pat, _txt)
+        check(f'{_label}: {_name}', not _h, f'{list(dict.fromkeys(_h))[:3]} — {_why}')
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)

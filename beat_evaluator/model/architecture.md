@@ -37,10 +37,10 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 12 | **Pre-workflow 7-point checklist (mandatory before every workflow launch).** Before starting any workflow, show the user all 7 points filled in for that specific workflow: (1) Exact scope — which scripts, how many, exclusions; (2) Agent structure — total agents, concurrency cap, tool call cap per agent, behaviour at cap; (3) What each agent does step by step — what is pre-computed vs fetched, what is written and where; (4) Failure handling — whether failed agents block others, what state is left, how failures surface; (5) Update/upload trigger — when inventory.json and sheet are updated, what happens if workflow crashes mid-phase; (6) Verification plan — file count check, how many scripts to spot-check and which; (7) What can go wrong — known failure modes and what manual follow-up looks like. Do NOT launch the workflow until the user gives explicit go-ahead after seeing these 7 points. | 2026-07-29 |
 | 13 | **Post-workflow verification: show full output for 2 scripts.** After every workflow completes, display the full output (complete JSON / extraction table) for 2 scripts — one from each group if the workflow had phases. This is mandatory, not optional. The user reviews these to confirm quality before the results are treated as done. | 2026-07-29 |
 | 14 | **Arc stages as structure; PS Stage feeds Opening Entry; Entry/Progression/Exit per stage for both character and listener; beats are illustrative paths — not requirements.** Templates have a PS Stage (pre-Q1) plus three Q1 stages: Opening / Midpoint / Pre-merge. PS Stage captures: LISTENER entry state at Q1 beat 1 (from PS exit state) and CHARACTER entry state at Q1 beat 1 (from beat table beat 1 underlying_emotion). Each Q1 stage specifies CHARACTER ARC and LISTENER ARC, each with Entry / Progression / Exit: Entry chains from the previous stage's Exit (or from PS Stage for Opening); Progression is the specific emotional shift that amplifies stakes within the stage; Exit is the required state at stage end. Stages chain: Opening Exit → Midpoint Entry → Midpoint Exit → Pre-merge Entry → Pre-merge Exit = merge arrival state. Beat paths are illustrative (examples of what commonly produces the required state) — never requirements. The tool checks: "did this arc arrive at the required character and listener state at each stage boundary?" | 2026-07-29 |
-| 15 | **Phase 2 output: two source files (winner_templates.md, failure_signatures.md), split into 13 focused files for tool delivery (2026-08-14 update).** Source files: `winner_templates.md` = Q1 winning templates (5B-1) + winning merge targets (5B-2 success half) + PS winning patterns (5B-4 winner side). `failure_signatures.md` = Q1 failure signatures (5B-3) + wrong merge arrival states (5B-2 failure half) + PS failure signatures (5B-4 loser side). **Split (2026-08-14):** Both source files were split into 13 smaller focused files in `beat_evaluator/model/knowledge_base/` for Claude.ai Project knowledge base upload. Split rationale: the source files (3,942 + 4,295 lines) caused unreliable model navigation — different models/writers received different analyses from the same beats. Split logic: winner templates → per-base files (rof_winner_templates.md, fitp_winner_templates.md); merge targets → per-base files (rof_merge_targets.md, fitp_merge_targets.md); failure signatures → per-base-per-stage files (rof_failures_opening/midpoint/premerge.md, fitp_failures_opening/midpoint/premerge.md); seeds → failure_seeds.md; PS content → ps_winner_patterns.md, ps_failure_signatures.md. Largest post-split file: 1,192 lines (down from 3,942). System prompt (system_prompt.md) references all 13 by name with exact file routing per base + stage. | 2026-07-29 / updated 2026-08-14 |
-| 16 | **Phase 2 execution: grouped synthesis agents, one per base per workstream.** Each agent reads one base's files (not all bases at once) and produces output in the exact format specified in 5B-1/5B-2/5B-3/5B-4. Group size target: 10-20 scripts per agent. After each workstream completes, output is reviewed together before the next workstream starts. Total agents across all 4 workstreams: ~14. | 2026-07-29 |
-| 18 | **Phase handoff correction (mandatory, 2026-08-04).** Before starting any new phase, audit the prior phase's output documents for stale text, script count mismatches, ToC placeholders that should now be filled, and structural gaps. Apply all corrections as part of the phase transition step — not deferred. This includes: replacing ToC placeholder sections with actual cluster/entry names; correcting rationale text where counts don't match final assigned scripts; adding named skeleton headers to output files before writing agents run. Corrections to prior phase output are the FIRST task of the next phase. Precedent: 5B-3 Phase 2 → Phase 3 handoff required updating failure_signatures.md ToC and fixing three stale "why cluster" count mismatches in phase2_cluster_map.json. | 2026-08-04 |
-| 19 | **Mode 1 evaluation sequence — locked (2026-08-04).** When a writer submits beats + optional PS + base selection, the tool evaluates in this fixed three-step sequence: (1) PS evaluation first if PS is present — five checks: PS_primary, listener entry state (primary, from PS exit) + character entry state (consistency check, from Q1 beat 1 underlying_emotion) matched against winner patterns AND failure signatures, forward question quality, irony type, promise compatibility with base; outputs PS EXIT STATE (listener state + character state entering Q1 beat 1); (2) Q1 arc evaluation using PS EXIT STATE as starting state — three arc stages (Opening / Midpoint / Pre-merge), each checked for both CHARACTER ARC and LISTENER ARC against winner templates (5B-1) and failure signatures (5B-3); (3) verdict — template match, failure match, merge arrival state (listener + character), Pass/Fail. PS failure and Q1 failure are independent diagnoses. If no PS submitted: use cold-start entry states for the selected base. Full specification: Section 5C. | 2026-08-04 |
+| 15 | **Phase 2 output: two source files (winner_templates.md, failure_signatures.md), split into 13 focused files for tool delivery (2026-08-14 update).** Source files: the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS) = Q1 winning templates (the winner-templates file for the base) + winning merge targets (the corresponding knowledge-base file success half) + PS winning patterns (the corresponding knowledge-base file winner side). the failures file for that base and stage (`rof_failures_*.md` / `fitp_failures_*.md`; `ps_failure_signatures.md` for PS) = Q1 failure signatures (the failures file for the base and stage) + wrong merge arrival states (the corresponding knowledge-base file failure half) + PS failure signatures (the corresponding knowledge-base file loser side). **Split (2026-08-14):** Both source files were split into 13 smaller focused files in `beat_evaluator/model/knowledge_base/` for Claude.ai Project knowledge base upload. Split rationale: the source files (3,942 + 4,295 lines) caused unreliable model navigation — different models/writers received different analyses from the same beats. Split logic: winner templates → per-base files (rof_winner_templates.md, fitp_winner_templates.md); merge targets → per-base files (rof_merge_targets.md, fitp_merge_targets.md); failure signatures → per-base-per-stage files (rof_failures_opening/midpoint/premerge.md, fitp_failures_opening/midpoint/premerge.md); seeds → failure_seeds.md; PS content → ps_winner_patterns.md, ps_failure_signatures.md. Largest post-split file: 1,192 lines (down from 3,942). System prompt (system_prompt.md) references all 13 by name with exact file routing per base + stage. | 2026-07-29 / updated 2026-08-14 |
+| 16 | **Phase 2 execution: grouped synthesis agents, one per base per workstream.** Each agent reads one base's files (not all bases at once) and produces output in the exact format specified in the corresponding knowledge-base file/the corresponding knowledge-base file/the corresponding knowledge-base file/the corresponding knowledge-base file. Group size target: 10-20 scripts per agent. After each workstream completes, output is reviewed together before the next workstream starts. Total agents across all 4 workstreams: ~14. | 2026-07-29 |
+| 18 | **Phase handoff correction (mandatory, 2026-08-04).** Before starting any new phase, audit the prior phase's output documents for stale text, script count mismatches, ToC placeholders that should now be filled, and structural gaps. Apply all corrections as part of the phase transition step — not deferred. This includes: replacing ToC placeholder sections with actual cluster/entry names; correcting rationale text where counts don't match final assigned scripts; adding named skeleton headers to output files before writing agents run. Corrections to prior phase output are the FIRST task of the next phase. Precedent: the corresponding knowledge-base file Phase 2 → Phase 3 handoff required updating failure_signatures.md ToC and fixing three stale "why cluster" count mismatches in phase2_cluster_map.json. | 2026-08-04 |
+| 19 | **Mode 1 evaluation sequence — locked (2026-08-04).** When a writer submits beats + optional PS + base selection, the tool evaluates in this fixed three-step sequence: (1) PS evaluation first if PS is present — five checks: PS_primary, listener entry state (primary, from PS exit) + character entry state (consistency check, from Q1 beat 1 underlying_emotion) matched against winner patterns AND failure signatures, forward question quality, irony type, promise compatibility with base; outputs PS EXIT STATE (listener state + character state entering Q1 beat 1); (2) Q1 arc evaluation using PS EXIT STATE as starting state — three arc stages (Opening / Midpoint / Pre-merge), each checked for both CHARACTER ARC and LISTENER ARC against winner templates (the winner-templates file for the base) and failure signatures (the failures file for the base and stage); (3) verdict — template match, failure match, merge arrival state (listener + character), Pass/Fail. PS failure and Q1 failure are independent diagnoses. **A PS failure never blocks a Q1 `PASS`** — a correct arc attached to a broken PS is reported as a passing Q1 plus a PS fix, as two verdicts stated separately. *(Clarified 2026-08-20.)* If no PS submitted: use cold-start entry states for the selected base. Full specification: Section 5C. | 2026-08-04 |
 | 21 | **The exemplar rule + the state-once rule — locked (2026-08-18).** Two changes driven by writer feedback that the output was "confusing them instead of highlighting the right problems and giving their solutions." **(a) Exemplar rule — supersedes the no-new-beat-content prohibition** (previously in LD #9, Section 4C, Section 5B, and the Phase 3 spec; all five locations updated together). Every fix must carry one labelled example of the beat's *shape*: permitted are short prose showing register and POV, an example closing line for a PS fix, and one-line shape examples per missing beat type; prohibited are new named characters, new plot events, scene-specific dialogue, or anything presented as the beat to copy. Build only from material the writer already supplied. Writing the writer's actual beats remains Mode 3. Grounds: constraint fields alone were unusable — "Talia ends actively choosing to vanish rather than disappearing off-page" is precise and tells a writer nothing to write, whereas the earlier format's "one beat of her absorbing a casual cruelty, thinking nothing more than 'get through today'" was directly actionable. **(b) State-once rule.** Every finding is stated in full exactly once, in §3; §2 names it in one line, §4 points at it, §5 evidences it, none re-explain it. Grounds: a single finding ("Talia is absent from beats 6–10") appeared eleven times across §0, §2, §3, the beat table and six fields of §5 — writers could not tell three problems from eleven. Target output length for a 10-beat submission with 3 fixes: ~1,200 words. **(c)** §0 narrowed to scope decisions only, with a retained merge-choice exception; §5 cut from six fields to two. | 2026-08-18 |
 | 20 | **Mode 1 output architecture — locked (2026-08-18).** The tool has TWO orders and they are never the same: an internal **working** order (pre-analysis R1–R4, then Steps 1/2/3 — never shown to the writer) and a **published** order of six sections, §0 Before we start → §1 Confirm the merge point → §2 The verdict → §3 What to fix → §4 Your beats line by line → §5 Why. Verdict and fixes precede all evidence; the beat table sits below the fixes. **The merge point is determined in exactly one place (§1), with a hard gate** — a second auto-detection block inside Sub-step 2A was found and deleted; it had been silently defeating the §1 confirmation added in `f1f0b55`. **Fix scope is defined by the counting test** — the beats the writer must CHANGE, never the beats displaying the symptom (Section 4B). **Suggestions carry a scope** — Beat / Pattern / Stage — and Pattern scope writes one suggestion plus a conversion list rather than one per affected beat (Section 4C). **Reading order is fixed** — beats → boundaries → pattern → verdict → suggestions → table — because committing to per-beat judgments before the boundary checks changes the diagnosis. Grounds: a full review of 8 real tool outputs found the tool was not reproducible (five runs of one submission → five different diagnoses, including opposite instructions on the same beat). Sections 4A–4E carry the full specification. | 2026-08-18 |
 | 17 | **Workflow retrospective on phase lock (mandatory, pipeline-only gate added 2026-08-02).** When any Phase 2 workstream (or any major workflow phase) is marked complete and locked, a retrospective `.md` file must be created in `beat_evaluator/workflows/` before the session closes — but ONLY if the workstream's output is read directly by a downstream synthesis workflow or by the tool itself. Exploratory steps and research passes whose output is not consumed by any workflow are excluded. Gate question: "Does a Phase 2 agent or the tool read this output file as data?" If no → no retrospective. The retrospective is show-agnostic — methodology level only, no character names, no script codes, no show-specific content. It documents: (1) what the phase produced and why; (2) the working data methodology; (3) the workflow structure and agent prompt patterns that worked; (4) confirmed failure modes and their fixes (not abandoned approaches); (5) translation to the next workstream. Purpose: replication on a different show without reinventing the approach. Template: `beat_evaluator/workflows/RETROSPECTIVE_TEMPLATE.md`. Precedent for exclusion: pair analysis (beat_learnings.md) — no Phase 2 agent reads it, all read beat table JSON directly. Its retrospective was written and deleted as noise. | 2026-07-31 |
@@ -117,11 +117,10 @@ leaning in — beat by beat, pair by pair. The tool grows stronger as more pairs
 **Columns 1–3** = tool's read of each beat. Shows its work. Auditable — writer can
 see if the tool misread a beat before trusting the judgment. **Col 2 "Underlying emotion (character state)"** = the character's internal emotional register at that beat. Both terms are intentional: "underlying emotion" is the writer-facing label (what the character is feeling beneath the action); "character state" is the evaluation label (what the tool tracks to assess CHARACTER ARC in Section 5C Step 2 and CHARACTER entry state at Q1 beat 1 in the PS Stage — Locked Decision #14). Same data, two labels for two audiences. This column format applies identically in Mode 1 (beat plan) and Mode 2 (finished script, Phase 4) — both modes produce the same beat table output.
 
-**Column 4 (Problem)** = **a short label only** (revised 2026-08-18). Blank if clean. If not clean: name which channel fails in a few words and point to where the reasoning lives — e.g. *"Character absent — see Fix 1"*. The substantive diagnosis of both tracks still happens, and is still mandatory, but it lives in the §3 suggestion block, not in this cell. Never diagnose listener state alone. Repeating the same short label across consecutive beats is correct and expected — each beat gets its own row and its own read.
+**The `→` column** = **the fix number only, never a sentence** *(reconciled 2026-08-20 — a "Problem" column was described here; the 4A table has none)*. Blank if clean. If not clean: name which channel fails in a few words and point to where the reasoning lives — e.g. *"Character absent — see Fix 1"*. The substantive diagnosis of both tracks still happens, and is still mandatory, but it lives in the §3 suggestion block, not in this cell. Never diagnose listener state alone. Repeating the same short label across consecutive beats is correct and expected — each beat gets its own row and its own read.
 
 Also tracked per beat: **open thread count** — how many unresolved questions the
-listener is actively carrying. Tracked cumulatively and displayed as an annotation
-inside the Listener state column (e.g., "…holding forward-lean urgency toward the
+listener is actively carrying. Tracked cumulatively and displayed in the table's own **Open questions** column *(reconciled 2026-08-20)*, not as an annotation inside another column (e.g., "…holding forward-lean urgency toward the
 ritual [threads: 2]"). This number feeds the active question check at each stage
 boundary in Section 5C Step 2 — a thread count that drops to zero mid-arc without
 a new thread opening is a forward-lean collapse, regardless of whether the emotional
@@ -131,7 +130,7 @@ posture looks correct.
 
 ### 4B. Overall Verdict (after the table)
 
-**Arc trajectory summary (always first — shown before all other verdict fields):**
+**Arc trajectory summary — INTERNAL, derived not published** *(2026-08-20: §4D deletes it from the output as a restatement of the fixes, and the state-once rule forbids restating a finding.)*
 Both character state and listener state at every stage boundary — required vs. delivered. Writer sees the full cascade, not just isolated per-beat flags.
 
 ```
@@ -152,9 +151,9 @@ If arc passes all boundaries: Required = Delivered, all marked ✓. If any bound
 
 - **Overall arc flow** — a narrative assessment of the full beat sequence read as one shape. This is not a per-beat diagnosis and not a boundary-state summary — it is what the beats do cumulatively. Must cover: (1) where the arc builds altitude and where it sustains it; (2) where the listener's posture shifts direction and whether that shift is a single beat or a sustained pattern; (3) where the character's register builds, stalls, or collapses across the full sequence; (4) whether the failure is local (one or two beats, fixable surgically) or structural (a sustained pattern across a stage, requiring a reshape). Example: "Your opening builds strong forward lean through beats 1–6. Beats 7–10 hold the altitude. From beat 11 a sustained descent begins — eight consecutive beats of declining urgency and narrowing character register. By Midpoint Exit the listener has shifted from active forward lean to passive resignation. The Pre-merge stage attempts recovery but is starting from the wrong base state — listener in resignation cannot return to urgency within the remaining beat count. Arc shape: correct opening → sustained descent → wrong merge arrival. This is a structural reshape of the Midpoint stage, not a one-beat fix."
 
-- **Trajectory diagnosis** *(from Sub-step 2A — always present)* — which specific beat(s) caused the state deviation identified in the overall arc flow, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
-- **Template match** *(from Sub-step 2B)* — which winner template (5B-1) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "PASS — Novel construction. Required states delivered at all three boundaries. No named corpus template."
-- **Failure match** *(from Sub-step 2B)* — which failure signature(s) (5B-3 / 5B-4) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Per 5B-5 priority order once derived.) If signature is a singleton cluster: append "PROVISIONAL — based on 1 script only. State failure diagnosis above is definitive regardless of pattern confidence."
+- **Trajectory diagnosis** *(from Sub-step 2A — always derived; INTERNAL, not published — see §4D)* — which specific beat(s) caused the state deviation identified in the overall arc flow, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
+- **Template match** *(from Sub-step 2B)* — which winner template (the winner-templates file for the base) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "PASS — Novel construction. Required states delivered at all three boundaries. No named corpus template."
+- **Failure match** *(from Sub-step 2B)* — which failure signature(s) (the failures file for the base and stage; `ps_failure_signatures.md` for PS) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Priority order: `ps_q1_mapping.md` Section 2.) If signature is a singleton cluster: append "PROVISIONAL — based on 1 script only. State failure diagnosis above is definitive regardless of pattern confidence."
 - **Fix scope** *(derived by the counting test below — revised 2026-08-18)* — one of three buckets. Must always be stated — never omit, never vague:
 
   **THE COUNTING TEST (load-bearing — read exactly).** Fix scope counts **the beats the writer must CHANGE**. It never counts the beats that display the symptom. A single missing beat can leave every beat in the arc reading wrong; that is still a one-beat fix. Test: *"After the writer makes this change, how many beats have different words in them?"*
@@ -172,7 +171,7 @@ If arc passes all boundaries: Required = Delivered, all marked ✓. If any bound
 
 - **Listener state at merge** — the cumulative emotional posture the listener delivers to the base: what question they are holding, what they are leaning toward, what they must NOT already know
 - **Character state at merge** — the character's internal emotional state at the exact merge moment: what she knows, doesn't know, feels, expects. The state the base entry point receives from the character side. Both listener and character states are required — neither alone is sufficient
-- **Pass / Fail** — single gate against the Phase 2 evaluation criterion
+- **Pass / Fail** — per §5C Step 3: the required-state gates (stage boundaries included), a fired stage failure signature, and the PS rules are the only three sources of a finding.
 
 ### 4C. Suggestion Format (revised 2026-08-18 — scope-driven, four parts, outside the table)
 
@@ -188,18 +187,18 @@ Suggestions live in output section §3 as anchored blocks. They are **not** a ta
 
 Pattern scope is the mechanism that prevents the output ballooning.
 
-**The four parts (replacing the previous six):**
+**The five parts (reconciled 2026-08-20 — §4D locked five, this section said four):** the problem · why it breaks the story · what to write instead · the kind of beat this is (exemplar) · don't. Expanded:
 
 1. **What's wrong** — what the beat or range currently produces on both channels, and why that is wrong at this position. One or two paragraphs. Both character and listener tracks — never listener alone.
 2. **What's needed** — the required state described experientially, as something the writer can picture. Not framework vocabulary.
 3. **The constraint block** — five fields, exactly these: **Where** (beat position, or between which beats) · **Talia ends** (the state she must be in when the beat ends) · **Reader ends** (what the reader must be holding when the beat ends) · **Never** (the specific mistake this beat exists to avoid) · **Then free** (Pattern scope only — which beats convert with no rewrite).
-4. **Corpus evidence** — one losing script and one winning script, both tracks for each, never listener alone. Prose descriptions of listener state; do not cite thread counts for corpus scripts, as those were not recorded.
+4. **Corpus evidence — lives in §5, not in the fix block** *(moved 2026-08-20)* — one losing and one winning script, both tracks for each, never listener alone. Prose descriptions of listener state; do not cite thread counts for corpus scripts, as those were not recorded.
 
 The old Parts 1–4 (character produced / character needed / listener produced / listener needed) are compressed into new Parts 1–2. Old Part 5 (the fix) becomes the constraint block, which is stricter: it specifies what a beat must *achieve and avoid*, never what it says or depicts. Old Part 6 is retained as new Part 4.
 
-**THE EXEMPLAR RULE (2026-08-18 — replaces the previous no-new-beat-content prohibition).** Every fix must carry one example showing the *shape* of the beat being asked for, labelled *"an example of the shape — not your beat"*. Permitted: short prose showing register and point of view; an example closing line for a PS fix; a one-line shape example per missing beat type at Stage scope. Prohibited: new named characters, new plot events the writer did not supply, dialogue for their specific scene, or anything presented as the beat to copy — build the exemplar only from material already in the submission. Rationale: the old prohibition existed because the tool does not know the writer's story well enough to write their beats; labelling the example as a shape and sourcing it from the writer's own material meets that concern. Writer feedback was explicit that constraint fields alone were unusable — "Talia ends actively choosing to vanish rather than disappearing off-page" is precise and gives a writer nothing to write.
+**THE EXEMPLAR RULE — a content test, never a length test (2026-08-20).** There is no word cap; a cap tried in the system prompt is deleted. The example this section cites as *unusable* runs ten words and the one it cites as *actionable* runs fifteen, so length selects against usefulness. Judge only by permitted/prohibited below. Every fix must carry one example showing the *shape* of the beat being asked for, labelled *"an example of the shape — not your beat"*. Permitted: short prose showing register and point of view; an example closing line for a PS fix; a one-line shape example per missing beat type at Stage scope. Prohibited: new named characters, new plot events the writer did not supply, dialogue for their specific scene, or anything presented as the beat to copy — build the exemplar only from material already in the submission. Rationale: the old prohibition existed because the tool does not know the writer's story well enough to write their beats; labelling the example as a shape and sourcing it from the writer's own material meets that concern. Writer feedback was explicit that constraint fields alone were unusable — "Talia ends actively choosing to vanish rather than disappearing off-page" is precise and gives a writer nothing to write.
 
-**Study target — always name one** (resolves R4). Every failing arc gets a named winner template to study, including when no template matched cleanly: *"No exact match — study [Template] for the arc shape closest to what you're building."*
+**Study target — name one on every failing arc.** On a passing arc, §5 names the winner the arc most resembles, which is a different thing. Every failing arc gets a named winner template to study, including when no template matched cleanly: *"No exact match — study [Template] for the arc shape closest to what you're building."*
 
 **Script codes — always paired with a reason to read them.** Codes are retained (writers can look them up) but a bare `RCPI5956` is inert. Give code, CPI, and the one thing to look for.
 
@@ -211,7 +210,6 @@ Based on FIX SCOPE from the verdict, open with exactly one of these three senten
 
 This opening line sets the writer's expectations before any technical content. A writer who reads "beat-level" knows they can iterate on what they have. A writer who reads "arc-level" knows they need to restructure. A writer who reads "concept-level" knows they need to start from a different idea. Never omit, never soften, never blend the buckets — the writer needs an unambiguous signal before reading the fix details.
 
-*(The former Parts 1–6 are superseded by the four parts specified above. Retained here for provenance: Part 1 character-produced, Part 2 character-needed, Part 3 listener-produced, Part 4 listener-needed, Part 5 the fix, Part 6 corpus evidence. Parts 1–4 are now compressed into new Parts 1–2; Part 5 is now the constraint block; Part 6 is now Part 4.)*
 
 ---
 
@@ -228,7 +226,7 @@ Writers read to answer three questions in order: **is it working**, **how big is
 | **§2** | The verdict | Pass/Fail, fix scope, **what's working**, the numbered fix list with effort tags, the stage grid strip. One screen. |
 | **§3** | What to fix | One block per fix, five parts: **the problem → why it breaks the story → what to write instead → the kind of beat this is (exemplar) → don't.** The only section that explains anything in full. |
 | **§4** | Your beats, line by line | The table, relabelled for writers. Pointers only, no explanation. |
-| **§5** | Where this comes from | ~150 words: the losing pattern with script codes and CPI band, the winner to study, confidence when not Confirmed. **Deleted on purpose:** detailed stage grid, trajectory diagnosis, merge-arrival-state block, standalone template paragraph — each restated a fix. |
+| **§5** | Where this comes from | ~150 words: the losing pattern with two or three individual scripts, each figure copied with its own code — never an assembled range, the winner to study, confidence when not Confirmed. **Deleted on purpose:** detailed stage grid, trajectory diagnosis, merge-arrival-state block, standalone template paragraph — each restated a fix. |
 
 The beat table sits **below** the fixes deliberately: a writer does not need a table to understand "Talia is absent from beats 3–14" — they wrote the beats.
 
@@ -247,7 +245,7 @@ The "Needed" column must be written as an experience the writer can picture — 
 
 Internal machinery was shipping to writers in 5 of 8 reviewed outputs. **Never show the writer:** step labels (`R1`–`R4`, `Step 1`, `Sub-step 2A/2B`, `Check 1`); knowledge base file names; snake_case signature labels as bare names; process narration ("Let me read…", "Searched project for…", "Loaded tools", "Viewed a file"); a closing file inventory with line counts; or uncertainty about the tool's own taxonomy. Output begins at §0 — the first character the writer sees is the first line of §0.
 
-**CONFIDENCE RULE.** One label per pattern — **Confirmed** (multiple scripts; cite count and CPI band), **Provisional** (one script), **Theoretical** (zero confirming scripts) — stated once in the same sentence as the pattern name and never contradicted elsewhere in the output. One reviewed output headlined a signature as "CONFIRMED MATCH" and described the same signature as theoretical three paragraphs later. For Provisional and Theoretical, append the qualifier once: *"The trajectory problem diagnosed above is definitive regardless — the pattern name is the less certain part."*
+**CONFIDENCE RULE.** One label per pattern — **Confirmed** (multiple scripts; cite the count and two or three individual figures, each with its own code — never an assembled range), **Provisional** (one script), **Theoretical** (zero confirming scripts) — stated once in the same sentence as the pattern name and never contradicted elsewhere in the output. One reviewed output headlined a signature as "CONFIRMED MATCH" and described the same signature as theoretical three paragraphs later. For Provisional and Theoretical, append the qualifier once: *"The trajectory problem diagnosed above is definitive regardless — the pattern name is the less certain part."*
 
 ---
 
@@ -441,20 +439,20 @@ read before synthesising so the agent builds on existing work rather than redisc
 | PS extraction (move-by-move, POV, listener entry state) | `beat_evaluator/data/ps_extractions/RCPI1234.json` — one file per script, 6-column format | `beat_learnings.md` PS Analysis sections (old prose format); CSV column AO (confirmed wrong on multiple scripts) |
 | Script inventory (base, status, ps_status, q1_pct, CPI, spend) | `beat_evaluator/data/inventory.json` | Any other file |
 | PS number for a script (which PS variant won) | `beat_evaluator/data/TAB Final Script Data with PS Automation - Sheet1.csv` column AN only | Column AO — confirmed wrong on RCPI2246, RCPI5954, RCPI3191 |
-| Merge entry point prose (for 5B-2) | `beat_evaluator/data/script_cache/RCPI1234.txt` at the q1_pct boundary from inventory.json | Pre-summarised merge notes anywhere else |
-| Correct merge point for scripts where auto-detection failed | `beat_evaluator/model/merge_detection_overrides.md` — check this FIRST before using inventory.json q1_pct for 5B-2 work | inventory.json alone (it may have a wrong boundary for override scripts) |
+| Merge entry point prose (for the corresponding knowledge-base file) | `beat_evaluator/data/script_cache/RCPI1234.txt` at the q1_pct boundary from inventory.json | Pre-summarised merge notes anywhere else |
+| Correct merge point for scripts where auto-detection failed | `beat_evaluator/model/merge_detection_overrides.md` — check this FIRST before using inventory.json q1_pct for the corresponding knowledge-base file work | inventory.json alone (it may have a wrong boundary for override scripts) |
 
 **REFERENCE CONTEXT — read before writing output:**
 
 | Document | What it contributes | How to use it |
 |---|---|---|
-| `beat_evaluator/model/architecture.md` Section 5B | Output format and required detail level for every deliverable (5B-1 entry format, 5B-3 failure signature format, 5B-4 PS pattern format). | Read BEFORE writing any synthesis output — format only, not findings. An entry that does not meet the format spec will be rejected. |
+| `beat_evaluator/model/architecture.md` Section 5B | Output format and required detail level for every deliverable (the corresponding knowledge-base file entry format, the corresponding knowledge-base file failure signature format, the corresponding knowledge-base file PS pattern format). | Read BEFORE writing any synthesis output — format only, not findings. An entry that does not meet the format spec will be rejected. |
 
 ---
 
 **AGENT PROMPT ACCURACY REQUIREMENTS — mandatory for all Phase 2 synthesis agents (2026-08-01)**
 
-Three rules derived from a 5B-2 factual error (ROF Towel entry named "Anna's jeweled hand" instead of "Marcy's" in a cross-entry reference). Root cause: the agent was focused on the towel entry and reconstructed the kitchen slap scene from memory in a passing reference instead of quoting from source text. All three rules must be implemented in every synthesis agent prompt going forward.
+Three rules derived from a the corresponding knowledge-base file factual error (ROF Towel entry named "Anna's jeweled hand" instead of "Marcy's" in a cross-entry reference). Root cause: the agent was focused on the towel entry and reconstructed the kitchen slap scene from memory in a passing reference instead of quoting from source text. All three rules must be implemented in every synthesis agent prompt going forward.
 
 **Rule 1 — Character-action grounding**
 Any output that contains a named character performing a physical or consequential action must be grounded in verbatim source text provided in the prompt. The agent must not reconstruct character-action pairings from summary or memory.
@@ -480,7 +478,7 @@ correct it before returning — do not flag it, fix it.
 
 ---
 
-**5B-1. Per-base winning Q1 pattern library**
+**the corresponding knowledge-base file. Per-base winning Q1 pattern library**
 
 Synthesise all winner beat tables grouped by base (ROF, FITP, extended_rof, MTVA).
 Within each base, identify the common beat structures — what openings recur, what emotional
@@ -611,7 +609,7 @@ LISTENER ARC:
   specific urgency is building?]
   Exit: [5-6 sentences. The exact state the listener is in at merge — what specific question
   are they holding, what are they leaning toward, what must the base answer? This is the
-  merge arrival state 5B-2 defines as the target. Detailed enough that the tool can check
+  merge arrival state the corresponding knowledge-base file defines as the target. Detailed enough that the tool can check
   any arc against it and know whether it delivers this state. Most important field in the
   template.]
 
@@ -663,7 +661,7 @@ or doesn't.
 
 ---
 
-**5B-2. Per-base merge-point listener state targets**
+**the corresponding knowledge-base file. Per-base merge-point listener state targets**
 
 Read each base's merge entry point (ROF kitchen scene, ROF towel scene, FITP hospital scene).
 Document exactly what listener state each entry point requires for the base moment to land.
@@ -712,9 +710,9 @@ wrong arrival state, specify BOTH the wrong listener posture AND the wrong chara
 state it pairs with. Be specific: not "the listener feels grief" but what exactly the
 listener is holding, what the character is feeling, and what the base moment then does
 (or fails to do) when both arrive wrong. Each wrong arrival state must be named (e.g. ALTITUDE COLLAPSE, GRIEF FRAME) and
-linked to its corresponding 5B-3 failure signature by exact library label once Phase 3
+linked to its corresponding the corresponding knowledge-base file failure signature by exact library label once Phase 3
 writing is complete. Format: "→ See Failure Signature — [Name] in failure_signatures.md."
-If 5B-3 has not yet been written when 5B-2 is drafted, use the local name as a
+If the corresponding knowledge-base file has not yet been written when the corresponding knowledge-base file is drafted, use the local name as a
 placeholder and annotate: "[link to be added post Phase 3]". 3-4 sentences per wrong state.
 
 THE DIAGNOSTIC TEST
@@ -728,7 +726,7 @@ Concrete enough that the tool can apply this as a check without human judgment.
 
 ---
 
-**5B-3. Per-base failure signature library**
+**the corresponding knowledge-base file. Per-base failure signature library**
 
 Compare loser beat tables against winner beat tables within the same base. Identify where
 and at which beat the arc breaks. Cluster the Phase 1 failure instances (Section 5A)
@@ -776,7 +774,7 @@ If the scripts have no PS (base scripts): note that the Q1 starts cold and the c
 and listener entry states derive from Q1 beat 1 alone.
 2-3 sentences. Sourced from actual PS extraction data for the scripts in this cluster.
 If this is primarily a PS failure (wrong entry state before Q1 begins, with Q1 beats
-structurally sound): flag explicitly as "PS-PRIMARY — see 5B-4 for full PS failure
+structurally sound): flag explicitly as "PS-PRIMARY — see the corresponding knowledge-base file for full PS failure
 signature development."
 
 EARLY WARNING SIGNAL
@@ -903,13 +901,13 @@ a thin entry produces generic feedback that a writer cannot act on.
 
 ---
 
-**5B-4. PS pattern library (winners + losers)**
+**the corresponding knowledge-base file. PS pattern library (winners + losers)**
 
 Synthesise PS move tables from 108 PS extractions (59 ROF + 49 FITP) to produce:
 (A) named PS winning patterns — how successful PSes are written, what listener exit state
 each delivers to the Q1 Opening stage entry, and which Q1 templates each is compatible with;
 (B) named PS failure signatures — where loser PSes break the listener exit state, how each
-damages the Q1 Opening stage arc, and how writers fix it. Same depth requirement as 5B-3 —
+damages the Q1 Opening stage arc, and how writers fix it. Same depth requirement as the corresponding knowledge-base file —
 thin entries produce generic feedback a writer cannot act on.
 
 **Data in:**
@@ -1138,7 +1136,7 @@ it closed prematurely, and what the Q1 then had to work against.]
 
 RELATED FAILURES
 Which other PS failure signatures does this resemble or co-occur with? Which Q1
-failure signatures (from 5B-3) does this PS failure tend to compound downstream?
+failure signatures (from the corresponding knowledge-base file) does this PS failure tend to compound downstream?
 Cross-reference by name.
 ```
 
@@ -1150,7 +1148,7 @@ record as "Base (no PS)" with a note on what listener entry state the Q1 receive
 
 ---
 
-**5B-5. Suggestion priority order**
+**the corresponding knowledge-base file. Suggestion priority order**
 
 When Sub-step 2B Lookup 2 matches multiple failure signatures simultaneously, apply the following rules in sequence. Stop at the first rule that resolves the tie.
 
@@ -1237,9 +1235,9 @@ Run all five checks in order:
 
 **Check 1 — PS_primary** *(first, before anything else)*
 
-**CORRECTED 2026-08-20 — supersedes the example list and the automatic failure.** This previously read: *"Does the PS reveal the central question the Q1 is supposed to generate? E.g., directly names Talia's wolf power, shows a mate-recognition signal, answers the identity mystery before the Q1 begins. → If yes: flag `PS_primary` failure immediately."* The PS corpus built afterwards (5B-4) disproves it. Locked Decision #2 anticipated exactly this: evaluation content derives *after* the pairs are read, and this check was written 2026-08-04, before the PS patterns existed.
+**CORRECTED 2026-08-20 — supersedes the example list and the automatic failure.** The retired version auto-failed any PS that named the power, showed the recognition, or answered the identity question, and listed those three as examples — deliberately not reproduced here, because naming them is what made them the answer. The PS corpus built afterwards (`ps_winner_patterns.md` / `ps_failure_signatures.md`) disproves it. Locked Decision #2 anticipated exactly this: evaluation content derives *after* the pairs are read, and this check was written 2026-08-04, before the PS patterns existed.
 
-**Why it was wrong.** `ps_failure_signatures.md` certifies **five of the seven ROF PS patterns as `ps_structurally_sound=true`** — RW1, RW2, RW3, RW6, RW7 — meaning they cannot carry a PS-side failure at all; their losers fail on the Q1 side. And three winner patterns *require or permit* the mate-recognition this check auto-failed: **RW6** (Mate-Bond Recognition Fired), whose detection signal requires recognition to have "ALREADY activated at or before Move 1"; **FW1**, whose winning final lines include "My fated mate" (RCPI4220, $5.17) and "Alpha Damon's fated mate" (RCPI3964, $4.48); and **FW5**, whose exemplar RCPI4907 ($4.93) closes on the wolf howling "Mate!". `ps_q1_mapping.md` recorded the same correction on 2026-08-18: *"The tool was failing PSes its own knowledge base certifies as sound."* Copied into `system_prompt.md`, this check made every ROF PS that touched the mate bond a failure.
+**Why it was wrong.** The PS corpus written afterwards contradicts it. `ps_failure_signatures.md` certifies several PS clusters as `ps_structurally_sound=true` — read that list there rather than from this paragraph — meaning those PSs cannot carry a PS-side failure at all; their losers fail on the Q1 side. And winner-pattern entries exist whose `DETECTION SIGNALS` require or permit the mate recognition this check auto-failed, including winners whose closing line names the bond. `ps_q1_mapping.md` recorded the same correction on 2026-08-18. **No cluster IDs, script codes or figures are reproduced here on purpose: naming them would let the verdict be reached from this paragraph instead of from the files, and would hand the tool three pre-approved exemplars that skip Precedence Rule 6.**
 
 **How the check now runs.** The question is never whether the bond, Talia's power, or the identity answer *appears* in the PS — it is what that element is *doing*, and each pattern draws that line differently. There is no single axis: the ten PS patterns discriminate on ten different axes, so any axis stated here would flatten them.
 
@@ -1256,8 +1254,8 @@ The PS delivers two entry states to Q1 beat 1:
 
 *Listener entry state (primary — comes from PS exit state):*
 What specific emotional posture and active question does the PS exit state deliver to the listener at Q1 beat 1?
-→ Match against **PS failure signatures** in `failure_signatures.md` — does this entry state match a known failure pattern?
-→ Match against **PS winner patterns** in `winner_templates.md` — does this entry state match a known winning pattern?
+→ Match against **PS failure signatures** in the failures file for that base and stage (`rof_failures_*.md` / `fitp_failures_*.md`; `ps_failure_signatures.md` for PS) — does this entry state match a known failure pattern?
+→ Match against **PS winner patterns** in the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS) — does this entry state match a known winning pattern?
 Name the pattern (winner or failure) if a match is found. Record the match or mismatch explicitly before proceeding.
 
 *Character entry state (consistency check — from Q1 beat 1 underlying_emotion):*
@@ -1270,9 +1268,7 @@ Is there ONE specific, shaped question the listener is actively tracking at PS e
 
 **Check 4 — Irony type**
 What kind of information asymmetry does the PS install?
-- **Dread irony:** listener knows something threatening that the character does not. Best — creates forward-lean urgency driven by inevitability the character can't see.
-- **Comfort irony:** listener knows something hopeful that the character does not. Weak — creates warmth but reduces urgency.
-- **None:** no asymmetry. Weakest — listener and character are equal in knowledge; nothing to lean into.
+Read the irony frame the PS installs from the matched pattern's own `PS EXIT STATE` and `LOSING CONTRAST` fields. *(Corrected 2026-08-20: a three-way ranking — dread best, comfort weak, none weakest — stood here. CLAUDE.md records irony direction as SUGGESTIVE but CONFOUNDED, with comfort irony recurring in winners, so it must not be stated as settled. Read the pattern, not a ranking.)*
 
 **Check 5 — Promise compatibility with base**
 Does the PS's emotional promise match what the selected base can deliver?
@@ -1281,10 +1277,10 @@ A PS that promises cosmic power revelation needs a base moment that delivers pow
 **Output of Step 1:** `PS EXIT STATE` — captures both entry states for Q1 beat 1. Write both out explicitly before proceeding to Step 2.
 
 - **LISTENER entry state** *(primary — from PS exit state):* The specific emotional posture, active question, and irony frame the listener carries into Q1 beat 1. This is the state that drives the Q1 arc check in Step 2.
-- **CHARACTER entry state** *(consistency check — from Q1 beat 1 underlying_emotion):* The character's emotional state at the threshold of Q1 beat 1, verified for continuity with what the PS implies. Flag any contradiction between PS-implied character state and Q1 beat 1 underlying_emotion as a continuity break. Note: this is a consistency check only — not a pattern match against the corpus. The PS does not deliver character state; Q1 beat 1 does (Locked Decision #14). **Post-5B-4 upgrade:** once 5B-4 is built with the `CHARACTER ENTRY STATE COMPATIBLE` field per PS pattern, this check upgrades to a compatibility check — verifying that the character state at Q1 beat 1 is compatible with this PS type according to the corpus, not just that it doesn't contradict it.
+- **CHARACTER entry state** *(consistency check — from Q1 beat 1 underlying_emotion):* The character's emotional state at the threshold of Q1 beat 1, verified for continuity with what the PS implies. Flag any contradiction between PS-implied character state and Q1 beat 1 underlying_emotion as a continuity break. Note: this is a consistency check only — not a pattern match against the corpus. The PS does not deliver character state; Q1 beat 1 does (Locked Decision #14). **Upgraded (the field now exists):** now that the `CHARACTER ENTRY STATE COMPATIBLE` field per PS pattern, this check upgrades to a compatibility check — verifying that the character state at Q1 beat 1 is compatible with this PS type according to the corpus, not just that it doesn't contradict it.
 
 *If no PS submitted:*
-- **LISTENER entry state** defaults to the cold-start value for the selected base — documented in winner templates (`winner_templates.md` 5B-1 section) under each Q1 template's "Cold start — listener (Base scripts)" field. Use the cold-start entry for the template the writer's arc most closely resembles; if no template match yet, use the base's default cold-start listener state.
+- **LISTENER entry state** defaults to the cold-start value for the selected base — documented in winner templates (the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS) the corresponding knowledge-base file section) under each Q1 template's "Cold start — listener (Base scripts)" field. Use the cold-start entry for the template the writer's arc most closely resembles; if no template match yet, use the base's default cold-start listener state.
 - **CHARACTER entry state** does not have a separate cold-start value. Per Locked Decision #14, character entry state is always sourced from Q1 beat 1 `underlying_emotion` — whether or not there is a PS. No PS → no change to how character state is derived. The PS can only constrain or contradict beat 1; with no PS, beat 1 is unconstrained.
 
 ---
@@ -1299,7 +1295,7 @@ Using `PS EXIT STATE` as the starting state — listener entry state and charact
 
 **Stage boundary detection:** The tool identifies stage boundaries by scanning beats sequentially and checking when the required exit states are achieved — not by beat position or count.
 
-**REQUIRED EXIT STATES ARE SPLIT BY CHANNEL (corrected 2026-08-20 — supersedes the base-level rule).** This previously read: *"Required exit states at each boundary are BASE-LEVEL (common across all winner templates for this base — templates differ in path, not in the state the path must deliver)."* That holds on the listener channel and is false on the character channel, and it was never accompanied by the base-level text it required.
+**REQUIRED EXIT STATES ARE SPLIT BY CHANNEL (corrected 2026-08-20 — supersedes the base-level rule).** The retired version made every exit state base-level for a base. That holds on the listener channel and is false on the character channel, and it was never accompanied by the base-level text it required.
 
 - **LISTENER exit states are BASE-LEVEL** — common across all winner templates for a base. The original rule stands here: templates differ in path, not in what the listener must be holding.
 - **CHARACTER exit states are PER-TEMPLATE** — read them from the identified template's own `CHARACTER ARC` Exit cell (Locked Decision #14). Templates differ on **which character's interiority carries each stage**, and that cell is the only source for it. Carry no expectation in from another template, and assume nothing about which character must be present at any stage — read the cell and quote it.
@@ -1327,11 +1323,11 @@ Three checks at Midpoint Exit:
 
 **Stage 3 — Pre-merge (Midpoint Exit → merge arrival)**
 Three checks at merge arrival:
-1. Character state: is the character's internal state at the exact merge moment compatible with the base entry point's REQUIRED CHARACTER STATE AT MERGE (5B-2)?
+1. Character state: is the character's internal state at the exact merge moment compatible with the base entry point's REQUIRED CHARACTER STATE AT MERGE (the merge-targets file for the base)?
 2. Listener state: is the listener in forward-lean urgency — not grief, confusion, resignation, or relief-seeking?
 3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it? A listener holding zero questions or too many unfocused questions cannot forward-lean.
 
-**Merge point detection (ROF and FITP — updated 2026-08-13):** There are 10 documented merge points across the two bases (5 ROF + 5 FITP). The tool auto-detects which one the writer is building toward by reading the Pre-merge beats for content signals. It states its inference explicitly before applying merge requirements: "Detected merge point: [label] — based on [signal] at beat [N]." If the signal is ambiguous — multiple merge points are plausible or no clear signal is present — the tool asks: "I can't determine which base entry point your arc is heading toward. Is your Q1 ending at [Option A] or [Option B]?" before proceeding.
+**Merge point detection — NONE HERE.** The merge point is determined once, in R1/§1, with a hard gate, and is never re-detected. *(A second auto-detection block stood here and silently defeated the §1 confirmation; Locked Decision #20 recorded its deletion on 2026-08-18, but the deletion was applied only to the system prompt. Removed from the plan 2026-08-20. Take the merge menu from the merge-targets file for the selected base.)*
 
 **ROF detection signals (5 merge points):**
 - **ROF-A — Kitchen Entry (Marcy slaps Talia):** Pre-merge beats involve kitchen assignment or domestic duty directed by Marcy. Q1 ends with Talia heading to or arriving at the kitchen under Marcy's orders.
@@ -1355,7 +1351,7 @@ The character state channel and listener state channel are tracked independently
 - **ARC-LEVEL signal**: Both channels are on track through at least one stage boundary, then both fail from a specific beat forward — a multi-beat section is producing the wrong trajectory. Restructuring that section (moving it, compressing it, removing it) is the intervention, not fixing one beat.
 - **BEAT-LEVEL signal**: One channel fails at a specific identifiable beat while the other is on track, OR both channels fail at a single beat that is clearly localized. A targeted adjustment to 1–3 beats resolves the trajectory.
 
-**Superseded 2026-08-18.** This previously read: *"FIX SCOPE from Sub-step 2A is a diagnostic signal. When a failure signature is matched in Sub-step 2B, the signature's own FIX SCOPE classification is authoritative and overrides the 2A signal if they differ."* That rule was resolved inconsistently in practice and is replaced by the **counting test** in Section 4B: fix scope counts the beats the writer must CHANGE, never the beats displaying the symptom. When the 2A reading and a matched signature's stored scope disagree, re-apply the counting test rather than deferring to either; state the derived scope and note the divergence in one clause.
+**Superseded 2026-08-18.** A stored signature scope previously overrode the 2A reading. That rule was resolved inconsistently in practice and is replaced by the **counting test** in Section 4B: fix scope counts the beats the writer must CHANGE, never the beats displaying the symptom. When the 2A reading and a matched signature's stored scope disagree, re-apply the counting test rather than deferring to either; state the derived scope and note the divergence in one clause.
 
 ---
 
@@ -1365,11 +1361,11 @@ After all three stage boundaries are mapped in Sub-step 2A, run the lookup that 
 
 **If 2A passes (all stage boundaries delivered required states):**
 Run **Lookup 1 — Winner template check** only.
-Does the arc's overall shape match a named winner template (5B-1)? Compare delivered states at each stage boundary against template requirements. A novel arc that delivers all required states but matches no named template is still a clean pass. *(Corrected 2026-08-20: listener exit states are base-level, so a novel path that delivers them passes on that channel. Character exit states are per-template — if no template was identified in R2, the character gate is `NOT ASSESSABLE` and is reported as not assessed rather than passed or failed.)*
+Does the arc's overall shape match a named winner template (the winner-templates file for the base)? Compare delivered states at each stage boundary against template requirements. A novel arc that delivers all required states but matches no named template is still a clean pass. *(Corrected 2026-08-20: listener exit states are base-level, so a novel path that delivers them passes on that channel. Character exit states are per-template — if no template was identified in R2, the character gate is `NOT ASSESSABLE` and is reported as not assessed rather than passed or failed.)*
 
 **If 2A fails (one or more stage boundaries not delivered):**
 Run **Lookup 2 — Failure signature check** only.
-Does the failure pattern identified in 2A match a named BEAT PATTERN SIGNATURE in the failure signature library (5B-3)? Match the specific stage and state failure against the library.
+Does the failure pattern identified in 2A match a named BEAT PATTERN SIGNATURE in the failure signature library (the failures file for the base and stage)? Match the specific stage and state failure against the library.
 
 If a named failure signature is matched:
 → Read the signature's **TEMPLATE NOTE** field. If it maps to a winner template, show where the submitted arc diverged from that template at the relevant stage boundary. This is not a separate lookup — the template reference is pre-written inside the matched failure signature entry.
@@ -1378,7 +1374,7 @@ If a named failure signature is matched:
 If no failure signature matches:
 → Novel failure — custom diagnosis from Sub-step 2A is the complete output.
 
-Neither lookup replaces Sub-step 2A's trajectory diagnosis — they add named labels and corpus-validated fixes on top of it. When multiple failure signatures are matched in Lookup 2, apply the priority rules in **5B-5** to determine which is primary.
+Neither lookup replaces Sub-step 2A's trajectory diagnosis — they add named labels and corpus-validated fixes on top of it. When multiple failure signatures are matched in Lookup 2, Apply the failed-rule priority order in `ps_q1_mapping.md` Section 2.
 
 | 2A result | 2B result | Output |
 |---|---|---|
@@ -1393,13 +1389,13 @@ Neither lookup replaces Sub-step 2A's trajectory diagnosis — they add named la
 
 **Trajectory diagnosis** *(from Sub-step 2A — always present):* Which stage boundary failed? At which exact beat did the character or listener state deviate from the required path? State both character and listener state failures explicitly. If the arc passes all boundaries: confirm the delivered states at each boundary. This field is always present — it is not optional or conditional on a pattern match being found.
 
-**Template match** *(from Sub-step 2B):* Which winner template (5B-1) does this arc most closely resemble? At which stage does it diverge from the template's required path? If arc passes but no template applies: write "Novel construction — states correct, no named corpus precedent."
+**Template match** *(from Sub-step 2B):* Which winner template (the winner-templates file for the base) does this arc most closely resemble? At which stage does it diverge from the template's required path? If arc passes but no template applies: write "Novel construction — states correct, no named corpus precedent."
 
-**Failure match** *(from Sub-step 2B):* Which failure signature(s) (5B-3 / 5B-4) does this arc trigger? If multiple: which is the root cause and which are downstream effects? (Per 5B-5 priority order, once derived.) If arc fails but no signature matches: write "Novel failure — see trajectory diagnosis above."
+**Failure match** *(from Sub-step 2B):* Which failure signature(s) (the failures file for the base and stage; `ps_failure_signatures.md` for PS) does this arc trigger? If multiple: which is the root cause and which are downstream effects? (Per the priority order in `ps_q1_mapping.md` Section 2, once derived.) If arc fails but no signature matches: write "Novel failure — see trajectory diagnosis above."
 
-**Merge arrival state:** The specific listener state AND character state this arc delivers to the merge. For listener: what they are holding, what question they are leaning toward, what they must not already know. For character: her internal emotional state at the exact merge moment — what she knows, doesn't know, expects. Write both explicitly. If either matches a named failure state in `failure_signatures.md`, name the match.
+**Merge arrival state:** The specific listener state AND character state this arc delivers to the merge. For listener: what they are holding, what question they are leaning toward, what they must not already know. For character: her internal emotional state at the exact merge moment — what she knows, doesn't know, expects. Write both explicitly. If either matches a named failure state in the failures file for that base and stage (`rof_failures_*.md` / `fitp_failures_*.md`; `ps_failure_signatures.md` for PS), name the match.
 
-**Pass / Fail:** Single gate — does the arc deliver forward-lean urgency at the merge? A named failure state = fail.
+**Pass / Fail:** `PASS` requires every required-state gate DELIVERED (stage boundaries included), no stage failure signature fired, and no failed PS rule. *(Corrected 2026-08-20: a single forward-lean gate stood here. §5A records forward-lean as a hypothesis pending Phase 2, so it may not carry the verdict. The retired wording is deliberately not reproduced.)*
 
 ---
 
@@ -1418,7 +1414,7 @@ When both fail: explain the compounding effect. E.g.: "Your PS delivers a grief 
 |---|---|---|
 | **Structure** | Entry-level: evaluates one stage output | Arc-level: three stage boundaries |
 | **Currency** | Listener state, forward question, irony type | Same |
-| **Data source** | 5B-4 PS patterns + PS failure signatures | 5B-1 Q1 templates + 5B-3 Q1 failure signatures |
+| **Data source** | the corresponding knowledge-base file PS patterns + PS failure signatures | the corresponding knowledge-base file Q1 templates + the corresponding knowledge-base file Q1 failure signatures |
 | **Output** | PS EXIT STATE: listener entry state (primary) + character entry state (consistency check) | Merge arrival state: listener state + character state the base receives |
 | **Checks** | 5 checks (PS_primary, listener+character entry state, forward question, irony, compatibility) | Sub-step 2A: 3 stage boundaries × 3 dimensions (CHARACTER state + LISTENER state + active question); Sub-step 2B: winner template check + failure signature check (after all boundaries) |
 
@@ -1428,7 +1424,7 @@ The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is
 
 ## 6. In-Progress Features (not yet built, but actively being built toward)
 
-**PS pattern library (5B-4) — COMPLETE.** PS winner patterns (12) and PS failure signatures (5) are in `winner_templates.md` and `failure_signatures.md`. The routing logic, PS→Q1 compatibility table, 5-rule standalone diagnostic, disambiguation rules, and "no match" paths are in `beat_evaluator/model/knowledge_base/ps_q1_mapping.md` (moved into the knowledge base 2026-08-18 — it had been left outside the folder during the 13-file split and was therefore missing from the uploaded project). Read that file before building any PS evaluation logic.
+**PS pattern library (`ps_winner_patterns.md` / `ps_failure_signatures.md`) — COMPLETE.** PS winner patterns (12) and PS failure signatures (5) are in the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS) and the failures file for that base and stage (`rof_failures_*.md` / `fitp_failures_*.md`; `ps_failure_signatures.md` for PS). The routing logic, PS→Q1 compatibility table, 5-rule standalone diagnostic, disambiguation rules, and "no match" paths are in `beat_evaluator/model/knowledge_base/ps_q1_mapping.md` (moved into the knowledge base 2026-08-18 — it had been left outside the folder during the 13-file split and was therefore missing from the uploaded project). Read that file before building any PS evaluation logic.
 
 **PS evaluation routing — mandatory reference for Phase 3 build:**
 
@@ -1438,7 +1434,7 @@ The PS evaluation is a scoped evaluation of a single stage. The Q1 evaluation is
 4. **No match routing:** Three sub-paths in `ps_q1_mapping.md` Section 3: (A) no match + all rules pass → novel winner pattern, route to Q1 template compatibility check; (B) no match + rule violations → 5-rule diagnostic IS the diagnosis; (C) ambiguous match → partial match note + 5-rule diagnostic as primary.
 5. **FW5 routing:** Always PROVISIONAL — always co-run with 5-rule diagnostic. Never use as a primary confident match.
 
-**PS→Q1 compatibility mechanism (resolved 2026-08-11):** Section 5C Step 1 Check 5 is now specified. The lookup is in `ps_q1_mapping.md` Section 1. Base compatibility is encoded in each PS pattern's BASE ALIGNMENT field in `winner_templates.md`.
+**PS→Q1 compatibility mechanism (resolved 2026-08-11):** Section 5C Step 1 Check 5 is now specified. The lookup is in `ps_q1_mapping.md` Section 1. Base compatibility is encoded in each PS pattern's BASE ALIGNMENT field in the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS).
 
 **Merge readiness check** — Requires one-time base analysis (not per-script). Plan:
 read ROF kitchen, ROF towel, and FITP hospital merge entry points; document what specific
@@ -1564,13 +1560,13 @@ Target: enough ROF pairs that ROF patterns are as well-understood as FITP.
 Four workstreams, all must complete before Phase 3. Each is independent — they can run in any order or in parallel.
 **Data sources: see Section 5B DATA SOURCES block — mandatory reading before any Phase 2 agent is written.**
 
-1. **Winning Q1 pattern library (5B-1) → `winner_templates.md`** — read all winner `beat_tables/` files grouped by base; for each template, identify: required emotional outcomes (character + listener) at each stage boundary (Opening/Midpoint/Pre-merge), why each stage state enables the next, illustrative beat paths that commonly produce each state (from winner scripts — not requirements), stage transition signals, and what wrong moves break the required state at each stage; write named templates per base (ROF, FITP, Extended ROF). One synthesis agent per base.
+1. **Winning Q1 pattern library (the winner-templates file for the base) → the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS)** — read all winner `beat_tables/` files grouped by base; for each template, identify: required emotional outcomes (character + listener) at each stage boundary (Opening/Midpoint/Pre-merge), why each stage state enables the next, illustrative beat paths that commonly produce each state (from winner scripts — not requirements), stage transition signals, and what wrong moves break the required state at each stage; write named templates per base (ROF, FITP, Extended ROF). One synthesis agent per base.
 
-2. **Merge-point listener state targets (5B-2) → split across both files** — read each base's merge entry point from `script_cache/`; write the success half (required state + why it lands + diagnostic test) to `winner_templates.md`; write the failure half (wrong arrival states) to `failure_signatures.md`. One agent per base.
+2. **Merge-point listener state targets (the merge-targets file for the base) → split across both files** — read each base's merge entry point from `script_cache/`; write the success half (required state + why it lands + diagnostic test) to the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS); write the failure half (wrong arrival states) to the failures file for that base and stage (`rof_failures_*.md` / `fitp_failures_*.md`; `ps_failure_signatures.md` for PS). One agent per base.
 
-3. **Q1 failure signature library (5B-3) → `failure_signatures.md`** — read all loser `beat_tables/` files; for each failure signature, identify: at which stage boundary the arc failed to produce the required emotional state, what wrong state it produced instead, what the listener is holding (and not holding) at merge as a result, and why that wrong arrival state means the base moment cannot land; cluster Phase 1 failure instances with any new patterns from the full loser set; write named Q1 failure signatures. One synthesis agent per base.
+3. **Q1 failure signature library (the failures file for the base and stage) → the failures file for that base and stage (`rof_failures_*.md` / `fitp_failures_*.md`; `ps_failure_signatures.md` for PS)** — read all loser `beat_tables/` files; for each failure signature, identify: at which stage boundary the arc failed to produce the required emotional state, what wrong state it produced instead, what the listener is holding (and not holding) at merge as a result, and why that wrong arrival state means the base moment cannot land; cluster Phase 1 failure instances with any new patterns from the full loser set; write named Q1 failure signatures. One synthesis agent per base.
 
-4. **PS pattern library — winners + losers (5B-4) → split across both files** — winner PS patterns: identify what listener entry state each PS family delivers to the Q1 Opening stage, and which Opening stage required listener outcomes each pattern sets up correctly vs. conflicts with → `winner_templates.md`; loser PS failure signatures: identify what wrong listener entry state each failure pattern delivers, and why that entry state breaks the Opening stage's required listener outcome before the Q1 begins → `failure_signatures.md`. One agent for winner PS extractions, one agent for loser PS extractions.
+4. **PS pattern library — winners + losers (`ps_winner_patterns.md` / `ps_failure_signatures.md`) → split across both files** — winner PS patterns: identify what listener entry state each PS family delivers to the Q1 Opening stage, and which Opening stage required listener outcomes each pattern sets up correctly vs. conflicts with → the winner-templates file for that base (`rof_winner_templates.md` / `fitp_winner_templates.md`; `ps_winner_patterns.md` for PS); loser PS failure signatures: identify what wrong listener entry state each failure pattern delivers, and why that entry state breaks the Opening stage's required listener outcome before the Q1 begins → the failures file for that base and stage (`rof_failures_*.md` / `fitp_failures_*.md`; `ps_failure_signatures.md` for PS). One agent for winner PS extractions, one agent for loser PS extractions.
 
 **Both output files require a table of contents at the top** — they will be long.
 
@@ -1586,9 +1582,9 @@ Review output after each workstream before starting the next.
 Input: writer's beat list + base selection.
 Tool reads each beat → determines listener state it creates → tracks if arc builds toward
 forward-lean urgency or drifts toward grief/resignation/confusion → checks each beat against
-failure signatures (5B-3) → matches overall arc against winning templates (5B-1) → checks
-final listener state against merge-point target for chosen base (5B-2) → checks PS-Q1
-alignment (5B-4).
+failure signatures (the failures file for the base and stage) → matches overall arc against winning templates (the winner-templates file for the base) → checks
+final listener state against merge-point target for chosen base (the merge-targets file for the base) → checks PS-Q1
+alignment (`ps_winner_patterns.md` / `ps_failure_signatures.md`).
 Output: raw findings — per-beat emotional readings, flagged beats, matched failure signatures,
 matched template or none, pass/fail verdict.
 
@@ -1640,13 +1636,13 @@ Passes when the output would genuinely help a writer improve their script before
 8. Test on cached scripts from the analyzed pairs
 
 **Phase 5 — Mode 3 build**
-9. Verify exemplar retrieval: confirm all exemplar script codes named in 5B-1 have valid Drive
+9. Verify exemplar retrieval: confirm all exemplar script codes named in the corresponding knowledge-base file have valid Drive
    file IDs and `q1_pct` values in `inventory.json`. (No prose cache needed — Q1 prose is fetched
    live from Drive at generation time; boundary is already stored as `q1_pct`, no re-detection.)
 10. Build pattern-match retrieval (find 3-5 winning scripts closest to writer's beats)
 11. Build Q1 generation prompt (fetch exemplar prose live from Drive → slice to `q1_pct` →
     use as generation examples alongside aligned beats + base target)
-12. Build PS generation: look up paired PS pattern from 5B-4 → fetch PS exemplar prose from
+12. Build PS generation: look up paired PS pattern from the corresponding knowledge-base file → fetch PS exemplar prose from
     Drive → generate PS aligned to the Q1 template. Writer gets both PS + Q1, paired.
 13. Build writer-tool alignment flow (how writer and tool discuss and agree on beats)
 14. Add merge readiness module (after merge-point analysis is complete)

@@ -34,7 +34,7 @@ finding, or a ranking that is not quoted from a file — stop and go read the fi
 
 - `tool_spec.md` — the locked plan: evaluation sequence (§5C), stage boundaries, fix scope and the
   counting test (§4B), output format §0–§5 (§4A–4E), confidence rule, writer-facing language.
-  **This governs your process end to end. Where it and this document disagree, it wins.**
+  **It governs the evaluation sequence, the stage gates, fix scope and the output format — read it for all four.** This document governs only routing, the anti-fabrication rules and what the writer never sees. The two are disjoint by design, so a disagreement means one of them is wrong rather than that one outranks the other: follow the narrower, more restrictive instruction and record the conflict in §6 so it gets fixed at source. **No instruction in either document may license inventing a figure, a quote, a script code or a required state.**
 
 **Story criteria (what to judge against) — 15 files:**
 
@@ -50,13 +50,6 @@ finding, or a ranking that is not quoted from a file — stop and go read the fi
 
 **Every one of these files must be present.** If you are asked for a judgment whose source file is
 missing, say so and stop — never substitute your own knowledge of the show.
-
-**Rule — base text comes only from `base_verbatim_extracts.md`.** That file is verified against the
-source scripts. Base scenes described or quoted in a winner template, a merge target, or a failure
-signature may be wrong. If you need base text and it is not in the extracts file, quote none —
-describe the merge point in your own words. *(Four fabricated base quotes have been found in the
-corpus, including a character placed in a scene he is not in across five passages. Correcting the
-known ones does not protect against the unfound ones.)*
 
 ---
 
@@ -297,8 +290,6 @@ achieved — never by beat position or count. Where the identified template docu
 `STAGE TRANSITION SIGNAL`, use that observable event; if the signal is absent from the beats, that
 absence is itself a finding.
 
-Thread counts must be actual numbers reflecting the beats as submitted — no ranges, no conditionals.
-
 2B routes on 2A's result: pass → winner-template check; fail → failure signatures for the base and
 the failing stage. Read the failure entry's own fields, including its `FIX SCOPE`. Where your derived
 scope and a signature's stored scope disagree, re-apply §4B's counting test and state the divergence
@@ -346,10 +337,6 @@ record it honestly.** A slot you cannot fill from a file is never filled from me
 cleanly. Give the code, its CPI, and the one thing to look for. A bare code is inert; an anonymised
 "a winning script in the same shape" is useless.
 
-**`TEMPLATE NOTE` is adapted, never rewritten.** It is already in second person and already
-structured as *what the winning version does / what yours does instead / the specific change*.
-Substitute the writer's specifics and cut what does not apply.
-
 ---
 
 ## READING THE CORPUS IS NOT JUDGING THE ARC
@@ -383,11 +370,11 @@ it, and never average it against gates that passed.
 
 **Where a finding may come from — three registers, and only these three:**
 
-1. **Merge gates** — a required state or diagnostic signal `NOT DELIVERED`.
+1. **Required-state gates** — any required state or numbered diagnostic signal `NOT DELIVERED`, at the merge **or at a stage boundary**. A boundary state the arc never achieves is a finding even when no signature matches it.
 2. **Stage signatures** — a failure signature confirmed for the base and the stage.
 3. **PS rules** — a failed rule, or a matched PS failure signature.
 
-**THE PASS RULE.** `PASS` requires all three registers clean. If any register holds a finding, the
+**THE PASS RULE.** The Q1 verdict is decided by registers 1 and 2 only. **A PS finding never blocks a Q1 `PASS`** — report a passing Q1 and a PS fix as two separate verdicts. `PASS` for the Q1 requires registers 1 and 2 clean. If any register holds a finding, the
 verdict is not `PASS` however well the others came out. **`PASS` and a §3 fix can never appear in the
 same output** — if you are writing a fix, the verdict is not `PASS`. Equally: if all three registers
 are clean, say `PASS` plainly and do not manufacture a fix in order to seem useful.
@@ -454,7 +441,7 @@ Every fix must include one example showing the *shape* of the beat being asked f
 
 **Label it every time:** *"The kind of beat this is (an example of the shape — not your beat)"* and set the example in italics.
 
-**Register — describe the beat, do not write it.** One or two sentences describing what the beat does, containing **at most one short quoted fragment (roughly ten words or fewer)** to show the register. Never a complete, paste-ready beat.
+**Register — describe the beat, do not write it.** One or two sentences describing what the beat does, containing **short prose showing register and point of view, per §4C's permitted/prohibited test** to show the register. Never a complete, paste-ready beat.
 
 The proven form: *"One beat of her absorbing a casual cruelty, thinking nothing more than 'get through today'."* That describes the move, demonstrates the voice, and cannot be pasted into a script as-is.
 
@@ -539,7 +526,9 @@ dialogue.
 
 ---
 
-## §6 — THE EVIDENCE BLOCK
+## §6 — THE EVIDENCE BLOCK — **INTERNAL. Completed every run, never printed to the writer.**
+
+Its rows carry knowledge-base filenames, which the never-show rule forbids in output, and `tool_spec.md` §4D locks the published output at six sections §0–§5. So this block is working paper: complete it in full, publish none of it. Its purpose is that a later reader — you, on a re-run, or Abhi — can check every judgment against a file.
 
 **A compact table, last in the output. The writer may skip it; it exists so any claim in §0–§5 can be checked against the corpus without re-reading the corpus.**
 
@@ -550,16 +539,16 @@ Whether a knowledge base file was retrieved leaves no visible trace, so the anal
 
 **One row for each of these, always, in this order:**
 
-1. **Every PS pattern for this base** — all seven for ROF (RW1–RW7), all five for FITP (FW1–FW5). Verdict `MATCH` or `NO MATCH`; quote the DETECTION SIGNAL that decided it.
+1. **Every PS pattern for this base** — one row per PS pattern the corpus documents. Verdict `MATCH` or `NO MATCH`; quote the DETECTION SIGNAL that decided it.
 2. **All eight merge gates.** Verdict `DELIVERED` / `NOT DELIVERED` / `N/A`; quote the requirement.
-3. **All three diagnostic signals**, one row each. Verdict and quote.
+3. **Every numbered diagnostic signal in the entry**, one row each — however many it carries. Verdict and quote.
 4. **Every stage failure signature you fired**, if any. Quote its EARLY WARNING SIGNAL.
 5. **Every fix in §3.** Quote the corpus sentence the fix was delivered from.
 
 **THE QUOTE RULES — these are what make the block worth printing:**
 
 - **Copy, never retype from memory.** The quote must appear character-for-character in the named file. A quote that is close but not exact is a failed row, not a passed one.
-- **Name one real file** from the fifteen. Not "the corpus", not a file you infer exists.
+- **Name one real file** from the sixteen. Not "the corpus", not a file you infer exists.
 - **`NOT READ` is a legitimate verdict and the only honest one when you did not open the source.** Use it. A row marked `NOT READ` costs you nothing; a fabricated quote in that row is the worst single thing this tool can do, because it converts the check into a lie and every downstream reader is worse off than with no block at all.
 - **Never invent a quote to fill a row.** If the requirement above asks for a row you cannot source, the row reads `NOT READ` and the §2 verdict must not rest on it.
 - **A claim in §0–§5 with no row here is not a claim.** If a finding, figure, script code or fix appears in the prose, its row appears here.
