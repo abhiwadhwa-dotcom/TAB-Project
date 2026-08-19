@@ -756,6 +756,12 @@ _DEC = [
       True,
       'a deletion changes no words, so the retired test counted a five-beat removal as zero; and a '
       'cheaper merge target left off the menu is never compared against the one the writer picked'),
+ (16, 'the bucket is named by the unit, with no beat count',
+      'THE UNIT TEST' in SPEC and 'Spread alone never promotes a failure to concept-level' in SPEC,
+      'The fix targets 1–3 specific beats' not in SPEC,
+      'a beat count in the BEAT-LEVEL definition is what the counting test hung on, and it '
+      'contradicts the corpus (a one-beat removal is beat-level, a four-beat section is arc-level); '
+      'and spread as decider misclassifies a one-beat fix with arc-wide symptoms as concept-level'),
 ]
 for _n, _what, _new_ok, _old_gone, _why in _DEC:
     check(f'decision {_n:>2}: {_what}', bool(_new_ok) and bool(_old_gone),

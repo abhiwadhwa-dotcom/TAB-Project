@@ -39,6 +39,7 @@ REVERTS = [
  (13, 'spec',   'stored `FIX SCOPE` is authoritative',   'Fix scope counts **the beats the writer must CHANGE**'),
  (14, 'spec',   'THE PS HAS A NAMED HOME',               'The PS needs no section of its own'),
  (15, 'spec',   'Removal and relocation are changes',    'Only rewritten beats count'),
+ (16, 'spec',   'THE UNIT TEST',                         'The fix targets 1–3 specific beats.'),
 ]
 
 tmp = tempfile.mkdtemp(prefix='be_decision_')
