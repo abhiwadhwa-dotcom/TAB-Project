@@ -177,11 +177,16 @@ the failure file each carry the discriminator — read both before naming either
 
 ### R3 — Establish required states
 
-**Take the channel split, the per-channel sources, and the `NOT ASSESSABLE` rule from `tool_spec.md`
-§5C, Sub-step 2A.** In outline: listener exit states are base-level; character exit states come from
-R2's template's own `CHARACTER ARC` Exit cell; and where the template is undetermined the character
-gate is `NOT ASSESSABLE` — never a failure, and never graded against a substitute state. Read §5C for
-the governing text and the reason it reads that way.
+**Take the channel split and the per-channel sources from `tool_spec.md` §5C, Sub-step 2A.** In
+outline: listener exit states are base-level; character exit states come from R2's template's own
+`CHARACTER ARC` Exit cell. Read §5C for the governing text and the reason it reads that way.
+
+**Where the template is undetermined:** `NOT ASSESSABLE` annotates the two *intermediate* character
+gates only (Opening Exit, Midpoint Exit). **It is never a route and never a failure, and the
+evaluation still completes** — the Merge Arrival character gate is merge-point-specific and runs
+regardless, as do both listener gates, every diagnostic signal and the handover check. **Treat this as
+the novel-construction case, not a second path:** if the assessable gates deliver, it is a clean PASS
+noted as a construction absent from the corpus, with those two gates reported as not assessed.
 
 **Merge arrival — read these fields by name** from the merge-targets file, at the confirmed merge
 point:
