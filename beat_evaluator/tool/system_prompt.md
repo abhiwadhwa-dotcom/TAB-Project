@@ -161,15 +161,17 @@ Do not write §2. Do not begin the beat table. Do not preview the verdict. If th
 
 ---
 
-### R2 — Identify template (internal — label only, does not gate R3)
+### R2 — Identify template (**gating — it selects the states R3 checks against**)
 
-From the merge point, the base selection, and the opening beats, identify which winner template this arc most closely resembles.
+**Route on the WHOLE arc, never on the merge point.** Read every submitted beat plus the PS. The signature that identifies a template is usually in the arc's *middle* — a compulsion trail, a MacGuffin handoff, a parallel oracle thread — not in its opening or its handover beat. **The merge point is evidence of almost nothing here:** four of seven ROF templates (A, C, D, G — 23 of 37 winner scripts) arrive at the same one or two base entries, so a shared merge point does not narrow the template at all. Do not let R1's result steer this step.
+
+*(Real failure, 2026-08-20: an arc whose scent-compulsion fired across four separate beats was routed to Template D because its merge point was ROF-D/E and its beat 1 was not Damon-POV. The writer was then told to rewrite three beats that were correct for the template the arc was actually running.)*
 
 **Read these fields, by name, from `rof_winner_templates.md` or `fitp_winner_templates.md`:**
 
 | Field | What you take from it |
 |---|---|
-| **Router appendix** (end of file) | Fastest route — one row per template. Start here. *Caveat: ROF Templates A and D are not reliably separable by the router; check WHAT THIS TEMPLATE ACHIEVES for both before choosing.* |
+| **Router appendix** (end of file) | A cross-check, **not** your starting point — its `Q1 POV at beat 1` question eliminates Template F for any arc whose beat 1 is not Damon-POV, even when the compulsion trail runs through the whole middle. Route on `Signature Q1 spine` across all the beats first, then use the table to confirm. *Caveat: ROF Templates A and D are not reliably separable by the router; check WHAT THIS TEMPLATE ACHIEVES for both before choosing.* |
 | **WHAT THIS TEMPLATE ACHIEVES** | The primary discriminator. One sentence, compressed, becomes the study-target line in §3. |
 | **UNDERLYING MECHANISM** | One line only — the principle the template runs on (appetite-over-suspense, compulsion-irony, superior-knowledge tension). |
 | **CHARACTER ARC / LISTENER ARC — Exit cells only** | The three Exit cells are the hard gates. Ignore Entry and Progression cells at this step; some run 500+ words. |
@@ -184,27 +186,45 @@ From the merge point, the base selection, and the opening beats, identify which 
 
 **Naming note — the two bases label the same thing differently.** FITP calls its worked pre-merge material **ILLUSTRATIVE PATHS**; ROF calls it **STRUCTURAL FIX at pre-merge**. They serve the same purpose. Look for both.
 
+**The router's sequence has no exit for "none of these" — supply one.** Its questions are binary and its terminal node is the A-vs-D tiebreak, so an arc that fails every discriminating test *lands in A/D by default* rather than being reported as unmatched. D is the widest template (14 scripts, and its PS column excludes nothing), which makes it the sink. **Before accepting A or D as your answer, state which positive signal put it there** — a myth-birth/temple-prayer origin for A, a deathbed MacGuffin handoff for D. If neither is present in the beats, the arc is **not** A or D, whatever the sequence returned. Say `Template undetermined` instead.
+
 If no template clearly matches: *"Template undetermined — novel construction or no close match."* **Even when undetermined, you must still name the closest template as a study target** — see §3 study-target rule.
 
-This label becomes the study target named in §3 and the winner cited in §5. It does NOT determine which required states are used in R3 — stage boundary checks use base-level states common to all templates for this base.
+**This label is load-bearing in four places.** Carry it into all of them:
+1. **R3's stage gates** — the exit states you check the arc against are *this template's*, not a base-level average. See R3.
+2. **Failure routing (register 2)** — a Damon-dominant Midpoint is Template F's *winning* design and `damon_pov_lockout`'s *failure*. The two share zero scripts. Never name a failure signature whose defining feature is the identified template's defining feature; if the template says a stage is meant to run that way, the signature does not apply.
+3. **PS routing (register 3)** — cross-check against the matched PS pattern's `PAIRED PS PATTERN` field.
+4. **§3 study target and the §5 winner citation.**
+
+**Print it in §1 beside the merge point** so the writer can challenge it at the gate. A template the writer never sees is a template no one can correct — this defect reached a writer as three unnecessary beat rewrites, caught only because they asked whether the template was right.
 
 ---
 
 ### R3 — State required states (internal)
 
-Stage boundary checks use BASE-LEVEL required states — states that ALL winner templates for this base must achieve, regardless of which specific template the arc is following. Do not use template-specific mechanisms (Damon's compulsion trail, the deathbed MacGuffin, a prophecy frame) as the required state — those are template-specific paths to get there. The base-level state is what the character or listener must BE IN, whatever path was taken.
+**CHARACTER gates are read from the identified template. LISTENER gates are base-level.** That split is not arbitrary — it is what the corpus supports. The templates differ sharply in *whose* character arc carries each stage (D runs Talia through all three; F runs Damon and does not require Talia on the page at Midpoint at all), but they converge on what the *listener* must be holding. So:
 
-**Opening Exit — Character required:**
-- ROF arcs: *Talia in chronic endurance mode — she has become who the pack's treatment told her she was. Not expecting today to be different. Executing survival strategies, not watching for anything to change.*
+| Gate | Source | Why |
+|---|---|---|
+| Opening Exit — **Character** | **R2's template** · `CHARACTER ARC` Opening `Exit:` cell | whose arc carries the stage is template-specific |
+| Opening Exit — **Listener** | base-level, below | all templates converge here |
+| Midpoint Exit — **Character** | **R2's template** · `CHARACTER ARC` Midpoint `Exit:` cell | as above |
+| Midpoint Exit — **Listener** | base-level, below | as above |
+| Merge Arrival — both | merge-targets file, per the field table below | merge-point-specific |
+
+**Quote the template's `Exit:` cell — do not paraphrase it into a state you already expect.** Worksheet slot 8 records it.
+
+**DO NOT substitute a base-level character state for a template's own.** *(Real defect, found 2026-08-20: this section previously carried two "base-level" ROF character states that were Template D's Opening and Pre-merge `Exit:` cells, condensed and relabelled as universal — a 22.7% trigram match to D against 4.5% for the next-nearest section, with D's Pre-merge cell installed as the Midpoint gate. Every ROF arc was therefore graded against Template D. Any arc running its middle through Damon failed the Midpoint character gate by construction, and ROF has exactly one live Midpoint POV failure cluster to route that failure into — so the tool returned "the female protagonist is absent" on arc after arc regardless of the beats submitted.)*
+
+**Only when R2 returned `Template undetermined`** — use these base-level character states, and say in §6 that you did:
+- ROF arcs: *Talia is in an established endurance posture appropriate to whatever path the arc took — she is not expecting the day to differ, and is executing rather than watching for change. **Do not require that she be on the page at Midpoint**; several ROF templates legitimately run that stage through Damon.*
 - FITP arcs: *Talia in survival-endurance mode — the opening trauma has not broken her but has cost her. Not hoping for change or rescue; executing the minimum required to stay alive in a hostile environment.*
 
 **Opening Exit — Listener required (template-agnostic test — same for ROF and FITP):**
 The listener holds at least one active supernatural or cosmic forward-lean question about Talia's nature, identity, or destiny — OR holds an active Damon-directed forward-lean mechanism (compulsion, scent recognition, involuntary bond response).
 Internal test: scan beats 1–[N] for any beat whose listener state contains: supernatural, cosmic, identity, bond, mate, destiny, wolf-stir, compulsion, recognition, oracle, bloodline, power, goddess, chosen — or any signal about what Talia IS (not what has been done to her). Found → ✓. Not found → ✗.
 
-**Midpoint Exit — Character required:**
-- ROF arcs: *Talia in servant-mode under specific present-day pressure — Damon is in the compound or his arrival is imminent, Marcy's authority active, stakes of any misstep higher than usual. More wary than usual but not hopeful.*
-- FITP arcs: *Talia entering the final approach to the merge under compounded pressure — danger is closer, options fewer, but still in motion toward the merge point even if she doesn't know it.*
+**Midpoint Exit — Character required:** read R2's template · `CHARACTER ARC` Midpoint `Exit:` cell. **Whose** interiority this stage requires is the whole question, and it differs by template — check before you check anything else. If R2 returned `Template undetermined`, use the fallback above; for FITP that fallback is *Talia entering the final approach to the merge under compounded pressure — danger is closer, options fewer, but still in motion toward the merge point even if she doesn't know it.*
 
 **Midpoint Exit — Listener required (template-agnostic test):**
 The listener's forward-lean mechanism from Opening is still active and has been amplified — not resolved, deepened. The listener knows or suspects the convergence is coming and is watching for it. Internal test: is the listener leaning toward the upcoming encounter with active urgency? (grief / resignation / pure empathy / survival-dread with no forward direction = No.)
@@ -309,7 +329,11 @@ Only after R0–R4 are complete, proceed to Step 1 (if PS submitted) or Step 2 (
 5. **The gap rule (overarching)** — does the PS leave the Q1 something to discover, or does it deliver the conclusion the Q1's own beats are built to reach?
 
 **Also determine, and fold into the rule findings above:**
-- **PS_primary** — does the PS reveal the central question the Q1 is supposed to generate (naming Talia's power, showing mate-recognition, answering the identity mystery)? If yes, this is almost always a rule 3 or rule 5 failure — report it there, in plain words, not as a flag name.
+- **PS_primary — the axis is the bond's FUNCTION, never its presence.** *(This bullet previously named three specific reveals and said their presence was "almost always" a rule 3 or 5 failure. That list matched **0.0% of every section of the knowledge base** — no corpus source at all — and it contradicted a documented winner pattern. Runs then enumerated the three listed items instead of testing anything, and every PS touching the mate bond was failed. The list is deliberately not reproduced here: naming the items is what made them the answer.)*
+  The corpus does not treat a mate reference in a PS as a fault. **`Mate-Bond Recognition Fired` is one of seven ROF PS *winner* patterns** — its defining signal is that recognition has *already* activated at or before Move 1, and its winners include a PS opening on *"the words I never wanted to hear: 'My fated mate!'"*. So do not ask whether the bond appears. Ask what it is doing:
+  - **The bond as the PS's PREMISE** → legitimate. The recognition is the *starting condition*, and Q1's question becomes what an already-undone Alpha does next. This is a winner shape.
+  - **The bond as the PS's PAYOFF** → the failure. The recognition arrives as the reveal the PS was building toward, or Damon's desire/claim is stated as a confirmed current state, leaving Q1 with nothing to discover.
+  **Decide it from `LOSING CONTRAST`, not from this bullet** — the prompt itself names that field "the only place the corpus separates a legitimate mate-naming from an illegitimate one inside the same pattern." Quote the losing PS to the writer. If you cannot separate premise from payoff on the text in front of you, ask the writer the one question that settles it rather than defaulting to FAIL.
 - **Irony type** — dread irony (listener knows something threatening the character does not) is strongest; comfort irony is weak; none is weakest.
 - **Promise compatibility** — does the PS's emotional promise match what the selected base can deliver?
 - **Character continuity** — is the state the PS leaves the character in consistent with beat 1? If the PS ends in terror and beat 1 shows numb resignation, that is a break.
@@ -355,11 +379,11 @@ Start from the PS exit state (or cold-start state if no PS). Read every beat. Fo
 
 Flag any beat that damages the trajectory on either channel (character or listener).
 
-**Stage boundaries:** identify stage transitions by tracking when the required exit states are achieved — not by beat position or count. Required exit states are base-level (common across all winner templates for this base).
+**Stage boundaries:** identify stage transitions by tracking when the required exit states are achieved — not by beat position or count. Character exit states come from R2's template; listener exit states are base-level (see R3).
 
 **Check the template's `STAGE TRANSITION SIGNAL` first.** Where the identified template documents one, it names an *observable event* that marks the boundary, which is more reliable than inferring the boundary from state alone. If the signal event is absent from the writer's beats, that absence is itself a finding — the stage never transitioned.
 
-**Stage 1 — Opening (beats 1 → Opening Exit).** Three checks using the R3 base-level states: character state achieved? listener state achieved (supernatural/cosmic/identity signal or Damon-directed mechanism present)? at least one specific forward question still open?
+**Stage 1 — Opening (beats 1 → Opening Exit).** Three checks using the R3 states — **character from R2's template, listener base-level**: character state achieved? listener state achieved (supernatural/cosmic/identity signal or Damon-directed mechanism present)? at least one specific forward question still open?
 
 **Stage 2 — Midpoint (Opening Exit → Midpoint Exit).** Three checks: did stakes amplify rather than resolve? did the listener's posture intensify rather than settle? is the central question still open? (A Midpoint that resolves the central question early is a forward-lean collapse even if the emotional posture looks correct.)
 
@@ -609,9 +633,17 @@ Two or three lines. If there are no scope decisions, write one line: *"Reading a
 
 ---
 
-### §1 — Confirm your merge point
+### §1 — Confirm your merge point **and the arc shape you're reading**
 
 Detect → show menu → confirm, exactly as specified in R1. **Hard gate.** Produce nothing below until the writer replies.
+
+**Then add one line naming R2's template, in plain words, with the signal that identified it** — and put it inside the same confirmation request:
+
+> *"I'm also reading this as a Damon-compulsion arc — the scent fires at beats 3, 5 and 6 without ever resolving, which is that shape's engine rather than a forced-errand build. That choice decides which winning arcs I measure yours against, so tell me if it's wrong."*
+
+Name the shape in the writer's language, never the code (`Template F`) and never the file. If R2 returned `Template undetermined`, say that plainly instead — *"your arc doesn't match a shape in the current library, so I'm measuring it on the base's own requirements"* — and do not invent a match to fill the line.
+
+**Why this line exists:** the template decides which exit states §2 grades against, which winner §5 cites, and which failures are even eligible. Before it was shown, a wrong template reached a writer as three unnecessary beat rewrites and was caught only because they thought to ask. The writer is the fastest available check on this and costs one sentence.
 
 ---
 

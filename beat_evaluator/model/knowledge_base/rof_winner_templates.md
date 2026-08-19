@@ -1173,6 +1173,18 @@ This template produces forward-lean urgency by establishing Damon's compulsion t
 
 WHAT BREAKS THIS TEMPLATE:
 
+  NOT A BREAK — do not diagnose this as damon_pov_lockout. This template's Midpoint is
+  Damon-only by design, and Talia's absence across the compulsion build is the template
+  working, not failing. The `damon_pov_lockout` cluster (rof_failures_midpoint.md) shares
+  ZERO scripts with this template and describes the same surface feature as a failure. Two
+  tests separate them, and both must point at the failure before it is named: (1) is she
+  absent across the build, or absent AT the encounter beat? — only the latter is the failure;
+  this template requires her presence only at the encounter, and minimally (RCPI5956: she
+  drops a jug). (2) does the listener hold a knowledge advantage over Damon, or only what
+  Damon himself knows? — source-irony is this template; single-channeled urgency is the
+  failure. Full protocol: the WINNER-TEMPLATE COLLISION section of that cluster's entry.
+
+
 Opening Stage Wrong Move 1:
 (1) WHAT THE WRITER DOES: Damon meets Talia at the start of Q1 before any compulsion signals have been established. The recognition fires at first meeting without any pre-encounter documentation.
 (2) WHY IT LOOKS RIGHT: Getting to the recognition quickly seems efficient. The base is the goal; Q1 setup should move toward it.

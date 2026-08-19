@@ -566,6 +566,21 @@ RCPI6608 executes the Opening correctly and then fails at the Midpoint transitio
 
 ---
 
+## WINNER-TEMPLATE COLLISION — read this BEFORE routing an arc here
+
+**`damon_pov_lockout` and ROF Template F describe the same surface feature and disagree about it.** Template F ("Damon-Compulsion / Dream-Scent Recognition Arc") states plainly: *"Damon is the Q1 protagonist. Compulsion is the whole arc."* This cluster's failure is *"male protagonist interiority dominates throughout."* The two share **zero scripts** — Template F: RCPI5956, 6370, 6088, 6975, 6390, 3294 · this cluster: RCPI6372, 6373, 6087, 6630, 6608 — so "the arc runs through Damon" cannot by itself route to either. Before naming this cluster on a Damon-dominant arc, run both tests. **Both must point here.**
+
+**Test 1 — Where is the female protagonist absent: across the build, or at the encounter beat?**
+Template F *permits* her absence during the compulsion build; that is the template working as designed. Its Midpoint exits are Damon-only by construction, and it requires her presence only at the encounter itself — RCPI5956's version is minimal but real (she drops a jug and sinks to her knees). This cluster's own WHERE IT BREAKS names the failure as *"the first encounter beat"*, not the beats leading to it. So: absent through the build but registering something at the encounter → **Template F, no finding.** Absent *at the encounter beat* → this cluster.
+
+**Test 2 — Does the listener know more than Damon, or exactly what Damon knows?**
+This is the sharper test and it is decidable from a beat summary. Template F runs on source-irony: the listener holds a knowledge advantage over Damon — they know what his compulsion is aimed at while he does not, and F's Midpoint exit explicitly withholds from him *"any actionable information about Talia."* In this cluster the listener's urgency is *"single-channeled"* — they track one character's drive and arrive at the merge *"already knowing what Damon knows,"* with no advantage over him. So: listener holds a knowledge advantage over Damon → **Template F.** Listener holds only Damon's own knowledge → this cluster.
+
+**If the two tests disagree, do not route here.** Report the arc as Template F with the encounter beat flagged as the single finding, which is the narrower and more actionable diagnosis. Precedent, 2026-08-20: an arc with a four-beat scent-compulsion trail was routed to this cluster and its Midpoint beats were diagnosed as broken; they were correct for Template F, and only the encounter beat needed work. The writer was told to rewrite three working beats.
+
+---
+
+
 ## RELATED FAILURES
 
 > **⚠️ comfort_irony is DISPROVEN ON ROF — 2026-08-18. Do not route to it.**

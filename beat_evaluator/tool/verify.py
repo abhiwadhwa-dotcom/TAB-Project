@@ -482,6 +482,101 @@ check('no-match rules are base-agnostic',
       'base-agnostic and apply identically to ROF and FITP' in P,
       'ROF may be treated as lacking rules it has always had')
 
+# ---------------------------------------------- TEMPLATE ROUTING / CONTAMINATION
+# Added 2026-08-20. Root cause: the prompt carried Template D's Opening and Pre-merge
+# CHARACTER ARC `Exit:` cells, condensed and relabelled "base-level", so every ROF arc was
+# graded against Template D. Symptom: the same finding on every arc regardless of beats.
+# This detector is mutation-tested: it FIRES on the pre-fix prompt and is silent after.
+
+import re as _re
+_SW = set('the a an and or of to in is are was were be been that this it its as at for with '
+          'on by from not no if any all each their her his she he they them what which when how '
+          'do does did must may can could should would has have had one two more than then so '
+          'but only own into onto very just also both same other such per via you your never '
+          'always'.split())
+def _grams(t, n=3):
+    t = _re.sub(r"[^a-z0-9 ]", ' ', t.lower())
+    w = [x for x in t.split() if x not in _SW and len(x) > 2]
+    return {' '.join(w[i:i+n]) for i in range(len(w)-n+1)}
+
+# per-template corpus of `Exit:` cells ONLY — whole-block comparison dilutes the signal to
+# nothing (the first version of this check scored 2.5% on known contamination and stayed silent)
+_tex = {}
+for _fn in ('rof_winner_templates.md', 'fitp_winner_templates.md'):
+    _L = open(os.path.join(KB, _fn)).read().split('\n')
+    _c = [(i, _L[i].strip()) for i in range(len(_L))
+          if _re.match(r'^Template\s+[A-Z]\s+—', _L[i]) or _re.match(r'^##\s+FITP-[TV]\d', _L[i])]
+    _c.append((len(_L), None))
+    for _k in range(len(_c)-1):
+        _blk = _L[_c[_k][0]:_c[_k+1][0]]
+        _tex[_c[_k][1][:40]] = '\n'.join(x for x in _blk if 'Exit:' in x)
+
+_m = _re.search(r'### R3 — State required states.*?(?=\n### R4)', P, _re.S)
+_r3 = _m.group(0) if _m else ''
+check('R3 section located', bool(_r3), 'cannot audit required states')
+
+# candidate criterion strings: italic state spans + "ROF/FITP arcs:" bullets
+_crit = []
+for _it in _re.findall(r'\*([^*\n]{60,})\*', _r3):
+    if _re.search(r'\b(Talia|listener|Damon)\b', _it) and not _it.lstrip().startswith('(Real'):
+        _crit.append(_it)
+for _ln in _r3.split('\n'):
+    _b = _re.match(r'^\s*[-*]\s+(?:ROF|FITP) arcs?:\s*(.+)$', _ln)
+    if _b and len(_b.group(1)) > 60:
+        _crit.append(_b.group(1))
+_crit = list(dict.fromkeys(_crit))
+
+# FIRE when one criterion matches exactly ONE template's Exit cells: >=10% overlap and >=2x
+# the runner-up. A unique match to a single template is the signal; the ratio carries it.
+_bad = []
+for _c in _crit:
+    _g = _grams(_c)
+    if len(_g) < 5: continue
+    _sc = sorted(((len(_g & _grams(t))/len(_g), lab) for lab, t in _tex.items()), reverse=True)
+    _top, _lab = _sc[0]; _second = _sc[1][0] if len(_sc) > 1 else 0
+    if _top >= 0.10 and _top >= 2.0 * max(_second, 0.001):
+        _bad.append(f'"{_c[:44]}..." -> {_lab} {_top*100:.0f}% (next {_second*100:.0f}%)')
+check('no R3 criterion is one template\'s Exit cell (contamination detector)',
+      not _bad,
+      ' | '.join(_bad) if _bad else 'a template Exit cell relabelled as a base-level state')
+
+check('character gates route to the identified template',
+      'CHARACTER ARC` Opening `Exit:' in P and 'CHARACTER ARC` Midpoint `Exit:' in P,
+      'stage gates do not read the template, so every arc is graded identically')
+
+check('R2 is gating, not label-only',
+      'does not gate R3' not in P and 'R2 — Identify template (**gating' in P,
+      'the template is demoted to a decoration and cannot differentiate the analysis')
+
+check('template routed on whole arc, not merge point',
+      'Route on the WHOLE arc, never on the merge point' in P,
+      'merge point cannot discriminate: 4 of 7 ROF templates share one base entry')
+
+check('router has an explicit no-match exit',
+      'state which positive signal put it there' in P,
+      'the router tree funnels unmatched arcs into the A/D sink by default')
+
+check('template is shown to the writer in §1',
+      _re.search(r'### §1 —.*arc shape', P) is not None,
+      'a wrong template is invisible to the only person who can catch it')
+
+check('winner-template vs failure-signature collision rule present',
+      'Never name a failure signature whose defining feature is the identified' in P,
+      'Damon-dominant Midpoint is Template F winning AND damon_pov_lockout failing')
+
+# PS_primary: the invented list had 0% corpus provenance and contradicted a winner pattern
+check('PS_primary invented content-list removed',
+      'naming Talia\'s power, showing mate-recognition, answering the identity mystery' not in P,
+      'a 0%-provenance list of three items became the finding on every PS')
+
+check('PS_primary tests function not presence',
+      'the bond\'s FUNCTION, never its presence' in P and 'PREMISE' in P and 'PAYOFF' in P,
+      'any PS mentioning the bond is failed, contradicting the Mate-Bond Recognition Fired winner')
+
+check('Mate-Bond Recognition Fired named as a winner in the prompt',
+      'Mate-Bond Recognition Fired' in P,
+      'the prompt must state that a fired bond in a PS can be a winner')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
