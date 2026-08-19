@@ -685,6 +685,58 @@ for _label, _txt in (('prompt', P), ('spec', SPEC)):
         _h = re.findall(_pat, _txt)
         check(f'{_label}: {_name}', not _h, f'{list(dict.fromkeys(_h))[:3]} — {_why}')
 
+
+# ---------------------------------------------- THE TWELVE DECISIONS (2026-08-20)
+# One guard per decision Abhi approved. Without these, a reconciled rule can be reverted
+# or drift and the suite still reports green — an audit found only 4 of 12 were guarded.
+# Each asserts the NEW state and, where a revert has a signature, that the OLD text is gone.
+
+_DEC = [
+ (1,  'fix format is five parts, not four',
+      'The five parts (reconciled 2026-08-20' in SPEC, 'The four parts' not in SPEC,
+      'four-part and five-part fix formats both stood in the spec'),
+ (2,  'trajectory blocks are internal, not published',
+      'INTERNAL, derived not published' in SPEC, 'always first — shown before' not in SPEC,
+      'six always-present verdict fields had no section to appear in'),
+ (3,  'no phantom Problem column in the beat table',
+      'the fix number only, never a sentence' in SPEC, 'Column 4 (Problem)' not in SPEC,
+      'the prose described the retired six-column layout'),
+ (4,  'thread count has its own column',
+      "own **Open questions** column" in SPEC, 'annotation\ninside the Listener state column' not in SPEC,
+      'the count was specified in two places at once'),
+ (5,  'the evidence block is internal, never published',
+      'never printed to the writer' in P, True,
+      'a published §6 breaks both the six-section lock and the never-show-filenames rule'),
+ (6,  'the verdict rests on gates and signatures, not forward-lean',
+      'decided by registers 1 and 2 only' in P and 'stage boundar' in P,
+      'Single gate — does the arc deliver forward-lean' not in SPEC,
+      'an unvalidated hypothesis carried the verdict, and boundary failures with no signature escaped'),
+ (7,  'a PS failure never blocks a Q1 PASS',
+      'never blocks a Q1 `PASS`' in SPEC and 'never blocks a Q1 `PASS`' in P, True,
+      'sound Q1 + broken PS is the common case and the two documents gave opposite verdicts'),
+ (8,  'no assembled CPI band is required anywhere',
+      'never an assembled range' in SPEC, 'CPI band' not in SPEC,
+      'the spec mandated the band the CPI rule forbids'),
+ (9,  'the exemplar test is content, not length',
+      'never a length test' in SPEC, 'ten words or fewer' not in P,
+      'a word cap permits the form writers called unusable (10 words) and bans the one they '
+      'called actionable (15) — length selects against usefulness'),
+ (10, 'a study target is named on every failing arc',
+      'name one on every failing arc' in SPEC, 'resolves R4' not in SPEC,
+      'scope was unstated and the orphaned R4 reference pointed at the wrong step'),
+ (11, 'irony is read from the pattern, not ranked here',
+      "`PS EXIT STATE` and `LOSING\nCONTRAST` fields" in SPEC or 'Read the irony frame' in SPEC,
+      'Dread irony:' not in SPEC,
+      'CLAUDE.md records lever C as SUGGESTIVE but CONFOUNDED; the rulebook stated it as settled'),
+ (12, 'the merge point is detected in exactly one place',
+      'Merge point detection — NONE HERE' in SPEC, 'tool auto-detects which one' not in SPEC,
+      'a second detection block silently defeated the §1 hard gate — LD #20 recorded a deletion '
+      'that had only been applied to the prompt'),
+]
+for _n, _what, _new_ok, _old_gone, _why in _DEC:
+    check(f'decision {_n:>2}: {_what}', bool(_new_ok) and bool(_old_gone),
+          ('new rule missing' if not _new_ok else 'retired text still present') + f' — {_why}')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
