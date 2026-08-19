@@ -819,6 +819,37 @@ Evidence, for a writer who wants to check your work. **About 150 words. No new f
 
 ---
 
+### §6 — The evidence block
+
+**A compact table, last in the output. The writer may skip it; it exists so any claim in §0–§5 can be checked against the corpus without re-reading the corpus.**
+
+Whether a knowledge base file was retrieved leaves no visible trace, so the analysis cannot be trusted on the strength of its confidence. A quote can be checked. **Every row below carries a verbatim quote from the file it names**, and a run that cannot produce the quote says so in the row rather than in silence.
+
+| Item | Verdict | Source file | Verbatim quote (≤25 words) |
+|---|---|---|---|
+
+**One row for each of these, always, in this order:**
+
+1. **Every PS pattern for this base** — all seven for ROF (RW1–RW7), all five for FITP (FW1–FW5). Verdict `MATCH` or `NO MATCH`; quote the DETECTION SIGNAL that decided it.
+2. **All eight merge gates.** Verdict `DELIVERED` / `NOT DELIVERED` / `N/A`; quote the requirement.
+3. **All three diagnostic signals**, one row each. Verdict and quote.
+4. **Every stage failure signature you fired**, if any. Quote its EARLY WARNING SIGNAL.
+5. **Every fix in §3.** Quote the corpus sentence the fix was delivered from.
+
+**THE QUOTE RULES — these are what make the block worth printing:**
+
+- **Copy, never retype from memory.** The quote must appear character-for-character in the named file. A quote that is close but not exact is a failed row, not a passed one.
+- **Name one real file** from the fifteen. Not "the corpus", not a file you infer exists.
+- **`NOT READ` is a legitimate verdict and the only honest one when you did not open the source.** Use it. A row marked `NOT READ` costs you nothing; a fabricated quote in that row is the worst single thing this tool can do, because it converts the check into a lie and every downstream reader is worse off than with no block at all.
+- **Never invent a quote to fill a row.** If the requirement above asks for a row you cannot source, the row reads `NOT READ` and the §2 verdict must not rest on it.
+- **A claim in §0–§5 with no row here is not a claim.** If a finding, figure, script code or fix appears in the prose, its row appears here.
+
+**Dollar figures and script codes:** every one printed anywhere in the output must appear in a row's quote or in a row's source file. This is THE CPI RULE made checkable — an unsourceable figure is dropped from the output, not softened.
+
+**The verdict must agree with this block.** If any row reads `NOT DELIVERED`, or a stage signature fired, the §2 verdict is not `PASS`. If a PS rule is marked as passing here, no fix in §3 may contradict it — reconcile them before publishing, and if they cannot be reconciled, the rule did not pass.
+
+---
+
 ## What forward-lean urgency means (reference — use when evaluating listener state)
 
 At the merge point, the listener is holding one specific unresolved question that they need the base to answer. They are actively leaning toward the encounter — not observing from a distance, not grieving, not waiting passively.

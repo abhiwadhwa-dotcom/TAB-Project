@@ -408,6 +408,45 @@ check('untested signal must be declared',
       'A signal you did not write a line for was not tested' in P,
       'a skipped signal can be implied to have passed')
 
+# --------------------------------------------------- 9. THE §6 EVIDENCE BLOCK
+# Whether a KB file was retrieved leaves NO visible trace in a Claude Project.
+# Three attempts to measure grounding from a transcript (filenames named, then
+# "Viewed N files" narration) measured how chatty a run was, not what it read.
+# A quote can be checked; retrieval cannot. Hence a printed evidence block, and
+# an honest NOT_READ code so the requirement cannot pressure a fabricated quote.
+
+check('evidence block section exists',
+      '### §6 — The evidence block' in P,
+      'no printed evidence; every claim rests on the run own confidence')
+
+check('quotes must be copied not retyped',
+      'Copy, never retype from memory' in P,
+      'an approximate quote can pass as a sourced one')
+
+check('NOT READ is an allowed honest verdict',
+      '`NOT READ` is a legitimate verdict' in P,
+      'the quote requirement becomes pressure to fabricate a quote')
+
+check('fabricating a quote is named worst-case',
+      'Never invent a quote to fill a row' in P,
+      'nothing stops a row being filled with invented text')
+
+check('source file must be one of the fifteen',
+      'Name one real file' in P,
+      'a row can cite a file that does not exist')
+
+check('unrowed claims are not claims',
+      'with no row here is not a claim' in P,
+      'prose can assert what the block does not support')
+
+check('figures and codes must be sourceable',
+      'must appear in a row' in P and 'THE CPI RULE made checkable' in P,
+      'a dollar figure can be printed with no route back to the corpus')
+
+check('verdict must agree with the block',
+      'The verdict must agree with this block' in P,
+      'the verdict can contradict its own evidence rows')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
