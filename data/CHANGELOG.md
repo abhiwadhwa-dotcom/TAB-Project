@@ -5,6 +5,80 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-08-19 — session 14] — Beat Evaluator: gate verdicts, three finding registers, no-match routes, and the first harness that reads a RUN'S OUTPUT**
+
+Beat Evaluator session. Six commits. No pair analysis, no extraction. Two live runs of the tool were read and checked against the corpus, and **three of my own diagnoses were retracted during the session** — each one caught by Abhi, none by me. **Mandatory close checks clean: git tree clean, beat tables 128/128 matched, inventory statuses consistent.**
+
+---
+
+**PART 1 — STALE DOC CLEARANCE** (`3afeea2`)
+
+- `rof_merge_targets.md`: removed an orphaned `PS PATTERN LIBRARY` heading + 12-entry ToC at the file tail with **zero content beneath it** (content lives in `ps_winner_patterns.md`). A ToC promising 12 entries above an empty section is a silent zero-content read. Also removed a pre-split note claiming sections belong in `winner_templates.md` — a file not in the uploaded KB set. `fitp_merge_targets.md` carries no such note; the two now match.
+- `PENDING_WORK.md`: four stale entries corrected. The KB-count item said "project has 13, folder has 14"; folder holds 15. The `system_prompt.md` item said "five sessions behind"; the live run proved the previous version had landed. **KNOWN_ISSUES and the three unswept files were still listed as open work, contradicting last session's decision to abandon them** — moved to a CLOSED section with the reason, so a future session does not reopen them.
+
+---
+
+**PART 2 — THE GATE VERDICTS, AND A DESIGN ERROR IN THEM**
+
+**Root cause found by reading the worksheet's own completion rule:** *"A slot is complete when it holds either extracted content or one of the four absence codes."* All 25 slots ask the tool to QUOTE what the corpus requires. **Not one asks whether the writer's arc delivers it.** The worksheet proved the tool READ the corpus and proved nothing about it JUDGING the script — so the diagnosis formed alongside the corpus content rather than out of it. Same gap `61a1153` closed on the fix side, still open on the verdict side.
+
+`2e868b0` added THE GATE VERDICTS: 8 gates, each taking requirement (quoted) + `DELIVERED`/`NOT DELIVERED` + the deciding beat. `no beat` defined as a failure, not a gap. Diagnostic test answered one signal at a time; an unconditional-fail clause settles the verdict alone.
+
+**Then the second live run broke it** (`1966b7e`). The rule declared the merge gates *"the complete set of findings. There is no other source."* But all eight test one thing — arrival AT THE DOOR. The corpus also documents stage failure signatures and PS rules, and no merge gate can see either. The run passed every gate, found a confirmed Opening-stage signature, and **published `PASS` alongside a Rebuild** — because under that rule the finding was not allowed to exist. Separately, it ran the five PS rules as PRIMARY, found a Rule 1 failure, called it "a genuine miss", and the writer-facing grid showed the PS as a **tick**. Third instance of a finding stated in reasoning and lost before output.
+
+Replaced with **THE THREE FINDING REGISTERS** — merge gates · stage failure signatures · PS rules. A finding may come from any of the three and nothing outside them. Register 3's precedence taken verbatim from `ps_q1_mapping.md`. Added: a finding may never be marked as clean in a grid; a pre-publish walk of all three registers; and **THE PASS RULE** — `PASS` requires all three clean, and `PASS` plus a fix may never co-occur.
+
+---
+
+**PART 3 — THE NO-MATCH ROUTES** (`74e8563`)
+
+Established while answering whether ROF needs a residual PS cluster. **It does not, and the reason matters: the no-match rules were never base-specific.** `ps_q1_mapping.md` Section 3 covers all 12 clusters for both bases. ROF has always had them; the prompt carried the routing decisions and dropped most of the prescribed OUTPUTS.
+
+- **Sub-path A** — prompt had the interpretation, none of the five output steps. Step 5 is *"flag this PS as a potential new pattern for future corpus expansion"* — the corpus-growth mechanism proposed earlier in the session as new work. **It already existed and was never carried through.**
+- **Sub-path B** — had the routing and the force-match ban, but not the corpus's PRIORITY ORDER for multiple failed rules.
+- **Sub-path C (partial match)** — **entirely absent, zero mentions.** This is the case three runs of one identical PS actually hit, and the reason they produced three different labels.
+
+Now Routes 1/2/3 with prescribed steps, declaration sentences, the failed-rule priority order, the candidate-new-pattern log routed into §6, and a requirement to declare which route was taken. Stated in-prompt that these rules are base-agnostic, so a future session does not re-derive the wrong conclusion.
+
+**No RW8 was invented.** All 59 ROF PS scripts fit one of seven clusters; the 6 extracted-but-unclustered scripts are `mating_ball` (5) and `extended_rof` (1) — out of scope, not ROF leftovers. An RW8 would have had **zero members**, which the standing prohibition forbids.
+
+---
+
+**PART 4 — §6 EVIDENCE BLOCK + `check_output.py`** (`a8acb76`, `78ed77f`)
+
+**A retracted diagnosis.** I claimed runs were answering from the prompt rather than the corpus, evidenced first by how many KB filenames a run mentioned (1/15, 1/15, 8/15) and then by "Viewed N files" narration (0, 2, 20). **Abhi pointed out that a Claude Project retrieves knowledge files with no visible trace** — both metrics measured how chatty a run was about its own process. The hypothesis is unfalsifiable from a transcript. **I was one step from cutting ~800 prompt lines on the strength of it; that change is cancelled, not deferred.**
+
+What replaced it: retrieval cannot be observed, but a quote can be checked. **§6 evidence block** — one row per PS pattern, gate, signal, fired signature and fix, each with verdict + source file + a ≤25-word verbatim quote. **`NOT READ` is an explicit blameless verdict** — without it the quote rule becomes pressure to invent quotes, which is worse than no block.
+
+**`check_output.py`** — first harness that reads a run's output rather than the prompt. Verifies quotes character-for-character against the named file, every figure and code against the corpus, row completeness, PASS/fix contradictions, and corpus text attributed to the writer. **Five defects in the checker itself, all caught by its own selftest or real data, none by reasoning** — including a slice edit keyed on `return r` that matched `return rows` in another function and silently duplicated `check()`, so the second definition shadowed the first.
+
+**`mutation_test.py`** — checks that verify.py's checks can fail. Reads verify.py's source with `ast`, breaks each rule in a throwaway copy, confirms the matching check flips to FAIL. Self-maintaining. Built because the gate-verdict invariant check **looked correct and had no teeth** — its marker string also appeared in cross-references, so deleting the whole section it guarded did not trip it. Found by this method and by nothing else.
+
+---
+
+**HARNESS STATE:** `verify.py` 50 → **88**. `mutation_test.py` **62/62 derivable checks have teeth**. `check_output.py` **11/11 selftest**, including the real 2026-08-18 attribution defect as a must-catch and four observed false positives as must-not-flag regressions.
+
+**REPRODUCIBILITY FIXTURE:** `beat_evaluator/tool/test_inputs/rof_13beat_dream_prophecy.md` — the 13-beat ROF submission both runs used, saved so runs are byte-identical.
+
+---
+
+**WHAT THE TWO LIVE RUNS ESTABLISHED (verified with `check_output.py`, not by reading)**
+
+- **The fabrication class is gone.** Runs 2 and 3 invented no dollar figures, no script codes, and attributed no corpus text to the writer. Run 1's $9.40–$12.37 band was constructed — `RCPI2201` is stated as `$8.26` in `rof_failures_midpoint.md`.
+- **Three people, one prompt, three different PS labels** — matched-and-failing, nothing-matched, partial-match. Not disagreement about substance: all three said FAIL, all three found the PS opens from outside, all three agreed the merge is ROF-D/E. **The route was decided silently each time.**
+- **Memory contamination varies per person** (9 / 14 / 1 references). One run cited a "grand hall" absent from the submission. Runs after the first are primed.
+- **A gap-rule split I mis-reported as one document self-contradicting** was three people disagreeing — Abhi PASS, Arshita FAIL, Suryansh FAIL. Rules 3 and 5 test different subjects and can legitimately split. **No prompt change made**, on Abhi's instruction that his reading of an output is not evidence and the corpus rules are the authority.
+
+---
+
+**STANDING LESSON — measurement before conclusion.** Three measurements this session were wrong and each was caught by Abhi: a case-sensitive grep for `Gate` that missed lowercase, a regex alternation that matched bare `register`, and two grounding metrics that could not see retrieval. Every one looked reasonable. **The corrective is not care — it is a control case run before the finding is reported.** `check_output.py` exists so the next disagreement is settled by running a script.
+
+---
+
+**NEXT SESSION OPENS WITH:** paste `system_prompt.md` (884 lines) into Project Instructions, replace all 15 KB files (`rof_merge_targets.md` changed today; project state is unverifiable), then run the fixture in a **fresh conversation** and check the output with `check_output.py`. Nothing committed this session has been verified against a run.
+
+---
+
 **[2026-08-19 — session 13] — Beat Evaluator: knowledge base repaired, prompt rebuilt on field binding, verification harness built, first live run**
 
 Beat Evaluator session, spanning 2026-08-18 into 2026-08-19. No beat pair analysis, no extraction. Nine commits. The session began as a knowledge base audit and ended with the tool's deepest architectural defect found and fixed. **The mandatory close checks are clean: git tree clean, beat tables 128/128 matched to inventory, inventory statuses consistent.**
