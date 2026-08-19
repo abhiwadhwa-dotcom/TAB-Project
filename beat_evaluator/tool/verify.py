@@ -447,6 +447,41 @@ check('verdict must agree with the block',
       'The verdict must agree with this block' in P,
       'the verdict can contradict its own evidence rows')
 
+# ------------------------------------------- 10. THE THREE NO-MATCH ROUTES
+# ps_q1_mapping.md Section 3 prescribes the OUTPUT for each no-match route, not
+# just the decision. The prompt previously carried the routing for two of them
+# and nothing at all for the partial-match case — which is the case three runs of
+# one identical PS actually hit, producing three different labels. These rules
+# are base-agnostic: ROF and FITP have always shared them.
+
+check('all three no-match routes present',
+      all(k in P for k in ('Route 1 ·', 'Route 2 ·', 'Route 3 ·')),
+      'a no-match outcome has no prescribed output')
+
+check('partial match is its own route',
+      'this is its own route, not a weaker version' in P,
+      'a partial match degrades into full-match or no-match silently')
+
+check('partial match must name both sides',
+      "which ones don't fit" in P,
+      'a partial match can harden into a full one unchallenged')
+
+check('novel sound PS is logged for corpus growth',
+      'Log it as a candidate new pattern' in P,
+      'an unmatched sound PS is evidence thrown away')
+
+check('failed-rule priority order is the corpus order',
+      'This ordering is the corpus' in P,
+      'multiple failed rules get re-ranked by which feels loudest')
+
+check('route must be declared',
+      'State which route you took before reporting any PS result' in P,
+      'the route is decided silently, which is how one PS got three labels')
+
+check('no-match rules are base-agnostic',
+      'base-agnostic and apply identically to ROF and FITP' in P,
+      'ROF may be treated as lacking rules it has always had')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

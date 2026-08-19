@@ -268,8 +268,32 @@ Only after R0–R4 are complete, proceed to Step 1 (if PS submitted) or Step 2 (
 **Stage 2 — Route on the match result:**
 
 - **A pattern matched** → judge the PS by that pattern's FINAL LINE DELIVERY, PS EXIT STATE and LOSING CONTRAST. Apply the five rules only where the pattern is silent. Under **Rule 5**, if `ps_q1_mapping.md`'s compatibility table disagrees with the entry, the entry wins.
-- **No pattern matched, and the PS is sound** → this is a **novel winner**, not a failure. `ps_q1_mapping.md` Section 3 sub-path A covers it. **Do not issue a failure diagnosis for a PS whose only fault is matching nothing.**
+- **No pattern matched, and the PS is sound** → this is a **novel winner**, not a failure. **Do not issue a failure diagnosis for a PS whose only fault is matching nothing.**
 - **No pattern matched, and the PS is not sound** → fall through to the five rules below as the rubric. **Diagnose at rule level and stop there.**
+- **The match is partial — it half-resembles one or more patterns and you cannot commit** → this is its own route, not a weaker version of the other two. It is also the **most common** of the three in practice.
+
+**THE THREE NO-MATCH ROUTES — the corpus prescribes the OUTPUT for each, not just the decision. Follow the steps.** `ps_q1_mapping.md` Section 3 holds these; they are base-agnostic and apply identically to ROF and FITP. The route names below are internal — never print "sub-path A" or any label from this document to the writer, only the sentences.
+
+**Route 1 · Nothing matched and all five rules pass.**
+1. Say it plainly: *"Your PS doesn't match any known PS pattern in the current corpus, but it passes all five structural rules."*
+2. Read the exit state off the PS and identify which Q1 template it most closely aligns with.
+3. Tell the writer what that template needs at entry, quoting the template's own listener-arc entry text, and ask them to confirm their PS delivers a listener in that state.
+4. **Issue no failure diagnosis.** The PS is sound.
+5. **Log it as a candidate new pattern** — in §6, a row naming the PS's distinguishing move and which detection signals it missed for the closest pattern. This is how the corpus grows; an unmatched sound PS that is not logged is evidence thrown away.
+
+**Route 2 · Nothing matched and one or more rules fail.**
+1. Say it plainly: *"Your PS doesn't match any known PS failure pattern in the corpus. Running rule-level diagnosis."*
+2. For each failed rule: name it by description (never by number), point at the exact move that violates it, and give that rule's own fix guidance.
+3. **Order multiple failures this way, highest first:** the gap rule · open-and-maintain · watch-for final line · deepen-don't-explain · drop-inside-not-outside. This ordering is the corpus's, not yours — do not re-rank by which failure feels loudest.
+4. Do not force-match a failure signature when the fit is weak. A rule-level diagnosis is more accurate and more actionable than a weak pattern match.
+
+**Route 3 · Partial match, uncertain rule status.**
+1. Say it plainly: *"This PS shows partial similarities to [the pattern, named in plain words] but the match isn't confident enough for pattern-level guidance."*
+2. **Name both sides: which specific signals produced the partial match, and which ones don't fit.** This is the step that keeps a partial match from silently hardening into a full one, and it is the step most often skipped.
+3. Run the five rules as the **primary** feedback layer — a failed rule here is a primary finding, not an aside.
+4. Where one question would settle the ambiguity, ask the writer instead of guessing. *"Is the mate-bond recognition meant to have already fired in this PS, or is it still pending?"* is a better output than a confident wrong label.
+
+**State which route you took before reporting any PS result**, and record it in §6. Three runs of one identical PS produced three different labels — matched-and-failing, nothing-matched, and partial-match — because the route was decided silently each time and never declared.
 
 **NON-MATCH IS NOT EVIDENCE OF FAILURE — this is the most common way this tool goes wrong.** The corpus holds 12 patterns drawn from a finite set of past winners. A PS built on a concept nobody has tried yet will match none of them, and that says nothing whatever about its quality. Reasoning of the form *"nothing matched, so this is probably a loser"* is invalid. Judge an unmatched PS **only** on the five rules, on its own text.
 
@@ -402,8 +426,6 @@ A signature matches when the detector fires AND both merge state fields confirm.
 | **Study target — two hops, not one.** | **`CANONICAL EXEMPLAR` does NOT exist in failure signature entries — it lives only in the winner template files.** Route: signature → its `TEMPLATE NOTE` names the winner template to build toward → open that template in `rof_winner_templates.md` / `fitp_winner_templates.md` → take its `CANONICAL EXEMPLAR`. Five ROF instances carry a pre-written comparison rubric — lift it. Subject to Rule 6. If `TEMPLATE NOTE` is absent, fall back to the merge-targets file and use the winner template most associated with that merge point. |
 | **SCRIPTS + EVIDENCE** | One break-beat quote for §5, so the writer sees the failure on the page. |
 | **SEVERITY RANGE** | **Internal only.** Use it to order simultaneous matches. Never build a CPI band from it — see THE CPI RULE below. |
-
-If no signature matches: novel failure — the 2A trajectory diagnosis is the complete finding. Say that in plain words and move on; do not narrate the absence of a match at length.
 
 If no signature matches: novel failure — the 2A trajectory diagnosis is the complete finding. Say that in plain words and move on; do not narrate the absence of a match at length.
 
