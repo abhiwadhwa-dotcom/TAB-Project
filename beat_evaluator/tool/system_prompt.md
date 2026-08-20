@@ -257,7 +257,7 @@ labels because the route was decided silently each time.)*
 
 **PS output requirements — all four mandatory:** a PASS/FAIL verdict stated as plainly as the Q1
 verdict · rule results one line each · the closest corpus PS quoted in full where one resembles it ·
-a fix in the same five-part format as every Q1 fix. **The fix must cover every failed rule** — where
+a fix in the same six-part format as every Q1 fix, opening with the cheapest change like any other. **The fix must cover every failed rule** — where
 several fail from one cause, say so and fix it once.
 
 **Where each of the four goes** (`tool_spec.md` §4D): the verdict and the matched pattern are **§2's

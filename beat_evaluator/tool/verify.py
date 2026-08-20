@@ -777,9 +777,13 @@ for _label, _txt in (('prompt', P), ('spec', SPEC)):
 # Each asserts the NEW state and, where a revert has a signature, that the OLD text is gone.
 
 _DEC = [
- (1,  'fix format is five parts, not four',
-      'The five parts (reconciled 2026-08-20' in SPEC, 'The four parts' not in SPEC,
-      'four-part and five-part fix formats both stood in the spec'),
+ (1,  'fix format is six parts, opening with the cheapest change',
+      'SIX PARTS, in this order' in SPEC and 'The cheapest change' in SPEC,
+      not any(s in (P + SPEC) for s in ('The four parts', 'four parts, outside the table',
+                                       'four-part format', 'five-part format', 'five parts:')),
+      'AMENDED 2026-08-20 (five -> six). §4C carried TWO decompositions stacked on each other — a '
+      'prose list of five parts and a numbered list of four different ones — and neither held '
+      'RECOVERY WINDOW, which §4F routes into §3 and the prompt requires every fix to open with'),
  (2,  'trajectory blocks are published in §2A',
       'PUBLISHED in §2A' in SPEC and '| **§2A** | The full diagnosis |' in SPEC,
       'INTERNAL, derived not published' not in SPEC,

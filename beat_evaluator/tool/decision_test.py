@@ -24,7 +24,7 @@ VF   = os.path.join(ROOT, 'beat_evaluator/tool/verify.py')
 
 # (decision, which file, the reconciled text, what reverting it would look like)
 REVERTS = [
- (1,  'spec',   'The five parts (reconciled 2026-08-20', 'The four parts (replacing the previous six):'),
+ (1,  'spec',   'SIX PARTS, in this order',               'The four parts (replacing the previous six):'),
  (2,  'spec',   'PUBLISHED in §2A',                      'INTERNAL, derived not published'),
  (3,  'spec',   'the fix number only, never a sentence', 'Column 4 (Problem) = a short label only'),
  (4,  'spec',   'own **Open questions** column',         'annotation\ninside the Listener state column'),
