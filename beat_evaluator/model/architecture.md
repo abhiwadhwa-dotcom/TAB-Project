@@ -213,7 +213,7 @@ The old Parts 1–4 (character produced / character needed / listener produced /
 
 **Study target — name one on every failing arc.** On a passing arc, §5 names the winner the arc most resembles, which is a different thing. Every failing arc gets a named winner template to study, including when no template matched cleanly: *"No exact match — study [Template] for the arc shape closest to what you're building."*
 
-**Script codes — always paired with a reason to read them.** Codes are retained (writers can look them up) but a bare `RCPI5956` is inert. Give code, CPI, and the one thing to look for.
+**Script codes — always paired with a reason to read them.** Codes are retained (writers can look them up) but a bare code on its own is inert. Give code, CPI, and the one thing to look for.
 
 **Scope-sensitive opening (always the first line of every suggestion — before the four parts):**
 Based on FIX SCOPE from the verdict, open with exactly one of these three sentences:
@@ -226,9 +226,9 @@ This opening line sets the writer's expectations before any technical content. A
 
 ---
 
-### 4D. Output order (added 2026-08-18 — six sections, fixed)
+### 4D. Output order (added 2026-08-18 — seven sections as of 2026-08-20, fixed)
 
-**Two orders exist and must never be confused.** The tool's *working* order (pre-analysis R1–R4, then Steps 1/2/3) is internal scaffolding the writer never sees. The *output* order below is what gets written, and it is not the same sequence.
+**Two orders exist and must never be confused.** The tool's *working* order (pre-analysis R0–R4, then Steps 1/2/3) is internal scaffolding the writer never sees. The *output* order below is what gets written, and it is not the same sequence.
 
 Writers read to answer three questions in order: **is it working**, **how big is the job**, **what exactly do I do**. Evidence comes after all three. The previous output ran evidence → diagnosis → verdict → fix, which is the reverse, and real writers reported information overload and could not tell what to fix.
 
@@ -280,7 +280,14 @@ Internal machinery was shipping to writers in 5 of 8 reviewed outputs. **Never s
 
 A field carrying both roles appears **once in each** — once in §2A as the gate that failed, once in §3 as material for the fix. **That is not a violation of the state-once rule.** The state-once rule forbids restating a *finding*; saying "this gate failed" and then "here is what the corpus says to write instead" are two different acts, and collapsing them is what produced diagnosis without remedy. Eight fields are dual-role and are marked `both` below.
 
-**Absence is a routed value.** Every slot in the register resolves to extracted content or one of `NOT IN FILE` · `DEGRADED` · `NOT APPLICABLE` · `NOT READ`. A slot with an absence code is still reported in its destination — as the absence. A field that is neither content nor a declared absence has been dropped, and the run is invalid.
+**Absence is a routed value, and the four codes split two ways.** Every slot resolves to extracted content or one of `NOT IN FILE` · `DEGRADED` · `NOT APPLICABLE` · `NOT READ`. A field that is neither content nor a declared absence has been dropped, and the run is invalid.
+
+- **`NOT APPLICABLE` is omitted from the output.** It means the case does not arise — a run with no PS submitted does not print twelve "not applicable" lines, and a passing arc does not print an empty fix block.
+- **`NOT IN FILE`, `DEGRADED` and `NOT READ` are reported at the destination.** Each means the corpus was consulted and came up short, and the writer needs that to judge how much of the analysis rests on the corpus rather than on inference. Never silently substitute reasoning for a field that returned one of these.
+
+**On a passing arc the prescribe fields have no fix to attach to. They change destination; they are not dropped.** `ILLUSTRATIVE PATHS`, `CANONICAL EXEMPLAR` and `SUPPORTING SCRIPTS` publish to §5 as the construction the arc resembles. `RECOVERY WINDOW`, `STRUCTURAL FIX`, `TEMPLATE NOTE`, `RELATED FAILURES` and `SEVERITY RANGE` resolve to `NOT APPLICABLE` and are omitted. **Every diagnose field still publishes in full to §2A** — a PASS must show its gates, or the writer has a verdict with no evidence behind it.
+
+**Mode 2 uses this routing unchanged.** Per Section 2, a finished script is beat-extracted and then evaluated as Mode 1, with identical output; extraction adds a step before R0 and changes no destination.
 
 **Backend-only is a real destination, not a gap.** Thirteen fields do necessary work and correctly never reach the writer: match keys, base gates, disambiguation binaries, and the base text itself (quotable only from `base_verbatim_extracts.md`). They are marked `backend`.
 
@@ -336,7 +343,7 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 | `FIX SCOPE` | diagnose | Step 3 Tier 1 | §2 the scope line — authoritative, per §4B |
 | `RECOVERY WINDOW` | prescribe | fix build | **§3 THE CHEAPEST CHANGE — stated before the full fix, always.** Previously unrouted |
 | `STRUCTURAL FIX` | prescribe | fix build | §3 "what to write instead" |
-| `TEMPLATE NOTE` | prescribe | fix build | §3 adapt, never rewrite. **All 13 ROF instances carry usable guidance** (1,221–3,973 chars: "what a winning arc does" + "the specific change"). Three open with a confidence caveat — `pure_victimhood` and `comfort_irony` (Theoretical, no confirming ROF script), `avoidance_posture_lock` (Provisional, one script) — and `altitude_collapse` declines to name a template by design, its cluster sharing none. **Report the caveat as a confidence label; never treat a caveat as an absence and never emit `DEGRADED` for these.** *(Measured 2026-08-20. A prior claim that 8 of 13 were degraded is not reproducible and was wrong.)* |
+| `TEMPLATE NOTE` | prescribe | fix build | §3 adapt, never rewrite. **Measured 2026-08-20: every instance in the ROF set carries usable guidance** (1,221–3,973 characters, in the shape "what a winning arc does" + "what your script does instead" + "the specific change"). A minority open with a confidence caveat, and one declines to name a template because its cluster shares none. **Read the field; report any caveat it carries as a confidence label per the CONFIDENCE RULE. Never treat a caveat as an absence, and never emit `DEGRADED` for a field that has content.** *(A prior claim that 8 of 13 were degraded is not reproducible and was wrong. No cluster is named here on purpose — naming them would hand the tool a base-asymmetric shortlist it could reason from instead of reading the file.)* |
 | `RELATED FAILURES` | both | Step 2B disambiguation | `backend` for disambiguation · **§3 the near-miss to avoid while fixing.** Previously unrouted |
 | `SCRIPTS + EVIDENCE` | prescribe | §5 assembly | §5 codes + CPI, each copied individually, never an assembled range |
 
@@ -389,7 +396,7 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 | `base_verbatim_extracts.md` | both | any base quote | `backend` — the ONLY permitted source for base text; a base quote in output comes from here or not at all |
 | `failure_seeds.md` | prescribe | R4 | §3 in plain words inside the relevant fix — never the bare seed name |
 
-**Coverage rule.** Every field named in this section is accounted for on every run. Verified 2026-08-20 by parsing every ALL-CAPS heading in the fifteen story files: **57 evaluable headings, 57 routed, 0 unrouted.** The table carries ~70 rows because several field names occur in more than one file (`RELATED FAILURES`, `SCRIPTS + EVIDENCE`, `EARLY WARNING SIGNAL`, `WHAT THIS FAILURE IS`) and each occurrence is routed on its own terms. 17 destinations are `backend`. Four corpus headings are deliberately excluded as structural rather than evaluable — a file title (`MERGE TARGETS`), a file terminator (`END OF FITP WINNER Q1 TEMPLATE LIBRARY`), a grouping header (`SUB-GROUPS` in `fitp_failures_midpoint.md`) and a script code used as a heading (`RCPI6608`). If a future corpus edit adds a field, it is added here with a role and a destination in the same commit — an unrouted field is a field that will be dropped.
+**Coverage rule.** Every field named in this section is accounted for on every run. Verified 2026-08-20 by parsing every ALL-CAPS heading in the fifteen story files: **57 evaluable headings, 57 routed, 0 unrouted.** The table carries ~70 rows because several field names occur in more than one file (`RELATED FAILURES`, `SCRIPTS + EVIDENCE`, `EARLY WARNING SIGNAL`, `WHAT THIS FAILURE IS`) and each occurrence is routed on its own terms. 17 destinations are `backend`. Four corpus headings are deliberately excluded as structural rather than evaluable — a file title (`MERGE TARGETS`), a file terminator (`END OF FITP WINNER Q1 TEMPLATE LIBRARY`), a grouping header (`SUB-GROUPS` in `fitp_failures_midpoint.md`) and a script code used as a heading. If a future corpus edit adds a field, it is added here with a role and a destination in the same commit — an unrouted field is a field that will be dropped.
 
 ---
 
@@ -1403,7 +1410,7 @@ What specific emotional posture and active question does the PS exit state deliv
 Name the pattern (winner or failure) if a match is found. Record the match or mismatch explicitly before proceeding.
 
 *Character entry state (consistency check — from Q1 beat 1 underlying_emotion):*
-What emotional state does the PS leave the character in at the threshold of Q1 beat 1? This is a consistency check: does the character state implied by the PS match the character state the writer established at Q1 beat 1 (the `underlying_emotion` of beat 1)? If the PS ends with Talia in terror and Q1 beat 1 shows her in numb resignation — that is a continuity break, independent of whether the listener entry state is correct. The PS does not uniquely determine the character entry state; Q1 beat 1 is the source. The PS must not contradict it.
+What emotional state does the PS leave the character in at the threshold of Q1 beat 1? This is a consistency check: does the character state implied by the PS match the character state the writer established at Q1 beat 1 (the `underlying_emotion` of beat 1)? If the PS leaves the protagonist in one register and Q1 beat 1 opens her in an incompatible one — that is a continuity break, independent of whether the listener entry state is correct. The PS does not uniquely determine the character entry state; Q1 beat 1 is the source. The PS must not contradict it.
 
 **Check 3 — Forward question quality**
 Is there ONE specific, shaped question the listener is actively tracking at PS exit?
@@ -1468,24 +1475,23 @@ Three checks at Midpoint Exit:
 **Stage 3 — Pre-merge (Midpoint Exit → merge arrival)**
 Three checks at merge arrival:
 1. Character state: is the character's internal state at the exact merge moment compatible with the base entry point's REQUIRED CHARACTER STATE AT MERGE (the merge-targets file for the base)?
-2. Listener state: is the listener in forward-lean urgency — not grief, confusion, resignation, or relief-seeking?
+2. Listener state: is the listener's cumulative posture at the exact merge moment compatible with the base entry point's `3. REQUIRED LISTENER STATE` (the merge-targets file for that base) — taking the branch matching the identified template where that entry splits by template family? **Read the state from the entry; never carry one in.** *(Corrected 2026-08-20: this check named one required listener posture plus four disallowed ones as a base-level gate. The retired wording is deliberately not reproduced — a correction note that quotes the criterion it removes leaves the criterion in the document, and the tool reads the note too. This is the third instance in one session; see the merge-menu note above and the §4F cluster list. §5A labels forward-lean a hypothesis pending Phase 2 and Locked Decision #6 removed it as the master verdict gate — from the prompt only. Its sibling check 1 in this same stage already routed to the file correctly; this one now matches it.)*
 3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it? A listener holding zero questions or too many unfocused questions cannot forward-lean.
 
 **Merge point detection — NONE HERE.** The merge point is determined once, in R1/§1, with a hard gate, and is never re-detected. *(A second auto-detection block stood here and silently defeated the §1 confirmation; Locked Decision #20 recorded its deletion on 2026-08-18, but the deletion was applied only to the system prompt. Removed from the plan 2026-08-20. Take the merge menu from the merge-targets file for the selected base.)*
 
-**ROF detection signals (5 merge points):**
-- **ROF-A — Kitchen Entry (Marcy slaps Talia):** Pre-merge beats involve kitchen assignment or domestic duty directed by Marcy. Q1 ends with Talia heading to or arriving at the kitchen under Marcy's orders.
-- **ROF-E — Towel Delivery Entry (Talia finds Marcy with Damon):** Pre-merge beats include an errand involving towel/laundry delivery to Damon's suite. Q1 ends with Talia walking in on an encounter between Damon and Marcy.
-- **ROF-F — Kitchen Midnight Entry (post-discovery private contact):** Pre-merge beats occur after the towel-delivery discovery. Q1 ends with a private late-night encounter between Talia and Damon in the kitchen — Talia alone, Damon seeking her out.
-- **ROF-GH — Damon Searches Entry (Nora/Marcy humiliation/omega buildings):** Pre-merge beats show Damon actively moving through omega territory or humiliation scenes (Nora taunt, omega buildings). Q1 ends with Damon searching for or converging on Talia's location.
-- **ROF-I — Attic Entry ("Let me prove it to you"):** Pre-merge beats build to a private confrontation or revelation in the attic. Q1 ends just before or at Damon's "Let me prove it to you" moment.
+**Where the merge menu comes from.** Read `6. MERGE VARIANT SELECTION` from every entry in the
+merge-targets file for the selected base, per entry, per run. **No detection signal is reproduced here.**
 
-**FITP detection signals (5 merge points):**
-- **FITP-pre-A — Wolfsbane Beating Entry (dungeon, 11:30pm):** Pre-merge beats involve Talia imprisoned in Edward's dungeon, approaching or bracing for the wolfsbane beating. Q1 ends with Talia in the dungeon before the beating — Damon not present.
-- **FITP-A — Hospital Entry ("constant soft beeps"):** Pre-merge beats follow the wolfsbane beating; Q1 ends with Talia waking in the hospital / hospital arrival state.
-- **FITP-D — Sylvie First Contact Entry ("Hello!"):** Pre-merge beats build toward a supernatural or prophetic encounter. Q1 ends at the threshold of Sylvie's first appearance.
-- **FITP-E — Servant Life Entry (the six weeks):** Pre-merge beats establish Talia being assigned servant duties. Q1 ends at the beginning of a six-week servitude arc.
-- **FITP-FG — Delegation Week / Suite Encounter Entry:** Pre-merge beats involve delegation events or Damon's suite context. Q1 ends at the suite encounter / recognition moment.
+*(Removed 2026-08-20, second sitting — for real this time. Two tables stood here giving every ROF and
+FITP merge point its detection signal in story terms — a named character's act, an errand and its
+object, a line of dialogue. They sat two lines below this section's own sentence declaring
+that merge-point detection is NOT here, and below a note claiming they had already been deleted. This is
+the third instance of the same pattern: Locked Decision #20 recorded a deletion applied only to the
+prompt; the 2026-08-20 note recorded a removal from the plan that was never applied; and the guard for
+Decision 12 was satisfied by the disclaimer while blind to the table beneath it. A condensed detection
+table always wins over the file it condenses, because the spec is in context on every run and the file
+must be opened — which is the whole mechanism of the Template D contamination.)*
 
 Sub-step 2A produces: stage-by-stage verdict (pass/fail at each boundary) + the exact beat that caused any deviation + a FIX SCOPE signal. This is the diagnosis. Always present — not conditional on a pattern match being found.
 

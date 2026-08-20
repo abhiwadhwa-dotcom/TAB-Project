@@ -641,6 +641,41 @@ check('prompt routes process questions to tool_spec.md',
       f'only {P.count("tool_spec.md")} references — the spec governs sequence, fix scope and output format')
 
 
+# NEW 2026-08-20 (second sitting). Four leaks were found in the spec that the checks above could not
+# see, because most of them inspect only the prompt: the full ROF+FITP merge-point detection table in
+# story terms, a worked instance naming a script and a character action, five ROF failure-cluster names,
+# and two winner script codes. Every check below inspects BOTH documents.
+_BOTH_ = P + '\n' + SPEC
+
+# no merge-point label anywhere the tool reads — the label is the detection shortcut
+_mp = re.findall(r'\b(?:ROF-[A-I]{1,2}|FITP-(?:pre-)?[A-Z]{1,2}\b)', _BOTH_)
+check('no merge-point label in prompt or spec', not _mp,
+      f'{sorted(set(_mp))[:5]} — a labelled merge point lets the tool answer R2 from the spec instead '
+      'of from 6. MERGE VARIANT SELECTION, and a condensed table always beats the file it condenses')
+
+# no failure-cluster name — harvested from the corpus so this check maintains itself as clusters are added
+_clusters = set()
+for _f in kb_files:
+    if '_failures_' not in _f: continue
+    for _l in open(os.path.join(KB, _f)):
+        _m = re.match(r'^#{2,4}\s+(?:ROF|FITP)\s*[—-]\s*([a-z][a-z_]{6,40})\s*$', _l.strip())
+        if _m: _clusters.add(_m.group(1))
+_leaked = sorted(c for c in _clusters if c in _BOTH_)
+check('no failure-cluster name in prompt or spec', not _leaked,
+      f'{_leaked[:5]} of {len(_clusters)} harvested — a named shortlist is one the tool reasons from '
+      'instead of matching the corpus, and it is base-asymmetric by construction')
+
+# no script code anywhere the tool reads
+_codes = re.findall(r'\b(?:RCPI[0-9]{3,4}|JUN[0-9]{6})\b', _BOTH_)
+check('no script code in prompt or spec', not _codes,
+      f'{sorted(set(_codes))[:5]} — every code in output is copied from a file at run time')
+
+# required-state prose: check (a) inspected the prompt only, which is how a worked
+# "protagonist in <state>" example survived inside the spec
+_states2 = re.findall(r'(?:Talia|Damon|the listener) (?:in|is in|must be in) [a-z][a-z\- ]{12,}', _BOTH_)
+check('no required-state prose in prompt or spec', not _states2,
+      f'{_states2[:2]} — required states are read per run from the template and merge files')
+
 # g) NEW 2026-08-20: no template-level story claim in the prompt OR the spec.
 # The gap this closes: the purity checks above inspected only the prompt, and a framed
 # rule ("Template D's Midpoint runs through Talia, Template F's runs through Damon") was
@@ -741,9 +776,12 @@ _DEC = [
       'Dread irony:' not in SPEC,
       'CLAUDE.md records lever C as SUGGESTIVE but CONFOUNDED; the rulebook stated it as settled'),
  (12, 'the merge point is detected in exactly one place',
-      'Merge point detection — NONE HERE' in SPEC, 'tool auto-detects which one' not in SPEC,
-      'a second detection block silently defeated the §1 hard gate — LD #20 recorded a deletion '
-      'that had only been applied to the prompt'),
+      'Merge point detection — NONE HERE' in SPEC,
+      'tool auto-detects which one' not in SPEC and 'detection signals' not in SPEC,
+      'a second detection block silently defeated the §1 hard gate. LD #20 recorded a deletion applied '
+      'only to the prompt; a 2026-08-20 note recorded a removal from the plan that never happened; and '
+      'THIS GUARD PASSED THROUGHOUT — it checked that the disclaimer was present and never that the '
+      'detection table beneath it was absent. It now checks for the content'),
  # ---- 2026-08-20, second sitting: the three regressions found by the first live run
  (13, 'the corpus owns fix scope, not a counting test',
       "stored `FIX SCOPE` is authoritative" in SPEC and 'RETIRED 2026-08-20 — the counting test' in SPEC,

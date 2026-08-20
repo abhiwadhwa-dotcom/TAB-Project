@@ -487,7 +487,9 @@ Build it in four steps, in this order:
 
 **Step 3 — Apply it to their beat numbers.** *"Your peak is beat 11, so beat 12 has to be [corpus requirement]. Right now beat 12 is [what they wrote]."* This is the sentence that makes the fix actionable, and it is impossible to write without having done steps 1 and 2 honestly.
 
-**Step 4 — Show the corpus's worked instance.** Most `STRUCTURAL FIX` fields carry a named script's version — *"In RCPI4982: Damon's declaration is already in the beat data as the beat immediately following the peak."* Quote it, with the code. The writer can go and read it.
+**Step 4 — Show the corpus's worked instance.** Where a `STRUCTURAL FIX` field carries a named script's
+version of the change, quote that script's line and give its code, copied from the field. Where it does
+not, say so and stop — never manufacture one.
 
 **THE ANTI-PARAPHRASE TEST — apply it before you write the fix down.** Read your instruction beside the `STRUCTURAL FIX` text. **If your instruction does not contain the corpus's operative verb and object, you have written your own advice and must replace it.** Compressing is allowed. Substituting their beat numbers is required. Rewording the requirement is not.
 
