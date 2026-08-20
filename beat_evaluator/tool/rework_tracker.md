@@ -168,3 +168,90 @@ Writers reported information overload and could not tell what to fix or how. The
 - Stage boundary analysis: all three boundaries checked, correctly failed all three
 - Beat-level secondary failure: correctly identified beat 6 as PRE-FRAMED DISCOVERY seed match within an Arc-level failure
 - Fix instructions (Part 3): correct and detailed — named the specific beat TYPES missing (origin beat, theft beat, consequence beats, stakes calibration beat), approximate beat count for rebuilt arc (14–17), and the canonical exemplar to study (RCPI3251)
+
+---
+
+## OPEN — from the first live runs (2026-08-20, session 16)
+
+Three real writer submissions were run against the routed prompt (ROF, all three with a PS).
+The three fixes made earlier that day held: full priced merge menu, correct fix scope, §2A present,
+correct study target, no fabricated figures — all four cited code/CPI pairings verified against the
+corpus. **These five are what remains, agreed with Abhi to be worked one at a time in a later
+session. None is an output-format defect; the format defects are logged separately below.**
+
+### L1 — A base-level gate was recorded as NOT ASSESSABLE
+**Priority:** High — it is the Template-D error class returning.
+**What happened:** Run 3 recorded `NOT ASSESSABLE` on the **listener** channel at Opening Exit because
+the template was undetermined. Listener exit states are **base-level**; `NOT ASSESSABLE` was defined for
+the two *intermediate character* gates only. The tool's own §2A prose two paragraphs later says both
+listener gates run in full — so the rule was read correctly and applied wrongly at the point of
+committing a cell value.
+**Unknown from the output alone:** whether the gate was evaluated and mislabelled, or never evaluated.
+Either way the writer received no listener verdict at that boundary.
+**Candidate fix:** state at source that the listener row may never carry `NOT ASSESSABLE` for a template
+reason. Small, one clause.
+
+### L2 — Novel failure on 3 of 3 runs, and the novel path has no prescription method
+**Priority:** Highest. Two separable halves.
+**What happened:** all three runs ended at "no failure signature matched — novel failure." Measured:
+ROF carries 13 clusters, **7 multi-script and 6 singletons**. Seven reliable clusters missed three
+consecutive real submissions.
+**The consequence the runs exposed:** with no signature there is no `STRUCTURAL FIX` and no
+`RECOVERY WINDOW`, so `FIX FIDELITY` — whose whole method is *carry the corpus's operative sentence
+across* — has no input. Its stop-clause does not fire either: that clause covers *"`STRUCTURAL FIX` is
+`ABSENT` or `EMPTY`"* (a matched signature with an empty field), **not the no-signature case**. So on
+what is currently the most common path the tool has no specified method and improvises. All three
+improvised defensibly — building the fix from the merge target's `5. THE HANDOVER MECHANISM` and
+required states, which §4F does route to §3 — but nothing instructed that and nothing constrains it.
+The one place the spec says composing makes the tool worthless is the place it left unspecified.
+**Half A — spec:** define the novel-failure prescription method. Build from the merge target's own
+fields, name the field each sentence came from, and tell the writer plainly that no cluster matched so
+the fix is derived from the entry rather than from a documented repair.
+**Half B — corpus:** the vocabulary is the bottleneck, now measured rather than suspected. 7 usable ROF
+clusters from 30 coded losers. Only more coded losers widens it. Largest and most valuable item here,
+and it is not a prompt change.
+
+### L3 — A writer-designated base boundary left a false belief
+**Priority:** Medium, but consequential.
+**What happened:** the writer said *"consider the beats post that as a part of the base."* The tool
+re-bounded the Q1 to beats 1–6 correctly and cited Rule 2. But the base does **not** render the
+writer's beats 7–10 — it renders its own scene, which differs materially (the base has the errand
+forced under threat and Talia walking in on Marcy with Damon; the writer's version has no Marcy in it).
+The tool never said the scene is **replaced** rather than absorbed. A writer reading that output
+believes their scene survives into the script.
+**Candidate fix:** when a writer designates their own beats as base content, state which base scene
+actually occupies that position and how it differs.
+
+### L4 — The merge point was overridden on 3 of 3 runs — a question, not a defect
+**Priority:** Discuss before building anything.
+**What happened:** every run, the tool detected and priced correctly and the writer chose a more
+expensive target. The mechanism worked as designed — cost visible, choice honoured, consequence carried
+into §2 as a finding. But three of three is not noise.
+**The question:** is the detection not persuasive enough, or are writers choosing against the corpus for
+reasons it cannot see (a scene they were asked to include, a base episode already in production)? If the
+second, the answer is not in the tool, and knowing which changes what to build next.
+
+### L5 — Template C's own cells contradict each other
+**Priority:** Medium. Open since the 2026-08-20 morning audit.
+**What happened:** Template C's `CHARACTER ARC` Opening Exit cell contains the towel-carrying walk-in,
+while its router row lists the towel scene as its **merge**. Run 1 navigated it correctly by reading the
+cell rather than the row. A less careful pass will be misled.
+**Candidate fix:** corpus repair — reconcile the row to the cell, or state which governs.
+
+---
+
+## OPEN — output-format defects from the same three runs (2026-08-20)
+
+Logged for completeness; set aside by agreement while the five above are worked.
+
+- **F1** — Run 1 published in the wrong order: §0 → §1 → §2 → **§4** → **§2A** → **§3** → §5. The beat
+  table arrived before the diagnosis and the fixes after it. Runs 2 and 3 ordered correctly, so the
+  order is not reliably held rather than systematically wrong.
+- **F2** — Run 3's stage grid omitted **Midpoint Exit** entirely: three rows where four are specified.
+- **F3** — Run 2's beat table was missing the **"Your beat"** column: five of the six specified.
+- **F4** — Run 1's exemplar named *"an Anna-type figure."* Anna is a corpus character, not in the
+  writer's submission; the exemplar rule prohibits new named characters.
+- **F5** — Run 3 emitted a bare orphan **"Fail."** line in §2 with no surrounding verdict sentence.
+- **F6** — Run 2's CPI hedge placed a *different* script's figure inside brackets that read as the cited
+  script's. Honest in intent (it said the figure was not available for that script), misleading in form.
+- **F7** — Run 1 duplicated the fix block across §2 and §3.
