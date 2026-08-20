@@ -2574,3 +2574,86 @@ beat_tables/ files: 128 | Done in inventory: 128 | Mismatches: NONE
 ### What's next
 
 5B-3 Phase 3 — writing agents (one per cluster, 26 total). Plan is in the session plan file. Review with user before launching.
+
+## 2026-08-20 (session 16) — THE FIRST LIVE RUNS: the tool works, and the corpus is now the bottleneck
+
+Beat Evaluator. The tool ran against real writer submissions for the first time since the
+routing rebuild. Nine commits. **This is the first session in six whose conclusions rest on
+observed behaviour rather than on document checks.**
+
+### What the runs showed
+
+Four runs total. Run A (morning) exposed twelve defects. Runs 1–3 (evening, after the fixes)
+exposed three substantive ones and seven format ones. Run 1 used the **identical** submission
+as Run A, so the delta is real rather than inferred:
+
+| | Run A | Run 1 |
+|---|---|---|
+| §1 merge menu | 2 options; the correct one omitted and argued against | all 5 entries, each priced |
+| Detection | none stated | ROF-F — the correct answer |
+| Fix scope | BEAT-LEVEL (wrong by two buckets) | ARC-LEVEL (correct) |
+| §2A full diagnosis | absent | present, both channels, every signal answered |
+| Study target | a Template D script for a Template C arc | Template C's own canonical exemplar |
+| Cheapest change | never mentioned | honestly reported absent |
+| Dropped findings | 3 | none observed |
+
+**Verified, not asserted:** every script code and CPI figure across all three runs was checked
+against the corpus — RCPI2246 $3.67, RCPI3251 $3.31, RCPI5956 $5.74, RCPI5981 $4.97 — all four
+correctly paired. **Zero fabrications in three runs.** The CPI rule holds.
+
+### Fixes made this session (in order)
+
+1. **Three regressions from Run A** (`f8ed03b`) — the corpus's stored `FIX SCOPE` restored as
+   authoritative over the counting test; the PS given a published home in §2; R1/R2 swapped so
+   the arc shape is known before the merge menu is built, and every candidate priced.
+2. **The three fix-scope buckets defined on one axis** (`50ee70f`) — the *unit* the fix touches:
+   a beat, a section, or the premise. Read off the 28 stored `FIX SCOPE` fields. Never symptom
+   spread, never a word count.
+3. **Every corpus field routed** (`3f99797`) — §4F created. 57 evaluable headings, 57 routed,
+   0 unrouted, verified by parsing the fifteen story files. ~350 previously-unrouted field
+   instances now reach the writer, `RECOVERY WINDOW` among them. §2A restored — the five
+   diagnosis blocks deleted on 2026-08-18. Output is seven sections. LD #20 amended, LD #2
+   reversed.
+4. **The degraded-TEMPLATE-NOTE claim withdrawn** (`32776bf`) — "8 of 13 degraded" is not
+   reproducible. All 13 carry usable guidance, 1,221–3,973 chars. It had instructed the tool to
+   emit `DEGRADED` and withhold real guidance on eight clusters.
+5. **Purity audit of prompt and spec** (`c26f2ef`) — six story-content leaks removed, including
+   both bases' full merge-point detection tables sitting two lines below the sentence declaring
+   that detection is not there, under a note claiming they had already been deleted. **The
+   Decision 12 guard passed throughout — it checked the disclaimer, never the content.**
+6. **Prompt review** (`d33d893`) — a read-list sent the tool to the wrong file for three fields;
+   the state-once rule would have suppressed §2A.
+7. **tool_spec review** (`736747b`) — §4C held two different fix formats stacked, and neither
+   contained the cheapest change. Reconciled to six parts.
+8. **The question channel published** (`d9a46a3`) — §5C checks it at every boundary and §4B calls
+   it load-bearing, but the grid had two rows. Now three: Talia · The reader · The open question.
+   Routed to the fixes that already exist for it.
+9. **Five open items logged** (`37ec395`) — see below.
+
+### PERMANENT LESSON — a correction note must not quote what it removes
+
+Three times this session a criterion was "removed" by writing a note that reproduced it verbatim
+(the merge-menu note, the §4F cluster list, the Stage 3 listener gate). **The tool reads the note
+too.** The new required-state guard caught the third instance within seconds of being added, which
+is the argument for guards that check content over guards that check promises.
+
+### Harness
+
+150 verify checks · 69 of 69 derivable have teeth · 18 decision guards, each proven to bite.
+Guards 13–18 added this session. Two of them read green while guarding nothing until mutation
+testing exposed them — one keyed a numbered corpus heading against an unnumbered citation, one
+raised instead of failing.
+
+### OPEN — five items, to be worked one at a time (full detail in `beat_evaluator/tool/rework_tracker.md`)
+
+- **L1** a base-level listener gate was recorded `NOT ASSESSABLE` — the Template-D error class
+- **L2** novel failure on 3 of 3 runs, and `FIX FIDELITY` has no method for the no-signature case.
+  **Two halves: define the novel-failure prescription (spec), and widen the library (corpus —
+  7 usable ROF clusters from 30 coded losers).** The corpus half is the largest remaining work in
+  the project and is not a prompt change.
+- **L3** a writer-designated base boundary left the belief that their scene survives; it is replaced
+- **L4** the merge point was overridden on 3 of 3 runs — a question about writers' external
+  constraints, not a defect
+- **L5** Template C's Opening Exit cell and its router row still contradict each other
+
+Seven output-format defects (F1–F7) logged and set aside by agreement.
