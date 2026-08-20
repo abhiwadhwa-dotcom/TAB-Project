@@ -255,3 +255,143 @@ Logged for completeness; set aside by agreement while the five above are worked.
 - **F6** — Run 2's CPI hedge placed a *different* script's figure inside brackets that read as the cited
   script's. Honest in intent (it said the figure was not available for that script), misleading in form.
 - **F7** — Run 1 duplicated the fix block across §2 and §3.
+
+---
+
+## OPEN — the upstream-gate rework (2026-08-21, session 17)
+
+**The observation that opened it (Abhi, from reading all three live-run outputs):** the tool
+produces merge-point-heavy output and does not analyse the overall beat structure — and it may
+therefore be mis-assigning beat/arc/concept fix scope, because it is judging from the merge alone.
+
+Both halves confirmed by measurement. **One cause.**
+
+### What was measured
+
+**The verdict apparatus points at one boundary only.**
+
+| Boundary | Gates answered as *requirement · verdict · deciding beat* |
+|---|---|
+| Opening Exit | **0** |
+| Midpoint Exit | **0** |
+| Merge Arrival | **8** (all sourced from the merge-targets entry) |
+
+The two intermediate boundaries get a tick or a cross in a grid — no quoted requirement, no
+deciding beat. The tool is not drifting toward the merge; **the merge is the only place it was
+given a verdict apparatus.**
+
+**Consequence for fix scope — it can only under-price, never over-price.**
+- CONCEPT-LEVEL's own gate requires both channels failing *"from the opening and remain wrong
+  through all three stage boundaries"* — evidence the two upstream boundaries never produce.
+  **Structurally unreachable.**
+- Of the three two-channel readings, only the BEAT-LEVEL one ("one channel fails at a specific
+  identifiable beat") can be satisfied from merge evidence.
+- Tier 2 step 1 says *"name the beats the fix touches"* — only merge gate failures carry beat
+  numbers, and they implicate late beats, which sit inside one surviving stage → BEAT-LEVEL.
+- Tier 1 (the corpus's own 28 `FIX SCOPE` fields) would override all of this — but no signature
+  matched on 3 of 3 live runs, so Tier 1 never fired.
+- Observed instance: the 2026-08-20 morning fix corrected a run from BEAT-LEVEL → ARC-LEVEL.
+
+**204 corpus blocks are unrouted — read never, delivered never.**
+
+| Per stage, per template | ROF | FITP | Total |
+|---|---|---|---|
+| Templates | 7 | 5 | 12 |
+| `Entry` cells (both channels) | 38 | 30 | **68** |
+| `Progression` cells (both channels) | 38 | 30 | **68** |
+| `Exit` cells (both channels) | 38 | 30 | 68 — *the only ones routed* |
+| `Wrong Move` blocks (6 fields each) | 38 | 30 | **68** |
+
+Locked Decision #14 defines each stage as a three-part movement (Entry → Progression → Exit) and
+then closes by instructing only the arrival: *"did this arc arrive at the required state at each
+stage boundary?"* The tool grades destinations and never grades the journey.
+
+**Why the 2026-08-20 coverage audit missed all of it.** It parsed **every ALL-CAPS heading**.
+`Opening Stage Wrong Move 1:`, `**Opening — wrong move 1 (…):**`, `Entry:`, `Progression:` and
+`Exit:` are none of them all-caps. The audit verified its own parser, not the corpus — the same
+class as the permanent lesson about guards that check a promise. **"57/57 routed, 0 unrouted"
+is withdrawn.**
+
+### The 68 Wrong Move blocks — what they are
+
+Six fields each, identical across both bases, 408 written fields in total:
+`(1) WHAT THE WRITER DOES` · `(2) WHY IT LOOKS RIGHT` · `(3) EXACT CHARACTER STATE PRODUCED` ·
+`(4) EXACT LISTENER STATE PRODUCED` · `(5) CASCADE FAILURE` · `(6) WHY IT CANNOT BE RECOVERED`
+
+Indexed by **stage AND template** — the axis the failures library lacks. Routing them takes ROF's
+failure vocabulary from 7 usable clusters to 45, and adds 30 to FITP.
+
+**They diagnose and do not prescribe.** No `STRUCTURAL FIX`, no `RECOVERY WINDOW`, no
+`TEMPLATE NOTE` anywhere in either winner-templates file.
+
+**DECIDED — prescription method for a wrong-move match (option (a), 2026-08-21).** Do NOT author
+repair fields for the 68 blocks. Field (6) already determines the method: the corpus says the
+stage cannot be patched downstream, so the prescription is *rebuild that stage* — built from the
+stage's own `Entry` / `Progression` / `Exit` cells plus `ILLUSTRATIVE PATHS` and
+`WHY THIS ENABLES …`, all of which sit a few lines above the wrong move. Every sentence comes
+from a named field; nothing is composed.
+- **Grounds 1 — duplication is this project's most reliable bug generator.** Template C's Exit
+  cell vs its router row (L5, still open), two merge detections (R5), two fix formats in §4C, two
+  PS rubrics (R2). 68 repair fields beside cells that already imply the repair is 68 new chances
+  to drift.
+- **Grounds 2 — 27 of 38 ROF wrong moves cite no script.** Diagnosing from a projected writer
+  error is defensible (the cascade follows from the template's own logic); prescribing a repair
+  for a failure nobody observed is the Template D mechanism.
+- **Mandatory condition:** the output must label a wrong-move fix as the weaker kind — *no
+  documented repair exists for this; here is the required end state, the movement that produces
+  it, and what a winning script did.* Undressed as an equivalent repair, (a) is worse than (b).
+- **Deferred, not rejected:** FITP's wrong moves are 28 of 30 script-grounded. If authored repairs
+  are ever wanted, FITP is where they would be legitimate, and it is 30 blocks not 68. Decide
+  after live runs show whether the rebuild spec is enough.
+
+### FITP is not a separate job
+`### ARC STAGES` is the section header wrapping FITP's `CHARACTER ARC` / `LISTENER ARC` blocks with
+the same Entry/Progression/Exit structure. Same structure, different markdown (bold vs plain).
+One fix covers both bases; the only FITP-specific work is teaching the readers the bold format.
+Register slot 47's note — *"FITP templates carry their stage structure here; read it where ROF's
+per-stage cells are read"* — is inaccurate and is corrected in Step 3.
+
+### THE SEVEN STEPS (agreed 2026-08-21 — split across two sessions)
+
+**Session A — steps 0, 1, 2, then RUN.**
+- **Step 0 — fix the routing audit before anything else.** Teach it mixed-case and bold headings.
+  Known-answer test: it must find the 204 blocks found by hand. Report the true inventory before
+  editing anything — these were found by reading, and there may be more.
+- **Step 1 — correct the channel rule at source (this is L1's real fix).** Symmetric: both
+  intermediate boundaries per-template on both channels; both merge gates merge-point-specific.
+  Delete the "listener exit states are BASE-LEVEL" claim (in no corpus file). Delete *"where the
+  entry splits its requirement by template family, take the branch matching R1's template"* — 10
+  merge listener fields across both bases, 0 template branches. `NOT ASSESSABLE` then follows from
+  where requirements live rather than being a restriction bolted on.
+- **Step 2 — build the upstream gates.** Opening Exit and Midpoint Exit get requirement · verdict ·
+  deciding beat on all three channels. Gate count 8 → 14.
+
+**Session B — steps 3, 4, 5, 6, then RUN.**
+- **Step 3** — route `Progression` and `Entry`; correct slot 47.
+- **Step 4** — route the 68 Wrong Moves, matched by stage + template, with the (a) labelling rule.
+- **Step 5** — fix scope: unit-test steps 3 and 4 become reachable, the concept gate becomes
+  evidenceable, and a matched wrong move is never BEAT-LEVEL.
+- **Step 6** — register slots, §4F rows, decision guards — every guard mutation-tested.
+
+**Step 7 — run against the SAME submission as the three live runs**, so the delta is measured
+rather than argued. This is why the work is split: seven untested changes landing together tell
+us nothing about which one moved the output.
+
+**Known trade-off, accepted going in:** gates 8 → 14 plus wrong-move matching at two more stages
+will grow §2A. R1/R2 were about length. The 2026-08-18 finding stands — length was location plus
+redundancy, not depth — but the risk is real and is watched in the run.
+
+### Corrections to previously logged items
+- **L1 is not what it was logged as.** The rule it broke ("listener exit is base-level") is itself
+  false. Run 3 hit a real hole and labelled it correctly. The tracker's candidate fix — forbid
+  `NOT ASSESSABLE` on the listener row — would have forced the tool to synthesise a base-level
+  listener requirement from some one template's cell: **the Template D contamination rebuilt on
+  the other channel.** Superseded by Step 1.
+- **L2 Half B's headline is withdrawn.** It read *"more coded losers is the only thing that widens
+  [the vocabulary] — the largest remaining work in the project."* 38 ROF and 30 FITP failure
+  descriptions already exist, fully written, never read. Coding losers stays valuable but is
+  neither the only lever nor the first one.
+- **L2 Half A's source is corrected.** It proposed building the novel-case fix from the *merge
+  target's* fields — the only material available when nothing upstream was routed. The correct
+  source for an upstream failure is the *failing stage's own* cells. Merge-target fields remain
+  correct for merge-arrival failures.
