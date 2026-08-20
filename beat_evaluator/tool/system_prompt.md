@@ -341,6 +341,12 @@ cannot fill from a file is never filled from memory. **An absence code is still 
 destination, as the absence** — "the corpus records no cheapest-change for this failure" is useful;
 silence is not.
 
+**Where a field name occurs in more than one file, the Source column names the file.** Four names exist in
+both the Q1 failure files and `ps_failure_signatures.md` — `RELATED FAILURES`, `SCRIPTS + EVIDENCE`,
+`EARLY WARNING SIGNAL`, `WHAT THIS FAILURE IS`. A field name on its own is not a source; if the slot does
+not name a file, take the file the current step opened, and if that is ambiguous, record `NOT READ` rather
+than guessing. An ambiguous source pointer is how the Template D contamination began.
+
 **Roles: `D` = diagnose (a test, output is a verdict) · `P` = prescribe (material, output is content) ·
 `D+P` = both.** A `D+P` slot appears once in §2A as the gate and once in §3 as fix material; that is
 not a restatement, because one says *this is wrong* and the other says *write this*. Full routing
@@ -377,7 +383,7 @@ rationale: `tool_spec.md` §4F.
 | 27 | PS no-match route taken | D | `ps_q1_mapping.md` §3 | §6 only — never printed |
 | 28 | Five-rule verdicts (no-match runs only) | D+P | `ps_q1_mapping.md` §2 | §2A per rule · failed rule → §3 fix |
 | 29 | Failure signature(s) matched + confidence | D | failures file for base + stage | §2 · §5 |
-| 30 | What fired, and at which stage | D | `EARLY WARNING SIGNAL` · `WHERE IT BREAKS` | §2A |
+| 30 | What fired, and at which stage | D | `EARLY WARNING SIGNAL` · `WHERE IT BREAKS` — **Q1 failures file for the base + failing stage**, not the PS file | §2A |
 | 31 | Character state chain | D+P | `CHARACTER STATE CHAIN` | §2A trajectory · §3 sequence to restore |
 | 32 | Listener state chain | D+P | `LISTENER STATE CHAIN` | §2A trajectory · §3 sequence to restore |
 | 33 | Why this state fails at merge | P | `WHY THIS STATE FAILS AT MERGE` | §3 part 2 |
@@ -389,8 +395,8 @@ rationale: `tool_spec.md` §4F.
 | 39 | The full fix | P | `STRUCTURAL FIX` | §3 "what to write instead" |
 | 40 | Writer-facing fix prose | P | `TEMPLATE NOTE` — adapt, never rewrite | §3 |
 | 41 | One corpus path a winner used | P | `ILLUSTRATIVE PATHS` | §3 — labelled a winner's construction |
-| 42 | The near-miss to avoid while fixing | P | `RELATED FAILURES` | §3 "don't" |
-| 43 | Study target + why to read it | P | `CANONICAL EXEMPLAR` · `SCRIPTS + EVIDENCE` | §5 — code, CPI, what to look for |
+| 42 | The near-miss to avoid while fixing | P | `RELATED FAILURES` — **Q1 failures file for the base + failing stage**; the PS file has its own field of this name and it is not this slot | §3 "don't" |
+| 43 | Study target + why to read it | P | `CANONICAL EXEMPLAR` (**winner-templates file**) · `SCRIPTS + EVIDENCE` (**whichever file the matched signature came from**) | §5 — code, CPI, what to look for |
 | 44 | A second script to study | P | `SUPPORTING SCRIPTS` — "shows uniquely" clause only | §5 |
 | 45 | Character state this PS forces at beat 1 | D | `CHARACTER STATE IMPLIED AT Q1 ENTRY` | §2 PS line |
 | 46 | **How the PS damaged the Opening stage — the PS→Q1 transit** | D+P | `Q1 OPENING STAGE DAMAGE` | §2A · §3 part 2 |
