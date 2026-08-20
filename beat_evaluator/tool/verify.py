@@ -676,6 +676,48 @@ _states2 = re.findall(r'(?:Talia|Damon|the listener) (?:in|is in|must be in) [a-
 check('no required-state prose in prompt or spec', not _states2,
       f'{_states2[:2]} — required states are read per run from the template and merge files')
 
+# NEW 2026-08-20: a read-list must not claim a field for a file that does not hold it.
+# The prompt listed MERGE VARIANT SELECTION and BASE ENTRY POINT + WHAT IT ACHIEVES under
+# "fields to read from the identified template". Both exist only in the merge-targets files,
+# so the tool opened the wrong file and would have recorded NOT IN FILE against fields that
+# do exist — or filled the gap from reasoning. Silent, and invisible to every other check.
+_FLD_RE = r"^#{0,4}\s*\*{0,2}((?:[0-9]\.\s)?[A-Z][A-Z0-9 /&+'-]{5,55})\*{0,2}\s*:?\s*$"
+_field_files = {}
+for _f in kb_files:
+    for _l in open(os.path.join(KB, _f)):
+        _m = re.match(_FLD_RE, _l.strip())
+        if _m:
+            _n = _m.group(1).strip()
+            # store both forms: corpus headings carry a numeric prefix ("6. MERGE VARIANT
+            # SELECTION") that read-lists cite without. Keying only the numbered form made
+            # this guard silently unable to see any numbered field at all.
+            _field_files.setdefault(_n, set()).add(_f)
+            _field_files.setdefault(re.sub(r'^[0-9]+\.\s*', '', _n), set()).add(_f)
+
+def _readlist(header, want):
+    # every field named in this prompt read-list must live in a file matching `want`
+    i = P.find(header)
+    if i == -1:
+        return ['HEADER MISSING: ' + header[:44]]
+    seg = P[i:i + 800].split('\n\n')[0]
+    bad = []
+    for fld in re.findall(r"`([A-Z][A-Z0-9 /&+'.-]{4,55})`", seg):
+        homes = _field_files.get(fld.strip())
+        if homes and not any(want in h for h in homes):
+            bad.append(fld.strip() + ' -> ' + sorted(homes)[0])
+    return bad
+
+_wrong = (_readlist('**Fields to read from the identified template**', 'winner_templates')
+          + _readlist('**Fields to read from the merge-targets file', 'merge_targets'))
+check('read-lists name the file that actually holds the field', not _wrong,
+      str(_wrong[:3]) + ' — the tool opens the named file, does not find the field, and either '
+      'reports it absent or reasons a substitute into place')
+
+check("state-once rule names §2A as the gate's home",
+      '§2A is not a restatement and is never suppressed' in P,
+      'read flat, "stated in full exactly once, in §3" forbids what §4F requires — and the prompt is '
+      'always in context while the spec must be retrieved, so the prompt wins and §2A disappears')
+
 # g) NEW 2026-08-20: no template-level story claim in the prompt OR the spec.
 # The gap this closes: the purity checks above inspected only the prompt, and a framed
 # rule ("Template D's Midpoint runs through Talia, Template F's runs through Damon") was

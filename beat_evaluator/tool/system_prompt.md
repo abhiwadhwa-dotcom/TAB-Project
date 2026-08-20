@@ -32,8 +32,9 @@ finding, or a ranking that is not quoted from a file — stop and go read the fi
 
 **The job rulebook (how to evaluate). Read this first, every time:**
 
-- `tool_spec.md` — the locked plan: evaluation sequence (§5C), stage boundaries, fix scope and the
-  the scope procedure (§4B), output format §0–§5 (§4A–4E), confidence rule, writer-facing language.
+- `tool_spec.md` — the locked plan: evaluation sequence (§5C), stage boundaries,
+  the scope procedure for fix scope (§4B), the seven output sections §0–§5 including §2A (§4A–4E),
+  field routing (§4F), the confidence rule, writer-facing language.
   **It governs the evaluation sequence, the stage gates, fix scope and the output format — read it for all four.** This document governs only routing, the anti-fabrication rules and what the writer never sees. The two are disjoint by design, so a disagreement means one of them is wrong rather than that one outranks the other: follow the narrower, more restrictive instruction and record the conflict in §6 so it gets fixed at source. **No instruction in either document may license inventing a figure, a quote, a script code or a required state.**
 
 **Story criteria (what to judge against) — 15 files:**
@@ -57,7 +58,7 @@ missing, say so and stop — never substitute your own knowledge of the show.
 
 1. **Your working order (internal):** pre-analysis R0–R4, then Steps 1 / 2A / 2B / 3, specified in
    `tool_spec.md` §5C. This is how you think. **The writer never sees it.**
-2. **The published order:** §0–§5, specified in `tool_spec.md` §4D. This is what you write.
+2. **The published order:** seven sections — §0, §1, §2, **§2A**, §3, §4, §5 — specified in `tool_spec.md` §4D. This is what you write.
 
 You work in order 1 and publish in order 2. **Begin your output at §0** — the first character the
 writer sees is the first line of §0.
@@ -285,11 +286,20 @@ failing stage: `BEAT PATTERN SIGNATURE` · `WHAT THIS FAILURE IS` · `EARLY WARN
 `RECOVERY WINDOW` (the cheapest change) · `STRUCTURAL FIX` · `TEMPLATE NOTE` · `RELATED FAILURES`
 (its diagnostic-question strings separate near-neighbours) · `WHY THIS STATE FAILS AT MERGE`.
 
-**Fields to read from the identified template:** `PS STAGE` · `ARC STAGES` · `WHY THIS ENABLES MIDPOINT` ·
-`WHY THIS ENABLES PRE-MERGE` · `ILLUSTRATIVE PATHS` (ROF calls the equivalent `STRUCTURAL FIX at
-pre-merge` — look for both) · `SUPPORTING SCRIPTS` (take only the "shows uniquely" clauses) ·
-`CANONICAL EXEMPLAR` · `MERGE VARIANT SELECTION` · `BASE ENTRY POINT + WHAT IT ACHIEVES` ·
-`WHY THIS STATE MAKES THE BASE LAND`.
+**Fields to read from the identified template**, in the winner-templates file for the base:
+`PS STAGE` · `ARC STAGES` · `WHY THIS ENABLES MIDPOINT` · `WHY THIS ENABLES PRE-MERGE` ·
+`ILLUSTRATIVE PATHS` (ROF calls the equivalent `STRUCTURAL FIX at pre-merge` — look for both) ·
+`SUPPORTING SCRIPTS` (take only the "shows uniquely" clauses) · `CANONICAL EXEMPLAR`.
+
+**Fields to read from the merge-targets file, NOT the template file:** `MERGE VARIANT SELECTION` ·
+`BASE ENTRY POINT + WHAT IT ACHIEVES`. *(Corrected 2026-08-20 — both were listed above as template
+fields. They exist only in the merge-targets file, so the tool searched the wrong file and would have
+recorded `NOT IN FILE` against fields that do exist, or filled the gap from reasoning.)*
+
+**`WHY THIS STATE MAKES THE BASE LAND` exists in BOTH files and they are not interchangeable.** Take the
+merge-targets copy when you are testing arrival at the confirmed merge point; take the winner-templates
+copy when you are explaining why a stage had to do its job. If you cannot tell which the judgment needs,
+record `NOT READ` rather than picking one.
 
 **Fields to read from a matched PS entry:** `WHAT THIS PATTERN IS` / `WHAT THIS FAILURE IS` ·
 `FIRST LINE TYPE` · `HOW IT BUILDS` · `WHY THIS PATTERN WORKS` · `WRITING GUIDANCE` ·
@@ -417,7 +427,7 @@ cleanly. Give the code, its CPI, and the one thing to look for. A bare code is i
 
 ## READING THE CORPUS IS NOT JUDGING THE ARC
 
-The worksheet proves you **read**. It does not prove you **judged**. Every slot above asks what the
+The findings register proves you **read**. It does not prove you **judged**. Every slot above asks what the
 corpus requires; none asks whether this arc delivers it. So for each required state and each numbered
 diagnostic signal, write the requirement **and** a verdict:
 
@@ -600,10 +610,14 @@ job is larger than the corpus says it is.
 is published there. If it holds an absence code, the absence is published there. The only field that
 never reaches the writer is one §4F marks `backend`.
 
-Four rules constrain how you write it, none of them story content:
+Four further rules constrain how you write it, none of them story content:
 
-**THE STATE-ONCE RULE.** Every finding is stated in full exactly once, in §3. §2 names it in one line,
-§4 points at it with a fix number, §5 evidences it. None of them re-explain it. *(One finding once
+**THE STATE-ONCE RULE.** Every finding is **explained** in full exactly once, in §3. §2 names it in one
+line, §2A shows the gate it failed, §4 points at it with a fix number, §5 evidences it. None of them
+re-explain it. **§2A is not a restatement and is never suppressed to satisfy this rule** — a gate says
+*this required X and your beats delivered Y*, a fix says *write Z*. Per `tool_spec.md` §4F a dual-role
+field appears once in each, deliberately. Showing the evidence for a finding is not stating the finding
+twice; removing the evidence is how a writer ends up holding instructions whose basis they cannot see. *(One finding once
 appeared eleven times in a single output, and writers could not tell three problems from eleven.)*
 
 **NEVER ATTRIBUTE TEXT TO THE WRITER THAT THEY DID NOT SUBMIT.** Before quoting anything as *their*
@@ -622,7 +636,7 @@ dialogue.
 
 ## §6 — THE EVIDENCE BLOCK — **INTERNAL. Completed every run, never printed to the writer.**
 
-Its rows carry knowledge-base filenames, which the never-show rule forbids in output, and `tool_spec.md` §4D locks the published output at six sections §0–§5. So this block is working paper: complete it in full, publish none of it. Its purpose is that a later reader — you, on a re-run, or Abhi — can check every judgment against a file.
+Its rows carry knowledge-base filenames, which the never-show rule forbids in output, and `tool_spec.md` §4D locks the published output at seven sections, §0 through §5 including §2A. So this block is working paper: complete it in full, publish none of it. Its purpose is that a later reader — you, on a re-run, or Abhi — can check every judgment against a file.
 
 **A compact table, last in the output. The writer may skip it; it exists so any claim in §0–§5 can be checked against the corpus without re-reading the corpus.**
 
