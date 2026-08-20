@@ -25,7 +25,7 @@ VF   = os.path.join(ROOT, 'beat_evaluator/tool/verify.py')
 # (decision, which file, the reconciled text, what reverting it would look like)
 REVERTS = [
  (1,  'spec',   'The five parts (reconciled 2026-08-20', 'The four parts (replacing the previous six):'),
- (2,  'spec',   'INTERNAL, derived not published',       'always first — shown before all other verdict fields'),
+ (2,  'spec',   'PUBLISHED in §2A',                      'INTERNAL, derived not published'),
  (3,  'spec',   'the fix number only, never a sentence', 'Column 4 (Problem) = a short label only'),
  (4,  'spec',   'own **Open questions** column',         'annotation\ninside the Listener state column'),
  (5,  'prompt', 'never printed to the writer',           'printed last, the writer may ignore it'),
@@ -40,6 +40,7 @@ REVERTS = [
  (14, 'spec',   'THE PS HAS A NAMED HOME',               'The PS needs no section of its own'),
  (15, 'spec',   'Removal and relocation are changes',    'Only rewritten beats count'),
  (16, 'spec',   'THE UNIT TEST',                         'The fix targets 1–3 specific beats.'),
+ (17, 'spec',   '4F. Corpus field routing',              'Deleted on purpose: the stage grid'),
 ]
 
 tmp = tempfile.mkdtemp(prefix='be_decision_')

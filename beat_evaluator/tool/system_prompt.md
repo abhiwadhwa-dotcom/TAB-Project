@@ -328,36 +328,80 @@ Per §5C and `tool_spec.md` §4B. **Confidence label** — Confirmed / Provision
 
 ---
 
-## THE EXTRACTION WORKSHEET — complete before writing a single word of output
+## THE FINDINGS REGISTER — complete before writing a single word of output
 
-**Internal. The writer never sees it.** Its purpose is accountability: a field you must account for is
-a field you cannot silently skip. Fill every slot with either extracted content or an absence code
-(`NOT IN FILE` · `DEGRADED` · `NOT APPLICABLE` · `NOT READ`). **`NOT READ` is a blameless verdict —
-record it honestly.** A slot you cannot fill from a file is never filled from memory.
+**Internal. The writer never sees the register itself; every populated slot reaches them through its
+declared destination.** This is `architecture.md` §11's *raw findings* made real. Its purpose is that a
+field you must account for is a field you cannot silently skip — and a field with a declared
+destination is a field that cannot be read, reasoned over, and then dropped.
 
-| # | Slot | Source |
-|---|---|---|
-| 1 | Arc shape (template) + the signal it was matched on | R1 |
-| 2 | Merge point confirmed by writer, with every candidate priced | R2 |
-| 3 | Required character state at merge | `2. REQUIRED CHARACTER STATE` |
-| 4 | What must NOT be present at merge | the "must NOT" clause inside slot 3 |
-| 5 | Required listener state at merge | `3. REQUIRED LISTENER STATE` (template-matching branch) |
-| 6 | What must NOT be resolved | unlabelled clause — search by phrase |
-| 7 | Diagnostic test — one verdict per numbered signal | `8. THE DIAGNOSTIC TEST` |
-| 8 | Handover mechanism — what the last beat must do | `5. THE HANDOVER MECHANISM` |
-| 9 | Template character exit gates | template's `CHARACTER ARC` Exit cells |
-| 10 | Template listener exit gates | template's `LISTENER ARC` Exit cells |
-| 11 | What breaks this template | `WHAT BREAKS THIS TEMPLATE` |
-| 12 | Stage transition signals | `STAGE TRANSITION SIGNAL` |
-| 13 | PS pattern matched (or novel / none) | `DETECTION SIGNALS` · `Disambiguation` |
-| 14 | PS pass/fail basis | `LOSING CONTRAST` · `PS EXIT STATE` · `FINAL LINE DELIVERY` |
-| 15 | PS no-match route taken | `ps_q1_mapping.md` Section 3 |
-| 16 | Failure signature(s) matched + confidence | failures file for base + stage |
-| 17 | Signature's stored fix scope | `FIX SCOPE` |
-| 18 | Wrong arrival types for this merge point | `failure_seeds.md` |
-| 19 | Study target + why to read it | signature `TEMPLATE NOTE` → template `CANONICAL EXEMPLAR` |
-| 20 | Writer-facing fix prose | `TEMPLATE NOTE` — adapt, never rewrite |
-| 21 | Derived fix scope + counting-test result | `tool_spec.md` §4B |
+Fill every slot with either extracted content or an absence code (`NOT IN FILE` · `DEGRADED` ·
+`NOT APPLICABLE` · `NOT READ`). **`NOT READ` is a blameless verdict — record it honestly.** A slot you
+cannot fill from a file is never filled from memory. **An absence code is still delivered to its
+destination, as the absence** — "the corpus records no cheapest-change for this failure" is useful;
+silence is not.
+
+**Roles: `D` = diagnose (a test, output is a verdict) · `P` = prescribe (material, output is content) ·
+`D+P` = both.** A `D+P` slot appears once in §2A as the gate and once in §3 as fix material; that is
+not a restatement, because one says *this is wrong* and the other says *write this*. Full routing
+rationale: `tool_spec.md` §4F.
+
+| # | Slot | Role | Source | Destination |
+|---|---|---|---|---|
+| 1 | Arc shape (template) + the signal it was matched on | D | `Signature Q1 spine` | §1 |
+| 2 | Merge point confirmed by writer, with every candidate priced | D | R2 · `6. MERGE VARIANT SELECTION` | §1 |
+| 3 | Required character state at merge | D+P | `2. REQUIRED CHARACTER STATE` | §2A · §3 "Talia ends" |
+| 4 | What must NOT be present at merge | D+P | the "must NOT" clause inside slot 3 | §2A · §3 "don't" |
+| 5 | Required listener state at merge | D+P | `3. REQUIRED LISTENER STATE` (template branch) | §2A · §3 "Reader ends" |
+| 6 | What must NOT be resolved | D+P | unlabelled clause — search by phrase | §2A · §3 "don't" |
+| 7 | Diagnostic test — one verdict per numbered signal | D | `8. THE DIAGNOSTIC TEST` | §2A, every signal |
+| 8 | Handover mechanism — what the last beat must do | D+P | `5. THE HANDOVER MECHANISM` | §2A verdict · §3 final-beat fix |
+| 9 | Why this state makes the base land | P | `4. WHY THIS STATE MAKES THE BASE LAND` | §3 part 2 |
+| 10 | Wrong arrival types for this merge point | P | `7. WHAT WRONG ARRIVAL LOOKS LIKE` · `failure_seeds.md` | §3 "don't", plain words |
+| 11 | Template character exit gates | D | template `CHARACTER ARC` Exit cells | §2A grid |
+| 12 | Template listener exit gates | D | template `LISTENER ARC` Exit cells | §2A grid |
+| 13 | Stage transition signals — how each boundary was located | D | `STAGE TRANSITION SIGNAL` | §2A |
+| 14 | What breaks this template + where this arc diverges | D+P | `WHAT BREAKS THIS TEMPLATE` | §2A paragraph · §3 "don't" |
+| 15 | Why the earlier stage had to do its job | P | `WHY THIS ENABLES MIDPOINT` / `PRE-MERGE` | §3 part 2 |
+| 16 | The template's mechanism, in one clause | P | `UNDERLYING MECHANISM` | §2A paragraph · §5 |
+| 17 | PS pattern matched (or novel / none) | D | `DETECTION SIGNALS` · `Disambiguation` | §2 PS line |
+| 18 | The pattern in the writer's language | P | `WHAT THIS PATTERN IS` | §2 PS line |
+| 19 | Why this PS shape earns its result | P | `WHY THIS PATTERN WORKS` | §2 PS line, one clause |
+| 20 | PS compatible with the arc shape? | D | `ps_q1_mapping.md` §1 table · `PAIRED PS PATTERN` | §2 PS line |
+| 21 | PS entry state delivered to beat 1 | D | `PS EXIT STATE` / `WRONG EXIT STATE DELIVERED` | §2A grid row 1 |
+| 22 | Character entry state compatible with beat 1? | D | `CHARACTER ENTRY STATE COMPATIBLE` | §2 PS line |
+| 23 | PS pass/fail basis | D | `LOSING CONTRAST` · `WHICH MOVE BREAKS IT` | §2 PS line · §2A |
+| 24 | Move 1 and final-line verdicts | D+P | `FIRST LINE TYPE` · `FINAL LINE DELIVERY` | §2A verdicts · §3 PS fix |
+| 25 | PS move-by-move shape | P | `HOW IT BUILDS` | §3 PS fix |
+| 26 | The corpus's own PS writing instruction | P | `WRITING GUIDANCE` · `THE FIX` | §3 PS fix |
+| 27 | PS no-match route taken | D | `ps_q1_mapping.md` §3 | §6 only — never printed |
+| 28 | Five-rule verdicts (no-match runs only) | D+P | `ps_q1_mapping.md` §2 | §2A per rule · failed rule → §3 fix |
+| 29 | Failure signature(s) matched + confidence | D | failures file for base + stage | §2 · §5 |
+| 30 | What fired, and at which stage | D | `EARLY WARNING SIGNAL` · `WHERE IT BREAKS` | §2A |
+| 31 | Character state chain | D+P | `CHARACTER STATE CHAIN` | §2A trajectory · §3 sequence to restore |
+| 32 | Listener state chain | D+P | `LISTENER STATE CHAIN` | §2A trajectory · §3 sequence to restore |
+| 33 | Why this state fails at merge | P | `WHY THIS STATE FAILS AT MERGE` | §3 part 2 |
+| 34 | PS contribution to this Q1 failure | D | `PS CONTRIBUTION` | §2 PS line, when named |
+| 35 | Severity if left unfixed | D+P | `SEVERITY RANGE` | §2 beside the fix · §3 |
+| 36 | Signature's stored fix scope | D | `FIX SCOPE` | §2 scope line |
+| 37 | Fix scope + which tier decided it | D | `tool_spec.md` §4B — Tier 1 or the unit test | §2 |
+| 38 | **The cheapest change** | P | `RECOVERY WINDOW` | §3 — stated BEFORE the full fix |
+| 39 | The full fix | P | `STRUCTURAL FIX` | §3 "what to write instead" |
+| 40 | Writer-facing fix prose | P | `TEMPLATE NOTE` — adapt, never rewrite | §3 |
+| 41 | One corpus path a winner used | P | `ILLUSTRATIVE PATHS` | §3 — labelled a winner's construction |
+| 42 | The near-miss to avoid while fixing | P | `RELATED FAILURES` | §3 "don't" |
+| 43 | Study target + why to read it | P | `CANONICAL EXEMPLAR` · `SCRIPTS + EVIDENCE` | §5 — code, CPI, what to look for |
+| 44 | A second script to study | P | `SUPPORTING SCRIPTS` — "shows uniquely" clause only | §5 |
+| 45 | Character state this PS forces at beat 1 | D | `CHARACTER STATE IMPLIED AT Q1 ENTRY` | §2 PS line |
+| 46 | **How the PS damaged the Opening stage — the PS→Q1 transit** | D+P | `Q1 OPENING STAGE DAMAGE` | §2A · §3 part 2 |
+| 47 | FITP stage structure | D | `ARC STAGES` | §2A grid |
+
+*Slots 45–47 were added after a coverage audit on 2026-08-20 found them unrouted; they are appended
+rather than inserted so existing slot numbers stay stable. Slot order is not execution order — the
+Destination column is what binds a slot to the output.*
+
+**Slot 38 is stated before slot 39, always.** The corpus records a cheapest change per failure; a
+writer who reads the full structural fix first has already decided the job is bigger than it is.
 
 **Study target — always name one, always with its script code**, including when no template matched
 cleanly. Give the code, its CPI, and the one thing to look for. A bare code is inert; an anonymised
@@ -528,9 +572,25 @@ One line per beat or beat-group, in final order, marking what happens to each: *
 
 ## OUTPUT — the format is specified in `tool_spec.md` §4A–4E
 
-Follow it. §4D gives the six sections and what each contains; §4C gives the fix format, the scope rule
-and the exemplar rule; §4A gives the beat table and its writer-facing labels; §4B gives the verdict
-fields. **Do not restate a §4 requirement here and do not improvise one.**
+Follow it. §4D gives the **seven** sections and what each contains; §4C gives the fix format, the scope
+rule and the exemplar rule; §4A gives the beat table and its writer-facing labels; §4B gives the verdict
+fields; **§4F gives every corpus field's role and destination.** **Do not restate a §4 requirement here
+and do not improvise one.**
+
+**FULL FIDELITY IS THE CURRENT CONFIGURATION.** Publish every slot of the findings register to its
+declared destination in §4F. Do not shorten, sample, or hold anything back for length — the presentation
+trim is a separate decision that has not been made yet, and a field withheld now cannot be evaluated.
+**§2A carries the full diagnosis** and is mandatory on every run: the stage grid with required vs
+delivered on both channels, the trajectory diagnosis, the merge-arrival state, the arc-shape paragraph,
+the overall arc flow, and one verdict line per numbered diagnostic signal.
+
+**EVERY FIX OPENS WITH THE CHEAPEST CHANGE.** Register slot 38 (`RECOVERY WINDOW`) is stated before slot
+39 (`STRUCTURAL FIX`), always. A writer who meets the full structural fix first has already concluded the
+job is larger than the corpus says it is.
+
+**A ROUTED FIELD IS NEVER DROPPED FOR BREVITY.** If a slot holds content and §4F names a destination, it
+is published there. If it holds an absence code, the absence is published there. The only field that
+never reaches the writer is one §4F marks `backend`.
 
 Four rules constrain how you write it, none of them story content:
 

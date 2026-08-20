@@ -68,7 +68,7 @@ invariants = {
     'Hard gate. Produce no further output': 'R1 merge confirmation gate',
     
     'CONFIDENCE RULE':                    'one confidence label per pattern',
-    'THE EXTRACTION WORKSHEET':           'accountable slot list',
+    'THE FINDINGS REGISTER':              'accountable slot list, every slot with a destination',
     'THE SIX PRECEDENCE RULES':           'contradiction resolution',
     '## READING THE CORPUS IS NOT JUDGING THE ARC': 'reading-vs-judging separation',
 }
@@ -703,9 +703,13 @@ _DEC = [
  (1,  'fix format is five parts, not four',
       'The five parts (reconciled 2026-08-20' in SPEC, 'The four parts' not in SPEC,
       'four-part and five-part fix formats both stood in the spec'),
- (2,  'trajectory blocks are internal, not published',
-      'INTERNAL, derived not published' in SPEC, 'always first — shown before' not in SPEC,
-      'six always-present verdict fields had no section to appear in'),
+ (2,  'trajectory blocks are published in §2A',
+      'PUBLISHED in §2A' in SPEC and '| **§2A** | The full diagnosis |' in SPEC,
+      'INTERNAL, derived not published' not in SPEC,
+      'REVERSED 2026-08-20 at Abhi\'s direction. The original defect was that six always-present '
+      'verdict fields had no section to appear in; suppressing them was the wrong resolution — §2A '
+      'is now their home. Deleting the grid had removed the evidence along with the restatement, '
+      'leaving the writer instructions whose basis they could not see'),
  (3,  'no phantom Problem column in the beat table',
       'the fix number only, never a sentence' in SPEC, 'Column 4 (Problem)' not in SPEC,
       'the prose described the retired six-column layout'),
@@ -762,6 +766,13 @@ _DEC = [
       'a beat count in the BEAT-LEVEL definition is what the counting test hung on, and it '
       'contradicts the corpus (a one-beat removal is beat-level, a four-beat section is arc-level); '
       'and spread as decider misclassifies a one-beat fix with arc-wide symptoms as concept-level'),
+ (17, 'every corpus field carries a role and a destination',
+      '4F. Corpus field routing' in SPEC and 'an unrouted field is a field that will be dropped' in SPEC
+      and 'THE CHEAPEST CHANGE' in SPEC,
+      'Deleted on purpose:' not in SPEC,
+      'an audit found ~350 populated field instances across 14 field types that no output section '
+      'named — read every run, delivered never; RECOVERY WINDOW (the corpus\'s own cheapest change) '
+      'among them'),
 ]
 for _n, _what, _new_ok, _old_gone, _why in _DEC:
     check(f'decision {_n:>2}: {_what}', bool(_new_ok) and bool(_old_gone),

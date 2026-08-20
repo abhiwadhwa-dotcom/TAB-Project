@@ -42,7 +42,7 @@ winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Se
 | 18 | **Phase handoff correction (mandatory, 2026-08-04).** Before starting any new phase, audit the prior phase's output documents for stale text, script count mismatches, ToC placeholders that should now be filled, and structural gaps. Apply all corrections as part of the phase transition step — not deferred. This includes: replacing ToC placeholder sections with actual cluster/entry names; correcting rationale text where counts don't match final assigned scripts; adding named skeleton headers to output files before writing agents run. Corrections to prior phase output are the FIRST task of the next phase. Precedent: the corresponding knowledge-base file Phase 2 → Phase 3 handoff required updating failure_signatures.md ToC and fixing three stale "why cluster" count mismatches in phase2_cluster_map.json. | 2026-08-04 |
 | 19 | **Mode 1 evaluation sequence — locked (2026-08-04).** When a writer submits beats + optional PS + base selection, the tool evaluates in this fixed three-step sequence: (1) PS evaluation first if PS is present — five checks: PS_primary, listener entry state (primary, from PS exit) + character entry state (consistency check, from Q1 beat 1 underlying_emotion) matched against winner patterns AND failure signatures, forward question quality, irony type, promise compatibility with base; outputs PS EXIT STATE (listener state + character state entering Q1 beat 1); (2) Q1 arc evaluation using PS EXIT STATE as starting state — three arc stages (Opening / Midpoint / Pre-merge), each checked for both CHARACTER ARC and LISTENER ARC against winner templates (the winner-templates file for the base) and failure signatures (the failures file for the base and stage); (3) verdict — template match, failure match, merge arrival state (listener + character), Pass/Fail. PS failure and Q1 failure are independent diagnoses. **A PS failure never blocks a Q1 `PASS`** — a correct arc attached to a broken PS is reported as a passing Q1 plus a PS fix, as two verdicts stated separately. *(Clarified 2026-08-20.)* If no PS submitted: use cold-start entry states for the selected base. Full specification: Section 5C. | 2026-08-04 |
 | 21 | **The exemplar rule + the state-once rule — locked (2026-08-18).** Two changes driven by writer feedback that the output was "confusing them instead of highlighting the right problems and giving their solutions." **(a) Exemplar rule — supersedes the no-new-beat-content prohibition** (previously in LD #9, Section 4C, Section 5B, and the Phase 3 spec; all five locations updated together). Every fix must carry one labelled example of the beat's *shape*: permitted are short prose showing register and POV, an example closing line for a PS fix, and one-line shape examples per missing beat type; prohibited are new named characters, new plot events, scene-specific dialogue, or anything presented as the beat to copy. Build only from material the writer already supplied. Writing the writer's actual beats remains Mode 3. Grounds: constraint fields alone were unusable — "Talia ends actively choosing to vanish rather than disappearing off-page" is precise and tells a writer nothing to write, whereas the earlier format's "one beat of her absorbing a casual cruelty, thinking nothing more than 'get through today'" was directly actionable. **(b) State-once rule.** Every finding is stated in full exactly once, in §3; §2 names it in one line, §4 points at it, §5 evidences it, none re-explain it. Grounds: a single finding ("Talia is absent from beats 6–10") appeared eleven times across §0, §2, §3, the beat table and six fields of §5 — writers could not tell three problems from eleven. Target output length for a 10-beat submission with 3 fixes: ~1,200 words. **(c)** §0 narrowed to scope decisions only, with a retained merge-choice exception; §5 cut from six fields to two. | 2026-08-18 |
-| 20 | **Mode 1 output architecture — locked (2026-08-18).** The tool has TWO orders and they are never the same: an internal **working** order (pre-analysis R1–R4, then Steps 1/2/3 — never shown to the writer) and a **published** order of six sections, §0 Before we start → §1 Confirm the merge point → §2 The verdict → §3 What to fix → §4 Your beats line by line → §5 Why. Verdict and fixes precede all evidence; the beat table sits below the fixes. **The merge point is determined in exactly one place (§1), with a hard gate** — a second auto-detection block inside Sub-step 2A was found and deleted; it had been silently defeating the §1 confirmation added in `f1f0b55`. **Fix scope is decided by THE SCOPE PROCEDURE** — the corpus's own stored `FIX SCOPE` field first, then the stage gates; the counting test that briefly displaced them is retired (Section 4B, amended 2026-08-20 at Abhi's direction after a live run under-scoped a five-beat removal to BEAT-LEVEL). This amends the fix-scope clause only; #20's grounds — the eight-output reproducibility review — bear on the output architecture and are untouched. **Suggestions carry a scope** — Beat / Pattern / Stage — and Pattern scope writes one suggestion plus a conversion list rather than one per affected beat (Section 4C). **Reading order is fixed** — beats → boundaries → pattern → verdict → suggestions → table — because committing to per-beat judgments before the boundary checks changes the diagnosis. Grounds: a full review of 8 real tool outputs found the tool was not reproducible (five runs of one submission → five different diagnoses, including opposite instructions on the same beat). Sections 4A–4E carry the full specification. | 2026-08-18 |
+| 20 | **Mode 1 output architecture — locked (2026-08-18).** The tool has TWO orders and they are never the same: an internal **working** order (pre-analysis R1–R4, then Steps 1/2/3 — never shown to the writer) and a **published** order of seven sections *(amended 2026-08-20 — was six; §2A restored at Abhi's direction so the tool can be tested at full fidelity before any presentation trim is decided)*, §0 Before we start → §1 Confirm the merge point → §2 The verdict → §2A The full diagnosis → §3 What to fix → §4 Your beats line by line → §5 Why. **Field routing is specified in Section 4F** — every corpus field carries a role (diagnose / prescribe / both) and a destination; an unrouted field is a dropped field. Verdict and fixes precede all evidence; the beat table sits below the fixes. **The merge point is determined in exactly one place (§1), with a hard gate** — a second auto-detection block inside Sub-step 2A was found and deleted; it had been silently defeating the §1 confirmation added in `f1f0b55`. **Fix scope is decided by THE SCOPE PROCEDURE** — the corpus's own stored `FIX SCOPE` field first, then the stage gates; the counting test that briefly displaced them is retired (Section 4B, amended 2026-08-20 at Abhi's direction after a live run under-scoped a five-beat removal to BEAT-LEVEL). This amends the fix-scope clause only; #20's grounds — the eight-output reproducibility review — bear on the output architecture and are untouched. **Suggestions carry a scope** — Beat / Pattern / Stage — and Pattern scope writes one suggestion plus a conversion list rather than one per affected beat (Section 4C). **Reading order is fixed** — beats → boundaries → pattern → verdict → suggestions → table — because committing to per-beat judgments before the boundary checks changes the diagnosis. Grounds: a full review of 8 real tool outputs found the tool was not reproducible (five runs of one submission → five different diagnoses, including opposite instructions on the same beat). Sections 4A–4E carry the full specification. | 2026-08-18 |
 | 17 | **Workflow retrospective on phase lock (mandatory, pipeline-only gate added 2026-08-02).** When any Phase 2 workstream (or any major workflow phase) is marked complete and locked, a retrospective `.md` file must be created in `beat_evaluator/workflows/` before the session closes — but ONLY if the workstream's output is read directly by a downstream synthesis workflow or by the tool itself. Exploratory steps and research passes whose output is not consumed by any workflow are excluded. Gate question: "Does a Phase 2 agent or the tool read this output file as data?" If no → no retrospective. The retrospective is show-agnostic — methodology level only, no character names, no script codes, no show-specific content. It documents: (1) what the phase produced and why; (2) the working data methodology; (3) the workflow structure and agent prompt patterns that worked; (4) confirmed failure modes and their fixes (not abandoned approaches); (5) translation to the next workstream. Purpose: replication on a different show without reinventing the approach. Template: `beat_evaluator/workflows/RETROSPECTIVE_TEMPLATE.md`. Precedent for exclusion: pair analysis (beat_learnings.md) — no Phase 2 agent reads it, all read beat table JSON directly. Its retrospective was written and deleted as noise. | 2026-07-31 |
 
 ---
@@ -130,7 +130,7 @@ posture looks correct.
 
 ### 4B. Overall Verdict (after the table)
 
-**Arc trajectory summary — INTERNAL, derived not published** *(2026-08-20: §4D deletes it from the output as a restatement of the fixes, and the state-once rule forbids restating a finding.)*
+**Arc trajectory summary — PUBLISHED in §2A** *(restored 2026-08-20, second sitting. The 2026-08-18 deletion reasoned that it restated a fix. That is true of the finding and false of the evidence: a fix says "do X", the grid says "this gate required Y and your beats delivered Z". Deleting the grid removed the second along with the first, and the writer was left with instructions whose basis they could not see. The state-once rule is unchanged — it forbids restating a FINDING, not showing the gate a finding came from.)*
 Both character state and listener state at every stage boundary — required vs. delivered. Writer sees the full cascade, not just isolated per-beat flags.
 
 ```
@@ -151,7 +151,7 @@ If arc passes all boundaries: Required = Delivered, all marked ✓. If any bound
 
 - **Overall arc flow** — a narrative assessment of the full beat sequence read as one shape. This is not a per-beat diagnosis and not a boundary-state summary — it is what the beats do cumulatively. Must cover: (1) where the arc builds altitude and where it sustains it; (2) where the listener's posture shifts direction and whether that shift is a single beat or a sustained pattern; (3) where the character's register builds, stalls, or collapses across the full sequence; (4) whether the failure is local (one or two beats, fixable surgically) or structural (a sustained pattern across a stage, requiring a reshape). Example: "Your opening builds strong forward lean through beats 1–6. Beats 7–10 hold the altitude. From beat 11 a sustained descent begins — eight consecutive beats of declining urgency and narrowing character register. By Midpoint Exit the listener has shifted from active forward lean to passive resignation. The Pre-merge stage attempts recovery but is starting from the wrong base state — listener in resignation cannot return to urgency within the remaining beat count. Arc shape: correct opening → sustained descent → wrong merge arrival. This is a structural reshape of the Midpoint stage, not a one-beat fix."
 
-- **Trajectory diagnosis** *(from Sub-step 2A — always derived; INTERNAL, not published — see §4D)* — which specific beat(s) caused the state deviation identified in the overall arc flow, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
+- **Trajectory diagnosis** *(from Sub-step 2A — always derived; PUBLISHED in §2A as of 2026-08-20)* — which specific beat(s) caused the state deviation identified in the overall arc flow, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
 - **Template match** *(from Sub-step 2B)* — which winner template (the winner-templates file for the base) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "PASS — Novel construction. Required states delivered at all three boundaries. No named corpus template."
 - **Failure match** *(from Sub-step 2B)* — which failure signature(s) (the failures file for the base and stage; `ps_failure_signatures.md` for PS) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Priority order: `ps_q1_mapping.md` Section 2.) If signature is a singleton cluster: append "PROVISIONAL — based on 1 script only. State failure diagnosis above is definitive regardless of pattern confidence."
 - **Fix scope** *(derived by THE SCOPE PROCEDURE below — corpus authority restored 2026-08-20)* — one of three buckets. Must always be stated — never omit, never vague:
@@ -237,9 +237,10 @@ Writers read to answer three questions in order: **is it working**, **how big is
 | **§0** | What I'm evaluating | **Scope decisions only** — which beats count as the Q1, incomplete-arc notice, unresolved input, and anything that narrows the merge choice. Never a finding. 2–3 lines. |
 | **§1** | Confirm the merge point | Detect → menu → confirm. **Hard gate** — no further output until the writer replies. |
 | **§2** | The verdict | **The PS line** (mandatory whenever a PS was submitted), Pass/Fail, fix scope, **what's working**, the numbered fix list with effort tags, the stage grid strip. One screen. |
-| **§3** | What to fix | One block per fix, five parts: **the problem → why it breaks the story → what to write instead → the kind of beat this is (exemplar) → don't.** The only section that explains anything in full. |
 | **§4** | Your beats, line by line | The table, relabelled for writers. Pointers only, no explanation. |
-| **§5** | Where this comes from | ~150 words: the losing pattern with two or three individual scripts, each figure copied with its own code — never an assembled range, the winner to study, confidence when not Confirmed. **Deleted on purpose:** detailed stage grid, trajectory diagnosis, merge-arrival-state block, standalone template paragraph — each restated a fix. |
+| **§2A** | The full diagnosis | **Restored 2026-08-20 — five blocks that were deleted on 2026-08-18.** The detailed stage grid (character + listener, required vs delivered, ✓/✗ per boundary, with the cascade shown), the trajectory diagnosis (which beat deviated, at which boundary), the merge-arrival-state block (both channels, as delivered), the arc-shape paragraph (the template's mechanism and where this arc diverges), and the overall arc flow (the sequence read as one shape). Every numbered diagnostic signal gets its own verdict line here. |
+| **§3** | What to fix | One block per fix, five parts: **the problem → why it breaks the story → what to write instead → the kind of beat this is (exemplar) → don't.** Opens with the cheapest change. The only section that explains anything in full. |
+| **§5** | Where this comes from | ~150 words: the losing pattern with two or three individual scripts, each figure copied with its own code — never an assembled range, the winner to study, a second script where one exists, confidence when not Confirmed. |
 
 The beat table sits **below** the fixes deliberately: a writer does not need a table to understand "Talia is absent from beats 3–14" — they wrote the beats.
 
@@ -265,6 +266,130 @@ The "Needed" column must be written as an experience the writer can picture — 
 Internal machinery was shipping to writers in 5 of 8 reviewed outputs. **Never show the writer:** step labels (`R1`–`R4`, `Step 1`, `Sub-step 2A/2B`, `Check 1`); knowledge base file names; snake_case signature labels as bare names; process narration ("Let me read…", "Searched project for…", "Loaded tools", "Viewed a file"); a closing file inventory with line counts; or uncertainty about the tool's own taxonomy. Output begins at §0 — the first character the writer sees is the first line of §0.
 
 **CONFIDENCE RULE.** One label per pattern — **Confirmed** (multiple scripts; cite the count and two or three individual figures, each with its own code — never an assembled range), **Provisional** (one script), **Theoretical** (zero confirming scripts) — stated once in the same sentence as the pattern name and never contradicted elsewhere in the output. One reviewed output headlined a signature as "CONFIRMED MATCH" and described the same signature as theoretical three paragraphs later. For Provisional and Theoretical, append the qualifier once: *"The trajectory problem diagnosed above is definitive regardless — the pattern name is the less certain part."*
+
+---
+
+### 4F. Corpus field routing — diagnose / prescribe / destination (added 2026-08-20)
+
+**Why this section exists.** §11's Phase 3 plan specifies two machines — an evaluator engine that emits *raw findings*, and a formatter that consumes them. The build collapsed them into one pass, so *raw findings* never existed as an object: a field was read, reasoned over, and then either happened to survive into prose or silently did not. An audit on 2026-08-20 found **~350 populated field instances across 14 field types that no output section named**, including `RECOVERY WINDOW` (the corpus's own cheapest change, recorded per failure) and the entire PS construction block. The tool was reading them every run and delivering none of them.
+
+**The routing principle — two different jobs, and a field may hold both.**
+
+- **DIAGNOSE** — the field is a *test*. It is consulted to find, locate and name the failure. Its output is a verdict: delivered / not delivered / not assessable.
+- **PRESCRIBE** — the field is *material*. It is consulted to build what the writer should do about the failure. Its output is content.
+
+A field carrying both roles appears **once in each** — once in §2A as the gate that failed, once in §3 as material for the fix. **That is not a violation of the state-once rule.** The state-once rule forbids restating a *finding*; saying "this gate failed" and then "here is what the corpus says to write instead" are two different acts, and collapsing them is what produced diagnosis without remedy. Eight fields are dual-role and are marked `both` below.
+
+**Absence is a routed value.** Every slot in the register resolves to extracted content or one of `NOT IN FILE` · `DEGRADED` · `NOT APPLICABLE` · `NOT READ`. A slot with an absence code is still reported in its destination — as the absence. A field that is neither content nor a declared absence has been dropped, and the run is invalid.
+
+**Backend-only is a real destination, not a gap.** Thirteen fields do necessary work and correctly never reach the writer: match keys, base gates, disambiguation binaries, and the base text itself (quotable only from `base_verbatim_extracts.md`). They are marked `backend`.
+
+#### Merge targets — `rof_merge_targets.md` / `fitp_merge_targets.md`
+
+| Field | Role | Consulted at | Destination |
+|---|---|---|---|
+| `1. BASE ENTRY POINT + WHAT IT ACHIEVES` | diagnose | R2 menu, R3 | `backend` — never quoted; base text comes from `base_verbatim_extracts.md` |
+| `2. REQUIRED CHARACTER STATE` | both | R3, merge gate | §2A merge-arrival block (required vs delivered) · §3 constraint "Talia ends" |
+| `3. REQUIRED LISTENER STATE` | both | R3, merge gate | §2A merge-arrival block · §3 constraint "Reader ends" |
+| the "what must NOT be present" clause | both | merge gate | §2A · §3 the "don't" |
+| the unlabelled "what must NOT be resolved" clause | both | merge gate | §2A · §3 the "don't" |
+| `4. WHY THIS STATE MAKES THE BASE LAND` | prescribe | R3 | **§3 part 2 — why it breaks the story.** Previously unrouted |
+| `5. THE HANDOVER MECHANISM` | both | R3, last-beat check | §2A handover verdict · §3 the final-beat fix |
+| `6. MERGE VARIANT SELECTION` | diagnose | R2 detection | §1 the basis clause under each priced candidate |
+| `7. WHAT WRONG ARRIVAL LOOKS LIKE` | prescribe | R4 | §3 the "don't", in plain words — never the seed name |
+| `8. THE DIAGNOSTIC TEST` | diagnose | Step 2A | §2A one verdict per numbered signal, all of them |
+
+#### Winner templates — `rof_winner_templates.md` / `fitp_winner_templates.md`
+
+| Field | Role | Consulted at | Destination |
+|---|---|---|---|
+| `Signature Q1 spine` | diagnose | R1 routing | §1 the positive signal the shape was matched on |
+| `WHAT THIS TEMPLATE ACHIEVES` | diagnose | R1 | `backend` |
+| `UNDERLYING MECHANISM` | prescribe | R1 | §2A template paragraph · §5 one clause |
+| `CHARACTER ARC` Exit cells | diagnose | R3, Step 2A | §2A stage grid, "Talia — needed vs delivered" |
+| `LISTENER ARC` Exit cells | diagnose | R3, Step 2A | §2A stage grid, "The reader — needed vs delivered" |
+| `STAGE TRANSITION SIGNAL` | diagnose | Step 2A boundary detection | §2A how each boundary was located |
+| `WHAT BREAKS THIS TEMPLATE` | both | Step 2B | §2A the divergence point · §3 the "don't" |
+| `WHY THIS ENABLES MIDPOINT` | prescribe | Step 2A | **§3 part 2 — why the earlier stage had to do its job.** Previously unrouted |
+| `WHY THIS ENABLES PRE-MERGE` | prescribe | Step 2A | **§3 part 2.** Previously unrouted |
+| `ILLUSTRATIVE PATHS` | prescribe | fix build | **§3 — one corpus path per fix, labelled as a winner's construction, never as the writer's beat.** Previously unrouted |
+| `SUPPORTING SCRIPTS` | prescribe | §5 assembly | **§5 a second script to study — take only the "shows uniquely" clause.** Previously unrouted |
+| `CANONICAL EXEMPLAR` | prescribe | §5 assembly | §5 study target: code, CPI, the one thing to look for |
+| `ARC STAGES` | diagnose | R3, Step 2A | §2A grid — FITP templates carry their stage structure here; read it where ROF's per-stage `CHARACTER ARC` / `LISTENER ARC` cells are read |
+| `PAIRED PS PATTERN` | diagnose | Step 1 cross-check | `backend` |
+| `PS STAGE` | diagnose | Step 1 | `backend` |
+
+#### Q1 failure signatures — `rof_failures_*.md` / `fitp_failures_*.md`
+
+| Field | Role | Consulted at | Destination |
+|---|---|---|---|
+| `BASE SCOPE` | diagnose | Step 2B gate | `backend` — wrong base, entry does not apply |
+| `BEAT PATTERN SIGNATURE` | diagnose | Step 2B match | `backend` |
+| `WHAT THIS FAILURE IS` | diagnose | Step 2B | §2 the fix's one-line name |
+| `EARLY WARNING SIGNAL` | diagnose | Step 2B | §2A what fired, in the corpus's words |
+| `WHERE IT BREAKS` | diagnose | Step 2B | §2A the failing stage |
+| `CHARACTER STATE CHAIN` | both | Step 2A corroboration | **§2A trajectory diagnosis · §3 the sequence the fix must restore.** Previously unrouted |
+| `LISTENER STATE CHAIN` | both | Step 2A corroboration | **§2A trajectory diagnosis · §3 the sequence the fix must restore.** Previously unrouted |
+| `WHY THIS STATE FAILS AT MERGE` | prescribe | Step 2B | **§3 part 2 — why it breaks the story.** Previously unrouted |
+| `PS CONTRIBUTION` | diagnose | links Step 1 ↔ Step 2 | **§2 PS line, when the signature names a PS contribution.** Previously unrouted |
+| `SEVERITY RANGE` | both | Step 3 | **§2 beside the fix — how bad if left · §3 whether it is worth the rebuild.** Previously unrouted |
+| `FIX SCOPE` | diagnose | Step 3 Tier 1 | §2 the scope line — authoritative, per §4B |
+| `RECOVERY WINDOW` | prescribe | fix build | **§3 THE CHEAPEST CHANGE — stated before the full fix, always.** Previously unrouted |
+| `STRUCTURAL FIX` | prescribe | fix build | §3 "what to write instead" |
+| `TEMPLATE NOTE` | prescribe | fix build | §3 adapt, never rewrite. 8 of 13 ROF instances are `DEGRADED` — report the code |
+| `RELATED FAILURES` | both | Step 2B disambiguation | `backend` for disambiguation · **§3 the near-miss to avoid while fixing.** Previously unrouted |
+| `SCRIPTS + EVIDENCE` | prescribe | §5 assembly | §5 codes + CPI, each copied individually, never an assembled range |
+
+#### PS winner patterns — `ps_winner_patterns.md`
+
+| Field | Role | Consulted at | Destination |
+|---|---|---|---|
+| `DETECTION SIGNALS` | diagnose | Step 1 match | `backend` |
+| `Disambiguation` | diagnose | Step 1 | `backend` — the only objective binaries in the file |
+| `BASE ALIGNMENT` | diagnose | Step 1 gate | `backend` |
+| `WHAT THIS PATTERN IS` | prescribe | Step 1 | §2 PS line — the pattern in the writer's language |
+| `WHY THIS PATTERN WORKS` | prescribe | Step 1 | **§2 PS line, one clause — why this shape earns its result.** Previously unrouted |
+| `PS EXIT STATE` | diagnose | Step 1 → Step 2A start | §2A stage grid row 1, delivered column |
+| `CHARACTER ENTRY STATE COMPATIBLE` | diagnose | Step 1 check 2 | §2 PS line — compatible with beat 1? |
+| `LOSING CONTRAST` | diagnose | Step 1 verdict axis | `backend` — the axis differs per pattern; never generalise one |
+| `FIRST LINE TYPE` | both | Step 1 | §2A the Move 1 verdict · **§3 PS fix material.** Previously unrouted |
+| `FINAL LINE DELIVERY` | both | Step 1 | §2A the final-line verdict · §3 PS fix material |
+| `HOW IT BUILDS` | prescribe | fix build | **§3 PS fix — the move-by-move shape.** Previously unrouted |
+| `WRITING GUIDANCE` | prescribe | fix build | **§3 PS fix — the corpus's own writing instruction.** Previously unrouted |
+| `EXEMPLAR SCRIPTS` | prescribe | §5 assembly | §5 |
+
+#### PS failure signatures — `ps_failure_signatures.md`
+
+| Field | Role | Consulted at | Destination |
+|---|---|---|---|
+| `WHAT THIS FAILURE IS` | diagnose | Step 1 | §2 PS line |
+| `WHICH MOVE BREAKS IT` | diagnose | Step 1 verdict | §2A names the move |
+| `WRONG EXIT STATE DELIVERED` | diagnose | Step 1 → Step 2A start | **§2A stage grid row 1, delivered column.** Previously unrouted |
+| `EARLY WARNING SIGNAL` | diagnose | Step 1 | §2A |
+| `BASE MISALIGNMENT` | diagnose | Step 1 gate | `backend` |
+| `CHARACTER STATE IMPLIED AT Q1 ENTRY` | diagnose | Step 1 check 2 | §2 PS line — what this PS forces beat 1 to be, checked against what the writer wrote |
+| `Q1 OPENING STAGE DAMAGE` | both | Step 1 → Step 2A | **§2A how the PS damaged the Opening stage · §3 part 2. This is the PS→Q1 transit: the mechanism by which a broken PS breaks the Q1's first stage before any beat is judged.** Previously unrouted |
+| `THE FIX` | prescribe | fix build | §3 PS fix |
+| `RELATED FAILURES` | diagnose | Step 1 disambiguation | `backend` |
+| `SCRIPTS + EVIDENCE` | prescribe | §5 | §5 |
+
+#### `ps_q1_mapping.md` — routing logic, no story entries
+
+| Field | Role | Consulted at | Destination |
+|---|---|---|---|
+| §1 PS pattern → Q1 template compatibility table | diagnose | Step 1, after R1's shape | §2 PS line — compatible with the arc shape? |
+| §2 five-rule standalone diagnostic | both | Step 1, no-match only | §2A one verdict per rule · a failed rule becomes a §3 fix |
+| §3 "no match" sub-paths A / B / C | diagnose | Step 1, no-match only | `backend` — §6 only, never printed |
+| §4 cross-cluster disambiguation pairs | diagnose | Step 1 | `backend` |
+
+#### The two remaining files
+
+| File | Role | Consulted at | Destination |
+|---|---|---|---|
+| `base_verbatim_extracts.md` | both | any base quote | `backend` — the ONLY permitted source for base text; a base quote in output comes from here or not at all |
+| `failure_seeds.md` | prescribe | R4 | §3 in plain words inside the relevant fix — never the bare seed name |
+
+**Coverage rule.** Every field named in this section is accounted for on every run. Verified 2026-08-20 by parsing every ALL-CAPS heading in the fifteen story files: **57 evaluable headings, 57 routed, 0 unrouted.** The table carries ~70 rows because several field names occur in more than one file (`RELATED FAILURES`, `SCRIPTS + EVIDENCE`, `EARLY WARNING SIGNAL`, `WHAT THIS FAILURE IS`) and each occurrence is routed on its own terms. 17 destinations are `backend`. Four corpus headings are deliberately excluded as structural rather than evaluable — a file title (`MERGE TARGETS`), a file terminator (`END OF FITP WINNER Q1 TEMPLATE LIBRARY`), a grouping header (`SUB-GROUPS` in `fitp_failures_midpoint.md`) and a script code used as a heading (`RCPI6608`). If a future corpus edit adds a field, it is added here with a role and a destination in the same commit — an unrouted field is a field that will be dropped.
 
 ---
 
