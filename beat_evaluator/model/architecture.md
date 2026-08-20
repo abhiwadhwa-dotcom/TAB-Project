@@ -336,7 +336,7 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 | `FIX SCOPE` | diagnose | Step 3 Tier 1 | §2 the scope line — authoritative, per §4B |
 | `RECOVERY WINDOW` | prescribe | fix build | **§3 THE CHEAPEST CHANGE — stated before the full fix, always.** Previously unrouted |
 | `STRUCTURAL FIX` | prescribe | fix build | §3 "what to write instead" |
-| `TEMPLATE NOTE` | prescribe | fix build | §3 adapt, never rewrite. 8 of 13 ROF instances are `DEGRADED` — report the code |
+| `TEMPLATE NOTE` | prescribe | fix build | §3 adapt, never rewrite. **All 13 ROF instances carry usable guidance** (1,221–3,973 chars: "what a winning arc does" + "the specific change"). Three open with a confidence caveat — `pure_victimhood` and `comfort_irony` (Theoretical, no confirming ROF script), `avoidance_posture_lock` (Provisional, one script) — and `altitude_collapse` declines to name a template by design, its cluster sharing none. **Report the caveat as a confidence label; never treat a caveat as an absence and never emit `DEGRADED` for these.** *(Measured 2026-08-20. A prior claim that 8 of 13 were degraded is not reproducible and was wrong.)* |
 | `RELATED FAILURES` | both | Step 2B disambiguation | `backend` for disambiguation · **§3 the near-miss to avoid while fixing.** Previously unrouted |
 | `SCRIPTS + EVIDENCE` | prescribe | §5 assembly | §5 codes + CPI, each copied individually, never an assembled range |
 
