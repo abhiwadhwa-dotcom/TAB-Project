@@ -41,6 +41,7 @@ REVERTS = [
  (15, 'spec',   'Removal and relocation are changes',    'Only rewritten beats count'),
  (16, 'spec',   'THE UNIT TEST',                         'The fix targets 1–3 specific beats.'),
  (17, 'spec',   '4F. Corpus field routing',              'Deleted on purpose: the stage grid'),
+ (18, 'spec',   'The open question',                     'Rows are **Talia** and **The reader**.'),
 ]
 
 tmp = tempfile.mkdtemp(prefix='be_decision_')

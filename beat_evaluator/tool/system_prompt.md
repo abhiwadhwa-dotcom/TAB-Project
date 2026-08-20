@@ -411,6 +411,7 @@ rationale: `tool_spec.md` §4F.
 | 45 | Character state this PS forces at beat 1 | D | `CHARACTER STATE IMPLIED AT Q1 ENTRY` | §2 PS line |
 | 46 | **How the PS damaged the Opening stage — the PS→Q1 transit** | D+P | `Q1 OPENING STAGE DAMAGE` | §2A · §3 part 2 |
 | 47 | FITP stage structure | D | `ARC STAGES` | §2A grid |
+| 48 | **Open question at each boundary — required vs delivered, and the direction if it failed** (never installed / closed out early / too many competing) | D+P | §5C check 3 per stage · the cumulative thread count from §4A · then the matched entry's `LISTENER STATE CHAIN` + `EARLY WARNING SIGNAL` to name the direction | §2A grid row 3 · §3 a full fix when it fails |
 
 *Slots 45–47 were added after a coverage audit on 2026-08-20 found them unrouted; they are appended
 rather than inserted so existing slot numbers stay stable. Slot order is not execution order — the

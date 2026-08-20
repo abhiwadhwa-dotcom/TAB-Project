@@ -253,7 +253,7 @@ The beat table sits **below** the fixes deliberately: a writer does not need a t
 
 **Never resolve a PS finding by omitting it.** A PS that carries no failure is stated as carrying none — "no failure" is a result, not an absence. Grounds: §4D locked six sections on 2026-08-18 (seven since 2026-08-20, §2A added) and none of them was a PS section, while the prompt went on mandating four PS outputs. On 2026-08-20 a live run ran the full PS evaluation — matched its pattern correctly, checked arc-shape compatibility correctly, examined the opening and closing moves — and published none of it, because there was nowhere in the format for it to go. A requirement with no slot is a requirement that gets dropped, and the drop looks like the tool no longer doing the work.
 
-**Stage grid labels (writer-facing).** Always four stages; row one varies by whether a PS was submitted. Rows are **Talia** and **The reader**. Ticks and crosses retained — the objectivity is the clearest signal in the output.
+**Stage grid labels (writer-facing).** Always four stages; row one varies by whether a PS was submitted. **Three rows: Talia · The reader · The open question.** The third was added 2026-08-20 — §5C checks it at every boundary and §4B calls it load-bearing, but the grid carried only two rows, so the one channel that can fail an arc on its own had nowhere to be published. Ticks and crosses retained — the objectivity is the clearest signal in the output.
 
 | Internal name | Writer sees |
 |---|---|
@@ -393,6 +393,41 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 | §2 five-rule standalone diagnostic | both | Step 1, no-match only | §2A one verdict per rule · a failed rule becomes a §3 fix |
 | §3 "no match" sub-paths A / B / C | diagnose | Step 1, no-match only | `backend` — §6 only, never printed |
 | §4 cross-cluster disambiguation pairs | diagnose | Step 1 | `backend` |
+
+#### The question channel — the third row of the grid *(added 2026-08-20)*
+
+The two state channels each read their requirement from a named corpus field. The question channel has
+no single field of its own, which is why it was specified in §5C, called load-bearing in §4B, and then
+had nowhere to be published: its **requirement** is the per-boundary check in §5C Sub-step 2A, its
+**delivery** is the open-thread count recorded per beat in §4A, and its **fix** comes from whichever
+failure entry matches the direction of the failure.
+
+| What | Role | Consulted at | Destination |
+|---|---|---|---|
+| Per-boundary question requirement | diagnose | §5C Stage 1 / 2 / 3, check 3 | §2A grid, row 3 |
+| Open-thread count as delivered | diagnose | §4A beat table, read cumulatively | §2A grid, row 3 |
+| Direction of the failure | diagnose | derived — the three below | §2A grid, row 3 · §2 fix name |
+| The fix for it | prescribe | `RECOVERY WINDOW` · `STRUCTURAL FIX` of the matched entry | §3, as any other fix |
+
+**Name the direction, then route on it.** A question channel fails in one of three ways, and the
+failures file for the base and stage carries clusters for all three. **No cluster is named here — read
+the file.**
+
+1. **Never installed** — no specific forward question was ever planted, so none can be preserved.
+2. **Closed out early** — a question was live and the arc answered or abandoned it before the merge.
+3. **Too many competing** — independent threads proliferated and no single question dominates.
+
+Search the failures file for the base and the failing stage for the cluster whose `LISTENER STATE CHAIN`
+and `EARLY WARNING SIGNAL` describe the direction you named. Where one fires, its `RECOVERY WINDOW` and
+`STRUCTURAL FIX` are the fix, routed exactly as for any other finding. **The corpus's guidance on this
+channel reasons in thread counts and names the beat at which recovery is still possible**, so it hands
+off to the diagnosis in the same currency the diagnosis is written in — which is not true of every
+channel, and is the reason this row is worth publishing rather than tracking silently.
+
+**A question-channel failure is explained in §3 like any other finding, never left as a mark in the
+grid.** It can fail an arc by itself — §4B: a boundary that delivers the right posture on both state
+channels while having dropped all its open questions has still failed — so it earns a full fix block,
+opening with the cheapest change like every other fix.
 
 #### The two remaining files
 

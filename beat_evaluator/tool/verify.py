@@ -857,6 +857,14 @@ _DEC = [
       'an audit found ~350 populated field instances across 14 field types that no output section '
       'named — read every run, delivered never; RECOVERY WINDOW (the corpus\'s own cheapest change) '
       'among them'),
+ (18, 'the question channel is published, not just tracked',
+      'The open question' in SPEC and 'The question channel — the third row of the grid' in SPEC
+      and 'Never installed' in SPEC and 'Too many competing' in SPEC,
+      'Rows are **Talia** and **The reader**.' not in SPEC,
+      '§5C checks the open question at all three boundaries and §4B says a boundary that delivers both '
+      'state channels while dropping its questions has still failed — yet the grid carried two rows and '
+      'neither §4F nor the register had a slot, so the one channel that can fail an arc alone was '
+      'tracked silently and never reached the writer'),
 ]
 for _n, _what, _new_ok, _old_gone, _why in _DEC:
     check(f'decision {_n:>2}: {_what}', bool(_new_ok) and bool(_old_gone),
