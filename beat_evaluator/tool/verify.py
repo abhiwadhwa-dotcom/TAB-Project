@@ -913,8 +913,12 @@ check('the withdrawn ALL-CAPS coverage claim is not restored',
       'parsing every ALL-CAPS heading' not in ARCH_TXT and '57 routed, 0 unrouted' not in ARCH_TXT,
       'the retired claim is back in architecture.md and will be extracted into tool_spec.md')
 
+# Scope to the Coverage rule PARAGRAPH. Checking the whole file passed while the rule
+# itself had been reworded to "an internal check", because the name still appeared in a
+# neighbouring paragraph — a filename mentioned somewhere is not a rule pointing at it.
+_cov = re.search(r'^\*\*Coverage rule\.\*\*.*?$', ARCH_TXT, re.M)
 check('coverage rule points at the audit script',
-      'routing_audit.py' in ARCH_TXT,
+      bool(_cov) and 'routing_audit.py' in _cov.group(0),
       'the coverage rule asserts a number instead of naming the instrument that produced it')
 
 # ------------------------------------------------------------------ REPORT
