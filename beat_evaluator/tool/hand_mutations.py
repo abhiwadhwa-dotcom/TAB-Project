@@ -59,6 +59,49 @@ MUTS = [
   ('scope NOT ASSESSABLE back to two gates (prompt)', PROMPT, 'sub',
    'four *intermediate*', 'two *intermediate*',
    'NOT ASSESSABLE covers both channels at the two intermediate boundaries', 'FAIL'),
+
+  # ---- Step 2, 2026-08-21: the upstream gates ----
+  ('reinstate a grid destination in prompt', PROMPT, 'sub',
+   'Opening / Midpoint blocks — quoted requirement, character channel', '§2A grid',
+   'no boundary verdict is routed to a grid', 'FAIL'),
+
+  ('reinstate a grid destination in spec', SPEC, 'sub',
+   'the quoted requirement on the listener channel', '§2A grid',
+   'no boundary verdict is routed to a grid', 'FAIL'),
+
+  ('drop the four-part gate form from spec', SPEC, 'sub',
+   'requirement (quoted, field named) · delivered · verdict · deciding beat',
+   'a pass/fail per channel',
+   'all three boundaries share one gate shape', 'FAIL'),
+
+  ('drop the four-part gate form from prompt', PROMPT, 'sub',
+   'requirement (quoted, field named) · delivered · verdict · deciding beat',
+   'a pass/fail per channel',
+   'all three boundaries share one gate shape', 'FAIL'),
+
+  ('unroute the template exit cells in spec', SPEC, 'sub',
+   'Opening Exit / Midpoint Exit blocks', 'the diagnosis',
+   'template exit cells route to a boundary block on each channel', 'FAIL'),
+
+  ('unroute the template exit cells in prompt', PROMPT, 'sub',
+   'Opening / Midpoint blocks', 'the diagnosis',
+   'template exit cells route to a boundary block on each channel', 'FAIL'),
+
+  ('remove deciding beat from prompt', PROMPT, 'sub',
+   'deciding beat', 'a verdict',
+   'a boundary verdict is invalid without its deciding beat', 'FAIL'),
+
+  ('remove the not-a-verdict rule from spec', SPEC, 'sub',
+   'not a verdict', 'still usable',
+   'a boundary verdict is invalid without its deciding beat', 'FAIL'),
+
+  ('revert the gate count in prompt', PROMPT, 'sub',
+   'Fourteen gates, not eight.', 'Eight gates.',
+   'the gate count is stated, not implied', 'FAIL'),
+
+  ('revert the gate count in spec', SPEC, 'sub',
+   '**Fourteen gates, not eight.**', '**Eight gates.**',
+   'the gate count is stated, not implied', 'FAIL'),
 ]
 
 base = {f: io.open(f, encoding='utf-8').read() for f in (PROMPT, SPEC)}

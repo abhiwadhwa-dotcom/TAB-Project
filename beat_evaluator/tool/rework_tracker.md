@@ -393,8 +393,36 @@ per-stage cells are read"* — is inaccurate and is corrected in Step 3.
     if any of the four change.**
   - **Not yet run-verified.** Step 7 measures the delta against the same submission as the three
     live runs. Step 2 is the next edit.
-- **Step 2 — build the upstream gates.** Opening Exit and Midpoint Exit get requirement · verdict ·
-  deciding beat on all three channels. Gate count 8 → 14.
+- **Step 2 — build the upstream gates. ✅ DONE 2026-08-21.** Opening Exit and Midpoint Exit now carry
+  the same apparatus as Merge Arrival on all three channels. **Gate count 8 → 14** — three boundaries
+  × three channels = nine, plus the merge entry's own five (each numbered diagnostic signal, the two
+  "must NOT" clauses, the handover check, wrong arrival).
+  - **The shape is stated once and applies to all three boundaries**, at Abhi's direction (full blocks,
+    chosen over an extended grid and over blocks-only-on-failure): `requirement (quoted, field named) ·
+    delivered · verdict · deciding beat`. The requirement comes from the template's own `CHARACTER ARC`
+    / `LISTENER ARC` Exit cell upstream and from the merge entry's fields at merge — never paraphrased,
+    never composed. **A verdict with no deciding beat is not a verdict**, which is precisely what the
+    grid produced for as long as it stood.
+  - **The asymmetry lived in §4F's destination column**, not in the evaluation logic: slots 3/5 (merge)
+    routed to a block with required-vs-delivered, slots 11/12 (upstream) routed to `§2A grid`. Eight
+    register destinations were rewritten — the two template Exit-cell rows, `ARC STAGES`, the two PS
+    entry-state rows, and the three question-channel rows. **No slot routes to a grid any more**, and a
+    guard enforces it.
+  - **Consequence for novel arcs, worth knowing before reading Step 7's delta:** Step 1 made both
+    upstream channels per-template, so an arc whose template cannot be determined reports
+    `NOT ASSESSABLE` on four of the six new gates. Step 2 therefore adds six real gates on a routed arc
+    and only the two question checks on an unroutable one. That is correct behaviour, not a gap — do
+    not read a small delta on a novel arc as Step 2 failing.
+  - **This is the precondition for fix scope, not the fix.** CONCEPT-LEVEL needs both channels failing
+    from the opening through all three boundaries; that evidence now exists for the first time, but
+    Step 5 is what rewires the scope procedure to use it. Expect this run to show better diagnosis and
+    largely unchanged scope.
+  - Harness: **166 checks, all passing.** Five guards added, all hand-mutated via `hand_mutations.py`
+    (**17 mutations, all killed**). Two mutations survived one round and were **bad mutations, not weak
+    guards** — but they exposed the same rule written in three different wordings across the files, so
+    the wordings were normalised to one canonical string and the guard now checks that literal.
+    Telling a bad mutation from a weak guard is why this has to be read per guard.
+  - **Not yet run-verified.** Step 7.
 
 **Session B — steps 3, 4, 5, 6, then RUN.**
 - **Step 3** — route `Progression` and `Entry`; correct slot 47.

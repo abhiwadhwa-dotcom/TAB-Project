@@ -579,6 +579,45 @@ check('NOT ASSESSABLE covers both channels at the two intermediate boundaries',
       'scoped to the character gates alone, the listener gate has to be answered from somewhere — '
       'and the only material available is some one template\'s cell')
 
+# ---------------------------------------------- STEP 2: THE UPSTREAM GATES
+# Added 2026-08-21. Root cause: all 8 gates that carried a verdict as
+# requirement · verdict · deciding beat were sourced from the merge-targets entry. Opening Exit and
+# Midpoint Exit were a tick/cross grid — no quoted requirement, no deciding beat — so only the merge
+# could fail an arc with evidence, every diagnosis read as merge-heavy, and fix scope could only
+# under-price. The asymmetry lived in the REGISTER'S DESTINATION COLUMN, so that is what is checked.
+
+check('no boundary verdict is routed to a grid',
+      '§2A grid' not in P and '§2A grid' not in SPEC,
+      'a boundary routed to a grid gets a tick or a cross — no quoted requirement, no deciding beat — '
+      'and is then the one boundary that cannot fail an arc with evidence behind it')
+
+# One canonical phrasing, checked as a literal. A loose regex passed two hand mutations here
+# because the same rule was written in three different wordings across the files — the mutations
+# were bad, but the duplication they exposed was real, and duplication is this project's most
+# reliable bug generator. The wordings were normalised to this one string.
+_GATE_FORM = 'requirement (quoted, field named) \u00b7 delivered \u00b7 verdict \u00b7 deciding beat'
+check('all three boundaries share one gate shape',
+      _GATE_FORM in P and _GATE_FORM in SPEC,
+      'the four-part gate form is not stated, so each boundary is answered in whatever shape the run '
+      'improvises — and the merge, which has named fields, wins by default')
+
+check('template exit cells route to a boundary block on each channel',
+      all(bool(_re.search(r'`CHARACTER ARC` Exit cells.*?(?:Opening|Midpoint).*?block', t, _re.I))
+          and bool(_re.search(r'`LISTENER ARC` Exit cells.*?(?:Opening|Midpoint).*?block', t, _re.I))
+          for t in (SPEC,)) and 'Opening / Midpoint blocks' in P,
+      'the upstream requirement has no published home, so the cells are read and the verdict is '
+      'delivered nowhere — the 2026-08-21 measurement of 1,027 such field instances')
+
+check('a boundary verdict is invalid without its deciding beat',
+      all('deciding beat' in t for t in (P, SPEC))
+      and bool(_re.search(r'not a verdict', SPEC, _re.I)),
+      'a verdict with no beat number cannot be checked, argued with, or acted on — it is the exact '
+      'form the two intermediate boundaries produced for as long as they were a grid')
+
+check('the gate count is stated, not implied',
+      all(bool(_re.search(r'fourteen gates, not eight', t, _re.I)) for t in (P, SPEC)),
+      'a silent reversion to 8 leaves CONCEPT-LEVEL unreachable again and nothing measures it')
+
 check('merge listener branch rule survives, with its trap named',
       bool(_re.search(r'(?:not|never) the first branch on the page', P))
       and bool(_re.search(r'(?:not|never) the first branch on the page', SPEC)),

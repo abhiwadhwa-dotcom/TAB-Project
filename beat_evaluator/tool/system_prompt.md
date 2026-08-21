@@ -205,6 +205,9 @@ run regardless, as do all three active-question checks, every diagnostic signal 
 a clean PASS noted as a construction absent from the corpus, with those four gates reported as not
 assessed.
 
+**All three boundaries are answered in the same four parts — requirement (quoted, field named) · delivered · verdict · deciding beat.** `tool_spec.md` §5C states the shape once and it applies to
+Opening Exit, Midpoint Exit and Merge Arrival identically. Fourteen gates, not eight.
+
 **Merge arrival — read these fields by name** from the merge-targets file, at the confirmed merge
 point:
 
@@ -385,8 +388,8 @@ rationale: `tool_spec.md` §4F.
 | 8 | Handover mechanism — what the last beat must do | D+P | `5. THE HANDOVER MECHANISM` | §2A verdict · §3 final-beat fix |
 | 9 | Why this state makes the base land | P | `4. WHY THIS STATE MAKES THE BASE LAND` | §3 part 2 |
 | 10 | Wrong arrival types for this merge point | P | `7. WHAT WRONG ARRIVAL LOOKS LIKE` · `failure_seeds.md` | §3 "don't", plain words |
-| 11 | Template character exit gates | D | template `CHARACTER ARC` Exit cells | §2A grid |
-| 12 | Template listener exit gates | D | template `LISTENER ARC` Exit cells | §2A grid |
+| 11 | Template character exit gates | D | template `CHARACTER ARC` Exit cells | §2A Opening / Midpoint blocks — quoted requirement, character channel |
+| 12 | Template listener exit gates | D | template `LISTENER ARC` Exit cells | §2A Opening / Midpoint blocks — quoted requirement, listener channel |
 | 13 | Stage transition signals — how each boundary was located | D | `STAGE TRANSITION SIGNAL` | §2A |
 | 14 | What breaks this template + where this arc diverges | D+P | `WHAT BREAKS THIS TEMPLATE` | §2A paragraph · §3 "don't" |
 | 15 | Why the earlier stage had to do its job | P | `WHY THIS ENABLES MIDPOINT` / `PRE-MERGE` | §3 part 2 |
@@ -395,7 +398,7 @@ rationale: `tool_spec.md` §4F.
 | 18 | The pattern in the writer's language | P | `WHAT THIS PATTERN IS` | §2 PS line |
 | 19 | Why this PS shape earns its result | P | `WHY THIS PATTERN WORKS` | §2 PS line, one clause |
 | 20 | PS compatible with the arc shape? | D | `ps_q1_mapping.md` §1 table · `PAIRED PS PATTERN` | §2 PS line |
-| 21 | PS entry state delivered to beat 1 | D | `PS EXIT STATE` / `WRONG EXIT STATE DELIVERED` | §2A grid row 1 |
+| 21 | PS entry state delivered to beat 1 | D | `PS EXIT STATE` / `WRONG EXIT STATE DELIVERED` | §2A — the entry state the Opening Exit block is measured from |
 | 22 | Character entry state compatible with beat 1? | D | `CHARACTER ENTRY STATE COMPATIBLE` | §2 PS line |
 | 23 | PS pass/fail basis | D | `LOSING CONTRAST` · `WHICH MOVE BREAKS IT` | §2 PS line · §2A |
 | 24 | Move 1 and final-line verdicts | D+P | `FIRST LINE TYPE` · `FINAL LINE DELIVERY` | §2A verdicts · §3 PS fix |
@@ -421,8 +424,8 @@ rationale: `tool_spec.md` §4F.
 | 44 | A second script to study | P | `SUPPORTING SCRIPTS` — "shows uniquely" clause only | §5 |
 | 45 | Character state this PS forces at beat 1 | D | `CHARACTER STATE IMPLIED AT Q1 ENTRY` | §2 PS line |
 | 46 | **How the PS damaged the Opening stage — the PS→Q1 transit** | D+P | `Q1 OPENING STAGE DAMAGE` | §2A · §3 part 2 |
-| 47 | FITP stage structure | D | `ARC STAGES` | §2A grid |
-| 48 | **Open question at each boundary — required vs delivered, and the direction if it failed** (never installed / closed out early / too many competing) | D+P | §5C check 3 per stage · the cumulative thread count from §4A · then the matched entry's `LISTENER STATE CHAIN` + `EARLY WARNING SIGNAL` to name the direction | §2A grid row 3 · §3 a full fix when it fails |
+| 47 | FITP stage structure | D | `ARC STAGES` | §2A Opening / Midpoint blocks — FITP carries `Entry` / `Progression` / `Exit` under this header in bold, not plain; read it where ROF's per-stage cells are read |
+| 48 | **Open question at each boundary — required vs delivered, and the direction if it failed** (never installed / closed out early / too many competing) | D+P | §5C check 3 per stage · the cumulative thread count from §4A · then the matched entry's `LISTENER STATE CHAIN` + `EARLY WARNING SIGNAL` to name the direction | §2A — the question channel of that boundary's block · §3 a full fix when it fails |
 
 *Slots 45–47 were added after a coverage audit on 2026-08-20 found them unrouted; they are appended
 rather than inserted so existing slot numbers stay stable. Slot order is not execution order — the
@@ -610,9 +613,13 @@ and do not improvise one.**
 **FULL FIDELITY IS THE CURRENT CONFIGURATION.** Publish every slot of the findings register to its
 declared destination in §4F. Do not shorten, sample, or hold anything back for length — the presentation
 trim is a separate decision that has not been made yet, and a field withheld now cannot be evaluated.
-**§2A carries the full diagnosis** and is mandatory on every run: the stage grid with required vs
-delivered on both channels, the trajectory diagnosis, the merge-arrival state, the arc-shape paragraph,
-the overall arc flow, and one verdict line per numbered diagnostic signal.
+**§2A carries the full diagnosis** and is mandatory on every run: **three boundary blocks in one
+identical shape — Opening Exit, Midpoint Exit, Merge Arrival** — each answering all three channels as
+**requirement (quoted, field named) · delivered · verdict · deciding beat**, then the trajectory
+diagnosis, the arc-shape paragraph, the overall arc flow, and one verdict line per numbered diagnostic
+signal. **No boundary is shown as a bare tick or cross.** A verdict with no deciding beat and no quoted
+requirement is the defect Step 2 removed: it left the merge as the only boundary that could fail an arc
+with evidence, and made every diagnosis read as merge-heavy.
 
 **EVERY FIX OPENS WITH THE CHEAPEST CHANGE.** Register slot 38 (`RECOVERY WINDOW`) is stated before slot
 39 (`STRUCTURAL FIX`), always. A writer who meets the full structural fix first has already concluded the

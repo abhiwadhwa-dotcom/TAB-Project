@@ -243,7 +243,7 @@ Writers read to answer three questions in order: **is it working**, **how big is
 | **§1** | Confirm the merge point | Detect → menu → confirm. **Hard gate** — no further output until the writer replies. |
 | **§2** | The verdict | **The PS line** (mandatory whenever a PS was submitted), Pass/Fail, fix scope, **what's working**, the numbered fix list with effort tags, the stage grid strip. One screen. |
 | **§4** | Your beats, line by line | The table, relabelled for writers. Pointers only, no explanation. |
-| **§2A** | The full diagnosis | **Restored 2026-08-20 — five blocks that were deleted on 2026-08-18.** The detailed stage grid (character + listener, required vs delivered, ✓/✗ per boundary, with the cascade shown), the trajectory diagnosis (which beat deviated, at which boundary), the merge-arrival-state block (both channels, as delivered), the arc-shape paragraph (the template's mechanism and where this arc diverges), and the overall arc flow (the sequence read as one shape). Every numbered diagnostic signal gets its own verdict line here. |
+| **§2A** | The full diagnosis | **Restored 2026-08-20 (five blocks deleted on 2026-08-18); the boundary blocks made uniform 2026-08-21, Step 2.** **Three boundary blocks in one identical shape — Opening Exit, Midpoint Exit, Merge Arrival** — each answering its three channels as requirement (quoted, field named) · delivered · verdict · deciding beat, with the cascade shown across them; then the trajectory diagnosis (which beat deviated, at which boundary), the arc-shape paragraph (the template's mechanism and where this arc diverges), and the overall arc flow (the sequence read as one shape). Every numbered diagnostic signal gets its own verdict line here. *(Amended 2026-08-21: the first two boundaries were a ✓/✗ grid and only the third was a block, so only the merge could fail an arc with evidence behind it. The grid is not shortened into the blocks — it is replaced by them, and there is no second place a boundary verdict appears.)* |
 | **§3** | What to fix | One block per fix, six parts in order: **the cheapest change → what's wrong → why it breaks the story → what to write instead → the kind of beat this is (exemplar) → don't**, preceded by the scope-sensitive opening line (§4C). The only section that explains anything in full. |
 | **§5** | Where this comes from | ~150 words: the losing pattern with two or three individual scripts, each figure copied with its own code — never an assembled range, the winner to study, a second script where one exists, confidence when not Confirmed. |
 
@@ -318,8 +318,8 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 | `Signature Q1 spine` | diagnose | R1 routing | §1 the positive signal the shape was matched on |
 | `WHAT THIS TEMPLATE ACHIEVES` | diagnose | R1 | `backend` |
 | `UNDERLYING MECHANISM` | prescribe | R1 | §2A template paragraph · §5 one clause |
-| `CHARACTER ARC` Exit cells | diagnose | R3, Step 2A | §2A stage grid, "Talia — needed vs delivered" |
-| `LISTENER ARC` Exit cells | diagnose | R3, Step 2A | §2A stage grid, "The reader — needed vs delivered" |
+| `CHARACTER ARC` Exit cells | diagnose | R3, Step 2A | §2A Opening Exit / Midpoint Exit blocks — the quoted requirement on the character channel |
+| `LISTENER ARC` Exit cells | diagnose | R3, Step 2A | §2A Opening Exit / Midpoint Exit blocks — the quoted requirement on the listener channel |
 | `STAGE TRANSITION SIGNAL` | diagnose | Step 2A boundary detection | §2A how each boundary was located |
 | `WHAT BREAKS THIS TEMPLATE` | both | Step 2B | §2A the divergence point · §3 the "don't" |
 | `WHY THIS ENABLES MIDPOINT` | prescribe | Step 2A | **§3 part 2 — why the earlier stage had to do its job.** Previously unrouted |
@@ -327,7 +327,7 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 | `ILLUSTRATIVE PATHS` | prescribe | fix build | **§3 — one corpus path per fix, labelled as a winner's construction, never as the writer's beat.** Previously unrouted |
 | `SUPPORTING SCRIPTS` | prescribe | §5 assembly | **§5 a second script to study — take only the "shows uniquely" clause.** Previously unrouted |
 | `CANONICAL EXEMPLAR` | prescribe | §5 assembly | §5 study target: code, CPI, the one thing to look for |
-| `ARC STAGES` | diagnose | R3, Step 2A | §2A grid — FITP templates carry their stage structure here; read it where ROF's per-stage `CHARACTER ARC` / `LISTENER ARC` cells are read |
+| `ARC STAGES` | diagnose | R3, Step 2A | §2A Opening Exit / Midpoint Exit blocks — FITP templates carry their `Entry` / `Progression` / `Exit` structure under this header, in bold rather than plain markdown; read it wherever ROF's per-stage `CHARACTER ARC` / `LISTENER ARC` cells are read |
 | `PAIRED PS PATTERN` | diagnose | Step 1 cross-check | `backend` |
 | `PS STAGE` | diagnose | Step 1 | `backend` |
 
@@ -361,7 +361,7 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 | `BASE ALIGNMENT` | diagnose | Step 1 gate | `backend` |
 | `WHAT THIS PATTERN IS` | prescribe | Step 1 | §2 PS line — the pattern in the writer's language |
 | `WHY THIS PATTERN WORKS` | prescribe | Step 1 | **§2 PS line, one clause — why this shape earns its result.** Previously unrouted |
-| `PS EXIT STATE` | diagnose | Step 1 → Step 2A start | §2A stage grid row 1, delivered column |
+| `PS EXIT STATE` | diagnose | Step 1 → Step 2A start | §2A — the entry state the Opening Exit block is measured from |
 | `CHARACTER ENTRY STATE COMPATIBLE` | diagnose | Step 1 check 2 | §2 PS line — compatible with beat 1? |
 | `LOSING CONTRAST` | diagnose | Step 1 verdict axis | `backend` — the axis differs per pattern; never generalise one |
 | `FIRST LINE TYPE` | both | Step 1 | §2A the Move 1 verdict · **§3 PS fix material.** Previously unrouted |
@@ -376,7 +376,7 @@ A field carrying both roles appears **once in each** — once in §2A as the gat
 |---|---|---|---|
 | `WHAT THIS FAILURE IS` | diagnose | Step 1 | §2 PS line |
 | `WHICH MOVE BREAKS IT` | diagnose | Step 1 verdict | §2A names the move |
-| `WRONG EXIT STATE DELIVERED` | diagnose | Step 1 → Step 2A start | **§2A stage grid row 1, delivered column.** Previously unrouted |
+| `WRONG EXIT STATE DELIVERED` | diagnose | Step 1 → Step 2A start | **§2A — the entry state the Opening Exit block is measured from, as actually delivered.** Previously unrouted |
 | `EARLY WARNING SIGNAL` | diagnose | Step 1 | §2A |
 | `BASE MISALIGNMENT` | diagnose | Step 1 gate | `backend` |
 | `CHARACTER STATE IMPLIED AT Q1 ENTRY` | diagnose | Step 1 check 2 | §2 PS line — what this PS forces beat 1 to be, checked against what the writer wrote |
@@ -404,9 +404,9 @@ failure entry matches the direction of the failure.
 
 | What | Role | Consulted at | Destination |
 |---|---|---|---|
-| Per-boundary question requirement | diagnose | §5C Stage 1 / 2 / 3, check 3 | §2A grid, row 3 |
-| Open-thread count as delivered | diagnose | §4A beat table, read cumulatively | §2A grid, row 3 |
-| Direction of the failure | diagnose | derived — the three below | §2A grid, row 3 · §2 fix name |
+| Per-boundary question requirement | diagnose | §5C Stage 1 / 2 / 3, check 3 | §2A — the question channel of that boundary's block |
+| Open-thread count as delivered | diagnose | §4A beat table, read cumulatively | §2A — the question channel's `delivered`, in that boundary's block |
+| Direction of the failure | diagnose | derived — the three below | §2A — the question channel's verdict, in that boundary's block · §2 fix name |
 | The fix for it | prescribe | `RECOVERY WINDOW` · `STRUCTURAL FIX` of the matched entry | §3, as any other fix |
 
 **Name the direction, then route on it.** A question channel fails in one of three ways, and the
@@ -1505,11 +1505,22 @@ When a beat's character state AND listener state both match the required Opening
 
 Currency at every stage boundary: **listener state, character state, and active question (open thread count)**. All three must be tracked; failing any one is a partial failure. A beat arc that delivers the correct emotional posture at a stage boundary but has dropped all open questions at that point is a forward-lean collapse — it fails even if the state labels look right.
 
+**EVERY BOUNDARY IS ANSWERED IN THE SAME FOUR PARTS (added 2026-08-21, Step 2).** All three boundaries below use one identical shape on all three channels — **requirement (quoted, field named) · delivered · verdict · deciding beat**:
+
+- **requirement** — quoted from the field that holds it, with that field named. At **Opening Exit and Midpoint Exit** that is the identified template's own `CHARACTER ARC` / `LISTENER ARC` Exit cell; at **Merge Arrival** it is the merge-targets entry's `2. REQUIRED CHARACTER STATE` / `3. REQUIRED LISTENER STATE`. Never paraphrased, never composed, never carried in from another template or another entry.
+- **delivered** — the state the submitted beats actually reach at that boundary, read from the beat table.
+- **verdict** — `PASS`, `FAIL`, or `NOT ASSESSABLE (reason)`. `NOT ASSESSABLE` is available only where the channel rule above allows it, and it is never a failure.
+- **deciding beat** — the beat number the verdict rests on: on a FAIL, the beat where the state deviated; on a PASS, the beat that delivers the requirement. **A verdict with no beat number is not a verdict, it is an impression** — and it is the one thing the two intermediate boundaries never produced.
+
+**Fourteen gates, not eight.** Three boundaries × three channels = **nine** state-and-question gates, plus the merge entry's own **five** — each numbered diagnostic signal, the "what must NOT be present" clause, the "what must NOT be resolved" clause, the handover check, and wrong arrival. **Grounds (2026-08-21).** Measured: all eight gates that carried a verdict as requirement · verdict · deciding beat were sourced from the merge-targets entry — the three merge channels plus those five. Opening Exit and Midpoint Exit carried a tick or a cross in a grid, with no quoted requirement and no deciding beat, which is why every diagnosis read as merge-heavy. **The tool was not drifting toward the merge; the merge was the only boundary that had been given a verdict apparatus.** The consequence ran one way only: fix scope could under-price but never over-price, because CONCEPT-LEVEL's gate requires both channels failing from the opening and through all three boundaries — evidence the two upstream boundaries structurally could not produce.
+
 **Stage 1 — Opening (beats 1 → Opening Exit)**
 Three checks at Opening Exit:
 1. Character state: has the arc built the required character emotional state at Opening Exit?
 2. Listener state: has the arc built the required listener posture at Opening Exit?
 3. Active question: is at least one specific forward question still open and active? Was the question planted in Q1 beat 1 (or inherited from the PS) preserved or replaced by an equally specific new question?
+
+**Answer all three in the four parts above — requirement quoted and its field named, delivered, verdict, deciding beat.**
 
 **Stage 2 — Midpoint (Opening Exit → Midpoint Exit)**
 Three checks at Midpoint Exit:
@@ -1517,11 +1528,15 @@ Three checks at Midpoint Exit:
 2. Listener state: did the listener's posture intensify toward the question rather than settling?
 3. Active question: is the central question still open? A Midpoint that resolves the central question early is a forward-lean collapse even if the emotional posture looks correct.
 
+**Answer all three in the four parts above — requirement quoted and its field named, delivered, verdict, deciding beat.**
+
 **Stage 3 — Pre-merge (Midpoint Exit → merge arrival)**
 Three checks at merge arrival:
 1. Character state: is the character's internal state at the exact merge moment compatible with the base entry point's REQUIRED CHARACTER STATE AT MERGE (the merge-targets file for the base)?
 2. Listener state: is the listener's cumulative posture at the exact merge moment compatible with the base entry point's `3. REQUIRED LISTENER STATE` (the merge-targets file for that base)? **Read the state from the entry; never carry one in.** **Where the entry splits its requirement by template family, take the branch matching the identified template — never the first branch on the page.** **Three of the ten merge entries split their listener requirement by template family and seven do not. Determine which by reading the field — the split is written in it, and no list of them is reproduced here.** In one of the three, the *first* branch on the page redirects its own template family to a different merge entry altogether, so reading top-down grades the arc against a requirement that is not its own. **Where the entry splits and the template could not be determined, grade against the cross-template invariant that field itself states** — each splitting entry states one, in the same field, holding across all of its branches — quote that invariant, and report the branch-specific portion as not assessed. **Never compose an invariant the field does not state.** *(Measured 2026-08-21: an earlier claim that no merge listener entry branches by template — logged as the grounds for deleting this clause — is withdrawn. 3 of 10 entries branch and 2 of the 3 carry materially different requirements per family, so deleting the clause would have made the tool grade a Template C/F arc against the A/D branch and a T5 arc against a branch that tells it to read a different entry. The clause is kept and made concrete.)* *(Corrected 2026-08-20: this check named one required listener posture plus four disallowed ones as a base-level gate. The retired wording is deliberately not reproduced — a correction note that quotes the criterion it removes leaves the criterion in the document, and the tool reads the note too. This is the third instance in one session; see the merge-menu note above and the §4F cluster list. §5A labels forward-lean a hypothesis pending Phase 2 and Locked Decision #6 removed it as the master verdict gate — from the prompt only. Its sibling check 1 in this same stage already routed to the file correctly; this one now matches it.)*
 3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it? A listener holding zero questions or too many unfocused questions cannot forward-lean.
+
+**Answer all three in the four parts above — requirement quoted and its field named, delivered, verdict, deciding beat.**
 
 **Merge point detection — NONE HERE.** The merge point is determined once, in R1/§1, with a hard gate, and is never re-detected. *(A second auto-detection block stood here and silently defeated the §1 confirmation; Locked Decision #20 recorded its deletion on 2026-08-18, but the deletion was applied only to the system prompt. Removed from the plan 2026-08-20. Take the merge menu from the merge-targets file for the selected base.)*
 
