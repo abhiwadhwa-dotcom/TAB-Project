@@ -545,9 +545,46 @@ check('no R3 criterion is one template\'s Exit cell (contamination detector)',
       not _bad,
       ' | '.join(_bad) if _bad else 'a template Exit cell relabelled as a base-level state')
 
-check('character gates route to the identified template',
-      '`CHARACTER ARC` Exit cell' in BOTH and 'character exit states come from' in BOTH,
-      'stage gates do not read the template, so every arc is graded identically')
+# Widened 2026-08-21 (Step 1). The retired guard checked the CHARACTER channel only — the exact
+# asymmetry that let "listener exit states are base-level" stand for a day. A channel left out of
+# the routing rule IS the base-level rule rebuilt on that channel, so both are now required.
+_ptmpl = lambda t: bool(_re.search(r'both channels (?:are )?per-template', t, _re.I))
+# Checked PER FILE and PER SECTION, never on BOTH and never file-wide. Two hand mutations were
+# needed to get here. (1) Dropping the listener channel from the prompt alone survived a BOTH
+# check, because the spec still carried it — and the prompt is the copy in context on every run.
+# (2) It then still survived a file-wide check on the prompt, because §4F's register row names
+# `LISTENER ARC` Exit cells too: the guard was reading a routing table while the rule it meant to
+# protect had been gutted. Same class as Decision 12's guard, which read a disclaimer while blind
+# to the table beneath it.
+_m2a = _re.search(r'\*\*REQUIRED EXIT STATES.*?(?=\*\*Grounds \(2026-08-20\))', SPEC, _re.S)
+_s2a = _m2a.group(0) if _m2a else ''
+check('channel-split block located in spec', bool(_s2a),
+      'cannot audit the channel rule — the block was renamed or the extract did not run')
+
+check('both intermediate gates route to the identified template',
+      all('`CHARACTER ARC` Exit' in t and '`LISTENER ARC` Exit' in t and _ptmpl(t)
+          for t in (_r3, _s2a)),
+      'a stage gate that does not read the template grades every arc identically — and a channel '
+      'missing from the routing rule is the base-level rule rebuilt on that channel')
+
+check('no base-level exit state is asserted on either channel',
+      not _re.search(r'exit states?\s+(?:are|is)\s+base-level', BOTH, _re.I),
+      'the retired rule is back — a base-level exit state is necessarily one template\'s cell '
+      'relabelled universal, which is the Template D mechanism (2026-08-20 on the character '
+      'channel, 2026-08-21 on the listener channel)')
+
+check('NOT ASSESSABLE covers both channels at the two intermediate boundaries',
+      all(bool(_re.search(r'four\s+\*?\*?intermediate', t, _re.I)) and 'both channels' in t
+          for t in (_r3, _s2a)),
+      'scoped to the character gates alone, the listener gate has to be answered from somewhere — '
+      'and the only material available is some one template\'s cell')
+
+check('merge listener branch rule survives, with its trap named',
+      bool(_re.search(r'(?:not|never) the first branch on the page', P))
+      and bool(_re.search(r'(?:not|never) the first branch on the page', SPEC)),
+      'without it the tool grades an arc against another template family\'s branch: 3 of 10 merge '
+      'listener entries split by family, and one entry\'s first branch redirects its own family '
+      'to a different entry')
 
 check('arc-shape step is gating, not label-only',
       'does not gate R3' not in BOTH and 'R1 — Identify the arc shape (template) — **gating**' in BOTH,

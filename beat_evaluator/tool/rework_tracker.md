@@ -357,12 +357,42 @@ per-stage cells are read"* — is inaccurate and is corrected in Step 3.
 - **Step 0 — fix the routing audit before anything else.** Teach it mixed-case and bold headings.
   Known-answer test: it must find the 204 blocks found by hand. Report the true inventory before
   editing anything — these were found by reading, and there may be more.
-- **Step 1 — correct the channel rule at source (this is L1's real fix).** Symmetric: both
-  intermediate boundaries per-template on both channels; both merge gates merge-point-specific.
-  Delete the "listener exit states are BASE-LEVEL" claim (in no corpus file). Delete *"where the
-  entry splits its requirement by template family, take the branch matching R1's template"* — 10
-  merge listener fields across both bases, 0 template branches. `NOT ASSESSABLE` then follows from
-  where requirements live rather than being a restriction bolted on.
+- **Step 1 — correct the channel rule at source (this is L1's real fix). ✅ DONE 2026-08-21.**
+  The symmetric rule is in `architecture.md` §5C Sub-step 2A, extracted to `tool_spec.md`, and
+  carried in the prompt's R3: **Opening Exit and Midpoint Exit are per-template on both channels**
+  (character from the template's own `CHARACTER ARC` Exit cell, listener from its own `LISTENER ARC`
+  Exit cell); **both Merge Arrival gates are merge-point-specific**; the active-question channel is
+  structural and stays assessable on every arc. `NOT ASSESSABLE` now covers the **four** intermediate
+  per-template gates and follows from where requirements live rather than being bolted on.
+  - The *"listener exit states are BASE-LEVEL"* claim is deleted. Re-verified before deleting, not
+    taken from this tracker: absent from every corpus file; two ROF templates state mutually
+    exclusive listener requirements at the same boundary; two more write that cell per script rather
+    than per template; the remaining three each name a different held question and withheld fact.
+    A base-level listener state could only ever have been synthesised from one cell and relabelled
+    universal — Template D, rebuilt on the other channel.
+  - **The second deletion was NOT carried out, and its grounds are withdrawn.** The plan called for
+    deleting *"where the entry splits its requirement by template family, take the branch matching
+    R1's template"* on the grounds of *"10 merge listener fields, 0 template branches."*
+    **Re-measured field by field: 3 of 10 branch, and 2 of the 3 carry materially different
+    requirements per family.** Deleting it would have graded one template family's arc against
+    another family's branch — and in one entry the *first* branch on the page redirects its own
+    family to a different merge entry, so a top-down read grades against a requirement that is not
+    the arc's. The clause is **kept, made concrete (the first-branch trap is named), and given a
+    fallback**: where the entry splits and the template is undetermined, grade against the
+    cross-template invariant that field itself states, quote it, and report the branch-specific
+    portion as not assessed. Never compose an invariant the field does not state.
+  - Harness: **161 checks, all passing.** One guard widened — it checked the character channel only,
+    the same asymmetry that let the listener claim stand — and three added: no base-level exit state
+    on either channel; `NOT ASSESSABLE` covers both channels at four gates; the merge-branch clause
+    survives with its trap named. All four are un-derivable by `mutation_test.py` and were
+    **hand-mutated via `hand_mutations.py` — 7 mutations, all killed.** Two blind spots were found
+    and fixed in the process, both mine, both the same class: a guard reading prompt+spec
+    concatenated stays green when the rule is gutted in one file, and a guard reading a whole file
+    stays green when §4F's register row happens to name the same cell (the Decision 12 pattern —
+    a guard reading a disclaimer while blind to the table beneath it). **Re-run `hand_mutations.py`
+    if any of the four change.**
+  - **Not yet run-verified.** Step 7 measures the delta against the same submission as the three
+    live runs. Step 2 is the next edit.
 - **Step 2 — build the upstream gates.** Opening Exit and Midpoint Exit get requirement · verdict ·
   deciding beat on all three channels. Gate count 8 → 14.
 

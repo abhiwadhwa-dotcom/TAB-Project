@@ -189,15 +189,21 @@ of the verdict. If they choose differently, proceed with their choice without ar
 ### R3 — Establish required states
 
 **Take the channel split and the per-channel sources from `tool_spec.md` §5C, Sub-step 2A.** In
-outline: listener exit states are base-level; character exit states come from R1's template's own
-`CHARACTER ARC` Exit cell. Read §5C for the governing text and the reason it reads that way.
+outline: at **Opening Exit and Midpoint Exit both channels are per-template** — character from R1's
+template's own `CHARACTER ARC` Exit cell, listener from that same template's own `LISTENER ARC` Exit
+cell; at **Merge Arrival both channels are merge-point-specific**, read from the merge-targets entry
+for the confirmed merge point. The active-question channel is structural at every boundary — it reads
+the submitted beats, not a cell. Read §5C for the governing text and the reason it reads that way.
+**No base-level exit state exists on either channel. Never synthesise one from a template's cell, and
+never carry one template's cell across to another.**
 
-**Where the template is undetermined:** `NOT ASSESSABLE` annotates the two *intermediate* character
-gates only (Opening Exit, Midpoint Exit). **It is never a route and never a failure, and the
-evaluation still completes** — the Merge Arrival character gate is merge-point-specific and runs
-regardless, as do both listener gates, every diagnostic signal and the handover check. **Treat this as
-the novel-construction case, not a second path:** if the assessable gates deliver, it is a clean PASS
-noted as a construction absent from the corpus, with those two gates reported as not assessed.
+**Where the template is undetermined:** `NOT ASSESSABLE` annotates the four *intermediate*
+per-template gates (Opening Exit and Midpoint Exit, on both channels). **It is never a route and never
+a failure, and the evaluation still completes** — both Merge Arrival gates are merge-point-specific and
+run regardless, as do all three active-question checks, every diagnostic signal and the handover check.
+**Treat this as the novel-construction case, not a second path:** if the assessable gates deliver, it is
+a clean PASS noted as a construction absent from the corpus, with those four gates reported as not
+assessed.
 
 **Merge arrival — read these fields by name** from the merge-targets file, at the confirmed merge
 point:
@@ -205,7 +211,12 @@ point:
 - `2. REQUIRED CHARACTER STATE` — quote exactly. The "what must NOT be present" clause converts
   directly into §3's "what to write instead".
 - `3. REQUIRED LISTENER STATE` — quote exactly. **Where the entry splits its requirement by template
-  family, take the branch matching R1's template, not the first branch on the page.**
+  family, take the branch matching R1's template, not the first branch on the page** — one entry's
+  first branch redirects that family to a different merge entry entirely, so reading top-down grades
+  the arc against a requirement that is not its own. **Where the entry splits and the template is
+  undetermined, grade against the invariant that field itself states across its branches, quote it,
+  and report the branch-specific portion as not assessed** — never compose an invariant the field does
+  not state. §5C Stage 3 check 2 governs and names which entries split.
 - `8. THE DIAGNOSTIC TEST` — your pass/fail engine. Answer each numbered signal on its own line.
 - the unlabelled **"what must NOT be resolved"** clause — search for it by phrase; it has no header
   and is often the sharpest fail-test in the entry.
