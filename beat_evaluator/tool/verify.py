@@ -895,8 +895,14 @@ check('routing audit reads all four heading shapes',
       all(f'{_k}=' in _aout for _k in ('allcaps', 'bold', 'numbered', 'plain')),
       'a shape stopped being counted — the exact failure mode of the retired ALL-CAPS parse')
 
+# Search for the dual-count STRUCTURE ("N types  M instances"), not the bare word
+# "instances" — that word also appears in the report's own explanatory prose, so the
+# first version of this guard passed while the column was gone (found by mutation).
 check('routing audit reports instances, not only field types',
-      'instances' in _aout,
+      all(bool(re.search(p, _aout)) for p in (
+          r'recurring fields found\s+\d+ types\s+\d+ instances',
+          r'routed\s+\d+ types\s+\d+ instances',
+          r'UNROUTED\s+\d+ types\s+\d+ instances')),
       'one unrouted type can be 68 blocks; a type count understates the gap by ~16x')
 
 check('structural exclusions are printed, never silent',
