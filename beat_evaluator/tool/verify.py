@@ -870,6 +870,47 @@ for _n, _what, _new_ok, _old_gone, _why in _DEC:
     check(f'decision {_n:>2}: {_what}', bool(_new_ok) and bool(_old_gone),
           ('new rule missing' if not _new_ok else 'retired text still present') + f' — {_why}')
 
+# --------------------------------------------------- 19. ROUTING COVERAGE IS MEASURED
+# The 2026-08-20 coverage claim ("57 evaluable headings, 57 routed, 0 unrouted") was a
+# one-off parse of ALL-CAPS headings only, never saved and never re-runnable. It missed
+# 272 blocks written in three other heading shapes. These guards keep the claim tied to
+# an instrument instead of to a sentence.
+import subprocess as _sp
+
+_ARCH_PATH = os.path.join(ROOT, 'beat_evaluator', 'model', 'architecture.md')
+ARCH_TXT = open(_ARCH_PATH).read() if os.path.exists(_ARCH_PATH) else ''
+
+_AUD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'routing_audit.py')
+check('routing audit exists as a runnable instrument',
+      os.path.exists(_AUD),
+      'coverage would again be asserted in prose with no way to re-measure it')
+
+_ar = _sp.run([sys.executable, _AUD], capture_output=True, text=True)
+_aout = _ar.stdout
+check('routing audit self-validates on its known-answer test',
+      'INSTRUMENT VALIDATED' in _aout and _ar.returncode == 0,
+      'the parser silently stopped seeing a heading shape, so its coverage number is fiction')
+
+check('routing audit reads all four heading shapes',
+      all(f'{_k}=' in _aout for _k in ('allcaps', 'bold', 'numbered', 'plain')),
+      'a shape stopped being counted — the exact failure mode of the retired ALL-CAPS parse')
+
+check('routing audit reports instances, not only field types',
+      'instances' in _aout,
+      'one unrouted type can be 68 blocks; a type count understates the gap by ~16x')
+
+check('structural exclusions are printed, never silent',
+      'STRUCTURALLY EXCLUDED' in _aout or 'structurally excluded    0' in _aout,
+      'an exclusion list that hides its members is how a real gap reads as full coverage')
+
+check('the withdrawn ALL-CAPS coverage claim is not restored',
+      'parsing every ALL-CAPS heading' not in ARCH_TXT and '57 routed, 0 unrouted' not in ARCH_TXT,
+      'the retired claim is back in architecture.md and will be extracted into tool_spec.md')
+
+check('coverage rule points at the audit script',
+      'routing_audit.py' in ARCH_TXT,
+      'the coverage rule asserts a number instead of naming the instrument that produced it')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
