@@ -1,0 +1,76 @@
+{
+  "base": "rof",
+  "purpose": "Routing questions only. These identify WHICH template an arc is. They are NOT grading criteria and must never be used to judge whether an arc is good. The grader may not read this file.",
+  "source_file": "beat_evaluator/model/knowledge_base/rof_winner_templates.md",
+  "questions": [
+    {
+      "id": "q1_story_content",
+      "weight": 3,
+      "text": "Do the submitted beats contain any Q1 story content at all, or is the PS the entire Q1?",
+      "options": ["none", "present"],
+      "derived_from": "Template B, WHAT THIS TEMPLATE ACHIEVES: 'There is no Q1 story content - the PS is the entire arc.'",
+      "decisive_for": "B",
+      "corpus_basis": "Router appendix, Non-collisions: 'B (no Q1 content) ... separate from all others on one column alone.'"
+    },
+    {
+      "id": "beat1_pov",
+      "weight": 3,
+      "text": "Whose consciousness does beat 1 sit inside?",
+      "options": ["damon", "talia", "narrator_or_retrospective"],
+      "derived_from": "Template F, CHARACTER entry state at Q1 beat 1: 'Damon enters Q1 in a state of self-characterized invulnerability.' All other ROF templates place Talia or a narrator at beat 1.",
+      "decisive_for": "F",
+      "corpus_basis": "Router appendix, Non-collisions: 'F (Damon POV at beat 1) ... separate from all others on one column alone.'"
+    },
+    {
+      "id": "collision_in_q1",
+      "weight": 3,
+      "text": "Do Talia and Damon occupy the same physical space, on screen, inside Q1?",
+      "options": ["yes_onscreen", "no"],
+      "derived_from": "Template C, WHAT THIS TEMPLATE ACHIEVES: 'Q1 delivers ... the inciting collision (Talia walks in, Talia and Damon occupy the same space) AND Damon's POV response to that collision.'",
+      "decisive_for": "C",
+      "note": "Template F may also collide late in Q1 (RCPI5956 grand-hall eye-lock, RCPI3294 forest collision), so F's profile answers 'any' here. F is separated by beat1_pov, which is asked on equal weight. This is why POV must be scored, not asked second in a short-circuit tree."
+    },
+    {
+      "id": "dual_thread_supernatural",
+      "weight": 3,
+      "text": "Does Q1 intercut two arcs that never physically meet, joined by a supernatural signal across distance (oracle, prophecy, shared pain)?",
+      "options": ["yes", "no"],
+      "derived_from": "Template E, WHAT THIS TEMPLATE ACHIEVES: 'Talia's arc and Damon's arc run in Q1 simultaneously ... The two arcs meet not through physical encounter.'",
+      "decisive_for": "E",
+      "corpus_basis": "Router appendix, Non-collisions: 'E (dual intercut with cross-distance supernatural signal) ... separate from all others on one column alone.'"
+    },
+    {
+      "id": "talia_agency_to_merge",
+      "weight": 2,
+      "text": "How does Talia arrive at the merge - did she choose to go, was she sent, or has she already collided with Damon?",
+      "options": ["chose", "sent", "already_collided", "not_applicable"],
+      "derived_from": "Template G, WHAT THIS TEMPLATE ACHIEVES: 'Unlike Template D, where Talia is pushed toward the convergence by the people who wronged her, Template G's Talia chooses.'",
+      "resolves_pair": "D vs G",
+      "corpus_basis": "Router appendix, Secondary collision D vs G: 'Is the object the errand, or is the errand somebody else's?'"
+    },
+    {
+      "id": "legacy_frame",
+      "weight": 2,
+      "text": "What unresolved item is the listener carrying into the base - a destiny already granted that Talia does not know about, or an accounting of something taken from her that is owed back?",
+      "options": ["pre_answered_promise", "stolen_birthright_debt", "none"],
+      "derived_from": "Router appendix, Primary collision A vs D, 'Additional signal that would separate them': A = 'a promise already answered but undisclosed' (L120); D = 'a ledger of theft awaiting correction' (L586).",
+      "resolves_pair": "A vs D",
+      "verification_note": "MEASURED 2026-08-30 against all 17 A+D beat tables. This question is used INSTEAD of the appendix's 'myth-birth vs deathbed handoff' opening test, which was measured to fail: only 7 of Template D's 14 scripts open on a deathbed handoff. Three (RCPI6091, RCPI7000, RCPI6061) open on birth-prophecy material, which is the appendix's stated signal for Template A. The theft/promise frame is present and readable in the beats for the majority of those (RCPI7000 'the destiny that was stolen from her the night she was born'; RCPI3411 Edward orchestrates the murder to 'steal her power later'; JUN251355 Marcy 'stole everything')."
+    },
+    {
+      "id": "damon_in_q1",
+      "weight": 1,
+      "text": "How does Damon appear in Q1?",
+      "options": ["pov_present", "reported_only", "absent"],
+      "derived_from": "Router appendix column 'Damon's presence in Q1'. A = 'Reported only - narrator intrusion delivers his contemptuous verbatim voice; no encounter, no Damon POV.' D = 'Absent from the spine.'"
+    },
+    {
+      "id": "origin_opening",
+      "weight": 1,
+      "text": "What kind of origin material does the arc open on?",
+      "options": ["myth_birth_legend", "deathbed_handoff", "none"],
+      "derived_from": "Template A spine 'POV-ambush myth-birth'; Template D spine 'Deathbed MacGuffin handoff (ring / envelope)'.",
+      "verification_note": "DEMOTED to weight 1 on 2026-08-30. Holds for 3/3 of Template A but only 7/14 of Template D. Kept as a supporting signal because it is highly specific when present; never used as a route."
+    }
+  ]
+}

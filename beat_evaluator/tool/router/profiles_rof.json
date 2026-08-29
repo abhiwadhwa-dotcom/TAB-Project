@@ -1,0 +1,129 @@
+{
+  "base": "rof",
+  "source_file": "beat_evaluator/model/knowledge_base/rof_winner_templates.md",
+  "note": "'any' means the corpus does not constrain this template on this question - it scores 0, never a penalty. Every cell is traceable to a named field in the source file.",
+  "templates": {
+    "A": {
+      "name": "Myth-Birth + Sacred Act + Pre-Answered Prayer",
+      "scripts": ["RCPI1626","RCPI2173","RCPI2174"],
+      "concepts": 2,
+      "profile": {
+        "q1_story_content": "present",
+        "beat1_pov": "talia",
+        "collision_in_q1": "no",
+        "dual_thread_supernatural": "no",
+        "talia_agency_to_merge": "sent",
+        "legacy_frame": "pre_answered_promise",
+        "damon_in_q1": "reported_only",
+        "origin_opening": "myth_birth_legend"
+      }
+    },
+    "B": {
+      "name": "PS-Only Ellipsis / Withheld Inciting Scene",
+      "scripts": ["RCPI1919","RCPI2245","RCPI3989"],
+      "concepts": 2,
+      "profile": {
+        "q1_story_content": "none",
+        "beat1_pov": "narrator_or_retrospective",
+        "collision_in_q1": "no",
+        "dual_thread_supernatural": "no",
+        "talia_agency_to_merge": "not_applicable",
+        "legacy_frame": "none",
+        "damon_in_q1": "absent",
+        "origin_opening": "none"
+      }
+    },
+    "C": {
+      "name": "In-Media-Res Inciting Collision + Damon Compulsion Trail",
+      "scripts": ["RCPI2246","RCPI2325","RCPI3388","RCPI1835"],
+      "concepts": 3,
+      "profile": {
+        "q1_story_content": "present",
+        "beat1_pov": "talia",
+        "collision_in_q1": "yes_onscreen",
+        "dual_thread_supernatural": "no",
+        "talia_agency_to_merge": "already_collided",
+        "legacy_frame": "none",
+        "damon_in_q1": "pov_present",
+        "origin_opening": "none"
+      }
+    },
+    "D": {
+      "name": "Accumulated Origin Arc + Passive Forced-Errand Convergence",
+      "scripts": ["RCPI2064","RCPI2157","RCPI3298","RCPI3676","RCPI6091","RCPI6176","RCPI3411","RCPI3215","RCPI3251","RCPI3283","JUN251355","RCPI2458","RCPI7000","RCPI6061"],
+      "concepts": 8,
+      "profile": {
+        "q1_story_content": "present",
+        "beat1_pov": "talia",
+        "collision_in_q1": "no",
+        "dual_thread_supernatural": "no",
+        "talia_agency_to_merge": "sent",
+        "legacy_frame": "stolen_birthright_debt",
+        "damon_in_q1": "absent",
+        "origin_opening": "any"
+      },
+      "heterogeneity_warning": "MEASURED 2026-08-30: D's 14 scripts open on five different kinds of beat 1 - deathbed handoff (7), birth-prophecy (3), world-building (2), oracle interrogation (1), orphanage narration (1). The corpus itself records ~8 distinct concepts here, the most of any ROF template. D is the loosest bucket in the library. A confident route to D therefore carries less information than a route to any other template, and the router flags it."
+    },
+    "E": {
+      "name": "Dual-POV Oracle/Prophecy Intercut",
+      "scripts": ["RCPI3213","RCPI3313","RCPI5981","RCPI3190","RCPI3328"],
+      "concepts": 4,
+      "profile": {
+        "q1_story_content": "present",
+        "beat1_pov": "talia",
+        "collision_in_q1": "no",
+        "dual_thread_supernatural": "yes",
+        "talia_agency_to_merge": "not_applicable",
+        "legacy_frame": "none",
+        "damon_in_q1": "pov_present",
+        "origin_opening": "none"
+      }
+    },
+    "F": {
+      "name": "Damon-Compulsion / Dream-Scent Recognition Arc",
+      "scripts": ["RCPI5956","RCPI6370","RCPI6088","RCPI6975","RCPI6390","RCPI3294"],
+      "concepts": 4,
+      "profile": {
+        "q1_story_content": "present",
+        "beat1_pov": "damon",
+        "collision_in_q1": "any",
+        "dual_thread_supernatural": "no",
+        "talia_agency_to_merge": "not_applicable",
+        "legacy_frame": "none",
+        "damon_in_q1": "pov_present",
+        "origin_opening": "none"
+      }
+    },
+    "G": {
+      "name": "Stolen Inheritance + Active Retrieval + Threshold Discovery",
+      "scripts": ["RCPI2470","RCPI3256"],
+      "concepts": 2,
+      "profile": {
+        "q1_story_content": "present",
+        "beat1_pov": "talia",
+        "collision_in_q1": "no",
+        "dual_thread_supernatural": "no",
+        "talia_agency_to_merge": "chose",
+        "legacy_frame": "stolen_birthright_debt",
+        "damon_in_q1": "absent",
+        "origin_opening": "none"
+      }
+    }
+  },
+  "documented_ambiguities": [
+    {
+      "pair": ["A","D"],
+      "severity": "primary",
+      "corpus_text": "These two rows agree on five of eleven columns and near-agree on a sixth. Only the Signature Q1 spine column actually separates them.",
+      "tiebreak_question": "Is the listener holding a pre-answered promise, or an unpaid debt?",
+      "tiebreak_source": "rof_winner_templates.md, Router appendix, 'Additional signal that would separate them'"
+    },
+    {
+      "pair": ["D","G"],
+      "severity": "secondary",
+      "corpus_text": "Both are built on a maternal-legacy object (ring / necklace) and both end at a door.",
+      "tiebreak_question": "Is the object the errand, or is the errand somebody else's? In D the MacGuffin has been carried since childhood and is not the reason for the approach; in G the object is the sole reason for the approach and the retrieval is unfinished when the door opens.",
+      "tiebreak_source": "rof_winner_templates.md, Router appendix, 'Secondary collision: D vs G'"
+    }
+  ]
+}
