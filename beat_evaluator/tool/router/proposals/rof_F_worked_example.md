@@ -181,7 +181,27 @@ Template D's cell became a universal rule.
 
 # TWO RULE CHANGES (2026-08-30, Abhi's direction)
 
-## Change 1 — a one-script variant is STATED when it matches, not hedged
+## Change 1 — the provisional clause is REMOVED; a one-script match gets the same analysis as any other
+
+**Superseded and strengthened 2026-08-30 (Abhi):** an earlier draft of this section still said
+"state the match but do not prescribe from it". That was still a hedge. The rule is now simply:
+
+> **A variant or signature resting on one script is written and delivered at exactly the same depth
+> as one resting on five. No confidence label. No "PROVISIONAL". No softened prescription.**
+
+The writer gets the full analysis either way: what the arc does at each stage, what must be
+delivered at each boundary, what breaks it. **The matched script is named — that naming is the
+disclosure**, and it is more useful than a doubt label because the writer can go and read it.
+
+Removed at source, in all five places it lived: `CLAUDE.md` (the distinct-concept rule),
+`architecture.md` (confidence tiers, the multi-match table, the verdict table, the failure-match
+field) and `tool_spec.md` (the verdict table, the failure-match field). Ordering among *competing*
+matches is unchanged — a better-evidenced match still leads. Only the hedge is gone.
+
+**What is still forbidden from one concept:** the *outcome* claim. "Arcs built this way win" remains
+a generalisation and needs more than one data point. Describing at full depth is not predicting.
+
+### The earlier, weaker draft of this rule (kept visible, superseded)
 
 **Replaces the earlier PROVISIONAL treatment.** If a writer's arc matches a variant that rests on
 one script, the tool **says so plainly and names that script**. It does not attach a doubt label.

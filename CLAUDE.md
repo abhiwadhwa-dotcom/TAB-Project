@@ -386,7 +386,16 @@ Use the Beat Evaluator scope + add `diagnostic/model/` to the path list.
   near-twin / literal-copy pair (high tail- or full-body-Jaccard) counts as **ONE
   concept**, not two — do not inflate evidence by counting copies. **N=1 is
   PROVISIONAL regardless of how many scripts back it** (one concept = one data point).
-  This binds synthesis, merge_contracts, CHANGELOG tallies, and any tool reasoning.
+  This binds synthesis, merge_contracts, CHANGELOG tallies, and any tool reasoning
+  **that GENERALISES** — any claim that something wins, recurs, or will work.
+  **AMENDED 2026-08-30 (Abhi's direction): it does NOT bind a STATEMENT OF WHAT A
+  SUBMITTED ARC IS.** Telling a writer *"your arc is built the way RCPI3294 is built,
+  and here is what that script does at each stage"* is a factual match, not a
+  generalisation, and it is delivered at **exactly the same depth as a match backed by
+  five scripts, with no confidence label attached**. The matched script is named — that
+  naming IS the disclosure, and it is more useful than the word PROVISIONAL because the
+  writer can go and read it. What remains forbidden from one concept is the *outcome*
+  claim: "arcs built this way win." Describe at full depth; never promise performance.
 - Unbiased read FIRST, cross-reference against the playbook/prior findings SECOND.
 - Canon flags — flag but do not silently fix: Talia must never feel warmth
   toward Damon before meeting him in the base; Caden and Maya must never

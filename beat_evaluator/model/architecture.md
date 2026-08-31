@@ -153,7 +153,7 @@ If arc passes all boundaries: Required = Delivered, all marked ✓. If any bound
 
 - **Trajectory diagnosis** *(from Sub-step 2A — always derived; PUBLISHED in §2A as of 2026-08-20)* — which specific beat(s) caused the state deviation identified in the overall arc flow, at which stage boundary, and what the delivered character + listener states were. Present for every arc regardless of whether a pattern match was found.
 - **Template match** *(from Sub-step 2B)* — which winner template (the winner-templates file for the base) this arc most closely resembles and at which stage it diverges, if at all. If arc passes but no template matches: "PASS — Novel construction. Required states delivered at all three boundaries. No named corpus template."
-- **Failure match** *(from Sub-step 2B)* — which failure signature(s) (the failures file for the base and stage; `ps_failure_signatures.md` for PS) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Priority order: `ps_q1_mapping.md` Section 2.) If signature is a singleton cluster: append "PROVISIONAL — based on 1 script only. State failure diagnosis above is definitive regardless of pattern confidence."
+- **Failure match** *(from Sub-step 2B)* — which failure signature(s) (the failures file for the base and stage; `ps_failure_signatures.md` for PS) this arc triggers, named by their exact library label. If multiple, name the root cause first. If arc fails but no signature matches: "Novel failure — see trajectory diagnosis above." Plain-language explanation of what broke follows: which stage, what the character and listener state failures were, why it prevented merge arrival. (Priority order: `ps_q1_mapping.md` Section 2.) If signature is a singleton cluster: name the one script it rests on and write it at full depth — **no PROVISIONAL flag** *(amended 2026-08-30)*. The state-failure diagnosis is definitive regardless of pattern confidence.
 - **Fix scope** *(derived by THE SCOPE PROCEDURE below — corpus authority restored 2026-08-20)* — one of three buckets. Must always be stated — never omit, never vague:
 
   **THE SCOPE PROCEDURE (load-bearing — read in order; the first tier that resolves it decides).**
@@ -1386,7 +1386,9 @@ When Rules 1 and 2 do not resolve the tie (failures are at equal scope and are n
 Confidence tiers (from Section 5B):
 - 3+ confirming scripts → **Confirmed** — primary eligible
 - 2 scripts → **Provisional** — secondary, noted as provisional
-- 1 script → **Singleton** — surfaces last; always appended with *"PROVISIONAL — based on 1 script only"*
+- 1 script → **Singleton** — surfaces last **when it competes with a better-evidenced match**, but is
+  written at **full depth with no confidence label** (amended 2026-08-30). Name the script it rests on;
+  that naming is the disclosure. Ordering among competing matches is unchanged; the hedge is removed.
 
 A singleton is never primary when a confirmed or provisional signature is also matched.
 
@@ -1410,7 +1412,7 @@ Beat-level: failure is localized to one specific beat or a 1–3 beat sequence
 | One signature remaining | Full 6-part output |
 | Root cause + downstream pair | Root cause: full 6-part output. Downstream: 1-sentence consequence note only |
 | Two co-primary independent mechanisms | Both at full 6-part output, ordered by arc onset. Explicit note: "Two independent mechanisms — start with [first]" |
-| Singleton only (no confirmed/provisional match) | Full output with PROVISIONAL flag appended |
+| Singleton only (no confirmed/provisional match) | Full output, identical in depth to a confirmed match. No PROVISIONAL flag. Name the script it rests on. *(Amended 2026-08-30.)* |
 
 Never surface three simultaneous primaries.
 
@@ -1590,7 +1592,7 @@ Neither lookup replaces Sub-step 2A's trajectory diagnosis — they add named la
 |---|---|---|
 | Pass | Winner template match | **PASS.** Template [X] confirmed — corpus-validated, N winning scripts. |
 | Pass | No template match | **PASS — Novel construction.** Required states delivered at every assessable boundary. No named template match — this construction has not appeared in the analyzed corpus, but every requirement that can be sourced is met. The two Merge Arrival gates are merge-point-specific and were compared; where no template was identified the four intermediate gates are reported `NOT ASSESSABLE` on both channels, not passed and not failed. *(Corrected 2026-08-21.)* |
-| Fail | Failure signature match | Fails at [stage], beat [N]. Failure Signature [Y] — validated fix from corpus. If singleton cluster: append "PROVISIONAL — based on 1 script only. The state failure diagnosed above is definitive regardless of pattern confidence." |
+| Fail | Failure signature match | Fails at [stage], beat [N]. Failure Signature [Y] — validated fix from corpus. If singleton cluster: name the one script it rests on and write the entry at full depth — **no PROVISIONAL flag** *(amended 2026-08-30)*. |
 | Fail | No failure signature match | Fails at [stage], beat [N]. Novel failure — no named signature match. Custom diagnosis from Sub-step 2A is the complete output. State failure is definitive regardless of pattern match status. |
 
 ---
