@@ -1,0 +1,272 @@
+{
+ "generated": "2026-08-30",
+ "method": "Each cell is the modal answer of that shape's OWN member scripts, read blind from their beat tables. A cell where members agree less than mode_min becomes 'any'. Accuracy figures quoted anywhere for these profiles are LEAVE-ONE-OUT: each script was routed against a profile built only from the other members of its shape.",
+ "why": "Profiles hand-derived from the template prose scored 52% (ROF) and 26% (FITP) by distinct concept. The prose describes what each shape is meant to be; its member scripts often contain something else. Worked case: all three T3 scripts read as Damon-POV at beat 1 while the prose profile said Talia, so all three routed to T1.",
+ "measured": {
+  "rof": {
+   "hand_derived_concepts": "52%",
+   "fitted_LOO_concepts": "76%"
+  },
+  "fitp": {
+   "hand_derived_concepts": "26%",
+   "fitted_LOO_concepts": "61%",
+   "caveat": "FITP swings from 16% to 61% across settings that barely move ROF. 11 distinct concepts across 5 shapes is too thin to fit; treat FITP as under-determined, not as a 61% instrument."
+  }
+ },
+ "rof": {
+  "fitted_profile": {
+   "D": {
+    "q1_story_content": "present",
+    "beat1_pov": "talia",
+    "collision_in_q1": "no",
+    "dual_thread_supernatural": "no",
+    "talia_agency_to_merge": "sent",
+    "legacy_frame": "stolen_birthright_debt",
+    "damon_in_q1": "pov_present",
+    "origin_opening": "deathbed_handoff"
+   },
+   "A": {
+    "q1_story_content": "present",
+    "beat1_pov": "talia",
+    "collision_in_q1": "no",
+    "dual_thread_supernatural": "no",
+    "talia_agency_to_merge": "not_applicable",
+    "legacy_frame": "pre_answered_promise",
+    "damon_in_q1": "reported_only",
+    "origin_opening": "myth_birth_legend"
+   },
+   "C": {
+    "q1_story_content": "present",
+    "beat1_pov": "talia",
+    "collision_in_q1": "yes_onscreen",
+    "dual_thread_supernatural": "no",
+    "talia_agency_to_merge": "already_collided",
+    "legacy_frame": "pre_answered_promise",
+    "damon_in_q1": "pov_present",
+    "origin_opening": "none"
+   },
+   "B": {
+    "q1_story_content": "none",
+    "beat1_pov": "talia",
+    "collision_in_q1": "yes_onscreen",
+    "dual_thread_supernatural": "no",
+    "talia_agency_to_merge": "already_collided",
+    "legacy_frame": "none",
+    "damon_in_q1": "reported_only",
+    "origin_opening": "none"
+   },
+   "G": {
+    "q1_story_content": "present",
+    "beat1_pov": "talia",
+    "collision_in_q1": "no",
+    "dual_thread_supernatural": "no",
+    "talia_agency_to_merge": "chose",
+    "legacy_frame": "stolen_birthright_debt",
+    "damon_in_q1": "reported_only",
+    "origin_opening": "deathbed_handoff"
+   },
+   "E": {
+    "q1_story_content": "present",
+    "beat1_pov": "talia",
+    "collision_in_q1": "no",
+    "dual_thread_supernatural": "yes",
+    "talia_agency_to_merge": "not_applicable",
+    "legacy_frame": "pre_answered_promise",
+    "damon_in_q1": "pov_present",
+    "origin_opening": "none"
+   },
+   "F": {
+    "q1_story_content": "present",
+    "beat1_pov": "any",
+    "collision_in_q1": "yes_onscreen",
+    "dual_thread_supernatural": "no",
+    "talia_agency_to_merge": "sent",
+    "legacy_frame": "none",
+    "damon_in_q1": "pov_present",
+    "origin_opening": "none"
+   }
+  },
+  "member_agreement": {
+   "D": {
+    "q1_story_content": "14/14",
+    "beat1_pov": "8/10",
+    "collision_in_q1": "8/14",
+    "dual_thread_supernatural": "11/14",
+    "talia_agency_to_merge": "12/14",
+    "legacy_frame": "12/14",
+    "damon_in_q1": "9/14",
+    "origin_opening": "8/14"
+   },
+   "A": {
+    "q1_story_content": "3/3",
+    "beat1_pov": "3/3",
+    "collision_in_q1": "3/3",
+    "dual_thread_supernatural": "2/2",
+    "talia_agency_to_merge": "2/2",
+    "legacy_frame": "2/2",
+    "damon_in_q1": "2/2",
+    "origin_opening": "2/2"
+   },
+   "C": {
+    "q1_story_content": "4/4",
+    "beat1_pov": "4/4",
+    "collision_in_q1": "4/4",
+    "dual_thread_supernatural": "4/4",
+    "talia_agency_to_merge": "2/4",
+    "legacy_frame": "3/4",
+    "damon_in_q1": "3/4",
+    "origin_opening": "4/4"
+   },
+   "B": {
+    "q1_story_content": "2/3",
+    "beat1_pov": "3/3",
+    "collision_in_q1": "2/3",
+    "dual_thread_supernatural": "3/3",
+    "talia_agency_to_merge": "2/2",
+    "legacy_frame": "3/3",
+    "damon_in_q1": "3/3",
+    "origin_opening": "3/3"
+   },
+   "G": {
+    "q1_story_content": "2/2",
+    "beat1_pov": "2/2",
+    "collision_in_q1": "2/2",
+    "dual_thread_supernatural": "2/2",
+    "talia_agency_to_merge": "2/2",
+    "legacy_frame": "2/2",
+    "damon_in_q1": "1/2",
+    "origin_opening": "1/2"
+   },
+   "E": {
+    "q1_story_content": "5/5",
+    "beat1_pov": "3/3",
+    "collision_in_q1": "5/5",
+    "dual_thread_supernatural": "5/5",
+    "talia_agency_to_merge": "4/5",
+    "legacy_frame": "3/5",
+    "damon_in_q1": "5/5",
+    "origin_opening": "4/5"
+   },
+   "F": {
+    "q1_story_content": "5/5",
+    "beat1_pov": "2/5",
+    "collision_in_q1": "5/5",
+    "dual_thread_supernatural": "5/5",
+    "talia_agency_to_merge": "3/5",
+    "legacy_frame": "3/5",
+    "damon_in_q1": "4/5",
+    "origin_opening": "5/5"
+   }
+  },
+  "mode_min": 0.5,
+  "n_scripts": 36
+ },
+ "fitp": {
+  "fitted_profile": {
+   "T4": {
+    "q1_story_content": "present",
+    "beat1_pov": "talia",
+    "dual_thread_supernatural": "any",
+    "recognition_in_q1": "any",
+    "supernatural_acts_on_talia": "yes",
+    "revelation_outcome": "none",
+    "sylvie_position": "absent",
+    "transformation_in_q1": "yes"
+   },
+   "T5": {
+    "q1_story_content": "present",
+    "beat1_pov": "narrator_or_world",
+    "dual_thread_supernatural": "no",
+    "recognition_in_q1": "damon_only",
+    "supernatural_acts_on_talia": "yes",
+    "revelation_outcome": "publicly_corrupted",
+    "sylvie_position": "absent",
+    "transformation_in_q1": "yes"
+   },
+   "T1": {
+    "q1_story_content": "present",
+    "beat1_pov": "damon",
+    "dual_thread_supernatural": "no",
+    "recognition_in_q1": "damon_only",
+    "supernatural_acts_on_talia": "no",
+    "revelation_outcome": "suppressed_privately",
+    "sylvie_position": "absent",
+    "transformation_in_q1": "no"
+   },
+   "T2": {
+    "q1_story_content": "present",
+    "beat1_pov": "talia",
+    "dual_thread_supernatural": "yes",
+    "recognition_in_q1": "damon_only",
+    "supernatural_acts_on_talia": "yes",
+    "revelation_outcome": "suppressed_privately",
+    "sylvie_position": "at_q1_cut",
+    "transformation_in_q1": "yes"
+   },
+   "T3": {
+    "q1_story_content": "present",
+    "beat1_pov": "damon",
+    "dual_thread_supernatural": "no",
+    "recognition_in_q1": "damon_only",
+    "supernatural_acts_on_talia": "yes",
+    "revelation_outcome": "publicly_corrupted",
+    "sylvie_position": "at_q1_cut",
+    "transformation_in_q1": "yes"
+   }
+  },
+  "member_agreement": {
+   "T4": {
+    "q1_story_content": "4/4",
+    "beat1_pov": "3/4",
+    "dual_thread_supernatural": "2/4",
+    "recognition_in_q1": "2/4",
+    "supernatural_acts_on_talia": "3/4",
+    "revelation_outcome": "2/3",
+    "sylvie_position": "3/4",
+    "transformation_in_q1": "3/4"
+   },
+   "T5": {
+    "q1_story_content": "3/3",
+    "beat1_pov": "2/3",
+    "dual_thread_supernatural": "2/3",
+    "recognition_in_q1": "2/3",
+    "supernatural_acts_on_talia": "3/3",
+    "revelation_outcome": "2/3",
+    "sylvie_position": "2/3",
+    "transformation_in_q1": "2/3"
+   },
+   "T1": {
+    "q1_story_content": "7/7",
+    "beat1_pov": "7/7",
+    "dual_thread_supernatural": "7/7",
+    "recognition_in_q1": "5/7",
+    "supernatural_acts_on_talia": "7/7",
+    "revelation_outcome": "6/7",
+    "sylvie_position": "7/7",
+    "transformation_in_q1": "7/7"
+   },
+   "T2": {
+    "q1_story_content": "3/3",
+    "beat1_pov": "2/3",
+    "dual_thread_supernatural": "2/3",
+    "recognition_in_q1": "2/3",
+    "supernatural_acts_on_talia": "3/3",
+    "revelation_outcome": "2/3",
+    "sylvie_position": "3/3",
+    "transformation_in_q1": "3/3"
+   },
+   "T3": {
+    "q1_story_content": "3/3",
+    "beat1_pov": "3/3",
+    "dual_thread_supernatural": "3/3",
+    "recognition_in_q1": "3/3",
+    "supernatural_acts_on_talia": "3/3",
+    "revelation_outcome": "2/3",
+    "sylvie_position": "3/3",
+    "transformation_in_q1": "3/3"
+   }
+  },
+  "mode_min": 0.6,
+  "n_scripts": 20
+ }
+}

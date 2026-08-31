@@ -80,8 +80,24 @@ def route(base, answers):
     weights = {x["id"]: x["weight"] for x in q["questions"]}
     total_w = sum(weights.values())
 
+    # HARD CONSTRAINTS. The corpus states four columns each separate one template from all
+    # others on that column alone. Weighting alone is not enough: a rival can match everything
+    # else and out-score the true template despite failing the one column that defines it
+    # (measured 2026-08-30 - a Damon-POV arc scored C at 0.67 against F at 0.73). So a
+    # mismatch on a decisive question ELIMINATES that template rather than merely penalising it.
+    hard = [x["id"] for x in q["questions"] if x.get("hard")]
+    eliminated = {}
+    for name, t in p["templates"].items():
+        for h in hard:
+            exp, got = t["profile"].get(h), answers.get(h)
+            if exp not in ("any", None) and got not in (None, "unknown") and got != exp:
+                eliminated[name] = f"{h}={got} but this shape requires {exp}"
+                break
+
     ranked = []
     for name, t in p["templates"].items():
+        if name in eliminated:
+            continue
         s, aw, detail = score_one(answers, t["profile"], weights)
         ranked.append({"template": name, "name": t["name"], "score": round(s, 3),
                        "answered_weight": aw, "concepts": t["concepts"],
@@ -94,7 +110,17 @@ def route(base, answers):
     coverage = answered_w / total_w
 
     out = {"base": base, "ranked": ranked, "coverage": round(coverage, 3),
-           "answers": answers}
+           "answers": answers, "eliminated": eliminated}
+
+    if not ranked:
+        out.update(verdict="novel", reason="every shape was eliminated on a decisive question",
+                   nearest=None, diverges_on=hard)
+        return out
+    if len(ranked) == 1:
+        out.update(verdict="routed", template=ranked[0]["template"], confidence=1.0,
+                   matched_on=[d[0] for d in ranked[0]["detail"] if d[3] == "match"],
+                   reason="the only shape not eliminated on a decisive question")
+        return out
 
     if coverage < MIN_COVERAGE:
         unanswered = [k for k in weights if answers.get(k) in (None, "unknown")]

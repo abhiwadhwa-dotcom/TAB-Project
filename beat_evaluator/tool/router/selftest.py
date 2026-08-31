@@ -32,20 +32,22 @@ for base in ("rof", "fitp"):
     for t in names:
         prof = {k: v for k, v in p["templates"][t]["profile"].items() if v != "any"}
         r = route.route(base, prof)
-        top = r["ranked"][0]
-        gap = r["ranked"][0]["score"] - r["ranked"][1]["score"]
+        surv = r["ranked"]
+        got = r.get("template") or (surv[0]["template"] if surv else "NONE")
+        gap = (surv[0]["score"] - surv[1]["score"]) if len(surv) > 1 else 1.0
         margins[t] = gap
-        ok = check(top["template"] == t, f"{t} routed to {top['template']}")
+        ok = check(got == t, f"{t} routed to {got}")
         v = r["verdict"]
         flag = "" if v == "routed" else f"  <-- verdict={v}"
-        print(f"   {t:3s} -> {top['template']:3s}  score={top['score']:+.2f}  "
-              f"margin={gap:+.2f}  runner-up={r['ranked'][1]['template']}{flag}")
+        ru = surv[1]["template"] if len(surv) > 1 else f"none ({len(r['eliminated'])} eliminated)"
+        print(f"   {t:3s} -> {got:3s}  survivors={len(surv)}  margin={gap:+.2f}  runner-up={ru}{flag}")
 
     # 2. SEPARATION MATRIX - closest confusable pairs
     print("\n2. Closest pairs (smallest margin = hardest call)")
     for t, m in sorted(margins.items(), key=lambda x: x[1])[:3]:
         prof = {k: v for k, v in p["templates"][t]["profile"].items() if v != "any"}
         r = route.route(base, prof)
+        if len(r["ranked"]) < 2: print(f"   {t}: uniquely identified, no rival survives"); continue
         rival = r["ranked"][1]["template"]
         sep = route.separating_questions(base, t, rival)
         doc = route.documented_tiebreak(p, t, rival)
@@ -60,7 +62,8 @@ for base in ("rof", "fitp"):
             prof = {k: v for k, v in p["templates"][t]["profile"].items()
                     if v != "any" and k != qid}
             r = route.route(base, prof)
-            if r["ranked"][0]["template"] != t or r["verdict"] != "routed":
+            got = r.get("template") or (r["ranked"][0]["template"] if r["ranked"] else "NONE")
+            if got != t or r["verdict"] != "routed":
                 broke.append(f"{t}:{r['verdict'][:4]}")
         print(f"   drop {qid:28s} w={weights[qid]}  breaks: {broke if broke else 'nothing'}")
 
@@ -77,10 +80,9 @@ for base in ("rof", "fitp"):
                  "supernatural_acts_on_talia": "no", "revelation_outcome": "publicly_corrupted",
                  "sylvie_position": "mid_q1", "transformation_in_q1": "no"}
     r = route.route(base, novel)
-    print(f"   verdict={r['verdict']}  best={r['ranked'][0]['template']} "
-          f"{r['ranked'][0]['score']:+.2f}")
-    check(r["verdict"] in ("novel", "ambiguous"),
-          f"off-profile arc was force-routed to {r['ranked'][0]['template']}")
+    best = f"{r['ranked'][0]['template']} {r['ranked'][0]['score']:+.2f}" if r["ranked"] else "none survive"
+    print(f"   verdict={r['verdict']}  best={best}  eliminated={len(r['eliminated'])}")
+    check(r["verdict"] in ("novel", "ambiguous"), f"off-profile arc was force-routed")
     if r["verdict"] == "novel":
         print(f"   nearest={r['nearest']}  diverges_on={r['diverges_on']}")
     print()

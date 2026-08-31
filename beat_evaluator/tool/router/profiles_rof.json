@@ -5,7 +5,11 @@
   "templates": {
     "A": {
       "name": "Myth-Birth + Sacred Act + Pre-Answered Prayer",
-      "scripts": ["RCPI1626","RCPI2173","RCPI2174"],
+      "scripts": [
+        "RCPI1626",
+        "RCPI2173",
+        "RCPI2174"
+      ],
       "concepts": 2,
       "profile": {
         "q1_story_content": "present",
@@ -20,22 +24,32 @@
     },
     "B": {
       "name": "PS-Only Ellipsis / Withheld Inciting Scene",
-      "scripts": ["RCPI1919","RCPI2245","RCPI3989"],
+      "scripts": [
+        "RCPI1919",
+        "RCPI2245",
+        "RCPI3989"
+      ],
       "concepts": 2,
       "profile": {
         "q1_story_content": "none",
-        "beat1_pov": "narrator_or_retrospective",
+        "beat1_pov": "any",
         "collision_in_q1": "no",
         "dual_thread_supernatural": "no",
         "talia_agency_to_merge": "not_applicable",
         "legacy_frame": "none",
         "damon_in_q1": "absent",
         "origin_opening": "none"
-      }
+      },
+      "verification_note": "CORRECTED 2026-08-30. The profile required beat1_pov=narrator_or_retrospective, which eliminated B on its own exemplar RCPI1919: the beats are Talia speaking retrospectively, so under the question 'whose emotional state does beat 1 track' the answer is talia, and B's own defining case was ruled out by a hard constraint. The corpus states B 'separates from all others on one column alone' - no Q1 story content. Any further hard constraint on B is therefore unsourced over-constraint."
     },
     "C": {
       "name": "In-Media-Res Inciting Collision + Damon Compulsion Trail",
-      "scripts": ["RCPI2246","RCPI2325","RCPI3388","RCPI1835"],
+      "scripts": [
+        "RCPI2246",
+        "RCPI2325",
+        "RCPI3388",
+        "RCPI1835"
+      ],
       "concepts": 3,
       "profile": {
         "q1_story_content": "present",
@@ -50,7 +64,22 @@
     },
     "D": {
       "name": "Accumulated Origin Arc + Passive Forced-Errand Convergence",
-      "scripts": ["RCPI2064","RCPI2157","RCPI3298","RCPI3676","RCPI6091","RCPI6176","RCPI3411","RCPI3215","RCPI3251","RCPI3283","JUN251355","RCPI2458","RCPI7000","RCPI6061"],
+      "scripts": [
+        "RCPI2064",
+        "RCPI2157",
+        "RCPI3298",
+        "RCPI3676",
+        "RCPI6091",
+        "RCPI6176",
+        "RCPI3411",
+        "RCPI3215",
+        "RCPI3251",
+        "RCPI3283",
+        "JUN251355",
+        "RCPI2458",
+        "RCPI7000",
+        "RCPI6061"
+      ],
       "concepts": 8,
       "profile": {
         "q1_story_content": "present",
@@ -66,7 +95,13 @@
     },
     "E": {
       "name": "Dual-POV Oracle/Prophecy Intercut",
-      "scripts": ["RCPI3213","RCPI3313","RCPI5981","RCPI3190","RCPI3328"],
+      "scripts": [
+        "RCPI3213",
+        "RCPI3313",
+        "RCPI5981",
+        "RCPI3190",
+        "RCPI3328"
+      ],
       "concepts": 4,
       "profile": {
         "q1_story_content": "present",
@@ -81,7 +116,14 @@
     },
     "F": {
       "name": "Damon-Compulsion / Dream-Scent Recognition Arc",
-      "scripts": ["RCPI5956","RCPI6370","RCPI6088","RCPI6975","RCPI6390","RCPI3294"],
+      "scripts": [
+        "RCPI5956",
+        "RCPI6370",
+        "RCPI6088",
+        "RCPI6975",
+        "RCPI6390",
+        "RCPI3294"
+      ],
       "concepts": 4,
       "profile": {
         "q1_story_content": "present",
@@ -96,30 +138,40 @@
     },
     "G": {
       "name": "Stolen Inheritance + Active Retrieval + Threshold Discovery",
-      "scripts": ["RCPI2470","RCPI3256"],
+      "scripts": [
+        "RCPI2470",
+        "RCPI3256"
+      ],
       "concepts": 2,
       "profile": {
         "q1_story_content": "present",
         "beat1_pov": "talia",
-        "collision_in_q1": "no",
+        "collision_in_q1": "any",
         "dual_thread_supernatural": "no",
         "talia_agency_to_merge": "chose",
         "legacy_frame": "stolen_birthright_debt",
-        "damon_in_q1": "absent",
-        "origin_opening": "none"
-      }
+        "damon_in_q1": "any",
+        "origin_opening": "any"
+      },
+      "verification_note": "CORRECTED 2026-08-30 from G's own two beat tables. The profile had been derived from the appendix row and over-constrained three cells where RCPI2470 and RCPI3256 actually disagree: RCPI2470 opens on a deathbed ring handoff (beat 1) while RCPI3256 does not; RCPI2470 has Damon arriving and audible at beat 19 while RCPI3256 only observes him at a distance. The one cell both scripts share, and the feature the corpus names as G's defining trait, is that Talia CHOOSES to go."
     }
   },
   "documented_ambiguities": [
     {
-      "pair": ["A","D"],
+      "pair": [
+        "A",
+        "D"
+      ],
       "severity": "primary",
       "corpus_text": "These two rows agree on five of eleven columns and near-agree on a sixth. Only the Signature Q1 spine column actually separates them.",
       "tiebreak_question": "Is the listener holding a pre-answered promise, or an unpaid debt?",
       "tiebreak_source": "rof_winner_templates.md, Router appendix, 'Additional signal that would separate them'"
     },
     {
-      "pair": ["D","G"],
+      "pair": [
+        "D",
+        "G"
+      ],
       "severity": "secondary",
       "corpus_text": "Both are built on a maternal-legacy object (ring / necklace) and both end at a door.",
       "tiebreak_question": "Is the object the errand, or is the errand somebody else's? In D the MacGuffin has been carried since childhood and is not the reason for the approach; in G the object is the sole reason for the approach and the retrieval is unfinished when the door opens.",
