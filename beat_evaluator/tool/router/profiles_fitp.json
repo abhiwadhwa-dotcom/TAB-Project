@@ -5,7 +5,15 @@
   "templates": {
     "T1": {
       "name": "Damon-Compulsion / Prophetic Dream Arc",
-      "scripts": ["RCPI3793","RCPI3961","RCPI3962","RCPI3964","RCPI4080","RCPI4488","RCPI4220"],
+      "scripts": [
+        "RCPI3793",
+        "RCPI3961",
+        "RCPI3962",
+        "RCPI3964",
+        "RCPI4080",
+        "RCPI4488",
+        "RCPI4220"
+      ],
       "concepts": 1,
       "profile": {
         "q1_story_content": "present",
@@ -15,13 +23,18 @@
         "supernatural_acts_on_talia": "no",
         "revelation_outcome": "none",
         "sylvie_position": "absent",
-        "transformation_in_q1": "no"
+        "transformation_in_q1": "no",
+        "opening_move": "any"
       },
       "heterogeneity_warning": "7 scripts but only 1 distinct concept - these are near-twins. A route to T1 rests on a single data point regardless of how many scripts carry it."
     },
     "T2": {
       "name": "Sacred Object / Sacred Space Revelation + Transformation Arc",
-      "scripts": ["RCPI3963","RCPI4013","RCPI4093"],
+      "scripts": [
+        "RCPI3963",
+        "RCPI4013",
+        "RCPI4093"
+      ],
       "concepts": 2,
       "profile": {
         "q1_story_content": "present",
@@ -31,12 +44,17 @@
         "supernatural_acts_on_talia": "yes",
         "revelation_outcome": "suppressed_privately",
         "sylvie_position": "at_q1_cut",
-        "transformation_in_q1": "yes"
+        "transformation_in_q1": "yes",
+        "opening_move": "any"
       }
     },
     "T3": {
       "name": "Competition/Testing Failure + Transformation Arc (Food/Scent Vector)",
-      "scripts": ["RCPI4397","RCPI4907","RCPI5030"],
+      "scripts": [
+        "RCPI4397",
+        "RCPI4907",
+        "RCPI5030"
+      ],
       "concepts": 1,
       "profile": {
         "q1_story_content": "present",
@@ -46,13 +64,19 @@
         "supernatural_acts_on_talia": "yes",
         "revelation_outcome": "none",
         "sylvie_position": "at_q1_cut",
-        "transformation_in_q1": "yes"
+        "transformation_in_q1": "yes",
+        "opening_move": "any"
       },
       "heterogeneity_warning": "3 scripts, 1 distinct concept - near-twins."
     },
     "T4": {
       "name": "Parallel Convergence / Cosmic Stakes Arc",
-      "scripts": ["RCPI3249","RCPI3362","RCPI3798","RCPI4272"],
+      "scripts": [
+        "RCPI3249",
+        "RCPI3362",
+        "RCPI3798",
+        "RCPI4272"
+      ],
       "concepts": 3,
       "profile": {
         "q1_story_content": "present",
@@ -62,12 +86,18 @@
         "supernatural_acts_on_talia": "any",
         "revelation_outcome": "none",
         "sylvie_position": "any",
-        "transformation_in_q1": "any"
+        "transformation_in_q1": "any",
+        "opening_move": "any"
       }
     },
     "T5": {
       "name": "Structural Injustice / Suppressed Recognition Arc",
-      "scripts": ["RCPI3713","RCPI5438","RCPI5510","RCPI5761"],
+      "scripts": [
+        "RCPI3713",
+        "RCPI5438",
+        "RCPI5510",
+        "RCPI5761"
+      ],
       "concepts": 4,
       "profile": {
         "q1_story_content": "present",
@@ -77,13 +107,17 @@
         "supernatural_acts_on_talia": "yes",
         "revelation_outcome": "publicly_corrupted",
         "sylvie_position": "any",
-        "transformation_in_q1": "any"
+        "transformation_in_q1": "any",
+        "opening_move": "any"
       }
     }
   },
   "documented_ambiguities": [
     {
-      "pair": ["T2","T5"],
+      "pair": [
+        "T2",
+        "T5"
+      ],
       "severity": "primary",
       "corpus_text": "Both open on Talia, both run a supernatural mechanism that reveals her, both end with the revelation taken away. They differ only in WHERE the revelation is taken: privately from her (T2) or publicly from the record (T5).",
       "tiebreak_question": "Was the revelation private to Talia and she was punished for it, or was it a correct public result whose credit a human agent then took?",

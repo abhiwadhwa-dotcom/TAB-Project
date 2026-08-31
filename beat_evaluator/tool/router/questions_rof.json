@@ -113,6 +113,20 @@
       "derived_from": "Template A spine 'POV-ambush myth-birth'; Template D spine 'Deathbed MacGuffin handoff (ring / envelope)'.",
       "verification_note": "DEMOTED to weight 1 on 2026-08-30. Holds for 3/3 of Template A but only 7/14 of Template D. Kept as a supporting signal because it is highly specific when present; never used as a route.",
       "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
+    },
+    {
+      "id": "opening_move",
+      "weight": 2,
+      "text": "What does the FIRST BEAT do? Choose by what the beat performs, not by what it is about. `violence_or_humiliation` - someone strikes, beats, taunts or publicly shames Talia. `warmth_or_belonging` - someone welcomes, loves or values her. `power_or_institution_established` - a prophecy, relic, oracle, seer, ritual or narrator establishes something about the world or about her, before any scene with her in it. `bond_or_destiny_destroyed` - a fated bond, memory or destiny is severed or taken on screen. `talia_alone_with_her_thoughts` - she is by herself, and the beat is her own interior voice.",
+      "options": [
+        "violence_or_humiliation",
+        "warmth_or_belonging",
+        "power_or_institution_established",
+        "bond_or_destiny_destroyed",
+        "talia_alone_with_her_thoughts"
+      ],
+      "derived_from": "NEW 2026-08-30. Added because four shapes could be grouped by reading their openings but not identified by any existing question, and a variant the router cannot identify is a variant the tool can never apply. Options are the distinct opening moves observed across all 58 winner scripts; none is invented.",
+      "purpose": "variant identification within a shape, not shape routing"
     }
   ]
 }

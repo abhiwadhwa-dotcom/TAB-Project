@@ -18,40 +18,45 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "absent",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
-    "beat": 0,
-    "why": "scenes dramatized e.g. deathbed and orphanage"
+    "beat": 3,
+    "why": "Deathbed scene and orphanage scenes are dramatised"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's normalized suffering"
+    "why": "CHARACTER FEELS line names Talia's normalized suffering"
    },
    "collision_in_q1": {
     "beat": 0,
-    "why": "Damon never appears or mentioned"
+    "why": "Damon never appears or mentioned in beats"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline dramatised, no Damon thread"
+    "why": "Only Talia's storyline is dramatised, no Damon thread"
    },
    "talia_agency_to_merge": {
     "beat": 14,
-    "why": "final beat shows no movement toward anywhere"
+    "why": "She is not moving toward anyone in final beat"
    },
    "legacy_frame": {
     "beat": 10,
-    "why": "ring and heir status taken from her"
+    "why": "Ring and heir status stolen by Marcy"
    },
    "damon_in_q1": {
     "beat": 0,
-    "why": "no Damon appears in beats"
+    "why": "Damon is never mentioned in these beats"
    },
    "origin_opening": {
     "beat": 3,
-    "why": "opens on dying mother giving ring"
+    "why": "Mother hands ring and secret at deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Narrator establishes her abusive backstory before any scene"
    }
   },
   "concepts": 8,
@@ -71,40 +76,41 @@
   "code": "RCPI1626",
   "base": "rof",
   "truth": "A",
-  "got": "A",
-  "verdict": "routed",
+  "got": null,
+  "verdict": "novel",
   "candidates": null,
-  "survivors": 3,
+  "survivors": 0,
   "answers": {
    "q1_story_content": "present",
-   "beat1_pov": "talia",
+   "beat1_pov": "narrator_or_retrospective",
    "collision_in_q1": "no",
    "dual_thread_supernatural": "no",
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "reported_only",
-   "origin_opening": "myth_birth_legend"
+   "origin_opening": "myth_birth_legend",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes like chase and temple"
+    "why": "Chase and temple prayer scenes are dramatised"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feeling describes the abandoned baby, later revealed as Talia"
+    "why": "Legend narrated about unnamed baby, not named Talia yet"
    },
    "collision_in_q1": {
-    "beat": 20,
-    "why": "Damon only introduced via narration, no shared scene"
+    "beat": 0,
+    "why": "Talia and Damon never share a scene"
    },
    "dual_thread_supernatural": {
     "beat": 20,
-    "why": "only Talia's scenes dramatised, Damon merely reported"
+    "why": "Damon only reported, no dramatised parallel thread"
    },
    "talia_agency_to_merge": {
     "beat": 20,
-    "why": "she remains at altar, not moving toward Damon"
+    "why": "Talia remains at altar, not moving toward Damon"
    },
    "legacy_frame": {
     "beat": 20,
@@ -112,24 +118,28 @@
    },
    "damon_in_q1": {
     "beat": 20,
-    "why": "narrator describes him, no interior scene shown"
+    "why": "Damon only described via narration, not shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens with bonfire legend of her abandonment"
+    "why": "Opens with bonfire legend of her abandonment"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Narrator sets legend/world before any scene"
    }
   },
   "concepts": 2,
   "n": 3,
-  "top": [
-   "A",
-   0.778
-  ],
+  "top": null,
   "eliminated": {
+   "A": "beat1_pov=narrator_or_retrospective but this shape requires talia",
    "B": "q1_story_content=present but this shape requires none",
-   "C": "collision_in_q1=no but this shape requires yes_onscreen",
-   "E": "dual_thread_supernatural=no but this shape requires yes",
-   "F": "beat1_pov=talia but this shape requires damon"
+   "C": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "D": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "E": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "F": "beat1_pov=narrator_or_retrospective but this shape requires damon",
+   "G": "beat1_pov=narrator_or_retrospective but this shape requires talia"
   }
  },
  {
@@ -151,40 +161,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "reported_only",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatized scenes with dialogue and action"
+    "why": "multiple scenes with dialogue and action dramatised"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "beat1 tracks Talia's betrayal and dread"
+    "why": "CHARACTER FEELS line names Talia's dread and betrayal"
    },
    "collision_in_q1": {
     "beat": 4,
-    "why": "both present at ceremony saying vows"
+    "why": "both stand at altar during vows in beat 4"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline is dramatized"
+    "why": "single storyline follows only Talia throughout"
    },
    "talia_agency_to_merge": {
     "beat": 21,
-    "why": "Edward walks her down aisle as duty"
+    "why": "Edward walks her in as duty, not her choice"
    },
    "legacy_frame": {
     "beat": 1,
-    "why": "wolf already identified true mate unknowingly"
+    "why": "wolf already identified true mate unbeknownst to her"
    },
    "damon_in_q1": {
-    "beat": 9,
-    "why": "his actions shown, no interior feelings given"
+    "beat": 6,
+    "why": "only his appearance and actions observed, no interior shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens with panicked internal declaration, no legend or deathbed"
+    "why": "opens on Talia's internal panic, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "internal declaration, no other characters present"
    }
   },
   "concepts": 3,
@@ -217,40 +232,45 @@
    "talia_agency_to_merge": "unknown",
    "legacy_frame": "none",
    "damon_in_q1": "reported_only",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "only a hook/voice-over, no scene plays out"
+    "why": "beats state situation, no scene dramatised"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels line describes Talia's disbelief and self-loathing"
+    "why": "CHARACTER FEELS names Talia's disbelief/self-loathing"
    },
    "collision_in_q1": {
     "beat": 10,
-    "why": "beat ends before showing them in same space"
+    "why": "scene withheld, no shared space shown"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "single storyline, no cross-cut supernatural threads"
+    "why": "only Talia's storyline dramatised, Damon reported"
    },
    "talia_agency_to_merge": {
     "beat": 10,
-    "why": "walking in described as accidental, motive unclear"
+    "why": "\"accidentally\" fits neither chose nor sent"
    },
    "legacy_frame": {
     "beat": 0,
-    "why": "no promise or birthright mentioned in beats"
+    "why": "no promise or birthright mentioned"
    },
    "damon_in_q1": {
     "beat": 6,
-    "why": "introduced only by superlative description, no interior shown"
+    "why": "described by superlative, no interior view"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on retrospective hook line, not birth or deathbed"
+    "why": "opens on retrospective hook line, not birth/deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "she speaks her own retrospective admission alone"
    }
   },
   "concepts": 2,
@@ -284,12 +304,13 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "reported_only",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "bond_or_destiny_destroyed"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatized scenes with events and dialogue"
+    "why": "multiple scenes dramatised throughout beats"
    },
    "beat1_pov": {
     "beat": 1,
@@ -297,11 +318,11 @@
    },
    "collision_in_q1": {
     "beat": 22,
-    "why": "Talia enters room and sees Damon directly"
+    "why": "Talia enters Damon's room, sees him directly"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline is dramatized as scenes"
+    "why": "single storyline follows Talia, no cross-cutting"
    },
    "talia_agency_to_merge": {
     "beat": 21,
@@ -309,15 +330,19 @@
    },
    "legacy_frame": {
     "beat": 10,
-    "why": "ring and heir status taken and given to Marcy"
+    "why": "ring and heirship taken, given to Marcy instead"
    },
    "damon_in_q1": {
     "beat": 22,
-    "why": "he is seen and described, not his interiority"
+    "why": "Talia observes him seated, no interior shown"
    },
    "origin_opening": {
     "beat": 2,
     "why": "mother gives ring and secret while dying"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "mother-daughter bond severed on screen at deathbed"
    }
   },
   "concepts": 8,
@@ -353,40 +378,45 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "reported_only",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "bond_or_destiny_destroyed"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple dramatised scenes with dialogue and action"
+    "why": "multiple dramatized scenes throughout"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's desperate compliance"
+    "why": "feels line names her desperate compliance"
    },
    "collision_in_q1": {
-    "beat": 17,
-    "why": "Talia in attic, Damon arriving elsewhere in compound"
+    "beat": 0,
+    "why": "Talia and Damon never share a scene"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "Only Talia's storyline dramatised, Damon merely reported"
+    "why": "only Talia's storyline is dramatised"
    },
    "talia_agency_to_merge": {
     "beat": 17,
-    "why": "Talia stays in attic, not moving toward anyone"
+    "why": "she stays in attic, not moving toward Damon"
    },
    "legacy_frame": {
-    "beat": 8,
-    "why": "Ring and heir status stolen by Marcy, unresolved"
+    "beat": 7,
+    "why": "ring and heirship wrongly given to Marcy"
    },
    "damon_in_q1": {
     "beat": 17,
-    "why": "His arrival described via compound ripple, no interior shown"
+    "why": "his arrival only described, Luna welcomes him"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Dying mother hands Talia the ruby ring"
+    "why": "mother gives ring while dying"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "mother-daughter bond severed by death on screen"
    }
   },
   "concepts": 8,
@@ -406,40 +436,44 @@
   "code": "RCPI2173",
   "base": "rof",
   "truth": "A",
-  "got": "A",
-  "verdict": "routed",
-  "candidates": null,
+  "got": null,
+  "verdict": "ambiguous",
+  "candidates": [
+   "G",
+   "A"
+  ],
   "survivors": 3,
   "answers": {
    "q1_story_content": "present",
    "beat1_pov": "talia",
    "collision_in_q1": "no",
    "dual_thread_supernatural": "no",
-   "talia_agency_to_merge": "not_applicable",
+   "talia_agency_to_merge": "chose",
    "legacy_frame": "pre_answered_promise",
-   "damon_in_q1": "reported_only",
-   "origin_opening": "myth_birth_legend"
+   "damon_in_q1": "pov_present",
+   "origin_opening": "myth_birth_legend",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
-    "beat": 7,
-    "why": "dramatized scenes like running and prayer occur"
+    "beat": 0,
+    "why": "multiple dramatised scenes: chase, prayer, altar"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's identity feeling"
+    "why": "CHARACTER FEELS names Talia's identity/wound"
    },
    "collision_in_q1": {
-    "beat": 22,
-    "why": "Damon and Talia never share a scene"
+    "beat": 0,
+    "why": "Talia and Damon never share a scene"
    },
    "dual_thread_supernatural": {
     "beat": 22,
-    "why": "Damon appears only briefly, not a parallel dramatized thread"
+    "why": "Damon only briefly shown, not sustained cross-cut"
    },
    "talia_agency_to_merge": {
-    "beat": 22,
-    "why": "Talia isn't shown moving toward Damon yet"
+    "beat": 12,
+    "why": "she runs to the temple herself for shelter"
    },
    "legacy_frame": {
     "beat": 22,
@@ -447,18 +481,22 @@
    },
    "damon_in_q1": {
     "beat": 22,
-    "why": "only his words and sneer shown, no interior state"
+    "why": "his sneer and dialogue are shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens with founding myth of her abandonment"
+    "why": "opens with founding myth of her birth"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "narrator/Talia recounts founding myth before scene"
    }
   },
   "concepts": 2,
   "n": 3,
   "top": [
-   "A",
-   0.778
+   "G",
+   0.692
   ],
   "eliminated": {
    "B": "q1_story_content=present but this shape requires none",
@@ -472,43 +510,53 @@
   "base": "rof",
   "truth": "A",
   "got": null,
-  "verdict": "insufficient_input",
+  "verdict": "novel",
   "candidates": null,
-  "survivors": 4,
+  "survivors": 0,
   "answers": {
    "q1_story_content": "present",
-   "beat1_pov": "talia",
+   "beat1_pov": "narrator_or_retrospective",
    "collision_in_q1": "no",
-   "dual_thread_supernatural": "unknown",
-   "talia_agency_to_merge": "unknown",
+   "dual_thread_supernatural": "yes",
+   "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "unknown",
    "damon_in_q1": "unknown",
-   "origin_opening": "unknown"
+   "origin_opening": "unknown",
+   "opening_move": "unknown"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Beats depict scenes with dialogue and action, not just a promo"
+    "why": "beats dramatize chase, prayer, and Damon scene"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Feelings described are the abandoned baby's, later revealed as Talia"
+    "why": "beat1 names no character, only legend narration"
    },
    "collision_in_q1": {
     "beat": 0,
-    "why": "Talia and Damon never share a scene in these beats"
+    "why": "Talia and Damon never share a scene"
+   },
+   "dual_thread_supernatural": {
+    "beat": 20,
+    "why": "Goddess signal cuts from Talia's prayer to Damon's scene"
+   },
+   "talia_agency_to_merge": {
+    "beat": null,
+    "why": ""
    }
   },
   "concepts": 2,
   "n": 3,
-  "top": [
-   "A",
-   1.0
-  ],
+  "top": null,
   "eliminated": {
+   "A": "beat1_pov=narrator_or_retrospective but this shape requires talia",
    "B": "q1_story_content=present but this shape requires none",
-   "C": "collision_in_q1=no but this shape requires yes_onscreen",
-   "F": "beat1_pov=talia but this shape requires damon"
+   "C": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "D": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "E": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "F": "beat1_pov=narrator_or_retrospective but this shape requires damon",
+   "G": "beat1_pov=narrator_or_retrospective but this shape requires talia"
   }
  },
  {
@@ -527,40 +575,45 @@
    "talia_agency_to_merge": "already_collided",
    "legacy_frame": "none",
    "damon_in_q1": "reported_only",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 9,
-    "why": "beat9 dramatises a scene of walking in on them"
+    "why": "beat 9 depicts an actual scene/event occurring"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "beat1 tracks Talia's own disbelief feeling"
+    "why": "beat 1 feels line names Talia's disbelief"
    },
    "collision_in_q1": {
     "beat": 9,
-    "why": "Talia physically walks in on the Alpha"
+    "why": "Talia walks in on Alpha and princess together"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only one storyline dramatised, no cutting threads"
+    "why": "only Talia's storyline is dramatised, no dual threads"
    },
    "talia_agency_to_merge": {
     "beat": 9,
-    "why": "she stumbles in, meeting Alpha on screen"
+    "why": "she stumbles into the Alpha, already face to face"
    },
    "legacy_frame": {
     "beat": 0,
-    "why": "no promise or birthright is mentioned"
+    "why": "no promise or stolen birthright mentioned"
    },
    "damon_in_q1": {
     "beat": 6,
-    "why": "Alpha is described/introduced, not interior shown"
+    "why": "Alpha described by narration, no interior view shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on retrospective confession, not birth or deathbed"
+    "why": "opens with retrospective confession, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "first-person retrospective voice recounting her own story"
    }
   },
   "concepts": 2,
@@ -590,50 +643,55 @@
    "beat1_pov": "talia",
    "collision_in_q1": "yes_onscreen",
    "dual_thread_supernatural": "no",
-   "talia_agency_to_merge": "not_applicable",
+   "talia_agency_to_merge": "already_collided",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "why": "dramatized scenes with dialogue and action occur"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS line names Talia's resigned numbness"
+    "why": "beat describes Talia's resigned numbness"
    },
    "collision_in_q1": {
     "beat": 11,
-    "why": "Talia enters Damon's room, both present"
+    "why": "Talia enters room, sees Damon and Marcy"
    },
    "dual_thread_supernatural": {
     "beat": 11,
-    "why": "they physically meet on screen, not parallel unmet threads"
+    "why": "they physically meet on screen, not separate threads"
    },
    "talia_agency_to_merge": {
-    "beat": 19,
-    "why": "final beat shows Damon moving, not Talia"
+    "beat": 11,
+    "why": "they already met face to face in beat 11"
    },
    "legacy_frame": {
     "beat": 13,
-    "why": "wolf declares her fated mate, unknown to her"
+    "why": "wolf declares her his fated mate unknowingly"
    },
    "damon_in_q1": {
     "beat": 12,
-    "why": "his involuntary recognition and feelings shown directly"
+    "why": "his internal reaction to her scent shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on present-day violence, not birth or deathbed"
+    "why": "opens on violence, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "ring strikes her face causing bruise"
    }
   },
   "concepts": 3,
   "n": 4,
   "top": [
    "C",
-   0.556
+   0.778
   ],
   "eliminated": {
    "A": "collision_in_q1=yes_onscreen but this shape requires no",
@@ -647,9 +705,12 @@
   "code": "RCPI2325",
   "base": "rof",
   "truth": "C",
-  "got": "C",
-  "verdict": "routed",
-  "candidates": null,
+  "got": null,
+  "verdict": "ambiguous",
+  "candidates": [
+   "C",
+   "G"
+  ],
   "survivors": 2,
   "answers": {
    "q1_story_content": "present",
@@ -657,14 +718,15 @@
    "collision_in_q1": "yes_onscreen",
    "dual_thread_supernatural": "no",
    "talia_agency_to_merge": "already_collided",
-   "legacy_frame": "pre_answered_promise",
+   "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Dramatised scenes with events occur throughout"
+    "why": "Multiple scenes with dialogue and action are dramatised"
    },
    "beat1_pov": {
     "beat": 1,
@@ -672,27 +734,31 @@
    },
    "collision_in_q1": {
     "beat": 16,
-    "why": "Talia enters room where Damon is present"
+    "why": "Talia enters room and sees Damon"
    },
    "dual_thread_supernatural": {
-    "beat": 16,
-    "why": "They physically meet on screen, not separate threads"
+    "beat": 0,
+    "why": "They physically meet, not separate never-meeting threads"
    },
    "talia_agency_to_merge": {
-    "beat": 26,
-    "why": "Damon finds her at fridge, prior meeting beat16"
+    "beat": 16,
+    "why": "They already met face to face in beat 16"
    },
    "legacy_frame": {
-    "beat": 18,
-    "why": "Wolf declares her fated mate, unknown to her"
+    "beat": 5,
+    "why": "Her wolf was taken from her by abuse"
    },
    "damon_in_q1": {
-    "beat": 18,
-    "why": "His shock and wolf's voice shown internally"
+    "beat": 11,
+    "why": "His wariness and interior wolf reactions shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Opens on beating scene, not birth or deathbed"
+    "why": "Opens on present-day beating, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Marcy strikes Talia, drawing blood"
    }
   },
   "concepts": 3,
@@ -713,65 +779,39 @@
   "code": "RCPI2458",
   "base": "rof",
   "truth": "D",
-  "got": "G",
-  "verdict": "routed",
+  "got": null,
+  "verdict": "insufficient_input",
   "candidates": null,
-  "survivors": 2,
+  "survivors": 5,
   "answers": {
    "q1_story_content": "present",
    "beat1_pov": "talia",
-   "collision_in_q1": "yes_onscreen",
-   "dual_thread_supernatural": "no",
-   "talia_agency_to_merge": "sent",
-   "legacy_frame": "stolen_birthright_debt",
-   "damon_in_q1": "pov_present",
-   "origin_opening": "deathbed_handoff"
+   "collision_in_q1": "unknown",
+   "dual_thread_supernatural": "unknown",
+   "talia_agency_to_merge": "unknown",
+   "legacy_frame": "unknown",
+   "damon_in_q1": "unknown",
+   "origin_opening": "unknown",
+   "opening_move": "unknown"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes with events dramatised throughout"
+    "why": "Beats dramatize multiple scenes and events"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "beat 1 names Talia's terror and helpless love"
-   },
-   "collision_in_q1": {
-    "beat": 25,
-    "why": "Talia enters Damon's room delivering towels"
-   },
-   "dual_thread_supernatural": {
-    "beat": 25,
-    "why": "Talia and Damon physically meet in same room"
-   },
-   "talia_agency_to_merge": {
-    "beat": 24,
-    "why": "Anna forces Talia to deliver towels under threat"
-   },
-   "legacy_frame": {
-    "beat": 10,
-    "why": "ring and heir status given to Marcy instead"
-   },
-   "damon_in_q1": {
-    "beat": 23,
-    "why": "Damon's perception of pack shown directly"
-   },
-   "origin_opening": {
-    "beat": 2,
-    "why": "dying mother hands Talia the ruby ring"
+    "why": "CHARACTER FEEL"
    }
   },
   "concepts": 8,
   "n": 14,
   "top": [
-   "G",
-   0.692
+   "A",
+   1.0
   ],
   "eliminated": {
-   "A": "collision_in_q1=yes_onscreen but this shape requires no",
    "B": "q1_story_content=present but this shape requires none",
-   "D": "collision_in_q1=yes_onscreen but this shape requires no",
-   "E": "collision_in_q1=yes_onscreen but this shape requires no",
    "F": "beat1_pov=talia but this shape requires damon"
   }
  },
@@ -791,20 +831,21 @@
    "talia_agency_to_merge": "chose",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "reported_only",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "bond_or_destiny_destroyed"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes dramatised across beats"
+    "why": "multiple dramatised scenes with events and dialogue"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's desperate clinging"
+    "why": "CHARACTER FEELS line describes Talia's desperate clinging"
    },
    "collision_in_q1": {
     "beat": 19,
-    "why": "Damon heard at door, not yet in room"
+    "why": "Talia hides behind curtain, no on-screen meeting"
    },
    "dual_thread_supernatural": {
     "beat": 0,
@@ -812,19 +853,23 @@
    },
    "talia_agency_to_merge": {
     "beat": 18,
-    "why": "she chose to enter Marcy's room searching"
+    "why": "she chose to search Marcy's room herself"
    },
    "legacy_frame": {
     "beat": 4,
-    "why": "ring and lineage stolen, owed back"
+    "why": "ring and heirship taken from her, sought back"
    },
    "damon_in_q1": {
-    "beat": 19,
-    "why": "only his voice heard, not interiority"
+    "beat": 16,
+    "why": "Damon only spoken of until arrival, no interiority shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "dying mother hands Talia the ring"
+    "why": "dying mother hands Talia the ring and secret"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "mother-daughter bond severed on screen via death"
    }
   },
   "concepts": 2,
@@ -856,40 +901,45 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "bond_or_destiny_destroyed"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple beats dramatise scenes and events"
+    "why": "Multiple scenes are dramatised across beats"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Beat 1 tracks Cassandra Talia and Damon jointly"
+    "why": "Feels split among Cassandra, Talia and Damon"
    },
    "collision_in_q1": {
     "beat": 13,
-    "why": "Talia in kitchen while Damon elsewhere on Red Moon soil"
+    "why": "Boundary cuts before they physically meet"
    },
    "dual_thread_supernatural": {
     "beat": 12,
-    "why": "Parallel Talia and Damon scenes linked by pulse, no meeting"
+    "why": "Cross-cut threads joined by shared pulse, no meeting"
    },
    "talia_agency_to_merge": {
     "beat": 13,
-    "why": "Talia remains in kitchen, not travelling anywhere"
+    "why": "She is doing chores, not journeying anywhere"
    },
    "legacy_frame": {
     "beat": 2,
-    "why": "Bond and memories were severed and later promised to return"
+    "why": "Bond and memories were destroyed and owed back"
    },
    "damon_in_q1": {
     "beat": 7,
-    "why": "His restlessness and discontent are shown internally"
+    "why": "His restlessness and discontent are shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Opens on a council ritual, not birth or deathbed"
+    "why": "Opens on council ritual, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Elders force severing of fated bond on screen"
    }
   },
   "concepts": 4,
@@ -923,12 +973,13 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple dramatised scenes with dialogue and action occur"
+    "why": "multiple scenes dramatised across beats"
    },
    "beat1_pov": {
     "beat": 1,
@@ -936,27 +987,31 @@
    },
    "collision_in_q1": {
     "beat": 0,
-    "why": "Talia and Damon appear in separate cut scenes"
+    "why": "they never share a scene"
    },
    "dual_thread_supernatural": {
     "beat": 6,
-    "why": "Two storylines cut between, linked by spell/blood signal"
+    "why": "cross-cut Talia/Damon threads joined by blood-spell signal"
    },
    "talia_agency_to_merge": {
     "beat": 5,
-    "why": "Marcy has Talia thrown into catacombs"
+    "why": "Marcy has her thrown into catacombs"
    },
    "legacy_frame": {
     "beat": 6,
-    "why": "Prophecy names her as fated mate unknowingly"
+    "why": "prophecy/bond forged for her unknowingly"
    },
    "damon_in_q1": {
     "beat": 7,
-    "why": "Damon's shock and affront are shown directly"
+    "why": "his shock and unease are shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Opens on ongoing abuse scene, not birth or deathbed"
+    "why": "opens on abuse scene, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Marcy backhands and shames Talia"
    }
   },
   "concepts": 4,
@@ -990,40 +1045,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with dialogue and action"
+    "why": "Multiple scenes dramatised across beats, not just promo"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's love and fear"
+    "why": "Talia's feelings explicitly named alongside mother's"
    },
    "collision_in_q1": {
     "beat": 14,
-    "why": "she walks toward his door, door not opened yet"
+    "why": "Beats end before Talia enters Damon's room"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "single storyline follows Talia, Damon only reported/observed"
+    "why": "Single storyline dramatised, no supernatural cross-cutting signal"
    },
    "talia_agency_to_merge": {
     "beat": 13,
-    "why": "Anna ordered her to deliver towels"
+    "why": "Anna orders her to deliver towels"
    },
    "legacy_frame": {
     "beat": 5,
-    "why": "Marcy wrongly declared bride, stealing Talia's fate"
+    "why": "Marcy claims destiny meant for Talia"
    },
    "damon_in_q1": {
     "beat": 10,
-    "why": "his wolf senses wrong, his private suspicion shown"
+    "why": "His suspicion and unease shown interiorly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "mother gives sealed envelope on deathbed"
+    "why": "Mother dying hands Talia sealed envelope"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Envelope/destiny lore established via dying mother's secret"
    }
   },
   "concepts": 8,
@@ -1055,40 +1115,45 @@
    "supernatural_acts_on_talia": "no",
    "revelation_outcome": "none",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "warmth_or_belonging"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple dramatised scenes with dialogue and action occur"
+    "why": "multiple dramatised scenes occur throughout beats"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Feelings describe Talia's ache over children she can't have"
+    "why": "feels line describes her own longing"
    },
    "dual_thread_supernatural": {
     "beat": 9,
-    "why": "Threads converge when Damon meets Talia at party"
+    "why": "the two threads meet at the party"
    },
    "recognition_in_q1": {
     "beat": 9,
-    "why": "Damon senses and sees her; her awareness unmentioned"
+    "why": "Damon senses her scent, Talia unaware"
    },
    "supernatural_acts_on_talia": {
-    "beat": 0,
-    "why": "No mirror stone oracle acts on Talia shown"
+    "beat": 9,
+    "why": "scent triggers Damon, not a mechanism on Talia"
    },
    "revelation_outcome": {
     "beat": 0,
-    "why": "No supernatural revelation about Talia occurs"
+    "why": "no supernatural revelation about Talia occurs"
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "No character named Sylvie appears in beats"
+    "why": "no character named Sylvie appears"
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "No power activation or physical change shown"
+    "why": "no power activation or physical change shown"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "pups rush to hug and love her"
    }
   },
   "concepts": 3,
@@ -1118,24 +1183,25 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes are dramatised with action and dialogue"
+    "why": "multiple dramatized scenes with dialogue and action"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS describes Talia's terror and love"
+    "why": "CHARACTER FEELS line describes Talia's terror and love"
    },
    "collision_in_q1": {
-    "beat": 13,
-    "why": "She is sent toward his room but not shown meeting him"
+    "beat": 0,
+    "why": "Talia and Damon never share a scene in these beats"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "No supernatural signal links the two threads"
+    "why": "only one storyline dramatized, Damon only described/reported"
    },
    "talia_agency_to_merge": {
     "beat": 13,
@@ -1143,15 +1209,19 @@
    },
    "legacy_frame": {
     "beat": 4,
-    "why": "Marcy stole the envelope and claimed her fate"
+    "why": "envelope and destiny stolen by Marcy from Talia"
    },
    "damon_in_q1": {
     "beat": 12,
-    "why": "His wolf's unease and wariness are shown internally"
+    "why": "his wolf's unease and wariness shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Dying mother hands Talia a sealed envelope"
+    "why": "dying mother hands Talia sealed envelope"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "envelope/relic and prophecy of a mate established"
    }
   },
   "concepts": 8,
@@ -1183,40 +1253,45 @@
    "talia_agency_to_merge": "chose",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "absent",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "scenes with dialogue and action dramatized throughout"
+    "why": "Scenes and events dramatized throughout, e.g. beat14"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels line describes Talia's bitter contempt directly"
+    "why": "CHARACTER FEELS names Talia's bitter contempt"
    },
    "collision_in_q1": {
     "beat": 0,
-    "why": "Damon never appears or is mentioned"
+    "why": "Damon never appears in any beat"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline is dramatised"
+    "why": "Only Talia's storyline is dramatised"
    },
    "talia_agency_to_merge": {
     "beat": 18,
-    "why": "she steels herself to seek Marcy"
+    "why": "She steels herself to find Marcy"
    },
    "legacy_frame": {
     "beat": 14,
-    "why": "necklace forcibly torn from her, must reclaim"
+    "why": "Necklace torn from her, must be reclaimed"
    },
    "damon_in_q1": {
     "beat": 0,
-    "why": "no mention of any Damon character"
+    "why": "No mention of Damon anywhere"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on Talia's internal monologue, not birth or deathbed"
+    "why": "Opens on Talia's bitter internal monologue instead"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Her own interior bitter commentary while watching"
    }
   },
   "concepts": 2,
@@ -1236,65 +1311,70 @@
   "code": "RCPI3283",
   "base": "rof",
   "truth": "D",
-  "got": "G",
-  "verdict": "routed",
+  "got": null,
+  "verdict": "novel",
   "candidates": null,
-  "survivors": 3,
+  "survivors": 0,
   "answers": {
    "q1_story_content": "present",
-   "beat1_pov": "unknown",
+   "beat1_pov": "narrator_or_retrospective",
    "collision_in_q1": "yes_onscreen",
    "dual_thread_supernatural": "no",
-   "talia_agency_to_merge": "sent",
+   "talia_agency_to_merge": "already_collided",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "dramatised scenes with dialogue and action occur"
+    "why": "dramatised scenes with dialogue and events throughout"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feeling belongs to mother, not Talia or Damon"
+    "why": "feeling belongs to unnamed dying mother, not Talia or Damon"
    },
    "collision_in_q1": {
     "beat": 13,
-    "why": "Talia opens door and sees Damon"
+    "why": "Talia opens door and sees Damon in room"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "single converging storyline, no supernatural cross-cutting"
+    "why": "single storyline, no supernatural cross-cut signal"
    },
    "talia_agency_to_merge": {
-    "beat": 12,
-    "why": "Anna forces her to deliver towels there"
+    "beat": 13,
+    "why": "she is sent then already meets Damon face to face"
    },
    "legacy_frame": {
     "beat": 4,
-    "why": "envelope and fate stolen by Marcy"
+    "why": "envelope and destiny stolen by Marcy from Talia"
    },
    "damon_in_q1": {
     "beat": 9,
-    "why": "his pride and control shown directly"
+    "why": "his pride and unease shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "dying mother hands Talia sealed envelope"
+    "why": "dying mother hands sealed envelope with secret"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "mother's promise establishes fated relic before any scene"
    }
   },
   "concepts": 8,
   "n": 14,
-  "top": [
-   "G",
-   0.6
-  ],
+  "top": null,
   "eliminated": {
-   "A": "collision_in_q1=yes_onscreen but this shape requires no",
+   "A": "beat1_pov=narrator_or_retrospective but this shape requires talia",
    "B": "q1_story_content=present but this shape requires none",
-   "D": "collision_in_q1=yes_onscreen but this shape requires no",
-   "E": "collision_in_q1=yes_onscreen but this shape requires no"
+   "C": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "D": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "E": "beat1_pov=narrator_or_retrospective but this shape requires talia",
+   "F": "beat1_pov=narrator_or_retrospective but this shape requires damon",
+   "G": "beat1_pov=narrator_or_retrospective but this shape requires talia"
   }
  },
  {
@@ -1313,20 +1393,21 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "none",
    "damon_in_q1": "reported_only",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "why": "scenes with dialogue and events are dramatised throughout"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's mortification and dread"
+    "why": "CHARACTER FEELS line names Talia's mortification and dread"
    },
    "collision_in_q1": {
     "beat": 14,
-    "why": "Damon falls onto Talia in forest"
+    "why": "he falls directly onto her in the forest"
    },
    "dual_thread_supernatural": {
     "beat": 0,
@@ -1334,7 +1415,7 @@
    },
    "talia_agency_to_merge": {
     "beat": 21,
-    "why": "Anna forces her to deliver towels to Damon's room"
+    "why": "Anna forces her to deliver towels to the room"
    },
    "legacy_frame": {
     "beat": 0,
@@ -1342,11 +1423,15 @@
    },
    "damon_in_q1": {
     "beat": 9,
-    "why": "Damon discussed via Marcy before appearing physically"
+    "why": "he's discussed by Marcy and later seen, not interiorized"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens with heat announcement, not birth or deathbed"
+    "why": "opens on her announcement, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "her dread over her own body's betrayal, interior"
    }
   },
   "concepts": 4,
@@ -1379,40 +1464,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "deathbed_handoff"
+   "origin_opening": "deathbed_handoff",
+   "opening_move": "bond_or_destiny_destroyed"
   },
   "evidence": {
    "q1_story_content": {
-    "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "beat": 1,
+    "why": "scenes are dramatised, not just voice-over"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels grief and duty are Talia's interior state"
+    "why": "grief and duty described are Talia's"
    },
    "collision_in_q1": {
     "beat": 15,
-    "why": "errand set up but meeting not shown yet"
+    "why": "beat cuts off before Talia meets Damon"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline dramatised as scenes"
+    "why": "only Talia's storyline is dramatised as scenes"
    },
    "talia_agency_to_merge": {
     "beat": 15,
-    "why": "Anna orders her to deliver towels to Damon"
+    "why": "Anna orders Talia to deliver towels"
    },
    "legacy_frame": {
     "beat": 6,
-    "why": "fated envelope wrongly credited to Marcy instead"
+    "why": "Marcy claimed as fated bride instead of Talia"
    },
    "damon_in_q1": {
     "beat": 12,
-    "why": "his instinctive unease and distrust shown directly"
+    "why": "Damon's own instinctive unease is shown"
    },
    "origin_opening": {
     "beat": 1,
     "why": "dying mother hands Talia sealed envelope"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "mother's death severs bond while destiny is handed over"
    }
   },
   "concepts": 8,
@@ -1444,40 +1534,45 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
-    "beat": 1,
-    "why": "Beats dramatise scenes with dialogue and action"
+    "beat": 0,
+    "why": "multiple dramatised scenes with events and dialogue"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names her humiliation and defiance"
+    "why": "CHARACTER FEELS names Talia's humiliation and defiance"
    },
    "collision_in_q1": {
     "beat": 0,
-    "why": "Talia and Damon never share a scene onscreen"
+    "why": "Talia and Damon never share a scene"
    },
    "dual_thread_supernatural": {
     "beat": 7,
-    "why": "Parallel storylines cut together, linked by shared chant"
+    "why": "parallel scenes linked by shared prophecy rhyme, no physical meeting"
    },
    "talia_agency_to_merge": {
     "beat": 16,
-    "why": "She is enslaved, not journeying toward a destination"
+    "why": "she remains enslaved, whispering, not moving toward anywhere"
    },
    "legacy_frame": {
-    "beat": 11,
-    "why": "Prophecy names her as fated vessel unknowingly"
+    "beat": 10,
+    "why": "she's called moon goddess's child, prophecy already set"
    },
    "damon_in_q1": {
     "beat": 3,
-    "why": "His unease and reactions are shown directly"
+    "why": "his unease and reactions are shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Opens on a beating scene, not origin"
+    "why": "opens on her beating, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "she is beaten, whipped and demeaned as worthless"
    }
   },
   "concepts": 4,
@@ -1511,40 +1606,45 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "myth_birth_legend"
+   "origin_opening": "myth_birth_legend",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Beats dramatize multiple scenes with events"
+    "why": "multiple dramatised scenes with events and dialogue"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Beat1 names Council, Talia and Damon jointly"
+    "why": "feelings split across Council, Talia and Damon jointly"
    },
    "collision_in_q1": {
     "beat": 16,
-    "why": "They stir simultaneously but never share a scene"
+    "why": "they never share physical space on screen"
    },
    "dual_thread_supernatural": {
     "beat": 16,
-    "why": "Parallel Talia/Damon scenes cut together, linked by simultaneous pulse"
+    "why": "parallel scenes cut together, joined by simultaneous pulse"
    },
    "talia_agency_to_merge": {
     "beat": 16,
-    "why": "Talia stays stationary; Damon travels toward her"
+    "why": "she is stationary in kitchen, not traveling anywhere"
    },
    "legacy_frame": {
     "beat": 5,
-    "why": "Bond and body stolen unlawfully, framed as owed"
+    "why": "bond, memory and love forcibly taken from her"
    },
    "damon_in_q1": {
     "beat": 9,
-    "why": "Beats 9-10 show his interior restlessness and longing"
+    "why": "his restlessness and longing shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Opens with Council/Oracle legend about the bond's origin"
+    "why": "legend-frame prologue about fated bond's origin"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Council and Oracle establish ritual before it happens"
    }
   },
   "concepts": 4,
@@ -1576,34 +1676,35 @@
    "dual_thread_supernatural": "no",
    "recognition_in_q1": "damon_only",
    "supernatural_acts_on_talia": "yes",
-   "revelation_outcome": "none",
+   "revelation_outcome": "suppressed_privately",
    "sylvie_position": "absent",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "warmth_or_belonging"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple dramatised scenes with dialogue and action occur"
+    "why": "Multiple scenes are dramatised throughout, not just voice-over"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Feels line describes Talia's contentment and ache"
+    "why": "CHARACTER FEELS names Talia's contentment and ache"
    },
    "dual_thread_supernatural": {
     "beat": 15,
-    "why": "The two threads converge and meet in beat 15"
+    "why": "The two threads dramatised but they do meet in beat 15"
    },
    "recognition_in_q1": {
     "beat": 7,
-    "why": "Damon's wolf reacts to scent; Talia unaware"
+    "why": "Damon's wolf senses her scent, Talia unaware"
    },
    "supernatural_acts_on_talia": {
     "beat": 13,
-    "why": "Her eyes inexplicably turn glowing violet"
+    "why": "Her eye turns glowing violet, revealing a change"
    },
    "revelation_outcome": {
     "beat": 14,
-    "why": "She hides transformation; no public reveal or punishment shown"
+    "why": "She hides the transformation, avoiding Damon and others"
    },
    "sylvie_position": {
     "beat": 0,
@@ -1611,7 +1712,11 @@
    },
    "transformation_in_q1": {
     "beat": 13,
-    "why": "Eye color and hair change physically manifest"
+    "why": "Eye color changes, later spreads to hair"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Pups swarm her with joy in kitchen"
    }
   },
   "concepts": 3,
@@ -1632,8 +1737,8 @@
   "got": null,
   "verdict": "ambiguous",
   "candidates": [
-   "C",
-   "G"
+   "G",
+   "C"
   ],
   "survivors": 2,
   "answers": {
@@ -1641,50 +1746,55 @@
    "beat1_pov": "talia",
    "collision_in_q1": "yes_onscreen",
    "dual_thread_supernatural": "no",
-   "talia_agency_to_merge": "already_collided",
+   "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "beats dramatize multiple scenes with dialogue and action"
+    "why": "multiple scenes with events dramatised"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "beat1 tracks Talia's self-loathing and shame"
+    "why": "tracks Talia's self-loathing and shame"
    },
    "collision_in_q1": {
     "beat": 10,
-    "why": "Talia opens door and sees Damon"
+    "why": "Talia opens door on Damon and Marcy"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "they physically meet on screen, not separate threads"
+    "why": "single storyline dramatised, they meet onscreen"
    },
    "talia_agency_to_merge": {
-    "beat": 10,
-    "why": "they already met face to face at door"
+    "beat": 9,
+    "why": "Anna forces her back to deliver towels"
    },
    "legacy_frame": {
     "beat": 4,
-    "why": "necklace forcibly torn from her by Marcy"
+    "why": "mother's necklace ripped off and broken"
    },
    "damon_in_q1": {
     "beat": 11,
-    "why": "Damon's wolf and feelings shown directly"
+    "why": "his wolf's recognition and feelings shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens with Talia dressing, no birth or deathbed scene"
+    "why": "opens on Talia dressing, no myth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "she is alone with interior self-loathing voice"
    }
   },
   "concepts": 3,
   "n": 4,
   "top": [
-   "C",
-   0.778
+   "G",
+   0.692
   ],
   "eliminated": {
    "A": "collision_in_q1=yes_onscreen but this shape requires no",
@@ -1710,40 +1820,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "absent",
-   "origin_opening": "myth_birth_legend"
+   "origin_opening": "myth_birth_legend",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "beats depict dramatized scenes throughout"
+    "why": "multiple dramatized scenes with action and dialogue"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "beat 1 tracks Edward's feelings, not Talia/Damon"
+    "why": "Edward's feeling tracked, not Talia or Damon"
    },
    "collision_in_q1": {
     "beat": 0,
-    "why": "Damon never appears in these beats"
+    "why": "Damon never appears or is mentioned"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline is dramatized; Damon absent"
+    "why": "no Damon storyline dramatized anywhere"
    },
    "talia_agency_to_merge": {
     "beat": 17,
-    "why": "forced labor routine, not self-chosen destiny path"
+    "why": "forced daily labor routine, not chosen destiny"
    },
    "legacy_frame": {
     "beat": 11,
-    "why": "her spirit wolf was torn out and sealed"
+    "why": "her spirit wolf and family were taken from her"
    },
    "damon_in_q1": {
     "beat": 0,
-    "why": "no character named Damon appears anywhere"
+    "why": "Damon never named or shown"
    },
    "origin_opening": {
     "beat": 2,
-    "why": "opens with oracle's prophecy about her birth"
+    "why": "oracle foretells unborn child's destined birth"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "oracle/prophecy establishes world lore before Talia appears"
    }
   },
   "concepts": 8,
@@ -1762,93 +1877,100 @@
   "code": "RCPI3676",
   "base": "rof",
   "truth": "D",
-  "got": null,
-  "verdict": "novel",
+  "got": "C",
+  "verdict": "routed",
   "candidates": null,
-  "survivors": 0,
+  "survivors": 2,
   "answers": {
    "q1_story_content": "present",
    "beat1_pov": "talia",
    "collision_in_q1": "yes_onscreen",
-   "dual_thread_supernatural": "yes",
+   "dual_thread_supernatural": "no",
    "talia_agency_to_merge": "sent",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "why": "dramatized scenes with events throughout"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS line names Talia's internalized shame"
+    "why": "CHARACTER FEELS line names Talia's shame"
    },
    "collision_in_q1": {
     "beat": 17,
-    "why": "both present at the pack gate crowd"
+    "why": "both present at gate when Damon arrives"
    },
    "dual_thread_supernatural": {
-    "beat": 20,
-    "why": "alternating Talia/Damon scenes joined by mate-bond pull, no direct meeting"
+    "beat": 18,
+    "why": "they physically meet at the gate scene"
    },
    "talia_agency_to_merge": {
     "beat": 22,
-    "why": "Anna orders her to deliver towels to Damon's chambers"
+    "why": "Anna orders her to deliver towels"
    },
    "legacy_frame": {
     "beat": 11,
-    "why": "goddess declares her chosen for a destiny"
+    "why": "goddess declares her chosen for greater cause"
    },
    "damon_in_q1": {
     "beat": 20,
-    "why": "his internal sensation of the pull is shown"
+    "why": "Damon's internal pull described directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens in school courtyard, no birth or deathbed scene"
+    "why": "opens on school courtyard, no myth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "whispers and contempt shame her publicly"
    }
   },
   "concepts": 8,
   "n": 14,
-  "top": null,
+  "top": [
+   "C",
+   0.556
+  ],
   "eliminated": {
    "A": "collision_in_q1=yes_onscreen but this shape requires no",
    "B": "q1_story_content=present but this shape requires none",
-   "C": "dual_thread_supernatural=yes but this shape requires no",
    "D": "collision_in_q1=yes_onscreen but this shape requires no",
    "E": "collision_in_q1=yes_onscreen but this shape requires no",
-   "F": "beat1_pov=talia but this shape requires damon",
-   "G": "dual_thread_supernatural=yes but this shape requires no"
+   "F": "beat1_pov=talia but this shape requires damon"
   }
  },
  {
   "code": "RCPI3713",
   "base": "fitp",
   "truth": "T5",
-  "got": null,
-  "verdict": "novel",
+  "got": "T3",
+  "verdict": "routed",
   "candidates": null,
-  "survivors": 0,
+  "survivors": 1,
   "answers": {
    "q1_story_content": "present",
    "beat1_pov": "talia",
    "dual_thread_supernatural": "no",
-   "recognition_in_q1": "damon_only",
+   "recognition_in_q1": "yes_both_sides",
    "supernatural_acts_on_talia": "yes",
-   "revelation_outcome": "none",
+   "revelation_outcome": "suppressed_privately",
    "sylvie_position": "mid_q1",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes are dramatised with dialogue and action"
+    "why": "Multiple dramatised scenes with dialogue and action occur"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Feels dread and self-erasure while praying not to be picked"
+    "why": "Beat 1 tracks Talia's dread and prayer"
    },
    "dual_thread_supernatural": {
     "beat": 0,
@@ -1856,34 +1978,40 @@
    },
    "recognition_in_q1": {
     "beat": 10,
-    "why": "Damon freezes and murmurs recognition, Talia's reaction not shown"
+    "why": "Both lock eyes and react to each other"
    },
    "supernatural_acts_on_talia": {
-    "beat": 5,
-    "why": "Wolf voice reveals a power within Talia"
+    "beat": 4,
+    "why": "Wolf voice Sylvie reveals inner power to Talia"
    },
    "revelation_outcome": {
-    "beat": 5,
-    "why": "Power is only hinted, not shown suppressed or corrupted"
+    "beat": 11,
+    "why": "Recognition moment cut short, she's dragged away silenced"
    },
    "sylvie_position": {
     "beat": 4,
-    "why": "Sylvie first speaks in beat 4, mid-plan"
+    "why": "Sylvie first speaks in beat four, mid-plan"
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "No visible activation of power occurs in beats"
+    "why": "No physical or visible power activation shown"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Establishes Luna Trials rule and omega execution law"
    }
   },
   "concepts": 4,
   "n": 4,
-  "top": null,
+  "top": [
+   "T3",
+   0.556
+  ],
   "eliminated": {
    "T1": "beat1_pov=talia but this shape requires damon",
-   "T2": "recognition_in_q1=damon_only but this shape requires no",
-   "T3": "recognition_in_q1=damon_only but this shape requires yes_both_sides",
+   "T2": "recognition_in_q1=yes_both_sides but this shape requires no",
    "T4": "dual_thread_supernatural=no but this shape requires yes",
-   "T5": "recognition_in_q1=damon_only but this shape requires no"
+   "T5": "recognition_in_q1=yes_both_sides but this shape requires no"
   }
  },
  {
@@ -1899,43 +2027,48 @@
    "beat1_pov": "damon",
    "dual_thread_supernatural": "no",
    "recognition_in_q1": "yes_both_sides",
-   "supernatural_acts_on_talia": "no",
-   "revelation_outcome": "none",
+   "supernatural_acts_on_talia": "yes",
+   "revelation_outcome": "suppressed_privately",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple dramatised scenes with dialogue and action occur"
+    "why": "Multiple scenes dramatised (courtyard, dream, cavern, hall, kitchen)"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS line describes Damon's self-sovereignty"
+    "why": "CHARACTER FEELS line names Damon's cold self-sovereignty"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "Seer/wolf sequence precedes rather than cuts with Talia's thread"
+    "why": "Talia's storyline only begins at beat14, not intercut earlier"
    },
    "recognition_in_q1": {
     "beat": 17,
-    "why": "Damon's wolf roars, Talia feels pull too"
+    "why": "Damon's wolf roars (16) and Talia feels the pull too (17)"
    },
    "supernatural_acts_on_talia": {
-    "beat": 0,
-    "why": "No mirror, stone or oracle acts directly on Talia"
+    "beat": 15,
+    "why": "Her ruby eyes match dream/prophecy marking her as mate"
    },
    "revelation_outcome": {
-    "beat": 0,
-    "why": "Nothing supernatural is revealed about Talia on screen"
+    "beat": 20,
+    "why": "Marcy beats her and orders her to hide her face"
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "No voice named Sylvie appears in beats"
+    "why": "No voice named Sylvie appears anywhere"
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "No visible activation of Talia's power occurs"
+    "why": "No glowing hands, freezing time or physical change shown"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Narrator establishes Damon's world-identity before any Talia scene"
    }
   },
   "concepts": 1,
@@ -1965,32 +2098,33 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "unknown",
    "sylvie_position": "absent",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "why": "multiple dramatised scenes with dialogue and action"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names dread planted in Damon"
+    "why": "feels line names Seer's certainty and Damon's implied dread"
    },
    "dual_thread_supernatural": {
     "beat": 5,
-    "why": "two storylines intercut, ritual and catacombs, never physically meet"
+    "why": "two threads (Talia, Damon/Cassandra ritual) cut between, never meet"
    },
    "recognition_in_q1": {
     "beat": 0,
-    "why": "Damon and Talia never appear together on screen"
+    "why": "no scent or physical meeting of Damon and Talia occurs"
    },
    "supernatural_acts_on_talia": {
     "beat": 9,
-    "why": "black-stone mirror reveals prophecy through her voice"
+    "why": "black-stone mirror shows vision and speaks through her"
    },
    "revelation_outcome": {
     "beat": 17,
-    "why": "scene cuts mid-confrontation before outcome resolved"
+    "why": "eye/hair change revealed then confrontation cuts off unresolved"
    },
    "sylvie_position": {
     "beat": 0,
@@ -1999,6 +2133,10 @@
    "transformation_in_q1": {
     "beat": 17,
     "why": "violet eye and silver hair streak appear"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Seer's prophecy sets world stakes before Talia appears"
    }
   },
   "concepts": 3,
@@ -2030,40 +2168,45 @@
    "supernatural_acts_on_talia": "no",
    "revelation_outcome": "suppressed_privately",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes are dramatised throughout"
+    "why": "Beats depict dramatized scenes with dialogue and events"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels line describes Damon's numbed self-control"
+    "why": "CHARACTER FEELS line describes Damon's numbed self-control"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "supernatural element only appears in Damon's dream/prophecy"
+    "why": "Supernatural events appear only within Damon's dream/vision"
    },
    "recognition_in_q1": {
     "beat": 11,
-    "why": "Damon recognizes her eyes, Talia unaware of significance"
+    "why": "Damon recognizes her eyes; Talia unaware per beat 12"
    },
    "supernatural_acts_on_talia": {
     "beat": 0,
-    "why": "no mirror, stone or oracle acts on Talia directly"
+    "why": "No mirror, stone or oracle acts directly on Talia"
    },
    "revelation_outcome": {
     "beat": 14,
-    "why": "Marcy hits and silences her after being noticed"
+    "why": "Marcy beats and silences Talia after Damon's notice"
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "no Sylvie voice appears in beats"
+    "why": "No mention of a voice named Sylvie in beats"
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "no visible power activation shown"
+    "why": "No glowing, burning or power activation shown"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Establishes Damon's cold Alpha status before Talia appears"
    }
   },
   "concepts": 1,
@@ -2095,40 +2238,45 @@
    "supernatural_acts_on_talia": "no",
    "revelation_outcome": "suppressed_privately",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes dramatised, not just promo statement"
+    "why": "Beats dramatize multiple scenes, not just a pitch."
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS line describes Damon's numbed contempt"
+    "why": "CHARACTER FEELS line names Damon's contempt and control."
    },
    "dual_thread_supernatural": {
-    "beat": 5,
-    "why": "Supernatural content appears only as vision/prophecy, not separate storyline"
+    "beat": 8,
+    "why": "Damon and Talia physically meet in beat 8."
    },
    "recognition_in_q1": {
     "beat": 9,
-    "why": "Talia only senses stare, fears punishment, unaware of bond"
+    "why": "Damon's wolf reacts; Talia only fears punishment."
    },
    "supernatural_acts_on_talia": {
     "beat": 5,
-    "why": "Prophecy is about her but does not act on her"
+    "why": "Seer reveals about Damon's mate, not acting on Talia directly."
    },
    "revelation_outcome": {
     "beat": 11,
-    "why": "Marcy beats and silences Talia after recognition"
+    "why": "Marcy beats Talia after Damon notices her."
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "No Sylvie voice appears anywhere in beats"
+    "why": "No Sylvie voice appears in beats."
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "No power activation or physical change shown"
+    "why": "No visible power activation shown."
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Establishes Damon's world/persona before Talia appears."
    }
   },
   "concepts": 1,
@@ -2160,40 +2308,45 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "publicly_corrupted",
    "sylvie_position": "at_q1_cut",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes are dramatised throughout, not just a pitch"
+    "why": "Multiple scenes dramatized across 15 beats"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Feels line describes Talia's humiliation and self-loathing"
+    "why": "Feels line describes being taunted and shamed"
    },
    "dual_thread_supernatural": {
     "beat": 7,
-    "why": "Damon's scent/wolf scene cuts in without meeting Talia"
+    "why": "Damon's scene cuts in without meeting Talia"
    },
    "recognition_in_q1": {
     "beat": 7,
-    "why": "Damon senses her scent; Talia unaware of him"
+    "why": "Damon senses her scent; Talia unaware"
    },
    "supernatural_acts_on_talia": {
     "beat": 4,
-    "why": "Sacred mirror reveals wolves tied to Talia"
+    "why": "Sacred mirror reveals wolves about Talia"
    },
    "revelation_outcome": {
     "beat": 5,
-    "why": "Marcy publicly claims Talia's vision as her own"
+    "why": "Marcy publicly accuses her of stealing vision"
    },
    "sylvie_position": {
     "beat": 15,
-    "why": "Sylvie names herself in the final beat"
+    "why": "Voice names herself Sylvie in final beat"
    },
    "transformation_in_q1": {
     "beat": 12,
-    "why": "Time freezes and Talia's hands glow purple"
+    "why": "Time freezes, hands glow, burns appear"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Marcy taunts and shames Talia as mutt"
    }
   },
   "concepts": 2,
@@ -2221,49 +2374,54 @@
    "dual_thread_supernatural": "no",
    "recognition_in_q1": "damon_only",
    "supernatural_acts_on_talia": "no",
-   "revelation_outcome": "suppressed_privately",
+   "revelation_outcome": "none",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with dialogue and action"
+    "why": "Multiple dramatised scenes with dialogue and action occur"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS describes Damon's armored indifference"
+    "why": "CHARACTER FEELS line describes Damon's armored indifference"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "storylines converge and supernatural appears only in dream/vision"
+    "why": "Only Damon's storyline dramatised; Talia's side is dream/vision only"
    },
    "recognition_in_q1": {
     "beat": 10,
-    "why": "Damon recognizes her eyes; Talia unaware of bond significance"
+    "why": "Damon recognizes her eyes; Talia unaware of mate bond"
    },
    "supernatural_acts_on_talia": {
-    "beat": 6,
-    "why": "vision reveals her existence to Damon, not acting on her directly"
+    "beat": 0,
+    "why": "No mirror, stone or oracle acts directly on Talia"
    },
    "revelation_outcome": {
-    "beat": 13,
-    "why": "Marcy strikes and silences Talia after recognition moment"
+    "beat": 0,
+    "why": "No supernatural revelation about Talia occurs"
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "no character named Sylvie appears in beats"
+    "why": "No character named Sylvie appears in beats"
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "no visible power activation shown for Talia"
+    "why": "No glowing, burning or physical change shown"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Narrator establishes Damon's world-status before Talia appears"
    }
   },
   "concepts": 1,
   "n": 7,
   "top": [
    "T1",
-   0.778
+   1.0
   ],
   "eliminated": {
    "T2": "beat1_pov=damon but this shape requires talia",
@@ -2288,28 +2446,29 @@
    "talia_agency_to_merge": "already_collided",
    "legacy_frame": "none",
    "damon_in_q1": "reported_only",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Only narrated summary, no dramatized scene with dialogue"
+    "why": "Only narration/PS setup, no dramatized scene shown"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Beat 1 states Talia's disbelief feeling"
+    "why": "She confesses her own disbelief and unworthiness"
    },
    "collision_in_q1": {
     "beat": 11,
-    "why": "Talia walks in on Alpha and princess together"
+    "why": "She walks in on Alpha and princess together"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "Only one storyline dramatised, no cross-cutting signal"
+    "why": "Only Talia's storyline dramatised, no dual cutaway"
    },
    "talia_agency_to_merge": {
     "beat": 11,
-    "why": "She physically walks in on them onscreen"
+    "why": "She already walked in on them before cutoff"
    },
    "legacy_frame": {
     "beat": 0,
@@ -2317,11 +2476,15 @@
    },
    "damon_in_q1": {
     "beat": 8,
-    "why": "Alpha's arrival only narrated, no interior view"
+    "why": "Alpha only described/spoken about, never interior"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Opens on retrospective confession, not birth or deathbed"
+    "why": "Opens on Talia's retrospective confession, not birth/deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "She alone narrates her own retrospective feelings"
    }
   },
   "concepts": 2,
@@ -2353,40 +2516,45 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "suppressed_privately",
    "sylvie_position": "at_q1_cut",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple dramatised scenes with dialogue and events occur"
+    "why": "multiple dramatised scenes with events occur"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Beat1 describes collective world reverence, no individual character"
+    "why": "feels line names no character, only collective reverence"
    },
    "dual_thread_supernatural": {
     "beat": 10,
-    "why": "Damon's storyline cuts in as its own dramatised scene"
+    "why": "Damon's temple scene is dramatised, not a vision"
    },
    "recognition_in_q1": {
-    "beat": 10,
-    "why": "Damon's wolf senses her scent, Talia unaware"
+    "beat": 11,
+    "why": "Damon's wolf senses her; Talia unaware of him"
    },
    "supernatural_acts_on_talia": {
     "beat": 6,
-    "why": "Mirror reveals two wolves upon Talia's touch"
+    "why": "mirror reveals two wolves upon her touch"
    },
    "revelation_outcome": {
     "beat": 12,
-    "why": "Edward beats her that night for cracking mirror"
+    "why": "Edward whips her for the mirror event"
    },
    "sylvie_position": {
     "beat": 18,
-    "why": "Sylvie speaks in final beat, cut off"
+    "why": "Sylvie speaks in final beat as Q1 cuts"
    },
    "transformation_in_q1": {
     "beat": 16,
-    "why": "Her hands glow violet and burn Marcy"
+    "why": "her hands glow violet and burn Marcy"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "mirror lore established before Talia appears"
    }
   },
   "concepts": 2,
@@ -2416,40 +2584,45 @@
    "supernatural_acts_on_talia": "no",
    "revelation_outcome": "suppressed_privately",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes are dramatised throughout beats"
+    "why": "Multiple scenes dramatised throughout, not just narration"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feelings of guarded pride belong to Damon"
+    "why": "CHARACTER FEELS tracks Damon's guarded pride"
    },
    "dual_thread_supernatural": {
     "beat": 9,
-    "why": "Damon and Talia's threads physically meet in beat 9"
+    "why": "Storylines converge and meet at beat 9"
    },
    "recognition_in_q1": {
     "beat": 10,
-    "why": "Damon recognizes her eyes, Talia only feels fear"
+    "why": "Damon recognizes her, Talia only feels fear"
    },
    "supernatural_acts_on_talia": {
     "beat": 0,
-    "why": "no mechanism acts directly on Talia herself"
+    "why": "No supernatural mechanism acts directly on Talia"
    },
    "revelation_outcome": {
     "beat": 12,
-    "why": "Marcy beats Talia after Damon's noticed stare"
+    "why": "Marcy hits and silences her after being noticed"
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "no voice named Sylvie appears"
+    "why": "No Sylvie voice appears in beats"
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "no power activation or physical change shown"
+    "why": "No visible power activation shown for Talia"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Establishes Alpha world/status before any Talia scene"
    }
   },
   "concepts": 1,
@@ -2481,40 +2654,45 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "suppressed_privately",
    "sylvie_position": "at_q1_cut",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes occur throughout"
+    "why": "multiple scenes are dramatised throughout"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels line describes her shame and dread"
+    "why": "shame and dread are Talia's interior feelings"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline is dramatised as scenes"
+    "why": "Damon only mentioned, no parallel scenes shown"
    },
    "recognition_in_q1": {
     "beat": 0,
-    "why": "Damon never appears or reacts on screen"
+    "why": "Damon and his wolf never appear on screen"
    },
    "supernatural_acts_on_talia": {
     "beat": 6,
-    "why": "temple voice reveals she is chosen"
+    "why": "temple voice and eye changes reveal her nature"
    },
    "revelation_outcome": {
     "beat": 15,
-    "why": "Marcy threatens to kill her if told"
+    "why": "Marcy threatens to kill her if she tells"
    },
    "sylvie_position": {
     "beat": 16,
-    "why": "unnamed inner voice surfaces in final beat"
+    "why": "voice appears in the final beat"
    },
    "transformation_in_q1": {
     "beat": 14,
     "why": "hands glow violet and burn Marcy"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "whispers publicly shame her as broken"
    }
   },
   "concepts": 2,
@@ -2543,34 +2721,35 @@
    "dual_thread_supernatural": "no",
    "recognition_in_q1": "yes_both_sides",
    "supernatural_acts_on_talia": "no",
-   "revelation_outcome": "suppressed_privately",
+   "revelation_outcome": "none",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes occur throughout"
+    "why": "multiple scenes dramatised across beats"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Damon's guarded pride"
+    "why": "feels line names Damon's pride and contempt"
    },
    "dual_thread_supernatural": {
-    "beat": 0,
-    "why": "only Damon's storyline dramatised; girl appears via dream/vision"
+    "beat": 11,
+    "why": "storylines converge when Damon meets Talia"
    },
    "recognition_in_q1": {
     "beat": 11,
-    "why": "their eyes lock and both react"
+    "why": "eyes lock, both react in that moment"
    },
    "supernatural_acts_on_talia": {
     "beat": 0,
-    "why": "seer reveals prophecy to Damon, not acting on Talia"
+    "why": "no mechanism directly acts on Talia"
    },
    "revelation_outcome": {
-    "beat": 14,
-    "why": "Marcy strikes and silences Talia after reveal"
+    "beat": 0,
+    "why": "nothing is revealed about Talia herself"
    },
    "sylvie_position": {
     "beat": 0,
@@ -2579,6 +2758,10 @@
    "transformation_in_q1": {
     "beat": 0,
     "why": "no visible power activation shown"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "narrator sets up Damon's status before Talia appears"
    }
   },
   "concepts": 1,
@@ -2608,40 +2791,45 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "suppressed_privately",
    "sylvie_position": "at_q1_cut",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes dramatized with dialogue and action"
+    "why": "Multiple dramatized scenes with dialogue and action occur"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's learned worthlessness"
+    "why": "CHARACTER FEELS line describes Talia's learned worthlessness"
    },
    "dual_thread_supernatural": {
     "beat": 4,
-    "why": "Damon/Cassandra scenes dramatized separately, threads never meet"
+    "why": "Damon's ritual scenes dramatized separately, never meeting Talia"
    },
    "recognition_in_q1": {
     "beat": 0,
-    "why": "No wolf reaction or physical encounter shown between them"
+    "why": "Damon and Talia never meet or sense each other on screen"
    },
    "supernatural_acts_on_talia": {
     "beat": 11,
-    "why": "Black mirror and prophecy chamber reveal her destiny"
+    "why": "Prophecy chamber and mirror reveal her nature"
    },
    "revelation_outcome": {
-    "beat": 24,
-    "why": "Marcy discovers violet eyes and tries to blind her"
+    "beat": 26,
+    "why": "Marcy threatens to kill her if she tells"
    },
    "sylvie_position": {
     "beat": 27,
-    "why": "Sylvie speaks in final beat, cut mid-sentence"
+    "why": "Sylvie first speaks in final beat, mid-declaration"
    },
    "transformation_in_q1": {
     "beat": 25,
     "why": "Hands glow purple, burn Marcy's hands"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Marcy backhands and humiliates Talia as Orphan"
    }
   },
   "concepts": 3,
@@ -2671,42 +2859,47 @@
    "dual_thread_supernatural": "no",
    "recognition_in_q1": "damon_only",
    "supernatural_acts_on_talia": "yes",
-   "revelation_outcome": "suppressed_privately",
+   "revelation_outcome": "publicly_corrupted",
    "sylvie_position": "at_q1_cut",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes are dramatised throughout the beats"
+    "why": "multiple scenes are dramatised throughout"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Damon's boredom and avoidance"
+    "why": "feelings line names Damon's avoidance"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "Only Talia's storyline is dramatised as scenes"
+    "why": "Talia and Damon's storylines intersect via the dish"
    },
    "recognition_in_q1": {
     "beat": 8,
-    "why": "Damon's wolf reacts; Talia unaware it's about her"
+    "why": "Damon's wolf reacts, Talia unaware of him"
    },
    "supernatural_acts_on_talia": {
-    "beat": 15,
-    "why": "Time freeze and glowing hands reveal her power"
+    "beat": 6,
+    "why": "her scent bleeds into dish revealing mate bond"
    },
    "revelation_outcome": {
-    "beat": 11,
-    "why": "Marcy knocks her out and hides her body"
+    "beat": 9,
+    "why": "Marcy credited as winner though Talia cooked it"
    },
    "sylvie_position": {
     "beat": 16,
-    "why": "Voice first speaks in final beat, near cutoff"
+    "why": "voice introduces herself in final beat"
    },
    "transformation_in_q1": {
     "beat": 15,
-    "why": "Time freezes, hands glow violet, burns Marcy"
+    "why": "hands glow violet, time freezes, burns Marcy"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "establishes Luna trial tradition before Talia appears"
    }
   },
   "concepts": 1,
@@ -2736,49 +2929,54 @@
    "dual_thread_supernatural": "no",
    "recognition_in_q1": "damon_only",
    "supernatural_acts_on_talia": "no",
-   "revelation_outcome": "suppressed_privately",
+   "revelation_outcome": "none",
    "sylvie_position": "absent",
-   "transformation_in_q1": "no"
+   "transformation_in_q1": "no",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes dramatised, e.g. beats 3,6,26"
+    "why": "Beats dramatize scenes with dialogue and action"
    },
    "beat1_pov": {
     "beat": 1,
     "why": "Character feels line describes Damon's self-erasure"
    },
    "dual_thread_supernatural": {
-    "beat": 0,
-    "why": "Talia and Damon threads eventually meet physically"
+    "beat": 20,
+    "why": "Damon and Talia's threads converge and meet physically"
    },
    "recognition_in_q1": {
     "beat": 22,
-    "why": "Damon reacts, Talia misreads as anger, unaware"
+    "why": "Talia flinches in fear, unaware of mate significance"
    },
    "supernatural_acts_on_talia": {
     "beat": 0,
-    "why": "Scent affects Damon, not a mechanism revealing Talia"
+    "why": "No mirror, stone or oracle acts on Talia directly"
    },
    "revelation_outcome": {
-    "beat": 26,
-    "why": "Marcy beats and silences Talia after the reveal"
+    "beat": 0,
+    "why": "No supernatural revelation about Talia occurs"
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "No Sylvie voice appears anywhere in beats"
+    "why": "No voice named Sylvie appears in beats"
    },
    "transformation_in_q1": {
     "beat": 0,
-    "why": "No power activation or physical change shown"
+    "why": "No power activation, glow, or burning shown"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Narrator establishes Damon's world status before Talia appears"
    }
   },
   "concepts": 1,
   "n": 7,
   "top": [
    "T1",
-   0.778
+   1.0
   ],
   "eliminated": {
    "T2": "beat1_pov=damon but this shape requires talia",
@@ -2803,32 +3001,33 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "publicly_corrupted",
    "sylvie_position": "at_q1_cut",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with dialogue and action"
+    "why": "multiple scenes are dramatised throughout the beats"
    },
    "beat1_pov": {
     "beat": 1,
     "why": "CHARACTER FEELS names Damon's contempt and entitlement"
    },
    "dual_thread_supernatural": {
-    "beat": 8,
-    "why": "Damon and Talia's threads intersect at the contest scene"
+    "beat": 0,
+    "why": "only one storyline dramatised, threads intersect not cut between"
    },
    "recognition_in_q1": {
     "beat": 8,
-    "why": "wolf howls Mate while Talia hides unaware"
+    "why": "wolf howls Mate while Talia is hidden unaware"
    },
    "supernatural_acts_on_talia": {
     "beat": 13,
-    "why": "mirror reveals violet iris and silver hair"
+    "why": "mirror reveals violet eye and silver hair change"
    },
    "revelation_outcome": {
     "beat": 9,
-    "why": "Talia's winning dish credited publicly to Marcy"
+    "why": "Damon publicly credits Marcy for Talia's winning dish"
    },
    "sylvie_position": {
     "beat": 17,
@@ -2837,6 +3036,10 @@
    "transformation_in_q1": {
     "beat": 15,
     "why": "hands glow violet and burn Marcy's skin"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "establishes Damon's rigged trial system before Talia appears"
    }
   },
   "concepts": 1,
@@ -2868,40 +3071,45 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "publicly_corrupted",
    "sylvie_position": "at_q1_cut",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes dramatised throughout beats"
+    "why": "multiple dramatised scenes with events and dialogue"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Damon's boredom and contempt"
+    "why": "CHARACTER FEELS line names Damon's boredom and contempt"
    },
    "dual_thread_supernatural": {
-    "beat": 0,
-    "why": "only Talia's storyline dramatised as scenes"
+    "beat": 8,
+    "why": "Damon and Talia's threads meet at the contest scene"
    },
    "recognition_in_q1": {
     "beat": 9,
-    "why": "Damon's wolf reacts to scent, Talia unaware in pantry"
+    "why": "Damon's wolf reacts while Talia hides unaware in pantry"
    },
    "supernatural_acts_on_talia": {
-    "beat": 13,
-    "why": "unexplained eye/hair transformation reveals her nature"
+    "beat": 6,
+    "why": "her baked-in scent reveals her as fated mate"
    },
    "revelation_outcome": {
     "beat": 9,
-    "why": "Marcy credited as winner for Talia's dish"
+    "why": "Damon publicly credits Marcy for Talia's winning dish"
    },
    "sylvie_position": {
     "beat": 16,
-    "why": "Sylvie speaks in final beat, cut off"
+    "why": "Sylvie's introduction cuts off in final beat"
    },
    "transformation_in_q1": {
     "beat": 14,
-    "why": "hands glow purple, time freezes, burns Marcy"
+    "why": "hands glow purple and burn Marcy"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "backstory establishes the Luna trial institution"
    }
   },
   "concepts": 1,
@@ -2933,24 +3141,25 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "publicly_corrupted",
    "sylvie_position": "absent",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple dramatised scenes with dialogue and events occur"
+    "why": "Multiple scenes are dramatised throughout the beats"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS explicitly states N/A impersonal narration"
+    "why": "Beat explicitly says no character interiority yet"
    },
    "dual_thread_supernatural": {
     "beat": 0,
     "why": "Only Talia's storyline is dramatised as scenes"
    },
    "recognition_in_q1": {
-    "beat": 16,
-    "why": "Black wolf merely appears visually, no mutual reaction shown"
+    "beat": 0,
+    "why": "Black wolf appears only visually, no reaction shown"
    },
    "supernatural_acts_on_talia": {
     "beat": 11,
@@ -2958,7 +3167,7 @@
    },
    "revelation_outcome": {
     "beat": 14,
-    "why": "Marcy claims Talia's revealed blessing as her own"
+    "why": "Edward orders Marcy to claim blessing as her own"
    },
    "sylvie_position": {
     "beat": 0,
@@ -2967,6 +3176,10 @@
    "transformation_in_q1": {
     "beat": 12,
     "why": "Heart races, eyes dilate, unfamiliar voice cries out"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Mythic prologue establishes serpent's judging test"
    }
   },
   "concepts": 4,
@@ -2996,40 +3209,45 @@
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "publicly_corrupted",
    "sylvie_position": "absent",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes with dialogue and action are dramatised"
+    "why": "Multiple dramatised scenes with dialogue and action occur"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Feels line describes cosmic order, no named character"
+    "why": "Beat1 feeling is impersonal cosmic weight not a character's"
    },
    "dual_thread_supernatural": {
     "beat": 23,
-    "why": "Damon's ritual scenes are dramatised, cutting from Talia's thread"
+    "why": "Damon's ritual thread cuts against Talia's, never meeting"
    },
    "recognition_in_q1": {
-    "beat": 24,
-    "why": "Damon senses her scent; Talia unaware of him"
+    "beat": 25,
+    "why": "Damon's wolf claims her scent; Talia unaware of him"
    },
    "supernatural_acts_on_talia": {
     "beat": 14,
-    "why": "Diadem's light reveals her hidden nature"
+    "why": "Diadem's divine power acts on Talia revealing true Luna"
    },
    "revelation_outcome": {
     "beat": 21,
-    "why": "Edward forces nuns to declare Marcy worthy instead"
+    "why": "Nuns declare truth publicly, Edward forces false verdict instead"
    },
    "sylvie_position": {
     "beat": 0,
-    "why": "No character named Sylvie appears in beats"
+    "why": "No character named Sylvie appears anywhere in beats"
    },
    "transformation_in_q1": {
     "beat": 15,
-    "why": "Eyes flash violet, hair turns silver"
+    "why": "Talia's eyes flash violet, hair turns silver visibly"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Narrator establishes diadem's judging power before any scene"
    }
   },
   "concepts": 4,
@@ -3047,63 +3265,69 @@
   "code": "RCPI5761",
   "base": "fitp",
   "truth": "T5",
-  "got": null,
-  "verdict": "novel",
+  "got": "T5",
+  "verdict": "routed",
   "candidates": null,
-  "survivors": 0,
+  "survivors": 2,
   "answers": {
    "q1_story_content": "present",
    "beat1_pov": "talia",
    "dual_thread_supernatural": "no",
-   "recognition_in_q1": "damon_only",
+   "recognition_in_q1": "no",
    "supernatural_acts_on_talia": "yes",
    "revelation_outcome": "publicly_corrupted",
    "sylvie_position": "mid_q1",
-   "transformation_in_q1": "yes"
+   "transformation_in_q1": "yes",
+   "opening_move": "talia_alone_with_her_thoughts"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "why": "Multiple dramatized scenes with events play out"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS line names Talia's shame and wish"
+    "why": "CHARACTER FEELS line names Talia's shame"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Talia's storyline dramatised, no cross-cut Damon thread"
+    "why": "Only Talia's storyline is dramatised as scenes"
    },
    "recognition_in_q1": {
     "beat": 23,
-    "why": "Damon reacts to scent, Talia unaware of reason"
+    "why": "Scent misdirected to Marcy, no true mutual recognition"
    },
    "supernatural_acts_on_talia": {
     "beat": 23,
-    "why": "Talia's scent on glove reveals her to Damon"
+    "why": "Her scent on the glove reveals her identity"
    },
    "revelation_outcome": {
     "beat": 23,
-    "why": "scent correct but credit stolen by Marcy publicly"
+    "why": "Her true scent is claimed by Marcy publicly"
    },
    "sylvie_position": {
     "beat": 12,
-    "why": "Sylvie first speaks partway through, beat 12 of 25"
+    "why": "Sylvie first speaks in beat 12 of 25"
    },
    "transformation_in_q1": {
     "beat": 12,
-    "why": "warmth blooms, air shimmers with power"
+    "why": "Warmth blooms and air shimmers with power"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": ""
    }
   },
   "concepts": 4,
   "n": 4,
-  "top": null,
+  "top": [
+   "T5",
+   1.0
+  ],
   "eliminated": {
    "T1": "beat1_pov=talia but this shape requires damon",
-   "T2": "recognition_in_q1=damon_only but this shape requires no",
-   "T3": "recognition_in_q1=damon_only but this shape requires yes_both_sides",
-   "T4": "dual_thread_supernatural=no but this shape requires yes",
-   "T5": "recognition_in_q1=damon_only but this shape requires no"
+   "T3": "recognition_in_q1=no but this shape requires yes_both_sides",
+   "T4": "dual_thread_supernatural=no but this shape requires yes"
   }
  },
  {
@@ -3122,40 +3346,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "none",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "why": "multiple scenes dramatised across beats"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels line names Damon's pride and defensive armor"
+    "why": "feels pride/invulnerability described"
    },
    "collision_in_q1": {
     "beat": 10,
-    "why": "Damon and Talia meet in grand hall"
+    "why": "eyes lock in grand hall"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "only Damon's storyline dramatised, Talia appears via dream/vision"
+    "why": "only Damon's storyline dramatised, Talia only in dream"
    },
    "talia_agency_to_merge": {
     "beat": 12,
-    "why": "Marcy drags Talia into the kitchen"
+    "why": "Marcy drags Talia into kitchen"
    },
    "legacy_frame": {
     "beat": 0,
-    "why": "no promise or stolen birthright mentioned"
+    "why": "no promise or birthright mentioned"
    },
    "damon_in_q1": {
     "beat": 3,
-    "why": "his private dreams and feelings shown directly"
+    "why": "interior fear and dreams shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "beats open on Damon, not Talia's origin"
+    "why": "opens on Damon, not Talia's origin"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "establishes Damon's status before Talia appears"
    }
   },
   "concepts": 4,
@@ -3189,12 +3418,13 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "violence_or_humiliation"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Multiple scenes are dramatised, not just a summary"
+    "why": "Multiple dramatized scenes with events unfold across beats"
    },
    "beat1_pov": {
     "beat": 1,
@@ -3206,23 +3436,27 @@
    },
    "dual_thread_supernatural": {
     "beat": 9,
-    "why": "Two threads cut together, linked by shared pain signal"
+    "why": "Two threads cut together joined by shared pain signal"
    },
    "talia_agency_to_merge": {
     "beat": 12,
-    "why": "She remains on attic floor, not travelling anywhere"
+    "why": "She remains on attic floor, not journeying anywhere"
    },
    "legacy_frame": {
     "beat": 7,
-    "why": "Voice says Moon Goddess already watches over her"
+    "why": "Inner voice says Moon Goddess watches over her"
    },
    "damon_in_q1": {
     "beat": 9,
-    "why": "Damon's own alarm and confusion are shown directly"
+    "why": "Beat 9 shows Damon's own alarm and confusion"
    },
    "origin_opening": {
     "beat": 1,
     "why": "Opens on public accusation, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Talia is publicly accused and shamed"
    }
   },
   "concepts": 4,
@@ -3256,40 +3490,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "myth_birth_legend"
+   "origin_opening": "myth_birth_legend",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with events and dialogue"
+    "why": "multiple dramatised scenes occur, e.g. beat 6"
    },
    "beat1_pov": {
     "beat": 1,
     "why": "omniscient mythic framing, no character interior state"
    },
    "collision_in_q1": {
-    "beat": 0,
-    "why": "they never share physical space in these beats"
+    "beat": 17,
+    "why": "she is sent toward his room, not yet arrived"
    },
    "dual_thread_supernatural": {
-    "beat": 11,
-    "why": "parallel Talia and Damon threads linked by bond, never meeting"
+    "beat": 12,
+    "why": "cross-cut storylines joined by bond ache/scent signal"
    },
    "talia_agency_to_merge": {
     "beat": 17,
-    "why": "Anna threatens her into delivering towels to Damon"
+    "why": "Anna threatens her into delivering towels"
    },
    "legacy_frame": {
     "beat": 4,
-    "why": "her wolf and prophecy mark violently stripped from her"
+    "why": "her wolf and prophecy mark were stripped from her"
    },
    "damon_in_q1": {
     "beat": 12,
-    "why": "his restlessness, confusion and longing shown directly"
+    "why": "his restlessness and confusion shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "cosmic prologue about celestial destined-mates alignment"
+    "why": "cosmic prologue about celestial destiny"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "narrator establishes cosmic prophecy before any scene"
    }
   },
   "concepts": 8,
@@ -3321,40 +3560,45 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "Beats dramatize multiple scenes with events and dialogue"
+    "why": "Multiple scenes with dialogue and action dramatised"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Talia's terror explicitly"
+    "why": "CHARACTER FEELS line states her terror"
    },
    "collision_in_q1": {
-    "beat": 10,
-    "why": "Damon strides toward Talia at the Trials scene"
+    "beat": 9,
+    "why": "Damon and Talia share the Trials floor"
    },
    "dual_thread_supernatural": {
-    "beat": 10,
-    "why": "Talia and Damon physically meet at the Trials"
+    "beat": 0,
+    "why": "They physically meet at the Trials, no dual-thread split"
    },
    "talia_agency_to_merge": {
     "beat": 15,
-    "why": "She is not moving toward any destination, just resigned"
+    "why": "She's doing routine kitchen work, not heading anywhere"
    },
    "legacy_frame": {
     "beat": 4,
-    "why": "Sylvie promises an unrevealed greater power within her"
+    "why": "Sylvie promises a greater power to come"
    },
    "damon_in_q1": {
-    "beat": 12,
-    "why": "Narration reveals Damon's private unease and hunger"
+    "beat": 14,
+    "why": "His private suspicion and unease are shown"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "Opens with herald's call, not birth or deathbed scene"
+    "why": "Opens with herald's call, no birth or deathbed scene"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Introduces Trials rule forbidding omegas via the call"
    }
   },
   "concepts": 4,
@@ -3387,40 +3631,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "myth_birth_legend"
+   "origin_opening": "myth_birth_legend",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes dramatized across beats"
+    "why": "Multiple scenes are dramatised, not just a promo statement"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "Edward's feeling shown, not an option"
+    "why": "Beat tracks Edward's fear, not Talia or Damon"
    },
    "collision_in_q1": {
     "beat": 13,
-    "why": "Talia finds Damon in room"
+    "why": "Talia and Damon are both in the room"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "no supernatural signal joining separate threads"
+    "why": "Single storyline dramatised, no supernatural cross-cutting"
    },
    "talia_agency_to_merge": {
     "beat": 12,
-    "why": "Anna forces her to deliver towels"
+    "why": "Anna forces Talia to deliver towels to Damon's room"
    },
    "legacy_frame": {
     "beat": 2,
-    "why": "Luna power stripped and hidden"
+    "why": "Edward strips Talia's Luna power and erases her"
    },
    "damon_in_q1": {
     "beat": 8,
-    "why": "Damon's scorn toward love shown"
+    "why": "Damon's guarded scorn shown as his own feeling"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on Talia's marked birth"
+    "why": "Opens with Moon marking baby Talia at birth"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Moon's mark establishes Talia's nature before any scene"
    }
   },
   "concepts": 8,
@@ -3440,65 +3689,69 @@
   "code": "RCPI6176",
   "base": "rof",
   "truth": "D",
-  "got": null,
-  "verdict": "novel",
+  "got": "A",
+  "verdict": "routed",
   "candidates": null,
-  "survivors": 3,
+  "survivors": 4,
   "answers": {
    "q1_story_content": "present",
    "beat1_pov": "unknown",
-   "collision_in_q1": "yes_onscreen",
+   "collision_in_q1": "no",
    "dual_thread_supernatural": "no",
    "talia_agency_to_merge": "sent",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "reported_only",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with dialogue and action"
+    "why": "multiple scenes are dramatised (e.g. beats 3-13)"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "names Marcy's feeling, not an offered option"
+    "why": "beat tracks Marcy's feelings, not a listed option"
    },
    "collision_in_q1": {
     "beat": 13,
-    "why": "Talia opens door into Damon's room, sees him"
+    "why": "Talia and Damon are never shown interacting directly"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "single storyline follows Talia, no supernatural link"
+    "why": "only Talia's storyline is dramatised, no supernatural link"
    },
    "talia_agency_to_merge": {
     "beat": 12,
-    "why": "Anna orders her to deliver towels there"
+    "why": "Anna orders her to deliver towels to Damon's room"
    },
    "legacy_frame": {
     "beat": 8,
-    "why": "prayer to Moon Goddess plants future fulfillment"
+    "why": "Talia prays for a mate and love"
    },
    "damon_in_q1": {
     "beat": 10,
-    "why": "mostly described or off-screen until final glimpse"
+    "why": "he stays out of sight, only described by others"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on pack hierarchy world-building, not origin"
+    "why": "opens on pack ritual world-building, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "establishes hierarchy ritual and Marcy's destiny"
    }
   },
   "concepts": 8,
   "n": 14,
   "top": [
-   "C",
-   0.333
+   "A",
+   0.867
   ],
   "eliminated": {
-   "A": "collision_in_q1=yes_onscreen but this shape requires no",
    "B": "q1_story_content=present but this shape requires none",
-   "D": "collision_in_q1=yes_onscreen but this shape requires no",
-   "E": "collision_in_q1=yes_onscreen but this shape requires no"
+   "C": "collision_in_q1=no but this shape requires yes_onscreen",
+   "E": "dual_thread_supernatural=no but this shape requires yes"
   }
  },
  {
@@ -3514,50 +3767,55 @@
    "beat1_pov": "damon",
    "collision_in_q1": "yes_onscreen",
    "dual_thread_supernatural": "no",
-   "talia_agency_to_merge": "not_applicable",
+   "talia_agency_to_merge": "chose",
    "legacy_frame": "none",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "unknown"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple dramatised scenes with actions and dialogue"
+    "why": "beats depict dramatized scenes with dialogue and action"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS names Damon's shame and disorientation"
+    "why": "CHARACTER FEELS line describes Damon's shame and disorientation"
    },
    "collision_in_q1": {
     "beat": 3,
-    "why": "Damon finds her in kitchen, touches her chin"
+    "why": "Damon finds her in the kitchen, physically together"
    },
    "dual_thread_supernatural": {
     "beat": 0,
-    "why": "single storyline follows Damon, no cross-cut threads"
+    "why": "only Damon's storyline is dramatized as scenes"
    },
    "talia_agency_to_merge": {
-    "beat": 16,
-    "why": "she is absent from final beat, no movement shown"
+    "beat": 6,
+    "why": "she slips away on her own, not ordered or sent"
    },
    "legacy_frame": {
     "beat": 0,
-    "why": "no birthright or promise mentioned in beats"
+    "why": "no promise or stolen birthright is established"
    },
    "damon_in_q1": {
     "beat": 1,
-    "why": "his interior feelings shown directly throughout"
+    "why": "his interior feelings are shown directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on Damon in guest bedroom, no origin scene"
+    "why": "opens on Damon in a guest bedroom, not her origin"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "first beat centers Damon alone, no option fits female lead"
    }
   },
   "concepts": 4,
   "n": 6,
   "top": [
    "F",
-   1.0
+   0.733
   ],
   "eliminated": {
    "A": "beat1_pov=damon but this shape requires talia",
@@ -3584,24 +3842,25 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "pre_answered_promise",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "none",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes are dramatised throughout"
+    "why": "Multiple scenes dramatized with dialogue and action"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "CHARACTER FEELS explicitly says n/a narrator"
+    "why": "CHARACTER FEELS explicitly states n/a narrator"
    },
    "collision_in_q1": {
     "beat": 18,
-    "why": "Talia walks in on Damon and Marcy together"
+    "why": "Talia walks in on Damon, he reacts to her"
    },
    "dual_thread_supernatural": {
     "beat": 18,
-    "why": "Talia and Damon physically meet before merge ends"
+    "why": "They physically meet before Q1 ends"
    },
    "talia_agency_to_merge": {
     "beat": 18,
@@ -3609,15 +3868,19 @@
    },
    "legacy_frame": {
     "beat": 12,
-    "why": "diadem vision reveals unasked-for fated mate destiny"
+    "why": "Diadem glows and shows vision unbidden"
    },
    "damon_in_q1": {
     "beat": 16,
-    "why": "his wolf's scent recognition shown directly"
+    "why": "Shows Damon's guarded skepticism vs wolf's certainty"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens on diadem lore, not Talia's origin"
+    "why": "Establishes diadem lore, not birth or deathbed"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Narrator introduces sacred diadem's judging power"
    }
   },
   "concepts": 4,
@@ -3649,40 +3912,37 @@
    "talia_agency_to_merge": "not_applicable",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "none"
+   "origin_opening": "unknown",
+   "opening_move": "unknown"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "scenes with events dramatised throughout"
+    "why": "Beats dramatize scenes with events, not just a pitch"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels disbelieving terror, certainty of death"
+    "why": "CHARACTER FEELS line names Talia's disbelieving terror"
    },
    "collision_in_q1": {
-    "beat": 9,
-    "why": "both present at Trials crowd and stage"
+    "beat": 12,
+    "why": "Talia and Damon both present at the Trials assembly"
    },
    "dual_thread_supernatural": {
-    "beat": 16,
-    "why": "scent bond links separate Talia and Damon threads"
+    "beat": 13,
+    "why": "Threads cut between Talia and Damon joined by scent bond"
    },
    "talia_agency_to_merge": {
     "beat": 15,
-    "why": "last Talia beat shows her static in attic"
+    "why": "Final beats don't show her moving toward anywhere"
    },
    "legacy_frame": {
     "beat": 13,
-    "why": "her scent and mate claim stolen by Marcy"
+    "why": "Marcy steals Talia's scent and claimed mate status"
    },
    "damon_in_q1": {
-    "beat": 13,
-    "why": "his primal certainty and relief shown directly"
-   },
-   "origin_opening": {
-    "beat": 1,
-    "why": "opens at name-reading assembly, not birth or deathbed"
+    "beat": null,
+    "why": ""
    }
   },
   "concepts": 4,
@@ -3714,40 +3974,45 @@
    "talia_agency_to_merge": "sent",
    "legacy_frame": "stolen_birthright_debt",
    "damon_in_q1": "pov_present",
-   "origin_opening": "myth_birth_legend"
+   "origin_opening": "myth_birth_legend",
+   "opening_move": "power_or_institution_established"
   },
   "evidence": {
    "q1_story_content": {
     "beat": 0,
-    "why": "multiple scenes dramatised across beats"
+    "why": "Multiple dramatised scenes with dialogue and action occur"
    },
    "beat1_pov": {
     "beat": 1,
-    "why": "feels line names no character, only cosmic certainty"
+    "why": "No character named, only cosmic certainty described"
    },
    "collision_in_q1": {
     "beat": 0,
-    "why": "Talia and Damon never share a scene"
+    "why": "They never occupy the same space on screen"
    },
    "dual_thread_supernatural": {
-    "beat": 0,
-    "why": "alternating Talia and Damon scenes linked by bond"
+    "beat": 20,
+    "why": "Cuts between Talia's and Damon's scenes via bond signal"
    },
    "talia_agency_to_merge": {
     "beat": 27,
-    "why": "omegas force her to deliver towels to Damon"
+    "why": "Anna threatens and shoves her into the room"
    },
    "legacy_frame": {
     "beat": 5,
-    "why": "prophecy and power stripped from her at birth"
+    "why": "Prophecy and power were stripped from her by force"
    },
    "damon_in_q1": {
-    "beat": 20,
-    "why": "his visions, pain and confusion are shown directly"
+    "beat": 19,
+    "why": "Beat shows his confusion and bodily sensations directly"
    },
    "origin_opening": {
     "beat": 1,
-    "why": "opens with prophecy of celestial birth destiny"
+    "why": "Opens with celestial alignment prophecy about her birth"
+   },
+   "opening_move": {
+    "beat": 1,
+    "why": "Prophecy announced before any scene with Talia"
    }
   },
   "concepts": 8,

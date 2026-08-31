@@ -20,22 +20,19 @@
     "RCPI2246",
     "RCPI2325"
    ],
-   "C-2 a fate is declared to her": [
-    "RCPI1835"
-   ],
-   "C-3 private self-diminishment before an event": [
+   "C-2 she is alone with her own voice": [
+    "RCPI1835",
     "RCPI3388"
    ]
   },
-  "defining_question": "legacy_frame",
-  "separable_alone": false,
-  "testable": false,
+  "defining_question": "opening_move",
+  "separable_alone": true,
+  "testable": true,
   "smallest_separator": [
-   "talia_agency_to_merge",
-   "legacy_frame"
+   "talia_agency_to_merge"
   ],
-  "definitional": true,
-  "decision": "UNTESTABLE - too many single-script groups; separation proves nothing"
+  "definitional": false,
+  "decision": "WRITE - separable on its defining question"
  },
  "rof:D": {
   "groups": {
@@ -75,20 +72,20 @@
     "RCPI3190",
     "RCPI3328"
    ],
-   "E-2 named and beaten as The Orphan": [
+   "E-2 personal cruelty establishes her place": [
     "RCPI3213",
-    "RCPI3313"
-   ],
-   "E-3 publicly accused of a crime": [
+    "RCPI3313",
     "RCPI5981"
    ]
   },
-  "defining_question": "origin_opening",
-  "separable_alone": false,
+  "defining_question": "opening_move",
+  "separable_alone": true,
   "testable": true,
-  "smallest_separator": null,
+  "smallest_separator": [
+   "beat1_pov"
+  ],
   "definitional": false,
-  "decision": "HOLD - separable only by coincidence; needs a new question"
+  "decision": "WRITE - separable on its defining question"
  },
  "rof:F": {
   "groups": {
@@ -117,25 +114,22 @@
  },
  "fitp:T2": {
   "groups": {
-   "T2-1 taunted on the way to the sacred place": [
-    "RCPI3963"
-   ],
-   "T2-2 the relic is established first": [
-    "RCPI4013"
-   ],
-   "T2-3 ordinary humiliation at school": [
+   "T2-1 humiliation establishes her place": [
+    "RCPI3963",
     "RCPI4093"
+   ],
+   "T2-2 the relic is established before she appears": [
+    "RCPI4013"
    ]
   },
-  "defining_question": "beat1_pov",
-  "separable_alone": false,
-  "testable": false,
+  "defining_question": "opening_move",
+  "separable_alone": true,
+  "testable": true,
   "smallest_separator": [
-   "beat1_pov",
-   "dual_thread_supernatural"
+   "beat1_pov"
   ],
-  "definitional": true,
-  "decision": "UNTESTABLE - too many single-script groups; separation proves nothing"
+  "definitional": false,
+  "decision": "WRITE - separable on its defining question"
  },
  "fitp:T4": {
   "groups": {
@@ -150,14 +144,14 @@
     "RCPI4272"
    ]
   },
-  "defining_question": "beat1_pov",
-  "separable_alone": false,
-  "testable": false,
+  "defining_question": "opening_move",
+  "separable_alone": true,
+  "testable": true,
   "smallest_separator": [
-   "revelation_outcome"
+   "opening_move"
   ],
-  "definitional": false,
-  "decision": "UNTESTABLE - too many single-script groups; separation proves nothing"
+  "definitional": true,
+  "decision": "WRITE - separable on its defining question"
  },
  "fitp:T5": {
   "groups": {
