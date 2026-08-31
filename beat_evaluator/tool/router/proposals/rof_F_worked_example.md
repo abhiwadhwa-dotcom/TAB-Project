@@ -89,3 +89,89 @@ not defensible is the present state, in which the heading describes a third of w
 3. A claim resting on one script is labelled **PROVISIONAL**, per the distinct-concept rule.
 4. Where members genuinely disagree, the disagreement is **written down**, not averaged away.
 5. Nothing is asserted that was not read this session.
+
+---
+
+# ANSWERS TO THE THREE QUESTIONS RAISED ON THIS EXAMPLE (2026-08-30)
+
+## Q1 — Why two shapes when the analysis found three groups?
+
+**I was loose, and the count of groups is not the count of shapes.** The split is three groups but
+**two shapes**, and the reason is the corpus's own rule, not a preference.
+
+F-3 is **one script** (RCPI3294). Under the distinct-concept rule, one script is one data point and
+cannot carry a template's worth of prescription. The corpus already has the correct home for
+exactly this case, and it is not a template:
+
+> `fitp_winner_templates.md` → **STANDALONE OBSERVED VARIANTS (not prescriptive templates)**
+> *"One script, one concept. Insufficient for a template; recorded as observed variant."*
+
+**So the resolution is:** F-1 and F-2 become shapes. **F-3 moves to STANDALONE OBSERVED VARIANTS**,
+recorded in full so nothing is lost, but never used to prescribe. If a second script of that kind
+appears later, it is promoted then — on evidence, not on hope.
+
+**The general rule this sets, for all twelve shapes:** a group becomes a shape at **two or more
+distinct concepts**. A group of one becomes a standalone observed variant. Groups are found by
+reading; the threshold is not a judgement call.
+
+## Q2 — The field cites two scripts; it should cite all
+
+**Agreed, and it is now a hard rule rather than an aspiration.** Every identifying field must cite
+every member of its shape. A member that appears in no field was never tested against the
+description it is filed under — which is precisely how this shape came to describe two of its six.
+
+**Mechanically checkable, so it will be checked:** `audit_templates.py` check B already counts the
+fraction of a shape's roster each field cites. After a rebuild, that check must report zero fields
+below full coverage for the identifying fields. It is not a review step; it is a test that fails.
+
+## Q3 — How is "the document disagrees with itself" solved?
+
+**By deduplication, not by adjudication.** Do not decide which of the two sentences wins — that
+leaves the losing sentence on the page, where the tool will read it again.
+
+The two statements are:
+
+- `WHAT THIS TEMPLATE ACHIEVES`: compulsion is built *"before any direct encounter with Talia is shown."*
+- routing appendix: *"an encounter may occur late in Q1 but only after the pre-encounter compulsion is built."*
+
+They are not opposite claims. They are **one fact stated at two levels of precision**, and the vaguer
+one reads as a stronger claim than it is. All six scripts show an encounter, so the appendix is the
+accurate half.
+
+**The fix:** state the fact **once**, in the field the tool routes to, with the measured count —
+*"an encounter is shown on screen in all six scripts; what defines the shape is that the compulsion
+is built before it"* — and **delete the sentence from the other field**, leaving no summary of it
+behind.
+
+**The rule this sets: one fact, one home.** Any fact written in two places will drift, because only
+one of them gets corrected. This is the same failure that put a base-level state into the prompt
+while the corpus said otherwise. A correction note that restates the wrong version still leaves the
+wrong version on the page.
+
+## Q4 — Should `WHAT BREAKS THIS TEMPLATE` be one entry true of all, or several?
+
+**Two tiers. Both, structured — and the structure is chosen for what the tool can do reliably.**
+
+**Tier 1 — what breaks the shape. Must hold for EVERY member.** Always applied, whenever the arc
+routes to this shape at all.
+
+**Tier 2 — what breaks this variant. Named, with its scripts.** Applied only when the tool has
+identified which variant the arc is, and labelled with how many scripts back it. One script →
+PROVISIONAL.
+
+**Why two tiers rather than one entry per group** — this is the load-bearing reason:
+
+The router can fail to identify the variant. If every warning lives at variant level, an arc the
+router could not place receives **nothing** — which is the exact hole that made novel arcs get a
+thinner evaluation than routed ones. Tier 1 always fires, so every arc that reaches this shape gets
+a sourced warning whether or not the variant is known.
+
+It also mirrors how the rest of the tool already works, so there is one pattern to learn rather than
+two: the merge gates always fire because they are merge-point-specific; the template gates fire only
+when a template is identified. Tier 1 is the merge gate's equivalent here.
+
+**Applied to this shape, as it stands today:** the current `WHAT BREAKS THIS TEMPLATE` rests on
+RCPI5956 alone — one script in six. Under this structure it is **Tier 2 for F-1, PROVISIONAL**, and
+Tier 1 is currently **empty and must be written** from what all six members share. An empty Tier 1
+is a fact to report, not a gap to fill by promoting a Tier 2 entry — promoting one is exactly how
+Template D's cell became a universal rule.
