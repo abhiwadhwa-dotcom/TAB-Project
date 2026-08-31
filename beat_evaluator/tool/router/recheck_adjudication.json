@@ -1,7 +1,7 @@
 {
  "generated": "2026-08-30",
  "method": "Every claim a shape's written description makes on a routing question was compared with what its own member scripts contain, read blind from their beat tables. Each disagreement was then adjudicated against the source text.",
- "headline": "The 15 disagreements are NOT one problem. 8 are the description being wrong about its own scripts. 7 are the routing question being too loose and catching something the corpus never meant. They need opposite fixes and must never be merged.",
+ "headline": "The disagreements are NOT one problem. THREE are the description being wrong about its own scripts. The rest are the routing question being too loose. They need opposite fixes and must never be merged. One claim (ROF B) was initially filed as a description error and moved after checking - the description was right.",
  "bucket_1_description_is_wrong": [
   {
    "shape": "FITP T3",
@@ -26,14 +26,6 @@
    "support": "2/14",
    "verified": "classifier cited specific beats - RCPI3251 beat 12 'his wolf unease shown internally', RCPI7000 beat 20 'his visions, pain and confusion shown directly'",
    "consequence": "the claim names one exception where there are twelve"
-  },
-  {
-   "shape": "ROF B",
-   "claim": "no Q1 story content; no collision; Damon absent",
-   "reality": "RCPI2245 and RCPI3989 dramatise Talia walking in on Damon on screen",
-   "support": "1/3",
-   "verified": "classifier cited beat 9 and beat 11",
-   "consequence": "B's membership is mixed - only RCPI1919 is genuinely PS-only"
   }
  ],
  "bucket_2_my_question_is_too_loose": [
@@ -54,6 +46,20 @@
    "shapes": "FITP T2, T5",
    "problem": "answers damon_only wherever Damon catches her scent at any point; the question was meant to identify recognition landing from both sides",
    "fix": "tighten damon_only to a sustained compulsion track, not a single scent beat"
+  },
+  {
+   "question": "q1_story_content / collision_in_q1",
+   "shapes": "ROF B",
+   "problem": "MOVED OUT OF BUCKET 1 on 2026-08-30 after checking. Two of B's three scripts answer q1_story_content=none correctly. Only RCPI2245 answered present, and its beats are the same PS narration as the other two. The collision answers are the classifier reading the PS's NARRATED walk-in ('an Alpha fell for her while she was in the room') as a dramatised scene. The description is right; the questions cannot tell a narrated event from a played one.",
+   "fix": "both questions must require an event to be played out as a scene, not merely referred to by the narrating voice",
+   "was_wrongly_filed_as": {
+    "shape": "ROF B",
+    "claim": "no Q1 story content; no collision; Damon absent",
+    "reality": "RCPI2245 and RCPI3989 dramatise Talia walking in on Damon on screen",
+    "support": "1/3",
+    "verified": "classifier cited beat 9 and beat 11",
+    "consequence": "B's membership is mixed - only RCPI1919 is genuinely PS-only"
+   }
   }
  ],
  "not_yet_adjudicated": [
@@ -61,5 +67,11 @@
   "FITP T3 recognition_in_q1 and revelation_outcome",
   "ROF A talia_agency_to_merge (only 2 of 3 scripts answered)"
  ],
- "rule": "No corpus file was edited by this pass. It produces evidence, not changes."
+ "rule": "No corpus file was edited by this pass. It produces evidence, not changes.",
+ "mechanism": {
+  "1_the_striking_moment_was_written_into_the_beat_1_field": "FITP T3's field is titled 'CHARACTER entry state at Q1 beat 1' and its own sentence cites 'RCPI4907 (beat 5)'. The document contradicts itself inside one sentence. The moment chosen is the most characteristic of the shape (Marcy pinning Talia by the throat), not the moment that opens it (Damon staging rigged trials).",
+  "2_the_description_was_written_from_the_clearest_examples_and_never_read_back": "ROF F's description quotes only RCPI5956 and RCPI6370, which genuinely are Damon-compulsion arcs. The other four scripts filed under F were never checked against it. ROF D is the same in miniature: 'one variant only (RCPI6091)' written as exhaustive when twelve of fourteen show Damon.",
+  "root": "Both are the same root cause: the descriptions were written while looking at some of the scripts, and never read back against all of them. Nothing checked that a description still described its group after the group grew."
+ },
+ "what_is_NOT_in_question": "Only the IDENTIFYING fields are contradicted - the cells that say how a shape opens and who carries it. No evidence was found against the explanatory fields (what the shape achieves, what breaks it, what the listener holds). The analysis appears sound; the index into it is wrong."
 }
