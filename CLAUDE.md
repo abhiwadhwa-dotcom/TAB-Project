@@ -347,6 +347,17 @@ Use the Beat Evaluator scope + add `diagnostic/model/` to the path list.
 
 ## STANDING RULES (carried over from prior sessions — do not violate)
 
+- **HOW TO EXPLAIN ANYTHING TO ABHI (permanent, 2026-08-30). Every reply is written in plain story-domain language — this is the default, not a fallback for when he says he is confused.** Abhi has deep domain authority over the story science and no software background, so a reply he cannot read removes the project's best reviewer from the decision. Twice he has corrected a diagnosis I had wrong. The required shape:
+  1. **Name the thing in story terms before any number.** "The tool works out what kind of story this is, then checks whether it is working at three moments — the opening, the middle, and the handover into the base." Never "R1 routing and the Sub-step 2A gates."
+  2. **One idea per section, under a plain heading** a writer would actually say — *Where things are · What's broken · What I built · What's left* — never section numbers.
+  3. **No measurement tables inside an explanation.** Tables are only for a decision he is choosing between. If a number is the point, put one number in a sentence.
+  4. **Do not stack findings.** Lead with the one that changes what happens next; hold the rest until asked.
+  5. **Never use internal vocabulary undefined** — `Sub-step 2A`, `R1`, "ground truth", "scoring set", "distinct concept", "router". Say what it does, not what it is called.
+  6. **Match the answer's length to the question's length**, then stop.
+  7. **When the plan changes, say what changed and what it now means** — never re-derive the whole plan each message.
+  8. **One question at the end, or none.** Never a plan and a menu in the same message.
+  Grounds: on 2026-08-30 five consecutive replies — each individually accurate — were collectively unreadable, and a one-line question was answered with a full page. Abhi: *"I am not able to understand a single thing that you are telling me."* Full rule and its history: `memory/feedback_explain_in_plain_language.md`.
+
 - **WORKFLOW AGENT DESIGN RULE (permanent, 2026-07-26): Before running any Workflow with agents (for Drive fetches, detection, beat extraction, or any multi-agent task), ALWAYS discuss the agent parallelism approach with the user first — batch size, concurrency, and structure must be agreed before the workflow is launched. Never decide and run unilaterally.**
 
 - **AGENT TOOL-CALL LIMIT RULE (permanent, 2026-07-26): Every workflow agent prompt MUST include an explicit instruction capping the number of tool calls. If the agent cannot find the answer within the cap, it must return success=false with a clear error — not keep trying. Validated caps (from 200 Phase 1 beat extraction agents — median 6, max 16): use **20** for beat extraction tasks, **10** for detection-only tasks. Without this, one hard case can block the entire workflow indefinitely. Example instruction to add to every agent prompt: "If you have not found the answer within 10 tool calls, stop and return success=false with error='merge_point_not_found_within_tool_limit — needs manual review'."**
