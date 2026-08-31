@@ -1,0 +1,312 @@
+{
+ "rof:A": {
+  "groups": {
+   "single group": [
+    "RCPI1626",
+    "RCPI2173",
+    "RCPI2174"
+   ]
+  },
+  "split_q": [],
+  "separator": [
+   "n/a"
+  ]
+ },
+ "rof:B": {
+  "groups": {
+   "G1": [
+    "RCPI1919"
+   ],
+   "G2": [
+    "RCPI2245"
+   ],
+   "G3": [
+    "RCPI3989"
+   ]
+  },
+  "split_q": [
+   "collision_in_q1",
+   "q1_story_content"
+  ],
+  "separator": [
+   "q1_story_content",
+   "collision_in_q1"
+  ]
+ },
+ "rof:C": {
+  "groups": {
+   "G1": [
+    "RCPI1835"
+   ],
+   "G2": [
+    "RCPI2246"
+   ],
+   "G3": [
+    "RCPI2325"
+   ],
+   "G4": [
+    "RCPI3388"
+   ]
+  },
+  "split_q": [
+   "damon_in_q1",
+   "legacy_frame",
+   "talia_agency_to_merge"
+  ],
+  "separator": [
+   "talia_agency_to_merge",
+   "legacy_frame"
+  ]
+ },
+ "rof:D": {
+  "groups": {
+   "G1": [
+    "RCPI3215",
+    "RCPI3251",
+    "RCPI3298"
+   ],
+   "G2": [
+    "RCPI6061",
+    "RCPI7000"
+   ],
+   "G3": [
+    "JUN251355"
+   ],
+   "G4": [
+    "RCPI2064"
+   ],
+   "G5": [
+    "RCPI2157"
+   ],
+   "G6": [
+    "RCPI2458"
+   ],
+   "G7": [
+    "RCPI3283"
+   ],
+   "G8": [
+    "RCPI3411"
+   ],
+   "G9": [
+    "RCPI3676"
+   ],
+   "G10": [
+    "RCPI6091"
+   ],
+   "G11": [
+    "RCPI6176"
+   ]
+  },
+  "split_q": [
+   "beat1_pov",
+   "collision_in_q1",
+   "damon_in_q1",
+   "dual_thread_supernatural",
+   "legacy_frame",
+   "origin_opening",
+   "talia_agency_to_merge"
+  ],
+  "separator": null
+ },
+ "rof:E": {
+  "groups": {
+   "G1": [
+    "RCPI3313",
+    "RCPI5981"
+   ],
+   "G2": [
+    "RCPI3190"
+   ],
+   "G3": [
+    "RCPI3213"
+   ],
+   "G4": [
+    "RCPI3328"
+   ]
+  },
+  "split_q": [
+   "legacy_frame",
+   "origin_opening",
+   "talia_agency_to_merge"
+  ],
+  "separator": [
+   "beat1_pov",
+   "talia_agency_to_merge",
+   "origin_opening"
+  ]
+ },
+ "rof:F": {
+  "groups": {
+   "G1": [
+    "RCPI3294"
+   ],
+   "G2": [
+    "RCPI5956"
+   ],
+   "G3": [
+    "RCPI6088"
+   ],
+   "G4": [
+    "RCPI6370"
+   ],
+   "G5": [
+    "RCPI6390"
+   ],
+   "G6": [
+    "RCPI6975"
+   ]
+  },
+  "split_q": [
+   "beat1_pov",
+   "damon_in_q1",
+   "dual_thread_supernatural",
+   "legacy_frame",
+   "talia_agency_to_merge"
+  ],
+  "separator": [
+   "beat1_pov",
+   "dual_thread_supernatural",
+   "talia_agency_to_merge"
+  ]
+ },
+ "rof:G": {
+  "groups": {
+   "G1": [
+    "RCPI2470"
+   ],
+   "G2": [
+    "RCPI3256"
+   ]
+  },
+  "split_q": [
+   "damon_in_q1",
+   "origin_opening"
+  ],
+  "separator": [
+   "damon_in_q1"
+  ]
+ },
+ "fitp:T1": {
+  "groups": {
+   "G1": [
+    "RCPI3961",
+    "RCPI3962",
+    "RCPI3964",
+    "RCPI4080",
+    "RCPI4488"
+   ],
+   "G2": [
+    "RCPI3793"
+   ],
+   "G3": [
+    "RCPI4220"
+   ]
+  },
+  "split_q": [
+   "recognition_in_q1",
+   "revelation_outcome"
+  ],
+  "separator": [
+   "recognition_in_q1",
+   "revelation_outcome"
+  ]
+ },
+ "fitp:T2": {
+  "groups": {
+   "G1": [
+    "RCPI3963"
+   ],
+   "G2": [
+    "RCPI4013"
+   ],
+   "G3": [
+    "RCPI4093"
+   ]
+  },
+  "split_q": [
+   "beat1_pov",
+   "dual_thread_supernatural",
+   "recognition_in_q1",
+   "revelation_outcome"
+  ],
+  "separator": [
+   "beat1_pov",
+   "dual_thread_supernatural"
+  ]
+ },
+ "fitp:T3": {
+  "groups": {
+   "G1": [
+    "RCPI4907",
+    "RCPI5030"
+   ],
+   "G2": [
+    "RCPI4397"
+   ]
+  },
+  "split_q": [
+   "revelation_outcome"
+  ],
+  "separator": [
+   "revelation_outcome"
+  ]
+ },
+ "fitp:T4": {
+  "groups": {
+   "G1": [
+    "RCPI3249"
+   ],
+   "G2": [
+    "RCPI3362"
+   ],
+   "G3": [
+    "RCPI3798"
+   ],
+   "G4": [
+    "RCPI4272"
+   ]
+  },
+  "split_q": [
+   "beat1_pov",
+   "dual_thread_supernatural",
+   "recognition_in_q1",
+   "revelation_outcome",
+   "supernatural_acts_on_talia",
+   "sylvie_position",
+   "transformation_in_q1"
+  ],
+  "separator": [
+   "supernatural_acts_on_talia",
+   "revelation_outcome"
+  ]
+ },
+ "fitp:T5": {
+  "groups": {
+   "G1": [
+    "RCPI3713"
+   ],
+   "G2": [
+    "RCPI5438"
+   ],
+   "G3": [
+    "RCPI5510"
+   ],
+   "G4": [
+    "RCPI5761"
+   ]
+  },
+  "split_q": [
+   "beat1_pov",
+   "dual_thread_supernatural",
+   "recognition_in_q1",
+   "revelation_outcome",
+   "sylvie_position",
+   "transformation_in_q1"
+  ],
+  "separator": [
+   "beat1_pov",
+   "dual_thread_supernatural",
+   "revelation_outcome"
+  ]
+ }
+}

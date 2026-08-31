@@ -1,0 +1,182 @@
+{
+ "rof:A": {
+  "decision": "restate fields only"
+ },
+ "rof:B": {
+  "decision": "restate fields only"
+ },
+ "rof:G": {
+  "decision": "restate fields only"
+ },
+ "fitp:T1": {
+  "decision": "restate fields only"
+ },
+ "fitp:T3": {
+  "decision": "restate fields only"
+ },
+ "rof:C": {
+  "groups": {
+   "C-1 violence lands first": [
+    "RCPI2246",
+    "RCPI2325"
+   ],
+   "C-2 a fate is declared to her": [
+    "RCPI1835"
+   ],
+   "C-3 private self-diminishment before an event": [
+    "RCPI3388"
+   ]
+  },
+  "defining_question": "legacy_frame",
+  "separable_alone": false,
+  "testable": false,
+  "smallest_separator": [
+   "talia_agency_to_merge",
+   "legacy_frame"
+  ],
+  "definitional": true,
+  "decision": "UNTESTABLE - too many single-script groups; separation proves nothing"
+ },
+ "rof:D": {
+  "groups": {
+   "D-1 deathbed handoff": [
+    "RCPI2064",
+    "RCPI2157",
+    "RCPI2458",
+    "RCPI3215",
+    "RCPI3251",
+    "RCPI3283",
+    "RCPI3298",
+    "JUN251355"
+   ],
+   "D-2 birth prophecy declared": [
+    "RCPI6061",
+    "RCPI6091",
+    "RCPI7000",
+    "RCPI3411"
+   ],
+   "D-3 ordinary present-day humiliation": [
+    "RCPI3676",
+    "RCPI6176"
+   ]
+  },
+  "defining_question": "origin_opening",
+  "separable_alone": true,
+  "testable": true,
+  "smallest_separator": [
+   "origin_opening"
+  ],
+  "definitional": true,
+  "decision": "WRITE - separable on its defining question"
+ },
+ "rof:E": {
+  "groups": {
+   "E-1 the bond is severed by decree": [
+    "RCPI3190",
+    "RCPI3328"
+   ],
+   "E-2 named and beaten as The Orphan": [
+    "RCPI3213",
+    "RCPI3313"
+   ],
+   "E-3 publicly accused of a crime": [
+    "RCPI5981"
+   ]
+  },
+  "defining_question": "origin_opening",
+  "separable_alone": false,
+  "testable": true,
+  "smallest_separator": null,
+  "definitional": false,
+  "decision": "HOLD - separable only by coincidence; needs a new question"
+ },
+ "rof:F": {
+  "groups": {
+   "F-1 Damon's compulsion opens": [
+    "RCPI5956",
+    "RCPI6370"
+   ],
+   "F-2 a public mechanism names her": [
+    "RCPI6088",
+    "RCPI6975",
+    "RCPI6390"
+   ],
+   "F-3 her own body exposes her": [
+    "RCPI3294"
+   ]
+  },
+  "defining_question": "beat1_pov",
+  "separable_alone": false,
+  "testable": true,
+  "smallest_separator": [
+   "beat1_pov",
+   "talia_agency_to_merge"
+  ],
+  "definitional": true,
+  "decision": "WRITE - separable, defining question included"
+ },
+ "fitp:T2": {
+  "groups": {
+   "T2-1 taunted on the way to the sacred place": [
+    "RCPI3963"
+   ],
+   "T2-2 the relic is established first": [
+    "RCPI4013"
+   ],
+   "T2-3 ordinary humiliation at school": [
+    "RCPI4093"
+   ]
+  },
+  "defining_question": "beat1_pov",
+  "separable_alone": false,
+  "testable": false,
+  "smallest_separator": [
+   "beat1_pov",
+   "dual_thread_supernatural"
+  ],
+  "definitional": true,
+  "decision": "UNTESTABLE - too many single-script groups; separation proves nothing"
+ },
+ "fitp:T4": {
+  "groups": {
+   "T4-1 warmth with the pups": [
+    "RCPI3249",
+    "RCPI3362"
+   ],
+   "T4-2 the Seer's deadline declared": [
+    "RCPI3798"
+   ],
+   "T4-3 named and beaten as The Orphan": [
+    "RCPI4272"
+   ]
+  },
+  "defining_question": "beat1_pov",
+  "separable_alone": false,
+  "testable": false,
+  "smallest_separator": [
+   "revelation_outcome"
+  ],
+  "definitional": false,
+  "decision": "UNTESTABLE - too many single-script groups; separation proves nothing"
+ },
+ "fitp:T5": {
+  "groups": {
+   "T5-1 the selection gathers, she is excluded": [
+    "RCPI3713",
+    "RCPI5761"
+   ],
+   "T5-2 a mythic judging institution is established": [
+    "RCPI5438",
+    "RCPI5510"
+   ]
+  },
+  "defining_question": "beat1_pov",
+  "separable_alone": true,
+  "testable": true,
+  "smallest_separator": [
+   "beat1_pov"
+  ],
+  "definitional": true,
+  "decision": "WRITE - separable on its defining question"
+ }
+}

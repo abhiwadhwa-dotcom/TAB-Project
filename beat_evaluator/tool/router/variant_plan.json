@@ -1,0 +1,170 @@
+{
+ "rof:A": {
+  "axis": "origin_opening",
+  "groups": {
+   "myth_birth_legend": [
+    "RCPI1626",
+    "RCPI2173"
+   ],
+   "unknown": [
+    "RCPI2174"
+   ]
+  }
+ },
+ "rof:B": {
+  "axis": "talia_agency_to_merge",
+  "groups": {
+   "unknown": [
+    "RCPI1919"
+   ],
+   "already_collided": [
+    "RCPI2245",
+    "RCPI3989"
+   ]
+  }
+ },
+ "rof:C": {
+  "axis": "talia_agency_to_merge",
+  "groups": {
+   "sent": [
+    "RCPI1835"
+   ],
+   "not_applicable": [
+    "RCPI2246"
+   ],
+   "already_collided": [
+    "RCPI2325",
+    "RCPI3388"
+   ]
+  }
+ },
+ "rof:D": {
+  "axis": "dual_thread_supernatural",
+  "groups": {
+   "no": [
+    "JUN251355",
+    "RCPI2064",
+    "RCPI2157",
+    "RCPI2458",
+    "RCPI3215",
+    "RCPI3251",
+    "RCPI3283",
+    "RCPI3298",
+    "RCPI3411",
+    "RCPI6091",
+    "RCPI6176"
+   ],
+   "yes": [
+    "RCPI3676",
+    "RCPI6061",
+    "RCPI7000"
+   ]
+  }
+ },
+ "rof:E": {
+  "axis": "origin_opening",
+  "groups": {
+   "none": [
+    "RCPI3190",
+    "RCPI3213",
+    "RCPI3313",
+    "RCPI5981"
+   ],
+   "myth_birth_legend": [
+    "RCPI3328"
+   ]
+  }
+ },
+ "rof:F": {
+  "axis": "talia_agency_to_merge",
+  "groups": {
+   "sent": [
+    "RCPI3294",
+    "RCPI5956",
+    "RCPI6390"
+   ],
+   "not_applicable": [
+    "RCPI6088",
+    "RCPI6370",
+    "RCPI6975"
+   ]
+  }
+ },
+ "rof:G": {
+  "axis": "origin_opening",
+  "groups": {
+   "deathbed_handoff": [
+    "RCPI2470"
+   ],
+   "none": [
+    "RCPI3256"
+   ]
+  }
+ },
+ "fitp:T1": {
+  "axis": "recognition_in_q1",
+  "groups": {
+   "yes_both_sides": [
+    "RCPI3793",
+    "RCPI4220"
+   ],
+   "damon_only": [
+    "RCPI3961",
+    "RCPI3962",
+    "RCPI3964",
+    "RCPI4080",
+    "RCPI4488"
+   ]
+  }
+ },
+ "fitp:T2": {
+  "axis": "beat1_pov",
+  "groups": {
+   "talia": [
+    "RCPI3963",
+    "RCPI4093"
+   ],
+   "narrator_or_world": [
+    "RCPI4013"
+   ]
+  }
+ },
+ "fitp:T3": {
+  "axis": "revelation_outcome",
+  "groups": {
+   "suppressed_privately": [
+    "RCPI4397"
+   ],
+   "publicly_corrupted": [
+    "RCPI4907",
+    "RCPI5030"
+   ]
+  }
+ },
+ "fitp:T4": {
+  "axis": "recognition_in_q1",
+  "groups": {
+   "damon_only": [
+    "RCPI3249",
+    "RCPI3362"
+   ],
+   "no": [
+    "RCPI3798",
+    "RCPI4272"
+   ]
+  }
+ },
+ "fitp:T5": {
+  "axis": "beat1_pov",
+  "groups": {
+   "talia": [
+    "RCPI3713",
+    "RCPI5761"
+   ],
+   "narrator_or_world": [
+    "RCPI5438",
+    "RCPI5510"
+   ]
+  }
+ }
+}
