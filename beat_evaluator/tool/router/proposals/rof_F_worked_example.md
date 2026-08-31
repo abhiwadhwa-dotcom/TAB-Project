@@ -175,3 +175,61 @@ RCPI5956 alone — one script in six. Under this structure it is **Tier 2 for F-
 Tier 1 is currently **empty and must be written** from what all six members share. An empty Tier 1
 is a fact to report, not a gap to fill by promoting a Tier 2 entry — promoting one is exactly how
 Template D's cell became a universal rule.
+
+
+---
+
+# TWO RULE CHANGES (2026-08-30, Abhi's direction)
+
+## Change 1 — a one-script variant is STATED when it matches, not hedged
+
+**Replaces the earlier PROVISIONAL treatment.** If a writer's arc matches a variant that rests on
+one script, the tool **says so plainly and names that script**. It does not attach a doubt label.
+
+**Why this does not break the distinct-concept rule.** CLAUDE.md holds that N=1 is provisional and
+that this "binds ... any tool reasoning". That rule governs **generalisations about what wins**. It
+does not govern **statements of what exists**. Two different sentences:
+
+- *"Your arc is built the way RCPI3294 is built — here is what that script does at each stage."*
+  A factual match. Stated plainly. No hedge.
+- *"Arcs built this way win."*  A claim about outcome from one data point. Still forbidden.
+
+So the tool states the match and shows the script; it never converts one script into a promise about
+performance. **A hedge on a match statement helps nobody** — it adds doubt without adding help, and
+a writer cannot act on "possibly".
+
+**One consequence to accept deliberately:** the single-script variant is no longer visually marked
+as thin. The script count travels with it instead — naming the one script IS the disclosure, and it
+is more useful than the word PROVISIONAL because the writer can go read it.
+
+## Change 2 — a variant is only written if the tool can actually identify it
+
+**This is a test, not an intention.** `variant_check.py` runs before any variant is written.
+
+**Test 1 — separability.** Do the variants' member scripts have distinguishable answers? If two
+variants share an answer signature, the tool can never tell them apart and the split does not happen.
+
+**Test 2 — the separation must be DEFINITIONAL, not incidental.** With a handful of scripts and eight
+questions, many groupings separate by coincidence. A coincidental separator will not hold on the next
+script the router sees. So each variant must name the question that *defines* it, and that question
+must be among the separators.
+
+**Measured on this shape, and it changes the answer:**
+
+| variant | separable | definitional | may be written |
+|---|---|---|---|
+| **F-1** Damon's compulsion opens | yes | **yes** — `beat1_pov` asks exactly this | **YES** |
+| **F-2** a public mechanism names her | yes | **no** | **NOT YET** |
+| **F-3** her own body exposes her | yes | **no** | **NOT YET** |
+
+F-2 and F-3 are separated only by agency, legacy frame and Damon's presence — questions that happen
+to differ across these six scripts and say nothing about *a public mechanism naming her* versus *her
+body exposing her*. The tool would be matching on a coincidence.
+
+**So the resolution for F is:** write F-1 now. Before writing F-2 and F-3, add one question — *is
+Talia singled out by a public or institutional mechanism, or exposed by her own body or
+circumstance?* — and validate it on their scripts. Until then they stay inside the parent shape.
+
+**The general rule: a variant the router cannot identify is a variant the tool can never apply.**
+Writing one anyway produces advice that is real on the page and unreachable at run time — which is
+worse than not splitting, because it looks like coverage.
