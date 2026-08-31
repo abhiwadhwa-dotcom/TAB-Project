@@ -1,0 +1,152 @@
+{
+ "B_low_coverage": [
+  [
+   "rof",
+   "C",
+   "Entry",
+   "cites 1 of 4 scripts: ['RCPI2246']"
+  ],
+  [
+   "rof",
+   "C",
+   "Progression",
+   "cites 1 of 4 scripts: ['RCPI2246']"
+  ],
+  [
+   "rof",
+   "D",
+   "WHY THIS ENABLES MIDPOINT",
+   "cites 1 of 14 scripts: ['RCPI3251']"
+  ],
+  [
+   "rof",
+   "D",
+   "Entry",
+   "cites 1 of 14 scripts: ['RCPI2064']"
+  ],
+  [
+   "rof",
+   "E",
+   "Entry",
+   "cites 1 of 5 scripts: ['RCPI3213']"
+  ],
+  [
+   "rof",
+   "E",
+   "STAGE TRANSITION SIGNAL",
+   "cites 2 of 5 scripts: ['RCPI3213', 'RCPI5981']"
+  ],
+  [
+   "rof",
+   "E",
+   "LISTENER ARC",
+   "cites 2 of 5 scripts: ['RCPI3213', 'RCPI5981']"
+  ],
+  [
+   "rof",
+   "E",
+   "Progression",
+   "cites 2 of 5 scripts: ['RCPI3313', 'RCPI5981']"
+  ],
+  [
+   "rof",
+   "E",
+   "Midpoint Stage Wrong Move 2",
+   "cites 2 of 5 scripts: ['RCPI3313', 'RCPI5981']"
+  ],
+  [
+   "rof",
+   "F",
+   "Progression",
+   "cites 2 of 6 scripts: ['RCPI5956', 'RCPI6088']"
+  ],
+  [
+   "rof",
+   "F",
+   "WHAT BREAKS THIS TEMPLATE",
+   "cites 1 of 6 scripts: ['RCPI5956']"
+  ],
+  [
+   "fitp",
+   "T1",
+   "ILLUSTRATIVE PATHS",
+   "cites 3 of 7 scripts: ['RCPI3793', 'RCPI3961', 'RCPI4488']"
+  ],
+  [
+   "fitp",
+   "T1",
+   "Progression",
+   "cites 1 of 7 scripts: ['RCPI4488']"
+  ],
+  [
+   "fitp",
+   "T1",
+   "ILLUSTRATIVE PATHS",
+   "cites 3 of 7 scripts: ['RCPI3793', 'RCPI3961', 'RCPI4488']"
+  ],
+  [
+   "fitp",
+   "T2",
+   "LISTENER entry state at Q1 beat 1",
+   "cites 1 of 3 scripts: ['RCPI3963']"
+  ],
+  [
+   "fitp",
+   "T3",
+   "LISTENER entry state at Q1 beat 1",
+   "cites 1 of 3 scripts: ['RCPI5030']"
+  ],
+  [
+   "fitp",
+   "T3",
+   "CHARACTER entry state at Q1 beat 1",
+   "cites 1 of 3 scripts: ['RCPI4907']"
+  ],
+  [
+   "fitp",
+   "T5",
+   "LISTENER entry state at Q1 beat 1",
+   "cites 1 of 4 scripts: ['RCPI3713']"
+  ]
+ ],
+ "D_foreign_script": [
+  [
+   "rof",
+   "D",
+   "PS patterns present",
+   "cites ['RCPI1835', 'RCPI3294'] which are not in this shape's roster"
+  ],
+  [
+   "rof",
+   "D",
+   "Entry",
+   "cites ['RCPI3256'] which are not in this shape's roster"
+  ],
+  [
+   "rof",
+   "E",
+   "PS patterns present",
+   "cites ['RCPI3294'] which are not in this shape's roster"
+  ],
+  [
+   "fitp",
+   "T2",
+   "ILLUSTRATIVE PATHS",
+   "cites ['RCPI5510'] which are not in this shape's roster"
+  ],
+  [
+   "fitp",
+   "T3",
+   "CHARACTER entry state at Q1 beat 1",
+   "cites ['RCPI3249', 'RCPI5761'] which are not in this shape's roster"
+  ]
+ ],
+ "A_label_vs_citation": [
+  [
+   "fitp",
+   "T3",
+   "CHARACTER entry state at Q1 beat 1",
+   "field says beat 1, text cites beat(s) [5]"
+  ]
+ ]
+}
