@@ -36,7 +36,12 @@ def ask(system, user, max_tokens=900, model=None, retries=3):
                 extra_body={"metadata": {"user_email": E["MADEYE_USER_EMAIL"]}})
             _spend["in"] += r.usage.prompt_tokens
             _spend["out"] += r.usage.completion_tokens
-            return r.choices[0].message.content, r.usage
+            txt = r.choices[0].message.content
+            if not txt:
+                # Empty completion: seen on 2 of 58 scripts in the first full run. It is a
+                # transient endpoint result, not a refusal - retrying returns normal output.
+                raise RuntimeError(f"empty completion (finish_reason={r.choices[0].finish_reason})")
+            return txt, r.usage
         except Exception as e:
             last = e
             time.sleep(2 * (a + 1))

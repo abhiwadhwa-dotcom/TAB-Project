@@ -1,0 +1,813 @@
+[
+ {
+  "shape": "A",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "present": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "A",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "talia",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "talia": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "A",
+  "question": "collision_in_q1",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "no": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "A",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 3,
+  "spread": {
+   "no": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "A",
+  "question": "talia_agency_to_merge",
+  "claim": "sent",
+  "scripts_say": "not_applicable",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 0,
+  "n_scripts": 3,
+  "spread": {
+   "not_applicable": 2
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "A",
+  "question": "legacy_frame",
+  "claim": "pre_answered_promise",
+  "scripts_say": "pre_answered_promise",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 3,
+  "spread": {
+   "pre_answered_promise": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "A",
+  "question": "damon_in_q1",
+  "claim": "reported_only",
+  "scripts_say": "reported_only",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 3,
+  "spread": {
+   "reported_only": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "A",
+  "question": "origin_opening",
+  "claim": "myth_birth_legend",
+  "scripts_say": "myth_birth_legend",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 3,
+  "spread": {
+   "myth_birth_legend": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "B",
+  "question": "q1_story_content",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 2,
+  "n_scripts": 3,
+  "spread": {
+   "none": 2,
+   "present": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "B",
+  "question": "beat1_pov",
+  "claim": "any",
+  "scripts_say": "talia",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "talia": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "B",
+  "question": "collision_in_q1",
+  "claim": "no",
+  "scripts_say": "yes_onscreen",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 1,
+  "n_scripts": 3,
+  "spread": {
+   "yes_onscreen": 2,
+   "no": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "B",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "no": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "B",
+  "question": "talia_agency_to_merge",
+  "claim": "not_applicable",
+  "scripts_say": "already_collided",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 0,
+  "n_scripts": 3,
+  "spread": {
+   "already_collided": 2
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "B",
+  "question": "legacy_frame",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "none": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "B",
+  "question": "damon_in_q1",
+  "claim": "absent",
+  "scripts_say": "reported_only",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 0,
+  "n_scripts": 3,
+  "spread": {
+   "reported_only": 3
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "B",
+  "question": "origin_opening",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "none": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "C",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "present": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "C",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "talia",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "talia": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "C",
+  "question": "collision_in_q1",
+  "claim": "yes_onscreen",
+  "scripts_say": "yes_onscreen",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "yes_onscreen": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "C",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "no": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "C",
+  "question": "talia_agency_to_merge",
+  "claim": "already_collided",
+  "scripts_say": "already_collided",
+  "agree": 2,
+  "of": 4,
+  "claim_support": 2,
+  "n_scripts": 4,
+  "spread": {
+   "already_collided": 2,
+   "sent": 1,
+   "not_applicable": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "C",
+  "question": "legacy_frame",
+  "claim": "none",
+  "scripts_say": "pre_answered_promise",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 0,
+  "n_scripts": 4,
+  "spread": {
+   "pre_answered_promise": 3,
+   "stolen_birthright_debt": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "C",
+  "question": "damon_in_q1",
+  "claim": "pov_present",
+  "scripts_say": "pov_present",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 3,
+  "n_scripts": 4,
+  "spread": {
+   "pov_present": 3,
+   "reported_only": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "C",
+  "question": "origin_opening",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "none": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "D",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 14,
+  "of": 14,
+  "claim_support": 14,
+  "n_scripts": 14,
+  "spread": {
+   "present": 14
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "D",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "talia",
+  "agree": 8,
+  "of": 10,
+  "claim_support": 8,
+  "n_scripts": 14,
+  "spread": {
+   "talia": 8,
+   "narrator_or_retrospective": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "D",
+  "question": "collision_in_q1",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 8,
+  "of": 14,
+  "claim_support": 8,
+  "n_scripts": 14,
+  "spread": {
+   "no": 8,
+   "yes_onscreen": 6
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "D",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 11,
+  "of": 14,
+  "claim_support": 11,
+  "n_scripts": 14,
+  "spread": {
+   "no": 11,
+   "yes": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "D",
+  "question": "talia_agency_to_merge",
+  "claim": "sent",
+  "scripts_say": "sent",
+  "agree": 12,
+  "of": 14,
+  "claim_support": 12,
+  "n_scripts": 14,
+  "spread": {
+   "sent": 12,
+   "not_applicable": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "D",
+  "question": "legacy_frame",
+  "claim": "stolen_birthright_debt",
+  "scripts_say": "stolen_birthright_debt",
+  "agree": 12,
+  "of": 14,
+  "claim_support": 12,
+  "n_scripts": 14,
+  "spread": {
+   "stolen_birthright_debt": 12,
+   "pre_answered_promise": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "D",
+  "question": "damon_in_q1",
+  "claim": "absent",
+  "scripts_say": "pov_present",
+  "agree": 9,
+  "of": 14,
+  "claim_support": 2,
+  "n_scripts": 14,
+  "spread": {
+   "pov_present": 9,
+   "reported_only": 3,
+   "absent": 2
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "D",
+  "question": "origin_opening",
+  "claim": "any",
+  "scripts_say": "deathbed_handoff",
+  "agree": 8,
+  "of": 14,
+  "claim_support": 14,
+  "n_scripts": 14,
+  "spread": {
+   "deathbed_handoff": 8,
+   "myth_birth_legend": 4,
+   "none": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "E",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 5,
+  "of": 5,
+  "claim_support": 5,
+  "n_scripts": 5,
+  "spread": {
+   "present": 5
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "E",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "talia",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 5,
+  "spread": {
+   "talia": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "E",
+  "question": "collision_in_q1",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 5,
+  "of": 5,
+  "claim_support": 5,
+  "n_scripts": 5,
+  "spread": {
+   "no": 5
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "E",
+  "question": "dual_thread_supernatural",
+  "claim": "yes",
+  "scripts_say": "yes",
+  "agree": 5,
+  "of": 5,
+  "claim_support": 5,
+  "n_scripts": 5,
+  "spread": {
+   "yes": 5
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "E",
+  "question": "talia_agency_to_merge",
+  "claim": "not_applicable",
+  "scripts_say": "not_applicable",
+  "agree": 4,
+  "of": 5,
+  "claim_support": 4,
+  "n_scripts": 5,
+  "spread": {
+   "not_applicable": 4,
+   "sent": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "E",
+  "question": "legacy_frame",
+  "claim": "none",
+  "scripts_say": "pre_answered_promise",
+  "agree": 3,
+  "of": 5,
+  "claim_support": 0,
+  "n_scripts": 5,
+  "spread": {
+   "pre_answered_promise": 3,
+   "stolen_birthright_debt": 2
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "E",
+  "question": "damon_in_q1",
+  "claim": "pov_present",
+  "scripts_say": "pov_present",
+  "agree": 5,
+  "of": 5,
+  "claim_support": 5,
+  "n_scripts": 5,
+  "spread": {
+   "pov_present": 5
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "E",
+  "question": "origin_opening",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 4,
+  "of": 5,
+  "claim_support": 4,
+  "n_scripts": 5,
+  "spread": {
+   "none": 4,
+   "myth_birth_legend": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "F",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 6,
+  "of": 6,
+  "claim_support": 6,
+  "n_scripts": 6,
+  "spread": {
+   "present": 6
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "F",
+  "question": "beat1_pov",
+  "claim": "damon",
+  "scripts_say": "talia",
+  "agree": 3,
+  "of": 6,
+  "claim_support": 2,
+  "n_scripts": 6,
+  "spread": {
+   "talia": 3,
+   "damon": 2,
+   "narrator_or_retrospective": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "F",
+  "question": "collision_in_q1",
+  "claim": "any",
+  "scripts_say": "yes_onscreen",
+  "agree": 6,
+  "of": 6,
+  "claim_support": 6,
+  "n_scripts": 6,
+  "spread": {
+   "yes_onscreen": 6
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "F",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 5,
+  "of": 6,
+  "claim_support": 5,
+  "n_scripts": 6,
+  "spread": {
+   "no": 5,
+   "yes": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "F",
+  "question": "talia_agency_to_merge",
+  "claim": "not_applicable",
+  "scripts_say": "sent",
+  "agree": 3,
+  "of": 6,
+  "claim_support": 3,
+  "n_scripts": 6,
+  "spread": {
+   "sent": 3,
+   "not_applicable": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "F",
+  "question": "legacy_frame",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 3,
+  "of": 6,
+  "claim_support": 3,
+  "n_scripts": 6,
+  "spread": {
+   "none": 3,
+   "pre_answered_promise": 2,
+   "stolen_birthright_debt": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "F",
+  "question": "damon_in_q1",
+  "claim": "pov_present",
+  "scripts_say": "pov_present",
+  "agree": 5,
+  "of": 6,
+  "claim_support": 5,
+  "n_scripts": 6,
+  "spread": {
+   "pov_present": 5,
+   "reported_only": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "F",
+  "question": "origin_opening",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 6,
+  "of": 6,
+  "claim_support": 6,
+  "n_scripts": 6,
+  "spread": {
+   "none": 6
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "present": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "talia",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "talia": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "collision_in_q1",
+  "claim": "any",
+  "scripts_say": "no",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "no": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "no": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "talia_agency_to_merge",
+  "claim": "chose",
+  "scripts_say": "chose",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "chose": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "legacy_frame",
+  "claim": "stolen_birthright_debt",
+  "scripts_say": "stolen_birthright_debt",
+  "agree": 2,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "stolen_birthright_debt": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "damon_in_q1",
+  "claim": "any",
+  "scripts_say": "reported_only",
+  "agree": 1,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "reported_only": 1,
+   "absent": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "G",
+  "question": "origin_opening",
+  "claim": "any",
+  "scripts_say": "deathbed_handoff",
+  "agree": 1,
+  "of": 2,
+  "claim_support": 2,
+  "n_scripts": 2,
+  "spread": {
+   "deathbed_handoff": 1,
+   "none": 1
+  },
+  "disagrees": false
+ }
+]

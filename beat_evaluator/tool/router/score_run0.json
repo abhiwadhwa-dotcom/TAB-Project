@@ -3048,11 +3048,63 @@
   "base": "fitp",
   "truth": "T5",
   "got": null,
-  "verdict": "ERROR",
-  "error": "AttributeError: 'NoneType' object has no attribute 'splitlines'",
+  "verdict": "novel",
+  "candidates": null,
+  "survivors": 0,
+  "answers": {
+   "q1_story_content": "present",
+   "beat1_pov": "talia",
+   "dual_thread_supernatural": "no",
+   "recognition_in_q1": "damon_only",
+   "supernatural_acts_on_talia": "yes",
+   "revelation_outcome": "publicly_corrupted",
+   "sylvie_position": "mid_q1",
+   "transformation_in_q1": "yes"
+  },
+  "evidence": {
+   "q1_story_content": {
+    "beat": 0,
+    "why": "multiple dramatised scenes with events and dialogue"
+   },
+   "beat1_pov": {
+    "beat": 1,
+    "why": "CHARACTER FEELS line names Talia's shame and wish"
+   },
+   "dual_thread_supernatural": {
+    "beat": 0,
+    "why": "only Talia's storyline dramatised, no cross-cut Damon thread"
+   },
+   "recognition_in_q1": {
+    "beat": 23,
+    "why": "Damon reacts to scent, Talia unaware of reason"
+   },
+   "supernatural_acts_on_talia": {
+    "beat": 23,
+    "why": "Talia's scent on glove reveals her to Damon"
+   },
+   "revelation_outcome": {
+    "beat": 23,
+    "why": "scent correct but credit stolen by Marcy publicly"
+   },
+   "sylvie_position": {
+    "beat": 12,
+    "why": "Sylvie first speaks partway through, beat 12 of 25"
+   },
+   "transformation_in_q1": {
+    "beat": 12,
+    "why": "warmth blooms, air shimmers with power"
+   }
+  },
   "concepts": 4,
   "n": 4,
-  "survivors": 0
+  "top": null,
+  "eliminated": {
+   "T1": "beat1_pov=talia but this shape requires damon",
+   "T2": "recognition_in_q1=damon_only but this shape requires no",
+   "T3": "recognition_in_q1=damon_only but this shape requires yes_both_sides",
+   "T4": "dual_thread_supernatural=no but this shape requires yes",
+   "T5": "recognition_in_q1=damon_only but this shape requires no"
+  }
  },
  {
   "code": "RCPI5956",
@@ -3586,11 +3638,65 @@
   "base": "rof",
   "truth": "F",
   "got": null,
-  "verdict": "ERROR",
-  "error": "AttributeError: 'NoneType' object has no attribute 'splitlines'",
+  "verdict": "novel",
+  "candidates": null,
+  "survivors": 0,
+  "answers": {
+   "q1_story_content": "present",
+   "beat1_pov": "talia",
+   "collision_in_q1": "yes_onscreen",
+   "dual_thread_supernatural": "yes",
+   "talia_agency_to_merge": "not_applicable",
+   "legacy_frame": "stolen_birthright_debt",
+   "damon_in_q1": "pov_present",
+   "origin_opening": "none"
+  },
+  "evidence": {
+   "q1_story_content": {
+    "beat": 0,
+    "why": "scenes with events dramatised throughout"
+   },
+   "beat1_pov": {
+    "beat": 1,
+    "why": "feels disbelieving terror, certainty of death"
+   },
+   "collision_in_q1": {
+    "beat": 9,
+    "why": "both present at Trials crowd and stage"
+   },
+   "dual_thread_supernatural": {
+    "beat": 16,
+    "why": "scent bond links separate Talia and Damon threads"
+   },
+   "talia_agency_to_merge": {
+    "beat": 15,
+    "why": "last Talia beat shows her static in attic"
+   },
+   "legacy_frame": {
+    "beat": 13,
+    "why": "her scent and mate claim stolen by Marcy"
+   },
+   "damon_in_q1": {
+    "beat": 13,
+    "why": "his primal certainty and relief shown directly"
+   },
+   "origin_opening": {
+    "beat": 1,
+    "why": "opens at name-reading assembly, not birth or deathbed"
+   }
+  },
   "concepts": 4,
   "n": 6,
-  "survivors": 0
+  "top": null,
+  "eliminated": {
+   "A": "collision_in_q1=yes_onscreen but this shape requires no",
+   "B": "q1_story_content=present but this shape requires none",
+   "C": "dual_thread_supernatural=yes but this shape requires no",
+   "D": "collision_in_q1=yes_onscreen but this shape requires no",
+   "E": "collision_in_q1=yes_onscreen but this shape requires no",
+   "F": "beat1_pov=talia but this shape requires damon",
+   "G": "dual_thread_supernatural=yes but this shape requires no"
+  }
  },
  {
   "code": "RCPI7000",

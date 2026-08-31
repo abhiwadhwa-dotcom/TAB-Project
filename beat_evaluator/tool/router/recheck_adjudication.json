@@ -1,0 +1,65 @@
+{
+ "generated": "2026-08-30",
+ "method": "Every claim a shape's written description makes on a routing question was compared with what its own member scripts contain, read blind from their beat tables. Each disagreement was then adjudicated against the source text.",
+ "headline": "The 15 disagreements are NOT one problem. 8 are the description being wrong about its own scripts. 7 are the routing question being too loose and catching something the corpus never meant. They need opposite fixes and must never be merged.",
+ "bucket_1_description_is_wrong": [
+  {
+   "shape": "FITP T3",
+   "claim": "beat 1 is Talia",
+   "reality": "all 3 scripts open on Damon staging rigged Luna trials",
+   "support": "0/3",
+   "verified": "read beat 1 of all three: 'Alpha Damon has spent years staging fake Luna trials'; CHARACTER FEELS names Damon in all three",
+   "consequence": "all 3 T3 scripts routed to T1 - the entire shape was unreachable"
+  },
+  {
+   "shape": "ROF F",
+   "claim": "beat 1 is Damon; Damon is the Q1 protagonist",
+   "reality": "only 2 of 6 open on Damon. RCPI6088 and RCPI6975 open on the herald calling Talia to the Luna Trials; RCPI6390 opens on world-building with no POV character; RCPI3294 opens on Talia in heat",
+   "support": "2/6",
+   "verified": "read beat 1 of all six",
+   "consequence": "F as described covers 2 of its 6 scripts. Either 4 are misfiled or F is a loose bucket like D."
+  },
+  {
+   "shape": "ROF D",
+   "claim": "Damon absent from the spine; one variant only (RCPI6091) runs a covert Damon track",
+   "reality": "12 of 14 show Damon, 8 with his interiority, each cited to a beat",
+   "support": "2/14",
+   "verified": "classifier cited specific beats - RCPI3251 beat 12 'his wolf unease shown internally', RCPI7000 beat 20 'his visions, pain and confusion shown directly'",
+   "consequence": "the claim names one exception where there are twelve"
+  },
+  {
+   "shape": "ROF B",
+   "claim": "no Q1 story content; no collision; Damon absent",
+   "reality": "RCPI2245 and RCPI3989 dramatise Talia walking in on Damon on screen",
+   "support": "1/3",
+   "verified": "classifier cited beat 9 and beat 11",
+   "consequence": "B's membership is mixed - only RCPI1919 is genuinely PS-only"
+  }
+ ],
+ "bucket_2_my_question_is_too_loose": [
+  {
+   "question": "legacy_frame",
+   "shapes": "ROF C, ROF E",
+   "problem": "It catches the mate-bond firing. Scripts answered pre_answered_promise citing 'wolf declares her fated mate, unknown to her' - that is the bond recognising her, not a destiny or inheritance owed to her. The corpus means A's already-answered prayer and D's stolen birthright.",
+   "fix": "exclude the mate-bond recognition itself; the frame must concern an inheritance, prophecy or destiny that predates and is independent of the bond"
+  },
+  {
+   "question": "revelation_outcome",
+   "shapes": "FITP T1",
+   "problem": "Six of seven answered suppressed_privately citing Marcy striking Talia after Damon noticed her. Being noticed is not a supernatural revelation about her.",
+   "fix": "require the revelation to be supernatural and about Talia's own nature, not a character noticing her"
+  },
+  {
+   "question": "recognition_in_q1",
+   "shapes": "FITP T2, T5",
+   "problem": "answers damon_only wherever Damon catches her scent at any point; the question was meant to identify recognition landing from both sides",
+   "fix": "tighten damon_only to a sustained compulsion track, not a single scent beat"
+  }
+ ],
+ "not_yet_adjudicated": [
+  "FITP T2 dual_thread_supernatural",
+  "FITP T3 recognition_in_q1 and revelation_outcome",
+  "ROF A talia_agency_to_merge (only 2 of 3 scripts answered)"
+ ],
+ "rule": "No corpus file was edited by this pass. It produces evidence, not changes."
+}

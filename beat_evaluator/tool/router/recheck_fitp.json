@@ -1,0 +1,582 @@
+[
+ {
+  "shape": "T1",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 7,
+  "of": 7,
+  "claim_support": 7,
+  "n_scripts": 7,
+  "spread": {
+   "present": 7
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T1",
+  "question": "beat1_pov",
+  "claim": "damon",
+  "scripts_say": "damon",
+  "agree": 7,
+  "of": 7,
+  "claim_support": 7,
+  "n_scripts": 7,
+  "spread": {
+   "damon": 7
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T1",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 7,
+  "of": 7,
+  "claim_support": 7,
+  "n_scripts": 7,
+  "spread": {
+   "no": 7
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T1",
+  "question": "recognition_in_q1",
+  "claim": "damon_only",
+  "scripts_say": "damon_only",
+  "agree": 5,
+  "of": 7,
+  "claim_support": 5,
+  "n_scripts": 7,
+  "spread": {
+   "damon_only": 5,
+   "yes_both_sides": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T1",
+  "question": "supernatural_acts_on_talia",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 7,
+  "of": 7,
+  "claim_support": 7,
+  "n_scripts": 7,
+  "spread": {
+   "no": 7
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T1",
+  "question": "revelation_outcome",
+  "claim": "none",
+  "scripts_say": "suppressed_privately",
+  "agree": 6,
+  "of": 7,
+  "claim_support": 1,
+  "n_scripts": 7,
+  "spread": {
+   "suppressed_privately": 6,
+   "none": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "T1",
+  "question": "sylvie_position",
+  "claim": "absent",
+  "scripts_say": "absent",
+  "agree": 7,
+  "of": 7,
+  "claim_support": 7,
+  "n_scripts": 7,
+  "spread": {
+   "absent": 7
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T1",
+  "question": "transformation_in_q1",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 7,
+  "of": 7,
+  "claim_support": 7,
+  "n_scripts": 7,
+  "spread": {
+   "no": 7
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T2",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "present": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T2",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "talia",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 2,
+  "n_scripts": 3,
+  "spread": {
+   "talia": 2,
+   "narrator_or_world": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T2",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "yes",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 1,
+  "n_scripts": 3,
+  "spread": {
+   "yes": 2,
+   "no": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "T2",
+  "question": "recognition_in_q1",
+  "claim": "no",
+  "scripts_say": "damon_only",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 1,
+  "n_scripts": 3,
+  "spread": {
+   "damon_only": 2,
+   "no": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "T2",
+  "question": "supernatural_acts_on_talia",
+  "claim": "yes",
+  "scripts_say": "yes",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "yes": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T2",
+  "question": "revelation_outcome",
+  "claim": "suppressed_privately",
+  "scripts_say": "suppressed_privately",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 2,
+  "n_scripts": 3,
+  "spread": {
+   "suppressed_privately": 2,
+   "publicly_corrupted": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T2",
+  "question": "sylvie_position",
+  "claim": "at_q1_cut",
+  "scripts_say": "at_q1_cut",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "at_q1_cut": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T2",
+  "question": "transformation_in_q1",
+  "claim": "yes",
+  "scripts_say": "yes",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "yes": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T3",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "present": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T3",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "damon",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 0,
+  "n_scripts": 3,
+  "spread": {
+   "damon": 3
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "T3",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "no": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T3",
+  "question": "recognition_in_q1",
+  "claim": "yes_both_sides",
+  "scripts_say": "damon_only",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 0,
+  "n_scripts": 3,
+  "spread": {
+   "damon_only": 3
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "T3",
+  "question": "supernatural_acts_on_talia",
+  "claim": "yes",
+  "scripts_say": "yes",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "yes": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T3",
+  "question": "revelation_outcome",
+  "claim": "none",
+  "scripts_say": "publicly_corrupted",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 0,
+  "n_scripts": 3,
+  "spread": {
+   "publicly_corrupted": 2,
+   "suppressed_privately": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "T3",
+  "question": "sylvie_position",
+  "claim": "at_q1_cut",
+  "scripts_say": "at_q1_cut",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "at_q1_cut": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T3",
+  "question": "transformation_in_q1",
+  "claim": "yes",
+  "scripts_say": "yes",
+  "agree": 3,
+  "of": 3,
+  "claim_support": 3,
+  "n_scripts": 3,
+  "spread": {
+   "yes": 3
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "present": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "beat1_pov",
+  "claim": "any",
+  "scripts_say": "talia",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "talia": 3,
+   "damon": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "dual_thread_supernatural",
+  "claim": "yes",
+  "scripts_say": "no",
+  "agree": 2,
+  "of": 4,
+  "claim_support": 2,
+  "n_scripts": 4,
+  "spread": {
+   "no": 2,
+   "yes": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "recognition_in_q1",
+  "claim": "no",
+  "scripts_say": "damon_only",
+  "agree": 2,
+  "of": 4,
+  "claim_support": 2,
+  "n_scripts": 4,
+  "spread": {
+   "damon_only": 2,
+   "no": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "supernatural_acts_on_talia",
+  "claim": "any",
+  "scripts_say": "yes",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "yes": 3,
+   "no": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "revelation_outcome",
+  "claim": "none",
+  "scripts_say": "none",
+  "agree": 2,
+  "of": 3,
+  "claim_support": 2,
+  "n_scripts": 4,
+  "spread": {
+   "none": 2,
+   "suppressed_privately": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "sylvie_position",
+  "claim": "any",
+  "scripts_say": "absent",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "absent": 3,
+   "at_q1_cut": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T4",
+  "question": "transformation_in_q1",
+  "claim": "any",
+  "scripts_say": "yes",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "yes": 3,
+   "no": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T5",
+  "question": "q1_story_content",
+  "claim": "present",
+  "scripts_say": "present",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "present": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T5",
+  "question": "beat1_pov",
+  "claim": "talia",
+  "scripts_say": "talia",
+  "agree": 2,
+  "of": 4,
+  "claim_support": 2,
+  "n_scripts": 4,
+  "spread": {
+   "talia": 2,
+   "narrator_or_world": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T5",
+  "question": "dual_thread_supernatural",
+  "claim": "no",
+  "scripts_say": "no",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 3,
+  "n_scripts": 4,
+  "spread": {
+   "no": 3,
+   "yes": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T5",
+  "question": "recognition_in_q1",
+  "claim": "no",
+  "scripts_say": "damon_only",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 1,
+  "n_scripts": 4,
+  "spread": {
+   "damon_only": 3,
+   "no": 1
+  },
+  "disagrees": true
+ },
+ {
+  "shape": "T5",
+  "question": "supernatural_acts_on_talia",
+  "claim": "yes",
+  "scripts_say": "yes",
+  "agree": 4,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "yes": 4
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T5",
+  "question": "revelation_outcome",
+  "claim": "publicly_corrupted",
+  "scripts_say": "publicly_corrupted",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 3,
+  "n_scripts": 4,
+  "spread": {
+   "publicly_corrupted": 3,
+   "none": 1
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T5",
+  "question": "sylvie_position",
+  "claim": "any",
+  "scripts_say": "mid_q1",
+  "agree": 2,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "mid_q1": 2,
+   "absent": 2
+  },
+  "disagrees": false
+ },
+ {
+  "shape": "T5",
+  "question": "transformation_in_q1",
+  "claim": "any",
+  "scripts_say": "yes",
+  "agree": 3,
+  "of": 4,
+  "claim_support": 4,
+  "n_scripts": 4,
+  "spread": {
+   "yes": 3,
+   "no": 1
+  },
+  "disagrees": false
+ }
+]
