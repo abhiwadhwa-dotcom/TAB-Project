@@ -1,0 +1,567 @@
+{
+ "wrong_move_blocks": {
+  "rof_winner_templates.md|0|Opening Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 1:",
+   "words": 361,
+   "cites": []
+  },
+  "rof_winner_templates.md|1|Opening Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 2:",
+   "words": 339,
+   "cites": []
+  },
+  "rof_winner_templates.md|2|Midpoint Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 1:",
+   "words": 280,
+   "cites": []
+  },
+  "rof_winner_templates.md|3|Midpoint Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 2:",
+   "words": 302,
+   "cites": []
+  },
+  "rof_winner_templates.md|4|Pre-merge Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 1:",
+   "words": 297,
+   "cites": []
+  },
+  "rof_winner_templates.md|5|Pre-merge Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 2:",
+   "words": 629,
+   "cites": [
+    "RCPI2173",
+    "RCPI2174"
+   ]
+  },
+  "rof_winner_templates.md|6|Opening Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 1:",
+   "words": 309,
+   "cites": []
+  },
+  "rof_winner_templates.md|7|Opening Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 2:",
+   "words": 628,
+   "cites": [
+    "RCPI1919",
+    "RCPI2245",
+    "RCPI3989"
+   ]
+  },
+  "rof_winner_templates.md|8|Opening Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 1:",
+   "words": 318,
+   "cites": []
+  },
+  "rof_winner_templates.md|9|Opening Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 2:",
+   "words": 289,
+   "cites": []
+  },
+  "rof_winner_templates.md|10|Midpoint Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 1:",
+   "words": 290,
+   "cites": []
+  },
+  "rof_winner_templates.md|11|Midpoint Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 2:",
+   "words": 257,
+   "cites": []
+  },
+  "rof_winner_templates.md|12|Pre-merge Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 1:",
+   "words": 226,
+   "cites": []
+  },
+  "rof_winner_templates.md|13|Pre-merge Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 2:",
+   "words": 601,
+   "cites": [
+    "RCPI1835",
+    "RCPI2246",
+    "RCPI2325",
+    "RCPI3388"
+   ]
+  },
+  "rof_winner_templates.md|14|Opening Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 1:",
+   "words": 264,
+   "cites": []
+  },
+  "rof_winner_templates.md|15|Opening Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 2:",
+   "words": 235,
+   "cites": []
+  },
+  "rof_winner_templates.md|16|Midpoint Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 1:",
+   "words": 263,
+   "cites": []
+  },
+  "rof_winner_templates.md|17|Midpoint Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 2:",
+   "words": 246,
+   "cites": []
+  },
+  "rof_winner_templates.md|18|Pre-merge Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 1:",
+   "words": 261,
+   "cites": []
+  },
+  "rof_winner_templates.md|19|Pre-merge Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 2:",
+   "words": 623,
+   "cites": [
+    "RCPI2064",
+    "RCPI2157",
+    "RCPI3251"
+   ]
+  },
+  "rof_winner_templates.md|20|Opening Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 1:",
+   "words": 231,
+   "cites": []
+  },
+  "rof_winner_templates.md|21|Opening Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 2:",
+   "words": 236,
+   "cites": []
+  },
+  "rof_winner_templates.md|22|Midpoint Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 1:",
+   "words": 220,
+   "cites": []
+  },
+  "rof_winner_templates.md|23|Midpoint Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 2:",
+   "words": 605,
+   "cites": [
+    "RCPI3313",
+    "RCPI5981"
+   ]
+  },
+  "rof_winner_templates.md|24|Pre-merge Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 1:",
+   "words": 196,
+   "cites": []
+  },
+  "rof_winner_templates.md|25|Pre-merge Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 2:",
+   "words": 591,
+   "cites": [
+    "RCPI3190",
+    "RCPI3213",
+    "RCPI3313",
+    "RCPI3328",
+    "RCPI5981"
+   ]
+  },
+  "rof_winner_templates.md|26|Opening Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 1:",
+   "words": 168,
+   "cites": []
+  },
+  "rof_winner_templates.md|27|Opening Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 2:",
+   "words": 160,
+   "cites": []
+  },
+  "rof_winner_templates.md|28|Midpoint Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 1:",
+   "words": 174,
+   "cites": []
+  },
+  "rof_winner_templates.md|29|Midpoint Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 2:",
+   "words": 428,
+   "cites": []
+  },
+  "rof_winner_templates.md|30|Pre-merge Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 1:",
+   "words": 141,
+   "cites": []
+  },
+  "rof_winner_templates.md|31|Pre-merge Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 2:",
+   "words": 622,
+   "cites": [
+    "RCPI5956"
+   ]
+  },
+  "rof_winner_templates.md|32|Opening Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 1:",
+   "words": 202,
+   "cites": []
+  },
+  "rof_winner_templates.md|33|Opening Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Opening Stage Wrong Move 2:",
+   "words": 239,
+   "cites": []
+  },
+  "rof_winner_templates.md|34|Midpoint Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 1:",
+   "words": 165,
+   "cites": []
+  },
+  "rof_winner_templates.md|35|Midpoint Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Midpoint Stage Wrong Move 2:",
+   "words": 239,
+   "cites": [
+    "RCPI2470",
+    "RCPI3256"
+   ]
+  },
+  "rof_winner_templates.md|36|Pre-merge Stage Wrong Move 1:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 1:",
+   "words": 194,
+   "cites": []
+  },
+  "rof_winner_templates.md|37|Pre-merge Stage Wrong Move 2:": {
+   "file": "rof_winner_templates.md",
+   "name": "Pre-merge Stage Wrong Move 2:",
+   "words": 188,
+   "cites": []
+  },
+  "fitp_winner_templates.md|0|Opening \u2014 wrong move 1 (softening the cold):**": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 1 (softening the cold):**",
+   "words": 607,
+   "cites": [
+    "RCPI3793",
+    "RCPI4488"
+   ]
+  },
+  "fitp_winner_templates.md|1|Opening \u2014 wrong move 2 (skipping the cold entirely": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 2 (skipping the cold entirely):**",
+   "words": 512,
+   "cites": [
+    "RCPI3793",
+    "RCPI4488"
+   ]
+  },
+  "fitp_winner_templates.md|2|Midpoint \u2014 wrong move 1 (making recognition explic": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 1 (making recognition explicit):**",
+   "words": 536,
+   "cites": [
+    "RCPI3793",
+    "RCPI4488"
+   ]
+  },
+  "fitp_winner_templates.md|3|Midpoint \u2014 wrong move 2 (allowing Talia to notice ": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 2 (allowing Talia to notice Damon):**",
+   "words": 559,
+   "cites": [
+    "RCPI3793",
+    "RCPI4488"
+   ]
+  },
+  "fitp_winner_templates.md|4|Pre-merge \u2014 wrong move 1 (letting Talia notice she": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 1 (letting Talia notice she was seen):**",
+   "words": 590,
+   "cites": [
+    "RCPI4488"
+   ]
+  },
+  "fitp_winner_templates.md|5|Pre-merge \u2014 wrong move 2 (resolving the recognitio": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 2 (resolving the recognition in narration before merge):**",
+   "words": 651,
+   "cites": [
+    "RCPI3793",
+    "RCPI4488"
+   ]
+  },
+  "fitp_winner_templates.md|6|Opening \u2014 wrong move 1 (Talia seeking the sacred o": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 1 (Talia seeking the sacred object deliberately):**",
+   "words": 402,
+   "cites": []
+  },
+  "fitp_winner_templates.md|7|Opening \u2014 wrong move 2 (Marcy's test result is amb": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 2 (Marcy's test result is ambiguous or neutral):**",
+   "words": 378,
+   "cites": []
+  },
+  "fitp_winner_templates.md|8|Midpoint \u2014 wrong move 1 (allowing Talia to conscio": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 1 (allowing Talia to consciously control the transformation):",
+   "words": 633,
+   "cites": [
+    "RCPI3963",
+    "RCPI4013",
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|9|Pre-merge \u2014 wrong move 1 (completing Sylvie's intr": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 1 (completing Sylvie's introduction before the Q1 cut):**",
+   "words": 454,
+   "cites": [
+    "RCPI3963",
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|10|Pre-merge \u2014 wrong move 2 (authority witness at the": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 2 (authority witness at the transformation scene):**",
+   "words": 624,
+   "cites": [
+    "RCPI3963",
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|11|Opening \u2014 wrong move 1 (Talia entering the competi": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 1 (Talia entering the competition deliberately):**",
+   "words": 435,
+   "cites": []
+  },
+  "fitp_winner_templates.md|12|Opening \u2014 wrong move 2 (Damon's reaction to the di": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 2 (Damon's reaction to the dish is restrained or ambiguous):",
+   "words": 385,
+   "cites": [
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|13|Midpoint \u2014 wrong move 1 (Damon finding Talia befor": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 1 (Damon finding Talia before the transformation):**",
+   "words": 465,
+   "cites": [
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|14|Midpoint \u2014 wrong move 2 (institutional witness to ": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 2 (institutional witness to the substitution):**",
+   "words": 589,
+   "cites": [
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|15|Pre-merge \u2014 wrong move 1 (closing both threads bef": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 1 (closing both threads before the Q1 cut):**",
+   "words": 394,
+   "cites": [
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|16|Pre-merge \u2014 wrong move 2 (conscious participation ": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 2 (conscious participation in the transformation):**",
+   "words": 621,
+   "cites": [
+    "RCPI4397"
+   ]
+  },
+  "fitp_winner_templates.md|17|Opening \u2014 wrong move 1 (establishing only one thre": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 1 (establishing only one thread):**",
+   "words": 615,
+   "cites": []
+  },
+  "fitp_winner_templates.md|18|Midpoint \u2014 wrong move 1 (resolving the convergence": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 1 (resolving the convergence):**",
+   "words": 452,
+   "cites": [
+    "RCPI3249",
+    "RCPI3362"
+   ]
+  },
+  "fitp_winner_templates.md|19|Midpoint \u2014 wrong move 2 (one character acquires na": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 2 (one character acquires named knowledge of the other):**",
+   "words": 630,
+   "cites": [
+    "RCPI3249",
+    "RCPI3798"
+   ]
+  },
+  "fitp_winner_templates.md|20|Pre-merge \u2014 wrong move 1 (removing the near-death ": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 1 (removing the near-death or maximum vulnerability):**",
+   "words": 610,
+   "cites": [
+    "RCPI3249",
+    "RCPI3362",
+    "RCPI3798",
+    "RCPI4272"
+   ]
+  },
+  "fitp_winner_templates.md|21|Opening \u2014 wrong move 1 (making the fate mechanism'": {
+   "file": "fitp_winner_templates.md",
+   "name": "Opening \u2014 wrong move 1 (making the fate mechanism's preference ambiguous):**",
+   "words": 613,
+   "cites": []
+  },
+  "fitp_winner_templates.md|22|Midpoint \u2014 wrong move 1 (physical resolution rathe": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 1 (physical resolution rather than structural corruption):**",
+   "words": 419,
+   "cites": [
+    "RCPI5761"
+   ]
+  },
+  "fitp_winner_templates.md|23|Midpoint \u2014 wrong move 2 (making the deception obvi": {
+   "file": "fitp_winner_templates.md",
+   "name": "Midpoint \u2014 wrong move 2 (making the deception obviously fragile):**",
+   "words": 426,
+   "cites": []
+  },
+  "fitp_winner_templates.md|24|Pre-merge \u2014 wrong move 1 (resolving the listener's": {
+   "file": "fitp_winner_templates.md",
+   "name": "Pre-merge \u2014 wrong move 1 (resolving the listener's information gap before merge):**",
+   "words": 635,
+   "cites": [
+    "RCPI3713",
+    "RCPI5761"
+   ]
+  }
+ },
+ "signature_scripts": {
+  "FITP \u2014 near_death_float": [
+   "RCPI3777",
+   "RCPI3978"
+  ],
+  "FITP \u2014 altitude_collapse_defeat_after_peak": [
+   "RCPI4982",
+   "RCPI5443"
+  ],
+  "FITP \u2014 pure_victimhood_accumulated": [
+   "RCPI5311",
+   "RCPI5782"
+  ],
+  "FITP \u2014 violence_saturation \u26a0\ufe0f singleton": [
+   "RCPI2602"
+  ],
+  "FITP \u2014 midpoint_antagonist_interruption \u26a0\ufe0f singleton": [
+   "RCPI5344"
+  ],
+  "FITP \u2014 pure_victimhood_opening": [
+   "RCPI3496",
+   "RCPI4042"
+  ],
+  "FITP \u2014 power_destroyed \u26a0\ufe0f singleton": [
+   "RCPI4027"
+  ],
+  "FITP \u2014 antagonist_pov_dominance \u26a0\ufe0f singleton": [
+   "RCPI4162"
+  ],
+  "FITP \u2014 flashback_altitude_collapse \u26a0\ufe0f singleton": [
+   "RCPI4057"
+  ],
+  "FITP \u2014 altitude_collapse": [
+   "RCPI3381",
+   "RCPI3449"
+  ],
+  "FITP \u2014 altitude_collapse_grateful_retreat": [
+   "RCPI5345",
+   "RCPI5363"
+  ],
+  "FITP \u2014 thread_overload": [
+   "RCPI4643",
+   "RCPI5605"
+  ],
+  "FITP \u2014 self_cancellation \u26a0\ufe0f singleton": [
+   "RCPI3259"
+  ],
+  "FITP \u2014 altitude_collapse_servant_montage \u26a0\ufe0f singleton": [
+   "RCPI5650"
+  ],
+  "FITP \u2014 PS_primary \u26a0\ufe0f singleton": [
+   "RCPI5430"
+  ],
+  "ROF \u2014 power_destroyed": [
+   "RCPI3409",
+   "RCPI3487",
+   "RCPI3567",
+   "RCPI6295"
+  ],
+  "ROF \u2014 self_cancellation": [
+   "RCPI2201",
+   "RCPI6891"
+  ],
+  "ROF \u2014 damon_pov_lockout": [
+   "RCPI6087",
+   "RCPI6372",
+   "RCPI6373"
+  ],
+  "ROF \u2014 structural_constraint_early": [
+   "RCPI1956",
+   "RCPI3562"
+  ],
+  "ROF \u2014 power_test_failure \u26a0\ufe0f singleton": [
+   "RCPI3223"
+  ],
+  "ROF \u2014 pure_victimhood": [],
+  "ROF \u2014 comfort_irony": [
+   "RCPI1937"
+  ],
+  "RCPI6994 \u2014 Complicit Scheme Irony": [],
+  "ROF \u2014 altitude_collapse": [
+   "RCPI1865",
+   "RCPI3543",
+   "RCPI3621",
+   "RCPI6163"
+  ],
+  "ROF \u2014 grief_accumulation \u26a0\ufe0f singleton": [
+   "RCPI3324"
+  ],
+  "ROF \u2014 premature_warmth_resolution \u26a0\ufe0f singleton": [
+   "RCPI1937"
+  ],
+  "ROF \u2014 avoidance_posture_lock \u26a0\ufe0f singleton": [
+   "RCPI6783"
+  ],
+  "ROF \u2014 initiative_self_trap \u26a0\ufe0f singleton": [
+   "RCPI6414"
+  ],
+  "ROF \u2014 antagonist_arc_dominance \u26a0\ufe0f singleton": [
+   "RCPI6126"
+  ]
+ }
+}

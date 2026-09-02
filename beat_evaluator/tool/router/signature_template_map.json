@@ -1,0 +1,296 @@
+[
+ {
+  "sig": "FITP \u2014 near_death_float",
+  "file": "fitp_failures_midpoint.md",
+  "scripts": [
+   "RCPI3777",
+   "RCPI3978"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 altitude_collapse_defeat_after_peak",
+  "file": "fitp_failures_midpoint.md",
+  "scripts": [
+   "RCPI4982",
+   "RCPI5443"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 pure_victimhood_accumulated",
+  "file": "fitp_failures_midpoint.md",
+  "scripts": [
+   "RCPI5311",
+   "RCPI5782"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 violence_saturation \u26a0\ufe0f singleton",
+  "file": "fitp_failures_midpoint.md",
+  "scripts": [
+   "RCPI2602"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 midpoint_antagonist_interruption \u26a0\ufe0f singleton",
+  "file": "fitp_failures_midpoint.md",
+  "scripts": [
+   "RCPI5344"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 pure_victimhood_opening",
+  "file": "fitp_failures_opening.md",
+  "scripts": [
+   "RCPI3496",
+   "RCPI4042"
+  ],
+  "templates": [
+   "FITP-T1",
+   "FITP-T4"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 power_destroyed \u26a0\ufe0f singleton",
+  "file": "fitp_failures_opening.md",
+  "scripts": [
+   "RCPI4027"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 antagonist_pov_dominance \u26a0\ufe0f singleton",
+  "file": "fitp_failures_opening.md",
+  "scripts": [
+   "RCPI4162"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 flashback_altitude_collapse \u26a0\ufe0f singleton",
+  "file": "fitp_failures_opening.md",
+  "scripts": [
+   "RCPI4057"
+  ],
+  "templates": [],
+  "nomap": true
+ },
+ {
+  "sig": "FITP \u2014 altitude_collapse",
+  "file": "fitp_failures_premerge.md",
+  "scripts": [
+   "RCPI3381",
+   "RCPI3449"
+  ],
+  "templates": [
+   "FITP-T1"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 altitude_collapse_grateful_retreat",
+  "file": "fitp_failures_premerge.md",
+  "scripts": [
+   "RCPI5345",
+   "RCPI5363"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 thread_overload",
+  "file": "fitp_failures_premerge.md",
+  "scripts": [
+   "RCPI4643",
+   "RCPI5605"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 self_cancellation \u26a0\ufe0f singleton",
+  "file": "fitp_failures_premerge.md",
+  "scripts": [
+   "RCPI3259"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 altitude_collapse_servant_montage \u26a0\ufe0f singleton",
+  "file": "fitp_failures_premerge.md",
+  "scripts": [
+   "RCPI5650"
+  ],
+  "templates": [
+   "FITP-T2"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "FITP \u2014 PS_primary \u26a0\ufe0f singleton",
+  "file": "fitp_failures_premerge.md",
+  "scripts": [
+   "RCPI5430"
+  ],
+  "templates": [
+   "FITP-T2"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 power_destroyed",
+  "file": "rof_failures_midpoint.md",
+  "scripts": [
+   "RCPI3409",
+   "RCPI3487",
+   "RCPI3567",
+   "RCPI6295"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 self_cancellation",
+  "file": "rof_failures_midpoint.md",
+  "scripts": [
+   "RCPI2201",
+   "RCPI6891"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 damon_pov_lockout",
+  "file": "rof_failures_midpoint.md",
+  "scripts": [
+   "RCPI6087",
+   "RCPI6372",
+   "RCPI6373"
+  ],
+  "templates": [
+   "Template F"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 structural_constraint_early",
+  "file": "rof_failures_midpoint.md",
+  "scripts": [
+   "RCPI1956",
+   "RCPI3562"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 power_test_failure \u26a0\ufe0f singleton",
+  "file": "rof_failures_midpoint.md",
+  "scripts": [
+   "RCPI3223"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 pure_victimhood",
+  "file": "rof_failures_opening.md",
+  "scripts": [],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 comfort_irony",
+  "file": "rof_failures_opening.md",
+  "scripts": [
+   "RCPI1937"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "RCPI6994 \u2014 Complicit Scheme Irony",
+  "file": "rof_failures_opening.md",
+  "scripts": [],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 altitude_collapse",
+  "file": "rof_failures_premerge.md",
+  "scripts": [
+   "RCPI1865",
+   "RCPI3543",
+   "RCPI3621",
+   "RCPI6163"
+  ],
+  "templates": [
+   "Template A",
+   "Template D",
+   "Template E"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 grief_accumulation \u26a0\ufe0f singleton",
+  "file": "rof_failures_premerge.md",
+  "scripts": [
+   "RCPI3324"
+  ],
+  "templates": [
+   "Template A",
+   "Template D"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 premature_warmth_resolution \u26a0\ufe0f singleton",
+  "file": "rof_failures_premerge.md",
+  "scripts": [
+   "RCPI1937"
+  ],
+  "templates": [
+   "Template D"
+  ],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 avoidance_posture_lock \u26a0\ufe0f singleton",
+  "file": "rof_failures_premerge.md",
+  "scripts": [
+   "RCPI6783"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 initiative_self_trap \u26a0\ufe0f singleton",
+  "file": "rof_failures_premerge.md",
+  "scripts": [
+   "RCPI6414"
+  ],
+  "templates": [],
+  "nomap": false
+ },
+ {
+  "sig": "ROF \u2014 antagonist_arc_dominance \u26a0\ufe0f singleton",
+  "file": "rof_failures_premerge.md",
+  "scripts": [
+   "RCPI6126"
+  ],
+  "templates": [],
+  "nomap": false
+ }
+]
