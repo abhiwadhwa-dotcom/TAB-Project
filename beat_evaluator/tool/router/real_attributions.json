@@ -1,0 +1,84 @@
+{
+ "fitp:D": [
+  [
+   "RCPI3496",
+   "pure_victimhood_opening"
+  ],
+  [
+   "RCPI4643",
+   "thread_overload"
+  ],
+  [
+   "RCPI4982",
+   "altitude_collapse_defeat_after"
+  ],
+  [
+   "RCPI5345",
+   "altitude_collapse_grateful_ret"
+  ],
+  [
+   "RCPI5605",
+   "thread_overload"
+  ]
+ ],
+ "fitp:F": [
+  [
+   "RCPI4162",
+   "antagonist_pov_dominance \u26a0\ufe0f si"
+  ],
+  [
+   "RCPI5363",
+   "altitude_collapse_grateful_ret"
+  ],
+  [
+   "RCPI5443",
+   "altitude_collapse_defeat_after"
+  ]
+ ],
+ "fitp:T1": [
+  [
+   "RCPI2600",
+   "altitude_collapse"
+  ],
+  [
+   "RCPI3496",
+   "pure_victimhood_opening"
+  ]
+ ],
+ "fitp:T4": [
+  [
+   "RCPI4042",
+   "pure_victimhood_opening"
+  ]
+ ],
+ "fitp:T2": [
+  [
+   "RCPI3381",
+   "altitude_collapse"
+  ],
+  [
+   "RCPI3449",
+   "altitude_collapse"
+  ],
+  [
+   "RCPI4643",
+   "thread_overload"
+  ],
+  [
+   "RCPI5345",
+   "altitude_collapse_grateful_ret"
+  ],
+  [
+   "RCPI5430",
+   "PS_primary \u26a0\ufe0f singleton"
+  ],
+  [
+   "RCPI5605",
+   "thread_overload"
+  ],
+  [
+   "RCPI5650",
+   "altitude_collapse_servant_mont"
+  ]
+ ]
+}

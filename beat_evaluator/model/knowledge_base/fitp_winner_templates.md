@@ -138,6 +138,7 @@ The Prophetic Dream arc's psychological engine is not anticipation — it is the
 
 ### WHAT BREAKS THIS TEMPLATE
 
+
 **Opening — wrong move 1 (softening the cold):**
 (1) WHAT THE WRITER DOES: A writer who fears that a fully cold Damon will alienate rather than attract may add small humanizing micro-moments to his early beats before the dream arrives — a wistful glance toward a happy couple, a barely visible softening before he refuses a she-wolf, a half-second of hesitation that signals something underneath the ice, or a private moment of warmth toward a pup that tells the listener his coldness is defended rather than native.
 (2) WHY IT LOOKS RIGHT: This looks like essential character work: an Alpha who is described as cold but never shown with any inner warmth reads as caricature, and writers know that readers connect with characters who have traceable interiority beneath their surface; the micro-moment of warmth seems to confirm that a real person lives inside the fortress.
@@ -349,6 +350,19 @@ The Sacred Object arc's psychological engine is the vindication-through-revelati
 ---
 
 ### WHAT BREAKS THIS TEMPLATE
+
+
+**OBSERVED FAILURES — real scripts that attempted this shape and did not land.**
+
+*Added 2026-09-02. Extracted from the failure library's `TEMPLATE NOTE` fields, not inferred here. Each line names the script, the failure it is filed under, the file to read it in, and the note's own words. The wrong-move blocks below are template-relative and describe what would break the mechanism; these are scripts that actually did not land.*
+
+- **RCPI3381** — filed under `altitude_collapse` in `fitp_failures_premerge.md`. The note reads: *"RCPI3449 and RCPI3381 are attempting the fire-transformation arc that Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc) executes in winner form."*
+- **RCPI3449** — filed under `altitude_collapse` in `fitp_failures_premerge.md`. The note reads: *"RCPI3449 and RCPI3381 are attempting the fire-transformation arc that Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc) executes in winner form."*
+- **RCPI5345** — filed under `altitude_collapse_grateful_retreat` in `fitp_failures_premerge.md`. The note reads: *"Scripts at FITP-D (RCPI5345): RCPI5345 is attempting Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc) targeting the FITP-D Sylvie First Contact merge point."*
+- **RCPI4643** — filed under `thread_overload` in `fitp_failures_premerge.md`. The note reads: *"Both RCPI4643 and RCPI5605 attempt Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc), targeting the FITP-D entry point (Sylvie First Contact)."*
+- **RCPI5605** — filed under `thread_overload` in `fitp_failures_premerge.md`. The note reads: *"Both RCPI4643 and RCPI5605 attempt Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc), targeting the FITP-D entry point (Sylvie First Contact)."*
+- **RCPI5650** — filed under `altitude_collapse_servant_montage ⚠️ singleton` in `fitp_failures_premerge.md`. The note reads: *"RCPI5650 follows FITP-T2 (Sacred Object / Sacred Space Revelation + Transformation Arc) closely through beat 26: the sacred-object contact (freesia bloom, moonlight, petal-plucking vision sequence), the involuntary power manifesta"*
+- **RCPI5430** — filed under `PS_primary ⚠️ singleton` in `fitp_failures_premerge.md`. The note reads: *"RCPI5430 employs FITP-T2 (Sacred Object / Sacred Space Revelation arc) mechanics: the Q1 stages sacred space discovery (Forbidden Room), sacred object encounter (Werewolf Tome), and prophecy revelation (Beat 17) in the same sequen"*
 
 **Opening — wrong move 1 (Talia seeking the sacred object deliberately):**
 (1) WHAT THE WRITER DOES: A writer has Talia approach the mirror or sacred stone with curiosity or active hope — she slips forward while Marcy is distracted, reaches toward the object out of desperation for confirmation, or steps up when no one is watching to ask if she matters.
@@ -757,6 +771,13 @@ Path T4-H (RCPI3798 — transformation visible at the moment of renewed threat a
 The Parallel Convergence arc's engine is superior-knowledge tension. The listener holds information that neither character holds — they see both threads, both trajectories, both characters' situations — and they watch the gap between these threads become first stable (Opening), then narrowing (Midpoint), then critical (Pre-merge). The specific emotion this creates is not exactly suspense (the listener knows convergence must happen) and not exactly dramatic irony (both characters are ignorant, not one). It is more precisely the emotion of watching two people move toward each other without knowing it — a bittersweet urgency that the listener can only resolve by following the story past merge.
 
 ### WHAT BREAKS THIS TEMPLATE
+
+
+**OBSERVED FAILURES — real scripts that attempted this shape and did not land.**
+
+*Added 2026-09-02. Extracted from the failure library's `TEMPLATE NOTE` fields, not inferred here. Each line names the script, the failure it is filed under, the file to read it in, and the note's own words. The wrong-move blocks below are template-relative and describe what would break the mechanism; these are scripts that actually did not land.*
+
+- **RCPI4042** — filed under `pure_victimhood_opening` in `fitp_failures_opening.md`. The note reads: *"RCPI4042 appears to be attempting FITP-T4 (Parallel Convergence / Cosmic Stakes Arc) — the structure includes Talia's suffering, a cosmic call for rescue at beat 7 ("Won't you send me someone to save me from this hell?"), and a fu"*
 
 **Opening — wrong move 1 (establishing only one thread):**
 (1) WHAT THE WRITER DOES: A writer establishes Talia's suffering context in Opening but does not cut to Thread B — Damon's approach or the cosmic event happening simultaneously — until Midpoint; the Q1 follows Talia's POV alone through Opening, leaving the parallel arrival or simultaneous bond formation to begin later.

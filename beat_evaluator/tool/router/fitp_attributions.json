@@ -1,0 +1,74 @@
+{
+ "T1": [
+  {
+   "scripts": [
+    "RCPI3496"
+   ],
+   "signature": "FITP \u2014 pure_victimhood_opening",
+   "file": "fitp_failures_opening.md",
+   "quote": "RCPI3496 appears to be attempting an arc closest to FITP-T1 (Dungeon Suffering / Pre-Hospital Endurance Arc), which also targets FITP-pre-A as its merge point."
+  },
+  {
+   "scripts": [
+    "RCPI2600"
+   ],
+   "signature": "FITP \u2014 altitude_collapse",
+   "file": "fitp_failures_premerge.md",
+   "quote": "RCPI2600 (targeting FITP-pre-A) is structurally closest to FITP-T1 (Dungeon Suffering / Pre-Hospital Endurance Arc), which also targets FITP-pre-A as its merge point."
+  }
+ ],
+ "T4": [
+  {
+   "scripts": [
+    "RCPI4042"
+   ],
+   "signature": "FITP \u2014 pure_victimhood_opening",
+   "file": "fitp_failures_opening.md",
+   "quote": "RCPI4042 appears to be attempting FITP-T4 (Parallel Convergence / Cosmic Stakes Arc) \u2014 the structure includes Talia's suffering, a cosmic call for rescue at beat 7 (\"Won't you send me someone to save me from this hell?\"), and a fu"
+  }
+ ],
+ "T2": [
+  {
+   "scripts": [
+    "RCPI3381",
+    "RCPI3449"
+   ],
+   "signature": "FITP \u2014 altitude_collapse",
+   "file": "fitp_failures_premerge.md",
+   "quote": "RCPI3449 and RCPI3381 are attempting the fire-transformation arc that Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc) executes in winner form."
+  },
+  {
+   "scripts": [
+    "RCPI5345"
+   ],
+   "signature": "FITP \u2014 altitude_collapse_grateful_retreat",
+   "file": "fitp_failures_premerge.md",
+   "quote": "Scripts at FITP-D (RCPI5345): RCPI5345 is attempting Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc) targeting the FITP-D Sylvie First Contact merge point."
+  },
+  {
+   "scripts": [
+    "RCPI4643",
+    "RCPI5605"
+   ],
+   "signature": "FITP \u2014 thread_overload",
+   "file": "fitp_failures_premerge.md",
+   "quote": ": Both RCPI4643 and RCPI5605 attempt Template T2 (Sacred Object / Sacred Space Revelation + Transformation Arc), targeting the FITP-D entry point (Sylvie First Contact)."
+  },
+  {
+   "scripts": [
+    "RCPI5650"
+   ],
+   "signature": "FITP \u2014 altitude_collapse_servant_montage \u26a0\ufe0f singleton",
+   "file": "fitp_failures_premerge.md",
+   "quote": "RCPI5650 follows FITP-T2 (Sacred Object / Sacred Space Revelation + Transformation Arc) closely through beat 26: the sacred-object contact (freesia bloom, moonlight, petal-plucking vision sequence), the involuntary power manifesta"
+  },
+  {
+   "scripts": [
+    "RCPI5430"
+   ],
+   "signature": "FITP \u2014 PS_primary \u26a0\ufe0f singleton",
+   "file": "fitp_failures_premerge.md",
+   "quote": "RCPI5430 employs FITP-T2 (Sacred Object / Sacred Space Revelation arc) mechanics: the Q1 stages sacred space discovery (Forbidden Room), sacred object encounter (Werewolf Tome), and prophecy revelation (Beat 17) in the same sequen"
+  }
+ ]
+}

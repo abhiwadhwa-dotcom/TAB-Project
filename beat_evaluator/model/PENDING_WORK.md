@@ -27,6 +27,22 @@ Everything that sat here has been folded into the knowledge base:
 - **The reproducibility test has never been run.** Three runs of one identical submission, checked for agreement. Blocked on a saved fixture — see below.
 - **No test input is saved in the repo.** The 13-beat ROF submission used on 2026-08-19 exists only in that Claude.ai conversation. A reproducibility test needs a byte-identical input across all three runs; if it is retyped or paraphrased, disagreement between runs is not attributable. Save it under `beat_evaluator/tool/test_inputs/` before running.
 
+### The failure library points at a FITP-T1 that does not exist (found 2026-09-02)
+
+`fitp_failures_opening.md` and `fitp_failures_premerge.md` both attribute scripts to
+**"FITP-T1 (Dungeon Suffering / Pre-Hospital Endurance Arc)"**. The winner library's T1 is
+**"DAMON-COMPULSION / PROPHETIC DREAM ARC"**, and the phrase "Dungeon Suffering" appears
+nowhere in `fitp_winner_templates.md`. T2 and T4 names match between the files exactly; only
+T1 disagrees.
+
+So either the FITP templates were renumbered and the failure notes were never updated, or the
+name was written from memory. **Two real attributions are stranded by it** — RCPI3496 and
+RCPI2600, both recorded as attempting "T1". They were nearly filed under the Damon-compulsion
+shape, which is a different arc entirely; the insertion was made and then reverted.
+
+Resolve by deciding which shape those two scripts were actually attempting, then re-attributing.
+Do not assume the T1 number is the link — the number is what is unreliable here.
+
 ### Two designed fields exist in neither base (found 2026-09-02)
 
 Both measured at **zero occurrences across all six failure files**, ROF and FITP alike:
