@@ -208,6 +208,8 @@ assessed.
 **All three boundaries are answered in the same four parts — requirement (quoted, field named) · delivered · verdict · deciding beat.** `tool_spec.md` §5C states the shape once and it applies to
 Opening Exit, Midpoint Exit and Merge Arrival identically. Fourteen gates, not eight.
 
+**FIELD NAMES ARE NOT IDENTICAL ACROSS THE TWO BASES.** Match every field name **case-insensitively and as a substring**, never as an exact string. ROF writes `Wrong Move 1`; FITP writes `wrong move 1`; a grep for either returns zero in the other base. FITP nests its stages under `ARC STAGES` and appends a parenthetical to each stage header. **Both bases carry every field** — verified by direct grep 2026-09-02 — so a field you cannot find is a name you matched too strictly, not a gap in the corpus. Never report or imply that one base carries less than the other.
+
 **Merge arrival — read these fields by name** from the merge-targets file, at the confirmed merge
 point:
 

@@ -27,6 +27,15 @@ Everything that sat here has been folded into the knowledge base:
 - **The reproducibility test has never been run.** Three runs of one identical submission, checked for agreement. Blocked on a saved fixture — see below.
 - **No test input is saved in the repo.** The 13-beat ROF submission used on 2026-08-19 exists only in that Claude.ai conversation. A reproducibility test needs a byte-identical input across all three runs; if it is retyped or paraphrased, disagreement between runs is not attributable. Save it under `beat_evaluator/tool/test_inputs/` before running.
 
+### Two designed fields exist in neither base (found 2026-09-02)
+
+Both measured at **zero occurrences across all six failure files**, ROF and FITP alike:
+
+- **`MERGE POINT SCOPE`** — `base_scene_map.md` states the requirement outright: *"Every FITP failure signature must specify which merge point(s) it applies to in a MERGE POINT SCOPE field."* It was never written. Without it a signature can fire on an arc merging at a point the signature does not apply to, and nothing in the corpus stops it. **This is a correctness gap, not a presentation one.**
+- **`HOW THE TOOL EXPLAINS THIS TO THE WRITER`** — specified in `workflows/5b3_failure_signatures.js` (*"2-3 sentences: plain language, no jargon"*) and absent from every entry. This is the field that was meant to hold the writer-facing wording, so every explanation is currently improvised at run time.
+
+Neither is a ROF/FITP asymmetry. Field parity between the bases is complete — see `architecture.md`.
+
 ### Not blocking, low priority
 
 - **17 beat tables contain base-script content.** Harmless to the current analysis (which mostly does not cite those beats) but will mislead any FUTURE analysis built on them. `data/merge_truth_rof.json` names the exact beats per script.
