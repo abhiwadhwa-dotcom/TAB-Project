@@ -10,6 +10,7 @@ import json, os, re, sys, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import llm
+import beatsource
 
 SYSTEM = (
  "You read a numbered beat plan for the opening act of an audio-drama episode and answer "
@@ -32,13 +33,15 @@ def _questions(base):
 
 LEAK = re.compile(r'\bTemplate\s+[A-G]\b|\bFITP-T\d\b|\b(?:RCPI|JUN|LFRW|MCPI)\d{4,9}\b')
 
-def build_prompt(base, beats):
+def build_prompt(base, beats, code=None):
     qs = _questions(base)
-    lines = [f"BASE: {base.upper()}", "", "BEAT PLAN:"]
-    for i, b in enumerate(beats, 1):
-        lines.append(f"{i}. WHAT HAPPENS: {b.get('what_happens','')}")
-        lines.append(f"   CHARACTER FEELS: {b.get('underlying_emotion','')}")
-        lines.append(f"   LISTENER FEELS: {b.get('listener_state','')}")
+    # Full read enforced: beatsource.render raises if any beat or column would be dropped.
+    body = beatsource.render(code, "classify") if code else None
+    lines = [f"BASE: {base.upper()}", ""]
+    if body:
+        lines.append(body)
+    else:
+        raise AssertionError("classify requires a script code so the full read can be verified")
     lines += ["", "QUESTIONS:"]
     for q in qs:
         lines.append(f"- id: {q['id']}")
@@ -57,7 +60,7 @@ CACHE = os.path.join(HERE, "answer_cache")
 def classify(base, beats, max_tokens=1400, code=None, run=0, use_cache=True):
     """Classification is the expensive step; scoring is free. Cache keyed on the
     prompt's own hash, so any question edit invalidates the entry automatically."""
-    prompt, qs = build_prompt(base, beats)
+    prompt, qs = build_prompt(base, beats, code)
     os.makedirs(CACHE, exist_ok=True)
     key = hashlib.sha1(f"{code}|{run}|{prompt}".encode()).hexdigest()[:16]
     cf = os.path.join(CACHE, f"{key}.json")

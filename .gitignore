@@ -45,3 +45,5 @@ beat_evaluator/data/base_cache/
 secrets.json
 beat_evaluator/tool/router/.env
 beat_evaluator/tool/router/answer_cache/
+beat_evaluator/tool/router/read_manifest.jsonl
+beat_evaluator/tool/router/boundary_cache/
