@@ -1,0 +1,230 @@
+{
+ "beat pattern signature": {
+  "n": 28,
+  "min": 52,
+  "median": 131,
+  "max": 284
+ },
+ "base scope": {
+  "n": 28,
+  "min": 11,
+  "median": 102,
+  "max": 415
+ },
+ "severity range": {
+  "n": 28,
+  "min": 0,
+  "median": 47,
+  "max": 87
+ },
+ "fix scope": {
+  "n": 28,
+  "min": 32,
+  "median": 55,
+  "max": 157
+ },
+ "what this failure is": {
+  "n": 28,
+  "min": 0,
+  "median": 195,
+  "max": 385
+ },
+ "ps contribution": {
+  "n": 28,
+  "min": 0,
+  "median": 153,
+  "max": 383
+ },
+ "early warning signal": {
+  "n": 28,
+  "min": 0,
+  "median": 178,
+  "max": 416
+ },
+ "first": {
+  "n": 3,
+  "min": 34,
+  "median": 51,
+  "max": 61
+ },
+ "second": {
+  "n": 3,
+  "min": 53,
+  "median": 59,
+  "max": 77
+ },
+ "third": {
+  "n": 3,
+  "min": 43,
+  "median": 53,
+  "max": 63
+ },
+ "where it breaks": {
+  "n": 28,
+  "min": 172,
+  "median": 361,
+  "max": 922
+ },
+ "arc stage": {
+  "n": 24,
+  "min": 16,
+  "median": 38,
+  "max": 126
+ },
+ "character state impact": {
+  "n": 25,
+  "min": 43,
+  "median": 130,
+  "max": 208
+ },
+ "listener state impact": {
+  "n": 25,
+  "min": 44,
+  "median": 152,
+  "max": 289
+ },
+ "character state chain": {
+  "n": 28,
+  "min": 135,
+  "median": 516,
+  "max": 1130
+ },
+ "listener state chain": {
+  "n": 28,
+  "min": 109,
+  "median": 483,
+  "max": 847
+ },
+ "at merge": {
+  "n": 49,
+  "min": 0,
+  "median": 166,
+  "max": 376
+ },
+ "recovery window": {
+  "n": 28,
+  "min": 114,
+  "median": 212,
+  "max": 512
+ },
+ "why this state fails at merge": {
+  "n": 28,
+  "min": 0,
+  "median": 256,
+  "max": 647
+ },
+ "scripts + evidence": {
+  "n": 28,
+  "min": 94,
+  "median": 408,
+  "max": 1493
+ },
+ "structural fix": {
+  "n": 28,
+  "min": 160,
+  "median": 521,
+  "max": 1885
+ },
+ "template note": {
+  "n": 28,
+  "min": 0,
+  "median": 224,
+  "max": 667
+ },
+ "what your script does instead": {
+  "n": 3,
+  "min": 46,
+  "median": 52,
+  "max": 55
+ },
+ "the specific change": {
+  "n": 3,
+  "min": 50,
+  "median": 72,
+  "max": 115
+ },
+ "related failures": {
+  "n": 28,
+  "min": 156,
+  "median": 318,
+  "max": 495
+ },
+ "cpi range across this cluster": {
+  "n": 7,
+  "min": 44,
+  "median": 50,
+  "max": 74
+ },
+ "what the beat is doing": {
+  "n": 22,
+  "min": 23,
+  "median": 64,
+  "max": 99
+ },
+ "before break": {
+  "n": 46,
+  "min": 0,
+  "median": 105,
+  "max": 300
+ },
+ "at the break": {
+  "n": 30,
+  "min": 55,
+  "median": 127,
+  "max": 179
+ },
+ "compounding": {
+  "n": 46,
+  "min": 0,
+  "median": 113,
+  "max": 206
+ },
+ "at break": {
+  "n": 16,
+  "min": 0,
+  "median": 93,
+  "max": 136
+ },
+ "what this demonstrates": {
+  "n": 14,
+  "min": 50,
+  "median": 129,
+  "max": 377
+ },
+ "sub-group a": {
+  "n": 8,
+  "min": 35,
+  "median": 112,
+  "max": 152
+ },
+ "sub-group b": {
+  "n": 8,
+  "min": 38,
+  "median": 105,
+  "max": 162
+ },
+ "break beat": {
+  "n": 6,
+  "min": 2,
+  "median": 12,
+  "max": 25
+ },
+ "verbatim from beat table": {
+  "n": 5,
+  "min": 39,
+  "median": 90,
+  "max": 95
+ },
+ "listener state": {
+  "n": 7,
+  "min": 66,
+  "median": 138,
+  "max": 690
+ },
+ "listener state at break": {
+  "n": 3,
+  "min": 46,
+  "median": 55,
+  "max": 67
+ }
+}

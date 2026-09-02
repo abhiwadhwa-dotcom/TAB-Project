@@ -1,0 +1,218 @@
+{
+ "scripts in this template": {
+  "n": 12,
+  "min": 2,
+  "median": 5,
+  "max": 20
+ },
+ "distinct concepts": {
+  "n": 12,
+  "min": 1,
+  "median": 4,
+  "max": 18
+ },
+ "what this template achieves": {
+  "n": 12,
+  "min": 149,
+  "median": 188,
+  "max": 253
+ },
+ "ps stage": {
+  "n": 12,
+  "min": 253,
+  "median": 2774,
+  "max": 6458
+ },
+ "ps patterns present": {
+  "n": 7,
+  "min": 75,
+  "median": 103,
+  "max": 422
+ },
+ "opening stage": {
+  "n": 7,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "character arc": {
+  "n": 34,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "entry": {
+  "n": 68,
+  "min": 27,
+  "median": 66,
+  "max": 356
+ },
+ "progression": {
+  "n": 68,
+  "min": 38,
+  "median": 81,
+  "max": 404
+ },
+ "exit": {
+  "n": 68,
+  "min": 21,
+  "median": 95,
+  "max": 419
+ },
+ "listener arc": {
+  "n": 34,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "why this enables midpoint": {
+  "n": 7,
+  "min": 42,
+  "median": 76,
+  "max": 112
+ },
+ "illustrative paths": {
+  "n": 34,
+  "min": 100,
+  "median": 538,
+  "max": 1040
+ },
+ "stage transition signal": {
+  "n": 13,
+  "min": 0,
+  "median": 56,
+  "max": 73
+ },
+ "midpoint stage": {
+  "n": 7,
+  "min": 0,
+  "median": 0,
+  "max": 14
+ },
+ "why this enables pre-merge": {
+  "n": 6,
+  "min": 45,
+  "median": 58,
+  "max": 89
+ },
+ "pre-merge stage": {
+  "n": 7,
+  "min": 0,
+  "median": 0,
+  "max": 15
+ },
+ "why this state makes the base land": {
+  "n": 6,
+  "min": 102,
+  "median": 127,
+  "max": 252
+ },
+ "underlying mechanism": {
+  "n": 12,
+  "min": 0,
+  "median": 175,
+  "max": 217
+ },
+ "what breaks this template": {
+  "n": 12,
+  "min": 644,
+  "median": 1794,
+  "max": 3975
+ },
+ "opening stage wrong move 1": {
+  "n": 7,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "what the writer does": {
+  "n": 68,
+  "min": 19,
+  "median": 43,
+  "max": 179
+ },
+ "why it looks right": {
+  "n": 68,
+  "min": 4,
+  "median": 28,
+  "max": 100
+ },
+ "exact character state produced": {
+  "n": 68,
+  "min": 4,
+  "median": 45,
+  "max": 231
+ },
+ "exact listener state produced": {
+  "n": 68,
+  "min": 24,
+  "median": 65,
+  "max": 217
+ },
+ "cascade failure": {
+  "n": 68,
+  "min": 27,
+  "median": 81,
+  "max": 453
+ },
+ "why it cannot be recovered": {
+  "n": 68,
+  "min": 9,
+  "median": 40,
+  "max": 114
+ },
+ "opening stage wrong move 2": {
+  "n": 7,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "midpoint stage wrong move 1": {
+  "n": 6,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "midpoint stage wrong move 2": {
+  "n": 6,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "pre-merge stage wrong move 1": {
+  "n": 6,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "pre-merge stage wrong move 2": {
+  "n": 6,
+  "min": 0,
+  "median": 0,
+  "max": 0
+ },
+ "canonical exemplar": {
+  "n": 12,
+  "min": 40,
+  "median": 157,
+  "max": 246
+ },
+ "supporting scripts": {
+  "n": 12,
+  "min": 0,
+  "median": 0,
+  "max": 470
+ },
+ "paired ps pattern": {
+  "n": 12,
+  "min": 0,
+  "median": 154,
+  "max": 1097
+ },
+ "arc stages": {
+  "n": 5,
+  "min": 2547,
+  "median": 4388,
+  "max": 5002
+ }
+}
