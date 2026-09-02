@@ -47,14 +47,30 @@ cluster was **attempting**. That is observed, sourced and attributed:
 **No observed failures attributed: ROF B, C, G · FITP T3, T5.** For those five, no loser is
 recorded as having attempted the shape and failed.
 
-## So the fix has three parts
+## The fix — one thing, purely additive
 
-1. **Label the wrong-move blocks `CONSTRUCTED`.** Keep them — a well-reasoned counterfactual
-   teaches a mechanism. Never present one as something a script did.
-2. **Add an `OBSERVED FAILURES` field per shape**, populated from `TEMPLATE NOTE`. Real, attributed,
-   and it exists today for 7 of 12 shapes.
-3. **The five shapes with none are a real gap** — and it is the same gap as the 137 loser scripts
-   that were read from Drive and never beat-extracted. That is where the missing attributions are.
+**WITHDRAWN 2026-09-02, at Abhi's direction: do NOT label the blocks `CONSTRUCTED`.**
+
+His argument, and it holds: these blocks speak to the *template*, not to a script. `WHAT BREAKS
+THIS TEMPLATE` is a claim about what *would* break the mechanism, and it is already honest about
+being exactly that — it never claims anyone did it. A writer avoiding the mistake gains nothing
+from being told it was imagined, and a visible hedge only adds doubt to advice that is otherwise
+sound. Labelling it would repeat the mistake the PROVISIONAL hedge made: noise where the writer
+needs an instruction.
+
+**What to do instead — add, never qualify:**
+
+> **Where a real loser script made the mistake, name it in the block. Where none did, leave the
+> block exactly as it is.**
+
+A pointer that ends *"and RCPI1865 did exactly this"* is stronger than one that does not. A
+pointer with no script simply says nothing about scripts, which is the state today and is fine.
+Nothing is hedged, nothing is deleted, and every change is an addition.
+
+**Scope of the addition:** 7 of the 12 shapes already have real losers recorded as having
+attempted them and failed (table above) — those can be filled now. The remaining 5 have no
+recorded losers, so nothing is added to them; that gap closes only by extracting more of the 137
+loser scripts read from Drive and never beat-extracted.
 
 ## One near-miss worth recording
 
