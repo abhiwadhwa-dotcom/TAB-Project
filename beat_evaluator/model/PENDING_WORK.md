@@ -1,6 +1,6 @@
 # Pending Work — built but NOT yet in the source files
 
-**Updated 2026-08-19.** Delete an entry only when it has been applied and committed. An item that was deliberately abandoned is marked CLOSED with its reason — never deleted silently, so a future session does not reopen it.
+**Updated 2026-09-02.** Delete an entry only when it has been applied and committed. An item that was deliberately abandoned is marked CLOSED with its reason — never deleted silently, so a future session does not reopen it.
 
 ---
 
@@ -19,6 +19,49 @@ Everything that sat here has been folded into the knowledge base:
 ---
 
 ## STILL OPEN
+
+### OPEN LIST as of 2026-09-02 — in priority order, agreed with Abhi
+
+**1. THE THREE-MOMENT CHECK IS NOT BUILT. Highest priority.** Sub-step 2A was designed to run on
+every arc at all three boundaries (Opening Exit, Midpoint Exit, Merge Arrival) and to be the
+complete output where no pattern matches. It cannot currently do that: `tool_spec.md` L435 finds a
+stage boundary by "scanning beats sequentially and checking when the required exit states are
+achieved", and those required states are per-template. **No template → the boundary cannot even be
+located, let alone graded.** Four of the six upstream state gates go dark. Three sub-jobs:
+   - mark the Opening→Midpoint and Midpoint→Pre-merge boundaries on all 128 beat tables, by EVENT
+     (readable from `what_happens`) rather than by state, which breaks the circular dependency;
+   - validate that marking against each template's own `STAGE TRANSITION SIGNAL` on the 58 scripts
+     whose shape is known;
+   - build the winners-vs-losers state comparison at each boundary, so a requirement exists that
+     is not any one template's cell. **This is the fix for the original complaint** — same answers
+     on different beats, and thin output on unfamiliar arcs.
+
+**2. NOTHING FROM THE 12-SHAPE REBUILD IS APPLIED.** All twelve sit as proposals in
+`beat_evaluator/tool/router/proposals/`. Five need only restating (ROF A, B, G · FITP T1, T3);
+seven have verified splits (ROF C 2/2, D 8/4/2, E 2/3, F 2/3/1 · FITP T2 2/1, T4 2/1/1, T5 2/2).
+Tier 1 text must be **written from each shape's members**, not restated — see item 5.
+
+**3. FITP EXTRACTION — do it BEFORE writing the FITP rebuilds.** 8 winner-CPI scripts and ~16
+Medium-spend losers sit among the 102 FITP scripts already read from Drive and never
+beat-extracted (all 102 carry a detected base and merge point; only the beat table is missing).
+Extraction changes which scripts sit under T1–T5, so writing the FITP rebuild first means writing
+it twice. 210 scripts are unextracted across both bases (108 ROF, 102 FITP) — about 60% of the
+corpus; only 12 of the 210 are winner-CPI, so the shape library gains little and the **failure
+library gains most** (137 unextracted losers behind 14 single-script signatures).
+
+**4. `MERGE POINT SCOPE` EXISTS IN NEITHER BASE — correctness gap, not cosmetic.** See the entry
+below. A signature can fire on an arc merging where it does not apply.
+
+**5. `WHAT BREAKS THIS TEMPLATE` IS TEMPLATE-RELATIVE, NOT OBSERVED — closed, not a defect.**
+5 of 7 ROF shapes cite no script in it; the blocks describe what *would* break the mechanism.
+Abhi's ruling 2026-09-02: **do not label them, they speak to the template and that is legitimate.**
+Attribution hunting is CLOSED — it yielded 8 script names for a full session of effort. Codes DO go
+to writers where they exist (`tool_spec.md` L139 already required this). Two real attributions
+written (FITP T2, T4); ROF's are derivable from its own opening-device rule but never derived.
+
+**6. THE TOOL HAS NEVER BEEN RUN END TO END with any of this.** `NOVEL_THRESHOLD` in
+`router/route.py` is explicitly uncalibrated. `system_prompt.md` is still not in the Claude.ai
+Project Instructions.
 
 ### Blocking the tool being useful
 
