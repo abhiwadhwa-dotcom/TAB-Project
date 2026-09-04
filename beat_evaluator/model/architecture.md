@@ -1496,6 +1496,68 @@ Using `PS EXIT STATE` as the starting state — listener entry state and charact
 
 **Stage boundary detection:** The tool identifies stage boundaries by scanning beats sequentially and checking when the required exit states are achieved — not by beat position or count.
 
+## TRAJECTORY OVER BOUNDARIES — LOCKED 2026-09-04 (Abhi). This supersedes the stage-division rule locked earlier the same day.
+
+**The arc is measured as a CURVE READ BEAT BY BEAT, not as three states at three boundaries.** The
+three stages remain as *description* — useful language for talking to a writer about their opening,
+their middle and their handover — but they are no longer the *measurement*.
+
+**Why, measured on 2026-09-04 and not asserted:**
+
+1. **The failure library is already trajectory-shaped.** Of the 29 named signatures, almost every one
+   describes a movement across beats rather than a wrong state at a point: `altitude_collapse`,
+   `self_cancellation`, `power_destroyed`, `grief_accumulation`, `thread_overload`,
+   `pure_victimhood`, `violence_saturation`, `altitude_collapse_defeat_after_peak`. The corpus was
+   never diagnosing arcs at boundaries.
+2. **No single boundary rule survives across the twelve shapes.** Three candidates were tested and
+   all three failed. (a) The listener-question rule from `phase1b_data_pipeline_retrospective.md`
+   produced a ZERO-LENGTH opening on 7 of Template D's 11 scripts, because in those the deathbed
+   puts a question in the listener's hands at beat 1 — the listener never starts neutral. (b) A
+   shape-free "setup completes, motion begins" reading was tested blind against Template D's own
+   signal on all 11 scripts: **2 of 11 within one beat**, consistently 3–5 beats late, because it
+   finds where the *character* starts moving while the shape's signal marks where the *story* shifts
+   register. (c) Beat position and proportion were already retired.
+3. **The twelve signals cannot be collapsed into one.** They share a family resemblance in wording —
+   all twelve say something static becomes active — but they point at genuinely different moments.
+   Template D's opening ends when Damon's arrival ripples through the pack; Template G's when Talia
+   decides to pursue the stolen object; Template B has no Q1 story content at all. Forcing one
+   definition would require re-deriving roughly 216 template state cells plus 29 signature state
+   chains, and would discard analysis that currently works.
+4. **A curve needs no boundary, so it works identically on a novel arc.** This is what breaks the
+   circular dependency: no shape is needed to read direction, so nothing goes dark for want of one.
+
+**The measurement, and this is already specified in §4B's `Overall arc flow`:** where the arc builds
+altitude, where it sustains it, where the listener's posture changes direction, where the character's
+register builds, stalls or collapses, and whether a problem is local or sustained.
+
+### THE PER-BEAT GUARD — mandatory, and mechanically checked
+
+**Grading the merge alone is the failure this replaces** (measured 2026-08-21: the merge carried 8
+gates while Opening and Midpoint carried 0, so fix scope could only ever under-price). The
+trajectory frame cannot fail that way — direction is computed from the beats, not looked up, so there
+is no missing requirement to silence it. **But it can fail by becoming vague**, which is no better.
+
+Therefore: **every submitted beat receives its own recorded verdict.** Per beat —
+- listener direction: **rising · holding · falling**
+- character register: **widening · holding · narrowing**
+- **turn**: yes/no — is this beat where the arc changes direction
+
+**A run with fewer per-beat verdicts than the plan has beats is incomplete and is rejected.** Counted,
+not reviewed. A diagnosis then names beats (*"beats 11–18 are eight consecutive falls"*) because it
+has a row for every one.
+
+**Fixes are not merge-only either.** The 29 signatures cover all three stages — ROF 3 opening / 5
+midpoint / 6 pre-merge, FITP 4 / 5 / 6 — and each carries a `RECOVERY WINDOW` and a `STRUCTURAL FIX`.
+A finding at beat 11 has somewhere to route.
+
+**OPEN AND NOT YET KNOWN:** the merge entries hold the richest prescriptive content in the corpus. If
+an upstream finding turns out to have a thinner fix available than a merge finding, that is a corpus
+gap **to report, never to pad**.
+
+---
+
+### SUPERSEDED the same day — kept for its provenance and its retirements
+
 ## THE STAGE DIVISION RULE — LOCKED 2026-09-04 (Abhi). ONE RULE, ALL ARCS.
 
 **Every submitted beat plan is divided into stages by this rule and no other, whether the arc turns

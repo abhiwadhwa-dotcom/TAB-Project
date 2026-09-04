@@ -1,0 +1,101 @@
+[
+ {
+  "code": "RCPI2064",
+  "n": 22,
+  "blind": 21,
+  "blind_q": "\"orders her to deliver towels... under threat\"",
+  "sighted": 21,
+  "sighted_q": "Anna wakes Talia... orders her to deliver towels to Alpha Da",
+  "delta": 0
+ },
+ {
+  "code": "RCPI3298",
+  "n": 15,
+  "blind": 15,
+  "blind_q": "\"orders her to personally deliver towels\"",
+  "sighted": 10,
+  "sighted_q": "\"Alpha Damon, leader of the Dark Howlers... coming\"",
+  "delta": 5
+ },
+ {
+  "code": "RCPI3215",
+  "n": 14,
+  "blind": 14,
+  "blind_q": "walks toward the Alpha's quarters",
+  "sighted": 9,
+  "sighted_q": "\"Alpha Damon... is coming to visit\"",
+  "delta": 5
+ },
+ {
+  "code": "RCPI3251",
+  "n": 13,
+  "blind": 13,
+  "blind_q": "\"deliver towels to Damon's room\"",
+  "sighted": 11,
+  "sighted_q": "\"Alpha Edward schemes to present his cruel daughter Marcy\"",
+  "delta": 2
+ },
+ {
+  "code": "RCPI3283",
+  "n": 14,
+  "blind": 12,
+  "blind_q": "forces her to deliver towels",
+  "sighted": 9,
+  "sighted_q": "\"Alpha Damon is introduced... rejected every political match",
+  "delta": 3
+ },
+ {
+  "code": "RCPI2458",
+  "n": 26,
+  "blind": 25,
+  "blind_q": "Talia enters Damon's room and finds Marcy",
+  "sighted": 22,
+  "sighted_q": "\"something like hope, even though hope does not really exist",
+  "delta": 3
+ },
+ {
+  "code": "RCPI6091",
+  "n": 13,
+  "blind": 12,
+  "blind_q": "Anna bullies Talia into delivering towels",
+  "sighted": 8,
+  "sighted_q": "\"Alpha Damon... arrives at the Red Moon packhouse for the fi",
+  "delta": 4
+ },
+ {
+  "code": "RCPI7000",
+  "n": 28,
+  "blind": 27,
+  "blind_q": "\"sending her in as a cruel joke\"",
+  "sighted": 23,
+  "sighted_q": "\"his wolf stirs uneasily... Red Moon Pack is hiding somethin",
+  "delta": 4
+ },
+ {
+  "code": "RCPI6061",
+  "n": 17,
+  "blind": 17,
+  "blind_q": "\"sending her unknowingly toward her fated mate\"",
+  "sighted": 17,
+  "sighted_q": "\"sending her unknowingly toward her fated mate for the first",
+  "delta": 0
+ },
+ {
+  "code": "RCPI3676",
+  "n": 22,
+  "blind": 17,
+  "blind_q": "\"she feels it move through her like a current in her veins\"",
+  "sighted": 14,
+  "sighted_q": "\"Time passes; the girl who cried in the temple is now the pa",
+  "delta": 3
+ },
+ {
+  "code": "RCPI6176",
+  "n": 13,
+  "blind": 12,
+  "blind_q": "\"orders her to deliver towels\"",
+  "sighted": 9,
+  "sighted_q": "whispers spread that Alpha Damon... is coming to Red Moon",
+  "delta": 3
+ }
+]

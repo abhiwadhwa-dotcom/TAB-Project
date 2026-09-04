@@ -20,6 +20,35 @@ Everything that sat here has been folded into the knowledge base:
 
 ## STILL OPEN
 
+### TRAJECTORY OVER BOUNDARIES — LOCKED 2026-09-04. Supersedes the stage-division lock below.
+
+**The arc is measured as a curve read beat by beat, not as three states at three boundaries.** The
+three stages stay as description for talking to a writer; they are no longer the measurement. Full
+text, evidence and the mandatory per-beat guard are in `architecture.md` and `tool_spec.md`.
+
+**What this closes:** the circular dependency. A curve needs no boundary, so no shape is needed and
+nothing goes dark on a novel arc. Three boundary rules were tested and all three failed — the
+listener-question rule gave a zero-length opening on 7 of 11 Template D scripts; a shape-free
+"setup completes, motion begins" reading matched Template D's own signal on only 2 of 11; position
+and proportion were already retired.
+
+**What this makes moot:** `tool/router/stage_boundaries.py`, `fidelity.py`,
+`mutation_boundaries.py`, `setup_motion_test.py` — all four were built to locate or validate a stage
+boundary. Kept as the record of what was tested and why it failed; not to be built on.
+
+**STILL OPEN under the new frame:**
+- **What a healthy curve looks like** — derive it from the 62 winners against the 66 losers. This is
+  the remaining analysis job and it needs no boundaries.
+- **The per-beat guard is specified but NOT BUILT.** One verdict per beat (listener direction,
+  character register, turn yes/no), counted, run rejected if any beat is unjudged.
+- **Upstream fix depth is unknown.** The merge entries hold the richest prescriptive content in the
+  corpus. If a beat-11 finding has a thinner fix than a merge finding, that is a corpus gap to
+  report, never to pad.
+- **The 12-shape rebuild is unaffected and still open.** Shape identification still matters for the
+  labelling layer; only the boundary measurement is retired. Template D is rebuilt to 11 scripts
+  with 3 removed to `unplaced_scripts.md`; its opening claim is still false for 4 of the 11 and not
+  yet rewritten.
+
 ### STAGE DIVISION — LOCKED 2026-09-04. One rule, all arcs.
 
 Abhi's decision: **the rule the winner templates were built with is the only stage-division rule**,
