@@ -558,13 +558,25 @@ PS patterns present: Full PS range — "divine lineage secret" frame (RCPI2064),
 LISTENER entry state at Q1 beat 1 (from PS exit state):
 For PS scripts: The listener enters Q1 carrying a charged anticipatory package — the specific content varies by PS family (divine lineage, wolf-restoration, tracking frame, co-conspirator irony) but the structural position is consistent: the listener knows there is something significant about Talia (secret identity, hidden power, stolen destiny) that she herself does not know, and they are entering Q1 as co-conspirators holding a secret that will eventually fire. The dominant question at Q1 beat 1 is not "will she meet her mate?" but "when and how does the specific secret the PS established become visible to the characters who need to know it?" For Base scripts (cold start): The listener enters Q1 without priming. Their entry state is immediate protective sympathy driven by the opening beat's injustice — a deathbed, a dying mother's urgent whispered secret, a child being handed a burden far larger than her understanding. The forward lean is generated from beat 1 by the combination of: who is this child, what is in the MacGuffin, and why must it be hidden so urgently?
 
-CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-Talia enters Q1 as a child — a six-year-old (RCPI2064) or a young girl (RCPI3251) at her mother's deathbed — in a state of desperate grief and helpless love. She is trying to hold a moment that is ending, promising things she does not understand, receiving a charge she cannot read. The most precise formulation from RCPI3251's notes: "sacred terror mixed with desperate love — a child handed a burden far larger than her understanding, clutching the weight of a secret she cannot yet read or protect." This opening character state is maximum vulnerability without any mythic register — she is not an omen, not a prophesied figure, not someone who knows her own significance. She is a child losing her mother and receiving a package that means something she won't understand for years. The listener's protective ache fires immediately.
+CHARACTER entry state at Q1 beat 1:
+HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 11 member scripts, each read in full (every beat, all three columns).
 
-Cold start — listener (Base scripts):
-The listener enters Q1 with no priming and is pulled forward by the deathbed scene's opening beat. The hook question from RCPI3251: "What is written on the paper? What destiny is being hidden, and why must it be hidden from everyone except a mate?" This immediate MacGuffin-mystery drives the listener through the origin backstory before any other forward lean is established. The listener is in a state of hooked curiosity — protective and invested — before they understand anything about the world.
+THERE IS NO SINGLE OPENING STATE, AND ANY CLAIM OF ONE IS FALSE. The eleven scripts open five different ways, and in four of them Talia is not the character at beat 1 at all. What they share is not the opening: every one arrives at the merge by a forced errand — Anna orders her to Damon's room, under threat, with no agency. That is the shape's mechanism and it is verified across all eleven; three scripts were removed from this template on 2026-09-04 for lacking it (see `beat_evaluator/model/unplaced_scripts.md`).
 
----
+FIVE OPENINGS, EACH WITH ITS SCRIPTS. Read beat 1 of any of them in its beat table — this file does not restate what the beat tables already hold.
+
+Deathbed, no object yet — RCPI2064, RCPI2458. A child watching her mother die; no MacGuffin at beat 1. The listener enters on protective ache.
+
+Deathbed with an object — RCPI3298, RCPI3215, RCPI3251, RCPI3283. A ring or sealed envelope pressed into her hand with a charge attached. The listener enters on intrigue about the object, not on grief — beat 1's listener state in all four is a question about what the object is or why it must be hidden.
+
+Cosmic declaration — RCPI7000, RCPI6061. A prophecy or a birth-marking announced. NO CHARACTER AT BEAT 1 — omniscient narration, no interiority. The listener enters on awe at the scale of a fate already decided.
+
+The antagonist's fear — RCPI6091. Edward realising Talia threatens his own daughter's ascension. BEAT 1'S CHARACTER STATE IS EDWARD'S, not Talia's. The listener enters on unease about what a powerful man will do to a small threat.
+
+Present-day ordinary life — RCPI3676, RCPI6176. A school courtyard where she keeps her head down; or the mating-season ladder established before the protagonist appears. The listener enters orienting to the world rather than to Talia.
+
+WITHDRAWN 2026-09-04 — the previous text of this field. It described a single deathbed opening and explicitly denied that this shape opens on prophecy material, and it cited two scripts for a claim it made about fourteen. Two of the eleven remaining scripts open on a prophecy announcement, so the sentence stated the opposite of what they do. The retired wording is deliberately not reproduced in full: a withdrawn criterion left on the page is read again.
+
 
 Opening Stage:
 

@@ -1,3 +1,27 @@
+# ⚠️ SUPERSEDED — DO NOT READ THIS FILE FOR CURRENT CONTENT
+
+**Superseded 2026-08-14, banner added 2026-09-04.** This is the pre-split original. It was divided
+into the 16 knowledge-base files in `beat_evaluator/model/knowledge_base/`, and **those are the only
+files the tool reads.** Nothing loads this one.
+
+**The live sources are `knowledge_base/rof_winner_templates.md` and
+`knowledge_base/fitp_winner_templates.md`.** Where this file and those disagree, THOSE ARE CORRECT
+and this one is stale — it has not received any correction made since the split.
+
+**Known stale content in this file, as of 2026-09-04:**
+- **ROF Template D lists 14 scripts. It has 11.** RCPI3411, JUN251355 and RCPI2157 were removed on
+  2026-09-04 for running no forced errand; see `model/unplaced_scripts.md`.
+- **Template D's opening claim is false and has been rewritten in the live file.** It states a single
+  deathbed opening; the eleven scripts open five different ways and four of them do not open on
+  Talia at all.
+- The header counts below (37 ROF scripts, 25 concepts) predate that removal.
+
+**This banner is the correction.** The text is deliberately NOT copied here from the live file — a
+second copy is a second thing to keep in step, and every contradiction repaired in this project was
+caused by one fact living in two places.
+
+---
+
 # Winner Q1 Template Library
 
 **Date:** 2026-07-30
@@ -513,6 +537,8 @@ The PS families that align with this template are those that establish the incit
 
 Template D — Accumulated Origin Arc + Passive Forced-Errand Convergence
 Scripts in this template: RCPI2064, RCPI2157, RCPI3298, RCPI3676, RCPI6091, RCPI6176, RCPI3411, RCPI3215, RCPI3251, RCPI3283, JUN251355, RCPI2458, RCPI7000, RCPI6061
+
+[⚠️ STALE 2026-09-04 — this roster and the opening claim below are superseded. Template D holds 11 scripts, not 14; RCPI3411, JUN251355 and RCPI2157 were removed for running no forced errand. The rewritten opening section is in `knowledge_base/rof_winner_templates.md`. Do not read the fields below as current.]
 Distinct concepts: ~8 (near-twin groups: RCPI2064/RCPI2157 — ring-MacGuffin deathbed; RCPI3215/RCPI3251/RCPI3283 — envelope-MacGuffin deathbed; other scripts each distinct)
 
 WHAT THIS TEMPLATE ACHIEVES
