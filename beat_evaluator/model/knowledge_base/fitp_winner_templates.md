@@ -652,7 +652,7 @@ The Parallel Convergence arc creates forward-lean urgency by running two narrati
 
 ### PS STAGE
 
-**PS patterns present:** Rejection-backstory / second-chance PS (pups scene + "I'd never have pups of my own" + Marcy's murder of James) — RCPI3249/3362. Dead-whispering / seer-warning world-stakes PS ("The dead are whispering your name, Alpha Damon") — RCPI3798. Blood-Moon world-stakes PS (slave's agency as world-hinge, deadline) — RCPI4272.
+**PS patterns present:** Rejection-backstory / second-chance PS (pups scene + "I'd never have pups of my own" + Marcy's murder of James) — RCPI3249/3362. Dead-whispering / seer-warning world-stakes PS — RCPI3798. **CORRECTED 2026-09-04:** this previously quoted *"The dead are whispering your name, Alpha Damon"*, which is **PS 1 and did not win**. The winning **PS 2** reads *"The dead are whispering **her** name"* and names her — *"The copper-haired slave with no wolf, no worth"* — making her acceptance the world-hinge rather than his search. Blood-Moon world-stakes PS (slave's agency as world-hinge, deadline) — RCPI4272.
 
 **LISTENER entry state at Q1 beat 1:** Varies by sub-type. Rejection-backstory variant: dual-lens posture — grieving resigned woman + emerging warrior; listener is watching whether either dimension survives what is coming. World-stakes variant: listener holds the cosmic deadline and watches for how Talia and Damon are being moved toward each other by something beyond both of them. In all variants, the PS establishes that there are two things happening — Talia's story and a larger force or convergence — and the listener enters Q1 already holding both halves.
 

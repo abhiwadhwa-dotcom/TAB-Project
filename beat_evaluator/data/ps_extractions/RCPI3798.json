@@ -1,32 +1,42 @@
 {
-  "code": "RCPI3798",
-  "base": "fitp",
-  "ps_number": "PS 1",
-  "ps_status": "Done — PS extracted",
-  "moves": [
-    {
-      "move_number": 1,
-      "verbatim_text": "The dead are whispering your name, Alpha Damon.",
-      "psychological_move": "This move operates by invoking supernatural attention on the most powerful figure in the listener's known world. The phrase 'The dead are whispering your name' deploys name-calling as a dread device — it is not a metaphor for general doom but a personalized supernatural summons, suggesting that forces beyond life itself have already identified Damon as their focal point. By naming him — 'Alpha Damon' — the Seer confirms this is not abstract prophecy but a specific, inescapable fate already in motion. The listener, who is being introduced to Damon as the apex predator of his world, now watches the most powerful wolf in the room get called out by the dead. This destabilizes the power hierarchy instantly and creates dread-curiosity: even untouchable Alphas are not safe from what is coming.",
-      "pov": "Damon",
-      "question": "Opens: Why are the dead whispering Damon's name specifically? What have forces beyond death already seen or decided about him?",
-      "listener_state": "The listener has absorbed a direct supernatural threat aimed at the most powerful figure they have been introduced to. Their internal question shifts from 'who is Damon?' to 'what does the dead world want with him?' — a more unsettling frame because the threat comes from outside the normal power structure, one Damon cannot dominate or fight. The listener is now leaning in, alert, primed to watch whether Damon knows he is being watched by forces his strength cannot protect him from."
-    },
-    {
-      "move_number": 2,
-      "verbatim_text": "The Veil is thinning, and something ancient is crawling through.",
-      "psychological_move": "This move escalates from personal threat to world-level danger, expanding the stakes from one man's fate to a cosmological crisis. 'The Veil' invokes a boundary between the living world and some other realm — the word 'thinning' implies a slow, inevitable process already underway and beyond any individual's power to stop. 'Something ancient' deliberately withholds specifics, which is more frightening than a named threat: the listener cannot rationalize, dismiss, or contain a danger they cannot name. The phrase 'crawling through' gives the ancient thing a predatory physicality — not floating, not arriving, but crawling, suggesting effort, hunger, and persistence. This move teaches the listener that the context for Damon's fate is not political or personal but existential and pre-civilizational, which elevates the emotional register of everything that follows.",
-      "pov": "Narrator",
-      "question": "Opens: What is crawling through? What is 'the Veil' and what kind of ancient force lies beyond it?",
-      "listener_state": "The listener has absorbed the expansion from Damon's personal threat to a world-level danger. They are now tracking two simultaneous frames of dread — what happens to Damon specifically, and what is coming through the Veil for everyone. The sense of urgency is building because the ancient thing is already in motion. The listener is watching a world that has not yet realized it is in crisis, which creates dramatic irony and compounds investment."
-    },
-    {
-      "move_number": 3,
-      "verbatim_text": "If you don't find your mate, your soul will be the first to burn, and the rest of the wolf world will follow,\" the Seer warned.",
-      "psychological_move": "This is the ultimatum move, and it works by hinging cosmic catastrophe on a single personal action — finding a mate. The conditional construction ('if you don't find your mate') gives Damon agency, which is psychologically crucial: the listener understands that destruction is not inevitable but is Damon's personal responsibility to prevent. 'Your soul will be the first to burn' makes the stakes personal before they become collective — Damon dies first, before the world does. This sequencing is deliberate: it makes the collective loss personal, not abstract, and forces the listener to watch Damon as someone who has something to lose. The phrase 'the rest of the wolf world will follow' expands destruction to every listener who identifies with the werewolf world, making the romance quest feel like an act of world preservation rather than incidental feeling. The verb 'warned' anchors the speech as prophecy from a credible oracle, lending it institutional weight beyond mere threat.",
-      "pov": "Damon",
-      "question": "Opens: Who is Damon's mate? How does he find her? Can he find her before it is too late? Maintains: the Veil, the ancient thing, the fate of the wolf world.",
-      "listener_state": "The listener now carries a complete dread architecture into Q1: a supernatural threat has been named and personalized (the dead are watching Damon), a world-level danger has been established (the Veil is thinning, something ancient is crawling through), and a personal ultimatum has been delivered with a specific action required (find the mate or burn first, then the world follows). The mate is a total unknown — the listener does not know who she is, where she is, or whether she knows she is the key to everything — which plants an irresistible question that only continuing to listen can answer. Critically, the listener now understands that the love story is not incidental romance but an act of world preservation, which elevates the emotional stakes of every subsequent scene. The Seer's final warning lands with institutional authority, making this prophecy feel locked in fate rather than speculative, and the listener enters Q1 alert, invested, and watching for the mate to appear."
-    }
-  ]
+ "code": "RCPI3798",
+ "base": "fitp",
+ "ps_number": "PS 2",
+ "ps_status": "Done — PS extracted",
+ "moves": [
+  {
+   "move_number": 1,
+   "verbatim_text": "The dead are whispering your name, Alpha Damon.",
+   "psychological_move": "This move operates by invoking supernatural attention on the most powerful figure in the listener's known world. The phrase 'The dead are whispering your name' deploys name-calling as a dread device — it is not a metaphor for general doom but a personalized supernatural summons, suggesting that forces beyond life itself have already identified Damon as their focal point. By naming him — 'Alpha Damon' — the Seer confirms this is not abstract prophecy but a specific, inescapable fate already in motion. The listener, who is being introduced to Damon as the apex predator of his world, now watches the most powerful wolf in the room get called out by the dead. This destabilizes the power hierarchy instantly and creates dread-curiosity: even untouchable Alphas are not safe from what is coming.",
+   "pov": "Damon",
+   "question": "Opens: Why are the dead whispering Damon's name specifically? What have forces beyond death already seen or decided about him?",
+   "listener_state": "The listener has absorbed a direct supernatural threat aimed at the most powerful figure they have been introduced to. Their internal question shifts from 'who is Damon?' to 'what does the dead world want with him?' — a more unsettling frame because the threat comes from outside the normal power structure, one Damon cannot dominate or fight. The listener is now leaning in, alert, primed to watch whether Damon knows he is being watched by forces his strength cannot protect him from."
+  },
+  {
+   "move_number": 2,
+   "verbatim_text": "The Veil is thinning, and something ancient is crawling through.",
+   "psychological_move": "This move escalates from personal threat to world-level danger, expanding the stakes from one man's fate to a cosmological crisis. 'The Veil' invokes a boundary between the living world and some other realm — the word 'thinning' implies a slow, inevitable process already underway and beyond any individual's power to stop. 'Something ancient' deliberately withholds specifics, which is more frightening than a named threat: the listener cannot rationalize, dismiss, or contain a danger they cannot name. The phrase 'crawling through' gives the ancient thing a predatory physicality — not floating, not arriving, but crawling, suggesting effort, hunger, and persistence. This move teaches the listener that the context for Damon's fate is not political or personal but existential and pre-civilizational, which elevates the emotional register of everything that follows.",
+   "pov": "Narrator",
+   "question": "Opens: What is crawling through? What is 'the Veil' and what kind of ancient force lies beyond it?",
+   "listener_state": "The listener has absorbed the expansion from Damon's personal threat to a world-level danger. They are now tracking two simultaneous frames of dread — what happens to Damon specifically, and what is coming through the Veil for everyone. The sense of urgency is building because the ancient thing is already in motion. The listener is watching a world that has not yet realized it is in crisis, which creates dramatic irony and compounds investment."
+  },
+  {
+   "move_number": 3,
+   "verbatim_text": "If you don't find your mate, your soul will be the first to burn, and the rest of the wolf world will follow,\" the Seer warned.",
+   "psychological_move": "This is the ultimatum move, and it works by hinging cosmic catastrophe on a single personal action — finding a mate. The conditional construction ('if you don't find your mate') gives Damon agency, which is psychologically crucial: the listener understands that destruction is not inevitable but is Damon's personal responsibility to prevent. 'Your soul will be the first to burn' makes the stakes personal before they become collective — Damon dies first, before the world does. This sequencing is deliberate: it makes the collective loss personal, not abstract, and forces the listener to watch Damon as someone who has something to lose. The phrase 'the rest of the wolf world will follow' expands destruction to every listener who identifies with the werewolf world, making the romance quest feel like an act of world preservation rather than incidental feeling. The verb 'warned' anchors the speech as prophecy from a credible oracle, lending it institutional weight beyond mere threat.",
+   "pov": "Damon",
+   "question": "Opens: Who is Damon's mate? How does he find her? Can he find her before it is too late? Maintains: the Veil, the ancient thing, the fate of the wolf world.",
+   "listener_state": "The listener now carries a complete dread architecture into Q1: a supernatural threat has been named and personalized (the dead are watching Damon), a world-level danger has been established (the Veil is thinning, something ancient is crawling through), and a personal ultimatum has been delivered with a specific action required (find the mate or burn first, then the world follows). The mate is a total unknown — the listener does not know who she is, where she is, or whether she knows she is the key to everything — which plants an irresistible question that only continuing to listen can answer. Critically, the listener now understands that the love story is not incidental romance but an act of world preservation, which elevates the emotional stakes of every subsequent scene. The Seer's final warning lands with institutional authority, making this prophecy feel locked in fate rather than speculative, and the listener enters Q1 alert, invested, and watching for the mate to appear."
+  }
+ ],
+ "ps_verbatim_lines": [
+  "\"The dead are whispering her name,\" the Seer warned Alpha Damon.",
+  "\"The copper-haired slave with no wolf, no worth.",
+  "The Veil is thinning—and if she does not accept you as her mate, the Blood Moon will rise,",
+  "and the wolf world will fall.\""
+ ],
+ "ps_verbatim": "\"The dead are whispering her name,\" the Seer warned Alpha Damon.\n\"The copper-haired slave with no wolf, no worth.\nThe Veil is thinning—and if she does not accept you as her mate, the Blood Moon will rise,\nand the wolf world will fall.\"",
+ "moves_status": "STALE — the move analysis below still describes PS 1, not PS 2. Regenerate before use.",
+ "moves_stale_from": "PS 1",
+ "correction_note": "CORRECTED 2026-09-04. This extraction analysed PS 1, which is not the variant that won. Column AN of the shared CSV records PS 2; re-read from the script document and confirmed by Abhi. `ps_verbatim` now holds the correct hook verbatim. The `moves` array is retained but marked STALE — it analyses PS 1 and describes a different hook entirely."
 }

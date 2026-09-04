@@ -1,40 +1,56 @@
 {
-  "code": "RCPI3388",
-  "base": "rof",
-  "ps_number": "PS 3",
-  "ps_status": "Done — PS extracted",
-  "moves": [
-    {
-      "move_number": 1,
-      "verbatim_text": "Omega's aren't supposed to keep secrets. But Alpha Damon knew mine.",
-      "psychological_move": "This move establishes a social law and immediately breaks it. The opening assertion ('Omegas aren't supposed to keep secrets') reminds the listener of hierarchy and surveillance — omegas are controlled, managed, powerless. The pivot 'But Alpha Damon knew mine' creates a double tension: Talia is in violation of a rule that should be impossible to break, and the most powerful Alpha is already party to the violation. The listener doesn't yet know what the secret is, but the fact that the highest-status person knows it makes the secret immediately consequential. This 'rule plus violation' construction primes the listener to feel both Talia's vulnerability and the electric danger of shared secrecy with an Alpha.",
-      "pov": "Talia",
-      "question": "Opens: What secret does Talia carry, and what does Damon knowing it mean for her?",
-      "listener_state": "The listener is alert, primed for a secret that carries real weight. They feel a faint sense of danger on Talia's behalf — a rule is being broken, and the Alpha already knows. The 'but' construction gives no context for how or why Damon knows, so the listener's posture is actively interrogative: is his knowledge protective or threatening? They are leaning forward into the story, waiting for the secret to be named."
-    },
-    {
-      "move_number": 2,
-      "verbatim_text": "My mother's necklace pulsed. Not just with power, but with the truth of who I was.",
-      "psychological_move": "The necklace is introduced as a living, responsive object — it 'pulsed,' not 'glowed' or 'glimmered,' an active verb that implies agency beyond a decorative prop. This anthropomorphizes the object and makes it feel like a participant in the narrative. The second sentence unpacks the pulse into two layers: power (generic, expected in a supernatural context) and 'the truth of who I was' (personal, hidden, identity-level). The phrase 'truth of who I was' signals that Talia's identity is concealed and that even she may not have fully known it. This move converts a physical object into an identity-revelation mechanism, and the listener immediately understands the necklace as the key to whatever secret Damon holds.",
-      "pov": "Talia",
-      "question": "Opens: What is the truth of Talia's identity that the necklace revealed to Damon?",
-      "listener_state": "The listener is now focused on the necklace as a clue rather than an ornament. They understand something about Talia's true identity is hidden — possibly even from Talia herself, since the past tense 'who I was' implies she may not have known it at the time. The listener is holding the tension of a suppressed identity about to emerge, and they are watching for what that revelation will mean. The mystery has been given a physical anchor, which makes it feel solvable rather than abstract."
-    },
-    {
-      "move_number": 3,
-      "verbatim_text": "That's why he chose me. Not the princess in his bed. Not the she-wolves begging for his mark. Me.",
-      "psychological_move": "This move delivers the selection through contrast enumeration. The reason is anchored first ('that's why' — the necklace-truth is the explicit explanation), then the selection is dramatized by listing superior alternatives who were passed over: the princess (status, proximity, beauty, political alliance) and the she-wolves begging for his mark (desire, willingness, devotion). Both represent obvious rational choices for an Alpha. Talia is neither: she is an unwilling servant with no wolf. The word 'Me.' at the end of the sequence lands as a declaration that refuses apology or qualification. The contrast structure makes the listener feel the improbability of the choice, which creates a sense of hidden significance — if Damon chose the omega over the princess, there must be something extraordinary about the omega.",
-      "pov": "Damon",
-      "question": "Maintains: What about Talia — specifically what the necklace revealed — made Damon choose her over every available alternative?",
-      "listener_state": "The listener is feeling the weight of impossibility converted to possibility. The enumeration of superior alternatives makes Talia's selection feel miraculous rather than earned, which positions the listener to want to understand the truth that makes her special. The 'Not... Not... Me' rhythm creates a small emotional lift — the listener is being guided toward Talia's worth even as Talia herself seems not to fully believe it. There is a growing sense of Damon as someone with knowledge the listener lacks, which makes him compelling rather than threatening."
-    },
-    {
-      "move_number": 4,
-      "verbatim_text": "Talia. The omega without a wolf.",
-      "psychological_move": "This is the naming move — the first time the protagonist names herself in the PS. 'Talia' lands as a full-stop identity claim, breaking from the prior collective framing (omegas, she-wolves, the princess). The follow-up descriptor, 'the omega without a wolf,' is the identity paradox: she is defined by absence, by a lack that should disqualify her entirely. In a werewolf universe, a wolf is core identity and power — being without one marks you as the lowest of the low. Yet this descriptor comes after the revelation that Damon chose her for her secret. The juxtaposition creates the central mystery of the script: why would the most powerful Alpha choose the omega who has no wolf? The listener is left in productive tension — this cannot make rational sense, yet the PS insists it happened, and the explanation lies inside the story.",
-      "pov": "Talia",
-      "question": "Opens: Why is the wolfless omega the one chosen — and what is the truth her necklace carries?",
-      "listener_state": "The listener is now holding a name — Talia — and a defining paradox: the most powerless werewolf was chosen by the most powerful Alpha because of a secret her necklace revealed. They feel a combination of tenderness (she is the underdog, the beaten servant with nothing) and sharp curiosity (the secret means she is more than she appears). The final image, 'the omega without a wolf,' is a tragedy posture — she lacks the thing that defines her kind — but the whole PS has just shown her being selected precisely because of something she alone carries. The listener enters Q1 actively wondering what Talia's true identity is, why her wolf was silenced or absent, and what Damon intends to do with the truth he knows. They are rooting for Talia while holding real uncertainty about Damon's motives, which is the correct emotional setup for the Q1 conflict ahead."
-    }
-  ]
+ "code": "RCPI3388",
+ "base": "rof",
+ "ps_number": "PS 1",
+ "ps_status": "Done — PS extracted",
+ "moves": [
+  {
+   "move_number": 1,
+   "verbatim_text": "Omega's aren't supposed to keep secrets. But Alpha Damon knew mine.",
+   "psychological_move": "This move establishes a social law and immediately breaks it. The opening assertion ('Omegas aren't supposed to keep secrets') reminds the listener of hierarchy and surveillance — omegas are controlled, managed, powerless. The pivot 'But Alpha Damon knew mine' creates a double tension: Talia is in violation of a rule that should be impossible to break, and the most powerful Alpha is already party to the violation. The listener doesn't yet know what the secret is, but the fact that the highest-status person knows it makes the secret immediately consequential. This 'rule plus violation' construction primes the listener to feel both Talia's vulnerability and the electric danger of shared secrecy with an Alpha.",
+   "pov": "Talia",
+   "question": "Opens: What secret does Talia carry, and what does Damon knowing it mean for her?",
+   "listener_state": "The listener is alert, primed for a secret that carries real weight. They feel a faint sense of danger on Talia's behalf — a rule is being broken, and the Alpha already knows. The 'but' construction gives no context for how or why Damon knows, so the listener's posture is actively interrogative: is his knowledge protective or threatening? They are leaning forward into the story, waiting for the secret to be named."
+  },
+  {
+   "move_number": 2,
+   "verbatim_text": "My mother's necklace pulsed. Not just with power, but with the truth of who I was.",
+   "psychological_move": "The necklace is introduced as a living, responsive object — it 'pulsed,' not 'glowed' or 'glimmered,' an active verb that implies agency beyond a decorative prop. This anthropomorphizes the object and makes it feel like a participant in the narrative. The second sentence unpacks the pulse into two layers: power (generic, expected in a supernatural context) and 'the truth of who I was' (personal, hidden, identity-level). The phrase 'truth of who I was' signals that Talia's identity is concealed and that even she may not have fully known it. This move converts a physical object into an identity-revelation mechanism, and the listener immediately understands the necklace as the key to whatever secret Damon holds.",
+   "pov": "Talia",
+   "question": "Opens: What is the truth of Talia's identity that the necklace revealed to Damon?",
+   "listener_state": "The listener is now focused on the necklace as a clue rather than an ornament. They understand something about Talia's true identity is hidden — possibly even from Talia herself, since the past tense 'who I was' implies she may not have known it at the time. The listener is holding the tension of a suppressed identity about to emerge, and they are watching for what that revelation will mean. The mystery has been given a physical anchor, which makes it feel solvable rather than abstract."
+  },
+  {
+   "move_number": 3,
+   "verbatim_text": "That's why he chose me. Not the princess in his bed. Not the she-wolves begging for his mark. Me.",
+   "psychological_move": "This move delivers the selection through contrast enumeration. The reason is anchored first ('that's why' — the necklace-truth is the explicit explanation), then the selection is dramatized by listing superior alternatives who were passed over: the princess (status, proximity, beauty, political alliance) and the she-wolves begging for his mark (desire, willingness, devotion). Both represent obvious rational choices for an Alpha. Talia is neither: she is an unwilling servant with no wolf. The word 'Me.' at the end of the sequence lands as a declaration that refuses apology or qualification. The contrast structure makes the listener feel the improbability of the choice, which creates a sense of hidden significance — if Damon chose the omega over the princess, there must be something extraordinary about the omega.",
+   "pov": "Damon",
+   "question": "Maintains: What about Talia — specifically what the necklace revealed — made Damon choose her over every available alternative?",
+   "listener_state": "The listener is feeling the weight of impossibility converted to possibility. The enumeration of superior alternatives makes Talia's selection feel miraculous rather than earned, which positions the listener to want to understand the truth that makes her special. The 'Not... Not... Me' rhythm creates a small emotional lift — the listener is being guided toward Talia's worth even as Talia herself seems not to fully believe it. There is a growing sense of Damon as someone with knowledge the listener lacks, which makes him compelling rather than threatening."
+  },
+  {
+   "move_number": 4,
+   "verbatim_text": "Talia. The omega without a wolf.",
+   "psychological_move": "This is the naming move — the first time the protagonist names herself in the PS. 'Talia' lands as a full-stop identity claim, breaking from the prior collective framing (omegas, she-wolves, the princess). The follow-up descriptor, 'the omega without a wolf,' is the identity paradox: she is defined by absence, by a lack that should disqualify her entirely. In a werewolf universe, a wolf is core identity and power — being without one marks you as the lowest of the low. Yet this descriptor comes after the revelation that Damon chose her for her secret. The juxtaposition creates the central mystery of the script: why would the most powerful Alpha choose the omega who has no wolf? The listener is left in productive tension — this cannot make rational sense, yet the PS insists it happened, and the explanation lies inside the story.",
+   "pov": "Talia",
+   "question": "Opens: Why is the wolfless omega the one chosen — and what is the truth her necklace carries?",
+   "listener_state": "The listener is now holding a name — Talia — and a defining paradox: the most powerless werewolf was chosen by the most powerful Alpha because of a secret her necklace revealed. They feel a combination of tenderness (she is the underdog, the beaten servant with nothing) and sharp curiosity (the secret means she is more than she appears). The final image, 'the omega without a wolf,' is a tragedy posture — she lacks the thing that defines her kind — but the whole PS has just shown her being selected precisely because of something she alone carries. The listener enters Q1 actively wondering what Talia's true identity is, why her wolf was silenced or absent, and what Damon intends to do with the truth he knows. They are rooting for Talia while holding real uncertainty about Damon's motives, which is the correct emotional setup for the Q1 conflict ahead."
+  }
+ ],
+ "ps_verbatim_lines": [
+  "The Alpha knew my secret before I did.",
+  "I was a worthless omega. Beaten, berated, and starved.",
+  "Even my own wolf abandoned me.",
+  "But somehow I managed to catch the most powerful Alpha's eye.",
+  "I never imagined an Alpha would fall for me.",
+  "Not while being pleasured by the princess.",
+  "I was the lowest of the low.",
+  "An omega. Beaten. Starved. Too weak to even shift.",
+  "When the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm.",
+  "Everything changed the moment I accidentally walked in on them."
+ ],
+ "ps_verbatim": "The Alpha knew my secret before I did.\nI was a worthless omega. Beaten, berated, and starved.\nEven my own wolf abandoned me.\nBut somehow I managed to catch the most powerful Alpha's eye.\nI never imagined an Alpha would fall for me.\nNot while being pleasured by the princess.\nI was the lowest of the low.\nAn omega. Beaten. Starved. Too weak to even shift.\nWhen the most powerful Alpha in the realm came to marry the pack's cruel princess, it was supposed to unite an unstable realm.\nEverything changed the moment I accidentally walked in on them.",
+ "moves_status": "STALE — the move analysis below still describes PS 3, not PS 1. Regenerate before use.",
+ "moves_stale_from": "PS 3",
+ "correction_note": "CORRECTED 2026-09-04. This extraction analysed PS 3, which is not the variant that won. Column AN of the shared CSV records PS 1; re-read from the script document and confirmed by Abhi. `ps_verbatim` now holds the correct hook verbatim. The `moves` array is retained but marked STALE — it analyses PS 3 and describes a different hook entirely."
 }
