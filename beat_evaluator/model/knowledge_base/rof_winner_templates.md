@@ -544,7 +544,8 @@ The PS families that align with this template are those that establish the incit
 ---
 
 Template D — Accumulated Origin Arc + Passive Forced-Errand Convergence
-Scripts in this template: RCPI2064, RCPI2157, RCPI3298, RCPI3676, RCPI6091, RCPI6176, RCPI3411, RCPI3215, RCPI3251, RCPI3283, JUN251355, RCPI2458, RCPI7000, RCPI6061
+Scripts in this template: RCPI2064, RCPI3298, RCPI3676, RCPI6091, RCPI6176, RCPI3215, RCPI3251, RCPI3283, RCPI2458, RCPI7000, RCPI6061
+REMOVED 2026-09-04: RCPI3411, JUN251355, RCPI2157 — filed here but running no forced errand. Checked every beat of all three; none contains a towel, an order, or Anna sending Talia anywhere. Evidence and reasoning in `beat_evaluator/model/unplaced_scripts.md`; they are held there, not deleted, until all twelve shapes are rebuilt.
 Distinct concepts: ~8 (near-twin groups: RCPI2064/RCPI2157 — ring-MacGuffin deathbed; RCPI3215/RCPI3251/RCPI3283 — envelope-MacGuffin deathbed; other scripts each distinct)
 
 WHAT THIS TEMPLATE ACHIEVES
