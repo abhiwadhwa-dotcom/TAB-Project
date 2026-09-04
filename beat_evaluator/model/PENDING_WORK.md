@@ -20,6 +20,30 @@ Everything that sat here has been folded into the knowledge base:
 
 ## STILL OPEN
 
+### THE PROMPT STILL INSTRUCTS BOUNDARY GRADING — contradiction, deliberately NOT yet fixed
+
+The retired boundary *rules* are now gone from every file the tool reads — both live spec files and
+all 16 knowledge-base files are clean. **But `tool/system_prompt.md` still instructs the tool to
+grade at boundaries**, at lines 192, 201, 209, 476 and 619: *"Opening Exit and Midpoint Exit both
+channels are per-template"*, *"Fourteen gates, not eight"*, *"any required state ... at the merge or
+at a stage boundary"*.
+
+That contradicts the trajectory lock, and the contradiction is **left standing on purpose.**
+
+**Why not fixed now:** the trajectory measurement is specified and NOT BUILT. Stripping the boundary
+instructions today would remove the only working evaluation the tool has and replace it with
+nothing. A half-migrated prompt is worse than a consistent old one.
+
+**The order this must happen in:**
+1. Derive what a healthy curve looks like, from the 62 winners against the 66 losers.
+2. Build the per-beat verdict apparatus and its count guard.
+3. **Only then** rewrite `system_prompt.md`'s evaluation section — replacing the fourteen boundary
+   gates with the per-beat read in one edit, not in stages.
+
+**Do not run the tool expecting trajectory output before step 3.** Until that edit lands the tool
+grades at boundaries, exactly as it did before, and the lock describes the destination rather than
+the current behaviour.
+
 ### TRAJECTORY OVER BOUNDARIES — LOCKED 2026-09-04. Supersedes the stage-division lock below.
 
 **The arc is measured as a curve read beat by beat, not as three states at three boundaries.** The
