@@ -48,17 +48,20 @@ MUTS = [
    'never the first branch on the page', 'from wherever it appears',
    'merge listener branch rule survives, with its trap named', 'FAIL'),
 
-  ('drop LISTENER channel from prompt routing', PROMPT, 'sub',
-   '`LISTENER ARC` Exit', 'the listener requirement',
-   'both intermediate gates route to the identified template', 'FAIL'),
+  # RETIRED 2026-09-04 — there is no upstream per-channel routing left to strip. Replaced by a
+  # mutation on the rule that took its place.
+  ('gut the per-beat curve rule in prompt', PROMPT, 'sub',
+   'MEASURED AS A CURVE, BEAT BY BEAT', 'measured at the stage boundaries',
+   'no upstream boundary is graded against a template Exit cell', 'FAIL'),
 
-  ('drop "both channels per-template" from spec', SPEC, 'sub',
-   'BOTH channels PER-TEMPLATE', 'the character channel per-template',
-   'both intermediate gates route to the identified template', 'FAIL'),
+  # RETIRED 2026-09-04 — needle gone with the upstream gates. Replaced by a mutation on the
+  # per-beat count guard, which is the other way the new frame can fail: not merge-only, but vague.
+  ('remove the per-beat count guard from prompt', PROMPT, 'sub',
+   'Count them.', 'Summarise the arc.',
+   'the per-beat count guard is stated', 'FAIL'),
 
-  ('scope NOT ASSESSABLE back to two gates (prompt)', PROMPT, 'sub',
-   'four *intermediate*', 'two *intermediate*',
-   'NOT ASSESSABLE covers both channels at the two intermediate boundaries', 'FAIL'),
+  # RETIRED 2026-09-04 — scope NOT ASSESSABLE back to two gates (prompt): needle removed with the upstream boundary gates.
+  # Its replacement is the per-beat curve / count-guard mutation above.
 
   # ---- Step 2, 2026-08-21: the upstream gates ----
   ('reinstate a grid destination in prompt', PROMPT, 'sub',
@@ -72,12 +75,12 @@ MUTS = [
   ('drop the four-part gate form from spec', SPEC, 'sub',
    'requirement (quoted, field named) · delivered · verdict · deciding beat',
    'a pass/fail per channel',
-   'all three boundaries share one gate shape', 'FAIL'),
+   'the merge gate still states the four-part form', 'FAIL'),
 
   ('drop the four-part gate form from prompt', PROMPT, 'sub',
    'requirement (quoted, field named) · delivered · verdict · deciding beat',
    'a pass/fail per channel',
-   'all three boundaries share one gate shape', 'FAIL'),
+   'the merge gate still states the four-part form', 'FAIL'),
 
   ('unroute the template exit cells in spec', SPEC, 'sub',
    'Opening Exit / Midpoint Exit blocks', 'the diagnosis',
@@ -95,13 +98,11 @@ MUTS = [
    'not a verdict', 'still usable',
    'a boundary verdict is invalid without its deciding beat', 'FAIL'),
 
-  ('revert the gate count in prompt', PROMPT, 'sub',
-   'Fourteen gates, not eight.', 'Eight gates.',
-   'the gate count is stated, not implied', 'FAIL'),
+  # RETIRED 2026-09-04 — revert the gate count in prompt: needle removed with the upstream boundary gates.
+  # Its replacement is the per-beat curve / count-guard mutation above.
 
-  ('revert the gate count in spec', SPEC, 'sub',
-   '**Fourteen gates, not eight.**', '**Eight gates.**',
-   'the gate count is stated, not implied', 'FAIL'),
+  # RETIRED 2026-09-04 — revert the gate count in spec: needle removed with the upstream boundary gates.
+  # Its replacement is the per-beat curve / count-guard mutation above.
 ]
 
 base = {f: io.open(f, encoding='utf-8').read() for f in (PROMPT, SPEC)}

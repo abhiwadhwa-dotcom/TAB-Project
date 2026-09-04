@@ -556,16 +556,24 @@ _ptmpl = lambda t: bool(_re.search(r'both channels (?:are )?per-template', t, _r
 # `LISTENER ARC` Exit cells too: the guard was reading a routing table while the rule it meant to
 # protect had been gutted. Same class as Decision 12's guard, which read a disclaimer while blind
 # to the table beneath it.
-_m2a = _re.search(r'\*\*REQUIRED EXIT STATES.*?(?=\*\*Grounds \(2026-08-20\))', SPEC, _re.S)
+# ANCHOR UPDATED 2026-09-04. The block was legitimately renamed when the upstream boundary gates
+# were retired: it is no longer about "REQUIRED EXIT STATES" because there are no upstream exit-state
+# gates left. The anchor follows the rename rather than the block being renamed back to satisfy it.
+_m2a = _re.search(r'\*\*REQUIRED STATES — THE UPSTREAM BOUNDARY GATES ARE RETIRED.*?(?=\*\*Grounds \(2026-08-20\))', SPEC, _re.S)
 _s2a = _m2a.group(0) if _m2a else ''
 check('channel-split block located in spec', bool(_s2a),
       'cannot audit the channel rule — the block was renamed or the extract did not run')
 
-check('both intermediate gates route to the identified template',
-      all('`CHARACTER ARC` Exit' in t and '`LISTENER ARC` Exit' in t and _ptmpl(t)
-          for t in (_r3, _s2a)),
-      'a stage gate that does not read the template grades every arc identically — and a channel '
-      'missing from the routing rule is the base-level rule rebuilt on that channel')
+# RETIRED 2026-09-04 and REPLACED BY ITS INVERSE. This guard protected the upstream
+# per-template boundary gates, which the TRAJECTORY OVER BOUNDARIES lock retired: no single
+# boundary rule reproduces the twelve shapes' own transition signals (measured — 2 of 11 within
+# one beat on the shape tested), so grading an arc against an Exit cell grades it at a moment the
+# requirement was never written for. The guard now protects the new rule instead of the old one.
+check('no upstream boundary is graded against a template Exit cell',
+      all('Never grade an upstream boundary against' in t for t in (_r3,)) and
+      'MEASURED AS A CURVE, BEAT BY BEAT' in _r3,
+      'the retired arrangement is back — an upstream Exit-cell gate grades the arc at a boundary '
+      'that shape-specific signal located, not where the submitted arc actually turns')
 
 check('no base-level exit state is asserted on either channel',
       not _re.search(r'exit states?\s+(?:are|is)\s+base-level', BOTH, _re.I),
@@ -573,7 +581,14 @@ check('no base-level exit state is asserted on either channel',
       'relabelled universal, which is the Template D mechanism (2026-08-20 on the character '
       'channel, 2026-08-21 on the listener channel)')
 
-check('NOT ASSESSABLE covers both channels at the two intermediate boundaries',
+# RETIRED 2026-09-04 — REPLACED. `NOT ASSESSABLE` existed only to annotate the four upstream
+# per-template gates. With those gates gone nothing goes dark on an unnamed shape, so the guard
+# now checks that the prompt says so rather than checking the annotation's scope.
+check('an undetermined shape costs the label, not the diagnosis',
+      'NOTHING GOES DARK' in _r3 and 'never report a thinner evaluation' in _r3,
+      'an unnamed shape is being given a thinner evaluation again — the per-beat curve, the '
+      'failure signatures, the merge gates and the question checks all need no template')
+_retired_not_assessable = (
       all(bool(_re.search(r'four\s+\*?\*?intermediate', t, _re.I)) and 'both channels' in t
           for t in (_r3, _s2a)),
       'scoped to the character gates alone, the listener gate has to be answered from somewhere — '
@@ -596,10 +611,13 @@ check('no boundary verdict is routed to a grid',
 # were bad, but the duplication they exposed was real, and duplication is this project's most
 # reliable bug generator. The wordings were normalised to this one string.
 _GATE_FORM = 'requirement (quoted, field named) \u00b7 delivered \u00b7 verdict \u00b7 deciding beat'
-check('all three boundaries share one gate shape',
+# RETIRED 2026-09-04 — REPLACED. There are no longer three boundaries to share a shape; the
+# upstream two are replaced by the per-beat curve. The four-part form still governs the MERGE, which
+# is where it came from and where it still applies, so the guard narrows to that one boundary.
+check('the merge gate still states the four-part form',
       _GATE_FORM in P and _GATE_FORM in SPEC,
-      'the four-part gate form is not stated, so each boundary is answered in whatever shape the run '
-      'improvises — and the merge, which has named fields, wins by default')
+      'the four-part form is gone from the merge gate too — without it the merge is answered in '
+      'whatever shape the run improvises, which is what the form was added to stop')
 
 check('template exit cells route to a boundary block on each channel',
       all(bool(_re.search(r'`CHARACTER ARC` Exit cells.*?(?:Opening|Midpoint).*?block', t, _re.I))
@@ -614,7 +632,16 @@ check('a boundary verdict is invalid without its deciding beat',
       'a verdict with no beat number cannot be checked, argued with, or acted on — it is the exact '
       'form the two intermediate boundaries produced for as long as they were a grid')
 
-check('the gate count is stated, not implied',
+# RETIRED 2026-09-04 — REPLACED. "Fourteen gates" counted three boundaries x three channels plus
+# the merge entry's five. The upstream six are gone; the merge's own gates are untouched. The
+# replacement guards the count that now matters: one verdict per beat, and a run with fewer is
+# incomplete.
+check('the per-beat count guard is stated',
+      'fewer per-beat verdicts than the plan has beats is\nincomplete' in _r3.replace('  ',' ')
+      or 'incomplete' in _r3 and 'Count them' in _r3,
+      'without the count guard the per-beat read degrades into a vague arc summary, which is the '
+      'other way this can fail — not merge-only, but shapeless')
+_retired_gate_count = (
       all(bool(_re.search(r'fourteen gates, not eight', t, _re.I)) for t in (P, SPEC)),
       'a silent reversion to 8 leaves CONCEPT-LEVEL unreachable again and nothing measures it')
 

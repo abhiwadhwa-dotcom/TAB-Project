@@ -443,24 +443,24 @@ their middle and their handover — but they are no longer the *measurement*.
 **Why, measured on 2026-09-04 and not asserted:**
 
 1. **The failure library is already trajectory-shaped.** Of the 29 named signatures, almost every one
-   describes a movement across beats rather than a wrong state at a point: `altitude_collapse`,
-   `self_cancellation`, `power_destroyed`, `grief_accumulation`, `thread_overload`,
-   `pure_victimhood`, `violence_saturation`, `altitude_collapse_defeat_after_peak`. The corpus was
-   never diagnosing arcs at boundaries.
+   is named for a *movement across beats* — a collapse, an accumulation, a saturation, a
+   self-cancellation — rather than for a wrong state at a point. Read the names in the failures files
+   for each base and stage; they are deliberately not reproduced here. The corpus was never diagnosing
+   arcs at boundaries.
 2. **No single boundary rule survives across the twelve shapes.** Three candidates were tested and
    all three failed. (a) The listener-question rule from `phase1b_data_pipeline_retrospective.md`
-   produced a ZERO-LENGTH opening on 7 of Template D's 11 scripts, because in those the deathbed
-   puts a question in the listener's hands at beat 1 — the listener never starts neutral. (b) A
-   shape-free "setup completes, motion begins" reading was tested blind against Template D's own
-   signal on all 11 scripts: **2 of 11 within one beat**, consistently 3–5 beats late, because it
-   finds where the *character* starts moving while the shape's signal marks where the *story* shifts
-   register. (c) Beat position and proportion were already retired.
+   produced a ZERO-LENGTH opening on 7 of the 11 scripts of the shape it was tested on, because in
+   those the listener is handed a question at beat 1 and never starts neutral. (b) A shape-free
+   "setup completes, motion begins" reading was tested blind against that shape's own signal on all
+   11 scripts: **2 of 11 within one beat**, consistently 3–5 beats late, because it finds where the
+   *character* starts moving while the shape's signal marks where the *story* shifts register.
+   (c) Beat position and proportion were already retired.
 3. **The twelve signals cannot be collapsed into one.** They share a family resemblance in wording —
-   all twelve say something static becomes active — but they point at genuinely different moments.
-   Template D's opening ends when Damon's arrival ripples through the pack; Template G's when Talia
-   decides to pursue the stolen object; Template B has no Q1 story content at all. Forcing one
-   definition would require re-deriving roughly 216 template state cells plus 29 signature state
-   chains, and would discard analysis that currently works.
+   all twelve say something static becomes active — but they point at genuinely different moments in
+   the arc, and one of the twelve has no Q1 story content to divide at all. Read each shape's own
+   `STAGE TRANSITION SIGNAL` field to see how far apart they sit; they are deliberately not quoted
+   here. Forcing one definition would require re-deriving roughly 216 template state cells plus 29
+   signature state chains, and would discard analysis that currently works.
 4. **A curve needs no boundary, so it works identically on a novel arc.** This is what breaks the
    circular dependency: no shape is needed to read direction, so nothing goes dark for want of one.
 
@@ -494,14 +494,12 @@ gap **to report, never to pad**.
 
 
 
-**REQUIRED EXIT STATES — PER-TEMPLATE AT THE INTERMEDIATE BOUNDARIES, MERGE-POINT-SPECIFIC AT MERGE ARRIVAL (corrected 2026-08-21 — supersedes the base-level rule AND the 2026-08-20 half-correction of it).** Two retired versions stand behind this. The original made *every* exit state base-level for a base. The 2026-08-20 correction split the channels — character per-template, listener base-level. **The character half was right; the listener half was wrong and is deleted.** The rule is now symmetric: what the writer's chosen shape requires is read per-template on **both** channels, and what the base requires on arrival is read from the merge point on **both** channels.
+**REQUIRED STATES — THE UPSTREAM BOUNDARY GATES ARE RETIRED; MERGE ARRIVAL IS UNCHANGED (2026-09-04, superseding the 2026-08-21 per-template rule).** The arc is measured as a curve read beat by beat — see **TRAJECTORY OVER BOUNDARIES** above for the four boundary rules tested and retired, and the evidence. What that changes here:
 
-- **Opening Exit and Midpoint Exit — BOTH channels PER-TEMPLATE.** Read the character requirement from the identified template's own `CHARACTER ARC` Exit cell and the listener requirement from its own `LISTENER ARC` Exit cell (Locked Decision #14). Templates differ on **which character's interiority carries each stage** *and* on **what the listener must be holding when that stage closes** — including which question is live and which fact must still be withheld. Those two cells are the only source for either. Carry no expectation in from another template, assume nothing about which character must be present at any stage, and never promote one template's cell to a base-level requirement — read the cell and quote it.
-- **Merge Arrival — BOTH channels MERGE-POINT-SPECIFIC.** Read `2. REQUIRED CHARACTER STATE` and `3. REQUIRED LISTENER STATE` from the merge-targets entry for the confirmed merge point. Neither is a template requirement; both run regardless of whether a template was identified. Where the listener entry splits its requirement by template family, follow Stage 3 check 2 below.
-- **The third channel is structural and never per-template.** The active-question check at every boundary asks whether a specific forward question is still open and where it was planted. It reads the submitted beats, not a template cell, so it is assessable on every arc — including one whose shape is undetermined.
-- **If the template cannot be determined, `NOT ASSESSABLE` applies to the four INTERMEDIATE per-template gates — Opening Exit and Midpoint Exit, on both channels. It is an annotation on those gates, never a route the evaluation takes and never a failure.** Any base-level substitute is necessarily some one template's state and will fail every other template by construction, so no substitute is used **on either channel**. This is precisely the restriction the deleted listener half was evading.
-  **The evaluation still completes.** Both Merge Arrival gates are merge-point-specific and run regardless, as do all three active-question checks, every numbered diagnostic-test signal, and the handover check. An arc whose shape cannot be determined still receives a sourced verdict everywhere a requirement exists that does not depend on knowing the shape.
-  **This IS the novel-construction case — it is not a second path.** Handle it exactly as this section already handles a novel arc: if the assessable gates all deliver, it is a clean PASS, noted as a construction not present in the analyzed corpus, with the four intermediate per-template gates reported as not assessed rather than passed or failed. Ask the writer to confirm the shape only where their answer would change a fix.
+- **Opening Exit and Midpoint Exit no longer carry character or listener state gates at all.** They were read from the identified template's own `CHARACTER ARC` / `LISTENER ARC` Exit cells, and those cells were derived at boundaries each shape's own `STAGE TRANSITION SIGNAL` locates — boundaries that no single rule reproduces across the twelve shapes. Grading a submitted arc against one of those cells grades it at a moment the requirement was never written for. **Replaced by the per-beat curve, which reports a verdict for every beat instead of a state at two points.**
+- **The active-question check survives at every boundary, unchanged.** It reads the submitted beats, not a cell, so it never depended on a template and is not affected.
+- **Merge Arrival is untouched.** Both channels remain merge-point-specific, read from the merge-targets entry for the confirmed merge point. That gate never depended on a template.
+- **The two Grounds paragraphs below are kept as the historical record.** Their prohibition still binds the merge gate: never synthesise a required state, never carry one entry's or one template's cell across to another. The mechanism they describe — a state written into the plan outranks the file it was copied from — is why the upstream gates are being removed rather than rewritten.
 
 **Grounds (2026-08-20).** The base-level rule asserted a state that was never written down anywhere, and the gap was filled in `system_prompt.md` with Template D's Opening and Pre-merge `CHARACTER ARC` Exit cells, condensed and relabelled universal — a 22.7% trigram match to Template D against 4.5% for the next-nearest section, with D's Pre-merge cell installed as the Midpoint gate. Every ROF arc was therefore graded against one template's requirements, so any arc built on a different configuration failed that gate by construction — and because only one live ROF Midpoint POV failure cluster exists to route such a failure into, the same finding was returned on arc after arc regardless of the beats submitted. One writer was told to rewrite three beats that were correct for the template their arc was actually running. **The lesson is the general one: a state written into the plan or the prompt replaces the cell it was copied from, and nobody can tell.**
 
@@ -511,30 +509,28 @@ When a beat's character state AND listener state both match the required Opening
 
 Currency at every stage boundary: **listener state, character state, and active question (open thread count)**. All three must be tracked; failing any one is a partial failure. A beat arc that delivers the correct emotional posture at a stage boundary but has dropped all open questions at that point is a forward-lean collapse — it fails even if the state labels look right.
 
-**EVERY BOUNDARY IS ANSWERED IN THE SAME FOUR PARTS (added 2026-08-21, Step 2).** All three boundaries below use one identical shape on all three channels — **requirement (quoted, field named) · delivered · verdict · deciding beat**:
+**MERGE ARRIVAL IS ANSWERED IN FOUR PARTS (added 2026-08-21, Step 2; narrowed to the merge 2026-09-04).** The merge boundary uses one shape on all three channels — **requirement (quoted, field named) · delivered · verdict · deciding beat**. The upstream boundaries no longer carry state gates to answer in that shape; their surviving active-question check uses the same four parts with beats named in place of a quoted field:
 
 - **requirement** — quoted from the field that holds it, with that field named. At **Opening Exit and Midpoint Exit** that is the identified template's own `CHARACTER ARC` / `LISTENER ARC` Exit cell; at **Merge Arrival** it is the merge-targets entry's `2. REQUIRED CHARACTER STATE` / `3. REQUIRED LISTENER STATE`. Never paraphrased, never composed, never carried in from another template or another entry.
 - **delivered** — the state the submitted beats actually reach at that boundary, read from the beat table.
 - **verdict** — `PASS`, `FAIL`, or `NOT ASSESSABLE (reason)`. `NOT ASSESSABLE` is available only where the channel rule above allows it, and it is never a failure.
 - **deciding beat** — the beat number the verdict rests on: on a FAIL, the beat where the state deviated; on a PASS, the beat that delivers the requirement. **A verdict with no beat number is not a verdict, it is an impression** — and it is the one thing the two intermediate boundaries never produced.
 
-**Fourteen gates, not eight.** Three boundaries × three channels = **nine** state-and-question gates, plus the merge entry's own **five** — each numbered diagnostic signal, the "what must NOT be present" clause, the "what must NOT be resolved" clause, the handover check, and wrong arrival. **Grounds (2026-08-21).** Measured: all eight gates that carried a verdict as requirement · verdict · deciding beat were sourced from the merge-targets entry — the three merge channels plus those five. Opening Exit and Midpoint Exit carried a tick or a cross in a grid, with no quoted requirement and no deciding beat, which is why every diagnosis read as merge-heavy. **The tool was not drifting toward the merge; the merge was the only boundary that had been given a verdict apparatus.** The consequence ran one way only: fix scope could under-price but never over-price, because CONCEPT-LEVEL's gate requires both channels failing from the opening and through all three boundaries — evidence the two upstream boundaries structurally could not produce.
+**THE COUNT, AND WHY IT IS NOT A REDUCTION.** Merge Arrival carries **three** channel gates plus the merge entry's own **five** — each numbered diagnostic signal, the "what must NOT be present" clause, the "what must NOT be resolved" clause, the handover check, and wrong arrival. The two upstream boundaries carry **one active-question check each**. On top of all of that sits **one verdict per submitted beat**, so a 20-beat plan is answered at 20 points rather than at two. **Grounds (2026-08-21, and the reason for the 2026-09-04 change).** Measured: all eight gates that carried a verdict as requirement · verdict · deciding beat were sourced from the merge-targets entry — the three merge channels plus those five. Opening Exit and Midpoint Exit carried a tick or a cross in a grid, with no quoted requirement and no deciding beat, which is why every diagnosis read as merge-heavy. **The tool was not drifting toward the merge; the merge was the only boundary that had been given a verdict apparatus.** The consequence ran one way only: fix scope could under-price but never over-price, because CONCEPT-LEVEL's gate requires both channels failing from the opening and through all three boundaries — evidence the two upstream boundaries structurally could not produce. Giving the upstream a per-beat verdict, computed from the beats and needing no template, is what removes that asymmetry.
 
-**Stage 1 — Opening (beats 1 → Opening Exit)**
-Three checks at Opening Exit:
-1. Character state: has the arc built the required character emotional state at Opening Exit?
-2. Listener state: has the arc built the required listener posture at Opening Exit?
-3. Active question: is at least one specific forward question still open and active? Was the question planted in Q1 beat 1 (or inherited from the PS) preserved or replaced by an equally specific new question?
+**Stage 1 — Opening (beats 1 → the opening's close)**
+The character and listener channels here are covered by the per-beat curve, not by a boundary gate. One check remains at this boundary:
+1. Active question: is at least one specific forward question still open and active? Was the question planted in Q1 beat 1 (or inherited from the PS) preserved, or replaced by an equally specific new question?
 
-**Answer all three in the four parts above — requirement quoted and its field named, delivered, verdict, deciding beat.**
+**Answer it in the four parts — requirement, delivered, verdict, deciding beat.** The requirement here is structural, so name the beats the question was planted in and last carried by rather than quoting a field.
 
-**Stage 2 — Midpoint (Opening Exit → Midpoint Exit)**
-Three checks at Midpoint Exit:
-1. Character state: did the arc produce the required emotional shift — stakes amplified, not resolved?
-2. Listener state: did the listener's posture intensify toward the question rather than settling?
-3. Active question: is the central question still open? A Midpoint that resolves the central question early is a forward-lean collapse even if the emotional posture looks correct.
+**Stage 2 — Midpoint (the opening's close → the middle's close)**
+Character and listener are again covered by the per-beat curve. One check remains:
+1. Active question: is the central question still open? An arc that resolves its central question early is a forward-lean collapse even if the emotional posture looks correct.
 
-**Answer all three in the four parts above — requirement quoted and its field named, delivered, verdict, deciding beat.**
+**Answer it in the four parts, naming beats rather than quoting a field.**
+
+**The curve is where the upstream diagnosis now lives — and it must name beats, never stages.** One recorded verdict per submitted beat: listener direction (rising · holding · falling), character register (widening · holding · narrowing), and turn (yes/no). **A run with fewer per-beat verdicts than the plan has beats is incomplete.** Judge the resulting shape against the failure signatures in the failures file for the base and the stage — they are stage-scoped, need no template, and are written as movements across beats rather than states at a point.
 
 **Stage 3 — Pre-merge (Midpoint Exit → merge arrival)**
 Three checks at merge arrival:

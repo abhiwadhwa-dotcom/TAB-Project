@@ -188,25 +188,48 @@ of the verdict. If they choose differently, proceed with their choice without ar
 
 ### R3 — Establish required states
 
-**Take the channel split and the per-channel sources from `tool_spec.md` §5C, Sub-step 2A.** In
-outline: at **Opening Exit and Midpoint Exit both channels are per-template** — character from R1's
-template's own `CHARACTER ARC` Exit cell, listener from that same template's own `LISTENER ARC` Exit
-cell; at **Merge Arrival both channels are merge-point-specific**, read from the merge-targets entry
-for the confirmed merge point. The active-question channel is structural at every boundary — it reads
-the submitted beats, not a cell. Read §5C for the governing text and the reason it reads that way.
-**No base-level exit state exists on either channel. Never synthesise one from a template's cell, and
-never carry one template's cell across to another.**
+**THE ARC IS MEASURED AS A CURVE, BEAT BY BEAT — NOT AS STATES AT UPSTREAM BOUNDARIES.** See
+**TRAJECTORY OVER BOUNDARIES** in `tool_spec.md` §5C for the governing text and the four boundary
+rules that were tested and retired. In outline:
 
-**Where the template is undetermined:** `NOT ASSESSABLE` annotates the four *intermediate*
-per-template gates (Opening Exit and Midpoint Exit, on both channels). **It is never a route and never
-a failure, and the evaluation still completes** — both Merge Arrival gates are merge-point-specific and
-run regardless, as do all three active-question checks, every diagnostic signal and the handover check.
-**Treat this as the novel-construction case, not a second path:** if the assessable gates deliver, it is
-a clean PASS noted as a construction absent from the corpus, with those four gates reported as not
-assessed.
+- **Every submitted beat gets its own recorded verdict**, and nothing is looked up to produce it —
+  direction is read from the beats themselves. Per beat: **listener direction** (rising · holding ·
+  falling), **character register** (widening · holding · narrowing), and **turn** (is this the beat
+  where the arc changes direction). **A run with fewer per-beat verdicts than the plan has beats is
+  incomplete.** Count them.
+- **Name beats, never stages.** "Beats 11–18 are eight consecutive falls" is the finding. "The
+  Midpoint fails" is not.
+- **Judge the curve against the failure signatures** in the failures file for the base and the
+  stage. They are stage-scoped and need no template, and they are written as movements across beats
+  rather than states at a point — which is what you are reading. Read them there; this document names
+  none of them.
+- **Merge Arrival is unchanged and still gated.** Both channels are merge-point-specific, read from
+  the merge-targets entry for the confirmed merge point. That gate never depended on a template and
+  is not affected.
+- **The active-question channel is structural** — it reads the submitted beats, not a cell.
+- **The three stages remain as DESCRIPTION** — plain language for telling a writer about their
+  opening, their middle and their handover. They are not the measurement.
 
-**All three boundaries are answered in the same four parts — requirement (quoted, field named) · delivered · verdict · deciding beat.** `tool_spec.md` §5C states the shape once and it applies to
-Opening Exit, Midpoint Exit and Merge Arrival identically. Fourteen gates, not eight.
+**Never grade an upstream boundary against a template's `CHARACTER ARC` or `LISTENER ARC` Exit cell.**
+Each shape's own `STAGE TRANSITION SIGNAL` field locates the boundary its Exit cells were derived at,
+and those boundaries are not the same moment from shape to shape — measured, not assumed. Reading one
+Exit cell against a submitted arc therefore grades it at a moment the requirement was never written
+for. The grounds are in `tool_spec.md`; this document names no shape's signal.
+
+**Where the template is undetermined, NOTHING GOES DARK.** There are no longer four
+per-template upstream gates to annotate `NOT ASSESSABLE`. The per-beat curve is computed from the
+submitted beats, the failure signatures are stage-scoped, the Merge Arrival gates are
+merge-point-specific and the active-question checks are structural — **none of them needs a template.**
+An undetermined shape costs the arc its *label* in §1 and §5, and costs it nothing in the diagnosis.
+**Treat it as the novel-construction case, not a second path**, and never report a thinner evaluation
+because the shape was not named.
+
+**Merge Arrival is answered in four parts —
+requirement (quoted, field named) · delivered · verdict · deciding beat.** The upstream boundaries are no longer answered as gates at all; they are
+replaced by the per-beat curve above, which reports a verdict for **every** beat rather than a state at
+two points. **This is not a reduction in coverage — it is an increase.** The retired arrangement gave
+the merge eight sourced gates and the two upstream boundaries none that survived an unnamed shape, so
+every diagnosis read as merge-heavy and fix scope could only ever under-price.
 
 **FIELD NAMES ARE NOT IDENTICAL ACROSS THE TWO BASES.** Match every field name **case-insensitively and as a substring**, never as an exact string. ROF writes `Wrong Move 1`; FITP writes `wrong move 1`; a grep for either returns zero in the other base. FITP nests its stages under `ARC STAGES` and appends a parenthetical to each stage header. **Both bases carry every field** — verified by direct grep 2026-09-02 — so a field you cannot find is a name you matched too strictly, not a gap in the corpus. Never report or imply that one base carries less than the other.
 
@@ -473,7 +496,7 @@ it, and never average it against gates that passed.
 
 **Where a finding may come from — three registers, and only these three:**
 
-1. **Required-state gates** — any required state or numbered diagnostic signal `NOT DELIVERED`, at the merge **or at a stage boundary**. A boundary state the arc never achieves is a finding even when no signature matches it.
+1. **Required-state gates and the per-beat curve** — any required state or numbered diagnostic signal `NOT DELIVERED` **at the merge**, or a per-beat trajectory finding (a sustained fall, a collapsed turn, a narrowing register) named to its beats. A boundary state the arc never achieves is a finding even when no signature matches it.
 2. **Stage signatures** — a failure signature confirmed for the base and the stage.
 3. **PS rules** — a failed rule, or a matched PS failure signature.
 
@@ -615,11 +638,12 @@ and do not improvise one.**
 **FULL FIDELITY IS THE CURRENT CONFIGURATION.** Publish every slot of the findings register to its
 declared destination in §4F. Do not shorten, sample, or hold anything back for length — the presentation
 trim is a separate decision that has not been made yet, and a field withheld now cannot be evaluated.
-**§2A carries the full diagnosis** and is mandatory on every run: **three boundary blocks in one
-identical shape — Opening Exit, Midpoint Exit, Merge Arrival** — each answering all three channels as
-**requirement (quoted, field named) · delivered · verdict · deciding beat**, then the trajectory
-diagnosis, the arc-shape paragraph, the overall arc flow, and one verdict line per numbered diagnostic
-signal. **No boundary is shown as a bare tick or cross.** A verdict with no deciding beat and no quoted
+**§2A carries the full diagnosis** and is mandatory on every run: **the per-beat curve — one row
+for every submitted beat**, carrying listener direction, character register and whether that beat is a
+turn; **then the Merge Arrival block**, answering all three channels as
+**requirement (quoted, field named) · delivered · verdict · deciding beat**; then the trajectory diagnosis, the arc-shape paragraph,
+the overall arc flow, and one verdict line per numbered diagnostic signal. **Fewer rows than beats is an
+incomplete run.** **Nothing is shown as a bare tick or cross.** A verdict with no deciding beat and no quoted
 requirement is the defect Step 2 removed: it left the merge as the only boundary that could fail an arc
 with evidence, and made every diagnosis read as merge-heavy.
 
