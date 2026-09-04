@@ -178,7 +178,7 @@ Damon stands, extends his hand toward Talia, palm up.
 ## What This Means for Document Corrections
 
 ### failure_signatures.md
-- Every FITP failure signature must specify which merge point(s) it applies to in a MERGE POINT SCOPE field.
+- ~~Every FITP failure signature must specify which merge point(s) it applies to in a MERGE POINT SCOPE field.~~ **SUPERSEDED 2026-09-04 — DO NOT DO THIS WORK.** Measured: no failure entry in either base organises its content by merge point (searched all six files, zero hits), and the failures are trajectory failures — a collapse in altitude is a collapse wherever the arc hands over. Merge-dependence is already handled in `rof_merge_targets.md` / `fitp_merge_targets.md`, which carry one entry per handover scene with its own arrival requirements, read by the tool at the merge gate. Where a failure's merge consequence does vary, the existing `BASE SCOPE` field already states it. A scope field here would duplicate the merge targets, and two homes for one fact is what every drift repaired in this project was caused by.
 - The phrase "Damon sits beside Talia in the hospital" must be removed from all entries — this scene does not exist. Replace with the correct scene the entry's merge point actually targets.
 - For most FITP entries: the relevant target scene is FITP-G (suite encounter), reached after the listener has sustained forward-lean through an extended ordinary-mode sequence.
 - For ROF entries: the dominant target is ROF-E (suite encounter #1 — Talia walks in on Marcy with Damon).

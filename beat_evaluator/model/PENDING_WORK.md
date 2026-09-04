@@ -44,6 +44,24 @@ nothing. A half-migrated prompt is worse than a consistent old one.
 grades at boundaries, exactly as it did before, and the lock describes the destination rather than
 the current behaviour.
 
+### THE ONE THING LEFT — the per-beat curve. Everything else on this list is closed or repaired.
+
+**Specified, not built.** `architecture.md` and `tool_spec.md` instruct it and `system_prompt.md`
+routes to it: one recorded verdict per submitted beat — listener direction (rising · holding ·
+falling), character register (widening · holding · narrowing), turn (yes/no) — and a run with fewer
+verdicts than beats is rejected. **Nothing produces any of that.** No code, and no reference for what
+a healthy curve looks like.
+
+**Two jobs, in this order:**
+1. **Derive the healthy curve** from the 62 winners against the 66 losers. Needs no boundaries, no
+   shape, no template — which is the whole point of the frame. The beat tables carry
+   `listener_state` and `underlying_emotion` for all 2,621 beats, so the material is already there.
+2. **Build the per-beat apparatus and its count guard**, then run the tool end to end.
+
+**Read before starting:** the tool has never been run with any of this session's work.
+`system_prompt.md` is still not in the Claude.ai Project Instructions — that has been outstanding
+since before 2026-09-02 and blocks any live test.
+
 ### CLOSED BY ABHI 2026-09-04 — do not reopen
 
 **The five held scripts stay held.** RCPI3411, JUN251355, RCPI2157 (from ROF D), RCPI1835 (from ROF C)
@@ -176,7 +194,26 @@ shape, which is a different arc entirely; the insertion was made and then revert
 Resolve by deciding which shape those two scripts were actually attempting, then re-attributing.
 Do not assume the T1 number is the link — the number is what is unreliable here.
 
-### Two designed fields exist in neither base (found 2026-09-02)
+### MERGE POINT SCOPE — CLOSED 2026-09-04, NOT A DEFECT. Do not reopen.
+
+I flagged this as a correctness gap on 2026-09-02 and Abhi asked what was actually broken. Checked:
+**nothing.** The requirement in `base_scene_map.md` is now marked superseded at source.
+
+- **No failure entry in either base organises its content by merge point** — all six files searched,
+  zero hits. The 29 signatures' authors never found the diagnosis changed with the destination.
+- **They are trajectory failures.** A collapse in altitude is a collapse wherever the arc hands over.
+- **Merge-dependence is already handled by the merge-targets files**, which carry one entry per
+  handover scene with its own arrival requirements and are read at the merge gate. The example I used
+  to argue for the field — "the listener must not arrive in grief" — is *already* scoped, inside the
+  kitchen entry. It was evidence for the current architecture, not against it.
+- **Where a failure's merge consequence does vary, `BASE SCOPE` already states it** (e.g. *"the
+  abstract beat pattern is base-invariant. The merge failure mode differs: for ROF, the listener..."*).
+
+The division is deliberate: failure signatures answer *how an arc goes wrong across beats* and are
+base-and-stage scoped; merge targets answer *what this handover requires on arrival* and are
+merge-point scoped. Adding a scope field would put one fact in two homes.
+
+### One designed field still exists in neither base (found 2026-09-02)
 
 Both measured at **zero occurrences across all six failure files**, ROF and FITP alike:
 
