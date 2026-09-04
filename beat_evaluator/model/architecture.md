@@ -1496,6 +1496,50 @@ Using `PS EXIT STATE` as the starting state — listener entry state and charact
 
 **Stage boundary detection:** The tool identifies stage boundaries by scanning beats sequentially and checking when the required exit states are achieved — not by beat position or count.
 
+## THE STAGE DIVISION RULE — LOCKED 2026-09-04 (Abhi). ONE RULE, ALL ARCS.
+
+**Every submitted beat plan is divided into stages by this rule and no other, whether the arc turns
+out to resemble a winner or a loser.** The division happens FIRST and IDENTICALLY for every arc; only
+afterwards does the comparison look at winner templates or at failure signatures, according to what
+the arc is. The rule is not derived here — it is the rule the winner templates were actually built
+with, quoted verbatim from `workflows/phase1b_data_pipeline_retrospective.md`:
+
+> **How to identify stage boundaries within a beat table:**
+> Read `listener_state` beat by beat. Identify:
+> - Where the listener transitions from neutral/observing to first question accumulation → this is
+>   the Opening stage end
+> - Where the highest-stakes signal is delivered (the beat that produces the sharpest listener
+>   forward-lean) → this is the Midpoint stage end
+> - The final beat before the merge → this IS the pre-merge exit state
+>
+> **Do not use fixed beat numbers as stage boundaries. Use the `listener_state` transitions.**
+
+The same rule in story language, from `workflows/5b1_winner_templates_retrospective.md` — the two are
+one rule in two wordings, and this one carries the character channel:
+
+> - **Opening:** starts at beat 1, ends when the main ironic setup is established — listener knows
+>   something the character doesn't
+> - **Midpoint:** the sustained gap — character in her worst state, listener holding the irony while
+>   watching it intensify
+> - **Pre-merge:** the final approach — physical proximity begins, listener forward lean at maximum
+
+Read `underlying_emotion` for the character channel and `listener_state` for the listener channel,
+per that retrospective. The irony test is stated there too: *is the listener ahead of the character
+(dread-irony) or beside them (co-discovery)?*
+
+**RETIRED, DO NOT USE — the proportion rule.** `workflows/5b3_phase3a_failure_sig_generation_retrospective.md`
+staged the failure signatures by proportion (*"Opening Stage: roughly first 30–40% of beats"*) and
+`workflows/5b3_phase1_subcluster.js` L187-190 by position (*"break occurs in first third of beats
+(approximately beats 1-4)"*). **Both are retired by this decision.** Against a corpus of 6 to 39
+beats with a median of 19, "approximately beats 1-4" describes a 12-beat script and nothing else;
+half the corpus has 20 beats or more.
+
+**KNOWN CONSEQUENCE, recorded rather than silently repaired:** the 29 failure signatures carry stage
+labels assigned under the retired rule. Re-deriving stages under the locked rule may move some of
+them. No signature's stage label may be treated as authoritative until it has been re-derived, and
+none is to be relabelled quietly — a moved label is a finding to report.
+
+
 **REQUIRED EXIT STATES — PER-TEMPLATE AT THE INTERMEDIATE BOUNDARIES, MERGE-POINT-SPECIFIC AT MERGE ARRIVAL (corrected 2026-08-21 — supersedes the base-level rule AND the 2026-08-20 half-correction of it).** Two retired versions stand behind this. The original made *every* exit state base-level for a base. The 2026-08-20 correction split the channels — character per-template, listener base-level. **The character half was right; the listener half was wrong and is deleted.** The rule is now symmetric: what the writer's chosen shape requires is read per-template on **both** channels, and what the base requires on arrival is read from the merge point on **both** channels.
 
 - **Opening Exit and Midpoint Exit — BOTH channels PER-TEMPLATE.** Read the character requirement from the identified template's own `CHARACTER ARC` Exit cell and the listener requirement from its own `LISTENER ARC` Exit cell (Locked Decision #14). Templates differ on **which character's interiority carries each stage** *and* on **what the listener must be holding when that stage closes** — including which question is live and which fact must still be withheld. Those two cells are the only source for either. Carry no expectation in from another template, assume nothing about which character must be present at any stage, and never promote one template's cell to a base-level requirement — read the cell and quote it.

@@ -1,0 +1,98 @@
+[
+ {
+  "code": "RCPI3567",
+  "n_beats": 31,
+  "opening_ends": {
+   "from_beats": 12,
+   "from_script_quote": "And then, with a sound like breaking bone and thunder, the thread snapped.",
+   "mapped_to_beat": 15,
+   "delta": 3
+  },
+  "middle_ends": {
+   "from_beats": 30,
+   "from_script_quote": "Slowly, he tried the handle. It turned easily. Unlocked.",
+   "mapped_to_beat": 0,
+   "delta": null
+  }
+ },
+ {
+  "code": "RCPI6414",
+  "n_beats": 19,
+  "opening_ends": {
+   "from_beats": 2,
+   "from_script_quote": "\"Her scent.\"",
+   "mapped_to_beat": 16,
+   "delta": 14
+  },
+  "middle_ends": {
+   "from_beats": 18,
+   "from_script_quote": "Damon climbed to the attic faster than the wind and his lips curved into a smile when he inhaled the scent of ",
+   "mapped_to_beat": 0,
+   "delta": null
+  }
+ },
+ {
+  "code": "RCPI3978",
+  "n_beats": 31,
+  "opening_ends": {
+   "from_beats": 4,
+   "from_script_quote": "Marcy\u2019s hand darted toward the shelf, fingers finding a tin of rat poison.",
+   "mapped_to_beat": 5,
+   "delta": 1
+  },
+  "middle_ends": {
+   "from_beats": 30,
+   "from_script_quote": "He placed both hands on her shoulders, preventing her from escaping, then put his face against her neck and in",
+   "mapped_to_beat": 16,
+   "delta": 14
+  }
+ },
+ {
+  "code": "RCPI6373",
+  "n_beats": 19,
+  "opening_ends": {
+   "from_beats": 4,
+   "from_script_quote": "Then it hit me. That single, irrevocable word.",
+   "mapped_to_beat": 5,
+   "delta": 1
+  },
+  "middle_ends": {
+   "from_beats": 18,
+   "from_script_quote": "\"Come with me.\"",
+   "mapped_to_beat": 0,
+   "delta": null
+  }
+ },
+ {
+  "code": "RCPI6163",
+  "n_beats": 28,
+  "opening_ends": {
+   "from_beats": 5,
+   "from_script_quote": "Damon stilled. His lungs pulled in another breath before he could stop them.",
+   "mapped_to_beat": 13,
+   "delta": 8
+  },
+  "middle_ends": {
+   "from_beats": 26,
+   "from_script_quote": "His hunt led him to the kitchen, shadow pooling in the corner, the hum of the refrigerator filling the quiet.",
+   "mapped_to_beat": 0,
+   "delta": null
+  }
+ },
+ {
+  "code": "RCPI3621",
+  "n_beats": 17,
+  "opening_ends": {
+   "from_beats": 5,
+   "from_script_quote": "Because a sudden divine light burst out of me..",
+   "mapped_to_beat": 6,
+   "delta": 1
+  },
+  "middle_ends": {
+   "from_beats": 16,
+   "from_script_quote": "\u201cBecause I know why your wolf won\u2019t awaken. I know what they did to you, and I know why they did it.\u201d",
+   "mapped_to_beat": 3,
+   "delta": 13
+  }
+ }
+]

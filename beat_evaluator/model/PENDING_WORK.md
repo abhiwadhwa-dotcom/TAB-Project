@@ -20,6 +20,30 @@ Everything that sat here has been folded into the knowledge base:
 
 ## STILL OPEN
 
+### STAGE DIVISION — LOCKED 2026-09-04. One rule, all arcs.
+
+Abhi's decision: **the rule the winner templates were built with is the only stage-division rule**,
+applied to every submitted beat plan regardless of whether the arc resembles a winner or a loser.
+Full text and provenance in `architecture.md` and `tool_spec.md` at the stage-detection clause.
+
+In short: read `listener_state` beat by beat. Opening ends where the listener moves from
+neutral/observing into first question accumulation. Midpoint ends at the highest-stakes signal — the
+sharpest forward-lean. Pre-merge is the final beat before the merge. **Never fixed beat numbers,
+never proportions.**
+
+**Retired at source:** the proportion rule in `5b3_phase3a_failure_sig_generation_retrospective.md`
+and the position rule in `5b3_phase1_subcluster.js` L187, both now carry a DO-NOT-REUSE marker.
+
+**STILL OPEN because of it:** the 29 failure signatures carry stage labels assigned under the retired
+rule. They are **not authoritative until re-derived** under the locked rule. Any label that moves is
+a finding to report, never a quiet relabel.
+
+**ALSO CLOSED by this decision:** the boundary marker in `tool/router/stage_boundaries.py` was built
+on a criterion I derived myself ("the first irreversible thing"). That criterion is **withdrawn** —
+the corpus already had one and mine was the weaker. The two tests written to validate it
+(`fidelity.py`, `mutation_boundaries.py`) validated the withdrawn criterion and are therefore moot
+as written; the mutation-test *technique* remains worth reusing against the locked rule.
+
 ### OPEN LIST as of 2026-09-02 — in priority order, agreed with Abhi
 
 **1. THE THREE-MOMENT CHECK IS NOT BUILT. Highest priority.** Sub-step 2A was designed to run on

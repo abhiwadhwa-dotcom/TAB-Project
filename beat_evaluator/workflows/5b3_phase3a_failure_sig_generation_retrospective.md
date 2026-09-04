@@ -93,7 +93,7 @@ BEAT PATTERN SIGNATURE / BASE SCOPE / SEVERITY RANGE / FIX SCOPE / WHAT THIS FAI
 | `moves[last].listener_state` | Listener state at PS exit | PS CONTRIBUTION section — what arrival state the PS delivers |
 | `beats` (full array) | Complete beat sequence | SCRIPTS + EVIDENCE — quote specific beats for WHAT HAPPENED AT BREAK |
 
-**Identifying stage boundaries (proportion-based):**
+**Identifying stage boundaries (proportion-based):** — **RETIRED 2026-09-04, DO NOT REUSE.** Stage division is now the single winner rule, locked in `architecture.md` and `tool_spec.md`: read `listener_state` beat by beat and use its transitions, never proportions or fixed beat numbers. The proportions below are kept only as the record of how the existing failure-signature stage labels were produced, and those labels are therefore not authoritative until re-derived.
 - Opening Stage: roughly first 30–40% of beats — ends when the central character situation is established
 - Midpoint Stage: middle 30–40% — ends when the arc's central conflict escalates
 - Pre-merge Stage: final 20–30% of beats — ends at `boundary_marker` (last beat before the base merge point)

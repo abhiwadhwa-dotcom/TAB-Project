@@ -185,6 +185,10 @@ The beat where this shift occurs = the break beat.
 NOTE the beat number. That is break_beat_number.
 
 STAGE ASSIGNMENT based on break beat position:
+  *** RETIRED 2026-09-04 — DO NOT REUSE THIS BLOCK. ***
+  Stage division is now the winner rule, locked in architecture.md / tool_spec.md: read
+  listener_state beat by beat and use its transitions; never fixed beat numbers or proportions.
+  Kept only as the record of how the failure signatures' existing stage labels were produced.
   Opening stage:   break occurs in first third of beats (approximately beats 1-4)
   Midpoint stage:  break occurs in middle third (approximately beats 5-8)
   Pre-merge stage: break occurs in final third (last 3 beats before q1_boundary_text)
