@@ -52,7 +52,19 @@ instruction to go.
 
 ## Removed from ROF Template C — In-Media-Res Inciting Collision + Damon Compulsion Trail
 
-*(not yet rebuilt)*
+**The shape's mechanism:** the inciting collision happens ON SCREEN *and* Damon's POV response to it
+fires inside Q1 — the listener sits inside his involuntary reaction before Talia knows he has noticed
+her. It is the one ROF shape that delivers both.
+
+### RCPI1835 — 23 beats
+- **Opens on:** Talia's panicked internal declaration that her parents have sold her into marriage
+  with the cruelest Alpha alive, and her wolf has not awakened. Betrayal layered over dread.
+- **Ends on:** the ceremony doors opening; Talia is hit by an extraordinary scent of freesia.
+- **Why removed:** **ZERO Damon-POV beats in the entire plan.** Measured across all 23 beats against
+  the same pattern that finds four to eight such beats in each of the other three (RCPI2246 has 8,
+  RCPI2325 has 8, RCPI3388 has 4). The collision is present — beats 4, 6, 7 and 11 — but Damon's
+  involuntary response, which is half the mechanism and the half that gives the shape its name, is
+  never on the page. It also carries the shape's only cold start, so its whole construction differs.
 
 ## Removed from ROF Template E — Dual-POV Oracle/Prophecy Intercut
 
@@ -60,7 +72,23 @@ instruction to go.
 
 ## Removed from ROF Template F — Damon-Compulsion / Dream-Scent Recognition Arc
 
-*(not yet rebuilt)*
+**The shape's mechanism:** Damon's compulsion toward Talia is established through a sustained series
+of PRE-ENCOUNTER indicators — a recurring dream, an unplaceable scent, a seer's prophecy — before any
+direct encounter is shown.
+
+### RCPI3294 — 22 beats
+- **Opens on:** Talia announcing she is in heat at the Harvest Moon Festival, where every wolf will
+  smell her. Mortification at her own body's betrayal.
+- **Ends on:** Talia opening the guest room door and seeing Damon lounging in a chair.
+- **Why removed:** **no compulsion indicator anywhere, and no prophecy or seer material either.**
+  Measured across all 22 beats: zero hits on both patterns, against four to six Damon-compulsion
+  beats in RCPI5956 and RCPI6370, and nine prophecy beats in RCPI6390. The arc arrives at the merge
+  on Talia's own body exposing her, not on Damon being drawn. That is a different mechanism.
+
+**Kept, with their variance recorded rather than removed:** RCPI6088 and RCPI6975 build the
+compulsion late (from beats 10 and 13 respectively, not from beat 1), and RCPI6390's indicator is
+prophecy rather than dream or scent. All three still run an indicator the shape names, so the rule
+does not remove them — only a missing mechanism does, not a late or unusual one.
 
 ## Removed from ROF Template G — Stolen Inheritance + Active Retrieval + Threshold Discovery
 

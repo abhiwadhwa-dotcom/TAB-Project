@@ -24,7 +24,22 @@ The Prophetic Dream arc engineers forward-lean urgency through a paradox-then-ir
 
 **LISTENER entry state at Q1 beat 1:** The PS delivers a complete, self-contained paradox: the most powerful being in this world cannot be moved by attraction, beauty, or desire, yet fate has bound him to the least powerful girl in the hierarchy. The listener is not waiting for a romance to begin — they are holding a contradiction that has already been declared as fact. They are positioned as voyeuristic observers of the most powerful man in this world, watching from inside his perspective for the moment his constitutional immunity is overridden. The "how" and "when" of the encounter remain open, and these open questions are what pull the listener into Q1 — not whether it will happen, but how the untameable submits to what it cannot refuse.
 
-**CHARACTER entry state at Q1 beat 1:** Cold, sovereign, and wholly sealed off from connection — Damon has not merely avoided love but abolished it as a category applicable to him. He is not guarded or defensive; he is effortlessly indifferent, which makes his state feel immovable rather than breachable. He carries no longing, no dream, no seeking impulse — the Q1's first beat must work against this specific armored self-sufficiency. The listener immediately senses the fortress, which is precisely the state the dream will crack.
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 7 member scripts, each read in full (every beat, all three columns).
+
+All seven open identically and the claim holds: Damon introduced as cold, sovereign and untouchable — no woman has touched his heart. All seven then pivot to Talia's enslavement. This is the most internally consistent shape in either base.
+
+ONE OPENING, SHARED BY ALL OF THEM.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+One opening, and it is the same in all seven
+  RCPI3793 — cold self-sovereignty worn as identity — emotional distance as architecture, not mood.
+  RCPI3961 — numbed self-control and contempt for desire — a wall built to avoid feeling anything.
+  RCPI3962 — the same reading.
+  RCPI3964 — practiced, armoured indifference — so complete he no longer registers desire as temptation.
+  RCPI4080 — guarded pride in his own untouchability, a wall hiding emptiness.
+  RCPI4488 — willed self-erasure of desire — an active, maintained refusal to need anyone.
+  RCPI4220 — guarded pride in his own invulnerability; contempt for weakness.
+
 
 **Cold start — listener (Base scripts with no PS):** None in this template — the short Q1 length (13–16%) depends entirely on the PS paradox doing the emotional pre-loading. Without the PS, a cold-start listener would have no established reason to care about Damon's immunity, and the dream would arrive with no prior context for its significance.
 
@@ -233,7 +248,22 @@ The Sacred Object arc creates forward-lean urgency through a revelation-then-sup
 
 **LISTENER entry state at Q1 beat 1:** The PS deposits the listener with awareness that Talia carries something extraordinary that the pack cannot see, combined with an understanding that she is about to encounter either the sacred mechanism (mirror, sacred space) or the public context where her hidden nature will be forced to surface. The listener enters Q1 in a state of anticipatory readiness — they know the revelation is coming, they don't know exactly how it will be triggered, and they are watching for the sacred mechanism to act. Where the PS also establishes a Damon convergence thread (RCPI3963), the listener holds both the "hidden power about to emerge" forward-lean and the "Damon is already tracking her scent from the same temple" dramatic irony simultaneously.
 
-**CHARACTER entry state at Q1 beat 1:** Humiliation and resigned self-loathing (mirror scripts); shame at being publicly marked as defective (school script). In all variants, Talia has so thoroughly absorbed the pack's contempt that she recites her own inadequacy as fact, not complaint. She is not fighting her situation at Q1 Beat 1 — she is enduring it, which is what makes the involuntary revelation by the sacred mechanism so significant: the power reveals itself not because she sought it but because it could no longer be contained.
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+
+All three run the mechanism: a supernatural mechanism acts on Talia, the antagonists suppress it, and Sylvie speaks at the Q1 cut. Verified — all three close on Sylvie's first words.
+
+3 OPENINGS, EACH WITH ITS SCRIPTS.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+An antagonist's taunt on the way to the sacred place
+  RCPI3963 — humiliation and resigned self-loathing at being defined as a mistake by the people who own her.
+
+World-building about the sacred object itself
+  RCPI4013 — NO TALIA AT BEAT 1 — collective reverence around the Mirror of Selene's power, world-level and not yet personal to her.
+
+The school courtyard
+  RCPI4093 — shame at being publicly marked as defective; chronic anticipatory dread of being noticed.
+
 
 **Cold start — listener:** None in this template — the longer Q1 length (32–44%) benefits from a PS that gives the listener a reason to care about which specific sacred mechanism reveals the hidden power. Without the PS framing, the ceremony opening beat would require several beats of world-building to establish stakes, which delays the forward-lean unnecessarily.
 
@@ -456,7 +486,18 @@ The Competition arc creates forward-lean urgency through a status-inversion fant
 
 **LISTENER entry state at Q1 beat 1:** The PS has established food as the recognition vector — Damon's appetite (for the cooking, for the woman who made it) is the mechanism. The listener enters Q1 already knowing that food will trigger the recognition, so they are not waiting for a surprise but for the exact mechanism to fire. Their forward-lean at Q1 beat 1 is specifically oriented toward food context: they are watching every detail of the competition for the moment Talia's cooking reaches Damon. Where the PS also named the "status-inversion" structure explicitly (RCPI5030: "the lowly omega nobody who awakened his insatiable hunger"), the listener enters in a position of already knowing the outcome's nature and watching for the mechanism.
 
-**CHARACTER entry state at Q1 beat 1:** Talia: concealed inside Marcy's private kitchen as a captive servant, forced to cook Marcy's competition entry under direct threat of violence — in RCPI4907 (beat 5), Marcy pins Talia to the table by the throat and names the stakes explicitly: win and be promoted, lose and face the dungeon. Her emotional state is habituated fear and hyper-vigilance — she flinches at sounds, obeys automatically, and produces exceptional work not from pride but from the focused terror of someone whose skill is the only available protection against worse punishment. She knows only what Marcy told her: cook for the competition, do not be seen, make no mistakes; she has no idea her dish will reach Damon directly, still less that the scent of her cooking will trigger his wolf's recognition of her as his fated mate. This entry state — the hidden servant performing at her limit under mortal threat — is distinct from T4's quiet-aching-joy opening (RCPI3249's pups scene) and T5's public-dread opening (RCPI5761's courtyard exposure): T3's Talia is entirely private, unknown, and irrelevant to everyone in the building except the woman threatening her.
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+
+All three run the mechanism: Talia's skill reaches the highest-status person, his wolf fires before his mind, and Sylvie speaks at the cut. Verified in all three.
+
+ONE OPENING, SHARED BY ALL OF THEM.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+One opening, and it is DAMON in all three — the previous claim said Talia
+  RCPI4397 — Damon staging fake Luna trials for years to avoid choosing. Bored contempt masking avoidance — he is sabotaging his own mate-search to protect his freedom.
+  RCPI4907 — the same, delivered as reveal: bored contempt and entitlement, cruelty as entertainment.
+  RCPI5030 — the same as backstory: boredom and contempt for the process, masking avoidance of commitment.
+
 
 **Cold start:** None in this template — the food-as-recognition-vector mechanism requires the PS to establish it explicitly. Without the PS, the cooking competition scene requires several beats of explanation before the listener understands why food matters; with the PS, Beat 1's competition context is immediately meaningful.
 
@@ -656,7 +697,23 @@ The Parallel Convergence arc creates forward-lean urgency by running two narrati
 
 **LISTENER entry state at Q1 beat 1:** Varies by sub-type. Rejection-backstory variant: dual-lens posture — grieving resigned woman + emerging warrior; listener is watching whether either dimension survives what is coming. World-stakes variant: listener holds the cosmic deadline and watches for how Talia and Damon are being moved toward each other by something beyond both of them. In all variants, the PS establishes that there are two things happening — Talia's story and a larger force or convergence — and the listener enters Q1 already holding both halves.
 
-**CHARACTER entry state at Q1 beat 1:** Varies by script family. Rejection-backstory: quiet, aching joy borrowed from children she will never have (pups scene). Simultaneous bond: learned resignation from chronic abuse. Cosmic stakes: learned worthlessness and habituated humiliation. In all cases, Talia is in a low-energy acceptance of her circumstances rather than active resistance — which is what makes the cosmic convergence happening around her so ironic.
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 4 member scripts, each read in full (every beat, all three columns).
+
+All four run the two-thread structure with a Damon-or-cosmic side moving toward Talia. Verified — each carries seven or more thread beats. (RCPI3362 closes on a face-to-face meeting at its final beat; that is the convergence arriving, not a breach.)
+
+3 OPENINGS, EACH WITH ITS SCRIPTS.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+The pups in the packhouse kitchen
+  RCPI3249 — quiet aching joy borrowed from children she will never have.
+  RCPI3362 — quiet contentment masking a deeper ache — maternal love poured into children who are not hers.
+
+The Seer's warning, delivered to Damon
+  RCPI3798 — NO TALIA AT BEAT 1 — the Seer's grim certainty and the dread it plants in Damon before he reacts on the page.
+
+Marcy's backhand and the label "The Orphan"
+  RCPI4272 — learned worthlessness and habituated humiliation — she has absorbed the pack's verdict that she is subhuman.
+
 
 **Cold start:** None in this template — the two-thread architecture requires the PS to establish at minimum one thread (the cosmic/supernatural force moving toward Talia) before Q1 begins. Without the PS, Q1 must establish both threads from scratch, which requires 3–5 additional beats before either has any weight.
 
@@ -867,7 +924,21 @@ The Structural Injustice arc creates forward-lean urgency through a specific for
 
 **LISTENER entry state at Q1 beat 1:** The PS establishes that a mechanism of fate is active and moving toward an outcome. The listener enters Q1 in a state of informed watching — they know the mechanism exists (the Luna Trials, the serpent, the diadem) and they know from PS framing that the correct answer is Talia. They enter Q1 watching for the mechanism to act AND watching for how Marcy/the establishment will corrupt the result. In the "bait" sub-type (RCPI3713), the listener already knows from the PS that the outcome was pre-corrupted: Talia was never meant to succeed; she was meant to fail publicly. This creates a different entry lean — protective outrage rather than anticipatory watching.
 
-**CHARACTER entry state at Q1 beat 1:** Shame, dread, self-erasure (RCPI5761 — bone-deep wish to be invisible). Dread and self-erasure — wish to be invisible in a context designed to expose her (RCPI3713). Impersonal/world-establishing for divine oracle scripts (RCPI5438, RCPI5510). In all cases, Talia at Q1 beat 1 is not expecting fate to choose her; she is bracing for humiliation or death.
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 4 member scripts, each read in full (every beat, all three columns).
+
+All four run the mechanism: fate's mechanism declares correctly and a human agent then corrupts the outcome. Verified — all four close on Edward's violence or the dungeon.
+
+2 OPENINGS, EACH WITH ITS SCRIPTS.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+The Luna Trials gathering, Talia inside the crowd
+  RCPI3713 — dread and self-erasure — the wish to be invisible inside a crowd built on desperate hope.
+  RCPI5761 — shame at the unbridgeable gap between her status and every other girl present; a bone-deep wish to be invisible.
+
+A mythic prologue establishing the mechanism itself
+  RCPI5438 — NO CHARACTER AT BEAT 1 — impersonal world-establishing narration about the Divine Serpent who judges by the silver tongue.
+  RCPI5510 — NO CHARACTER AT BEAT 1 — impersonal cosmic weight; the world has a fixed order the diadem enforces without appeal.
+
 
 **Cold start:** None in this template — the structural injustice mechanism requires the PS to establish that a mechanism of truth-revelation exists and what it is. Without the PS, the sacred object or oracle selection appears as just another ceremony rather than as the universe's truth-detection system being circumvented.
 

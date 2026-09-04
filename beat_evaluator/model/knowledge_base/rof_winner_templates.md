@@ -21,7 +21,18 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 The listener enters Q1 carrying a specifically unsettling form of anticipation rooted in the word "omen." Talia survived not through compassion, luck, or divine rescue but because even predators had no choice — the wolves recognized her as a power they could not safely eliminate. This is a colder origin than the typical orphan-hero, and the listener knows it: they are not watching for the moment she is saved, but for what the omen's long-deferred firing will look like when it arrives. The dominant question active at Q1 beat 1 is not "will she be loved?" but "what is this power building toward, and what will it cost her before the world learns what the wolves already knew?" The listener is primed to read every Q1 suffering beat as the omen paying its freight — not as pure injustice but as the world's continuing failure to extinguish something it cannot extinguish. What must NOT be resolved: the cost-question. Any beat that makes the omen feel comfortable, welcome, or already recognized would discharge the tension the PS loaded.
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-Talia enters Q1 in a state of identity built on abandonment-as-survival-proof: she has absorbed the myth of her own origin (discarded infant, wolves, moonlight resurrection) as the architecture of her selfhood. She is not innocent of her own power — she carries the myth consciously — but she does not know what it means in practical terms because it has never fired. The mythic self-understanding gives her a specific quality of grandeur inside her suffering: she is not simply beaten down but something the world has not figured out what to do with. She does not expect rescue because the myth does not promise rescue; it promises significance. Her relationship to her circumstances is endurance-with-purpose — she survives because she is an omen that has not yet fired, and that belief is both her wound and her only protection.
+HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+
+Every one of the three opens on the SAME thing: a narrator telling the myth of Talia's own birth — an infant abandoned under the Blood Moon, wolves held back by something unnamed. And all three close on a narrator intrusion revealing the Goddess had already sent Damon BEFORE Talia prayed. Both ends verified in all three.
+
+ONE OPENING, SHARED BY ALL OF THEM.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+One opening, three character registers — the myth is shared, the state it produces is not
+  RCPI1626 — primal exposure — the infant enters the world through total abandonment, named refuse before she has a name. No adult Talia at beat 1.
+  RCPI2173 — identity built on abandonment-as-survival-proof — she defines herself as someone born to be discarded who survived anyway. The myth is hers, consciously carried.
+  RCPI2174 — existential shame of being born unwanted — the origin is a verdict on her worth rather than proof of her survival.
+
 
 Cold start — listener (Base scripts):
 None in this template — all three scripts have a PS.
@@ -241,7 +252,18 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 The listener enters Q1 carrying several charged incomplete pieces that the ellipsis crystallized into a single directed question: the declared outcome (Alpha falls for omega), the established contrast (lowest of the low vs. most powerful in the realm), the political weight (a marriage that was supposed to stabilize a realm), and the named but withheld inciting moment (Talia walked in on something she was not supposed to see). Because Q1 = PS, beat 1 is the retrospective hook itself — there is no story content to observe. The listener is not observing Talia in a scene; they are receiving a retrospective confession with a built-in unsatisfied demand. The specific question active at the ellipsis is not "will she be loved?" (declared answered in move 1) but "what did she see in that room, and how did that specific moment become the rupture point where the declared outcome began?" The impossibility of the declared outcome is what makes the withheld scene urgent: the listener needs to understand the mechanism that made the impossible happen.
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-Beat 1 in PS-only Q1s is the PS's opening beat — Talia speaking in a retrospective first-person voice, in a state of disbelief at her own survival laced with the buried self-loathing that makes the declared outcome feel unthinkable even in retrospect. She is not in a moment of present-tense suffering or action; she is in the reflective register of someone who made it through the unthinkable and still cannot fully inhabit the reality on the other side. The character is present as a voice rather than as a witnessed body — the listener receives her interiority (her disbelief, her lingering sense of impossibility) rather than her situation. This is distinct from every other ROF template where Talia enters Q1 in a dramatized present-tense state.
+HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+
+All three open identically and the claim about them holds: Talia's retrospective first-person voice, disbelief at her own story laced with buried self-loathing. All three close on the ellipsis, mid-sentence, with the inciting scene named and withheld. Nothing here is a generalisation from one script.
+
+ONE OPENING, SHARED BY ALL OF THEM.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+One opening, and it is the same in all three
+  RCPI1919 — "I never imagined an Alpha would fall for me..." — disbelief at her own luck, buried self-loathing making the outcome unthinkable to her.
+  RCPI2245 — the same retrospective confession — she still cannot believe it happened to someone like her.
+  RCPI3989 — the same, delivered from internalised low status.
+
 
 Cold start — listener (Base scripts):
 None in this template — all three scripts have a PS.
@@ -325,7 +347,8 @@ The PS family that aligns with this template is exclusively the retrospective-ou
 ---
 
 Template C — In-Media-Res Inciting Collision + Damon Compulsion Trail
-Scripts in this template: RCPI2246, RCPI2325, RCPI3388, RCPI1835
+Scripts in this template: RCPI2246, RCPI2325, RCPI3388
+REMOVED 2026-09-04: RCPI1835 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
 Distinct concepts: 3 (RCPI2246/RCPI2325 near-twins; RCPI3388; RCPI1835)
 
 WHAT THIS TEMPLATE ACHIEVES
@@ -339,7 +362,20 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 For RCPI2246: The listener enters Q1 with a single, clean directed question — what exactly happened between Talia and Damon in the moment she walked in — rather than scattered anticipation. The PS's irony-first structure declared the outcome (Alpha falls for omega) and named the inciting moment (the walk-in) but withheld what happened inside it. Unlike Template B, the listener is entering a Q1 with actual scene content, so the withheld question is the forward lean that drives attention through Q1 scenes rather than the sole forward lean. The listener is watching Q1 with two questions simultaneously: what happened in that room, and how does the answer chain through these Q1 events to arrive at the declared outcome? For RCPI1835 (cold start): the listener enters Q1 with no priming, pulled forward by the first beat's hooked urgency — two disasters colliding at once at a wedding ceremony. Their question is immediate and situational: who does the extraordinary scent belong to, and what happens to the girl who smells it at the worst possible moment?
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-Talia enters Q1 in a state of resigned numbness toward the specific violence of the opening beat — the ring-slap in RCPI2246, the wedding panic in RCPI1835. The violence is not trauma in the acute sense; it has the quality of routine injustice absorbed into the accumulated texture of daily existence. She does not flinch or protest; the blow is received as confirmation of her known place. She has no anticipation of any change, no awareness of Damon's arrival as relevant to her, no sense that the errand she is about to complete or the scene she is about to walk into is anything other than one more moment to survive. Her relationship to her circumstances is mechanical endurance — she has dissociated from the expectation that today will be different from yesterday.
+HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+
+What all three share is the mechanism, not the opening: the collision happens ON SCREEN and Damon's POV response fires inside Q1. Verified — each carries four to eight Damon-interiority beats.
+
+2 OPENINGS, EACH WITH ITS SCRIPTS.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+Marcy's ring-slap in the kitchen
+  RCPI2246 — resigned numbness — the violence is so routine she has dissociated from the pain; no outrage left.
+  RCPI2325 — resigned helplessness — she does not flinch; the blow is absorbed into accumulated texture.
+
+The attic mirror before the engagement party
+  RCPI3388 — self-loathing and shame at her own body and low status. No violence at beat 1 at all — the listener enters on orienting curiosity rather than shock.
+
 
 Cold start — listener (Base scripts):
 RCPI1835: The listener enters without PS priming. The opening beat drops them directly into a wedding ceremony where two crises collide simultaneously — the ceremony Talia has been dreading and an extraordinary scent arriving at the moment of maximum vulnerability. The listener's entry state is hooked urgency without context: they are pulled forward by the collision of disasters before they have any understanding of the world, which is a more raw and less directed form of forward lean than the PS-primed entry states. They need to understand what world they are in and who this girl is as the story begins.
@@ -821,7 +857,22 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 The listener enters Q1 carrying a cosmic ultimatum or a centuries-old severed bond as their interpretive frame. For RCPI3213: the Seer has established that Damon must find his mate before his soul burns, the mate is unknown, and Q1 is the opening moment of the search. The listener holds the ticking-clock urgency of an ultimatum with a known deadline and an unknown fulfillment path — every Q1 beat is watched through the lens of "is this the beat that starts the resolution?" For RCPI3328 and RCPI3190: the listener carries "centuries in the making" and "starcrossed" as their frame — this reunion has been severed before, and the weight of the prior loss makes the present-day stakes feel compounded. The question is not "will they meet?" but "will this time be different — will the forces that severed the bond before find a way to sever it again?"
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-Talia enters Q1 in a state of humiliation and habituated pain — from an abuse she has grown numb to. The violence at Q1 beat 1 is not extraordinary to her; it is the texture of her daily existence. She does not know about the oracle or the prophecy. She is entirely in her local reality (the immediate pain of the beating), while the listener holds the cosmic context (oracle, ultimatum, centuries-old bond) that makes this beating the first beat of a convergence Talia cannot see. The gap between Talia's local reality and the listener's cosmic frame is the Opening's irony engine.
+HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 5 member scripts, each read in full (every beat, all three columns).
+
+All five run two arcs joined by a supernatural signal with no physical encounter between the characters. Verified — each carries a Damon-or-oracle thread. (RCPI3328 carries one encounter reference at beat 11 of 16; noted, not resolved.)
+
+2 OPENINGS, EACH WITH ITS SCRIPTS.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+Talia's abuse, with no cosmic context yet
+  RCPI3213 — humiliation and dull habituated pain from abuse she has grown numb to.
+  RCPI3313 — humiliation under a flicker of defiance she cannot fully suppress.
+  RCPI5981 — humiliation and dread at being blamed for something she did not do. Its Damon-thread is the thinnest of the five — two beats of twelve.
+
+A Council-and-Oracle prologue in which the bond is severed
+  RCPI3190 — NO TALIA AT BEAT 1 — the character state is Cassandra's guilt and dread at being coerced into defying sacred law.
+  RCPI3328 — NO TALIA AT BEAT 1 — a legend-frame prologue; the state is the Council's naked greed and fear.
+
 
 Cold start — listener (Base scripts):
 None in this template — all five scripts have a PS.
@@ -1032,7 +1083,8 @@ The PS families most aligned with this template are those that establish the cos
 ---
 
 Template F — Damon-Compulsion / Dream-Scent Recognition Arc
-Scripts in this template: RCPI5956, RCPI6370, RCPI6088, RCPI6975, RCPI6390, RCPI3294
+Scripts in this template: RCPI5956, RCPI6370, RCPI6088, RCPI6975, RCPI6390
+REMOVED 2026-09-04: RCPI3294 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
 Distinct concepts: 4 (RCPI6088/RCPI6975 near-twins — same Sylvie-awakening/scent-theft structure; RCPI5956, RCPI6370, RCPI6390, RCPI3294 each distinct)
 
 WHAT THIS TEMPLATE ACHIEVES
@@ -1046,7 +1098,24 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 The listener enters Q1 knowing something specific that Damon does not: the source of whatever compulsion or recognition or dream he is experiencing is Talia. The exact content of the listener's advantage varies by PS (cosmic destiny frame in RCPI5956; plan-dismantling frame in RCPI6370; wolf-turned-when-Talia's-name-called in RCPI6088). But the structural position is consistent: the listener is a co-conspirator who knows the answer to Damon's unsolved puzzle. They enter Q1 watching him search for or be subject to a compulsion whose source they can see and he cannot.
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-Damon enters Q1 in a state of self-characterized invulnerability — pride in his own imperviousness (RCPI5956: "pride in his own invulnerability — defensive armor built from never having been moved by anyone") or strategic control of his own responses (RCPI6370: "shame and disorientation at losing control over his own body and instincts — he experiences his mate-compulsion as self-betrayal"). The character's entry state is specifically a self-image of control that Q1 will spend its arc systematically overriding. Every beat of Damon's compulsion is also a beat confirming that his self-image of invulnerability is wrong.
+HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 5 member scripts, each read in full (every beat, all three columns).
+
+All five build Damon's compulsion through pre-encounter indicators, which is the shape's mechanism — but the indicator differs, and in three of the five the compulsion arrives late rather than from beat 1. RCPI3294 was removed on 2026-09-04 for carrying no indicator at all.
+
+3 OPENINGS, EACH WITH ITS SCRIPTS.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+Damon's own state — compulsion from beat 1
+  RCPI5956 — pride in his own invulnerability, defensive armour built from never having been moved. Indicators from beat 1 onward.
+  RCPI6370 — shame and disorientation at losing control of his own body, experienced as self-betrayal.
+
+The herald calling Talia to the Luna Trials — compulsion builds late
+  RCPI6088 — terror that being singled out is a death sentence. Damon's indicators begin at beat 10 of 15.
+  RCPI6975 — disbelieving terror, same reading. Indicators begin at beat 13 of 18.
+
+World-building about the sacred diadem
+  RCPI6390 — NO CHARACTER AT BEAT 1 — narrator establishing mythic stakes. Its indicator is prophecy, not dream or scent: prophecy beats run 1 to 13, Damon's compulsion only 16 to 18.
+
 
 Cold start — listener (Base scripts):
 None in this template — all six scripts have a PS.
@@ -1278,9 +1347,19 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 For RCPI3256: The listener enters Q1 carrying the identity-mystery question — who is Talia actually? — as an unanswered content question rather than a mate-discovery question. They know the necklace carries the "truth of who she is" and that Damon knew this secret. They are watching Q1 to see how the necklace functions as the identity mechanism and whether the promised inciting walk-in happens. The entry posture is specifically identity-curiosity rather than romantic anticipation. For RCPI2470: The listener enters Q1 carrying three live questions — the dying mother's secret, the hidden power, and the world-scale legacy — as forward-lean generators. They are watching for when the secret breaks open and for Damon's role in that revelation.
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-RCPI3256 beat 1: "bitter contempt fused with resigned protectiveness — she has witnessed Marcy's cruelty and feels a grim certainty that powerful men are too blind to see what she sees." Talia opens Q1 with an unusually active, wry internal voice — she is not passive or resigned but critically aware of her situation and watching it with a dry observer's eye. Her relationship to her circumstances is resigned-but-observant rather than numb endurance: she has fully processed what she is, what the world is, and what the cost of that combination is — and she is managing it with bitter intelligence rather than suppressed pain.
+HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 2 member scripts, each read in full (every beat, all three columns).
 
-RCPI2470 beat 1: Talia as a child clinging to her dying mother during a five-day forest vigil — desperate, unable to let go, unable to process the finality of what is happening. The opening character state is the grief of a child whose one anchor is being removed.
+Both scripts run the mechanism: Talia CHOOSES to pursue the stolen object and arrives at a threshold she must open. Verified in both — the decision beat and the door beat are explicit.
+
+2 OPENINGS, EACH WITH ITS SCRIPTS.
+Beat 1 itself is in each script's beat table; this file does not restate what the beat tables already hold.
+
+A deathbed handoff of the object
+  RCPI2470 — desperate clinging — the child cannot process that the goodbye is final. The ring is pressed into her hand at beat 1.
+
+Present-day wry observation, the object already lost
+  RCPI3256 — bitter contempt fused with resigned protectiveness, in an unusually active and wry internal voice — not resigned, critically aware.
+
 
 Cold start — listener (Base scripts):
 None in this template — both scripts have a PS.

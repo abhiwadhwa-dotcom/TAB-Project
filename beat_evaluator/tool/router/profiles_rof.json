@@ -49,8 +49,7 @@
       "scripts": [
         "RCPI2246",
         "RCPI2325",
-        "RCPI3388",
-        "RCPI1835"
+        "RCPI3388"
       ],
       "concepts": 3,
       "profile": {
@@ -63,7 +62,11 @@
         "damon_in_q1": "pov_present",
         "origin_opening": "none",
         "opening_move": "any"
-      }
+      },
+      "removed_2026_09_04": [
+        "RCPI1835"
+      ],
+      "concepts_note": "NOT re-derived after the 2026-09-04 removal \u2014 do not treat the count as current."
     },
     "D": {
       "name": "Accumulated Origin Arc + Passive Forced-Errand Convergence",
@@ -129,8 +132,7 @@
         "RCPI6370",
         "RCPI6088",
         "RCPI6975",
-        "RCPI6390",
-        "RCPI3294"
+        "RCPI6390"
       ],
       "concepts": 4,
       "profile": {
@@ -143,7 +145,11 @@
         "damon_in_q1": "pov_present",
         "origin_opening": "none",
         "opening_move": "any"
-      }
+      },
+      "removed_2026_09_04": [
+        "RCPI3294"
+      ],
+      "concepts_note": "NOT re-derived after the 2026-09-04 removal \u2014 do not treat the count as current."
     },
     "G": {
       "name": "Stolen Inheritance + Active Retrieval + Threshold Discovery",
