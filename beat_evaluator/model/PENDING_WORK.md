@@ -44,6 +44,19 @@ nothing. A half-migrated prompt is worse than a consistent old one.
 grades at boundaries, exactly as it did before, and the lock describes the destination rather than
 the current behaviour.
 
+### CLOSED BY ABHI 2026-09-04 — do not reopen
+
+**The five held scripts stay held.** RCPI3411, JUN251355, RCPI2157 (from ROF D), RCPI1835 (from ROF C)
+and RCPI3294 (from ROF F) are recorded in `unplaced_scripts.md` with their evidence. Abhi's decision:
+leave them. They are not to be reassigned, grouped into a new shape, or used to prescribe. The final
+pass described at the bottom of that file is **CLOSED**, not deferred.
+
+**The failure signatures' stage labels stay as they are.** They were assigned by the retired
+position rule (first third / middle third / last three beats) and some of them therefore point at
+the wrong part of the arc. Abhi's decision: let it be. **Do not re-derive them.** The reason it is
+acceptable: the measurement is now the per-beat curve, which names beats rather than stages, so a
+stale stage label is a label the diagnosis no longer depends on.
+
 ### TRAJECTORY OVER BOUNDARIES — LOCKED 2026-09-04. Supersedes the stage-division lock below.
 
 **The arc is measured as a curve read beat by beat, not as three states at three boundaries.** The
