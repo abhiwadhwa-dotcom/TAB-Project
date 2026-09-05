@@ -4,6 +4,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "FITP-pre-A \u2014 Edward's Wolfsbane Beating",
+  "status": "ok",
   "span": [
    470,
    1857
@@ -21,6 +22,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "FITP-Hospital",
+  "status": "ok",
   "span": [
    1874,
    3424
@@ -38,6 +40,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "FITP-B/C \u2014 Mirror / Transformation / Edward confrontation / Power activation",
+  "status": "ok",
   "span": [
    3504,
    6495
@@ -55,6 +58,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "FITP-D \u2014 Sylvie First Contact",
+  "status": "ok",
   "span": [
    6528,
    7564
@@ -72,6 +76,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "FITP-E \u2014 Servant Life (six weeks)",
+  "status": "ok",
   "span": [
    7601,
    9610
@@ -89,6 +94,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "FITP-F \u2014 Delegation Week / Damon's Arrival",
+  "status": "ok",
   "span": [
    9656,
    11543
@@ -106,6 +112,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "FITP-G \u2014 Suite Encounter (Party Night)",
+  "status": "ok",
   "span": [
    11585,
    13596
@@ -123,6 +130,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "ROF-A \u2014 Kitchen / Marcy Slap",
+  "status": "ok",
   "span": [
    13628,
    13941
@@ -140,6 +148,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "ROF-D \u2014 Towel Errand Assignment",
+  "status": "ok",
   "span": [
    13976,
    14604
@@ -157,6 +166,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "ROF-E \u2014 Suite Encounter #1 (Discovery)",
+  "status": "ok",
   "span": [
    14646,
    15514
@@ -174,6 +184,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "ROF-F \u2014 Kitchen Midnight Encounter",
+  "status": "ok",
   "span": [
    15552,
    17557
@@ -191,6 +202,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "ROF-G/H \u2014 Nora Scene / Marcy Humiliation / Damon Searches",
+  "status": "ok",
   "span": [
    17618,
    19706
@@ -208,6 +220,7 @@
   "base": "both",
   "file": "base_verbatim_extracts.md",
   "title": "ROF-I \u2014 Attic Encounter",
+  "status": "ok",
   "span": [
    19733,
    21865
@@ -225,6 +238,7 @@
   "base": "fitp",
   "file": "fitp_failures_midpoint.md",
   "title": "near_death_float",
+  "status": "ok",
   "span": [
    193,
    31265
@@ -302,6 +316,7 @@
   "base": "fitp",
   "file": "fitp_failures_midpoint.md",
   "title": "altitude_collapse_defeat_after_peak",
+  "status": "ok",
   "span": [
    31311,
    63070
@@ -379,6 +394,7 @@
   "base": "fitp",
   "file": "fitp_failures_midpoint.md",
   "title": "pure_victimhood_accumulated",
+  "status": "ok",
   "span": [
    63108,
    102777
@@ -460,6 +476,7 @@
   "base": "fitp",
   "file": "fitp_failures_midpoint.md",
   "title": "violence_saturation \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    102820,
    128526
@@ -537,6 +554,7 @@
   "base": "fitp",
   "file": "fitp_failures_midpoint.md",
   "title": "midpoint_antagonist_interruption \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    128582,
    157204
@@ -614,6 +632,7 @@
   "base": "fitp",
   "file": "fitp_failures_opening.md",
   "title": "pure_victimhood_opening",
+  "status": "ok",
   "span": [
    197,
    40515
@@ -691,6 +710,7 @@
   "base": "fitp",
   "file": "fitp_failures_opening.md",
   "title": "power_destroyed \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    40554,
    79552
@@ -768,6 +788,7 @@
   "base": "fitp",
   "file": "fitp_failures_opening.md",
   "title": "antagonist_pov_dominance \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    79600,
    111510
@@ -849,6 +870,7 @@
   "base": "fitp",
   "file": "fitp_failures_opening.md",
   "title": "flashback_altitude_collapse \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    111561,
    139357
@@ -926,6 +948,7 @@
   "base": "fitp",
   "file": "fitp_failures_premerge.md",
   "title": "altitude_collapse",
+  "status": "ok",
   "span": [
    198,
    37742
@@ -1003,6 +1026,7 @@
   "base": "fitp",
   "file": "fitp_failures_premerge.md",
   "title": "altitude_collapse_grateful_retreat",
+  "status": "ok",
   "span": [
    37787,
    66448
@@ -1080,13 +1104,74 @@
   "base": "fitp",
   "file": "fitp_failures_premerge.md",
   "title": "thread_overload",
+  "status": "ok",
   "span": [
    66474,
    98768
   ],
   "fields": {
-   "FULL TEXT": [
-    66474,
+   "BEAT PATTERN SIGNATURE": [
+    66500,
+    66867
+   ],
+   "BASE SCOPE": [
+    66879,
+    67869
+   ],
+   "SEVERITY RANGE": [
+    67885,
+    67995
+   ],
+   "FIX SCOPE": [
+    68006,
+    68755
+   ],
+   "WHAT THIS FAILURE IS": [
+    68777,
+    70031
+   ],
+   "PS CONTRIBUTION": [
+    70048,
+    70836
+   ],
+   "EARLY WARNING SIGNAL": [
+    70858,
+    71575
+   ],
+   "WHERE IT BREAKS": [
+    71592,
+    73818
+   ],
+   "CHARACTER STATE CHAIN": [
+    73841,
+    77537
+   ],
+   "LISTENER STATE CHAIN": [
+    77559,
+    81250
+   ],
+   "RECOVERY WINDOW": [
+    81267,
+    83062
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    83093,
+    85304
+   ],
+   "SCRIPTS + EVIDENCE": [
+    85324,
+    88235
+   ],
+   "STRUCTURAL FIX": [
+    88251,
+    95127
+   ],
+   "TEMPLATE NOTE": [
+    95142,
+    96661
+   ],
+   "RELATED FAILURES": [
+    96679,
     98768
    ]
   },
@@ -1097,6 +1182,7 @@
   "base": "fitp",
   "file": "fitp_failures_premerge.md",
   "title": "self_cancellation \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    98809,
    130380
@@ -1174,6 +1260,7 @@
   "base": "fitp",
   "file": "fitp_failures_premerge.md",
   "title": "altitude_collapse_servant_montage \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    130437,
    158408
@@ -1251,6 +1338,7 @@
   "base": "fitp",
   "file": "fitp_failures_premerge.md",
   "title": "PS_primary \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    158442,
    183088
@@ -1328,6 +1416,7 @@
   "base": "fitp",
   "file": "fitp_merge_targets.md",
   "title": "FITP-pre-A Entry (Edward's Wolfsbane Beating)",
+  "status": "ok",
   "span": [
    291,
    15038
@@ -1373,6 +1462,7 @@
   "base": "fitp",
   "file": "fitp_merge_targets.md",
   "title": "Hospital Entry (\"constant soft beeps are soothing\")",
+  "status": "ok",
   "span": [
    15100,
    32055
@@ -1418,6 +1508,7 @@
   "base": "fitp",
   "file": "fitp_merge_targets.md",
   "title": "Sylvie First Contact Entry (\"Hello!\")",
+  "status": "ok",
   "span": [
    32103,
    48182
@@ -1463,6 +1554,7 @@
   "base": "fitp",
   "file": "fitp_merge_targets.md",
   "title": "Servant Life (the six weeks)",
+  "status": "ok",
   "span": [
    48223,
    60660
@@ -1508,6 +1600,7 @@
   "base": "fitp",
   "file": "fitp_merge_targets.md",
   "title": "Delegation Week / Suite Encounter (FITP-F/G)",
+  "status": "ok",
   "span": [
    60715,
    71703
@@ -1553,6 +1646,7 @@
   "base": "fitp",
   "file": "fitp_winner_templates.md",
   "title": "Damon-Compulsion / Prophetic Dream",
+  "status": "ok",
   "span": [
    309,
    46438
@@ -1602,6 +1696,7 @@
   "base": "fitp",
   "file": "fitp_winner_templates.md",
   "title": "Sacred Object Revelation + Transformation",
+  "status": "ok",
   "span": [
    46494,
    104680
@@ -1651,6 +1746,7 @@
   "base": "fitp",
   "file": "fitp_winner_templates.md",
   "title": "Competition Failure + Transformation (Food/Scent Vector)",
+  "status": "ok",
   "span": [
    104751,
    158656
@@ -1700,6 +1796,7 @@
   "base": "fitp",
   "file": "fitp_winner_templates.md",
   "title": "Parallel Convergence / Cosmic Stakes",
+  "status": "ok",
   "span": [
    158707,
    226595
@@ -1749,6 +1846,7 @@
   "base": "fitp",
   "file": "fitp_winner_templates.md",
   "title": "Structural Injustice / Suppressed Recognition",
+  "status": "ok",
   "span": [
    226655,
    286983
@@ -1798,6 +1896,7 @@
   "base": "both",
   "file": "ps_failure_signatures.md",
   "title": "Vindication Pre-Declared Reversal",
+  "status": "ok",
   "span": [
    1295,
    15966
@@ -1851,6 +1950,7 @@
   "base": "both",
   "file": "ps_failure_signatures.md",
   "title": "Alpha Seeking Pre-Contact",
+  "status": "ok",
   "span": [
    16018,
    31291
@@ -1904,6 +2004,7 @@
   "base": "both",
   "file": "ps_failure_signatures.md",
   "title": "Untameable Alpha Fate-Bound",
+  "status": "ok",
   "span": [
    31345,
    44777
@@ -1957,6 +2058,7 @@
   "base": "both",
   "file": "ps_failure_signatures.md",
   "title": "Cosmic Selection Dramatic Irony",
+  "status": "ok",
   "span": [
    44835,
    59348
@@ -2010,6 +2112,7 @@
   "base": "both",
   "file": "ps_failure_signatures.md",
   "title": "Distinctive or Aberrant Exit States",
+  "status": "ok",
   "span": [
    59410,
    76263
@@ -2063,6 +2166,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Latent Omen Power Frame",
+  "status": "ok",
   "span": [
    947,
    17119
@@ -2128,6 +2232,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Severed Starcrossed Bond",
+  "status": "ok",
   "span": [
    17160,
    32761
@@ -2193,6 +2298,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Witnessed Moment Single Question",
+  "status": "ok",
   "span": [
    32810,
    56785
@@ -2258,6 +2364,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Vindication Pre-Declared Reversal",
+  "status": "ok",
   "span": [
    56835,
    73651
@@ -2323,6 +2430,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Alpha Seeking Pre-Contact",
+  "status": "ok",
   "span": [
    73693,
    91596
@@ -2388,6 +2496,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Mate-Bond Recognition Fired",
+  "status": "ok",
   "span": [
    91640,
    110582
@@ -2453,6 +2562,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Listener Above Both Characters",
+  "status": "ok",
   "span": [
    110629,
    132312
@@ -2518,6 +2628,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Untameable Alpha Fate-Bound",
+  "status": "ok",
   "span": [
    132356,
    151248
@@ -2583,6 +2694,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Slave Holds Hidden Power",
+  "status": "ok",
   "span": [
    151289,
    171710
@@ -2648,6 +2760,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Cosmic Selection Dramatic Irony",
+  "status": "ok",
   "span": [
    171758,
    191488
@@ -2713,6 +2826,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Forces Converging on Talia",
+  "status": "ok",
   "span": [
    191531,
    211160
@@ -2778,6 +2892,7 @@
   "base": "both",
   "file": "ps_winner_patterns.md",
   "title": "Distinctive or Aberrant Exit States",
+  "status": "ok",
   "span": [
    211212,
    232799
@@ -2843,6 +2958,7 @@
   "base": "rof",
   "file": "rof_failures_midpoint.md",
   "title": "power_destroyed",
+  "status": "ok",
   "span": [
    208,
    29723
@@ -2920,6 +3036,7 @@
   "base": "rof",
   "file": "rof_failures_midpoint.md",
   "title": "self_cancellation",
+  "status": "ok",
   "span": [
    29750,
    67505
@@ -2997,6 +3114,7 @@
   "base": "rof",
   "file": "rof_failures_midpoint.md",
   "title": "damon_pov_lockout",
+  "status": "ok",
   "span": [
    67532,
    116394
@@ -3078,6 +3196,7 @@
   "base": "rof",
   "file": "rof_failures_midpoint.md",
   "title": "structural_constraint_early",
+  "status": "ok",
   "span": [
    116431,
    166551
@@ -3155,6 +3274,7 @@
   "base": "rof",
   "file": "rof_failures_midpoint.md",
   "title": "power_test_failure \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    166592,
    192736
@@ -3232,6 +3352,7 @@
   "base": "rof",
   "file": "rof_failures_opening.md",
   "title": "pure_victimhood",
+  "status": "ok",
   "span": [
    212,
    21345
@@ -3313,6 +3434,7 @@
   "base": "rof",
   "file": "rof_failures_opening.md",
   "title": "comfort_irony",
+  "status": "ok",
   "span": [
    21368,
    40625
@@ -3394,6 +3516,7 @@
   "base": "rof",
   "file": "rof_failures_opening.md",
   "title": "Complicit Scheme Irony",
+  "status": "unresolved",
   "span": [
    40662,
    42744
@@ -3411,6 +3534,7 @@
   "base": "rof",
   "file": "rof_failures_premerge.md",
   "title": "altitude_collapse",
+  "status": "ok",
   "span": [
    194,
    30796
@@ -3488,6 +3612,7 @@
   "base": "rof",
   "file": "rof_failures_premerge.md",
   "title": "grief_accumulation \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    30837,
    54821
@@ -3565,6 +3690,7 @@
   "base": "rof",
   "file": "rof_failures_premerge.md",
   "title": "premature_warmth_resolution \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    54871,
    83275
@@ -3642,6 +3768,7 @@
   "base": "rof",
   "file": "rof_failures_premerge.md",
   "title": "avoidance_posture_lock \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    83320,
    107094
@@ -3719,6 +3846,7 @@
   "base": "rof",
   "file": "rof_failures_premerge.md",
   "title": "initiative_self_trap \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    107137,
    131951
@@ -3796,6 +3924,7 @@
   "base": "rof",
   "file": "rof_failures_premerge.md",
   "title": "antagonist_arc_dominance \u26a0\ufe0f singleton",
+  "status": "ok",
   "span": [
    131998,
    163619
@@ -3873,6 +4002,7 @@
   "base": "rof",
   "file": "rof_merge_targets.md",
   "title": "Kitchen Entry (Marcy Slaps Talia)",
+  "status": "ok",
   "span": [
    597,
    13311
@@ -3918,6 +4048,7 @@
   "base": "rof",
   "file": "rof_merge_targets.md",
   "title": "Towel Delivery Entry (Talia Finds Marcy with Damon)",
+  "status": "ok",
   "span": [
    13372,
    28604
@@ -3963,6 +4094,7 @@
   "base": "rof",
   "file": "rof_merge_targets.md",
   "title": "Kitchen Midnight Encounter (Post-Discovery Private Contact)",
+  "status": "ok",
   "span": [
    28673,
    38982
@@ -4008,6 +4140,7 @@
   "base": "rof",
   "file": "rof_merge_targets.md",
   "title": "Damon Searches / Marcy Humiliation Arc (ROF-G/H)",
+  "status": "ok",
   "span": [
    39040,
    48861
@@ -4053,6 +4186,7 @@
   "base": "rof",
   "file": "rof_merge_targets.md",
   "title": "Attic Encounter (\"Let me prove it to you\")",
+  "status": "ok",
   "span": [
    48913,
    61677
@@ -4098,6 +4232,7 @@
   "base": "rof",
   "file": "rof_winner_templates.md",
   "title": "Myth-Birth + Sacred Act + Pre-Answered Prayer",
+  "status": "ok",
   "span": [
    258,
    46934
@@ -4115,16 +4250,52 @@
     1990,
     4882
    ],
-   "Opening Stage": [
-    4897,
+   "CHARACTER ARC": [
+    4912,
+    6908
+   ],
+   "LISTENER ARC": [
+    6921,
+    8741
+   ],
+   "WHY THIS ENABLES MIDPOINT": [
+    8767,
+    9457
+   ],
+   "ILLUSTRATIVE PATHS": [
+    9477,
+    13675
+   ],
+   "STAGE TRANSITION SIGNAL": [
+    13699,
     14105
    ],
-   "Midpoint Stage": [
-    14121,
-    22594
+   "WHY THIS ENABLES PRE-MERGE": [
+    17370,
+    17942
    ],
-   "Pre-merge Stage": [
-    22611,
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    26084,
+    26930
+   ],
+   "UNDERLYING MECHANISM": [
+    29814,
+    31165
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    31192,
+    42968
+   ],
+   "CANONICAL EXEMPLAR": [
+    42988,
+    44422
+   ],
+   "SUPPORTING SCRIPTS": [
+    44441,
+    45833
+   ],
+   "PAIRED PS PATTERN": [
+    45851,
     46934
    ]
   },
@@ -4135,6 +4306,7 @@
   "base": "rof",
   "file": "rof_winner_templates.md",
   "title": "PS-Only Ellipsis / Withheld Inciting Scene",
+  "status": "ok",
   "span": [
    46990,
    67027
@@ -4152,8 +4324,44 @@
     48439,
     51280
    ],
-   "Opening Stage": [
-    51295,
+   "CHARACTER ARC": [
+    51310,
+    53043
+   ],
+   "LISTENER ARC": [
+    53056,
+    54951
+   ],
+   "WHY THIS ENABLES MIDPOINT": [
+    54977,
+    55500
+   ],
+   "ILLUSTRATIVE PATHS": [
+    55520,
+    58389
+   ],
+   "STAGE TRANSITION SIGNAL": [
+    58413,
+    58933
+   ],
+   "UNDERLYING MECHANISM": [
+    58954,
+    59994
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    60021,
+    64046
+   ],
+   "CANONICAL EXEMPLAR": [
+    64066,
+    65098
+   ],
+   "SUPPORTING SCRIPTS": [
+    65117,
+    65907
+   ],
+   "PAIRED PS PATTERN": [
+    65925,
     67027
    ]
   },
@@ -4164,6 +4372,7 @@
   "base": "rof",
   "file": "rof_winner_templates.md",
   "title": "In-Media-Res Inciting Collision + Damon Compulsion Trail",
+  "status": "ok",
   "span": [
    67097,
    108672
@@ -4181,16 +4390,52 @@
     68661,
     71930
    ],
-   "Opening Stage": [
-    71945,
+   "CHARACTER ARC": [
+    71960,
+    73456
+   ],
+   "LISTENER ARC": [
+    73469,
+    75186
+   ],
+   "WHY THIS ENABLES MIDPOINT": [
+    75212,
+    75659
+   ],
+   "ILLUSTRATIVE PATHS": [
+    75679,
+    79663
+   ],
+   "STAGE TRANSITION SIGNAL": [
+    79687,
     80038
    ],
-   "Midpoint Stage": [
-    80054,
-    86705
+   "WHY THIS ENABLES PRE-MERGE": [
+    82534,
+    82974
    ],
-   "Pre-merge Stage": [
-    86722,
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    89496,
+    90283
+   ],
+   "UNDERLYING MECHANISM": [
+    92942,
+    94314
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    94341,
+    104947
+   ],
+   "CANONICAL EXEMPLAR": [
+    104967,
+    105978
+   ],
+   "SUPPORTING SCRIPTS": [
+    105997,
+    107735
+   ],
+   "PAIRED PS PATTERN": [
+    107753,
     108672
    ]
   },
@@ -4201,6 +4446,7 @@
   "base": "rof",
   "file": "rof_winner_templates.md",
   "title": "Accumulated Origin Arc + Passive Forced-Errand Convergence",
+  "status": "ok",
   "span": [
    108744,
    156953
@@ -4218,16 +4464,52 @@
     111143,
     115449
    ],
-   "Opening Stage": [
-    115464,
+   "CHARACTER ARC": [
+    115479,
+    117134
+   ],
+   "LISTENER ARC": [
+    117147,
+    118740
+   ],
+   "WHY THIS ENABLES MIDPOINT": [
+    118766,
+    119466
+   ],
+   "ILLUSTRATIVE PATHS": [
+    119486,
+    123665
+   ],
+   "STAGE TRANSITION SIGNAL": [
+    123689,
     124096
    ],
-   "Midpoint Stage": [
-    124112,
-    131424
+   "WHY THIS ENABLES PRE-MERGE": [
+    126679,
+    127115
    ],
-   "Pre-merge Stage": [
-    131441,
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    134517,
+    135285
+   ],
+   "UNDERLYING MECHANISM": [
+    139630,
+    140890
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    140917,
+    150890
+   ],
+   "CANONICAL EXEMPLAR": [
+    150910,
+    152493
+   ],
+   "SUPPORTING SCRIPTS": [
+    152512,
+    155679
+   ],
+   "PAIRED PS PATTERN": [
+    155697,
     156953
    ]
   },
@@ -4238,6 +4520,7 @@
   "base": "rof",
   "file": "rof_winner_templates.md",
   "title": "Dual-POV Oracle/Prophecy Intercut",
+  "status": "ok",
   "span": [
    157000,
    206304
@@ -4255,16 +4538,52 @@
     158447,
     161242
    ],
-   "Opening Stage": [
-    161257,
+   "CHARACTER ARC": [
+    161272,
+    162612
+   ],
+   "LISTENER ARC": [
+    162625,
+    163886
+   ],
+   "WHY THIS ENABLES MIDPOINT": [
+    163912,
+    164386
+   ],
+   "ILLUSTRATIVE PATHS": [
+    164406,
+    167058
+   ],
+   "STAGE TRANSITION SIGNAL": [
+    167082,
     167539
    ],
-   "Midpoint Stage": [
-    167555,
-    176999
+   "WHY THIS ENABLES PRE-MERGE": [
+    172478,
+    172820
    ],
-   "Pre-merge Stage": [
-    177016,
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    186617,
+    187193
+   ],
+   "UNDERLYING MECHANISM": [
+    190578,
+    191445
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    191472,
+    202517
+   ],
+   "CANONICAL EXEMPLAR": [
+    202537,
+    203595
+   ],
+   "SUPPORTING SCRIPTS": [
+    203614,
+    205417
+   ],
+   "PAIRED PS PATTERN": [
+    205435,
     206304
    ]
   },
@@ -4275,6 +4594,7 @@
   "base": "rof",
   "file": "rof_winner_templates.md",
   "title": "Damon-Compulsion / Dream-Scent Recognition Arc",
+  "status": "ok",
   "span": [
    206364,
    264361
@@ -4292,16 +4612,52 @@
     207860,
     210622
    ],
-   "Opening Stage": [
-    210637,
+   "CHARACTER ARC": [
+    210652,
+    211785
+   ],
+   "LISTENER ARC": [
+    211798,
+    218225
+   ],
+   "WHY THIS ENABLES MIDPOINT": [
+    218251,
+    218556
+   ],
+   "ILLUSTRATIVE PATHS": [
+    218576,
+    221684
+   ],
+   "STAGE TRANSITION SIGNAL": [
+    221708,
     222025
    ],
-   "Midpoint Stage": [
-    222041,
-    235688
+   "WHY THIS ENABLES PRE-MERGE": [
+    231535,
+    231882
    ],
-   "Pre-merge Stage": [
-    235705,
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    244832,
+    245427
+   ],
+   "UNDERLYING MECHANISM": [
+    248781,
+    250009
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    250036,
+    260697
+   ],
+   "CANONICAL EXEMPLAR": [
+    260717,
+    262100
+   ],
+   "SUPPORTING SCRIPTS": [
+    262119,
+    263521
+   ],
+   "PAIRED PS PATTERN": [
+    263539,
     264361
    ]
   },
@@ -4312,6 +4668,7 @@
   "base": "rof",
   "file": "rof_winner_templates.md",
   "title": "Stolen Inheritance + Active Retrieval + Threshold Discovery",
+  "status": "ok",
   "span": [
    264434,
    317305
@@ -4329,16 +4686,52 @@
     265724,
     268074
    ],
-   "Opening Stage": [
-    268089,
+   "CHARACTER ARC": [
+    268104,
+    269581
+   ],
+   "LISTENER ARC": [
+    269594,
+    272706
+   ],
+   "WHY THIS ENABLES MIDPOINT": [
+    272732,
+    273072
+   ],
+   "ILLUSTRATIVE PATHS": [
+    273092,
+    276094
+   ],
+   "STAGE TRANSITION SIGNAL": [
+    276118,
     276341
    ],
-   "Midpoint Stage": [
-    276357,
-    286908
+   "WHY THIS ENABLES PRE-MERGE": [
+    285391,
+    285698
    ],
-   "Pre-merge Stage": [
-    286925,
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    289859,
+    291407
+   ],
+   "UNDERLYING MECHANISM": [
+    293959,
+    295354
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    295381,
+    303464
+   ],
+   "CANONICAL EXEMPLAR": [
+    303484,
+    305035
+   ],
+   "SUPPORTING SCRIPTS": [
+    305054,
+    305876
+   ],
+   "PAIRED PS PATTERN": [
+    305894,
     317305
    ]
   },

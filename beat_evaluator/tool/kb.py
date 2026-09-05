@@ -58,8 +58,32 @@ FIELD_RE = re.compile(
     r'|\*\*(?P<bold>[A-Z][A-Z0-9 /+&\'’()-]{3,})\*\*\s*'               # **SCRIPTS + EVIDENCE**
     r'|#{2,4}\s+(?P<hcaps>[A-Z][A-Z0-9 /+&\'’()-]{5,})'                # ### STRUCTURAL FIX
     r'|(?P<caps>[A-Z][A-Z0-9 /+&\'’()-]{5,})'                          # STRUCTURAL FIX
-    r'|(?P<title>(?:Opening|Midpoint|Pre-merge) Stage|PS STAGE)\s*:?'  # Opening Stage:
-    r')\s*$', re.M)
+    r'|(?P<title>(?:Opening|Midpoint|Pre-merge) Stage|PS STAGE)'       # Opening Stage:
+    r')\s*:?\s*$', re.M)                     # a trailing colon is a sixth shape, same field
+
+
+def field_vocab():
+    """The corpus's own field names, learned from every standalone heading in it.
+
+    One entry (a single failure signature) writes its fields inline - `FIELD NAME: text` on
+    one line - where every other entry puts the name on its own line. Accepting inline
+    headings blindly would turn per-script notes like `RCPI3294: ...` into fields, so an
+    inline heading is only honoured when its name is one the rest of the corpus already uses.
+    Derived, never hand-listed."""
+    vocab = set()
+    for fn in sorted(os.listdir(KB)):
+        if not fn.endswith('.md') or fn in EXCLUDE:
+            continue
+        for m in FIELD_RE.finditer(open(os.path.join(KB, fn)).read()):
+            n = (m.group('numbered') or m.group('bold') or m.group('hcaps')
+                 or m.group('caps') or m.group('title') or '')
+            n = re.sub(r'^\d+\.\s*', '', n).strip()
+            if len(n) >= 6:
+                vocab.add(n)
+    return vocab
+
+
+INLINE_RE = re.compile(r'^(?P<inline>[A-Z][A-Z0-9 /+&\'’()-]{5,}):[ \t]+(?=\S)', re.M)
 
 
 def _entry_headings(fn, text):
@@ -79,7 +103,12 @@ def _entry_headings(fn, text):
     return sorted(out, key=lambda x: x[3])
 
 
+VOCAB = None
+
+
 def build_index():
+    global VOCAB
+    VOCAB = field_vocab()
     idx = {}
     for fn in sorted(os.listdir(KB)):
         if not fn.endswith('.md') or fn in EXCLUDE:
@@ -98,6 +127,11 @@ def build_index():
                 eid = f'handover:{base}:{re.sub(r"[^A-Za-z0-9]+","_",title)[:48]}'
             # fields inside this entry, each spanning to the next field heading
             fh = list(FIELD_RE.finditer(body))
+            # plus inline headings, but only for names the corpus uses elsewhere
+            for im in INLINE_RE.finditer(body):
+                if im.group('inline').strip() in VOCAB:
+                    fh.append(im)
+            fh.sort(key=lambda m: m.start())
             fields = {}
             # Text above the first field heading is where status caveats live - e.g. an entry
             # downgraded to PROVISIONAL on one script. Unreachable text is partial context, so
@@ -105,8 +139,8 @@ def build_index():
             if fh and body[:fh[0].start()].strip():
                 fields['PREAMBLE'] = [e, e + fh[0].start()]
             for j, fm in enumerate(fh):
-                name = (fm.group('numbered') or fm.group('bold') or fm.group('hcaps')
-                        or fm.group('caps') or fm.group('title')).strip()
+                name = (fm.groupdict().get('inline') or fm.group('numbered') or fm.group('bold')
+                        or fm.group('hcaps') or fm.group('caps') or fm.group('title')).strip()
                 name = re.sub(r'^\d+\.\s*', '', name).strip()
                 fstart = fm.end()
                 fend = fh[j + 1].start() if j + 1 < len(fh) else len(body)
@@ -116,7 +150,13 @@ def build_index():
             if not fields and body.strip():
                 # verbatim scene text carries no field headings - the body IS the field
                 fields = {'FULL TEXT': [e, end]}
-            idx[eid] = dict(kind=kind, base=base, file=fn, title=title,
+            # An entry filed under an UNRESOLVED section is content the tool may quote but
+            # must never diagnose from - it has no confirmed pattern behind it. Marked here so
+            # the core-field check below can be a real check instead of a note with an excuse.
+            prior = text[:s]
+            sec = re.findall(r'^## +(.+)$', prior, re.M)
+            status = 'unresolved' if (sec and 'UNRESOLVED' in sec[-1].upper()) else 'ok'
+            idx[eid] = dict(kind=kind, base=base, file=fn, title=title, status=status,
                             span=[e, end], fields=fields, bytes=len(body))
     json.dump(idx, open(INDEX_PATH, 'w'), indent=1)
     return idx
@@ -195,6 +235,16 @@ def selftest():
         if k not in EXPECTED:
             print(f'  ---  {k:<10} {v:>3} (no expected count set)')
 
+    CORE = ['BEAT PATTERN SIGNATURE', 'EARLY WARNING SIGNAL', 'STRUCTURAL FIX']
+    thin = [k for k, v in idx.items() if v['kind'] == 'failure' and v['status'] == 'ok'
+            and not all(c in v['fields'] for c in CORE)]
+    unres = [k for k, v in idx.items() if v.get('status') == 'unresolved']
+    print(f'\n  diagnosable failure entries missing a core field: {len(thin)}'
+          + (f' -> {thin}' if thin else ''))
+    print(f'  entries marked unresolved (quotable, never diagnosable): {len(unres)} -> {unres}')
+    if thin:
+        ok = False
+
     nofields = [k for k, v in idx.items() if not v['fields']]
     print(f'\n  entries with no fields parsed: {len(nofields)}'
           + (f' -> {nofields[:5]}' if nofields else ''))
@@ -229,7 +279,7 @@ def selftest():
         for a, b in merged + [[b0, b0]]:
             if a > cur:
                 gap = src[cur:a]
-                if gap.strip() and not FIELD_RE.search(gap):
+                if gap.strip() and not (FIELD_RE.search(gap) or INLINE_RE.search(gap)):
                     unreachable += len(gap)
             cur = max(cur, b)
     print(f'  content unreachable by any lookup: {unreachable:,} chars (must be 0)')
