@@ -50,3 +50,6 @@ beat_evaluator/tool/router/boundary_cache/
 
 # beat evaluator — generated read logs
 beat_evaluator/tool/kb_read_manifest.jsonl
+beat_evaluator/tool/brief_*.md
+beat_evaluator/tool/brief_*.json
+beat_evaluator/tool/select_*.json

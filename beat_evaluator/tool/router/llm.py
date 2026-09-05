@@ -18,7 +18,7 @@ _client = OpenAI(base_url=E["MADEYE_BASE_URL"], api_key=E["MADEYE_API_KEY"], tim
 COST = {"in": 3.0/1_000_000, "out": 15.0/1_000_000}   # sonnet, USD per token
 _spend = {"in": 0, "out": 0}
 
-def ask(system, user, max_tokens=900, model=None, retries=3):
+def ask(system, user, max_tokens=900, model=None, retries=3, timeout=None):
     """One call. Returns (text, usage). Retries on transient failure.
 
     NOTE: this endpoint rejects `temperature` ("deprecated for this model"), so the
@@ -28,7 +28,11 @@ def ask(system, user, max_tokens=900, model=None, retries=3):
     last = None
     for a in range(retries):
         try:
-            r = _client.chat.completions.create(
+            # A long prompt with a large output allowance can exceed the client's default
+            # 120s and fail as a read timeout AFTER the model has done the work. Callers that
+            # send a big prompt pass their own.
+            cl = _client.with_options(timeout=timeout) if timeout else _client
+            r = cl.chat.completions.create(
                 model=model or E["MADEYE_MODEL"],
                 messages=[{"role": "system", "content": system},
                           {"role": "user", "content": user}],
