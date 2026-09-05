@@ -56,9 +56,11 @@ DELIVER_FIELDS = {
                  'WRITING GUIDANCE'],
     'ps_fail':  ['WHAT THIS FAILURE IS', 'WHICH MOVE BREAKS IT', 'WRONG EXIT STATE DELIVERED',
                  'THE FIX'],
-    'arc':      ['WHAT THIS TEMPLATE ACHIEVES', 'UNDERLYING MECHANISM', 'PS STAGE',
-                 'Opening Stage', 'Midpoint Stage', 'Pre-merge Stage',
-                 'WHAT BREAKS THIS TEMPLATE', 'CANONICAL EXEMPLAR'],
+    'arc':      ['PREAMBLE', 'WHAT THIS TEMPLATE ACHIEVES', 'PS STAGE',
+                 'Opening / CHARACTER ARC', 'Opening / LISTENER ARC',
+                 'Midpoint / CHARACTER ARC', 'Midpoint / LISTENER ARC',
+                 'Pre-merge / CHARACTER ARC', 'Pre-merge / LISTENER ARC',
+                 'CANONICAL EXEMPLAR'],
 }
 
 

@@ -139,6 +139,18 @@ def build_index():
             # it gets its own field rather than being dropped.
             if fh and body[:fh[0].start()].strip():
                 fields['PREAMBLE'] = [e, e + fh[0].start()]
+            # Qualify ONLY names that actually repeat inside this entry. Prefixing every field
+            # after a stage heading leaked the stage onto entry-level fields that merely sat
+            # below the stages (UNDERLYING MECHANISM, CANONICAL EXEMPLAR).
+            def _raw(m):
+                gd = m.groupdict()
+                n = (gd.get('inline') or gd.get('numbered') or gd.get('bold') or gd.get('hcaps')
+                     or gd.get('caps') or gd.get('title') or '')
+                return re.sub(r'^\d+\.\s*', '', n).strip().rstrip(':')
+            counts = {}
+            for m in fh:
+                r = _raw(m)
+                counts[r] = counts.get(r, 0) + 1
             stage = None
             seen_moves = {}
             for j, fm in enumerate(fh):
@@ -155,7 +167,7 @@ def build_index():
                 if st:
                     stage = st.group(1)
                     name = f'{stage} Stage'
-                elif stage:
+                elif stage and counts.get(name, 1) > 1:
                     name = f'{stage} / {name}'
                 if gd.get('num') and seen_moves.get(gd['inline'].strip(), 1) > 1:
                     name = f"{name} #{seen_moves[gd['inline'].strip()]}"

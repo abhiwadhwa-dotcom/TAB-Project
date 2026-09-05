@@ -1700,11 +1700,11 @@
     18392,
     20433
    ],
-   "Pre-merge / UNDERLYING MECHANISM": [
+   "UNDERLYING MECHANISM": [
     20458,
     21822
    ],
-   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
+   "WHAT BREAKS THIS TEMPLATE": [
     21853,
     21903
    ],
@@ -1852,15 +1852,15 @@
     43393,
     43653
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     43676,
     44514
    ],
-   "Pre-merge / SUPPORTING SCRIPTS": [
+   "SUPPORTING SCRIPTS": [
     44537,
     45263
    ],
-   "Pre-merge / PAIRED PS PATTERN": [
+   "PAIRED PS PATTERN": [
     45285,
     46438
    ]
@@ -1926,11 +1926,11 @@
     76804,
     80322
    ],
-   "Pre-merge / UNDERLYING MECHANISM": [
+   "UNDERLYING MECHANISM": [
     80347,
     81593
    ],
-   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
+   "WHAT BREAKS THIS TEMPLATE": [
     81624,
     84210
    ],
@@ -2078,15 +2078,15 @@
     101572,
     102367
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     102390,
     103028
    ],
-   "Pre-merge / SUPPORTING SCRIPTS": [
+   "SUPPORTING SCRIPTS": [
     103051,
     103666
    ],
-   "Pre-merge / PAIRED PS PATTERN": [
+   "PAIRED PS PATTERN": [
     103688,
     104680
    ]
@@ -2152,11 +2152,11 @@
     130237,
     136192
    ],
-   "Pre-merge / UNDERLYING MECHANISM": [
+   "UNDERLYING MECHANISM": [
     136217,
     136943
    ],
-   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
+   "WHAT BREAKS THIS TEMPLATE": [
     136973,
     137048
    ],
@@ -2304,15 +2304,15 @@
     155298,
     155495
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     155518,
     155789
    ],
-   "Pre-merge / SUPPORTING SCRIPTS": [
+   "SUPPORTING SCRIPTS": [
     155812,
     158044
    ],
-   "Pre-merge / PAIRED PS PATTERN": [
+   "PAIRED PS PATTERN": [
     158066,
     158656
    ]
@@ -2378,11 +2378,11 @@
     188301,
     194869
    ],
-   "Pre-merge / UNDERLYING MECHANISM": [
+   "UNDERLYING MECHANISM": [
     194894,
     195596
    ],
-   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
+   "WHAT BREAKS THIS TEMPLATE": [
     195627,
     196458
    ],
@@ -2530,15 +2530,15 @@
     221597,
     222160
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     222183,
     222588
    ],
-   "Pre-merge / SUPPORTING SCRIPTS": [
+   "SUPPORTING SCRIPTS": [
     222611,
     225888
    ],
-   "Pre-merge / PAIRED PS PATTERN": [
+   "PAIRED PS PATTERN": [
     225910,
     226595
    ]
@@ -2604,11 +2604,11 @@
     251760,
     257870
    ],
-   "Pre-merge / UNDERLYING MECHANISM": [
+   "UNDERLYING MECHANISM": [
     257895,
     258940
    ],
-   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
+   "WHAT BREAKS THIS TEMPLATE": [
     258970,
     259050
    ],
@@ -2756,15 +2756,15 @@
     280579,
     280985
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     281008,
     281656
    ],
-   "Pre-merge / SUPPORTING SCRIPTS": [
+   "SUPPORTING SCRIPTS": [
     281679,
     282344
    ],
-   "Pre-merge / PAIRED PS PATTERN": [
+   "PAIRED PS PATTERN": [
     282366,
     286983
    ]
@@ -5334,7 +5334,7 @@
     42734,
     42968
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     42988,
     44422
    ],
@@ -5448,7 +5448,7 @@
     63523,
     64046
    ],
-   "Opening / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     64066,
     65098
    ],
@@ -5690,7 +5690,7 @@
     104657,
     104947
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     104967,
     105978
    ],
@@ -5932,7 +5932,7 @@
     150686,
     150890
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     150910,
     152493
    ],
@@ -6174,7 +6174,7 @@
     202400,
     202517
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     202537,
     203595
    ],
@@ -6420,7 +6420,7 @@
     260192,
     260697
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     260717,
     262100
    ],
@@ -6662,7 +6662,7 @@
     303282,
     303464
    ],
-   "Pre-merge / CANONICAL EXEMPLAR": [
+   "CANONICAL EXEMPLAR": [
     303484,
     305035
    ],
