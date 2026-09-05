@@ -91,7 +91,10 @@ def quote_in(text, quote):
     """Mechanical check. A quote that is not in the submission is a fabrication."""
     if not quote or quote.strip().lower() in ('absent', 'none', '-', ''):
         return None
-    norm = lambda s: re.sub(r'[^a-z0-9 ]', ' ', s.lower())
+    # Collapse whitespace on BOTH sides. Stripping punctuation to spaces leaves 'anna,  the'
+    # as 'anna  the' in the haystack while the needle is rebuilt with single spaces, so a
+    # genuine quote could never match. That bug made real quotes look fabricated.
+    norm = lambda s: ' '.join(re.sub(r'[^a-z0-9 ]', ' ', s.lower()).split())
     hay, words = norm(text), norm(quote).split()
     if len(words) < 4:
         return None
@@ -133,7 +136,7 @@ SYSTEM = (
  "  <number> | yes|no | <beat number or 0> | <verbatim quote, or the word absent>")
 
 
-def _apply_tests(beats_text, cands, caller):
+def _apply_tests(beats_text, cands, caller, system=None):
     """Ask which of the candidate tests fire. Returns {entry_id: evidence} for the yes answers."""
     blocks = []
     for i, (eid, field) in enumerate(cands, 1):
@@ -142,7 +145,12 @@ def _apply_tests(beats_text, cands, caller):
     txt = None
     for _ in range(MAX_CALLS_PER_QUESTION):
         try:
-            txt, _u = llm.ask(SYSTEM, user, max_tokens=1500, retries=3)
+            # 16000, not 1500. The reader spends most of its output allowance reasoning before
+            # it writes a line, so a small cap returns an EMPTY completion with finish_reason
+            # 'length' - which reads as "the model refused" and is really "it never got to
+            # speak". Measured: 13 tests need ~1,600 tokens of visible output and far more
+            # behind it; at 2,000 the reply was empty, at 12,000 it was complete.
+            txt, _u = llm.ask(system or SYSTEM, user, max_tokens=16000, retries=3)
             break
         except Exception:
             continue
@@ -180,24 +188,47 @@ def select_failures(beats_text, base):
                 candidates_considered=len(cands))
 
 
+HANDOVER_SYSTEM = (
+ "You read a numbered beat plan for the opening act of an audio drama. It ENDS where the story "
+ "hands over to an existing base episode. Below are the possible handover points, each with the "
+ "corpus text describing when a beat plan is arriving at that one.\n\n"
+ "THE HANDOVER SCENE ITSELF IS NOT IN THESE BEATS - it is what comes next. Do not look for it. "
+ "Judge only which handover these beats are ARRIVING AT, from where and how they end.\n\n"
+ "Rules:\n"
+ "- Choose exactly ONE, unless the ending genuinely fits none, or genuinely fits more than one.\n"
+ "- Quote VERBATIM from the final beats the line that shows where the plan is heading.\n"
+ "- Reply with ONE LINE PER OPTION and nothing else, exactly:\n"
+ "  <number> | yes|no | <beat number or 0> | <verbatim quote, or the word absent>")
+
+
 def select_handover(beats_text, base):
     cands = candidates('handover', base)
-    fired, err = _apply_tests(beats_text, cands, 'select_handover')
+    fired, err = _apply_tests(beats_text, cands, 'select_handover', system=HANDOVER_SYSTEM)
     if err:
         return dict(question='where they hand over', answer=None, uncertain=True, reason=err)
     good = {k: v for k, v in fired.items() if v['quote_verified'] is True}
+    dropped = sorted(k for k, v in fired.items() if v['quote_verified'] is False)
     # exactly one handover is expected; more than one is a real ambiguity, not a pick-the-first
     return dict(question='where they hand over',
                 answer=sorted(good) if len(good) == 1 else None,
                 candidates=sorted(good) if len(good) > 1 else None,
                 evidence=good, uncertain=len(good) != 1,
-                reason=('no handover scene matched' if not good else
+                dropped_unverified_quote=dropped,
+                reason=(('no handover scene matched' if not dropped else
+                         f'matched {len(dropped)} but the quote was not in the beats')
+                        if not good else
                         f'{len(good)} handover scenes matched; the beats do not settle which'
                         if len(good) > 1 else ''),
                 candidates_considered=len(cands))
 
 
 def select_hook(ps_text, base):
+    # 'Base' is how the source data records "no hook was used - the ad ran from the base script".
+    # Testing the literal word against 17 hook patterns is how that became "no pattern matched".
+    if (ps_text or '').strip().lower() in ('', 'base', 'none', 'n/a'):
+        return dict(question='does the hook hold', answer=[], uncertain=False,
+                    reason='no hook was used - the ad runs straight from the base script',
+                    candidates_considered=0)
     if not (ps_text or '').strip():
         return dict(question='does the hook hold', answer=[], uncertain=False,
                     reason='no hook submitted', candidates_considered=0)
@@ -211,21 +242,40 @@ def select_hook(ps_text, base):
                 candidates_considered=len(cands))
 
 
-def select_arc(code, base):
-    """The arc question is answered by the router, which needs no knowledge-base content."""
+def select_arc(code, base, beats_text=None):
+    """The arc question is answered by the shape router, which needs no knowledge-base text.
+
+    It returns four kinds of answer and all four are honest: a shape, two shapes too close to
+    call, an arc unlike anything in the corpus, or not enough in the beats to say. Only the
+    first names an entry to fetch; the rest say so rather than guessing, and the other three
+    questions run regardless."""
     try:
-        import classify, route
-        ans = classify.answer(base, code) if hasattr(classify, 'answer') else None
+        import classify as _cl
+        import route as _rt
+        answers, evidence = _cl.classify(base, beats_text, code=code)
     except Exception as e:
         return dict(question='which arc they are building', answer=None, uncertain=True,
-                    reason=f'router unavailable: {type(e).__name__}')
-    if ans is None:
+                    reason=f'router unavailable: {type(e).__name__}: {e}'[:160])
+
+    r = _rt.route(base, answers)
+    v = r['verdict']
+    if v == 'routed':
+        eid = f'arc:{base}:{r["template"]}'
+        if eid not in kb.load_index():
+            return dict(question='which arc they are building', answer=None, uncertain=True,
+                        reason=f'router named {r["template"]}, which is not an indexed entry')
+        return dict(question='which arc they are building', answer=[eid], uncertain=False,
+                    reason='', router=v, confidence=r.get('confidence'),
+                    runner_up=(r['ranked'][1]['template'] if len(r.get('ranked', [])) > 1 else None),
+                    evidence={q: evidence.get(q) for q in r.get('matched_on', [])})
+    if v == 'ambiguous':
         return dict(question='which arc they are building', answer=None, uncertain=True,
-                    reason='router entry point not wired up yet')
-    r = route.route(base, ans)
-    eid = f'arc:{base}:{r.get("template")}' if r['verdict'] == 'routed' else None
-    return dict(question='which arc they are building', answer=[eid] if eid else None,
-                uncertain=eid is None, reason=r.get('reason', ''), router=r['verdict'])
+                    candidates=[f'arc:{base}:{c}' for c in r['candidates']], router=v,
+                    reason=f'two shapes too close to call; {r.get("tiebreak","")}'[:200],
+                    separating_questions=r.get('separating_questions'))
+    return dict(question='which arc they are building', answer=None, uncertain=True,
+                router=v, reason=r.get('reason', v),
+                nearest=(f'arc:{base}:{r["nearest"]}' if r.get('nearest') else None))
 
 
 def fetch_plan(selections):
@@ -250,7 +300,7 @@ def main(code, base=None):
     beats = beatsource.render(code, 'pick')
     ps = (d.get('ps') or '') if isinstance(d.get('ps'), str) else ''
 
-    sels = [select_arc(code, base), select_failures(beats, base),
+    sels = [select_arc(code, base, beats), select_failures(beats, base),
             select_handover(beats, base), select_hook(ps, base)]
 
     print(f'\nSUBMISSION {code} — base {base.upper()}, {len(d["beats"])} beats\n')
@@ -259,6 +309,8 @@ def main(code, base=None):
         print(f'  {mark} {s["question"]:<30} ', end='')
         if s.get('answer'):
             print(', '.join(a.split(':')[-1] for a in s['answer']))
+        elif not s.get('uncertain'):
+            print(f'nothing to look up — {s.get("reason","")}')
         else:
             print(f'CANNOT TELL — {s.get("reason","")}')
         if s.get('dropped_unverified_quote'):

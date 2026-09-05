@@ -37,6 +37,12 @@ def build_prompt(base, beats, code=None):
     qs = _questions(base)
     # Full read enforced: beatsource.render raises if any beat or column would be dropped.
     body = beatsource.render(code, "classify") if code else None
+    # The rendered header names the script, which trips the blindness check below on EVERY real
+    # submission - the check and the renderer were built a fortnight apart and never met. Scrub
+    # script codes from the body rather than exempting it: a reader that can name the script can
+    # recall its shape, which is exactly what blindness is for.
+    if body:
+        body = re.sub(r"\b(?:RCPI|JUN|LFRW|MCPI)\d{4,9}\b", "this submission", body)
     lines = [f"BASE: {base.upper()}", ""]
     if body:
         lines.append(body)
