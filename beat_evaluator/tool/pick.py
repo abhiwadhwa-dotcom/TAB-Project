@@ -1,0 +1,283 @@
+"""
+WHICH parts of the knowledge base does this submission need?
+
+Four questions, asked independently of one another:
+
+    1. which arc are they building?       -> one arc entry
+    2. what is going wrong, and where?    -> zero or more failure entries
+    3. where do they hand over?           -> one handover entry
+    4. does the hook hold?                -> zero or more hook entries
+
+INDEPENDENT IS THE POINT. The previous design chained them: an arc was only looked up if the
+beats passed, and a failure only if they did not. So a writer whose arc was broken was never
+told what they had been reaching for - the single most useful thing you can tell them - and a
+passing arc was never checked for a defect it might still carry. Here each question runs on its
+own and each may answer "cannot tell" without silencing the other three.
+
+NARROW ON THE DETECTION FIELD ONLY. To choose among 29 failure patterns the reader is shown
+each one's EARLY WARNING SIGNAL and nothing else - about 5,000 tokens for a base. The full
+entries are fetched afterwards, for the two or three that fired. Measured against the 530,000
+tokens of handing over the whole knowledge base.
+
+EVERY ANSWER CARRIES A QUOTE, AND THE QUOTE IS CHECKED. A selection is accepted only with a
+verbatim line from a numbered beat, and that line is then matched against the submission by
+plain text search - no model in the checking. Measured on a 15-quote sample: 2 were not in the
+script at all. Without this check those two would have looked like the best-evidenced answers
+on the page.
+
+    python3 pick.py <SCRIPT_CODE>        run the four questions against a cached beat table
+"""
+import json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, 'router'))
+import kb
+import llm
+
+MAX_CALLS_PER_QUESTION = 2      # one attempt plus one retry. Never an open loop.
+
+# Which field a candidate is NARROWED on, and which fields are FETCHED once it is chosen.
+# Read from the index at run time; a name absent from an entry raises rather than degrading.
+NARROW_FIELD = {
+    'failure':  ['EARLY WARNING SIGNAL'],
+    'handover': ['MERGE VARIANT SELECTION'],
+    'ps_win':   ['DETECTION SIGNALS'],
+    'ps_fail':  ['EARLY WARNING SIGNAL'],
+}
+DELIVER_FIELDS = {
+    'failure':  ['BEAT PATTERN SIGNATURE', 'WHAT THIS FAILURE IS', 'WHERE IT BREAKS',
+                 'RECOVERY WINDOW', 'STRUCTURAL FIX', 'FIX SCOPE', 'SEVERITY RANGE',
+                 'TEMPLATE NOTE'],
+    'handover': ['BASE ENTRY POINT + WHAT IT ACHIEVES', 'REQUIRED CHARACTER STATE',
+                 'REQUIRED LISTENER STATE', 'THE HANDOVER MECHANISM',
+                 'WHAT WRONG ARRIVAL LOOKS LIKE'],
+    'ps_win':   ['WHAT THIS PATTERN IS', 'WHY THIS PATTERN WORKS', 'PS EXIT STATE',
+                 'WRITING GUIDANCE'],
+    'ps_fail':  ['WHAT THIS FAILURE IS', 'WHICH MOVE BREAKS IT', 'WRONG EXIT STATE DELIVERED',
+                 'THE FIX'],
+    'arc':      ['WHAT THIS TEMPLATE ACHIEVES', 'UNDERLYING MECHANISM', 'PS STAGE',
+                 'Opening Stage', 'Midpoint Stage', 'Pre-merge Stage',
+                 'WHAT BREAKS THIS TEMPLATE', 'CANONICAL EXEMPLAR'],
+}
+
+
+def check_fields():
+    """Every field this module names must exist in EVERY entry of that kind. Run before any
+    call is made - a name that has drifted should be a loud error at startup, not a thinner
+    prompt at run time. This check is why the hook-failure entries' different field names were
+    found before a run rather than after one."""
+    idx = kb.load_index()
+    bad = []
+    for kind, names in list(NARROW_FIELD.items()):
+        ents = [v for v in idx.values() if v['kind'] == kind and v.get('status') != 'unresolved']
+        for e in ents:
+            if not any(n in e['fields'] for n in names):
+                bad.append(f'{kind}: no narrowing field {names} in "{e["title"][:40]}"')
+    for kind, names in DELIVER_FIELDS.items():
+        ents = [v for v in idx.values() if v['kind'] == kind and v.get('status') != 'unresolved']
+        universal = set.intersection(*[set(e['fields']) for e in ents]) if ents else set()
+        for n in names:
+            # a delivery field may be optional (a stage that one arc does not have), but a name
+            # that exists in NO entry of the kind is a typo, not an option
+            if not any(n in e['fields'] for e in ents):
+                bad.append(f'{kind}: delivery field "{n}" exists in no entry')
+    return bad
+
+
+def quote_in(text, quote):
+    """Mechanical check. A quote that is not in the submission is a fabrication."""
+    if not quote or quote.strip().lower() in ('absent', 'none', '-', ''):
+        return None
+    norm = lambda s: re.sub(r'[^a-z0-9 ]', ' ', s.lower())
+    hay, words = norm(text), norm(quote).split()
+    if len(words) < 4:
+        return None
+    for n in range(min(8, len(words)), 3, -1):
+        if ' '.join(words[:n]) in hay:
+            return True
+    return False
+
+
+def candidates(kind, base):
+    """Entries of one kind for one base, with the field they are narrowed on."""
+    out = []
+    idx = kb.load_index()
+    for eid, e in sorted(idx.items()):
+        if e['kind'] != kind or e.get('status') == 'unresolved':
+            continue
+        if e['base'] not in (base, 'both'):
+            continue
+        f = next((f for f in NARROW_FIELD[kind] if f in e['fields']), None)
+        if f is None:
+            raise KeyError(f'{eid} has no narrowing field {NARROW_FIELD[kind]}; '
+                           f'has {sorted(e["fields"])}')
+        out.append((eid, f))
+    return out
+
+
+SYSTEM = (
+ "You read a numbered beat plan for the opening act of an audio drama, and a numbered list of "
+ "TESTS. Each test describes how to recognise one specific thing in a beat plan.\n\n"
+ "Apply every test to this beat plan. Report only what is present.\n\n"
+ "Rules:\n"
+ "- Answer yes only if you can quote a line from a numbered beat that shows it. No quote "
+ "means the answer is no.\n"
+ "- The quote must be copied VERBATIM from the beat plan. Never paraphrase, never compose.\n"
+ "- Most tests will be no. Answering yes to many is a sign you are matching subject matter "
+ "rather than applying the test.\n"
+ "- Judge only what the test asks. Do not judge whether the writing is good.\n"
+ "- Reply with ONE LINE PER TEST and nothing else, exactly:\n"
+ "  <number> | yes|no | <beat number or 0> | <verbatim quote, or the word absent>")
+
+
+def _apply_tests(beats_text, cands, caller):
+    """Ask which of the candidate tests fire. Returns {entry_id: evidence} for the yes answers."""
+    blocks = []
+    for i, (eid, field) in enumerate(cands, 1):
+        blocks.append(f'{i}. {kb.fetch(eid, [field], caller=caller)}')
+    user = beats_text + '\n\nTESTS:\n' + '\n\n'.join(blocks) + '\n\nApply every test.'
+    txt = None
+    for _ in range(MAX_CALLS_PER_QUESTION):
+        try:
+            txt, _u = llm.ask(SYSTEM, user, max_tokens=1500, retries=3)
+            break
+        except Exception:
+            continue
+    if txt is None:
+        return None, 'the reader did not answer within the call limit'
+    fired = {}
+    for line in txt.splitlines():
+        if '|' not in line:
+            continue
+        f = [x.strip() for x in line.split('|')]
+        m = re.match(r'\s*(\d+)', f[0])
+        if not m or len(f) < 4 or f[1].lower() != 'yes':
+            continue
+        i = int(m.group(1))
+        if not 1 <= i <= len(cands):
+            continue
+        eid = cands[i - 1][0]
+        fired[eid] = dict(beat=f[2], quote=f[3][:200],
+                          quote_verified=quote_in(beats_text, f[3]))
+    return fired, None
+
+
+def select_failures(beats_text, base):
+    cands = candidates('failure', base)
+    fired, err = _apply_tests(beats_text, cands, 'select_failures')
+    if err:
+        return dict(question='what is going wrong', answer=None, uncertain=True, reason=err)
+    good = {k: v for k, v in fired.items() if v['quote_verified'] is True}
+    dropped = {k: v for k, v in fired.items() if v['quote_verified'] is False}
+    return dict(question='what is going wrong', answer=sorted(good), evidence=good,
+                dropped_unverified_quote=sorted(dropped),
+                uncertain=not good,
+                reason=('nothing fired' if not fired else
+                        'every match was dropped for an unverifiable quote' if not good else ''),
+                candidates_considered=len(cands))
+
+
+def select_handover(beats_text, base):
+    cands = candidates('handover', base)
+    fired, err = _apply_tests(beats_text, cands, 'select_handover')
+    if err:
+        return dict(question='where they hand over', answer=None, uncertain=True, reason=err)
+    good = {k: v for k, v in fired.items() if v['quote_verified'] is True}
+    # exactly one handover is expected; more than one is a real ambiguity, not a pick-the-first
+    return dict(question='where they hand over',
+                answer=sorted(good) if len(good) == 1 else None,
+                candidates=sorted(good) if len(good) > 1 else None,
+                evidence=good, uncertain=len(good) != 1,
+                reason=('no handover scene matched' if not good else
+                        f'{len(good)} handover scenes matched; the beats do not settle which'
+                        if len(good) > 1 else ''),
+                candidates_considered=len(cands))
+
+
+def select_hook(ps_text, base):
+    if not (ps_text or '').strip():
+        return dict(question='does the hook hold', answer=[], uncertain=False,
+                    reason='no hook submitted', candidates_considered=0)
+    cands = candidates('ps_win', base) + candidates('ps_fail', base)
+    fired, err = _apply_tests(ps_text, cands, 'select_hook')
+    if err:
+        return dict(question='does the hook hold', answer=None, uncertain=True, reason=err)
+    good = {k: v for k, v in fired.items() if v['quote_verified'] is True}
+    return dict(question='does the hook hold', answer=sorted(good), evidence=good,
+                uncertain=not good, reason='' if good else 'no hook pattern matched',
+                candidates_considered=len(cands))
+
+
+def select_arc(code, base):
+    """The arc question is answered by the router, which needs no knowledge-base content."""
+    try:
+        import classify, route
+        ans = classify.answer(base, code) if hasattr(classify, 'answer') else None
+    except Exception as e:
+        return dict(question='which arc they are building', answer=None, uncertain=True,
+                    reason=f'router unavailable: {type(e).__name__}')
+    if ans is None:
+        return dict(question='which arc they are building', answer=None, uncertain=True,
+                    reason='router entry point not wired up yet')
+    r = route.route(base, ans)
+    eid = f'arc:{base}:{r.get("template")}' if r['verdict'] == 'routed' else None
+    return dict(question='which arc they are building', answer=[eid] if eid else None,
+                uncertain=eid is None, reason=r.get('reason', ''), router=r['verdict'])
+
+
+def fetch_plan(selections):
+    """Turn the four answers into the exact list of (entry, fields) to hand the writer step."""
+    plan = []
+    idx = kb.load_index()
+    for sel in selections:
+        for eid in (sel.get('answer') or []):
+            if eid not in idx:
+                continue
+            kind = idx[eid]['kind']
+            want = [f for f in DELIVER_FIELDS.get(kind, []) if f in idx[eid]['fields']]
+            plan.append((eid, want or sorted(idx[eid]['fields'])))
+    return plan
+
+
+def main(code, base=None):
+    import beatsource
+    d = beatsource.load(code)
+    base = base or d.get('base', 'rof')
+    base = 'fitp' if 'fitp' in str(base).lower() else 'rof'
+    beats = beatsource.render(code, 'pick')
+    ps = (d.get('ps') or '') if isinstance(d.get('ps'), str) else ''
+
+    sels = [select_arc(code, base), select_failures(beats, base),
+            select_handover(beats, base), select_hook(ps, base)]
+
+    print(f'\nSUBMISSION {code} — base {base.upper()}, {len(d["beats"])} beats\n')
+    for s in sels:
+        mark = '?' if s.get('uncertain') else '+'
+        print(f'  {mark} {s["question"]:<30} ', end='')
+        if s.get('answer'):
+            print(', '.join(a.split(':')[-1] for a in s['answer']))
+        else:
+            print(f'CANNOT TELL — {s.get("reason","")}')
+        if s.get('dropped_unverified_quote'):
+            print(f'      dropped, quote not in the beats: '
+                  f'{[x.split(":")[-1] for x in s["dropped_unverified_quote"]]}')
+
+    plan = fetch_plan(sels)
+    total = sum(len(kb.fetch(e, f, caller='fetch_plan')) for e, f in plan)
+    whole = sum(os.path.getsize(os.path.join(kb.KB, f)) for f in os.listdir(kb.KB)
+                if f.endswith('.md') and f not in kb.EXCLUDE)
+    print(f'\n  entries to hand the writer step: {len(plan)}')
+    for e, f in plan:
+        print(f'      {e}  ({len(f)} fields)')
+    print(f'\n  context for the writing step : {total:,} chars (~{total//4:,} tokens)')
+    print(f'  whole knowledge base         : {whole:,} chars (~{whole//4:,} tokens)')
+    if total:
+        print(f'  reduction                    : {whole/total:.0f}x')
+    json.dump(dict(code=code, base=base, selections=sels,
+                   plan=[[e, f] for e, f in plan]),
+              open(os.path.join(HERE, f'select_{code}.json'), 'w'), indent=1)
+
+
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)

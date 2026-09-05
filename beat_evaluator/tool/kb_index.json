@@ -1127,51 +1127,51 @@
     68755
    ],
    "WHAT THIS FAILURE IS": [
-    68777,
+    68776,
     70031
    ],
    "PS CONTRIBUTION": [
-    70048,
+    70047,
     70836
    ],
    "EARLY WARNING SIGNAL": [
-    70858,
+    70857,
     71575
    ],
    "WHERE IT BREAKS": [
-    71592,
+    71591,
     73818
    ],
    "CHARACTER STATE CHAIN": [
-    73841,
+    73840,
     77537
    ],
    "LISTENER STATE CHAIN": [
-    77559,
+    77558,
     81250
    ],
    "RECOVERY WINDOW": [
-    81267,
+    81266,
     83062
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    83093,
+    83092,
     85304
    ],
    "SCRIPTS + EVIDENCE": [
-    85324,
+    85323,
     88235
    ],
    "STRUCTURAL FIX": [
-    88251,
+    88250,
     95127
    ],
    "TEMPLATE NOTE": [
-    95142,
+    95141,
     96661
    ],
    "RELATED FAILURES": [
-    96679,
+    96678,
     98768
    ]
   },
@@ -1664,27 +1664,203 @@
     1697,
     4603
    ],
-   "ARC STAGES": [
-    4618,
+   "Opening / CHARACTER ARC": [
+    4701,
+    5846
+   ],
+   "Opening / LISTENER ARC": [
+    5864,
+    7555
+   ],
+   "Opening / ILLUSTRATIVE PATHS": [
+    7579,
+    9887
+   ],
+   "Midpoint / CHARACTER ARC": [
+    9984,
+    11254
+   ],
+   "Midpoint / LISTENER ARC": [
+    11272,
+    12743
+   ],
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    12767,
+    14518
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    14647,
+    15715
+   ],
+   "Pre-merge / LISTENER ARC": [
+    15733,
+    18368
+   ],
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    18392,
     20433
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / UNDERLYING MECHANISM": [
     20458,
     21822
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
+   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
     21853,
+    21903
+   ],
+   "Pre-merge / WHAT THE WRITER DOES": [
+    21929,
+    22371
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT": [
+    22395,
+    22728
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED": [
+    22764,
+    23770
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED": [
+    23805,
+    24568
+   ],
+   "Pre-merge / CASCADE FAILURE": [
+    24589,
+    25273
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED": [
+    25305,
+    25768
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #2": [
+    25794,
+    26056
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #2": [
+    26080,
+    26646
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #2": [
+    26682,
+    26705
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #2": [
+    26740,
+    28054
+   ],
+   "Pre-merge / CASCADE FAILURE #2": [
+    28075,
+    28525
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #2": [
+    28557,
+    29042
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #3": [
+    29068,
+    29374
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #3": [
+    29398,
+    29843
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #3": [
+    29879,
+    30299
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #3": [
+    30334,
+    31449
+   ],
+   "Pre-merge / CASCADE FAILURE #3": [
+    31470,
+    32191
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #3": [
+    32223,
+    32497
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #4": [
+    32523,
+    33136
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #4": [
+    33160,
+    33582
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #4": [
+    33618,
+    34270
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #4": [
+    34305,
+    35249
+   ],
+   "Pre-merge / CASCADE FAILURE #4": [
+    35270,
+    35810
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #4": [
+    35842,
+    36184
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    36210,
+    36626
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    36650,
+    37029
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    37065,
+    38056
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    38091,
+    38799
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    38820,
+    39636
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    39668,
+    39994
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    40020,
+    40409
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    40433,
+    40692
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    40728,
+    41314
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    41349,
+    41862
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    41883,
+    43361
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    43393,
     43653
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     43676,
     44514
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     44537,
     45263
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     45285,
     46438
    ]
@@ -1714,27 +1890,203 @@
     47783,
     50267
    ],
-   "ARC STAGES": [
-    50282,
+   "Opening / CHARACTER ARC": [
+    50400,
+    51629
+   ],
+   "Opening / LISTENER ARC": [
+    51647,
+    57032
+   ],
+   "Opening / ILLUSTRATIVE PATHS": [
+    57056,
+    60536
+   ],
+   "Midpoint / CHARACTER ARC": [
+    60654,
+    61665
+   ],
+   "Midpoint / LISTENER ARC": [
+    61683,
+    66575
+   ],
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    66599,
+    70084
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    70182,
+    70984
+   ],
+   "Pre-merge / LISTENER ARC": [
+    71002,
+    76780
+   ],
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    76804,
     80322
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / UNDERLYING MECHANISM": [
     80347,
     81593
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
+   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
     81624,
+    84210
+   ],
+   "Pre-merge / WHAT THE WRITER DOES": [
+    84236,
+    84490
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT": [
+    84514,
+    84691
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED": [
+    84727,
+    85084
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED": [
+    85119,
+    85566
+   ],
+   "Pre-merge / CASCADE FAILURE": [
+    85587,
+    86295
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED": [
+    86327,
+    86864
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #2": [
+    86890,
+    87120
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #2": [
+    87144,
+    87350
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #2": [
+    87386,
+    87779
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #2": [
+    87814,
+    88131
+   ],
+   "Pre-merge / CASCADE FAILURE #2": [
+    88152,
+    88993
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #2": [
+    89025,
+    89422
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #3": [
+    89448,
+    89733
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #3": [
+    89757,
+    89901
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #3": [
+    89937,
+    90368
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #3": [
+    90403,
+    90924
+   ],
+   "Pre-merge / CASCADE FAILURE #3": [
+    90945,
+    91671
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #3": [
+    91703,
+    92103
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #4": [
+    92129,
+    92504
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #4": [
+    92528,
+    92722
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #4": [
+    92758,
+    93076
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #4": [
+    93111,
+    93597
+   ],
+   "Pre-merge / CASCADE FAILURE #4": [
+    93618,
+    94190
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #4": [
+    94222,
+    94629
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    94655,
+    94966
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    94990,
+    95193
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    95229,
+    95618
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    95653,
+    96227
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    96248,
+    96984
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    97016,
+    97477
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    97503,
+    97894
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    97918,
+    98310
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    98346,
+    99586
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    99621,
+    100529
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    100550,
+    101540
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    101572,
     102367
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     102390,
     103028
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     103051,
     103666
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     103688,
     104680
    ]
@@ -1764,27 +2116,203 @@
     105900,
     108219
    ],
-   "ARC STAGES": [
-    108234,
+   "Opening / CHARACTER ARC": [
+    108326,
+    109385
+   ],
+   "Opening / LISTENER ARC": [
+    109403,
+    113845
+   ],
+   "Opening / ILLUSTRATIVE PATHS": [
+    113869,
+    116544
+   ],
+   "Midpoint / CHARACTER ARC": [
+    116648,
+    117505
+   ],
+   "Midpoint / LISTENER ARC": [
+    117523,
+    122051
+   ],
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    122075,
+    124646
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    124760,
+    125480
+   ],
+   "Pre-merge / LISTENER ARC": [
+    125498,
+    130213
+   ],
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    130237,
     136192
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / UNDERLYING MECHANISM": [
     136217,
     136943
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
+   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
     136973,
+    137048
+   ],
+   "Pre-merge / WHAT THE WRITER DOES": [
+    137074,
+    137346
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT": [
+    137370,
+    137603
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED": [
+    137639,
+    137986
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED": [
+    138021,
+    138632
+   ],
+   "Pre-merge / CASCADE FAILURE": [
+    138653,
+    139323
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED": [
+    139355,
+    139849
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #2": [
+    139875,
+    140221
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #2": [
+    140245,
+    140419
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #2": [
+    140455,
+    140729
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #2": [
+    140764,
+    141252
+   ],
+   "Pre-merge / CASCADE FAILURE #2": [
+    141273,
+    141945
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #2": [
+    141977,
+    142354
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #3": [
+    142380,
+    142648
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #3": [
+    142672,
+    142879
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #3": [
+    142915,
+    143822
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #3": [
+    143857,
+    144339
+   ],
+   "Pre-merge / CASCADE FAILURE #3": [
+    144360,
+    144885
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #3": [
+    144917,
+    145344
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #4": [
+    145370,
+    145785
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #4": [
+    145809,
+    146185
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #4": [
+    146221,
+    146897
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #4": [
+    146932,
+    147833
+   ],
+   "Pre-merge / CASCADE FAILURE #4": [
+    147854,
+    148902
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #4": [
+    148934,
+    149166
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    149192,
+    149531
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    149555,
+    149722
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    149758,
+    150147
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    150182,
+    150848
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    150869,
+    151372
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    151404,
+    151778
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    151804,
+    152400
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    152424,
+    152734
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    152770,
+    153646
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    153681,
+    154565
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    154586,
+    155266
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    155298,
     155495
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     155518,
     155789
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     155812,
     158044
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     158066,
     158656
    ]
@@ -1814,27 +2342,203 @@
     159948,
     162572
    ],
-   "ARC STAGES": [
-    162587,
+   "Opening / CHARACTER ARC": [
+    162688,
+    163350
+   ],
+   "Opening / LISTENER ARC": [
+    163368,
+    167762
+   ],
+   "Opening / ILLUSTRATIVE PATHS": [
+    167786,
+    172643
+   ],
+   "Midpoint / CHARACTER ARC": [
+    172758,
+    173666
+   ],
+   "Midpoint / LISTENER ARC": [
+    173684,
+    177878
+   ],
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    177902,
+    183024
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    183185,
+    184013
+   ],
+   "Pre-merge / LISTENER ARC": [
+    184031,
+    188277
+   ],
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    188301,
     194869
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / UNDERLYING MECHANISM": [
     194894,
     195596
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
+   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
     195627,
+    196458
+   ],
+   "Pre-merge / WHAT THE WRITER DOES": [
+    196484,
+    196779
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT": [
+    196803,
+    197058
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED": [
+    197094,
+    197470
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED": [
+    197505,
+    198283
+   ],
+   "Pre-merge / CASCADE FAILURE": [
+    198304,
+    199016
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED": [
+    199048,
+    199592
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #2": [
+    199618,
+    200269
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #2": [
+    200293,
+    200969
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #2": [
+    201005,
+    201976
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #2": [
+    202011,
+    203140
+   ],
+   "Pre-merge / CASCADE FAILURE #2": [
+    203161,
+    203656
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #2": [
+    203688,
+    204111
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #3": [
+    204137,
+    204384
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #3": [
+    204408,
+    204590
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #3": [
+    204626,
+    205182
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #3": [
+    205217,
+    205765
+   ],
+   "Pre-merge / CASCADE FAILURE #3": [
+    205786,
+    206578
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #3": [
+    206610,
+    207049
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #4": [
+    207075,
+    208030
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #4": [
+    208054,
+    208681
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #4": [
+    208717,
+    209780
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #4": [
+    209815,
+    210435
+   ],
+   "Pre-merge / CASCADE FAILURE #4": [
+    210456,
+    211255
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #4": [
+    211287,
+    212066
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    212092,
+    212595
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    212619,
+    212812
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    212848,
+    213305
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    213340,
+    213772
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    213793,
+    214483
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    214515,
+    215043
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    215069,
+    216221
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    216245,
+    216719
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    216755,
+    217408
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    217443,
+    218651
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    218672,
+    221565
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    221597,
     222160
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     222183,
     222588
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     222611,
     225888
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     225910,
     226595
    ]
@@ -1864,27 +2568,203 @@
     227936,
     230397
    ],
-   "ARC STAGES": [
-    230412,
+   "Opening / CHARACTER ARC": [
+    230523,
+    231329
+   ],
+   "Opening / LISTENER ARC": [
+    231347,
+    235887
+   ],
+   "Opening / ILLUSTRATIVE PATHS": [
+    235911,
+    237801
+   ],
+   "Midpoint / CHARACTER ARC": [
+    237893,
+    238785
+   ],
+   "Midpoint / LISTENER ARC": [
+    238803,
+    243834
+   ],
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    243858,
+    245559
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    245660,
+    246502
+   ],
+   "Pre-merge / LISTENER ARC": [
+    246520,
+    251736
+   ],
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    251760,
     257870
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / UNDERLYING MECHANISM": [
     257895,
     258940
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
+   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
     258970,
+    259050
+   ],
+   "Pre-merge / WHAT THE WRITER DOES": [
+    259076,
+    259368
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT": [
+    259392,
+    259615
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED": [
+    259651,
+    260141
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED": [
+    260176,
+    260761
+   ],
+   "Pre-merge / CASCADE FAILURE": [
+    260782,
+    261509
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED": [
+    261541,
+    262048
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #2": [
+    262074,
+    262850
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #2": [
+    262874,
+    263473
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #2": [
+    263509,
+    264986
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #2": [
+    265021,
+    265847
+   ],
+   "Pre-merge / CASCADE FAILURE #2": [
+    265868,
+    266602
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #2": [
+    266634,
+    267026
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #3": [
+    267052,
+    267328
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #3": [
+    267352,
+    267531
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #3": [
+    267567,
+    268001
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #3": [
+    268036,
+    268829
+   ],
+   "Pre-merge / CASCADE FAILURE #3": [
+    268850,
+    269466
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #3": [
+    269498,
+    269876
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #4": [
+    269902,
+    270237
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #4": [
+    270261,
+    270439
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #4": [
+    270475,
+    270832
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #4": [
+    270867,
+    271411
+   ],
+   "Pre-merge / CASCADE FAILURE #4": [
+    271432,
+    272140
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #4": [
+    272172,
+    272661
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    272687,
+    273008
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    273032,
+    273242
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    273278,
+    273697
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    273732,
+    274399
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    274420,
+    275187
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    275219,
+    275575
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    275601,
+    276519
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    276543,
+    277008
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    277044,
+    278408
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    278443,
+    279821
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    279842,
+    280547
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    280579,
     280985
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     281008,
     281656
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     281679,
     282344
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     282366,
     286983
    ]
@@ -4244,57 +5124,225 @@
    ],
    "WHAT THIS TEMPLATE ACHIEVES": [
     471,
-    1981
+    1980
    ],
    "PS STAGE": [
     1990,
-    4882
+    4881
    ],
-   "CHARACTER ARC": [
+   "Opening / CHARACTER ARC": [
     4912,
     6908
    ],
-   "LISTENER ARC": [
+   "Opening / LISTENER ARC": [
     6921,
     8741
    ],
-   "WHY THIS ENABLES MIDPOINT": [
+   "Opening / WHY THIS ENABLES MIDPOINT": [
     8767,
     9457
    ],
-   "ILLUSTRATIVE PATHS": [
-    9477,
+   "Opening / ILLUSTRATIVE PATHS": [
+    9476,
     13675
    ],
-   "STAGE TRANSITION SIGNAL": [
+   "Opening / STAGE TRANSITION SIGNAL": [
     13699,
-    14105
+    14104
    ],
-   "WHY THIS ENABLES PRE-MERGE": [
+   "Midpoint / CHARACTER ARC": [
+    14136,
+    15788
+   ],
+   "Midpoint / LISTENER ARC": [
+    15801,
+    17343
+   ],
+   "Midpoint / WHY THIS ENABLES PRE-MERGE": [
     17370,
     17942
    ],
-   "WHY THIS STATE MAKES THE BASE LAND": [
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    17961,
+    22224
+   ],
+   "Midpoint / STAGE TRANSITION SIGNAL": [
+    22248,
+    22593
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    22626,
+    24068
+   ],
+   "Pre-merge / LISTENER ARC": [
+    24081,
+    26049
+   ],
+   "Pre-merge / WHY THIS STATE MAKES THE BASE LAND": [
     26084,
     26930
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    26949,
+    29793
+   ],
+   "Pre-merge / UNDERLYING MECHANISM": [
     29814,
     31165
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
-    31192,
+   "Opening / WHAT THE WRITER DOES": [
+    31247,
+    31478
+   ],
+   "Opening / WHY IT LOOKS RIGHT": [
+    31502,
+    31679
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED": [
+    31715,
+    32082
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED": [
+    32117,
+    32513
+   ],
+   "Opening / CASCADE FAILURE": [
+    32534,
+    33066
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED": [
+    33098,
+    33480
+   ],
+   "Opening / WHAT THE WRITER DOES #2": [
+    33535,
+    33816
+   ],
+   "Opening / WHY IT LOOKS RIGHT #2": [
+    33840,
+    33969
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED #2": [
+    34005,
+    34292
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED #2": [
+    34327,
+    34700
+   ],
+   "Opening / CASCADE FAILURE #2": [
+    34721,
+    35205
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED #2": [
+    35237,
+    35583
+   ],
+   "Midpoint / WHAT THE WRITER DOES #3": [
+    35639,
+    35885
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #3": [
+    35909,
+    36095
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #3": [
+    36131,
+    36280
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #3": [
+    36315,
+    36643
+   ],
+   "Midpoint / CASCADE FAILURE #3": [
+    36664,
+    37082
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #3": [
+    37114,
+    37337
+   ],
+   "Midpoint / WHAT THE WRITER DOES #4": [
+    37393,
+    37646
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #4": [
+    37670,
+    37862
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #4": [
+    37898,
+    38121
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #4": [
+    38156,
+    38564
+   ],
+   "Midpoint / CASCADE FAILURE #4": [
+    38585,
+    39004
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #4": [
+    39036,
+    39243
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    39300,
+    39559
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    39583,
+    39760
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    39796,
+    39986
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    40021,
+    40353
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    40374,
+    40816
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    40848,
+    41077
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    41134,
+    41389
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    41413,
+    41558
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    41594,
+    41829
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    41864,
+    42211
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    42232,
+    42702
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    42734,
     42968
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     42988,
     44422
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     44441,
     45833
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     45851,
     46934
    ]
@@ -4318,49 +5366,97 @@
    ],
    "WHAT THIS TEMPLATE ACHIEVES": [
     47218,
-    48430
+    48429
    ],
    "PS STAGE": [
     48439,
-    51280
+    51279
    ],
-   "CHARACTER ARC": [
+   "Opening / CHARACTER ARC": [
     51310,
     53043
    ],
-   "LISTENER ARC": [
+   "Opening / LISTENER ARC": [
     53056,
     54951
    ],
-   "WHY THIS ENABLES MIDPOINT": [
+   "Opening / WHY THIS ENABLES MIDPOINT": [
     54977,
     55500
    ],
-   "ILLUSTRATIVE PATHS": [
-    55520,
+   "Opening / ILLUSTRATIVE PATHS": [
+    55519,
     58389
    ],
-   "STAGE TRANSITION SIGNAL": [
+   "Opening / STAGE TRANSITION SIGNAL": [
     58413,
+    58742
+   ],
+   "Pre-merge Stage": [
+    58927,
     58933
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / UNDERLYING MECHANISM": [
     58954,
     59994
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
-    60021,
+   "Opening / WHAT THE WRITER DOES": [
+    60076,
+    60303
+   ],
+   "Opening / WHY IT LOOKS RIGHT": [
+    60327,
+    60452
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED": [
+    60488,
+    60849
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED": [
+    60884,
+    61293
+   ],
+   "Opening / CASCADE FAILURE": [
+    61314,
+    61765
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED": [
+    61797,
+    62068
+   ],
+   "Opening / WHAT THE WRITER DOES #2": [
+    62123,
+    62363
+   ],
+   "Opening / WHY IT LOOKS RIGHT #2": [
+    62387,
+    62522
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED #2": [
+    62558,
+    62600
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED #2": [
+    62635,
+    62978
+   ],
+   "Opening / CASCADE FAILURE #2": [
+    62999,
+    63491
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED #2": [
+    63523,
     64046
    ],
-   "CANONICAL EXEMPLAR": [
+   "Opening / CANONICAL EXEMPLAR": [
     64066,
     65098
    ],
-   "SUPPORTING SCRIPTS": [
+   "Opening / SUPPORTING SCRIPTS": [
     65117,
     65907
    ],
-   "PAIRED PS PATTERN": [
+   "Opening / PAIRED PS PATTERN": [
     65925,
     67027
    ]
@@ -4384,57 +5480,225 @@
    ],
    "WHAT THIS TEMPLATE ACHIEVES": [
     67407,
-    68652
+    68651
    ],
    "PS STAGE": [
     68661,
-    71930
+    71929
    ],
-   "CHARACTER ARC": [
+   "Opening / CHARACTER ARC": [
     71960,
     73456
    ],
-   "LISTENER ARC": [
+   "Opening / LISTENER ARC": [
     73469,
     75186
    ],
-   "WHY THIS ENABLES MIDPOINT": [
+   "Opening / WHY THIS ENABLES MIDPOINT": [
     75212,
     75659
    ],
-   "ILLUSTRATIVE PATHS": [
-    75679,
+   "Opening / ILLUSTRATIVE PATHS": [
+    75678,
     79663
    ],
-   "STAGE TRANSITION SIGNAL": [
+   "Opening / STAGE TRANSITION SIGNAL": [
     79687,
-    80038
+    80037
    ],
-   "WHY THIS ENABLES PRE-MERGE": [
+   "Midpoint / CHARACTER ARC": [
+    80069,
+    81383
+   ],
+   "Midpoint / LISTENER ARC": [
+    81396,
+    82507
+   ],
+   "Midpoint / WHY THIS ENABLES PRE-MERGE": [
     82534,
     82974
    ],
-   "WHY THIS STATE MAKES THE BASE LAND": [
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    82993,
+    86325
+   ],
+   "Midpoint / STAGE TRANSITION SIGNAL": [
+    86349,
+    86704
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    86737,
+    87949
+   ],
+   "Pre-merge / LISTENER ARC": [
+    87962,
+    89461
+   ],
+   "Pre-merge / WHY THIS STATE MAKES THE BASE LAND": [
     89496,
     90283
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    90302,
+    92921
+   ],
+   "Pre-merge / UNDERLYING MECHANISM": [
     92942,
     94314
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
-    94341,
+   "Opening / WHAT THE WRITER DOES": [
+    94396,
+    94643
+   ],
+   "Opening / WHY IT LOOKS RIGHT": [
+    94667,
+    94882
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED": [
+    94918,
+    94972
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED": [
+    95007,
+    95407
+   ],
+   "Opening / CASCADE FAILURE": [
+    95428,
+    95966
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED": [
+    95998,
+    96394
+   ],
+   "Opening / WHAT THE WRITER DOES #2": [
+    96449,
+    96683
+   ],
+   "Opening / WHY IT LOOKS RIGHT #2": [
+    96707,
+    96863
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED #2": [
+    96899,
+    97073
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED #2": [
+    97108,
+    97524
+   ],
+   "Opening / CASCADE FAILURE #2": [
+    97545,
+    98032
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED #2": [
+    98064,
+    98256
+   ],
+   "Midpoint / WHAT THE WRITER DOES #3": [
+    98312,
+    98579
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #3": [
+    98603,
+    98738
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #3": [
+    98774,
+    98982
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #3": [
+    99017,
+    99443
+   ],
+   "Midpoint / CASCADE FAILURE #3": [
+    99464,
+    99910
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #3": [
+    99942,
+    100058
+   ],
+   "Midpoint / WHAT THE WRITER DOES #4": [
+    100114,
+    100385
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #4": [
+    100409,
+    100552
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #4": [
+    100588,
+    100690
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #4": [
+    100725,
+    101057
+   ],
+   "Midpoint / CASCADE FAILURE #4": [
+    101078,
+    101442
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #4": [
+    101474,
+    101751
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    101808,
+    102002
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    102026,
+    102114
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    102150,
+    102290
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    102325,
+    102593
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    102614,
+    103048
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    103080,
+    103172
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    103229,
+    103469
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    103493,
+    103677
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    103713,
+    103828
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    103863,
+    104253
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    104274,
+    104625
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    104657,
     104947
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     104967,
     105978
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     105997,
     107735
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     107753,
     108672
    ]
@@ -4458,57 +5722,225 @@
    ],
    "WHAT THIS TEMPLATE ACHIEVES": [
     109597,
-    111134
+    111133
    ],
    "PS STAGE": [
     111143,
-    115449
+    115447
    ],
-   "CHARACTER ARC": [
+   "Opening / CHARACTER ARC": [
     115479,
     117134
    ],
-   "LISTENER ARC": [
+   "Opening / LISTENER ARC": [
     117147,
     118740
    ],
-   "WHY THIS ENABLES MIDPOINT": [
+   "Opening / WHY THIS ENABLES MIDPOINT": [
     118766,
     119466
    ],
-   "ILLUSTRATIVE PATHS": [
-    119486,
+   "Opening / ILLUSTRATIVE PATHS": [
+    119485,
     123665
    ],
-   "STAGE TRANSITION SIGNAL": [
+   "Opening / STAGE TRANSITION SIGNAL": [
     123689,
-    124096
+    124095
    ],
-   "WHY THIS ENABLES PRE-MERGE": [
+   "Midpoint / CHARACTER ARC": [
+    124127,
+    125403
+   ],
+   "Midpoint / LISTENER ARC": [
+    125416,
+    126652
+   ],
+   "Midpoint / WHY THIS ENABLES PRE-MERGE": [
     126679,
     127115
    ],
-   "WHY THIS STATE MAKES THE BASE LAND": [
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    127134,
+    131077
+   ],
+   "Midpoint / STAGE TRANSITION SIGNAL": [
+    131101,
+    131423
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    131456,
+    132797
+   ],
+   "Pre-merge / LISTENER ARC": [
+    132810,
+    134482
+   ],
+   "Pre-merge / WHY THIS STATE MAKES THE BASE LAND": [
     134517,
     135285
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    135304,
+    139609
+   ],
+   "Pre-merge / UNDERLYING MECHANISM": [
     139630,
     140890
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
-    140917,
+   "Opening / WHAT THE WRITER DOES": [
+    140972,
+    141201
+   ],
+   "Opening / WHY IT LOOKS RIGHT": [
+    141225,
+    141387
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED": [
+    141423,
+    141455
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED": [
+    141490,
+    141800
+   ],
+   "Opening / CASCADE FAILURE": [
+    141821,
+    142393
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED": [
+    142425,
+    142607
+   ],
+   "Opening / WHAT THE WRITER DOES #2": [
+    142662,
+    142838
+   ],
+   "Opening / WHY IT LOOKS RIGHT #2": [
+    142862,
+    142955
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED #2": [
+    142991,
+    143184
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED #2": [
+    143219,
+    143533
+   ],
+   "Opening / CASCADE FAILURE #2": [
+    143554,
+    143948
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED #2": [
+    143980,
+    144163
+   ],
+   "Midpoint / WHAT THE WRITER DOES #3": [
+    144219,
+    144483
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #3": [
+    144507,
+    144673
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #3": [
+    144709,
+    144903
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #3": [
+    144938,
+    145332
+   ],
+   "Midpoint / CASCADE FAILURE #3": [
+    145353,
+    145719
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #3": [
+    145751,
+    145914
+   ],
+   "Midpoint / WHAT THE WRITER DOES #4": [
+    145970,
+    146227
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #4": [
+    146251,
+    146355
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #4": [
+    146391,
+    146465
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #4": [
+    146500,
+    146783
+   ],
+   "Midpoint / CASCADE FAILURE #4": [
+    146804,
+    147292
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #4": [
+    147324,
+    147527
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    147584,
+    147810
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    147834,
+    147974
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    148010,
+    148123
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    148158,
+    148608
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    148629,
+    148984
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    149016,
+    149203
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    149260,
+    149524
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    149548,
+    149728
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    149764,
+    149798
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    149833,
+    150093
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    150114,
+    150654
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    150686,
     150890
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     150910,
     152493
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     152512,
     155679
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     155697,
     156953
    ]
@@ -4532,57 +5964,225 @@
    ],
    "WHAT THIS TEMPLATE ACHIEVES": [
     157233,
-    158438
+    158437
    ],
    "PS STAGE": [
     158447,
-    161242
+    161241
    ],
-   "CHARACTER ARC": [
+   "Opening / CHARACTER ARC": [
     161272,
     162612
    ],
-   "LISTENER ARC": [
+   "Opening / LISTENER ARC": [
     162625,
     163886
    ],
-   "WHY THIS ENABLES MIDPOINT": [
+   "Opening / WHY THIS ENABLES MIDPOINT": [
     163912,
     164386
    ],
-   "ILLUSTRATIVE PATHS": [
-    164406,
+   "Opening / ILLUSTRATIVE PATHS": [
+    164405,
     167058
    ],
-   "STAGE TRANSITION SIGNAL": [
+   "Opening / STAGE TRANSITION SIGNAL": [
     167082,
-    167539
+    167538
    ],
-   "WHY THIS ENABLES PRE-MERGE": [
+   "Midpoint / CHARACTER ARC": [
+    167570,
+    168533
+   ],
+   "Midpoint / LISTENER ARC": [
+    168546,
+    172451
+   ],
+   "Midpoint / WHY THIS ENABLES PRE-MERGE": [
     172478,
     172820
    ],
-   "WHY THIS STATE MAKES THE BASE LAND": [
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    172839,
+    176623
+   ],
+   "Midpoint / STAGE TRANSITION SIGNAL": [
+    176647,
+    176998
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    177031,
+    181355
+   ],
+   "Pre-merge / LISTENER ARC": [
+    181368,
+    186582
+   ],
+   "Pre-merge / WHY THIS STATE MAKES THE BASE LAND": [
     186617,
     187193
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    187212,
+    190557
+   ],
+   "Pre-merge / UNDERLYING MECHANISM": [
     190578,
     191445
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
-    191472,
+   "Opening / WHAT THE WRITER DOES": [
+    191527,
+    191694
+   ],
+   "Opening / WHY IT LOOKS RIGHT": [
+    191718,
+    191850
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED": [
+    191886,
+    191973
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED": [
+    192008,
+    192415
+   ],
+   "Opening / CASCADE FAILURE": [
+    192436,
+    192781
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED": [
+    192813,
+    192986
+   ],
+   "Opening / WHAT THE WRITER DOES #2": [
+    193041,
+    193264
+   ],
+   "Opening / WHY IT LOOKS RIGHT #2": [
+    193288,
+    193423
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED #2": [
+    193459,
+    193587
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED #2": [
+    193622,
+    193982
+   ],
+   "Opening / CASCADE FAILURE #2": [
+    194003,
+    194305
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED #2": [
+    194337,
+    194513
+   ],
+   "Midpoint / WHAT THE WRITER DOES #3": [
+    194569,
+    194808
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #3": [
+    194832,
+    194949
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #3": [
+    194985,
+    195115
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #3": [
+    195150,
+    195549
+   ],
+   "Midpoint / CASCADE FAILURE #3": [
+    195570,
+    195853
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #3": [
+    195885,
+    196087
+   ],
+   "Midpoint / WHAT THE WRITER DOES #4": [
+    196143,
+    196710
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #4": [
+    196734,
+    197215
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #4": [
+    197251,
+    197747
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #4": [
+    197782,
+    198686
+   ],
+   "Midpoint / CASCADE FAILURE #4": [
+    198707,
+    199455
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #4": [
+    199487,
+    200034
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    200091,
+    200302
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    200326,
+    200453
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    200489,
+    200580
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    200615,
+    200949
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    200970,
+    201220
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    201252,
+    201377
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    201434,
+    201647
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    201671,
+    201767
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    201803,
+    201886
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    201921,
+    202089
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    202110,
+    202368
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    202400,
     202517
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     202537,
     203595
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     203614,
     205417
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     205435,
     206304
    ]
@@ -4606,57 +6206,229 @@
    ],
    "WHAT THIS TEMPLATE ACHIEVES": [
     206774,
-    207851
+    207850
    ],
    "PS STAGE": [
     207860,
-    210622
+    210621
    ],
-   "CHARACTER ARC": [
+   "Opening / CHARACTER ARC": [
     210652,
     211785
    ],
-   "LISTENER ARC": [
+   "Opening / LISTENER ARC": [
     211798,
     218225
    ],
-   "WHY THIS ENABLES MIDPOINT": [
+   "Opening / WHY THIS ENABLES MIDPOINT": [
     218251,
     218556
    ],
-   "ILLUSTRATIVE PATHS": [
-    218576,
+   "Opening / ILLUSTRATIVE PATHS": [
+    218575,
     221684
    ],
-   "STAGE TRANSITION SIGNAL": [
+   "Opening / STAGE TRANSITION SIGNAL": [
     221708,
-    222025
+    222024
    ],
-   "WHY THIS ENABLES PRE-MERGE": [
+   "Midpoint / CHARACTER ARC": [
+    222056,
+    226485
+   ],
+   "Midpoint / LISTENER ARC": [
+    226498,
+    231508
+   ],
+   "Midpoint / WHY THIS ENABLES PRE-MERGE": [
     231535,
     231882
    ],
-   "WHY THIS STATE MAKES THE BASE LAND": [
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    231901,
+    235407
+   ],
+   "Midpoint / STAGE TRANSITION SIGNAL": [
+    235431,
+    235687
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    235720,
+    239662
+   ],
+   "Pre-merge / LISTENER ARC": [
+    239675,
+    244797
+   ],
+   "Pre-merge / WHY THIS STATE MAKES THE BASE LAND": [
     244832,
     245427
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    245446,
+    248760
+   ],
+   "Pre-merge / UNDERLYING MECHANISM": [
     248781,
     250009
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
-    250036,
+   "Pre-merge / WHAT BREAKS THIS TEMPLATE": [
+    250035,
+    250933
+   ],
+   "Opening / WHAT THE WRITER DOES": [
+    250989,
+    251159
+   ],
+   "Opening / WHY IT LOOKS RIGHT": [
+    251183,
+    251289
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED": [
+    251325,
+    251414
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED": [
+    251449,
+    251721
+   ],
+   "Opening / CASCADE FAILURE": [
+    251742,
+    251911
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED": [
+    251943,
+    252062
+   ],
+   "Opening / WHAT THE WRITER DOES #2": [
+    252117,
+    252239
+   ],
+   "Opening / WHY IT LOOKS RIGHT #2": [
+    252263,
+    252328
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED #2": [
+    252364,
+    252433
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED #2": [
+    252468,
+    252689
+   ],
+   "Opening / CASCADE FAILURE #2": [
+    252710,
+    252951
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED #2": [
+    252983,
+    253092
+   ],
+   "Midpoint / WHAT THE WRITER DOES #3": [
+    253148,
+    253272
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #3": [
+    253296,
+    253428
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #3": [
+    253464,
+    253519
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #3": [
+    253554,
+    253834
+   ],
+   "Midpoint / CASCADE FAILURE #3": [
+    253855,
+    254102
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #3": [
+    254134,
+    254255
+   ],
+   "Midpoint / WHAT THE WRITER DOES #4": [
+    254311,
+    254551
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #4": [
+    254575,
+    254846
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #4": [
+    254882,
+    255170
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #4": [
+    255205,
+    255826
+   ],
+   "Midpoint / CASCADE FAILURE #4": [
+    255847,
+    256530
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #4": [
+    256562,
+    256984
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    257041,
+    257173
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    257197,
+    257233
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    257269,
+    257348
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    257383,
+    257528
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    257549,
+    257772
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    257804,
+    257868
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    257925,
+    258215
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    258239,
+    258545
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    258581,
+    258971
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    259006,
+    259444
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    259465,
+    260160
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    260192,
     260697
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     260717,
     262100
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     262119,
     263521
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     263539,
     264361
    ]
@@ -4680,57 +6452,225 @@
    ],
    "WHAT THIS TEMPLATE ACHIEVES": [
     264529,
-    265715
+    265714
    ],
    "PS STAGE": [
     265724,
-    268074
+    268073
    ],
-   "CHARACTER ARC": [
+   "Opening / CHARACTER ARC": [
     268104,
     269581
    ],
-   "LISTENER ARC": [
+   "Opening / LISTENER ARC": [
     269594,
     272706
    ],
-   "WHY THIS ENABLES MIDPOINT": [
+   "Opening / WHY THIS ENABLES MIDPOINT": [
     272732,
     273072
    ],
-   "ILLUSTRATIVE PATHS": [
-    273092,
+   "Opening / ILLUSTRATIVE PATHS": [
+    273091,
     276094
    ],
-   "STAGE TRANSITION SIGNAL": [
+   "Opening / STAGE TRANSITION SIGNAL": [
     276118,
-    276341
+    276340
    ],
-   "WHY THIS ENABLES PRE-MERGE": [
+   "Midpoint / CHARACTER ARC": [
+    276372,
+    280592
+   ],
+   "Midpoint / LISTENER ARC": [
+    280605,
+    285364
+   ],
+   "Midpoint / WHY THIS ENABLES PRE-MERGE": [
     285391,
     285698
    ],
-   "WHY THIS STATE MAKES THE BASE LAND": [
+   "Midpoint / ILLUSTRATIVE PATHS": [
+    285717,
+    286673
+   ],
+   "Midpoint / STAGE TRANSITION SIGNAL": [
+    286697,
+    286907
+   ],
+   "Pre-merge / CHARACTER ARC": [
+    286940,
+    288300
+   ],
+   "Pre-merge / LISTENER ARC": [
+    288313,
+    289824
+   ],
+   "Pre-merge / WHY THIS STATE MAKES THE BASE LAND": [
     289859,
     291407
    ],
-   "UNDERLYING MECHANISM": [
+   "Pre-merge / ILLUSTRATIVE PATHS": [
+    291426,
+    293938
+   ],
+   "Pre-merge / UNDERLYING MECHANISM": [
     293959,
     295354
    ],
-   "WHAT BREAKS THIS TEMPLATE": [
-    295381,
+   "Opening / WHAT THE WRITER DOES": [
+    295436,
+    295679
+   ],
+   "Opening / WHY IT LOOKS RIGHT": [
+    295703,
+    295806
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED": [
+    295842,
+    295909
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED": [
+    295944,
+    296274
+   ],
+   "Opening / CASCADE FAILURE": [
+    296295,
+    296596
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED": [
+    296628,
+    296735
+   ],
+   "Opening / WHAT THE WRITER DOES #2": [
+    296790,
+    296998
+   ],
+   "Opening / WHY IT LOOKS RIGHT #2": [
+    297022,
+    297150
+   ],
+   "Opening / EXACT CHARACTER STATE PRODUCED #2": [
+    297186,
+    297283
+   ],
+   "Opening / EXACT LISTENER STATE PRODUCED #2": [
+    297318,
+    297724
+   ],
+   "Opening / CASCADE FAILURE #2": [
+    297745,
+    298103
+   ],
+   "Opening / WHY IT CANNOT BE RECOVERED #2": [
+    298135,
+    298317
+   ],
+   "Midpoint / WHAT THE WRITER DOES #3": [
+    298373,
+    298506
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #3": [
+    298530,
+    298620
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #3": [
+    298656,
+    298722
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #3": [
+    298757,
+    298971
+   ],
+   "Midpoint / CASCADE FAILURE #3": [
+    298992,
+    299272
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #3": [
+    299304,
+    299409
+   ],
+   "Midpoint / WHAT THE WRITER DOES #4": [
+    299465,
+    299639
+   ],
+   "Midpoint / WHY IT LOOKS RIGHT #4": [
+    299663,
+    299740
+   ],
+   "Midpoint / EXACT CHARACTER STATE PRODUCED #4": [
+    299776,
+    299891
+   ],
+   "Midpoint / EXACT LISTENER STATE PRODUCED #4": [
+    299926,
+    300266
+   ],
+   "Midpoint / CASCADE FAILURE #4": [
+    300287,
+    300785
+   ],
+   "Midpoint / WHY IT CANNOT BE RECOVERED #4": [
+    300817,
+    301007
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #5": [
+    301064,
+    301182
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #5": [
+    301206,
+    301287
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #5": [
+    301323,
+    301477
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #5": [
+    301512,
+    301766
+   ],
+   "Pre-merge / CASCADE FAILURE #5": [
+    301787,
+    302069
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #5": [
+    302101,
+    302196
+   ],
+   "Pre-merge / WHAT THE WRITER DOES #6": [
+    302253,
+    302422
+   ],
+   "Pre-merge / WHY IT LOOKS RIGHT #6": [
+    302446,
+    302525
+   ],
+   "Pre-merge / EXACT CHARACTER STATE PRODUCED #6": [
+    302561,
+    302697
+   ],
+   "Pre-merge / EXACT LISTENER STATE PRODUCED #6": [
+    302732,
+    303031
+   ],
+   "Pre-merge / CASCADE FAILURE #6": [
+    303052,
+    303250
+   ],
+   "Pre-merge / WHY IT CANNOT BE RECOVERED #6": [
+    303282,
     303464
    ],
-   "CANONICAL EXEMPLAR": [
+   "Pre-merge / CANONICAL EXEMPLAR": [
     303484,
     305035
    ],
-   "SUPPORTING SCRIPTS": [
+   "Pre-merge / SUPPORTING SCRIPTS": [
     305054,
     305876
    ],
-   "PAIRED PS PATTERN": [
+   "Pre-merge / PAIRED PS PATTERN": [
     305894,
     317305
    ]

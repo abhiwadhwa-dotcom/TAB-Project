@@ -55,10 +55,10 @@ ENTRY_PATTERNS = [
 FIELD_RE = re.compile(
     r'^(?:'
     r'#{2,4}\s+(?P<numbered>\d+\.\s+[A-Z][A-Z0-9 /+&\'’()-]{3,})'      # #### 2. REQUIRED ...
-    r'|\*\*(?P<bold>[A-Z][A-Z0-9 /+&\'’()-]{3,})\*\*\s*'               # **SCRIPTS + EVIDENCE**
+    r'|\*\*(?P<bold>[A-Z][A-Z0-9 /+&\'’()-]{3,}):?\*\*\s*'             # **SCRIPTS + EVIDENCE**
     r'|#{2,4}\s+(?P<hcaps>[A-Z][A-Z0-9 /+&\'’()-]{5,})'                # ### STRUCTURAL FIX
     r'|(?P<caps>[A-Z][A-Z0-9 /+&\'’()-]{5,})'                          # STRUCTURAL FIX
-    r'|(?P<title>(?:Opening|Midpoint|Pre-merge) Stage|PS STAGE)'       # Opening Stage:
+    r'|#{0,4}\s*(?P<title>(?:Opening|Midpoint|Pre-merge) Stage[^\n]*|PS STAGE)'  # Opening Stage (…)
     r')\s*:?\s*$', re.M)                     # a trailing colon is a sixth shape, same field
 
 
@@ -83,7 +83,7 @@ def field_vocab():
     return vocab
 
 
-INLINE_RE = re.compile(r'^(?P<inline>[A-Z][A-Z0-9 /+&\'’()-]{5,}):[ \t]+(?=\S)', re.M)
+INLINE_RE = re.compile(r'^(?:\((?P<num>\d+)\)[ \t]*)?(?P<inline>[A-Z][A-Z0-9 /+&\'’()-]{5,}):[ \t]*', re.M)
 
 
 def _entry_headings(fn, text):
@@ -129,7 +129,8 @@ def build_index():
             fh = list(FIELD_RE.finditer(body))
             # plus inline headings, but only for names the corpus uses elsewhere
             for im in INLINE_RE.finditer(body):
-                if im.group('inline').strip() in VOCAB:
+                nm = im.group('inline').strip()
+                if nm in VOCAB or im.group('num'):
                     fh.append(im)
             fh.sort(key=lambda m: m.start())
             fields = {}
@@ -138,10 +139,26 @@ def build_index():
             # it gets its own field rather than being dropped.
             if fh and body[:fh[0].start()].strip():
                 fields['PREAMBLE'] = [e, e + fh[0].start()]
+            stage = None
+            seen_moves = {}
             for j, fm in enumerate(fh):
-                name = (fm.groupdict().get('inline') or fm.group('numbered') or fm.group('bold')
+                gd = fm.groupdict()
+                if gd.get('inline') and gd.get('num'):
+                    seen_moves[gd['inline'].strip()] = seen_moves.get(gd['inline'].strip(), 0) + 1
+                name = (gd.get('inline') or fm.group('numbered') or fm.group('bold')
                         or fm.group('hcaps') or fm.group('caps') or fm.group('title')).strip()
-                name = re.sub(r'^\d+\.\s*', '', name).strip()
+                name = re.sub(r'^\d+\.\s*', '', name).strip().rstrip(':')
+                # An arc writes CHARACTER ARC / LISTENER ARC once PER STAGE. Keeping only the
+                # first made the midpoint and pre-merge cells unreachable - partial context by
+                # accident. Qualify by the stage in force so every one can be looked up.
+                st = re.match(r'(Opening|Midpoint|Pre-merge) Stage\b', name)
+                if st:
+                    stage = st.group(1)
+                    name = f'{stage} Stage'
+                elif stage:
+                    name = f'{stage} / {name}'
+                if gd.get('num') and seen_moves.get(gd['inline'].strip(), 1) > 1:
+                    name = f"{name} #{seen_moves[gd['inline'].strip()]}"
                 fstart = fm.end()
                 fend = fh[j + 1].start() if j + 1 < len(fh) else len(body)
                 val = body[fstart:fend].strip()
@@ -279,8 +296,13 @@ def selftest():
         for a, b in merged + [[b0, b0]]:
             if a > cur:
                 gap = src[cur:a]
-                if gap.strip() and not (FIELD_RE.search(gap) or INLINE_RE.search(gap)):
-                    unreachable += len(gap)
+                # Excuse the heading lines themselves; count everything else. Excusing the
+                # WHOLE gap because it contained a heading is what hid 3 unreachable stage
+                # cells per arc behind a '0 chars' report.
+                residue = FIELD_RE.sub('', gap)
+                residue = INLINE_RE.sub('', residue)
+                if residue.strip():
+                    unreachable += len(residue.strip())
             cur = max(cur, b)
     print(f'  content unreachable by any lookup: {unreachable:,} chars (must be 0)')
     if unreachable:
