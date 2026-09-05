@@ -1,0 +1,4347 @@
+{
+ "base_scene:both:FITP_pre_A_Edward_s_Wolfsbane_Beating": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "FITP-pre-A \u2014 Edward's Wolfsbane Beating",
+  "span": [
+   470,
+   1857
+  ],
+  "fields": {
+   "FULL TEXT": [
+    470,
+    1857
+   ]
+  },
+  "bytes": 1387
+ },
+ "base_scene:both:FITP_Hospital": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "FITP-Hospital",
+  "span": [
+   1874,
+   3424
+  ],
+  "fields": {
+   "FULL TEXT": [
+    1874,
+    3424
+   ]
+  },
+  "bytes": 1550
+ },
+ "base_scene:both:FITP_B_C_Mirror_Transformation_Edward_confrontat": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "FITP-B/C \u2014 Mirror / Transformation / Edward confrontation / Power activation",
+  "span": [
+   3504,
+   6495
+  ],
+  "fields": {
+   "FULL TEXT": [
+    3504,
+    6495
+   ]
+  },
+  "bytes": 2991
+ },
+ "base_scene:both:FITP_D_Sylvie_First_Contact": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "FITP-D \u2014 Sylvie First Contact",
+  "span": [
+   6528,
+   7564
+  ],
+  "fields": {
+   "FULL TEXT": [
+    6528,
+    7564
+   ]
+  },
+  "bytes": 1036
+ },
+ "base_scene:both:FITP_E_Servant_Life_six_weeks_": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "FITP-E \u2014 Servant Life (six weeks)",
+  "span": [
+   7601,
+   9610
+  ],
+  "fields": {
+   "FULL TEXT": [
+    7601,
+    9610
+   ]
+  },
+  "bytes": 2009
+ },
+ "base_scene:both:FITP_F_Delegation_Week_Damon_s_Arrival": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "FITP-F \u2014 Delegation Week / Damon's Arrival",
+  "span": [
+   9656,
+   11543
+  ],
+  "fields": {
+   "FULL TEXT": [
+    9656,
+    11543
+   ]
+  },
+  "bytes": 1887
+ },
+ "base_scene:both:FITP_G_Suite_Encounter_Party_Night_": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "FITP-G \u2014 Suite Encounter (Party Night)",
+  "span": [
+   11585,
+   13596
+  ],
+  "fields": {
+   "FULL TEXT": [
+    11585,
+    13596
+   ]
+  },
+  "bytes": 2011
+ },
+ "base_scene:both:ROF_A_Kitchen_Marcy_Slap": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "ROF-A \u2014 Kitchen / Marcy Slap",
+  "span": [
+   13628,
+   13941
+  ],
+  "fields": {
+   "FULL TEXT": [
+    13628,
+    13941
+   ]
+  },
+  "bytes": 313
+ },
+ "base_scene:both:ROF_D_Towel_Errand_Assignment": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "ROF-D \u2014 Towel Errand Assignment",
+  "span": [
+   13976,
+   14604
+  ],
+  "fields": {
+   "FULL TEXT": [
+    13976,
+    14604
+   ]
+  },
+  "bytes": 628
+ },
+ "base_scene:both:ROF_E_Suite_Encounter_1_Discovery_": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "ROF-E \u2014 Suite Encounter #1 (Discovery)",
+  "span": [
+   14646,
+   15514
+  ],
+  "fields": {
+   "FULL TEXT": [
+    14646,
+    15514
+   ]
+  },
+  "bytes": 868
+ },
+ "base_scene:both:ROF_F_Kitchen_Midnight_Encounter": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "ROF-F \u2014 Kitchen Midnight Encounter",
+  "span": [
+   15552,
+   17557
+  ],
+  "fields": {
+   "FULL TEXT": [
+    15552,
+    17557
+   ]
+  },
+  "bytes": 2005
+ },
+ "base_scene:both:ROF_G_H_Nora_Scene_Marcy_Humiliation_Damon_Searc": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "ROF-G/H \u2014 Nora Scene / Marcy Humiliation / Damon Searches",
+  "span": [
+   17618,
+   19706
+  ],
+  "fields": {
+   "FULL TEXT": [
+    17618,
+    19706
+   ]
+  },
+  "bytes": 2088
+ },
+ "base_scene:both:ROF_I_Attic_Encounter": {
+  "kind": "base_scene",
+  "base": "both",
+  "file": "base_verbatim_extracts.md",
+  "title": "ROF-I \u2014 Attic Encounter",
+  "span": [
+   19733,
+   21865
+  ],
+  "fields": {
+   "FULL TEXT": [
+    19733,
+    21865
+   ]
+  },
+  "bytes": 2132
+ },
+ "failure:fitp:near_death_float": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_midpoint.md",
+  "title": "near_death_float",
+  "span": [
+   193,
+   31265
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    217,
+    1007
+   ],
+   "BASE SCOPE": [
+    1017,
+    2468
+   ],
+   "SEVERITY RANGE": [
+    2482,
+    2813
+   ],
+   "FIX SCOPE": [
+    2822,
+    3295
+   ],
+   "WHAT THIS FAILURE IS": [
+    3315,
+    4456
+   ],
+   "PS CONTRIBUTION": [
+    4471,
+    5306
+   ],
+   "EARLY WARNING SIGNAL": [
+    5326,
+    6569
+   ],
+   "WHERE IT BREAKS": [
+    6585,
+    9562
+   ],
+   "CHARACTER STATE CHAIN": [
+    9584,
+    13419
+   ],
+   "LISTENER STATE CHAIN": [
+    13440,
+    18183
+   ],
+   "RECOVERY WINDOW": [
+    18198,
+    20166
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    20195,
+    22552
+   ],
+   "SCRIPTS + EVIDENCE": [
+    22571,
+    24863
+   ],
+   "STRUCTURAL FIX": [
+    24877,
+    27858
+   ],
+   "TEMPLATE NOTE": [
+    27871,
+    29714
+   ],
+   "RELATED FAILURES": [
+    29730,
+    31265
+   ]
+  },
+  "bytes": 31072
+ },
+ "failure:fitp:altitude_collapse_defeat_after_peak": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_midpoint.md",
+  "title": "altitude_collapse_defeat_after_peak",
+  "span": [
+   31311,
+   63070
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    31335,
+    32083
+   ],
+   "BASE SCOPE": [
+    32093,
+    33858
+   ],
+   "SEVERITY RANGE": [
+    33872,
+    34204
+   ],
+   "FIX SCOPE": [
+    34213,
+    34694
+   ],
+   "WHAT THIS FAILURE IS": [
+    34714,
+    35835
+   ],
+   "PS CONTRIBUTION": [
+    35850,
+    36656
+   ],
+   "EARLY WARNING SIGNAL": [
+    36676,
+    37826
+   ],
+   "WHERE IT BREAKS": [
+    37842,
+    40523
+   ],
+   "CHARACTER STATE CHAIN": [
+    40545,
+    44540
+   ],
+   "LISTENER STATE CHAIN": [
+    44561,
+    48410
+   ],
+   "RECOVERY WINDOW": [
+    48425,
+    50420
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    50449,
+    52775
+   ],
+   "SCRIPTS + EVIDENCE": [
+    52794,
+    55401
+   ],
+   "STRUCTURAL FIX": [
+    55415,
+    59720
+   ],
+   "TEMPLATE NOTE": [
+    59733,
+    61678
+   ],
+   "RELATED FAILURES": [
+    61694,
+    63070
+   ]
+  },
+  "bytes": 31759
+ },
+ "failure:fitp:pure_victimhood_accumulated": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_midpoint.md",
+  "title": "pure_victimhood_accumulated",
+  "span": [
+   63108,
+   102777
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    63132,
+    64056
+   ],
+   "BASE SCOPE": [
+    64066,
+    65895
+   ],
+   "SEVERITY RANGE": [
+    65909,
+    66476
+   ],
+   "FIX SCOPE": [
+    66485,
+    66917
+   ],
+   "WHAT THIS FAILURE IS": [
+    66937,
+    68134
+   ],
+   "PS CONTRIBUTION": [
+    68149,
+    69305
+   ],
+   "EARLY WARNING SIGNAL": [
+    69325,
+    70887
+   ],
+   "WHERE IT BREAKS": [
+    70903,
+    73585
+   ],
+   "SUB-GROUPS": [
+    73596,
+    76660
+   ],
+   "CHARACTER STATE CHAIN": [
+    76682,
+    81117
+   ],
+   "LISTENER STATE CHAIN": [
+    81138,
+    85281
+   ],
+   "RECOVERY WINDOW": [
+    85296,
+    87465
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    87494,
+    91491
+   ],
+   "SCRIPTS + EVIDENCE": [
+    91510,
+    94910
+   ],
+   "STRUCTURAL FIX": [
+    94924,
+    98023
+   ],
+   "TEMPLATE NOTE": [
+    98036,
+    100533
+   ],
+   "RELATED FAILURES": [
+    100550,
+    102777
+   ]
+  },
+  "bytes": 39669
+ },
+ "failure:fitp:violence_saturation": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_midpoint.md",
+  "title": "violence_saturation \u26a0\ufe0f singleton",
+  "span": [
+   102820,
+   128526
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    102844,
+    103698
+   ],
+   "BASE SCOPE": [
+    103708,
+    104607
+   ],
+   "SEVERITY RANGE": [
+    104621,
+    105145
+   ],
+   "FIX SCOPE": [
+    105154,
+    105687
+   ],
+   "WHAT THIS FAILURE IS": [
+    105707,
+    106878
+   ],
+   "PS CONTRIBUTION": [
+    106893,
+    107705
+   ],
+   "EARLY WARNING SIGNAL": [
+    107725,
+    108924
+   ],
+   "WHERE IT BREAKS": [
+    108940,
+    111435
+   ],
+   "CHARACTER STATE CHAIN": [
+    111457,
+    114339
+   ],
+   "LISTENER STATE CHAIN": [
+    114360,
+    117524
+   ],
+   "RECOVERY WINDOW": [
+    117539,
+    118668
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    118697,
+    120390
+   ],
+   "SCRIPTS + EVIDENCE": [
+    120408,
+    121676
+   ],
+   "STRUCTURAL FIX": [
+    121690,
+    124651
+   ],
+   "TEMPLATE NOTE": [
+    124664,
+    126053
+   ],
+   "RELATED FAILURES": [
+    126070,
+    128526
+   ]
+  },
+  "bytes": 25706
+ },
+ "failure:fitp:midpoint_antagonist_interruption": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_midpoint.md",
+  "title": "midpoint_antagonist_interruption \u26a0\ufe0f singleton",
+  "span": [
+   128582,
+   157204
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    128606,
+    129514
+   ],
+   "BASE SCOPE": [
+    129524,
+    130812
+   ],
+   "SEVERITY RANGE": [
+    130826,
+    131269
+   ],
+   "FIX SCOPE": [
+    131278,
+    131947
+   ],
+   "WHAT THIS FAILURE IS": [
+    131967,
+    133145
+   ],
+   "PS CONTRIBUTION": [
+    133160,
+    134372
+   ],
+   "EARLY WARNING SIGNAL": [
+    134392,
+    135504
+   ],
+   "WHERE IT BREAKS": [
+    135520,
+    138158
+   ],
+   "CHARACTER STATE CHAIN": [
+    138180,
+    141933
+   ],
+   "LISTENER STATE CHAIN": [
+    141954,
+    144986
+   ],
+   "RECOVERY WINDOW": [
+    145001,
+    146261
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    146290,
+    148882
+   ],
+   "SCRIPTS + EVIDENCE": [
+    148901,
+    150775
+   ],
+   "STRUCTURAL FIX": [
+    150789,
+    152101
+   ],
+   "TEMPLATE NOTE": [
+    152114,
+    154182
+   ],
+   "RELATED FAILURES": [
+    154199,
+    157204
+   ]
+  },
+  "bytes": 28622
+ },
+ "failure:fitp:pure_victimhood_opening": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_opening.md",
+  "title": "pure_victimhood_opening",
+  "span": [
+   197,
+   40515
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    221,
+    921
+   ],
+   "BASE SCOPE": [
+    931,
+    3618
+   ],
+   "SEVERITY RANGE": [
+    3632,
+    4134
+   ],
+   "FIX SCOPE": [
+    4143,
+    4641
+   ],
+   "WHAT THIS FAILURE IS": [
+    4661,
+    5652
+   ],
+   "PS CONTRIBUTION": [
+    5667,
+    6780
+   ],
+   "EARLY WARNING SIGNAL": [
+    6800,
+    8235
+   ],
+   "WHERE IT BREAKS": [
+    8251,
+    12127
+   ],
+   "CHARACTER STATE CHAIN": [
+    12149,
+    16987
+   ],
+   "LISTENER STATE CHAIN": [
+    17008,
+    22195
+   ],
+   "RECOVERY WINDOW": [
+    22210,
+    24529
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    24558,
+    28128
+   ],
+   "SCRIPTS + EVIDENCE": [
+    28147,
+    30821
+   ],
+   "STRUCTURAL FIX": [
+    30835,
+    34654
+   ],
+   "TEMPLATE NOTE": [
+    34667,
+    38282
+   ],
+   "RELATED FAILURES": [
+    38299,
+    40515
+   ]
+  },
+  "bytes": 40318
+ },
+ "failure:fitp:power_destroyed": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_opening.md",
+  "title": "power_destroyed \u26a0\ufe0f singleton",
+  "span": [
+   40554,
+   79552
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    40578,
+    41332
+   ],
+   "BASE SCOPE": [
+    41342,
+    43157
+   ],
+   "SEVERITY RANGE": [
+    43171,
+    43765
+   ],
+   "FIX SCOPE": [
+    43774,
+    44191
+   ],
+   "WHAT THIS FAILURE IS": [
+    44211,
+    45704
+   ],
+   "PS CONTRIBUTION": [
+    45719,
+    46965
+   ],
+   "EARLY WARNING SIGNAL": [
+    46985,
+    48255
+   ],
+   "WHERE IT BREAKS": [
+    48271,
+    51254
+   ],
+   "CHARACTER STATE CHAIN": [
+    51276,
+    55298
+   ],
+   "LISTENER STATE CHAIN": [
+    55319,
+    59685
+   ],
+   "RECOVERY WINDOW": [
+    59700,
+    62971
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    63000,
+    68431
+   ],
+   "SCRIPTS + EVIDENCE": [
+    68449,
+    69964
+   ],
+   "STRUCTURAL FIX": [
+    69978,
+    74359
+   ],
+   "TEMPLATE NOTE": [
+    74372,
+    77465
+   ],
+   "RELATED FAILURES": [
+    77482,
+    79552
+   ]
+  },
+  "bytes": 38998
+ },
+ "failure:fitp:antagonist_pov_dominance": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_opening.md",
+  "title": "antagonist_pov_dominance \u26a0\ufe0f singleton",
+  "span": [
+   79600,
+   111510
+  ],
+  "fields": {
+   "PREAMBLE": [
+    79600,
+    79943
+   ],
+   "BEAT PATTERN SIGNATURE": [
+    79970,
+    80784
+   ],
+   "BASE SCOPE": [
+    80799,
+    81362
+   ],
+   "SEVERITY RANGE": [
+    81381,
+    81654
+   ],
+   "FIX SCOPE": [
+    81668,
+    82675
+   ],
+   "WHAT THIS FAILURE IS": [
+    82700,
+    84746
+   ],
+   "PS CONTRIBUTION": [
+    84766,
+    86238
+   ],
+   "EARLY WARNING SIGNAL": [
+    86263,
+    87537
+   ],
+   "WHERE IT BREAKS": [
+    87557,
+    89515
+   ],
+   "CHARACTER STATE CHAIN": [
+    89541,
+    91952
+   ],
+   "LISTENER STATE CHAIN": [
+    91977,
+    94623
+   ],
+   "RECOVERY WINDOW": [
+    94643,
+    96664
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    96698,
+    99819
+   ],
+   "SCRIPTS + EVIDENCE": [
+    99842,
+    102579
+   ],
+   "STRUCTURAL FIX": [
+    102598,
+    106857
+   ],
+   "TEMPLATE NOTE": [
+    106874,
+    108289
+   ],
+   "RELATED FAILURES": [
+    108310,
+    111510
+   ]
+  },
+  "bytes": 31910
+ },
+ "failure:fitp:flashback_altitude_collapse": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_opening.md",
+  "title": "flashback_altitude_collapse \u26a0\ufe0f singleton",
+  "span": [
+   111561,
+   139357
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    111585,
+    112428
+   ],
+   "BASE SCOPE": [
+    112438,
+    113460
+   ],
+   "SEVERITY RANGE": [
+    113474,
+    113861
+   ],
+   "FIX SCOPE": [
+    113870,
+    114969
+   ],
+   "WHAT THIS FAILURE IS": [
+    114989,
+    116332
+   ],
+   "PS CONTRIBUTION": [
+    116347,
+    117080
+   ],
+   "EARLY WARNING SIGNAL": [
+    117100,
+    118197
+   ],
+   "WHERE IT BREAKS": [
+    118213,
+    120700
+   ],
+   "CHARACTER STATE CHAIN": [
+    120722,
+    124025
+   ],
+   "LISTENER STATE CHAIN": [
+    124046,
+    127546
+   ],
+   "RECOVERY WINDOW": [
+    127561,
+    129176
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    129205,
+    132073
+   ],
+   "SCRIPTS + EVIDENCE": [
+    132091,
+    133696
+   ],
+   "STRUCTURAL FIX": [
+    133710,
+    135471
+   ],
+   "TEMPLATE NOTE": [
+    135484,
+    136702
+   ],
+   "RELATED FAILURES": [
+    136719,
+    139357
+   ]
+  },
+  "bytes": 27796
+ },
+ "failure:fitp:altitude_collapse": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_premerge.md",
+  "title": "altitude_collapse",
+  "span": [
+   198,
+   37742
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    222,
+    996
+   ],
+   "BASE SCOPE": [
+    1006,
+    3297
+   ],
+   "SEVERITY RANGE": [
+    3311,
+    3670
+   ],
+   "FIX SCOPE": [
+    3679,
+    4176
+   ],
+   "WHAT THIS FAILURE IS": [
+    4196,
+    5229
+   ],
+   "PS CONTRIBUTION": [
+    5244,
+    6290
+   ],
+   "EARLY WARNING SIGNAL": [
+    6310,
+    7470
+   ],
+   "WHERE IT BREAKS": [
+    7486,
+    10603
+   ],
+   "CHARACTER STATE CHAIN": [
+    10625,
+    15229
+   ],
+   "LISTENER STATE CHAIN": [
+    15250,
+    19277
+   ],
+   "RECOVERY WINDOW": [
+    19292,
+    20411
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    20440,
+    23278
+   ],
+   "SCRIPTS + EVIDENCE": [
+    23296,
+    28097
+   ],
+   "STRUCTURAL FIX": [
+    28111,
+    32219
+   ],
+   "TEMPLATE NOTE": [
+    32232,
+    34791
+   ],
+   "RELATED FAILURES": [
+    34808,
+    37742
+   ]
+  },
+  "bytes": 37544
+ },
+ "failure:fitp:altitude_collapse_grateful_retreat": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_premerge.md",
+  "title": "altitude_collapse_grateful_retreat",
+  "span": [
+   37787,
+   66448
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    37811,
+    38697
+   ],
+   "BASE SCOPE": [
+    38707,
+    40713
+   ],
+   "SEVERITY RANGE": [
+    40727,
+    41222
+   ],
+   "FIX SCOPE": [
+    41231,
+    41635
+   ],
+   "WHAT THIS FAILURE IS": [
+    41655,
+    42848
+   ],
+   "PS CONTRIBUTION": [
+    42863,
+    43457
+   ],
+   "EARLY WARNING SIGNAL": [
+    43477,
+    44652
+   ],
+   "WHERE IT BREAKS": [
+    44668,
+    47274
+   ],
+   "CHARACTER STATE CHAIN": [
+    47296,
+    50732
+   ],
+   "LISTENER STATE CHAIN": [
+    50753,
+    54755
+   ],
+   "RECOVERY WINDOW": [
+    54770,
+    56674
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    56703,
+    59418
+   ],
+   "SCRIPTS + EVIDENCE": [
+    59437,
+    62155
+   ],
+   "STRUCTURAL FIX": [
+    62169,
+    63115
+   ],
+   "TEMPLATE NOTE": [
+    63128,
+    65010
+   ],
+   "RELATED FAILURES": [
+    65026,
+    66448
+   ]
+  },
+  "bytes": 28661
+ },
+ "failure:fitp:thread_overload": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_premerge.md",
+  "title": "thread_overload",
+  "span": [
+   66474,
+   98768
+  ],
+  "fields": {
+   "FULL TEXT": [
+    66474,
+    98768
+   ]
+  },
+  "bytes": 32294
+ },
+ "failure:fitp:self_cancellation": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_premerge.md",
+  "title": "self_cancellation \u26a0\ufe0f singleton",
+  "span": [
+   98809,
+   130380
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    98834,
+    99747
+   ],
+   "BASE SCOPE": [
+    99758,
+    100345
+   ],
+   "SEVERITY RANGE": [
+    100360,
+    100746
+   ],
+   "FIX SCOPE": [
+    100756,
+    101124
+   ],
+   "WHAT THIS FAILURE IS": [
+    101145,
+    103202
+   ],
+   "PS CONTRIBUTION": [
+    103218,
+    104415
+   ],
+   "EARLY WARNING SIGNAL": [
+    104436,
+    107239
+   ],
+   "WHERE IT BREAKS": [
+    107255,
+    109758
+   ],
+   "CHARACTER STATE CHAIN": [
+    109780,
+    113406
+   ],
+   "LISTENER STATE CHAIN": [
+    113427,
+    116951
+   ],
+   "RECOVERY WINDOW": [
+    116967,
+    117911
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    117941,
+    120349
+   ],
+   "SCRIPTS + EVIDENCE": [
+    120368,
+    122446
+   ],
+   "STRUCTURAL FIX": [
+    122461,
+    126726
+   ],
+   "TEMPLATE NOTE": [
+    126740,
+    127839
+   ],
+   "RELATED FAILURES": [
+    127856,
+    130380
+   ]
+  },
+  "bytes": 31571
+ },
+ "failure:fitp:altitude_collapse_servant_montage": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_premerge.md",
+  "title": "altitude_collapse_servant_montage \u26a0\ufe0f singleton",
+  "span": [
+   130437,
+   158408
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    130461,
+    131432
+   ],
+   "BASE SCOPE": [
+    131442,
+    132797
+   ],
+   "SEVERITY RANGE": [
+    132811,
+    133316
+   ],
+   "FIX SCOPE": [
+    133325,
+    133845
+   ],
+   "WHAT THIS FAILURE IS": [
+    133865,
+    135101
+   ],
+   "PS CONTRIBUTION": [
+    135116,
+    135984
+   ],
+   "EARLY WARNING SIGNAL": [
+    136004,
+    137276
+   ],
+   "WHERE IT BREAKS": [
+    137292,
+    140213
+   ],
+   "CHARACTER STATE CHAIN": [
+    140235,
+    142983
+   ],
+   "LISTENER STATE CHAIN": [
+    143004,
+    145825
+   ],
+   "RECOVERY WINDOW": [
+    145840,
+    147226
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    147255,
+    149397
+   ],
+   "SCRIPTS + EVIDENCE": [
+    149415,
+    150875
+   ],
+   "STRUCTURAL FIX": [
+    150889,
+    153745
+   ],
+   "TEMPLATE NOTE": [
+    153758,
+    155298
+   ],
+   "RELATED FAILURES": [
+    155315,
+    158408
+   ]
+  },
+  "bytes": 27971
+ },
+ "failure:fitp:PS_primary": {
+  "kind": "failure",
+  "base": "fitp",
+  "file": "fitp_failures_premerge.md",
+  "title": "PS_primary \u26a0\ufe0f singleton",
+  "span": [
+   158442,
+   183088
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    158466,
+    159101
+   ],
+   "BASE SCOPE": [
+    159111,
+    159648
+   ],
+   "SEVERITY RANGE": [
+    159662,
+    160221
+   ],
+   "FIX SCOPE": [
+    160230,
+    160698
+   ],
+   "WHAT THIS FAILURE IS": [
+    160718,
+    162283
+   ],
+   "PS CONTRIBUTION": [
+    162298,
+    163483
+   ],
+   "EARLY WARNING SIGNAL": [
+    163503,
+    165020
+   ],
+   "WHERE IT BREAKS": [
+    165036,
+    166990
+   ],
+   "CHARACTER STATE CHAIN": [
+    167012,
+    169197
+   ],
+   "LISTENER STATE CHAIN": [
+    169218,
+    172218
+   ],
+   "RECOVERY WINDOW": [
+    172233,
+    172964
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    172993,
+    174523
+   ],
+   "SCRIPTS + EVIDENCE": [
+    174541,
+    176153
+   ],
+   "STRUCTURAL FIX": [
+    176167,
+    178614
+   ],
+   "TEMPLATE NOTE": [
+    178627,
+    179822
+   ],
+   "RELATED FAILURES": [
+    179839,
+    183088
+   ]
+  },
+  "bytes": 24646
+ },
+ "handover:fitp:FITP_pre_A_Entry_Edward_s_Wolfsbane_Beating_": {
+  "kind": "handover",
+  "base": "fitp",
+  "file": "fitp_merge_targets.md",
+  "title": "FITP-pre-A Entry (Edward's Wolfsbane Beating)",
+  "span": [
+   291,
+   15038
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    337,
+    2820
+   ],
+   "REQUIRED CHARACTER STATE": [
+    2853,
+    4131
+   ],
+   "REQUIRED LISTENER STATE": [
+    4163,
+    5756
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    5799,
+    7528
+   ],
+   "THE HANDOVER MECHANISM": [
+    7559,
+    8839
+   ],
+   "MERGE VARIANT SELECTION": [
+    8871,
+    9879
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    9916,
+    10142
+   ],
+   "THE DIAGNOSTIC TEST": [
+    10170,
+    15038
+   ]
+  },
+  "bytes": 14747
+ },
+ "handover:fitp:Hospital_Entry_constant_soft_beeps_are_soothing_": {
+  "kind": "handover",
+  "base": "fitp",
+  "file": "fitp_merge_targets.md",
+  "title": "Hospital Entry (\"constant soft beeps are soothing\")",
+  "span": [
+   15100,
+   32055
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    15146,
+    18508
+   ],
+   "REQUIRED CHARACTER STATE": [
+    18541,
+    19924
+   ],
+   "REQUIRED LISTENER STATE": [
+    19956,
+    21713
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    21756,
+    23492
+   ],
+   "THE HANDOVER MECHANISM": [
+    23523,
+    25218
+   ],
+   "MERGE VARIANT SELECTION": [
+    25250,
+    26548
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    26585,
+    30299
+   ],
+   "THE DIAGNOSTIC TEST": [
+    30327,
+    32055
+   ]
+  },
+  "bytes": 16955
+ },
+ "handover:fitp:Sylvie_First_Contact_Entry_Hello_": {
+  "kind": "handover",
+  "base": "fitp",
+  "file": "fitp_merge_targets.md",
+  "title": "Sylvie First Contact Entry (\"Hello!\")",
+  "span": [
+   32103,
+   48182
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    32149,
+    35427
+   ],
+   "REQUIRED CHARACTER STATE": [
+    35460,
+    37219
+   ],
+   "REQUIRED LISTENER STATE": [
+    37251,
+    39419
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    39462,
+    41422
+   ],
+   "THE HANDOVER MECHANISM": [
+    41453,
+    43392
+   ],
+   "MERGE VARIANT SELECTION": [
+    43424,
+    45005
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    45043,
+    45966
+   ],
+   "THE DIAGNOSTIC TEST": [
+    45994,
+    48182
+   ]
+  },
+  "bytes": 16079
+ },
+ "handover:fitp:Servant_Life_the_six_weeks_": {
+  "kind": "handover",
+  "base": "fitp",
+  "file": "fitp_merge_targets.md",
+  "title": "Servant Life (the six weeks)",
+  "span": [
+   48223,
+   60660
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    48269,
+    51854
+   ],
+   "REQUIRED CHARACTER STATE": [
+    51887,
+    53105
+   ],
+   "REQUIRED LISTENER STATE": [
+    53137,
+    54481
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    54524,
+    56312
+   ],
+   "THE HANDOVER MECHANISM": [
+    56343,
+    57358
+   ],
+   "MERGE VARIANT SELECTION": [
+    57390,
+    58417
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    58455,
+    59163
+   ],
+   "THE DIAGNOSTIC TEST": [
+    59191,
+    60660
+   ]
+  },
+  "bytes": 12437
+ },
+ "handover:fitp:Delegation_Week_Suite_Encounter_FITP_F_G_": {
+  "kind": "handover",
+  "base": "fitp",
+  "file": "fitp_merge_targets.md",
+  "title": "Delegation Week / Suite Encounter (FITP-F/G)",
+  "span": [
+   60715,
+   71703
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    60761,
+    63949
+   ],
+   "REQUIRED CHARACTER STATE": [
+    63982,
+    64879
+   ],
+   "REQUIRED LISTENER STATE": [
+    64911,
+    66393
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    66436,
+    67962
+   ],
+   "THE HANDOVER MECHANISM": [
+    67993,
+    68750
+   ],
+   "MERGE VARIANT SELECTION": [
+    68782,
+    69745
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    69783,
+    70484
+   ],
+   "THE DIAGNOSTIC TEST": [
+    70512,
+    71703
+   ]
+  },
+  "bytes": 10988
+ },
+ "arc:fitp:T1": {
+  "kind": "arc",
+  "base": "fitp",
+  "file": "fitp_winner_templates.md",
+  "title": "Damon-Compulsion / Prophetic Dream",
+  "span": [
+   309,
+   46438
+  ],
+  "fields": {
+   "PREAMBLE": [
+    309,
+    446
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    478,
+    1684
+   ],
+   "PS STAGE": [
+    1697,
+    4603
+   ],
+   "ARC STAGES": [
+    4618,
+    20433
+   ],
+   "UNDERLYING MECHANISM": [
+    20458,
+    21822
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    21853,
+    43653
+   ],
+   "CANONICAL EXEMPLAR": [
+    43676,
+    44514
+   ],
+   "SUPPORTING SCRIPTS": [
+    44537,
+    45263
+   ],
+   "PAIRED PS PATTERN": [
+    45285,
+    46438
+   ]
+  },
+  "bytes": 46129
+ },
+ "arc:fitp:T2": {
+  "kind": "arc",
+  "base": "fitp",
+  "file": "fitp_winner_templates.md",
+  "title": "Sacred Object Revelation + Transformation",
+  "span": [
+   46494,
+   104680
+  ],
+  "fields": {
+   "PREAMBLE": [
+    46494,
+    46635
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    46667,
+    47770
+   ],
+   "PS STAGE": [
+    47783,
+    50267
+   ],
+   "ARC STAGES": [
+    50282,
+    80322
+   ],
+   "UNDERLYING MECHANISM": [
+    80347,
+    81593
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    81624,
+    102367
+   ],
+   "CANONICAL EXEMPLAR": [
+    102390,
+    103028
+   ],
+   "SUPPORTING SCRIPTS": [
+    103051,
+    103666
+   ],
+   "PAIRED PS PATTERN": [
+    103688,
+    104680
+   ]
+  },
+  "bytes": 58186
+ },
+ "arc:fitp:T3": {
+  "kind": "arc",
+  "base": "fitp",
+  "file": "fitp_winner_templates.md",
+  "title": "Competition Failure + Transformation (Food/Scent Vector)",
+  "span": [
+   104751,
+   158656
+  ],
+  "fields": {
+   "PREAMBLE": [
+    104751,
+    104848
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    104880,
+    105887
+   ],
+   "PS STAGE": [
+    105900,
+    108219
+   ],
+   "ARC STAGES": [
+    108234,
+    136192
+   ],
+   "UNDERLYING MECHANISM": [
+    136217,
+    136943
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    136973,
+    155495
+   ],
+   "CANONICAL EXEMPLAR": [
+    155518,
+    155789
+   ],
+   "SUPPORTING SCRIPTS": [
+    155812,
+    158044
+   ],
+   "PAIRED PS PATTERN": [
+    158066,
+    158656
+   ]
+  },
+  "bytes": 53905
+ },
+ "arc:fitp:T4": {
+  "kind": "arc",
+  "base": "fitp",
+  "file": "fitp_winner_templates.md",
+  "title": "Parallel Convergence / Cosmic Stakes",
+  "span": [
+   158707,
+   226595
+  ],
+  "fields": {
+   "PREAMBLE": [
+    158707,
+    158896
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    158928,
+    159935
+   ],
+   "PS STAGE": [
+    159948,
+    162572
+   ],
+   "ARC STAGES": [
+    162587,
+    194869
+   ],
+   "UNDERLYING MECHANISM": [
+    194894,
+    195596
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    195627,
+    222160
+   ],
+   "CANONICAL EXEMPLAR": [
+    222183,
+    222588
+   ],
+   "SUPPORTING SCRIPTS": [
+    222611,
+    225888
+   ],
+   "PAIRED PS PATTERN": [
+    225910,
+    226595
+   ]
+  },
+  "bytes": 67888
+ },
+ "arc:fitp:T5": {
+  "kind": "arc",
+  "base": "fitp",
+  "file": "fitp_winner_templates.md",
+  "title": "Structural Injustice / Suppressed Recognition",
+  "span": [
+   226655,
+   286983
+  ],
+  "fields": {
+   "PREAMBLE": [
+    226655,
+    226835
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    226867,
+    227923
+   ],
+   "PS STAGE": [
+    227936,
+    230397
+   ],
+   "ARC STAGES": [
+    230412,
+    257870
+   ],
+   "UNDERLYING MECHANISM": [
+    257895,
+    258940
+   ],
+   "WHAT BREAKS THIS TEMPLATE": [
+    258970,
+    280985
+   ],
+   "CANONICAL EXEMPLAR": [
+    281008,
+    281656
+   ],
+   "SUPPORTING SCRIPTS": [
+    281679,
+    282344
+   ],
+   "PAIRED PS PATTERN": [
+    282366,
+    286983
+   ]
+  },
+  "bytes": 60328
+ },
+ "ps_fail:both:Vindication_Pre_Declared_Reversal": {
+  "kind": "ps_fail",
+  "base": "both",
+  "file": "ps_failure_signatures.md",
+  "title": "Vindication Pre-Declared Reversal",
+  "span": [
+   1295,
+   15966
+  ],
+  "fields": {
+   "WHAT THIS FAILURE IS": [
+    1321,
+    2449
+   ],
+   "EARLY WARNING SIGNAL": [
+    2473,
+    3989
+   ],
+   "WHICH MOVE BREAKS IT": [
+    4014,
+    5956
+   ],
+   "WRONG EXIT STATE DELIVERED": [
+    5986,
+    7265
+   ],
+   "Q1 OPENING STAGE DAMAGE": [
+    7293,
+    9750
+   ],
+   "BASE MISALIGNMENT": [
+    9771,
+    10651
+   ],
+   "THE FIX": [
+    10662,
+    11656
+   ],
+   "CHARACTER STATE IMPLIED AT Q1 ENTRY": [
+    11695,
+    12594
+   ],
+   "SCRIPTS + EVIDENCE": [
+    12616,
+    14772
+   ],
+   "RELATED FAILURES": [
+    14792,
+    15966
+   ]
+  },
+  "bytes": 14671
+ },
+ "ps_fail:both:Alpha_Seeking_Pre_Contact": {
+  "kind": "ps_fail",
+  "base": "both",
+  "file": "ps_failure_signatures.md",
+  "title": "Alpha Seeking Pre-Contact",
+  "span": [
+   16018,
+   31291
+  ],
+  "fields": {
+   "WHAT THIS FAILURE IS": [
+    16044,
+    17194
+   ],
+   "EARLY WARNING SIGNAL": [
+    17218,
+    18482
+   ],
+   "WHICH MOVE BREAKS IT": [
+    18506,
+    21211
+   ],
+   "WRONG EXIT STATE DELIVERED": [
+    21241,
+    22146
+   ],
+   "Q1 OPENING STAGE DAMAGE": [
+    22174,
+    24496
+   ],
+   "BASE MISALIGNMENT": [
+    24517,
+    25756
+   ],
+   "THE FIX": [
+    25767,
+    26771
+   ],
+   "CHARACTER STATE IMPLIED AT Q1 ENTRY": [
+    26810,
+    27676
+   ],
+   "SCRIPTS + EVIDENCE": [
+    27698,
+    30223
+   ],
+   "RELATED FAILURES": [
+    30243,
+    31259
+   ]
+  },
+  "bytes": 15273
+ },
+ "ps_fail:both:Untameable_Alpha_Fate_Bound": {
+  "kind": "ps_fail",
+  "base": "both",
+  "file": "ps_failure_signatures.md",
+  "title": "Untameable Alpha Fate-Bound",
+  "span": [
+   31345,
+   44777
+  ],
+  "fields": {
+   "WHAT THIS FAILURE IS": [
+    31371,
+    32990
+   ],
+   "EARLY WARNING SIGNAL": [
+    33014,
+    34080
+   ],
+   "WHICH MOVE BREAKS IT": [
+    34105,
+    36236
+   ],
+   "WRONG EXIT STATE DELIVERED": [
+    36266,
+    37264
+   ],
+   "Q1 OPENING STAGE DAMAGE": [
+    37292,
+    39269
+   ],
+   "BASE MISALIGNMENT": [
+    39290,
+    40030
+   ],
+   "THE FIX": [
+    40041,
+    41022
+   ],
+   "CHARACTER STATE IMPLIED AT Q1 ENTRY": [
+    41061,
+    42014
+   ],
+   "SCRIPTS + EVIDENCE": [
+    42036,
+    43613
+   ],
+   "RELATED FAILURES": [
+    43633,
+    44777
+   ]
+  },
+  "bytes": 13432
+ },
+ "ps_fail:both:Cosmic_Selection_Dramatic_Irony": {
+  "kind": "ps_fail",
+  "base": "both",
+  "file": "ps_failure_signatures.md",
+  "title": "Cosmic Selection Dramatic Irony",
+  "span": [
+   44835,
+   59348
+  ],
+  "fields": {
+   "WHAT THIS FAILURE IS": [
+    44862,
+    46255
+   ],
+   "EARLY WARNING SIGNAL": [
+    46280,
+    47363
+   ],
+   "WHICH MOVE BREAKS IT": [
+    47388,
+    49761
+   ],
+   "WRONG EXIT STATE DELIVERED": [
+    49792,
+    50870
+   ],
+   "Q1 OPENING STAGE DAMAGE": [
+    50898,
+    52934
+   ],
+   "BASE MISALIGNMENT": [
+    52956,
+    53364
+   ],
+   "THE FIX": [
+    53376,
+    54274
+   ],
+   "CHARACTER STATE IMPLIED AT Q1 ENTRY": [
+    54314,
+    55041
+   ],
+   "SCRIPTS + EVIDENCE": [
+    55064,
+    58427
+   ],
+   "RELATED FAILURES": [
+    58448,
+    59348
+   ]
+  },
+  "bytes": 14513
+ },
+ "ps_fail:both:Distinctive_or_Aberrant_Exit_States": {
+  "kind": "ps_fail",
+  "base": "both",
+  "file": "ps_failure_signatures.md",
+  "title": "Distinctive or Aberrant Exit States",
+  "span": [
+   59410,
+   76263
+  ],
+  "fields": {
+   "WHAT THIS FAILURE IS": [
+    59436,
+    61120
+   ],
+   "EARLY WARNING SIGNAL": [
+    61144,
+    62367
+   ],
+   "WHICH MOVE BREAKS IT": [
+    62392,
+    65706
+   ],
+   "WRONG EXIT STATE DELIVERED": [
+    65737,
+    67199
+   ],
+   "Q1 OPENING STAGE DAMAGE": [
+    67227,
+    69260
+   ],
+   "BASE MISALIGNMENT": [
+    69281,
+    70227
+   ],
+   "THE FIX": [
+    70238,
+    71360
+   ],
+   "CHARACTER STATE IMPLIED AT Q1 ENTRY": [
+    71399,
+    72408
+   ],
+   "SCRIPTS + EVIDENCE": [
+    72430,
+    75071
+   ],
+   "RELATED FAILURES": [
+    75091,
+    76263
+   ]
+  },
+  "bytes": 16853
+ },
+ "ps_win:both:Latent_Omen_Power_Frame": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Latent Omen Power Frame",
+  "span": [
+   947,
+   17119
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    970,
+    1874
+   ],
+   "WHAT THIS PATTERN IS": [
+    1899,
+    3084
+   ],
+   "FIRST LINE TYPE": [
+    3104,
+    4027
+   ],
+   "HOW IT BUILDS": [
+    4045,
+    5214
+   ],
+   "FINAL LINE DELIVERY": [
+    5238,
+    5987
+   ],
+   "PS EXIT STATE": [
+    6005,
+    7664
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    7701,
+    10252
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    10289,
+    11301
+   ],
+   "BASE ALIGNMENT": [
+    11320,
+    12138
+   ],
+   "WHY THIS PATTERN WORKS": [
+    12165,
+    13267
+   ],
+   "WRITING GUIDANCE": [
+    13288,
+    15038
+   ],
+   "LOSING CONTRAST": [
+    15058,
+    16188
+   ],
+   "EXEMPLAR SCRIPTS": [
+    16209,
+    17119
+   ]
+  },
+  "bytes": 16172
+ },
+ "ps_win:both:Severed_Starcrossed_Bond": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Severed Starcrossed Bond",
+  "span": [
+   17160,
+   32761
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    17183,
+    18028
+   ],
+   "WHAT THIS PATTERN IS": [
+    18052,
+    19180
+   ],
+   "FIRST LINE TYPE": [
+    19199,
+    20095
+   ],
+   "HOW IT BUILDS": [
+    20112,
+    21211
+   ],
+   "FINAL LINE DELIVERY": [
+    21234,
+    22002
+   ],
+   "PS EXIT STATE": [
+    22019,
+    23717
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    23754,
+    25966
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    26002,
+    26936
+   ],
+   "BASE ALIGNMENT": [
+    26954,
+    28003
+   ],
+   "WHY THIS PATTERN WORKS": [
+    28029,
+    29387
+   ],
+   "WRITING GUIDANCE": [
+    29407,
+    30790
+   ],
+   "LOSING CONTRAST": [
+    30809,
+    32314
+   ],
+   "EXEMPLAR SCRIPTS": [
+    32334,
+    32761
+   ]
+  },
+  "bytes": 15601
+ },
+ "ps_win:both:Witnessed_Moment_Single_Question": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Witnessed Moment Single Question",
+  "span": [
+   32810,
+   56785
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    32833,
+    33623
+   ],
+   "WHAT THIS PATTERN IS": [
+    33648,
+    34958
+   ],
+   "FIRST LINE TYPE": [
+    34978,
+    36310
+   ],
+   "HOW IT BUILDS": [
+    36328,
+    38211
+   ],
+   "FINAL LINE DELIVERY": [
+    38235,
+    39439
+   ],
+   "PS EXIT STATE": [
+    39457,
+    41762
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    41799,
+    46221
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    46258,
+    47760
+   ],
+   "BASE ALIGNMENT": [
+    47779,
+    48857
+   ],
+   "WHY THIS PATTERN WORKS": [
+    48884,
+    50179
+   ],
+   "WRITING GUIDANCE": [
+    50200,
+    52681
+   ],
+   "LOSING CONTRAST": [
+    52701,
+    54354
+   ],
+   "EXEMPLAR SCRIPTS": [
+    54375,
+    56785
+   ]
+  },
+  "bytes": 23975
+ },
+ "ps_win:both:Vindication_Pre_Declared_Reversal": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Vindication Pre-Declared Reversal",
+  "span": [
+   56835,
+   73651
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    56858,
+    58047
+   ],
+   "WHAT THIS PATTERN IS": [
+    58071,
+    59040
+   ],
+   "FIRST LINE TYPE": [
+    59059,
+    59901
+   ],
+   "HOW IT BUILDS": [
+    59918,
+    60924
+   ],
+   "FINAL LINE DELIVERY": [
+    60947,
+    61773
+   ],
+   "PS EXIT STATE": [
+    61790,
+    63552
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    63589,
+    66201
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    66237,
+    67217
+   ],
+   "BASE ALIGNMENT": [
+    67235,
+    68401
+   ],
+   "WHY THIS PATTERN WORKS": [
+    68427,
+    69632
+   ],
+   "WRITING GUIDANCE": [
+    69652,
+    70996
+   ],
+   "LOSING CONTRAST": [
+    71015,
+    72143
+   ],
+   "EXEMPLAR SCRIPTS": [
+    72163,
+    73651
+   ]
+  },
+  "bytes": 16816
+ },
+ "ps_win:both:Alpha_Seeking_Pre_Contact": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Alpha Seeking Pre-Contact",
+  "span": [
+   73693,
+   91596
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    73716,
+    74702
+   ],
+   "WHAT THIS PATTERN IS": [
+    74726,
+    75877
+   ],
+   "FIRST LINE TYPE": [
+    75896,
+    76857
+   ],
+   "HOW IT BUILDS": [
+    76874,
+    78057
+   ],
+   "FINAL LINE DELIVERY": [
+    78080,
+    78993
+   ],
+   "PS EXIT STATE": [
+    79010,
+    80581
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    80618,
+    83950
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    83986,
+    84852
+   ],
+   "BASE ALIGNMENT": [
+    84870,
+    85881
+   ],
+   "WHY THIS PATTERN WORKS": [
+    85907,
+    87113
+   ],
+   "WRITING GUIDANCE": [
+    87133,
+    88791
+   ],
+   "LOSING CONTRAST": [
+    88810,
+    90139
+   ],
+   "EXEMPLAR SCRIPTS": [
+    90159,
+    91596
+   ]
+  },
+  "bytes": 17903
+ },
+ "ps_win:both:Mate_Bond_Recognition_Fired": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Mate-Bond Recognition Fired",
+  "span": [
+   91640,
+   110582
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    91663,
+    92563
+   ],
+   "WHAT THIS PATTERN IS": [
+    92588,
+    93967
+   ],
+   "FIRST LINE TYPE": [
+    93987,
+    95070
+   ],
+   "HOW IT BUILDS": [
+    95088,
+    96716
+   ],
+   "FINAL LINE DELIVERY": [
+    96740,
+    97806
+   ],
+   "PS EXIT STATE": [
+    97824,
+    99362
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    99399,
+    102839
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    102876,
+    103853
+   ],
+   "BASE ALIGNMENT": [
+    103872,
+    104799
+   ],
+   "WHY THIS PATTERN WORKS": [
+    104826,
+    106244
+   ],
+   "WRITING GUIDANCE": [
+    106265,
+    107815
+   ],
+   "LOSING CONTRAST": [
+    107835,
+    109437
+   ],
+   "EXEMPLAR SCRIPTS": [
+    109458,
+    110582
+   ]
+  },
+  "bytes": 18942
+ },
+ "ps_win:both:Listener_Above_Both_Characters": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Listener Above Both Characters",
+  "span": [
+   110629,
+   132312
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    110652,
+    111896
+   ],
+   "WHAT THIS PATTERN IS": [
+    111920,
+    113401
+   ],
+   "FIRST LINE TYPE": [
+    113420,
+    114656
+   ],
+   "HOW IT BUILDS": [
+    114673,
+    116069
+   ],
+   "FINAL LINE DELIVERY": [
+    116092,
+    117296
+   ],
+   "PS EXIT STATE": [
+    117313,
+    119083
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    119120,
+    122485
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    122521,
+    123566
+   ],
+   "BASE ALIGNMENT": [
+    123584,
+    124549
+   ],
+   "WHY THIS PATTERN WORKS": [
+    124575,
+    125972
+   ],
+   "WRITING GUIDANCE": [
+    125992,
+    127528
+   ],
+   "LOSING CONTRAST": [
+    127547,
+    129305
+   ],
+   "EXEMPLAR SCRIPTS": [
+    129325,
+    132290
+   ]
+  },
+  "bytes": 21683
+ },
+ "ps_win:both:Untameable_Alpha_Fate_Bound": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Untameable Alpha Fate-Bound",
+  "span": [
+   132356,
+   151248
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    132379,
+    133508
+   ],
+   "WHAT THIS PATTERN IS": [
+    133532,
+    134984
+   ],
+   "FIRST LINE TYPE": [
+    135003,
+    136188
+   ],
+   "HOW IT BUILDS": [
+    136205,
+    137316
+   ],
+   "FINAL LINE DELIVERY": [
+    137339,
+    138449
+   ],
+   "PS EXIT STATE": [
+    138466,
+    140137
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    140174,
+    143235
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    143271,
+    144248
+   ],
+   "BASE ALIGNMENT": [
+    144266,
+    145279
+   ],
+   "WHY THIS PATTERN WORKS": [
+    145305,
+    146612
+   ],
+   "WRITING GUIDANCE": [
+    146632,
+    148148
+   ],
+   "LOSING CONTRAST": [
+    148167,
+    149670
+   ],
+   "EXEMPLAR SCRIPTS": [
+    149690,
+    151248
+   ]
+  },
+  "bytes": 18892
+ },
+ "ps_win:both:Slave_Holds_Hidden_Power": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Slave Holds Hidden Power",
+  "span": [
+   151289,
+   171710
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    151312,
+    152454
+   ],
+   "WHAT THIS PATTERN IS": [
+    152479,
+    153571
+   ],
+   "FIRST LINE TYPE": [
+    153591,
+    154576
+   ],
+   "HOW IT BUILDS": [
+    154594,
+    156126
+   ],
+   "FINAL LINE DELIVERY": [
+    156150,
+    157291
+   ],
+   "PS EXIT STATE": [
+    157309,
+    159302
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    159339,
+    162546
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    162583,
+    163947
+   ],
+   "BASE ALIGNMENT": [
+    163966,
+    165244
+   ],
+   "WHY THIS PATTERN WORKS": [
+    165271,
+    166843
+   ],
+   "WRITING GUIDANCE": [
+    166864,
+    168469
+   ],
+   "LOSING CONTRAST": [
+    168489,
+    170120
+   ],
+   "EXEMPLAR SCRIPTS": [
+    170141,
+    171710
+   ]
+  },
+  "bytes": 20421
+ },
+ "ps_win:both:Cosmic_Selection_Dramatic_Irony": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Cosmic Selection Dramatic Irony",
+  "span": [
+   171758,
+   191488
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    171781,
+    173013
+   ],
+   "WHAT THIS PATTERN IS": [
+    173038,
+    174244
+   ],
+   "FIRST LINE TYPE": [
+    174264,
+    175292
+   ],
+   "HOW IT BUILDS": [
+    175310,
+    176897
+   ],
+   "FINAL LINE DELIVERY": [
+    176921,
+    177949
+   ],
+   "PS EXIT STATE": [
+    177967,
+    179450
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    179487,
+    182865
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    182902,
+    183821
+   ],
+   "BASE ALIGNMENT": [
+    183840,
+    184779
+   ],
+   "WHY THIS PATTERN WORKS": [
+    184806,
+    186094
+   ],
+   "WRITING GUIDANCE": [
+    186115,
+    187928
+   ],
+   "LOSING CONTRAST": [
+    187948,
+    189326
+   ],
+   "EXEMPLAR SCRIPTS": [
+    189347,
+    191488
+   ]
+  },
+  "bytes": 19730
+ },
+ "ps_win:both:Forces_Converging_on_Talia": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Forces Converging on Talia",
+  "span": [
+   191531,
+   211160
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    191554,
+    192621
+   ],
+   "WHAT THIS PATTERN IS": [
+    192646,
+    194337
+   ],
+   "FIRST LINE TYPE": [
+    194357,
+    195289
+   ],
+   "HOW IT BUILDS": [
+    195307,
+    196397
+   ],
+   "FINAL LINE DELIVERY": [
+    196421,
+    197466
+   ],
+   "PS EXIT STATE": [
+    197484,
+    199098
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    199135,
+    202255
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    202292,
+    203261
+   ],
+   "BASE ALIGNMENT": [
+    203280,
+    204473
+   ],
+   "WHY THIS PATTERN WORKS": [
+    204500,
+    205894
+   ],
+   "WRITING GUIDANCE": [
+    205915,
+    207594
+   ],
+   "LOSING CONTRAST": [
+    207614,
+    209119
+   ],
+   "EXEMPLAR SCRIPTS": [
+    209140,
+    211160
+   ]
+  },
+  "bytes": 19629
+ },
+ "ps_win:both:Distinctive_or_Aberrant_Exit_States": {
+  "kind": "ps_win",
+  "base": "both",
+  "file": "ps_winner_patterns.md",
+  "title": "Distinctive or Aberrant Exit States",
+  "span": [
+   211212,
+   232799
+  ],
+  "fields": {
+   "DETECTION SIGNALS": [
+    211235,
+    212171
+   ],
+   "WHAT THIS PATTERN IS": [
+    212195,
+    214118
+   ],
+   "FIRST LINE TYPE": [
+    214137,
+    215433
+   ],
+   "HOW IT BUILDS": [
+    215450,
+    217209
+   ],
+   "FINAL LINE DELIVERY": [
+    217232,
+    218371
+   ],
+   "PS EXIT STATE": [
+    218388,
+    221621
+   ],
+   "Q1 COMPATIBILITY (OPENING STAGE)": [
+    221658,
+    224841
+   ],
+   "CHARACTER ENTRY STATE COMPATIBLE": [
+    224877,
+    226205
+   ],
+   "BASE ALIGNMENT": [
+    226223,
+    227052
+   ],
+   "WHY THIS PATTERN WORKS": [
+    227078,
+    228550
+   ],
+   "WRITING GUIDANCE": [
+    228570,
+    230093
+   ],
+   "LOSING CONTRAST": [
+    230112,
+    231470
+   ],
+   "EXEMPLAR SCRIPTS": [
+    231490,
+    232799
+   ]
+  },
+  "bytes": 21587
+ },
+ "failure:rof:power_destroyed": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_midpoint.md",
+  "title": "power_destroyed",
+  "span": [
+   208,
+   29723
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    232,
+    1005
+   ],
+   "BASE SCOPE": [
+    1015,
+    1509
+   ],
+   "SEVERITY RANGE": [
+    1523,
+    2040
+   ],
+   "FIX SCOPE": [
+    2049,
+    2393
+   ],
+   "WHAT THIS FAILURE IS": [
+    2413,
+    4189
+   ],
+   "PS CONTRIBUTION": [
+    4204,
+    5500
+   ],
+   "EARLY WARNING SIGNAL": [
+    5520,
+    6711
+   ],
+   "WHERE IT BREAKS": [
+    6727,
+    9568
+   ],
+   "CHARACTER STATE CHAIN": [
+    9590,
+    12625
+   ],
+   "LISTENER STATE CHAIN": [
+    12646,
+    15454
+   ],
+   "RECOVERY WINDOW": [
+    15469,
+    16445
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    16474,
+    17576
+   ],
+   "SCRIPTS + EVIDENCE": [
+    17595,
+    23456
+   ],
+   "STRUCTURAL FIX": [
+    23470,
+    26078
+   ],
+   "TEMPLATE NOTE": [
+    26091,
+    28663
+   ],
+   "RELATED FAILURES": [
+    28679,
+    29723
+   ]
+  },
+  "bytes": 29515
+ },
+ "failure:rof:self_cancellation": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_midpoint.md",
+  "title": "self_cancellation",
+  "span": [
+   29750,
+   67505
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    29775,
+    30742
+   ],
+   "BASE SCOPE": [
+    30753,
+    31082
+   ],
+   "SEVERITY RANGE": [
+    31097,
+    31583
+   ],
+   "FIX SCOPE": [
+    31592,
+    31840
+   ],
+   "WHAT THIS FAILURE IS": [
+    31861,
+    34467
+   ],
+   "PS CONTRIBUTION": [
+    34483,
+    36778
+   ],
+   "EARLY WARNING SIGNAL": [
+    36799,
+    38299
+   ],
+   "WHERE IT BREAKS": [
+    38315,
+    39708
+   ],
+   "CHARACTER STATE CHAIN": [
+    39730,
+    43569
+   ],
+   "LISTENER STATE CHAIN": [
+    43590,
+    46871
+   ],
+   "RECOVERY WINDOW": [
+    46887,
+    48400
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    48430,
+    50664
+   ],
+   "SCRIPTS + EVIDENCE": [
+    50683,
+    56496
+   ],
+   "STRUCTURAL FIX": [
+    56511,
+    61009
+   ],
+   "TEMPLATE NOTE": [
+    61023,
+    65006
+   ],
+   "RELATED FAILURES": [
+    65023,
+    67505
+   ]
+  },
+  "bytes": 37755
+ },
+ "failure:rof:damon_pov_lockout": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_midpoint.md",
+  "title": "damon_pov_lockout",
+  "span": [
+   67532,
+   116394
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    67560,
+    68549
+   ],
+   "BASE SCOPE": [
+    68563,
+    68775
+   ],
+   "SEVERITY RANGE": [
+    68793,
+    69366
+   ],
+   "FIX SCOPE": [
+    69378,
+    69638
+   ],
+   "WHAT THIS FAILURE IS": [
+    69662,
+    72068
+   ],
+   "RCPI6608": [
+    72077,
+    73901
+   ],
+   "PS CONTRIBUTION": [
+    73920,
+    76431
+   ],
+   "EARLY WARNING SIGNAL": [
+    76455,
+    78257
+   ],
+   "WHERE IT BREAKS": [
+    78276,
+    80427
+   ],
+   "CHARACTER STATE CHAIN": [
+    80452,
+    87431
+   ],
+   "LISTENER STATE CHAIN": [
+    87455,
+    92695
+   ],
+   "RECOVERY WINDOW": [
+    92714,
+    94902
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    94935,
+    96634
+   ],
+   "SCRIPTS + EVIDENCE": [
+    96656,
+    103354
+   ],
+   "STRUCTURAL FIX": [
+    103372,
+    109076
+   ],
+   "TEMPLATE NOTE": [
+    109093,
+    113806
+   ],
+   "RELATED FAILURES": [
+    113826,
+    116394
+   ]
+  },
+  "bytes": 48862
+ },
+ "failure:rof:structural_constraint_early": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_midpoint.md",
+  "title": "structural_constraint_early",
+  "span": [
+   116431,
+   166551
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    116459,
+    117352
+   ],
+   "BASE SCOPE": [
+    117366,
+    117465
+   ],
+   "SEVERITY RANGE": [
+    117483,
+    117990
+   ],
+   "FIX SCOPE": [
+    118002,
+    118226
+   ],
+   "WHAT THIS FAILURE IS": [
+    118250,
+    120951
+   ],
+   "PS CONTRIBUTION": [
+    120970,
+    122821
+   ],
+   "EARLY WARNING SIGNAL": [
+    122845,
+    125267
+   ],
+   "WHERE IT BREAKS": [
+    125286,
+    127548
+   ],
+   "CHARACTER STATE CHAIN": [
+    127573,
+    133348
+   ],
+   "LISTENER STATE CHAIN": [
+    133372,
+    137661
+   ],
+   "RECOVERY WINDOW": [
+    137680,
+    139493
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    139526,
+    141170
+   ],
+   "SCRIPTS + EVIDENCE": [
+    141192,
+    150550
+   ],
+   "STRUCTURAL FIX": [
+    150568,
+    162153
+   ],
+   "TEMPLATE NOTE": [
+    162170,
+    164439
+   ],
+   "RELATED FAILURES": [
+    164459,
+    166551
+   ]
+  },
+  "bytes": 50120
+ },
+ "failure:rof:power_test_failure": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_midpoint.md",
+  "title": "power_test_failure \u26a0\ufe0f singleton",
+  "span": [
+   166592,
+   192736
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    166621,
+    167642
+   ],
+   "BASE SCOPE": [
+    167657,
+    167775
+   ],
+   "SEVERITY RANGE": [
+    167794,
+    168143
+   ],
+   "FIX SCOPE": [
+    168156,
+    168517
+   ],
+   "WHAT THIS FAILURE IS": [
+    168542,
+    170684
+   ],
+   "PS CONTRIBUTION": [
+    170704,
+    172128
+   ],
+   "EARLY WARNING SIGNAL": [
+    172153,
+    173629
+   ],
+   "WHERE IT BREAKS": [
+    173649,
+    175272
+   ],
+   "CHARACTER STATE CHAIN": [
+    175298,
+    178269
+   ],
+   "LISTENER STATE CHAIN": [
+    178294,
+    180999
+   ],
+   "RECOVERY WINDOW": [
+    181019,
+    182008
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    182042,
+    183577
+   ],
+   "SCRIPTS + EVIDENCE": [
+    183600,
+    185647
+   ],
+   "STRUCTURAL FIX": [
+    185666,
+    189008
+   ],
+   "TEMPLATE NOTE": [
+    189022,
+    191517
+   ],
+   "RELATED FAILURES": [
+    191538,
+    192736
+   ]
+  },
+  "bytes": 26144
+ },
+ "failure:rof:pure_victimhood": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_opening.md",
+  "title": "pure_victimhood",
+  "span": [
+   212,
+   21345
+  ],
+  "fields": {
+   "PREAMBLE": [
+    212,
+    1353
+   ],
+   "BEAT PATTERN SIGNATURE": [
+    1375,
+    3167
+   ],
+   "BASE SCOPE": [
+    3177,
+    3922
+   ],
+   "SEVERITY RANGE": [
+    3936,
+    4356
+   ],
+   "FIX SCOPE": [
+    4365,
+    4603
+   ],
+   "WHAT THIS FAILURE IS": [
+    4623,
+    6159
+   ],
+   "PS CONTRIBUTION": [
+    6174,
+    7045
+   ],
+   "EARLY WARNING SIGNAL": [
+    7066,
+    9718
+   ],
+   "WHERE IT BREAKS": [
+    9733,
+    11644
+   ],
+   "CHARACTER STATE CHAIN": [
+    11665,
+    12530
+   ],
+   "LISTENER STATE CHAIN": [
+    12550,
+    13450
+   ],
+   "RECOVERY WINDOW": [
+    13465,
+    14303
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    14332,
+    15393
+   ],
+   "SCRIPTS + EVIDENCE": [
+    15411,
+    16109
+   ],
+   "STRUCTURAL FIX": [
+    16123,
+    18458
+   ],
+   "TEMPLATE NOTE": [
+    18471,
+    19680
+   ],
+   "RELATED FAILURES": [
+    19697,
+    21345
+   ]
+  },
+  "bytes": 21133
+ },
+ "failure:rof:comfort_irony": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_opening.md",
+  "title": "comfort_irony",
+  "span": [
+   21368,
+   40625
+  ],
+  "fields": {
+   "PREAMBLE": [
+    21368,
+    22186
+   ],
+   "BEAT PATTERN SIGNATURE": [
+    22208,
+    24174
+   ],
+   "BASE SCOPE": [
+    24184,
+    24892
+   ],
+   "SEVERITY RANGE": [
+    24906,
+    25366
+   ],
+   "FIX SCOPE": [
+    25375,
+    25724
+   ],
+   "WHAT THIS FAILURE IS": [
+    25744,
+    27644
+   ],
+   "PS CONTRIBUTION": [
+    27659,
+    28395
+   ],
+   "EARLY WARNING SIGNAL": [
+    28416,
+    30056
+   ],
+   "WHERE IT BREAKS": [
+    30071,
+    31114
+   ],
+   "CHARACTER STATE CHAIN": [
+    31135,
+    32046
+   ],
+   "LISTENER STATE CHAIN": [
+    32066,
+    32728
+   ],
+   "RECOVERY WINDOW": [
+    32743,
+    34044
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    34073,
+    35052
+   ],
+   "SCRIPTS + EVIDENCE": [
+    35070,
+    35848
+   ],
+   "STRUCTURAL FIX": [
+    35862,
+    37144
+   ],
+   "TEMPLATE NOTE": [
+    37157,
+    38716
+   ],
+   "RELATED FAILURES": [
+    38733,
+    40625
+   ]
+  },
+  "bytes": 19257
+ },
+ "failure:rof:Complicit_Scheme_Irony": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_opening.md",
+  "title": "Complicit Scheme Irony",
+  "span": [
+   40662,
+   42744
+  ],
+  "fields": {
+   "FULL TEXT": [
+    40662,
+    42744
+   ]
+  },
+  "bytes": 2082
+ },
+ "failure:rof:altitude_collapse": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_premerge.md",
+  "title": "altitude_collapse",
+  "span": [
+   194,
+   30796
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    218,
+    960
+   ],
+   "BASE SCOPE": [
+    970,
+    1212
+   ],
+   "SEVERITY RANGE": [
+    1226,
+    1583
+   ],
+   "FIX SCOPE": [
+    1592,
+    1825
+   ],
+   "WHAT THIS FAILURE IS": [
+    1845,
+    4234
+   ],
+   "PS CONTRIBUTION": [
+    4249,
+    5127
+   ],
+   "EARLY WARNING SIGNAL": [
+    5147,
+    6222
+   ],
+   "WHERE IT BREAKS": [
+    6238,
+    8422
+   ],
+   "CHARACTER STATE CHAIN": [
+    8444,
+    10964
+   ],
+   "LISTENER STATE CHAIN": [
+    10985,
+    13703
+   ],
+   "RECOVERY WINDOW": [
+    13718,
+    14356
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    14385,
+    15366
+   ],
+   "SCRIPTS + EVIDENCE": [
+    15385,
+    23662
+   ],
+   "STRUCTURAL FIX": [
+    23676,
+    26605
+   ],
+   "TEMPLATE NOTE": [
+    26619,
+    29053
+   ],
+   "RELATED FAILURES": [
+    29069,
+    30796
+   ]
+  },
+  "bytes": 30602
+ },
+ "failure:rof:grief_accumulation": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_premerge.md",
+  "title": "grief_accumulation \u26a0\ufe0f singleton",
+  "span": [
+   30837,
+   54821
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    30866,
+    32031
+   ],
+   "BASE SCOPE": [
+    32046,
+    32228
+   ],
+   "SEVERITY RANGE": [
+    32247,
+    32632
+   ],
+   "FIX SCOPE": [
+    32645,
+    32946
+   ],
+   "WHAT THIS FAILURE IS": [
+    32971,
+    35149
+   ],
+   "PS CONTRIBUTION": [
+    35169,
+    35901
+   ],
+   "EARLY WARNING SIGNAL": [
+    35926,
+    38108
+   ],
+   "WHERE IT BREAKS": [
+    38128,
+    39284
+   ],
+   "CHARACTER STATE CHAIN": [
+    39310,
+    41812
+   ],
+   "LISTENER STATE CHAIN": [
+    41837,
+    44018
+   ],
+   "RECOVERY WINDOW": [
+    44038,
+    45012
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    45046,
+    45975
+   ],
+   "SCRIPTS + EVIDENCE": [
+    45998,
+    48407
+   ],
+   "STRUCTURAL FIX": [
+    48426,
+    50536
+   ],
+   "TEMPLATE NOTE": [
+    50550,
+    52505
+   ],
+   "RELATED FAILURES": [
+    52526,
+    54821
+   ]
+  },
+  "bytes": 23984
+ },
+ "failure:rof:premature_warmth_resolution": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_premerge.md",
+  "title": "premature_warmth_resolution \u26a0\ufe0f singleton",
+  "span": [
+   54871,
+   83275
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    54900,
+    56065
+   ],
+   "BASE SCOPE": [
+    56080,
+    56171
+   ],
+   "SEVERITY RANGE": [
+    56190,
+    56583
+   ],
+   "FIX SCOPE": [
+    56596,
+    56876
+   ],
+   "WHAT THIS FAILURE IS": [
+    56901,
+    59262
+   ],
+   "PS CONTRIBUTION": [
+    59282,
+    60203
+   ],
+   "EARLY WARNING SIGNAL": [
+    60228,
+    61143
+   ],
+   "WHERE IT BREAKS": [
+    61163,
+    62501
+   ],
+   "CHARACTER STATE CHAIN": [
+    62527,
+    65240
+   ],
+   "LISTENER STATE CHAIN": [
+    65265,
+    67973
+   ],
+   "RECOVERY WINDOW": [
+    67993,
+    69015
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    69049,
+    70417
+   ],
+   "SCRIPTS + EVIDENCE": [
+    70440,
+    73618
+   ],
+   "STRUCTURAL FIX": [
+    73637,
+    79093
+   ],
+   "TEMPLATE NOTE": [
+    79107,
+    81778
+   ],
+   "RELATED FAILURES": [
+    81799,
+    83275
+   ]
+  },
+  "bytes": 28404
+ },
+ "failure:rof:avoidance_posture_lock": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_premerge.md",
+  "title": "avoidance_posture_lock \u26a0\ufe0f singleton",
+  "span": [
+   83320,
+   107094
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    83344,
+    84279
+   ],
+   "BASE SCOPE": [
+    84289,
+    84601
+   ],
+   "SEVERITY RANGE": [
+    84615,
+    85180
+   ],
+   "FIX SCOPE": [
+    85189,
+    85529
+   ],
+   "WHAT THIS FAILURE IS": [
+    85549,
+    87687
+   ],
+   "PS CONTRIBUTION": [
+    87702,
+    88778
+   ],
+   "EARLY WARNING SIGNAL": [
+    88798,
+    90404
+   ],
+   "WHERE IT BREAKS": [
+    90419,
+    91572
+   ],
+   "CHARACTER STATE CHAIN": [
+    91593,
+    93843
+   ],
+   "LISTENER STATE CHAIN": [
+    93863,
+    96082
+   ],
+   "RECOVERY WINDOW": [
+    96097,
+    97051
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    97080,
+    98483
+   ],
+   "SCRIPTS + EVIDENCE": [
+    98502,
+    100067
+   ],
+   "STRUCTURAL FIX": [
+    100081,
+    103917
+   ],
+   "TEMPLATE NOTE": [
+    103930,
+    105901
+   ],
+   "RELATED FAILURES": [
+    105918,
+    107094
+   ]
+  },
+  "bytes": 23774
+ },
+ "failure:rof:initiative_self_trap": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_premerge.md",
+  "title": "initiative_self_trap \u26a0\ufe0f singleton",
+  "span": [
+   107137,
+   131951
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    107162,
+    108125
+   ],
+   "BASE SCOPE": [
+    108136,
+    108204
+   ],
+   "SEVERITY RANGE": [
+    108219,
+    108539
+   ],
+   "FIX SCOPE": [
+    108548,
+    108897
+   ],
+   "WHAT THIS FAILURE IS": [
+    108918,
+    111407
+   ],
+   "PS CONTRIBUTION": [
+    111423,
+    113208
+   ],
+   "EARLY WARNING SIGNAL": [
+    113229,
+    114723
+   ],
+   "WHERE IT BREAKS": [
+    114739,
+    116117
+   ],
+   "CHARACTER STATE CHAIN": [
+    116139,
+    118518
+   ],
+   "LISTENER STATE CHAIN": [
+    118539,
+    120718
+   ],
+   "RECOVERY WINDOW": [
+    120734,
+    121720
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    121750,
+    123064
+   ],
+   "SCRIPTS + EVIDENCE": [
+    123083,
+    125001
+   ],
+   "STRUCTURAL FIX": [
+    125016,
+    128417
+   ],
+   "TEMPLATE NOTE": [
+    128431,
+    130697
+   ],
+   "RELATED FAILURES": [
+    130714,
+    131951
+   ]
+  },
+  "bytes": 24814
+ },
+ "failure:rof:antagonist_arc_dominance": {
+  "kind": "failure",
+  "base": "rof",
+  "file": "rof_failures_premerge.md",
+  "title": "antagonist_arc_dominance \u26a0\ufe0f singleton",
+  "span": [
+   131998,
+   163619
+  ],
+  "fields": {
+   "BEAT PATTERN SIGNATURE": [
+    132026,
+    133089
+   ],
+   "BASE SCOPE": [
+    133103,
+    133227
+   ],
+   "SEVERITY RANGE": [
+    133245,
+    133624
+   ],
+   "FIX SCOPE": [
+    133636,
+    133942
+   ],
+   "WHAT THIS FAILURE IS": [
+    133966,
+    136478
+   ],
+   "PS CONTRIBUTION": [
+    136497,
+    137984
+   ],
+   "EARLY WARNING SIGNAL": [
+    138008,
+    139593
+   ],
+   "WHERE IT BREAKS": [
+    139612,
+    141494
+   ],
+   "CHARACTER STATE CHAIN": [
+    141519,
+    144145
+   ],
+   "LISTENER STATE CHAIN": [
+    144169,
+    147120
+   ],
+   "RECOVERY WINDOW": [
+    147139,
+    148485
+   ],
+   "WHY THIS STATE FAILS AT MERGE": [
+    148518,
+    150351
+   ],
+   "SCRIPTS + EVIDENCE": [
+    150373,
+    153653
+   ],
+   "STRUCTURAL FIX": [
+    153671,
+    157025
+   ],
+   "TEMPLATE NOTE": [
+    157042,
+    159868
+   ],
+   "RELATED FAILURES": [
+    159888,
+    163619
+   ]
+  },
+  "bytes": 31621
+ },
+ "handover:rof:Kitchen_Entry_Marcy_Slaps_Talia_": {
+  "kind": "handover",
+  "base": "rof",
+  "file": "rof_merge_targets.md",
+  "title": "Kitchen Entry (Marcy Slaps Talia)",
+  "span": [
+   597,
+   13311
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    643,
+    1889
+   ],
+   "REQUIRED CHARACTER STATE": [
+    1922,
+    2834
+   ],
+   "REQUIRED LISTENER STATE": [
+    2866,
+    4443
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    4486,
+    5862
+   ],
+   "THE HANDOVER MECHANISM": [
+    5893,
+    7116
+   ],
+   "MERGE VARIANT SELECTION": [
+    7148,
+    8497
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    8534,
+    11653
+   ],
+   "THE DIAGNOSTIC TEST": [
+    11681,
+    13311
+   ]
+  },
+  "bytes": 12714
+ },
+ "handover:rof:Towel_Delivery_Entry_Talia_Finds_Marcy_with_Damo": {
+  "kind": "handover",
+  "base": "rof",
+  "file": "rof_merge_targets.md",
+  "title": "Towel Delivery Entry (Talia Finds Marcy with Damon)",
+  "span": [
+   13372,
+   28604
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    13418,
+    15024
+   ],
+   "REQUIRED CHARACTER STATE": [
+    15057,
+    16491
+   ],
+   "REQUIRED LISTENER STATE": [
+    16523,
+    18470
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    18513,
+    20211
+   ],
+   "THE HANDOVER MECHANISM": [
+    20242,
+    21620
+   ],
+   "MERGE VARIANT SELECTION": [
+    21652,
+    23219
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    23256,
+    26766
+   ],
+   "THE DIAGNOSTIC TEST": [
+    26794,
+    28604
+   ]
+  },
+  "bytes": 15232
+ },
+ "handover:rof:Kitchen_Midnight_Encounter_Post_Discovery_Privat": {
+  "kind": "handover",
+  "base": "rof",
+  "file": "rof_merge_targets.md",
+  "title": "Kitchen Midnight Encounter (Post-Discovery Private Contact)",
+  "span": [
+   28673,
+   38982
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    28719,
+    31361
+   ],
+   "REQUIRED CHARACTER STATE": [
+    31394,
+    32260
+   ],
+   "REQUIRED LISTENER STATE": [
+    32292,
+    33456
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    33499,
+    34867
+   ],
+   "THE HANDOVER MECHANISM": [
+    34898,
+    35839
+   ],
+   "MERGE VARIANT SELECTION": [
+    35871,
+    36835
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    36873,
+    37742
+   ],
+   "THE DIAGNOSTIC TEST": [
+    37770,
+    38982
+   ]
+  },
+  "bytes": 10309
+ },
+ "handover:rof:Damon_Searches_Marcy_Humiliation_Arc_ROF_G_H_": {
+  "kind": "handover",
+  "base": "rof",
+  "file": "rof_merge_targets.md",
+  "title": "Damon Searches / Marcy Humiliation Arc (ROF-G/H)",
+  "span": [
+   39040,
+   48861
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    39086,
+    41419
+   ],
+   "REQUIRED CHARACTER STATE": [
+    41452,
+    42182
+   ],
+   "REQUIRED LISTENER STATE": [
+    42214,
+    43295
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    43338,
+    44365
+   ],
+   "THE HANDOVER MECHANISM": [
+    44396,
+    45530
+   ],
+   "MERGE VARIANT SELECTION": [
+    45562,
+    46594
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    46632,
+    47578
+   ],
+   "THE DIAGNOSTIC TEST": [
+    47606,
+    48861
+   ]
+  },
+  "bytes": 9821
+ },
+ "handover:rof:Attic_Encounter_Let_me_prove_it_to_you_": {
+  "kind": "handover",
+  "base": "rof",
+  "file": "rof_merge_targets.md",
+  "title": "Attic Encounter (\"Let me prove it to you\")",
+  "span": [
+   48913,
+   61677
+  ],
+  "fields": {
+   "BASE ENTRY POINT + WHAT IT ACHIEVES": [
+    48959,
+    51785
+   ],
+   "REQUIRED CHARACTER STATE": [
+    51818,
+    53222
+   ],
+   "REQUIRED LISTENER STATE": [
+    53254,
+    54617
+   ],
+   "WHY THIS STATE MAKES THE BASE LAND": [
+    54660,
+    56284
+   ],
+   "THE HANDOVER MECHANISM": [
+    56315,
+    57697
+   ],
+   "MERGE VARIANT SELECTION": [
+    57729,
+    59029
+   ],
+   "WHAT WRONG ARRIVAL LOOKS LIKE": [
+    59067,
+    60157
+   ],
+   "THE DIAGNOSTIC TEST": [
+    60185,
+    61677
+   ]
+  },
+  "bytes": 12764
+ },
+ "arc:rof:A": {
+  "kind": "arc",
+  "base": "rof",
+  "file": "rof_winner_templates.md",
+  "title": "Myth-Birth + Sacred Act + Pre-Answered Prayer",
+  "span": [
+   258,
+   46934
+  ],
+  "fields": {
+   "PREAMBLE": [
+    258,
+    444
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    471,
+    1981
+   ],
+   "PS STAGE": [
+    1990,
+    4882
+   ],
+   "Opening Stage": [
+    4897,
+    14105
+   ],
+   "Midpoint Stage": [
+    14121,
+    22594
+   ],
+   "Pre-merge Stage": [
+    22611,
+    46934
+   ]
+  },
+  "bytes": 46676
+ },
+ "arc:rof:B": {
+  "kind": "arc",
+  "base": "rof",
+  "file": "rof_winner_templates.md",
+  "title": "PS-Only Ellipsis / Withheld Inciting Scene",
+  "span": [
+   46990,
+   67027
+  ],
+  "fields": {
+   "PREAMBLE": [
+    46990,
+    47191
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    47218,
+    48430
+   ],
+   "PS STAGE": [
+    48439,
+    51280
+   ],
+   "Opening Stage": [
+    51295,
+    67027
+   ]
+  },
+  "bytes": 20037
+ },
+ "arc:rof:C": {
+  "kind": "arc",
+  "base": "rof",
+  "file": "rof_winner_templates.md",
+  "title": "In-Media-Res Inciting Collision + Damon Compulsion Trail",
+  "span": [
+   67097,
+   108672
+  ],
+  "fields": {
+   "PREAMBLE": [
+    67097,
+    67380
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    67407,
+    68652
+   ],
+   "PS STAGE": [
+    68661,
+    71930
+   ],
+   "Opening Stage": [
+    71945,
+    80038
+   ],
+   "Midpoint Stage": [
+    80054,
+    86705
+   ],
+   "Pre-merge Stage": [
+    86722,
+    108672
+   ]
+  },
+  "bytes": 41575
+ },
+ "arc:rof:D": {
+  "kind": "arc",
+  "base": "rof",
+  "file": "rof_winner_templates.md",
+  "title": "Accumulated Origin Arc + Passive Forced-Errand Convergence",
+  "span": [
+   108744,
+   156953
+  ],
+  "fields": {
+   "PREAMBLE": [
+    108744,
+    109570
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    109597,
+    111134
+   ],
+   "PS STAGE": [
+    111143,
+    115449
+   ],
+   "Opening Stage": [
+    115464,
+    124096
+   ],
+   "Midpoint Stage": [
+    124112,
+    131424
+   ],
+   "Pre-merge Stage": [
+    131441,
+    156953
+   ]
+  },
+  "bytes": 48209
+ },
+ "arc:rof:E": {
+  "kind": "arc",
+  "base": "rof",
+  "file": "rof_winner_templates.md",
+  "title": "Dual-POV Oracle/Prophecy Intercut",
+  "span": [
+   157000,
+   206304
+  ],
+  "fields": {
+   "PREAMBLE": [
+    157000,
+    157206
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    157233,
+    158438
+   ],
+   "PS STAGE": [
+    158447,
+    161242
+   ],
+   "Opening Stage": [
+    161257,
+    167539
+   ],
+   "Midpoint Stage": [
+    167555,
+    176999
+   ],
+   "Pre-merge Stage": [
+    177016,
+    206304
+   ]
+  },
+  "bytes": 49304
+ },
+ "arc:rof:F": {
+  "kind": "arc",
+  "base": "rof",
+  "file": "rof_winner_templates.md",
+  "title": "Damon-Compulsion / Dream-Scent Recognition Arc",
+  "span": [
+   206364,
+   264361
+  ],
+  "fields": {
+   "PREAMBLE": [
+    206364,
+    206747
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    206774,
+    207851
+   ],
+   "PS STAGE": [
+    207860,
+    210622
+   ],
+   "Opening Stage": [
+    210637,
+    222025
+   ],
+   "Midpoint Stage": [
+    222041,
+    235688
+   ],
+   "Pre-merge Stage": [
+    235705,
+    264361
+   ]
+  },
+  "bytes": 57997
+ },
+ "arc:rof:G": {
+  "kind": "arc",
+  "base": "rof",
+  "file": "rof_winner_templates.md",
+  "title": "Stolen Inheritance + Active Retrieval + Threshold Discovery",
+  "span": [
+   264434,
+   317305
+  ],
+  "fields": {
+   "PREAMBLE": [
+    264434,
+    264502
+   ],
+   "WHAT THIS TEMPLATE ACHIEVES": [
+    264529,
+    265715
+   ],
+   "PS STAGE": [
+    265724,
+    268074
+   ],
+   "Opening Stage": [
+    268089,
+    276341
+   ],
+   "Midpoint Stage": [
+    276357,
+    286908
+   ],
+   "Pre-merge Stage": [
+    286925,
+    317305
+   ]
+  },
+  "bytes": 52871
+ }
+}

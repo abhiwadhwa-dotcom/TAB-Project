@@ -47,3 +47,6 @@ beat_evaluator/tool/router/.env
 beat_evaluator/tool/router/answer_cache/
 beat_evaluator/tool/router/read_manifest.jsonl
 beat_evaluator/tool/router/boundary_cache/
+
+# beat evaluator — generated read logs
+beat_evaluator/tool/kb_read_manifest.jsonl
