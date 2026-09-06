@@ -1,123 +1,136 @@
 {
-  "base": "fitp",
-  "purpose": "Routing questions only. NOT grading criteria. The grader may not read this file.",
-  "source_file": "beat_evaluator/model/knowledge_base/fitp_winner_templates.md",
-  "provenance": "NEW 2026-08-30. FITP had no router of any kind - no routing table, no discriminator sentences, no decision sequence. Every question below is derived from a named field already in the source file; none is new analysis.",
-  "questions": [
-    {
-      "id": "q1_story_content",
-      "weight": 3,
-      "text": "Are these beats a dramatised story with scenes and events, or only a short promotional voice-over that states a situation and stops without playing out any scene? Answer none only if no scene is dramatised anywhere in the beats.",
-      "options": [
-        "none",
-        "present"
-      ],
-      "derived_from": "Appendix summary table, row V2: 'Cold Start ... Primary Mechanism: None - world-building ... PS Type: None (Base)'.",
-      "decisive_for": "V2",
-      "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained.",
-      "hard": true
-    },
-    {
-      "id": "beat1_pov",
-      "weight": 3,
-      "text": "Whose emotional state does beat 1 track? Read beat 1's CHARACTER FEELS line: if it names a character and their feeling, that character is the answer - even when the beat is written as a third-person introduction. Answer narrator_or_world only where beat 1 tracks no character's interior state at all.",
-      "options": [
-        "damon",
-        "talia",
-        "narrator_or_world"
-      ],
-      "derived_from": "FITP-T1, CHARACTER entry state at Q1 beat 1: 'Cold, sovereign, and wholly sealed off from connection - Damon has not merely avoided love but abolished it as a category applicable to him.' T2/T3/T5 all place Talia at beat 1.",
-      "decisive_for": "T1",
-      "fix_note": "REWORDED 2026-08-30, same pilot miss as the ROF question of this name.",
-      "hard": true
-    },
-    {
-      "id": "dual_thread_supernatural",
-      "weight": 3,
-      "text": "Do these beats dramatise TWO separate storylines as scenes - Talia's, and a cosmic or supernatural event on Damon's side - cutting between them while the two never physically meet? Answer no if only one storyline is dramatised and the other appears only inside a dream, vision or prophecy.",
-      "options": [
-        "yes",
-        "no"
-      ],
-      "derived_from": "FITP-T4, WHAT THIS TEMPLATE ACHIEVES: 'The template's defining feature is the two-thread structure: Thread A follows Talia's suffering, loss, or stasis; Thread B follows a cosmic or supernatural event on Damon's side ... that is moving toward Thread A without Talia's knowledge.'",
-      "decisive_for": "T4",
-      "fix_note": "TIGHTENED 2026-08-30, same pilot miss as the ROF question of this name.",
-      "hard": true
-    },
-    {
-      "id": "recognition_in_q1",
-      "weight": 3,
-      "text": "Does Damon's wolf react to Talia on screen within these beats - with Talia also aware of him in that same moment (yes_both_sides), with only Damon sensing her while she does not know (damon_only), or with no such reaction at all (no)?",
-      "options": [
-        "yes_both_sides",
-        "damon_only",
-        "no"
-      ],
-      "derived_from": "FITP-T3, WHAT THIS TEMPLATE ACHIEVES: 'The template achieves something Template T1 does not: it shows the scent-recognition firing from both sides within the same Q1 - Damon's wolf responds to Talia's cooking in the Opening Stage.'",
-      "decisive_for": "T3",
-      "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained.",
-      "hard": true
-    },
-    {
-      "id": "supernatural_acts_on_talia",
-      "weight": 2,
-      "text": "Does a supernatural mechanism - a mirror, a sacred stone, a divine space, an oracle, a scent - act on Talia within these beats and reveal something about her?",
-      "options": [
-        "yes",
-        "no"
-      ],
-      "derived_from": "FITP-T2, WHAT THIS TEMPLATE ACHIEVES: 'a supernatural mechanism (mirror, sacred stone, divine space) acts on Talia in a semi-public setting, revealing that she is exceptional rather than defective'.",
-      "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
-    },
-    {
-      "id": "revelation_outcome",
-      "weight": 2,
-      "text": "After something is revealed about Talia, what happens to it - is she privately punished or silenced for it (suppressed_privately), or was it a correct result in front of others whose credit or outcome someone then takes or corrupts (publicly_corrupted)? Answer none if nothing is revealed about her.",
-      "options": [
-        "suppressed_privately",
-        "publicly_corrupted",
-        "none"
-      ],
-      "derived_from": "T2: 'the antagonists immediately suppress or punish that revelation.' T5: 'the universe's mechanism for revealing truth acts correctly, but a human agent of corruption corrupts the OUTCOME rather than blocking the mechanism ... and then the establishment immediately steals, suppresses, or destroys that correct answer.'",
-      "resolves_pair": "T2 vs T5",
-      "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
-    },
-    {
-      "id": "sylvie_position",
-      "weight": 1,
-      "text": "A voice that calls herself Sylvie speaks inside Talia's head. Where does she first speak - in the final beat or two (at_q1_cut), somewhere in the middle of the beats (mid_q1), or never (absent)?",
-      "options": [
-        "at_q1_cut",
-        "mid_q1",
-        "absent"
-      ],
-      "derived_from": "Appendix summary table column 'Sylvie at Q1 cut?' (T1 No, T2 Yes, T3 Yes, T4 Varies, T5 Varies). T5 refinement from FITP-T5 Path T5-B: 'Then Sylvie awakens MID-Q1 (uniquely early for this template).'",
-      "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
-    },
-    {
-      "id": "transformation_in_q1",
-      "weight": 1,
-      "text": "Does Talia's power visibly activate within these beats - time freezing, hands glowing, something burning, a physical change?",
-      "options": [
-        "yes",
-        "no"
-      ],
-      "derived_from": "T2 Pre-merge Stage header: 'power surge aftermath'. T3 Pre-merge Stage header: 'transformation - time-freeze - Marcy tries to blind'. T1 has no transformation stage.",
-      "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
-    },
-    {
-      "id": "opening_move",
-      "weight": 2,
-      "text": "What does the FIRST BEAT do? Choose by what the beat performs, not by what it is about. `violence_or_humiliation` - someone strikes, beats, taunts or publicly shames Talia. `warmth_or_belonging` - someone welcomes, loves or values her. `power_or_institution_established` - a prophecy, relic, oracle, seer, ritual or narrator establishes something about the world or about her, before any scene with her in it. `bond_or_destiny_destroyed` - a fated bond, memory or destiny is severed or taken on screen. `talia_alone_with_her_thoughts` - she is by herself, and the beat is her own interior voice.",
-      "options": [
-        "violence_or_humiliation",
-        "warmth_or_belonging",
-        "power_or_institution_established",
-        "bond_or_destiny_destroyed",
-        "talia_alone_with_her_thoughts"
-      ],
-      "derived_from": "NEW 2026-08-30. Added because four shapes could be grouped by reading their openings but not identified by any existing question, and a variant the router cannot identify is a variant the tool can never apply. Options are the distinct opening moves observed across all 58 winner scripts; none is invented.",
-      "purpose": "variant identification within a shape, not shape routing"
-    }
-  ]
+ "base": "fitp",
+ "purpose": "Routing questions only. NOT grading criteria. The grader may not read this file.",
+ "source_file": "beat_evaluator/model/knowledge_base/fitp_winner_templates.md",
+ "provenance": "NEW 2026-08-30. FITP had no router of any kind - no routing table, no discriminator sentences, no decision sequence. Every question below is derived from a named field already in the source file; none is new analysis.",
+ "questions": [
+  {
+   "id": "q1_story_content",
+   "weight": 1,
+   "text": "Are these beats a dramatised story with scenes and events, or only a short promotional voice-over that states a situation and stops without playing out any scene? Answer none only if no scene is dramatised anywhere in the beats.",
+   "options": [
+    "none",
+    "present"
+   ],
+   "derived_from": "Appendix summary table, row V2: 'Cold Start ... Primary Mechanism: None - world-building ... PS Type: None (Base)'.",
+   "decisive_for": "V2",
+   "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
+  },
+  {
+   "id": "beat1_pov",
+   "weight": 5,
+   "text": "Whose emotional state does beat 1 track? Read beat 1's CHARACTER FEELS line: if it names a character and their feeling, that character is the answer - even when the beat is written as a third-person introduction. Answer narrator_or_world only where beat 1 tracks no character's interior state at all.",
+   "options": [
+    "damon",
+    "talia",
+    "narrator_or_world"
+   ],
+   "derived_from": "FITP-T1, CHARACTER entry state at Q1 beat 1: 'Cold, sovereign, and wholly sealed off from connection - Damon has not merely avoided love but abolished it as a category applicable to him.' T2/T3/T5 all place Talia at beat 1.",
+   "decisive_for": "T1",
+   "fix_note": "REWORDED 2026-08-30, same pilot miss as the ROF question of this name."
+  },
+  {
+   "id": "dual_thread_supernatural",
+   "weight": 2,
+   "text": "Do these beats dramatise TWO separate storylines as scenes - Talia's, and a cosmic or supernatural event on Damon's side - cutting between them while the two never physically meet? Answer no if only one storyline is dramatised and the other appears only inside a dream, vision or prophecy.",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "derived_from": "FITP-T4, WHAT THIS TEMPLATE ACHIEVES: 'The template's defining feature is the two-thread structure: Thread A follows Talia's suffering, loss, or stasis; Thread B follows a cosmic or supernatural event on Damon's side ... that is moving toward Thread A without Talia's knowledge.'",
+   "decisive_for": "T4",
+   "fix_note": "TIGHTENED 2026-08-30, same pilot miss as the ROF question of this name."
+  },
+  {
+   "id": "recognition_in_q1",
+   "weight": 2,
+   "text": "Does Damon's wolf react to Talia on screen within these beats - with Talia also aware of him in that same moment (yes_both_sides), with only Damon sensing her while she does not know (damon_only), or with no such reaction at all (no)?",
+   "options": [
+    "yes_both_sides",
+    "damon_only",
+    "no"
+   ],
+   "derived_from": "FITP-T3, WHAT THIS TEMPLATE ACHIEVES: 'The template achieves something Template T1 does not: it shows the scent-recognition firing from both sides within the same Q1 - Damon's wolf responds to Talia's cooking in the Opening Stage.'",
+   "decisive_for": "T3",
+   "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
+  },
+  {
+   "id": "supernatural_acts_on_talia",
+   "weight": 3,
+   "text": "Does a supernatural mechanism - a mirror, a sacred stone, a divine space, an oracle, a scent - act on Talia within these beats and reveal something about her?",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "derived_from": "FITP-T2, WHAT THIS TEMPLATE ACHIEVES: 'a supernatural mechanism (mirror, sacred stone, divine space) acts on Talia in a semi-public setting, revealing that she is exceptional rather than defective'.",
+   "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
+  },
+  {
+   "id": "revelation_outcome",
+   "weight": 4,
+   "text": "After something is revealed about Talia, what happens to it - is she privately punished or silenced for it (suppressed_privately), or was it a correct result in front of others whose credit or outcome someone then takes or corrupts (publicly_corrupted)? Answer none if nothing is revealed about her.",
+   "options": [
+    "suppressed_privately",
+    "publicly_corrupted",
+    "none"
+   ],
+   "derived_from": "T2: 'the antagonists immediately suppress or punish that revelation.' T5: 'the universe's mechanism for revealing truth acts correctly, but a human agent of corruption corrupts the OUTCOME rather than blocking the mechanism ... and then the establishment immediately steals, suppresses, or destroys that correct answer.'",
+   "resolves_pair": "T2 vs T5",
+   "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
+  },
+  {
+   "id": "sylvie_position",
+   "weight": 5,
+   "text": "A voice that calls herself Sylvie speaks inside Talia's head. Where does she first speak - in the final beat or two (at_q1_cut), somewhere in the middle of the beats (mid_q1), or never (absent)?",
+   "options": [
+    "at_q1_cut",
+    "mid_q1",
+    "absent"
+   ],
+   "derived_from": "Appendix summary table column 'Sylvie at Q1 cut?' (T1 No, T2 Yes, T3 Yes, T4 Varies, T5 Varies). T5 refinement from FITP-T5 Path T5-B: 'Then Sylvie awakens MID-Q1 (uniquely early for this template).'",
+   "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
+  },
+  {
+   "id": "transformation_in_q1",
+   "weight": 3,
+   "text": "Does Talia's power visibly activate within these beats - time freezing, hands glowing, something burning, a physical change?",
+   "options": [
+    "yes",
+    "no"
+   ],
+   "derived_from": "T2 Pre-merge Stage header: 'power surge aftermath'. T3 Pre-merge Stage header: 'transformation - time-freeze - Marcy tries to blind'. T1 has no transformation stage.",
+   "fix_note": "REWORDED 2026-08-30. The original used project-internal vocabulary the reader has no access to - 'Q1', 'PS', 'the merge', 'the base'. A pilot answered q1_story_content='unknown' with the reason 'beats given show no explicit Q1 label'. Every question is now self-contained."
+  },
+  {
+   "id": "opening_move",
+   "weight": 4,
+   "text": "What does the FIRST BEAT do? Choose by what the beat performs, not by what it is about. `violence_or_humiliation` - someone strikes, beats, taunts or publicly shames Talia. `warmth_or_belonging` - someone welcomes, loves or values her. `power_or_institution_established` - a prophecy, relic, oracle, seer, ritual or narrator establishes something about the world or about her, before any scene with her in it. `bond_or_destiny_destroyed` - a fated bond, memory or destiny is severed or taken on screen. `talia_alone_with_her_thoughts` - she is by herself, and the beat is her own interior voice.",
+   "options": [
+    "violence_or_humiliation",
+    "warmth_or_belonging",
+    "power_or_institution_established",
+    "bond_or_destiny_destroyed",
+    "talia_alone_with_her_thoughts"
+   ],
+   "derived_from": "NEW 2026-08-30. Added because four shapes could be grouped by reading their openings but not identified by any existing question, and a variant the router cannot identify is a variant the tool can never apply. Options are the distinct opening moves observed across all 58 winner scripts; none is invented.",
+   "purpose": "variant identification within a shape, not shape routing"
+  }
+ ],
+ "calibration": {
+  "derived_by": "calibrate_questions.py",
+  "measured_on": "score_run0.json - scripts whose shape is known",
+  "note": "WEIGHTS ARE DERIVED. Never hand-edit; re-run the script instead.",
+  "info_gain": {
+   "q1_story_content": 0.0,
+   "beat1_pov": 0.42,
+   "dual_thread_supernatural": 0.141,
+   "recognition_in_q1": 0.191,
+   "supernatural_acts_on_talia": 0.253,
+   "revelation_outcome": 0.333,
+   "sylvie_position": 0.432,
+   "transformation_in_q1": 0.302,
+   "opening_move": 0.316
+  },
+  "elimination_rule": "info >= 0.25 AND every member shape agrees >= 0.9"
+ }
 }
