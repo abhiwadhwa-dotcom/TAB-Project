@@ -18,13 +18,35 @@ _client = OpenAI(base_url=E["MADEYE_BASE_URL"], api_key=E["MADEYE_API_KEY"], tim
 COST = {"in": 3.0/1_000_000, "out": 15.0/1_000_000}   # sonnet, USD per token
 _spend = {"in": 0, "out": 0}
 
-def ask(system, user, max_tokens=900, model=None, retries=3, timeout=None):
+class SeedIsIgnored(RuntimeError):
+    """Raised if anyone passes `seed`. See NO DETERMINISM CONTROL below."""
+
+
+def ask(system, user, max_tokens=900, model=None, retries=3, timeout=None, **kw):
     """One call. Returns (text, usage). Retries on transient failure.
 
-    NOTE: this endpoint rejects `temperature` ("deprecated for this model"), so the
-    classifier cannot be pinned to 0. Answer variation between runs is expected and
-    MUST be measured - see the 3-run stability check in score.py.
+    NO DETERMINISM CONTROL EXISTS ON THIS ENDPOINT. Measured 2026-09-06, all three:
+
+        temperature  REJECTED  (400 from the upstream model)
+        top_p        REJECTED  (400 from the upstream model)
+        seed         ACCEPTED AND IGNORED
+
+    The third is the dangerous one. `seed=42` is accepted without complaint and returns a
+    DIFFERENT answer each time - measured directly, same prompt, same seed, two different
+    replies. Code that sets a seed therefore looks reproducible and is not, and a stability
+    figure taken from it would be fiction. Passing `seed` raises here rather than lying.
+
+    Answer variation between runs is real and must be handled STRUCTURALLY - by asking a
+    simpler question, or by asking more than once and keeping only what agrees - never by a
+    parameter. Measured cost of ignoring this: of 12 scripts read twice by the failure step,
+    only 4 returned the same number of findings.
     """
+    if 'seed' in kw:
+        raise SeedIsIgnored(
+            'seed is accepted by this endpoint and has no effect - measured 2026-09-06. '
+            'Do not use it to make a run reproducible; repeat the call and keep what agrees.')
+    if kw:
+        raise TypeError(f'unexpected argument(s): {sorted(kw)}')
     last = None
     for a in range(retries):
         try:
