@@ -1,0 +1,72 @@
+routing 40 scripts (20 losers, 20 winners) through the identical path
+
+    RCPI6783    loser   novel              coverage 100%   unanswered: 0
+    RCPI1937    loser   ambiguous          coverage 100%   unanswered: 0
+    RCPI3409    loser   routed             coverage 93%   unanswered: 1
+    RCPI3777    loser   routed             coverage 83%   unanswered: 1
+    RCPI5363    loser   routed             coverage 100%   unanswered: 0
+    RCPI3454    loser   ambiguous          coverage 100%   unanswered: 0
+    RCPI5650    loser   novel              coverage 100%   unanswered: 0
+    RCPI6239    loser   ambiguous          coverage 100%   unanswered: 0
+    RCPI6126    loser   insufficient_input coverage 46%   unanswered: 4
+    RCPI3381    loser   routed             coverage 100%   unanswered: 0
+    RCPI4027    loser   insufficient_input coverage 41%   unanswered: 4
+    RCPI3621    loser   ambiguous          coverage 100%   unanswered: 0
+    RCPI2201    loser   ambiguous          coverage 100%   unanswered: 0
+    RCPI6414    loser   routed             coverage 100%   unanswered: 0
+    RCPI3223    loser   insufficient_input coverage 29%   unanswered: 5
+    RCPI5430    loser   routed             coverage 100%   unanswered: 0
+    RCPI5311    loser   routed             coverage 100%   unanswered: 0
+    RCPI3543    loser   routed             coverage 100%   unanswered: 0
+    RCPI6372    loser   routed             coverage 82%   unanswered: 1
+    RCPI5956    winner  routed             coverage 100%   unanswered: 0
+    RCPI3324    loser   routed             coverage 100%   unanswered: 0
+    RCPI4397    winner  ambiguous          coverage 100%   unanswered: 0
+    RCPI2245    winner  routed             coverage 82%   unanswered: 1
+    RCPI4080    winner  routed             coverage 100%   unanswered: 0
+    RCPI5510    winner  routed             coverage 100%   unanswered: 0
+    RCPI4272    winner  routed             coverage 100%   unanswered: 0
+    RCPI3962    winner  routed             coverage 100%   unanswered: 0
+    RCPI4093    winner  routed             coverage 100%   unanswered: 0
+    RCPI7000    winner  routed             coverage 100%   unanswered: 0
+    RCPI3298    winner  routed             coverage 100%   unanswered: 0
+    RCPI3213    winner  ambiguous          coverage 100%   unanswered: 0
+    RCPI3328    winner  novel              coverage 93%   unanswered: 1
+    RCPI3713    winner  novel              coverage 100%   unanswered: 0
+    RCPI3961    winner  routed             coverage 100%   unanswered: 0
+    RCPI6088    winner  ambiguous          coverage 100%   unanswered: 0
+    RCPI2470    winner  insufficient_input coverage 21%   unanswered: 6
+    RCPI3313    winner  routed             coverage 100%   unanswered: 0
+    RCPI4907    winner  ambiguous          coverage 100%   unanswered: 0
+    RCPI2458    winner  routed             coverage 100%   unanswered: 0
+    RCPI2173    winner  routed             coverage 100%   unanswered: 0
+
+  winners (20)
+    average coverage         : 95%
+    given a shape (routed)   : 13/20 (65%)
+    verdicts                 : {'routed': 13, 'ambiguous': 4, 'novel': 2, 'insufficient_input': 1}
+    average questions unanswered: 0.4 of 9
+  losers (20)
+    average coverage         : 89%
+    given a shape (routed)   : 10/20 (50%)
+    verdicts                 : {'novel': 2, 'ambiguous': 5, 'routed': 10, 'insufficient_input': 3}
+    average questions unanswered: 0.8 of 9
+
+  WHICH QUESTIONS GO DARK  (share answered "unknown")
+  question                         winners    losers     gap
+  opening_move                         5%       20%    +15%
+  transformation_in_q1                 0%       14%    +14%
+  sylvie_position                      0%       14%    +14%
+  beat1_pov                            5%       15%    +10%
+  origin_opening                       9%       15%     +6%
+  legacy_frame                         9%       15%     +6%
+  damon_in_q1                          9%       15%     +6%
+  supernatural_acts_on_talia           0%        0%     +0%
+  revelation_outcome                   0%        0%     +0%
+  recognition_in_q1                    0%        0%     +0%
+  q1_story_content                     0%        0%     +0%
+  collision_in_q1                      0%        0%     +0%
+  dual_thread_supernatural             5%        0%     -5%
+  talia_agency_to_merge               18%        8%    -10%
+
+[exited with code 0]
