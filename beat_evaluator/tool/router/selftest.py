@@ -90,3 +90,4 @@ for base in ("rof", "fitp"):
 print("=" * 78)
 print("SELFTEST FAILURES:", FAIL)
 sys.exit(1 if FAIL else 0)
+
