@@ -53,3 +53,7 @@ beat_evaluator/tool/kb_read_manifest.jsonl
 beat_evaluator/tool/brief_*.md
 beat_evaluator/tool/brief_*.json
 beat_evaluator/tool/select_*.json
+
+beat_evaluator/tool/*_result.json
+beat_evaluator/tool/stability_*.json
+beat_evaluator/tool/router/confirm_test_result.json
