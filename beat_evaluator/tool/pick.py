@@ -313,13 +313,17 @@ def select_arc(code, base, beats_text=None):
     questions run regardless."""
     try:
         import classify as _cl
-        import route as _rt
+        import distprofiles as _dp
         answers, evidence = _cl.classify(base, beats_text, code=code)
     except Exception as e:
         return dict(question='which arc they are building', answer=None, uncertain=True,
                     reason=f'router unavailable: {type(e).__name__}: {e}'[:160])
 
-    r = _rt.route(base, answers)
+    # Scored by what each shape's OWN MEMBERS answered, not by a single matching label —
+    # see distprofiles.py. Abhi's call 2026-09-06, against my position that the corpus was
+    # simply too thin: 41% -> 60% -> 72% correct on the known set, and the three shape pairs
+    # that nothing could separate now separate by 0.23, 0.38 and 0.46.
+    r = _dp.route_arc(base, answers)
     v = r['verdict']
     if v == 'routed':
         eid = f'arc:{base}:{r["template"]}'
@@ -333,7 +337,7 @@ def select_arc(code, base, beats_text=None):
     if v == 'ambiguous':
         return dict(question='which arc they are building', answer=None, uncertain=True,
                     candidates=[f'arc:{base}:{c}' for c in r['candidates']], router=v,
-                    reason=f'two shapes too close to call; {r.get("tiebreak","")}'[:200],
+                    reason=r.get('reason', 'two shapes too close to call')[:200],
                     separating_questions=r.get('separating_questions'))
     return dict(question='which arc they are building', answer=None, uncertain=True,
                 router=v, reason=r.get('reason', v),
