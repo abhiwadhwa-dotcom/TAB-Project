@@ -1,0 +1,99 @@
+{
+  "code": "TESTSUB01",
+  "base": "rof",
+  "q1_pct": null,
+  "ps": "Base",
+  "_note": "NOT A CORPUS SCRIPT. A new beat plan written 2026-09-06 to test the tool on material it has never seen. Concept (a struck-out name in the pack ledger) appears nowhere in the corpus. One structural flaw is deliberately built in: the arc peaks at beat 9 and then runs six beats below that peak before the handover.",
+  "beats": [
+    {
+      "what_happens": "Talia is woken before dawn to carry ash buckets out of the great hall; the other omegas are still asleep and the head housekeeper wants the grates cold and clean before the Alpha's household rises.",
+      "underlying_emotion": "Flat, practised compliance — she is awake before she is conscious, and her body knows the route without her deciding anything.",
+      "listener_state": "Quiet, low-level indignation — this is clearly routine, and the routine itself is the injustice."
+    },
+    {
+      "what_happens": "In the hall she overhears two betas laughing about the Alpha of the Dark Howlers arriving within the week, and about which of Edward's daughters will be presented to him.",
+      "underlying_emotion": "Detached curiosity that costs her nothing — this is weather happening to other people, not to her.",
+      "listener_state": "First forward pull — someone is coming, and the listener already suspects it matters to her more than she knows."
+    },
+    {
+      "what_happens": "Marcy finds ash on the banister and makes Talia lick her thumb and rub it clean while the household walks past; nobody stops, and one of the betas laughs.",
+      "underlying_emotion": "Humiliation she has learned to hold very still inside, so that it costs Marcy nothing to keep doing it.",
+      "listener_state": "Sharp anger, and the specific discomfort of watching bystanders decide it is not their business."
+    },
+    {
+      "what_happens": "Sent to the archive room to fetch the household ledgers, Talia finds the room unlocked and unattended for the first time in eighteen years of being sent to its door.",
+      "underlying_emotion": "A small, dangerous flicker of opportunity — she does not name it as wanting anything, only as noticing.",
+      "listener_state": "Leaning in — the listener names the wish before she does: look for yourself in there."
+    },
+    {
+      "what_happens": "She finds the pack's birth ledger for the year she was born and runs her finger down the column; her own name is there in a different hand from the rest.",
+      "underlying_emotion": "A held breath — she has never seen her own name written by anyone who was not ordering her to do something.",
+      "listener_state": "Held breath alongside her; the listener wants the page to say something."
+    },
+    {
+      "what_happens": "Beside her name, in the mother's column, a name has been struck through so hard the nib has torn the paper, and the tear has been repaired from the back with a strip of linen.",
+      "underlying_emotion": "Cold confusion sharpening into something she has no permission to feel — someone did this on purpose, and then hid that they had done it.",
+      "listener_state": "The question lands hard: who was erased, and who cared enough to erase her twice."
+    },
+    {
+      "what_happens": "Talia holds the torn page up to the window; against the light the strike-through resolves into a name she cannot read, but the ink beneath it is silver where the rest of the ledger is black.",
+      "underlying_emotion": "Fear arriving before understanding — she knows enough of this world to know that silver in a record is not an accident.",
+      "listener_state": "Electric — the listener now knows more than she does and wants her to keep looking."
+    },
+    {
+      "what_happens": "The silver line warms under her thumb; the warmth travels up her arm and settles behind her breastbone, and for three seconds she can hear something breathing that is not her.",
+      "underlying_emotion": "Terror and recognition at once — her body responds as if to a voice it knows, which frightens her more than the sound does.",
+      "listener_state": "Full forward lean — the mechanism has fired, it is real, and it chose her."
+    },
+    {
+      "what_happens": "The breathing stops. The silver goes black. Talia stands alone in the archive with an ordinary torn page in her hands and no evidence that anything happened at all.",
+      "underlying_emotion": "The particular grief of losing a thing one second after learning it existed.",
+      "listener_state": "Peak — the listener has been shown the whole engine of the story and then had it taken away, and needs it back."
+    },
+    {
+      "what_happens": "Talia decides she imagined it. She tells herself that hungry people hear things, closes the ledger, squares the spine to the shelf edge, and puts it back exactly as she found it.",
+      "underlying_emotion": "Practised self-erasure — she has survived by being someone who does not have experiences like this.",
+      "listener_state": "Frustration at her turning away, but the listener is still holding the silver line."
+    },
+    {
+      "what_happens": "The archivist returns, finds Talia there, and reports her; Edward has her whipped in the courtyard for entering a room above her rank.",
+      "underlying_emotion": "Endurance without protest — she does not mention the ledger, because mentioning it would make it a thing worth punishing further.",
+      "listener_state": "Outrage, but the listener has begun tracking Edward rather than the silver line."
+    },
+    {
+      "what_happens": "The narration gives Edward's history: how he took the Red Moon pack by challenge, what he did to the previous Alpha's household, and why the pack has learned not to ask questions.",
+      "underlying_emotion": "Absent — Talia is not in this beat.",
+      "listener_state": "Interest, but a different kind — this is context, and the silver line is not in the room."
+    },
+    {
+      "what_happens": "Two weeks pass in a montage of the household preparing for the visit: linens counted, silver polished, Marcy's dresses fitted and refitted, Talia carrying and fetching throughout.",
+      "underlying_emotion": "Numb continuation — the whipping has healed into the general soreness of her life.",
+      "listener_state": "Patience thinning; the listener is waiting for the story to come back."
+    },
+    {
+      "what_happens": "Marcy rehearses her presentation speech in front of a mirror while Talia holds the hem; Marcy practises describing herself as the pack's future Luna.",
+      "underlying_emotion": "A tiredness so complete it has stopped resembling envy.",
+      "listener_state": "Dread on her behalf, but no forward question — this confirms what is already known."
+    },
+    {
+      "what_happens": "Anna reminds the omegas of the punishment for being seen by the guests, and assigns the night's duties; Talia is given the linen run to the guest wing.",
+      "underlying_emotion": "Small relief at being given work that keeps her away from people.",
+      "listener_state": "Mild re-engagement — she is being moved somewhere."
+    },
+    {
+      "what_happens": "In the linen store Talia catches her reflection and sees, for less than a second, silver at the edge of her iris; she looks again and it is her own tired face.",
+      "underlying_emotion": "Refusal to hope — she has already decided once that she imagines things.",
+      "listener_state": "The listener sits up again: it is still there, and she still will not look."
+    },
+    {
+      "what_happens": "Anna hands Talia a stack of towels and tells her they go to the Alpha's suite in the guest wing, tonight, and that she is not to be seen going in or coming out.",
+      "underlying_emotion": "Ordinary dread of an ordinary errand — the guest wing is dangerous the way all rooms above her rank are dangerous.",
+      "listener_state": "Full attention — the listener knows who is behind that door and she does not."
+    },
+    {
+      "what_happens": "Talia climbs the guest wing stairs with the towels against her chest, counting the doors; behind the third one a man's voice is speaking, low, and she stops with her hand raised to knock.",
+      "underlying_emotion": "Held breath and rehearsed invisibility — she is preparing to be as small as possible in the room.",
+      "listener_state": "Maximum forward lean — the listener wants the door to open and is frightened of it opening."
+    }
+  ]
+}

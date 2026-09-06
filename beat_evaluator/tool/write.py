@@ -69,7 +69,7 @@ def _sections(path, wanted, level=r'^## '):
     return out, problems
 
 
-def rules():
+def rules_text():
     a, pa = _sections(PROMPT_PATH, RULE_SECTIONS, r'^## ')
     b, pb = _sections(SPEC_PATH, SPEC_SECTIONS, r'^#{3} ')
     if pa + pb:
@@ -131,28 +131,81 @@ def build(code, base=None):
         '\n\n---\n\n'.join(corpus) or '(none — the lookup matched nothing)',
         'Write the brief now.',
     ])
-    return sels, plan, SYSTEM + rules(), user
+    return sels, plan, SYSTEM + rules_text(), user
 
 
 def main(code, base=None):
     sels, plan, system, user = build(code, base)
-    print(f'\nlookup found {len(plan)} entries · corpus context {len(user):,} chars '
-          f'· writing rules {len(system):,} chars\n')
-    txt, usage = llm.ask(system, user, max_tokens=8000, retries=5, timeout=600)
-    print('=' * 78)
-    print(txt)
-    print('=' * 78)
-    out = os.path.join(HERE, f'brief_{code}.md')
-    open(out, 'w').write(txt)
-    json.dump(dict(code=code, plan=[[e, f] for e, f in plan],
-                   selections=sels, chars_in=len(user), chars_rules=len(system)),
+
+    # SAVE THE ANALYSIS BEFORE WRITING ANYTHING. The writing call is the fragile step; when it
+    # failed on TESTSUB01 the four answers went with it, and they were the expensive part.
+    json.dump(dict(code=code, plan=[[e, f] for e, f in plan], selections=sels),
               open(os.path.join(HERE, f'brief_{code}.json'), 'w'), indent=1)
-    print(f'\nwritten to {out}')
+
+    found, unanswered = [], []
+    for sel in sels:
+        if sel.get('answer'):
+            for a in sel['answer']:
+                found.append(f'- {sel["question"]}: {a.split(":")[-1]}')
+        else:
+            unanswered.append(f'- {sel["question"]}: {sel.get("reason", "not determined")}')
+    summary = ('WHAT THE LOOKUP ESTABLISHED FROM THESE BEATS:\n'
+               + ('\n'.join(found) or '- nothing could be established')
+               + '\n\nQUESTIONS THAT CAME BACK UNANSWERED — report these, never fill them in:\n'
+               + ('\n'.join(unanswered) or '- none'))
+
+    import beatsource
+    beats = beatsource.render(code, 'write')
+    rules = SYSTEM + rules_text()
+
+    # ONE CALL PER ENTRY, not one call for everything. Measured 2026-09-06: a single call
+    # carrying five entries failed five times running with an empty completion, while the same
+    # five entries asked one at a time all succeeded, in 16 to 94 seconds each. A big prompt
+    # does not fail more loudly, it fails more often - and one failed part must not cost the
+    # whole brief.
+    def part(job):
+        eid, fields = job
+        body = kb.fetch(eid, fields, caller='write')
+        u = (f'{beats}\n\n{summary}\n\n=== THE ONE CORPUS ENTRY THIS SECTION RESTS ON ===\n{body}'
+             f'\n\nWrite ONLY the part of the brief this entry supports. No preamble, no verdict, '
+             f'no summary of the whole submission — those are written separately.')
+        try:
+            txt, _ = llm.ask(rules, u, max_tokens=8000, retries=5, timeout=600)
+            print(f'    {eid.split(":")[-1][:38]:<40} written ({len(txt):,} chars)', flush=True)
+            return eid, txt
+        except Exception as e:
+            print(f'    {eid.split(":")[-1][:38]:<40} FAILED — {str(e)[:50]}', flush=True)
+            return eid, None
+
+    print(f'\nlookup found {len(plan)} entries · writing them one at a time\n', flush=True)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        parts = list(ex.map(part, plan))
+
+    head_u = (f'{beats}\n\n{summary}\n\nWrite ONLY the opening of the brief: what this arc is, '
+              f'the verdict, and what is working and should be protected. Name beats by number. '
+              f'Do not write the fixes — they are written separately. No corpus entry is given '
+              f'to you here, so cite nothing you were not told above.')
+    try:
+        head, _ = llm.ask(rules, head_u, max_tokens=8000, retries=5, timeout=600)
+    except Exception as e:
+        head = f'*(the opening section could not be written: {str(e)[:60]})*'
+
+    body = [f'# Brief for the writer — {code}', '', head]
+    for eid, txt in parts:
+        body.append('\n---\n')
+        body.append(txt if txt else
+                    f'*(the section for `{eid.split(":")[-1]}` could not be written — '
+                    f'the matched entry is recorded in brief_{code}.json)*')
+    out = os.path.join(HERE, f'brief_{code}.md')
+    open(out, 'w').write('\n'.join(body))
+    ok = sum(1 for _e, t in parts if t)
+    print(f'\n  {ok} of {len(parts)} sections written · brief at {out}')
 
 
 if __name__ == '__main__':
     if '--rules' in sys.argv:
-        r = rules()
+        r = rules_text()
         print(r)
         print(f'\n[{len(r):,} chars of writing rules, extracted verbatim]')
     else:
