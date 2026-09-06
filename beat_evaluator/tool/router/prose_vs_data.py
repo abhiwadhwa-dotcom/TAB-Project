@@ -49,12 +49,24 @@ FIELDS = ['WHAT THIS TEMPLATE ACHIEVES', 'UNDERLYING MECHANISM', 'PREAMBLE',
           'Opening / CHARACTER ARC', 'Opening / LISTENER ARC']
 
 JUDGE = (
- "You read a description of how one arc shape for an audio-drama opening act is built, and two "
- "statements about it.\n\n"
- "Say which statement the description asserts. Judge only what the text says - not what sounds "
- "more plausible, not what you would expect of such a story.\n\n"
- "- Answer A or B, or 'neither' if the description does not address the point at all.\n"
- "- Reply with ONE LINE: <A|B|neither> | <under 15 words pointing at what decided it>")
+ "You read one section of a description of how an arc shape for an audio-drama opening act is "
+ "built, and two statements about it.\n\n"
+ "Say which statement THIS SECTION ASSERTS. Judge only what the text says - not what sounds more "
+ "plausible, not what you would expect of such a story.\n\n"
+ "SILENCE IS NOT AN ASSERTION. This is the most important rule here. If the section simply does "
+ "not discuss the point, answer 'neither' - even when one of the statements is a negative "
+ "('none', 'no', 'not applicable') and the section's silence happens to be consistent with it. "
+ "A section that never mentions a thing is not claiming the thing is absent. Only answer A or B "
+ "where the text makes the claim, and you can point at the words that make it.\n\n"
+ "- Answer A or B only with words you can point at. Otherwise answer 'neither'.\n"
+ "- Reply with ONE LINE: <A|B|neither> | <under 15 words quoting the words that decided it>")
+
+# SECOND CONTROL, added after the first version over-reported. Eight of its ten findings were
+# claims whose retired value is a NEGATIVE, where a forced A/B choice cannot separate "this
+# section says X does not happen" from "this section never mentions X". The judge's own reasons
+# gave it away - "Description doesn't mention Talia at all" was scored as asserting 'none'.
+# The first control could not catch this: it was a POSITIVE claim, the one direction that worked.
+NEGATIVE_VALUES = {'none', 'no', 'not_applicable', 'absent'}
 
 
 def description(base, code):
@@ -136,11 +148,13 @@ def main():
     # ---- CONTROL FIRST. A count from an uncontrolled instrument is not a finding.
     ctl = [r for r in rows if (r['base'], r['shape'], r['question']) == CONTROL
            and r.get('asserts') == 'retired claim']
-    print('CONTROL — the case verified by hand, whose summary asserts the retired claim:')
-    if ctl:
-        print(f'    FOUND in {len(ctl)} field(s): {[r["field"] for r in ctl]}  -> instrument works\n')
-    else:
-        print('    NOT FOUND — the instrument is not measuring. Counts below are NOT reportable.\n')
+    print('CONTROL 1 (positive claim, verified verbatim) — must be FOUND:')
+    print(f'    {"FOUND in " + str(len(ctl)) + " field(s)" if ctl else "NOT FOUND — instrument is not measuring"}')
+    negflagged = [r for r in rows if r.get('asserts') == 'retired claim'
+                  and r['claim'] in NEGATIVE_VALUES]
+    print('CONTROL 2 (silence must not read as a negative claim):')
+    print(f'    fields flagged on a negative claim: {len(negflagged)} '
+          f'(was 12 of 17 before the rule; each must now point at words that make the claim)\n')
 
     by = {}
     for r in rows:

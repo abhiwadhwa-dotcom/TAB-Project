@@ -1,0 +1,42 @@
+27 failure signatures, 56 of their own scripts to check
+
+  signature                                        own scripts running its own pattern
+  --------------------------------------------------------------------------------------
+  FITP PS_primary                               0/1       DESCRIBES SOMETHING ELSE
+  FITP altitude_collapse                        3/3       ok
+  FITP altitude_collapse_defeat_after_pea       2/2       ok
+  FITP altitude_collapse_grateful_retreat       2/2       ok
+  FITP altitude_collapse_servant_montage        1/1       ok
+  FITP antagonist_pov_dominance                 1/1       ok
+  FITP flashback_altitude_collapse              1/1       ok
+  FITP midpoint_antagonist_interruption         1/1       ok
+  FITP near_death_float                         2/2       ok
+  FITP power_destroyed                          1/1       ok
+  FITP pure_victimhood_accumulated              0/2       DESCRIBES SOMETHING ELSE
+  FITP pure_victimhood_opening                  0/2       DESCRIBES SOMETHING ELSE
+  FITP self_cancellation                        1/1       ok
+  FITP thread_overload                          2/2       ok
+  FITP violence_saturation                      1/1       ok
+  ROF altitude_collapse                         7/8       partial
+  ROF antagonist_arc_dominance                  1/1       ok
+  ROF avoidance_posture_lock                    1/1       ok
+  ROF comfort_irony                             0/1       DESCRIBES SOMETHING ELSE
+  ROF damon_pov_lockout                         4/5       partial
+  ROF grief_accumulation                        1/1       ok
+  ROF initiative_self_trap                      1/1       ok
+  ROF power_destroyed                           3/6       partial
+  ROF power_test_failure                        1/1       ok
+  ROF premature_warmth_resolution               1/1       ok
+  ROF self_cancellation                         0/3       DESCRIBES SOMETHING ELSE
+  ROF structural_constraint_early               0/4       DESCRIBES SOMETHING ELSE
+
+  signatures whose OWN scripts do not run their stated pattern: 6
+    FITP PS_primary  (0 of 1)
+    FITP pure_victimhood_accumulated  (0 of 2)
+    FITP pure_victimhood_opening  (0 of 2)
+    ROF comfort_irony  (0 of 1)
+    ROF self_cancellation  (0 of 3)
+    ROF structural_constraint_early  (0 of 4)
+  partially matched: 3    fully matched: 18
+
+[exited with code 0]
