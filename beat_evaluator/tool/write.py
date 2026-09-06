@@ -142,17 +142,28 @@ def main(code, base=None):
     json.dump(dict(code=code, plan=[[e, f] for e, f in plan], selections=sels),
               open(os.path.join(HERE, f'brief_{code}.json'), 'w'), indent=1)
 
-    found, unanswered = [], []
+    found, unanswered, maybes = [], [], []
     for sel in sels:
         if sel.get('answer'):
             for a in sel['answer']:
                 found.append(f'- {sel["question"]}: {a.split(":")[-1]}')
         else:
             unanswered.append(f'- {sel["question"]}: {sel.get("reason", "not determined")}')
+        # A SINGLE FIRING IS NOT A FINDING, BUT IT IS NOT NOTHING EITHER. Two thirds of winning
+        # scripts trip one pattern, so one on its own cannot be reported as a problem. Dropping
+        # it silently was worse: on RCPI1937 the single pattern that fired was that script's own
+        # recorded failure, and the writer received a brief saying nothing at all.
+        for a in (sel.get('weak') or []):
+            maybes.append(f'- {a.split(":")[-1]}')
     summary = ('WHAT THE LOOKUP ESTABLISHED FROM THESE BEATS:\n'
                + ('\n'.join(found) or '- nothing could be established')
                + '\n\nQUESTIONS THAT CAME BACK UNANSWERED — report these, never fill them in:\n'
-               + ('\n'.join(unanswered) or '- none'))
+               + ('\n'.join(unanswered) or '- none')
+               + ('\n\nWORTH A LOOK, BUT NOT A FINDING — each of these matched on ONE pattern '
+                  'only, and two thirds of scripts that PERFORMED WELL also match one. Mention '
+                  'them once, at the end, in a sentence each, explicitly as things to check '
+                  'rather than things to fix. Never write them up as findings:\n'
+                  + '\n'.join(maybes) if maybes else ''))
 
     import beatsource
     beats = beatsource.render(code, 'write')
@@ -182,10 +193,17 @@ def main(code, base=None):
     with ThreadPoolExecutor(max_workers=2) as ex:
         parts = list(ex.map(part, plan))
 
-    head_u = (f'{beats}\n\n{summary}\n\nWrite ONLY the opening of the brief: what this arc is, '
-              f'the verdict, and what is working and should be protected. Name beats by number. '
-              f'Do not write the fixes — they are written separately. No corpus entry is given '
-              f'to you here, so cite nothing you were not told above.')
+    # THE OPENING IS WRITTEN LAST, AND IT SEES THE SECTIONS. Written first and blind, it
+    # truthfully reported having no corpus material — 'no signature text, no required-state
+    # fields, no diagnostic signals were supplied to me for this arc' — which reads to a writer
+    # as though the tool knows nothing, while the sections below it carry the full entries. The
+    # verdict has to be written by something that has seen the findings.
+    written = '\n\n'.join(t for _e, t in parts if t)
+    head_u = (f'{beats}\n\n{summary}\n\n=== THE SECTIONS OF THIS BRIEF, ALREADY WRITTEN ===\n'
+              f'{written}\n\nWrite ONLY the opening: what this arc is, the verdict, and what is '
+              f'working and should be protected. Name beats by number. Do NOT restate the fixes — '
+              f'they are written above and the reader will reach them. Draw the verdict from what '
+              f'those sections found; cite nothing that is not in them or in the beats.')
     try:
         head, _ = llm.ask(rules, head_u, max_tokens=8000, retries=5, timeout=600)
     except Exception as e:

@@ -345,10 +345,17 @@ def select_arc(code, base, beats_text=None):
         if eid not in kb.load_index():
             return dict(question='which arc they are building', answer=None, uncertain=True,
                         reason=f'router named {r["template"]}, which is not an indexed entry')
+        # `ranked` from distprofiles is a list of (shape, score) tuples, not the dicts the old
+        # profile router returned. Reading it as dicts crashed EVERY cleanly-routed script, and
+        # was missed because the one arc tested after the change came back ambiguous and took
+        # the branch below. Any test of a new router must exercise all of its exits.
+        ranked = r.get('ranked') or []
+        runner = ranked[1][0] if len(ranked) > 1 else None
         return dict(question='which arc they are building', answer=[eid], uncertain=False,
                     reason='', router=v, confidence=r.get('confidence'),
-                    runner_up=(r['ranked'][1]['template'] if len(r.get('ranked', [])) > 1 else None),
-                    evidence={q: evidence.get(q) for q in r.get('matched_on', [])})
+                    runner_up=runner,
+                    scores={sh: round(sc, 2) for sh, sc in ranked[:3]},
+                    evidence=evidence)
     if v == 'ambiguous':
         return dict(question='which arc they are building', answer=None, uncertain=True,
                     candidates=[f'arc:{base}:{c}' for c in r['candidates']], router=v,
