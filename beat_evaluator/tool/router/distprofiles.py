@@ -142,3 +142,41 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+def differences(base, answers, shape, min_gap=0.34):
+    """Where this arc's answers part company with what SHAPE's own scripts do.
+
+    Returns one entry per question where the arc's answer is uncommon among that shape's
+    members: the question, what the arc answered, and how that shape's scripts answered. This
+    is the honest half of a weak match — true whether the arc is a variation on the shape or
+    something the corpus has never seen, and it hands the judgement to the reader rather than
+    inventing a novelty threshold nobody can calibrate.
+    """
+    D = load()[base].get(shape, {})
+    out = []
+    for qid, dist in D.items():
+        a = answers.get(qid)
+        if a in (None, 'unknown') or not dist:
+            continue
+        share = dist.get(a, 0.0)
+        if share <= (1 - min_gap):
+            theirs = sorted(dist.items(), key=lambda kv: -kv[1])
+            out.append(dict(question=qid, arc_answered=a, share_of_members=round(share, 2),
+                            shape_answers=[(k, round(v, 2)) for k, v in theirs[:3]]))
+    return sorted(out, key=lambda d: d['share_of_members'])
+
+
+def strength(base, answers):
+    """How well the best match actually fits, and how far clear of the rest it is."""
+    r = score(base, answers)
+    if not r:
+        return None
+    top = r[0][1]
+    second = r[1][1] if len(r) > 1 else 0.0
+    spread = top - (sum(v for _s, v in r) / len(r))
+    return dict(top=round(top, 2), runner_up=round(second, 2),
+                clear_of_the_field=round(spread, 2),
+                reading=('a close match' if top >= 0.80 else
+                         'a fair match' if top >= 0.65 else
+                         'the nearest thing in the library, but not a close match'))

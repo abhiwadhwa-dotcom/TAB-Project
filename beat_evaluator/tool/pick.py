@@ -422,10 +422,21 @@ def select_arc(code, base, beats_text=None):
                     reason='', router=v, confidence=r.get('confidence'),
                     runner_up=runner,
                     scores={sh: round(sc, 2) for sh, sc in ranked[:3]},
+                    # HOW WELL IT ACTUALLY FITS, AND WHERE IT DOES NOT. An arc the corpus has
+                    # never seen still matches something — measured, nothing in 58 scripts ever
+                    # scored low enough to be called novel, and a deliberately new test arc
+                    # scored 0.65. So the tool cannot tell a writer their arc is new, and a
+                    # threshold for it cannot be calibrated without novel examples to calibrate
+                    # on. What it CAN do is stop hiding the strength of the match and name the
+                    # points of departure, which are true either way.
+                    strength=_dp.strength(base, answers),
+                    differs_from_shape=_dp.differences(base, answers, r['template']),
                     evidence=evidence)
     if v == 'ambiguous':
         return dict(question='which arc they are building', answer=None, uncertain=True,
                     candidates=[f'arc:{base}:{c}' for c in r['candidates']], router=v,
+                    strength=_dp.strength(base, answers),
+                    differs_from_shape=_dp.differences(base, answers, r['candidates'][0]),
                     reason=r.get('reason', 'two shapes too close to call')[:200],
                     separating_questions=r.get('separating_questions'))
     return dict(question='which arc they are building', answer=None, uncertain=True,

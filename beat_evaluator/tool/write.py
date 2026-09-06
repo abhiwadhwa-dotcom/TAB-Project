@@ -146,7 +146,12 @@ def main(code, base=None):
     for sel in sels:
         if sel.get('answer'):
             for a in sel['answer']:
-                found.append(f'- {sel["question"]}: {a.split(":")[-1]}')
+                line = f'- {sel["question"]}: {a.split(":")[-1]}'
+                st = sel.get('strength')
+                if st:
+                    line += (f' — {st["reading"]} (it scored {st["top"]}, next nearest '
+                             f'{st["runner_up"]})')
+                found.append(line)
         elif sel.get('candidates'):
             names = ' or '.join(c.split(':')[-1] for c in sel['candidates'])
             sep = ', '.join(sel.get('separating_questions') or [])
@@ -163,10 +168,20 @@ def main(code, base=None):
         # recorded failure, and the writer received a brief saying nothing at all.
         for a in (sel.get('weak') or []):
             maybes.append(f'- {a.split(":")[-1]}')
+    diffs = []
+    for sel in sels:
+        for d in (sel.get('differs_from_shape') or [])[:5]:
+            diffs.append(f"- on {d['question']}, this arc is {d['arc_answered']!r}; "
+                         f"{d['share_of_members']:.0%} of that shape's own scripts are")
     summary = ('WHAT THE LOOKUP ESTABLISHED FROM THESE BEATS:\n'
                + ('\n'.join(found) or '- nothing could be established')
                + '\n\nQUESTIONS THAT CAME BACK UNANSWERED — report these, never fill them in:\n'
                + ('\n'.join(unanswered) or '- none')
+               + ('\n\nWHERE THIS ARC DEPARTS FROM THE SHAPE IT WAS MATCHED TO — say this to the '
+                  'writer plainly, in one short passage, in your own words. It is not a fault: it '
+                  'is either the variation they are writing or a sign their arc is doing something '
+                  'the library has not seen. Do NOT tell them their arc is novel — that is not a '
+                  'judgement this tool can make:\n' + '\n'.join(diffs) if diffs else '')
                + ('\n\nWORTH A LOOK, BUT NOT A FINDING — each of these matched on ONE pattern '
                   'only, and two thirds of scripts that PERFORMED WELL also match one. Mention '
                   'them once, at the end, in a sentence each, explicitly as things to check '
