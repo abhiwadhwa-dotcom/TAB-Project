@@ -1,0 +1,802 @@
+[
+ {
+  "shape": "ROF-A",
+  "code": "RCPI1626",
+  "boundary": "open",
+  "n": 20,
+  "beat": 19,
+  "quote": "the howls of the hunting wolves fade in the distan"
+ },
+ {
+  "shape": "ROF-A",
+  "code": "RCPI1626",
+  "boundary": "mid",
+  "n": 20,
+  "beat": 20,
+  "quote": "negotiations were anything but romantic"
+ },
+ {
+  "shape": "ROF-A",
+  "code": "RCPI2173",
+  "boundary": "open",
+  "n": 22,
+  "beat": 21,
+  "quote": "\"maybe\u2014just maybe\u2014 Tonight, the Moon Goddess heard"
+ },
+ {
+  "shape": "ROF-A",
+  "code": "RCPI2173",
+  "boundary": "mid",
+  "n": 22,
+  "beat": 22,
+  "quote": "'Pick up your panties and get out.'"
+ },
+ {
+  "shape": "ROF-A",
+  "code": "RCPI2174",
+  "boundary": "open",
+  "n": 21,
+  "beat": 19,
+  "quote": "something shifts: a sliver of moonlight"
+ },
+ {
+  "shape": "ROF-A",
+  "code": "RCPI2174",
+  "boundary": "mid",
+  "n": 21,
+  "beat": 21,
+  "quote": "'Pick up your panties and get out'"
+ },
+ {
+  "shape": "ROF-C",
+  "code": "RCPI2246",
+  "boundary": "open",
+  "n": 19,
+  "beat": 12,
+  "quote": "his body moves before his mind"
+ },
+ {
+  "shape": "ROF-C",
+  "code": "RCPI2246",
+  "boundary": "mid",
+  "n": 19,
+  "beat": 18,
+  "quote": "coldly tells her to get out"
+ },
+ {
+  "shape": "ROF-C",
+  "code": "RCPI2325",
+  "boundary": "open",
+  "n": 30,
+  "beat": 25,
+  "quote": "his body moves before his mind can stop it, tracki"
+ },
+ {
+  "shape": "ROF-C",
+  "code": "RCPI2325",
+  "boundary": "mid",
+  "n": 30,
+  "beat": 27,
+  "quote": "he cups her chin and sparks of the mate bond surge"
+ },
+ {
+  "shape": "ROF-C",
+  "code": "RCPI3388",
+  "boundary": "open",
+  "n": 14,
+  "beat": 11,
+  "quote": "bolts in terror without looking back"
+ },
+ {
+  "shape": "ROF-C",
+  "code": "RCPI3388",
+  "boundary": "mid",
+  "n": 14,
+  "beat": 13,
+  "quote": "arguing with his own wolf about why she ran"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI2064",
+  "boundary": "open",
+  "n": 22,
+  "beat": 20,
+  "quote": "Talia briefly lets herself imagine this Alpha as a"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI2064",
+  "boundary": "mid",
+  "n": 22,
+  "beat": 21,
+  "quote": "towels to Alpha Damon under threat"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3298",
+  "boundary": "open",
+  "n": 15,
+  "beat": 11,
+  "quote": "Talia's private fear of what it would mean if Marc"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3298",
+  "boundary": "mid",
+  "n": 15,
+  "beat": 14,
+  "quote": "hoping only for whatever scraps"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3676",
+  "boundary": "open",
+  "n": 22,
+  "beat": 14,
+  "quote": "the pack's slave \u2014 scrubbing floors, enduring beat"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3676",
+  "boundary": "mid",
+  "n": 22,
+  "beat": 22,
+  "quote": "Anna raises her hand to strike"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI6091",
+  "boundary": "open",
+  "n": 13,
+  "beat": 7,
+  "quote": "something inside Talia refuses to die \u2014 keeps pray"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI6091",
+  "boundary": "mid",
+  "n": 13,
+  "beat": 12,
+  "quote": "bullies Talia into delivering towels to Damon's ro"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI6176",
+  "boundary": "open",
+  "n": 13,
+  "beat": 9,
+  "quote": "whispers spread that Alpha Damon... is coming to R"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI6176",
+  "boundary": "mid",
+  "n": 13,
+  "beat": 12,
+  "quote": "Talia hesitates, striking a threatening pose"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3215",
+  "boundary": "open",
+  "n": 14,
+  "beat": 10,
+  "quote": "Damon arrives at the Red Moon Pack, no one here ca"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3215",
+  "boundary": "mid",
+  "n": 14,
+  "beat": 13,
+  "quote": "Anna raises her hand to strike her for questioning"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3251",
+  "boundary": "open",
+  "n": 13,
+  "beat": 11,
+  "quote": "Talia fears Marcy winning Damon's alliance"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3251",
+  "boundary": "mid",
+  "n": 13,
+  "beat": 13,
+  "quote": "Anna raises her hand ready to strike"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3283",
+  "boundary": "open",
+  "n": 14,
+  "beat": 8,
+  "quote": "wonders if any force on Earth could ever bring her"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI3283",
+  "boundary": "mid",
+  "n": 14,
+  "beat": 12,
+  "quote": "forced to deliver towels to Damon's private room"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI2458",
+  "boundary": "open",
+  "n": 26,
+  "beat": 22,
+  "quote": "air crackles with tension, something like hope"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI2458",
+  "boundary": "mid",
+  "n": 26,
+  "beat": 24,
+  "quote": "orders her to deliver towels"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI7000",
+  "boundary": "open",
+  "n": 28,
+  "beat": 23,
+  "quote": "Damon arrives at Red Moon Pack with his mated Beta"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI7000",
+  "boundary": "mid",
+  "n": 28,
+  "beat": 27,
+  "quote": "The girls laugh as they shove her out the door"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI6061",
+  "boundary": "open",
+  "n": 17,
+  "beat": 15,
+  "quote": "his wolf instantly stirs uneasily"
+ },
+ {
+  "shape": "ROF-D",
+  "code": "RCPI6061",
+  "boundary": "mid",
+  "n": 17,
+  "beat": 17,
+  "quote": "threatens her into personally delivering towels"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3213",
+  "boundary": "open",
+  "n": 11,
+  "beat": 10,
+  "quote": "Damon shouts \"You maniac!\" at Cassandra, more star"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3213",
+  "boundary": "mid",
+  "n": 11,
+  "beat": 11,
+  "quote": "shiver down her spine, vibration in her chest, ech"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3313",
+  "boundary": "open",
+  "n": 16,
+  "beat": 7,
+  "quote": "feels the exact same chanted rhyme vibrate through"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3313",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 16,
+  "quote": "summoned by an omega to see the Elders"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI5981",
+  "boundary": "open",
+  "n": 12,
+  "beat": 9,
+  "quote": "Damon suddenly clutches his chest, recognizes the "
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI5981",
+  "boundary": "mid",
+  "n": 12,
+  "beat": 10,
+  "quote": "orders his caravan prepared to ride"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3190",
+  "boundary": "open",
+  "n": 13,
+  "beat": 12,
+  "quote": "freezes, drops a bucket, feels an inexplicable pul"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3190",
+  "boundary": "mid",
+  "n": 13,
+  "beat": 12,
+  "quote": "freezes, drops a bucket, feels an inexplicable pul"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3328",
+  "boundary": "open",
+  "n": 16,
+  "beat": 15,
+  "quote": "his wolf instantly distrusts everyone there before"
+ },
+ {
+  "shape": "ROF-E",
+  "code": "RCPI3328",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 14,
+  "quote": "Marcy gloats in front of her servant Talia about '"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI5956",
+  "boundary": "open",
+  "n": 12,
+  "beat": 7,
+  "quote": "\"vanish, leaving only the prophecy\""
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI5956",
+  "boundary": "mid",
+  "n": 12,
+  "beat": 9,
+  "quote": "accepts coldly as a meaningless formality"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6370",
+  "boundary": "open",
+  "n": 16,
+  "beat": 1,
+  "quote": "refuses, throws open the window"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6370",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 15,
+  "quote": "only the copper-haired girl can ever truly satisfy"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6088",
+  "boundary": "open",
+  "n": 15,
+  "beat": 11,
+  "quote": "kisses her gloved hand while the crowd crowns her"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6088",
+  "boundary": "mid",
+  "n": 15,
+  "beat": 14,
+  "quote": "Damon returns to the packhouse uneasy, privately c"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6975",
+  "boundary": "open",
+  "n": 18,
+  "beat": 12,
+  "quote": "Caden insists every girl must be presented, but Ta"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6975",
+  "boundary": "mid",
+  "n": 18,
+  "beat": 18,
+  "quote": "\"decided her scent 'could wait.'\""
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6390",
+  "boundary": "open",
+  "n": 18,
+  "beat": 17,
+  "quote": "Damon concludes the scent must belong to Marcy"
+ },
+ {
+  "shape": "ROF-F",
+  "code": "RCPI6390",
+  "boundary": "mid",
+  "n": 18,
+  "beat": 17,
+  "quote": "resolves to attend the Moon Ceremony to pursue her"
+ },
+ {
+  "shape": "ROF-G",
+  "code": "RCPI2470",
+  "boundary": "open",
+  "n": 19,
+  "beat": 17,
+  "quote": "she now knows for certain Marcy has been wearing t"
+ },
+ {
+  "shape": "ROF-G",
+  "code": "RCPI2470",
+  "boundary": "mid",
+  "n": 19,
+  "beat": 18,
+  "quote": "discovers the ring hidden between squares of satin"
+ },
+ {
+  "shape": "ROF-G",
+  "code": "RCPI3256",
+  "boundary": "open",
+  "n": 20,
+  "beat": 18,
+  "quote": "she steels herself to find Marcy despite knowing i"
+ },
+ {
+  "shape": "ROF-G",
+  "code": "RCPI3256",
+  "boundary": "mid",
+  "n": 20,
+  "beat": 19,
+  "quote": "hand hovering over the knob, trembling"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3793",
+  "boundary": "open",
+  "n": 21,
+  "beat": 8,
+  "quote": "\"This can't be real.\""
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3793",
+  "boundary": "mid",
+  "n": 21,
+  "beat": 14,
+  "quote": "Damon barely glances at her \u2014 until she lifts her "
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3961",
+  "boundary": "open",
+  "n": 16,
+  "beat": 6,
+  "quote": "freezes at a familiar, bleeding scent"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3961",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 10,
+  "quote": "Talia drops a water jug in fright"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3962",
+  "boundary": "open",
+  "n": 13,
+  "beat": 3,
+  "quote": "snaps at his Beta's concern, insists he's fine"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3962",
+  "boundary": "mid",
+  "n": 13,
+  "beat": 8,
+  "quote": "the same ruby-red eyes from his dreams"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3964",
+  "boundary": "open",
+  "n": 14,
+  "beat": 4,
+  "quote": "Damon tries to dismiss the dream as a trick of the"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI3964",
+  "boundary": "mid",
+  "n": 14,
+  "beat": 9,
+  "quote": "drops the jug she's carrying, sinks to her knees"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI4080",
+  "boundary": "open",
+  "n": 13,
+  "beat": 6,
+  "quote": "catches a strange familiar scent"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI4080",
+  "boundary": "mid",
+  "n": 13,
+  "beat": 9,
+  "quote": "his breath stops as their eyes lock"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI4220",
+  "boundary": "open",
+  "n": 15,
+  "beat": 5,
+  "quote": "snaps 'I said I'm fine,' masking the turmoil"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI4220",
+  "boundary": "mid",
+  "n": 15,
+  "beat": 10,
+  "quote": "accepts coldly as empty politics"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI4488",
+  "boundary": "open",
+  "n": 27,
+  "beat": 12,
+  "quote": "\"This can't be real,\" Damon whispers \u2014 the wolf ba"
+ },
+ {
+  "shape": "FITP-T1",
+  "code": "RCPI4488",
+  "boundary": "mid",
+  "n": 27,
+  "beat": 20,
+  "quote": "His eyes lock with hers and he stares as if lookin"
+ },
+ {
+  "shape": "FITP-T2",
+  "code": "RCPI3963",
+  "boundary": "open",
+  "n": 15,
+  "beat": 3,
+  "quote": "touches it, and quietly asks, 'Is there a future f"
+ },
+ {
+  "shape": "FITP-T2",
+  "code": "RCPI3963",
+  "boundary": "mid",
+  "n": 15,
+  "beat": 12,
+  "quote": "resumes, leaving Marcy's hands burned"
+ },
+ {
+  "shape": "FITP-T2",
+  "code": "RCPI4013",
+  "boundary": "open",
+  "n": 18,
+  "beat": 5,
+  "quote": "drawn toward the mirror even though she immediatel"
+ },
+ {
+  "shape": "FITP-T2",
+  "code": "RCPI4013",
+  "boundary": "mid",
+  "n": 18,
+  "beat": 16,
+  "quote": "her own hands glow violet and burn Marcy's skin on"
+ },
+ {
+  "shape": "FITP-T2",
+  "code": "RCPI4093",
+  "boundary": "open",
+  "n": 16,
+  "beat": 5,
+  "quote": "collapses before the statue, sobbing and demanding"
+ },
+ {
+  "shape": "FITP-T2",
+  "code": "RCPI4093",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 14,
+  "quote": "glowing violet and have burned Marcy's hands"
+ },
+ {
+  "shape": "FITP-T3",
+  "code": "RCPI4397",
+  "boundary": "open",
+  "n": 16,
+  "beat": 9,
+  "quote": "tells his beta Caden through the mindlink that he "
+ },
+ {
+  "shape": "FITP-T3",
+  "code": "RCPI4397",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 11,
+  "quote": "stuffs her body into a case"
+ },
+ {
+  "shape": "FITP-T3",
+  "code": "RCPI4907",
+  "boundary": "open",
+  "n": 18,
+  "beat": 9,
+  "quote": "tells his beta Caden he believes Marcy must be his"
+ },
+ {
+  "shape": "FITP-T3",
+  "code": "RCPI4907",
+  "boundary": "mid",
+  "n": 18,
+  "beat": 11,
+  "quote": "stuffing her body in a case"
+ },
+ {
+  "shape": "FITP-T3",
+  "code": "RCPI5030",
+  "boundary": "open",
+  "n": 16,
+  "beat": 8,
+  "quote": "a foreign, intoxicating scent rising from the plat"
+ },
+ {
+  "shape": "FITP-T3",
+  "code": "RCPI5030",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 11,
+  "quote": "bludgeons her unconscious with the same frying pan"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI3249",
+  "boundary": "open",
+  "n": 16,
+  "beat": 8,
+  "quote": "wolf reacts violently, sensing his mate"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI3249",
+  "boundary": "mid",
+  "n": 16,
+  "beat": null,
+  "quote": "LLMFAIL RuntimeError"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI3362",
+  "boundary": "open",
+  "n": 15,
+  "beat": 14,
+  "quote": "avoiding Damon at all costs"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI3362",
+  "boundary": "mid",
+  "n": 15,
+  "beat": 14,
+  "quote": "avoiding Damon at all costs"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI3798",
+  "boundary": "open",
+  "n": 17,
+  "beat": 16,
+  "quote": "warns her that she'll notice something 'different'"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI3798",
+  "boundary": "mid",
+  "n": 17,
+  "beat": 16,
+  "quote": "warns her that she'll notice something 'different'"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI4272",
+  "boundary": "open",
+  "n": 27,
+  "beat": 6,
+  "quote": "Cassandra drips Damon's blood, chants binding rhym"
+ },
+ {
+  "shape": "FITP-T4",
+  "code": "RCPI4272",
+  "boundary": "mid",
+  "n": 27,
+  "beat": null,
+  "quote": "LLMFAIL RuntimeError"
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI5761",
+  "boundary": "open",
+  "n": 25,
+  "beat": 22,
+  "quote": "Damon breathes: \"That scent\u2026\""
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI5761",
+  "boundary": "mid",
+  "n": 25,
+  "beat": 23,
+  "quote": "Damon kisses Marcy's hand, says \"It's\u2026 it's you\""
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI3713",
+  "boundary": "open",
+  "n": 12,
+  "beat": 10,
+  "quote": "\"It can't be... You...\""
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI3713",
+  "boundary": "mid",
+  "n": 12,
+  "beat": null,
+  "quote": "LLMFAIL RuntimeError"
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI5438",
+  "boundary": "open",
+  "n": 16,
+  "beat": 14,
+  "quote": "Edward orders Marcy to silently claim the blessing"
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI5438",
+  "boundary": "mid",
+  "n": 16,
+  "beat": 14,
+  "quote": "Edward orders Marcy to silently claim the blessing"
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI5510",
+  "boundary": "open",
+  "n": 28,
+  "beat": 7,
+  "quote": "\"For one second, nothing happens.\""
+ },
+ {
+  "shape": "FITP-T5",
+  "code": "RCPI5510",
+  "boundary": "mid",
+  "n": 28,
+  "beat": 21,
+  "quote": "Mother Mira yields. Even the servants of the Moon "
+ }
+]
