@@ -78,6 +78,11 @@ DELIVER_FIELDS = {k: _deliver(k) for k in ('failure', 'handover', 'ps_win', 'ps_
 DELIVER_NO_FIX = {k: _deliver(k, with_fix=False)
                   for k in ('failure', 'handover', 'ps_win', 'ps_fail', 'arc')}
 
+# What a SHORTLISTED shape contributes: enough for the writer to recognise which one is theirs,
+# and nothing more. Two shapes' full requirements would ask them to reconcile two specifications
+# instead of answering one question.
+SHORTLIST_FIELDS = ['PREAMBLE', 'WHAT THIS TEMPLATE ACHIEVES', 'UNDERLYING MECHANISM']
+
 
 def check_fields():
     """Every field this module names must exist in EVERY entry of that kind. Run before any
@@ -447,6 +452,19 @@ def fetch_plan(selections):
             src = DELIVER_FIELDS if has_fix else DELIVER_NO_FIX
             want = [f for f in src.get(kind, []) if f in idx[eid]['fields']]
             plan.append((eid, want or sorted(idx[eid]['fields'])))
+
+        # A SHORTLIST IS AN ANSWER, AND IT WAS BEING THROWN AWAY. When two shapes sit too close
+        # to name, the tool knows BOTH candidates and knows which questions separate them - and
+        # the writer was told none of it: measured on RCPI1937, whose brief mentioned neither
+        # candidate. Both now come through, but only their MECHANISM, not their full fix
+        # material: the writer is being asked which of two arcs they are building, not handed
+        # two sets of requirements to reconcile.
+        for eid in (sel.get('candidates') or []):
+            if eid not in idx or idx[eid]['kind'] != 'arc':
+                continue
+            want = [f for f in SHORTLIST_FIELDS if f in idx[eid]['fields']]
+            if want:
+                plan.append((eid, want))
     return plan
 
 

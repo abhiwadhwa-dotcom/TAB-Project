@@ -147,6 +147,14 @@ def main(code, base=None):
         if sel.get('answer'):
             for a in sel['answer']:
                 found.append(f'- {sel["question"]}: {a.split(":")[-1]}')
+        elif sel.get('candidates'):
+            names = ' or '.join(c.split(':')[-1] for c in sel['candidates'])
+            sep = ', '.join(sel.get('separating_questions') or [])
+            unanswered.append(
+                f'- {sel["question"]}: it reads as one of TWO — {names}. Both are given to you '
+                f'below. Tell the writer plainly that it is one of these two, say in your own '
+                f'words what distinguishes them, and ASK the one question that would settle it'
+                + (f' (the corpus separates them on: {sep})' if sep else '') + '.')
         else:
             unanswered.append(f'- {sel["question"]}: {sel.get("reason", "not determined")}')
         # A SINGLE FIRING IS NOT A FINDING, BUT IT IS NOT NOTHING EITHER. Two thirds of winning
