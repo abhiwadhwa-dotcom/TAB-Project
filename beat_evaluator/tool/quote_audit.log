@@ -1,0 +1,28 @@
+CONTROL — the checker itself, both directions:
+    a real line from the beats  -> True   (must be True)
+    an invented sentence        -> False   (must be False)
+
+collecting every quote the tool produces across 15 scripts
+
+    RCPI3362    2 quote(s)
+    RCPI5438    4 quote(s)
+    RCPI3567    4 quote(s)
+    RCPI5311    1 quote(s)
+    RCPI2245    1 quote(s)
+    RCPI6239    2 quote(s)
+    RCPI3713    2 quote(s)
+    RCPI4397    3 quote(s)
+    RCPI2201    3 quote(s)
+    RCPI3259    5 quote(s)
+    RCPI6087    2 quote(s)
+    RCPI5344    6 quote(s)
+    RCPI6630    1 quote(s)
+    RCPI3487    3 quote(s)
+    RCPI2458    1 quote(s)
+
+  quotes produced        : 40
+  checkable              : 40   (unusable/absent: 0)
+  verbatim in the beats  : 40/40 (100%)
+  NOT IN THE BEATS       : 0/40 (0%)
+
+[exited with code 0]
