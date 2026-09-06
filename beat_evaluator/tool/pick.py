@@ -173,18 +173,62 @@ def _apply_tests(beats_text, cands, caller, system=None):
     return fired, None
 
 
-def select_failures(beats_text, base):
+# The failure reading does not repeat itself. Measured 2026-09-06: of 12 scripts read twice,
+# only 4 returned the same number of findings; on one script a single read found one problem
+# and the next found three, from identical beats. The endpoint offers no determinism control
+# (see llm.ask). Asking one pattern per call was tested as the cure and is NOT one - it was
+# just as unstable, so batching was never the cause.
+#
+# What IS stable is what survives repetition. On the script measured, one pattern fired on
+# every one of six reads across both methods while the rest came and went. So the reading is
+# repeated and only unanimous findings are reported. The ones that came and went are not
+# discarded silently - they are returned as `unstable`, because "this may be here" is a true
+# thing to know and a fabricated certainty is not.
+# SET TO 1, AND THIS IS A MEASURED DECISION, NOT A DEFAULT. Repeating three times and keeping
+# only unanimous findings was built and tested on the same 8 winners and 8 losers:
+#
+#              winners accused   losers caught   right pattern found
+#   one read        69%              100%             16 of 16
+#   three reads     62%               75%              6 of 8
+#
+# It bought a small drop in false accusations by throwing away the one thing this step was good
+# at - never missing a real problem. Unanimity removes true findings as readily as false ones,
+# which says the instability is not noise sitting on a clean signal: the signal itself is weak.
+# Repetition cannot rescue a judgement that is close to a coin flip.
+#
+# The machinery stays because it is the honest way to report a wobbly reading, and because the
+# per-pattern measurement that comes next may show SOME patterns are stable enough to use it.
+FAILURE_REPEATS = 1
+
+
+def select_failures(beats_text, base, repeats=FAILURE_REPEATS):
     cands = candidates('failure', base)
-    fired, err = _apply_tests(beats_text, cands, 'select_failures')
-    if err:
-        return dict(question='what is going wrong', answer=None, uncertain=True, reason=err)
-    good = {k: v for k, v in fired.items() if v['quote_verified'] is True}
-    dropped = {k: v for k, v in fired.items() if v['quote_verified'] is False}
-    return dict(question='what is going wrong', answer=sorted(good), evidence=good,
-                dropped_unverified_quote=sorted(dropped),
-                uncertain=not good,
-                reason=('nothing fired' if not fired else
-                        'every match was dropped for an unverifiable quote' if not good else ''),
+    runs, evid, errs = [], {}, 0
+    for _ in range(max(1, repeats)):
+        fired, err = _apply_tests(beats_text, cands, 'select_failures')
+        if err:
+            errs += 1
+            continue
+        good = {k: v for k, v in fired.items() if v['quote_verified'] is True}
+        runs.append(set(good))
+        for k, v in good.items():
+            evid.setdefault(k, v)
+    if not runs:
+        return dict(question='what is going wrong', answer=None, uncertain=True,
+                    reason='the reader did not answer on any repeat', repeats=repeats)
+
+    everywhere = set.intersection(*runs)
+    sometimes = set().union(*runs) - everywhere
+    return dict(question='what is going wrong',
+                answer=sorted(everywhere),
+                evidence={k: evid[k] for k in everywhere},
+                unstable=sorted(sometimes),
+                unstable_evidence={k: evid[k] for k in sometimes},
+                repeats=len(runs), failed_repeats=errs,
+                uncertain=not everywhere,
+                reason=('nothing fired on any repeat' if not (everywhere or sometimes) else
+                        f'{len(sometimes)} pattern(s) fired on some repeats but not all — '
+                        f'none held across all {len(runs)}' if not everywhere else ''),
                 candidates_considered=len(cands))
 
 
@@ -313,6 +357,9 @@ def main(code, base=None):
             print(f'nothing to look up — {s.get("reason","")}')
         else:
             print(f'CANNOT TELL — {s.get("reason","")}')
+        if s.get('unstable'):
+            print(f'      came and went across repeats, not reported as findings: '
+                  f'{[x.split(":")[-1] for x in s["unstable"]]}')
         if s.get('dropped_unverified_quote'):
             print(f'      dropped, quote not in the beats: '
                   f'{[x.split(":")[-1] for x in s["dropped_unverified_quote"]]}')

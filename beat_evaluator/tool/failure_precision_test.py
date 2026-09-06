@@ -75,7 +75,8 @@ def one(job):
         return dict(code=code, side=side, error=f'{type(e).__name__}: {e}'[:120])
     return dict(code=code, side=side, base=base, truth=truth,
                 fired=r.get('answer') or [],
-                dropped=r.get('dropped_unverified_quote') or [],
+                unstable=r.get('unstable') or [],
+                repeats=r.get('repeats'),
                 considered=r.get('candidates_considered'))
 
 
@@ -89,7 +90,7 @@ def main(n=8):
     print(f'ground truth: {len(winners)} winners, {len(losers)} losers with beat tables')
     print(f'testing {len(jobs)} scripts ({min(n,len(w))} winners, {min(n,len(l))} losers)\n', flush=True)
 
-    with ThreadPoolExecutor(max_workers=2) as ex:
+    with ThreadPoolExecutor(max_workers=3) as ex:
         rows = list(ex.map(one, jobs))
     json.dump(rows, open(OUT, 'w'), indent=1)
 
@@ -97,9 +98,11 @@ def main(n=8):
         if r.get('error'):
             print(f"  !  {r['code']:<11} {r['side']:<7} {r['error']}", flush=True)
             continue
-        hit = 'RIGHT ONE' if r['truth'] in r['fired'] else ''
-        print(f"  {r['code']:<11} {r['side']:<7} fired {len(r['fired'])} of {r['considered']}"
-              f"  {[x.split(':')[-1][:26] for x in r['fired']]} {hit}", flush=True)
+        hit = 'RIGHT ONE' if r['truth'] in r['fired'] else (
+              'right one only UNSTABLE' if r['truth'] in r.get('unstable', []) else '')
+        print(f"  {r['code']:<11} {r['side']:<7} held {len(r['fired'])}"
+              f"  unstable {len(r.get('unstable',[]))}"
+              f"  {[x.split(':')[-1][:24] for x in r['fired']]} {hit}", flush=True)
 
     ok = [r for r in rows if not r.get('error')]
     for side in ('winner', 'loser'):

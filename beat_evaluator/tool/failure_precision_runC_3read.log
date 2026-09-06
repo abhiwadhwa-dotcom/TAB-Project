@@ -1,0 +1,33 @@
+patched, compiles
+ground truth: 53 winners, 55 losers with beat tables
+testing 16 scripts (8 winners, 8 losers)
+
+  RCPI5956    winner  held 2  unstable 0  ['altitude_collapse', 'damon_pov_lockout'] 
+  RCPI2245    winner  held 0  unstable 2  [] 
+  RCPI4397    winner  held 1  unstable 0  ['near_death_float'] 
+  RCPI4080    winner  held 0  unstable 0  [] 
+  RCPI3962    winner  held 0  unstable 2  [] 
+  RCPI4272    winner  held 2  unstable 1  ['altitude_collapse_servan', 'violence_saturation'] 
+  RCPI5510    winner  held 1  unstable 1  ['violence_saturation'] 
+  RCPI3298    winner  held 2  unstable 0  ['altitude_collapse', 'initiative_self_trap'] 
+  RCPI1937    loser   held 2  unstable 2  ['comfort_irony', 'premature_warmth_resolut'] RIGHT ONE
+  RCPI6783    loser   held 2  unstable 0  ['avoidance_posture_lock', 'pure_victimhood'] RIGHT ONE
+  RCPI6295    loser   held 0  unstable 1  [] 
+  RCPI5345    loser   held 1  unstable 2  ['altitude_collapse_gratef'] RIGHT ONE
+  RCPI6126    loser   held 3  unstable 1  ['altitude_collapse', 'antagonist_arc_dominance', 'self_cancellation'] RIGHT ONE
+  RCPI3978    loser   held 2  unstable 1  ['antagonist_pov_dominance', 'near_death_float'] RIGHT ONE
+  RCPI3567    loser   held 2  unstable 2  ['altitude_collapse', 'power_destroyed'] RIGHT ONE
+  RCPI5985    loser   held 0  unstable 1  [] 
+
+  winners tested            : 8
+    at least one failure fired: 5/8 (62%)
+    average patterns fired    : 1.0
+
+  losers tested            : 8
+    at least one failure fired: 6/8 (75%)
+    average patterns fired    : 1.5
+    fired the RIGHT pattern   : 6/8
+
+  VERDICT: fires on 62% of winners and 75% of losers. It is NOT telling them apart — the step needs tightening before a writer sees it.
+
+[exited with code 0]
