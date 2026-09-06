@@ -1,0 +1,28 @@
+
+=== ROF C vs F — 3 and 5 scripts ===
+    proposed: In the Q1 beats, does Damon and Talia's first shared physical scene together happen before the beat plan ends?
+    options : ['yes', 'no', 'unknown']
+    expects : C -> yes   |   F -> no
+    ANSWERS  C: {'no': 1, 'yes': 1, 'unknown': 1}
+    ANSWERS  F: {'no': 2, 'yes': 2, 'unknown': 1}
+    -> 3/8 landed as predicted, 2 unknown  ==>  does NOT separate
+
+=== ROF D vs F — 11 and 5 scripts ===
+    proposed: According to the beats, is Talia sent toward Damon's room by a forced errand from others?
+    options : ['yes', 'no', 'unknown']
+    expects : D -> yes   |   F -> unknown
+    ANSWERS  D: {'yes': 11}
+    ANSWERS  F: {'unknown': 4, 'yes': 1}
+    -> 15/16 landed as predicted, 4 unknown  ==>  SEPARATES
+
+=== FITP T3 vs T5 — 3 and 4 scripts ===
+    proposed: According to the beats, does Damon's recognition response occur only once, or does the plan present recognition events firing from both his and Talia's sides within the same Q1?
+    options : ["only Damon's side fires", 'both sides fire', 'unknown']
+    expects : T3 -> both sides fire   |   T5 -> only Damon's side fires
+    ANSWERS  T3: {"only damon's side fires": 3}
+    ANSWERS  T5: {'both sides fire': 2, "only damon's side fires": 1, 'unknown': 1}
+    -> 1/7 landed as predicted, 1 unknown  ==>  does NOT separate
+
+  1 of 3 proposed questions actually separate their pair.
+
+[exited with code 0]

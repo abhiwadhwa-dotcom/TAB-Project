@@ -1,0 +1,220 @@
+[
+  {
+    "base": "rof",
+    "a": "C",
+    "b": "F",
+    "question": "In the Q1 beats, does Damon and Talia's first shared physical scene together happen before the beat plan ends?",
+    "options": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "expect": {
+      "C": "yes",
+      "F": "no"
+    },
+    "answers": [
+      [
+        "RCPI2246",
+        "C",
+        "no"
+      ],
+      [
+        "RCPI2325",
+        "C",
+        "yes"
+      ],
+      [
+        "RCPI3388",
+        "C",
+        "unknown"
+      ],
+      [
+        "RCPI5956",
+        "F",
+        "no"
+      ],
+      [
+        "RCPI6370",
+        "F",
+        "yes"
+      ],
+      [
+        "RCPI6088",
+        "F",
+        "unknown"
+      ],
+      [
+        "RCPI6975",
+        "F",
+        "no"
+      ],
+      [
+        "RCPI6390",
+        "F",
+        "yes"
+      ]
+    ],
+    "correct": 3,
+    "total": 8,
+    "unknown": 2,
+    "verdict": "does NOT separate"
+  },
+  {
+    "base": "rof",
+    "a": "D",
+    "b": "F",
+    "question": "According to the beats, is Talia sent toward Damon's room by a forced errand from others?",
+    "options": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "expect": {
+      "D": "yes",
+      "F": "unknown"
+    },
+    "answers": [
+      [
+        "RCPI2064",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI3298",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI3676",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI6091",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI6176",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI3215",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI3251",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI3283",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI2458",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI7000",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI6061",
+        "D",
+        "yes"
+      ],
+      [
+        "RCPI5956",
+        "F",
+        "unknown"
+      ],
+      [
+        "RCPI6370",
+        "F",
+        "unknown"
+      ],
+      [
+        "RCPI6088",
+        "F",
+        "unknown"
+      ],
+      [
+        "RCPI6975",
+        "F",
+        "unknown"
+      ],
+      [
+        "RCPI6390",
+        "F",
+        "yes"
+      ]
+    ],
+    "correct": 15,
+    "total": 16,
+    "unknown": 4,
+    "verdict": "SEPARATES"
+  },
+  {
+    "base": "fitp",
+    "a": "T3",
+    "b": "T5",
+    "question": "According to the beats, does Damon's recognition response occur only once, or does the plan present recognition events firing from both his and Talia's sides within the same Q1?",
+    "options": [
+      "only Damon's side fires",
+      "both sides fire",
+      "unknown"
+    ],
+    "expect": {
+      "T3": "both sides fire",
+      "T5": "only damon's side fires"
+    },
+    "answers": [
+      [
+        "RCPI4397",
+        "T3",
+        "only damon's side fires"
+      ],
+      [
+        "RCPI4907",
+        "T3",
+        "only damon's side fires"
+      ],
+      [
+        "RCPI5030",
+        "T3",
+        "only damon's side fires"
+      ],
+      [
+        "RCPI5761",
+        "T5",
+        "both sides fire"
+      ],
+      [
+        "RCPI3713",
+        "T5",
+        "only damon's side fires"
+      ],
+      [
+        "RCPI5438",
+        "T5",
+        "unknown"
+      ],
+      [
+        "RCPI5510",
+        "T5",
+        "both sides fire"
+      ]
+    ],
+    "correct": 1,
+    "total": 7,
+    "unknown": 1,
+    "verdict": "does NOT separate"
+  }
+]
