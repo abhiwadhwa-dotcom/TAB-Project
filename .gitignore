@@ -57,3 +57,6 @@ beat_evaluator/tool/select_*.json
 beat_evaluator/tool/*_result.json
 beat_evaluator/tool/stability_*.json
 beat_evaluator/tool/router/confirm_test_result.json
+beat_evaluator/tool/router/prose_vs_data_result.json
+beat_evaluator/tool/router/separator_result.json
+beat_evaluator/tool/router/loser_routing_result.json
