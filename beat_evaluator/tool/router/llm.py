@@ -47,6 +47,18 @@ def ask(system, user, max_tokens=900, model=None, retries=3, timeout=None, **kw)
             'Do not use it to make a run reproducible; repeat the call and keep what agrees.')
     if kw:
         raise TypeError(f'unexpected argument(s): {sorted(kw)}')
+
+    # A BIGGER OUTPUT ALLOWANCE IS NOT A FIX AND IS USUALLY A HARM. Measured 2026-09-06 on one
+    # identical prompt: max_tokens=8,000 finished in 59s using 4,552 output tokens;
+    # max_tokens=64,000 finished the SAME job in 976s - sixteen times slower, no more content.
+    # Given room to reason this model uses it, and the longer a call runs the more often it
+    # comes back empty. An "escalate the allowance on finish_reason=length" fix was written and
+    # is WITHDRAWN on that measurement: it made a transient failure more likely, not less.
+    #
+    # Empty completions are a frequent transient here regardless of prompt - 12 of 20 and 8 of
+    # 20 calls on unrelated work the same day, and one brief that failed three times running
+    # then succeeded unchanged. RETRY is the remedy. Set max_tokens to what the output actually
+    # needs and no more.
     last = None
     for a in range(retries):
         try:

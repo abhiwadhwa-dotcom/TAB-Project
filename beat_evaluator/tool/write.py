@@ -138,7 +138,7 @@ def main(code, base=None):
     sels, plan, system, user = build(code, base)
     print(f'\nlookup found {len(plan)} entries · corpus context {len(user):,} chars '
           f'· writing rules {len(system):,} chars\n')
-    txt, usage = llm.ask(system, user, max_tokens=16000, retries=3, timeout=600)
+    txt, usage = llm.ask(system, user, max_tokens=8000, retries=5, timeout=600)
     print('=' * 78)
     print(txt)
     print('=' * 78)
