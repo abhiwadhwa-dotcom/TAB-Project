@@ -1,0 +1,965 @@
+[
+ {
+  "code": "RCPI5956",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:damon_pov_lockout"
+  ]
+ },
+ {
+  "code": "RCPI2245",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:structural_constraint_early"
+  ]
+ },
+ {
+  "code": "RCPI4397",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:near_death_float"
+  ]
+ },
+ {
+  "code": "RCPI4080",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI3962",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI5510",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:violence_saturation"
+  ]
+ },
+ {
+  "code": "RCPI4272",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:violence_saturation"
+  ]
+ },
+ {
+  "code": "RCPI3298",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:initiative_self_trap"
+  ]
+ },
+ {
+  "code": "RCPI4093",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:thread_overload"
+  ]
+ },
+ {
+  "code": "RCPI3213",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI3328",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:comfort_irony",
+   "failure:rof:power_destroyed"
+  ]
+ },
+ {
+  "code": "RCPI3713",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI7000",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:power_destroyed"
+  ]
+ },
+ {
+  "code": "RCPI2458",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI3961",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI6088",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:comfort_irony"
+  ]
+ },
+ {
+  "code": "RCPI2470",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:pure_victimhood"
+  ]
+ },
+ {
+  "code": "RCPI4907",
+  "side": "winner",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:near_death_float"
+  ]
+ },
+ {
+  "code": "RCPI2173",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:altitude_collapse"
+  ]
+ },
+ {
+  "code": "RCPI6783",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:pure_victimhood"
+  ]
+ },
+ {
+  "code": "RCPI3313",
+  "side": "winner",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI3191",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:power_destroyed"
+  ]
+ },
+ {
+  "code": "RCPI6126",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ]
+ },
+ {
+  "code": "RCPI5363",
+  "side": "loser",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:altitude_collapse_grateful_retreat"
+  ]
+ },
+ {
+  "code": "RCPI1937",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:comfort_irony",
+   "failure:rof:premature_warmth_resolution"
+  ]
+ },
+ {
+  "code": "RCPI3978",
+  "side": "loser",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:near_death_float",
+   "failure:fitp:thread_overload"
+  ]
+ },
+ {
+  "code": "RCPI6163",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:initiative_self_trap",
+   "failure:rof:pure_victimhood"
+  ]
+ },
+ {
+  "code": "RCPI5650",
+  "side": "loser",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage"
+  ]
+ },
+ {
+  "code": "RCPI4027",
+  "side": "loser",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:power_destroyed"
+  ]
+ },
+ {
+  "code": "RCPI3381",
+  "side": "loser",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ]
+ },
+ {
+  "code": "RCPI2130",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:self_cancellation"
+  ]
+ },
+ {
+  "code": "RCPI3487",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:initiative_self_trap",
+   "failure:rof:pure_victimhood"
+  ]
+ },
+ {
+  "code": "RCPI2201",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:self_cancellation"
+  ]
+ },
+ {
+  "code": "RCPI3223",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:comfort_irony",
+   "failure:rof:power_test_failure",
+   "failure:rof:self_cancellation"
+  ]
+ },
+ {
+  "code": "RCPI6414",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed"
+  ]
+ },
+ {
+  "code": "RCPI3543",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:power_destroyed"
+  ]
+ },
+ {
+  "code": "RCPI5430",
+  "side": "loser",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": []
+ },
+ {
+  "code": "RCPI5782",
+  "side": "loser",
+  "base": "fitp",
+  "asked": [
+   "failure:fitp:PS_primary",
+   "failure:fitp:altitude_collapse",
+   "failure:fitp:altitude_collapse_defeat_after_peak",
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:antagonist_pov_dominance",
+   "failure:fitp:flashback_altitude_collapse",
+   "failure:fitp:midpoint_antagonist_interruption",
+   "failure:fitp:near_death_float",
+   "failure:fitp:power_destroyed",
+   "failure:fitp:pure_victimhood_accumulated",
+   "failure:fitp:pure_victimhood_opening",
+   "failure:fitp:self_cancellation",
+   "failure:fitp:thread_overload",
+   "failure:fitp:violence_saturation"
+  ],
+  "fired": [
+   "failure:fitp:altitude_collapse_grateful_retreat",
+   "failure:fitp:altitude_collapse_servant_montage",
+   "failure:fitp:pure_victimhood_accumulated"
+  ]
+ },
+ {
+  "code": "RCPI3324",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:comfort_irony",
+   "failure:rof:grief_accumulation"
+  ]
+ },
+ {
+  "code": "RCPI6630",
+  "side": "loser",
+  "base": "rof",
+  "asked": [
+   "failure:rof:altitude_collapse",
+   "failure:rof:antagonist_arc_dominance",
+   "failure:rof:avoidance_posture_lock",
+   "failure:rof:comfort_irony",
+   "failure:rof:damon_pov_lockout",
+   "failure:rof:grief_accumulation",
+   "failure:rof:initiative_self_trap",
+   "failure:rof:power_destroyed",
+   "failure:rof:power_test_failure",
+   "failure:rof:premature_warmth_resolution",
+   "failure:rof:pure_victimhood",
+   "failure:rof:self_cancellation",
+   "failure:rof:structural_constraint_early"
+  ],
+  "fired": [
+   "failure:rof:damon_pov_lockout"
+  ]
+ }
+]

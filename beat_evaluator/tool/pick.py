@@ -184,21 +184,31 @@ def _apply_tests(beats_text, cands, caller, system=None):
 # repeated and only unanimous findings are reported. The ones that came and went are not
 # discarded silently - they are returned as `unstable`, because "this may be here" is a true
 # thing to know and a fabricated certainty is not.
-# SET TO 1, AND THIS IS A MEASURED DECISION, NOT A DEFAULT. Repeating three times and keeping
-# only unanimous findings was built and tested on the same 8 winners and 8 losers:
-#
-#              winners accused   losers caught   right pattern found
-#   one read        69%              100%             16 of 16
-#   three reads     62%               75%              6 of 8
-#
-# It bought a small drop in false accusations by throwing away the one thing this step was good
-# at - never missing a real problem. Unanimity removes true findings as readily as false ones,
-# which says the instability is not noise sitting on a clean signal: the signal itself is weak.
-# Repetition cannot rescue a judgement that is close to a coin flip.
-#
-# The machinery stays because it is the honest way to report a wobbly reading, and because the
-# per-pattern measurement that comes next may show SOME patterns are stable enough to use it.
+# ONE READ. Repeating three times and keeping only unanimous findings was built and tested on
+# 8 winners and 8 losers, and it made things WORSE - winners accused 69%->62%, but losers caught
+# 100%->75% and the right pattern found 16/16 -> 6/8, with two losers returning nothing. A clean
+# signal would have survived repetition; this one did not. Asking one pattern per call was also
+# tested and was exactly as unstable, so batching was never the cause. Both dead ends are
+# recorded here so nobody rebuilds them.
 FAILURE_REPEATS = 1
+
+# HOW MANY FIRED, NOT WHETHER ANY FIRED. Every one of the 28 patterns was audited individually
+# across 40 scripts (pattern_audit.py). Two things came out of it:
+#
+#   1. NO PATTERN IS A BIG FALSE-POSITIVE SOURCE. The worst fires on 4 of 11 winners. The
+#      per-pattern counts are far too small to condemn any single test - most are 0/9 against
+#      1/7 - so retiring patterns is NOT the fix, and none were retired.
+#   2. THE COUNT SEPARATES CLEANLY, where presence does not:
+#
+#             fired    winners        losers
+#             1+       13/20  65%     19/20  95%      <- reporting on presence accuses two
+#             2+        5/20  25%     14/20  70%         thirds of good scripts
+#             3+        0/20   0%      6/20  30%      <- no winner in the sample reached three
+#
+# So a single firing is not a finding - it is the noise floor. Two is a finding worth the
+# writer's judgement. Three is confident: no winning script in the sample ever reached it.
+REPORT_FLOOR = 2      # below this, findings are returned as `weak`, not as findings
+CONFIDENT_AT = 3      # at or above this, no winner in the audit sample was ever accused
 
 
 def select_failures(beats_text, base, repeats=FAILURE_REPEATS):
@@ -219,16 +229,24 @@ def select_failures(beats_text, base, repeats=FAILURE_REPEATS):
 
     everywhere = set.intersection(*runs)
     sometimes = set().union(*runs) - everywhere
+    n = len(everywhere)
+    reported = sorted(everywhere) if n >= REPORT_FLOOR else []
+    weak = [] if n >= REPORT_FLOOR else sorted(everywhere)
     return dict(question='what is going wrong',
-                answer=sorted(everywhere),
-                evidence={k: evid[k] for k in everywhere},
+                answer=reported,
+                evidence={k: evid[k] for k in reported},
+                weak=weak,
+                weak_evidence={k: evid[k] for k in weak},
+                confident=n >= CONFIDENT_AT,
+                fired_count=n,
                 unstable=sorted(sometimes),
                 unstable_evidence={k: evid[k] for k in sometimes},
                 repeats=len(runs), failed_repeats=errs,
-                uncertain=not everywhere,
-                reason=('nothing fired on any repeat' if not (everywhere or sometimes) else
-                        f'{len(sometimes)} pattern(s) fired on some repeats but not all — '
-                        f'none held across all {len(runs)}' if not everywhere else ''),
+                uncertain=not reported,
+                reason=('nothing fired' if not (everywhere or sometimes) else
+                        f'only {n} pattern fired — at that level {65}% of winning scripts in the '
+                        f'audit also fired one, so it is reported as weak rather than as a finding'
+                        if n and n < REPORT_FLOOR else ''),
                 candidates_considered=len(cands))
 
 
