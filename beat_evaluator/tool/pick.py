@@ -39,29 +39,44 @@ MAX_CALLS_PER_QUESTION = 2      # one attempt plus one retry. Never an open loop
 
 # Which field a candidate is NARROWED on, and which fields are FETCHED once it is chosen.
 # Read from the index at run time; a name absent from an entry raises rather than degrading.
+# WHICH FIELDS ARE OPENED — DERIVED FROM THE CORPUS, NOT LISTED HERE.
+#
+# These lists used to be hand-written by me, and measured 2026-09-06 that left over a million
+# characters of the knowledge base never opened by any question: the handover entries' own
+# diagnostic test, the failure entries' character and listener state chains, every stage's
+# illustrative paths, almost all of the hook craft. Material written to be delivered, never read.
+#
+# `architecture.md` §4F already gives every field a ROLE and a DESTINATION. fieldroutes.py reads
+# that table, so the routing has one home instead of two. The selective design is unchanged -
+# only the entries a diagnosis actually names are opened - but WITHIN an opened entry the writer
+# now gets what the corpus says they should get.
+import fieldroutes
+
 NARROW_FIELD = {
     'failure':  ['EARLY WARNING SIGNAL'],
     'handover': ['MERGE VARIANT SELECTION'],
     'ps_win':   ['DETECTION SIGNALS'],
     'ps_fail':  ['EARLY WARNING SIGNAL'],
 }
-DELIVER_FIELDS = {
-    'failure':  ['BEAT PATTERN SIGNATURE', 'WHAT THIS FAILURE IS', 'WHERE IT BREAKS',
-                 'RECOVERY WINDOW', 'STRUCTURAL FIX', 'FIX SCOPE', 'SEVERITY RANGE',
-                 'TEMPLATE NOTE'],
-    'handover': ['BASE ENTRY POINT + WHAT IT ACHIEVES', 'REQUIRED CHARACTER STATE',
-                 'REQUIRED LISTENER STATE', 'THE HANDOVER MECHANISM',
-                 'WHAT WRONG ARRIVAL LOOKS LIKE'],
-    'ps_win':   ['WHAT THIS PATTERN IS', 'WHY THIS PATTERN WORKS', 'PS EXIT STATE',
-                 'WRITING GUIDANCE'],
-    'ps_fail':  ['WHAT THIS FAILURE IS', 'WHICH MOVE BREAKS IT', 'WRONG EXIT STATE DELIVERED',
-                 'THE FIX'],
-    'arc':      ['PREAMBLE', 'WHAT THIS TEMPLATE ACHIEVES', 'PS STAGE',
-                 'Opening / CHARACTER ARC', 'Opening / LISTENER ARC',
-                 'Midpoint / CHARACTER ARC', 'Midpoint / LISTENER ARC',
-                 'Pre-merge / CHARACTER ARC', 'Pre-merge / LISTENER ARC',
-                 'CANONICAL EXEMPLAR'],
-}
+
+
+def _deliver(kind, with_fix=True):
+    """What §4F routes to the writer for this kind of entry.
+
+    ROLE-AWARE, because 4F is: a `prescribe` field is material for building a fix. On an arc
+    with nothing wrong there is no fix to attach it to, and carrying every worked example and
+    every way-it-breaks sub-block would triple the brief to no purpose. So when there is no
+    fix, only the `diagnose` fields come through — which is 4F's own wording, that prescribe
+    fields "change destination; they are not dropped"."""
+    if with_fix:
+        return fieldroutes.deliver(kind)
+    diag = set(fieldroutes.diagnose(kind))
+    return sorted(f for f in fieldroutes.deliver(kind) if f in diag)
+
+
+DELIVER_FIELDS = {k: _deliver(k) for k in ('failure', 'handover', 'ps_win', 'ps_fail', 'arc')}
+DELIVER_NO_FIX = {k: _deliver(k, with_fix=False)
+                  for k in ('failure', 'handover', 'ps_win', 'ps_fail', 'arc')}
 
 
 def check_fields():
@@ -345,15 +360,23 @@ def select_arc(code, base, beats_text=None):
 
 
 def fetch_plan(selections):
-    """Turn the four answers into the exact list of (entry, fields) to hand the writer step."""
+    """Turn the four answers into the exact list of (entry, fields) to hand the writer step.
+
+    An entry that FIRED has a fix to build, so it carries its prescribe material. The arc entry
+    carries prescribe material only when something is actually wrong — otherwise the brief
+    would haul every worked example and every way-it-breaks block for an arc with no fix."""
     plan = []
     idx = kb.load_index()
+    anything_wrong = any(sel.get('answer') for sel in selections
+                         if sel.get('question') == 'what is going wrong')
     for sel in selections:
         for eid in (sel.get('answer') or []):
             if eid not in idx:
                 continue
             kind = idx[eid]['kind']
-            want = [f for f in DELIVER_FIELDS.get(kind, []) if f in idx[eid]['fields']]
+            has_fix = True if kind != 'arc' else anything_wrong
+            src = DELIVER_FIELDS if has_fix else DELIVER_NO_FIX
+            want = [f for f in src.get(kind, []) if f in idx[eid]['fields']]
             plan.append((eid, want or sorted(idx[eid]['fields'])))
     return plan
 
