@@ -7,6 +7,8 @@
 ### FITP — pure_victimhood_opening
 
 BEAT PATTERN SIGNATURE
+
+**MEASURED CORRECTION 2026-09-06 — the opening claim is contradicted by this entry's own evidence scripts.** It states the Q1 opens on a non-urgency beat installing quiet grief or nostalgic ache. Read directly: one of the two opens on a drunk Alpha screaming threats, its recorded listener state "immediate visceral alarm — dropped into cruelty with no warm-up"; the other opens warm but with the listener "pulling forward" in curiosity, not grief. **The mechanism below — an opening that installs empathy without installing an identity question — is what this entry diagnoses. The claim that it must open on a LOW-URGENCY beat is not supported, and an arc opening on cruelty can still match.**
 The Q1 opens on a non-urgency beat — a childhood nostalgic memory, a tender sentiment about a deceased mentor, or an explicit death-wish — before any power signal, wolf stir, or forward mechanism is established for the protagonist. The listener is installed in quiet grief, nostalgic ache, or grief-laced pity as the Q1's opening emotional register, with no irony gap between what the listener knows and what the character knows, and no approaching power or urgency question planted. Because the passive emotional register is installed as the Q1's first impression, subsequent beats — however charged — cannot overcome a listener whose dominant state was set to quiet contemplation at the Opening.
 
 BASE SCOPE

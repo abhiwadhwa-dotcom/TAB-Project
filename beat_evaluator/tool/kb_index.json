@@ -635,75 +635,75 @@
   "status": "ok",
   "span": [
    197,
-   40515
+   41211
   ],
   "fields": {
    "BEAT PATTERN SIGNATURE": [
-    221,
-    921
+    222,
+    1617
    ],
    "BASE SCOPE": [
-    931,
-    3618
+    1627,
+    4314
    ],
    "SEVERITY RANGE": [
-    3632,
-    4134
+    4328,
+    4830
    ],
    "FIX SCOPE": [
-    4143,
-    4641
+    4839,
+    5337
    ],
    "WHAT THIS FAILURE IS": [
-    4661,
-    5652
+    5357,
+    6348
    ],
    "PS CONTRIBUTION": [
-    5667,
-    6780
+    6363,
+    7476
    ],
    "EARLY WARNING SIGNAL": [
-    6800,
-    8235
+    7496,
+    8931
    ],
    "WHERE IT BREAKS": [
-    8251,
-    12127
+    8947,
+    12823
    ],
    "CHARACTER STATE CHAIN": [
-    12149,
-    16987
+    12845,
+    17683
    ],
    "LISTENER STATE CHAIN": [
-    17008,
-    22195
+    17704,
+    22891
    ],
    "RECOVERY WINDOW": [
-    22210,
-    24529
+    22906,
+    25225
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    24558,
-    28128
+    25254,
+    28824
    ],
    "SCRIPTS + EVIDENCE": [
-    28147,
-    30821
+    28843,
+    31517
    ],
    "STRUCTURAL FIX": [
-    30835,
-    34654
+    31531,
+    35350
    ],
    "TEMPLATE NOTE": [
-    34667,
-    38282
+    35363,
+    38978
    ],
    "RELATED FAILURES": [
-    38299,
-    40515
+    38995,
+    41211
    ]
   },
-  "bytes": 40318
+  "bytes": 41014
  },
  "failure:fitp:power_destroyed": {
   "kind": "failure",
@@ -712,73 +712,73 @@
   "title": "power_destroyed \u26a0\ufe0f singleton",
   "status": "ok",
   "span": [
-   40554,
-   79552
+   41250,
+   80248
   ],
   "fields": {
    "BEAT PATTERN SIGNATURE": [
-    40578,
-    41332
+    41274,
+    42028
    ],
    "BASE SCOPE": [
-    41342,
-    43157
+    42038,
+    43853
    ],
    "SEVERITY RANGE": [
-    43171,
-    43765
+    43867,
+    44461
    ],
    "FIX SCOPE": [
-    43774,
-    44191
+    44470,
+    44887
    ],
    "WHAT THIS FAILURE IS": [
-    44211,
-    45704
+    44907,
+    46400
    ],
    "PS CONTRIBUTION": [
-    45719,
-    46965
+    46415,
+    47661
    ],
    "EARLY WARNING SIGNAL": [
-    46985,
-    48255
+    47681,
+    48951
    ],
    "WHERE IT BREAKS": [
-    48271,
-    51254
+    48967,
+    51950
    ],
    "CHARACTER STATE CHAIN": [
-    51276,
-    55298
+    51972,
+    55994
    ],
    "LISTENER STATE CHAIN": [
-    55319,
-    59685
+    56015,
+    60381
    ],
    "RECOVERY WINDOW": [
-    59700,
-    62971
+    60396,
+    63667
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    63000,
-    68431
+    63696,
+    69127
    ],
    "SCRIPTS + EVIDENCE": [
-    68449,
-    69964
+    69145,
+    70660
    ],
    "STRUCTURAL FIX": [
-    69978,
-    74359
+    70674,
+    75055
    ],
    "TEMPLATE NOTE": [
-    74372,
-    77465
+    75068,
+    78161
    ],
    "RELATED FAILURES": [
-    77482,
-    79552
+    78178,
+    80248
    ]
   },
   "bytes": 38998
@@ -790,77 +790,77 @@
   "title": "antagonist_pov_dominance \u26a0\ufe0f singleton",
   "status": "ok",
   "span": [
-   79600,
-   111510
+   80296,
+   112206
   ],
   "fields": {
    "PREAMBLE": [
-    79600,
-    79943
+    80296,
+    80639
    ],
    "BEAT PATTERN SIGNATURE": [
-    79970,
-    80784
+    80666,
+    81480
    ],
    "BASE SCOPE": [
-    80799,
-    81362
+    81495,
+    82058
    ],
    "SEVERITY RANGE": [
-    81381,
-    81654
+    82077,
+    82350
    ],
    "FIX SCOPE": [
-    81668,
-    82675
+    82364,
+    83371
    ],
    "WHAT THIS FAILURE IS": [
-    82700,
-    84746
+    83396,
+    85442
    ],
    "PS CONTRIBUTION": [
-    84766,
-    86238
+    85462,
+    86934
    ],
    "EARLY WARNING SIGNAL": [
-    86263,
-    87537
+    86959,
+    88233
    ],
    "WHERE IT BREAKS": [
-    87557,
-    89515
+    88253,
+    90211
    ],
    "CHARACTER STATE CHAIN": [
-    89541,
-    91952
+    90237,
+    92648
    ],
    "LISTENER STATE CHAIN": [
-    91977,
-    94623
+    92673,
+    95319
    ],
    "RECOVERY WINDOW": [
-    94643,
-    96664
+    95339,
+    97360
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    96698,
-    99819
+    97394,
+    100515
    ],
    "SCRIPTS + EVIDENCE": [
-    99842,
-    102579
+    100538,
+    103275
    ],
    "STRUCTURAL FIX": [
-    102598,
-    106857
+    103294,
+    107553
    ],
    "TEMPLATE NOTE": [
-    106874,
-    108289
+    107570,
+    108985
    ],
    "RELATED FAILURES": [
-    108310,
-    111510
+    109006,
+    112206
    ]
   },
   "bytes": 31910
@@ -872,73 +872,73 @@
   "title": "flashback_altitude_collapse \u26a0\ufe0f singleton",
   "status": "ok",
   "span": [
-   111561,
-   139357
+   112257,
+   140053
   ],
   "fields": {
    "BEAT PATTERN SIGNATURE": [
-    111585,
-    112428
+    112281,
+    113124
    ],
    "BASE SCOPE": [
-    112438,
-    113460
+    113134,
+    114156
    ],
    "SEVERITY RANGE": [
-    113474,
-    113861
+    114170,
+    114557
    ],
    "FIX SCOPE": [
-    113870,
-    114969
+    114566,
+    115665
    ],
    "WHAT THIS FAILURE IS": [
-    114989,
-    116332
+    115685,
+    117028
    ],
    "PS CONTRIBUTION": [
-    116347,
-    117080
+    117043,
+    117776
    ],
    "EARLY WARNING SIGNAL": [
-    117100,
-    118197
+    117796,
+    118893
    ],
    "WHERE IT BREAKS": [
-    118213,
-    120700
+    118909,
+    121396
    ],
    "CHARACTER STATE CHAIN": [
-    120722,
-    124025
+    121418,
+    124721
    ],
    "LISTENER STATE CHAIN": [
-    124046,
-    127546
+    124742,
+    128242
    ],
    "RECOVERY WINDOW": [
-    127561,
-    129176
+    128257,
+    129872
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    129205,
-    132073
+    129901,
+    132769
    ],
    "SCRIPTS + EVIDENCE": [
-    132091,
-    133696
+    132787,
+    134392
    ],
    "STRUCTURAL FIX": [
-    133710,
-    135471
+    134406,
+    136167
    ],
    "TEMPLATE NOTE": [
-    135484,
-    136702
+    136180,
+    137398
    ],
    "RELATED FAILURES": [
-    136719,
-    139357
+    137415,
+    140053
    ]
   },
   "bytes": 27796
@@ -3919,75 +3919,75 @@
   "status": "ok",
   "span": [
    29750,
-   67505
+   68286
   ],
   "fields": {
    "BEAT PATTERN SIGNATURE": [
     29775,
-    30742
+    31523
    ],
    "BASE SCOPE": [
-    30753,
-    31082
+    31534,
+    31863
    ],
    "SEVERITY RANGE": [
-    31097,
-    31583
+    31878,
+    32364
    ],
    "FIX SCOPE": [
-    31592,
-    31840
+    32373,
+    32621
    ],
    "WHAT THIS FAILURE IS": [
-    31861,
-    34467
+    32642,
+    35248
    ],
    "PS CONTRIBUTION": [
-    34483,
-    36778
+    35264,
+    37559
    ],
    "EARLY WARNING SIGNAL": [
-    36799,
-    38299
+    37580,
+    39080
    ],
    "WHERE IT BREAKS": [
-    38315,
-    39708
+    39096,
+    40489
    ],
    "CHARACTER STATE CHAIN": [
-    39730,
-    43569
+    40511,
+    44350
    ],
    "LISTENER STATE CHAIN": [
-    43590,
-    46871
+    44371,
+    47652
    ],
    "RECOVERY WINDOW": [
-    46887,
-    48400
+    47668,
+    49181
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    48430,
-    50664
+    49211,
+    51445
    ],
    "SCRIPTS + EVIDENCE": [
-    50683,
-    56496
+    51464,
+    57277
    ],
    "STRUCTURAL FIX": [
-    56511,
-    61009
+    57292,
+    61790
    ],
    "TEMPLATE NOTE": [
-    61023,
-    65006
+    61804,
+    65787
    ],
    "RELATED FAILURES": [
-    65023,
-    67505
+    65804,
+    68286
    ]
   },
-  "bytes": 37755
+  "bytes": 38536
  },
  "failure:rof:damon_pov_lockout": {
   "kind": "failure",
@@ -3996,77 +3996,77 @@
   "title": "damon_pov_lockout",
   "status": "ok",
   "span": [
-   67532,
-   116394
+   68313,
+   117175
   ],
   "fields": {
    "BEAT PATTERN SIGNATURE": [
-    67560,
-    68549
+    68341,
+    69330
    ],
    "BASE SCOPE": [
-    68563,
-    68775
+    69344,
+    69556
    ],
    "SEVERITY RANGE": [
-    68793,
-    69366
+    69574,
+    70147
    ],
    "FIX SCOPE": [
-    69378,
-    69638
+    70159,
+    70419
    ],
    "WHAT THIS FAILURE IS": [
-    69662,
-    72068
+    70443,
+    72849
    ],
    "RCPI6608": [
-    72077,
-    73901
+    72858,
+    74682
    ],
    "PS CONTRIBUTION": [
-    73920,
-    76431
+    74701,
+    77212
    ],
    "EARLY WARNING SIGNAL": [
-    76455,
-    78257
+    77236,
+    79038
    ],
    "WHERE IT BREAKS": [
-    78276,
-    80427
+    79057,
+    81208
    ],
    "CHARACTER STATE CHAIN": [
-    80452,
-    87431
+    81233,
+    88212
    ],
    "LISTENER STATE CHAIN": [
-    87455,
-    92695
+    88236,
+    93476
    ],
    "RECOVERY WINDOW": [
-    92714,
-    94902
+    93495,
+    95683
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    94935,
-    96634
+    95716,
+    97415
    ],
    "SCRIPTS + EVIDENCE": [
-    96656,
-    103354
+    97437,
+    104135
    ],
    "STRUCTURAL FIX": [
-    103372,
-    109076
+    104153,
+    109857
    ],
    "TEMPLATE NOTE": [
-    109093,
-    113806
+    109874,
+    114587
    ],
    "RELATED FAILURES": [
-    113826,
-    116394
+    114607,
+    117175
    ]
   },
   "bytes": 48862
@@ -4078,76 +4078,76 @@
   "title": "structural_constraint_early",
   "status": "ok",
   "span": [
-   116431,
-   166551
+   117212,
+   168117
   ],
   "fields": {
    "BEAT PATTERN SIGNATURE": [
-    116459,
-    117352
+    117240,
+    118918
    ],
    "BASE SCOPE": [
-    117366,
-    117465
+    118932,
+    119031
    ],
    "SEVERITY RANGE": [
-    117483,
-    117990
+    119049,
+    119556
    ],
    "FIX SCOPE": [
-    118002,
-    118226
+    119568,
+    119792
    ],
    "WHAT THIS FAILURE IS": [
-    118250,
-    120951
+    119816,
+    122517
    ],
    "PS CONTRIBUTION": [
-    120970,
-    122821
+    122536,
+    124387
    ],
    "EARLY WARNING SIGNAL": [
-    122845,
-    125267
+    124411,
+    126833
    ],
    "WHERE IT BREAKS": [
-    125286,
-    127548
+    126852,
+    129114
    ],
    "CHARACTER STATE CHAIN": [
-    127573,
-    133348
+    129139,
+    134914
    ],
    "LISTENER STATE CHAIN": [
-    133372,
-    137661
+    134938,
+    139227
    ],
    "RECOVERY WINDOW": [
-    137680,
-    139493
+    139246,
+    141059
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    139526,
-    141170
+    141092,
+    142736
    ],
    "SCRIPTS + EVIDENCE": [
-    141192,
-    150550
+    142758,
+    152116
    ],
    "STRUCTURAL FIX": [
-    150568,
-    162153
+    152134,
+    163719
    ],
    "TEMPLATE NOTE": [
-    162170,
-    164439
+    163736,
+    166005
    ],
    "RELATED FAILURES": [
-    164459,
-    166551
+    166025,
+    168117
    ]
   },
-  "bytes": 50120
+  "bytes": 50905
  },
  "failure:rof:power_test_failure": {
   "kind": "failure",
@@ -4156,73 +4156,73 @@
   "title": "power_test_failure \u26a0\ufe0f singleton",
   "status": "ok",
   "span": [
-   166592,
-   192736
+   168158,
+   194302
   ],
   "fields": {
    "BEAT PATTERN SIGNATURE": [
-    166621,
-    167642
+    168187,
+    169208
    ],
    "BASE SCOPE": [
-    167657,
-    167775
+    169223,
+    169341
    ],
    "SEVERITY RANGE": [
-    167794,
-    168143
+    169360,
+    169709
    ],
    "FIX SCOPE": [
-    168156,
-    168517
+    169722,
+    170083
    ],
    "WHAT THIS FAILURE IS": [
-    168542,
-    170684
+    170108,
+    172250
    ],
    "PS CONTRIBUTION": [
-    170704,
-    172128
+    172270,
+    173694
    ],
    "EARLY WARNING SIGNAL": [
-    172153,
-    173629
+    173719,
+    175195
    ],
    "WHERE IT BREAKS": [
-    173649,
-    175272
+    175215,
+    176838
    ],
    "CHARACTER STATE CHAIN": [
-    175298,
-    178269
+    176864,
+    179835
    ],
    "LISTENER STATE CHAIN": [
-    178294,
-    180999
+    179860,
+    182565
    ],
    "RECOVERY WINDOW": [
-    181019,
-    182008
+    182585,
+    183574
    ],
    "WHY THIS STATE FAILS AT MERGE": [
-    182042,
-    183577
+    183608,
+    185143
    ],
    "SCRIPTS + EVIDENCE": [
-    183600,
-    185647
+    185166,
+    187213
    ],
    "STRUCTURAL FIX": [
-    185666,
-    189008
+    187232,
+    190574
    ],
    "TEMPLATE NOTE": [
-    189022,
-    191517
+    190588,
+    193083
    ],
    "RELATED FAILURES": [
-    191538,
-    192736
+    193104,
+    194302
    ]
   },
   "bytes": 26144
