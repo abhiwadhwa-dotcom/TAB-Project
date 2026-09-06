@@ -102,6 +102,67 @@ def check_fields():
     return bad
 
 
+# THE HOOK'S TEXT LIVES IN THE SCRIPT DOCUMENT, NOT IN THE BEAT TABLE.
+#
+# The beat tables record the hook's LABEL — 'PS 1', 'PS 3' — not its words. Measured 2026-09-06
+# across five real briefs: this question was being handed the string 'PS 1' and asked whether the
+# hook holds, so it could never answer. One of the four questions was dead on every cached script
+# and nobody had noticed, because "no hook pattern matched" reads like a finding rather than a
+# failure to look.
+#
+# The words are in the cached script document, marked `[PS 1:]`. Reading them from there is also
+# the project's standing rule: take the number from the data, then read the text at that number
+# in the document — never a stored copy of it.
+SCRIPT_CACHE = os.path.join(HERE, '..', 'data', 'script_cache')
+
+
+def hook_text(code, label):
+    """The words of the hook named by `label` ('PS 3'), read from the script document.
+
+    Returns (text, note). A missing document or a missing block returns no text and a note
+    saying which, so a brief reports the gap instead of assessing a label as if it were prose."""
+    if not (label or '').strip():
+        return None, 'no hook recorded for this script'
+    if label.strip().lower() in ('base', 'none', 'n/a'):
+        return None, 'no hook was used - the ad runs straight from the base script'
+    m = re.search(r'(\d+)', label)
+    if not m:
+        return None, f'the hook is recorded as {label!r}, which names no number'
+    n = m.group(1)
+    path = os.path.join(SCRIPT_CACHE, f'{code}.txt')
+    if not os.path.exists(path):
+        return None, (f'the hook is recorded as {label}, but this script\'s document is not '
+                      f'cached, so its words could not be read')
+    doc = open(path, encoding='utf-8', errors='replace').read()
+    # Four marker shapes are in use across the cached documents — measured, not guessed:
+    # `**\[PS 3:\]**`, `**PS 3:**`, `**PS3:**`, `**PS3**`. Matching only one of them is how
+    # two of five scripts reported their hook 'missing' when it was there.
+    # Five marker shapes are in use across the cached documents — measured, not guessed:
+    #   **\[PS 3:\]**   **PS 3:**   **PS3:**   **PS3**   and bare `PS 3:` at line start.
+    # Matching only the first is how two of five scripts reported their hook 'missing'.
+    mark = r'^\s*(?:\*\*)?\\?\[?PS\s*%s\s*:?\\?\]?(?:\*\*)?\s*$'
+    start = re.search(mark % n, doc, re.M)
+    if not start:
+        return None, f'{label} is named in the data but no {label} block is in the document'
+    rest = doc[start.end():]
+    # The block ends at the next hook OR at the script body — the last hook has no hook after it,
+    # and taking a fixed number of characters swallowed 6,000 of script as if it were the hook.
+    nxt = re.search(mark % r'\d+' + r'|^\s*(?:\*\*)?\\?\[?(?:BASE|Q1|EXT\.|INT\.)', rest, re.M)
+    if not nxt:
+        # No next hook and no script-body marker, so the block's end cannot be located. Taking a
+        # fixed number of characters here handed 4,000 characters of SCRIPT BODY to the hook
+        # question as if it were the hook. Say so instead: a hook is a few hundred words.
+        return None, (f'{label} was found but its end could not be located in the document, so '
+                      f'its text could not be read cleanly')
+    body = rest[:nxt.start()].strip()
+    if len(body) < 60:
+        return None, f'the {label} block in the document is empty'
+    if len(body) > 3000:
+        return None, (f'the {label} block reads as {len(body):,} characters, which is script '
+                      f'rather than a hook — not used')
+    return body, ''
+
+
 def quote_in(text, quote):
     """Mechanical check. A quote that is not in the submission is a fabrication."""
     if not quote or quote.strip().lower() in ('absent', 'none', '-', ''):
@@ -299,13 +360,14 @@ def select_handover(beats_text, base):
                 candidates_considered=len(cands))
 
 
-def select_hook(ps_text, base):
-    # 'Base' is how the source data records "no hook was used - the ad ran from the base script".
-    # Testing the literal word against 17 hook patterns is how that became "no pattern matched".
-    if (ps_text or '').strip().lower() in ('', 'base', 'none', 'n/a'):
+def select_hook(ps_label, base, code=None):
+    """`ps_label` is what the beat table records ('PS 3', 'Base'). The WORDS come from the
+    script document — see hook_text. Passing the label straight through is what made this
+    question unanswerable on every cached script."""
+    ps_text, note = hook_text(code, ps_label) if code else (None, 'no script code given')
+    if ps_text is None:
         return dict(question='does the hook hold', answer=[], uncertain=False,
-                    reason='no hook was used - the ad runs straight from the base script',
-                    candidates_considered=0)
+                    reason=note, candidates_considered=0)
     if not (ps_text or '').strip():
         return dict(question='does the hook hold', answer=[], uncertain=False,
                     reason='no hook submitted', candidates_considered=0)
@@ -397,7 +459,7 @@ def main(code, base=None):
     ps = (d.get('ps') or '') if isinstance(d.get('ps'), str) else ''
 
     sels = [select_arc(code, base, beats), select_failures(beats, base),
-            select_handover(beats, base), select_hook(ps, base)]
+            select_handover(beats, base), select_hook(ps, base, code)]
 
     print(f'\nSUBMISSION {code} — base {base.upper()}, {len(d["beats"])} beats\n')
     for s in sels:

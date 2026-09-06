@@ -99,7 +99,7 @@ def build(code, base=None):
     ps = d.get('ps') if isinstance(d.get('ps'), str) else ''
 
     sels = [pick.select_arc(code, base, beats), pick.select_failures(beats, base),
-            pick.select_handover(beats, base), pick.select_hook(ps, base)]
+            pick.select_handover(beats, base), pick.select_hook(ps, base, code)]
     plan = pick.fetch_plan(sels)
 
     corpus = []
