@@ -1054,14 +1054,25 @@ check('the reading needs no shape and no failure',
       'import kb' not in _curve_src and 'fieldroutes' not in _curve_src,
       'if it depended on a matched shape it would go dark on exactly the arcs that need it most')
 
+# These two check BEHAVIOUR, not variable names. Their first version named the variables of the
+# original wiring and failed the moment the brief was rebuilt around the story — a guard that
+# breaks on a rewrite it should have been indifferent to is a guard that will be weakened to
+# make it pass. Rewritten to ask what actually matters.
 check('every brief carries the per-beat reading',
-      'curve' in _write_src and 'curve_text' in _write_src and 'curve_section' in _write_src,
+      "'curve'" in _write_src and 'curve_text' in _write_src
+      and _write_src.count('curve_text') >= 2,
       'computed but not delivered is the same as absent, from the writer\'s side')
 
 check('the reading is computed before anything is written',
       (_write_src.find('curve_text = ') != -1
-       and _write_src.find('curve_text = ') < _write_src.find('summary = (curve_text')),
+       and _write_src.find('curve_text = ') < _write_src.find('def one(job)')),
       'used before it is computed, the whole run dies — and it did, on the first wiring')
+
+check('the brief follows the story, not the corpus filing system',
+      'SECTIONS = [' in _write_src and 'def orphans(' in _write_src
+      and 'belong to no section' in _write_src,
+      'organised by corpus entry, a writer receives the tool\'s index instead of a reading of '
+      'their own arc — and any field no section asks for is invisible to them')
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)

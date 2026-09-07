@@ -42,11 +42,18 @@ RULE_SECTIONS = [
     ('## READING THE CORPUS IS NOT JUDGING THE ARC', 3000),
     ('## FIX FIDELITY', 5000),
     ('## THE CPI RULE', 1400),
-    ('## OUTPUT', 2800),
 ]
-# The output format itself lives in the spec, in these subsections.
-SPEC_SECTIONS = [('### 4A.', 1000), ('### 4B.', 1000), ('### 4C.', 500),
-                 ('### 4D.', 500), ('### 4E.', 500)]
+# THE OLD OUTPUT FORMAT IS GONE, deliberately (Abhi, 2026-09-07: "old format was very poor").
+# It organised a brief by CORPUS ENTRY — one block per matched entry — which is the tool's filing
+# system, not the writer's story. A writer received "here is the altitude_collapse entry" instead
+# of "here is what happens at beat 12". The six numbered sections and their §4A-§4E specification
+# are no longer extracted.
+#
+# WHAT IS KEPT FROM IT, because it cost real mistakes to learn and none of it is layout: the
+# precedence rules · reading the corpus is not judging the arc · fix fidelity, which forbids
+# composing a fix instead of delivering the corpus's · the CPI rule, which forbids assembling a
+# cost range out of separate figures.
+SPEC_SECTIONS = []
 
 
 def _sections(path, wanted, level=r'^## '):
@@ -71,10 +78,9 @@ def _sections(path, wanted, level=r'^## '):
 
 def rules_text():
     a, pa = _sections(PROMPT_PATH, RULE_SECTIONS, r'^## ')
-    b, pb = _sections(SPEC_PATH, SPEC_SECTIONS, r'^#{3} ')
-    if pa + pb:
-        raise AssertionError('writing rules could not be assembled:\n  ' + '\n  '.join(pa + pb))
-    return '\n\n'.join(a + b)
+    if pa:
+        raise AssertionError('writing rules could not be assembled:\n  ' + '\n  '.join(pa))
+    return '\n\n'.join(a)
 
 
 SYSTEM = (
@@ -134,11 +140,107 @@ def build(code, base=None):
     return sels, plan, SYSTEM + rules_text(), user
 
 
-def main(code, base=None):
-    sels, plan, system, user = build(code, base)
+SECTIONS = [
+    ('What you have built', 'arc',
+     'Name the arc they are building and what that arc is FOR, in their own story\'s terms. If '
+     'two shapes were shortlisted, say so plainly, say what distinguishes them, and ask the one '
+     'question that would settle it. Say how well it matched and where their arc departs from '
+     'that shape\'s own scripts. Never tell them their arc is novel.'),
 
-    # SAVE THE ANALYSIS BEFORE WRITING ANYTHING. The writing call is the fragile step; when it
-    # failed on TESTSUB01 the four answers went with it, and they were the expensive part.
+    ('Your hook, and where it leaves the listener', 'hook',
+     'What their hook does and how it builds — its first line, how it closes, the state it should '
+     'leave the listener in at beat 1 — and whether their beat 1 receives that state or a '
+     'different one. Show the losing version of the pattern for contrast, labelled as such. If no '
+     'hook was used, say what beat 1 must carry alone. If the hook could not be read, say so.'),
+
+    ('How your arc moves', 'curve',
+     'Walk the arc beat by beat from the reading you are given. Where it climbs, where it '
+     'slackens and for how many beats in a row, where it turns. Name beats, never stages. A '
+     'description of movement, not a list of faults.'),
+
+    ('What is working — protect this', 'stages',
+     'Which of their beats are doing the job this arc needs, by number, and why — stage by stage, '
+     'in the writer\'s language. Where the corpus shows how winning scripts did the same thing, '
+     'show it, labelled as another script\'s construction and never as their beat. Say what each '
+     'stage has to hand the next. End with what must not be touched.'),
+
+    ('What is going wrong', 'failure',
+     'One block per finding, in this order: the shape of the problem in the corpus\'s words · '
+     'where it breaks in THEIR beats, by number · why it breaks the story · the CHEAPEST change '
+     'first, from the recovery window · what to write instead · the kind of beat that would do '
+     'it, marked as an example and never as their beat · what not to do · the near-miss to avoid '
+     'while fixing. Where the corpus names how this arc breaks — the move that does it, why it '
+     'looks right, what it produces and what it costs — use that. If nothing was found, say so '
+     'in one line and move on.'),
+
+    ('Where you hand over', 'handover',
+     'What the base scene needs the character and the listener to arrive in, what must NOT be '
+     'present or resolved, and whether their final beats deliver it, by number. Run the corpus\'s '
+     'own diagnostic test for this handover, signal by signal. Say what wrong arrival looks like. '
+     'Then show them the base scene itself, so they can see what they are writing toward.'),
+
+    ('Where this comes from', 'evidence',
+     'The scripts behind each finding, each figure copied with its own code — never a range built '
+     'across scripts. How bad it is if left. The one script worth studying and what to look for '
+     'in it. Keep it short.'),
+]
+
+# EVERY FIELD THE CORPUS ROUTES TO A WRITER BELONGS TO EXACTLY ONE SECTION.
+#
+# Assigned by rule rather than hand-listed, and checked: `orphans()` returns anything no section
+# asks for, and write.py refuses to run while that list is non-empty. Hand-listing left 83 of 126
+# fields unasked-for on the first attempt — the whole hook craft, every way-it-breaks block, and
+# every stage transition signal — which is exactly the failure this rebuild exists to end.
+def section_for(kind, field):
+    f = field
+    if kind in ('ps_win', 'ps_fail'):
+        return 'hook'
+    if kind == 'handover' or kind == 'base_scene':
+        return 'handover'
+    if kind == 'failure':
+        return 'evidence' if f in ('SCRIPTS + EVIDENCE', 'SEVERITY RANGE') else 'failure'
+    if kind == 'arc':
+        if f in ('PS STAGE', 'Cold start') or 'entry state at Q1 beat 1' in f:
+            return 'hook'
+        if f in ('CANONICAL EXEMPLAR', 'SUPPORTING SCRIPTS'):
+            return 'evidence'
+        if f in ('PREAMBLE', 'WHAT THIS TEMPLATE ACHIEVES', 'UNDERLYING MECHANISM'):
+            return 'arc'
+        # everything the corpus writes about how this arc breaks
+        if 'BREAKS' in f or 'CASCADE' in f or 'WHAT THE WRITER DOES' in f \
+                or 'WHY IT LOOKS RIGHT' in f or 'CANNOT BE RECOVERED' in f \
+                or 'EXACT CHARACTER STATE PRODUCED' in f or 'EXACT LISTENER STATE PRODUCED' in f \
+                or 'WRONG EXIT STATE' in f or 'WHICH MOVE BREAKS' in f:
+            return 'failure'
+        return 'stages'          # the stage cells, paths, signals and hand-offs
+    return None
+
+
+def fields_for_section(idx, eid, section):
+    kind = idx[eid]['kind']
+    import pick as _p
+    allowed = set(_p.DELIVER_FIELDS.get(kind, [])) or set(idx[eid]['fields'])
+    return sorted(f for f in idx[eid]['fields']
+                  if f in allowed and section_for(kind, f) == section)
+
+
+def orphans():
+    """Delivered fields no section asks for. Must be empty."""
+    import pick as _p
+    out = []
+    for kind in ('arc', 'failure', 'handover', 'ps_win', 'ps_fail'):
+        for f in _p.DELIVER_FIELDS.get(kind, []):
+            if section_for(kind, f) is None:
+                out.append(f'{kind}/{f}')
+    return sorted(out)
+
+
+def main(code, base=None):
+    missing = orphans()
+    if missing:
+        raise AssertionError('these corpus fields belong to no section of the brief, so no '
+                             'writer would ever see them: ' + ', '.join(missing))
+    sels, plan, system, user = build(code, base)
     json.dump(dict(code=code, plan=[[e, f] for e, f in plan], selections=sels),
               open(os.path.join(HERE, f'brief_{code}.json'), 'w'), indent=1)
 
@@ -146,128 +248,120 @@ def main(code, base=None):
     import curve as _curve
     beats = beatsource.render(code, 'write')
     rules = SYSTEM + rules_text()
+    idx = kb.load_index()
 
-    # THE ARC READ BEAT BY BEAT — always, before anything else is written. This is the guard that
-    # stops the brief collapsing onto the handover: it is computed from the writer's own beats,
-    # needs no shape and no failure to fire, and therefore covers every beat of every submission.
-    # Locked 2026-09-04 for exactly this reason; measured missing 2026-09-07 on the first real
-    # submission, whose brief named 5 of her 10 beats and mentioned the midpoint not at all.
     print('  reading the arc beat by beat...', flush=True)
     curve_rows, curve_missing = _curve.read(code, 'write')
     curve_text = _curve.as_text(curve_rows, curve_missing)
-    judged = sum(1 for r in curve_rows if r)
-    print(f'    {judged} of {len(curve_rows)} beats judged'
+    print(f'    {sum(1 for r in curve_rows if r)} of {len(curve_rows)} beats judged'
           + (f' — UNJUDGED: {curve_missing}' if curve_missing else ' — complete'), flush=True)
 
-    found, unanswered, maybes = [], [], []
+    found, unanswered, maybes, diffs = [], [], [], []
+    by_kind = {}
     for sel in sels:
+        for eid in (sel.get('answer') or []) + (sel.get('candidates') or []):
+            if eid in idx:
+                by_kind.setdefault(idx[eid]['kind'], []).append(eid)
         if sel.get('answer'):
             for a in sel['answer']:
                 line = f'- {sel["question"]}: {a.split(":")[-1]}'
                 st = sel.get('strength')
                 if st:
-                    line += (f' — {st["reading"]} (it scored {st["top"]}, next nearest '
-                             f'{st["runner_up"]})')
+                    line += f' — {st["reading"]} (scored {st["top"]}, next {st["runner_up"]})'
                 found.append(line)
         elif sel.get('candidates'):
             names = ' or '.join(c.split(':')[-1] for c in sel['candidates'])
             sep = ', '.join(sel.get('separating_questions') or [])
-            unanswered.append(
-                f'- {sel["question"]}: it reads as one of TWO — {names}. Both are given to you '
-                f'below. Tell the writer plainly that it is one of these two, say in your own '
-                f'words what distinguishes them, and ASK the one question that would settle it'
-                + (f' (the corpus separates them on: {sep})' if sep else '') + '.')
+            unanswered.append(f'- {sel["question"]}: one of TWO — {names}'
+                              + (f'; the corpus separates them on {sep}' if sep else ''))
         else:
             unanswered.append(f'- {sel["question"]}: {sel.get("reason", "not determined")}')
-        # A SINGLE FIRING IS NOT A FINDING, BUT IT IS NOT NOTHING EITHER. Two thirds of winning
-        # scripts trip one pattern, so one on its own cannot be reported as a problem. Dropping
-        # it silently was worse: on RCPI1937 the single pattern that fired was that script's own
-        # recorded failure, and the writer received a brief saying nothing at all.
         for a in (sel.get('weak') or []):
-            maybes.append(f'- {a.split(":")[-1]}')
-    diffs = []
-    for sel in sels:
+            maybes.append(f'- {a.split(":")[-1]} (one pattern only — the noise floor)')
         for d in (sel.get('differs_from_shape') or [])[:5]:
-            diffs.append(f"- on {d['question']}, this arc is {d['arc_answered']!r}; "
-                         f"{d['share_of_members']:.0%} of that shape's own scripts are")
-    summary = (curve_text + '\n\n'
-               + 'WHAT THE LOOKUP ESTABLISHED FROM THESE BEATS:\n'
-               + ('\n'.join(found) or '- nothing could be established')
-               + '\n\nQUESTIONS THAT CAME BACK UNANSWERED — report these, never fill them in:\n'
-               + ('\n'.join(unanswered) or '- none')
-               + ('\n\nWHERE THIS ARC DEPARTS FROM THE SHAPE IT WAS MATCHED TO — say this to the '
-                  'writer plainly, in one short passage, in your own words. It is not a fault: it '
-                  'is either the variation they are writing or a sign their arc is doing something '
-                  'the library has not seen. Do NOT tell them their arc is novel — that is not a '
-                  'judgement this tool can make:\n' + '\n'.join(diffs) if diffs else '')
-               + ('\n\nWORTH A LOOK, BUT NOT A FINDING — each of these matched on ONE pattern '
-                  'only, and two thirds of scripts that PERFORMED WELL also match one. Mention '
-                  'them once, at the end, in a sentence each, explicitly as things to check '
-                  'rather than things to fix. Never write them up as findings:\n'
-                  + '\n'.join(maybes) if maybes else ''))
+            diffs.append(f"- on {d['question']} this arc is {d['arc_answered']!r}; "
+                         f"{d['share_of_members']:.0%} of that shape's scripts are")
 
-    # ONE CALL PER ENTRY, not one call for everything. Measured 2026-09-06: a single call
-    # carrying five entries failed five times running with an empty completion, while the same
-    # five entries asked one at a time all succeeded, in 16 to 94 seconds each. A big prompt
-    # does not fail more loudly, it fails more often - and one failed part must not cost the
-    # whole brief.
-    def part(job):
-        eid, fields = job
-        body = kb.fetch(eid, fields, caller='write')
-        u = (f'{beats}\n\n{summary}\n\n=== THE ONE CORPUS ENTRY THIS SECTION RESTS ON ===\n{body}'
-             f'\n\nWrite ONLY the part of the brief this entry supports. No preamble, no verdict, '
-             f'no summary of the whole submission — those are written separately.')
+    facts = ('WHAT THE LOOKUP ESTABLISHED:\n' + ('\n'.join(found) or '- nothing established')
+             + '\n\nCAME BACK UNANSWERED — report, never fill in:\n'
+             + ('\n'.join(unanswered) or '- none')
+             + (('\n\nWHERE THIS ARC DEPARTS FROM THE SHAPE MATCHED:\n' + '\n'.join(diffs))
+                if diffs else '')
+             + (('\n\nWORTH A LOOK, NOT A FINDING — one pattern only, and two thirds of scripts '
+                 'that PERFORMED WELL also match one. A sentence each, at the end:\n'
+                 + '\n'.join(maybes)) if maybes else ''))
+
+    def material(section):
+        """The corpus text one section rests on — whole fields, never summarised."""
+        if section == 'curve':
+            return ''
+        out = []
+        for kind, eids in sorted(by_kind.items()):
+            for eid in eids:
+                f = fields_for_section(idx, eid, section)
+                if f:
+                    out.append(kb.fetch(eid, f, caller=f'write:{section}'))
+        return '\n\n---\n\n'.join(out)
+
+    def base_scene_text():
+        """The base scene, appended VERBATIM — never routed through the writing step.
+
+        Given it as material, the writing step described the scene instead of showing it: the
+        writer got 'Damon alone in the packhouse at 2am' and not one line of the scene. It is
+        the corpus's own text, it must reach the writer unaltered, and there is no reason for a
+        model to retype it. Appended mechanically so it cannot be paraphrased away."""
+        out = []
+        for eid in by_kind.get('handover', []):
+            scene, why = pick.base_scene_for(eid)
+            if scene:
+                body = kb.fetch(scene, sorted(idx[scene]['fields']), caller='write:base_scene')
+                title = body.split('\n', 1)[0]
+                rest = body.split('\n', 1)[1] if '\n' in body else ''
+                rest = re.sub(r'^\s*FULL TEXT\s*\n', '', rest)
+                out.append(f'### The scene you are handing into — {title}\n\n'
+                           f'*This is the base episode\'s own text, word for word. Your final '
+                           f'beats have to arrive here.*\n\n{rest.strip()}')
+            else:
+                out.append(f'### The scene you are handing into\n\n*The corpus does not record '
+                           f'which base scene this handover leads into, so none is shown rather '
+                           f'than the wrong one. ({why})*')
+        return '\n\n'.join(out)
+
+    def one(job):
+        title, section, instruction = job
+        corpus = material(section)
+        u = (f'{beats}\n\n{curve_text}\n\n{facts}\n\n'
+             + (f'=== THE CORPUS MATERIAL THIS SECTION RESTS ON ===\n{corpus}\n\n'
+                if corpus else 'No corpus entry applies to this section.\n\n')
+             + f'Write ONLY this section of the brief: "{title}".\n{instruction}\n'
+             f'Open with a heading of your own words for this section. Do not write any other '
+             f'section — they are written separately and the reader will reach them.')
         try:
             txt, _ = llm.ask(rules, u, max_tokens=8000, retries=5, timeout=600)
-            print(f'    {eid.split(":")[-1][:38]:<40} written ({len(txt):,} chars)', flush=True)
-            return eid, txt
+            print(f'    {title[:42]:<44} written ({len(txt):,} chars)', flush=True)
+            return title, txt
         except Exception as e:
-            print(f'    {eid.split(":")[-1][:38]:<40} FAILED — {str(e)[:50]}', flush=True)
-            return eid, None
+            print(f'    {title[:42]:<44} FAILED — {str(e)[:44]}', flush=True)
+            return title, None
 
-    print(f'\nlookup found {len(plan)} entries · writing them one at a time\n', flush=True)
+    print(f'\n  writing {len(SECTIONS)} sections, in the order a writer reads them\n', flush=True)
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=2) as ex:
-        parts = list(ex.map(part, plan))
+        written = list(ex.map(one, SECTIONS))
 
-    # THE OPENING IS WRITTEN LAST, AND IT SEES THE SECTIONS. Written first and blind, it
-    # truthfully reported having no corpus material — 'no signature text, no required-state
-    # fields, no diagnostic signals were supplied to me for this arc' — which reads to a writer
-    # as though the tool knows nothing, while the sections below it carry the full entries. The
-    # verdict has to be written by something that has seen the findings.
-    written = '\n\n'.join(t for _e, t in parts if t)
-    head_u = (f'{beats}\n\n{summary}\n\n=== THE SECTIONS OF THIS BRIEF, ALREADY WRITTEN ===\n'
-              f'{written}\n\nWrite ONLY the opening: what this arc is, the verdict, and what is '
-              f'working and should be protected. Name beats by number. Do NOT restate the fixes — '
-              f'they are written above and the reader will reach them. Draw the verdict from what '
-              f'those sections found; cite nothing that is not in them or in the beats.')
-    try:
-        head, _ = llm.ask(rules, head_u, max_tokens=8000, retries=5, timeout=600)
-    except Exception as e:
-        head = f'*(the opening section could not be written: {str(e)[:60]})*'
-
-    curve_u = (f'{beats}\n\n{curve_text}\n\nWrite ONLY the section that reports this '
-               f'beat-by-beat reading to the writer. Name beats by number, never stages. Say '
-               f'where the arc climbs, where it slackens and for how many beats, and where it '
-               f'turns. Do not diagnose a named failure here and do not prescribe a fix — those '
-               f'are written elsewhere. If any beat could not be judged, say so plainly.')
-    try:
-        curve_section, _ = llm.ask(rules, curve_u, max_tokens=8000, retries=5, timeout=600)
-    except Exception as e:
-        curve_section = ('*(the beat-by-beat section could not be written: '
-                         f'{str(e)[:60]})*\n\n```\n' + curve_text + '\n```')
-
-    body = [f'# Brief for the writer — {code}', '', head,
-            '\n---\n', curve_section]
-    for eid, txt in parts:
-        body.append('\n---\n')
+    scene_block = base_scene_text()
+    body = [f'# Brief for the writer — {code}', '']
+    for title, txt in written:
+        if title.startswith('Where you hand over') and txt and scene_block:
+            txt = txt.rstrip() + '\n\n' + scene_block
         body.append(txt if txt else
-                    f'*(the section for `{eid.split(":")[-1]}` could not be written — '
-                    f'the matched entry is recorded in brief_{code}.json)*')
+                    f'## {title}\n\n*(this section could not be written — the material it rests '
+                    f'on is recorded in brief_{code}.json)*')
+        body.append('\n---\n')
     out = os.path.join(HERE, f'brief_{code}.md')
     open(out, 'w').write('\n'.join(body))
-    ok = sum(1 for _e, t in parts if t)
-    print(f'\n  {ok} of {len(parts)} sections written · brief at {out}')
+    ok = sum(1 for _t, x in written if x)
+    print(f'\n  {ok} of {len(written)} sections written · brief at {out}')
 
 
 if __name__ == '__main__':
