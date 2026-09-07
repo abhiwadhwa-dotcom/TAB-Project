@@ -1074,6 +1074,27 @@ check('the brief follows the story, not the corpus filing system',
       'organised by corpus entry, a writer receives the tool\'s index instead of a reading of '
       'their own arc — and any field no section asks for is invisible to them')
 
+# ---------------------------------------------- THE WRITER'S OWN WORDS ARE READ
+# Measured on the first real submission, 2026-09-07: she submitted a full PS, no library
+# pattern matched it, and the hook section never quoted a word of it — it told her "no hook
+# pattern matched" and read her beat 1 instead. The library not covering her hook is a fact
+# about the library. Her text is hers and gets read either way.
+check("the writer's own PS is read whether or not a pattern matched it",
+      "ps_written" in _write_src
+      and "if section == 'hook' and ps_written" in _write_src
+      and "not only when a library pattern matched" in _write_src,
+      'a writer who submits a hook the library has never seen gets told the library is empty, '
+      'and never gets their own hook read back to them')
+
+check('an unmatched hook is stated as a gap in the library, not a fault in the hook',
+      'a fact about the library, not a' in _write_src and 'read their hook anyway' in _write_src,
+      'an absent corpus match reads to the writer as a verdict against their writing')
+
+check('every beat named in the reading is named in the writing',
+      'EVERY BEAT NUMBER MUST APPEAR' in _write_src,
+      'a beat judged and then left out of the prose is a beat the writer never hears about — '
+      'measured: beat 7 was judged and dropped from the first real brief')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

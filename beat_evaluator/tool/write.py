@@ -148,7 +148,11 @@ SECTIONS = [
      'that shape\'s own scripts. Never tell them their arc is novel.'),
 
     ('Your hook, and where it leaves the listener', 'hook',
-     'What their hook does and how it builds — its first line, how it closes, the state it should '
+     'Read THEIR PS first, in their own words, and say what it does: its first line, how it '
+     'builds, how it closes, and the state it leaves the listener in. Only then compare it to '
+     'the library. If no library pattern matched, that is a fact about the library, not a '
+     'verdict on their hook — say so and read their hook anyway. Then: what the pattern does '
+     'and how it builds — its first line, how it closes, the state it should '
      'leave the listener in at beat 1 — and whether their beat 1 receives that state or a '
      'different one. Show the losing version of the pattern for contrast, labelled as such. If no '
      'hook was used, say what beat 1 must carry alone. If the hook could not be read, say so.'),
@@ -156,7 +160,9 @@ SECTIONS = [
     ('How your arc moves', 'curve',
      'Walk the arc beat by beat from the reading you are given. Where it climbs, where it '
      'slackens and for how many beats in a row, where it turns. Name beats, never stages. A '
-     'description of movement, not a list of faults.'),
+     'description of movement, not a list of faults. EVERY BEAT NUMBER MUST APPEAR in this '
+     'section — a beat that was judged and then left out of the writing is a beat the writer '
+     'never hears about, which is the gap this reading exists to close.'),
 
     ('What is working — protect this', 'stages',
      'Which of their beats are doing the job this arc needs, by number, and why — stage by stage, '
@@ -291,6 +297,18 @@ def main(code, base=None):
                  'that PERFORMED WELL also match one. A sentence each, at the end:\n'
                  + '\n'.join(maybes)) if maybes else ''))
 
+    ps_written = ''
+    try:
+        _lab = beatsource.load(code).get('ps')
+        _txt, _why = pick.hook_text(code, _lab if isinstance(_lab, str) else '')
+        if _txt:
+            ps_written = ('=== THE PS THE WRITER ACTUALLY SUBMITTED — their own words ===\n'
+                          + _txt.strip())
+        else:
+            ps_written = f'(no PS text available to read — {_why})'
+    except Exception as e:
+        ps_written = f'(the PS could not be read — {type(e).__name__})'
+
     def material(section):
         """The corpus text one section rests on — whole fields, never summarised."""
         if section == 'curve':
@@ -301,6 +319,13 @@ def main(code, base=None):
                 f = fields_for_section(idx, eid, section)
                 if f:
                     out.append(kb.fetch(eid, f, caller=f'write:{section}'))
+        # THE WRITER'S OWN PS, ALWAYS — not only when a library pattern matched it.
+        # Measured on the first real submission: she wrote a full PS, no pattern matched, so no
+        # PS entry entered the plan and the hook section never saw a word she had written. It
+        # discussed her beat 1 instead and told her "no hook pattern matched", which is a fact
+        # about the library, not about her hook. Her text is hers; it is read either way.
+        if section == 'hook' and ps_written:
+            out.insert(0, ps_written)
         return '\n\n---\n\n'.join(out)
 
     def base_scene_text():
