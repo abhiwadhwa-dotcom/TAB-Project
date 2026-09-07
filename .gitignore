@@ -62,3 +62,4 @@ beat_evaluator/tool/router/separator_result.json
 beat_evaluator/tool/router/loser_routing_result.json
 beat_evaluator/tool/router/failure_prose_result.json
 beat_evaluator/tool/quote_audit_result.json
+beat_evaluator/data/beat_tables/TESTREBUILD.json
