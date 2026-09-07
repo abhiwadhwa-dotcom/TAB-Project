@@ -449,6 +449,61 @@ def select_arc(code, base, beats_text=None):
                 nearest=(f'arc:{base}:{r["nearest"]}' if r.get('nearest') else None))
 
 
+# THE BASE SCENE ITSELF — the text the writer is handing into.
+#
+# The routing table says of the handover entry's own base description: "never quoted; base text
+# comes from base_verbatim_extracts.md". So the corpus explicitly points at 13 verbatim base
+# scenes as the thing to show — 20,905 characters of the actual scene each Q1 leads into — and
+# the tool delivered none of it. A writer being told "your beats must arrive here" and never
+# shown what "here" is has been asked to aim at something they cannot see.
+#
+# The match is by name, not by guess: every base scene's title carries its entry point, and the
+# handover entries carry the same words. A handover with no matching scene is reported, never
+# paired with a near-miss.
+def base_scene_for(handover_eid):
+    """The verbatim base scene a handover leads into — ONLY when the corpus says so plainly.
+
+    Returns (entry_id, '') or (None, why-not). It refuses on anything less than a clear match,
+    and the refusal is the point: a first attempt by title overlap paired the TOWEL DELIVERY
+    handover with the NORA SCENE / MARCY HUMILIATION base text, because both mention Marcy.
+    Showing a writer the wrong scene to aim at is worse than showing none, so ambiguity returns
+    nothing and says why.
+
+    THE MAPPING IS NOT IN THE CORPUS. Handover entries name base codes loosely - one lists four,
+    two name none - so there is no exact link to read. Until somebody who knows the base states
+    it, only unambiguous matches are delivered.
+    """
+    idx = kb.load_index()
+    h = idx.get(handover_eid)
+    if not h:
+        return None, 'no such handover entry'
+    import re as _re
+    title = h['title']
+    codes = set(_re.findall(r'\b((?:ROF|FITP)-[A-Za-z]{1,10})\b', title))
+    scenes = {eid: v for eid, v in idx.items()
+              if v['kind'] == 'base_scene'
+              and v['title'].upper().startswith(h['base'].upper())}
+
+    # 1. the handover's OWN TITLE carries a base code, and exactly one scene has it
+    for c in codes:
+        hit = [e for e, v in scenes.items()
+               if _re.match(rf'{_re.escape(c)}\b', v['title'], _re.I)]
+        if len(hit) == 1:
+            return hit[0], ''
+
+    # 2. the distinctive words of the two titles agree strongly and uniquely
+    stop = {'entry', 'base', 'scene', 'with', 'from', 'that', 'this', 'talia', 'marcy',
+            'damon', 'finds', 'post', 'the'}
+    def words(t):
+        return {w for w in _re.findall(r'[a-z]+', t.lower()) if len(w) > 3 and w not in stop}
+    want = words(title)
+    scored = sorted(((len(want & words(v['title'])), e) for e, v in scenes.items()), reverse=True)
+    if scored and scored[0][0] >= 2 and (len(scored) == 1 or scored[0][0] > scored[1][0]):
+        return scored[0][1], ''
+    return None, ('the corpus does not say which base scene this handover leads into — '
+                  'no scene is shown rather than the wrong one')
+
+
 def fetch_plan(selections):
     """Turn the four answers into the exact list of (entry, fields) to hand the writer step.
 
@@ -468,6 +523,11 @@ def fetch_plan(selections):
             src = DELIVER_FIELDS if has_fix else DELIVER_NO_FIX
             want = [f for f in src.get(kind, []) if f in idx[eid]['fields']]
             plan.append((eid, want or sorted(idx[eid]['fields'])))
+            # and the actual base scene it leads into, so the writer can see what they aim at
+            if kind == 'handover':
+                scene, _why = base_scene_for(eid)
+                if scene:
+                    plan.append((scene, sorted(idx[scene]['fields'])))
 
         # A SHORTLIST IS AN ANSWER, AND IT WAS BEING THROWN AWAY. When two shapes sit too close
         # to name, the tool knows BOTH candidates and knows which questions separate them - and

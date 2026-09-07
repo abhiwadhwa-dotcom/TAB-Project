@@ -65,6 +65,39 @@ WHAT_BREAKS_PARTS = {'WHAT THE WRITER DOES', 'WHY IT LOOKS RIGHT',
 # FIELDS 4F DOES NOT NAME, added deliberately and with a reason each. These are decisions, not
 # discoveries - 4F is the source of truth and these are marked as sitting outside it, so a future
 # reader can see what was added by hand and challenge it.
+# FIELDS 4F MARKS `backend` THAT A WRITER SHOULD SEE — reviewed one by one, 2026-09-07, at
+# Abhi's instruction that nothing be held back while the tool is being tested.
+#
+# The genuinely internal ones stay internal: PAIRED PS PATTERN (a cross-check key), BASE SCOPE
+# and BASE ALIGNMENT/MISALIGNMENT (gates that decide whether an entry applies at all),
+# DETECTION SIGNALS (the tool's own test for spotting a pattern). None of those is writing
+# guidance and printing them would be noise.
+#
+# These five are a different matter, and each was checked against what it actually says:
+OVERRIDE_TO_WRITER = {
+    'arc': {
+        # The clearest statement in the corpus of what an arc is FOR. Marked backend, and it is
+        # the single most useful sentence for telling a writer what they are building.
+        'WHAT THIS TEMPLATE ACHIEVES': 'what this arc is built to achieve',
+        # What remains here once the beat-1 handoff is split out: how the PS works for this arc.
+        'PS STAGE': 'how the PS works for this arc',
+    },
+    'failure': {
+        # The shape of what is going wrong, in the corpus's words. A writer cannot act on a
+        # finding whose pattern they are never shown.
+        'BEAT PATTERN SIGNATURE': 'the shape of the problem',
+        # 4F itself routes this BOTH ways - "backend for disambiguation - §3 the near-miss to
+        # avoid while fixing". The parser kept only the first clause.
+        'RELATED FAILURES': 'the near-miss to avoid while fixing',
+    },
+    'ps_win': {
+        # "the axis differs per pattern; never generalise one" is a caution about generalising,
+        # not an instruction to withhold. The losing version of a hook is exactly what a writer
+        # needs to see beside the winning one.
+        'LOSING CONTRAST': 'the losing version of this hook, for contrast only',
+    },
+}
+
 ADDITIONS = {
     'arc': {
         # Where the 2026-09-04 shape rebuilds and the 2026-09-06 corrections live. A tool that
@@ -157,11 +190,13 @@ def routing():
 
 
 def deliver(kind):
-    """Fields the corpus routes to the writer — everything whose destination is not backend."""
+    """Fields the corpus routes to the writer, plus the reviewed overrides above."""
     r, _ = routing()
+    over = OVERRIDE_TO_WRITER.get(kind, {})
     return sorted(f for f, (_role, dest) in r.get(kind, {}).items()
-                  if not dest.lower().startswith('`backend`')
-                  and not dest.lower().startswith('backend'))
+                  if f in over
+                  or (not dest.lower().startswith('`backend`')
+                      and not dest.lower().startswith('backend')))
 
 
 def diagnose(kind):
