@@ -364,10 +364,10 @@ def main(code, base=None):
     # sentence each one reads as ordinary sentence-fitting, which is why asking harder does not
     # fix it. A section's quotes are checked against the writer's own beats and the corpus, and
     # any that are not copies are named back to be repaired.
-    _hay = [beats, base_scene_text()]
-    for _f in glob.glob(os.path.join(HERE, '..', 'model', '**', '*.md'), recursive=True):
-        _hay.append(open(_f, encoding='utf-8').read())
-    BIG = quotes.haystack(*_hay)
+    # THE SAME HAYSTACK THE AUDIT USES — quotes.for_code. Built here by hand once, it left the
+    # writer's PS out, so a writer quoting his own hook was told four times that he had not.
+    _, BIG = quotes.for_code(code)
+    BIG = quotes.haystack(BIG, base_scene_text())
 
     def one(job):
         title, section, instruction = job

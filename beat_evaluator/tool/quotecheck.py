@@ -26,14 +26,7 @@ KB = os.path.join(HERE, '..', 'model')
 BT = os.path.join(HERE, '..', 'data', 'beat_tables')
 
 
-def sources(code):
-    tbl = json.load(open(os.path.join(BT, f'{code}.json'), encoding='utf-8'))
-    hay = [tbl.get('ps') or '']
-    for b in tbl['beats']:
-        hay += [b.get('what_happens', ''), b.get('underlying_emotion', ''), b.get('listener_state', '')]
-    for f in glob.glob(os.path.join(KB, '**', '*.md'), recursive=True):
-        hay.append(open(f, encoding='utf-8').read())
-    return tbl, quotes.haystack(*hay)
+sources = quotes.for_code
 
 
 def main():

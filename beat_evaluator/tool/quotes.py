@@ -8,7 +8,9 @@ extended past where the corpus ends, a question composed outright. Each one read
 sentence, like ordinary sentence-fitting. So quoting stops being something the model is asked to
 do and becomes something the tool counts: written, checked, and handed back to be fixed.
 """
-import re
+import glob, json, os, re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Conventional re-styling that is NOT an alteration: curly/straight marks, dash width, an
 # ellipsis character, and a quote nested inside a quote being re-marked. Levelled on both sides.
@@ -49,6 +51,25 @@ def is_verbatim(q, big):
 
 def haystack(*sources):
     return norm('\n'.join(s for s in sources if s))
+
+
+def for_code(code):
+    """THE haystack for a submission — the writer's own beats AND their PS, plus the corpus.
+
+    One function, because there were briefly two. The writing step built its own from the beats
+    alone and left the PS out, so it flagged a writer quoting his own hook as having drifted and
+    made the section rewrite those quotes twice for nothing — while the audit, which did include
+    the PS, reported the same brief clean. Two haystacks are two answers to the same question.
+    """
+    tbl = json.load(open(os.path.join(HERE, '..', 'data', 'beat_tables', f'{code}.json'),
+                         encoding='utf-8'))
+    hay = [tbl.get('ps') or '']
+    for b in tbl['beats']:
+        hay += [b.get('what_happens', ''), b.get('underlying_emotion', ''),
+                b.get('listener_state', '')]
+    for f in glob.glob(os.path.join(HERE, '..', 'model', '**', '*.md'), recursive=True):
+        hay.append(open(f, encoding='utf-8').read())
+    return tbl, haystack(*hay)
 
 
 def drifted(text, big, floor=25):

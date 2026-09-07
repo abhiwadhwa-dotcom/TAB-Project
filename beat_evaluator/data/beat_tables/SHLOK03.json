@@ -1,0 +1,59 @@
+{
+ "code": "SHLOK03",
+ "base": "rof",
+ "q1_pct": null,
+ "ps": "\"A dying Alpha carried me into this pack as a baby with one command: 'Keep her hidden.' Then he died. And everyone forgot why.\" Talia grew up as the Red Moon pack's shame \u2014 no family, no wolf, no name in the pack registry. As if someone had deliberately erased her from existence. Then Alpha Damon arrived. The one man in the realm powerful enough to sense what was hidden. The girl who was never supposed to be seen was about to be found.",
+ "_source": "written by intake.py from a submitted beat list",
+ "beats": [
+  {
+   "what_happens": "[Royal Pack Gates, night \u2014 many years ago. Rain hammering the iron gates.] A storm-lashed night. The old Alpha of the Red Moon pack returns from a journey no one knew he took, a bundle in his arms \u2014 a copper-haired infant. \"Keep her hidden,\" he commands. \"Tell no one she exists.\" Three days later, he is dead. The secret of the girl dies with him.",
+   "underlying_emotion": "UNREADABLE \u2014 the beat gives us the old Alpha's command and his death, but no interior feeling (fear, love, urgency) is actually rendered on the page.",
+   "listener_state": "sharp curiosity about the hidden infant's identity and what killed the Alpha so soon after his command \u2014 a mystery-hook pulling the listener to want the buried secret uncovered."
+  },
+  {
+   "what_happens": "[Attic, day. A dim and dusty attic, dilapidated and drafty.] Nineteen years later, Talia lives in the attic like a ghost. Never entered in the pack registry. Never given the joining ceremony. No mind-link, no rank, no last name. The pack didn't just neglect her \u2014 it is as if someone erased her. She cleans in the dead of night and eats what others throw away, a house mouse living inside the walls.",
+   "underlying_emotion": "A resigned, ghostlike self-erasure \u2014 Talia's sense of identity has been so thoroughly stripped by others' deliberate exclusion that she has come to inhabit her own absence, surviving in scraps rather than claiming a place.",
+   "listener_state": "Simmering outrage and protective curiosity \u2014 the listener is pulled to ask who did this to her and why, primed to want the erasure undone."
+  },
+  {
+   "what_happens": "[Attic, night \u2014 four years ago. Moonlight through a cracked window.] The memory that haunts her: the last words her inner wolf ever spoke. 'Stay small. Stay hidden. If you are found\u2026 we die.' Then silence. Four years of silence. The pack calls her wolf-less, an abomination. But Talia knows the truth is stranger \u2014 her wolf didn't abandon her. Her wolf is hiding. From what?",
+   "underlying_emotion": "Talia carries a private, gnawing dread beneath the shame others heap on her\u2014the knowledge that her wolf isn't gone but terrified into silence, which makes her four years of isolation feel less like abandonment and more like an unresolved warning she can't act on.",
+   "listener_state": "Uneasy curiosity about what could frighten an inner wolf into total silence for four years\u2014what threat looms large enough that hiding, not fighting, was its only choice."
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, day. A large kitchen where serving girls prepare elaborate feasts.] Princess Marcy's jeweled hand carves a ring-shaped bruise into Talia's cheek. \"Clean it up.\" To Marcy, the attic rat is a stress toy. To Anna and the Omegas, a punching bag. Talia endures it all with one comfort: no one important has ever noticed her. Invisibility is the only shield she has. Tonight, she loses it.",
+   "underlying_emotion": "Talia's numbed, practiced endurance \u2014 a survival calculus that being beneath notice is safety, so she absorbs the pain without protest because invisibility has always cost less than resistance.",
+   "listener_state": "Dread-laced anticipation \u2014 the flat statement that her shield ends \"tonight\" makes the listener brace for what exposure will cost her."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion, morning. Grand hallways buzzing with electric whispers.] The whisper races through the pack: Alpha Damon is coming. Leader of the Dark Howlers. The most powerful Alpha in North America \u2014 a predator whose senses miss nothing. They say he can smell a lie across a banquet hall. They say nothing hidden stays hidden from him. For the first time in nineteen years, the packhouse will hold someone capable of finding Talia.",
+   "underlying_emotion": "UNREADABLE \u2014 the beat describes collective pack rumor and Damon's reputation, not the specific internal state of any one person (Talia's fear or the pack's anticipation is implied but not rendered as an internal state).",
+   "listener_state": "sharp anticipatory dread \u2014 an unstoppable truth-finder is arriving just as someone hidden (Talia) is about to be exposed after nineteen years."
+  },
+  {
+   "what_happens": "[Red Moon Territory Border, day. A forest road, iron gates opening.] The moment Damon's convoy crosses the border, his wolf surges against his skin like a caged storm. 'Something is here,' his wolf growls. 'Something\u2026 hidden.' Damon scans the treeline for enemies and finds none. He came to bury a marriage proposal. His wolf came hunting for something else entirely.",
+   "underlying_emotion": "Damon's own controlled, purpose-driven focus (on the political business of ending a marriage proposal) is undercut by his wolf's primal, restless certainty that something concealed demands its attention\u2014an internal split between the man's stated mission and the beast's unexplained hunger.",
+   "listener_state": "Tense, prickling anticipation\u2014the gates open on empty trees, yet the wolf's growl insists the danger isn't absence but concealment, pulling the listener to wonder what's hidden and whether it has anything to do with the proposal Damon thinks he's here for."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion, Alpha's Office, day. Blackwood furniture, a locked cabinet in shadow.] Alpha Edward, desperate to bind his failing dynasty to the strongest Alpha alive, greets Damon with a viper's warmth. But when Damon casually asks how many souls live in the packhouse, Edward's answer misses one. Somewhere in the walls above them, the girl who isn't on any list holds her breath. She has hidden from lesser wolves her whole life.",
+   "underlying_emotion": "The hidden girl's fear is a practiced, bodily discipline \u2014 held breath and stillness born from a lifetime of erasing herself before \"lesser wolves,\" not a fresh panic.",
+   "listener_state": "Anxious, held-breath suspense over the miscounted soul \u2014 will Damon notice the discrepancy, and who is this uncounted girl hiding above them?"
+  },
+  {
+   "what_happens": "[Lavish Dining Hall, night. A feast beneath crystal chandeliers.] The welcome feast. Marcy performs perfection; Nora hunts with her eyes; Luna Layla schemes. Damon barely tastes the food \u2014 a phantom sweetness keeps threading through the air, freesia and citrus, there and gone, driving his wolf to madness. 'Find it,' his wolf snarls. Luna Layla smiles: \"Marcy, show the Alpha to his room.\"",
+   "underlying_emotion": "Damon's frantic, wolf-driven fixation \u2014 an involuntary obsession with an elusive scent that overrides his ability to attend to anything else, including the food or feast around him.",
+   "listener_state": "A prickling sense of mystery and urgency \u2014 what is this scent, why does it torment him so, and will he act on his wolf's snarled command to \"find it\"?"
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, night. A mostly empty kitchen, servants finishing the wreckage.] Anna corners Talia with a stack of towels and a cruel smirk. \"Alpha Damon's room. Now.\" Talia's heart slams against her ribs \u2014 every instinct, every warning her wolf ever gave her, screams the same word: hide. But Anna's raised hand leaves no choice. The girl who must never be found walks toward the one man who could never un-see her.",
+   "underlying_emotion": "Talia's visceral terror and instinctive self-preservation dread \u2014 her wolf screaming to hide \u2014 overridden by helpless obedience to a threat she can't refuse.",
+   "listener_state": "Tense, dread-laced anticipation \u2014 the sense of a forced collision course toward exposure that can't be undone."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber, door cracked open.] Talia slips inside \u2014 and freezes at the sight of the princess on her knees between the Alpha's legs. Then the air ignites. Damon's head whips toward the door as her scent floods his veins \u2014 the hidden sweetness, found at last. 'MATE!' his wolf howls. And beneath the howl, something else stirs \u2014 deep inside Talia, for the first time in four years, something moves. \"Stop!\" Damon roars. Talia flees into the dark, never knowing that the man she runs from holds the key to everything they buried about her.",
+   "underlying_emotion": "Talia's shock at walking in on the scene curdles instantly into a bone-deep panic to flee, even as something long-dormant inside her \u2014 dormant for four years \u2014 stirs against her will for the first time.",
+   "listener_state": "Startled, urgent curiosity \u2014 what did she just interrupt, why does his roar of \"MATE!\" land like fate rather than lust, and what buried truth about her is he sitting on that she doesn't know exists?"
+  }
+ ]
+}

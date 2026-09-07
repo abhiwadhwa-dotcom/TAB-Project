@@ -1150,6 +1150,18 @@ check('the quote module carries its own controls',
       'the first extractor reported 48 drifted quotes where there were 7 — an instrument with no '
       'known-answer case is not evidence')
 
+check('the writing step and the audit share ONE haystack, not two',
+      'quotes.for_code(' in _write_src
+      and 'quotes.for_code' in open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'quotecheck.py')).read()
+      and 'def for_code(' in open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'quotes.py')).read(),
+      'built separately, the writing step left the writer\'s own PS out and told him four times '
+      'that quoting his own hook was not verbatim, while the audit called the same brief clean')
+
+check("the writer's PS is part of what a quote may be checked against",
+      "hay = [tbl.get('ps') or '']" in open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'quotes.py')).read(),
+      'a hook section exists to read their PS back to them — with the PS outside the haystack, '
+      'every quote of it is repaired away')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
