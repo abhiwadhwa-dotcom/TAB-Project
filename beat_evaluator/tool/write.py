@@ -497,7 +497,7 @@ def main(code, base=None):
     for attempt in (1, 2):
         assembled = '\n\n'.join(t for _n, t in written if t)
         try:
-            clashes = contradict.find(assembled)
+            clashes = contradict.find_stable(assembled, runs=3)
         except Exception as e:
             print(f'  the contradiction check could not run — {str(e)[:50]}', flush=True)
             break
@@ -533,7 +533,7 @@ def main(code, base=None):
     else:
         left = 0
         try:
-            left = len(contradict.find('\n\n'.join(t for _n, t in written if t)))
+            left = len(contradict.find_stable('\n\n'.join(t for _n, t in written if t), runs=3))
         except Exception:
             pass
         if left:

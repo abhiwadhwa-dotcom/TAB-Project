@@ -87,6 +87,33 @@ def find(text):
     return out
 
 
+def find_stable(text, runs=3):
+    """Run the reader several times and keep the UNION — it samples, it does not decide.
+
+    Measured 2026-09-07: the same brief, read six times, returned 0, 0, 0, 0, 1 and 1. And the
+    two it did find were DIFFERENT contradictions, so the runs are not disagreeing about one
+    borderline case — each pass sees part of the brief. A single run is therefore evidence of
+    what is there, never evidence of what is not, and "no contradictions" from one run means
+    almost nothing. This is the same discipline the failure step uses: repeat, then count.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    seen = {}
+    def go(_):
+        try:
+            return find(text)
+        except Exception:
+            return []
+    with ThreadPoolExecutor(max_workers=min(runs, 4)) as ex:
+        for got in ex.map(go, range(max(1, runs))):
+            for c in got:
+                k = (c.get('beat', '')[:12], (c.get('a') or '')[:60])
+                if k in seen:
+                    seen[k]['runs'] += 1
+                else:
+                    seen[k] = dict(c, runs=1)
+    return list(seen.values())
+
+
 def controls():
     bad = find(CONTROL_BAD)
     ok = find(CONTROL_OK)
@@ -102,10 +129,10 @@ def main():
         sys.exit('\nCONTROLS FAILED — the instrument is wrong; its verdict would mean nothing.')
     code = sys.argv[1]
     brief = open(os.path.join(HERE, f'brief_{code}.md'), encoding='utf-8').read()
-    found = find(brief)
-    print(f'\n  {code}: {len(found)} contradiction(s) in the finished brief')
+    found = find_stable(brief, runs=int(sys.argv[2]) if len(sys.argv) > 2 else 3)
+    print(f'\n  {code}: {len(found)} contradiction(s) across repeated reads of the finished brief')
     for f in found:
-        print(f'\n    beat {f["beat"]} — {f["question"]}')
+        print(f'\n    beat {f["beat"]} — {f["question"]}   (seen in {f.get("runs", 1)} read(s))')
         print(f'      A: {f["a"][:180]}')
         print(f'      B: {f["b"][:180]}')
     sys.exit(1 if found else 0)

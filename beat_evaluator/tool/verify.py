@@ -1228,8 +1228,14 @@ _curve_src = open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'curve.py')).read
 _con = os.path.join(ROOT, 'beat_evaluator', 'tool', 'contradict.py')
 _con_src = open(_con).read() if os.path.exists(_con) else ''
 
+check('the contradiction reader is repeated, because it samples',
+      'def find_stable(' in _con_src and 'runs=3' in _write_src
+      and 'never evidence of what is not' in _con_src,
+      'the same brief read six times returned 0, 0, 0, 0, 1 and 1 — and the two found were '
+      'DIFFERENT contradictions, so one read is evidence of what is there and never of what is not')
+
 check('the brief is read back for contradictions before it is saved',
-      'contradict.find(assembled)' in _write_src and 'repairing' in _write_src,
+      'contradict.find_stable(assembled' in _write_src and 'repairing' in _write_src,
       'an audit after the fact found one contradiction per rebuild, three rebuilds running — '
       'quoting only reached zero when its check became a repair loop rather than a report')
 
