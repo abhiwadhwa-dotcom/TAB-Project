@@ -1095,6 +1095,11 @@ check('every beat named in the reading is named in the writing',
       'a beat judged and then left out of the prose is a beat the writer never hears about — '
       'measured: beat 7 was judged and dropped from the first real brief')
 
+check('the seven section headings are the tool\'s, not the model\'s',
+      "body.append(f'# {title}" in _write_src and "r'\\A#{1,6} [^\\n]*\\n+'" in _write_src,
+      'left to choose, the model wrote six sections at one level and the seventh at another — '
+      'the brief then reads as six parts and a footnote, and a reader scanning for a part misses it')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

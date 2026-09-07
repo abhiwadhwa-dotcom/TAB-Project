@@ -379,9 +379,13 @@ def main(code, base=None):
     for title, txt in written:
         if title.startswith('Where you hand over') and txt and scene_block:
             txt = txt.rstrip() + '\n\n' + scene_block
-        body.append(txt if txt else
-                    f'## {title}\n\n*(this section could not be written — the material it rests '
-                    f'on is recorded in brief_{code}.json)*')
+        # THE SEVEN SECTION HEADINGS ARE THE TOOL'S, NOT THE MODEL'S. Left to choose, it wrote
+        # six sections at one level and the seventh at another, so the brief read as six parts
+        # with a footnote — and a reader scanning for a part could miss it. Any heading the model
+        # opened with is replaced by the agreed title, at one level, in the agreed order.
+        body.append(f'# {title}\n\n' + (re.sub(r'\A#{1,6} [^\n]*\n+', '', txt.lstrip()) if txt else
+                    f'*(this section could not be written — the material it rests '
+                    f'on is recorded in brief_{code}.json)*'))
         body.append('\n---\n')
     out = os.path.join(HERE, f'brief_{code}.md')
     open(out, 'w').write('\n'.join(body))
