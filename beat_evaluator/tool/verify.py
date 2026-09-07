@@ -1228,6 +1228,25 @@ _curve_src = open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'curve.py')).read
 _con = os.path.join(ROOT, 'beat_evaluator', 'tool', 'contradict.py')
 _con_src = open(_con).read() if os.path.exists(_con) else ''
 
+check('the brief is read back for contradictions before it is saved',
+      'contradict.find(assembled)' in _write_src and 'repairing' in _write_src,
+      'an audit after the fact found one contradiction per rebuild, three rebuilds running — '
+      'quoting only reached zero when its check became a repair loop rather than a report')
+
+check('a surviving contradiction is reported, never hidden',
+      'CONTRADICTION(S) STILL IN THE BRIEF' in _write_src,
+      'a repair loop that gives up silently launders the fault it was built to catch')
+
+check('a contradiction is never resolved by deleting a finding',
+      'deleting a finding' in _write_src,
+      'the cheapest way to remove a conflict is to drop one side, which loses the writer a real '
+      'finding and leaves the brief looking clean')
+
+check('the settled verdict word is used, not a new vocabulary',
+      'USE THE VERDICT WORD THE ROW USES' in _chk_src and 'IS NOT A FAULT' in _chk_src,
+      'one section rendered a single `no_beat` row as NOT DELIVERED, NOT ASSESSABLE and NOT '
+      'DELIVERED (no beat) in three consecutive paragraphs')
+
 check('a beat marked for change is never also marked protected',
       'NEVER PUT A BEAT ON A "DO NOT TOUCH"' in _chk_src and 'say WHICH PART' in _chk_src,
       '"do not touch beat 9" beside "the pre-merge, beat 9 — CHANGE" is the exact fault Abhi '

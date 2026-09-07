@@ -30,6 +30,7 @@ import kb
 import pick
 import quotes
 import checks
+import contradict
 import llm
 
 PROMPT_PATH = os.path.join(HERE, 'system_prompt.md')
@@ -489,6 +490,55 @@ def main(code, base=None):
                     f'*(this section could not be written — the material it rests '
                     f'on is recorded in brief_{code}.json)*'))
         body.append('\n---\n')
+    # THE BRIEF IS READ BACK BEFORE IT IS SAVED. An audit after the fact found one contradiction
+    # per rebuild, three rebuilds running — each a different cause, each real. Rules alone did not
+    # reach it, exactly as with quoting, and quoting only went to zero when the check became a
+    # repair loop rather than a report. So it becomes one here too.
+    for attempt in (1, 2):
+        assembled = '\n\n'.join(t for _n, t in written if t)
+        try:
+            clashes = contradict.find(assembled)
+        except Exception as e:
+            print(f'  the contradiction check could not run — {str(e)[:50]}', flush=True)
+            break
+        if not clashes:
+            if attempt == 1:
+                print('  read back for contradictions: none', flush=True)
+            break
+        print(f'  read back for contradictions: {len(clashes)} — repairing', flush=True)
+        hit = set()
+        for c in clashes:
+            for i, (_n, t) in enumerate(written):
+                if t and (c['a'][:60] in t or c['b'][:60] in t):
+                    hit.add(i)
+        listed = '\n'.join(
+            f'  - about beat {c["beat"]}, both answering: {c["question"]}\n'
+            f'      one place says: {c["a"]}\n      another says: {c["b"]}' for c in clashes)
+        for i in sorted(hit):
+            title, txt = written[i]
+            u = (settled + '\n\n' + curve_text
+                 + f'\n\n=== YOUR SECTION, "{title}" ===\n{txt}\n\n'
+                 + f'=== THIS BRIEF CONTRADICTS ITSELF ===\n{listed}\n\n'
+                   'Rewrite YOUR section only. Keep every finding and every beat number. Change '
+                   'only what is needed so your section no longer conflicts, and settle it by '
+                   'the verdicts above — they are fixed, and whichever statement disagrees with '
+                   'them is the one that is wrong. If a beat is right for one job and wrong for '
+                   'another, say both and name the job each belongs to. Do not resolve it by '
+                   'deleting a finding.')
+            try:
+                new_txt, _ = llm.ask(rules, u, max_tokens=8000, retries=4, timeout=600)
+                written[i] = (title, re.sub(r'\A#{1,6} [^\n]*\n+', '', new_txt.lstrip()))
+            except Exception:
+                pass
+    else:
+        left = 0
+        try:
+            left = len(contradict.find('\n\n'.join(t for _n, t in written if t)))
+        except Exception:
+            pass
+        if left:
+            print(f'  {left} CONTRADICTION(S) STILL IN THE BRIEF after 2 repairs', flush=True)
+
     out = os.path.join(HERE, f'brief_{code}.md')
     open(out, 'w').write('\n'.join(body))
     ok = sum(1 for _t, x in written if x)
