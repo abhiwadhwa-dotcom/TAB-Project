@@ -477,6 +477,23 @@ def base_scene_for(handover_eid):
     h = idx.get(handover_eid)
     if not h:
         return None, 'no such handover entry'
+
+    # CONFIRMED BY ABHI, 2026-09-07, reading the base scenes side by side. These three could not
+    # be resolved from the corpus and are not inference: he named each one. The towel delivery is
+    # the instructive case — its handover is 'Towel Delivery Entry (Talia Finds Marcy with
+    # Damon)', and the FINDING is ROF-E; ROF-D is the errand assignment, which is the last beat
+    # the WRITER must deliver, not the first thing the base gives back. My title-overlap guess
+    # had paired it with the Nora scene instead, because both mention Marcy.
+    for needle, scene_title in (('Kitchen Entry', 'ROF-A'),
+                                ('Towel Delivery Entry', 'ROF-E'),
+                                ('Hospital Entry', 'FITP-Hospital')):
+        if h['title'].startswith(needle):
+            hit = [e for e, v in idx.items()
+                   if v['kind'] == 'base_scene' and v['title'].startswith(scene_title)]
+            if len(hit) == 1:
+                return hit[0], ''
+            return None, f'{scene_title} is named for this handover but not found in the corpus'
+
     import re as _re
     title = h['title']
     codes = set(_re.findall(r'\b((?:ROF|FITP)-[A-Za-z]{1,10})\b', title))
