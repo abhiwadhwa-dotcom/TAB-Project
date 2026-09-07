@@ -152,6 +152,14 @@ def as_text(rows, unjudged):
            'A beat may hold several rows because it has several jobs. A beat can be `delivered`',
            'for one job and `not_delivered` for another — that is not a conflict, and BOTH must',
            'reach the writer, each said in terms of the job it belongs to.',
+           '',
+           'NEVER PUT A BEAT ON A "DO NOT TOUCH" OR "PROTECT THIS" LIST IF ANY ROW BELOW MARKS IT',
+           '`not_delivered` OR `partly`. That is the fault this whole step exists to remove: one',
+           'part of a brief telling a writer to leave beat 9 alone while another tells them to',
+           'change it. If part of such a beat is worth keeping, say WHICH PART — name the thing to',
+           'keep and the thing to change in the same sentence, so the writer is never handed two',
+           'instructions and left to choose. A beat every row marks `delivered` may be protected',
+           'freely.',
            '']
     for job in dict.fromkeys(r['job'] for r in rows):
         out.append(f'  {job.upper()}')

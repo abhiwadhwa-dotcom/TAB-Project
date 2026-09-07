@@ -1228,6 +1228,15 @@ _curve_src = open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'curve.py')).read
 _con = os.path.join(ROOT, 'beat_evaluator', 'tool', 'contradict.py')
 _con_src = open(_con).read() if os.path.exists(_con) else ''
 
+check('a beat marked for change is never also marked protected',
+      'NEVER PUT A BEAT ON A "DO NOT TOUCH"' in _chk_src and 'say WHICH PART' in _chk_src,
+      '"do not touch beat 9" beside "the pre-merge, beat 9 — CHANGE" is the exact fault Abhi '
+      'raised first, and it survived the settled-verdicts fix')
+
+check("a beat's direction is copied from its row, never restated",
+      'NEVER RESTATE A BEAT' in _curve_src,
+      'one section wrote "beats 4 and 5 both hold" while the list beside it showed beat 5 rising')
+
 check('the per-beat reading says WHOSE range moves',
       "'whose'" in _curve_src and 'per_person=' in _curve_src
       and 'WHOSE range moves, per person' in _curve_src,

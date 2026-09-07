@@ -188,6 +188,9 @@ def as_text(rows, missing):
     out += ['',
             'READ ANY "first", "only" or "last" CLAIM OFF THESE LINES. Never work one out '
             'yourself from the rows above — two sections did that and disagreed inside one brief.',
+            'AND NEVER RESTATE A BEAT\'S DIRECTION FROM MEMORY. If you say a beat holds, rises, '
+            'slackens, opens up or closes down, copy it from that beat\'s row. One section wrote '
+            '"beats 4 and 5 both hold" while the list beside it showed beat 5 rising.',
             f'  beats where the listener leans further in : {s.get("rising") or "none"}',
             f'  beats where the listener slackens         : {s.get("falling") or "none"}',
             f'  beats where the listener holds            : {s.get("holding_listener") or "none"}',
