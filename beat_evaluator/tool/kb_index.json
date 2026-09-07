@@ -5128,6 +5128,18 @@
    ],
    "PS STAGE": [
     1991,
+    2482
+   ],
+   "LISTENER entry state at Q1 beat 1": [
+    2537,
+    3582
+   ],
+   "CHARACTER entry state at Q1 beat 1": [
+    3650,
+    4786
+   ],
+   "Cold start": [
+    4823,
     4882
    ],
    "Opening / CHARACTER ARC": [
@@ -5370,6 +5382,18 @@
    ],
    "PS STAGE": [
     48440,
+    49067
+   ],
+   "LISTENER entry state at Q1 beat 1": [
+    49122,
+    50176
+   ],
+   "CHARACTER entry state at Q1 beat 1": [
+    50244,
+    51184
+   ],
+   "Cold start": [
+    51221,
     51280
    ],
    "Opening / CHARACTER ARC": [
@@ -5484,6 +5508,18 @@
    ],
    "PS STAGE": [
     68662,
+    69168
+   ],
+   "LISTENER entry state at Q1 beat 1": [
+    69223,
+    70285
+   ],
+   "CHARACTER entry state at Q1 beat 1": [
+    70353,
+    71275
+   ],
+   "Cold start": [
+    71312,
     71930
    ],
    "Opening / CHARACTER ARC": [
@@ -5726,6 +5762,14 @@
    ],
    "PS STAGE": [
     111144,
+    111891
+   ],
+   "LISTENER entry state at Q1 beat 1": [
+    111946,
+    113032
+   ],
+   "CHARACTER entry state at Q1 beat 1": [
+    113067,
     115448
    ],
    "Opening / CHARACTER ARC": [
@@ -5968,6 +6012,18 @@
    ],
    "PS STAGE": [
     158448,
+    159011
+   ],
+   "LISTENER entry state at Q1 beat 1": [
+    159066,
+    159921
+   ],
+   "CHARACTER entry state at Q1 beat 1": [
+    159989,
+    161147
+   ],
+   "Cold start": [
+    161184,
     161242
    ],
    "Opening / CHARACTER ARC": [
@@ -6210,6 +6266,18 @@
    ],
    "PS STAGE": [
     207861,
+    208523
+   ],
+   "LISTENER entry state at Q1 beat 1": [
+    208578,
+    209153
+   ],
+   "CHARACTER entry state at Q1 beat 1": [
+    209221,
+    210528
+   ],
+   "Cold start": [
+    210565,
     210622
    ],
    "Opening / CHARACTER ARC": [
@@ -6456,6 +6524,18 @@
    ],
    "PS STAGE": [
     266362,
+    266928
+   ],
+   "LISTENER entry state at Q1 beat 1": [
+    266983,
+    267733
+   ],
+   "CHARACTER entry state at Q1 beat 1": [
+    267801,
+    268620
+   ],
+   "Cold start": [
+    268657,
     268711
    ],
    "Opening / CHARACTER ARC": [

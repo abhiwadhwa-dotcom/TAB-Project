@@ -59,6 +59,8 @@ FIELD_RE = re.compile(
     r'|#{2,4}\s+(?P<hcaps>[A-Z][A-Z0-9 /+&\'’()-]{5,})'                # ### STRUCTURAL FIX
     r'|(?P<caps>[A-Z][A-Z0-9 /+&\'’()-]{5,})'                          # STRUCTURAL FIX
     r'|#{0,4}\s*(?P<title>(?:Opening|Midpoint|Pre-merge) Stage[^\n]*|PS STAGE)'  # Opening Stage (…)
+    r'|\*{0,2}(?P<handoff>(?:CHARACTER|LISTENER) entry state at Q1 beat 1[^\n]*?|'
+    r'Cold start[^\n]*?)\*{0,2}\s*:'                       # the PS -> Q1 beat 1 handoff
     r')\s*:?\s*$', re.M)                     # a trailing colon is a sixth shape, same field
 
 
@@ -157,12 +159,22 @@ def build_index():
                 gd = fm.groupdict()
                 if gd.get('inline') and gd.get('num'):
                     seen_moves[gd['inline'].strip()] = seen_moves.get(gd['inline'].strip(), 0) + 1
-                name = (gd.get('inline') or fm.group('numbered') or fm.group('bold')
-                        or fm.group('hcaps') or fm.group('caps') or fm.group('title')).strip()
+                name = (gd.get('inline') or gd.get('handoff') or fm.group('numbered')
+                        or fm.group('bold') or fm.group('hcaps') or fm.group('caps')
+                        or fm.group('title')).strip()
                 name = re.sub(r'^\d+\.\s*', '', name).strip().rstrip(':')
                 # An arc writes CHARACTER ARC / LISTENER ARC once PER STAGE. Keeping only the
                 # first made the midpoint and pre-merge cells unreachable - partial context by
                 # accident. Qualify by the stage in force so every one can be looked up.
+                # THE PS -> Q1 BEAT 1 HANDOFF. Written four ways across the files — with and
+                # without bold, with and without a bracketed source note. Normalised to two
+                # names so a lookup can ask for it, because until 2026-09-07 it was swallowed
+                # into PS STAGE, which is marked internal — so the one passage describing how
+                # the listener arrives at beat 1 had never reached a writer.
+                hm = re.match(r'((?:CHARACTER|LISTENER) entry state at Q1 beat 1|Cold start)',
+                              name, re.I)
+                if hm:
+                    name = hm.group(1)
                 st = re.match(r'(Opening|Midpoint|Pre-merge) Stage\b', name)
                 if st:
                     stage = st.group(1)

@@ -71,6 +71,13 @@ ADDITIONS = {
         # does not read this quotes the cells those corrections supersede - which is precisely
         # the defect found in FITP T3 and ROF F.
         'PREAMBLE': ('prescribe', 'the shape as rebuilt from its own scripts'),
+        # THE HANDOFF FROM THE PS INTO BEAT 1 — the one passage saying what state the listener
+        # and the character arrive in, and where that state comes from. 4F never named it, the
+        # index never saw its heading, and it sat swallowed inside PS STAGE, which is routed
+        # `backend`. So the corpus described the handoff and no writer was ever shown it.
+        'LISTENER entry state at Q1 beat 1': ('both', 'how the listener arrives at beat 1'),
+        'CHARACTER entry state at Q1 beat 1': ('both', 'how the character arrives at beat 1'),
+        'Cold start': ('both', 'how beat 1 lands when there is no PS at all'),
     },
     'failure': {
         'PREAMBLE': ('diagnose', 'status caveats - PROVISIONAL, singleton, corrections'),
