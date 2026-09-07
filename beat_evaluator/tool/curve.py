@@ -19,7 +19,11 @@ covers every beat of every submission whether or not an arc was named and whethe
 failure fired — which is exactly why it is the answer to that gap rather than a patch over it.
 
     listener   rising · holding · falling      is the listener leaning further in, or slackening
-    character  widening · holding · narrowing  is the character's range opening up or closing down
+    character  widening · holding · narrowing  is that character's range opening up or closing down
+    whose      the person whose interior the beat renders — WITHOUT this, a section writes
+               "Talia's range widens at beat 2" and another writes "Talia's range opens only at
+               the last beat", because the reading never said whose range moved. Measured on
+               Shlok's Catalyst, 2026-09-07, after the lists were added and did not reach it.
     turn       yes/no                          is this the beat where the arc changes direction
 
 COMPLETENESS IS MECHANICAL, NOT TRUSTED. The beats are read in one pass; any beat that comes
@@ -47,8 +51,11 @@ SYSTEM = (
  "For each beat, judged against the beat BEFORE it:\n"
  "  LISTENER   rising | holding | falling      — is the listener leaning further in than they "
  "were, holding where they are, or slackening? Read the LISTENER FEELS line.\n"
- "  CHARACTER  widening | holding | narrowing  — is the character's emotional range opening up, "
+ "  CHARACTER  widening | holding | narrowing  — is that person's emotional range opening up, "
  "steady, or closing down? Read the CHARACTER FEELS line.\n"
+ "  WHOSE      the ONE person whose interior this beat renders, named exactly as the beat names "
+ "them. If the line renders no one's interior, answer nobody. If it renders two, name the one "
+ "the beat is chiefly about.\n"
  "  TURN       yes | no                        — is this the beat where the arc changes "
  "direction? Most beats are no.\n\n"
  "Rules:\n"
@@ -57,7 +64,7 @@ SYSTEM = (
  "- Do not skip a beat because it is uneventful. Uneventful is usually 'holding', which is a "
  "verdict.\n"
  "- Reply with ONE LINE PER BEAT and nothing else, exactly:\n"
- "  <beat number> | <listener> | <character> | <turn> | <under 12 words why>")
+ "  <beat number> | <listener> | <character> | <whose> | <turn> | <under 12 words why>")
 
 
 def _parse(txt, n):
@@ -74,11 +81,12 @@ def _parse(txt, n):
             continue
         li = f[1].lower().strip()
         ch = f[2].lower().strip()
-        tu = f[3].lower().strip().startswith('y')
         if li not in LISTENER or ch not in CHARACTER:
             continue
-        out[i] = dict(beat=i, listener=li, character=ch, turn=tu,
-                      why=(f[4][:90] if len(f) > 4 else ''))
+        who = f[3].strip()[:24] if len(f) > 3 else ''
+        tu = f[4].lower().strip().startswith('y') if len(f) > 4 else False
+        out[i] = dict(beat=i, listener=li, character=ch, whose=who, turn=tu,
+                      why=(f[5][:90] if len(f) > 5 else ''))
     return out
 
 
@@ -145,6 +153,13 @@ def shape(rows):
         falling=[r['beat'] for r in got if r['listener'] == 'falling'],
         narrowing=[r['beat'] for r in got if r['character'] == 'narrowing'],
         widening=[r['beat'] for r in got if r['character'] == 'widening'],
+        per_person=[(w,
+                     [r['beat'] for r in got if (r.get('whose') or '') == w
+                      and r['character'] == 'widening'],
+                     [r['beat'] for r in got if (r.get('whose') or '') == w
+                      and r['character'] == 'narrowing'])
+                    for w in dict.fromkeys((r.get('whose') or '') for r in got)
+                    if w and w.lower() != 'nobody'],
         holding_listener=[r['beat'] for r in got if r['listener'] == 'holding'],
         turns=[r['beat'] for r in got if r['turn']],
         longest_fall=(dict(start=longest['from'], end=longest['to'],
@@ -162,8 +177,9 @@ def as_text(rows, missing):
     for r in rows:
         if not r:
             continue
-        out.append(f'beat {r["beat"]:>3} | listener {r["listener"]:<8} | character '
-                   f'{r["character"]:<10} | {"TURN" if r["turn"] else "    "} | {r["why"]}')
+        out.append(f'beat {r["beat"]:>3} | listener {r["listener"]:<8} | '
+                   f'{(r.get("whose") or "nobody")[:14]:<14} {r["character"]:<10} | '
+                   f'{"TURN" if r["turn"] else "    "} | {r["why"]}')
     s = shape(rows)
     # THE LISTS, SPELLED OUT. Every section was working out its own "the first widen since beat
     # 2" from the rows above, and two sections reached different answers in the same brief —
@@ -175,8 +191,11 @@ def as_text(rows, missing):
             f'  beats where the listener leans further in : {s.get("rising") or "none"}',
             f'  beats where the listener slackens         : {s.get("falling") or "none"}',
             f'  beats where the listener holds            : {s.get("holding_listener") or "none"}',
-            f'  beats where the character opens up        : {s.get("widening") or "none"}',
-            f'  beats where the character closes down     : {s.get("narrowing") or "none"}',
+            f'  beats where a character opens up          : {s.get("widening") or "none"}',
+            f'  beats where a character closes down       : {s.get("narrowing") or "none"}',
+            '  WHOSE range moves, per person — never name a person the row does not name:'] + [
+            f'    {w:<16} opens up at {o or "no beat"}, closes down at {c or "no beat"}'
+            for w, o, c in s.get('per_person', [])] + [
             f'  beats where the arc turns                 : {s.get("turns") or "none"}']
     if s.get('longest_fall') and s['longest_fall']['length'] >= 3:
         f = s['longest_fall']

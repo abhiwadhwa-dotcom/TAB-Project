@@ -1228,6 +1228,13 @@ _curve_src = open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'curve.py')).read
 _con = os.path.join(ROOT, 'beat_evaluator', 'tool', 'contradict.py')
 _con_src = open(_con).read() if os.path.exists(_con) else ''
 
+check('the per-beat reading says WHOSE range moves',
+      "'whose'" in _curve_src and 'per_person=' in _curve_src
+      and 'WHOSE range moves, per person' in _curve_src,
+      'the reading said "the character\'s range widens" and never whose — so one section wrote '
+      '"Talia\'s range widens at beat 2" and another "Talia\'s range opens only at the last beat", '
+      'each filling the blank differently. Caught on the Catalyst AFTER the lists were added')
+
 check('a first/only/last claim is read off a list, not worked out',
       'READ ANY "first", "only" or "last" CLAIM OFF THESE LINES' in _curve_src
       and "widening=[r['beat']" in _curve_src,
