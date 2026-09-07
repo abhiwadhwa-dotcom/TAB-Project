@@ -130,6 +130,11 @@ def hook_text(code, label):
         return None, 'no hook recorded for this script'
     if label.strip().lower() in ('base', 'none', 'n/a'):
         return None, 'no hook was used - the ad runs straight from the base script'
+    # A WRITER PASTES THE HOOK, NOT ITS NUMBER. The cached scripts record 'PS 3' because that is
+    # how the data was filed, but the first real submission arrived with the hook's own words in
+    # the field — which is better, and the obvious thing to do. Prose in this field IS the hook.
+    if len(label.strip()) > 80:
+        return label.strip(), ''
     m = re.search(r'(\d+)', label)
     if not m:
         return None, f'the hook is recorded as {label!r}, which names no number'

@@ -1024,6 +1024,45 @@ check('coverage rule points at the audit script',
       bool(_cov) and 'routing_audit.py' in _cov.group(0),
       'the coverage rule asserts a number instead of naming the instrument that produced it')
 
+# ---------------------------------------- THE PER-BEAT READING (locked 2026-09-04, built 09-07)
+# The guard that stops the brief collapsing onto the handover. It was locked, not built, and the
+# gap showed on the first real writer submission: her brief named 5 of her 10 beats and mentioned
+# the midpoint not at all. These checks exist so it cannot quietly go missing again.
+
+_curve_py = os.path.join(ROOT, 'beat_evaluator', 'tool', 'curve.py')
+_write_py = os.path.join(ROOT, 'beat_evaluator', 'tool', 'write.py')
+_curve_src = open(_curve_py).read() if os.path.exists(_curve_py) else ''
+_write_src = open(_write_py).read() if os.path.exists(_write_py) else ''
+
+check('every beat gets its own recorded verdict', bool(_curve_src),
+      'the per-beat reading is the only part of the tool that covers a beat no failure fired on')
+
+check('the three channels the corpus names are the three it records',
+      all(w in _curve_src for w in ('rising', 'holding', 'falling',
+                                    'widening', 'narrowing')) and 'turn' in _curve_src.lower(),
+      'a channel dropped here is a channel no writer is ever told about')
+
+check('completeness is counted, not trusted',
+      'missing' in _curve_src and '_one_beat' in _curve_src,
+      'a beat skipped on the first pass must be asked for again — "counted, not reviewed"')
+
+check('an unjudged beat is reported, never hidden',
+      'COULD NOT BE JUDGED' in _curve_src,
+      'a partial curve passing silently is the exact failure the guard exists to prevent')
+
+check('the reading needs no shape and no failure',
+      'import kb' not in _curve_src and 'fieldroutes' not in _curve_src,
+      'if it depended on a matched shape it would go dark on exactly the arcs that need it most')
+
+check('every brief carries the per-beat reading',
+      'curve' in _write_src and 'curve_text' in _write_src and 'curve_section' in _write_src,
+      'computed but not delivered is the same as absent, from the writer\'s side')
+
+check('the reading is computed before anything is written',
+      (_write_src.find('curve_text = ') != -1
+       and _write_src.find('curve_text = ') < _write_src.find('summary = (curve_text')),
+      'used before it is computed, the whole run dies — and it did, on the first wiring')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

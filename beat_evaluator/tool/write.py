@@ -142,6 +142,23 @@ def main(code, base=None):
     json.dump(dict(code=code, plan=[[e, f] for e, f in plan], selections=sels),
               open(os.path.join(HERE, f'brief_{code}.json'), 'w'), indent=1)
 
+    import beatsource
+    import curve as _curve
+    beats = beatsource.render(code, 'write')
+    rules = SYSTEM + rules_text()
+
+    # THE ARC READ BEAT BY BEAT — always, before anything else is written. This is the guard that
+    # stops the brief collapsing onto the handover: it is computed from the writer's own beats,
+    # needs no shape and no failure to fire, and therefore covers every beat of every submission.
+    # Locked 2026-09-04 for exactly this reason; measured missing 2026-09-07 on the first real
+    # submission, whose brief named 5 of her 10 beats and mentioned the midpoint not at all.
+    print('  reading the arc beat by beat...', flush=True)
+    curve_rows, curve_missing = _curve.read(code, 'write')
+    curve_text = _curve.as_text(curve_rows, curve_missing)
+    judged = sum(1 for r in curve_rows if r)
+    print(f'    {judged} of {len(curve_rows)} beats judged'
+          + (f' — UNJUDGED: {curve_missing}' if curve_missing else ' — complete'), flush=True)
+
     found, unanswered, maybes = [], [], []
     for sel in sels:
         if sel.get('answer'):
@@ -173,7 +190,8 @@ def main(code, base=None):
         for d in (sel.get('differs_from_shape') or [])[:5]:
             diffs.append(f"- on {d['question']}, this arc is {d['arc_answered']!r}; "
                          f"{d['share_of_members']:.0%} of that shape's own scripts are")
-    summary = ('WHAT THE LOOKUP ESTABLISHED FROM THESE BEATS:\n'
+    summary = (curve_text + '\n\n'
+               + 'WHAT THE LOOKUP ESTABLISHED FROM THESE BEATS:\n'
                + ('\n'.join(found) or '- nothing could be established')
                + '\n\nQUESTIONS THAT CAME BACK UNANSWERED — report these, never fill them in:\n'
                + ('\n'.join(unanswered) or '- none')
@@ -187,10 +205,6 @@ def main(code, base=None):
                   'them once, at the end, in a sentence each, explicitly as things to check '
                   'rather than things to fix. Never write them up as findings:\n'
                   + '\n'.join(maybes) if maybes else ''))
-
-    import beatsource
-    beats = beatsource.render(code, 'write')
-    rules = SYSTEM + rules_text()
 
     # ONE CALL PER ENTRY, not one call for everything. Measured 2026-09-06: a single call
     # carrying five entries failed five times running with an empty completion, while the same
@@ -232,7 +246,19 @@ def main(code, base=None):
     except Exception as e:
         head = f'*(the opening section could not be written: {str(e)[:60]})*'
 
-    body = [f'# Brief for the writer — {code}', '', head]
+    curve_u = (f'{beats}\n\n{curve_text}\n\nWrite ONLY the section that reports this '
+               f'beat-by-beat reading to the writer. Name beats by number, never stages. Say '
+               f'where the arc climbs, where it slackens and for how many beats, and where it '
+               f'turns. Do not diagnose a named failure here and do not prescribe a fix — those '
+               f'are written elsewhere. If any beat could not be judged, say so plainly.')
+    try:
+        curve_section, _ = llm.ask(rules, curve_u, max_tokens=8000, retries=5, timeout=600)
+    except Exception as e:
+        curve_section = ('*(the beat-by-beat section could not be written: '
+                         f'{str(e)[:60]})*\n\n```\n' + curve_text + '\n```')
+
+    body = [f'# Brief for the writer — {code}', '', head,
+            '\n---\n', curve_section]
     for eid, txt in parts:
         body.append('\n---\n')
         body.append(txt if txt else
