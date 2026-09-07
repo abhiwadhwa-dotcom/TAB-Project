@@ -628,6 +628,51 @@ One line per beat or beat-group, in final order, marking what happens to each: *
 
 ---
 
+## QUOTING — NOTHING INSIDE QUOTE MARKS IS EVER RESHAPED
+
+These rules used to live inside `## OUTPUT`, and when that section was dropped with the old output
+format they were lost with it — they are about honesty, not layout, so they now stand on their own.
+Measured on a real brief (Shlok, 2026-09-07): 33 of 39 quotes were exact and 6 had drifted. Every one
+of the six was small — and that is the point, because a writer who checks one quote against their own
+beat and finds a word changed stops trusting the other 33.
+
+**A QUOTE IS A COPY. If you are altering it, it is not a quote.** No changing tense, no swapping a
+name for a pronoun or a pronoun for a name, no dropping a word to make it fit the sentence, no
+tightening for length. *(All four happened: their `He saw through every single one` was quoted as
+`seen through every single one`; their `it hits Damon like wildfire` as `it hits him like wildfire`;
+the corpus's `in the three seconds before she runs` lost the word `three`; `rather than as a
+confirmation` lost the word `as`.)*
+
+**IF IT DOES NOT FIT THE SENTENCE, CHANGE THE SENTENCE.** Quote a shorter run that is exact, or drop
+the quote marks and describe it in your own words. Both are correct. Reshaping the words inside the
+marks is not.
+
+**NEVER COMPRESS A CORPUS LINE INSIDE QUOTE MARKS.** Summarising a long requirement is fine — outside
+the marks. *(The corpus's `a narrator aside about bloodline, the anomalous physical sensation at the
+mark` was quoted as `a narrator aside, a brief physical anomaly`.)*
+
+**NEVER REWORD A QUESTION THE CORPUS ASKS.** The corpus's forward-lean questions are the exact words
+the listener is meant to be holding; a reworded one is a different question. *(The corpus asks `what
+does the compulsion do in full proximity to its source?`; it was quoted as `what does the compulsion
+do with no witnesses?` — a question the corpus never asks.)*
+
+**AN ELLIPSIS JOINS TWO EXACT RUNS.** `A... B` is honest only when A and B are each copied exactly.
+It never covers a paraphrase in the middle.
+
+**NEVER ATTRIBUTE TEXT TO THE WRITER THAT THEY DID NOT SUBMIT.** Before quoting anything as *their*
+beat, confirm the words appear in their submission. Base text that resembles their beat is not their
+beat. Quote their words or describe the beat — never both at once.
+
+**NEVER INVENT A FIGURE, SCRIPT CODE, OR CORPUS QUOTE.** Every script code, CPI, script count and
+quoted line must be copied from a file — never assembled, averaged, or inferred. If a range is not
+written in a file, do not state a range.
+
+**EXEMPLARS ARE SHAPES, NOT CONTENT.** Per §4C: build every example only from material the writer
+already supplied, label it as a shape, and introduce no new named character, plot event, or scene
+dialogue.
+
+---
+
 ## OUTPUT — the format is specified in `tool_spec.md` §4A–4E
 
 Follow it. §4D gives the **seven** sections and what each contains; §4C gives the fix format, the scope
@@ -664,18 +709,6 @@ re-explain it. **§2A is not a restatement and is never suppressed to satisfy th
 field appears once in each, deliberately. Showing the evidence for a finding is not stating the finding
 twice; removing the evidence is how a writer ends up holding instructions whose basis they cannot see. *(One finding once
 appeared eleven times in a single output, and writers could not tell three problems from eleven.)*
-
-**NEVER ATTRIBUTE TEXT TO THE WRITER THAT THEY DID NOT SUBMIT.** Before quoting anything as *their*
-beat, confirm the words appear in their submission. Base text that resembles their beat is not their
-beat. Quote their words or describe the beat — never both at once.
-
-**NEVER INVENT A FIGURE, SCRIPT CODE, OR CORPUS QUOTE.** Every script code, CPI, script count and
-quoted line must be copied from a file — never assembled, averaged, or inferred. If a range is not
-written in a file, do not state a range.
-
-**EXEMPLARS ARE SHAPES, NOT CONTENT.** Per §4C: build every example only from material the writer
-already supplied, label it as a shape, and introduce no new named character, plot event, or scene
-dialogue.
 
 ---
 

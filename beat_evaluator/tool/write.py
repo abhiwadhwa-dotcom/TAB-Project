@@ -21,13 +21,14 @@ A question the lookup could not answer is reported to the writer as unanswered, 
     python3 write.py <SCRIPT_CODE>          run the lookup, then write the brief
     python3 write.py --rules                print the extracted rules and stop
 """
-import json, os, re, sys
+import glob, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, 'router'))
 import kb
 import pick
+import quotes
 import llm
 
 PROMPT_PATH = os.path.join(HERE, 'system_prompt.md')
@@ -42,6 +43,11 @@ RULE_SECTIONS = [
     ('## READING THE CORPUS IS NOT JUDGING THE ARC', 3000),
     ('## FIX FIDELITY', 5000),
     ('## THE CPI RULE', 1400),
+    # Anti-fabrication, not layout. These three lived inside `## OUTPUT` and were lost when
+    # that section was dropped with the old format — measured on Shlok's brief as 6 of 39
+    # quotes drifted from verbatim. They stand on their own now so a layout change cannot
+    # take them again.
+    ('## QUOTING — NOTHING INSIDE QUOTE MARKS IS EVER RESHAPED', 2200),
 ]
 # THE OLD OUTPUT FORMAT IS GONE, deliberately (Abhi, 2026-09-07: "old format was very poor").
 # It organised a brief by CORPUS ENTRY — one block per matched entry — which is the tool's filing
@@ -352,6 +358,17 @@ def main(code, base=None):
                            f'than the wrong one. ({why})*')
         return '\n\n'.join(out)
 
+    # EVERY QUOTE IS COUNTED, NOT TRUSTED. Written as a rule first; measured on the next brief,
+    # 4 of 32 quotes still drifted — a name swapped for a pronoun, a full stop turned into a
+    # dash, a quote run on past where the corpus ends, a question composed outright. In the
+    # sentence each one reads as ordinary sentence-fitting, which is why asking harder does not
+    # fix it. A section's quotes are checked against the writer's own beats and the corpus, and
+    # any that are not copies are named back to be repaired.
+    _hay = [beats, base_scene_text()]
+    for _f in glob.glob(os.path.join(HERE, '..', 'model', '**', '*.md'), recursive=True):
+        _hay.append(open(_f, encoding='utf-8').read())
+    BIG = quotes.haystack(*_hay)
+
     def one(job):
         title, section, instruction = job
         corpus = material(section)
@@ -361,13 +378,38 @@ def main(code, base=None):
              + f'Write ONLY this section of the brief: "{title}".\n{instruction}\n'
              f'Open with a heading of your own words for this section. Do not write any other '
              f'section — they are written separately and the reader will reach them.')
+        txt = None
         try:
             txt, _ = llm.ask(rules, u, max_tokens=8000, retries=5, timeout=600)
-            print(f'    {title[:42]:<44} written ({len(txt):,} chars)', flush=True)
-            return title, txt
         except Exception as e:
             print(f'    {title[:42]:<44} FAILED — {str(e)[:44]}', flush=True)
             return title, None
+
+        for attempt in (1, 2):
+            bad = quotes.drifted(txt, BIG)
+            if not bad:
+                break
+            listed = '\n'.join(f'  - "{q}"' for q in bad)
+            fix = (f'{u}\n\n=== YOUR DRAFT ===\n{txt}\n\n'
+                   f'=== {len(bad)} QUOTED RUN(S) IN THAT DRAFT ARE NOT COPIES ===\n{listed}\n\n'
+                   f'Each was checked, character by character, against the writer\'s own beats and '
+                   f'against the corpus, and does not appear in either. Something in it was '
+                   f'changed — a tense, a name swapped for a pronoun, a dropped or added word, a '
+                   f'full stop turned into a dash, or the whole run composed.\n\n'
+                   f'Rewrite the section. Keep every finding, every beat number and the length. '
+                   f'Change ONLY those quoted runs, each in one of two ways: quote a SHORTER run '
+                   f'that is an exact copy, or remove the quote marks and say it in your own '
+                   f'words. Do not repair a quote by guessing at the original wording.')
+            try:
+                txt, _ = llm.ask(rules, fix, max_tokens=8000, retries=4, timeout=600)
+            except Exception:
+                break
+
+        left = quotes.drifted(txt, BIG)
+        note = ('' if not left else
+                f'  — {len(left)} quote(s) STILL NOT VERBATIM after {2} repairs')
+        print(f'    {title[:42]:<44} written ({len(txt):,} chars){note}', flush=True)
+        return title, txt
 
     print(f'\n  writing {len(SECTIONS)} sections, in the order a writer reads them\n', flush=True)
     from concurrent.futures import ThreadPoolExecutor

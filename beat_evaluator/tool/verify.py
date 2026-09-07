@@ -1100,6 +1100,56 @@ check('the seven section headings are the tool\'s, not the model\'s',
       'left to choose, the model wrote six sections at one level and the seventh at another — '
       'the brief then reads as six parts and a footnote, and a reader scanning for a part misses it')
 
+# ------------------------------------------------ A QUOTE IS A COPY, OR IT IS NOT A QUOTE
+# The three anti-fabrication quoting rules lived inside `## OUTPUT`. When that section was
+# dropped with the old output format they went with it, and the writing step ran without them
+# for every brief since. Measured on Shlok's: 7 of 39 quotes had drifted — a tense changed in
+# his own beat, his name swapped for a pronoun, dropped words, a corpus question reworded into
+# one the corpus never asks. They are honesty rules, not layout, and they now stand alone.
+_sp = open(PROMPT_PATH).read()
+
+check('the quoting rules stand outside the output format',
+      '## QUOTING — NOTHING INSIDE QUOTE MARKS IS EVER RESHAPED' in _sp,
+      'inside the layout section, a format change silently deletes them — which is exactly what '
+      'happened, and no brief written afterwards was checked')
+
+check('the quoting rules reach the writing step',
+      "('## QUOTING — NOTHING INSIDE QUOTE MARKS IS EVER RESHAPED'" in _write_src,
+      'a rule in the prompt file that is never extracted is a rule the model never sees')
+
+check('the rule names the four ways a quote drifts',
+      all(k in _sp for k in ('No changing tense', 'swapping a\nname for a pronoun',
+                             'NEVER COMPRESS A CORPUS LINE', 'NEVER REWORD A QUESTION')),
+      'stated only as "quote verbatim", every drift measured on the real brief still reads as '
+      'compliant — each one felt like ordinary sentence-fitting')
+
+check('quoting has an instrument, not just a rule',
+      os.path.exists(os.path.join(ROOT, 'beat_evaluator', 'tool', 'quotecheck.py'))
+      and all(k in open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'quotecheck.py')).read()
+              for k in ('CONTROL 1', 'CONTROL 2')),
+      'a rule with nothing measuring it is how 7 drifted quotes shipped unnoticed — and the '
+      'first version of the checker itself reported 48, so it carries its own controls')
+
+check('a drifted quote is repaired, not just discouraged',
+      'quotes.drifted(' in _write_src and 'ARE NOT COPIES' in _write_src
+      and 'quote a SHORTER run' in _write_src,
+      'the rule alone left 4 of 32 quotes drifted on the very next brief — in the sentence each '
+      'reads as ordinary sentence-fitting, so asking harder does not reach it')
+
+check('a quote that survives repair is reported, never hidden',
+      'STILL NOT VERBATIM after' in _write_src,
+      'a repair loop that gives up silently is worse than none — it launders the drift')
+
+check('the writing step and the audit share one definition of a quote',
+      'import quotes' in _write_src
+      and 'import quotes' in open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'quotecheck.py')).read(),
+      'two definitions drift apart, and the audit then blesses what the writer would catch')
+
+check('the quote module carries its own controls',
+      'def selftest(' in open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'quotes.py')).read(),
+      'the first extractor reported 48 drifted quotes where there were 7 — an instrument with no '
+      'known-answer case is not evidence')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

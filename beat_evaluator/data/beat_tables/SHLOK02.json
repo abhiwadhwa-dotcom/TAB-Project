@@ -1,0 +1,59 @@
+{
+ "code": "SHLOK02",
+ "base": "rof",
+ "q1_pct": null,
+ "ps": "\"They handed me a stack of towels and smiled. I thought it was a chore. It was an execution.\" Talia was the pack's wolf-less slave \u2014 beaten, starved, invisible. When the most feared Alpha in the realm came to claim the cruel princess, the jealous Omegas saw their chance: send Talia into his private chambers uninvited. A crime punishable by death. They sent her to die. Fate had other plans.",
+ "_source": "written by intake.py from a submitted beat list",
+ "beats": [
+  {
+   "what_happens": "[Royal Pack Courtyard, day. A cold stone courtyard behind the servant quarters.] Anna's fist drives into Talia's ribs while the other Omegas giggle like hyenas. Talia doesn't scream anymore \u2014 screaming makes it last longer. She is the pack's wolf-less orphan, the slave beneath the slaves. Her one rule of survival: stay invisible, stay alive. Tonight, that rule will be taken from her.",
+   "underlying_emotion": "A hardened, numbed endurance \u2014 the resignation of someone who has learned that silence shortens the beating, coupled with the grinding shame of being ranked beneath even the lowest-status people around her.",
+   "listener_state": "Grim, protective anticipation \u2014 dread for the violence being witnessed and tense curiosity about what will force her carefully maintained invisibility to break tonight."
+  },
+  {
+   "what_happens": "[Attic, night. A dim and dusty attic, dilapidated and drafty.] Talia tends her bruises alone with a herbal paste she taught herself to make, then curls up with her tattered copy of Cinderella. Her inner wolf went silent years ago \u2014 starved out, beaten out, gone. Without a wolf she cannot fight, cannot heal, cannot even hear the pack's mind-link. In a world of predators, she is prey that learned to hide.",
+   "underlying_emotion": "A hardened, self-reliant resignation \u2014 the numb competence of someone who has long stopped expecting help and instead quietly rehearses survival and a small, worn comfort of hope through her tattered storybook.",
+   "listener_state": "Protective ache and quiet outrage \u2014 the pull to see this overlooked, wolfless girl finally noticed or vindicated."
+  },
+  {
+   "what_happens": "[Warrior Training Grounds, day. Muddy fields where Omegas are drilled like soldiers.] What Talia doesn't know: Anna and her gang are broken daily on Alpha Edward's brutal training fields, whipped when they fall behind. And every lash feeds their hatred of the attic rat who \"has it easy.\" Anna's rage needs a target. Beatings are no longer enough. She wants Talia gone \u2014 permanently \u2014 with clean hands.",
+   "underlying_emotion": "Anna's raw, daily-fed hatred has curdled past simple cruelty into a cold, calculated need for Talia's permanent removal \u2014 rage that has learned patience because it now wants deniability, not just satisfaction.",
+   "listener_state": "dread anticipation \u2014 the sense that the threat to Talia has escalated from casual bullying to a real, deliberate plot, sharpened by dramatic irony since Talia has no idea it's coming."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion, morning. Grand hallways where servants skitter about.] Then the whisper spreads like wildfire: Alpha Damon is coming. The most feared Alpha in the realm, here to court Princess Marcy. The packhouse is scrubbed to perfection, servants drilled like soldiers \u2014 because one wrong step in front of this guest means punishment no one survives.",
+   "underlying_emotion": "UNREADABLE \u2014 the beat describes collective servant behavior (skittering, drilling) and looming threat, but no single person's specific internal state is rendered.",
+   "listener_state": "dread-laced anticipation about the arrival of a feared figure \u2014 will someone falter under the threat of unsurvivable punishment?"
+  },
+  {
+   "what_happens": "[Damon's Castle, day. A grand and powerful fortress of dark stone.] And the rumors about him are not rumors. Leader of the Dark Howlers, fiercest pack in North America. They say he once nearly tore out a warrior's throat for entering his chambers unannounced. They say no one touches what is his and lives. Rulers fear him. Women crave him. And tomorrow, he sleeps under the Red Moon roof.",
+   "underlying_emotion": "UNREADABLE \u2014 the beat lists reputation and rumor about Damon but gives no interior feeling, only how others perceive and speak of him.",
+   "listener_state": "apprehensive fascination with a dangerous, dominant figure \u2014 dread and curiosity about what happens when he arrives tomorrow."
+  },
+  {
+   "what_happens": "[Servant Quarters, night. Cramped bunks lit by a dying candle.] Anna hears the rumor about the warrior's throat \u2014 and smiles. There it is. The perfect crime. Send the wolf-less rat into Alpha Damon's private chambers, uninvited, unannounced. Let his infamous temper do what Anna cannot. No blood on her hands. \"It's time,\" she whispers to her hyenas, \"for Alpha Edward to finally notice the rat in his attic. I wonder if she survives the night.\"",
+   "underlying_emotion": "Anna feels a cold, satisfied relish in her own cunning \u2014 the pleasure of a schemer who has just found a way to make someone else's violence do her dirty work for her, with contempt for the \"rat\" she's sacrificing.",
+   "listener_state": "A dark, complicit anticipation \u2014 the listener is pulled toward dread and curiosity about the unnamed \"rat's\" fate, wondering if she'll survive being thrown into danger she doesn't know is coming."
+  },
+  {
+   "what_happens": "[Lavish Dining Hall, night. A feast of roasted meats and glittering crystal.] Damon arrives and endures the welcome feast \u2014 Marcy performing perfection, Nora undressing him with her eyes, Luna Layla orchestrating it all. His wolf paces beneath his skin, restless, uneasy, hunting a phantom sweetness in the air that vanishes every time he searches for it. Luna Layla purrs: \"Marcy, why don't you show the Alpha to his room?\"",
+   "underlying_emotion": "Damon's restless, uneasy tension at having to perform social endurance while some deeper animal instinct in him keeps snagging on an elusive scent he can't pin down.",
+   "listener_state": "A prickling, sensory curiosity about that vanishing \"phantom sweetness\" \u2014 what is it, who does it belong to, and why does it keep slipping away just as Damon notices it."
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, night. A large kitchen mostly empty for the night.] Talia scrubs the feast's wreckage, dreaming of scraps \u2014 the only good thing guests ever bring. Then Anna steps into her path with a stack of fresh towels and a smile Talia has never seen before. A kind smile. That's how Talia knows something is very, very wrong.",
+   "underlying_emotion": "A grinding, low-grade resignation \u2014 finding pleasure only in leftover scraps \u2014 that snaps instantly into wary suspicion when kindness appears, because kindness has apparently never meant safety for her.",
+   "listener_state": "Sharp, uneasy anticipation \u2014 the smile is coded as a warning, so the listener leans in bracing for what Anna's unfamiliar kindness is actually setting up."
+  },
+  {
+   "what_happens": "[Servants' Corridor, night. A narrow passage climbing toward the guest wing.] \"Alpha Damon needs towels. Fifth door on the right.\" Talia's blood runs cold \u2014 enter his chambers? Uninvited? \"What if he's inside?\" Anna's hand rises to strike. Talia flinches and obeys. Behind her, the Omegas trail at a distance, giggling, hungry for the show. Every step drags her closer to the door they chose as her gallows.",
+   "underlying_emotion": "Talia's terror is that of someone bracing for a punishment already decided by others, flinching into obedience even as dread screams against the errand itself.",
+   "listener_state": "Dread-laced suspense pulling toward the door \u2014 will he be inside, and what happens to her when she crosses that threshold."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed and crystal chandelier.] Talia eases the door open \u2014 and freezes. The Alpha. And the princess on her knees between his legs. A crime worse than anything Anna planned: she has seen what must never be seen. Damon's head snaps up \u2014 but it isn't rage that floods his veins. It's her scent. Freesia. Citrus. 'MATE!' his wolf howls. \"Stop!\" he roars. Talia bolts \u2014 while in the corridor, Anna celebrates an execution\u2026 never dreaming she has just delivered the Alpha's fated mate straight into his arms.",
+   "underlying_emotion": "Talia's paralyzed horror at having witnessed the unwitnessable, instantly compounding into raw animal panic as she flees.",
+   "listener_state": "Vertiginous whiplash \u2014 the sudden collision of taboo violation, mate-recognition reveal, and dramatic irony (Anna's gloating ignorance) all detonating in the same instant, pulling the listener to see how these threads will tangle."
+  }
+ ]
+}
