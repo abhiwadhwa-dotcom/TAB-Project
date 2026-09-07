@@ -551,7 +551,12 @@ not, say so and stop — never manufacture one.
 
 *(Real failure, and the reason this part is specified this tightly: the corpus prescribed "after the peak beat, the very next beat must show the female protagonist's survival decision in her own interiority." The tool delivered "you need one or two beats that stay inside her… give her one beat of her own calculation," aimed at a five-beat range. The corpus's version identified the exact beat and the exact move; the tool's version was vaguer, unlocatable, and pointed at the wrong place. Both read as competent advice. Only one was grounded.)*
 
-**When `STRUCTURAL FIX` is `ABSENT` or `EMPTY`:** say the corpus documents the failure but prescribes no repair, give the writer the trajectory diagnosis, and stop. **Do not compose a replacement.**
+**When `STRUCTURAL FIX` is `ABSENT` or `EMPTY` — STATE THE TWO ENDS AND STOP.** There is no fix to deliver, so deliver the two things that ARE grounded and nothing else:
+1. **Where the writer's beats actually leave it** — the beat number and what it does, in their own words.
+2. **The state the corpus requires** — quoted from the field that requires it.
+Then stop. **No exemplar, no illustrative beat, no "the kind of beat this is".** Those two facts together already tell a writer what has to change; the path between them is theirs, and the tool does not know their story well enough to draw it.
+
+*(Abhi's call, 2026-09-07, and the reason is a real brief. It said "the corpus does not give a repair for this signature and I won't invent one" and then offered an illustrative beat anyway. Both halves were rule-compliant — the exemplar rule below made one mandatory — and together they read as the tool not trusting its own honesty. Worse, a writer cannot tell which half is evidence. Saying less here is not a smaller answer: "beat 10 leaves her fleeing in raw panic; the merge requires her unsuspecting, in ordinary-task mode" is the same instruction with nothing in it that cannot be checked.)*
 
 **`TEMPLATE NOTE` is adapted, never rewritten.** It is already in second person and already structured as *what the winning version does / what yours does instead / the specific change*. Substitute the writer's specifics and cut what does not apply. Do not restate it in your own voice.
 
@@ -566,6 +571,8 @@ One line. The single trap this fix exists to avoid. Not a list.
 **THE EXEMPLAR RULE (changed 2026-08-18 — supersedes the previous no-new-beat-content prohibition)**
 
 Every fix must include one example showing the *shape* of the beat being asked for. Writers cannot act on required states alone — "Talia ends actively choosing to vanish rather than disappearing off-page" is precise and unusable.
+
+**AN EXEMPLAR RIDES A PRESCRIBED FIX. WHERE THERE IS NO FIX, THERE IS NO EXEMPLAR.** "Mandatory on every fix" means every fix the corpus prescribes — it never licenses writing one where `STRUCTURAL FIX` is `ABSENT` or `EMPTY`. In that case follow the two-ends rule above instead. Read as unconditional, this rule put an invented beat immediately after the sentence "the corpus prescribes no repair and I won't invent one", in the same block, on a real brief.
 
 **Label it every time:** *"The kind of beat this is (an example of the shape — not your beat)"* and set the example in italics.
 

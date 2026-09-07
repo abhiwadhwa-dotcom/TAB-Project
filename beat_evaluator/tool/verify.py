@@ -1244,6 +1244,19 @@ check('the contradiction check knows what is NOT a contradiction',
       'too loose it flags a beat that fails one job and passes another — which must both reach '
       'the writer; too strict it excused overlapping beat ranges and missed the real case')
 
+check('no prescribed fix means no invented example',
+      'STATE THE TWO ENDS AND STOP' in _sp
+      and 'AN EXEMPLAR RIDES A PRESCRIBED FIX' in _sp
+      and 'No exemplar, no illustrative beat' in _sp,
+      'the exemplar rule read as unconditional put an invented beat directly after the sentence '
+      '"the corpus prescribes no repair and I won\'t invent one", in the same block')
+
+check('the two ends are named, not just the absence',
+      "Where the writer's beats actually leave it" in _sp
+      and 'The state the corpus requires' in _sp,
+      'told only that no fix exists, a writer gets nothing; the beat they reached and the state '
+      'required are both grounded and together they are the instruction')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
