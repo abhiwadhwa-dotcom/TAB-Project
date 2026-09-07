@@ -1,0 +1,211 @@
+"""
+EVERY QUESTION ABOUT A BEAT IS ANSWERED ONCE, IN ONE PLACE, BEFORE ANY OF THE BRIEF IS WRITTEN.
+
+WHY. The brief's seven parts are written at the same time, none able to see the others, and each
+was free to reach its own verdict about the same beat. Measured on Shlok's Catalyst, 2026-09-07:
+one part told him beats 4 and 5 hand the middle stretch a fully seeded compulsion; the next told
+him they carry no compulsion signal at all. Same question, opposite answers, both printed.
+
+WHAT A CONTRADICTION IS, EXACTLY — Abhi, 2026-09-07. Two different answers to the SAME question
+about the same beat. Two different answers to DIFFERENT questions about the same beat are not a
+contradiction and must never be collapsed into one: beat 1 can fail to catch what the PS promised
+and still do the opening's job correctly, and a writer needs both. So a beat does not get A
+verdict. It gets ONE ROW PER JOB IT CARRIES, each naming its job, each answered once.
+
+    job                     where the requirement comes from
+    the PS handoff          the writer's own PS, against their beat 1
+    the opening             the named shape's Opening arc cells
+    the midpoint            the named shape's Midpoint arc cells
+    the pre-merge           the named shape's Pre-merge arc cells
+    the handover            the merge entry's required states and diagnostic test
+
+A shape that was not named contributes NO rows. That is the point: when the router cannot tell
+two shapes apart, nothing is graded against either — see write.fields_for_section.
+
+COUNTED, NOT REVIEWED, like the per-beat curve. Any requirement that comes back without a
+verdict is asked again on its own; one still unanswered is reported as unjudged, and the run says
+so rather than passing quietly.
+
+    python3 checks.py CODE
+"""
+import json, os, re, sys
+from concurrent.futures import ThreadPoolExecutor
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(HERE, 'router'))
+import beatsource
+import kb
+import llm
+
+VERDICTS = ('delivered', 'not_delivered', 'partly', 'no_beat')
+
+# Which corpus fields carry a requirement a writer's beats can be measured against, and the job
+# each one belongs to. A field not listed here states what a shape IS, not what a beat must do,
+# and is description rather than a test.
+JOBS = [
+    ('the opening',   'arc',      ('Opening / CHARACTER ARC', 'Opening / LISTENER ARC',
+                                   'Opening / STAGE TRANSITION SIGNAL')),
+    ('the midpoint',  'arc',      ('Midpoint / CHARACTER ARC', 'Midpoint / LISTENER ARC',
+                                   'Midpoint / STAGE TRANSITION SIGNAL')),
+    ('the pre-merge', 'arc',      ('Pre-merge / CHARACTER ARC', 'Pre-merge / LISTENER ARC')),
+    ('the handover',  'handover', ('REQUIRED CHARACTER STATE', 'REQUIRED LISTENER STATE',
+                                   'THE DIAGNOSTIC TEST')),
+]
+
+SYSTEM = (
+ "You are given a writer's numbered beats and ONE requirement, copied from a corpus of scripts "
+ "that work. You answer one question and nothing else: do these beats deliver that requirement, "
+ "and which beat settles it.\n\n"
+ "  delivered      the beats meet it\n"
+ "  partly         some of it is there and some is not\n"
+ "  not_delivered  the beats reach this point and do something else\n"
+ "  no_beat        the beats stop before this could happen at all — NOT a fault, say so plainly\n\n"
+ "RULES:\n"
+ "- Judge only against the requirement given. Do not import what you know about this kind of "
+ "story, and do not judge the writing's quality.\n"
+ "- Name the ONE beat number that settles it, or 0 if no beat does.\n"
+ "- A requirement about a scene that comes AFTER the beats end is `no_beat`, never "
+ "`not_delivered`. The writer has not failed to write a scene they have not reached.\n"
+ "- The reason must quote or point at what the beat actually says, in under 25 words.\n\n"
+ "Reply with exactly three lines and nothing else:\n"
+ "VERDICT: <delivered|partly|not_delivered|no_beat>\n"
+ "BEAT: <number, or 0>\n"
+ "WHY: <under 25 words>")
+
+PS_REQUIREMENT = (
+ "The listener arrives at beat 1 holding whatever state the writer's own PS just put them in. "
+ "Beat 1 must take up that state — spending the specific promise, question or expectation the PS "
+ "created, rather than opening on something the PS did not point at.\n\n"
+ "=== THE PS, IN THE WRITER'S OWN WORDS ===\n")
+
+
+def _ask(job, field, requirement, beats):
+    u = (f'{beats}\n\n=== THE REQUIREMENT — {job}, from the corpus field "{field}" ===\n'
+         f'{requirement}\n\nAnswer for this requirement only.')
+    try:
+        txt, _ = llm.ask(SYSTEM, u, max_tokens=1200, retries=4, timeout=300)
+    except Exception:
+        return None
+    v = re.search(r'VERDICT:\s*(\w+)', txt or '', re.I)
+    b = re.search(r'BEAT:\s*(\d+)', txt or '', re.I)
+    w = re.search(r'WHY:\s*(.+)', txt or '', re.I)
+    if not v or v.group(1).lower() not in VERDICTS:
+        return None
+    return dict(job=job, field=field, requirement=requirement.strip(),
+                verdict=v.group(1).lower(), beat=int(b.group(1)) if b else 0,
+                why=(w.group(1).strip()[:150] if w else ''))
+
+
+def requirements(code, plan):
+    """Every requirement these beats will be measured against, and where each came from."""
+    out = []
+    tbl = beatsource.load(code)
+    ps = (tbl.get('ps') or '').strip()
+    if ps and ps.lower() != 'base':
+        out.append(('the PS handoff', 'the writer\'s own PS', PS_REQUIREMENT + ps))
+    idx = kb.load_index()
+    for eid, delivered in plan:
+        kind = idx.get(eid, {}).get('kind')
+        for job, want_kind, fields in JOBS:
+            if kind != want_kind:
+                continue
+            for f in fields:
+                # ONLY what the plan actually delivered. A shape the router could not name is
+                # delivered as description, so none of its cells appear here and nothing is
+                # graded against it.
+                if f in (delivered or []) and f in idx[eid]['fields']:
+                    txt = kb.fetch(eid, [f], caller='checks')
+                    body = txt.split(f, 1)[-1].strip()
+                    if body:
+                        out.append((job, f'{eid} / {f}', body))
+    return out
+
+
+def run(code, plan):
+    reqs = requirements(code, plan)
+    if not reqs:
+        return [], []
+    beats = beatsource.render(code, 'checks')
+    rows = [None] * len(reqs)
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for i, r in enumerate(ex.map(lambda a: _ask(a[0], a[1], a[2], beats), reqs)):
+            rows[i] = r
+    # COUNTED, NOT REVIEWED — anything unanswered is asked again on its own.
+    missing = [i for i, r in enumerate(rows) if r is None]
+    if missing:
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            for i, r in zip(missing, ex.map(lambda i: _ask(*reqs[i], beats), missing)):
+                rows[i] = r
+    unjudged = [reqs[i][1] for i, r in enumerate(rows) if r is None]
+    return [r for r in rows if r], unjudged
+
+
+def as_text(rows, unjudged):
+    """The settled verdicts, as every section of the brief receives them."""
+    if not rows and not unjudged:
+        return ''
+    out = ['THE SETTLED VERDICTS — every question about a beat, answered once, before any of this',
+           'brief was written. THESE ARE FIXED. Quote them. Do not re-judge a beat, do not soften',
+           'or strengthen a verdict, and never write a sentence that contradicts one.',
+           '',
+           'A beat may hold several rows because it has several jobs. A beat can be `delivered`',
+           'for one job and `not_delivered` for another — that is not a conflict, and BOTH must',
+           'reach the writer, each said in terms of the job it belongs to.',
+           '']
+    for job in dict.fromkeys(r['job'] for r in rows):
+        out.append(f'  {job.upper()}')
+        for r in [x for x in rows if x['job'] == job]:
+            where = f'beat {r["beat"]}' if r['beat'] else 'no beat'
+            out.append(f'    {r["verdict"]:<14} {where:<9} {r["why"]}')
+            out.append(f'                   requirement: {r["field"]}')
+        out.append('')
+    if unjudged:
+        out += ['REQUIREMENTS THAT COULD NOT BE JUDGED — say so plainly; no finding may rest on',
+                'them: ' + '; '.join(unjudged), '']
+    return '\n'.join(out)
+
+
+def summary(rows, unjudged):
+    """The one list at the end, assembled FROM the verdicts rather than written afresh.
+
+    Written freshly it would be a summary that can disagree with the brief above it, which is
+    the fault it exists to remove. A stage with nothing wrong says so out loud, so a writer can
+    tell 'this is fine' from 'nobody looked at this'."""
+    out = ['THE STAGE-BY-STAGE LIST FOR THE END OF THE BRIEF — build it from exactly these rows,',
+           'one line per job, in this order, changing nothing:', '']
+    order = ['the PS handoff', 'the opening', 'the midpoint', 'the pre-merge', 'the handover']
+    for job in order:
+        mine = [r for r in rows if r['job'] == job]
+        if not mine:
+            out.append(f'  {job}: NOT CHECKED — no requirement for it reached this run. Say that,')
+            out.append('     and say it is not the same as nothing being wrong.')
+            continue
+        bad = [r for r in mine if r['verdict'] in ('not_delivered', 'partly')]
+        none = [r for r in mine if r['verdict'] == 'no_beat']
+        if bad:
+            for r in bad:
+                out.append(f'  {job}: CHANGE — {r["verdict"]} at '
+                           f'{"beat " + str(r["beat"]) if r["beat"] else "no beat"} — {r["why"]}')
+        elif none and len(none) == len(mine):
+            out.append(f'  {job}: the beats stop before this — nothing to change yet.')
+        else:
+            out.append(f'  {job}: nothing to change.')
+    if unjudged:
+        out.append(f'  plus {len(unjudged)} requirement(s) that could not be judged — name them.')
+    return '\n'.join(out)
+
+
+def main():
+    import pick
+    code = sys.argv[1]
+    sels = [pick.select_arc(code, 'rof', beatsource.render(code, 'checks'))]
+    plan = pick.fetch_plan(sels)
+    rows, unjudged = run(code, plan)
+    print(as_text(rows, unjudged))
+    print(summary(rows, unjudged))
+    print(f'\n  {len(rows)} requirement(s) judged, {len(unjudged)} unjudged')
+
+
+if __name__ == '__main__':
+    main()

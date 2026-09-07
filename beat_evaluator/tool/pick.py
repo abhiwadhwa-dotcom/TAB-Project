@@ -71,6 +71,11 @@ def _deliver(kind, with_fix=True):
     if with_fix:
         return fieldroutes.deliver(kind)
     diag = set(fieldroutes.diagnose(kind))
+    # IDENTITY IS NOT A FIX. These name the shape and the script it is built from, so a writer
+    # with nothing wrong can still be told what they have written and which script to go and
+    # read. They were classed as prescribe material and vanished from every clean arc — measured
+    # on Shlok's Attic, which matched a shape cleanly and was never told the script behind it.
+    diag |= {'CANONICAL EXEMPLAR', 'PREAMBLE'}
     return sorted(f for f in fieldroutes.deliver(kind) if f in diag)
 
 
@@ -81,7 +86,8 @@ DELIVER_NO_FIX = {k: _deliver(k, with_fix=False)
 # What a SHORTLISTED shape contributes: enough for the writer to recognise which one is theirs,
 # and nothing more. Two shapes' full requirements would ask them to reconcile two specifications
 # instead of answering one question.
-SHORTLIST_FIELDS = ['PREAMBLE', 'WHAT THIS TEMPLATE ACHIEVES', 'UNDERLYING MECHANISM']
+SHORTLIST_FIELDS = ['CANONICAL EXEMPLAR', 'PREAMBLE', 'WHAT THIS TEMPLATE ACHIEVES',
+                    'UNDERLYING MECHANISM']
 
 
 def check_fields():

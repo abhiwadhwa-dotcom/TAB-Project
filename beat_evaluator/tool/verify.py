@@ -1162,6 +1162,61 @@ check("the writer's PS is part of what a quote may be checked against",
       'a hook section exists to read their PS back to them — with the PS outside the haystack, '
       'every quote of it is repaired away')
 
+# ------------------------- A SHAPE NOBODY IS SURE OF NEVER BECOMES A STANDARD TO GRADE AGAINST
+_pick_src = open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'pick.py')).read()
+_chk = os.path.join(ROOT, 'beat_evaluator', 'tool', 'checks.py')
+_chk_src = open(_chk).read() if os.path.exists(_chk) else ''
+
+check("the plan's field list is honoured, not re-expanded",
+      'def fields_for_section(idx, eid, section, delivered=None)' in _write_src
+      and 'planned.get(eid)' in _write_src,
+      'the router shortlisted two shapes and the plan delivered two descriptive fields each; the '
+      'writing step restored all thirty-seven and graded the arc against a coin-flip')
+
+check('a shortlisted shape names the script behind it',
+      "'CANONICAL EXEMPLAR'" in _pick_src.split('SHORTLIST_FIELDS')[1][:200],
+      'a shortlist asks the writer which of two arcs they are building — unanswerable without '
+      'the scripts to read')
+
+check('identity survives when there is no fix to build',
+      "diag |= {'CANONICAL EXEMPLAR', 'PREAMBLE'}" in _pick_src,
+      'classed as fix material, the exemplar vanished from every cleanly-matched arc — a writer '
+      'was told their shape and never which script it is built from')
+
+# ------------------------------------ EVERY QUESTION ABOUT A BEAT IS ANSWERED ONCE, NOT PER SECTION
+check('requirements are settled before any section is written',
+      'checks.run(code, plan)' in _write_src
+      and _write_src.index('checks.run(code, plan)') < _write_src.index('ex.map(one, SECTIONS)'),
+      'formed inside sections written in parallel, two verdicts about the same beat reached the '
+      'writer saying opposite things')
+
+check('every section receives the settled verdicts',
+      "(settled + '\\n\\n' if settled else '')" in _write_src,
+      'settled but not delivered is the same as not settled — the sections would judge again')
+
+check('a beat gets one row per JOB, never one verdict',
+      'ONE ROW PER JOB IT CARRIES' in _chk_src and "'the PS handoff'" in _chk_src,
+      "collapsed to a single verdict per beat, a beat that catches its PS promise but fails the "
+      "opening's job loses one of the two findings — Abhi caught this in the design")
+
+check('a requirement past the end of the beats is not a fault',
+      "'no_beat'" in _chk_src
+      and 'is `no_beat`, never' in ' '.join(_chk_src.split()),
+      'a writer marked down for not writing a scene they have not reached stops trusting the rest')
+
+check('unjudged requirements are reported, never hidden',
+      'COULD NOT BE JUDGED' in _chk_src,
+      'a requirement that silently vanished would read to the writer as one that passed')
+
+check('the closing list is built from the settled verdicts',
+      'checks.summary(' in _write_src,
+      'written afresh, the summary at the end can disagree with the brief above it — which is '
+      'the fault it exists to remove')
+
+check('a stage with nothing wrong says so out loud',
+      'nothing to change' in _chk_src and 'NOT CHECKED' in _chk_src,
+      'silence about a stage reads as "this is fine" when it may mean "nobody looked"')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

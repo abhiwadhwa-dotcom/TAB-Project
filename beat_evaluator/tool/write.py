@@ -29,6 +29,7 @@ sys.path.insert(0, os.path.join(HERE, 'router'))
 import kb
 import pick
 import quotes
+import checks
 import llm
 
 PROMPT_PATH = os.path.join(HERE, 'system_prompt.md')
@@ -228,10 +229,26 @@ def section_for(kind, field):
     return None
 
 
-def fields_for_section(idx, eid, section):
+def fields_for_section(idx, eid, section, delivered=None):
+    """The fields of ONE entry that belong to ONE section.
+
+    `delivered` is the plan's own field list for this entry, and it is the DECISION, not a
+    suggestion. When the router cannot tell two shapes apart it shortlists them and the plan
+    hands over two descriptive fields each — deliberately, so a shape nobody is sure of cannot
+    be used as a standard to grade against. This function used to throw that list away and
+    restore the full delivery set from DELIVER_FIELDS.
+
+    Measured on Shlok's Catalyst, 2026-09-07: the router honestly reported it could not tell
+    template F from template C. The plan delivered two fields each. The section that decides
+    what is going wrong was then handed seventy-three fields — both shapes' complete
+    requirements, cascade failures included — and graded his arc against the half of a shape it
+    does not belong to. The finding had no fix because no failure had matched; it came from a
+    shape that was a coin-flip.
+    """
     kind = idx[eid]['kind']
     import pick as _p
-    allowed = set(_p.DELIVER_FIELDS.get(kind, [])) or set(idx[eid]['fields'])
+    allowed = (set(delivered) if delivered
+               else (set(_p.DELIVER_FIELDS.get(kind, [])) or set(idx[eid]['fields'])))
     return sorted(f for f in idx[eid]['fields']
                   if f in allowed and section_for(kind, f) == section)
 
@@ -269,6 +286,7 @@ def main(code, base=None):
           + (f' — UNJUDGED: {curve_missing}' if curve_missing else ' — complete'), flush=True)
 
     found, unanswered, maybes, diffs = [], [], [], []
+    planned = {eid: list(fl) for eid, fl in plan}
     by_kind = {}
     for sel in sels:
         for eid in (sel.get('answer') or []) + (sel.get('candidates') or []):
@@ -322,7 +340,7 @@ def main(code, base=None):
         out = []
         for kind, eids in sorted(by_kind.items()):
             for eid in eids:
-                f = fields_for_section(idx, eid, section)
+                f = fields_for_section(idx, eid, section, planned.get(eid))
                 if f:
                     out.append(kb.fetch(eid, f, caller=f'write:{section}'))
         # THE WRITER'S OWN PS, ALWAYS — not only when a library pattern matched it.
@@ -372,7 +390,9 @@ def main(code, base=None):
     def one(job):
         title, section, instruction = job
         corpus = material(section)
-        u = (f'{beats}\n\n{curve_text}\n\n{facts}\n\n'
+        u = (f'{beats}\n\n{curve_text}\n\n'
+             + (settled + '\n\n' if settled else '')
+             + f'{facts}\n\n'
              + (f'=== THE CORPUS MATERIAL THIS SECTION RESTS ON ===\n{corpus}\n\n'
                 if corpus else 'No corpus entry applies to this section.\n\n')
              + f'Write ONLY this section of the brief: "{title}".\n{instruction}\n'
@@ -411,10 +431,47 @@ def main(code, base=None):
         print(f'    {title[:42]:<44} written ({len(txt):,} chars){note}', flush=True)
         return title, txt
 
+    # EVERY QUESTION ABOUT A BEAT, ANSWERED ONCE, BEFORE ANY SECTION IS WRITTEN. Written in
+    # parallel and blind to each other, two sections each reached their own verdict about beats
+    # 4 and 5 of Shlok's Catalyst and printed opposite answers. They now read verdicts rather
+    # than form them. A shape the router could not name contributes no requirement, so nothing
+    # is graded against a shape nobody is sure of.
+    print('\n  settling every requirement before anything is written...', flush=True)
+    chk_rows, chk_unjudged = checks.run(code, plan)
+    settled = checks.as_text(chk_rows, chk_unjudged)
+    print(f'    {len(chk_rows)} requirement(s) judged'
+          + (f', {len(chk_unjudged)} UNJUDGED' if chk_unjudged else '')
+          + (' — no shape was named, so no stage requirement applies' if not chk_rows else ''),
+          flush=True)
+
     print(f'\n  writing {len(SECTIONS)} sections, in the order a writer reads them\n', flush=True)
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=2) as ex:
         written = list(ex.map(one, SECTIONS))
+
+    # THE LIST AT THE END — assembled from the settled verdicts, written LAST, with every other
+    # section in front of it. It is the writer's one place to see what to change at each stage,
+    # and a stage with nothing wrong says so out loud so it cannot be mistaken for a stage nobody
+    # looked at. Because its lines come from the same verdicts the sections quote, it cannot
+    # disagree with them.
+    if chk_rows or chk_unjudged:
+        body_so_far = '\n\n'.join(t for _n, t in written if t)
+        u = (checks.summary(chk_rows, chk_unjudged)
+             + '\n\n=== THE BRIEF THIS CLOSES ===\n' + body_so_far
+             + '\n\nWrite the final section: "What to change, stage by stage".\n'
+               'One short line per stage, in the order given, using the verdicts above and '
+               'changing none of them. Where a stage says CHANGE, say what to change in the '
+               'writer\'s own beat numbers. Where it says nothing to change, say so in one line '
+               'and move on — do not pad it. Where a stage was NOT CHECKED, say plainly that it '
+               'was not checked and that this is not the same as nothing being wrong.\n'
+               'This closes the brief, so add no new finding, no new fix and no encouragement.')
+        try:
+            txt, _ = llm.ask(rules, u, max_tokens=4000, retries=4, timeout=600)
+            written.append(('What to change, stage by stage', txt))
+            print(f'    {"What to change, stage by stage":<44} written ({len(txt):,} chars)',
+                  flush=True)
+        except Exception as e:
+            print(f'    the closing list FAILED — {str(e)[:44]}', flush=True)
 
     scene_block = base_scene_text()
     body = [f'# Brief for the writer — {code}', '']
