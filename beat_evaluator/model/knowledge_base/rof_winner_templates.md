@@ -1,6 +1,6 @@
 # ROF Winner Templates
 
-*Canonical winner templates for the Run-of-Fate (ROF) base. Use this file in R2 to identify the template, and in R3 to extract required states.*
+*Canonical winner templates for the Ring of Fire (ROF) base. Use this file in R2 to identify the template, and in R3 to extract required states.*
 
 ---
 
