@@ -144,6 +144,8 @@ def shape(rows):
         rising=[r['beat'] for r in got if r['listener'] == 'rising'],
         falling=[r['beat'] for r in got if r['listener'] == 'falling'],
         narrowing=[r['beat'] for r in got if r['character'] == 'narrowing'],
+        widening=[r['beat'] for r in got if r['character'] == 'widening'],
+        holding_listener=[r['beat'] for r in got if r['listener'] == 'holding'],
         turns=[r['beat'] for r in got if r['turn']],
         longest_fall=(dict(start=longest['from'], end=longest['to'],
                            length=longest['to'] - longest['from'] + 1) if longest else None),
@@ -163,6 +165,19 @@ def as_text(rows, missing):
         out.append(f'beat {r["beat"]:>3} | listener {r["listener"]:<8} | character '
                    f'{r["character"]:<10} | {"TURN" if r["turn"] else "    "} | {r["why"]}')
     s = shape(rows)
+    # THE LISTS, SPELLED OUT. Every section was working out its own "the first widen since beat
+    # 2" from the rows above, and two sections reached different answers in the same brief —
+    # caught by contradict.py on 2026-09-07, after the settled-verdicts fix had removed the other
+    # kind of conflict. A claim of first / only / last is now READ OFF these lines, never derived.
+    out += ['',
+            'READ ANY "first", "only" or "last" CLAIM OFF THESE LINES. Never work one out '
+            'yourself from the rows above — two sections did that and disagreed inside one brief.',
+            f'  beats where the listener leans further in : {s.get("rising") or "none"}',
+            f'  beats where the listener slackens         : {s.get("falling") or "none"}',
+            f'  beats where the listener holds            : {s.get("holding_listener") or "none"}',
+            f'  beats where the character opens up        : {s.get("widening") or "none"}',
+            f'  beats where the character closes down     : {s.get("narrowing") or "none"}',
+            f'  beats where the arc turns                 : {s.get("turns") or "none"}']
     if s.get('longest_fall') and s['longest_fall']['length'] >= 3:
         f = s['longest_fall']
         out += ['', f'The longest slackening run is beats {f["start"]} to {f["end"]} — '

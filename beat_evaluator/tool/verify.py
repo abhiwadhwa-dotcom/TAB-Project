@@ -1224,6 +1224,26 @@ check('an unmeasured stage is not described as unread',
       'mistake — only the comparison against a shape did not happen, and "not checked" told the '
       'writer the opposite of what the brief above it actually does')
 
+_curve_src = open(os.path.join(ROOT, 'beat_evaluator', 'tool', 'curve.py')).read()
+_con = os.path.join(ROOT, 'beat_evaluator', 'tool', 'contradict.py')
+_con_src = open(_con).read() if os.path.exists(_con) else ''
+
+check('a first/only/last claim is read off a list, not worked out',
+      'READ ANY "first", "only" or "last" CLAIM OFF THESE LINES' in _curve_src
+      and "widening=[r['beat']" in _curve_src,
+      'each section worked out its own "first widen since beat 2" and two sections reached '
+      'different beats inside one brief — a contradiction the settled-verdicts fix did not touch')
+
+check('the finished brief is read back for contradictions',
+      os.path.exists(_con) and 'CONTROL_BAD' in _con_src and 'CONTROL_OK' in _con_src,
+      'removing a cause is not proving the effect is gone, and this project has been wrong about '
+      'exactly that before')
+
+check('the contradiction check knows what is NOT a contradiction',
+      'RANGES STILL COUNT' in _con_src and 'DIFFERENT questions' in _con_src,
+      'too loose it flags a beat that fails one job and passes another — which must both reach '
+      'the writer; too strict it excused overlapping beat ranges and missed the real case')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
