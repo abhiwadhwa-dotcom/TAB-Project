@@ -1,0 +1,59 @@
+{
+ "code": "SHLOK01",
+ "base": "rof",
+ "q1_pct": null,
+ "ps": "\"Twenty brides were offered to me. Princesses, heiresses, she-wolves bred for the title of Luna. I rejected every single one. Then a slave girl opened my door by mistake.\" Alpha Damon was the most powerful pack leader in the realm \u2014 and the most impossible to claim. Every bride was sent home in shame. Bride number twenty-one was the cruel Princess Marcy. Rejecting her would mean war. But fate had already chosen bride number twenty-two\u2026 a starving omega hiding in the attic.",
+ "_source": "written by intake.py from a submitted beat list",
+ "beats": [
+  {
+   "what_happens": "[Damon's Castle, Great Hall, day. A cavernous stone hall with banners of the Dark Howlers pack.] A weeping heiress is escorted out of the castle \u2014 bride number twenty, rejected before she finished her introduction. Damon watches coldly from his throne-like chair. Women threw themselves at him for his power, his body, his crown. He saw through every single one. Love was a leash, and Damon would never be collared.",
+   "underlying_emotion": "Damon's cold, contemptuous detachment\u2014a hardened conviction that every woman's affection is a calculated performance he's seen through so many times it no longer even interests him, paired with a defiant refusal to be controlled by love.",
+   "listener_state": "Morbid fascination with the sheer repetition and cruelty of the rejection ritual\u2014wondering just how many more brides will be discarded before something (or someone) finally breaks through his defenses."
+  },
+  {
+   "what_happens": "[Damon's Castle, War Room, night. Maps and treaties spread across a blackwood table.] The Elders deliver an ultimatum: the realm is unstable, rogues gather at the borders, and an unmated Alpha is a weakness the packs will exploit. Take a Luna, or the alliance crumbles. Their candidate: Princess Marcy of the Red Moon pack. Damon crushes the letter in his fist. Fine. He would go \u2014 not to marry her, but to bury the match so thoroughly no Elder would dare send bride twenty-two.",
+   "underlying_emotion": "Damon's fury is armored into cold resolve \u2014 not despair at the ultimatum but a grim, contemptuous determination to weaponize compliance itself, turning obedience into a way of refusing.",
+   "listener_state": "A sharp hook of anticipatory relish \u2014 the listener wants to watch Damon go sabotage this arranged meeting, curious how he'll turn a forced courtship into a deliberate failure."
+  },
+  {
+   "what_happens": "[Attic, night. A dim and dusty attic, dilapidated and drafty.] Far away, in the Red Moon packhouse, the girl fate had already chosen for him curls on a moldy mattress. Talia \u2014 orphaned, wolf-less, beaten by the pack princess for sport. She has never heard the name Alpha Damon. She dreams only of the leftovers a feast might bring. The Moon Goddess works in cruel silence.",
+   "underlying_emotion": "Talia's numbed, survival-level resignation \u2014 her hopes narrowed down to something as small as leftover food, with no awareness of the larger fate already assigned to her.",
+   "listener_state": "dramatic-irony pull \u2014 knowing she's \"chosen\" for someone while she suffers unaware, creating a pang of protective anticipation for the gap between her present misery and her hidden significance to close."
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, day. A large and elaborate kitchen where serving girls prepare elaborate feasts.] Marcy's jeweled hand cracks across Talia's face \u2014 the princess's nerves are razor-wire with the great Alpha coming, and Talia is where she sharpens them. \"Clean it up,\" Marcy orders, as Talia's blood pools on the tile. Twenty brides failed before Marcy. She would not be twenty-one. Whatever it took.",
+   "underlying_emotion": "Marcy's fear-driven desperation not to fail as the twenty-first bride has curdled into a cold, entitled need to inflict pain on someone beneath her, using Talia as an outlet to steady her own nerves.",
+   "listener_state": "A wince of outrage on Talia's behalf mixed with dread anticipation \u2014 how far will Marcy go, and what will it cost her, to avoid becoming failure number twenty-one?"
+  },
+  {
+   "what_happens": "[Royal Pack Mansion, day. The grand gates of the Red Moon estate.] Damon arrives with his mated Betas, Caden and Maya \u2014 and the moment his boot touches Red Moon soil, his wolf lurches inside him like a beast scenting a storm. 'She's near,' his wolf growls. \"Who?\" Damon demands. No answer. He has commanded armies, but he has never felt his own wolf pull against the chain.",
+   "underlying_emotion": "Damon's unease at losing control over his own instincts \u2014 a battle-hardened commander suddenly destabilized by an animal certainty he can't command or explain.",
+   "listener_state": "sharp curiosity about the unnamed \"she\" his wolf senses \u2014 a hook of mystery paired with anticipation of Damon's usual authority breaking down."
+  },
+  {
+   "what_happens": "[Lavish Dining Hall, night. A long table groaning under a prepared feast.] The welcome feast. Marcy arrives sharpened like a blade \u2014 shimmering hair, sculpted figure, rehearsed smile. Her friend Nora devours Damon with her eyes, dreaming of a taste for herself. Damon endures it all with ice in his veins, cataloguing their greed. Bride twenty-one was performing beautifully. And he felt nothing\u2026 except that maddening pull from somewhere inside the walls.",
+   "underlying_emotion": "Damon's cold, contemptuous detachment from the women's performances curdles into an unwilled, gnawing fascination with a pull he can't place or control.",
+   "listener_state": "sharp curiosity about what\u2014or who\u2014is calling to Damon from within the walls, cutting through the feast's surface glamour."
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, night. The kitchen mostly empty, mountains of dirty dishes.] While the pack toasts the union of the realm, Talia scrubs until sweat stings her eyes, counting the minutes until she can scavenge scraps. The other Omegas watch her with hyena grins. They slaved all day for the feast while the attic rat hid. It was time she learned her place \u2014 in the most dangerous way they could devise.",
+   "underlying_emotion": "Talia's grinding, exhausted endurance \u2014 a fixed, mechanical focus on surviving the next few minutes (scrubbing, counting toward scraps) rather than on the threat gathering around her.",
+   "listener_state": "Dread-laced anticipation \u2014 the sense that the other Omegas' grins and \"most dangerous way\" promise an imminent, deliberately cruel act, and the listener braces to see what form it takes."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed and gilded furniture.] Luna Layla sends Marcy to \"show the Alpha to his room.\" Damon lets her come. If Marcy wanted to prove she was Luna material, he would let her prove exactly what she was \u2014 and use it to end this circus. Marcy sinks to her knees, certain she is winning. Neither of them hears the footsteps in the hall.",
+   "underlying_emotion": "Damon's cold, calculating contempt \u2014 treating Marcy's move as a trap he's letting spring shut, while Marcy herself feels smug, mistaken certainty that she's seducing her way into power.",
+   "listener_state": "dread-laced anticipation \u2014 the listener knows Marcy is being set up and someone unseen is about to walk in on it, so the pull is toward the imminent collision of her humiliation with whoever's approaching in the hall."
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, night. Servants' corridor lit by a single flickering sconce.] Anna shoves a stack of towels into Talia's hands. \"Alpha Damon needs fresh towels. Now.\" Talia freezes \u2014 enter an Alpha's chamber, uninvited? Rumor says he sent twenty brides home in tears; what would he do to a wolf-less slave? Anna raises her hand to strike. Talia bows her head and goes. She has survived nineteen years by obeying.",
+   "underlying_emotion": "Talia's fear is a practiced, bone-deep calculation \u2014 dread of the Alpha's reputed cruelty weighed instantly against the certainty of Anna's raised hand, resolved by long-trained submission rather than choice.",
+   "listener_state": "Anxious anticipation for Talia as she's forced toward a dangerous encounter \u2014 dread of what Alpha Damon might do to someone with no status to protect her."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion Royal Guest Suite, night. The chamber door, slightly ajar.] Talia slips inside \u2014 and freezes. The princess. On her knees. Between the Alpha's legs. Then it hits Damon like wildfire: freesia and citrus, the scent his wolf has hunted since the gates. His eyes snap to the tiny copper-haired girl by the door. 'MATE!' his wolf howls. Twenty brides rejected. And the twenty-first was on her knees before him when the Moon Goddess finally answered. \"Stop!\" he barks. But Talia is already gone.",
+   "underlying_emotion": "Talia's frozen horror at walking in on the scene, instantly curdling into humiliation and the need to flee before anyone can see her seeing it.",
+   "listener_state": "Jolted, whiplash fascination at the collision of timing \u2014 the mate-recognition landing at the worst possible moment \u2014 and urgent suspense over whether Damon can catch Talia before she's gone for good."
+  }
+ ]
+}
