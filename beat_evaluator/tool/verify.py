@@ -1214,8 +1214,15 @@ check('the closing list is built from the settled verdicts',
       'the fault it exists to remove')
 
 check('a stage with nothing wrong says so out loud',
-      'nothing to change' in _chk_src and 'NOT CHECKED' in _chk_src,
+      'nothing to change' in _chk_src and 'READ BUT NOT MEASURED AGAINST A SHAPE' in _chk_src,
       'silence about a stage reads as "this is fine" when it may mean "nobody looked"')
+
+check('an unmeasured stage is not described as unread',
+      'READ BUT NOT MEASURED' in _chk_src and 'READ BUT NOT MEASURED' in _write_src
+      and 'Never write' in _write_src,
+      'every beat of that stage WAS read, judged for movement and tested against every known '
+      'mistake — only the comparison against a shape did not happen, and "not checked" told the '
+      'writer the opposite of what the brief above it actually does')
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)

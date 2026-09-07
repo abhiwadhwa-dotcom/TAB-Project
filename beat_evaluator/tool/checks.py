@@ -178,8 +178,16 @@ def summary(rows, unjudged):
     for job in order:
         mine = [r for r in rows if r['job'] == job]
         if not mine:
-            out.append(f'  {job}: NOT CHECKED — no requirement for it reached this run. Say that,')
-            out.append('     and say it is not the same as nothing being wrong.')
+            # NOT "NOT CHECKED". Every beat of this stage was read, judged for movement, and
+            # tested against every documented failure. The one thing that did not happen is the
+            # comparison against a shape's rules for this stage, because no shape was named.
+            # Written as NOT CHECKED it read to Abhi as though nobody had looked at the stage
+            # at all — which is the opposite of what the brief above it actually does.
+            out.append(f'  {job}: READ BUT NOT MEASURED AGAINST A SHAPE. Say exactly that: these')
+            out.append('     beats were read and judged, and no known mistake was found in them,')
+            out.append('     but they were not compared with what a particular shape requires,')
+            out.append('     because the shape could not be named. Point the writer at what the')
+            out.append('     brief above DOES say about these beats rather than implying silence.')
             continue
         bad = [r for r in mine if r['verdict'] in ('not_delivered', 'partly')]
         none = [r for r in mine if r['verdict'] == 'no_beat']

@@ -462,8 +462,11 @@ def main(code, base=None):
                'One short line per stage, in the order given, using the verdicts above and '
                'changing none of them. Where a stage says CHANGE, say what to change in the '
                'writer\'s own beat numbers. Where it says nothing to change, say so in one line '
-               'and move on — do not pad it. Where a stage was NOT CHECKED, say plainly that it '
-               'was not checked and that this is not the same as nothing being wrong.\n'
+               'and move on — do not pad it. Where a stage says READ BUT NOT MEASURED AGAINST A '
+               'SHAPE, say that those beats WERE read and judged and that no known mistake '
+               'was found in them, and that what did not happen is the comparison with a '
+               'shape\'s requirements — because the shape could not be named. Never write '
+               'that a stage was not checked; it was.\n'
                'This closes the brief, so add no new finding, no new fix and no encouragement.')
         try:
             txt, _ = llm.ask(rules, u, max_tokens=4000, retries=4, timeout=600)
