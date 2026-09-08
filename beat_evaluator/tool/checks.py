@@ -273,14 +273,61 @@ def as_text(rows, unjudged, section=None):
     return '\n'.join(out)
 
 
-def summary(rows, unjudged):
+def scope(plan):
+    """HOW BIG THE REPAIR IS — delivered from the corpus, never computed.
+
+    28 of the 29 recorded mistakes carry a stored FIX SCOPE, each written by someone who read
+    the scripts in that cluster. Reading them, the corpus's own reasoning is the unit test stated
+    28 times over: every beat-level entry names one or two specific beats, every arc-level entry
+    names a whole section or stage, and the single concept-level entry names a premise.
+
+    THE TOOL DOES NOT COMPUTE ONE. Two reasons, both measured 2026-09-07. A fix's own text does
+    not state its size — half say nothing explicit, and one entry stored as Arc-level has a fix
+    text reading "one beat". And a computed scope cannot be validated: of the 32 scripts the ROF
+    failure entries cite, ZERO are placed in a winning shape, so the stage verdicts a computation
+    would need can never be produced for the very scripts whose scope the corpus records. The
+    two libraries are disjoint by construction. An earlier attempt to compute it — counting the
+    beats that change — scored a five-beat removal as beat-level and was retired.
+
+    So: a scope is delivered when a mistake fires, and NOT ASSIGNED when none does.
+    Where two fire and disagree, the WIDEST wins, per the corpus.
+    """
+    idx = kb.load_index()
+    RANK = {'concept': 3, 'arc': 2, 'beat': 1}
+    best = None
+    for eid, delivered in plan:
+        if idx.get(eid, {}).get('kind') != 'failure':
+            continue
+        if 'FIX SCOPE' not in idx[eid]['fields']:
+            continue
+        body = ' '.join(kb.fetch(eid, ['FIX SCOPE'], caller='checks:scope')
+                        .split('FIX SCOPE', 1)[-1].split())
+        lvl = next((k for k in RANK if body.lower().startswith(k)), None)
+        if lvl and (best is None or RANK[lvl] > RANK[best[0]]):
+            best = (lvl, body, eid)
+    return best
+
+
+def summary(rows, unjudged, fix_scope=None):
     """The one list at the end, assembled FROM the verdicts rather than written afresh.
 
     Written freshly it would be a summary that can disagree with the brief above it, which is
     the fault it exists to remove. A stage with nothing wrong says so out loud, so a writer can
     tell 'this is fine' from 'nobody looked at this'."""
-    out = ['THE STAGE-BY-STAGE LIST FOR THE END OF THE BRIEF — build it from exactly these rows,',
-           'one line per job, in this order, changing nothing:', '']
+    out = []
+    if fix_scope:
+        lvl, body, eid = fix_scope
+        out += ['HOW BIG THIS REPAIR IS — the corpus\'s own answer, recorded against the mistake',
+                'that fired. Open the closing list with it, in the writer\'s terms, before any',
+                'stage line. Do not soften it, do not widen it, do not recompute it:',
+                f'  {body}',
+                f'  (from {eid})', '']
+    else:
+        out += ['HOW BIG THIS REPAIR IS — NOT ASSIGNED. No recorded mistake fired, and the corpus',
+                'stores a repair size only against its recorded mistakes. Say plainly that the size',
+                'of the job is not something this run can tell them, rather than estimating it.', '']
+    out += ['THE STAGE-BY-STAGE LIST FOR THE END OF THE BRIEF — build it from exactly these rows,',
+            'one line per job, in this order, changing nothing:', '']
     order = ['the PS handoff', 'the opening', 'the midpoint', 'the pre-merge', 'the handover']
     for job in order:
         mine = [r for r in rows if r['job'] == job]

@@ -1363,6 +1363,28 @@ check('each section receives only the verdicts it owns',
       'settled_for = {' in _write_src and "settled_for.get(section, '')" in _write_src,
       'handed the whole table, every section can still judge every row')
 
+check('how big the repair is comes from the corpus, never computed',
+      'def scope(plan)' in _chk_src and 'THE TOOL DOES NOT COMPUTE ONE' in _chk_src,
+      'a fix text does not state its own size — half say nothing explicit and one entry stored as '
+      'Arc-level reads "one beat" — and an earlier computed version scored a five-beat removal as '
+      'beat-level')
+
+check('the widest scope wins when two mistakes disagree',
+      "RANK = {'concept': 3, 'arc': 2, 'beat': 1}" in _chk_src
+      and 'RANK[lvl] > RANK[best[0]]' in _chk_src,
+      'an arc-level mistake must never be downgraded because a beat-level one fired beside it')
+
+check('no fired mistake means no scope, said plainly',
+      'HOW BIG THIS REPAIR IS — NOT ASSIGNED' in _chk_src
+      and 'rather than estimating it' in _chk_src,
+      'the size of the job is the most decision-relevant thing in a brief; guessing it is worse '
+      'than withholding it')
+
+check('the repair size opens the closing list',
+      'checks.scope(plan)' in _write_src and 'HOW BIG THIS REPAIR IS' in _chk_src,
+      'buried as one field among thirteen, a writer never sees whether this is an afternoon or a '
+      'restart')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

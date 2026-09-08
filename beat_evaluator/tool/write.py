@@ -459,7 +459,7 @@ def main(code, base=None):
     # disagree with them.
     if chk_rows or chk_unjudged:
         body_so_far = '\n\n'.join(t for _n, t in written if t)
-        u = (checks.summary(chk_rows, chk_unjudged)
+        u = (checks.summary(chk_rows, chk_unjudged, checks.scope(plan))
              + '\n\n=== THE BRIEF THIS CLOSES ===\n' + body_so_far
              + '\n\nWrite the final section: "What to change, stage by stage".\n'
                'One short line per stage, in the order given, using the verdicts above and '
