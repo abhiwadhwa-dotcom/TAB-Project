@@ -385,8 +385,13 @@ def main(code, base=None):
     # any that are not copies are named back to be repaired.
     # THE SAME HAYSTACK THE AUDIT USES — quotes.for_code. Built here by hand once, it left the
     # writer's PS out, so a writer quoting his own hook was told four times that he had not.
+    # THE SETTLED VERDICTS ARE A SOURCE TOO. A brief quoting its own recorded verdict —
+    # "Damon instantly identifies Talia as mate on sight" — was flagged as fabricated
+    # because the haystack held the writer's beats, their PS and the corpus, but not the
+    # verdicts the sections are explicitly told to quote.
     _, BIG = quotes.for_code(code)
-    BIG = quotes.haystack(BIG, base_scene_text())
+    BIG = quotes.haystack(BIG, base_scene_text(), settled,
+                          *[v for v in settled_for.values() if v])
 
     def one(job):
         title, section, instruction = job
@@ -522,7 +527,30 @@ def main(code, base=None):
                    'deleting a finding.')
             try:
                 new_txt, _ = llm.ask(rules, u, max_tokens=8000, retries=4, timeout=600)
-                written[i] = (title, re.sub(r'\A#{1,6} [^\n]*\n+', '', new_txt.lstrip()))
+                new_txt = re.sub(r'\A#{1,6} [^\n]*\n+', '', new_txt.lstrip())
+                # A REWRITE CAN INTRODUCE A FABRICATED QUOTE, and the quote repair ran long
+                # before this. Measured on the Cruel Princess: three composed quotes reached the
+                # saved brief, all in sections this loop had rewritten. Re-check here, and keep
+                # the rewrite only if it is at least as clean as what it replaced.
+                before = len(quotes.drifted(txt, BIG))
+                after = quotes.drifted(new_txt, BIG)
+                if len(after) > before:
+                    listed2 = '\n'.join(f'  - "{q}"' for q in after)
+                    try:
+                        new_txt2, _ = llm.ask(
+                            rules,
+                            f'{u}\n\n=== YOUR REWRITE ===\n{new_txt}\n\n'
+                            f'=== IT INTRODUCED {len(after)} QUOTE(S) THAT ARE NOT COPIES ===\n'
+                            f'{listed2}\n\nRewrite again. Keep the contradiction fixed and every '
+                            f'finding. Quote a SHORTER run that is an exact copy, or drop the '
+                            f'quote marks and say it in your own words.',
+                            max_tokens=8000, retries=3, timeout=600)
+                        new_txt2 = re.sub(r'\A#{1,6} [^\n]*\n+', '', new_txt2.lstrip())
+                        if len(quotes.drifted(new_txt2, BIG)) <= len(after):
+                            new_txt = new_txt2
+                    except Exception:
+                        pass
+                written[i] = (title, new_txt)
             except Exception:
                 pass
     else:

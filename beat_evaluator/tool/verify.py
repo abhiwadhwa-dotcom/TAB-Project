@@ -1420,6 +1420,18 @@ check('the brief is assembled AFTER the repairs, not before',
       'when the stale assembly was saved — the file on disk never once held a repaired section, '
       'which is why an audit kept finding contradictions the loop reported fixing')
 
+check('the settled verdicts count as a source a brief may quote',
+      'THE SETTLED VERDICTS ARE A SOURCE TOO' in _write_src
+      and 'base_scene_text(), settled' in _write_src,
+      'sections are told to quote the verdicts, then flagged for fabrication when they do')
+
+check('a section rewritten for a contradiction is re-checked for quotes',
+      'A REWRITE CAN INTRODUCE A FABRICATED QUOTE' in _write_src
+      and 'quotes.drifted(new_txt, BIG)' in _write_src,
+      'the quote repair runs long before the contradiction repair, so a rewrite could introduce '
+      'a composed quote that nothing re-checked — measured: three reached a saved brief, all in '
+      'sections this loop had rewritten')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
