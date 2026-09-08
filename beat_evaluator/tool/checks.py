@@ -174,6 +174,22 @@ def as_text(rows, unjudged):
             out.append(f'    {r["verdict"]:<14} {where:<9} {r["why"]}')
             out.append(f'                   requirement: {r["field"]}')
         out.append('')
+    # THE PROTECT LIST IS COMPUTED, NOT WORKED OUT. Told the rule, a section still wrote "Do not
+    # touch beat 10 ... no row marks it not_delivered" in the same brief that marked beat 10
+    # not_delivered — twice, on two different beats, in two rebuilds. It was deriving a claim
+    # about the rows instead of reading one. So the derivation is done here, once, and handed over.
+    flagged = sorted({r['beat'] for r in rows
+                      if r['beat'] and r['verdict'] in ('not_delivered', 'partly')})
+    clean = sorted({r['beat'] for r in rows if r['beat']} - set(flagged))
+    out += ['WHICH BEATS MAY BE PROTECTED — computed from the rows above, not to be worked out',
+            'again:',
+            f'  a row marks these, so they may NEVER go on a "do not touch" list : '
+            f'{flagged or "none"}',
+            f'  no row marks these, so they may be protected freely              : '
+            f'{clean or "none"}',
+            '  Any beat named in neither list has no row at all: it was read and judged for',
+            '  movement but measured against no requirement, so say that rather than protecting it.',
+            '']
     if unjudged:
         out += ['REQUIREMENTS THAT COULD NOT BE JUDGED — say so plainly; no finding may rest on',
                 'them: ' + '; '.join(unjudged), '']

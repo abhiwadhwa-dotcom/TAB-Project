@@ -1264,6 +1264,12 @@ check('the settled verdict word is used, not a new vocabulary',
       'one section rendered a single `no_beat` row as NOT DELIVERED, NOT ASSESSABLE and NOT '
       'DELIVERED (no beat) in three consecutive paragraphs')
 
+check('the protect list is computed, never worked out by a section',
+      'WHICH BEATS MAY BE PROTECTED' in _chk_src and 'flagged = sorted(' in _chk_src,
+      'told the rule, a section still wrote "do not touch beat 10 ... no row marks it '
+      'not_delivered" in the same brief that marked beat 10 not_delivered — twice, on two beats, '
+      'in two rebuilds. A claim about the rows must be read off them, not derived')
+
 check('a beat marked for change is never also marked protected',
       'NEVER PUT A BEAT ON A "DO NOT TOUCH"' in _chk_src and 'say WHICH PART' in _chk_src,
       '"do not touch beat 9" beside "the pre-merge, beat 9 — CHANGE" is the exact fault Abhi '
