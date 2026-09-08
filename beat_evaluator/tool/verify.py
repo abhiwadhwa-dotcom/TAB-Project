@@ -1439,6 +1439,25 @@ check('a section rewritten for a contradiction is re-checked for quotes',
       'a composed quote that nothing re-checked — measured: three reached a saved brief, all in '
       'sections this loop had rewritten')
 
+check('the brief states the verdict it already measured',
+      'def tally(' in _chk_src and 'WHAT THIS ARC DELIVERS' in _chk_src
+      and 'OPEN with the count' in _write_src,
+      'twelve requirements were settled on one submission, each judged with a deciding beat, and '
+      'the brief reported the parts and never added them up — the writer was never told what '
+      'their arc delivers of what the corpus asks')
+
+check('the count is a count, never a prediction',
+      'never a prediction that the arc will or' in _chk_src
+      and 'do not turn' in _write_src,
+      'an ungrounded verdict is what produced the invented compulsion-trail finding; a measured '
+      'count must not be allowed to become "this will work"')
+
+check('a requirement past the end of the beats is not counted as missed',
+      "ahead = [r for r in rows if r['verdict'] == 'no_beat']" in _chk_src
+      and 'past_the_end' in _chk_src,
+      'counting a scene the writer has not reached yet as a failure understates every arc that '
+      'stops before the merge')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

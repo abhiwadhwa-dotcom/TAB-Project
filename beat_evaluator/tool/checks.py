@@ -308,13 +308,49 @@ def scope(plan):
     return best
 
 
+def tally(rows):
+    """THE VERDICT THE TOOL ALREADY HAS, and never said.
+
+    Abhi, 2026-09-08: the day-one tool told him whether an arc would work; this one refuses,
+    because an ungrounded verdict is what produced an invented finding. But a grounded one is
+    already sitting here — twelve requirements were settled on one submission, each judged, each
+    with a deciding beat, and the brief reported the parts and never added them up.
+
+    This is a COUNT, not a prediction. It says what the arc delivers of what the corpus asks;
+    it never says the arc will or will not succeed.
+    """
+    judged = [r for r in rows if r['verdict'] != 'no_beat']
+    ok = [r for r in judged if r['verdict'] == 'delivered']
+    part = [r for r in judged if r['verdict'] == 'partly']
+    bad = [r for r in judged if r['verdict'] == 'not_delivered']
+    ahead = [r for r in rows if r['verdict'] == 'no_beat']
+    return dict(judged=len(judged), delivered=len(ok), partly=len(part),
+                not_delivered=len(bad), past_the_end=len(ahead),
+                failing=[(r['job'], r['beat']) for r in part + bad])
+
+
 def summary(rows, unjudged, fix_scope=None):
     """The one list at the end, assembled FROM the verdicts rather than written afresh.
 
     Written freshly it would be a summary that can disagree with the brief above it, which is
     the fault it exists to remove. A stage with nothing wrong says so out loud, so a writer can
     tell 'this is fine' from 'nobody looked at this'."""
+    t = tally(rows)
     out = []
+    if t['judged']:
+        line = (f"{t['delivered']} of {t['judged']}" if t['judged'] else 'none')
+        out += ['WHAT THIS ARC DELIVERS — the count, and it opens the closing list before anything',
+                'else. It is a COUNT of what was measured, never a prediction that the arc will or',
+                'will not work. Say it in the writer\'s terms, with the number:',
+                f'  delivers {line} of the things the corpus asks of it',
+                f'  fully delivered {t["delivered"]} · partly {t["partly"]} · '
+                f'not delivered {t["not_delivered"]}'
+                + (f' · {t["past_the_end"]} sit past where the beats end and are not faults'
+                   if t['past_the_end'] else ''),
+                ('  what it misses: ' + '; '.join(f'{j} (beat {b})' if b else j
+                                                  for j, b in t['failing'])
+                 if t['failing'] else '  it misses none of them'),
+                '']
     if fix_scope:
         lvl, body, eid = fix_scope
         out += ['HOW BIG THIS REPAIR IS — the corpus\'s own answer, recorded against the mistake',

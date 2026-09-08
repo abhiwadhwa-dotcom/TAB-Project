@@ -480,7 +480,11 @@ def main(code, base=None):
         u = (checks.summary(chk_rows, chk_unjudged, checks.scope(plan))
              + '\n\n=== THE BRIEF THIS CLOSES ===\n' + body_so_far
              + '\n\nWrite the final section: "What to change, stage by stage".\n'
-               'One short line per stage, in the order given, using the verdicts above and '
+               'OPEN with the count — how many of the things the corpus asks of this arc it '
+               'delivers — in the writer\'s terms, before any stage line. It is a count of what '
+               'was measured, never a prediction that the arc will or will not work; do not turn '
+               'it into one. Then one short line per stage, in the order given, using the '
+               'verdicts above and '
                'changing none of them. Where a stage says CHANGE, say what to change in the '
                'writer\'s own beat numbers. Where it says nothing to change, say so in one line '
                'and move on — do not pad it. Where a stage says READ BUT NOT MEASURED AGAINST A '
