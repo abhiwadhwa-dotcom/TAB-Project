@@ -44,14 +44,34 @@ VERDICTS = ('delivered', 'not_delivered', 'partly', 'no_beat')
 # each one belongs to. A field not listed here states what a shape IS, not what a beat must do,
 # and is description rather than a test.
 JOBS = [
+    # THE PS IS A JOB — Abhi, 2026-09-07. It was the most-discussed thing in a brief (six of eight
+    # sections touched it) and the only major one with nothing settled about it, which is exactly
+    # why it drifted in six places. Its requirement is measured against the writer's PS, not
+    # their beats, so these rows carry subject='ps'.
+    ('the PS',        'ps_win',   ('PS EXIT STATE', 'HOW IT BUILDS', 'FINAL LINE DELIVERY'), 'ps'),
+    ('the PS',        'ps_fail',  ('WHICH MOVE BREAKS IT', 'WRONG EXIT STATE DELIVERED'), 'ps'),
     ('the opening',   'arc',      ('Opening / CHARACTER ARC', 'Opening / LISTENER ARC',
-                                   'Opening / STAGE TRANSITION SIGNAL')),
+                                   'Opening / STAGE TRANSITION SIGNAL'), 'beats'),
     ('the midpoint',  'arc',      ('Midpoint / CHARACTER ARC', 'Midpoint / LISTENER ARC',
-                                   'Midpoint / STAGE TRANSITION SIGNAL')),
-    ('the pre-merge', 'arc',      ('Pre-merge / CHARACTER ARC', 'Pre-merge / LISTENER ARC')),
+                                   'Midpoint / STAGE TRANSITION SIGNAL'), 'beats'),
+    ('the pre-merge', 'arc',      ('Pre-merge / CHARACTER ARC', 'Pre-merge / LISTENER ARC'), 'beats'),
     ('the handover',  'handover', ('REQUIRED CHARACTER STATE', 'REQUIRED LISTENER STATE',
-                                   'THE DIAGNOSTIC TEST')),
+                                   'THE DIAGNOSTIC TEST'), 'beats'),
 ]
+
+# THE FIX TRAVELS WITH THE FINDING. Fix material used to be routed to a section by the name of
+# the field it lived in, so a failing opening was told "the corpus does not offer a recovery
+# instruction" while that shape's worked paths for the opening — three of them, with script codes
+# — sat unread in the same entry. Measured 2026-09-07: three of the four kinds of problem have
+# repair material in the corpus and only the merge genuinely has none.
+FIX_FIELDS = {
+    'the opening':   ('Opening / ILLUSTRATIVE PATHS',),
+    'the midpoint':  ('Midpoint / ILLUSTRATIVE PATHS',),
+    'the pre-merge': ('Pre-merge / ILLUSTRATIVE PATHS',),
+    'the PS':        ('THE FIX', 'WRITING GUIDANCE'),
+    'the handover':  (),          # measured: zero fix fields across all 10 handover entries
+    'the PS handoff': (),         # their own PS against their own beat 1 — no corpus repair exists
+}
 
 SYSTEM = (
  "You are given a writer's numbered beats and ONE requirement, copied from a corpus of scripts "
@@ -80,8 +100,9 @@ PS_REQUIREMENT = (
  "=== THE PS, IN THE WRITER'S OWN WORDS ===\n")
 
 
-def _ask(job, field, requirement, beats):
-    u = (f'{beats}\n\n=== THE REQUIREMENT — {job}, from the corpus field "{field}" ===\n'
+def _ask(job, field, requirement, beats, subject='beats', fix='', ps=''):
+    material = (f"=== THE WRITER'S OWN PS ===\n{ps}" if subject == 'ps' else beats)
+    u = (f'{material}\n\n=== THE REQUIREMENT — {job}, from the corpus field "{field}" ===\n'
          f'{requirement}\n\nAnswer for this requirement only.')
     try:
         txt, _ = llm.ask(SYSTEM, u, max_tokens=1200, retries=4, timeout=300)
@@ -94,7 +115,7 @@ def _ask(job, field, requirement, beats):
         return None
     return dict(job=job, field=field, requirement=requirement.strip(),
                 verdict=v.group(1).lower(), beat=int(b.group(1)) if b else 0,
-                why=(w.group(1).strip()[:150] if w else ''))
+                why=(w.group(1).strip()[:150] if w else ''), subject=subject, fix=fix)
 
 
 def requirements(code, plan):
@@ -103,13 +124,22 @@ def requirements(code, plan):
     tbl = beatsource.load(code)
     ps = (tbl.get('ps') or '').strip()
     if ps and ps.lower() != 'base':
-        out.append(('the PS handoff', 'the writer\'s own PS', PS_REQUIREMENT + ps))
+        out.append(('the PS handoff', 'the writer\'s own PS', PS_REQUIREMENT + ps,
+                    'beats', ''))
     idx = kb.load_index()
     for eid, delivered in plan:
         kind = idx.get(eid, {}).get('kind')
-        for job, want_kind, fields in JOBS:
+        for job, want_kind, fields, subject in JOBS:
             if kind != want_kind:
                 continue
+            fix = ''
+            for ff in FIX_FIELDS.get(job, ()):
+                if ff in idx[eid]['fields']:
+                    t = kb.fetch(eid, [ff], caller='checks:fix')
+                    body = t.split(ff, 1)[-1].strip()
+                    if body:
+                        fix = f'{ff} (from {eid})\n{body}'
+                        break
             for f in fields:
                 # ONLY what the plan actually delivered. A shape the router could not name is
                 # delivered as description, so none of its cells appear here and nothing is
@@ -118,7 +148,7 @@ def requirements(code, plan):
                     txt = kb.fetch(eid, [f], caller='checks')
                     body = txt.split(f, 1)[-1].strip()
                     if body:
-                        out.append((job, f'{eid} / {f}', body))
+                        out.append((job, f'{eid} / {f}', body, subject, fix))
     return out
 
 
@@ -127,24 +157,56 @@ def run(code, plan):
     if not reqs:
         return [], []
     beats = beatsource.render(code, 'checks')
+    ps = (beatsource.load(code).get('ps') or '').strip()
+    go = lambda a: _ask(a[0], a[1], a[2], beats, a[3], a[4], ps)
     rows = [None] * len(reqs)
     with ThreadPoolExecutor(max_workers=4) as ex:
-        for i, r in enumerate(ex.map(lambda a: _ask(a[0], a[1], a[2], beats), reqs)):
+        for i, r in enumerate(ex.map(go, reqs)):
             rows[i] = r
     # COUNTED, NOT REVIEWED — anything unanswered is asked again on its own.
     missing = [i for i, r in enumerate(rows) if r is None]
     if missing:
         with ThreadPoolExecutor(max_workers=3) as ex:
-            for i, r in zip(missing, ex.map(lambda i: _ask(*reqs[i], beats), missing)):
+            for i, r in zip(missing, ex.map(lambda i: go(reqs[i]), missing)):
                 rows[i] = r
     unjudged = [reqs[i][1] for i, r in enumerate(rows) if r is None]
     return [r for r in rows if r], unjudged
 
 
-def as_text(rows, unjudged):
-    """The settled verdicts, as every section of the brief receives them."""
+# ONE JOB, ONE OWNER — Abhi's call, 2026-09-07, after the cause was measured: the PS was passed
+# judgement on by six of eight sections, beat 1 by six, the merge by five. The midpoint and the
+# pre-merge, the only two owned by a single section, never once contradicted themselves in any
+# rebuild. Six sections judging one thing will eventually judge it two ways, and no rule prevents
+# that — six rules were added and each one reduced it without ending it.
+#
+# So a job's verdict is STATED in exactly one section. Others may still talk about the beat, the
+# story and the craft; they simply stop issuing second opinions, and where they need a verdict
+# they point at it rather than reword it. The reading order does not change.
+#
+# `stages` and `failure` split the same rows between them BY VERDICT, so a stage lands in one or
+# the other and never in both — which is what let them disagree about beats 4 and 5.
+OWNS = {
+    'hook':     lambda r: r['job'] in ('the PS', 'the PS handoff'),
+    'stages':   lambda r: r['job'] in ('the opening', 'the midpoint', 'the pre-merge')
+                          and r['verdict'] == 'delivered',
+    'failure':  lambda r: r['job'] in ('the opening', 'the midpoint', 'the pre-merge')
+                          and r['verdict'] in ('not_delivered', 'partly'),
+    'handover': lambda r: r['job'] == 'the handover',
+}
+
+
+def as_text(rows, unjudged, section=None):
+    """The settled verdicts. With `section`, only the ones that section OWNS are stated."""
     if not rows and not unjudged:
         return ''
+    mine, theirs = rows, []
+    if section is not None:
+        own = OWNS.get(section)
+        if own is None:
+            mine, theirs = [], rows
+        else:
+            mine = [r for r in rows if own(r)]
+            theirs = [r for r in rows if not own(r)]
     out = ['THE SETTLED VERDICTS — every question about a beat, answered once, before any of this',
            'brief was written. THESE ARE FIXED. Quote them. Do not re-judge a beat, do not soften',
            'or strengthen a verdict, and never write a sentence that contradicts one.',
@@ -167,13 +229,28 @@ def as_text(rows, unjudged):
            'instructions and left to choose. A beat every row marks `delivered` may be protected',
            'freely.',
            '']
-    for job in dict.fromkeys(r['job'] for r in rows):
+    for job in dict.fromkeys(r['job'] for r in mine):
         out.append(f'  {job.upper()}')
-        for r in [x for x in rows if x['job'] == job]:
+        for r in [x for x in mine if x['job'] == job]:
             where = f'beat {r["beat"]}' if r['beat'] else 'no beat'
             out.append(f'    {r["verdict"]:<14} {where:<9} {r["why"]}')
             out.append(f'                   requirement: {r["field"]}')
+            if r.get('fix'):
+                out.append('       THE CORPUS\'S OWN REPAIR FOR THIS, to be delivered rather than '
+                           'composed:')
+                for ln in r['fix'].splitlines():
+                    out.append(f'         {ln}')
+            elif r['verdict'] in ('not_delivered', 'partly'):
+                out.append('       NO REPAIR EXISTS IN THE CORPUS for this one. Give the two ends '
+                           '— the beat they reach and the state required — and stop.')
         out.append('')
+    if theirs:
+        out += ['SETTLED ELSEWHERE — these are answered in another part of the brief and are NOT',
+                'yours to judge. You may mention the beat and the story; you may not state, soften,',
+                'strengthen or reword a verdict on these. Point at them instead:',
+                '  ' + '; '.join(sorted({f"{r['job']} (beat {r['beat']})" if r['beat']
+                                         else r['job'] for r in theirs})),
+                '']
     # THE PROTECT LIST IS COMPUTED, NOT WORKED OUT. Told the rule, a section still wrote "Do not
     # touch beat 10 ... no row marks it not_delivered" in the same brief that marked beat 10
     # not_delivered — twice, on two different beats, in two rebuilds. It was deriving a claim

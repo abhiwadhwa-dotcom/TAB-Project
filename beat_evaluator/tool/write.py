@@ -392,7 +392,7 @@ def main(code, base=None):
         title, section, instruction = job
         corpus = material(section)
         u = (f'{beats}\n\n{curve_text}\n\n'
-             + (settled + '\n\n' if settled else '')
+             + (settled_for.get(section, '') + '\n\n' if settled_for.get(section) else '')
              + f'{facts}\n\n'
              + (f'=== THE CORPUS MATERIAL THIS SECTION RESTS ON ===\n{corpus}\n\n'
                 if corpus else 'No corpus entry applies to this section.\n\n')
@@ -439,7 +439,9 @@ def main(code, base=None):
     # is graded against a shape nobody is sure of.
     print('\n  settling every requirement before anything is written...', flush=True)
     chk_rows, chk_unjudged = checks.run(code, plan)
-    settled = checks.as_text(chk_rows, chk_unjudged)
+    settled = checks.as_text(chk_rows, chk_unjudged)          # the whole table, for the repair step
+    settled_for = {sec: checks.as_text(chk_rows, chk_unjudged, sec)
+                   for _t, sec, _i in SECTIONS}
     print(f'    {len(chk_rows)} requirement(s) judged'
           + (f', {len(chk_unjudged)} UNJUDGED' if chk_unjudged else '')
           + (' — no shape was named, so no stage requirement applies' if not chk_rows else ''),

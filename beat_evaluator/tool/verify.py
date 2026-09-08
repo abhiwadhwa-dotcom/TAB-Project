@@ -1191,7 +1191,7 @@ check('requirements are settled before any section is written',
       'writer saying opposite things')
 
 check('every section receives the settled verdicts',
-      "(settled + '\\n\\n' if settled else '')" in _write_src,
+      "settled_for.get(section, '')" in _write_src,
       'settled but not delivered is the same as not settled — the sections would judge again')
 
 check('a beat gets one row per JOB, never one verdict',
@@ -1314,6 +1314,54 @@ check('the two ends are named, not just the absence',
       and 'The state the corpus requires' in _sp,
       'told only that no fix exists, a writer gets nothing; the beat they reached and the state '
       'required are both grounded and together they are the instruction')
+
+# ------------------------------------------------------- ONE JOB, ONE OWNER
+import importlib
+sys.path.insert(0, os.path.join(ROOT, 'beat_evaluator', 'tool'))
+sys.path.insert(0, os.path.join(ROOT, 'beat_evaluator', 'tool', 'router'))
+_checks = importlib.import_module('checks')
+
+_probe = [dict(job='the PS', verdict='partly', beat=0, why='', field='', fix='F'),
+          dict(job='the PS handoff', verdict='not_delivered', beat=1, why='', field='', fix=''),
+          dict(job='the opening', verdict='delivered', beat=2, why='', field='', fix='P'),
+          dict(job='the opening', verdict='partly', beat=3, why='', field='', fix='P'),
+          dict(job='the midpoint', verdict='no_beat', beat=0, why='', field='', fix='P'),
+          dict(job='the handover', verdict='not_delivered', beat=9, why='', field='', fix='')]
+_owned = [sum(1 for fn in _checks.OWNS.values() if fn(r)) for r in _probe]
+
+check('every verdict is owned by exactly one section',
+      all(n == 1 for n in _owned[:4] + _owned[5:]) and _owned[4] == 0,
+      f'owner counts per probe row were {_owned}; two owners is how one part of a brief passed a '
+      'stage while another failed it, and zero owners is a verdict the writer never sees')
+
+check('what is working and what is going wrong split by verdict, never overlap',
+      "r['verdict'] == 'delivered'" in _chk_src
+      and "r['verdict'] in ('not_delivered', 'partly')" in _chk_src,
+      'both walked every stage in free prose, so both could reach their own conclusion about the '
+      'same beat — measured on beats 4 and 5 of the Catalyst')
+
+check('a section is told which verdicts are not its to judge',
+      'SETTLED ELSEWHERE' in _chk_src and 'yours to judge' in _chk_src,
+      'silence about the other rows invites a section to fill the gap with its own reading')
+
+check('the PS is a job with a verdict of its own',
+      "('the PS',        'ps_win'" in _chk_src and "subject == 'ps'" in _chk_src,
+      'it was the most-discussed thing in a brief and the only major one with nothing settled '
+      'about it, which is exactly why it drifted in six places')
+
+check("a job's fix travels with its verdict",
+      'FIX_FIELDS = {' in _chk_src and 'OWN REPAIR FOR THIS' in _chk_src,
+      'routed by field name instead, a failing opening was told the corpus offers no repair while '
+      "that shape's three worked paths sat unread in the same entry")
+
+check('a job with no repair in the corpus says so, and gives the two ends',
+      'NO REPAIR EXISTS IN THE CORPUS' in _chk_src and 'the two ends' in _chk_src,
+      'measured: of the four kinds of problem only the merge has no repair material anywhere — '
+      'zero fix fields across all ten handover entries — and that must be said, not implied')
+
+check('each section receives only the verdicts it owns',
+      'settled_for = {' in _write_src and "settled_for.get(section, '')" in _write_src,
+      'handed the whole table, every section can still judge every row')
 
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
