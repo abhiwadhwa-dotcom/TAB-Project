@@ -344,6 +344,30 @@ def main(code, base=None):
                 f = fields_for_section(idx, eid, section, planned.get(eid))
                 if f:
                     out.append(kb.fetch(eid, f, caller=f'write:{section}'))
+        # WHAT WAS CHECKED AND NOT FOUND. Thirteen recorded mistakes are tested against every
+        # submission, and when none fires the writer is told nothing at all — so a clean result
+        # reads as an absence of work rather than as thirteen tests passed. Abhi, 2026-09-08:
+        # a brief that sees 2% of the corpus reads as useless, and this is corpus the tool
+        # already looked at.
+        if section == 'failure':
+            fired = set()
+            for sel in sels:
+                if sel.get('question') == 'what is going wrong':
+                    fired = set(sel.get('answer') or []) | set(sel.get('weak') or [])
+            clear = []
+            for eid, fld in pick.candidates('failure', base or 'rof'):
+                if eid in fired:
+                    continue
+                one_line = kb.fetch(eid, [fld], caller='write:cleared')
+                clear.append(f'- {idx[eid]["title"]}: '
+                             + ' '.join(one_line.split('\n', 1)[-1].split())[:180])
+            if clear:
+                out.append('=== RECORDED MISTAKES TESTED AGAINST THESE BEATS AND NOT FOUND ===\n'
+                           'Each was read against the beats on its own and did not fire. This is '
+                           'a result, not an absence — say how many were checked and name the '
+                           'ones most worth the writer knowing they avoided. Never present a '
+                           'cleared test as a finding.\n' + '\n'.join(clear))
+
         # THE WRITER'S OWN PS, ALWAYS — not only when a library pattern matched it.
         # Measured on the first real submission: she wrote a full PS, no pattern matched, so no
         # PS entry entered the plan and the hook section never saw a word she had written. It
@@ -440,6 +464,27 @@ def main(code, base=None):
     settled = checks.as_text(chk_rows, chk_unjudged)          # the whole table, for the repair step
     settled_for = {sec: checks.as_text(chk_rows, chk_unjudged, sec)
                    for _t, sec, _i in SECTIONS}
+
+    # SOMETHING IS WRONG IF A REQUIREMENT FAILED — not only if a library mistake fired. The plan
+    # is built before the requirements are judged, and it decides how much of an entry to deliver
+    # by asking whether anything is going wrong; that question was answered by the mistakes step
+    # alone. Measured on the Cruel Princess: it failed stage requirements, no library mistake
+    # fired, so it was treated as a clean arc and handed 12 of its shape's 61 fields — every
+    # worked path and every repair block withheld from the one brief that needed them.
+    if any(r['verdict'] in ('not_delivered', 'partly') for r in chk_rows):
+        _idx = kb.load_index()
+        upgraded = 0
+        for _i, (_eid, _fl) in enumerate(plan):
+            if _idx.get(_eid, {}).get('kind') != 'arc':
+                continue
+            full = [f for f in pick.DELIVER_FIELDS.get('arc', []) if f in _idx[_eid]['fields']]
+            if len(full) > len(_fl):
+                plan[_i] = (_eid, full)
+                upgraded += len(full) - len(_fl)
+        if upgraded:
+            planned = {eid: list(fl) for eid, fl in plan}
+            print(f'    a requirement failed, so the shape delivers its repair material too '
+                  f'(+{upgraded} fields)', flush=True)
 
     # THE SETTLED VERDICTS ARE A SOURCE TOO, and the haystack is built HERE because that is the
     # first point at which they exist. Built earlier it crashed the run outright — `settled` is

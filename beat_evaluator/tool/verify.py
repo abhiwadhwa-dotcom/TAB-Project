@@ -1458,6 +1458,19 @@ check('a requirement past the end of the beats is not counted as missed',
       'counting a scene the writer has not reached yet as a failure understates every arc that '
       'stops before the merge')
 
+check('a failed requirement counts as something being wrong',
+      'SOMETHING IS WRONG IF A REQUIREMENT FAILED' in _write_src
+      and "any(r['verdict'] in ('not_delivered', 'partly') for r in chk_rows)" in _write_src,
+      'the plan asked only the mistakes step whether anything was wrong, so an arc that failed '
+      'three stage requirements with no library mistake firing was handed 12 of its shape\'s 61 '
+      'fields — every worked path and repair block withheld from the brief that needed them')
+
+check('what was checked and not found reaches the writer',
+      'TESTED AGAINST THESE BEATS AND NOT FOUND' in _write_src
+      and 'Never present a' in _write_src,
+      'thirteen mistakes are tested every run and a clean result told the writer nothing at all, '
+      'so passing thirteen tests read as no work having been done')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
