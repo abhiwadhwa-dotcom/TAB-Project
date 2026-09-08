@@ -385,13 +385,6 @@ def main(code, base=None):
     # any that are not copies are named back to be repaired.
     # THE SAME HAYSTACK THE AUDIT USES — quotes.for_code. Built here by hand once, it left the
     # writer's PS out, so a writer quoting his own hook was told four times that he had not.
-    # THE SETTLED VERDICTS ARE A SOURCE TOO. A brief quoting its own recorded verdict —
-    # "Damon instantly identifies Talia as mate on sight" — was flagged as fabricated
-    # because the haystack held the writer's beats, their PS and the corpus, but not the
-    # verdicts the sections are explicitly told to quote.
-    _, BIG = quotes.for_code(code)
-    BIG = quotes.haystack(BIG, base_scene_text(), settled,
-                          *[v for v in settled_for.values() if v])
 
     def one(job):
         title, section, instruction = job
@@ -447,6 +440,19 @@ def main(code, base=None):
     settled = checks.as_text(chk_rows, chk_unjudged)          # the whole table, for the repair step
     settled_for = {sec: checks.as_text(chk_rows, chk_unjudged, sec)
                    for _t, sec, _i in SECTIONS}
+
+    # THE SETTLED VERDICTS ARE A SOURCE TOO, and the haystack is built HERE because that is the
+    # first point at which they exist. Built earlier it crashed the run outright — `settled` is
+    # computed fifty lines below where the haystack used to be assembled.
+    # A brief quoting its own recorded verdict was otherwise flagged as fabricating it.
+    _, BIG = quotes.for_code(code)
+    BIG = quotes.haystack(BIG, base_scene_text(), settled,
+                          *[v for v in settled_for.values() if v])
+    # SAVED, so the independent audit reads the SAME haystack. Adding a source to the writing
+    # step and not to the audit is the two-haystacks bug over again — it was fixed this morning
+    # and I reintroduced it within hours.
+    open(os.path.join(HERE, f'verdicts_{code}.txt'), 'w', encoding='utf-8').write(
+        settled + '\n\n' + '\n\n'.join(v for v in settled_for.values() if v))
     print(f'    {len(chk_rows)} requirement(s) judged'
           + (f', {len(chk_unjudged)} UNJUDGED' if chk_unjudged else '')
           + (' — no shape was named, so no stage requirement applies' if not chk_rows else ''),

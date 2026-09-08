@@ -1422,7 +1422,13 @@ check('the brief is assembled AFTER the repairs, not before',
 
 check('the settled verdicts count as a source a brief may quote',
       'THE SETTLED VERDICTS ARE A SOURCE TOO' in _write_src
-      and 'base_scene_text(), settled' in _write_src,
+      and 'base_scene_text(), settled' in _write_src
+      and _write_src.index('_, BIG = quotes.for_code(code)')
+          > _write_src.index('settled_for = {sec:')
+      and _write_src.index('_, BIG = quotes.for_code(code)')
+          < _write_src.index('ex.map(one, SECTIONS)')
+      and "verdicts_{code}.txt" in _write_src
+      and 'verdicts_{code}.txt' in open(os.path.join(ROOT,'beat_evaluator','tool','quotes.py')).read(),
       'sections are told to quote the verdicts, then flagged for fabrication when they do')
 
 check('a section rewritten for a contradiction is re-checked for quotes',

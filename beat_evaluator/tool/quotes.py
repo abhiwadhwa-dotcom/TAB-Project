@@ -69,6 +69,12 @@ def for_code(code):
                 b.get('listener_state', '')]
     for f in glob.glob(os.path.join(HERE, '..', 'model', '**', '*.md'), recursive=True):
         hay.append(open(f, encoding='utf-8').read())
+    # THE RUN'S OWN SETTLED VERDICTS, where the run saved them. Sections are told to quote the
+    # verdicts, so they are a source — and the audit must read the same sources the writing step
+    # did, or the two disagree about what a fabricated quote is.
+    v = os.path.join(HERE, f'verdicts_{code}.txt')
+    if os.path.exists(v):
+        hay.append(open(v, encoding='utf-8').read())
     return tbl, haystack(*hay)
 
 
