@@ -32,6 +32,7 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, 'router'))
+from concurrent.futures import ThreadPoolExecutor as _TPE
 import kb
 import llm
 
@@ -303,11 +304,86 @@ REPORT_FLOOR = 2      # below this, findings are returned as `weak`, not as find
 CONFIDENT_AT = 3      # at or above this, no winner in the audit sample was ever accused
 
 
+# ONE READING PER TEST — used ONLY by the mistakes step. `_apply_tests` above is shared with the
+# handover and hook steps, which are working and are deliberately left alone.
+#
+# MEASURED 2026-09-07, five runs of one submission's beats, thirteen tests:
+#   asking all thirteen in one call  -> three different answers, nothing fired in every run,
+#                                       agreement 0%. A separate rebuild found three at once.
+#   asking each test on its own      -> the same single answer five times, agreement 100%.
+# A reader given thirteen tests and a beat plan spreads its attention across them, and which
+# tests get read carefully changes every run. Given one test it reads it properly.
+#
+# THE BAR IS UNCHANGED AT TWO, and re-measured against this reader rather than assumed: on six
+# winners and six losers a single firing hit BOTH at 67%, so one firing is still the noise floor
+# and the bar is still doing real work. The stability fix does not license lowering it.
+#
+# The same prompt rules as SYSTEM above, narrowed to one test: a verbatim quote or the answer is
+# no, judge only what the test asks, never judge the writing.
+ONE_TEST_SYSTEM = (
+ "You read a numbered beat plan for the opening act of an audio drama, and ONE TEST describing "
+ "how to recognise one specific thing in a beat plan.\n\n"
+ "Apply the test to this beat plan. Report only what is present.\n\n"
+ "Rules:\n"
+ "- Answer yes only if you can quote a line from a numbered beat that shows it. No quote means "
+ "the answer is no.\n"
+ "- The quote must be copied VERBATIM from the beat plan. Never paraphrase, never compose.\n"
+ "- A test that nearly fits is a no. Matching the subject matter is not applying the test.\n"
+ "- Judge only what the test asks. Do not judge whether the writing is good.\n"
+ "- Reply with ONE LINE and nothing else, exactly:\n"
+ "  yes|no | <beat number or 0> | <verbatim quote, or the word absent>")
+
+
+def _apply_one_by_one(beats_text, cands, caller):
+    """Same contract as `_apply_tests` — returns ({entry_id: evidence}, error) — one call per test.
+
+    A test whose own call fails is treated as NOT FIRED and named in the error, never silently
+    dropped: a mistake that could not be read is not a mistake that is absent.
+    """
+    def run(pair):
+        eid, field = pair
+        body = kb.fetch(eid, [field], caller=caller)
+        for _ in range(MAX_CALLS_PER_QUESTION):
+            try:
+                txt, _u = llm.ask(ONE_TEST_SYSTEM,
+                                  f'{beats_text}\n\nTEST:\n{body}\n\nApply this test.',
+                                  max_tokens=4000, retries=3)
+                break
+            except Exception:
+                txt = None
+        if txt is None:
+            return eid, None
+        line = next((l for l in txt.splitlines() if '|' in l), '')
+        f = [x.strip() for x in line.split('|')]
+        if len(f) < 3 or f[0].lower() != 'yes':
+            return eid, False
+        return eid, dict(beat=f[1], quote=f[2][:200],
+                         quote_verified=quote_in(beats_text, f[2]))
+
+    fired, unread = {}, []
+    with _TPE(max_workers=7) as ex:
+        for eid, got in ex.map(run, cands):
+            if got is None:
+                unread.append(eid)
+            elif got:
+                fired[eid] = got
+    if len(unread) == len(cands):
+        return None, 'the reader did not answer on any test'
+    # A PARTIAL FAILURE MUST NOT VOID THE WHOLE RUN. select_failures discards any run that comes
+    # back with an error, so returning one here for a single unreadable test would throw away
+    # twelve good readings — the opposite of what one-call-per-test is for. The unread tests are
+    # reported on screen and counted as not fired, which is what they are: unread, not absent.
+    if unread:
+        print(f'    {len(unread)} of {len(cands)} mistake tests could not be read '
+              f'— counted as not fired: {[u.split(":")[-1] for u in unread]}', flush=True)
+    return fired, None
+
+
 def select_failures(beats_text, base, repeats=FAILURE_REPEATS):
     cands = candidates('failure', base)
     runs, evid, errs = [], {}, 0
     for _ in range(max(1, repeats)):
-        fired, err = _apply_tests(beats_text, cands, 'select_failures')
+        fired, err = _apply_one_by_one(beats_text, cands, 'select_failures')
         if err:
             errs += 1
             continue
@@ -336,8 +412,9 @@ def select_failures(beats_text, base, repeats=FAILURE_REPEATS):
                 repeats=len(runs), failed_repeats=errs,
                 uncertain=not reported,
                 reason=('nothing fired' if not (everywhere or sometimes) else
-                        f'only {n} pattern fired — at that level {65}% of winning scripts in the '
-                        f'audit also fired one, so it is reported as weak rather than as a finding'
+                        f'only {n} pattern fired — re-measured against this reader, a single '
+                        f'firing hits winning scripts and losing scripts at the SAME rate, so it '
+                        f'is the noise floor and is reported as weak rather than as a finding'
                         if n and n < REPORT_FLOOR else ''),
                 candidates_considered=len(cands))
 

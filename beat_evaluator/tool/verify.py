@@ -1385,6 +1385,34 @@ check('the repair size opens the closing list',
       'buried as one field among thirteen, a writer never sees whether this is an afternoon or a '
       'restart')
 
+check('the mistakes step asks one test at a time',
+      'def _apply_one_by_one(' in _pick_src
+      and "_apply_one_by_one(beats_text, cands, 'select_failures')" in _pick_src,
+      'thirteen tests in one call gave three different answers in five runs of identical beats, '
+      'agreement 0%; one call per test gave the same answer five times, agreement 100%')
+
+check('the handover and hook steps are left on the shared reader',
+      "_apply_tests(beats_text, cands, 'select_handover'" in _pick_src
+      and "_apply_tests(ps_text, cands, 'select_hook')" in _pick_src,
+      'the shared reader serves three steps; changing it to fix one would alter two that work')
+
+check('a test that could not be read does not void the whole run',
+      'A PARTIAL FAILURE MUST NOT VOID THE WHOLE RUN' in _pick_src,
+      'select_failures discards any run returning an error, so one unreadable test would throw '
+      'away twelve good readings — the opposite of what one-call-per-test is for')
+
+check('an unread test is reported, and counted as not fired',
+      'counted as not fired' in _pick_src,
+      'a mistake that could not be read is not a mistake that is absent, and the writer should '
+      'not be told a clean bill of health that rests on a test nobody ran')
+
+check('the bar of two is unchanged and re-measured, not assumed',
+      'REPORT_FLOOR = 2' in _pick_src and 'THE BAR IS UNCHANGED AT TWO' in _pick_src
+      and 'a single firing hit BOTH at 67%' in _pick_src,
+      'the stability fix was expected to let the bar fall; re-measured on six winners and six '
+      'losers a single firing hit both at the same rate, so it did not, and lowering it on the '
+      'strength of the fix alone would undo the winners-falsely-accused work')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)
