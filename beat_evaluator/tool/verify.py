@@ -1239,6 +1239,17 @@ check('the brief is read back for contradictions before it is saved',
       'an audit after the fact found one contradiction per rebuild, three rebuilds running — '
       'quoting only reached zero when its check became a repair loop rather than a report')
 
+check('the sections carrying a conflict are actually located',
+      'def locate(' in _con_src and 'contradict.locate(' in _write_src
+      and 'WORD RUNS, not on an exact substring' in _con_src,
+      'exact-substring matching found one side of a real conflict and missed the other, so half '
+      'the offending sections were never rewritten — the loop reported "repairing" while '
+      'repairing nothing, and the count never fell')
+
+check('a conflict that cannot be located goes to every section, not to none',
+      'else set(range(len(texts)))' in _write_src,
+      'unlocatable meant unrepaired, which is the silent failure this loop exists to prevent')
+
 check('a surviving contradiction is reported, never hidden',
       'CONTRADICTION(S) STILL IN THE BRIEF' in _write_src,
       'a repair loop that gives up silently launders the fault it was built to catch')

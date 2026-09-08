@@ -506,11 +506,16 @@ def main(code, base=None):
                 print('  read back for contradictions: none', flush=True)
             break
         print(f'  read back for contradictions: {len(clashes)} — repairing', flush=True)
+        # LOCATE BY WORD RUN, NOT BY EXACT SUBSTRING — the reader quotes in its own hand, and
+        # exact matching found one side of a conflict and missed the other, so half the offending
+        # sections were never rewritten and the count never fell.
+        texts = [t or '' for _n, t in written]
         hit = set()
         for c in clashes:
-            for i, (_n, t) in enumerate(written):
-                if t and (c['a'][:60] in t or c['b'][:60] in t):
-                    hit.add(i)
+            found = set(contradict.locate(c.get('a') or '', texts)) \
+                    | set(contradict.locate(c.get('b') or '', texts))
+            # A conflict whose sides cannot be located goes to EVERY section rather than to none.
+            hit |= found if found else set(range(len(texts)))
         listed = '\n'.join(
             f'  - about beat {c["beat"]}, both answering: {c["question"]}\n'
             f'      one place says: {c["a"]}\n      another says: {c["b"]}' for c in clashes)

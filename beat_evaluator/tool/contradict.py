@@ -114,6 +114,34 @@ def find_stable(text, runs=3):
     return list(seen.values())
 
 
+def locate(statement, sections):
+    """Which sections carry this statement. Matched on WORD RUNS, not on an exact substring.
+
+    The reader quotes a brief in its own hand — it levels quote marks, inserts a bracketed
+    gloss, trims a clause. Measured 2026-09-07: of two statements in one reported conflict, an
+    exact-substring match found one and missed the other, so the repair loop rewrote half of
+    what it needed to and reported "repairing" while repairing nothing. The count never fell.
+    """
+    import re as _re
+    def norm(t):
+        t = (t.replace('\u2019', "'").replace('\u2018', "'")
+              .replace('\u201c', '"').replace('\u201d', '"')
+              .replace('\u2014', '-').replace('\u2013', '-'))
+        return _re.findall(r"[a-z0-9']+", t.lower())
+    words = norm(statement)
+    if len(words) < 5:
+        return []
+    normed = [' '.join(norm(sec)) for sec in sections]
+    for size in (10, 7, 5):
+        if len(words) < size:
+            continue
+        runs = [' '.join(words[i:i + size]) for i in range(0, len(words) - size + 1)]
+        hits = [i for i, n in enumerate(normed) if any(r in n for r in runs)]
+        if hits:
+            return hits
+    return []
+
+
 def controls():
     bad = find(CONTROL_BAD)
     ok = find(CONTROL_OK)
