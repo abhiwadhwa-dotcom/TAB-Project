@@ -445,14 +445,21 @@ def main(code, base=None):
     # first point at which they exist. Built earlier it crashed the run outright — `settled` is
     # computed fifty lines below where the haystack used to be assembled.
     # A brief quoting its own recorded verdict was otherwise flagged as fabricating it.
+    # EVERYTHING A SECTION IS HANDED IS A SOURCE IT MAY QUOTE. Sources were added one at a
+    # time — the writer's beats, then their PS, then the base scene, then the settled verdicts —
+    # and each time the next brief quoted the one source nobody had added yet and was accused of
+    # fabricating it. The beat-by-beat curve was the third such round. So the haystack is now
+    # assembled from the same material the sections receive, by construction rather than by list.
     _, BIG = quotes.for_code(code)
-    BIG = quotes.haystack(BIG, base_scene_text(), settled,
-                          *[v for v in settled_for.values() if v])
+    _given = [base_scene_text(), curve_text, settled, facts, beats]
+    _given += [v for v in settled_for.values() if v]
+    _given += [material(sec) for _t, sec, _i in SECTIONS]
+    BIG = quotes.haystack(BIG, *[g for g in _given if g])
     # SAVED, so the independent audit reads the SAME haystack. Adding a source to the writing
     # step and not to the audit is the two-haystacks bug over again — it was fixed this morning
     # and I reintroduced it within hours.
     open(os.path.join(HERE, f'verdicts_{code}.txt'), 'w', encoding='utf-8').write(
-        settled + '\n\n' + '\n\n'.join(v for v in settled_for.values() if v))
+        '\n\n'.join(g for g in _given if g))
     print(f'    {len(chk_rows)} requirement(s) judged'
           + (f', {len(chk_unjudged)} UNJUDGED' if chk_unjudged else '')
           + (' — no shape was named, so no stage requirement applies' if not chk_rows else ''),

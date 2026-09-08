@@ -1421,8 +1421,9 @@ check('the brief is assembled AFTER the repairs, not before',
       'which is why an audit kept finding contradictions the loop reported fixing')
 
 check('the settled verdicts count as a source a brief may quote',
-      'THE SETTLED VERDICTS ARE A SOURCE TOO' in _write_src
-      and 'base_scene_text(), settled' in _write_src
+      'EVERYTHING A SECTION IS HANDED IS A SOURCE IT MAY QUOTE' in _write_src
+      and 'material(sec) for _t, sec, _i in SECTIONS' in _write_src
+      and 'curve_text, settled, facts, beats' in _write_src
       and _write_src.index('_, BIG = quotes.for_code(code)')
           > _write_src.index('settled_for = {sec:')
       and _write_src.index('_, BIG = quotes.for_code(code)')
