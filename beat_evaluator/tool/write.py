@@ -496,7 +496,10 @@ def main(code, base=None):
     # fabricating it. The beat-by-beat curve was the third such round. So the haystack is now
     # assembled from the same material the sections receive, by construction rather than by list.
     _, BIG = quotes.for_code(code)
-    _given = [base_scene_text(), curve_text, settled, facts, beats]
+    # The section titles are the tool's own words and a brief may name them; without this a
+    # heading in quote marks reads as a fabricated quote.
+    _given = [base_scene_text(), curve_text, settled, facts, beats,
+              '\n'.join(t for t, _s, _i in SECTIONS)]
     _given += [v for v in settled_for.values() if v]
     _given += [material(sec) for _t, sec, _i in SECTIONS]
     BIG = quotes.haystack(BIG, *[g for g in _given if g])
