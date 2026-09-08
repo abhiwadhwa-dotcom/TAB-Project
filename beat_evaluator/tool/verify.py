@@ -1413,6 +1413,13 @@ check('the bar of two is unchanged and re-measured, not assumed',
       'losers a single firing hit both at the same rate, so it did not, and lowering it on the '
       'strength of the fix alone would undo the winners-falsely-accused work')
 
+check('the brief is assembled AFTER the repairs, not before',
+      _write_src.index("body = [f'# Brief for the writer")
+      > _write_src.index('for attempt in (1, 2):\n        assembled ='),
+      'assembled first, every repair the loop made was written into memory and then discarded '
+      'when the stale assembly was saved — the file on disk never once held a repaired section, '
+      'which is why an audit kept finding contradictions the loop reported fixing')
+
 # ------------------------------------------------------------------ REPORT
 w = max(len(n) for n, _, _ in results)
 passed = sum(1 for _, ok, _ in results if ok)

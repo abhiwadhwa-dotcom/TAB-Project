@@ -480,18 +480,6 @@ def main(code, base=None):
             print(f'    the closing list FAILED — {str(e)[:44]}', flush=True)
 
     scene_block = base_scene_text()
-    body = [f'# Brief for the writer — {code}', '']
-    for title, txt in written:
-        if title.startswith('Where you hand over') and txt and scene_block:
-            txt = txt.rstrip() + '\n\n' + scene_block
-        # THE SEVEN SECTION HEADINGS ARE THE TOOL'S, NOT THE MODEL'S. Left to choose, it wrote
-        # six sections at one level and the seventh at another, so the brief read as six parts
-        # with a footnote — and a reader scanning for a part could miss it. Any heading the model
-        # opened with is replaced by the agreed title, at one level, in the agreed order.
-        body.append(f'# {title}\n\n' + (re.sub(r'\A#{1,6} [^\n]*\n+', '', txt.lstrip()) if txt else
-                    f'*(this section could not be written — the material it rests '
-                    f'on is recorded in brief_{code}.json)*'))
-        body.append('\n---\n')
     # THE BRIEF IS READ BACK BEFORE IT IS SAVED. An audit after the fact found one contradiction
     # per rebuild, three rebuilds running — each a different cause, each real. Rules alone did not
     # reach it, exactly as with quoting, and quoting only went to zero when the check became a
@@ -545,6 +533,24 @@ def main(code, base=None):
             pass
         if left:
             print(f'  {left} CONTRADICTION(S) STILL IN THE BRIEF after 2 repairs', flush=True)
+
+    # ASSEMBLED AFTER THE READ-BACK, NOT BEFORE. It used to be built here-minus-fifty-lines, so
+    # every repair the loop made was written into `written` and then discarded when this stale
+    # `body` was saved. The file on disk never once held a repaired section — which is why an
+    # audit of the saved brief kept finding contradictions the loop had reported repairing, and
+    # why the count never fell no matter what was fixed upstream of it. Assemble last.
+    body = [f'# Brief for the writer — {code}', '']
+    for title, txt in written:
+        if title.startswith('Where you hand over') and txt and scene_block:
+            txt = txt.rstrip() + '\n\n' + scene_block
+        # THE SEVEN SECTION HEADINGS ARE THE TOOL'S, NOT THE MODEL'S. Left to choose, it wrote
+        # six sections at one level and the seventh at another, so the brief read as six parts
+        # with a footnote — and a reader scanning for a part could miss it. Any heading the model
+        # opened with is replaced by the agreed title, at one level, in the agreed order.
+        body.append(f'# {title}\n\n' + (re.sub(r'\A#{1,6} [^\n]*\n+', '', txt.lstrip()) if txt else
+                    f'*(this section could not be written — the material it rests '
+                    f'on is recorded in brief_{code}.json)*'))
+        body.append('\n---\n')
 
     out = os.path.join(HERE, f'brief_{code}.md')
     open(out, 'w').write('\n'.join(body))
