@@ -64,35 +64,53 @@ The other two causes found that day are not present in this configuration and ne
 - **Pattern-matching before reading the arc** — already prevented (prompt line 73: *"Run Sub-step 2A
   first, always. Sub-step 2B runs after — it never replaces 2A"*).
 
-## What is open on this configuration
+## The September work is IN — carried across 2026-09-10
 
-Both items are about the three knowledge files, which this configuration reads whole.
+All 37 September markers from the split knowledge base are now in these files. Verified: zero missing.
+`ps_q1_mapping.md` needed nothing and is byte-identical to the 13 August original.
 
-**1. The twelve winner shape descriptions were rebuilt, APPLIED to the split architecture, and must be carried across.**
-The finished text is already written and in use: `model/knowledge_base/rof_winner_templates.md` and
-`fitp_winner_templates.md` carry all twelve as `HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all N
-member scripts, each read in full (every beat, all three columns)`, covering 53 scripts, with each
-script code named against how *it* opens so the tool can cite the right example. The 30 August drafts
-in `tool/router/proposals/FINAL_*.md` are superseded by that applied version.
+**`winner_templates.md`** — 925,370 → 965,831 bytes (3,942 → 4,597 lines)
 
-**This live file has none of it — zero hits — and still carries the old single-script text.** Worked
-example, Template A: the live file says *"Talia enters Q1 in a state of identity built on
-abandonment-as-survival-proof"*, which is RCPI2173's state stated as the whole template's. The rewrite
-found all three members open on the same myth and land in three different registers — RCPI1626 primal
-exposure, RCPI2173 abandonment-as-survival-proof, RCPI2174 existential shame of being born unwanted.
+- **The twelve rewritten shape openings.** Every template's `CHARACTER entry state at Q1 beat 1` now
+  carries `HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all N member scripts, each read in full
+  (every beat, all three columns)`, naming each member script against how *it* opens. Worked example,
+  Template A: the file used to say *"identity built on abandonment-as-survival-proof"* — RCPI2173's
+  register presented as all three members'. It now names RCPI1626 (primal exposure), RCPI2173
+  (abandonment-as-survival-proof) and RCPI2174 (existential shame of being born unwanted) separately.
+  Template D's is the largest change: it used to describe a single deathbed opening, and now states
+  that its eleven scripts open five different ways and that any claim of one opening is false.
+- **Two corrected `Entry` cells** (ROF F, FITP T3) — each had asserted one character's state as the
+  shape's universal entry when its own scripts did not share it.
+- **Five scripts removed from templates they did not belong to**, each with its reason and a pointer to
+  `model/unplaced_scripts.md`: RCPI1835 (ROF C), RCPI3411 / JUN251355 / RCPI2157 (ROF D), RCPI3294
+  (ROF F). Verified: none of the five is listed in any `Scripts in this template` line any more. The
+  ROF D concept count is marked NOT RE-DERIVED rather than left stating a stale number.
+- **Four path and note entries** in ROF D and E withdrawn, their reasons recorded in place.
+- **Illustrative paths** added to six ROF templates (from 2026-09-02).
+- **Two PS pattern corrections** — RCPI3388 withdrawn from its cluster (the entry described PS 3, not
+  the winning PS) and RCPI3798's wording corrected.
 
-So the job is a **transfer of twelve sections, not a rebuild.** They matter here because this prompt matches
-a submission against these shapes and reads the required exit states out of them. What the rebuild
-measured: **four of the twelve are not shapes at all** — ROF D, FITP T4, FITP T5 and ROF F have members
-agreeing on only 1–3 of 8 identity questions, so a submission cannot be matched against them; and
-three shapes' current opening descriptions rest on 2–3 scripts out of a larger membership. Each FINAL
-file is complete except one field, `WHAT BREAKS THIS SHAPE — Tier 1`, which needs a read of all members.
+**`failure_signatures.md`** — 1,009,870 → 1,012,452 bytes (4,295 → 4,301 lines)
 
-**2. Three scripts whose winning PS was recorded wrong.**
-RCPI3388 (now PS 1, 8 moves), RCPI3798 (now PS 2, 3 moves), RCPI5430 (correct in the extraction, wrong
-in the CSV). Corrections are in `beat_evaluator/data/ps_extractions/`. These codes appear in the live
-knowledge files 8, 28 and 13 times. **Not yet checked** whether those mentions carry the wrong PS text
-or are only citations of the script code — one grep answers it.
+Three `MEASURED CORRECTION 2026-09-06` entries, each recording a claim contradicted by that entry's
+own evidence scripts: `FITP — pure_victimhood_opening`, `ROF — self_cancellation`,
+`ROF — structural_constraint_early`. All 88 entries intact.
+
+**Method.** Each section was compared against its split counterpart first and transferred only after a
+check confirmed the split version contained no line the live version had — **zero pure deletions
+across all twelve templates, the PS library and all three failure entries.** So nothing was traded
+away for the additions. A known-answer control (expect 7 ROF and 5 FITP) ran before any write, and
+caught a real discrepancy on the first attempt: Template D's field label lacks the
+`(from beat 1 underlying_emotion)` suffix the other six carry.
+
+**Deliberately not carried:** `## APPENDIX: ROF TEMPLATE ROUTER`, which exists only in the split file.
+It is routing apparatus built for the split architecture, not a correction — this prompt does its own
+routing, and adding a router table would change how the tool behaves rather than fix what it reads.
+`tool_spec.md` is likewise excluded: it is the split architecture's spec, and its trajectory lock
+describes a measurement this configuration does not use.
+
+**RCPI5430 needed nothing** — its extraction was verified correct on 2026-09-04 and the CSV column
+carried the typo, so no knowledge-base entry was ever wrong.
 
 ## What does NOT apply to this configuration
 

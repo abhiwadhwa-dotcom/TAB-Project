@@ -5,6 +5,50 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-10b] — Beat Evaluator: THE SEPTEMBER WORK IS CARRIED INTO THE LIVE KNOWLEDGE FILES — all 37 markers, zero lost lines.**
+
+The live configuration's three knowledge files were the 13 August snapshot, so they carried none of
+the work done between 4 and 6 September. That work had been applied — to the split architecture,
+which is no longer live. It is now in the live files. **All 37 September markers carried across;
+zero missing.** `ps_q1_mapping.md` needed nothing and is byte-identical to the original.
+
+- **`winner_templates.md`** 925,370 → 965,831 bytes (3,942 → 4,597 lines). The twelve rewritten shape
+  openings (`HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all N member scripts, each read in
+  full`), each naming its member scripts against how *it* opens. Worked example — Template A read
+  *"identity built on abandonment-as-survival-proof"*, which is RCPI2173's register presented as all
+  three members'; it now names RCPI1626 (primal exposure), RCPI2173 and RCPI2174 (existential shame)
+  separately. Template D changed most: it described a single deathbed opening and now states that its
+  eleven scripts open five different ways and any claim of one opening is false. Plus: two corrected
+  `Entry` cells (ROF F, FITP T3) that had asserted one character's state as a shape's universal
+  entry; five scripts removed from templates they did not belong to, each with its reason and a
+  pointer to `unplaced_scripts.md` (RCPI1835 from ROF C; RCPI3411, JUN251355, RCPI2157 from ROF D;
+  RCPI3294 from ROF F) — verified none appears in any `Scripts in this template` line, and ROF D's
+  concept count marked NOT RE-DERIVED rather than left stale; four withdrawn path/note entries in ROF
+  D and E; illustrative paths on six ROF templates; and two PS pattern corrections (RCPI3388
+  withdrawn from its cluster — the entry described PS 3, not the winning PS — and RCPI3798's wording
+  corrected).
+- **`failure_signatures.md`** 1,009,870 → 1,012,452 bytes. Three `MEASURED CORRECTION 2026-09-06`
+  entries, each recording a claim contradicted by that entry's own evidence scripts:
+  `FITP — pure_victimhood_opening`, `ROF — self_cancellation`, `ROF — structural_constraint_early`.
+  All 88 entries intact.
+- **METHOD — the transfer was gated on losing nothing.** Every section was diffed against its split
+  counterpart and transferred only after a check confirmed the split version contained no line the
+  live version had. **Zero pure deletions across all twelve templates, the PS library and all three
+  failure entries** — so nothing was traded away for the additions. A known-answer control (expect 7
+  ROF and 5 FITP) ran before any write and **caught a real discrepancy on the first attempt**:
+  Template D's field label lacks the `(from beat 1 underlying_emotion)` suffix the other six carry, so
+  a naive match found 6 of 7. A second control caught a pattern leaking across the ROF/FITP halves of
+  the live file, reporting 12 targets where 7 were wanted.
+- **DELIBERATELY NOT CARRIED.** `## APPENDIX: ROF TEMPLATE ROUTER` exists only in the split file: it
+  is routing apparatus built for that architecture, not a correction, and this prompt does its own
+  routing — adding it would change how the tool behaves rather than fix what it reads. `tool_spec.md`
+  likewise, its trajectory lock describing a measurement this configuration does not use.
+- **RCPI5430 needed nothing** — verified correct on 4 September with the CSV carrying the typo, so no
+  knowledge-base entry was ever wrong. That closes all three PS extraction defects.
+- **Both items that were open on the live configuration are now closed.**
+
+---
+
 **[2026-09-10] — Beat Evaluator: THE 13 AUGUST CONFIGURATION IS RESTORED AND LOCKED, with a six-section output format.**
 
 - **Restored.** `beat_evaluator/tool/restore_2026_08_13/` holds the three knowledge files and the
