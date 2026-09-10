@@ -5,6 +5,53 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-10] — Beat Evaluator: THE 13 AUGUST CONFIGURATION IS RESTORED AND LOCKED, with a six-section output format.**
+
+- **Restored.** `beat_evaluator/tool/restore_2026_08_13/` holds the three knowledge files and the
+  prompt extracted from commit `19e1203`, the last commit of 13 August — three files (1.95 MB),
+  prompt 265 lines. The knowledge base was split into 13 files the next day (`ff1984a`), so
+  everything after 14 August sits on a different architecture. Size was not the difference between
+  the two: 13 Aug was 1.95 MB across 3 files, today's is 2.13 MB across 16. File count and prompt
+  complexity were.
+- **Why this configuration.** Its output was verified complete, and all six CPI figures it cited
+  (RCPI3449 $9.25, RCPI3963 $5.13, RCPI3381 $8.01, RCPI2600 $12.16, RCPI5345 $9.67, RCPI5363 $8.76)
+  check out exactly against `data/inventory.json`, each appearing beside its own script code in the
+  files it was given — it was reading, not remembering. The 14 August smoke test found six issues
+  and every one was about output length and format, not evaluation accuracy. Nearly every session
+  state since says NOT RUN-VERIFIED.
+- **The prompt names no story content.** It routes the tool to read required states out of
+  `winner_templates.md` rather than stating them. The Template D contamination found on 20 August —
+  the prompt's ROF base-level character gates being one template's own Exit cells, so every ROF arc
+  was graded against that template — cannot occur in a prompt that holds no states. Verified: the
+  only story words in it are the merge-scene descriptions needed to tell one handover point apart
+  from another.
+- **Output format rebuilt to six sections** in `system_prompt_restructured.md` (LIVE):
+  Header · PS Analysis · Beat Table · Suggestion + Why · Overall Verdict · Structural Fix.
+  Changes: PS Analysis gains a section of its own (Step 1's five checks were being run and then
+  discarded, because the three-part format had no slot for them); `Suggestion + Why` moves out of
+  the beat table into its own section, the table dropping to five columns; the Arc Trajectory
+  Summary's required-vs-delivered box becomes a paragraph, the box being reliably skipped; the
+  one-line summary moves from the last sentence to the header; PS fixes move from PS Analysis into
+  Structural Fix, so they are stated once rather than twice.
+- **NEW PERMANENT RULE — THE FORMAT SECTION CARRIES NO PROHIBITIONS.** The output format describes
+  the shape of the output — sections, fields, what goes in each — and says nothing about what to
+  avoid. Anything that should not appear is absent because no field asks for it. Grounds: measured,
+  the 13 August prompt carries 81 "not / never / don't" instructions and the split-architecture
+  prompt three weeks later carries 299, a 3.7× accumulation across three weeks in which each session added prohibitions and
+  none removed any. The mechanism of the damage is that the tool spends attention proving it is not
+  doing forbidden things, and the LAST section of the output degrades first — which is why the
+  corpus evidence and the fixes went vague while the beat table stayed sharp. Applied here: four
+  things were removed from the output (the tool narrating its own file reads, the base being asked
+  three times, a caveat explaining the corpus filing system, and prohibitions restated from
+  conversation) and NONE of them is named anywhere in the file. The whole prompt went from 81
+  prohibitions to 76 while gaining a section. Corollary: a problem discussed in conversation does
+  not become a prompt instruction — it becomes a missing slot.
+- **Locked and confirmed.** Abhi ran the restructured format and confirmed good results.
+  `restore_2026_08_13/README.md` records what to paste into Project Instructions and which three
+  files to upload.
+
+---
+
 **[2026-09-06] — Beat Evaluator: THE TOOL IS REBUILT AS A LOOKUP AND RUNS END TO END. The knowledge base is no longer handed over whole.**
 
 **THE DIAGNOSIS THAT CHANGED THE BUILD (Abhi's framing, measured here).** The tool had everything it needed and still could not be built. Cause: **2.13 MB of knowledge base — about 510,000 tokens — was being handed to the model in one go, and it was asked to find the right paragraph AND write the answer.** That is the root of the generic output, the same finding on unrelated arcs, and the wrong entries cited. The fix is not a better prompt: it is to never put the knowledge base in the prompt. **Not a Claude Project either — a Project can only attach all files at once and cannot look one entry up, which is the exact mismatch.**
