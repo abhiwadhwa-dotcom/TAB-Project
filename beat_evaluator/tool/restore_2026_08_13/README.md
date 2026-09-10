@@ -6,13 +6,44 @@
 
 **Project Instructions** — paste `system_prompt_restructured.md` in full.
 
-**Project knowledge** — upload these three, and nothing else:
+**Project knowledge** — upload these four, and nothing else:
 
 | File | What it holds |
 |---|---|
 | `failure_signatures.md` | 26 confirmed failure patterns (11 ROF + 15 FITP) |
 | `winner_templates.md` | 12 winner templates + 10 merge target entries + PS winner patterns |
 | `ps_q1_mapping.md` | PS-to-Q1 compatibility routing + the 5-rule PS diagnostic |
+| `base_anchors.md` | The base's own words as short fragments, in base order, for locating where a written submission hands over to the base |
+
+## Written submissions — added 2026-09-10
+
+The tool accepts a written Q1, or a written Q1 with the base episodes after it, alongside the beat
+plan it already took. Before Step 1 it separates the PS block, finds where the writer's Q1 ends, and
+builds the beat table from the prose using the instruction set that produced all 136 corpus beat
+tables. From there the evaluation is the beat-plan path unchanged.
+
+**`base_anchors.md` is the fourth knowledge file, and it exists because long quotes do not survive a
+rewrite.** The first version of this route sent the tool to the base-side quotations inside the
+MERGE TARGETS entries of `winner_templates.md`. Measured on five cached scripts against their
+recorded boundaries, that route landed on the right scene for three and missed two badly — one by
+about 9,000 characters, which the tool would then have graded as the writer's own writing. Both
+misses have the same cause: those quotations are complete sentences, and a writer rewords the base
+opening as they merge into it. One of the five moved the opening scene from the kitchen to the attic
+and kept only the fragment `blood spilled from Talia's mouth`.
+
+`base_anchors.md` holds short fragments instead, in base order, each tagged with its scene and the
+MERGE TARGETS entry that scene routes to. Re-measured on the same five: four land within 1.5% of the
+recorded boundary, and the fifth (RCPI3676) cuts 3.3% earlier than the record — reading the text
+there shows the ROF-C dining-hall scene running verbatim from that point, so the anchor is right and
+the recorded `q1_pct` of 21.4% is late. The prompt names none of these fragments; it routes to the
+file, as it does everywhere else.
+
+Two limits worth knowing. Three base scenes carry anchors and no MERGE TARGETS entry of their own
+(the ROF-B/C arrival sequence, FITP-B, FITP-C) — the file has the tool name the scene and ask the
+writer which neighbouring entry point they are aiming at. And the beat reading itself is untested:
+the check so far covers where the tool cuts, not what it finds in the prose.
+
+---
 
 ## The two prompt files
 
