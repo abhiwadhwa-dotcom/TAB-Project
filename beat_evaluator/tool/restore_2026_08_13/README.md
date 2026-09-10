@@ -68,9 +68,20 @@ The other two causes found that day are not present in this configuration and ne
 
 Both items are about the three knowledge files, which this configuration reads whole.
 
-**1. The twelve winner shape descriptions have been rebuilt and never applied.**
-`beat_evaluator/tool/router/proposals/FINAL_*.md` — twelve files, one per shape, written 2026-08-30
-from every member script read blind from its beat table. They matter here because this prompt matches
+**1. The twelve winner shape descriptions were rebuilt, APPLIED to the split architecture, and must be carried across.**
+The finished text is already written and in use: `model/knowledge_base/rof_winner_templates.md` and
+`fitp_winner_templates.md` carry all twelve as `HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all N
+member scripts, each read in full (every beat, all three columns)`, covering 53 scripts, with each
+script code named against how *it* opens so the tool can cite the right example. The 30 August drafts
+in `tool/router/proposals/FINAL_*.md` are superseded by that applied version.
+
+**This live file has none of it — zero hits — and still carries the old single-script text.** Worked
+example, Template A: the live file says *"Talia enters Q1 in a state of identity built on
+abandonment-as-survival-proof"*, which is RCPI2173's state stated as the whole template's. The rewrite
+found all three members open on the same myth and land in three different registers — RCPI1626 primal
+exposure, RCPI2173 abandonment-as-survival-proof, RCPI2174 existential shame of being born unwanted.
+
+So the job is a **transfer of twelve sections, not a rebuild.** They matter here because this prompt matches
 a submission against these shapes and reads the required exit states out of them. What the rebuild
 measured: **four of the twelve are not shapes at all** — ROF D, FITP T4, FITP T5 and ROF F have members
 agreeing on only 1–3 of 8 identity questions, so a submission cannot be matched against them; and

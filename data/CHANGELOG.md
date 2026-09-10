@@ -67,8 +67,15 @@ and what stage the project is in. Read this before starting any session.
   curve** was designed to replace boundary grading, which is the live tool's working method; the
   **boundary-grading contradiction** does not exist in the live prompt.
 - **What is open on the live configuration — two items, both in the knowledge files.** (1) The twelve
-  winner shape descriptions were rebuilt from every member script on 30 August and **never applied**;
-  the live prompt matches submissions against these shapes and reads required exit states out of them.
+  winner shape descriptions were rebuilt from every member script and **applied on 4 September — to the
+  split KB, not to the file that is now live.** `model/knowledge_base/{rof,fitp}_winner_templates.md`
+  carry all twelve as `HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all N member scripts, each read
+  in full`, covering 53 scripts with each script code named against how it opens. The live 13 August
+  `winner_templates.md` has **zero** hits and still carries the old single-script text: Template A reads
+  *"identity built on abandonment-as-survival-proof"*, which is RCPI2173's register presented as the
+  template's, where the rewrite found three members landing in three registers. **The next job is a
+  transfer of twelve sections, not a rebuild.** Earlier in this same session this was recorded as
+  "never applied" — wrong, corrected here at source.
   The rebuild measured four of twelve as not being shapes at all — ROF D, FITP T4, FITP T5, ROF F have
   members agreeing on only 1–3 of 8 identity questions. Each FINAL file is complete but for one field.
   (2) Three scripts whose winning PS was recorded wrong (RCPI3388, RCPI3798, RCPI5430) appear 8, 28 and
