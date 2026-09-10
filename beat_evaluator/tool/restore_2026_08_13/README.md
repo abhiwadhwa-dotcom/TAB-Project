@@ -44,3 +44,53 @@ The format section describes the shape of the output: sections, fields, what goe
 carries no instructions about what to avoid. Anything that should not appear is absent because no
 field asks for it. This is deliberate — a prompt that accumulates prohibitions spends the tool's
 attention on compliance, and the last section of the output is what degrades first.
+
+---
+
+## Decisions taken on this configuration
+
+**Fix-scope precedence stays as written (decided 2026-09-10, Abhi).** Line 131 of both prompt files
+reads: *"FIX SCOPE from Sub-step 2A is provisional. If a failure signature is matched in Sub-step 2B,
+that signature's FIX SCOPE classification overrides this signal."* A later session (18 August, on the
+split architecture) treated this as one of three causes of the tool giving different verdicts on
+identical beats, and derived a replacement — *fix scope counts the beats the writer must CHANGE, never
+the beats that display the symptom.* That replacement was **not** applied here. This configuration is
+confirmed giving good results with the line as written, and it stays. The derived definition is kept in
+`data/CHANGELOG.md` [2026-08-18] if it is ever wanted.
+
+The other two causes found that day are not present in this configuration and need no action:
+- **Duplicate merge-point detection** — the second detection block was added on 15 August (`f1f0b55`),
+  two days after this snapshot. Only one detection exists here (prompt line 99).
+- **Pattern-matching before reading the arc** — already prevented (prompt line 73: *"Run Sub-step 2A
+  first, always. Sub-step 2B runs after — it never replaces 2A"*).
+
+## What is open on this configuration
+
+Both items are about the three knowledge files, which this configuration reads whole.
+
+**1. The twelve winner shape descriptions have been rebuilt and never applied.**
+`beat_evaluator/tool/router/proposals/FINAL_*.md` — twelve files, one per shape, written 2026-08-30
+from every member script read blind from its beat table. They matter here because this prompt matches
+a submission against these shapes and reads the required exit states out of them. What the rebuild
+measured: **four of the twelve are not shapes at all** — ROF D, FITP T4, FITP T5 and ROF F have members
+agreeing on only 1–3 of 8 identity questions, so a submission cannot be matched against them; and
+three shapes' current opening descriptions rest on 2–3 scripts out of a larger membership. Each FINAL
+file is complete except one field, `WHAT BREAKS THIS SHAPE — Tier 1`, which needs a read of all members.
+
+**2. Three scripts whose winning PS was recorded wrong.**
+RCPI3388 (now PS 1, 8 moves), RCPI3798 (now PS 2, 3 moves), RCPI5430 (correct in the extraction, wrong
+in the CSV). Corrections are in `beat_evaluator/data/ps_extractions/`. These codes appear in the live
+knowledge files 8, 28 and 13 times. **Not yet checked** whether those mentions carry the wrong PS text
+or are only citations of the script code — one grep answers it.
+
+## What does NOT apply to this configuration
+
+`beat_evaluator/model/PENDING_WORK.md` tracks the split-file architecture, not this one. Two of its
+items are specifically inapplicable here:
+
+- **The per-beat curve** was designed to *replace* grading at the three stage boundaries. Boundary
+  grading is this configuration's working method, so the curve is not a gap here — it is a different
+  design.
+- **The boundary-grading contradiction** does not exist here. That contradiction was between the split
+  architecture's trajectory lock and its prompt; this prompt grades at boundaries throughout, with
+  nothing contradicting it.

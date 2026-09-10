@@ -49,6 +49,37 @@ and what stage the project is in. Read this before starting any session.
 - **Locked and confirmed.** Abhi ran the restructured format and confirmed good results.
   `restore_2026_08_13/README.md` records what to paste into Project Instructions and which three
   files to upload.
+- **FIX-SCOPE PRECEDENCE STAYS AS WRITTEN — closed by decision, not a defect.** Prompt line 131
+  (*"FIX SCOPE from Sub-step 2A is provisional. If a failure signature is matched in Sub-step 2B, that
+  signature's FIX SCOPE classification overrides this signal"*) was one of the three causes found on
+  18 August for the tool giving different verdicts on identical beats, and a replacement was derived
+  then (*fix scope counts the beats the writer must CHANGE, never the beats that display the symptom*).
+  Abhi's decision: *"No this is good as it is, consider this as done."* Not applied. The derived
+  definition stays recorded at [2026-08-18] if ever wanted.
+- **The other two reproducibility causes are absent from this configuration** — checked, not assumed.
+  The duplicate merge-point detection was added 15 August in `f1f0b55`, two days after the snapshot;
+  only one detection block exists here (line 99). Pattern-matching-before-reading is already prevented
+  (line 73: *"Run Sub-step 2A first, always. Sub-step 2B runs after — it never replaces 2A"*). So of
+  the three causes, two never existed here and the third is closed by decision.
+- **PENDING_WORK.md re-scoped.** It tracks the split-file architecture, which is no longer live. A
+  scope note now heads the file, and the live configuration's own open list lives in
+  `restore_2026_08_13/README.md`. Two of its items are inapplicable to the live tool: the **per-beat
+  curve** was designed to replace boundary grading, which is the live tool's working method; the
+  **boundary-grading contradiction** does not exist in the live prompt.
+- **What is open on the live configuration — two items, both in the knowledge files.** (1) The twelve
+  winner shape descriptions were rebuilt from every member script on 30 August and **never applied**;
+  the live prompt matches submissions against these shapes and reads required exit states out of them.
+  The rebuild measured four of twelve as not being shapes at all — ROF D, FITP T4, FITP T5, ROF F have
+  members agreeing on only 1–3 of 8 identity questions. Each FINAL file is complete but for one field.
+  (2) Three scripts whose winning PS was recorded wrong (RCPI3388, RCPI3798, RCPI5430) appear 8, 28 and
+  13 times in the live knowledge files; whether those mentions carry wrong PS text or only cite the
+  code is **not yet checked**.
+- **MANDATORY CLOSE CHECKS.** Beat table cross-check: 136 files against 128 Done in inventory, and
+  **zero** Done records without a file. The 8-file mismatch is flagged rather than accepted: ARSHITA01,
+  SHLOK01–05, TESTREBUILD, TESTSUB01 — all writer submissions and test fixtures from the local-lookup
+  tool, not corpus scripts, so they have no inventory record by design. Inventory status: 128 Done
+  (53 winner pass, 59 loser pass, 16 pair-era), 284 Pending, 173 SKIP (158 other IP, 15 short).
+
 
 ---
 

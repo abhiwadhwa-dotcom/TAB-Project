@@ -1,0 +1,59 @@
+{
+ "code": "SHLOK05",
+ "base": "rof",
+ "q1_pct": null,
+ "ps": "The old shamans say the Moon Goddess makes no mistakes. Then why did she give the mightiest Alpha in the realm a mate too weak to shift?\" Two halves of one soul. One rules the fiercest pack in North America. The other scrubs blood from a kitchen floor and hasn't heard her own wolf in four years. Neither knows the other exists. Tonight, the Goddess moves her pieces \u2014 a forced betrothal, a bully's grudge, a stack of towels \u2014 toward one single door.",
+ "_source": "written by intake.py from a submitted beat list",
+ "beats": [
+  {
+   "what_happens": "[Sacred Grove, night. Ancient stones beneath a full moon.] The old shamans tell it around fires: the Moon Goddess forges every werewolf soul in halves, then scatters them across the earth. Every wound, every triumph, every scar shapes each half into a perfect fit for the other. When mates meet, they know. The Goddess makes no mistakes. But sometimes\u2026 her designs look like cruelty.",
+   "underlying_emotion": "",
+   "listener_state": "foreboding curiosity about how the Goddess's supposedly perfect design will curdle into something cruel for someone specific."
+  },
+  {
+   "what_happens": "[Damon's Castle, day. A grand fortress, banners snapping in the wind.] Half number one: Alpha Damon of the Dark Howlers. Orphaned at seventeen by rogues, hardened by a decade of schemes and betrayal. Now the most powerful Alpha in North America \u2014 and the loneliest. He scorns the Goddess's bond. Love is a leash. A girlfriend is a nuisance, a wife a problem, a mate a disaster. He has no idea the Goddess is already moving.",
+   "underlying_emotion": "A hardened, guarded contempt for love and bonding \u2014 armor built over years of loss and betrayal, masking the isolation of being powerful but utterly alone.",
+   "listener_state": "Dramatic-irony anticipation \u2014 knowing the Goddess is already setting events in motion against his convictions, the listener leans in to see his defenses tested."
+  },
+  {
+   "what_happens": "[Attic, night. A dim and dusty attic, dilapidated and drafty.] Half number two: Talia. Orphaned, starved, beaten by the pack princess for sport. Her inner wolf fell silent four years ago to keep her alive. She used to pray to the Moon Goddess every night \u2014 and the beatings only got worse. So she stopped praying. Now her only faith is a tattered Cinderella book, and even that, she doesn't believe. Fairytales aren't for girls like her.",
+   "underlying_emotion": "A hollowed-out resignation \u2014 not despair exactly, but the flat certainty of someone who tested hope against reality and watched it fail, so she's deliberately let even her last small comfort (the book) go unbelieved rather than be disappointed again.",
+   "listener_state": "Protective ache mixed with dread \u2014 the listener is pulled toward wanting to see something finally go right for her, while bracing for the pack princess or her circumstances to take even the tattered book away."
+  },
+  {
+   "what_happens": "[Damon's Castle, War Room, day. Elders' letters stacked like a siege.] The Goddess moves her first piece. The Elders corner Damon with an ultimatum dressed as duty: wed Princess Marcy of the Red Moon pack or watch the realm's alliances splinter. Damon rages \u2014 then relents, planning to sabotage the match in person. He believes he is defying fate. He is driving straight toward it.",
+   "underlying_emotion": "Damon's fury at being cornered curdling into a grim, secret resolve \u2014 he thinks he's outsmarting fate by playing along, not realizing his own plan is what fate wants.",
+   "listener_state": "dramatic-irony tension \u2014 the pull of watching a character stride confidently toward the very trap he believes he's escaping."
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, day. A large kitchen where serving girls prepare elaborate feasts.] The Goddess moves her second piece. With Damon's arrival looming, Marcy's cruelty burns hotter \u2014 her jeweled hand carves a ring-shaped bruise into Talia's cheek. \"Clean it up.\" Every blow pushing Talia further into the shadows\u2026 and the shadows, tonight, lead exactly where the Goddess needs her.",
+   "underlying_emotion": "Talia's state isn't given directly, but Marcy's is: a cruelty that \"burns hotter\" under pressure, sharpened and deliberate rather than random \u2014 a woman inflicting pain with jeweled precision as Damon's arrival closes in on her.",
+   "listener_state": "Grim foreboding laced with suspicion \u2014 the sense that Talia's suffering is being steered by an unseen hand toward some deliberate destination, making the listener want to know what the shadows tonight actually lead to."
+  },
+  {
+   "what_happens": "[Red Moon Territory Border, day. Iron gates swinging open.] Damon crosses the border and his wolf goes wild \u2014 pacing, howling, pulling toward the packhouse like iron to a lodestone. 'She's here,' his wolf breathes. \"Who?\" No answer. Damon grips the car door until the metal groans. He has never believed in the Goddess. She doesn't need him to.",
+   "underlying_emotion": "A jarring, involuntary certainty that overrides Damon's rational disbelief \u2014 his body and wolf convinced of something (\"She's here\") that his conscious mind can't name or explain, leaving him gripping the door in a mix of physical strain and disoriented urgency.",
+   "listener_state": "Tense, mystery-driven anticipation \u2014 who is \"she,\" and will Damon's skepticism survive whatever pulls him toward the packhouse?"
+  },
+  {
+   "what_happens": "[Lavish Dining Hall, night. A feast beneath crystal chandeliers.] The pieces gather at one table. Marcy, sharpened like a blade, hunting a crown. Nora, hunting a taste. Luna Layla, conducting. And Damon \u2014 distracted, restless, haunted by a phantom sweetness of freesia that no one else can smell. Luna Layla makes her move: \"Marcy, show Alpha Damon to his room.\" The Goddess smiles. Almost.",
+   "underlying_emotion": "Damon's absorption is split \u2014 the room's power games barely register against the pull of a sensory memory he can't place or shake, one tied to freesia, that isolates him even while surrounded.",
+   "listener_state": "A conspiratorial hook \u2014 the listener is pulled to watch Luna Layla's engineered pairing play out, sensing her smile means the \"move\" is a trap or test whose shape isn't yet clear."
+  },
+  {
+   "what_happens": "[Royal Pack Kitchen, night. A mostly empty kitchen, one girl scrubbing.] Tonight, of all nights, Talia's chores should keep her in the kitchens \u2014 far from the guest wing, invisible as always. But the Goddess's final piece is the ugliest one: Anna, a bitter Omega nursing a grudge, decides tonight is the night to break the attic rat. Even cruelty serves the design.",
+   "underlying_emotion": "Talia's habitual, almost weary resignation to being unseen and safe in her invisibility, which tonight is about to be shattered \u2014 not fear yet, but the last calm before it.",
+   "listener_state": "uneasy anticipation \u2014 the sense that Talia's fragile safety is about to collide with Anna's deliberate cruelty, and dread over what \"breaking the attic rat\" will actually mean."
+  },
+  {
+   "what_happens": "[Servants' Corridor, night. A narrow stair climbing toward the guest wing.] A stack of towels shoved into trembling hands. \"Alpha Damon's room. Fifth door on the right.\" Talia climbs, heart hammering, whispering to herself that she'll be in and out, unseen, like always. One girl. One corridor. One door. Two halves of a single soul, nineteen years apart \u2014 now separated by a single doorknob. The Goddess turns the handle.",
+   "underlying_emotion": "Talia's tight, self-coaching dread \u2014 trying to convince herself she can slip through unnoticed as she always has, even as her hammering heart betrays that she doesn't quite believe it.",
+   "listener_state": "taut anticipatory suspense at the threshold itself \u2014 the sense that whatever waits behind that fifth door is about to irrevocably upend the \"in and out, unseen\" plan she's clinging to."
+  },
+  {
+   "what_happens": "[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber, moonlight through tall windows.] Talia freezes in the doorway \u2014 the princess on her knees between the Alpha's legs. And then the Goddess's design detonates: freesia floods Damon's veins, sparks ignite in his blood, and his wolf howls the one word he swore he'd never hear \u2014 'MATE!' The mightiest Alpha in the realm, undone in a heartby a slave girl holding towels. \"Stop!\" he roars. Talia flees into the dark. The Goddess makes no mistakes. But she never promised the road would be kind.",
+   "underlying_emotion": "Damon's shock and helpless dread at being seized by a mating-bond recognition he explicitly never wanted, his body betraying him (\"undone in a heartbeat\") in front of the princess mid-act.",
+   "listener_state": "Stunned, scandalized suspense at the collision of taboo timing and fated-mate revelation \u2014 the listener is pulled toward wanting to know what happens between Damon and Talia now that the bond has snapped into place at the worst possible moment."
+  }
+ ]
+}

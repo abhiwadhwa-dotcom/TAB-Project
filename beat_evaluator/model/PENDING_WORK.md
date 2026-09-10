@@ -1,5 +1,14 @@
 # Pending Work — built but NOT yet in the source files
 
+> **SCOPE — read this first (2026-09-10).** This list tracks the **split-file architecture**
+> (`model/knowledge_base/`, 16 files, `tool/system_prompt.md`). That is **no longer the live tool.**
+> The live configuration is `tool/restore_2026_08_13/` — three unsplit knowledge files and
+> `system_prompt_restructured.md` — locked 2026-09-10 and confirmed giving good results. Its own open
+> list is in `tool/restore_2026_08_13/README.md`. Two items below are specifically inapplicable to the
+> live tool: **the per-beat curve** was designed to replace boundary grading, which is the live tool's
+> working method; and **the boundary-grading contradiction** does not exist in the live prompt. Nothing
+> here is abandoned — it is the pending list for an architecture that is currently on the shelf.
+
 **Updated 2026-09-02.** Delete an entry only when it has been applied and committed. An item that was deliberately abandoned is marked CLOSED with its reason — never deleted silently, so a future session does not reopen it.
 
 ---

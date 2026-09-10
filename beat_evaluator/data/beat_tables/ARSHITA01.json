@@ -1,0 +1,59 @@
+{
+ "code": "ARSHITA01",
+ "base": "rof",
+ "q1_pct": null,
+ "ps": "The strongest Alpha in the realm was searching for a princess whose identity had been erased. Everyone expected her to be powerful. Beautiful. Worthy of standing beside him. But the royal princess had been hidden among the unworthy. She had been raised as a wolfless omega. And Alpha Damon had already crossed paths with her\u2026 Without realizing who she was.",
+ "_source": "written by intake.py from a submitted beat list",
+ "beats": [
+  {
+   "what_happens": "For generations, the royal family has searched for the strongest Luna ever born\u2014a princess whose royal blood could shift the balance of the entire werewolf world. But someone erased her identity and made her disappear.",
+   "underlying_emotion": "UNREADABLE \u2014 the beat describes a lineage-wide quest and a mystery act done to an unnamed princess, but gives no specific person's internal state to read.",
+   "listener_state": "mystery-hook curiosity about a hidden identity \u2014 who is the erased princess, and who erased her?"
+  },
+  {
+   "what_happens": "Beta Caden comes with a scroll that mentions about this hidden princess...Alpha Damon, the strongest Alpha in the realm, begins searching every pack for the missing princess. Yet he rejects every woman presented to him because betrayal has destroyed his faith in fated mates. He searches because he doesnt believe but just wants to know what it is about!!",
+   "underlying_emotion": "Damon's driven by a bitter, dogged curiosity rather than hope \u2014 a man going through the motions of a search he expects to yield nothing, because past betrayal has already convinced him fated mates are a lie.",
+   "listener_state": "Skeptical anticipation \u2014 waiting to see if the woman who finally cracks his disbelief is already somewhere in the story, unrecognized."
+  },
+  {
+   "what_happens": "Damon's search leads him to the Red Moon Pack, where Princess Marcy is presented as the perfect future Luna. But instead of being drawn to Marcy, Damon suddenly catches a mysterious scent\u2014freesia and citrus as he enters. But couldn't get the source at first",
+   "underlying_emotion": "Damon's distracted unease\u2014a pull of instinctive fascination toward an unseen source that overrides the expected attraction to Marcy, leaving him searching and unsettled rather than satisfied by what he's presented with.",
+   "listener_state": "Curiosity snagged on the mystery scent\u2014who does it belong to, and why does it matter more than the \"perfect\" princess right in front of him?"
+  },
+  {
+   "what_happens": "Damon along with others sits in the dining ... In the meanwhile Marcy humiliates Talia in the kitchen, reminding her that she has no wolf, no rank, and no family and should remain hidden. Talia accepts her place as worthless, completely unaware that something extraordinary is hidden within her blood.",
+   "underlying_emotion": "Talia's internal state is a resigned, hollowed-out self-loathing \u2014 she has absorbed Marcy's contempt so thoroughly that she believes her own worthlessness rather than merely fearing it.",
+   "listener_state": "dramatic-irony tension \u2014 the listener, knowing what Talia doesn't (that something extraordinary is hidden in her blood), watches her accept humiliation and aches for the gap between her self-image and her hidden truth."
+  },
+  {
+   "what_happens": "Damon's wolf gives him a single command upon getting freesia scent: \"Find her.\" The scent leads him toward the kitchen...but princess Marcy's coconut smell dilute the freesia - citrus scent and leads Damon to a confusion...That moment of confrontation between Damon and Talia is lost..",
+   "underlying_emotion": "Damon's singular, wolf-driven urge to locate her by scent curdles into disorientation as a second, competing smell muddies the trail he was so certain of.",
+   "listener_state": "Frustrated suspense at a near-miss \u2014 the sense that a charged confrontation was right there and just slipped out of reach."
+  },
+  {
+   "what_happens": "But the Alpha becomes suspicious. Why does his wolf react so strongly inside this pack\u2014and why does someone seem determined to hide the mysterious Omega?",
+   "underlying_emotion": "A prickling, territorial suspicion\u2014his wolf's unexplained intensity of reaction unsettling him and sharpening into a need to know why.",
+   "listener_state": "Wary intrigue about the buried mystery\u2014what is the wolf's reaction really about, and who is hiding the Omega, and why?"
+  },
+  {
+   "what_happens": "Meanwhile, Caden and Maya discover an ancient document hidden in the pack library. It speaks of an \"unworthy\" girl deliberately concealed within Red Moon\u2014and the clues suggest she may be the missing royal princess.",
+   "underlying_emotion": "UNREADABLE (the beat centers on a discovery and a document's contents, not on Caden's or Maya's internal state)",
+   "listener_state": "sharp speculative curiosity about the hidden girl's true identity \u2014 is she really the missing princess, and why was she called \"unworthy\"?"
+  },
+  {
+   "what_happens": "Caden and Maya rush to warn Damon before the hidden girl can be moved.",
+   "underlying_emotion": "UNREADABLE \u2014 the beat gives urgency of action (rushing to warn) but no specific interior feeling for Caden or Maya beyond that shared motivation.",
+   "listener_state": "tense forward-pull suspense \u2014 will they reach Damon before the hidden girl is moved?"
+  },
+  {
+   "what_happens": "In the meanwhile Damon and Marcy are in the bedroom... And Talia enters the room and Damon Catches her scent again ...It is the moment of confrontation",
+   "underlying_emotion": "A sharp, involuntary pull of recognition in Damon at catching Talia's scent again \u2014 something reflexive and half-unwanted, distracting him even as Marcy is present in the room.",
+   "listener_state": "Tense, exposed-feeling anticipation \u2014 the listener is pushed toward wondering how Damon reacts with Marcy right there, and what the coming confrontation will force into the open."
+  },
+  {
+   "what_happens": "The Alpha who swore he would never believe in fate must now decide whether to accept the mate his wolf chose. But before Damon can uncover Talia's entire identity, one question remains: Will he discover the truth before her enemies do?",
+   "underlying_emotion": "Damon's internal conflict between his hardened disbelief in fate and the instinctive pull toward accepting Talia as his mate \u2014 a resistance being tested against his own nature.",
+   "listener_state": "Urgent race-against-time tension \u2014 will Damon learn the truth about Talia before her unnamed enemies reach her first?"
+  }
+ ]
+}
