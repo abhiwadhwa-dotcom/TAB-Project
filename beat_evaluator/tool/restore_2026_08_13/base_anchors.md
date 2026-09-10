@@ -1,22 +1,42 @@
 # Base Anchors — where a submitted script hands over to the base
 
-**What this file is for.** When a writer submits a written Q1 with the base episodes after it, the handover point has to be located in their document. Everything above it is theirs and gets evaluated; everything below it is the base and is excluded. This file holds the base in the two forms needed to find that point: its distinctive wording, and its scene sequence.
+**What this file does.** A writer may submit their Q1 on its own, or their Q1 with the base episodes after it. This file locates the boundary between the two: everything above it is the writer's work and is evaluated, everything below it is the base. It holds the base in the two forms that boundary can be found by — its distinctive wording, and its scene sequence.
 
-## The two methods, and the order to use them
+---
 
-**Method 1 — the base's wording.** Search the document for the fragments listed against each scene below. They are short because a writer rewords the base opening as they merge into it, and a reworded scene keeps the distinctive fragment while losing the rest of the sentence.
+## Finding the handover
 
-**Method 2 — the base's scene sequence.** Read the document for the point at which it begins following the scenes below *in the order they appear here*. **A rewritten scene keeps its shape, not its wording.** What recurs is the situation and the turn inside it — someone in this position, this is what happens to them, this is what changes. Names, dialogue, physical details, motivation, and the surrounding cast may all be the writer's own invention, and the scene is still that scene. Recognition on reading is what identifies it: where reading a passage tells you *this is the door opening on Marcy*, that is the scene, however completely it has been rewritten. Method 2 finds handovers Method 1 cannot see at all, and most submissions need it — writers rewrite the base more often than they copy it.
+**Method 1 — the base's wording.** Search the document for the fragments listed against each scene below. They are short, so that a scene keeps its fragment through light rewriting.
 
-**Run both, always, and take the earlier point that satisfies the continuity test below.** Method 1 alone lands deep inside the base on a rewritten script, at the first line the writer happened to keep — measured on five cached scripts, four of them by three to forty points of the document, one of them by nearly half of it. Method 1's value is speed and precision where the base is copied verbatim; Method 2 carries the cases where it is not.
+**Method 2 — the base's scenes.** Read the document for the point at which it begins following the scenes below, in the order they appear here.
 
-**The continuity test — the one and only ground for setting a scene match aside.** The handover is where the base's scenes begin and then *continue in base order to the end of the document*. Three or more scenes running in base order, unbroken, is the handover. A single scene that resembles a base scene, with the document going its own way afterwards, is not — writers stage a base beat early inside their Q1, and they lift single base lines as a ramp. Order is the test. **Rewriting is never the test:** the degree to which a scene has been rewritten, the characters it does or does not carry over, and how much original material the writer has threaded through it are all irrelevant to whether it is the base's scene. Where the two methods disagree, the earlier point wins if the scenes from there onward run in base order; otherwise the later point does.
+**What a rewritten scene keeps.** Its shape. The situation and the turn inside it recur — someone in this position, this happens to them, this changes — while names, dialogue, physical detail, motivation and the surrounding cast are the writer's to invent. Recognition on reading identifies the scene: where reading a passage tells you *this is the door opening on Marcy*, that is the scene, at any degree of rewriting, with any cast, carrying any amount of the writer's own material threaded through it.
 
-**Reporting.** State the cut, the method that found it, the scene, and the entry point, and quote the sentence you cut at. Where the two methods disagreed, say so and say which you took. The writer can correct a wrong cut, so it belongs in the header where they will see it.
+**Run both methods on every written submission, and report the point each one gives.** Where the base is copied, Method 1 gives the boundary to the sentence. Where the base is rewritten, Method 2 gives it, and Method 1 lands wherever the rewriting happens to stop, which may be far below.
 
-**Where neither method finds a handover,** read the whole submission as the Q1 and say so in the header.
+**What confirms the handover.** The handover is the earliest scene from which the base's scenes run in order through to the end of the document. Three scenes in order is confirmation. A scene appearing earlier than that, with the writer's own material resuming after it, sits inside the Q1 — a base beat staged early. A single base line inside the writer's own material is a line they carried over.
 
-**Where the handover scene has no entry point of its own** — the ROF arrival-and-dining sequence, FITP-B and FITP-C — the cut is still correct. Name the scene, and ask the writer which of the two neighbouring entry points their Q1 is aiming at before running the Stage 3 checks.
+**Where the two methods give different points,** take the earlier one when the scenes from there run in base order; otherwise take the later one.
+
+---
+
+## What to report
+
+State the boundary before evaluating anything, in the header where the writer will see it and can correct it:
+
+*"Q1 ends at: [the sentence, quoted] — base scene [scene], entry point [label]. Everything after this is base text and is excluded from the evaluation."*
+
+Then, as they apply:
+
+**The base the document hands over to** is the one whose scenes run in order to the end. Where that is a different base from the one the writer declared, report the base the scenes give, name three of those scenes with their positions, and use that base's entry points for the Stage 3 checks.
+
+**Where the handover scene has no entry point of its own** — the ROF arrival and dining scenes, FITP-B and FITP-C — report the scene, and ask the writer which of the two neighbouring entry points their Q1 aims at before the Stage 3 checks run.
+
+**Where the document holds no base scenes,** the whole submission is the Q1. Report that, and evaluate all of it.
+
+**Where the base's scenes stop before the end of the document,** the tail below them is the writer's work as well. Report where the base's run ends, and evaluate that tail with the Q1.
+
+**Where the base's own facts contradict the writer's Q1** below the boundary — a rank, an eye colour, a name — report them as seams for the writer to reconcile.
 
 ---
 
@@ -67,7 +87,7 @@
 **The scene:** Damon climbs to the attic, inhales freesia, knocks, gets no answer and opens the door. Talia sits on the edge of a futon hugging her knees, watching him through copper hair. He squats to her level, says she is probably wondering why he is here; she asks him to leave and he stays, sitting beside her and wrapping her against his chest. He licks her wounded hand to heal it. He learns she has no pack mind link and is not bound here. He offers to take her to the Dark Howlers — a proper room, clothes that fit, food, a doctor, no bullying. She asks how she can trust him. He stands and extends his hand, palm up: let me prove it to you.
 **Fragments:** `you are probably wondering why i'm here` · `our saliva has analeptic properties` · `come with me to my pack` · `let me prove it to you`
 
-**Later ROF base lines, scene position not recorded.** These confirm base text is present without fixing the handover point, so use them only as corroboration: `parting is such sweet sorrow` · `i'll be back in ten minutes` · `a serving girl without a friend, was his fated mate`
+**Later ROF base lines, scene position not recorded.** These confirm base text is present without fixing the boundary, so use them as corroboration: `parting is such sweet sorrow` · `i'll be back in ten minutes` · `a serving girl without a friend, was his fated mate`
 
 ---
 
@@ -115,6 +135,6 @@
 
 ---
 
-## Where this comes from
+## Source
 
-The fragments are verbatim base text from two verified sources: the base-side quotations in the MERGE TARGETS entries of `winner_templates.md`, and the phrase set used to detect the base across the corpus. The scenes, their content and their order are `beat_evaluator/model/base_scene_map.md`, which was read directly from the original base scripts in Drive.
+The fragments are verbatim base text, from the base-side quotations in the MERGE TARGETS entries of `winner_templates.md` and the phrase set used to identify the base across the corpus. The scenes, their content and their order are `beat_evaluator/model/base_scene_map.md`, read directly from the original base scripts.

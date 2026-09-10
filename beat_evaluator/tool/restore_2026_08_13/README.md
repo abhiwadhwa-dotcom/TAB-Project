@@ -22,26 +22,51 @@ plan it already took. Before Step 1 it separates the PS block, finds where the w
 builds the beat table from the prose using the instruction set that produced all 136 corpus beat
 tables. From there the evaluation is the beat-plan path unchanged.
 
-**`base_anchors.md` is the fourth knowledge file, and it exists because long quotes do not survive a
-rewrite.** The first version of this route sent the tool to the base-side quotations inside the
-MERGE TARGETS entries of `winner_templates.md`. Measured on five cached scripts against their
-recorded boundaries, that route landed on the right scene for three and missed two badly — one by
-about 9,000 characters, which the tool would then have graded as the writer's own writing. Both
-misses have the same cause: those quotations are complete sentences, and a writer rewords the base
-opening as they merge into it. One of the five moved the opening scene from the kitchen to the attic
-and kept only the fragment `blood spilled from Talia's mouth`.
+`base_anchors.md` is the fourth knowledge file. It holds the base twice over — every scene described
+so a rewritten version is recognisable, and the base's distinctive fragments listed under each scene
+— and it carries the two methods for finding the boundary, the continuity test that confirms it, and
+the reporting shape. The prompt names none of its content; it routes to the file.
 
-`base_anchors.md` holds short fragments instead, in base order, each tagged with its scene and the
-MERGE TARGETS entry that scene routes to. Re-measured on the same five: four land within 1.5% of the
-recorded boundary, and the fifth (RCPI3676) cuts 3.3% earlier than the record — reading the text
-there shows the ROF-C dining-hall scene running verbatim from that point, so the anchor is right and
-the recorded `q1_pct` of 21.4% is late. The prompt names none of these fragments; it routes to the
-file, as it does everywhere else.
+### Why two methods, and why the scene reading is the primary one
 
-Two limits worth knowing. Three base scenes carry anchors and no MERGE TARGETS entry of their own
-(the ROF-B/C arrival sequence, FITP-B, FITP-C) — the file has the tool name the scene and ask the
-writer which neighbouring entry point they are aiming at. And the beat reading itself is untested:
-the check so far covers where the tool cuts, not what it finds in the prose.
+The first version of this route sent the tool to the base-side quotations inside the MERGE TARGETS
+entries of `winner_templates.md`, which are complete sentences. On five cached scripts it landed on
+the right scene for three and missed two by up to 9,000 characters. Shortening those quotations to
+fragments fixed those two but held only on scripts that copy the base verbatim: on a second,
+held-out five, fragments alone were right on one, three points late on another, nine and twelve
+points late on two more, and found nothing at all on the fifth.
+
+Writers rewrite the base as they merge into it. So the file carries the base's scene sequence as
+Method 2, and the fragments as the fast path and corroboration. Blind test on the held-out five —
+each reader given one script under a blank filename and the anchor file, nothing else: all five
+produced a boundary a reader can check by eye, and the scene reading found four of them. On the FITP
+script every dungeon-scene fragment missed, because that writer re-motivated the beating (Edward
+beats her for embarrassing the pack at the Luna Trials, no wolfsbane whip) — same man, same dungeon,
+same whiskey bottle, no shared sentence.
+
+### The correction that produced the current wording (2026-09-10, Abhi)
+
+Method 2 first described a rewritten scene as "the same characters doing the same thing in the same
+place." One reader took that literally: it recognised a six-scene chain running in base order to the
+end of a document, then rejected it because Nora, Maya, Layla and Anna were absent and the writer had
+used their own cast — and reported no handover, which would have handed back 47% of base as the
+writer's Q1. Abhi's correction: **if the scenes read the same even when rewritten, that is the merge
+point.** The file now states that a rewritten scene keeps its shape rather than its wording, and that
+order — whether the base's scenes continue from that point — is what confirms a handover. Re-read
+with the corrected file, the same script cut at the base's arrival scene and reported the chain.
+
+That run also found the script's declared base was wrong (declared FITP, hands over to ROF) and two
+seams where the base's facts contradict the writer's Q1 below the boundary. The file now has a slot
+for each.
+
+### Open
+
+- The beat tables these readers produced have not been compared against ours beat for beat.
+- Three of the five held-out scripts disagree with their recorded `q1_pct` in `inventory.json` — by
+  11 and 15 points, and one where the record has the base starting at 6% and its base as FITP. Every
+  beat table was cut at those numbers, so where a boundary is late, base beats sit inside a table the
+  winner templates were written from. RCPI3676 (first five) is late by 3.3 points on the same test.
+  An audit was scoped and set aside by Abhi.
 
 ---
 
