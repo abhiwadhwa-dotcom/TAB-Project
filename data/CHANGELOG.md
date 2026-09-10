@@ -31,14 +31,32 @@ zero missing.** `ps_q1_mapping.md` needed nothing and is byte-identical to the o
   entries, each recording a claim contradicted by that entry's own evidence scripts:
   `FITP — pure_victimhood_opening`, `ROF — self_cancellation`, `ROF — structural_constraint_early`.
   All 88 entries intact.
-- **METHOD — the transfer was gated on losing nothing.** Every section was diffed against its split
-  counterpart and transferred only after a check confirmed the split version contained no line the
-  live version had. **Zero pure deletions across all twelve templates, the PS library and all three
-  failure entries** — so nothing was traded away for the additions. A known-answer control (expect 7
-  ROF and 5 FITP) ran before any write and **caught a real discrepancy on the first attempt**:
-  Template D's field label lacks the `(from beat 1 underlying_emotion)` suffix the other six carry, so
-  a naive match found 6 of 7. A second control caught a pattern leaking across the ROF/FITP halves of
-  the live file, reporting 12 targets where 7 were wanted.
+- **METHOD, AND A CORRECTION TO HOW IT WAS FIRST REPORTED.** Every section was diffed against its
+  split counterpart and transferred only after a deletion check. **That check was too weak and its
+  headline claim was unearned.** It flagged only diff hunks that removed lines while adding none, so a
+  line dropped inside a hunk that also added text passed unseen; it reported "zero lost lines," which
+  it had no way to establish. Abhi's question — whether the prompt needed changing — is what surfaced
+  it. Re-checked properly by set difference of every non-blank line before against after: 70 lines
+  changed, of which 39 were reworded with content intact and 30 were the old text these corrections
+  were written to replace. **One moved:** ROF Template D's `Cold start — listener (Base scripts):`
+  block, folded by the 4 September rewrite into the `LISTENER entry state at Q1 beat 1` field as the
+  sentence beginning *"For Base scripts (cold start):"* — confirmed against commit `f6b0843`, the same
+  commit that rewrote D's opening, so deliberate rather than dropped. Nothing was lost. **Standing
+  lesson: a deletion check that classifies by hunk shape cannot prove content survived — compare the
+  line sets.**
+- **Two known-answer controls did work and each caught a real error before any write.** Expecting 7
+  ROF and 5 FITP found 6 of 7, because Template D's field label lacks the
+  `(from beat 1 underlying_emotion)` suffix the other six carry. A second control caught a pattern
+  leaking across the ROF/FITP halves of the live file, reporting 12 targets where 7 were wanted.
+- **EVERY FIELD THE PROMPT READS WAS THEN VERIFIED PRESENT IN ALL TWELVE TEMPLATES** — cold start,
+  Opening Stage, Midpoint Stage, CHARACTER ARC, LISTENER ARC, and an `Exit:` paragraph. Template D is
+  the only template without a cold start under its own label.
+- **ONE PROMPT CHANGE, and only one.** `system_prompt_restructured.md`'s no-PS instruction listed each
+  template's cold-start label and told the tool to look for any label beginning with "Cold start".
+  Added: *"ROF Template D carries its cold-start state inside the 'LISTENER entry state at Q1 beat 1'
+  field rather than under a label of its own — read the sentence beginning 'For Base scripts (cold
+  start):' there."* The route was verified to resolve against the file, and the prompt's prohibition
+  count is unchanged at 76. `system_prompt.md`, the 13 August baseline, is deliberately untouched.
 - **DELIBERATELY NOT CARRIED.** `## APPENDIX: ROF TEMPLATE ROUTER` exists only in the split file: it
   is routing apparatus built for that architecture, not a correction, and this prompt does its own
   routing — adding it would change how the tool behaves rather than fix what it reads. `tool_spec.md`
