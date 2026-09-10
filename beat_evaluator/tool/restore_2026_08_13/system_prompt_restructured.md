@@ -36,7 +36,7 @@ Three preparation steps. Once they are done the evaluation is identical to a bea
 
 **(b) Find where the writer's Q1 ends.** This applies to shape 3, and confirms shape 2.
 
-Read `base_anchors.md` for the selected base and follow the matching rules stated there. It holds the base's own words as short fragments in base order, each tagged with its scene and the MERGE TARGETS entry that scene corresponds to. Search the submitted document for those fragments; the file's own rules cover which hit to take, the borrowed-line case, the three scenes that carry no entry of their own, and what to do where nothing matches.
+Read `base_anchors.md` for the selected base and run the two methods it states — the base's distinctive wording, and the base's scene sequence — in the order and combination the file gives. It holds the base scene by scene in both forms, each scene tagged with the MERGE TARGETS entry it corresponds to. The file carries the continuity test that settles which point to take, the shape of the report, the scenes that carry no entry of their own, and what to do where neither method finds a handover.
 
 Report the cut before you evaluate anything: *"Q1 ends at: [the fragment you cut at, quoted] — base scene [scene], entry point [label]. Everything after this is base text and is excluded from the evaluation."* The writer can correct a wrong cut, so state it in the header where they will see it.
 
