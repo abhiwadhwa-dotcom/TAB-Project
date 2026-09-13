@@ -65,3 +65,6 @@ beat_evaluator/tool/quote_audit_result.json
 beat_evaluator/data/beat_tables/TESTREBUILD.json
 beat_evaluator/tool/verdicts_*.txt
 beat_evaluator/data/incoming_scripts/*.txt
+
+# reference material from another team's project — inputs, not our work
+beat_evaluator/Yadhu's Project/
