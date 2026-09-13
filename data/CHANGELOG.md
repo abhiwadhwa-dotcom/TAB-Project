@@ -5,6 +5,75 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-13c] — Beat Evaluator: THE WINNER CORPUS READ IN FULL. Relationship knowledge built for every shape; the failure file diagnosed and found to be grouped on the wrong axis.**
+
+**Three new knowledge files, all read from the corpus rather than composed.** `winning_openings.md`
+(12 winning Q1s as prose, cut at the handover), `characters.md` (who the cast are to each other —
+the tool had never been told), `tab_prose.md` (six prose habits measured against a draft),
+`relationships.md` (452 KB, 14 shapes × 8 parts). Upload is now seven files.
+
+**THE METHOD ABHI FORCED, AND IT WAS RIGHT.** Three corrections, each of which changed the work:
+(1) **Requirements are decided inside a shape, never as a global percentage** — a global average of
+twelve shapes describes none of them. Proven: "Marcy beats Talia" is a 100% rule in ten shapes and a
+0% rule in the myth-birth shape. (2) **The winner-to-loser gap does not decide what a writer must
+build** — prevalence in winners does. The gap only says which requirements get forgotten. (3) **The
+qualifications must be found by reading, not proposed and then checked** — my first pass asked seven
+Marcy questions and produced Marcy-shaped answers; its last line read as "it does not matter whether
+Marcy is in a scene" when the rule is "do not draw that relationship."
+
+**THE HEADLINE FINDING — the triangle.** "Does the arc have the triangle" is the wrong question.
+Every shape runs it differently and several not at all: the myth-birth shape does not run it (a
+vertical petition, Damon dispatched behind it); the PS-ellipsis shape runs it wholly inside the PS;
+FITP-T2 never closes it and each winner drops a *different* leg; FITP-T5 builds the third leg **to
+fail**; two observed variants have no Damon in the Q1 at all and won anyway. What matters is which
+legs a shape runs, which it withholds, and what carries the withheld one — a dream, an heirloom, a
+dish, a prophecy, a wolf's body, or the listener alone.
+
+**CONFIRMED BY HAND, 16/16: Talia and Damon never exchange a word inside the Q1.** Read beat by beat
+across ROF-D (11) and ROF-E (5). Nine had no contact; two a look; five never met. My automated check
+said otherwise and was wrong — every hit was Damon speaking to Cassandra or Anna speaking to Talia.
+**The show's central relationship is built between the listener and a fact, not between two people.**
+
+**OTHER RULES THE READING PRODUCED.** No winner lets Talia be affirmed inside the Q1 — installing a
+protector is the fault, killing him is only its second half; the base must be the first time it
+happens to her. Winners show the mate and let her refuse; three losers tell her in plain words and no
+winner does. The heroine never ends holding more than the listener. Every named character in a
+winning Q1 is a tormentor, a withholding observer, a betrayer, a stranger who does not know Talia
+exists, or the divine.
+
+**THE FAILURE FILE — ROOT CAUSE FOUND, VERIFIED IN THE PIPELINE.** The signatures were built by
+comparing losing scripts to each other, never to the winning shape each was trying to be.
+`5b3_phase2_clustering.js` reads loser scripts only; winners enter as "PROTO-SEEDS … use as
+reference". Not a mistake at the time — the baseline did not exist until today. Everything follows:
+clusters span different target shapes (4 of 5 tested; one spans four), a named fault can be true of
+the winners too, and **one mechanism appears under six names — the Q1 finishes something the base
+needs still burning.** Full diagnosis in `model/failure_file_diagnosis.md`; 13 problems listed and
+verified in `model/failure_file_plan.md`.
+
+**P8 — HALF THE FAILURE RULES DO NOT EXIST.** All five FITP templates have ZERO stage-level wrong
+moves; ROF has six each. Today's `relationships.md` part 8 fills that gap on the relationship
+dimension for all 14 shapes, but the arc-stage half is still missing for FITP.
+
+**WHAT A TOOL ACTING ON THE CURRENT FAILURE FILE WOULD DO WRONG:** tell writers to rebuild scripts
+that are already sound — 4 of 7 in `power_destroyed`, 2 of 4 in `structural_constraint_early`, 2 of 8
+in `ROF — altitude_collapse`.
+
+**INSTRUMENT FAILURES THIS SESSION — five, every one caught by a control, none by reasoning.** An
+opening-POV classifier that PASSED its control and was still wrong on four scripts (it read the first
+character *named*, not the one the beat follows). Whole-script comparison for duplicate detection
+(every ROF script contains the same base, so unrelated pairs scored 0.6–0.88). A keyword test for
+rival interiority that returned 21% of winners on something the full read says never happens. A
+speech-proximity test that produced only false positives. A loser-to-shape parser that pulled winners
+in. **Standing lesson: a control that passes rules out only the failure it tests for.**
+
+**DATA FAULTS FOUND:** `RCPI3381` b14's emotion column describes Talia while the beat is about Marcy;
+`power_destroyed`'s header and evidence script lists disagree; three winners (JUN251355 at $2.87 —
+our cheapest anywhere — RCPI3411, RCPI2157) belong to no template.
+
+**RUNNING AT SESSION CLOSE:** six agents testing whether losers actually BREAK the winner rules. A
+rule that losers follow too cannot explain a failure however true it is of winners — and the six
+diagnoses already found losers that follow the rules and lost anyway.
+
 **[2026-09-13b] — Beat Evaluator: MODE 3 STARTED. Mating Ball added as a base; `winning_openings.md` built as the fifth knowledge file.**
 
 **Mode 3's blocker was where the example prose lives.** The build sequence assumed the tool would
