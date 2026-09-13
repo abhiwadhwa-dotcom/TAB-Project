@@ -1,6 +1,8 @@
 # Base Anchors — where a submitted script hands over to the base
 
-**What this file does.** A writer may submit their Q1 on its own, or their Q1 with the base episodes after it. This file locates the boundary between the two: everything above it is the writer's work and is evaluated, everything below it is the base. It holds the base in the two forms that boundary can be found by — its distinctive wording, and its scene sequence.
+**What this file does.** A writer may submit their Q1 on its own, or their Q1 with the base episodes after it. This file locates the boundary between the two. It holds the base in the two forms that boundary can be found by — its distinctive wording, and its scene sequence.
+
+**What the Q1 is, once the boundary is found.** The Q1 runs from the first line of the story body — the line after the PS block, or the first line of the document where there is no PS — down to the boundary. That single unbroken stretch is the writer's Q1: it is what the beat table is built from, and it is the whole of what the evaluation reads. The text from the boundary to the end of the document is base, and no part of it enters the beat table.
 
 ---
 
@@ -34,7 +36,7 @@ Then, as they apply:
 
 **Where the document holds no base scenes,** the whole submission is the Q1. Report that, and evaluate all of it.
 
-**Where the base's scenes stop before the end of the document,** the tail below them is the writer's work as well. Report where the base's run ends, and evaluate that tail with the Q1.
+**Where the base's scenes stop before the end of the document,** the writer has carried on past the base. The Q1 is still the stretch above the boundary, and the beat table is still built from that stretch alone — the tail is a separate piece of writing further down the same document. Report where the base's run ends and what the tail appears to be, so the writer can say what they intended it as.
 
 **Where the base's own facts contradict the writer's Q1** below the boundary — a rank, an eye colour, a name — report them as seams for the writer to reconcile.
 
