@@ -5,6 +5,69 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-13b] — Beat Evaluator: MODE 3 STARTED. Mating Ball added as a base; `winning_openings.md` built as the fifth knowledge file.**
+
+**Mode 3's blocker was where the example prose lives.** The build sequence assumed the tool would
+fetch winning scripts from Drive at generation time. The live tool is a Claude.ai Project and cannot
+— it knows only its uploaded files. So Mode 3 starts with a file of actual winning Q1 prose.
+
+**Mating Ball is now a base a writer can submit (Modes 1 and 2).** Abhi supplied the base script
+(`MCPI1453`, *US_TAB_Rachel Wheelock_The Mating Ball_FITP Reboot*, CPI $4.28 on $287) and the ad
+numbers. Read in full: 26 scenes, FITP restaged — same pack, same cast, same scene sequence,
+compressed from six weeks into the day and night of the ball. All eight FITP scenes have a
+counterpart; Sylvie↔Liseli and the suite encounter match almost beat for beat.
+
+Per Abhi's direction, Mating Ball inherits FITP's rules wholesale, and its merge scenes are FITP's
+entry points relocated into the spinoff. Stated in the prompt as **one routing rule**, not threaded
+through every section, so future edits to FITP material carry across without a second edit. The
+dress fitting (3%) is **not** a merge scene — three scripts recorded as handing over there merge
+into nothing. Audited: all 5 MERGE TARGETS references and all 6 entry-point labels resolve.
+
+**Evidence raised and overruled, recorded here because it may matter later.** Three openings that
+win on ROF were transplanted onto Mating Ball and all three lost — the kitchen slap ($3.67 → $7.00
+and $7.75), Talia in heat ($4.86 → $10.30), the abandoned newborn ($4.18 → $10.59). Only the first
+pairing is Medium-confidence on both sides. Abhi's call was that Mating Ball is a FITP spinoff and
+takes FITP's rules; the failures measured were ROF openings, not FITP ones. Proceeded as directed.
+
+**Extended ROF needs no work — it is ROF.** Confirmed empirically: `JUN251355` fires 11 ROF base
+fragments and 0 of any other base.
+
+**`winning_openings.md` — 12 winning Q1s, verbatim, each cut at its handover.** One per winning
+shape per distinct opening kind; scaled scripts preferred; no two entries the same Q1.
+
+**TWO MEASUREMENT ERRORS CAUGHT THIS SESSION, both by controls rather than by reasoning:**
+1. **Opening-POV classifier read the first character NAMED in beat 1.** It passed its control
+   (Template F's recorded 3 Talia / 2 Damon / 1 narration) and still mis-called four scripts —
+   `RCPI6176`, `RCPI6061`, `RCPI3328` are narration frames that name Damon as a referent;
+   `RCPI3798`'s beat 1 is its PS. All 54 opening beats were then re-read directly. **The real
+   second opening across our shapes is a narration / myth prologue, not a Damon POV.**
+2. **Whole-script text comparison is useless for duplicate detection** — every ROF script contains
+   the same ROF base, so unrelated pairs scored 0.6–0.88. Duplicates must be measured on the Q1
+   only. Calibration point: `RCPI2488` vs `RCPI3256` = 0.812 = same Q1 word for word.
+
+**Duplicates found and resolved:** Damon's dream (`RCPI3793` = `RCPI3962` = `RCPI5956`, kept 3962 —
+this concept was in the list twice, once as FITP-T1 and again as ROF-F's "Damon opening"); deathbed
+(`RCPI3251` = `RCPI3215`); attic vipers (`RCPI2488` = `RCPI3256`); magic mirror (`RCPI3963` =
+`RCPI4013` = `RCPI3931`). `RCPI3215`/`RCPI6091` kept as two entries by Abhi's call — different
+openings (0.09 overlap in their first halves) converging on the same handover (0.81 in their last).
+
+**THE RECORDED `q1_pct` IS LATE ON AT LEAST FOUR MORE SCRIPTS.** Cutting at the recorded handover
+left base text inside `RCPI3215`, `RCPI6091`, `RCPI3294` and `RCPI3931`. This is the open corpus
+issue from [2026-09-13] biting concretely — where a boundary is late, base beats sit inside tables
+we treated as the writer's craft. Fixed in this file by cutting at whichever comes first, the
+recorded point or the first base fragment. **Not fixed in the beat tables or the synthesis files
+built from them.**
+
+**Method note — Drive fetching.** A link-shareable Doc can be pulled with
+`curl -L "https://docs.google.com/document/d/<ID>/export?format=txt"` at zero context cost. Only 1
+of 9 was shareable; the rest return 401. `beat_evaluator/data/incoming_scripts/` is now the upload
+folder for scripts Abhi downloads himself.
+
+**Aliases:** `RCPI1514` is the FITP base. `NCPI5913` is the Mating Ball base, cached as `MCPI1453`.
+
+**Next:** the real-writer gate (Phase 3 Step 5, still unrun), then the rest of Phase 5 — pattern-match
+retrieval and the generation prompt that reads `winning_openings.md`.
+
 **[2026-09-13] — Beat Evaluator: THE LIVE TOOL ACCEPTS A WRITTEN SCRIPT. Fourth knowledge file added; the handover is found by reading the base's scenes, not matching its words.**
 
 Phase 4 (Mode 2) built on the live configuration. The tool now takes a beat plan, a written Q1, or a
