@@ -22,8 +22,11 @@ relationship arrives as rank plus a physical act, in the same beat that introduc
 flatly: *established by an act against Talia, never by a stated label.* ROF-F: *the load-bearing
 relationship is established non-verbally.*
 
-**One exception.** ROF-G states the rank gap outright. Worth reading by hand before this becomes a
-rule.
+**The one exception, read by hand and resolved.** ROF-G's RCPI2470 does state it — *"not as a
+daughter but as Marcy's personal omega slave"* (b6). But it is spoken by Edward as a decree, inside
+the scene where he has just declared Marcy the heir and had Talia whipped. So the label arrives as an
+act too. **Refined form of the rule: the relationship is established by an event. Where a label is
+used, a character speaks it inside that event — it is never narrated as background.**
 
 ### 2. She holds one note and never changes.
 **8 shapes state this independently** (ROF-A, ROF-C, ROF-D, ROF-E, ROF-F, FITP-T2, FITP-T3, FITP-T5),
@@ -60,10 +63,24 @@ ROF-C, ROF-E, ROF-F, FITP-T1, FITP-T2, FITP-T4).
 If both hold, the Q1's central relationship is not a relationship between two people at all. It is a
 relationship between the listener and a fact the characters have not reached.
 
-**NOT CONFIRMED.** A separate check of mine could not verify the no-two-way-contact half. It looks for
-beats where both names and a speech verb appear, which is not the same as the two speaking to each
-other, so it over-counts. It agreed for FITP-T1 (none of seven) and was inconclusive for ROF-D and
-ROF-E. **This needs a hand read of those two shapes before it becomes a rule.**
+**CONFIRMED by hand, 2026-09-13 — all 16 scripts of ROF-D and ROF-E read beat by beat.**
+
+**Talia and Damon never exchange a word inside the Q1. 16 of 16.**
+
+- **ROF-D (11 scripts).** Nine have no contact at all — the Q1 cuts at Anna's towel order, or at the
+  instant Talia opens the door. Two have a mutual look and nothing said: RCPI3676 b18 (*"Damon's gaze
+  finds Talia's across the crowd; for one suspended second time stops"*) and RCPI2458 b26 (*"Damon's
+  eyes snap open ... and lock onto Talia as she tries to leave; Talia freezes"*).
+- **ROF-E (5 scripts).** They never meet at all. The intercut holds them in separate places for the
+  whole Q1 — Damon is with the Seer, or crossing into territory, while Talia is in the kitchen.
+
+**My automated check was wrong and the agents were right.** It counted beats where both names and a
+speech verb appeared, and every hit was a false positive — Damon speaking to Cassandra, Anna speaking
+to Talia. The hand read settles it.
+
+**So the second finding stands.** The Q1's central relationship is not built between the two
+characters. It is built between the listener and a fact the characters have not reached. Contact,
+where it happens at all, is a look.
 
 ---
 
@@ -81,8 +98,13 @@ ROF-E. **This needs a hand read of those two shapes before it becomes a rule.**
 
 ## What to do next, in order
 
-1. **Hand-read ROF-D and ROF-E** for the two-way-contact question. Two shapes, sixteen scripts.
-2. **Hand-read ROF-G** for the stated-rank-gap exception to finding 1.
-3. Only then turn findings 1–5 into checks, split between the beat stage and the writing stage.
+1. ~~Hand-read ROF-D and ROF-E~~ — **done 2026-09-13, finding confirmed 16/16.**
+2. ~~Hand-read ROF-G~~ — **done 2026-09-13, exception resolved into a refined rule.**
+3. Turn findings 1–5 and the central-relationship finding into checks, split between the beat stage
+   and the writing stage.
 4. Build the character map from the per-shape files — the cast is Talia, Damon, Marcy, Edward, Layla,
    Nora, Anna, George, Caden, Maya, Sylvie, Cassandra.
+
+**Still unchecked.** The central-relationship finding is confirmed for ROF-D and ROF-E only. Four
+other shapes state it (ROF-F, FITP-T1, FITP-T3, FITP-T5) and have not been hand-read. FITP-T1 was
+independently confirmed by the automated check (none of seven).
