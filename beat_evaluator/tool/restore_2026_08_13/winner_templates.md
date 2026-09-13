@@ -50,6 +50,51 @@
 Template A — Myth-Birth + Sacred Act + Pre-Answered Prayer
 Scripts in this template: RCPI1626, RCPI2173, RCPI2174
 Distinct concepts: 2 (RCPI2173/2174 near-twins — same PS structure, different closing register; RCPI1626 prophecy-frame variant)
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Only claims verified in all three beat tables.
+
+1. **Marcy has no relationship to Talia.** In none of the three is she Talia's owner, mistress, stepsister, or tormentor. No beat in any script states that they know each other, live together, or have ever met.
+2. **Marcy's only attribute is the engagement.** In every script her entire characterisation is "engaged to Damon" (1626 b20; 2173 b22; 2174 b20).
+3. **Marcy arrives only after the prayer is finished.** She appears in the reveal beat in each script — the last beat in 1626 and 2173, the last two in 2174 — never before.
+4. **Marcy has no want, no action, and no stated cost of failing.** She never speaks in any of the three.
+5. **Marcy does not change.** One note or none, in every script.
+6. **The Q1 gives the listener nothing to feel for Marcy.** Every reveal-beat listener_state points at Talia's situation or Damon's danger; none points at Marcy's stake.
+7. **The tormentors are the Omega girls and Alpha Edward, never Marcy.** In all three, the hunt is carried out by the Omega collective and the named threat is Edward's predatory desire (1626 b10; 2173 b10; 2174 b9).
+8. **Alpha Edward is named exactly once, in a list, and never appears.** In all three he is an item in the enumeration of why Talia is hunted — a stated threat with no scene.
+9. **Only four named individuals exist in the Q1** — Talia, Alpha Edward, Damon, Marcy — plus the Moon Goddess as a deity. Three of the four never share a scene with Talia.
+10. **The only relationship dramatised in action with Talia in it is Talia and the Moon Goddess** — kneeling at the altar, the spoken prayer, the atmospheric answer (1626 b12-b19; 2173 b12-b20; 2174 b11-b19). Every other relationship involving Talia is either group-level or asserted.
+11. **The Goddess is broken and cannot answer in words.** In all three the statue is cracked down the centre with eroded face and hollow eye sockets where moon opals sat, and its presence is "cold and watching." The answer arrives as weather: moonlight through the clouds, howls fading.
+12. **Talia is the only developed character.** Every beat before the handover is hers; she is the emotional subject throughout.
+13. **The emotional channel detaches from any character at the handover beat** — irony or listener-perspective rather than a character's feeling (1626 b20; 2173 b22; 2174 b20-b21).
+14. **Damon and Marcy are introduced as a bound pair in a single clause**; neither is introduced independently, and the engagement is the first thing said about either.
+15. **The listener learns before Talia that the prayer was already answered and that the answer is already attached to someone else.** This gap is the entire content of the handover in all three.
+16. **Damon and Marcy show no awareness that Talia exists**, and Talia shows no awareness of either.
+17. **The negotiations behind the engagement are "anything but romantic"** — the same phrase carries the engagement's nature in all three, and it describes the arrangement rather than either party's feeling.
+18. **Talia's want is deliberately minimised, then priced at everything.** All three state the ask as one mate who sees her and does not flinch, "It is my only dream," immediately followed by "Even if it's forbidden. Even if it kills us both. Let me be loved. Just once."
+19. **Talia's self-negation precedes her ask** — "Please. I know what I am. I know I shouldn't be asking you for anything" — in all three.
+20. **The same degradation catalogue is recited at the altar in all three**: born wolfless, beaten, mocked, starved, sleeping in an attic while they dance in gold, called a curse, a freak, a stain.
+21. **"But I still believe in you" is the turn in all three**, and each beat table marks it as the point the listener commits.
+22. **The origin myth is told before Talia is named**, then claimed with "My name is Talia and that baby was me" (1626 b3; 2173 b3; 2174 b2).
+23. **Talia's rescue is reframed as captivity in all three**: "They didn't save me. They condemned me."
+24. **The rivalry between Talia and Marcy is available to infer but never drawn.** No beat in any script positions Marcy as Talia's obstacle; the obstacle is the engagement as a fact.
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- Marcy's pack
+- Whether Marcy is ever in a scene
+- Marcy's beat count
+- Whether Damon is asserted to be Talia's mate
+- Who speaks Talia's disadvantage catalogue
+- Whether the pursuers are identified during the chase
+- The hope beat before the reveal
+- Where the Q1 ends
+
+---
+
 
 WHAT THIS TEMPLATE ACHIEVES
 The arc engineers a form of dread-irony that operates on a specifically theological register: the listener knows Damon was sent before Talia prayed, and his character — established in his own contemptuous voice — is the opposite of what she asked for. Forward-lean urgency does not come from uncertainty about whether Talia will reach Damon; it comes from the gap between what she believes (her prayer is unanswered, she is speaking into silence) and what the listener knows (the answer arrived before she spoke, and the answer is a brutal man who just told Marcy to pick up her underwear and leave). The Q1 earns this irony through a precise sequence: myth-register entry (POV-ambush: third-person description collapses to first-person survival testimony), 19-year compression establishing the omen's long unfired weight, Blood Moon chase as the supernatural moment when the omen activates, temple prayer as the point of maximum transparent sincerity, and then the narrator intrusion delivering Damon's character at its worst before any encounter with Talia. The ROF base's first moments — the kitchen scene, the suite encounter — land as the living answer to that prayer, and every beat of Damon's initial hardness is experienced not as a disappointment but as the first movement of an incompatible man toward a destiny he does not yet know. The listener cannot stop because the irony is too precise: nineteen years of suffering for a prayer that was already answered, and the answer is this specific man.
@@ -281,6 +326,46 @@ The PSs in this template work by establishing an identity-as-power frame — the
 Template B — PS-Only Ellipsis / Withheld Inciting Scene
 Scripts in this template: RCPI1919, RCPI2245, RCPI3989
 Distinct concepts: 2 (RCPI1919/RCPI2245 near-twins — same "pleasured by the princess" PS text; RCPI3989 separate concept with distinct PS text)
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Every item below is verified present in all three beat tables.
+
+1. **The PS text is word-for-word identical across all three scripts.** Same 71-word block, same hook line, same four status details, same political sentence, same trailing ellipsis. The three scripts differ only in which PS slot it occupied (PS 4 / PS 2 / PS 1).
+2. **The Q1 is the PS and nothing else.** All three are `ps_only: true` with q1_pct at or under 0.5% (0.3 / 0.5 / 0.1), and all three `q1_boundary_text` fields say "PS-only — no story content in Q1."
+3. **Marcy does not appear in any of the three Q1s.** Not in a single beat of any table. Her only occurrence anywhere in these three files is RCPI2245's `observations` field, which places her in the *base* ("begins immediately after with Marcy beating Talia in the kitchen"), not the Q1.
+4. **Talia is the only named character in all three.** The Alpha and the princess are titles throughout — "the most powerful Alpha in the realm," "the pack's cruel princess."
+5. **Talia's abuse has no perpetrator.** All three state "beaten, starved" in the passive with no agent named (1919 beat 4; 2245 beats 3–4; 3989 beats 5–6). The listener is given suffering with nobody attached to it.
+6. **The antagonist slot is filled by an adjective, not an action.** The princess is characterised solely by the word "cruel" (1919 beat 7; 2245 beat 7; 3989 beat 9), and in no script does she do anything to Talia on-page.
+7. **Nothing is shown; everything is stated.** In all three, every relationship is established by narration. The only action in any of the three Q1s is Talia walking in on the pair, and in all three it is reported in a single summary clause and then cut off.
+8. **The romantic outcome is given away in beat 1, before the story starts.** All three open on the same retrospective first-person confession that an Alpha fell for her — so in all three the listener holds an ending the characters cannot see.
+9. **All three run a two-way information gap.** The listener knows the outcome the characters don't (beat 1); Talia knows what she saw and the listener doesn't (1919 beat 10; 2245 beat 10; 3989 beats 11–12).
+10. **All three switch from Talia's first-person voice to third-person narration about her, without marking the switch.** 1919 beat 1→3; 2245 beat 1→2 (flagged explicitly in the table); 3989 beat 1→3.
+11. **The status ladder runs in the same order in all three:** rank → beaten → starved → cannot shift, with the shift-failure as the deepest rung and the one that opens a question rather than closing one (1919 beat 5; 2245 beat 5; 3989 beat 7).
+12. **Every listener_state in every table is oriented to Talia or to the plot question — never to what an antagonist stands to lose.** No beat in any of the three tables asks the listener to feel anything on the princess's behalf.
+13. **All three characterise the Alpha by scale before anything else,** and all three do it without a name (1919 beat 6 "no name yet, just scale"; 2245 beat 6; 3989 beat 8).
+14. **The political frame is identical and does the same job in all three:** the marriage is "supposed to unite an unstable realm," which widens the stakes from personal to world-level and forecloses the hope that the match simply falls apart (1919 beat 8; 2245 beat 8; 3989 beat 10).
+15. **All three end on the same withheld inciting incident** — the ellipsis after "walked in on them" — and all three tables read the final beat as the compulsion to continue (1919 "cliffhanger pull"; 2245 "maximum unresolved curiosity"; 3989 "cliffhanger tension").
+
+**Count of shared findings: 15.**
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- Whether the princess is read as Talia's tormentor
+- Beat granularity
+- Whether "omega" is defined
+- How explicit the sexual circumstance is
+- What emotion is attached to Talia at the moment of walking in
+- How many questions the final beat holds open
+- Whether the shift-failure opens a named mystery
+- PS slot and Q1 length
+
+---
+
 
 WHAT THIS TEMPLATE ACHIEVES
 The arc achieves forward-lean urgency through a single concentrated mechanism: outcome declared, means withheld. The listener enters the ROF base knowing where the story ends (an Alpha falls for an omega) and knowing approximately where the rupture happens (Talia accidentally walked in on him with the princess), but not knowing what was seen, what was done, what happened next. There is no Q1 story content — the PS is the entire Q1 arc, and the ellipsis at its end is not a failing but the mechanism itself. The listener's forward lean is directed rather than diffuse: they are not wondering whether Talia will survive or whether the Alpha will notice her; they are holding a specific, unfilled visual slot that the base's first scenes will begin to fill. The contrast-stacking in the PS (omega who cannot shift / most powerful Alpha in the realm; marriage intended to unite an unstable realm / everything that was supposed to happen dissolving in a single accidental walk-in) makes the outcome — Alpha chooses omega — feel impossible, and the ellipsis crystallizes this impossibility into one withheld moment. The ROF base lands as the delivered answer to a question the PS created and refused to resolve.
@@ -391,6 +476,62 @@ Template C — In-Media-Res Inciting Collision + Damon Compulsion Trail
 Scripts in this template: RCPI2246, RCPI2325, RCPI3388
 REMOVED 2026-09-04: RCPI1835 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
 Distinct concepts: 3 (RCPI2246/RCPI2325 near-twins; RCPI3388; RCPI1835)
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Only findings verified in **all three** beat tables.
+
+**1. Marcy's relationship to Talia is never stated — it is carried entirely by rank plus a physical act.**
+No beat table in any of the three names her as owner, mistress, stepsister, guardian, or kin. RCPI2246 gives only "Princess Marcy" (B1). RCPI2325 gives "Princess Marcy" (B1) and ties her to her father (B9), never to Talia. RCPI3388 gives her servants (B4) and Talia the label "servant and Omega" (B1). In all three, *why* she may do this to Talia is the largest assumed relationship in the Q1.
+
+**2. Marcy is introduced through coercion of Talia, and lands physical violence on her within her first three beats.**
+RCPI2246: the jeweled ring across the face in her opening beat (B1). RCPI2325: the jeweled hand across the face in her opening beat (B1). RCPI3388: introduced demanding the necklace (B3), forcing Talia to her knees (B4), beating her at B5. The first thing the listener learns about Marcy in every script is what she does to Talia's body.
+
+**3. The same image anchors the collision in all three: Talia opens a door and finds Marcy on her knees between Damon's legs.**
+RCPI2246 B11, RCPI2325 B16, RCPI3388 B10 — the wording is near-identical across all three tables. In all three, Damon barks "Stop!" and Talia bolts (2246 B12, 2325 B17, 3388 B11).
+
+**4. Marcy makes an explicit threat of grave retribution against Talia somewhere in the Q1 — but the position varies.**
+RCPI2246 B15: her private vow to do "much more than find her." RCPI2325 B20: she "plans to do far more than just find her." RCPI3388 B8: spoken aloud — "you'll simply vanish, and no one will even ask where you went." The threat exists in every script; only RCPI3388 places it *before* the doorway collision.
+
+**5. Marcy returns to Damon's room that night, attempts seduction, and is rejected with contempt while his mind is on Talia's scent.**
+RCPI2246 B18, RCPI2325 B24, RCPI3388 B14. The beat is structurally identical in all three, and in all three it is the **immediate launcher of his night-time scent hunt** (2246 B19, 2325 B25, 3388 B14).
+
+**6. Anna exists in all three as a second, separate source of abuse who issues the towel order that puts Talia at the door.**
+RCPI2246 B10, RCPI2325 B14–B15, RCPI3388 B9. Cruelty is distributed across at least two characters in every script; Talia's oppression is never one woman's doing.
+
+**7. Marcy holds one note across the whole Q1 — possessive ambition expressed as cruelty — and escalates within it rather than changing.**
+True in all three. None of the three shows her doubting, softening, reconsidering, or wanting anything other than Damon and Talia's punishment.
+
+**8. Marcy is never given interiority on her own terms.** In all three, whatever she feels reaches the listener as fury, ambition, or calculation attributed to her *while she is acting on someone else*. No script gives her a beat alone, a beat of reflection, or a want stated in her own voice — the closest is RCPI3388's spoken threat (B8), which is still an act against Talia.
+
+**9. Not one listener_state line in any of the three scripts asks the listener to feel anything on Marcy's behalf.**
+Her setbacks register as satisfaction (RCPI2246 B18, RCPI2325 B24) or as nothing at all (RCPI3388, where no listener_state mentions her stake). All three build her something to lose; none of the three gives the listener a seat from which to feel its loss.
+
+**10. Within the Q1, Damon never learns that Marcy is the one hurting Talia, and he launches a search for Talia without knowing it endangers her.**
+RCPI2246 B15 (orders Marcy herself), RCPI2325 B22 (orders Marcy herself; and at B28 the bruise reaches him but Talia's lie stops the identification), RCPI3388 B12 (orders his betas, while his fiancée has already threatened the girl's life at B8). The listener holds the connection in all three; Damon holds it in none.
+
+**11. The listener's foreknowledge of the mate bond is the Q1's central gap in all three.**
+RCPI2246 B13, RCPI2325 B18, RCPI3388 B11 — in every script Damon's wolf names Talia as mate at the exact moment she is fleeing in terror, and every one of those three beats' listener_state lines names the asymmetry explicitly.
+
+**Count of shared findings: 11.**
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- How close Marcy already is to Damon.
+- Whether Marcy has a family.
+- Whether Marcy has a rival.
+- Whether Marcy wants anything Talia actually has.
+- Anna's alignment.
+- Talia's dead wolf.
+- Talia's keepsake and her second relationship.
+- Whether Damon and Talia connect before the doorway.
+
+---
+
 
 WHAT THIS TEMPLATE ACHIEVES
 The arc produces forward-lean urgency by placing the listener inside Damon's involuntary response before Talia has any awareness that he has noticed her. Q1 delivers two things that most templates deliver only one of: the inciting collision (Talia walks in, Talia and Damon occupy the same space) AND Damon's POV response to that collision (his wolf recognizes, his body moves before his mind, he pursues). The listener exits Q1 holding the question not of whether Damon will pursue Talia — they have already watched his body override his will — but of what happens when his pursuit produces an unavoidable private reckoning: when he finds her alone, when she cannot hide, when his stated reasons for ignoring her cannot survive the physical reality of her proximity. This is a different irony structure than Template A's pre-answered prayer or Template B's withheld inciting scene: the listener is watching an involuntary compulsion whose consequences Talia cannot see coming, and they carry the urgency of knowing her danger is simultaneously her salvation. The ROF base's hand-extended scene lands on a listener who has already watched Damon's control break once and is watching for it to break again, this time in Talia's direct presence.
@@ -624,6 +765,76 @@ Template D — Accumulated Origin Arc + Passive Forced-Errand Convergence
 Scripts in this template: RCPI2064, RCPI3298, RCPI3676, RCPI6091, RCPI6176, RCPI3215, RCPI3251, RCPI3283, RCPI2458, RCPI7000, RCPI6061
 REMOVED 2026-09-04: RCPI3411, JUN251355, RCPI2157 — filed here but running no forced errand. Checked every beat of all three; none contains a towel, an order, or Anna sending Talia anywhere. Evidence and reasoning in `beat_evaluator/model/unplaced_scripts.md`; they are held there, not deleted, until all twelve shapes are rebuilt.
 Distinct concepts: NOT RE-DERIVED 2026-09-04. The previous line read "~8" and grouped RCPI2064/RCPI2157 as a ring-MacGuffin near-twin pair; RCPI2157 has been removed from this template, so that pair is now a single script and the count is stale. It is left unstated rather than guessed — a concept count invented to look current is how these numbers drift.
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Eleven findings, each verified against every one of the 11 beat tables.
+
+1. **Marcy is in all 11, and is never Talia's relative.** No script calls her sister,
+stepsister, or any family relation to Talia. Where a sister exists it is someone else —
+RCPI2458 beat 14 gives that word to Anna.
+
+2. **Marcy is established by an act against Talia, never by a stated label.** Theft
+(2064 b8, 3298 b4, 3215 b3, 3251 b4, 3283 b4, 2458 b7), a gift transfer (6091 b4, 7000 b13,
+6061 b9), a taunt at a locker (3676 b2), a slap (6176 b4). In no script does the Q1 open the
+relationship by saying what they are to each other.
+
+3. **Marcy holds one note in all 11.** No script gives her an interior change. RCPI6176 comes
+closest and deliberately fakes it — the gentle apology at beat 6 is a performance that
+escalates into the pig.
+
+4. **Marcy's want is always Damon, or the Alpha match's status.** 2064 b17, 3298 b11/b13,
+3676 b15, 6091 b9/b11, 6176 b1/b9/b11, 3215 b11, 3251 b11, 3283 b10, 2458 b20, 7000 b14/b24,
+6061 b14/b16.
+
+5. **No script names what failing costs Marcy.** Where a cost is stated it belongs to Edward —
+his dynastic or political power (6091 b1, 3298 b11, 3283 b10) — or it runs the other way, as at
+3215 b5 and 3251 b5 where her success makes her someone else's instrument. RCPI7000 b24 states
+the absence outright: she has no reason to believe this will fail.
+
+6. **No listener_state in any of the 11 asks the listener to feel anything on Marcy's behalf.**
+Every one is anger, outrage, disgust, curiosity about her rivalry, or appetite for her failure.
+RCPI7000 b25 has the listener actively pull back from her line; RCPI6091 b11 files her stake as
+"background"; RCPI6061 b16 files it as a breather.
+
+7. **Anna appears in all 11 and always forces the towel errand, always under threat.** 2064 b21
+(a kick to the ribs and a month in the dungeons), 3298 b15, 3676 b22, 6091 b12, 6176 b12,
+3215 b13, 3251 b13, 3283 b12, 2458 b24 (claws in the shin, a yank by the hair, threat of death),
+7000 b27, 6061 b17. Talia never chooses to approach Damon in any of the 11.
+
+8. **Anna and Marcy never share a beat in any of the 11.** Talia's two tormentors never meet on
+the page. The closest either comes is Talia's own calculation at 2064 b21 — Marcy's wrath if
+caught, Anna's punishment if she refuses — and Anna invoking Marcy's rank at 2458 b19.
+
+9. **Talia and Damon never exchange a word inside any of the 11 Q1s.** Where contact happens it
+is wordless: a held gaze (3676 b18-19), eyes snapping open and locking (2458 b26), or her seeing
+him without being seen (2064 b22, 6091 b13, 6176 b13, 3283 b14). In five scripts they never see
+each other at all (3298, 3215, 3251, 7000, 6061).
+
+10. **In all 11, Marcy's claim on Damon rests on something taken from or denied to Talia, and
+the listener knows it before Marcy does.** A ring (2064, 2458), an envelope (3298, 3215, 3251,
+3283), a wolf (3676, 6176), a Luna marking (6091), a severed celestial bond (7000, 6061).
+
+11. **In all 11, Talia is in servitude inside the Red Moon household before Damon arrives**, and
+in all 11 the listener's knowledge of Talia's situation exceeds Talia's own at the Q1 cut.
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- What Marcy is to Talia.
+- Marcy's tie to Edward.
+- What was taken from Talia.
+- Whether Talia's mother exists.
+- Caden and Maya.
+- Marcy's mother.
+- Anna's identity.
+- How many tormentors share the work.
+
+---
+
 
 WHAT THIS TEMPLATE ACHIEVES
 The arc produces forward-lean urgency through the specific weight of stolen destiny: the listener carries a full accounting of what was taken from Talia (at minimum, a deathbed MacGuffin representing her birthright identity), a specific understanding of who stole it and what the theft enabled (Marcy's false destiny, the abuse system that follows), and — in the template's strongest instances — explicit stakes knowledge (Marcy as Luna = death sentence for Talia). When the forced errand pushes Talia toward Damon's room, the listener is holding the compressed weight of years of wrong, the knowledge of a destiny Talia herself cannot access, and the understanding that this convergence will either begin to correct the theft or produce a new danger. The coercive mechanism of the forced errand is essential to the template's irony: Talia is being sent toward her destiny by the very people and systems that have spent her entire life trying to prevent it. She is not walking toward Damon because she wants to; she is walking toward him because Anna forced her, because Marcy ordered it, because the pack's serving structure demands it. The people who stole her birthright are accidentally delivering her to it. The listener arrives at the merge in a state the notes call "dread-tinged anticipation" — the coercive mechanism sharpens the irony because there is no agency in the approach, and the most important event of Talia's life is about to happen as a consequence of the people who wronged her doing exactly what they always do.
@@ -886,6 +1097,89 @@ The PS families most compatible with this template are those that establish a sp
 Template E — Dual-POV Oracle/Prophecy Intercut
 Scripts in this template: RCPI3213, RCPI3313, RCPI5981, RCPI3190, RCPI3328
 Distinct concepts: 4 (RCPI3213/RCPI3313 near-twins — same oracle intercut structure; RCPI5981, RCPI3190, RCPI3328 each distinct)
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+*(Each item verified true of every one of RCPI3213, RCPI3313, RCPI5981, RCPI3190, RCPI3328.)*
+
+**1. Marcy is named in every script and is always positioned above Talia, with her power
+demonstrated rather than explained.** 3213: backhands her, unpunished (b1). 3313: beats her and has
+her dragged away (b1–2). 5981: accuses her and hands her to guards (b1, b4). 3190: gloats to "her
+servant Talia" (b10). 3328: gloats "in front of her servant Talia" (b14). In no script does anyone
+check her.
+
+**2. Marcy holds one note for the whole Q1 — she never changes.** 3213: cruelty escalating (b1, 3,
+5). 3313: cruelty escalating (b1–2). 5981: cruelty → frustrated cruelty → cruelty (b1, 3, 4, 8, 12).
+3190: smugness → fury (b10, 13). 3328: smugness (b14). No script gives her doubt, fear, hesitation,
+a change of mind, or a moment of vulnerability.
+
+**3. Marcy's own stake is never dramatised — no script names what failing would cost her.** Even
+where she has a want (5981's frame-up, 3190's and 3328's Luna ambition), **no beat states a
+consequence for her if it goes wrong**, and no beat places her at risk.
+
+**4. Marcy is never given interiority or a private moment.** In all five she is described entirely
+from outside — "cruel enjoyment of her own power" (5981 b3), "smug entitlement" (3190 b10), "smug
+entitlement and possessive triumph" (3328 b14), "contempt for weakness" (3213 b3). **She is never
+alone on the page in any script**; every appearance is directed at Talia or performed in front of
+her.
+
+**5. Marcy and Damon never share a scene in any of the five Q1s.** No contact, no dialogue, no
+sighting. In the two scripts where she is explicitly promised to him (3190 b10, 3328 b14) the
+arrangement is described by narration; in 5981 the PS points at a Marcy/Damon collision that the
+Q1 never establishes; in 3213 and 3313 no link between them exists at all.
+
+**6. Talia and Damon never meet inside the Q1 in any of the five.** The romance's entire presence
+is at a distance in every script.
+
+**7. Every script intercuts Talia's location with Damon's.** 3213: catacombs ↔ oracle chamber (b6,
+9, 10, 11). 3313: catacombs ↔ oracle chamber, alternating (b1–16). 5981: courtyard ↔ Damon's
+location (b9–10, back at b11). 3190: Red Moon Pack ↔ Damon's hall (b7–8, back at b9). 3328: Red
+Moon Pack ↔ Dark Howlers (b9–11, back at b12).
+
+**8. In every script the listener knows the Talia–Damon bond before either lead does.** 3213 (b6,
+9, 11), 3313 (b5, 7, 11, 13), 5981 (b9–10), 3190 (b6, 12), 3328 (b8, 10, 13, 16). Every beat table
+uses the phrase "dramatic irony" or "dramatic-irony" in its listener_state column at least once.
+
+**9. The Talia–Damon relationship is established by assertion — narration or a third party — and
+never by anything the two of them do together.** 3213: narration (b6). 3313: Cassandra tells Damon
+(b10, 12, 14). 5981: Damon's wolf names the pain (b9). 3190: the prologue ritual, then narration
+(b2, 12). 3328: the prologue ritual, then narration (b3, 13).
+
+**10. Marcy's relation to Talia is fixed at her first appearance and never developed afterward.**
+Whatever she is when she arrives — princess with a blow (3213 b1), princess with a blow (3313 b1),
+stepsister with an accusation (5981 b1), mistress with a gloat (3190 b10), mistress with a gloat
+(3328 b14) — is exactly what she still is in her last beat. **No script adds a second fact about
+her.**
+
+**11. A supernatural stirring inside Talia is the Q1's forward engine in every script, and Marcy is
+connected to it in none of them.** 3213: the spell echoing in her bones (b11). 3313: the chant she
+couldn't have heard, then speaking the prophecy (b7, 11). 5981: the inner voice and rising pressure
+(b7). 3190: the chest pulse and golden eyes (b6, 12). 3328: the faint echo and the nameless pulse
+(b8, 16). **Marcy never perceives, causes, or references it in any script.**
+
+**12. Marcy is outside the plot the listener is actually tracking — in no script does she know
+about the bond, the prophecy, or Damon's search.** She is a pressure on Talia's present in all
+five, and a participant in the story's central question in none.
+
+**Count: 12 shared findings.**
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- Marcy's stated relation to Talia.
+- Stepsister — RCPI5981, and it is stated in beat 1, the first words about her.
+- Mistress / Alpha Edward's daughter — RCPI3190 (b10), RCPI3328 (b14).
+- Rank only, relation never given — RCPI3213, RCPI3313.
+- Whether Marcy has a want at all.
+- Yes, with a plan executed on the page — RCPI5981: frame Talia for a dress she sabotaged
+- Yes, but ambition only, no action — RCPI3190 (b10), RCPI3328 (b14): to be Damon's Luna;
+- No want stated — RCPI3213, RCPI3313.
+
+---
+
 
 WHAT THIS TEMPLATE ACHIEVES
 The arc produces forward-lean urgency by giving the listener visible evidence that two parallel arcs have supernaturally connected — before either character can see the connection. Talia's arc and Damon's arc run in Q1 simultaneously: she is being beaten, punished, or subjected to cruelty; he is undergoing a blood ritual, receiving a prophecy, or feeling her pain across distance. The two arcs meet not through physical encounter but through a supernatural link the listener witnesses directly: an oracle's chant reaching Talia's bones though she never heard it spoken (RCPI3213), Damon mobilizing in response to pain he cannot explain (RCPI5981), a past-life bond stirring in both simultaneously (RCPI3328). The listener exits Q1 holding what RCPI3213's notes call "a chill of confirmation" — the two threads have connected, and only the listener can see it. The forward-lean urgency is not "will they meet?" (the prophecy has established they will) but "how long before what the listener already knows becomes visible to the characters?" The ROF base landing is the first moment they occupy the same physical space, and the listener is watching for the supernatural connection to fire in proximity.
@@ -1127,6 +1421,87 @@ Template F — Damon-Compulsion / Dream-Scent Recognition Arc
 Scripts in this template: RCPI5956, RCPI6370, RCPI6088, RCPI6975, RCPI6390
 REMOVED 2026-09-04: RCPI3294 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
 Distinct concepts: 4 (RCPI6088/RCPI6975 near-twins — same Sylvie-awakening/scent-theft structure; RCPI5956, RCPI6370, RCPI6390, RCPI3294 each distinct)
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Each item below was checked against every one of the six beat tables.
+
+1. **Marcy is in all six, by name, and she is the only recurring antagonist.** No other
+   opposing character appears in more than three of the six.
+
+2. **Marcy's claim on Damon is always made through rank or politics, never through the
+   mate bond.** Alliance marriage (5956 beat 9); her father's offer of her hand (6370, PS
+   and beat 16); winning the Luna Trials (6088 beats 10-11); the same (6975 beats 13-14);
+   the diadem's confirmation as a condition of Edward's alliance (6390 beat 4); a "fated
+   union" she asserts about herself (3294 beat 9). In every case the claim is arranged or
+   asserted, never sensed.
+
+3. **Marcy acts against the Talia-figure on-page in all six.** Drags her out of the hall
+   (5956 beat 12); bruises her with a ring and has her beaten (6370 beats 5, 12); beats her
+   and smears her blood as blush (6088 beat 2); the same, plus threats and theft (6975
+   beats 3, 4, 11); heel to the spine, then a face-and-ribs beating (6390 beats 3, 13);
+   public exposure and a pitcher of water (3294 beats 16-17).
+
+4. **No script states the formal bond between Marcy and the Talia-figure.** Rank is always
+   clear — Princess, "Miss Marcy," "Yes, Princess" — but no script says whose servant she
+   is, who owns her, or what obligation binds them. The relationship is carried by posture
+   and violence in all six, never by a stated role.
+
+5. **Marcy's want is single and constant in all six, and no script gives her a second
+   want.** She wants Damon, or the position that comes with him. No script gives her a
+   friendship, a fear unrelated to him, a history, or a private life.
+
+6. **No listener_state cell in any of the six invites sympathy for Marcy.** Where her
+   position is felt at all, it is felt as threat (6370 beat 16, "a countdown clock on
+   Marcy's desperation"), as satisfaction at her fall (6390 beat 8), or as anticipation of
+   her exposure (6088 beat 12, "a lie that must break"). The listener is positioned against
+   her in every script.
+
+7. **Every script explicitly names a dramatic-irony gap in a listener_state cell** — the
+   listener holds decisive knowledge at least one lead lacks. 5956 beats 10-11; 6370 beats
+   5, 12; 6088 beats 10, 12; 6975 beats 13-14; 6390 beats 15, 17; 3294 beats 9, 18.
+
+8. **Marcy never learns the truth about the mate bond inside the Q1** in any of the six.
+   She exits each Q1 with her belief in her claim intact, or — where it is damaged (6390,
+   6370) — damaged for reasons that have nothing to do with the bond.
+
+9. **In all six, the load-bearing relationship is established non-verbally.** Eyes and a
+   recurring dream (5956 beats 3, 10); scent and a chin-lift (6370 beats 2-3); scent on a
+   stolen glove (6088 beat 10); the same (6975 beat 13); scent on a pedestal (6390 beat 16);
+   scent on a morning run (3294 beat 10). No script has the two leads state what they are
+   to each other.
+
+10. **Damon is a visiting or summoned outsider to the Talia-figure's household in all six.**
+    Summoned to Red Moon (5956 beat 9); sleeping in his enemy's guest bedroom (6370 beat 1);
+    selecting a Luna and returning to the packhouse (6088 beat 14); arriving at the Trials
+    and staying at the Red Moon Packhouse (6975 beats 9, 16); arriving at the temple and
+    coming to Red Moon (6390 beats 16, 18); "the visiting Alpha" in a guest room (3294
+    beats 9, 22).
+
+11. **Every Q1 ends with the mate question unresolved between the two leads.** Damon frozen
+    as Talia is dragged off (5956 beat 12); Damon's jaw tightening over a dead-end search
+    (6370 beat 16); Talia in the kitchens while Marcy is sent upstairs (6088 beat 15); Damon
+    deciding the scent "could wait" (6975 beat 18); Damon cut off mid-demand about who the
+    girl was (6390 beat 18); Talia opening the door and registering he is not alone (3294
+    beat 22).
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- How much interiority Marcy gets — and it ranges from a full arc to nothing.
+- Whether Marcy has a stated reason for her cruelty
+- Whether Marcy pays anything inside the Q1
+- Whether the cost of failure is named for her
+- Marcy's family
+- Whether the protagonist is named
+- Whether the protagonist has an ally, and what kind
+- Whether Talia has a wolf
+
+---
+
 
 WHAT THIS TEMPLATE ACHIEVES
 The arc produces forward-lean urgency by establishing Damon's compulsion toward Talia through a sustained series of pre-encounter indicators — a recurring dream of a bruised girl with golden eyes, an unplaceable scent that will not leave him in peace, a seer's prophecy that the mate with a silent wolf will determine everything — before any direct encounter with Talia is shown. The listener exits Q1 watching Damon operate under a compulsion whose object he cannot identify or locate, while knowing (from the PS or from dramatic irony built in Q1) that Talia is the source of every signal he has been receiving. The forward-lean urgency is specific: the listener is watching the most powerful Alpha in the realm being made increasingly subject to an omega who doesn't know he exists, and they are watching for the moment when his next encounter with her makes the connection undeniable. The ROF base's first scenes arrive not as an introduction but as the first moment Damon is in proximity to the source of a compulsion that has been established across the entire Q1 arc.
@@ -1376,6 +1751,39 @@ PS families aligned with this template are those that establish the listener's k
 Template G — Stolen Inheritance + Active Retrieval + Threshold Discovery
 Scripts in this template: RCPI2470, RCPI3256
 Distinct concepts: 2
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+1. **A dead, unnamed mother who hands over an heirloom with a charge attached, and the heirloom is the story's engine.** 2470: a ruby ring pressed into a six-year-old's hand plus a command to keep her lineage secret (beat 1). 3256: an emerald necklace and a deathbed instruction that it holds "the key to your future… to your power" (beat 7). Neither beat table names the mother.
+2. **Marcy takes that heirloom from Talia and puts it to use as adornment in pursuit of, or in celebration of, a match with a powerful man.** 2470: she wears it and expects "rubies sparkling on the ring" to win Alpha Damon (beats 4, 16). 3256: she wants to "borrow" it for her wedding dress (beat 12).
+3. **The listener knows the object holds power or lineage that Marcy does not know about.** 2470 beat 1 vs "a trinket" (beat 4) and "rubies" (beat 16). 3256 beat 7 vs "borrow… for my wedding dress" (beat 12). The same irony, built the same way, in both.
+4. **Marcy dresses her claim as legitimacy rather than confessing theft.** 2470: she is *declared the heir* (beat 5) and later claims she threw the ring away (beat 14). 3256: the word is "borrow," delivered with a false smile (beat 12).
+5. **Marcy's violence is physical, specific, and aimed at the face or head.** 2470: a kick that breaks Talia's nose (beat 9), a hand plunged into boiling water (beat 10), a wine bottle until it shatters (beat 13), a slap (beat 17). 3256: a strike across the face that splits her lip, then a punch to the jaw that knocks her out (beat 14).
+6. **Talia is a servant/omega in a household where Marcy holds rank, and the rank gap is stated outright.** 2470: "Marcy's personal omega slave" (beat 6), "good doggy" (beat 8). 3256: servant "seen and not heard" (beat 2), omega (beat 4), Marcy's "new Luna status" (beat 11).
+7. **Marcy is given no interior beat anywhere in either Q1.** She has wants and acts; she never has a thought, a fear, or a cost. Every listener_state in both tables is oriented toward Talia.
+8. **Neither Q1 shows Marcy facing any risk or consequence.** She ends both scripts undamaged — in 2470 boasting and preparing for Damon (beats 16–18); in 3256 laughing behind a door (beat 19).
+9. **Talia's suffering is rendered bodily, not just emotionally, in both** — 2470: rotting frame, broken nose, boiling water, shattered bottle. 3256: bleeding knees, split lip, blood in the mouth, unconsciousness.
+10. **Talia acts to retrieve the object herself before the Q1 ends.** 2470: she searches Marcy's vanity (beat 12) and later finds the ring between squares of satin (beat 18). 3256: she forces herself upright and tracks Marcy to the oak door (beats 18–19).
+11. **Both Q1s end at a threshold in or at Marcy's room, with a powerful presence on the other side, cut at the instant before revelation.** 2470: Talia dives behind the curtain in Marcy's room as Damon's unknown voice arrives at the door (beat 19). 3256: Talia turns the knob, enters, and gasps — the cut lands inside the gasp (beat 20).
+12. **The mother's dying charge is what powers Talia's action, quoted or paraphrased at the moment of decision in both.** 2470: she apologizes to her dead mother for failing her (beat 15) and connects the ring to her mother to steel herself (beat 18). 3256: "Never lose it" is what holds her at the door (beat 19).
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- When the antagonist enters
+- Whether the relationship's origin is shown
+- What Marcy needs the object FOR
+- Marcy's register
+- Her method of taking
+- Whether authority ratifies the theft
+- Who else exists
+- Timeframe
+
+---
+
 
 WHAT THIS TEMPLATE ACHIEVES
 The arc produces forward-lean urgency by making Talia an active agent pursuing a specific stolen object — her mother's ring or necklace — that functions as an identity carrier, and arriving at a threshold (a door she must open to retrieve it) whose content the PS has established as the promised inciting scene. Unlike Template D, where Talia is pushed toward the convergence by the people who wronged her, Template G's Talia chooses to go — she is risking further punishment by actively pursuing her stolen inheritance, driven by maternal grief that functions as the engine of her courage. The listener's forward lean is specific: they know what Talia is walking toward (the PS's promised inciting scene, or Damon's presence as the PS established it), they know why she is going (the stolen inheritance), and they are watching for the threshold discovery — the moment she opens the door and finds what she didn't know was there. The irony is not dread-irony in the pure sense but grief-driven courage irony: the listener is watching a girl risk everything for her mother's memory, and the door she risks to open is the one that begins to correct everything that was stolen from her.
@@ -1597,6 +2005,62 @@ The PS families most aligned with this template are those that establish the inh
 Template T1 — Damon-Compulsion / Prophetic Dream
 Scripts in this template: RCPI3793, RCPI3961, RCPI3962, RCPI3964, RCPI4080, RCPI4220, RCPI4488
 Distinct concepts: 1 (near-twin family)
+
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Only claims true of every one of the seven.
+
+1. **Marcy is introduced as a marriage, not a person.** In all 7 her first mention is the summons beat — Damon is called to Red Moon Pack for a political alliance marriage to her, and he accepts coldly (3793 b13; 3961 b9; 3962 b7; 3964 b8; 4080 b8; 4220 b10; 4488 b18). She is an object of the plot before she is a character in a room.
+
+2. **Marcy's relationship to Talia is never stated in any of the 7.** No script calls her Talia's owner, mistress, stepsister, or employer. Her authority is established entirely by a single demonstrated action — she takes hold of Talia and removes her, and nobody prevents it.
+
+3. **Her trigger is identical in all 7:** Damon's attention landing on the kneeling servant girl instead of on her.
+
+4. **Her response is identical in all 7:** remove Talia to the kitchen, strike her hard enough to draw blood, order her to clean it up, and forbid her from being seen by the Alpha again.
+
+5. **The only words attributed to Marcy in any of the 7 are her threat to Talia.** Where she greets Damon, the greeting is reported, never quoted; in several scripts she does not address him at all.
+
+6. **Marcy never learns what the listener knows.** In all 7 she reads Damon's stare as attention or attraction; in none does she learn that he has recognised Talia as the mate from his dream.
+
+7. **Marcy and Alpha Edward never appear together on-page in any of the 7,** even where the script states they are father and daughter.
+
+8. **Marcy has no interiority in her own voice in any of the 7.** Her state is always supplied by the narration or the emotion column — wounded pride, jealousy, threatened possessiveness — never by anything she thinks or says.
+
+9. **Marcy disappears after the kitchen beat in all 7.** She never reappears before the Q1 cutoff.
+
+10. **Damon does not intervene in any of the 7.** In every script he is either looking away, already walked out, or frozen when Talia is taken and struck; in none does he learn she was hit.
+
+11. **Talia is established by action, never by introduction, in all 7** — the dropped jug, the knees, the scrubbing. No script tells the listener who she is before showing her being afraid.
+
+12. **Talia speaks to no one in any of the 7.** Her only words anywhere are the dream-girl's whisper "Mate… please… help me…" inside Damon's head.
+
+13. **Damon↔Talia is the only relationship any of the 7 Q1s builds with evidence** — dream, then the wolf's matching ruby eyes, then the seer's prophecy, then the in-person recognition. Every other relationship in every script is either a single stated line or an inference from one action.
+
+14. **The Beta is unnamed in all 7, appears once, in council, and exists to prove Damon is cracking** — he asks, Damon snaps "I said I'm fine."
+
+15. **The seer is unnamed in all 7, withholds the name, and vanishes.** The relationship is oracular and one-directional.
+
+16. **Alpha Edward is named in all 7.**
+
+17. **The central asymmetry is the same in all 7:** the listener knows Damon has recognised Talia, and Talia reads his stare as anger and braces for punishment. Every one of the seven tables writes this explicitly into its listener_state at the recognition beat.
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- Whether Marcy is Alpha Edward's daughter
+- Whether Luna Layla exists
+- Whether Marcy gets a public rebuff beat
+- Whether Marcy is afraid
+- Whether the listener is made to feel Marcy's loss
+- Whether Marcy holds one note or moves
+- Whether Alpha Edward acts
+- Whether Edward↔Talia has an origin
+
+---
 
 ### WHAT THIS TEMPLATE ACHIEVES
 
@@ -1821,6 +2285,54 @@ The native PS for this template is the "hordes/untameable" family (third or firs
 Template T2 — Sacred Object Revelation + Transformation
 Scripts in this template: RCPI3963, RCPI4013 (mirror family — 1 concept), RCPI4093 (school/Moon Festival — 1 concept)
 Distinct concepts: 2
+
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Only claims true of every one of the three beat tables.
+
+1. **Marcy's tie to Talia is never stated in a beat — it is always inferred from proximity and access.** No beat table in any of the three says stepsister, mistress, owner, or daughter-of-the-house. RCPI3963 gets closest at the emotion layer ("the people who own her," B1); RCPI4013 gives a title but no relation ("Princess Marcy," B2); RCPI4093 puts the only explicit structure in the PS ("my father… you are just a slave"), not in the beats. In all three, the listener knows what Marcy *is to* Talia only because Marcy can reach her — same carriage, same lockers, same dungeon.
+
+2. **Marcy's first act in every script is verbal humiliation naming Talia as wolfless/defective.** RCPI3963 B1 ("wolfless mutt"); RCPI4013 B2 ("wolfless mutt… her very existence is a mistake"); RCPI4093 B2 ("still human," "a broken toy"). In all three it is the earliest Marcy beat, and in all three the listener column reports sympathy for Talia and opposition to Marcy at that same beat.
+
+3. **Marcy escalates from words to one identical physical act: pressing her thumbs toward Talia's eyes to blind her.** RCPI3963 B11; RCPI4013 B15; RCPI4093 B13. Same target, same method, same position in the arc — the last thing she does before the power awakens.
+
+4. **That blinding attempt is the trigger for the time-freeze, and in all three Marcy's hands are burned.** RCPI3963 B12; RCPI4013 B16; RCPI4093 B14. The antagonist's own body is the first evidence of the transformation.
+
+5. **Marcy holds one note for the whole Q1.** Entitled contempt in every script, with no beat granting her a motive, a wound, a fear of displacement, or a reconsideration. Her circumstances change (rejected, burned, frightened); she does not.
+
+6. **Alpha Edward whips Talia while drunk, and his violence outweighs Marcy's.** RCPI3963 B9; RCPI4013 B12; RCPI4093 B9. In all three the listener column for that beat is the strongest distress in the table ("visceral distress and a protective urge" / "Visceral dread/horror" / "Visceral protective urge"), above anything Marcy produces.
+
+7. **No beat in any script connects Edward to Marcy.** Not one of the three beat tables states that Edward is Marcy's father, or gives them a scene as parent and child. The two antagonists operate on Talia in parallel and never on each other.
+
+8. **The listener is positioned against Marcy from her first beat and is never asked to feel her losses.** Every setback she suffers is served to the listener as satisfaction, triumph, or awe at Talia — never as Marcy's cost. She has no scene of her own, no interior beat, and no moment outside Talia's presence in any of the three.
+
+9. **Talia has no named human ally anywhere in any Q1.** Every named human is a tormentor (Marcy, Edward), a withholding observer (Gideon in RCPI3963/4013), a betrayer (George in RCPI4093), or a stranger who does not know she exists (Damon). The only relationships oriented to her good are non-human: the Moon Goddess, the temple voice, the mirror, and the voice in her head.
+
+10. **The Moon Goddess is named in all three and is the axis of Talia's one benign relationship.** RCPI3963 B13 (thanked aloud after the rescue); RCPI4013 B17 (thanked aloud); RCPI4093 B5–B6 (her temple, her statue, her voice answering).
+
+11. **Every Q1 ends on first contact with a woman's voice inside Talia's head, cut mid-reveal.** RCPI3963 B14–B15; RCPI4013 B18; RCPI4093 B16. In all three the listener column at the final beat is a hook/cliffhanger state built on the question of who is speaking. The Q1's closing relationship is with someone no other character knows exists.
+
+12. **Talia's transformation is read by the listener before it is read by Talia.** In all three, the violet eyes and silver hair arrive as bewilderment for her and as confirmation for the listener — RCPI3963 B10 ("physical proof that something supernatural is happening"), RCPI4013 B14 ("visible, undeniable proof"), RCPI4093 B11–B12 ("the goddess's promise seems to be visibly manifesting at last").
+
+13. **Marcy's violence always follows a moment in which Talia has been singled out by something sacred.** The mirror answering her (RCPI3963 B4, RCPI4013 B6) or the transformation the temple promised (RCPI4093 B11–B12). In every script Marcy attacks *what the sacred did to Talia* — the vision she "stole," the eyes she must not have.
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- What the sacred element is
+- Whether Marcy is denied on the page
+- Whether Marcy has anything at stake beyond pride
+- Whether Damon is a character or a rumour
+- Whether Gideon exists
+- Whether Marcy has peers
+- Whether a second betrayal exists
+- How Marcy exits the Q1
+
+---
 
 ### WHAT THIS TEMPLATE ACHIEVES
 
@@ -2060,6 +2572,62 @@ Template T3 — Competition Failure + Transformation (Food/Scent Vector)
 Scripts in this template: RCPI4397, RCPI4907, RCPI5030
 Distinct concepts: 1 (near-twin family)
 
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+1. **Marcy is Talia's owner, and nothing else.** No script makes her a stepsister, a relative, or a former friend. RCPI4397 b3 "her omega servant"; RCPI4907 b4 "her slave Talia"; RCPI5030 b4 "Marcy's captive servant." The relationship is pure ownership in all three.
+
+2. **Marcy has no stated reason for the cruelty in any of the three.** No script gives her a grievance, a history with Talia, a jealousy that is explained, or a wound. She is a tormentor whose motive is her position.
+
+3. **The Marcy/Talia relationship is introduced by an act of violence, in the same beat that introduces Talia.** The thrown frying pan is the first thing Talia does on the page in all three (4397 b3, 4907 b4, 5030 b4). The listener meets the heroine by watching her flinch.
+
+4. **The same frying pan does the ownership beat and the betrayal beat.** Thrown at her head early, used to knock her unconscious later, in all three (4397 b3→b11; 4907 b4→b11; 5030 b4→b11).
+
+5. **Marcy's leverage over Talia is the identical two-sided threat, delivered with the identical throat-pin.** Promotion if she wins, dungeon/torture if she loses, while pinning Talia to the table by the throat: 4397 b5, 4907 b5, 5030 b5. Same beat position in all three.
+
+6. **What losing costs Marcy is never stated in any of the three beat tables.** She has a want with no downside written for her. Every cost-of-failure in all three Q1s belongs to Talia (the dungeon threat) or to Damon (the Council ultimatum).
+
+7. **No listener_state cell in any of the three scripts records the listener feeling anything on Marcy's behalf.** Every emotion she generates is felt *for Talia and against Marcy*: alarm, dread, outrage, injustice. Her stakes are legible; they are never shared.
+
+8. **Marcy's escalation runs the same six-step order in all three:** pan thrown → throat-pin threat → lie that the dish lost → pan to the head + body concealed → status/eye attack → burned by Talia's power. No script varies the sequence.
+
+9. **In all three, Marcy lies to Talia's face immediately after Talia prays.** The prayer beat is 10 in all three (4397, 4907, 5030) and the lie/knockout is beat 11 in all three. Hope and its destruction are adjacent by construction.
+
+10. **The story's central relationship — Damon and Talia — is never established between the characters in any of the three.** It exists only in the listener's possession, carried by the scent baked into the dish (4397 b6→b8; 4907 b6→b8; 5030 b6→b9). At every Q1 boundary, neither Damon nor Talia knows.
+
+11. **Damon publicly names Marcy the winner on a false basis in all three** (4397 b9, 4907 b9, 5030 b9), and in all three the listener holds the falsity while the court does not.
+
+12. **Elder Parker appears once in all three, to impose the Council ultimatum on Damon, and never returns inside Q1** (4397 b2, 4907 b2, 5030 b2). He is a clock, not a character.
+
+13. **The three rival princesses appear as a group and are never named in any of the three beat tables** (4397 b3, 4907 b3, 5030 b3), are defined by their dishes, are rejected as a group (b7 in all three), and never share a scene or a line with Marcy or Talia.
+
+14. **Marcy holds one note in all three.** No script shows her alone, gives her a private scene, a doubt, a softening, or a moment of self-knowledge. Her interiors in the emotion columns are all variants of cruelty and enjoyment of power.
+
+15. **Talia's only spoken relationship of her own in all three is a prayer to the Moon Goddess from the pantry** (4397 b10, 4907 b10, 5030 b10) — a one-way address, spoken to no one present, about the unfairness of her position.
+
+16. **All three Q1s end on a disembodied woman's voice inside Talia's head identifying as the Moon Goddess's messenger** (4397 b16, 4907 b17, 5030 b16) — a brand-new relationship opening exactly at the boundary, in every case before the listener knows what she is.
+
+17. **Talia's transformation is witnessed only by Marcy in all three.** She discovers the changed eye alone — in a mirror in RCPI4397 b13 and RCPI4907 b13, with no witness recorded in RCPI5030 b13, and the only other person present for the power is the woman trying to destroy it (4397 b14–15, 4907 b14–15, 5030 b14). No ally sees any of it.
+
+18. **No beat table in any of the three records a third party witnessing Marcy and Talia together.** Their entire relationship happens unobserved.
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- Whether Damon believes Marcy is his mate — the biggest divergence.
+- Whether Caden exists
+- Whether the messenger is named
+- Whether Marcy and Damon ever share a live scene
+- Whether Marcy's final assault has a stated motive
+- How Marcy exits the Q1.
+- Whether Marcy is given any interior with something at risk in it
+- Whether there is a demotion beat, and what it contains
+
+---
+
 ### WHAT THIS TEMPLATE ACHIEVES
 
 The Competition arc creates forward-lean urgency through a status-inversion fantasy mechanism: a hostile competitive context forces Talia's exceptional skill into proximity with the highest-status person in the hierarchy, and that person's involuntary response (his wolf fires before his mind processes what is happening) is the first recognition event in the Q1. The template achieves something Template T1 does not: it shows the scent-recognition firing from both sides within the same Q1 — Damon's wolf responds to Talia's cooking in the Opening Stage, and then Talia's transformation activates in Pre-merge, giving the listener TWO recognition events rather than one. The listener is tracking both threads simultaneously: "is Damon going to find the real chef?" and "what is the transformation revealing?" The Q1 ends at Sylvie's arrival, exactly as Template T2, but the journey to that ending includes Damon's active (if thwarted) search for Talia, which adds a pursuit dimension that T2 lacks.
@@ -2270,6 +2838,48 @@ The native PS for this template establishes food as the specific recognition vec
 Template T4 — Parallel Convergence / Cosmic Stakes
 Scripts in this template: RCPI3249, RCPI3362 (rejection backstory — 1 concept), RCPI3798 (simultaneous bond — 1 concept), RCPI4272 (cosmic stakes hybrid — 1 concept)
 Distinct concepts: 3
+
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Ten findings, each verified in all four beat tables.
+
+**1. Marcy is Talia's on-page tormentor in every script, and in every one the torment is shown as a physical action, not only asserted.** RCPI3249 beat 10 (public snap and dismissal); RCPI3362 beat 9 (orders her away with the pups); RCPI3798 beat 2 (backhand); RCPI4272 beat 1 (backhand).
+
+**2. Talia is established as wolfless and status-less within the first two beats of every script.** RCPI3249 beat 2; RCPI3362 beat 2; RCPI3798 beat 2; RCPI4272 beat 1.
+
+**3. Marcy's connection to Damon is positional, never reciprocal — in every script she occupies or pursues the Luna seat the listener knows belongs to Talia.** RCPI3249 beat 12 (her stated scheme to become his Luna); RCPI3362 beat 10 (hunger for power); RCPI3798 beat 14 (the Elders assign the marriage); RCPI4272 beat 18 (betrothal revealed by narration). Damon never chooses her in any script.
+
+**4. Marcy never learns within Q1 that Talia is Damon's mate.** True in all four. The closest approach is RCPI4272 beat 24, where she sees the violet eyes and misreads them as "mixed-blood."
+
+**5. Alpha Edward appears in all four and delivers a near-fatal beating of Talia with a wolfsbane-soaked whip, and in all four it is the Q1's suffering peak.** RCPI3249 beat 15 ("Horrified urgency... right at the edge of unbearable"); RCPI3362 beat 12 ("Visceral alarm and protective urgency"); RCPI3798 beat 15 ("this is the suffering-onset peak"); RCPI4272 beat 19 ("Visceral horror and urgent need for the story to change course").
+
+**6. Every Q1 intercuts a Talia thread with a Damon thread, and holds the listener ahead of both leads on their connection.** RCPI3249 beats 7–9 against beats 1–6 and 15–16; RCPI3362 beats 5, 7–11 against 1–4, 6, 12–14; RCPI3798 alternating from beat 4 (stated as dramatic irony at beat 13); RCPI4272 alternating from beat 3 (stated at beats 3 and 18).
+
+**7. Damon voices his confusion about the mate to a named third party in every script, never to Talia.** Caden in RCPI3249 (beat 11) and RCPI3362 (beats 5, 9); Cassandra in RCPI3798 (beats 6, 8) and RCPI4272 (beats 8, 10, 12, 14).
+
+**8. The final beat of every Q1 sits inside Talia's experience.** RCPI3249 beat 16 (her dying inner voice); RCPI3362 beat 15 (her wonder at being seen); RCPI3798 beat 17 (her transformation and the cornering); RCPI4272 beat 27 (Sylvie's voice inside her head).
+
+**9. Marcy is never given an emotion the listener is invited to share.** Where her interior is named at all it is cold calculation — RCPI3249 beats 12 and 13, RCPI3362 beat 10. In RCPI3798 and RCPI4272 she is given no emotion line at any beat; RCPI4272 beat 24 records her panic in the action column only, and that beat's listener state is suspense on Talia's behalf. In every script her defeats are scored as the leads' relief: RCPI3249 beats 12 and 14, RCPI3362 beats 10 and 11, RCPI3798 beat 14, RCPI4272 beats 25 and 26.
+
+**10. In every script the listener holds a decisive fact about Talia that Marcy does not.** RCPI3249 — Damon's fixation on the woman Marcy just dismissed (beats 9–11). RCPI3362 — Talia's transformation, concealed under a cap and sunglasses (beats 13, 14). RCPI3798 — that the beaten slave is the mate of the prophecy, known to the listener from beat 1. RCPI4272 — that the violet eyes mean child of the Moon Goddess (beat 10 against beat 24).
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- Marcy's station.
+- Whether Marcy has a history with Talia.
+- Whether Marcy kills.
+- Whether Marcy pursues Damon.
+- Whether Marcy has anything at stake.
+- Whether Marcy changes.
+- Edward's relationship to Marcy.
+- Whether the leads meet.
+
+---
 
 ### WHAT THIS TEMPLATE ACHIEVES
 
@@ -2497,6 +3107,94 @@ The native PS for T4 is world-stakes or loss-stakes: either a cosmic-deadline PS
 Template T5 — Structural Injustice / Suppressed Recognition
 Scripts in this template: RCPI5761 (stolen scent gloves), RCPI3713 (Luna Trials / bait trap), RCPI5438 (serpent oracle killed), RCPI5510 (diadem suppressed)
 Distinct concepts: 4
+
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+
+These are the qualifications: what is true of EVERY winner in this template, with the script codes and
+beat numbers that evidence it. A submission on this shape that is missing one of these is missing
+something no winner of this shape was without.
+
+Only claims true of every one of the four.
+
+1. **Talia is a wolfless omega at the bottom of the order, and the script says so in the opening
+   stretch.** RCPI5761 b5 (wolfless, beaten, dungeon-dwelling, hated by her own pack); RCPI3713 b1
+   ("a lowly, wolfless omega"); RCPI5438 b2 ("a nameless, disposable omega servant"); RCPI5510 b2
+   and b6 ("worthless slave," "wolfless freak of an omega").
+
+2. **Marcy is present in every script and is a physical assailant in every script.** RCPI5761 b9–b10
+   (clique assault, blood smeared as blush); RCPI3713 b3 (beating, dress torn, blood as mock blush);
+   RCPI5438 b2 (unprovoked slap) and b15 (joins the assault at the limo); RCPI5510 b2 (heel on the
+   spine) and b19 (strike, kick to the ribs, nails drawing blood).
+
+3. **Marcy is never Talia's kin in any of the four.** The relation is always rank — tormentor,
+   princess, mistress, owner. No stepsister, no household family tie, no shared parent is stated
+   anywhere in any of the four beat tables.
+
+4. **Marcy's power over Talia is established by an act before or instead of an explanation.** A
+   hallway ambush (5761 b7–b9), a cornering (3713 b3), a slap in the same breath as the label
+   (5438 b2), a heel on a spine (5510 b2). No script spends a beat explaining why she may do this.
+
+5. **Marcy never softens, never doubts, and never revises her view of Talia.** Across all four she
+   exits the Q1 holding exactly the contempt she entered with.
+
+6. **Alpha Edward appears in all four, and in all four he personally administers violence or
+   direct threat to Talia in the final stretch of the Q1.** RCPI5761 b25 (strikes her in the
+   dungeon); RCPI3713 b12 (beating her in the dungeon, the text cutting off mid-assault);
+   RCPI5438 b15 (whips her repeatedly at the limo) and b16 (orders her into the trunk and dungeon);
+   RCPI5510 b28 (arrives drunk with a whip: "You touched the diadem").
+
+7. **Edward's family relation to Marcy is never stated in any of the four.** He acts with authority
+   over both women in 5438 (b14) and 5510 (b20, b21); 5761 gestures at it only through Marcy's
+   threat to tell "her father" (b8); 3713 never places them in the same beat at all.
+
+8. **Damon is named in all four and has no two-way relationship with Talia in any of them.**
+   5761 — he walks past her to Marcy (b23). 3713 — one look and a broken sentence, then she is
+   hooded and dragged off (b10→b11). 5438 — he never appears; he is named only as the marriage
+   prize (b5). 5510 — he chases her scent through an object and learns only "Red Moon" (b24–b26).
+   No script lets them speak to each other.
+
+9. **Talia's hidden worth is asserted by a supernatural agency, not by her own claim and not by any
+   peer.** Sylvie's voice (5761 b13–b14; 3713 b4–b5), the Divine Serpent (5438 b10–b11), the
+   diadem (5510 b14–b17).
+
+10. **Talia disqualifies herself in her own words.** 5761 b5 (recites her own inadequacy as fact);
+    3713 b5 (cannot reconcile "chosen" language with her slave reality); 5438 b8 ("Did I have the
+    silver tongue?! Impossible!"); 5510 b11 ("I can't endure anything. I don't even have a wolf.").
+
+11. **The recognition does not protect her — in every script it is followed inside the Q1 by
+    violence or erasure.** 5761 (Sylvie at b13 → gown destroyed b21 → Edward's blow b25);
+    3713 (Sylvie at b4 → gown destroyed b8 → Edward's beating b12); 5438 (crowned at b10 → serpent
+    killed b13, whipping b15); 5510 (crowned at b17 → beaten b19, diadem confiscated b20,
+    whip at b28).
+
+12. **Talia absorbs violence passively — she submits, apologises, or endures rather than resisting.**
+    5761 b9 ("absorbed passively with the learned resignation of someone who has endured this many
+    times"); 3713 b3 ("a victim who cannot defend herself even when innocent"); 5438 b2 ("she
+    doesn't fight back or react with surprise"); 5510 b19 ("Talia curls into a ball, apologizing").
+
+13. **A named female divine authority stands behind the plot in all four** — the Moon Goddess in
+    5761 (b11, b16), 3713 (b4, b5) and 5510 (b1, b27); "the Goddess" in 5438 (b12, "Daughter of the
+    Goddess... Awaken!").
+
+14. **Every script ends its Q1 with Talia in jeopardy rather than in possession of what she gained.**
+    5761 b25 (dungeon, struck, interrogated); 3713 b12 (mid-beating); 5438 b16 (whipped, dumped in
+    the trunk and dungeon, blacking out); 5510 b28 (whip raised, shaking).
+
+**Count: 14 shared findings.**
+
+---
+
+WHERE THIS SHAPE'S WINNERS DISAGREE — these are choices, not rules:
+- Whether Marcy is given a goal
+- Whether Marcy has anything to lose
+- Whether Marcy is punished, and by whom
+- Whether Marcy witnesses Talia's elevation
+- Who Talia's ally is, and what kind of thing it is
+- Whether the ally survives the Q1 intact
+- Whether Damon appears on the page
+- What Damon perceives, and of whom
+
+---
 
 ### WHAT THIS TEMPLATE ACHIEVES
 
