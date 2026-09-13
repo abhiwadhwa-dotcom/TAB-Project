@@ -3458,32 +3458,6 @@ The native PS for T5 is any PS that establishes a specific fate-mechanism and pr
 
 ### FITP-V1: FEAR RITUAL / EXTREME COMPRESSION (RCPI2122)
 
-**One script, one concept. Insufficient for a template; recorded as observed variant.**
-
-Arc: Six-beat extreme compression — rat-coffin burial ritual → Moon Goddess death vision → revival → violet eye flash → Edward threatens → Marcy attempts blinding → involuntary violet-eye power eruption. Q1 pct: 45.2%.
-
-What makes it anomalous: No Damon presence in Q1 at all. No compulsion frame, no parallel thread, no sacred object sequence. The recognition mechanism is entirely absent; only Talia's peril and power-emergence are staged. The PS (fear ritual / burial dress) establishes an acute death-context rather than a fate-paradox or structural injustice.
-
-Why it cannot be a template: Without a second script showing the same mechanism, there is no basis for identifying which features are essential and which are incidental. If the Beat Evaluator receives a script that looks like this, it should flag it as an observed variant and note that no template match exists — suggesting the writer examine whether the absence of Damon in the Q1 is intentional and sustainable given the base's requirement for a scent-recognition or mate-recognition setup at merge.
-
----
-
-### FITP-V2: COLD START BASE CONTROL (RCPI3295)
-
-**One script, no PS. Control case — not a prescriptive template.**
-
-Arc: Eleven-beat world-building — narrator silver-wolf reveal (upfront, in beat 1) → pups scene → backstory narration (dungeon, parents' death) → wolfless mismatch established → Q1 ends on ironic gap. Q1 pct: 6%.
-
-What makes it distinct: The narrator gives away the silver-wolf secret in Beat 1 — the listener holds the answer before Q1 properly begins, and watches for when the world discovers what they already know. This is the inverse of all other FITP winners: rather than loading a paradox or structural injustice that the base resolves, this script simply contextualizes Talia before the base begins, trusting the base to carry all forward-lean urgency without a Q1 architecture.
-
-Why it's the control case: RCPI3295 represents the baseline against which all other FITP Q1 architectures should be measured. If a new script's Q1 achieves only this level of listener state at merge — "interested in the character, aware she has hidden power, no active urgency mechanism" — the tool should flag it as a cold-start equivalent and recommend adding one of the five template architectures to increase forward-lean urgency at the merge point.
-
----
-
-## STANDALONE OBSERVED VARIANTS (not prescriptive templates)
-
-### FITP-V1: FEAR RITUAL / EXTREME COMPRESSION (RCPI2122)
-
 HOW RELATIONSHIPS WORK IN THIS VARIANT: `relationships.md` section FITP-V1 — one script, provisional.
 
 
