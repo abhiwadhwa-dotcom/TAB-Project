@@ -36,6 +36,12 @@ No shape runs all three the same way. Several do not run the triangle at all.
 | **FITP-T3** | **Runs, but falsely.** (a) is installed by a rigged contest result; (c) is routed entirely through the dish Talia cooked. The triangle is complete only on the listener's map. |
 | **FITP-T4** | **Complete as drawn in only two of four.** In the other two the leads never meet, (c) is a prophecy obligation, and the listener closes the triangle alone. |
 | **FITP-T5** | **Built to fail.** (a) and (b) run; (c) misdirects, is severed, or never fires — in all four. The antagonist here is the system, not a person. |
+| **FITP-V1** *(1 script)* | **Does not run.** Damon is never named. Only (b). Six beats in total. |
+| **FITP-V2** *(1 script)* | **Does not run.** Damon is absent from all 11 beats; Marcy appears once, in narrated past. |
+
+**The two variants rest on one script each and are provisional.** They are kept because they are the only
+winners in the corpus where the show's male lead never appears — a canonical template would not predict
+them, and a writer whose arc lands there needs to know it has been done.
 
 **What this means for the tool.** "Does the arc have the triangle" is the wrong question. The question
 is which legs this shape runs, which it withholds, and what carries the withheld one instead — a
@@ -57,6 +63,8 @@ dream, an heirloom, a plate of food, a prophecy, a wolf's body, or the listener 
 - **FITP-T3** — Competition/Testing Failure + Transformation
 - **FITP-T4** — Parallel Convergence / Cosmic Stakes
 - **FITP-T5** — Structural Injustice / Suppressed Recognition
+- **FITP-V1** — Fear Ritual / Extreme Compression *(observed variant, 1 script, provisional)*
+- **FITP-V2** — Cold Start Base Control *(observed variant, 1 script, provisional)*
 
 ---
 
@@ -4293,6 +4301,799 @@ Flagged as **inference, not established by the beats**, and marked as such in th
 - RCPI5510 — that Marcy knows the diadem's verdict on Talia. b18 gives her the image only.
 - RCPI3713 — that Marcy entered Talia's name. Carried by the PS, not by any beat inside Q1.
 - RCPI3713 — Edward's motive for the b12 beating. Not stated anywhere in the table.
+
+---
+
+## FITP-V1 — Fear Ritual / Extreme Compression
+
+**Observed variant. One script. Provisional — this is a reading of a single winner, not a rule.**
+
+## How relationships work in this script
+
+**This file rests on ONE script and is PROVISIONAL.** `RCPI2122.json` — 6 beats, base `fitp`,
+Q1 45.2%, PS 1, CPI $5.25. FITP-V1 is an **observed variant, not a canonical template**: it is
+one script's arrangement, described as such. Every statement below is a statement about this
+script. Nothing here is a rule, a pattern, or a thing writers should do, and nothing here should
+be read as recurring — there is no second script to recur in.
+
+**Evidence convention.** The beat table is unnumbered; `B1`–`B6` are positional indices into its
+own `beats` array. No fact is imported from any other script, from the PS, or from the base.
+Where the table does not state something, this file says it is absent rather than filling it in.
+
+**The one-line reading:** this script gives Talia no ally, no rival for a man, and no social
+route out — it puts her alone in a box, kills her, brings her back, and the only relationship
+that changes across the whole Q1 is her relationship to her own killability.
+
+---
+
+### 1. THE POWER STRUCTURE
+
+**Everyone in this script outranks Talia, and nobody is below her.** The board is unusually
+short — four positions, and only two of them are named people.
+
+**The ritual itself sits at the top.** The thing that can kill Talia in B1 is not a person's
+decision but an institution: a **Fear Ritual** on her 18th birthday, whose terms are stated
+flatly — make her wolf emerge **or she dies**. No character authors it. No character is shown
+deciding on it. It is the standing arrangement of the pack, and the beat states the pack's
+verdict as already settled: "the pack has declared her worthless without a wolf." The rule is
+in place before the first named antagonist appears, and the first named antagonist does not
+appear until B5 — **four beats in, past the midpoint of a six-beat Q1.**
+
+**Alpha Edward is the ceiling of enforceable power.** He enters once, at B5, and in a single
+beat he does four things unopposed: he "slams in" with Marcy, demands she show her wolf, "shakes
+her violently" and "starts to shift" at her, and then **hands her to Marcy** — he disposes of
+her as an object, transferring her from his grip to another's. He leaves "threatening her with
+lifetime slavery." Nothing in the table checks him or costs him anything.
+
+**Marcy is below Edward and physically on top of Talia.** The handoff at B5 establishes the
+order explicitly: Edward holds Talia, Edward hands her over, Marcy receives her and "Marcy's
+claws dig in." When Edward is called away, "Marcy stays" — she is the one left in the room with
+Talia, which is exactly the arrangement the script needs for B6.
+
+**The Omega boys are an instrument, not an authority.** B1: Talia is "forced into a coffin full
+of starving rats by Omega boys." They are unnamed, plural, appear once, and are never given a
+motive of their own — they execute the ritual. One further Omega appears at B5 purely to
+interrupt and announce the Elders' arrival. **In both appearances the Omega function is to move
+the plot at the structure's command, never to author injury on their own account.**
+
+**The Moon Goddess is a counter-authority that outranks the pack and speaks only to Talia.**
+B3, in the death-vision, "a divine feminine voice speaks — 'Daughter of the Moon, you will
+awaken soon.'" This is the one power in the script above Edward, and it addresses Talia by a
+title the pack's own ranking has no room for.
+
+**Who is invisible to whom.** Talia is invisible to the top of the story's world: at B5 the
+interrupting Omega reports that "the Elders have arrived about the Dark Howler Alpha's mating"
+— the realm's largest event is happening in the same building and Talia is not in it, not
+consulted, and not aware of it beyond overhearing. She is also invisible in a more literal
+sense — she lives in a **dungeon** (B4, "Back in her dungeon") and B1 has her sealed inside a
+closed coffin. **Nobody is watching her when she dies, and nobody is watching her when she
+comes back.**
+
+**Who owes whom.** Nothing runs toward Talia from any person. The only debt in the script runs
+from Talia upward to a god: B4, "if the Moon Goddess gave her a second life, she will find a
+mate and get out." **She is the only character who acknowledges owing anything, and she owes it
+to the one party that has never harmed her.**
+
+---
+
+### 2. THE CORE CONFIGURATION
+
+**The Damon/Marcy/Talia triangle does NOT run in this script.** Damon is never named in the
+beat table at any beat.
+
+Taking the three legs in turn:
+
+**(a) Damon promised to, or pursued by, Marcy — ABSENT.** Marcy is never connected to any male
+suitor, mate, promise, or claim anywhere in the six beats. Her motive for harming Talia is never
+given. At B5 she receives Talia from Edward and hurts her; at B6 she is about to blind her. No
+reason is stated for either, and no rivalry over a man is present or implied.
+
+**(b) Marcy holds power over, and harms, Talia — PRESENT, and it is the only live leg.** B5:
+"Marcy's claws dig in." B6: "Marcy grabs Talia's face, thumbs pressing her eyelids — about to
+blind her." This is the most physically specific cruelty in the script and it is the immediate
+cause of the merge.
+
+**(c) Damon drawn to Talia — ABSENT as written, with one unnamed figure that may be him.** B3
+contains, inside the death-vision, "a dark-haired Alpha reaches for her," and Talia "experiences
+her first heat" in the same beat. The table **does not name him**, does not have him speak, does
+not place him in the physical world, and does not return to him in B4, B5 or B6. B5's offstage
+"Dark Howler Alpha's mating" is a second unnamed Alpha reference, also never connected to the
+vision figure. **Both are flagged: the identification of either as Damon is not verifiable in
+this beat table and is not asserted here.** As the table stands, no man is drawn to Talia
+on-page; a figure reaches for her in a hallucination while she is dying.
+
+**So the central arrangement is not a triangle at all. It is a two-party contest with a third
+party intervening from outside the world:**
+
+- **Party 1 — Talia**, who begins the script having already accepted the pack's verdict on her.
+  B1's emotion column is explicit: "she faces death with the resignation of someone who already
+  believed she was killable."
+- **Party 2 — the pack's judgement of her worth**, enforced first by an impersonal ritual
+  (B1–B3), then, once she survives it, by two named people (B5–B6). **The enforcement changes
+  hands; the judgement does not.**
+- **Party 3 — the Moon Goddess**, who overrules the verdict from outside (B3's "Daughter of the
+  Moon"), and whose overruling arrives as power inside Talia's own body (B4's violet iris, B6's
+  violet blast).
+
+**What extreme compression does to this arrangement.** Six beats carry 45.2% of the script.
+Each beat is therefore doing the work several beats do elsewhere, and the arrangement is
+stripped to what will survive that. Three consequences are visible in the table:
+
+1. **There is no social layer.** No friend, no sibling, no mother, no rival-for-a-man, no
+   servants, no crowd, no ceremony with witnesses. Every relationship in the script is either
+   an assault or a vision.
+2. **The antagonists arrive after the climax of the first movement.** Talia has already died and
+   been resurrected (B3–B4) before Edward or Marcy is on stage (B5). In a longer arrangement the
+   named antagonist normally has beats to establish standing before the turn; here the standing
+   is established and used inside two beats.
+3. **No relationship gets a second pass.** Edward appears once and exits. Marcy appears twice and
+   the second appearance is the merge. Nothing is set up and returned to later, because there is
+   no later.
+
+---
+
+### 3. WHO KNOWS WHAT, AND WHEN
+
+**Talia's own history — held by Talia from B2, never disclosed to anyone.** B2: "she recalls her
+origin story: abandoned as a newborn to starving wolves, she glowed silver and they backed away."
+She holds it and discounts it — the emotion column: "the memory of her miraculous survival offers
+no comfort because years of abuse have made it feel like a lie." **No other character is shown
+knowing this, and Talia never tells anyone in the six beats.**
+
+**The Moon Goddess's address — held by Talia only, from B3.** "Daughter of the Moon, you will
+awaken soon." It reaches her while she is dying and alone in a sealed coffin. She never repeats
+it to Edward, to Marcy, or to anyone. At B4 she acts on it privately — "if the Moon Goddess gave
+her a second life, she will find a mate and get out" — a decision she announces to no one.
+
+**The violet eye — held by Talia from B4, and by Marcy from B6.** B4: "she sees her left iris
+flash violet in the mirror, blinks, and it is gone." She does not know what it means: the
+emotion column says "the violet eye is terrifying but she doesn't know what it means yet."
+**Marcy learns of it at B6 and learns it as a victim**: "Marcy screams. 'What happened to your
+eyes?'" — the table's only line of dialogue from Marcy is a question she has no answer to.
+Edward never learns it; he has left the room at B5, before the eyes manifest.
+
+**That she survived the coffin — held by Talia from B4; Edward and Marcy hold it from B5 without
+knowing how.** At B5 Edward arrives "demanding she show her wolf," which shows he knows the
+ritual has ended without a visible shift. **Nobody except Talia and the listener knows that she
+actually died and came back**, and nobody at all — Talia included — knows what tore the coffin
+open. B4 is careful about this: "The coffin was torn open by something with monstrous claws."
+The agent is unidentified to every party in the script.
+
+**The Dark Howler Alpha's mating — held by the Elders and by Edward from B5, and reaching Talia
+only as overheard noise.** The Omega's interruption delivers it; Edward leaves for it. Talia is
+in the room for the announcement but is not a party to it.
+
+**What the listener holds that no character does.** Two things, and they are the script's whole
+anticipation engine:
+
+1. **The listener holds B2's origin story and B3's vision together as one fact.** The silver
+   glow that made starving wolves back away, and the god who calls her Daughter of the Moon, are
+   the same claim made twice — and the listener is the only one who has both. B2's listener
+   column: "she is clearly special in a way she cannot see."
+2. **The listener holds the vision-Alpha.** B3 shows the listener a dark-haired Alpha reaching
+   for Talia. **Talia experiences it as a death-vision and does not treat it as a real person**;
+   she leaves B4 resolved to "find a mate," not to find *him*. The listener is holding a face
+   that Talia is not looking for.
+
+**Still unknown at the handover (end of B6):** what tore open the coffin; what the violet power
+is; who the vision-Alpha is; why Marcy hates her; what Edward will do when he returns to find
+Marcy blasted across the room. **Talia herself does not know what she just did** — the emotion
+column at B6 is explicit: "Talia chose nothing; the power chose her."
+
+---
+
+### 4. WHERE THE PRESSURE COMES FROM
+
+Harm reaches Talia from **three directions in six beats**, and the direction changes each time
+the previous source is exhausted.
+
+**From below her, at B1 — the Omega boys.** They are Omegas, the same rank-floor she occupies,
+and yet they are the ones who put her in the box. **This is the script's opening statement about
+her position: she is beneath the bottom.** The means is confinement plus animals: "forced into a
+coffin full of starving rats," and the injury is delivered by the rats rather than by a hand —
+"the rats tear into her flesh inch by inch."
+
+**From the institution, at B1–B3 — the Fear Ritual and the wolfsbane.** The killing pressure in
+the first half has **no author on stage at all**. The terms belong to the ritual ("to make her
+wolf emerge or she dies"), and the means are two: the rats, and a drug — B2, "Wolfsbane kicks
+in," which the table does not attribute to anyone. This produces the physical collapse at B3:
+"Her organs shut down. She goes limp."
+
+**From above her, at B5 — Alpha Edward.** Direct bodily force by the ranking male: "He shakes
+her violently, starts to shift." The means is his own body and his authority over her future —
+he exits "threatening her with lifetime slavery."
+
+**From above her and at close range, at B5–B6 — Marcy.** Two escalating contacts. First, claws
+while she is being held: "Marcy's claws dig in." Then, at B6, a targeted mutilation: "Marcy grabs
+Talia's face, thumbs pressing her eyelids — about to blind her." **The means is her hands, and
+the target is Talia's eyes — which is the one piece of Talia that has just become powerful.**
+
+**Absent as a source of pressure:** no love rival, no romantic humiliation, no public shaming
+before a crowd, no competition or trial she can fail. The pressure in this script is entirely
+physical and entirely private.
+
+---
+
+### 5. HOW IT ESCALATES
+
+The escalation is not one curve. **It runs to a peak, terminates, and then restarts from a
+different source — and the thing that actually escalates across both halves is Talia's
+relationship to her own worth.**
+
+**B1 — pressure at maximum from the first line.** There is no ramp. The script opens with her
+already inside the coffin with the rats already biting. The listener column registers this as a
+deliberate ordering: "the listener is pulled in before they can orient themselves." **The
+opening does not build pressure; it starts at the top of it.**
+
+**B2 — the pressure turns inward.** The external situation does not worsen much (the wolfsbane
+is added), but Talia's self-account does: "She names herself: weakest wolf, orphan, unshifted,
+unmated." **She recites the pack's verdict on herself in her own voice.** The origin story is
+introduced in the same beat specifically so it can be rejected — "it feels like a distant
+fairytale."
+
+**B3 — the pressure completes.** It cannot escalate further because she dies: "Then she dies."
+In the same beat the counter-force is introduced at full strength — the goddess's promise and
+her first heat arrive on top of organ failure. The emotion column reads them as one event:
+"desire and death arrive simultaneously, indistinguishable from each other."
+
+**B4 — the floor is replaced.** She wakes, and her relationship to her own worth changes for the
+first time: "she stands up — reborn — and decides." The emotion column names it as a change in
+standing rather than luck: "her second survival feels like a mandate, not luck." **From here she
+is no longer someone who believes she is killable.** The violet iris is planted at the end of
+this beat and immediately withdrawn ("blinks, and it is gone").
+
+**B5 — the pressure restarts from people.** Having exhausted what the ritual can do, the script
+brings in the two named antagonists, and the escalation resumes at bodily-force level. The
+emotion column states the shape of it exactly: **"every beat of new power is immediately met with
+punishment; she cannot process the miracle before she is being beaten again."**
+
+**B6 — the direction inverts.** Marcy's attack on Talia's eyes triggers the power, and the
+hierarchy flips inside a single beat: "for the first time in the Q1 the power dynamic inverts and
+Marcy is the terrified one." **The inversion is not achieved by Talia.** The table is unambiguous
+that she is not the agent: "Talia chose nothing; the power chose her." Her only act is
+resistance, not attack — "Talia grabs her hands to resist."
+
+**The curve of fear itself.** B1 fear is terminal and accepted. B3 fear resolves into surrender.
+B4 fear becomes confusion attached to hope. B6 fear **changes owner** — it leaves Talia and lands
+on Marcy, whose face the table describes as "terrified."
+
+---
+
+### 6. STAGE BY STAGE
+
+**OPENING (B1–B2).**
+- *Talia ↔ the pack:* condemned and consenting to the condemnation. She is disposable and she
+  agrees.
+- *Talia ↔ her own history:* she holds evidence of her specialness and refuses it as a fairytale.
+- *Talia ↔ Edward:* not on stage. No contact.
+- *Talia ↔ Marcy:* not on stage. No contact.
+- *Talia ↔ the vision-Alpha:* does not exist yet.
+- *Talia ↔ the Moon Goddess:* implicit only, through the silver glow in the origin story;
+  no address, no relationship yet.
+- *Listener:* ahead of Talia already — holds her specialness while she disowns it.
+
+**MIDPOINT (B3–B4).** In a six-beat Q1 the midpoint is the death and the resurrection.
+- *Talia ↔ death:* she crosses it. "Then she dies," then "She didn't die."
+- *Talia ↔ the Moon Goddess:* becomes a direct, named relationship from the goddess's side —
+  "Daughter of the Moon" — and a debt from Talia's side at B4.
+- *Talia ↔ the vision-Alpha:* one contact, one direction. He reaches; she is dying; first heat.
+  **No exchange, no names, no recognition.**
+- *Talia ↔ her own worth:* reversed. She stands up and forms an intention: "find a mate and get
+  out."
+- *Talia ↔ her own body:* newly strange to her — the violet iris appears and vanishes in a mirror.
+- *Talia ↔ Edward / Marcy:* still no contact.
+- *Listener:* holds the vision-Alpha and the violet flash as two open questions Talia is not
+  asking.
+
+**HANDOVER (B5–B6).**
+- *Talia ↔ Edward:* one encounter, entirely one-way. He assaults, disposes of her, and exits
+  under threat. **The relationship is left unfinished and unresolved — he does not see what
+  happens next.**
+- *Talia ↔ Marcy:* escalates from claws to attempted blinding to Marcy being "blasted backward."
+  **This is the only relationship in the script that is carried through to a conclusion inside
+  the Q1, and the conclusion is a reversal.**
+- *Talia ↔ her power:* unowned. It has now acted twice (the coffin, the blast) and she has
+  directed it neither time.
+- *Talia ↔ the Moon Goddess:* a debt she has privately accepted and acted on, still one-way —
+  the goddess has spoken once and not returned.
+- *Talia ↔ the vision-Alpha:* not carried forward at all after B3. He is not mentioned in B4,
+  B5 or B6.
+- *Listener:* the listener column at the merge names the release as long-awaited — "the listener
+  has been waiting for Talia to fight back through the entire Q1" — and immediately qualifies
+  how it arrived: "not through will but through something divine and unstoppable."
+
+---
+
+### 7. WHAT IS DELIVERED INTO THE BASE
+
+The standing between people that is true at the handover:
+
+1. **Talia has died and returned, and only she and the listener know it.** No character in the
+   script has been told.
+2. **Talia no longer believes she is killable.** She has survived the ritual twice over and has
+   formed her own intention — to find a mate and leave. **She enters the base with a goal she
+   chose, not one assigned to her.**
+3. **Talia holds power she did not summon and cannot explain.** Two demonstrations, both
+   involuntary: whatever tore the coffin, and the violet blast. **She owes the base an
+   explanation she does not have.**
+4. **Marcy has been physically defeated by Talia and has seen the eyes.** She is the only
+   character carrying first-hand knowledge of the power, and she acquired it as fear, not as
+   information. **The standing between them is inverted relative to every prior beat.**
+5. **Edward is absent from the inversion and still holds formal authority.** His last act was a
+   threat of "lifetime slavery" and he left believing she had failed to produce a wolf. **The
+   gap between what he believes and what just happened is the largest unresolved item handed to
+   the base.**
+6. **Talia is claimed by the Moon Goddess and by no person.** The one relationship that has
+   granted her worth is divine, one-way, and has spoken exactly once.
+7. **No romantic relationship exists.** No man has met her. **The only male figure who has
+   reached for her did so inside a death-vision, was never named, and is not carried past B3.**
+8. **Talia is still a slave in a dungeon.** Nothing about her rank, her housing, or her legal
+   standing has changed. **Her position moved; her position in the pack did not.**
+
+---
+
+### 8. WHAT IS DISTINCTIVE ABOUT THIS SCRIPT
+
+Stated as observations about this one script, against the canonical FITP templates as they are
+written up in this sweep. These are differences, not evidence about what works.
+
+**It runs six beats where the canonical FITP templates run thirteen to twenty-eight.** This is
+the compression the variant is named for, and it is not achieved by covering less — this Q1 is
+45.2% of the script, a larger share than most. **Each beat is carrying several beats' worth of
+event.** B3 alone contains organ failure, a vision, a divine prophecy, a first heat, and a death.
+
+**It kills Talia and brings her back inside the Q1.** The canonical templates put transformation,
+recognition, or a sacred verdict at the turn. This script puts literal death at B3 and literal
+resurrection at B4, and treats the resurrection as the thing that changes her standing with
+herself.
+
+**Its opening has no ramp.** The first beat is already at maximum physical jeopardy — sealed in
+a coffin, being eaten. There is no establishing of household, rank, chore, or ceremony before the
+danger starts.
+
+**Its named antagonists arrive at beat five of six.** Edward and Marcy are introduced after the
+Q1's central event has already happened, and are used for two beats. In the canonical templates
+the antagonist's standing is normally built well before the turn.
+
+**There is no rival-for-a-man leg anywhere.** Marcy's cruelty is given no stated motive at all.
+She is not shown wanting anything Talia has, and no engagement, claim, or promise is mentioned.
+
+**Damon is never named.** Two unnamed Alpha references stand in his place — a figure in a
+death-vision (B3) and an offstage "Dark Howler Alpha" whose mating summons the Elders (B5) —
+and the table connects them neither to each other nor to any name.
+
+**The turn is involuntary and stated to be so.** The emotion column at the merge does not credit
+Talia with the reversal: "Talia chose nothing; the power chose her." Her only volitional act in
+the final beat is defensive — grabbing Marcy's hands to resist.
+
+**The merge lands on a physics event, not a social one.** Clocks freeze, water hangs in mid-air,
+and Marcy is blasted backward. **The handover is a demonstration of force with one witness, in a
+dungeon, with no audience and no authority present.**
+
+**It is alone in every room.** The script has no confidant, no crowd, no ceremony, no trial and
+no household. Counting named characters, it runs on three: Talia, Edward, Marcy.
+
+---
+
+## ACCURACY AUDIT
+
+Every "[Character] did/said/felt X" claim above was re-checked against the beat table.
+
+**Verified against the table:** Omega boys force Talia into the rat coffin (B1); rats tear her
+flesh (B1); Talia claws the wood until her fingertips bleed (B1); Talia names herself weakest
+wolf / orphan / unshifted / unmated (B2); wolfsbane kicks in (B2, no agent named); Talia was
+abandoned as a newborn to starving wolves, glowed silver, and they backed away (B2); Talia's
+organs shut down and she goes limp (B3); a dark-haired Alpha reaches for her in the death-vision
+(B3); a divine feminine voice says "Daughter of the Moon, you will awaken soon" (B3); Talia
+experiences her first heat (B3); Talia dies (B3); Talia wakes among disemboweled rat carcasses
+(B4); the coffin was torn open by something with monstrous claws (B4); Talia stands up and
+decides to find a mate and get out (B4); Talia sees her left iris flash violet in a mirror and
+blink away (B4); Edward slams in with Marcy demanding she show her wolf (B5); Edward shakes her
+violently and starts to shift (B5); Edward hands her to Marcy (B5); Marcy's claws dig in (B5); an
+Omega interrupts with the Elders' arrival about the Dark Howler Alpha's mating (B5); Edward
+leaves threatening lifetime slavery (B5); Marcy stays (B5); Marcy grabs Talia's face with thumbs
+on her eyelids, about to blind her (B6); Talia grabs Marcy's hands to resist (B6); Marcy screams
+"What happened to your eyes?" (B6); violet light blazes across Marcy's terrified face (B6);
+clocks freeze and water hangs mid-air (B6); Marcy is blasted backward by violet heat (B6); time
+resumes (B6).
+
+**Flagged — stated in this file as unverifiable, not asserted:**
+- The identity of the dark-haired Alpha in B3. The table does not name him.
+- The identity of the "Dark Howler Alpha" in B5, and whether he is the B3 figure. The table
+  connects them nowhere.
+- Who administered the wolfsbane (B2). No agent is named.
+- What tore the coffin open (B4). The table says only "something with monstrous claws."
+- Marcy's motive. The table gives none.
+- Edward's relationship to Marcy. The table places them together in B5 and has him hand Talia
+  over, but states no kinship or rank between them.
+
+**Explicitly absent from this beat table:** Damon (by name), Caden, Maya, any friend or ally of
+Talia's, any mother or family figure, any crowd or ceremony, any named rival for a man, and any
+Luna Trial, contest, or public test.
+
+---
+
+## FITP-V2 — Cold Start Base Control
+
+**Observed variant. One script. Provisional — this is a reading of a single winner, not a rule.**
+
+## How relationships work in this script
+
+**This file rests on ONE script and is PROVISIONAL.** It is a reading of **RCPI3295**
+(11 beats, q1 6%, PS = `Base`, base `fitp`, CPI $5.12) — an **observed variant, not a
+canonical template**. Nothing here is a rule, a pattern, or a requirement. Every
+statement below describes what *this script* does. Where the beat table is silent or
+ambiguous, that is stated as silence, not filled in.
+
+Beat numbers are positional indices into the script's own beat array (b1–b11; the array
+is unnumbered and is indexed from 1). The beat table was read in full — every beat, all
+three columns.
+
+---
+
+### 1. THE POWER STRUCTURE
+
+**Three tiers, and Talia sits below two of them and refuses to sit above the third.**
+
+**Tier 1 — Alpha Edward.** The ceiling. He is named twice and both times as unchecked
+authority. At b7 he and Marcy "punished every flaw and cut her with a silver blade,
+leaving scars streaked across her back." At b9, Talia's parents "died under mysterious
+circumstances when she was very young, leaving her entirely under Alpha Edward's rule."
+The script gives no one who checks him, and no one she can appeal to. His power is
+described as total by removal of alternatives — the protectors are dead and nothing
+replaced them.
+
+**Tier 2 — Marcy.** Present in exactly one beat. At b7 she is a co-author of the physical
+abuse alongside Edward, named in the same clause and the same act. **The script never
+states her rank, never states her relationship to Edward, and never puts her on stage in
+the present.** Her position above Talia is established solely by the fact that she hurt
+Talia and nothing happened to her for it. She does not appear at b1–b6 or b8–b11.
+
+**Tier 3 — the pack at large.** An undifferentiated body that believes Talia is wolfless
+and treats that as the lowest possible status (b11). One member is individuated: the
+female wolf at b4 who thanks Talia for taking the pups. That thanks is the only civil
+adult exchange in the entire Q1, and it is transactional — she is thanking Talia for
+taking a chore.
+
+**Below Talia — the pups, and she declines the rank.** Ten pups aged four to thirteen
+(b2) plus a two-year-old (b4) are the only beings in the script below Talia in age or
+standing. At b3 she "sinks to her knees to meet the pups at their level, hugs each one
+tight, and rubs noses with those she is closest to" — the one place she could exercise
+hierarchy is the one place she deliberately flattens it.
+
+**Who can hurt whom without consequence.** Edward and Marcy hurt Talia with a silver
+blade and were never stopped (b7). Talia hurts no one. No one hurts Edward or Marcy.
+
+**Who owes whom.** Nothing runs toward Talia. She is owed nothing and is thanked once,
+for labour (b4). She owes obedience to Edward by default of being "entirely under" his
+rule (b9).
+
+**Who is invisible to whom.** Talia made herself invisible on purpose: at b8 she
+"mastered invisibility and became what the narration calls 'a walking secret.'" The pack
+cannot see what she actually is — b10 halts on "Talia was average in every way: except
+her wolf." And she is invisible to herself in the same way: b10's emotional read is that
+she was "conditioned into smallness and invisibility while unknowingly carrying something
+vast." **The listener is the only party in the script who sees her clearly.**
+
+**Damon is entirely absent.** He is not named in any of the eleven beats. He exercises no
+power, holds no knowledge, and has no relationship with any character in this Q1.
+
+---
+
+### 2. THE CORE CONFIGURATION
+
+**The Damon/Marcy/Talia triangle does not run in this script. One of its three legs is
+present, and only in retrospect.**
+
+- **(a) Damon promised to or pursued by Marcy — ABSENT.** Damon is not named anywhere in
+  the beat table. Marcy's single beat (b7) pairs her with Edward, not with Damon. There
+  is no betrothal, no claim, no rivalry over a male.
+- **(b) Marcy holds power over or harms Talia — PRESENT, but retrospective and
+  single-beat.** At b7 Edward and Marcy jointly "punished every flaw and cut her with a
+  silver blade." This is narrated as completed past, not staged action. Marcy does
+  nothing in the script's present time.
+- **(c) Damon drawn to Talia — ABSENT.** No Damon. No pull, no sighting, no proximity.
+
+**What runs instead: a woman, the children she cares for, and a past that already
+happened to her.** The only live relationship in the Q1 is Talia ↔ the pups (b2–b6). It
+is mutual, uncomplicated, and carries the entire present-tense emotional load. Everything
+else — Edward, Marcy, the parents, the rejection, the wolfless status — is delivered by
+narration about a settled past.
+
+**There is a mate, and he is unnamed.** At b1 the narrator states "Talia was rejected
+because her mate believed she was weak." At b5 the rejection is confirmed as an event
+that already happened: the daily forest walk "has been her routine ever since her
+rejection." Then at b6, "Talia privately longs for the day she and her fated mate can
+have pups of their own." **The script holds a rejection as past and a fated mate as
+future hope at the same time, and never reconciles them or names who the rejecting mate
+was.** I flag this rather than resolve it — the beat table does not say whether b1 is a
+forward-looking frame placed before the story's present or a past event, and it does not
+identify the mate as Damon or as anyone else.
+
+**What "cold start base control" does to the arrangement.** This script runs with
+essentially no writer-original opening: `ps` is `Base` — no PS variant was used, the ad
+ran directly from the base script — and the Q1 is 6% of the whole, the smallest slice
+here. The consequence for relationships is direct and visible in the table: **there is no
+room to stage an antagonist.** Eleven beats is barely enough to establish one scene
+(b2–b6) and one narration block (b7–b11). So every adversarial relationship in the script
+is *told* rather than *played* — Edward and Marcy exist as facts about Talia's history,
+not as characters who act while the listener watches. The triangle cannot run because
+there is no runway on which to run it. What the script keeps instead is the one thing
+narration can do cheaply and a staged scene cannot: it gives the listener a secret about
+Talia (b1) before giving the listener Talia herself (b2).
+
+---
+
+### 3. WHO KNOWS WHAT, AND WHEN
+
+**The single most distinctive fact about this Q1: no character learns anything.** Every
+disclosure in all eleven beats runs narrator → listener. The knowledge state between
+characters at b11 is identical to the knowledge state at b1.
+
+**The listener** — gains everything, in this order:
+- **b1:** that Talia was rejected by her mate for perceived weakness; that the weakness is
+  "a façade"; that her wolf is a silver wolf, "the very incarnation of the Moon Goddess,
+  destined to change the world." The listener holds this from the first beat.
+- **b5:** that the rejection already happened and has structured her days since.
+- **b7:** that she was kept in the dungeon and cut with a silver blade by Edward and Marcy.
+- **b8:** that she made herself invisible to survive, and was moved to a dingy bedroom as
+  far as possible from the pack.
+- **b9:** that her parents were fated mates, unranked but respected, and died under
+  "mysterious circumstances" when she was very young.
+- **b11:** that she is twenty and still has no wolf, which the pack reads as the lowest
+  possible status.
+
+**Talia** — holds her own history (the rejection, the abuse, the isolation, her
+parents' deaths) and holds her private longing for a mate and pups (b6). She does **not**
+know she carries a silver wolf: b10's emotional read states she carries it "unknowingly,"
+and b11 places her among the wolfless at twenty. She learns nothing new across the Q1.
+
+**Alpha Edward** — knows he abused her (b7) and holds unchecked rule over her (b9). The
+script attributes nothing else to him. Whether he caused her parents' deaths is **not
+established** — b9 says only "mysterious circumstances," and the suspicion that Edward had
+them killed is recorded in the beat table as the *listener's* inference, not as fact. I
+flag it as unverified.
+
+**Marcy** — knows she participated in the abuse (b7). Nothing else is attributed to her.
+
+**The pack** — believes Talia is wolfless, and that belief is the basis of her status
+(b11). The female wolf at b4 knows Talia takes the pups daily.
+
+**The pups** — hold an unconditional welcome for her (b2) and no information about any of
+it.
+
+**Damon** — holds nothing. He is absent.
+
+**Still unknown at the handover:** every character, Talia included, is still wrong about
+what she is. No one in the story knows about the silver wolf.
+
+**What the listener holds that no character does:** the silver wolf, and the fact that the
+"weakness" the whole pack has punished her for is a façade. This gap is opened at b1 and
+is still open at b11 — the beat table names it directly as "the gap between what the pack
+believes and what the narrator revealed at the start, waiting for the moment those two
+realities collide."
+
+---
+
+### 4. WHERE THE PRESSURE COMES FROM
+
+**All harm to Talia comes from above her, and all of it is already finished before the
+script begins.**
+
+- **From the top (Alpha Edward, b7 and b9) — physical and custodial.** The silver blade,
+  the dungeon, and the total custody created by her parents' deaths. He is the source with
+  the most reach: b9's harm is not an act but a condition, being placed "entirely under"
+  him.
+- **From above, adjacent (Marcy, b7) — physical.** Same beat, same blade, same
+  impunity. Direction is above her because the punishment went unanswered; the script does
+  not specify her rank.
+- **From the structure itself (b8 and b11) — spatial and developmental.** Two impersonal
+  pressures with no named author. The relocation "from the dungeon to a dingy bedroom as
+  far as possible from the rest of the pack" is written in the passive — **the script does
+  not name who moved her.** And b11's awakening timeline (powerful wolves at sixteen,
+  omegas potentially in their early twenties) is a developmental standard, not a person,
+  and it marks her at twenty as failing it.
+- **From her own level — none.** No peer, rival, or age-mate applies pressure. There is no
+  Marcy-on-stage, no mocking crowd, no rival for a mate.
+- **From below — none, and the opposite.** The pups are the only beings below her and they
+  are the sole source of relief (b2–b4).
+
+**Means, in summary:** a silver blade and a dungeon (b7); enforced physical distance
+(b8); orphaning and unchecked custody (b9); and a status floor she cannot argue with
+because it is measured in biology (b11).
+
+---
+
+### 5. HOW IT ESCALATES
+
+**The pressure in this script does not escalate through a person. It escalates through
+disclosure, and it runs downward against a warm scene that has already ended.**
+
+**Step 1 — b1: the secret is planted before the woman is.** The listener is handed the
+silver wolf before meeting Talia at all. Everything after this is read against a fact the
+characters do not have.
+
+**Step 2 — b2 to b4: warmth, at its highest point in the script.** Pups flood the
+kitchen, she kneels, she takes a two-year-old on her hip, she calls this her favorite part
+of the day. The beat table reads the warmth itself as the measurement of the loss:
+"her declared happiness is also a measurement of her loneliness everywhere else."
+
+**Step 3 — b5 to b6: the warm scene is revealed to be a coping structure.** The walk is
+not a choice, it is a routine dating from the rejection (b5). And at b6, surrounded by
+children, she wants children of her own — the source of comfort and the source of ache
+become the same object.
+
+**Step 4 — b7: the first hard drop.** Dungeon, silver blade, scars. The listener's
+sympathy is converted into anger; the beat table marks the turn as "outrage and protective
+urgency."
+
+**Step 5 — b8: the drop deepens from what was done to her to what she did to herself.**
+She erased herself to survive, "eventually relocated… as far as possible from the rest of
+the pack." The damage is now structural: belonging is impossible even after the worst
+stopped.
+
+**Step 6 — b9: the floor drops out backwards in time.** She had no protectors to begin
+with. Her parents died before memory. The cruelty is re-framed as the only world she has
+ever known.
+
+**Step 7 — b10 to b11: the status floor is named, and the opening is called back.** b10
+catalogues her as entirely average and then stops mid-sentence on the exception —
+"Talia was average in every way: except her wolf." b11 completes the drop by naming her,
+at twenty, as still wolfless — the pack's lowest rank — which is precisely the reverse of
+what b1 told the listener.
+
+**The two lines run in opposite directions.** Talia's standing descends continuously from
+b5 to b11. The listener's knowledge of her actual worth was set at maximum at b1 and never
+moves. **The escalation is the widening of that gap**, not the arrival of a threat — and
+this is also an escalation in Talia's relationship to her own worth, since b10's reading is
+that she has been "conditioned into smallness" while carrying something vast she does not
+know about.
+
+---
+
+### 6. STAGE BY STAGE
+
+#### Opening (b1–b2)
+
+| Relationship | State |
+|---|---|
+| Talia ↔ the listener | The listener is given her secret (silver wolf, Moon Goddess incarnation) before being given her. Maximum asymmetry, immediately. |
+| Talia ↔ her mate | Named only as "her mate," already rejecting, already past. Unidentified. |
+| Talia ↔ the pups | Opens at full warmth — they flood the kitchen with squeals the moment she enters. |
+| Talia ↔ Edward | Not yet present. |
+| Talia ↔ Marcy | Not yet present. |
+| Talia ↔ Damon | Absent throughout. |
+| Talia ↔ her own wolf | She does not know it exists. |
+
+#### Midpoint (b6)
+
+| Relationship | State |
+|---|---|
+| Talia ↔ the listener | Unchanged — the listener still holds the silver wolf alone, now with the rejection confirmed as a past event (b5). |
+| Talia ↔ her mate | Turned from wound into hope: she "privately longs for the day she and her fated mate can have pups of their own." |
+| Talia ↔ the pups | Still warm, but now legible as the thing she has instead of what she wants. |
+| Talia ↔ Edward | Still not present. |
+| Talia ↔ Marcy | Still not present. |
+| Talia ↔ her own wolf | Still unknown to her. |
+
+#### Handover (b11)
+
+| Relationship | State |
+|---|---|
+| Talia ↔ the listener | The gap is at its widest and fully explicit — the pack's belief and the narrator's opening fact are held side by side, unresolved. |
+| Talia ↔ her mate | Unresolved. Rejected in the past, hoped for in the future, unnamed in both. |
+| Talia ↔ the pups | Left as-is. The scene is not returned to after b6; the pups do not appear in b7–b11. |
+| Talia ↔ Edward | Established as total custody with a history of physical cruelty — told, never staged. |
+| Talia ↔ Marcy | Established as a single past act of cruelty with impunity. No present-time contact. |
+| Talia ↔ the pack | She is the wolfless twenty-year-old: the lowest possible status. |
+| Talia ↔ her own wolf | Still unknown to her. Nothing has awakened. |
+| Talia ↔ Damon | No relationship of any kind exists. |
+
+---
+
+### 7. WHAT IS DELIVERED INTO THE BASE
+
+The standing between people that is true at the handover:
+
+1. **Talia is twenty, wolfless in everyone's eyes including her own, and at the bottom of
+   her pack's order** (b11). Her low status is biological in the pack's reading, which
+   means no one is required to justify it.
+2. **She is orphaned and has no protector.** Her parents were fated mates, unranked but
+   respected, and died under "mysterious circumstances" when she was very young (b9).
+   Whether anyone caused this is left open.
+3. **Alpha Edward holds unchecked authority over her** (b9), with a documented history of
+   cutting her with a silver blade (b7). He has not appeared on stage.
+4. **Marcy is established as someone who hurt her and was never answered for it** (b7),
+   with no stated rank, no stated relation to Edward, and no present-time presence.
+5. **She is physically housed apart from the pack** — moved from the dungeon to a dingy
+   bedroom as far from the others as possible (b8) — and she has made invisibility a
+   practised skill, "a walking secret" (b8).
+6. **She is the pack's daily caretaker of its children** (b2–b5), and that is her one
+   reciprocal relationship. The pups accept her without judgment; one adult thanks her
+   for it (b4).
+7. **She still wants a fated mate and pups of her own** (b6), despite having been rejected
+   by a mate already (b1, b5).
+8. **No character knows about the silver wolf.** The listener holds it alone, and has held
+   it since the first beat.
+9. **Damon and Talia have no connection whatsoever.** Nothing about him has been
+   established, promised, or foreshadowed by name.
+
+---
+
+### 8. WHAT IS DISTINCTIVE ABOUT THIS SCRIPT
+
+*Stated as differences from the canonical templates, not as a claim about what works. One
+script cannot establish what breaks or what wins.*
+
+**1. It hands the listener the ending-shaped fact in beat one.** The silver wolf and the
+Moon Goddess incarnation are the first thing said, before Talia is even on stage. The
+canonical templates build toward a revelation; this script spends it immediately and then
+runs the rest of the Q1 as the listener watching a world be wrong about someone.
+
+**2. No antagonist is ever on stage.** Edward and Marcy exist entirely as narrated
+history. Nobody menaces Talia while the listener watches. The only staged scene in the
+Q1 is a kind one.
+
+**3. The Damon/Marcy/Talia triangle is not assembled.** Damon is absent from all eleven
+beats; Marcy appears in one; the leg between them does not exist. The script's central
+arrangement is Talia ↔ the pack's children, with a narrated past behind it.
+
+**4. Not one character learns anything.** All eleven beats of disclosure go to the
+listener. In-story knowledge is static from b1 to b11 — no reveal, no discovery, no
+confrontation.
+
+**5. The warm scene comes first and the cruelty comes as commentary on it.** b2–b6 is
+affection; b7–b11 is a narration block that retroactively explains what that affection is
+compensating for. The scene is never returned to — the pups do not appear again after b6.
+
+**6. The rejection is both behind her and still ahead of her.** b1 and b5 place a
+rejection in the past; b6 has her longing for a fated mate's children. The script does not
+reconcile these, and does not name the mate.
+
+**7. The pressure is disclosure, not events.** Nothing happens to Talia during the Q1.
+What changes across the eleven beats is how much the listener knows about what already
+happened to her.
+
+**8. The lowest-ranked beings are the source of relief, and she refuses rank over them.**
+The pups are below her and she kneels to their level (b3). In a shape where power runs
+one way, this is the only relationship in the script that runs level.
+
+---
+
+## ACCURACY AUDIT
+
+Every "[Character] did/said/felt X" claim above, checked against the beat table:
+
+- Talia sinks to her knees / hugs each pup / rubs noses — **b3, verified.**
+- Talia accepts a two-year-old on her hip, calls it her favorite part of the day,
+  announces a scavenger hunt — **b4, verified.**
+- Talia herds the pups out to the forest — **b5, verified.**
+- Talia privately longs for pups with her fated mate — **b6, verified.**
+- Alpha Edward and Marcy punished every flaw and cut her with a silver blade — **b7,
+  verified (joint attribution; the table does not split which of them did which act, and I
+  have not split it).**
+- Talia mastered invisibility and became "a walking secret" — **b8, verified.**
+- Talia's parents died under "mysterious circumstances," leaving her under Edward's rule —
+  **b9, verified.**
+- A female wolf thanks Talia for taking the pups — **b4, verified.**
+- The narrator names the silver wolf / Moon Goddess incarnation — **b1, verified.**
+- Talia does not know about her own wolf — **b10 and b11, verified** (b10: "unknowingly
+  carrying something vast"; b11: "still has no wolf").
+
+**Flagged as NOT verifiable — carried as open, not asserted:**
+
+- **Who moved Talia from the dungeon to the dingy bedroom.** b8 is passive ("eventually
+  relocated"); no agent is named.
+- **Whether Alpha Edward had Talia's parents killed.** b9 says "mysterious circumstances";
+  the suspicion appears only in the listener-state column as the listener's inference.
+- **Marcy's rank, and her relationship to Edward.** Never stated.
+- **The identity of the mate who rejected Talia.** Never named; never linked to Damon.
+- **Whether b1's rejection is a past event or a forward frame.** The table places it before
+  the present-time scene and confirms at b5 that a rejection has already happened, but
+  does not resolve the tension with b6's forward longing.
+
+**Characters explicitly ABSENT from this script's beat table:** Damon (all eleven beats).
+All pups, the female wolf at b4, and the wider pack are unnamed individuals.
 
 ---
 

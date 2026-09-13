@@ -3484,6 +3484,9 @@ Why it's the control case: RCPI3295 represents the baseline against which all ot
 
 ### FITP-V1: FEAR RITUAL / EXTREME COMPRESSION (RCPI2122)
 
+HOW RELATIONSHIPS WORK IN THIS VARIANT: `relationships.md` section FITP-V1 — one script, provisional.
+
+
 **One script, one concept. Insufficient for a template; recorded as observed variant.**
 
 Arc: Six-beat extreme compression — rat-coffin burial ritual → Moon Goddess death vision → revival → violet eye flash → Edward threatens → Marcy attempts blinding → involuntary violet-eye power eruption. Q1 pct: 45.2%.
@@ -3495,6 +3498,9 @@ Why it cannot be a template: Without a second script showing the same mechanism,
 ---
 
 ### FITP-V2: COLD START BASE CONTROL (RCPI3295)
+
+HOW RELATIONSHIPS WORK IN THIS VARIANT: `relationships.md` section FITP-V2 — one script, provisional.
+
 
 **One script, no PS. Control case — not a prescriptive template.**
 
