@@ -5,6 +5,63 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-13] — Beat Evaluator: THE LIVE TOOL ACCEPTS A WRITTEN SCRIPT. Fourth knowledge file added; the handover is found by reading the base's scenes, not matching its words.**
+
+Phase 4 (Mode 2) built on the live configuration. The tool now takes a beat plan, a written Q1, or a
+written Q1 with the base episodes after it. Before Step 1 it separates the PS block, locates where
+the writer's Q1 ends, and builds the beat table from the prose using the instruction set that
+produced all 136 corpus beat tables. From there the evaluation is the beat-plan path unchanged.
+Prompt changes are three: the knowledge list (three files → four), the submission section (one shape
+→ three), and one section routing a written submission. No evaluation instruction changed.
+
+- **`base_anchors.md` — new, the fourth upload file.** The base scene by scene in order, each scene
+  described so a rewritten version is recognisable, each carrying its own distinctive fragments, each
+  tagged with the MERGE TARGETS entry it routes to. Seventeen scenes (9 ROF, 8 FITP). Sources: the
+  base-side quotations in `winner_templates.md` MERGE TARGETS, the corpus base-detection phrase set,
+  and `model/base_scene_map.md` for scene content and order. The prompt names none of its content.
+- **Why two methods, and why scene reading is primary.** Route v1 sent the tool to the MERGE TARGETS
+  quotations, which are complete sentences: on five cached scripts it hit the right scene on three
+  and missed two by up to 9,000 characters. Shortening to fragments fixed those two but held only
+  where the base is copied verbatim — on a held-out five, fragments alone were right on one, three
+  points late on another, nine and twelve late on two more, and found nothing on the fifth. Writers
+  reword the base as they merge into it, so the scene sequence carries the method and the fragments
+  are the fast path.
+- **Blind test, held-out five.** Each reader given one script under a blank filename plus the anchor
+  file, nothing else. All five produced a boundary checkable by eye; scene reading found four. On the
+  FITP script every dungeon fragment missed because the writer re-motivated the beating (Edward beats
+  her for embarrassing the pack at the Luna Trials, no wolfsbane whip) — same man, same dungeon, same
+  whiskey bottle, no shared sentence.
+- **PERMANENT (Abhi, 2026-09-13): if the scenes read the same even when rewritten, that is the merge
+  point.** Method 2 had described a rewritten scene as "the same characters doing the same thing in
+  the same place." A reader took it literally: it recognised a six-scene chain running in base order
+  to the end of a document, then rejected it because Nora, Maya, Layla and Anna were absent and the
+  writer used their own cast — reporting no handover, which would have returned 47% of base as the
+  writer's Q1. The file now states that a rewritten scene keeps its shape rather than its wording,
+  and that order alone confirms a handover. Re-read with the corrected file, the same script cut at
+  the base's arrival scene and reported the chain; it also found the declared base was wrong (FITP
+  declared, ROF delivered) and two seams where base facts contradict the Q1 below the boundary. Both
+  now have slots in the file.
+- **The Q1's span is stated explicitly.** It runs from the first line of the story body to the
+  boundary — one unbroken stretch, and the whole of what the beat table is built from. An earlier
+  instruction to evaluate a post-base tail "with the Q1" is replaced: the tail is reported to the
+  writer as a separate piece rather than appended to the opening act's beats.
+- **Beat reading validated against ours.** Blind table for RCPI4488 vs the stored one: 25 beats
+  against 27, with 24 of our 27 carrying a clear counterpart in the same order. Differences sit at
+  the boundary. The tool also found ROF's kitchen slap sitting inside that FITP script's Q1, checked
+  whether ROF's scenes continued, and classified it as a base beat staged early.
+- **The upload is now four files**, and `system_prompt_restructured.md` must be re-pasted.
+
+**OPEN — corpus boundary data.** Three of the held-out five disagree with their recorded `q1_pct` in
+`inventory.json`: RCPI2470 by 15 points (verified by hand — the base's scenes do run in order from
+the reader's cut), RCPI1626 by 11, and RCPI3295, recorded as FITP starting at 6%, which a reader
+reads as ROF with no verbatim base anywhere. RCPI3676 is late by 3.3 points. Every beat table was cut
+at these numbers, so where a boundary is late, base beats sit inside a table the winner templates
+were written from. A deterministic audit across all 136 was scoped and **set aside by Abhi** — not
+closed. Also noted: the corpus cut in some scripts came from a Tier-3 agent reading, not a phrase
+match, so those recorded numbers are judgements, not measurements.
+
+---
+
 **[2026-09-10b] — Beat Evaluator: THE SEPTEMBER WORK IS CARRIED INTO THE LIVE KNOWLEDGE FILES — all 37 markers, zero lost lines.**
 
 The live configuration's three knowledge files were the 13 August snapshot, so they carried none of
