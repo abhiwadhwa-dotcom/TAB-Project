@@ -1,30 +1,25 @@
 # Drop scripts here
 
-Save each Google Doc as **plain text (.txt)** — File → Download → Plain text —
-named with the script code exactly, e.g. `RCPI3294.txt`.
+Save each as plain text (File → Download → Plain text), named by its code, e.g. `RCPI3962.txt`.
 
-I move them into `data/script_cache/` once checked.
+## Save these 4
 
-## Still needed (9 of 18)
+| Code | Why | Link |
+|---|---|---|
+| RCPI3962 | Damon's Dream — your pick over RCPI5956 and RCPI3793 | https://drive.google.com/open?id=1T4quVlUKQhmj3zGSlW4FMCIsALdhWWV9LMnzG-qy0NU |
+| RCPI3931 | Magic Mirror — your pick over RCPI3963 | https://drive.google.com/open?id=1uNKMQ0cK_r6Nsv0FN7u7CXpYLvMj2N3tbgSpkGeCaK8 |
+| RCPI2488 | scaled — never read, no beats on file | https://docs.google.com/document/d/1a8iZT_9U6Pc4FGmoGgaVLEkccjXNC5tVlu_cyJAWhQg |
+| MCPI1032 | scaled — not in our data | https://docs.google.com/document/d/1laPneHgl-Cr1u-gs7PNvL9lgxjp6dJa-uaonquXFI-w |
 
-| Code | Shape | Opens on | CPI | Drive link |
-|---|---|---|---|---|
-| RCPI3313 | ROF-E | Talia | $4.83 | https://drive.google.com/open?id=14g-_C4FZ0H0Te9CVFxm0le2whsNjDgWlx675FH1Mm5c |
-| RCPI3328 | ROF-E | narration (legend-frame) | $4.88 | https://drive.google.com/open?id=1bQAaS-LMvhucL49inab4ghDK4kv75SkC_EH3h1CsjBU |
-| RCPI3294 | ROF-F | Talia | $4.86 | https://drive.google.com/open?id=1J8m8kdGX2kY9Zh2HajKgslb3cTvGP_Iuc2iKDmzUTH0 |
-| RCPI5956 | ROF-F | Damon | $5.74 | https://drive.google.com/open?id=1FUjFeMLsTNgftQE2p7lpg3CX9K3GuALglY2QE4JsRgI |
-| RCPI3963 | FITP-T2 | Talia | $5.13 | https://drive.google.com/open?id=1C-vWmHNoZ1H2743_PyWyBq5VkozBjGipyD_8EQqiDtk |
-| RCPI4013 | FITP-T2 | narration (world-build) | $5.74 | https://drive.google.com/open?id=1oN3rdDLY15TN55_Aqr7dhxBRnuLsaZqFeNb1U37rVR8 |
-| RCPI4907 | FITP-T3 | Damon | $4.93 | https://drive.google.com/open?id=10NUQFiNEecwYB0oM-3JN-xCvOJImA0PkaYkhhvAyt_0 |
-| RCPI3249 | FITP-T4 | Talia | $4.23 | https://drive.google.com/open?id=1C1EyoiT6DxLls0wsG2SLrcnq-3P9HEIeit33N5izqXM |
-| RCPI5438 | FITP-T5 | narration (myth prologue) | $5.63 | https://drive.google.com/open?id=1kteVTIbFBZbBGJ8m2bS4CKl6EYnateE8-48AmLhdLc0 |
+## Send me a link for
 
-## Already here (9 of 18)
+RCPI1514 — not in our data, no link on record.
 
-RCPI2174 · RCPI1919 · RCPI2246 · RCPI3251 · RCPI7000 · RCPI3256 · RCPI3793 · RCPI5761 · JUN251355
+## Not needed
 
-## Note
+JUN251299 — same Q1 as RCPI3215, which is already here.
 
-An earlier version of this list asked for RCPI6176, RCPI3798 and RCPI6061.
-They are NOT needed — their opening beats were misread as Damon-POV when they
-are narration frames (and RCPI3798's is a PS line, not a Q1 opening).
+## Already here (12)
+
+RCPI2174 · RCPI1919 · RCPI2246 · RCPI3215 · RCPI7000 · RCPI6091 · RCPI5981
+RCPI3294 · RCPI3256 · RCPI3249 · RCPI5761 · JUN251355
