@@ -50,6 +50,10 @@
 Template A — Myth-Birth + Sacred Act + Pre-Answered Prayer
 Scripts in this template: RCPI1626, RCPI2173, RCPI2174
 Distinct concepts: 2 (RCPI2173/2174 near-twins — same PS structure, different closing register; RCPI1626 prophecy-frame variant)
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-A — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -326,6 +330,10 @@ The PSs in this template work by establishing an identity-as-power frame — the
 Template B — PS-Only Ellipsis / Withheld Inciting Scene
 Scripts in this template: RCPI1919, RCPI2245, RCPI3989
 Distinct concepts: 2 (RCPI1919/RCPI2245 near-twins — same "pleasured by the princess" PS text; RCPI3989 separate concept with distinct PS text)
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-B — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -476,6 +484,10 @@ Template C — In-Media-Res Inciting Collision + Damon Compulsion Trail
 Scripts in this template: RCPI2246, RCPI2325, RCPI3388
 REMOVED 2026-09-04: RCPI1835 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
 Distinct concepts: 3 (RCPI2246/RCPI2325 near-twins; RCPI3388; RCPI1835)
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-C — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -765,6 +777,10 @@ Template D — Accumulated Origin Arc + Passive Forced-Errand Convergence
 Scripts in this template: RCPI2064, RCPI3298, RCPI3676, RCPI6091, RCPI6176, RCPI3215, RCPI3251, RCPI3283, RCPI2458, RCPI7000, RCPI6061
 REMOVED 2026-09-04: RCPI3411, JUN251355, RCPI2157 — filed here but running no forced errand. Checked every beat of all three; none contains a towel, an order, or Anna sending Talia anywhere. Evidence and reasoning in `beat_evaluator/model/unplaced_scripts.md`; they are held there, not deleted, until all twelve shapes are rebuilt.
 Distinct concepts: NOT RE-DERIVED 2026-09-04. The previous line read "~8" and grouped RCPI2064/RCPI2157 as a ring-MacGuffin near-twin pair; RCPI2157 has been removed from this template, so that pair is now a single script and the count is stale. It is left unstated rather than guessed — a concept count invented to look current is how these numbers drift.
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-D — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -1097,6 +1113,10 @@ The PS families most compatible with this template are those that establish a sp
 Template E — Dual-POV Oracle/Prophecy Intercut
 Scripts in this template: RCPI3213, RCPI3313, RCPI5981, RCPI3190, RCPI3328
 Distinct concepts: 4 (RCPI3213/RCPI3313 near-twins — same oracle intercut structure; RCPI5981, RCPI3190, RCPI3328 each distinct)
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-E — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -1421,6 +1441,10 @@ Template F — Damon-Compulsion / Dream-Scent Recognition Arc
 Scripts in this template: RCPI5956, RCPI6370, RCPI6088, RCPI6975, RCPI6390
 REMOVED 2026-09-04: RCPI3294 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
 Distinct concepts: 4 (RCPI6088/RCPI6975 near-twins — same Sylvie-awakening/scent-theft structure; RCPI5956, RCPI6370, RCPI6390, RCPI3294 each distinct)
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-F — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -1751,6 +1775,10 @@ PS families aligned with this template are those that establish the listener's k
 Template G — Stolen Inheritance + Active Retrieval + Threshold Discovery
 Scripts in this template: RCPI2470, RCPI3256
 Distinct concepts: 2
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-G — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -2005,6 +2033,10 @@ The PS families most aligned with this template are those that establish the inh
 Template T1 — Damon-Compulsion / Prophetic Dream
 Scripts in this template: RCPI3793, RCPI3961, RCPI3962, RCPI3964, RCPI4080, RCPI4220, RCPI4488
 Distinct concepts: 1 (near-twin family)
+
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T1 — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
@@ -2285,6 +2317,10 @@ The native PS for this template is the "hordes/untameable" family (third or firs
 Template T2 — Sacred Object Revelation + Transformation
 Scripts in this template: RCPI3963, RCPI4013 (mirror family — 1 concept), RCPI4093 (school/Moon Festival — 1 concept)
 Distinct concepts: 2
+
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T2 — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
@@ -2572,6 +2608,10 @@ Template T3 — Competition Failure + Transformation (Food/Scent Vector)
 Scripts in this template: RCPI4397, RCPI4907, RCPI5030
 Distinct concepts: 1 (near-twin family)
 
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T3 — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
+
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
@@ -2838,6 +2878,10 @@ The native PS for this template establishes food as the specific recognition vec
 Template T4 — Parallel Convergence / Cosmic Stakes
 Scripts in this template: RCPI3249, RCPI3362 (rejection backstory — 1 concept), RCPI3798 (simultaneous bond — 1 concept), RCPI4272 (cosmic stakes hybrid — 1 concept)
 Distinct concepts: 3
+
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T4 — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
@@ -3107,6 +3151,10 @@ The native PS for T4 is world-stakes or loss-stakes: either a cosmic-deadline PS
 Template T5 — Structural Injustice / Suppressed Recognition
 Scripts in this template: RCPI5761 (stolen scent gloves), RCPI3713 (Luna Trials / bait trap), RCPI5438 (serpent oracle killed), RCPI5510 (diadem suppressed)
 Distinct concepts: 4
+
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T5 — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
 WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
 
