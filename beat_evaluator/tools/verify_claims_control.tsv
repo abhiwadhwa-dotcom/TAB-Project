@@ -1,0 +1,15 @@
+# KNOWN-BAD — the old file's fabrications. Harness must return ABSENT.
+char	RCPI5954	Anna	ABSENT
+quote	RCPI4057	WHERE IS MY MATE	ABSENT
+quote	RCPI2130	Get up. Now.	ABSENT
+beat	RCPI5985	40	ABSENT
+# KNOWN-GOOD — genuine citations from today's gap files. Harness must return PRESENT.
+quote	RCPI6414	Fifteen years pass in this same pattern	PRESENT
+quote	RCPI6414	Your very own pet	PRESENT
+quote	RCPI6783	like the first crop after a drought	PRESENT
+quote	RCPI3324	Hello, moonshine!	PRESENT
+char	RCPI3324	Sylvie	PRESENT
+char	RCPI3487	Anna	PRESENT
+char	RCPI6295	Anna	PRESENT
+beat	RCPI5985	24	PRESENT
+beat	RCPI5985	10	PRESENT
