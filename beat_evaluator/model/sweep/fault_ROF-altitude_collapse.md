@@ -1,3 +1,29 @@
+> # ⚠️ CORRECTION — 2026-09-14: THIS FILE ANALYSES THE WRONG SCRIPTS
+>
+> **This diagnosis is not about `ROF — altitude_collapse`.** It reads eight scripts, **none of which
+> is a member of that entry.** Zero overlap.
+>
+> - `ROF — altitude_collapse`'s real members are **RCPI3621, RCPI1865, RCPI3543, RCPI6163, RCPI6239,
+>   RCPI6786, RCPI2130, RCPI5985** (failure_signatures.md lines 395–514, and its contents-page line).
+> - This file instead read **RCPI3567, RCPI3544, RCPI3409, RCPI3487, RCPI6295, RCPI3191** — which are
+>   `ROF — power_destroyed`'s members — plus **RCPI2157 and RCPI3411**.
+> - **RCPI2157 ($5.99) and RCPI3411 ($4.82) are WINNERS**, recorded in `inventory.json` as
+>   "Done — Winner Pass". They were analysed here as losing arcs. They are two of the three unplaced
+>   winners flagged the same day.
+>
+> **What is still usable.** The per-script relationship readings are real work against real beat
+> tables, and six of the eight scripts are genuinely `power_destroyed` members — so the ROF-E and
+> ROF-D readings here overlap with `fault_ROF-power_destroyed.md` and can be cross-read. The two
+> winner scripts' readings must not be used as failure evidence at all.
+>
+> **What is NOT usable.** The claim that "altitude_collapse spans four target shapes" — that is a
+> statement about power_destroyed's membership. The real eight members land on **two** shapes
+> (ROF-C and ROF-F): see `gap_ROF-altitude_collapse_a.md` / `_b.md`, written 2026-09-14.
+>
+> **Downstream:** `ruletest_ROF-altitude_collapse.md` inherited these assignments explicitly and
+> carries the same defect — 90 of the 580 rules in `RULETEST_RESULT.md` were tested against the
+> wrong scripts, two of them winners.
+
 # Fault diagnosis — ROF · altitude_collapse
 ## Relationship faults in eight losing arcs, each set against the winning shape it was reaching for
 

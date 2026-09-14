@@ -1,3 +1,21 @@
+> # ⚠️ CORRECTION — 2026-09-14: THIS TEST RAN AGAINST THE WRONG SCRIPTS
+>
+> This file states, correctly, that it takes its shape assignments from `fault_ROF-altitude_collapse.md`
+> §1 "not re-derived". **That fault file analysed the wrong scripts** — see the correction at the head
+> of it. None of the eight scripts tested here is a member of `ROF — altitude_collapse`, and two of
+> them (**RCPI2157, RCPI3411**) are WINNERS.
+>
+> **Consequence for `RULETEST_RESULT.md`:** the 90 rules counted in this signature's row (19
+> discriminate / 15 partly / 53 not / 3 untested) were tested against `ROF — power_destroyed`'s
+> members plus two winners. That row must not be read as a result about `altitude_collapse`. The
+> headline "580 rules tested across 6 signatures" includes these 90.
+>
+> The rule-by-rule readings against the six genuine `power_destroyed` losers remain real work and can
+> be cross-read with `ruletest_ROF-power_destroyed.md`.
+>
+> The real members were analysed for the first time on 2026-09-14:
+> `gap_ROF-altitude_collapse_a.md` and `gap_ROF-altitude_collapse_b.md`.
+
 # Rule test — ROF · altitude_collapse
 ## Do the losers actually break the winner rules, or do they follow them too?
 
