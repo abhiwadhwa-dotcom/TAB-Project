@@ -12,37 +12,45 @@ This replaces every ROF-D-relevant part of `failure_signatures.md` — the entri
 
 ---
 
-## THE CONCEPT CHECK (run here for the first time)
+## Are these six really six different stories? (checked here for the first time)
 
 The six losers had never been checked against each other for near-twin status. They now have been, two
 ways.
 
 **Lexically:** every beat table read as one bag of words; the highest pairwise overlap between any two of
-the six is 0.22 (RCPI6126/RCPI6295). A near-twin pair in this corpus sits far higher. **No pair is one
-concept. Six losers = six distinct Q1 concepts.**
+the six is 0.22 (RCPI6126/RCPI6295). A near-twin pair in this corpus sits far higher. **No two of
+them are the same story. Six losing arcs, six separate stories.** Where two arcs are near-copies of
+each other they have to count as one, because a copied arc gives you the same evidence twice rather
+than two pieces of it. That was tested here and no pair came close.
 
 **By spine:** a silver wolf who arrives and a rejection by a different Alpha (3324) · stripping at birth,
 the leash, fifteen years, the towels (6414) · a servant hunted through a forest in The Chase (6783) · an
 oracle's crystal ball in a shop (6126) · a murdered brother and a wolf torn into an orb (3487) · a mentor
-beheaded and a glowing dress planted with a stolen ring (6295). No two share a concept.
+beheaded and a glowing dress planted with a stolen ring (6295). No two share a spine.
 
-**So the count did not drop for twinning. It dropped for something better evidenced.** The finding that
-arrived here as "broken by all six — the corpus's best-evidenced fault" does not survive at six. Three of
-the six instances are things this shape's **winners do too**, each with a named winner beat, and they are
-withdrawn in 8C. The honest number for that fault is **three distinct concepts** — still the largest in
-this file, and still named by none of the five failure entries.
+**So the count did not drop because arcs were copies of each other. It dropped because three of the six
+turned out not to be faults at all.** The finding that arrived here as "broken by all six — the corpus's
+best-evidenced fault" does not survive at six. Three of the six instances are things this shape's
+**winners do too**, each with a named winner beat, and they are
+withdrawn below, under *what is NOT a fault*. The honest number for that fault is **three separate
+stories** — still the largest in this file, and still named by none of the five failure entries.
 
-**How counts are stated below.** Every count is in distinct Q1 concepts. One concept is provisional
-however many beats back it. Every entry says which losers it rests on and names the loser arcs that were
-checked and did **not** break it.
+**How the evidence is stated below.** Everything is counted in separate stories, never in beats. One
+story is one data point however many beats inside it point the same way, so a one-story finding is a lead
+to test rather than a rule to follow. Every entry says which losing arcs it rests on, and names the ones
+that were checked and did **not** break it.
 
 ---
 
-## 8A — BROKEN BY MORE THAN ONE DISTINCT Q1 CONCEPT
+## What breaks this arc — confirmed across more than one story
 
-### 8A-1 — The arc records what was done to her instead of what she was allowed to want
-**Three distinct concepts: RCPI3487 · RCPI6783 · RCPI3324. Named by none of the five entries.**
-**Withdrawn on winner precedent: RCPI6414, RCPI6295, RCPI6126 (see 8C-1, 8C-2, 8C-3).**
+### The arc records what was done to her instead of what she was allowed to want
+**Seen in three separate stories — RCPI3487, RCPI6783, RCPI3324 — so this is a pattern rather than a
+lead. Named by none of the five entries.**
+**Withdrawn on winner precedent: RCPI6414, RCPI6295, RCPI6126** — see *RCPI6414 is relationally
+sound*, *fifteen years compressed into one beat*, *RCPI6295 runs the owned object, the reversed
+theft and the punishment*, and *the one returned want arriving before the floor*, all under *what is
+NOT a fault*.
 
 **1. What goes wrong.** The arc gets worse without her ever wanting anything. Cruelty escalates, years go
 by, a terrible thing is done to her in one stroke — but the listener is never shown her holding something
@@ -70,8 +78,11 @@ stages, and the middle three are the ones the losers skip:
   Edward asks "Why should I believe you?" she says "I… I can't say, sir."
 
 Only after those does the floor mean anything — RCPI2064 b16, she has "stopped crying because 'there was
-no point'"; RCPI7000 b12, "survival means invisibility." And only after the floor does the shape's one
-returned want land: RCPI6176 b7–b8, alone in the cell, she unties the bouquet from the pig's neck, buries
+no point'"; RCPI7000 b12, "survival means invisibility." One returned want lands too, always in
+private — and **where it sits relative to the floor is free**, because the winners run it both ways:
+RCPI6176 puts the prayer at b7–b8 and the floor montage at b9, *after* it, while RCPI2064 runs floor
+b16 → want b20 → errand b21. RCPI6176 b7–b8, alone in the cell, she unties the bouquet from the
+pig's neck, buries
 her face in it and asks the Goddess "to save her, give her a mate, and let her know what it feels like to
 fall in love"; RCPI2458 b21, alone in the attic, she "whispers that another thing Marcy gets and she
 doesn't is a mate"; RCPI2064 b20, she lets herself imagine the Alpha "as a prince who might see more than
@@ -89,13 +100,21 @@ scene a rescue instead of a correction: Damon's scent reaction answers nothing, 
 
 *Scope: the arc's architecture — three stages are missing, not three beats.*
 
-- **RCPI3487, replace the age-stamps with one owned object.** Not b11–b13 as they stand: "the narration
-  fast-forwards through years of Talia's childhood slavery from age five" → "at age six" the dog cage and
-  the sewer rats → "at sixteen" her packmates hunting her up a tree. Three ages in three beats is a record
-  of severity. Give her one thing of her own first, and let Marcy take it: the ring held to her face until
+- **RCPI3487, keep the passage of time and put the ladder in front of it.** The fault is not that years
+  are narrated. **Narrating years is winner behaviour:** RCPI6091 b6 covers fifteen of them in a single
+  beat — "Across fifteen years Talia sleeps on stone, eats from a trough like a pig, and is handcuffed and
+  shoved when she hesitates" — and RCPI3676 b14 opens "Time passes." The fault is that three age-stamps
+  are standing *in place of* the three missing stages. So keep one compression beat and **add** the
+  stages before it, rather than replacing anything. As they stand, b11–b13 are only the record: "the
+  narration fast-forwards through years of Talia's childhood slavery from age five" → "at age six" the dog
+  cage and the sewer rats → "at sixteen" her packmates hunting her up a tree. Three ages in three beats is
+  a record of severity and nothing more. Ahead of them, give her one thing of her own and let Marcy take
+  it: the ring held to her face until
   the gem glows (RCPI2458 b6) or the envelope slept on nightly (RCPI3251 b3) — then the reversal, "a liar
-  and a thief" (RCPI3215 b4) — then the punishment with the reward riding away (RCPI3298 b7). The book at
-  b15 is close and is pointed the wrong way: a "stolen book of fairytales" pressed to her chest is
+  and a thief" (RCPI3215 b4) — then the punishment with the reward riding away (RCPI3298 b7). Then
+  let the years go by in one narrated
+  beat, the way RCPI6091 b6 does — the compression stays, it just stops doing the ladder's job. The book
+  at b15 is close and is pointed the wrong way: a "stolen book of fairytales" pressed to her chest is
   somebody else's story. The winners' object is *hers*, and its loss is on the page.
 - **RCPI6783, the event is not the ladder.** Not b4 as the whole of her interior — "beaten by Edward and
   Marcy every single day" — followed by seven beats of a chase. One beat of ownership and one of theft
@@ -108,12 +127,17 @@ scene a rescue instead of a correction: Damon's scent reaction answers nothing, 
   (RCPI6091 b2, Edward "strips baby Talia of her Luna strength, suppresses her wolf, and erases all record
   of her existence") or keep the arrival and hand the theft to the token — but the listener must watch
   something of hers leave.
-- **The one returned want is the last beat before the feast, and it is private.** Winners give it one
-  beat, alone, with no antagonist in the room: RCPI6091 b7, "something inside Talia refuses to die — she
-  keeps praying"; RCPI3676 b11, the Goddess answering in the empty temple, "You are not cursed. You are
-  chosen. You were born for a greater cause. He's coming to you, my child." Then it is set beside the
-  celebration she is not at — RCPI3298 b14, she "labors in the kitchen until her eyes sting with sweat,
-  hoping only for whatever scraps might be left"; RCPI3215 b12; RCPI7000 b27.
+- **The one returned want has to exist, be private, and be something the base's first scene can
+  answer.** Winners give it one beat, alone, with no antagonist in the room: RCPI6091 b7, "something
+  inside Talia refuses to die — she keeps praying"; RCPI3676 b11, the Goddess answering in the empty
+  temple, "You are not cursed. You are chosen. You were born for a greater cause. He's coming to you, my
+  child." **There is no rule about where in the arc it goes.** RCPI6176 puts the prayer at b7–b8 with the
+  floor montage at b9 after it; RCPI2064 runs the floor at b16, the want at b20 and the errand at b21,
+  with no celebration in between. What the winners do hold to is that the want is not the last thing the
+  listener is left holding — the celebration she is not part of, or the errand, comes after it: RCPI3298
+  b14, she "labors in the kitchen until her eyes sting with sweat, hoping only for whatever scraps might
+  be left"; RCPI3215 b12; RCPI7000 b27. And it has to be answerable by what comes next: a mate arriving
+  answers "give me a mate" (RCPI6176 b8); escaping a wolf (RCPI6783 b12) is a want the base cannot pay.
 
 **5. Where this has happened.**
 
@@ -133,13 +157,16 @@ scene a rescue instead of a correction: Damon's scent reaction answers nothing, 
   *Named?* Partly, and as a different thing: the entry says "each beat adds another loss layer," which is
   a statement about the listener's register, not about the order of the stages.
 
-**6. Evidence.** Three distinct concepts — RCPI3487, RCPI6783, RCPI3324. Not six: RCPI6414's compression
-beat is a winner beat (8C-1), RCPI6295 runs the owned object, the reversed theft and the punishment better
-than most winners (8C-2), and RCPI6126's promise is given and then answered by the whip (8C-3). Three
-concepts is the largest number behind any fault in this file.
+**6. Evidence.** Three separate stories — RCPI3487, RCPI6783, RCPI3324. Not six: RCPI6414's compression
+beat is a winner beat (see *fifteen years compressed into one beat*), RCPI6295 runs the owned object, the
+reversed theft and the punishment better than most winners (see *RCPI6295 runs the owned object, the
+reversed theft and the punishment*), and RCPI6126's promise is given and then answered by the whip (see
+*the one returned want arriving before the floor*, where that charge is withdrawn). Three separate
+stories is the largest count behind any fault in this file.
 
-### 8A-2 — The Q1 opens what the base's first scene exists to open
-**Three distinct concepts: RCPI3324 · RCPI6126 · RCPI6295. Named for RCPI3324 only, and not as this
+### The Q1 opens what the base's first scene exists to open
+**Seen in three separate stories — RCPI3324, RCPI6126, RCPI6295 — so this is a pattern rather than a
+lead. Named for RCPI3324 only, and not as this
 fault.**
 
 **1. What goes wrong.** Somebody on the page finds out. Talia learns what she is, or Damon learns a mate
@@ -175,7 +202,8 @@ unread.
   narrator confirms the scent is Talia's; not b26's "Stop!" shouted after her. Instead: the phantom with
   no object — RCPI7000 b19–b21, a pain in his chest at night and freesia with nothing there; or RCPI6091
   b10, the wolf that only knows the house is wrong. The staging at b26 (Marcy on her knees, Marcy's eyes
-  blazing at being seen) is the winners' own doorway and should be kept — see 8C-6. It is the line spoken
+  blazing at being seen) is the winners' own doorway and should be kept — see *Marcy on her knees
+  between Damon's legs at the open door*, under *what is NOT a fault*. It is the line spoken
   toward Talia, and Damon's conclusion at b19–b20, that no winner has.
 - **RCPI6126 — the vision may be given; it may not be understood.** b14, the crystal ball filling with "a
   massive black wolf paired with a luminous silver wolf" with Talia watching, is the shape's promise beat
@@ -205,10 +233,11 @@ unread.
 - **RCPI3324** — b20–b25 the whole mate leg opened and closed. *Named?* Half: the entry does say "each
   beat discharges urgency into a closed arc." What is never named is the rule behind it.
 
-**6. Evidence.** Three distinct concepts — RCPI3324, RCPI6126, RCPI6295.
+**6. Evidence.** Three separate stories — RCPI3324, RCPI6126, RCPI6295.
 
-### 8A-3 — The two upper tiers stop being different from each other
-**Three distinct concepts: RCPI6783 · RCPI6126 · RCPI3487. Named in none of the three entries.**
+### The two upper tiers stop being different from each other
+**Seen in three separate stories — RCPI6783, RCPI6126, RCPI3487 — so this is a pattern rather than a
+lead. Named in none of the three entries.**
 
 **1. What goes wrong.** The Alpha who owns the house starts hitting her, or stops appearing; and the
 daughter's cruelty loses its audience. There is now one antagonist wearing two names, and the oppression
@@ -226,7 +255,13 @@ then yanking her hair to force submission" — in front of her friends; b6, her 
 bouquet round its neck as a "mating gift" and she threatens twenty lashes; RCPI6091 b5, the leash and
 collar and crawling "publicly mocked as 'bad dog' in front of the nobility." One winner does let Edward
 strike her — RCPI3676 b14, "enduring beatings from Marcy and Alpha Edward" — and it is one narrated clause
-inside a time-passage beat, not the arc's punishment engine.
+inside a time-passage beat, not the arc's punishment engine. **One winner has no institutional Alpha at
+all, and the shape still works.** RCPI6176 has no Edward and no father figure anywhere in its thirteen
+beats: Marcy holds both instruments — she alone sets the punishment (b6, twenty lashes threatened if the
+pig has no piglets by morning) and she works the body in front of an audience (b4, the slap that draws
+blood to the surface; b5, the hair-yank and "freak"). `rel_ROF-D.md` §1 records this as the shape's one
+documented exception. So the requirement is not that two named people exist. It is that **both jobs keep
+being done in the present tense — status written, body worked — by whoever is holding them.**
 
 **3. What it costs at the hand-over.** Part 7's first delivery is that Talia can be ordered into any room
 by anyone above her, which is what makes a slave in a visiting Alpha's bedroom read as inevitable rather
@@ -237,7 +272,8 @@ know if he has been personally beating her all arc.
 
 **4. What to change.**
 
-*Scope: one stage for the instrument swap; the arc's architecture where the tier vacates.*
+*Scope: one stage for the instrument swap; the arc's architecture where the status-writing job stops
+being done at all.*
 
 - **RCPI6126 — take the whip out of Edward's hand.** Not b21–b22: the iron door slamming open, Edward
   storming into her dungeon cot with a leather whip, the blows continuing "until she collapses unconscious
@@ -249,11 +285,16 @@ know if he has been personally beating her all arc.
   and the watching is what makes it rank rather than temper. And b4's "beaten by Edward and Marcy every
   single day" fuses both tiers in one clause — split it: Edward sets what she is, Marcy does what she
   likes to her body.
-- **RCPI3487 — Edward must still be in the house.** He is last seen at b10 pocketing the orb; every
-  present-day pressure after that is Marcy (b12) or the crowd (b13). The winners keep the status-writing
-  running in the present: RCPI7000 b10's manufactured life-debt and b13's gifting both land in the
-  present-day arc, and RCPI6091 b3 puts her in the attic of the house that erased her, "labeled a mistake,
-  a stray." One present-day beat in which he re-states what she is would restore the tier.
+- **RCPI3487 — somebody has to keep writing what she is, in the present tense.** Edward is last seen at
+  b10 pocketing the orb; every present-day pressure after that is Marcy (b12) or the crowd (b13), and all
+  of it is bodily. Nobody says what Talia *is* after b10 — that is the missing beat, and it is a missing
+  job rather than a missing man. The winners keep that job running in the present: RCPI7000 b10's
+  manufactured life-debt and b13's gifting both land in the present-day arc, and RCPI6091 b3 puts her in
+  the attic of the house that erased her, "labeled a mistake, a stray." **This does not require Edward, or
+  any institutional Alpha at all** — one winner drops that tier entirely and Marcy absorbs its authority
+  (RCPI6176 b6, she alone sets the twenty lashes). So either bring Edward back for one present-day beat in
+  which he re-states what she is, or hand that sentence to Marcy or to the crowd. What cannot happen is
+  the sentence going unsaid for the whole present-day arc.
 
 **5. Where this has happened.**
 
@@ -266,13 +307,14 @@ know if he has been personally beating her all arc.
   he never appears. *Named?* No; the entry treats his prologue violence as the failure's content and never
   notices the tier vacating.
 
-**6. Evidence.** Three distinct concepts — RCPI6783, RCPI6126, RCPI3487. RCPI3324 is a weak fourth and is
+**6. Evidence.** Three separate stories — RCPI6783, RCPI6126, RCPI3487. RCPI3324 is a weak fourth and is
 not counted: Edward imprisoning her to her thirteenth birthday (b5) is confinement rather than
 status-setting, but b25 restores the status register when the rejection turns out to have been his
 political manoeuvre.
 
-### 8A-4 — The listener is paid early: somebody who hurts her visibly loses
-**Three distinct concepts: RCPI6126 · RCPI6295 · RCPI3324. Named in none of the three entries.**
+### The listener is paid early: somebody who hurts her visibly loses
+**Seen in three separate stories — RCPI6126, RCPI6295, RCPI3324 — so this is a pattern rather than a
+lead. Named in none of the three entries.**
 
 **1. What goes wrong.** An antagonist is refused, embarrassed, or hurt where the listener can see it. It
 feels like a small justice. It spends the only thing the base's first scene has to sell.
@@ -313,11 +355,12 @@ takes something from a character who has already lost something, which is a smal
 *Named?* No; the entry mentions Jacob twelve times and always as Talia's validator or the murdered anchor.
 RCPI3324 b24 — *Named?* The beat is described, as a payment to the listener, and treated as an asset.
 
-**6. Evidence.** Three distinct concepts — RCPI6126, RCPI6295, RCPI3324. RCPI3324's instance is the
+**6. Evidence.** Three separate stories — RCPI6126, RCPI6295, RCPI3324. RCPI3324's instance is the
 rejector rather than Marcy; the move is the same and the character is named so the difference is visible.
 
-### 8A-5 — Marcy's claim on Damon is asserted in one line instead of run as a campaign
-**Two distinct concepts: RCPI3487 · RCPI6295. Named in neither entry.**
+### Marcy's claim on Damon is asserted in one line instead of run as a campaign
+**Seen in two separate stories — RCPI3487, RCPI6295 — two is thin, but it is more than one. Named in
+neither entry.**
 
 **1. What goes wrong.** The marriage everyone is preparing for exists in a single line of hearsay or in
 Talia's own worry. Nobody is working for it on the page, so there is no campaign for the base's first
@@ -341,7 +384,8 @@ the marriage behind the door is stealing from. With no marriage on the page ther
 
 **4. What to change.**
 
-*Scope: one stage — the last third, where the tier that builds leg (a) belongs.*
+*Scope: two stages — the opening installs the claim, the midpoint gives it one worker. (RCPI3487's half
+of this is smaller and can be priced separately: one beat redirected at b14, plus one campaign beat.)*
 
 - **RCPI3487 — move the claim out of Talia's head.** b18 is her own speculation: "Would Marcy's cruelty
   only intensify if she became Luna to such a powerful Alpha?" Keep the beat — RCPI3251 b11 is almost the
@@ -358,13 +402,14 @@ the marriage behind the door is stealing from. With no marriage on the page ther
 "marry", "marriage" and "pursu" appear zero times in the entry. RCPI6295 b23 — *Named?* No; for its first
 twenty-two beats Marcy's rival object is Jacob's attention, not Damon.
 
-**6. Evidence.** Two distinct concepts — RCPI3487, RCPI6295. Both also lack the third tier entirely (no
+**6. Evidence.** Two separate stories — RCPI3487, RCPI6295. Both also lack the third tier entirely (no
 Layla, no Nora, nobody whose job is to push Marcy at Damon), which is the mechanism behind the assertion.
 Tier 3's *absence alone* is not a fault — five of eleven winners have no Nora — so the fault is the
 uncovered job, not the missing character.
 
-### 8A-6 — The errand is deleted, or given to an antagonist
-**Two distinct concepts: RCPI3324 · RCPI6783. Named in neither entry — and disconfirmed by four of the
+### The errand is deleted, or given to an antagonist
+**Seen in two separate stories — RCPI3324, RCPI6783 — two is thin, but it is more than one. Named in
+neither entry — and disconfirmed by four of the
 six losers, which run it correctly.**
 
 **1. What goes wrong.** Either nobody puts Talia in motion at all, or the person who does is Marcy or
@@ -407,14 +452,15 @@ ending "landing in stasis" and diagnoses a missing Damon-directed question. RCPI
 entry prescribes an "external trigger" (a second wolf, a bell from the estate) without noticing the shape
 already has one, that it is a person, and that removing her is what let Marcy take the wheel.
 
-**6. Evidence.** Two distinct concepts. **And an explicit limit: this cannot be read off a losing arc as
+**6. Evidence.** Two separate stories. **And an explicit limit: this cannot be read off a losing arc as
 its cause.** Four of the six losers run the errand correctly and to the letter — RCPI6414 b19, RCPI6126
 b25, RCPI3487 b19 ("Omega ringleader Anna orders Talia to deliver towels to Damon's room… 'Are you
 questioning me?'"), RCPI6295 b24 (Anna corners her, raising her hand to strike). A correct Anna errand
 tells you nothing about whether an arc wins.
 
-### 8A-7 — Nothing is owed to her, so the errand has nothing to pay
-**Two distinct concepts: RCPI6783 · RCPI3324. Named in neither entry.**
+### Nothing is owed to her, so the errand has nothing to pay
+**Seen in two separate stories — RCPI6783, RCPI3324 — two is thin, but it is more than one. Named in
+neither entry.**
 
 **1. What goes wrong.** The arc never puts anything on account. Nothing was taken from her that has not
 come back, and nothing was promised to her that is still outstanding — so when the door opens there is no
@@ -424,7 +470,8 @@ debt for the base to start paying.
 ring (RCPI2064, RCPI2458), a sealed envelope in a language nobody in the house can read (RCPI3298,
 RCPI3215, RCPI3251, RCPI3283), a severed bond or an erased record (RCPI6091 b2, RCPI7000, RCPI6061) — or,
 in the two winners with no object, a promise made *to* her: RCPI3676 b11, "You are not cursed. You are
-chosen… He's coming to you, my child"; RCPI6176 b8, the private appeal spoken into the petals asking "the Moon Goddess
+chosen… He's coming to you, my child"; RCPI6176 b8, the private appeal spoken into the petals asking
+"the Moon Goddess
 to save her, give her a mate, and let her know what it feels like to fall in love." Either way one live
 question: will the thing owed to her ever arrive. No winner answers it, cancels it, or resolves the token
 inside the Q1 (`rel_ROF-D.md` §8, "Do not resolve the token" — RCPI2064 b19 comes closest, her eyes
@@ -456,7 +503,7 @@ the promise is revoked (b28–b29). *Named?* No; the entry treats the silver wol
 real opening move," "dramatic irony," and never registers that the shape's central grievance has become a
 secret she enjoys.
 
-**6. Evidence.** Two distinct concepts — RCPI6783, RCPI3324. RCPI3487 was checked and does **not** break
+**6. Evidence.** Two separate stories — RCPI6783, RCPI3324. RCPI3487 was checked and does **not** break
 it: the orb is taken at b9–b10 and never returns, and its promise at b16 — "Do not surrender hope… he is
 coming. Your mate is coming." (via `gap_ROF-power_destroyed_D.md`) — is still live at the cut. RCPI6295
 does **not** break it either: the dress is given at b6 and claimed by Marcy at b15, "This will look much
@@ -464,21 +511,27 @@ better on me," which is the winners' own move (RCPI2458 b12).
 
 ---
 
-## 8B — BROKEN BY ONE CONCEPT
+## What breaks this arc — seen in one story so far
 
-Each of these rests on a single Q1 concept. **One concept is one data point and stays provisional however
-many beats back it.** The loser is named in each so a writer can go and read it.
+Each of these is backed by one story only. **One story is one data point, however many beats inside it
+point the same way — so each of these is a lead to test, not a rule to follow.** The losing arc is named
+in each so a writer can go and read it.
 
-### 8B-1 — The Q1 ends at the floor, and the arriving Alpha never arrives
-**One concept: RCPI3324. Named in its entry, and correctly — this is the one place that file was right.**
+### The Q1 ends at the floor, and the arriving Alpha never arrives
+**Seen in one story so far — RCPI3324 — so treat it as a lead rather than a rule. Named in its
+entry, and correctly — this is the one place that file was right.**
 
 **1. What goes wrong.** The arc reaches the point where she has stopped wanting anything and then stops
 there, and the last third of the Q1 belongs to a different man than the one the base continues.
 
 **2. What this shape actually needs.** Reaching the floor is correct and every winner does it (RCPI2064
-b16, "she has stopped crying because 'there was no point'"). No winner stops there. After the floor: one
-private want (RCPI6176 b7–b8, RCPI2458 b21, RCPI6091 b7), the want set beside a celebration she is not
-part of (RCPI3298 b14, RCPI3215 b12, RCPI7000 b27), and then the errand (all eleven). The arriving Alpha
+b16, "she has stopped crying because 'there was no point'"). No winner stops there. Three things are
+still owed after the arc bottoms out: one private want
+(RCPI6176 b7–b8, RCPI2458 b21, RCPI6091 b7), that want set beside a celebration she is not part of
+(RCPI3298 b14, RCPI3215 b12, RCPI7000 b27), and then the errand (all eleven). Only the last two sit
+reliably after the floor — the want itself can fall on either side of it (RCPI6176's prayer at b7–b8
+comes before its b9 floor; RCPI2064's want at b20 comes after its b16 floor), so there is no order to
+obey here, only three things that must be present. The arriving Alpha
 is named somewhere between 62% and 77% of the way through the beats in every winner, and the run from
 there to the cut is his (`rel_ROF-D.md` §8) — RCPI6091 b8 at 62%, RCPI2064 b17 and RCPI2458 b20 at 77%.
 
@@ -499,10 +552,11 @@ companion; Damon is never named in any of the 29 beats. *Named?* Yes — the ent
 is never named, positioned, or established" and the final stretch running a different arc). Kept as
 written.
 
-**6. Evidence.** One concept — RCPI3324. Provisional.
+**6. Evidence.** One story so far — RCPI3324. A lead, not a rule.
 
-### 8B-2 — She has people
-**One concept: RCPI3324. Not named anywhere in its entry.**
+### She has people
+**Seen in one story so far — RCPI3324 — so treat it as a lead rather than a rule. Not named anywhere
+in its entry.**
 
 **1. What goes wrong.** Somebody is on her side, constantly and effectively, so she arrives at the base
 already belonging to someone.
@@ -528,10 +582,11 @@ if the wolf cannot help her and does not know what she is.
 **5. Where this has happened.** RCPI3324 b2 (the pups), b10–b13 and b29 (Sylvie). *Named?* No — the entry
 never mentions the pups or Sylvie's role as an ally.
 
-**6. Evidence.** One concept — RCPI3324. Provisional.
+**6. Evidence.** One story so far — RCPI3324. A lead, not a rule.
 
-### 8B-3 — The people who hurt her are let into her destiny
-**One concept: RCPI6126. Named in its entry as the arc's strength.**
+### The people who hurt her are let into her destiny
+**Seen in one story so far — RCPI6126 — so treat it as a lead rather than a rule. Named in its entry
+as the arc's strength.**
 
 **1. What goes wrong.** An antagonist is present when she is given something back, and the punishment that
 follows is an answer to it. The abuse stops being about her rank and starts being about her fate.
@@ -562,11 +617,12 @@ slave in his house is the girl he paid to have eliminated).
 entry calls the oracle sequence the arc's peak and asks the writer to carry its promise harder into the
 merge.
 
-**6. Evidence.** One concept — RCPI6126. Provisional. Its two halves (the antagonist at the revelation;
+**6. Evidence.** One story so far — RCPI6126. A lead, not a rule. Its two halves (the antagonist at
+the revelation;
 the punishment answering it) are one mechanism at two moments and are stated once here.
 
-### 8B-4 — The thief knows what she has taken
-**One concept: RCPI6295. Not named in its entry.**
+### The thief knows what she has taken
+**Seen in one story so far — RCPI6295 — so treat it as a lead rather than a rule. Not named in its entry.**
 
 **1. What goes wrong.** Marcy takes the object *because* she knows what it means. The listener's exclusive
 hold on the irony is gone: two people now know.
@@ -591,10 +647,10 @@ right and should stay (RCPI2458 b12 is the same beat).
 **5. Where this has happened.** RCPI6295 b10. *Named?* No; the ring and the dress appear in the entry only
 as spectacle.
 
-**6. Evidence.** One concept — RCPI6295. Provisional.
+**6. Evidence.** One story so far — RCPI6295. A lead, not a rule.
 
-### 8B-5 — The listener holds nothing the characters do not
-**One concept: RCPI6783. Not named in its entry.**
+### The listener holds nothing the characters do not
+**Seen in one story so far — RCPI6783 — so treat it as a lead rather than a rule. Not named in its entry.**
 
 **1. What goes wrong.** For the whole Q1 the listener knows exactly what Talia knows. There is no irony to
 hand over, so the last beat can only be suspense about the next five seconds.
@@ -617,10 +673,11 @@ Place it before the dispatch and the final beat inherits the gap for free.
 **5. Where this has happened.** RCPI6783, all 13 beats. *Named?* No; the entry discusses listener urgency
 at length and never mentions irony.
 
-**6. Evidence.** One concept — RCPI6783. Provisional.
+**6. Evidence.** One story so far — RCPI6783. A lead, not a rule.
 
-### 8B-6 — Every pressure is external, physical, and in the present tense
-**One concept: RCPI6783. Not named in its entry. Winner baseline incomplete — see Evidence.**
+### Every pressure is external, physical, and in the present tense
+**Seen in one story so far — RCPI6783 — so treat it as a lead rather than a rule. Not named in its
+entry. Winner baseline incomplete — see Evidence.**
 
 **1. What goes wrong.** Everything that hurts her is somebody hitting her now. Nothing has moved inside
 her, and the crowd is in the hunt rather than standing by, so the suffering reads as an episode rather
@@ -645,22 +702,24 @@ clause three beats from the door.
 **5. Where this has happened.** RCPI6783 b1 (the crowd) and b4 (resignation stated, not dramatised).
 *Named?* No.
 
-**6. Evidence.** One concept — RCPI6783, and **the winner baseline behind it is partial**: the
+**6. Evidence.** One story so far — RCPI6783 — so a lead rather than a rule, and **the winner
+baseline behind it is partial**: the
 self-pressure source is documented in only 4 of 11 winners (RCPI2064, RCPI7000, RCPI3676, RCPI6176) and
 the crowd source in 6 of 11. The other winners are not shown either way, so this is recorded, not
 confirmed — the weakest entry in this file.
 
 ---
 
-## 8C — NOT A FAULT: WHAT THIS SHAPE'S WINNERS DO TOO
+## What is NOT a fault — the winners do this too
 
 Everything here was named as a fault in one of the five entries, or was carried into this sweep as a gap,
 and is withdrawn. Each item names the winner and the beat.
 
-### 8C-1 — RCPI6414 is relationally sound. Its entry blames the shape's own engine.
+### RCPI6414 is relationally sound. Its entry blames the shape's own engine.
 RCPI6414 was checked against all thirty relationship points of this shape and now breaks **none** of them.
 Its single charge — duration substituted for the want-ladder, b11, "Fifteen years pass in this same
-pattern — humiliation, silence, shrinking" — is withdrawn at 8C-2. Beat for beat it runs its nearest
+pattern — humiliation, silence, shrinking" — is withdrawn under *fifteen years compressed into one
+beat*. Beat for beat it runs its nearest
 winner, RCPI6091: the stripping at birth (b3 / RCPI6091 b2), the gifting to Marcy, "Your very own pet"
 (b6 / RCPI6091 b4), the leash and "Bad dog!" (b8–b9 / RCPI6091 b5), the fifteen-year compression (b11 /
 RCPI6091 b6), the refusal to die (b12 / RCPI6091 b7), Damon named at 68% (b13 / the winners' 62–77% band),
@@ -676,12 +735,12 @@ order"; RCPI3251 b13, "when Talia freezes in fear at the prospect of finding the
 her hand ready to strike." **Whatever RCPI6414 paid for, it is not in this file.** Do not issue a fix
 against it from any of these entries.
 
-### 8C-2 — Fifteen years compressed into one beat
+### Fifteen years compressed into one beat
 **Winner: RCPI6091 b6** — "Across fifteen years Talia sleeps on stone, eats from a trough like a pig, and
 is handcuffed and shoved when she hesitates." RCPI3676 b14 does the same with "Time passes." A compression
 beat is not the fault; what it is standing in place of can be.
 
-### 8C-3 — The one returned want arriving *before* the floor
+### The one returned want arriving *before* the floor
 **Winner: RCPI6176 b7–b8 then b9.** The prayer into the bouquet is b7–b8; the floor — "Time collapses into
 a montage of Talia's grinding daily survival — cook, serve, clean… Talia: resigned invisibility, trying
 not to think or hope" — is b9, *after* it. So `rel_ROF-D.md` part 5's claim that "none runs them out of
@@ -691,20 +750,20 @@ errand b25) and RCPI6295 (want b18, floor b22, errand b24 — whose b23 turn-awa
 RCPI6176 b11's line almost exactly). What survives of part 5 is that the floor is reached and is not the
 last thing the listener holds.
 
-### 8C-4 — RCPI6295 runs the owned object, the reversed theft and the punishment
+### RCPI6295 runs the owned object, the reversed theft and the punishment
 Given at b6–b7 (the dress, and Jacob's prophecy, "a wolf asleep… one day, a fated alpha will come for
 you"), the theft reversed onto her at b10–b13 (the ring planted, Marcy believed, her pleas drowned out —
 b11–b13 via `gap_ROF-power_destroyed_D.md`), the punishment at b16 and the object claimed at b15. Its gap
 file's own words: it "runs it better than most winners." Its ladder charge is withdrawn.
 
-### 8C-5 — Hesitating, flinching, and being defenceless at the errand
+### Hesitating, flinching, and being defenceless at the errand
 **Winners: RCPI3251 b13** ("the learned flinch of a body trained to expect violence as the consequence of
 hesitation"), **RCPI3215 b13–b14** ("Defenseless without her wolf, Talia takes the towels without another
 word"), **RCPI3676 b22**, **RCPI2064 b21** ("trapped between two threats with no exit"). The raised hand
 exists in four winners *because* she did not move. The two-dangers calculation is the shape's engine, not
 its defect.
 
-### 8C-6 — A pull toward the man at the door
+### A pull toward the man at the door
 The `power_destroyed` entry calls the absence of PULL the fault and asks for "a character who arrives at
 the base errand feeling a pull toward the person she's about to encounter." That inverts this shape.
 **Winners: RCPI7000 b28** (she "only knows she is delivering towels to an Alpha's room"), **RCPI3215 b14**
@@ -713,110 +772,115 @@ chosen"). Both losers it was written against do it correctly — RCPI3487 b19, "
 compliance"; RCPI6295 b24, "Talia obeys in fear, not intuition." A writer who follows that instruction
 removes the shape's engine.
 
-### 8C-7 — The "cook, serve, clean" survival montage
+### The "cook, serve, clean" survival montage
 **Winner: RCPI6176 b9**, near-verbatim, and in the same position — three beats before the doorway. RCPI6126
 b24 ("Days blur: cook, serve, clean, survive") and RCPI6295 b22 ("Cook. Serve. Clean. Survive.") are the
 winner's beat. The `antagonist_arc_dominance` fault built on it drops.
 
-### 8C-8 — Marcy on her knees between Damon's legs at the open door
+### Marcy on her knees between Damon's legs at the open door
 **Winners: RCPI6176 b13** ("Marcy is on her knees between his legs — and Marcy whips around, eyes blazing
 with fury at being seen") and **RCPI6091 b13**; also RCPI2064 b22 and RCPI3283 b14. RCPI6126 b26 is this
-staging. What no winner adds is a line spoken between them (8A-2).
+staging. What no winner adds is a line spoken between them (see *the Q1 opens what the base's first
+scene exists to open*).
 
-### 8C-9 — Talia fearing what Marcy-as-Luna will cost her
+### Talia fearing what Marcy-as-Luna will cost her
 **Winners: RCPI3251 b11** ("if Marcy wins Damon's alliance, her cruelty will be amplified with Luna-level
 power") and **RCPI6091 b9** ("Talia privately dreads what a crueler, more powerful Luna would mean for
 her"). RCPI3487 b18 and RCPI6414's equivalent are winner beats. Fear-framing her first response to his
 arrival is required, not a warning sign — hope about the man is what breaks the shape.
 
-### 8C-10 — The rank never becoming a personal possession
+### The rank never becoming a personal possession
 Only 5 of 11 winners run it (RCPI6091 b4, RCPI7000 b13, RCPI6061 b9, plus RCPI2064 b15 and RCPI2458 b16
 via forced sex-adjacent labour). Six winners never do — including RCPI3298, RCPI3215, RCPI3251, RCPI3283,
 RCPI3676 and RCPI6176. **Its absence in RCPI3324, RCPI6126, RCPI3487 and RCPI6295 is not a fault.**
 
-### 8C-11 — No beat in which the adults refuse her account
+### No beat in which the adults refuse her account
 Present in 6 winners (RCPI3298 b5, RCPI3215 b4, RCPI3251 b4, RCPI3283 b4, RCPI2458 b8, RCPI2064 b12) and
 absent from 5 (RCPI6091, RCPI7000, RCPI6061, RCPI3676, RCPI6176 — the severed-bond and token-less arcs,
 which have no orphanage and no accusation). **The charge against RCPI3487 is withdrawn.**
 
-### 8C-12 — Antagonist airtime, and a punishment beat before the errand
+### Antagonist airtime, and a punishment beat before the errand
 Antagonist pressure is the spine: part 4 names five required sources and says a Q1 running only one has a
 hole. Five winners whip her until her back bleeds *before* the errand — **RCPI3298 b7, RCPI3251 b6,
 RCPI3215 b6, RCPI3283 b6, RCPI2458 b11** — and RCPI6176 b6 threatens twenty lashes. Counting antagonist
 beats does not separate winners from losers. (Beating her all the way to unconsciousness, RCPI6126 b22, is
 the one thing no winner's table contains — but nothing supports it either; it rests on the difference
-between "until her back bleeds" and "until she collapses," and it belongs with 8A-3's instrument swap, not
-as a fault of its own.)
+between "until her back bleeds" and "until she collapses," and it belongs with the instrument swap
+in *the two upper tiers stop being different from each other*, not as a fault of its own.)
 
-### 8C-13 — A long backward biography, year-jumps by narration, and no PS at all
+### A long backward biography, year-jumps by narration, and no PS at all
 Five of the eleven winners run Base with no PS (RCPI3215, RCPI3251, RCPI3283, RCPI2458, RCPI6061) and
 install the shape from beat 1. The origin arc owning roughly two-thirds of the Q1 is the shape's name.
 Year-jumps by narration are standard (RCPI6091 b6, RCPI3676 b14).
 
-### 8C-14 — A listener who arrives in grief and protective dread rather than Damon-directed anticipation
+### A listener who arrives in grief and protective dread rather than Damon-directed anticipation
 **Winners: RCPI3298 b14** ("aching pity"), **RCPI2064 b21** ("dread sharpening into inevitability"),
 **RCPI3676 b22** ("tense dread mixed with anticipation"), **RCPI3251 b13** ("dread-tinged anticipation").
 The `grief_accumulation` entry's primary routing signal — no listener state directed at Damon or at the
 mate bond — would flag winners: part 7's load-bearing delivery is a knowledge gap, not a Damon-directed
 feeling. Holding two threads at once (dread plus excitement) is also the winner state (RCPI3676 b22).
 
-### 8C-15 — A PS that promises a Damon-side pull the Q1 body never delivers
+### A PS that promises a Damon-side pull the Q1 body never delivers
 **Winners: RCPI6091's PS** ("Alpha Damon's wolf dragged him to the omega's door. Talia's freesia scent
 overtook him") and **RCPI6176's PS** ("his wolf caught a scent it had never encountered before") — in both,
 the Q1 body then delivers no contact at all (RCPI6091 b10; RCPI6176 has no Damon beat). A PS-body gap on
 leg (c) is the shape's normal practice.
 
-### 8C-16 — Not naming the stakes as a death sentence
+### Not naming the stakes as a death sentence
 Template D's own Midpoint Wrong Move 2 requires the explicit "Marcy as Luna = death sentence" calibration.
 The template file itself says RCPI3251 names it "uniquely among the Template D scripts" — so **1 of 11
 winners** does it, and ten do not. The softer version (more abuse, amplified cruelty) is what the winners
 run: RCPI3251's own beat is phrased as amplified Luna-level cruelty, and RCPI6091 b9 is softer still.
-**The requirement is withdrawn**; see 8D.
+**The requirement is withdrawn**; see *wrong moves, stage by stage*, below.
 
-### 8C-17 — Avoidance, concealment, and an extreme-survival setting
+### Avoidance, concealment, and an extreme-survival setting
 As a rule of base ROF these drop: a winner ends its Q1 masking her scent and hiding behind a curtain
 (RCPI2470 b18–b19, ROF-G), and three ROF-A winners spend their whole Q1 evading a hunt. **Inside ROF-D,
 though, 11 of 11 end with her being moved toward a room she has been ordered into** — so for this shape
-the useful statement is 8A-6's, not a prohibition on hiding.
+the useful statement is the one in *the errand is deleted, or given to an antagonist*, not a
+prohibition on hiding.
 
 **17 items withdrawn.**
 
 ---
 
-## 8D — STAGE-LEVEL WRONG MOVES THAT SURVIVE TESTING
+## Wrong moves, stage by stage
 
 This shape *has* stage-level wrong moves — six, in Template D's `WHAT BREAKS THIS TEMPLATE`
 (`beat_evaluator/tool/restore_2026_08_13/winner_templates.md`, lines 1040–1089). They had never been
 tested against this shape's winners. Tested now: **five survive, three of them narrowed; one drops.**
 
-### 8D-1 — Opening · the theft is reported instead of witnessed — **SURVIVES, narrowed**
+### Opening · the theft is reported instead of witnessed — **SURVIVES, narrowed**
 No winner with a token reports it: RCPI3251 b4 (Marcy grabs the pillow, pulls the envelope out laughing,
 lies to the worker), RCPI3215 b3, RCPI3298 b4, RCPI2064 b8, RCPI2458 b7, RCPI3283 b4 all play it in real
 time; the severed-bond winners play the taking as a scene too (RCPI6091 b2, and the witch in RCPI7000 b4 /
-RCPI6061 b4). **Narrowed two ways:** it governs the theft beat only — the *years* are narrated in every
-winner (8C-13) — and it does not apply to the two token-less winners, which have no theft to dramatise and
+RCPI6061 b4). **Narrowed two ways:** it governs the theft beat only — the *years* are narrated in
+every winner (see *a long backward biography, year-jumps by narration, and no PS at all*) — and it
+does not apply to the two token-less winners, which have no theft to dramatise and
 substitute a promise (RCPI3676 b11, RCPI6176 b8). Winners checked: 11.
 
-### 8D-2 — Opening · the origin told from Marcy's POV — **SURVIVES**
+### Opening · the origin told from Marcy's POV — **SURVIVES**
 No winner gives Marcy a beat the listener can sit inside. She is never afraid, never uncertain, never
 alone on the page; her only non-cruel beats are strategic (RCPI3298 b13's preening, RCPI7000 b24's staged
 entrance, RCPI2064 b19's noticing). Every listener state touching her in every script is against her
 (`rel_ROF-D.md` §8). Winners checked: 11.
 
-### 8D-3 — Midpoint · Talia finds a clue and starts watching for evidence — **SURVIVES, narrowed; and it
-restates 8A-2**
+### Midpoint · Talia finds a clue and starts watching for evidence — **SURVIVES, narrowed; and it
+restates *the Q1 opens what the base's first scene exists to open***
 Her knowledge regime is fixed for the whole Q1 in all eleven; she does not learn inside it. **Narrowed:**
 she may be *told* — RCPI3676 b11, the Goddess's voice — and the winner has her doubt it in the next beat
 (b12, "Was this real… or just another illusion of my restless mind?"). What no winner gives her is the
 investigative posture: seeking, suspecting, or gathering. The half of this that concerns Talia's own
-knowledge is the same fault as 8A-2 and is stated in full there; keep it here as the Midpoint-stage form.
+knowledge is the same fault as *the Q1 opens what the base's first scene exists to open* and is stated in
+full there; keep it here as the Midpoint-stage form.
 Winners checked: 11.
 
-### 8D-4 — Midpoint · the explicit "death sentence" stakes line is omitted — **DROPS to 8C-16**
+### Midpoint · the explicit "death sentence" stakes line is omitted — **DROPS; see *not naming the
+stakes as a death sentence*, above**
 One winner of eleven names it. A writer cannot be told that omitting it breaks the shape when ten winners
 omit it.
 
-### 8D-5 — Pre-merge · Talia volunteers for the errand — **SURVIVES**
+### Pre-merge · Talia volunteers for the errand — **SURVIVES**
 Eleven of eleven threaten her into it: RCPI3298 b15, RCPI3676 b22, RCPI3215 b13, RCPI3251 b13 (a raised
 hand), RCPI2064 b21 (a kick to the ribs and a month in the dungeons), RCPI2458 b24 (claws, hair, a threat
 of death), RCPI6176 b6 (twenty lashes as the house currency), RCPI7000 b27 (cornered in the kitchen and
@@ -825,22 +889,26 @@ Winners checked: 11. Note that this is the one Template D wrong move that two of
 prescribed fixes would have violated (`avoidance_posture_lock`'s "willed compliance,"
 `antagonist_arc_dominance`'s restored "forward lean").
 
-### 8D-6 — Pre-merge · the token is placed where Damon can recognise it — **SURVIVES, narrowed; and it
-restates 8A-2**
+### Pre-merge · the token is placed where Damon can recognise it — **SURVIVES, narrowed; and it
+restates *the Q1 opens what the base's first scene exists to open***
 **Narrowed, and the narrowing matters:** the token may be physically present at the cut and even on
 display in the room — RCPI2064 b22, "the stolen ring blazing on Marcy's finger," with Damon seated in the
 same room. What no winner gives him is a recognising glimpse: part 7's ninth delivery keeps the token in
-the wrong hands and unread, and the severance scar is still unseen (RCPI7000 b17). The Damon half of this
-is 8A-2's fault and is stated in full there. Winners checked: 11.
+the wrong hands and unread, and the severance scar is still unseen (RCPI7000 b17). The Damon half of
+this is the fault in *the Q1 opens what the base's first scene exists to open* and is stated in full
+there. Winners checked: 11.
 
-**Tested: 6 · survive: 5 (3 narrowed, 2 merged into 8A-2) · drop: 1.**
+**Tested: 6 · survive: 5 (3 narrowed, 2 folded into *the Q1 opens what the base's first scene exists
+to open*) · drop: 1.**
 
 ---
 
-## VERIFICATION
+## How this was checked
 
-**What was read in full.** `rel_ROF-D.md` (all eight parts) · `gap_ROF-D.md` · `gap_ROF-power_destroyed_D.md`
-· `keep_ROF-grief_accumulation.md` · `keep_ROF-initiative_self_trap.md` · `keep_ROF-avoidance_posture_lock.md`
+**What was read in full.** `rel_ROF-D.md` (all eight parts) · `gap_ROF-D.md` ·
+`gap_ROF-power_destroyed_D.md`
+· `keep_ROF-grief_accumulation.md` · `keep_ROF-initiative_self_trap.md` ·
+`keep_ROF-avoidance_posture_lock.md`
 · `keep_ROF-antagonist_arc_dominance.md` · Template D's `WHAT BREAKS THIS TEMPLATE` and exemplar notes.
 
 **Beat tables read directly for this file** (`beat_evaluator/data/beat_tables/`): winners RCPI6091 (all
@@ -876,20 +944,82 @@ James is the rejector (b20–b24), Marcy is announced as *James's* Luna (b25). I
 Chase dispatch (b5) and Edward is a co-beater, not the dispatcher (b4). RCPI6176 has no Edward at all, so
 no fix above asks anything of him in that script.
 
-**Fix directions checked against 8C.** No fix above removes a beat named in 8C. Four prescriptions carried
+**Fix directions checked against the not-a-fault list.** No fix above removes a beat named under
+*what is NOT a fault*. Four prescriptions carried
 in from the old entries were checked and refused rather than reused: restoring "forward lean" at the door,
-"willed compliance" toward the merge, adding a PULL at the errand, and removing Talia's hesitation — each
-inverts this shape's own rule and each is recorded in 8C-5 and 8C-6.
+"willed compliance" toward the merge, adding a PULL at the errand, and removing Talia's hesitation —
+each inverts this shape's own rule and each is recorded under *hesitating, flinching, and being
+defenceless at the errand* and *a pull toward the man at the door*.
 
 **Could not confirm.**
 1. **RCPI6126 b12 and b27, and RCPI6295 b21** — quoted from the gap files, not re-read in the tables
-   (b12 and b27 sit outside the ranges dumped for this file). 8A-4's RCPI6126 half rests on b12 and b27
+   (b12 and b27 sit outside the ranges dumped for this file). the RCPI6126 half of *the listener is
+   paid early* rests on b12 and b27
    and should be re-read before it is issued to a writer.
 2. **RCPI3487 b16's promise** — "Do not surrender hope… he is coming. Your mate is coming." — carried from
-   `gap_ROF-power_destroyed_D.md`. It is load-bearing for 8A-7's exclusion of RCPI3487, so it matters.
-3. **The winner baseline for self-pressure and for the bystanding crowd** (8B-6) is documented in only 4
+   `gap_ROF-power_destroyed_D.md`. It is load-bearing for the exclusion of RCPI3487 from *nothing is
+   owed to her, so the errand has nothing to pay*, so it matters.
+3. **The winner baseline for self-pressure and for the bystanding crowd** (*every pressure is
+   external, physical, and in the present tense*) is documented in only 4
    and 6 of the 11 winners respectively. The rest are not shown either way, so that entry is recorded,
    not confirmed.
 4. **RCPI3283 and RCPI6061** were not opened directly (see above).
-5. **`rel_ROF-D.md` part 5's ordering claim is wrong on its own evidence** (8C-3). The rest of part 5 is
+5. **`rel_ROF-D.md` part 5's ordering claim is wrong on its own evidence** (see *the one returned
+   want arriving before the floor*). The rest of part 5 is
    unaffected, but the ordering sentence should be corrected at source rather than annotated here.
+
+---
+
+## What changed in this pass
+
+This file was checked by someone who did not write it, against the arc's own relationship record
+(`rel_ROF-D.md`) and against the winner beat tables. Thirteen entries carry fourteen separately
+correctable instructions; ten were sound and four were changed. What changed:
+
+**1. Narrating the passage of time is winner behaviour, and the fix no longer asks for it to be removed.**
+The instruction to RCPI3487 used to say *replace* the age-stamps. But RCPI6091 b6 compresses fifteen years
+into one beat ("Across fifteen years Talia sleeps on stone, eats from a trough like a pig, and is
+handcuffed and shoved when she hesitates") and RCPI3676 b14 opens "Time passes" — so a compression beat is
+not the fault. The finding is unchanged: three age-stamps cannot do the work of the three missing stages.
+The fix now asks for the owned object, the reversed theft and the punishment to be installed **in addition
+to** the compression, with the compression kept. This also removes the contradiction with this file's own
+*fifteen years compressed into one beat*.
+
+**2. There is no rule about where the one returned want sits.** Two places used to say the want lands only
+after the floor, and cited RCPI6176 b7–b8. That winner's floor is b9 — its want comes *before* the floor —
+and RCPI2064 runs floor b16 → want b20 → errand b21. The ordering claim was false on the evidence it
+cited, and it contradicted *the one returned want arriving before the floor* two pages later. Both places
+now ask only for what the winners actually share: the want exists, it is private with no antagonist in the
+room, it is answerable by the base's first scene, and it is not the last thing the listener is left
+holding.
+
+**3. The upper tier may be absent, as long as its job is still being done.** The instruction used to say
+"Edward must still be in the house." RCPI6176 — a winner of this arc — has no institutional Alpha at all:
+Marcy holds both instruments, setting the punishment herself (b6, twenty lashes) and working the body in
+front of an audience (b4, the slap; b5, the hair-yank and "freak"). The entry now discloses that winner in
+its own description of the two tiers, and the fix asks for the status-writing job to keep running in the
+present tense **held by whoever holds it** — Edward, Marcy, or the crowd. What is still a fault in RCPI3487
+is that after b10 nobody writes what Talia is at all.
+
+**4. Marcy's campaign is a two-stage fix, not a one-stage fix.** It was priced as "one stage — the last
+third," while the fix itself asks for an install at b1 and a worker mid-arc. It now reads as two stages,
+with RCPI3487's smaller half priced separately.
+
+**The guard rail was re-checked and is intact.** Her fear at the door must be fear of the room, not hope
+about the man. All fourteen instructions were read against *a pull toward the man at the door* and
+*Talia fearing what Marcy-as-Luna will cost her*: none asks for a pull toward Damon at the door, a forward
+lean, willed compliance, or the removal of her hesitation. The correction above that gives Damon an ache
+gives it to *his* body with no object and leaves her side still; the ones that install RCPI6176 b8's
+prayer place it well before the dispatch, not at the door.
+
+**Presentation.** The four parts and every entry are now named in words rather than lettered, and every
+cross-reference points at a title a reader can find cold. Script codes and beat numbers are untouched —
+they are addresses a writer can go and check. Evidence is counted in separate stories rather than
+concepts, and a one-story finding says so in words.
+
+**Not resolved.** Three things this file already flagged still stand, and none is a direction defect:
+RCPI6126 b12 and b27 and RCPI6295 b21 are quoted from gap files rather than re-read in the beat tables and
+should be re-read before the RCPI6126 half of *the listener is paid early* is issued to a writer;
+RCPI3487 b16's promise is carried from a gap file and is load-bearing for that arc's exclusion from
+*nothing is owed to her, so the errand has nothing to pay*; and the ordering sentence in `rel_ROF-D.md`
+part 5 is still wrong at source — it is corrected here but not there, and it should be fixed in that file.

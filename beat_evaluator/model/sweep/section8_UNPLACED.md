@@ -1,7 +1,7 @@
-# Section 8 — UNPLACED ARCS
+# The stories that belong to no winning arc
 
-The tested failure knowledge for arcs that match **no single winning shape**. This is not a section of
-any one shape's file; it is the file an arc lands in when the router cannot place it.
+The tested failure knowledge for stories that match **no single winning shape**. This is not part of
+any one shape's file; it is where a story lands when it cannot be matched to a winning shape at all.
 
 **Scripts covered.** RCPI1937 (ROF, 28 beats, q1 18.3%, `ps: Base`) · RCPI3259 (FITP, 16 beats, q1
 11.1%, PS 3) · RCPI2602 (FITP, 23 beats, q1 32.7%, PS 1) · RCPI5311 (FITP, 16 beats, q1 10.2%, PS 1).
@@ -17,7 +17,7 @@ and the RCPI5311 half of `FITP — pure_victimhood_accumulated` (2910–3002).
 
 ---
 
-## 1. THE BASELINE — WHY A FINDING HERE IS WORTH MORE, NOT LESS
+## Why a finding here is worth more, not less
 
 An unplaced arc cannot be compared to a shape, so it is compared to **what every shape of its base
 agrees on**: the twelve ROF points (R1–R12, stated independently in `rel_ROF-A.md`, `rel_ROF-D.md`,
@@ -30,22 +30,25 @@ produces — stronger than any single-shape rule, because it does not depend on 
 right. Where a finding below holds, **it holds for every arc on that base**, not only for the unplaced
 ones. The corollary is the honest half: a shared point tells you what the base has no version of. It
 does **not** tell you the stage, the beat number, or the order — those live in shapes, and an unplaced
-arc has no shape. Section 8D is about exactly that boundary.
+arc has no shape. The last part of this file — *what stage-by-stage guidance an unplaced story can and
+cannot be given* — is about exactly that boundary.
 
-**Counting.** Every count below is in **distinct Q1 concepts**, not scripts. The four arcs are four
-distinct concepts — a post-rescue arrival (1937), an ordeal by fire (3259), a coffin hazing (2602), a
-walk to a seer (5311). No twins, no near-verbatim pairs. **One concept is provisional however many
-scripts back it**, and each entry says so.
+**How the counting works.** Every count below is a count of **different stories**, not of scripts.
+Where several scripts are near-copies of each other they count as one story, because copies do not add
+evidence — they repeat it. These four are four genuinely different stories: a post-rescue arrival
+(1937), an ordeal by fire (3259), a coffin hazing (2602), a walk to a seer (5311). No twins, no
+near-verbatim pairs among them. **Anything seen in only one story is a lead rather than a rule, however
+many scripts tell that one story**, and each entry below says which it is.
 
 ---
 
-## 2. WHICH KIND OF UNPLACED ARC EACH ONE IS
+## Which kind of unplaced story each one is
 
 **This is the distinction nothing in the file currently records, and it decides what a writer is
 told.** "No winning shape fits" describes two completely different situations, and telling a writer
 the wrong one wastes their rewrite.
 
-### Kind A — a coherent shape the corpus has no winner for
+### The first kind — a coherent shape the corpus has no winner for
 
 The arc is internally consistent and knows what it is doing. It has no winner because the corpus
 contains no arc built that way — **not** because anything inside it is broken. This is a **whitespace
@@ -75,7 +78,7 @@ evidence the shape cannot win, and none of these three scripts is evidence eithe
 mean is that each old entry diagnosed a local beat problem inside an arc whose whole arrangement is
 off-corpus — which is why all three entries fix a beat and leave the architecture untouched.
 
-### Kind B — not a different shape at all
+### The second kind — not a different shape at all
 
 - **RCPI5311 breaks nothing.** It runs the FITP arrangement correctly, point by point: Talia beneath
   the bottom tier with nothing owed to her (b1–b2, "just a burden someone didn't want"); the rival
@@ -113,13 +116,15 @@ advice as an arc that needed a different architecture.
 
 ---
 
-## 8A — BROKEN BY MORE THAN ONE DISTINCT Q1 CONCEPT
+## What breaks these stories — shared by every arc of the base
 
-One entry. It is the only finding in this file backed by more than one concept.
+One entry. It is the only finding in this file backed by more than one story.
 
-### 8A-1 — The Q1 gives Talia the answer
+### The Q1 gives Talia the answer
 
-*(breaks ROF R6 and R7; FITP F6, F8, F9, F10, F11 — five table rows that are one fault)*
+*What it breaks: the requirement that Talia never holds the fact the listener holds — stated in its own
+words by every shape of both bases (the ROF points R6 and R7; the FITP points F6, F8, F9, F10 and F11,
+five separate rows in the old table that are one fault).*
 
 **1. What goes wrong.** Both bases run on one fact the listener holds and Talia does not. These three
 arcs hand it to her inside the Q1 — one has a character confer it, one has the mate speak it into her
@@ -146,9 +151,10 @@ mechanism that converts the base's cruelty from unpleasant into unjust.
 
 The winners keep the gap open by giving Talia a sensation and withholding its meaning from everyone,
 including her: RCPI3963 B15 cuts the Q1 on the unanswered question *"is this her wolf finally
-awakening?"*; RCPI5510 b23, *"something twists low in her chest that she cannot name"*; RCPI2122 B4,
-*"the violet eye is terrifying but she doesn't know what it means yet"*; RCPI3793 b17 gives her
-unexplained warmth and no information; RCPI3295, no character knows about the silver wolf — the
+awakening?"*; RCPI3793 b17 gives her the whole sensation and none of the information — *"a strange
+sensation filling her with an unfamiliar warmth, almost happiness; her heart begins to race for
+reasons she cannot understand"*; RCPI2122 B4, *"the violet eye is terrifying but she doesn't know what
+it means yet"*; RCPI3295, no character knows about the silver wolf — the
 listener holds it alone. When power does arrive, the winners hand the credit away from her: RCPI4907
 b16 and RCPI5030 b15 both thank the Moon Goddess.
 
@@ -163,15 +169,21 @@ listener has already watched be told the truth, and it reads as inconsistent rat
 
 **4. What to change.** Three mechanisms close the gap, one per script, and each has its own fix.
 
-- **Conferred by a character (RCPI1937).** See 8B-1 — it is written up separately because its winner
-  side is measured on all 33 ROF winners.
+- **Conferred by a character (RCPI1937).** See *the bond is spoken aloud, marked on the body, and
+  confirmed in public*, below — it is written up separately because its winning side was measured
+  across all 33 ROF winners rather than argued from the shape files.
 - **Spoken into her and interpreted by her (RCPI3259 b8–b10).** Not: the vision reaches her, the voice
   names her — *"Daughter of the Moon. Burn for me. Like I burn for you"* (b9) — and she completes the
   reading, *"she understands for the first time what she has been in heat for, and it is this Alpha,
   this voice, inside the fire"* (b10). Instead: let the signal arrive and let the meaning stay
   unavailable to her. The winners do this two ways, and the writer picks. **(i) The sensation without
-  the referent** — RCPI5510 b23, "something twists low in her chest that she cannot name"; RCPI3793
-  b17, unexplained warmth and no information. **(ii) The question asked and left standing** — RCPI3963
+  the referent** — RCPI3793 b17: *"Despite all her fear, Talia feels it too — a pull; a strange
+  sensation filling her with an unfamiliar warmth, almost happiness; her heart begins to race for
+  reasons she cannot understand."* The whole pull is on the page and she is given no name for it. That
+  is the one winning beat behind this move. A second one was cited here in an earlier draft — a line
+  about something twisting low in her chest — and it turned out not to exist in the script it was
+  credited to, nor anywhere in that script; it has been removed rather than replaced, because the
+  honest position is one precedent, not two. **(ii) The question asked and left standing** — RCPI3963
   B15 ends its Q1 on "is this her wolf finally awakening?", unanswered. Asking is winner practice.
   Only answering separates them. *Scope: one beat if only b10's interpretation is removed; one stage
   if the vision is to stop addressing her by title.*
@@ -188,44 +200,59 @@ listener has already watched be told the truth, and it reads as inconsistent rat
   conviction." *Scope: the arc's architecture for RCPI2602 — b12 is the arc's premise, not a beat. See
   section 2: this is the secret-royal shape, and the corpus has no winner for it.*
 
-**Checked against 8C before writing.** None of these fixes removes anything the winners do: the
-winners pose the transformation question (8C-3), dissociate (8C-3), run the death-float (8C-3), and
-let Talia downplay a signal (8C-1 note) — all of that stays.
+**Checked against the not-a-fault list before writing.** None of these fixes removes anything the
+winners do: the winners pose the transformation question, dissociate, run the death-float, and let
+Talia downplay a signal. All four are named under *what is NOT a fault — the winners do this too*,
+below, and all four stay.
 
 **5. Where this has happened.**
 
 | script | beats | what the old entry said instead |
 |---|---|---|
 | RCPI1937 | b14 the mark and *"From this moment on, you are my mate."* · b21 Caden names her Luna · b27 *"Are you ready to be my mate?"* | b21 is *"productive tension"*; the cluster is filed under payoff timing. b14 is never discussed. RELATED FAILURES rules the question out of scope: *"the bond may be established early without this being the primary problem."* |
-| RCPI3259 | b8 the vision · b9 the voice in her head · b10 she completes the reading · b11 she takes the ordeal over | b9–b10 are the genre's central promise *"delivered at the most extreme possible moment"*; *"all twelve preceding beats are functioning correctly."* b11 is made a **requirement** — see 8C-5. |
+| RCPI3259 | b8 the vision · b9 the voice in her head · b10 she completes the reading · b11 she takes the ordeal over | b9–b10 are the genre's central promise *"delivered at the most extreme possible moment"*; *"all twelve preceding beats are functioning correctly."* b11 is made a **requirement** — see *two requirements the retired file invented*, below. |
 | RCPI2602 | b12 the three defiant truths | *"the listener's forward-lean peak"*, and the assertion *"gave the listener specific dramatic irony to hold."* It cannot have: irony requires the listener to hold something the character does not, and b12 is the character telling the listener. |
 
 In all three the old entry looks straight at the break and records it as the part that works. That is
 harder than an omission: asked about it, the retired file would have **defended** the fault.
 
-**6. Evidence.** **Three distinct Q1 concepts across two bases** — RCPI1937 (ROF, post-rescue
-arrival), RCPI3259 (FITP, fire ordeal), RCPI2602 (FITP, coffin hazing). Not one concept repeated. The
-winner side is stated independently by all six shape files of both bases. This is the only entry in
-this file above the provisional line, and because its requirement is agreed by every shape of both
-bases, **it applies to every ROF and FITP arc, placed or unplaced.**
+**6. Evidence.** **Three different stories, across both bases** — RCPI1937 (ROF, post-rescue arrival),
+RCPI3259 (FITP, fire ordeal), RCPI2602 (FITP, coffin hazing). No two of them are versions of each
+other, so this is three data points rather than one counted three times. The winning side is stated
+independently by all six shape files of both bases. This is the only entry in this file that is more
+than a lead, and because every shape of both bases agrees on the requirement, **it applies to every ROF
+and FITP arc, whether or not it matches a shape.**
 
 ---
 
-## 8B — BROKEN BY ONE CONCEPT
+## What breaks these stories — seen in one story so far
 
-Three entries. **Each rests on one script, and one concept is provisional however many scripts back
-it** — "not contradicted," never "confirmed." 8B-1 is the exception in one direction only: its loser
-side is one script, and its **winner side is measured on all 33**.
+Three entries. **Each one is seen in a single story, so treat each as a lead rather than a rule** —
+"nothing contradicts it," never "confirmed." The first of the three is the exception in one direction
+only: the losing side is one story, but the winning side was measured across all 33 ROF winners.
 
-### 8B-1 — The bond is spoken aloud, marked on the body, and confirmed in public by a third party. No ROF winner does any of the three — 0 of 33.
+### The bond is spoken aloud, marked on the body, and confirmed in public by a third party — and no winning ROF story does any of the three
 
-*(breaks R6, and takes R1, R3 and R8 down with it)*
+*What it breaks: the requirement that Talia has not been told at the handover (the ROF point R6), and
+with it the three points about the board — nobody owes her anything (R1), nobody is below her (R3), and
+Damon has no position in the house that owns her (R8).*
 
-**This is the strongest single finding in the corpus, and it is corpus-wide rather than
-shape-specific.** It was confirmed and measured twice: once by a beat-level scan of all 33 ROF winner
-beat tables for a public naming, a welcome, a marking, a carrying, or the words "you are my mate," and
-again by an independent search for a spoken bond, a mark, or a public Luna naming. Both returned the
-same answer. Its old entry never names it.
+**This is the strongest single thing the corpus tells us, and it is true of the whole ROF base rather
+than of any one shape.** It was measured twice: once by going through all 33 ROF winner beat tables
+looking for a public naming, a welcome, a marking, a carrying, or the words "you are my mate," and
+again by a separate search for a spoken bond, a mark, or a public Luna naming. Both came back with
+nothing. The old entry never names it.
+
+**Read this before you lean on the number.** Both of those counts were made in earlier sessions, and
+neither was re-done when this file was written — nobody has re-opened the 33 winning stories this time
+to check them. The number is very probably right; two separate passes, run independently, agreed. But
+it is second-hand here. Most of what follows does not care: three of the four substitutions below rest
+on winning beats that were opened and read this time, and they hold whatever the count turns out to
+be, because each of them says *here is what these winners do instead* rather than *no winner ever does
+this*. **Two things in this entry do depend on the count being exactly zero rather than nearly zero,
+and both are marked in place where they appear** — the claim that there is no softened version of the
+public naming, and the decision to price this arc's problem at the architecture level rather than as a
+handful of beats.
 
 **1. What goes wrong.** The Q1 says the thing out loud. Damon tells Talia she is his mate, she leaves
 the scene wearing his pack symbol, and his own beta calls her Luna in front of the house — all before
@@ -258,9 +285,16 @@ recognised as hers. **Zero of 33.** Where a bond is felt it is felt in a body th
 where it is spoken aloud it is spoken to the wrong woman; where a mark appears on Talia it is an
 injury.
 
-Two winner-side rules carry the same requirement into the mechanics of the arc. ROF-D §9, the two
-leads *"never exchange a word"* inside the Q1 — 11 of 11. ROF-F §9, the load-bearing relationship is
-*"established non-verbally"* — 6 of 6.
+Two winner-side rules carry the same requirement into the mechanics of the arc, and they are not the
+same rule. **ROF-D is absolute about speech at the cut:** *"In no script do they exchange a word at the
+cut"* — all eleven. **ROF-F is not.** It records three ways the contact can go and says all three win:
+*"contact with recognition and no words exchanged between them"* (RCPI5956 b10–b11), *"contact with
+words and no names"* (RCPI6370 b3–b5; RCPI3294 b14, *"Who are you?… WHAT are you?"*), and no contact
+at all (RCPI6088 b10). An earlier draft of this entry stated ROF-F's rule as the relationship being
+*"established non-verbally"* in 6 of 6, which is not what that file says and would have told a writer
+their characters may not speak. They may. **The requirement they all hold is about the name, not the
+words:** contact and speech are both available, and nothing in the Q1 puts a name to what is
+happening between them.
 
 **What RCPI1937 does instead — all four acts, by three people, all before the merge.**
 
@@ -299,20 +333,56 @@ writer picks.
   registers something and rules it out — RCPI3294 b18, she reads it as *"impossible and shameful, not
   meant for her"*; RCPI6390 b15, she wonders and dismisses it *"as impossible"*; RCPI5956 b11, she
   *"misreads Damon's intense stare as anger."* *Scope: one stage — it replaces the claim sequence.*
-- **(iii) Recognised by both, nameable by neither.** RCPI3676 b18–b20: the gate recognition is wordless
-  and neither can name it. *Scope: one stage.*
+- **(iii) Recognised by both, unspoken between them — one story only, and that story is an outlier.**
+  RCPI3676 b18–b20: Damon's gaze finds Talia's across the crowd, time stops for a second, and neither
+  of them says a word; at b20 the listener *"holds both sides of an invisible connection the characters
+  cannot yet name **to each other**."* Read those last three words, because the earlier draft of this
+  file dropped them. What that script withholds is speech between the two of them, not meaning from
+  her. At b18 *"the Moon Goddess's exact words echo in Talia's mind — 'The time is near'"*, and at b19
+  she asks herself, in so many words, *"Could he be the one the Moon Goddess destined for me?"* She is
+  not short of a name for it; she was handed one in a temple earlier and she applies it to Damon on the
+  spot. So this variant is only usable if nothing earlier in your arc has already named the bond for
+  her — and if something has, you are back in the fault this entry is about. Note also how far it
+  reaches: ROF-D records mutual wordless recognition as *"RCPI3676 only"* — one story out of eleven in
+  its own shape — and ROF-A lists letting Talia learn Damon exists as a thing that breaks that shape
+  outright. This is one story's move, not something the ROF shapes agree on, so it is not binding on a
+  story with no shape. **What the shapes do agree on, and what survives here: the look may happen, no
+  name may be exchanged, and nothing may have named it for her beforehand.** ROF-D is absolute at the
+  cut — *"In no script do they exchange a word at the cut"* (all eleven). ROF-F is looser about speech
+  and firmer about names: it records three ways contact can go and says all three win — *"contact with
+  recognition and no words exchanged between them"* (RCPI5956 b10–b11, the eye-lock), *"contact with
+  words and no names"* (RCPI6370 b3–b5, he lifts her chin and demands who hurt her, she *"refuses to
+  answer"*; RCPI3294 b14, *"Who are you?… WHAT are you?"*), and no contact at all because he walks
+  past her (RCPI6088 b10). So they may speak. What none of them does is put a name to it. *Scope: one
+  stage, and only under that condition.*
 - **(iv) The mark inverted.** Not: his pack symbol on her skin. Instead: the only marks on Talia are
   injuries from the house — RCPI2325, *"a bruise — ring-shaped, Marcy's mark"*; RCPI6370, *"finger
   marks on her throat."* *Scope: one beat.*
-- **(v) The public naming has no winner substitute — it has only removal.** No ROF winner confers
-  status on Talia before the cut, in any form, so there is no precedent for a softened version. Cut
-  b21 or move it past the merge. **On what should stand in its place at that position: NO WINNER
-  PRECEDENT — fix open.**
+- **(v) The public naming has no winner substitute — it has only removal.** Cut b21, or move it past
+  the merge. The reason to cut does not depend on any count: conferring status on Talia contradicts
+  three things every ROF shape states as absolutes — nobody owes Talia anything and no character in the
+  shape ever says otherwise; nobody is below Talia; and Damon sits outside Talia's world entirely. All
+  three are quoted verbatim in ROF-A and stated again, in their own words, by ROF-D and ROF-F. **One
+  caution, and it is about the softer option a writer will reasonably ask for.** Could a quieter,
+  smaller version of the naming stay? The answer given here has been *no, because no winning story
+  confers status on Talia in any form* — and that answer is resting on the zero-out-of-33 count that
+  nobody has re-checked this session. If it turns out that even one or two winning stories do confer
+  status on her in some reduced way, then the right advice is to go and read those and copy the reduced
+  version, not to cut the beat. So: cut or move b21 on the strength of the three absolutes, which stand
+  on their own — and treat *"there is no softened version"* as unconfirmed until someone re-reads the
+  33. **On what should stand in b21's place at that position: NO WINNER PRECEDENT — fix open.**
 
-**Scope of the whole, stated honestly:** for RCPI1937 this is **the arc's architecture, not a beat**.
-The bond being spoken and conferred is the arc's premise (see section 2, Kind A) — the four acts above
-are not repairable one at a time into a ROF Q1. What the corpus can say with certainty is what no ROF
-winner does; it cannot say this arc loses *because* of it.
+**Scope of the whole, stated honestly:** for RCPI1937 this is **the story's architecture, not a
+beat**. The bond being spoken and conferred is the premise the whole arc is built on (see the first
+kind of unplaced story, near the top of this file) — the four acts above are not repairable one at a
+time into a ROF Q1. **This pricing is the second thing in this entry that depends on the unchecked
+count.** The reason for calling it architecture rather than four beats to fix is partly that all four
+acts are unprecedented across the whole winning set; if even one or two winning stories turn out to
+speak the bond, mark it, or confer it publicly, then for those acts the honest price drops to a
+stage-level fix with a winner to copy. So read it as: *on the count as it stands, this arc is off-
+corpus at the level of its architecture, and that should be re-priced if the count moves.* And either
+way, what the corpus can say is what no ROF winner is recorded as doing — not that this story loses
+*because* of it.
 
 **5. Where this has happened.** RCPI1937 only. What its old entry said instead: it reaches all of this
 material and reads it as **warmth**. b21 is treated as *"a public naming or welcoming beat"* that
@@ -342,27 +412,31 @@ than sampled, which is why this is worth more than a singleton normally is.
 
 > **PLACEMENT NOTE — this finding is not an unplaced-arc finding.**
 > It holds across **all 33 ROF winners**, i.e. across all seven ROF shapes. It therefore belongs in
-> **every ROF shape's section 8, or in a shared ROF preamble — not only here.**
+> **every ROF shape's own failure knowledge, or in one shared ROF preamble — not only here.**
 >
-> **Recommendation: a shared ROF preamble, with a one-line pointer from each shape's section 8 rather
-> than a restated copy.** Three reasons. (1) It is a property of the ROF **base**, not of any shape —
+> **Recommendation: a shared ROF preamble, with a one-line pointer from each shape's failure knowledge
+> rather than a restated copy.** Three reasons. (1) It is a property of the ROF **base**, not of any shape —
 > it was measured on the whole winner set, so filing it under one shape misrepresents its scope, and
 > filing seven copies misrepresents it as seven findings. (2) Copies drift. The retired file's
 > documented failure mode was one mechanism appearing under six names in six places; seven
 > independently-edited copies of a 0-of-33 measurement will not stay identical, and the first
 > divergence is unrecoverable without re-running the scan. (3) An arc is routed to one shape and reads
-> one section 8 — but it reads the preamble on the way in, so nothing is lost by centralising it. The
-> pointer in each shape's section 8 should be a single line naming the rule and the measurement (*"the
+> one shape's failure knowledge — but it reads the preamble on the way in, so nothing is lost by
+> centralising it. The pointer in each shape should be a single line naming the rule and the
+> measurement (*"the
 > bond is never spoken, marked or publicly conferred — 0 of 33 ROF winners; see the ROF preamble"*), so
 > that a reader inside one shape cannot miss it.
 >
 > The same treatment is **not** yet warranted for any FITP finding in this file: the FITP shared points
-> are stated by three of the seven FITP shape files, not measured beat-by-beat across the whole FITP
-> winner set. 8A-1 is the FITP candidate if and when that measurement is run.
+> are stated by three of the seven FITP shape files, not measured beat by beat across the whole FITP
+> winner set. *The Q1 gives Talia the answer* is the FITP candidate if and when that measurement is
+> run.
 
-### 8B-2 — The terminal harm is delivered by her own class. Every FITP shape forbids this in the same words.
+### The terminal harm is delivered by her own class — and every FITP shape forbids it in the same words
 
-*(breaks F5, and F2 from the other side)*
+*What it breaks: the requirement that no harm reaches Talia from her own level (the FITP point F5), and
+the division of labour between the rival's public cruelty and the Alpha's private closing violence
+(F2), seen from the other side.*
 
 **1. What goes wrong.** The arc's last and worst violence is done to Talia by her own equals, as a
 ritual of theirs, with the Alpha off-stage. The suffering stops being structural and becomes a grudge.
@@ -413,13 +487,16 @@ And because the entry's whole diagnosis is bandwidth — too much physical detai
 fix is compression: **compress beats 15–16 to a single event and the arc still ends with her own class
 burying her alive.**
 
-**6. Evidence.** **One concept** (RCPI2602), not contradicted, provisional. The winner side is stated
-independently and absolutely by two of the three FITP shapes and is unbroken in the third. **This is
-RCPI2602's one surviving finding** from that entry's fourteen (see 8C-1).
+**6. Evidence.** **One story so far** (RCPI2602) — nothing contradicts it, but treat it as a lead
+rather than a rule. The winning side is stronger than the losing side: it is stated independently and
+absolutely by two of the three FITP shapes, and unbroken in the third. **This is RCPI2602's one
+surviving finding** out of the fourteen its old entry named — see *the quantity and granularity of
+violence*, below, for the twelve that drop.
 
-### 8B-3 — No peer level, no errand, and no pressure without a perpetrator. The Q1 has no present-tense board at all.
+### No peer level, no errand, and no pressure without a perpetrator — the Q1 has no present-tense board at all
 
-*(breaks R4 and R5)*
+*What it breaks: the pressure that comes from Talia's own rank and physically moves her toward the base
+(the ROF point R4), and the fourth pressure, the one with no author at all (R5).*
 
 **1. What goes wrong.** Nobody at Talia's own level touches her, nothing moves her anywhere, and no
 pressure exists that has no author. The Q1 has no board, so it has nothing to hand over and nothing to
@@ -435,10 +512,12 @@ author at all — ROF-A §4, wolflessness and heat as *causes* of the violence; 
 moved inside and no longer needs an abuser"*; ROF-F §4, *"the fourth pressure, which is not a person."*
 That is what makes the suffering structural rather than episodic.
 
-**3. What it costs at the hand-over.** The errand *is* the base's first-scene mechanism. ROF-F §7.1–7.2:
-Talia must be sent, by someone at or below her rank — RCPI3294 b21, Anna *"forces her to deliver towels
-to a guest room… Talia obeys and taps on the fifth door"*; RCPI6390 b18, *"sent to deliver towels to
-Damon's room."* ROF-D §7.2: *"The order comes from someone who is neither Marcy nor Edward. All 11 use
+**3. What it costs at the hand-over.** In two of the three ROF shapes the errand *is* the base's
+first-scene mechanism. ROF-F §7.1–7.2: Talia must be sent, by someone at or below her rank — RCPI3294
+b21, Anna *"forces her to deliver towels to a guest room… Talia obeys and taps on the fifth door"*. (An
+earlier draft cited RCPI6390 b18 here for the same towel errand. That citation has been dropped: the
+beat marks the merge and then narrates the errand as happening *post-merge*, so it is base material
+rather than something that story's Q1 delivers.) ROF-D §7.2: *"The order comes from someone who is neither Marcy nor Edward. All 11 use
 Anna. Neither antagonist can be credited or blamed for the meeting, so the base can treat it as fate."*
 An arc with no peer class cannot produce that order, so the base's opening collision has to be
 engineered from outside the Q1.
@@ -448,13 +527,31 @@ engineered from outside the Q1.
 Talia arrives by car, invited; her body is a site of warmth (b13, *"a flicker, a warmth, like a
 forgotten heartbeat waking up"*), never a source of harm. Instead:
 
-- **(i) Put one same-rank character on the present-tense board and give them the errand.** RCPI3294 b21
-  and RCPI6390 b18 (Anna, the towels); ROF-D uses Anna in all 11; RCPI3215 b13, RCPI6091 b12 and
-  RCPI7000 b27 all deliver Talia into a room she was ordered into. *Scope: one stage — it is a new
-  character and a new mechanism, not a rewrite.*
-- **(ii) Make her body a source of harm rather than of warmth.** ROF-A §4 makes wolflessness and heat
-  the *causes* of the violence against her. *Scope: one beat at b13; the arc's architecture if the
-  warmth register is the arc's engine, which in RCPI1937 it is.*
+- **(i) Put one same-rank character on the present-tense board. The errand is how two of the three
+  shapes cash that out.** The binding half — the half all three ROF shapes agree on — is that someone
+  at Talia's own rank is present and applying pressure: the Omega girls in ROF-A, which states it as
+  *"Rank-equal, power-unequal is the sharpest thing on this board"* — same age, same rank, and they
+  have wolves; Anna in ROF-D; Anna again in ROF-F. The errand
+  itself is a ROF-D and ROF-F mechanism, not a base-wide requirement, and it is worth knowing which it
+  is before you build one: **ROF-A has no errand and can have none.** It states *"Nobody is below
+  Talia, so she has no one to be kind to and no one to protect. There is no downward direction on this
+  board,"* records *"From below her: nothing. There is no one below,"* and gets Talia to the temple by
+  having her stumble there rather than by having her sent. So put the same-rank character in, and use the errand if your
+  arc has a downward direction to send from. Winning beats for the errand, all of them inside the Q1:
+  RCPI3294 b21, Anna and the towels; ROF-D uses Anna in all 11; RCPI3215 b13, RCPI6091 b12 and RCPI7000
+  b27 all deliver Talia into a room she was ordered into. *Scope: one stage — it is a new character and
+  a new mechanism, not a rewrite.*
+- **(ii) Give the arc a pressure with no author — her body is one of the two ways to do it.** What all
+  three ROF shapes share is a pressure with nobody behind it. Two of them make that pressure her body:
+  ROF-A §4 makes wolflessness and heat the *causes* of the violence against her, and ROF-F §4 says it
+  outright — *"Talia's own body is a source of harm in every script."* ROF-D meets the same requirement
+  a different way, through *"the pressure with no perpetrator"*: a promise made to a dead mother, a
+  chosen invisibility, believing what Marcy says about her. Either channel satisfies it, so a writer
+  whose arc has no bodily channel has not failed a base-wide rule — but the authorless pressure has to
+  be somewhere. In RCPI1937 the body currently runs the other way: b13, *"a flicker, a warmth, like a
+  forgotten heartbeat waking up."* *Scope: one beat at b13 if the body is the channel you choose; the
+  story's architecture if the warmth register is the engine the whole arc runs on, which in RCPI1937 it
+  is.*
 
 **5. Where this has happened.** RCPI1937, absent entirely. What its old entry said instead: it notices
 the b18→b19 closure (the phone-call threat answered by *"Don't worry, my pet"*) and prescribes a fix for
@@ -463,17 +560,19 @@ no errand**, so its proposed external trigger (*"a pack scout approaches Damon's
 invented from outside the arc rather than drawn from a board the Q1 already built. That is a real
 limitation of the fix, and it follows from an absence the entry never records.
 
-**6. Evidence.** **One concept** (RCPI1937), not contradicted, provisional.
+**6. Evidence.** **One story so far** (RCPI1937) — nothing contradicts it, but treat it as a lead
+rather than a rule.
 
-> **Inverse pair, stated once.** 8B-2 and 8B-3 are the same architectural requirement broken from
-> opposite ends: **her own level is present and it supplies motion, never injury.** RCPI2602 lets the
+> **Two entries, one requirement, stated once.** *The terminal harm is delivered by her own class* and
+> *no peer level, no errand* are the same architectural requirement broken from opposite ends: **her own level is present and it supplies motion, never injury.** RCPI2602 lets the
 > peer class act; RCPI1937 removes the peer class entirely. They are kept separate because the fix
 > differs — one needs the peers demoted to chorus, the other needs a peer invented.
 
 > **Merged, not dropped.** The gap file's fifth finding — *RCPI1937's listener holds nothing Talia does
 > not* (breaks R7; b22, *"She still didn't know what Damon saw: a stray, a tool, a fated gift?"* — the
 > one open question in the arc is stated **by her**, and the listener does not know either) — is
-> **folded into 8A-1**, which is the same requirement seen from the listener's side. Recorded here so it
+> **folded into *the Q1 gives Talia the answer***, which is the same requirement seen from the
+> listener's side. Recorded here so it
 > is not looked for as a missing entry. Its old entry reaches the consequence only at the merge and
 > mis-causes it: *"the dramatic irony that should power the scene — the listener knowing what Marcy does
 > not — is replaced by a structural discontinuity."* The irony is missing because the Q1 never opened a
@@ -482,19 +581,19 @@ limitation of the fix, and it follows from an absence the entry never records.
 
 ---
 
-## 8C — NOT A FAULT: WHAT THESE BASES' WINNERS DO TOO
+## What is NOT a fault — the winners do this too
 
 Everything below was named as a fault in the four retired entries and is **contradicted by named
-winners doing the exact thing**. These DROPs are the firmer half of the whole exercise: a DROP rests on
-winners visibly doing it, so it holds regardless of how many losers the cluster had. **Before writing
-any fix for an unplaced arc, check it against this list.**
+winners doing the exact thing**. These are the firmer half of the whole exercise: each one rests on
+winners visibly doing it, so it holds regardless of how many losing scripts the old cluster had.
+**Before writing any fix for an unplaced story, check it against this list.**
 
-### 8C-1 — Everything about the quantity and granularity of violence. Twelve faults, one collapse. All drop.
+### The quantity and granularity of violence — twelve faults that are one fault, and it does not exist
 
 RCPI2602's entry named fourteen faults. **Twelve drop, one is untestable, and one survives** (fault 10,
 the power must have visibly fired before the voice names her — 7 of 7 merge-matched winners; that one
 is not this file's finding to restate, it is already in the keep record). Its surviving *relationship*
-finding is 8B-2. What drops:
+finding is *the terminal harm is delivered by her own class*, above. What drops:
 
 | the entry called it a fault | a winner does it |
 |---|---|
@@ -516,14 +615,14 @@ against the winners, that fault does not exist. **Untestable, left open:** the P
 revenge-power promise contradicted by the Q1's identity doubt) — it needs the PS text read from the
 script document at its column-AN number, for RCPI2602 and for the winners it is contrasted with.
 
-### 8C-2 — Arriving at the merge spent rather than leaning forward
+### Arriving at the merge spent rather than leaning forward
 
 Named three times in RCPI2602's entry (she dissociates / the listener is overwhelmed / she arrives
 nearly unconscious) and again in RCPI3259's. **Winners arrive spent routinely**, including RCPI4013,
-which arrives at the very same voice-contact *"half-asleep."* Do not fix an unplaced arc by raising its
-handover energy.
+which arrives at the very same voice-contact *"half-asleep."* Do not fix an unplaced story by raising
+its handover energy.
 
-### 8C-3 — The standard FITP suffering build. RCPI3259's four early-warning signals warn of nothing.
+### The standard FITP suffering build — RCPI3259's four early-warning signals warn of nothing
 
 Of that entry's twelve faults, **six drop outright, two collapse into its one survivor, two are
 untestable.** The entire EARLY WARNING SIGNAL section describes what FITP winners do:
@@ -533,7 +632,7 @@ untestable.** The entire EARLY WARNING SIGNAL section describes what FITP winner
   dissociation — a coping mechanism worn thin"*; RCPI4907 b6, *"numb resignation."*
 - **The transformation question posed as explicit internal monologue** — RCPI3963 B15 cuts the Q1 on the
   identical question in the identical form, unanswered, and wins on it. **Asking is winner practice;
-  only answering separates them** (that is 8A-1).
+  only answering separates them** (that is *the Q1 gives Talia the answer*, above).
 - **The mate-vision delivered inside a near-death hallucination** — RCPI2122 B3 does exactly this and
   wins: a dark-haired Alpha reaches for her inside the death-vision, a divine voice says *"Daughter of
   the Moon, you will awaken soon,"* and her first heat arrives on top of organ failure, all in one beat.
@@ -551,7 +650,7 @@ untestable.** The entire EARLY WARNING SIGNAL section describes what FITP winner
   three winners hand over on a plain unanswered question Talia asks about herself (RCPI3963 B15,
   RCPI4013 B18, RCPI4093 B16). **Three of seven shapes win that way.**
 
-### 8C-4 — Warmth before the merge, and accumulated suffering at the opening
+### Warmth before the merge, and accumulated suffering at the opening
 
 - **Warmth beats before the merge (ROF).** **19 of 33** ROF winners carry at least one warm-register
   listener state; RCPI3676 has 8 of 22, RCPI2458 6 of 26, RCPI7000 6 of 28. The word-trigger scan the
@@ -586,12 +685,14 @@ untestable.** The entire EARLY WARNING SIGNAL section describes what FITP winner
   test, not a FITP test.** RCPI3249 carries no supernatural signal at any point and wins into the same
   hospital merge.
 
-*(What survives from RCPI5311's entry is not a relationship fault at all — see section 2, Kind B. The
-one actionable sentence is: do not run much more than six beats of a single suffering thread without
-something changing the register; every winner read breaks the thread by roughly beat 6–8, and RCPI5311
-runs fourteen. One script; provisional.)*
+*(What survives from RCPI5311's entry is not a relationship fault at all — see the second kind of
+unplaced story, near the top of this file. An earlier draft closed this section with a rule about not
+running a single suffering thread much past six beats. It has been deleted. No winning story and no
+beat was named behind it, so a writer had no way to go and check it; it is a rule about how long a
+stretch should run, which is the one class of guidance this file says cannot be given to a story with
+no shape; and it was aimed at the one story here that breaks nothing.)*
 
-### 8C-5 — Two requirements the retired file invented. Neither exists in any winner.
+### Two requirements the retired file invented — neither exists in any winner
 
 - **RCPI3259's entry requires a post-peak "volitional commitment beat."** Verbatim: after the peak beat
   *"the very next beat must be a volitional commitment beat: the protagonist actively choosing or
@@ -606,7 +707,8 @@ runs fourteen. One script; provisional.)*
   requiring the thing the shared points forbid.
 - **RCPI1937's entry claims a winner precedent that does not exist:** *"several winner templates open
   with Talia inside Damon's protection before the base reveals its complications."* Nothing in ROF-A,
-  ROF-D or ROF-F supports it. See 8B-1.
+  ROF-D or ROF-F supports it. See *the bond is spoken aloud, marked on the body, and confirmed in
+  public*, above.
 
 **Both are the same error, and it is the error a writer cannot detect:** a prescription with a
 winner-shaped sentence and no winner behind it. Every fix in this file cites a named winner and a named
@@ -614,15 +716,16 @@ beat, or says **NO WINNER PRECEDENT — fix open**.
 
 ---
 
-## 8D — STAGE-LEVEL GUIDANCE FOR AN UNPLACED ARC: WHAT CAN AND CANNOT BE GIVEN
+## What stage-by-stage guidance an unplaced story can and cannot be given
 
 **There is no `WHAT BREAKS THIS TEMPLATE` section to test here, because there is no template.** An
 unplaced arc has no shape, and every stage-level rule in the corpus is a property of a shape: it names
 a stage, a position in an ordered sequence, and what must happen there. Take the shape away and the
 sequence goes with it. So rather than derive stage rules this file cannot support, this section states
-the boundary plainly, because getting it wrong is what produced the two invented requirements in 8C-5.
+the boundary plainly, because getting it wrong is what produced the two invented requirements named
+under *what is NOT a fault* above.
 
-### What CAN be given to an unplaced arc
+### What CAN be given to an unplaced story
 
 1. **The base's shared points, at any position.** R1–R12 and F1–F11 are **stage-free**: they say what is
    true of the arrangement anywhere in the Q1, not what happens at beat N. *Nobody owes her anything.
@@ -644,8 +747,8 @@ the boundary plainly, because getting it wrong is what produced the two invented
 4. **One-beat substitutions matched by function, not by position.** If an arc does X at its beat 10 and
    some winner does Y at the same *function* — the moment the bond is registered, the moment the power
    first fires, the moment the recognition is taken back — the substitution can be cited. That is how
-   every fix in 8A and 8B is written: the winner's beat index is named as provenance, never as a target
-   position.
+   every fix in the two *what breaks these stories* parts above is written: the winner's beat number is
+   named as where the move comes from, never as the position to put it in.
 
 ### What CANNOT be given — and what happens when it is
 
@@ -680,7 +783,7 @@ handover cannot do"* is a smaller answer than the retired file gave, and it is t
 
 ---
 
-## VERIFICATION
+## How this was checked
 
 **Read in full for this file.** `sweep/gap_unplaced.md`; the four beat tables `RCPI1937.json` (28
 beats), `RCPI3259.json` (16), `RCPI2602.json` (23), `RCPI5311.json` (16), plus `RCPI6372.json` (12) to
@@ -723,19 +826,24 @@ dragging and burying her: RCPI2602 b17–b19. Marcy's *"prized Red Moon pig"*, t
 sorry"*; Edward's silence and his shoulder-grab warning: RCPI5311 b7, b8, b10, b14. Cassandra lifting
 her eyes: RCPI5311 b16. **No pairing is carried between scripts.**
 
-**Fix directions.** Each was checked against 8C before being written. None removes something the
+**Fix directions.** Each was checked against the not-a-fault list before being written. None removes
+something the
 winners do: the winners' warmth beats, dissociation, death-float, death inside the Q1, post-break power,
 passive absorption, multi-beat violence, granular injury detail, and posing the transformation question
-all remain permitted, and each is named in 8C as permitted. No fix inverts a shared point.
+all remain permitted, and each is named as permitted under *what is NOT a fault*. No fix points a
+writer away from a shared point.
 
 **Could not confirm — named rather than smoothed over.**
 1. **Winner-side quotes are second-hand in this run.** Every winner beat quote above is reproduced as
    the keep-test and `rel_*` files record it from the winner beat tables. I did not open the 33 ROF or 22
-   FITP winner beat tables in this session. The **0 of 33** measurement in 8B-1 is likewise carried from
-   two independent prior scans that agree; it was not re-run here. Anyone relying on 8B-1 for a decision
-   should re-run the scan once, because that number is the strongest claim in this file.
-2. **Who buries Talia in RCPI2122** is not stated in any material read for this file, so 8B-2's
-   corrective substitution has rule-level precedent (T4 §4, T5 §4, 8 winner scripts) and **no beat-level
+   FITP winner beat tables in this session. The **0 of 33** measurement behind *the bond is spoken
+   aloud, marked on the body, and confirmed in public* is likewise carried from
+   two independent prior scans that agree; it was not re-run here. Anyone relying on that entry for a
+   decision should re-run the scan once, because that number is the strongest claim in this file. The
+   two instructions inside it that depend on the count being exactly zero are marked in place.
+2. **Who buries Talia in RCPI2122** is not stated in any material read for this file, so the
+   corrective substitution in *the terminal harm is delivered by her own class* has rule-level
+   precedent (T4 §4, T5 §4, 8 winner scripts) and **no beat-level
    precedent**. Flagged in the entry.
 3. **The vision-Alpha's identity in RCPI3259 b8–b9 is never stated in the beat table.** Damon is named
    once, in b3, as a man arriving tomorrow; nothing connects him to the voice in the fire. He is called
@@ -747,5 +855,69 @@ all remain permitted, and each is named in 8C as permitted. No fix inverts a sha
    central question before returning to the present; no ROF winner in the corpus uses a
    present→flashback→present structure, so nothing in the winners could either confirm or contradict it.
    No flashback census was run beyond the shape files' arc descriptions.
-6. **Every entry in 8B rests on one Q1 concept and is provisional.** "Not contradicted" is not
-   "confirmed." Only 8A-1 (three concepts, two bases) and 8B-1's winner side are above that line.
+6. **Every entry in the *seen in one story so far* part rests on a single story and is a lead rather
+   than a rule.** "Nothing contradicts it" is not "confirmed." Only *the Q1 gives Talia the answer*
+   (three different stories, both bases) and the winning side of *the bond is spoken aloud, marked on
+   the body, and confirmed in public* are stronger than that.
+
+---
+
+## What changed in this pass
+
+**Three miscitations fixed — two named in the check, one found while re-reading the shape files.**
+
+1. *A quote that was not in the script it was credited to.* The move called "the sensation without the
+   referent" was led by a line — something twisting low in her chest that she cannot name — credited to
+   RCPI5510 b23. That beat is a **Damon** beat: he walks into the ritual chamber for his own ritual and
+   his wolf is already restless. Neither phrase appears anywhere in that script's 28 beats. The quote
+   has been deleted from both places it appeared, and the move now rests on the one precedent that
+   checked out — RCPI3793 b17, opened and read this pass: *"Despite all her fear, Talia feels it too — a
+   pull; a strange sensation filling her with an unfamiliar warmth, almost happiness; her heart begins
+   to race for reasons she cannot understand."* The direction of the fix was right; only its first
+   citation was wrong.
+2. *A dropped qualifier at RCPI3676 b18–b20.* The move was written as "recognised by both, nameable by
+   neither." The beat table says the connection is one the characters cannot yet name **to each other**
+   — and in that script Talia does name it to herself: the Moon Goddess's words echo in her mind at b18,
+   and at b19 she asks *"Could he be the one the Moon Goddess destined for me?"* So what is withheld
+   there is speech between them, not meaning from her. The entry has been rewritten to say that, with
+   the condition attached — the variant only works if nothing earlier has named the bond for her — and
+   it now discloses that this is one story out of eleven in its own shape, ROF-D's stated outlier, and
+   not a point the ROF shapes agree on.
+
+3. *A shape rule stated as the opposite of what the file says.* The entry claimed ROF-F requires the
+   relationship to be *"established non-verbally"* in 6 of 6 scripts. That phrase is not in ROF-F, and
+   what ROF-F does say is that three kinds of contact all win, one of them *"contact with words and no
+   names"* — RCPI6370 b3–b5, where Damon lifts her chin and demands who hurt her, and RCPI3294 b14,
+   *"Who are you?… WHAT are you?"* A writer following the old wording would have believed their two
+   leads may not speak inside the Q1. They may. The requirement all the shapes actually hold is about
+   the **name**, not the words, and both places that carried the old wording now say so. ROF-D's rule
+   has also been re-quoted to its real form — *"In no script do they exchange a word at the cut"* —
+   which is about the cut, not about the whole Q1.
+
+**One sentence deleted.** The not-a-fault part closed with a rule about not running a single suffering
+thread much past six beats. No winning story or beat was named behind it, it is a rule about runway,
+and it was aimed at RCPI5311 — the one story here that breaks nothing. Removed; that writer's whole
+instruction is now *continue*.
+
+**The strongest claim in the file is now marked as unchecked, where it matters.** Nobody re-read the 33
+winning ROF stories this session, so the zero-out-of-33 count is second-hand. Three of the four
+substitutions in that entry stand on winning beats that were opened and read, so they hold either way.
+The two that do not are marked in place: the claim that there is no softened version of the public
+naming, and the decision to price RCPI1937's problem at the architecture level.
+
+**Three reach qualifiers added, so nobody is told a two-shape mechanism is a base-wide rule.** The
+errand is how ROF-D and ROF-F cash out the shared requirement; ROF-A has no errand and can have none,
+so the binding half is simply a same-rank character on the board. Her body as a source of harm is the
+ROF-A and ROF-F channel; ROF-D meets the same requirement through a pressure with no perpetrator, and
+both are now offered. And RCPI6390 b18 has been dropped as an errand precedent in both places it
+appeared — that beat marks the merge and then narrates the errand as happening after it, so it is base
+material, not Q1 material.
+
+**Register.** The four parts are named in words, every entry is referred to by its own title, and the
+letter codes for entries are gone. Script codes, beat numbers and the shape files' own point numbers
+are kept: they are addresses a writer can go and check.
+
+**Unresolved.** The zero-out-of-33 count itself was not re-run here — re-reading 33 winner beat tables
+is a task of its own. Who buries Talia in RCPI2122 is still unknown, so the substitution for who
+carries her to the coffin is still settled at the rule and open at the beat. The two PS claims remain
+untestable without the PS text from the script documents.
