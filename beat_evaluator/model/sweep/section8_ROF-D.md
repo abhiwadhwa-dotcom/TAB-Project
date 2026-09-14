@@ -424,7 +424,7 @@ debt for the base to start paying.
 ring (RCPI2064, RCPI2458), a sealed envelope in a language nobody in the house can read (RCPI3298,
 RCPI3215, RCPI3251, RCPI3283), a severed bond or an erased record (RCPI6091 b2, RCPI7000, RCPI6061) — or,
 in the two winners with no object, a promise made *to* her: RCPI3676 b11, "You are not cursed. You are
-chosen… He's coming to you, my child"; RCPI6176 b8, the whisper into the petals asking "the Moon Goddess
+chosen… He's coming to you, my child"; RCPI6176 b8, the private appeal spoken into the petals asking "the Moon Goddess
 to save her, give her a mate, and let her know what it feels like to fall in love." Either way one live
 question: will the thing owed to her ever arrive. No winner answers it, cancels it, or resolves the token
 inside the Q1 (`rel_ROF-D.md` §8, "Do not resolve the token" — RCPI2064 b19 comes closest, her eyes

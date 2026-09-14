@@ -27,7 +27,7 @@ Three structural facts a writer must hold:
 
 **Who owes whom.** The pack's claim is that Talia owes them her life — they "dragged her home" (1626 b4; 2173 b4; 2174 b3). All three scripts refuse the claim in the same sentence: *"They didn't save me. They condemned me."* Talia's own belief is that she owes the Goddess and has no standing to ask for anything — *"I know what I am. I know I shouldn't be asking you for anything"* (1626 b14; 2173 b15; 2174 b14). **Nobody owes Talia anything, and no character in the shape ever says otherwise.** That is the board.
 
-**Who is invisible to whom.** Talia is invisible to Damon (no contact in any of the three). Damon is invisible to Talia (she never learns he exists). The pack is blind to the Goddess's involvement. The Goddess sees Talia through a face that has been eroded to hollow sockets and is still "cold, and watching" (1626 b13; 2173 b14; 2174 b13) — the one party who sees her has no eyes, and the ones with eyes do not.
+**Who is invisible to whom.** Talia is invisible to Damon (no contact in any of the three). Damon is invisible to Talia (she never learns he exists). The pack is blind to the Goddess's involvement. The Goddess sees Talia through a face that has been eroded to hollow sockets and is still cold (1626 b13; 2173 b14; 2174 b13) — the wording "hollow sockets" is 2173 b14 and 2174 b13 only, and "cold, and watching" is 2174 b13 only; 1626 b13 carries the same beat in its own words — the one party who sees her has no eyes, and the ones with eyes do not.
 
 ---
 
@@ -122,11 +122,11 @@ The physical danger rises fast to a ceiling and then is *removed*, and the whole
 ### Talia ↔ her own body
 - **Opening.** Entry: the wolves would not touch the infant — something in her commands fear (1626 b2; 2173 b2; folded into 2174 b1). Exit: the listener senses she is chosen; **she does not.**
 - **Midpoint.** Entry: her deficiency, itemised by her — smaller, slower, wolfless, no claws, no teeth (1626 b9; 2173 b9; 2174 b8). Exit: her heat is named as a cause of the violence against her (1626 b10; 2173 b10; 2174 b9).
-- **Handover.** Entry: she asks for a mate "who doesn't see her as filth" (1626 b17; 2173 b18; 2174 b17). Exit: still wolfless, still unexplained. **The infant's power is never connected to the woman by anyone but the listener.**
+- **Handover.** Entry: she asks for a mate who does not see her as worthless (1626 b17; 2173 b18; 2174 b17) — the wording "who doesn't see her as filth" is 1626 b17 and 2173 b18 only. Exit: still wolfless, still unexplained. **The infant's power is never connected to the woman by anyone but the listener.**
 
 ### Talia ↔ the Moon Goddess
 - **Opening.** Entry: not in the room. The Goddess is not mentioned in the founding myth.
-- **Midpoint.** Entry: the temple takes her (1626 b12; 2173 b12; 2174 b11). Exit: the statue is broken down the centre, face eroded to hollow sockets, and "cold, and watching" (1626 b13; 2173 b14; 2174 b13). 1626 b13 gives the pairing that makes this land: "she kneels before a Goddess whose face has also been destroyed."
+- **Midpoint.** Entry: the temple takes her (1626 b12; 2173 b12; 2174 b11). Exit: the statue is broken down the centre, the face eroded, and cold (1626 b13; 2173 b14; 2174 b13) — "hollow sockets" is 2173 b14 and 2174 b13 only; "cold, and watching" is 2174 b13 only. 1626 b13 gives the pairing that makes this land: "she kneels before a Goddess whose face has also been destroyed."
 - **Handover.** Entry: petitioner who apologises for petitioning (1626 b14; 2173 b15; 2174 b14). Exit: **heard, unconfirmed.** The world moves (1626 b19; 2173 b20; 2174 b19) but nothing addresses her. 2173 b21 gives the most she is ever given — a narrator's *maybe*.
 
 ### Talia ↔ Damon
@@ -167,7 +167,7 @@ Derived strictly from what none of RCPI1626, RCPI2173, or RCPI2174 does.
 - **Letting Talia beat the hunt.** She does not fight, hide cleverly, or outrun anyone. She stumbles into the temple (1626 b12; 2173 b12; 2174 b11), collapses from exhaustion (1626 b12; 2173 b13; 2174 b12), and the howls fade on their own after she prays (1626 b19; 2173 b20; 2174 b19). Agency in the escape breaks the pre-answered-prayer logic.
 - **Giving the antagonists a scene, a POV, or a voice.** Edward, the Omega girls, and the pack exist only inside Talia's narration in all three. The single piece of antagonist dialogue in the shape is Damon's one line at the very end (2173 b22; 2174 b21), and 1626 has none at all.
 - **Letting Talia ask for justice, revenge, freedom, or power.** All three explicitly negate the large ask — *not a throne* — before landing on one person (1626 b17; 2173 b18; 2174 b17). Scaling the ask up destroys the contrast the beat runs on.
-- **Making the divine warm.** In all three, the Goddess is cracked down the centre, eroded, hollow-eyed, and "cold, and watching" (1626 b13; 2173 b14; 2174 b13). No winner offers comfort from above.
+- **Making the divine warm.** In all three, the Goddess is cracked down the centre, eroded, hollow-eyed, and cold (1626 b13; 2173 b14; 2174 b13) — the wording "cold, and watching" is 2174 b13 only. No winner offers comfort from above.
 - **Letting Talia's sense of her own worth rise.** The only line that rises is faith — *"But I still believe in you"* (1626 b16; 2173 b17; 2174 b16). In the same breath she is still reciting "a curse, a freak, a stain" as if true. A Talia who defends herself is not in this shape.
 - **Confirming the answer to Talia.** No winner tells her. The most any script grants is a narrator's *maybe* (2173 b21) and an atmosphere she does not dare name (2174 b19).
 - **Making Damon likeable on arrival.** Where he speaks, he is contemptuous (2173 b22; 2174 b21); where he does not, he is "dangerous" and pre-engaged (1626 b20). No winner introduces him sympathetically.

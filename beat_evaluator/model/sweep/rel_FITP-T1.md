@@ -84,7 +84,7 @@ Two escalations run in parallel and cross exactly once.
 
 **Escalation A — Damon's compulsion tightening.** Twelve steps, in this order, in all seven scripts:
 
-1. **Immunity asserted.** He refuses a direct courtyard invitation, flat: "Not interested." (RCPI3793 b2, RCPI3961 b1, RCPI3962 b1, RCPI3964 b2, RCPI4080 b2, RCPI4220 b2, RCPI4488 b3)
+1. **Immunity asserted.** He refuses a direct courtyard invitation, flat: "Not interested." (RCPI3793 b2, RCPI3961 b1, RCPI3964 b2, RCPI4080 b2, RCPI4220 b2, RCPI4488 b3 — verified 2026-09-14; RCPI3962 b1 refuses the invitation but not in these words)
 2. **Private crack.** The door closes and the facade goes (RCPI3793 b3, RCPI4488 b4).
 3. **Intrusion.** The dream: barefoot, bruised, ruby-eyed, "Mate… please… help me…" (all seven).
 4. **Denial attempted and failing.** He names it a trick of the mind, leftover battle energy — and it returns every night (RCPI3793 b5, RCPI3961 b4, RCPI3964 b4, RCPI4080 b4, RCPI4220 b4, RCPI4488 b7–8).
