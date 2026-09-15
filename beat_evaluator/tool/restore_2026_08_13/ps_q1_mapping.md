@@ -6,7 +6,7 @@
 2. 5-rule standalone diagnostic — universal fallback for any submitted PS (Gap 4)
 3. "No match" routing path — what the tool does when a submitted PS doesn't match any pattern
 
-Read this file before building any PS evaluation logic. The entries in `winner_templates.md` and `failure_signatures.md` contain the full pattern content; this file contains the routing logic and compatibility lookups the tool needs to navigate between them.
+Read this file before building any PS evaluation logic. The twelve PS patterns themselves are in `winner_templates.md`, under the PS PATTERN LIBRARY; this file holds the routing logic, the compatibility lookups, and the rules below.
 
 ---
 
@@ -106,9 +106,56 @@ The five rules are listed by description only (never by number in output). Each 
 - Final line makes a general promise without a specific moment ("Everything would change")
 - Final line names a general arc ("She would rise") rather than a specific act or threshold ("She was about to find out exactly what it felt like to be chosen")
 
-**Fix guidance:** The final line must name a specific act, a specific sensory experience, or a specific threshold — not a category. Replace general promises with the specific moment the writer wants the listener to be watching for when Q1 begins.
+**What the winners do, read across the winning PSes:** every winner's last line leaves something
+**un-arrived or un-survived** after whatever it has just confirmed. The losers close on the
+confirmation itself. That is the whole difference, and it is not about whether the PS confirms
+anything — see *what the PS is allowed to confirm*, below.
+
+**Fix guidance:** The final line must name a specific act, a specific sensory experience, or a specific threshold — not a category. Replace general promises with the specific moment the writer wants the listener to be watching for when Q1 begins. A line may confirm something and still hold, provided something is left un-arrived after it.
 
 ---
+
+## What the PS is allowed to confirm
+
+**A PS may confirm the bond, the power, or the pursuit — anywhere in it, including in its last line.**
+The winners do, at every move position. One winner's wolf howls "Mate!" inside the spot and that
+script runs at **$4.93**; a losing script uses the identical move and runs at **$10.29**. The move is
+not the difference.
+
+This is written down because the opposite rule is easy to arrive at by reasoning and is false. A spot
+that confirms nothing is not safer; it is usually vaguer. What separates the winners is the final line
+— see *watch-for final line*, above — not whether a confirmation occurred.
+
+A closing line that reads like a declaration is also not automatically wrong. One winner's closing
+line is near-verbatim a line that looks like the clearest possible example of over-declaring.
+
+## Two rules held provisionally
+
+Both rest on very little. They are written as leads, and a writer should be told so.
+
+- **Register.** A shift of register inside the spot appears to cost something. One concept behind it.
+- **Withheld identity.** It may matter whether the spot withholds *who* rather than *what*. This is a
+  hypothesis from reading, never tested.
+
+## Before writing any spot-level failure
+
+**Check whether that pattern's spots are actually sound.** Of five spot-level failures previously
+written, two were written against patterns the source data marks as structurally sound — and seven of
+the twelve patterns are in that state. Where the spots are sound, the fault is Q1-side, and a
+spot-level failure written for it will send the writer to the wrong half of their script.
+
+## How to read a winning spot
+
+The script's PS number identifies which variant won; read the text from **that numbered spot in the
+script document itself**. The summary column is confirmed wrong on several scripts and is not a
+source. Read the whole spot before classifying it — a spot can open on one frame and close on
+another, and the full arc decides what it is.
+
+## What is known here, and what is not
+
+Of the five rules above, **the final-line rule now has winner evidence behind it.** The other four
+have not been set against the winning spots at all. They may hold; nobody has checked. Treat them as
+the current working rules rather than as measured findings.
 
 ### Rule: The gap rule (overarching)
 
