@@ -29,14 +29,14 @@ No shape runs all three the same way. Several do not run the triangle at all.
 | **ROF-C** | **Runs fully.** (c) detonates inside (a)'s own staging — Talia opens a door on the rival making her claim, and that is the moment the bond fires. |
 | **ROF-D** | **Two legs, in all 11.** (a) and (b) run; (c) is withheld in 10 of 11 and appears once only as a wordless mutual look. |
 | **ROF-E** | **Partial and uneven.** (b) in all five, (a) in three of five, (c) in all five — but as a bodily bond routed through Damon's wolf, never as attraction. |
-| **ROF-F1 — the hunt** *(SPLIT 2026-09-15)* | **Runs, and leg (c) is his and aimed at her.** RCPI5956, RCPI6370 — two concepts. (a) and (b) run; (c) runs and reaches her body. The pull precedes his first perception in RCPI5956 (a dream seven beats ahead); RCPI6370 opens on it but presupposes an off-page prior encounter. **Nothing of hers is taken and held by the rival in either.** |
-| **ROF-F2 — the stolen recognition** *(SPLIT 2026-09-15)* | **Runs, and leg (c) is misdelivered.** RCPI6088, RCPI6975 (near-twins, one concept), RCPI6390 — two concepts. (a) and (b) run; (c) fires on a token taken from her and lands on **the rival**, who ends the Q1 holding the recognition. The pull starts at or after his first perception of her. This is ROF-D's object mechanism without ROF-D's errand-giver. |
+| **ROF-F1 — the hunt** | **Runs, and leg (c) is his and aimed at her.** RCPI5956, RCPI6370 — two concepts. (a) and (b) run; (c) runs and reaches her body. The pull precedes his first perception in RCPI5956 (a dream seven beats ahead); RCPI6370 opens on it but presupposes an off-page prior encounter. **Nothing of hers is taken and held by the rival in either.** |
+| **ROF-F2 — the stolen recognition** | **Runs, and leg (c) is misdelivered.** RCPI6088, RCPI6975 (near-twins, one concept), RCPI6390 — two concepts. (a) and (b) run; (c) fires on a token taken from her and lands on **the rival**, who ends the Q1 holding the recognition. The pull starts at or after his first perception of her. This is ROF-D's object mechanism without ROF-D's errand-giver. |
 | **ROF-G** | **Two legs.** (a) and (b) run; (c) is entirely absent from both Q1s. The stolen heirloom carries what the third leg would. |
 | **FITP-T1** | **Runs fully, in all 7.** (c) is established before the meeting, by the dream. |
 | **FITP-T2** | **Never closed.** Each winner carries only two of three — and not the same two. One leg always stays open; the sacred object carries its load. |
 | **FITP-T3** | **Runs, but falsely.** (a) is installed by a rigged contest result; (c) is routed entirely through the dish Talia cooked. The triangle is complete only on the listener's map. |
 | **FITP-T4** | **Complete as drawn in only two of four.** In the other two the leads never meet, (c) is a prophecy obligation, and the listener closes the triangle alone. |
-| **FITP-T5** *(RETIRED as a routing destination 2026-09-15)* | **Built to fail — and it is not a shape.** (a) and (b) run; (c) misdirects, is severed, or never fires — in all four. Independent reads of all four beat tables agree on NOTHING that routes: four answers for where the pull lands, four carriers, no agreement on whether he perceives her. Placements from their own reads: RCPI5510 → T2's leaf · RCPI5761 → the FITP twin of ROF-F2, a new-arc candidate · RCPI5438 → unplaced, closest T4 · RCPI3713 → unplaced, closest T1. See `winner_templates.md` Template T5. |
+| **FITP-T5** *(not a routing destination)* | **Built to fail — and it is not a shape.** (a) and (b) run; (c) misdirects, is severed, or never fires — in all four. Independent reads of all four beat tables agree on NOTHING that routes: four answers for where the pull lands, four carriers, no agreement on whether he perceives her. Placements from their own reads: RCPI5510 → T2's leaf · RCPI5761 → the FITP twin of ROF-F2, a new-arc candidate · RCPI5438 → unplaced, closest T4 · RCPI3713 → unplaced, closest T1. See `winner_templates.md` Template T5. |
 | **FITP-V1** *(1 script)* | **Does not run.** Damon is never named. Only (b). Six beats in total. |
 | **FITP-V2** *(1 script)* | **Does not run.** Damon is absent from all 11 beats; Marcy appears once, in narrated past. |
 
@@ -57,8 +57,8 @@ dream, an heirloom, a plate of food, a prophecy, a wolf's body, or the listener 
 - **ROF-C** — In-Media-Res Inciting Collision + Damon Compulsion Trail
 - **ROF-D** — Accumulated Origin Arc + Passive Forced-Errand Convergence
 - **ROF-E** — Dual-POV Oracle/Prophecy Intercut
-- **ROF-F1** — the hunt *(split from ROF-F, 2026-09-15: RCPI5956, RCPI6370)*
-- **ROF-F2** — the stolen recognition *(split from ROF-F, 2026-09-15: RCPI6088, RCPI6975, RCPI6390)*
+- **ROF-F1** — the hunt *(RCPI5956, RCPI6370)*
+- **ROF-F2** — the stolen recognition *(RCPI6088, RCPI6975, RCPI6390)*
 - **ROF-G** — Stolen Inheritance + Active Retrieval + Threshold Discovery
 - **FITP-T1** — Damon-Compulsion / Prophetic Dream Arc
 - **FITP-T2** — Sacred Object / Sacred Space Revelation + Transformation
@@ -1627,7 +1627,7 @@ cites. Notes on what was deliberately **not** claimed:
 
 ## ROF-F1 — the hunt
 
-**Split from ROF-F on 2026-09-15.** What was filed as one shape under that name was two.
+**One of two arcs that share a rival, a house and a handover door.** Its sibling is ROF-F2.
 This one is the hunt: **the Alpha's pull is his own, it is aimed at her, and it reaches her.** Nothing of
 hers is taken and held by the rival — that is the other half of the old shape (ROF-F2, the stolen
 recognition), and none of its material is carried here.
@@ -1742,7 +1742,7 @@ RCPI5956 (b12) in which nothing is struck.
 
 #### Leg (c) — the pull: **his own, aimed at her, and it reaches her**
 
-This is the leg the 2026-09-15 split was made on. In this arc the pull originates in Damon, its
+This is the leg that separates this arc from ROF-F2. In this arc the pull originates in Damon, its
 object is her, and its object is correct.
 
 - **RCPI5956 runs a pre-meeting install, clean: seven beats of pull before his first perception of
@@ -2071,7 +2071,7 @@ is drawn from the beats that actually reach the boundary in RCPI5956 and RCPI637
 
 ### 8. WHAT BREAKS THIS SHAPE
 
-**Every tested loss in the old ROF-F aims at this arc.** Ten losing scripts — RCPI1956, RCPI3562,
+**Every tested loss in this family aims at this arc.** Ten losing scripts — RCPI1956, RCPI3562,
 RCPI6240, RCPI6891, RCPI5988, RCPI3223, RCPI6786, RCPI6373, RCPI6630, RCPI6087 — of which the last
 three are near-copies and count as one story, giving **eight distinct losing stories** set against
 two winning ones. ROF-F2, the stolen-recognition arc, has no tested loss at all, so nothing observed
@@ -2117,7 +2117,7 @@ RCPI6370 beat table material in the source section. Notes on what was deliberate
 
 ## ROF-F2 — the stolen recognition
 
-**Split from ROF-F on 2026-09-15.** ROF-F carried two mechanisms under one name. This is the second
+**One of two arcs that share a rival, a house and a handover door.** Its sibling is ROF-F1. This is the second
 of them: the Alpha's pull is real, it fires on a token that was taken from the heroine, and it lands
 on the rival, who ends the Q1 holding the recognition. The other half — the pull that is his own,
 aimed at her, and reaches her — is ROF-F1 and is a separate section. Nothing in this section is
@@ -2139,7 +2139,7 @@ Where this section says "both stories," it means the pattern holds in F2-1 and i
 holds in one only, the story and its scripts are named. Nothing here rests on script count: RCPI6088
 and RCPI6975 are one concept and are never counted as two.
 
-**One property of the old ROF-F is explicitly FALSE of these three and is not carried.** The
+**One property of ROF-F1 is explicitly FALSE of these three and is not carried here.** The
 compulsion that precedes the meeting — installed before he has perceived her in any way, documented
 through distance — belongs to ROF-F1 (RCPI5956, RCPI6370). In all three scripts here **the pull
 starts at or after his first perception of her**: RCPI6088's earliest pull beat is b9–b10, in the
@@ -2648,7 +2648,7 @@ actually reach the boundary in these three.
 ### 8. WHAT BREAKS THIS SHAPE
 
 **No evidence.** This arc has no tested loss: all ten losing scripts previously set against the
-un-split ROF-F were independently re-read on 2026-09-15 and all ten aim at **ROF-F1** — the pull that
+this family were read independently and all ten aim at **ROF-F1** — the pull that
 is his own and reaches her — so nothing in the loser corpus has yet been written against the stolen-
 recognition mechanism. ROF-F1's faults are not this arc's faults and are not reproduced here, and no
 fault has been derived by inverting these three winners' behaviour.

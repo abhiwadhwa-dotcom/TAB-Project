@@ -15,8 +15,8 @@
 - Template C — In-Media-Res Inciting Collision + Damon Compulsion Trail
 - Template D — Accumulated Origin Arc + Passive Forced-Errand Convergence
 - Template E — Dual-POV Oracle/Prophecy Intercut
-- Template ROF-F1 — the hunt *(split from Template F, 2026-09-15)*
-- Template ROF-F2 — the stolen recognition *(split from Template F, 2026-09-15)*
+- Template ROF-F1 — the hunt
+- Template ROF-F2 — the stolen recognition
 - Template G — Stolen Inheritance + Active Retrieval + Threshold Discovery
 
 ### FITP Winner Templates (base: first-in-the-pack)
@@ -3072,7 +3072,6 @@ its table and is numbered beat 10 elsewhere; both readings point at the same bea
 
 ## Limits on what is known here
 
-*(Headed "What is not yet confirmed" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **RCPI6126 b12 and b27, and RCPI6295 b21** are quoted from this arc's working notes rather than from
    those scripts' own beat tables (b12 and b27 sit outside the ranges held for this file). The RCPI6126
@@ -4123,7 +4122,6 @@ cite a precedent from inside the losers' own story, which is what makes them che
 
 ## Limits on what is known here
 
-*(Headed "# What is not known" — at the wrong heading level — until 2026-09-15. Renamed and re-levelled to match every other arc. Content unchanged.)*
 
 1. **Whether RCPI3409's Marcy consciously remembers the severance in the present day.** No beat
    states it. The emotion column at b24 asserts only that she is the same Marcy "in both lives."
@@ -4164,8 +4162,8 @@ Template ROF-F1 — the hunt
 Scripts in this template: RCPI5956, RCPI6370.
 Distinct concepts: two.
 
-Split from Template F on 2026-09-15. The old section held two different machines, and no submission
-may be routed to "ROF-F". All five of the old section's beat tables were read independently, one
+One of the two arcs that share a rival, a house and a handover door, and differ in where the Alpha's
+pull lands. All five member beat tables were read independently, one
 reader per script with no template in context, and they disagree on the single most discriminating
 question in the corpus — where the Alpha's pull lands when it first fires. That disagreement is what
 produced the split. RCPI3294 was removed from the shape on 2026-09-04, is held in
@@ -4198,8 +4196,7 @@ overridden.
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section **ROF-F1 — the hunt** — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it. That section
-was rebuilt per arc on 2026-09-15 from RCPI5956 and RCPI6370 alone; the stolen-token material that
-used to sit in it belongs to ROF-F2 and was removed.
+is drawn from RCPI5956 and RCPI6370 alone.
 
 ---
 
@@ -5186,7 +5183,7 @@ then closing on him reading her letter.
 **What goes wrong.** The lift Talia gets is a conversation rather than a thing, so when the fall
 comes nothing visible is removed and the loss can only be read off the emotional annotation.
 
-**What this shape needs — re-scoped 2026-09-15.** The requirement that the rise is always made
+**What this shape needs.** The requirement that the rise is always made
 physical before it is destroyed does NOT belong to this arc. This arc does not make the rise into an
 object at all: it carries the rise in a moment between the two of them — a spark at the chin
 (RCPI6370 b3), an eye-lock (RCPI5956 b10) — and neither is a thing that can be taken from her. The
@@ -5338,7 +5335,7 @@ is b14's answer.
 ### Two more, written in full above
 
 - **Opening · Opening on Damon and Talia together.** This is the surviving half. "Recognition fires
-  at first meeting" was withdrawn on 2026-09-15: only RCPI5956 starts the pull before the meeting,
+  at first meeting" is not a fault in this arc: only RCPI5956 starts the pull before the meeting,
   and the three members that start it at or after his first perception of her are not in this arc.
   Fault instances: RCPI6373 b5, RCPI6240 b13.
 - **Pre-merge · Talia learns the Alpha is searching for someone and begins to suspect or hope she is
@@ -5404,7 +5401,8 @@ Both are Low confidence.
 
 Template ROF-F2 — THE STOLEN RECOGNITION
 
-Split out of Template F on 2026-09-15. Do not route a submission to "ROF-F" — that section held two
+One of the two arcs that share a rival, a house and a handover door, and differ in where the Alpha's
+pull lands. Its sibling is ROF-F1, the hunt. The two
 different machines, and this is the second of them.
 
 Scripts in this template: RCPI6088 (15 beats, Q1 ends at 36.3%), RCPI6975 (18 beats, 38.4%),
@@ -5429,7 +5427,7 @@ An exemplar for this arc has to be chosen from inside it and has not been.
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section **ROF-F2 — the stolen recognition** —
 the power structure, which legs of the triangle run, who knows what and when, where the pressure comes
 from, how it escalates, stage by stage, and what is delivered into the base. That section was rebuilt
-per arc on 2026-09-15 from RCPI6088, RCPI6975 and RCPI6390 alone. Its **WHAT BREAKS THIS SHAPE** is
+from RCPI6088, RCPI6975 and RCPI6390 alone. Its **WHAT BREAKS THIS SHAPE** is
 empty for the same reason it is empty here: no losing script aims at this arc.
 
 ---
@@ -5926,7 +5924,7 @@ party who knows it.
 # What breaks this arc — the stolen recognition
 
 No losing script in the corpus aims at this arc, so there is no failure evidence of its own. All ten
-losing arcs that were tested against the former ROF-F were independently re-read on 2026-09-15 and
+losing arcs tested against this shape and its sibling ROF-F1 were read independently and
 asked one decisive question — at the moment any pull fires, is a possession of the heroine's in the
 rival's hands? Ten out of ten answered no. Every one runs a pull aimed at her, or at a place or a
 trace, or at nothing. All ten aim at ROF-F1, and every fault recorded against that section is ROF-F1's.
@@ -5959,8 +5957,7 @@ against this arc — both aim at ROF-F1 — and they are recorded here because t
 the move, not because they diagnose it.
 
 The Q1 band for this arc is 33.2% to 38.4% (RCPI6390 33.2%, RCPI6088 36.3%, RCPI6975 38.4%). The
-47.9% ceiling carried in the old section was RCPI3294's, and RCPI3294 was removed from this shape on
-2026-09-04; that figure is void and must not be used.
+highest Q1 figure in this arc is 38.4%.
 
 ## What breaks this arc — confirmed across more than one story
 
@@ -6061,7 +6058,7 @@ stage of this arc.
    RCPI6088/RCPI6975's, which is one concept. Any PS-family alignment for this arc is a hypothesis.
 
 6. **No POV share has ever been measured on a script of this arc.** The Damon-interior percentages
-   recorded in the old section were measured on ROF-F1's two winners only, so the conclusion that the
+   recorded here were measured on ROF-F1's two winners only, so the conclusion that the
    band tells a writer nothing is untested here.
 
 7. **Two of RCPI6390's b18 citations sit on the base side of the merge marker** — the below-rank errand
@@ -7284,7 +7281,6 @@ Each derived from what no winner in the seven does. Listed by stage.
 
 ## Limits on what is known here
 
-*(Headed "# What is not known" — at the wrong heading level — until 2026-09-15. Renamed and re-levelled to match every other arc. Content unchanged.)*
 
 - **The seer beats, and the phrase "eyes that hold divinity."** Nobody has read those beats directly.
   The seer's *function* (frame given, name withheld, dissolves) is corroborated; the verbatim wording is
@@ -8450,7 +8446,6 @@ The arrangement exists because of what it makes possible downstream. Damon appli
 
 ## What is NOT a fault — the winners do this too
 
-*(This section was headed "What looks like a fault and is not" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 These are the moves a writer is most likely to reach in and cut. This arc's winners do all of them. They cannot separate a winner from a loser, and **a fix that removes any of them is wrong by construction.**
 
@@ -8537,7 +8532,6 @@ Six stage-level wrong moves for this arc, each derived from what the winners do.
 
 ## Limits on what is known here
 
-*(Headed "What is not known" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 - **Whether Marcy ever learns of Damon's misattribution in RCPI4982.** The b11 declaration is heard by the court and not by Talia; no beat states what Marcy knows. Not claimed either way.
 - **Whether Marcy learns the forged letter worked in RCPI5344.** No beat records it, so the debt at that point is created and never converted. Not claimed as acknowledged.
@@ -9060,7 +9054,6 @@ No winner softens the peak: all four carry Edward's beating to unconsciousness (
 
 ## Limits on what is known here
 
-*(Headed "What is not settled" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **No winner CPI figures exist for this arc**, so no fix or verdict here is weighted by cost.
 2. **RCPI4162's assignment to this arc is imperfect**, and the imperfection is itself evidence for *the leads are kept apart, correctly, and nothing is installed to carry the withheld leg*: its Q1 is 48.5% against a winner range of 26.2–42.9%, and it carries the never-meet cast with the arrival cast's private cosmology. This is the best available fit, not a clean one.
@@ -9091,7 +9084,7 @@ The native PS for T4 is world-stakes or loss-stakes: either a cosmic-deadline PS
 
 ## FITP-T5: STRUCTURAL INJUSTICE / SUPPRESSED RECOGNITION ARC
 
-Template T5 — **RETIRED AS A ROUTING DESTINATION, 2026-09-15. Never route a submission here.**
+Template T5 — **NOT A ROUTING DESTINATION. No submission is routed here.**
 
 All four beat tables were read independently (one reader per script, no template in context) and
 **they agree on nothing that routes.** Four winners, four different answers to where the Alpha's pull
@@ -10144,7 +10137,6 @@ b12, RCPI5438 b15–b16, RCPI5510 b28. RCPI5443 ends two beats past its assault,
 
 ## Limits on what is known here
 
-*(Headed "What is not settled" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **Whether the hand at RCPI5443 b18 is Damon's.** The table says Talia "turns and sees no one" (b21).
    The attribution rests on the scent at b24. Treated as strongly implied, never stated. The fix in *the
@@ -11677,7 +11669,7 @@ Then:
 
 > *And there she was. A small figure bathed in the cold glow of the open fridge, unaware of the danger lurking just behind her. Damon closed the distance. Too close. Close enough that his heat ghosted over her nape, close enough that he could imagine how she'd feel beneath him. Soft. His. "Mhm." His voice came unbidden, dark, possessive. Talia gasped, jerking back—right into him.*
 
-This entry point is structurally distinct from every other ROF merge scene because it is the base's first private encounter — no witnesses, no Marcy, no guards, no public performance. The ROF-E suite discovery occurred with Marcy present, a guard audible, and Alpha Edward nearby. ROF-F1 strips all of that away. **(Retagged 2026-09-15: this merge scene is ROF-F1's — RCPI6370 b2 is the 2am kitchen. Template F was split into ROF-F1 and ROF-F2 and only ROF-F1 hands over here.)** Damon reached the kitchen because his body moved before his mind decided: "his pulse pounded, his body moving before his mind caught up." Talia reached the kitchen because she was hungry — "a small figure bathed in the cold glow of the open fridge, unaware of the danger lurking just behind her." The asymmetry the scene is built on is contained in that contrast: one of them is irresistibly compelled; the other is getting a midnight snack.
+This entry point is structurally distinct from every other ROF merge scene because it is the base's first private encounter — no witnesses, no Marcy, no guards, no public performance. The ROF-E suite discovery occurred with Marcy present, a guard audible, and Alpha Edward nearby. ROF-F1 strips all of that away. This merge scene belongs to ROF-F1 — RCPI6370 b2 is the 2am kitchen, and ROF-F2 does not hand over here. Damon reached the kitchen because his body moved before his mind decided: "his pulse pounded, his body moving before his mind caught up." Talia reached the kitchen because she was hungry — "a small figure bathed in the cold glow of the open fridge, unaware of the danger lurking just behind her." The asymmetry the scene is built on is contained in that contrast: one of them is irresistibly compelled; the other is getting a midnight snack.
 
 The base then sequences: chin cup — sparks and wildfire up his arm ("His wolf howled, triumphant. Mate.") — the ring bruise seen for the first time ("It was shaped like—a ring. Marcy. His wolf roared inside him, demanding blood.") — Talia's lie ("I—I fell") — Damon's two-word response ("Lies.") — and then her flight and his pursuit into the garden, losing her scent in the hydrangeas. "Shit!" he cursed. "I lost her."
 
@@ -12362,7 +12354,7 @@ In the recognition variant: The listener holds one specific question about the q
 
 *Beat 1 check (recognition variant):* RCPI6975's beat1 — "At the Luna Trials name-reading assembly, the herald calls out 'Talia' — a name that should never have been on the list since omegas are forbidden from entering on pain of death" — picks up the exact suspended moment from the PS: the name being called. The beat1 listener state ("shock hook — who entered her name, and why would anyone do this to her?") demonstrates a clean PS-to-Q1 handoff: the PS exit question (why did Damon turn like he'd been waiting?) is carried into Q1 alongside the new Q1 question (who entered her name?), and both remain active simultaneously without one cancelling the other.
 
-*Opening stage arc check (recognition variant):* Template **ROF-F2 — the stolen recognition** is the compatible opening stage for the recognition variant. *(Retagged 2026-09-15: every citation in this paragraph is RCPI6088, which is a ROF-F2 member; the un-split "Template F" no longer exists.)* That section explicitly discusses RCPI6088's PS architecture and its listener arc entry: "the PS has established that Damon's wolf 'turned like he'd been waiting for it' when Talia's name was spoken — the listener enters the Opening watching Talia move through her terror of the Luna Trials, the beatings, Sylvie's awakening, the borrowed gown, knowing at every beat that the girl the pack has rendered most powerless is the one whose name already fired recognition in Damon's wolf." ROF-F2's listener arc exit for RCPI6088 states verbatim: "the listener exits Opening after beat 8 (Marcy strips Talia's gown and takes her gloves in front of the crowd) holding the complete causal account for every Midpoint misattribution that follows — the scent on those gloves is Talia's, any wolf-response Damon has to those gloves will be a correctly aimed compulsion redirected to the wrong person through a theft only the listener witnessed, and the forward lean is not 'will they meet?' but 'when will Damon encounter Talia's scent without the stolen mediation, and what event breaks the misattribution first?'" This PS exit state (recognition fired, mechanism unknown to the listener) is directly compatible with ROF-F2's Opening stage, which traces the causal chain from the recognition event through to the mechanism-knowledge exit.
+*Opening stage arc check (recognition variant):* Template **ROF-F2 — the stolen recognition** is the compatible opening stage for the recognition variant. That section explicitly discusses RCPI6088's PS architecture and its listener arc entry: "the PS has established that Damon's wolf 'turned like he'd been waiting for it' when Talia's name was spoken — the listener enters the Opening watching Talia move through her terror of the Luna Trials, the beatings, Sylvie's awakening, the borrowed gown, knowing at every beat that the girl the pack has rendered most powerless is the one whose name already fired recognition in Damon's wolf." ROF-F2's listener arc exit for RCPI6088 states verbatim: "the listener exits Opening after beat 8 (Marcy strips Talia's gown and takes her gloves in front of the crowd) holding the complete causal account for every Midpoint misattribution that follows — the scent on those gloves is Talia's, any wolf-response Damon has to those gloves will be a correctly aimed compulsion redirected to the wrong person through a theft only the listener witnessed, and the forward lean is not 'will they meet?' but 'when will Damon encounter Talia's scent without the stolen mediation, and what event breaks the misattribution first?'" This PS exit state (recognition fired, mechanism unknown to the listener) is directly compatible with ROF-F2's Opening stage, which traces the causal chain from the recognition event through to the mechanism-knowledge exit.
 
 **CHARACTER ENTRY STATE COMPATIBLE**
 
@@ -13554,7 +13546,6 @@ rather than a rule.
 
 ## What is NOT a fault — the winners do this too
 
-*(This section was headed "What looks like a fault and is not" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 Everything below is a move a writer would reasonably cut from an unplaced story, and **named winners
 visibly do it**. These are the firmer half of the whole exercise: each one rests on winners visibly
@@ -13753,7 +13744,6 @@ thing your handover cannot do"* is a smaller answer, and it is the true one.
 
 ## Limits on what is known here
 
-*(Headed "What is not known" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **The 0-of-33 count has not been re-run.** It is carried from two independent scans that agree, and
    the 33 ROF and 22 FITP winner beat tables were not re-opened for this file — so every winner beat
