@@ -61,41 +61,35 @@ The table is your reading of their script, so the writer sees it in the output a
 
 ### STEP 1 — PS Evaluation (skip entirely if no PS submitted)
 
-Run all five checks in order. Do not skip any.
+Read the spot, then take the diagnosis to the arc. The spot itself is not graded.
 
-**Check 1 — PS_primary**
-Does the PS reveal the central question the Q1 is supposed to generate? For example: directly naming Talia's wolf power, showing a mate-recognition signal, or answering the identity mystery before the Q1 begins.
-→ If yes: flag `PS_primary` failure. Continue — the Q1 arc may still be diagnosable separately.
+**Why it is not graded.** Across all 53 winning and 61 losing spots, nothing measurable in a spot
+separates a winner from a loser. The same spot text has run on both sides of the line — one pair
+byte-for-byte identical at $5.03 and $8.53 — and one identical text sits $2.68 from itself. Winning
+spots reveal the bond, name the power, state the payoff and close on a bare confirmation, at $4.23 to
+$4.93. A check that flagged any of those would fail a winner.
 
-**Check 2 — Listener entry state + character entry state**
+**Read 1 — which pattern is this**
+Name which of the twelve spot patterns the submitted spot most resembles, using
+`winner_templates.md`'s PS PATTERN LIBRARY. Naming it is the whole of this read. Matching no pattern
+is not a fault — the corpus is not a complete map of what works.
 
-*Listener entry state (primary):*
-What specific emotional posture and active question does the PS exit state deliver to the listener at Q1 beat 1?
-→ Name which of the twelve spot patterns the submitted PS most resembles, using `winner_templates.md`'s PS PATTERN LIBRARY. Naming it is the whole of this step.
-→ Match against PS winner patterns in `winner_templates.md`. Name the match if found.
-→ `ps_q1_mapping.md` section 1 shows which arcs each spot pattern sits with naturally. Use it to say which arc the spot's exit state sets up. It is a description of natural fit, not a prediction of outcome — an unusual pairing is worth naming to the writer and is not a fault.
+**Read 2 — what the listener is holding at the first beat of the arc**
+The emotional posture and the active question the spot's exit state delivers into beat 1. This is the
+one thing the arc diagnosis needs from the spot, so write it out plainly. `ps_q1_mapping.md` section 1
+shows which arcs each pattern sits with naturally — use it to say which arc this exit state sets up,
+as a description of natural fit rather than a prediction.
 
-*Character entry state (consistency check):*
-What state does the PS leave the character in at the threshold of Q1 beat 1? Check whether this is consistent with what the writer has written at beat 1. If the PS ends with Talia in terror and beat 1 shows her in numb resignation — that is a continuity break. Flag it. This is a consistency check only, not a pattern match.
+**Read 3 — does the spot's end line up with the writer's first beat**
+What state does the spot leave the character in, and is that the state beat 1 opens on? If the spot
+ends with Talia in terror and beat 1 shows numb resignation, that is a continuity break between two
+things the writer wrote, and it is worth naming. This is a consistency check between the spot and the
+arc, not a judgement about the spot.
 
-**Check 3 — Forward question quality**
-Is there ONE specific, shaped question the listener is actively tracking at PS exit? "What happens next" is not a valid question — it has no direction. A valid forward question has a specific shape: "will [X] happen to [Y]?" or "what does [Z] mean for Talia's survival?" No specific question = forward-lean urgency cannot build in the Q1 regardless of how good the beats are.
+**Where a writer asks about the spot itself:** `ps_q1_mapping.md` section 2 describes how winning
+spots tend to be built, and section 2a records what a spot is allowed to do — both with the counts
+and prices behind them. Description, not tests.
 
-**Check 4 — Irony type**
-What information asymmetry does the PS install?
-- **Dread irony:** listener knows something threatening the character does not. Best — creates forward-lean urgency driven by inevitability.
-- **Comfort irony:** listener knows something hopeful the character does not. Weak — creates warmth but reduces urgency.
-- **None:** listener and character are equal in knowledge. Weakest.
-
-**Check 5 — Promise compatibility with base**
-Does the PS's emotional promise match what the selected base can deliver? A PS that promises cosmic power revelation needs a base moment that delivers power revelation. A mismatch means the arc is structurally broken even if every individual beat is correct.
-
-**The spot itself is not graded.**
-Nothing measurable in a promotional spot separates a winning script from a losing one in this
-corpus — the same spot text has run on both sides of the line, and one identical text sits $2.68
-from itself. So name the pattern, write the exit state, and take the diagnosis to the arc. Where a
-writer asks about the spot, `ps_q1_mapping.md` section 2 describes how winning spots tend to be
-built and section 2a records what a spot is allowed to do — both as description, neither as a test.
 
 **Output of Step 1 — PS EXIT STATE (write this out explicitly before moving to Step 2):**
 - LISTENER entry state: the emotional posture, active question, and irony frame the listener carries into Q1 beat 1
@@ -268,16 +262,14 @@ Four lines:
 
 For every submitted PS, write out Step 1 in full, in this order:
 
-- Check 1 — PS_primary: the finding and what in the PS produced it
-- Check 2 — pattern match (named, or "no confident match" and where that routes), listener entry state, character entry state, continuity against beat 1
-- Check 3 — forward question quality
-- Check 4 — irony type
-- Check 5 — promise compatibility with the base
-- The 5-rule diagnostic: for each rule, the writer's own words quoted, then the result
-- Rule score, then the failed rules ranked worst-first
-- PS EXIT STATE — listener entry state and character entry state
+- The spot pattern it most resembles, or "no confident match" — and, either way, that matching no
+  pattern is not a fault
+- What the listener is holding at the first beat of the arc: the emotional posture and the active
+  question the spot delivers into it
+- Which arc that exit state sets up, from the natural-fit table
+- Whether the state the spot leaves the character in is the state beat 1 opens on, and where it is not
 
-The fixes for the failed rules go in PART 5, beside the beat fixes.
+No verdict on the spot. The diagnosis is made on the arc, and its fixes are the beat fixes.
 
 ---
 
