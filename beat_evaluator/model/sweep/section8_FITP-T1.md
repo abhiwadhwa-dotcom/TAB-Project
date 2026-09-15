@@ -1,4 +1,4 @@
-# Section 8 — FITP-T1 · Damon-Compulsion / Prophetic Dream Arc
+# FITP-T1 · Damon-Compulsion / Prophetic Dream Arc
 ## The tested failure list for this shape
 
 ---
@@ -41,7 +41,7 @@ finding depends on which merge point the arc targets, the entry says so.
 | RCPI4488 | 27 | Talia scrubs; "Alpha Damon has caught her scent" | later handover |
 
 **Losing arcs read for this file:** RCPI2600 (22 beats, $12.16) · RCPI3381 (19 beats, $8.01 — **from b16
-only**; b1–b12 run a different shape). Supporting evidence from the losing side, carried from the earlier pass over this arc: RCPI3496 (22
+only**; b1–b12 run a different shape). Supporting evidence from the losing side: RCPI3496 (22
 beats) and RCPI3399 (24 beats).
 
 ---
@@ -81,8 +81,8 @@ stage, and Talia does not appear until b8–b10. The build runs in a fixed order
   cannot voice — the first crack in his cold exterior."
 - **The haunting is converted into a mission with a physical identifier and no name.** The seer tells him
   she is real, she is his, she is being hurt now — and gives him only the eyes: *"eyes that hold
-  divinity."* (cited via `rel_FITP-T1.md` §3/§8 to RCPI3793 b11; not read directly this pass — see
-  VERIFICATION.)
+  divinity."* (RCPI3793 b11 and its parallels; this wording is not independently confirmed — see the
+  limits at the end of the file.)
 - **The mission then fails.** He questions Alphas, storms slave quarters, overturns borders, and finds
   nothing. The most powerful man in the arc is made powerless by the only thing he wants — which is why
   the meeting has to arrive by accident, on an errand he does not care about.
@@ -94,7 +94,7 @@ danger. Every increase in his proximity is an increase in her exposure. That is 
 the romance.
 
 ### 3 · What it costs at the hand-over
-What this arc must hand the base (`rel_FITP-T1.md` part 7) is **the knowledge gap itself**: the listener
+What this arc must hand the base is **the knowledge gap itself**: the listener
 holds the assembled chain — dream, prophecy, search, recognition, punishment — and every character holds
 exactly one link. With no Alpha in the Q1 there is no chain to assemble, and the base's first scene has
 nothing to run on.
@@ -117,8 +117,8 @@ The winners build it four ways and a writer picks; each is named with its winner
 - **Immunity first, in operation, not asserted.** *Not:* narration stating he has never let a woman touch
   his heart. *Instead:* a specific woman asks him a specific thing and is refused flat — RCPI4488 b3, the
   evening-run invitation and *"Not interested."* One beat is enough: RCPI3962 b1 does the courtyard and
-  the refusal in a single beat. **The prohibition is against the dream arriving with no witnessed refusal
-  behind it, not against brevity.**
+  the refusal in a single beat. **What the shape requires is a witnessed refusal behind the dream;
+  brevity is fine.**
 - **The breach arrives from inside sleep, not from a person.** RCPI3962 b2 — the recurring dream, the
   ruby eyes, the four words. Nothing external tempts him at any point.
 - **Identify her by a body marker and withhold the name.** The eyes, never the name. The name is this
@@ -136,16 +136,16 @@ descending* — all three in the not-a-fault list below.
 ### 5 · Where this has happened
 - **RCPI2600** — the word "Damon" appears **zero** times across all 22 beats (verified string count over
   the full beat table). There is no dream, no seer, no scent, no search, and no Marcy either. Its two
-  threads are Henry and Kimberly, and both are dead before the merge. *What its old entry said instead:*
-  the entry diagnosed a grief descent and a "bitter, flat disillusionment" terminal state. "Damon" appears
-  twelve times in that entry and **not once in connection with RCPI2600.**
+  threads are Henry and Kimberly, and both are dead before the merge. What the arc looks like instead is a
+  grief descent ending in a "bitter, flat disillusionment" terminal state — which is a description of the
+  mood, not of the missing channel.
 - **RCPI3496** — "Damon" **zero** times across 22 beats (verified). Its final beat b22 is near-verbatim the
   winners' own pivot: "Talia narrates a time jump: for years she grew up in the depths of the packhouse in
   mold and dripping pipes, subjected to Edward's nightly wrath; then: it is 11:30 pm, the dungeon door
-  slams open." *What its old entry said instead:* it blamed the retrospective grief foundation — the exact
-  construction 5/5 winners end on.
-- **RCPI3399** — "Damon" **zero** times across 24 beats (verified). *What its old entry said instead:* it blamed a sealed-off power
-  mechanism — see *the bond or the power failing on screen*, in the not-a-fault list.
+  slams open." Its retrospective grief foundation is the exact construction 5/5 winners end on, so it is
+  not what is wrong here.
+- **RCPI3399** — "Damon" **zero** times across 24 beats (verified). Its sealed-off power mechanism is not
+  the fault either — see *the bond or the power failing on screen*, in the not-a-fault list.
 - **RCPI3381** — "Damon" appears **twice in 19 beats**, and only as a distant reflex (b11, quoted in *the splice*, below).
   The absence is real here too, but the diagnosis for this arc is the join, not the count — see
   *the splice*, below.
@@ -162,7 +162,7 @@ departing from one winning story is not proof that the winning arrangement is wh
 
 ### The wrong party holds each piece at the cut
 
-This entry is four faults collapsed into one, on the instruction of the gap audit: they are not four
+This entry is four faults collapsed into one: they are not four
 problems but four directions of the same problem. Write them as one requirement.
 
 ### 1 · What goes wrong
@@ -215,7 +215,7 @@ and is priced separately below.**
 RCPI3381 b7, *"Daughter of the Moon. Burn for me. As I burn for you"* — and is confirmed as mutual at the
 very next beat, b8 ("a strange certainty that she belongs to the fire **and to him**"). Beats 7 and 8 of 19
 are in the Opening and the Midpoint, not at the handover. **Those two beats are where the change is made.**
-A writer who only softens the register at the recognition, down at the cut, leaves the naming at b7
+Softening the register at the recognition, down at the cut, leaves the naming at b7
 standing — the bond is still information, so the fix looks applied and is not. Price part (d) as one stage
 plus the removal of the naming at its source, two beats earlier in the arc.
 
@@ -245,9 +245,9 @@ plus the removal of the naming at its source, two beats earlier in the arc.
   "someone whispers *'she's chosen'*; Edward rips off his mask, pale beneath the torchlight." b16: "Edward
   enters too calm, the way she knows means fury — he unchains her hands and **asks softly how a body turns
   to ash and comes back whole.**" b19: he "mutters something is unnaturally wrong with her." He is now the
-  one character actively working on her secret. *What its old entry said instead:* it quotes b16 in full
-  and reads only its dread register — "the softness of his interrogation is more frightening than
-  violence." The words "secret," "learns" and "ledger" appear zero times in that entry.
+  one character actively working on her secret. The dread register of b16 — the softness of his
+  interrogation being more frightening than violence — is correct and is not the problem; what he now
+  holds is.
 - **RCPI3381 — the rival with no stake and no hands.** b14 `what_happens`: "Princess Marcy watches with a
   thin calculating smile instead of gasping with the others, already working out how to twist this miracle
   into her own advantage." There is no object for the calculation — no betrothal, no rumour, no Damon
@@ -258,21 +258,19 @@ plus the removal of the naming at its source, two beats earlier in the arc.
   of that reaching is her life." So she is arguably the informant behind the execution, which is a stake of
   a kind. It does not change the fix: what she has no object for is the *calculation* at b14 — no
   betrothal, no rumour, no connection to Damon anywhere in the arc, which mentions him twice in nineteen
-  beats. *What its
-  old entry said instead:* "Marcy" appears once in 88 lines, as an aside.
+  beats.
 - **RCPI3381 — the bond handed to Talia as information.** b7: "a raven-haired Alpha with eyes like burning
   steel reaching for her; though his lips do not move, his voice thunders through her bones: *'Daughter of
   the Moon. Burn for me. As I burn for you.'*" b8 emotion: "a strange certainty that she belongs to the
   fire **and to him.**" b14 emotion: "still feeling him like a heartbeat inside her veins." Leg (c) is
-  two-directional and informational by beat 7 of 19. *What its old entry said instead:* it credits this
-  material as an asset and quotes b11's Damon stir approvingly.
+  two-directional and informational by beat 7 of 19. This material reads as an asset — it is vivid, and
+  b11's Damon stir is a good beat — which is exactly why it is easy to keep.
 - **RCPI2600 — the same fault inverted: only the dead hold it.** Kimberly carries the conviction from b1
   and dies at b12 — "Kimberly's last words are *'she's worth it'* before she dies." Henry speaks it once to
   the hidden infant at b15 — "tells her she is *'the spark that will topple kingdoms'*" — and is torn apart
   at b16. The only living holder at the cut is Edward, and what he holds is her usefulness, not her
   identity: b17, "Alpha Edward approaches, bares his teeth, but does not destroy her; **he senses she will
-  serve him.**" No Marcy exists in any of the 22 beats. *What its old entry said instead:* it never says
-  the merge must inherit someone alive who knows something.
+  serve him.**" No Marcy exists in any of the 22 beats.
 
 ### 6 · Evidence
 **Two different losing stories** — RCPI3381 (which is the same story as RCPI3449; they share a
@@ -294,7 +292,7 @@ against your own draft rather than the kind worth obeying.
 
 ### The splice — one arc's first half handed into this arc's second half
 
-**This is the most important entry in this file, and the second splice case in the corpus.** Read the
+**This is the most important entry in this file.** Read the
 diagnosis as the join. **Neither half of this arc is broken.** A writer told to fix its beats will rewrite
 competent material and the arc will not improve.
 
@@ -355,10 +353,10 @@ your draft does both, the seam is between those two beats.** In RCPI3381 the fir
 second never happens at all.
 
 - **Route 1 — keep the first half and finish as the shape it started.** The corrective beats for that
-  shape are not in this corpus. **NO WINNER PRECEDENT IN THIS SHAPE — see section 8 of the other shape's
-  file.** What can be said from here: b18 and b19 must go either way (see *Talia answers the Alpha
-  back*, below), and the material that hands the bond to Talia at b7/b8/b14 breaks *both* arcs, not just
-  this one (see part (d) of *the wrong party holds each piece at the cut*, above).
+  shape are not in this corpus. **NO WINNER PRECEDENT IN THIS SHAPE.** What can be said from here: b18 and
+  b19 must go either way (see *Talia answers the Alpha back*, below), and the material that hands the bond
+  to Talia at b7/b8/b14 breaks *both* arcs, not just this one (see part (d) of *the wrong party holds each
+  piece at the cut*, above).
 - **Route 2 — convert to this shape.** Then the power event leaves the Q1 entirely, because no winner in
   this shape has one, and the Opening becomes his: RCPI3962 b1–b2 is the minimum build — one beat of
   witnessed refusal, one beat of the dream — and the recognition has to arrive on a body marker with the
@@ -374,10 +372,10 @@ second never happens at all.
   howls inside him at something calling him.**" That is a correct beat in the *other* shape — the distant
   receiver answering a signal — and its own listener column reads it that way: "the signal going out and
   Damon stirring confirms the connection is real." "Damon" appears twice in all 19 beats (verified count).
-  There is no Beta, no seer, no failed search, no meeting, no eye-lock and no invisibility swap.
-  *What its old entry said instead:* it read the whole arc as one register problem — urgency accumulating
-  at a peak and draining against a lower register — and treated b11 as an asset of that peak. The seam is
-  not named anywhere in the entry, and b18 and b19 are absent from it entirely.
+  There is no Beta, no seer, no failed search, no meeting, no eye-lock and no invisibility swap. Read as a
+  single arc it looks like one register problem — urgency accumulating at a peak and draining against a
+  lower register — and b11 looks like an asset of that peak. The seam is the thing to see instead, and
+  b18 and b19 are the beats the arc actually cuts on.
 
 ### 6 · Evidence
 **Seen in one story so far, so treat it as a lead rather than a rule.** RCPI3381 shares a word-for-word
@@ -446,12 +444,11 @@ her emotional range allows."* Warmth she cannot explain is inside the shape. Def
   is real'*.**" Emotion: "defiance born from something she does not understand but cannot deny." b19: "she
   whispers *'then why can't you take it?'*" Emotion: "her defiance is not bravado but **genuine
   inquiry**." Also b8: "she tears free of Edward's grip and hurls her own body into the pyre," with emotion
-  "surrender that feels like agency."
-  *What its old entry said instead:* **b18 and b19 do not appear in the entry at all** — its coverage stops
-  at b17, and b19 is the beat the Q1 actually cuts on. Worse, the entry's second early-warning signal
-  names as a warning sign "when the first three beats all show the protagonist as a passive object of
-  external forces — drugged, stripped, thrown," which points a writer in exactly the wrong direction: it
-  asks for more agency at the one place the winners give none.
+  "surrender that feels like agency." b19 is the beat the Q1 actually cuts on.
+
+**The instinct that points the wrong way here.** An opening in which the protagonist is a passive object
+of external forces — drugged, stripped, thrown — reads as a warning sign, and the natural correction is to
+give her more agency. That is exactly the wrong direction at this merge point: the winners give her none.
 
 ### 6 · Evidence
 **Seen in one story so far, so treat it as a lead rather than a rule.** No winner in this arc
@@ -511,10 +508,9 @@ structural, not local.
   announces the death from the start: "The narrator reveals Kimberly does not know that the baby will get
   her killed" — a promise of a death, delivered, where the substitution route promises a hidden greatness
   and never delivers it inside the Q1. b19 closes the loop from the inside: she "has heard the prophecy
-  about herself, and has come to believe it is all lies — she has no powers."
-  *What its old entry said instead:* its fix — make the death narration rather than a witnessed scene,
-  open with adult Talia in the present — is correct as far as it goes, and it never says the merge must
-  inherit someone alive who knows something.
+  about herself, and has come to believe it is all lies — she has no powers." Making the death narration
+  rather than a witnessed scene, and opening with adult Talia in the present, is a correct fix as far as
+  it goes — but on its own it still hands the base nobody alive who knows anything.
 
 ### 6 · Evidence
 **Seen in one story so far, so treat it as a lead rather than a rule.** And the alternative it is measured
@@ -524,32 +520,31 @@ against is itself a single script in a different arc — one lead measured again
 
 ## What is NOT a fault — the winners do this too
 
-Six things the retired file called faults. Every one of them is something this arc's own winners do, so
-prescribing against any of them sends a writer away from what the winning story actually does. **Check
-every fix against this list before writing it.**
+Six things that look like faults in this shape and are not. Every one of them is something this arc's own
+winners do, so prescribing against any of them sends a writer away from what the winning story actually
+does. **Check every fix against this list before writing it.**
 
-**Three of these are straight reversals, and they are worth stating plainly before the entries:**
-1. **This arc's winners open on victimhood with no power signal whatsoever.** The retired file treated a
-   powerless opening as the fault. There is no power signal anywhere in these Q1s — not in the opening,
-   not later.
-2. **Their final beat *is* a backward-looking grief pivot into the door.** The retired file treated the
-   grief pivot as the fault. It is the beat all five winners end on.
+**Three of these are straight reversals of what a thoughtful writer would reach for, and they are worth
+stating plainly before the entries:**
+1. **This arc's winners open on victimhood with no power signal whatsoever.** A powerless opening looks
+   like the fault. There is no power signal anywhere in these Q1s — not in the opening, not later.
+2. **Their final beat *is* a backward-looking grief pivot into the door.** The grief pivot looks like the
+   fault. It is the beat all five winners end on.
 3. **"The climax must be the last beat" is contradicted by all five winners.** Every one of them peaks
    four to six beats before the cut and descends into the door.
-Each is explained in its own entry below, including why the retired rule read the way it did.
+Each is explained in its own entry below.
 
 ### Opening on pure victimhood, with no power signal at all
-The retired file's rule against an opening that presents the girl as a powerless victim with no
-supernatural or power thread established — it was filed there as `pure_victimhood_opening` — **does not
-separate a winner from a loser here at all.** This
+An opening that presents the girl as a powerless victim with no supernatural or power thread established
+looks like a fault, and **it does not separate a winner from a loser here at all.** This
 shape's winners open on identical no-power-signal victimhood: the girl in the dream is barefoot, bruised
 and begging, and the girl in the hall drops a water jug and lowers her head. No power signal appears
-anywhere in the Q1, and nothing this arc must hand the base is a transformation. **The fault cannot separate a winner from a loser here.** What separates them is *no searcher is
-loaded*, above.
+anywhere in the Q1, and nothing this arc must hand the base is a transformation. What separates a winner
+from a loser here is *no searcher is loaded*, above.
 
 ### A backward-looking grief pivot as the final beat, and grief as the register at the door
-Two of the retired file's rules — filed there as **GRIEF DESCENT PAST PEAK** and **RETROSPECTIVE GRIEF
-FOUNDATION** — were both dropped on this evidence. **The winners' final beat IS a retrospective grief pivot into the door**, in all five of the winners that hand over at the dungeon:
+A grief descent past the peak, and a retrospective grief foundation, both look like faults. **The winners'
+final beat IS a retrospective grief pivot into the door**, in all five of the winners that hand over at the dungeon:
 - RCPI3964 b14 — "The narrative pivots into Talia's history of lifelong enslavement… as that same night's
   routine beating is announced to begin no differently than any other." Emotion: "Resigned despair so
   routine it has become her identity."
@@ -564,37 +559,37 @@ FOUNDATION** — were both dropped on this evidence. **The winners' final beat I
 **And the base itself opens on routine, in its own words** — "he drinks enough to feel anything, which
 means he has fought with Luna Layla, **which means Talia will pay.**" The base needs the violence to read
 as routine, not as peak danger. A writer told to cut the grief beat would delete the beat every winner ends
-on. Two further claims inside those two rules are contradicted by the winners and were dropped with them:
-grief cannot be the register at the door (it is, 5/5), and **sympathetic distance cannot deliver what this
-merge needs** — "Outrage **on her behalf**" is the winners' own listener column at the pre-merge blow
+on. Two further things that look like faults and are not: grief cannot be the register at the door (it is,
+5/5), and **sympathetic distance cannot deliver what this merge needs** — "Outrage **on her behalf**" is
+the winners' own listener column at the pre-merge blow
 (RCPI3961 b14, RCPI4080 b12 "visceral outrage and pity," RCPI4220 b14 "outrage and protectiveness").
 Feeling *for* her is this shape's listener position throughout.
 
-**What survives of those old rules is not about grief at all.** It is *no searcher is loaded*: the descent
+**What is real here is not about grief at all.** It is *no searcher is loaded*: the descent
 is normal and its
 length matters only because a longer one needs a stronger load, and what must survive it is a recognition
-the listener holds and no character can act on. Those rules were reading the mood of the emptiness instead of the emptiness itself.
+the listener holds and no character can act on. Grief is the mood of the emptiness; the emptiness is the
+missing searcher.
 
 ### Peaking and then descending — the climax is not the last beat
-The retired file's rule — "the Q1's climactic moment must be its LAST beat," filed there as **ALTITUDE
-COLLAPSE** — **is contradicted by all five of the winners that hand over at the
-dungeon.** Four to six beats separate the peak from the door in every one
+"The Q1's climactic moment must be its LAST beat" **is contradicted by all five of the winners that hand
+over at the dungeon.** Four to six beats separate the peak from the door in every one
 of them: RCPI3961 peaks at b11 and closes at b16; RCPI3962 at b8 and closes at b13; RCPI3964 at b10 and
 closes at b14; RCPI4080 at b10 and closes at b13; RCPI4220 at b12 and closes at b15. This shape's own rule
-is the opposite of the old one: **do not end the Q1 on the recognition** — all seven continue past the
+is the opposite: **do not end the Q1 on the recognition** — all seven continue past the
 eye-lock into harm, and the meeting is never the last beat.
 
-**Why this one was the least likely to survive, and the reason is worth keeping:** it was carried in the
-old file as a **base-invariant** claim — true of every shape at every merge point. That is the broadest
-kind of claim available, and breadth is what kills these rules. It was also proposed for merger with a
-different base's altitude rule, whose merge point wants the opposite thing (an undischarged ambush at the
-cut, against this one's resigned girl and a searcher loose offstage). Do not merge them.
+**Why this one is the most tempting to believe, and the reason is worth keeping:** it sounds like a claim
+true of every shape at every merge point. That is the broadest kind of claim available, and breadth is
+what makes it wrong here. It also looks interchangeable with the altitude rule at a different merge point,
+whose handover wants the opposite thing — an undischarged ambush at the cut, against this one's resigned
+girl and a searcher loose offstage. They are not the same rule.
 
 ### The bond or the power failing on screen, and no power signal carried into the merge
-The retired file's rule against a closed power loop — filed there as **CLOSED LOOP** — forbade a Q1 that
-shows the power mechanism failing or being destroyed, such
-that no hidden-power signal survives into the merge. **Dropped.** The winner at the other FITP merge point
-fails the mate-bond out loud, on screen, and uses the failure as the hook: RCPI3249 b11 — "Damon admits to
+A closed power loop — a Q1 that shows the power mechanism failing or being destroyed, such
+that no hidden-power signal survives into the merge — looks like a fault and is not. The winner at the
+other FITP merge point fails the mate-bond out loud, on screen, and uses the failure as the hook:
+RCPI3249 b11 — "Damon admits to
 his Beta Caden that he feels an undeniable pull to Talia but cannot feel the mate-bond, leaving him
 baffled about what she is to him," listener state "Puzzle-hook curiosity — why doesn't the bond register if
 the pull is this strong?" — and it carries no power signal into the merge either, because the base supplies
@@ -602,8 +597,8 @@ the power itself.
 
 **Stated precisely for this file:** that counter-evidence comes from a winner in a *different* shape at a
 *different* merge point, not from a FITP-T1 winner. Within this shape the question does not arise at all —
-no winner here contains a power test, a transformation, or a power signal of any kind. Either way the old
-rule has nothing to forbid here, and what it was reaching for is *no searcher is loaded*: not a sealed
+no winner here contains a power test, a transformation, or a power signal of any kind. Either way there is
+nothing here to forbid, and what the worry is reaching for is *no searcher is loaded*: not a sealed
 power, a missing searcher.
 
 ### Talia feeling something she cannot name at the recognition
@@ -613,15 +608,14 @@ warmth, almost happiness; her heart begins to race for reasons she cannot unders
 "terrified wonder at the very edge of hope… *'almost happiness' is her ceiling, the maximum her emotional
 range allows.*"
 
-This contradicts two of the old stage-level wrong moves as written — the one forbidding Talia any
-responsiveness during the recognition sequence, and the one whose residual clause says "the failure mode is
-noticing with the correct emotional register — sensing something positive, unusual-in-a-hopeful-way."
-**A winner does exactly that.**
+So neither of these is a fault as a blanket rule: forbidding Talia any responsiveness during the
+recognition sequence, and calling it a failure to have her notice "with the correct emotional register —
+sensing something positive, unusual-in-a-hopeful-way." **A winner does exactly that.**
 
 **Two conditions, both load-bearing.** (1) **It is feeling, never information** — she learns nothing, is
 told nothing, and cannot name it; the arrangement's leg is still one-directional. (2) **RCPI3793 is one of the two winners that hand over at a later point, not at
 the dungeon.** Among the five that hand over at the dungeon, Talia notices nothing positive — RCPI4488 b22's misread ("misreading his intensity as anger") is the register
-there. So the prohibition is not a fault of this shape; it is a stage rule that applies only to arcs handing over at the
+there. So this is not a fault of the shape; it is a stage rule that applies only to arcs handing over at the
 dungeon, and it is filed that way under *the girl noticing that she was seen*, in the stage-by-stage list
 below.
 
@@ -632,70 +626,68 @@ arrival state is not the discriminator.** At this shape's own merge point the wi
 resigned dread by their own emotion columns ("Flat, exhausted dread — she already knows what's coming and
 has stopped hoping it will be different," RCPI3961 b16) and the base opens in that register. **Any rule
 that diagnoses the girl's or the listener's affective state at either merge point is naming something the
-winners share.** Four of the six retired rules at these two merge points diagnose the arrival mood; all four were wrong or
-mis-stated. The two that diagnose a loaded *object* survived.
+winners share.** At these two merge points, arrival mood does not separate anything; a loaded *object*
+does.
 
 ---
 
 ## Wrong moves, stage by stage
 
-**Premise correction, recorded because it changes the work done here.** This pass was briefed on the
-expectation that this shape, like the other four FITP shapes, carries **no** stage-level wrong moves.
-**It carries six**, at `beat_evaluator/tool/restore_2026_08_13/winner_templates.md` lines 2236–2270, and
-they had never been tested against the winners. All six were tested. **Four survive. Two are contradicted by a winner** and are filed under *Talia feeling something she
-cannot name at the recognition*, in the not-a-fault list.
+This shape carries six stage-level wrong moves. Four hold. The other two are contradicted by a winner and
+are filed under *Talia feeling something she cannot name at the recognition*, in the not-a-fault list.
 
 ### Opening — softening the cold before the dream arrives
-**SURVIVES.** No winner in the seven gives the Alpha a warm or wistful micro-moment before the dream — no
+No winner in the seven gives the Alpha a warm or wistful micro-moment before the dream — no
 glance at a happy couple, no hesitation before refusing a she-wolf, no private warmth toward a pup. The
 refusal is total in every one: RCPI4488 b3's emotion column states the character state directly —
 "impenetrable self-containment — the rejection is not cruel but absolute; the question never reaches any
-part of him that could be swayed." This arc's own rule is stricter than the wrong move states: **immunity
+part of him that could be swayed." This arc's own rule is stricter still: **immunity
 goes from absolute to broken by one specific pair of eyes, with nothing in between** — no winner has him
 tempted by a she-wolf or by the rival at any point.
 **Stage: Opening. Winners checked: all seven.**
 
 ### Opening — skipping the cold entirely and cutting straight to the dream
-**SURVIVES, with a scope correction.** Every winner shows the refusal before the dream arrives. But the
-wrong move's grounding — three beats of cold establishment in RCPI4488, with the argument that the listener
-must "stand beside him across multiple beats" — is **one script's version, not the requirement.**
+Every winner shows the refusal before the dream arrives. But three beats of cold establishment — as in
+RCPI4488, where the listener stands beside him across multiple beats — is **one script's version, not the
+requirement.**
 **RCPI3962 does it in one beat:** b1 is the courtyard refusal, b2 is the dream. A fix built on the
 three-beat version would demand material the family does not require. The requirement is that the dream
 arrives against a refusal the listener has watched happen; one beat satisfies it.
-**Stage: Opening. Winners checked: all seven; scope corrected against RCPI3962.**
+**Stage: Opening. Winners checked: all seven; scope set by RCPI3962.**
 
 ### Midpoint — making the recognition explicit, by claiming her aloud or settling it internally
-**SURVIVES, for a stronger reason than it states.** He never says the word mate aloud about her in any of
+He never says the word mate aloud about her in any of
 the seven, and the recognition closes in stunned suspension rather than as a settled claim: RCPI3793 b16 —
 "Damon stares as if the earth has shifted; his wolf roars inside him… Damon feels a foreign surge — rage at
 her fear, fury at her trembling, and **a terrifying protective pull he never knew he was capable of.**"
 That is a new capacity arriving, not a conclusion reached.
-**Correction to the wrong move as written:** it prescribes the error as "he pulls Caden aside and says
-'that girl, she's mine.'" **The name Caden appears zero times in RCPI3793's and RCPI4488's beat tables**
+**How the error actually looks in this shape:** not "he pulls Caden aside and says 'that girl, she's
+mine.'" **The name Caden appears zero times in RCPI3793's and RCPI4488's beat tables**
 (verified string count), and in this shape the Beta does not travel to Red Moon at all — he asks his one
-question in the Opening, is refused with "I said I'm fine," and is gone. So the staging the wrong move
-warns against is not merely forbidden, it is **impossible in this shape's arrangement**, and the Alpha
+question in the Opening, is refused with "I said I'm fine," and is gone. So that staging is not merely
+forbidden, it is **impossible in this shape's arrangement**, and the Alpha
 enters the base with no one to tell. State it that way rather than as a character naming a name.
 **Stage: Midpoint. Winners checked: all seven.**
 
 ### Handover — resolving the recognition in narration before the cut
-**SURVIVES, with its grounding corrected.** No winner closes on a declarative settlement — nothing of the
+No winner closes on a declarative settlement — nothing of the
 form "she was his mate, he knew with absolute certainty now." The two that close on narration close on
 **suspension**: RCPI3793 b21, "the narration reveals she had no way of knowing her fate was about to
 change — no way of knowing Alpha Damon… had already caught her scent"; RCPI4488 b27, "The narrator cuts to
 irony: she has no idea her fate is about to change — Alpha Damon has caught her scent." Both leave the
 recognition live and unspent.
-**Correction:** the wrong move presents that scent-narration close as "the T1 template's characteristic
-Q1-close," and grounds its cost in the base's *hospital* intercut. Both belong to the other handover.
-**The five winners that hand over at the dungeon do not close on narration about Damon at all** — they
+**The scent-narration close belongs to the later handover only**, and so does the base's hospital intercut
+that makes it cost something. **The five winners that hand over at the dungeon do not close on narration
+about Damon at all** — they
 close on the door slamming (RCPI3961 b16, RCPI3962 b13) or on the retrospective pivot with the door
-arriving inside it (RCPI3964 b14, RCPI4080 b13, RCPI4220 b15). The surviving rule is the same at both
+arriving inside it (RCPI3964 b14, RCPI4080 b13, RCPI4220 b15). The rule is the same at both
 points — the recognition stays unresolved at the cut — but its closing beat differs by merge point, and a
 fix must not prescribe the scent-narration close to an arc heading for the dungeon.
 **Stage: Handover. Winners checked: all seven.**
 
 ### Handover, at the dungeon only — the girl noticing that she was seen, with a hopeful register
-**SURVIVES ONLY AT THIS MERGE POINT.** This is what remains of the two contradicted wrong moves after the warmth exception above. Among the five winners that hand over at the dungeon, she registers his attention only as a threat:
+**This applies at this merge point only.** Among the five winners that hand over at the dungeon, she
+registers his attention only as a threat:
 RCPI4488 b22, "misreading his intensity as anger" — a conditioned misread, which its own listener column
 names as the engine rather than a weakness. **The misread is permitted and is this shape's sharpest
 closing interiority. A hopeful or curious register is absent from the five.** But the sixth winner,
@@ -704,7 +696,7 @@ handover only, not to the arc as a whole, and it must never be written as one.
 **Stage: Handover. Winners checked: the five that hand over at the dungeon (absent); RCPI3793 (present — see *Talia feeling something she cannot name at the recognition*).**
 
 ### More wrong moves, taken from this arc's own arrangement
-Wrong moves not in the old file, each derived from what no winner in the seven does. Listed by stage.
+Each derived from what no winner in the seven does. Listed by stage.
 
 **Opening**
 - Giving the Alpha a confidant. The Beta asks once and is refused with "I said I'm fine" in all seven.
@@ -739,132 +731,38 @@ Wrong moves not in the old file, each derived from what no winner in the seven d
 
 ---
 
-# How this file was checked
+# What is not known
 
-**What I checked.**
-1. **Every quoted string above was read out of the beat table or source file it is attributed to**, in this
-   pass, with one class of exception named below. **59 distinctive quoted substrings were then re-checked
-   programmatically against the exact beat they are credited to: 59 of 59 matched, 0 failures.** Beat
-   tables read directly: RCPI3793 (b16, b17, b20, b21),
-   RCPI4488 (b3, b22, b26, b27), RCPI3961 (b14, b15, b16), RCPI3962 (b1, b2), RCPI3964 (b13, b14), RCPI4080
-   (b12, b13), RCPI4220 (b14, b15), RCPI3381 (b7, b8, b11, b12, b14, b16, b17, b18, b19), RCPI2600 (b1, b2,
-   b12, b15, b16, b17, b18, b19, b22), RCPI3496 (b1, b22).
-2. **Every beat index was confirmed to exist in the script named.** Beat-array lengths verified: RCPI3793
-   21, RCPI4488 27, RCPI3961 16, RCPI3962 13, RCPI3964 14, RCPI4080 13, RCPI4220 15, RCPI3381 19, RCPI2600
-   22, RCPI3496 22, RCPI3399 24. Every index cited is within range and its content matches the claim made
-   about it.
-3. **Every named character was confirmed present in the script named** by string count over the full beat
-   table. **This caught one error in the old file, recorded under *making the recognition explicit*: "Caden"
-   appears zero times in
-   RCPI3793 and zero times in RCPI4488**, the two scripts the old Midpoint wrong move is grounded in. Its
-   prescribed error names a character who is not in either arc.
-4. **Damon-mention counts re-run as string counts over the full beat table JSON:** RCPI2600 **0** in 22
-   beats, RCPI3496 **0** in 22, RCPI3399 **0** in 24, RCPI3381 **2** in 19. Winners for contrast: RCPI3793
-   25, RCPI4488 26, RCPI3962 18, RCPI3961 16. The zero-Damon finding is verified, not reported.
-5. **Every fix direction was checked against this arc's own arrangement, and against the not-a-fault list,
-   before writing.**
-   The fix in *Talia answers the Alpha back* was rewritten after the warmth-exception check so that it does
-   not remove the one winner's warmth beat; it now prescribes direction (toward disappearing) rather than
-   absence. No fix in this file prescribes removing anything in the not-a-fault list.
-6. **Counts stated as stories, not scripts, throughout.** The winning baseline is **one story** (the seven share one word-for-word spine; the five that hand over at the dungeon are flagged as a
-   near-verbatim family in the seed pass and the remaining two share the same spine and cut later). RCPI3381 counts as one story with RCPI3449 on the
-   shared-spine evidence recorded in the gap audit. Every entry says how many stories back it, and every
-   entry backed by one story says in words that it is a lead rather than a rule.
-
-**What I could not confirm, named rather than smoothed over.**
-- **"Eyes that hold divinity" and the seer beats** are cited via `rel_FITP-T1.md` §3/§8 to RCPI3793 b11 and
-  its parallels. **I did not read those beats directly this pass** — they are the one class of quote in
-  this file carried on another document's attribution. The seer's *function* (frame given, name withheld,
-  dissolves) is corroborated by that file's own accuracy note; the verbatim string is not independently
-  verified here.
+- **The seer beats, and the phrase "eyes that hold divinity."** Nobody has read those beats directly.
+  The seer's *function* (frame given, name withheld, dissolves) is corroborated; the verbatim wording is
+  not independently confirmed. One bullet of the searcher fix rests on it.
 - **RCPI4488 b24 and RCPI3793 b18** — the rival's greeting being publicly ignored, "Damon doesn't look at
-  her once," and "a fear she refuses to name" — are cited via `rel_FITP-T1.md`. **Not read directly this
-  pass.** They support the account of what the rival holds in *the wrong party holds each piece at the
-  cut*; the parts of that entry which carry the fix (the blow and the injunction, five winners) were all
-  read directly.
-- **An inaccuracy in a source document, since corrected at source.** `rel_FITP-T1.md` §5 step 1 used to
-  attribute the verbatim *"Not interested"* to **RCPI3962 b1** among others. The string "Not interested"
-  appears in six beat tables (RCPI3961, RCPI3793, RCPI3964, RCPI4220, RCPI4488, RCPI4080) and **not in
-  RCPI3962**, whose b1 reads "coldly rejects every she-wolf who approaches him in the courtyard, including
-  one who invites him to join an evening run." **`rel_FITP-T1.md` was corrected on 2026-09-14 and now
-  records that RCPI3962 b1 refuses the invitation but not in those words**, so a reader going to that file
-  will not find the old error. Nothing in this file ever rested on the bad version: the verbatim string is
-  quoted here only to RCPI4488 b3, which has it, and RCPI3962 b1 is cited only for compressing the
-  courtyard and the refusal into one beat, quoted in its own actual wording. Re-checked this pass.
-- **RCPI3381's merge point is not established** in any source read for this file. *The splice*'s cost section says so in place of a handover claim.
-- **RCPI2600 beats 3–11, 13, 14, 20 and 21** were not read this pass (the staged origin's middle stretch).
+  her once," and "a fear she refuses to name" — have not been read directly. They support the account of
+  what the rival holds in *the wrong party holds each piece at the cut*; the parts of that entry which
+  carry the fix (the blow and the injunction, five winners) were all read directly.
+- **The verbatim "Not interested."** The string appears in six beat tables — RCPI3961, RCPI3793, RCPI3964,
+  RCPI4220, RCPI4488, RCPI4080 — and **not in RCPI3962**, whose b1 reads "coldly rejects every she-wolf who
+  approaches him in the courtyard, including one who invites him to join an evening run." Quote the line
+  only to a script that has it. Nothing in this file rests on the other reading: the verbatim string is
+  quoted here to RCPI4488 b3, and RCPI3962 b1 is cited only for compressing the courtyard and the refusal
+  into one beat, in its own wording.
+- **RCPI3381's merge point is not established** in any source read for this file. *The splice*'s cost
+  section says so in place of a handover claim.
+- **The arc that RCPI3381's first twelve beats belong to is not identified**, so Route 1 of *the splice*
+  can point at that shape but cannot name it. If it is ever identified, that route should name it.
+- **RCPI2600 beats 3–11, 13, 14, 20 and 21** have not been read (the staged origin's middle stretch).
   Nothing above rests on them; b1, b2, b12, b15–b19 and b22 were read directly.
-- **RCPI3399's beats were not read this pass** — only its Damon count (zero, verified) and its
-  characterisation in the seed pass. It appears in *no searcher is loaded* as a supporting losing story, never as the source of a fix.
-- **Consistency with the other splice case — now checked.** The ROF-A file had not been written when this
-  file was first produced, so the two could not be compared. It exists now, and an independent reader
-  confirmed they agree on every load-bearing point: both scope the splice at the arc's architecture and
-  say it is not a beat-level fix, both name **both halves as competent** so a writer does not rewrite
-  working material, both refuse the compress-and-trim instinct, and both offer two routes with the route
-  that leaves this arc marked as having no winner behind it. This pass added the compression warning and
-  the one-test recognition method in the wording ROF-A uses, so the two now read the same way. **One
-  difference remains, and it is in this file's disfavour:** ROF-A can name the arc each departing half
-  belongs to; here, the arc that RCPI3381's first half belongs to is not identified in any source read for
-  this pass, so its first route can only point at "the other arc's file." If that arc is ever identified,
-  that route should be updated to name it.
-- **The base-scene quotations, attributed precisely.** *"he drinks enough to feel anything, which means he
-  has fought with Luna Layla, which means Talia will pay"* is verbatim from `base_anchors.md` line 100
-  (verified). The Edward line is quoted above in the form *"my daughter, Marcy, deserves Damon. No one
-  else has the right to catch his attention"* — that verbatim form comes from
-  `winner_templates.md` line 2276, where it is recorded as verified base text in a 2026-08-18 correction;
-  in `base_anchors.md` line 100 the same content appears as **reported speech** ("He says his daughter
-  Marcy deserves Damon and no one else has the right to catch his attention"), not as a quotation. The
-  intercut marker *"Talia does NOT see this"* is likewise from `winner_templates.md` lines 2276/2284, not
-  from `base_anchors.md`.
-- **RCPI3249 b11 verified directly** (16 beats; b11 read in full): "Damon admits to his Beta Caden that he
-  feels an undeniable pull to Talia but cannot feel the mate-bond, leaving him baffled about what she is to
-  him," listener state "Puzzle-hook curiosity — why doesn't the bond register if the pull is this strong?"
-- **The counter-evidence under *the bond or the power failing on screen* comes from outside this arc.** RCPI3249 is a winner in a different shape at a different
-  merge point. The drop is still correct for this file, because no winner in this shape carries a power
-  signal or a bond test at all — but the entry rests on an out-of-shape citation and says so.
-
----
-
-# What changed in this pass
-
-**One correction to a fix, and it is the only one.** An independent reader checked all five fixes in this
-file against this arc's own arrangement: none of them points a writer away from what the winners do, every
-beat they cite says what they claim it says, and the two routes marked as having no winner behind them were
-confirmed genuinely uncitable — one because this arc has no power event and no receiving Alpha anywhere in
-its seven winners, the other because the Alpha occupies the whole opening in all seven, so an Alpha-absent
-build has no precedent here to correct against. Neither hole was filled with a near-miss, which is the
-right handling.
-
-The correction is a **price, not a direction**. In *the wrong party holds each piece at the cut*, the fix
-was sized as one stage plus one beat. That is right for three of its four parts, and wrong for the fourth:
-the place where the bond stops being a feeling and becomes information is **RCPI3381 b7 and b8 — in the
-opening and the midpoint, not at the handover**. A writer who followed the old scope line would have
-softened the register at the recognition and left the naming at b7 standing, and the fault would have
-survived a fix that looked applied. Part (d) is now priced separately and points at those two beats. Note
-that the file already caught this elsewhere — *the splice* says the b7/b8/b14 material breaks both arcs —
-so a reader of the whole file was sized correctly; only the reader of that one entry was not.
-
-**One citation was checked specifically and no fix rested on it.** The line *"Not interested."* was
-credited in this arc's rules to seven winners and is in six — RCPI3962 refuses the courtyard invitation in
-different words. The rules file was corrected at source on 2026-09-14. In this file the verbatim line is
-quoted only to RCPI4488 b3, which has it, and RCPI3962 b1 is cited only for compressing the refusal and
-the dream into one beat, in its own actual wording. The provenance note at the end of this file now records
-that the source has been corrected rather than describing a live error.
-
-**What else changed is language, not content.** No finding was removed, shortened, or softened; no quote
-was cut. The four parts of the file and every entry inside them now have names instead of codes, and every
-cross-reference points at a name a reader can find by reading. Evidence counts are stated in words — how
-many stories back a finding, and that five near-verbatim scripts are one story, not five. The splice entry
-gained the compression warning and the one-test recognition method that the other splice case in the corpus
-uses, so a writer meeting both meets the same advice: choose one arc and commit, and do not rewrite beats
-that are already working. The three things the retired file had backwards — a victimhood opening with no
-power signal, the backward-looking grief pivot as the last beat, and "the climax must be the last beat" —
-are now named in plain words at the head of the not-a-fault list, each with the entry that explains why the
-old rule read the way it did.
-
-**Unresolved, carried forward.** Two things, neither introduced by this pass. The seer beats and the phrase
-*"eyes that hold divinity"* are still carried on another document's attribution and have not been read
-directly by anyone; one bullet of the searcher fix rests on that attribution, and the arc's function (frame
-given, name withheld, seer dissolves) is corroborated while the words themselves are not. And the arc that
-RCPI3381's first twelve beats belong to is still unidentified, so the route that keeps that half can only
-point at the other arc's file rather than name it.
+- **RCPI3399's beats have not been read** — only its Damon count (zero, verified) and its
+  characterisation. It appears in *no searcher is loaded* as a supporting losing story, never as the source
+  of a fix.
+- **Edward's exact wording in the base.** It is on record both as the quotation *"my daughter, Marcy,
+  deserves Damon. No one else has the right to catch his attention"* and as reported speech ("He says his
+  daughter Marcy deserves Damon and no one else has the right to catch his attention"). The content is
+  settled; the verbatim form is not. The intercut marker *"Talia does NOT see this"* comes from the
+  quotation-form record.
+- **The counter-evidence under *the bond or the power failing on screen* comes from outside this arc.**
+  RCPI3249 is a winner in a different shape at a different merge point (16 beats; b11 read in full). The
+  drop is still correct for this file, because no winner in this shape carries a power signal or a bond
+  test at all — but the entry rests on an out-of-shape citation and says so.
+- **Damon-mention counts, for reference:** RCPI2600 **0** in 22 beats, RCPI3496 **0** in 22, RCPI3399 **0**
+  in 24, RCPI3381 **2** in 19. Winners for contrast: RCPI3793 25, RCPI4488 26, RCPI3962 18, RCPI3961 16.

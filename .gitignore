@@ -68,3 +68,4 @@ beat_evaluator/data/incoming_scripts/*.txt
 
 # reference material from another team's project — inputs, not our work
 beat_evaluator/Yadhu's Project/
+*.bak

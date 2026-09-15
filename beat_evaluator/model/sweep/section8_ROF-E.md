@@ -1,4 +1,4 @@
-# Section 8 — ROF-E · Dual-POV Oracle / Prophecy Intercut
+# ROF-E · Dual-POV Oracle / Prophecy Intercut
 ## Sub-family E-2 (severed bond / reincarnation)
 
 **Winners this section is tested against:** RCPI3190 (13 beats), RCPI3328 (16 beats) — the two E-2
@@ -8,14 +8,9 @@ stage-level move had to be checked across the whole shape.
 **Losing arcs read:** RCPI3567 (31 beats), RCPI3544 (31), RCPI3409 (26), RCPI3191 (26),
 RCPI3543 (18), RCPI6163 (28).
 
-**Sources:** `sweep/rel_ROF-E.md` (all eight parts), `sweep/gap_ROF-power_destroyed_E.md`,
-`sweep/gap_ROF-altitude_collapse_a.md` (the RCPI3543 and RCPI6163 sections),
-`winner_templates.md` Template E `WHAT BREAKS THIS TEMPLATE`, and the eight beat tables in
-`beat_evaluator/data/beat_tables/`.
-
 ---
 
-# Read this first — the main result here is a negative one
+# Read this first — most of what this arc asks for is already being done
 
 **Of the 37 things this arc's relationships are built to do, 18 are not broken by any of the four
 severed-bond losing arcs.** These stories get the arrangement substantially right. What they get
@@ -31,8 +26,8 @@ at every beat including the last · the Council never addressing Talia · the li
 everything before any present-day character appears · Damon knowing nothing consciously while his
 wolf searches · the worth line ("no wolf, no power, just a burden") · harm from above and from her
 own level but never from below · never a person-driven escalation running alone · no clock · the
-worth escalator going down before anything lifts it · the lift never being Talia's own doing ·
-the lift external, unexplained and distrusted · the handover not landing on relief.
+worth escalator going down before anything lifts it · the lift never being Talia's own doing · the
+lift external, unexplained and distrusted · the handover not landing on relief.
 
 **Extending the count to all six losers, 17 of the 37 hold** — the one that moves is the
 simultaneity beat, and RCPI6163 breaks it only on *position* (it happens at beat 3–8 of 28 and
@@ -47,27 +42,19 @@ carries golden eyes she cannot place (B11) and an unexplained scar (B14), the si
 Damon → Talia (B16 → B17), and Marcy's jeweled hand rises exactly as the Q1 cuts (B18). It is the
 cleanest arrangement match in the loser set and it has the best CPI of the six ($7.33).
 
-**Why this matters more than the gaps.** Three scripts elsewhere in this corpus would have been
-wrongly rebuilt for want of someone writing the above down. A diagnosis that reaches for
-architecture here is reaching past a working arrangement. In this shape, the correct fix is almost
-always *one stage*, and most often *one stage of the prologue*.
+**Why this matters more than the gaps.** In this shape, the correct fix is almost always *one
+stage*, and most often *one stage of the prologue*. A rebuild of the arrangement here would be
+rebuilding something that already works.
 
 ---
 
-# The never-meet rule — what it actually requires, and that it holds
+# The never-meet rule — what it actually requires
 
-**The rule genuinely holds for this arc — checked against the winners, not assumed.** What went
-wrong elsewhere is that the rule was written too strongly, and so this arc was over-assigned to:
-five other retired failure entries claimed their scripts were aiming at ROF-E when those scripts put
-the two leads in a room together. Record the precise version here so that never happens again.
-
-**The arc's own rule sheet (`sweep/rel_ROF-E.md`, the core-configuration section) states this too
-strongly, and it fails on its own winners.** It says the leads "never share a scene — in all five
-files, at every beat." Both E-2 winners put Damon and
-Talia in the severing chamber together: RCPI3190 b1 has them as "chained prisoners of the ritual";
-RCPI3328 b1 has them as "chained prisoners Damon and Talia, whom the Moon Goddess herself chose to
-rule." A century-old prologue with both leads present **is inside this shape, not a violation of
-it.**
+The rule genuinely holds for this arc. It is easy to state too strongly, and in its strong form it does not hold:
+both E-2 winners put Damon and Talia in the severing chamber
+together. RCPI3190 b1 has them as "chained prisoners of the ritual"; RCPI3328 b1 has them as
+"chained prisoners Damon and Talia, whom the Moon Goddess herself chose to rule." **A century-old
+prologue with both leads present is inside this shape, not a violation of it.**
 
 **The checkable rule, in three parts:**
 1. **In the present-day thread the two leads are never in the same room, at any beat, including the
@@ -80,10 +67,10 @@ it.**
 3. **The gap is what the listener owns.** Close it early and the intercut is holding nothing.
 
 **Both losers assigned here pass the first of those three, checked rather than assumed.**
-RCPI3543 B16/B17/B18 — he is on the soil, she is in the kitchen, Marcy's hand is raised; beat-for-beat what RCPI3190 does at
-b12/b13. RCPI6163 B27/B28 — he is at the welcome feast upstairs, she is in the kitchens below
-"dreaming only of the scraps she might scavenge when it is over," separated by a floor and a social
-category, and the Q1 ends there.
+RCPI3543 B16/B17/B18 — he is on the soil, she is in the kitchen, Marcy's hand is raised;
+beat-for-beat what RCPI3190 does at b12/b13. RCPI6163 B27/B28 — he is at the welcome feast
+upstairs, she is in the kitchens below "dreaming only of the scraps she might scavenge when it is
+over," separated by a floor and a social category, and the Q1 ends there.
 
 ---
 
@@ -99,12 +86,12 @@ only on them is a lead, not a rule.**
 | **The portrait / scent carrier** | RCPI6163 | No prologue, no Oracle, no Council severing; the bond travels on an object |
 
 **RCPI3543 belongs to the prologue family; it is not a story of its own.** It shares the family's
-verbatim markers: "Don't do this" and "you will doom us all" inside the severing (B4), "with a sound like
-breaking bone and thunder" (B6), "a faint echo, a thread of memory she cannot name" plus the golden
-eyes (B11), "a pulse, a whisper, a name without sound" (B17), the tattered Cinderella (B9), the
-"no wolf, no power, just a burden" line (B10), the kitchen freeze and the dropped bucket (B17), and
-Marcy's jeweled hand (B18). Compare RCPI3544 b8/b30/b31 and RCPI3191 b8/b18/b26 — the same lines in
-the same order. The brief treats RCPI3543 as a separate story; on the text it is not.
+verbatim markers: "Don't do this" and "you will doom us all" inside the severing (B4), "with a sound
+like breaking bone and thunder" (B6), "a faint echo, a thread of memory she cannot name" plus the
+golden eyes (B11), "a pulse, a whisper, a name without sound" (B17), the tattered Cinderella (B9),
+the "no wolf, no power, just a burden" line (B10), the kitchen freeze and the dropped bucket (B17),
+and Marcy's jeweled hand (B18). Compare RCPI3544 b8/b30/b31 and RCPI3191 b8/b18/b26 — the same
+lines in the same order.
 
 **And the two winners are the same story too.** RCPI3190 and RCPI3328 carry the same markers —
 golden eyes (3190 b6, 3328 b8), "a name without sound" (3328 b16), the tattered Cinderella
@@ -125,10 +112,7 @@ are the strongest material in this file.**
 
 ---
 
-# A correction to the retired entry — who destroys the bond
-
-The retired entry calls RCPI3191 "structurally near-identical to RCPI3567 and RCPI3409." **That is
-wrong on the biggest relationship variable in the set — who destroys the bond.**
+# Who destroys the bond — the biggest variable in the set
 
 | Script | Who orders the severance | Verified at |
 |---|---|---|
@@ -140,38 +124,34 @@ wrong on the biggest relationship variable in the set — who destroys the bond.
 
 **RCPI3191 and RCPI3544 are the two that keep the Council-as-destroyer arrangement** — the same
 arrangement as both winners (RCPI3190 b1, RCPI3328 b1–b2). RCPI3543 keeps it too. The split runs
-3567/3409 on one side and 3191/3544/3543 on the other, and the old entry drew the line in the
-wrong place. What made it invisible: the entry named RCPI3544 as a member four times without
-evidencing it, and evidenced RCPI3191 in full while naming it as a member nowhere — so it evidenced
-a Council script while asserting identity with two Marcy scripts.
+3567/3409 on one side and 3191/3544/3543 on the other. These arcs are not interchangeable on this
+point, and it is the point that most changes how the severance reads.
 
 ---
 
-# Three faults that died when the winners were read
+# Three things that look like faults and are not
 
-Carried here so they are never re-raised.
+**1. "The leads must not be in a scene together."** This looks like a fault. It is not — both E-2
+winners stage them together in the prologue, RCPI3190 b1 and RCPI3328 b1. See the never-meet rule
+above. The checkable fault is the *speaking*, not the sharing.
 
-**1. "The leads must not be in a scene together."** Both E-2 winners stage them together in the
-prologue — RCPI3190 b1, RCPI3328 b1. See the never-meet rule above. The checkable fault is the
-*speaking*, not the sharing.
-
-**2. "The Q1 must not hand over on Talia's awakening."** RCPI3328's last beat **is** the awakening:
-b16, she "freezes mid-step, drops her water bucket, and feels an inexplicable pulse and 'a name
-without sound' stir in her chest." Handing over on the lift is not a fault in this shape. What the
-rel file's own escalator rule says — "no file ends her arc on the lift" — is wrong as written; what
-survives is narrower and still true: **no winner ends on *relief*.** RCPI3328 b16's emotion is
-"startled, unnamed anticipation," suspended mid-breath on "will their wolves rem[ember]." Three
-losers hand over on the awakening (RCPI3567 b31, RCPI3409 b26, RCPI3191 b26) and that placement is
-not what is wrong with them.
+**2. "The Q1 must not hand over on Talia's awakening."** This looks like a fault. It is not.
+RCPI3328's last beat **is** the awakening: b16, she "freezes mid-step, drops her water bucket, and
+feels an inexplicable pulse and 'a name without sound' stir in her chest." Handing over on the lift
+is not a fault in this shape. The narrower version is the true one: **no winner ends on
+*relief*.** RCPI3328 b16's emotion is "startled, unnamed anticipation," suspended mid-breath on
+"will their wolves rem[ember]." Three losers hand over on the awakening (RCPI3567 b31, RCPI3409
+b26, RCPI3191 b26) and that placement is not what is wrong with them.
 
 **2b. The tower-throw is not a fault either.** RCPI3544 b13 and RCPI3409 b14 throw Talia's body
 from the window — and so does the winner RCPI3328, at b5: "the Council picks up Talia's frail,
 barely-breathing body and throws her from the tower window over Damon's anguished howls."
 
 **3. "The narrator must not promise the listener that the bond will return, and must not state
-Talia's hidden power."** Both halves are things the winners do, in the same words.
+Talia's hidden power."** Both halves look like faults and neither is — the winners do both, in the
+same words.
 - The promise: RCPI3543 B8 — "some bonds were never meant to be broken / prophecy always finds a
-  way back / fate never forgets," and the beat table's listener column reads "the injustice will
+  way back / fate never forgets," with the listener column reading "the injustice will
   not permanently stand." **RCPI3190 b3 is the same beat:** "the narration insists the bond was
   never truly gone and that prophecy always finds its way back," listener column "a promise is
   planted that this will eventually be undone."
@@ -179,8 +159,7 @@ Talia's hidden power."** Both halves are things the winners do, in the same word
   universe has ever known." **RCPI3328 b8 is the same line, in the same position** — the
   present-day worth beat — "hinting she is secretly the most powerful Luna the universe has known."
 
-This kills the only gap that had been recorded against RCPI3543, and it is why that arc appears in
-no entry below except as a member of the shared prologue fault.
+This is why RCPI3543 appears in no entry below except as a member of the shared prologue fault.
 
 ---
 
@@ -217,15 +196,15 @@ girl' from the Red Moon Pack," and b11 he crosses; RCPI3328 b11, the Council "sp
 Damon to travel to the Red Moon Pack to meet a 'Luna-worthy girl'," and b15 he crosses.
 
 ### 3. What it costs at the hand-over
-What this arc has to hand into the base requires that "Marcy holds a claim on Damon that Damon has not confirmed" and that "Damon
-and Talia have never met, and neither can name the other." The rof base opens on Damon in the Red
-Moon household — the PS of RCPI3190 names the scene directly, "I just walked in on her pleasuring
-my fated mate," and RCPI3328's names it too, "not while being pleasured by the princess." That
-scene needs an unconfirmed claim standing in the room. If the claim has already been refused a
-century ago (RCPI3567, RCPI3409), the base's first scene is a rematch. If Damon has privately
-assigned the bond to Marcy (RCPI6163 B16), his arrival cannot function as the answer to Talia's
-thread at all — RCPI6163 B27 shows exactly that: he arrives, the feast is staged around Marcy, and
-he is "surrounded by people whose interest in him is strategic."
+What this arc has to hand into the base requires that "Marcy holds a claim on Damon that Damon has
+not confirmed" and that "Damon and Talia have never met, and neither can name the other." The rof
+base opens on Damon in the Red Moon household — the PS of RCPI3190 names the scene directly, "I
+just walked in on her pleasuring my fated mate," and RCPI3328's names it too, "not while being
+pleasured by the princess." That scene needs an unconfirmed claim standing in the room. If the
+claim has already been refused a century ago (RCPI3567, RCPI3409), the base's first scene is a
+rematch. If Damon has privately assigned the bond to Marcy (RCPI6163 B16), his arrival cannot
+function as the answer to Talia's thread at all — RCPI6163 B27 shows exactly that: he arrives, the
+feast is staged around Marcy, and he is "surrounded by people whose interest in him is strategic."
 
 ### 4. What to change
 **Scope: one stage in the prologue family (the prologue confrontation); one beat in the portrait
@@ -253,14 +232,12 @@ story (B16).**
   that has to go.
 
 ### 5. Where this has happened
-- **RCPI3567 b4–b5** (prologue family) — the confrontation and the comparison, on screen, with Damon in
-  the room through b12. **Old entry said:** nothing. It never identifies who destroys the bond
-  ("an outside force"), and Marcy appears in it once, as scenery in the RCPI3409 evidence list.
-- **RCPI3409 b4–b5** (prologue family) — "I confessed my love to you but you never turned to me. Instead
-  you married her — Talia." **Old entry said:** "Marcy gloating," listed as setting.
-- **RCPI6163 B16–B17** (portrait story) — he names her and assigns her the bond, then travels on that
-  belief. **Old entry said:** it read the same span as length — "the Q1 takes 28 beats to deliver
-  what the PS summarized in four."
+- **RCPI3567 b4–b5** (prologue family) — the confrontation and the comparison, on screen, with
+  Damon in the room through b12.
+- **RCPI3409 b4–b5** (prologue family) — "I confessed my love to you but you never turned to me.
+  Instead you married her — Talia."
+- **RCPI6163 B16–B17** (portrait story) — he names her and assigns her the bond, then travels on
+  that belief.
 - Not broken by RCPI3544, RCPI3191 or RCPI3543: none of the three puts Marcy and Damon in a scene,
   and RCPI3191 has no Marcy at all.
 
@@ -304,11 +281,12 @@ the listener's question changes to "will the conspirators be caught" — a plot 
 inside the Q1, and cheaper.
 
 ### 3. What it costs at the hand-over
-The last of the things this arc has to hand into the base is that "the listener, and only the listener, holds the join. The base's
-first scene is built to be watched by someone who already knows what everyone in the room does
-not." If two present-day characters already hold it, that scene is watched as a scheme unfolding.
-If no party holds it anywhere, the pull has no explanation available to anybody and the character
-supplies his own — which is precisely how RCPI6163 arrives at B16.
+The last of the things this arc has to hand into the base is that "the listener, and only the
+listener, holds the join. The base's first scene is built to be watched by someone who already
+knows what everyone in the room does not." If two present-day characters already hold it, that
+scene is watched as a scheme unfolding. If no party holds it anywhere, the pull has no explanation
+available to anybody and the character supplies his own — which is precisely how RCPI6163 arrives
+at B16.
 
 ### 4. What to change
 **Scope: two present-day beats in the prologue family (RCPI3567 b21, b24); the whole arc in the
@@ -321,9 +299,9 @@ portrait story, because there the role is missing rather than misassigned.**
   bury Talia forever." Instead, two named ways, and the writer picks:
   - **The knowing institution, off in the other thread** — RCPI3328 b11, the Council steering Damon
     while privately recalling "the last time."
-  - **No knower at all in the present** — RCPI3190, where Cassandra is absent after b2 and the file
-    deliberately does **not** establish that the present-day Council remembers. Both are winners;
-    they are the two settings this dial has.
+  - **No knower at all in the present** — RCPI3190, where Cassandra is absent after b2 and nothing
+    establishes that the present-day Council remembers. Both are winners; they are the two settings
+    this dial has.
 - **No party at all.** RCPI6163 gives the role to the portrait, which transmits and cannot testify:
   it takes her scent (B6, "like the canvas had taken something from me"), stays "warmer than it had
   any right to be" for the whole journey (B8), drags Damon toward it before he sees it (B11),
@@ -335,29 +313,28 @@ portrait story, because there the role is missing rather than misassigned.**
   without touching the portrait, the scent, or the recognition beat.
 
 ### 5. Where this has happened
-- **RCPI3567 b21 and b24** (prologue family) — stated outright, in present-day beats. **Old entry said:**
-  nothing; knowledge distribution is not a variable it tracks. Note this gap **survives the old
-  entry's fix** — deleting the prologue does not delete b21 and b24.
+- **RCPI3567 b21 and b24** (prologue family) — stated outright, in present-day beats. Deleting the
+  prologue does not remove this: b21 and b24 are present-day beats.
 - **RCPI3409** (prologue family) — not stated in any beat, but its Marcy is the one who ordered the
   severance and is alive to gloat a century later; the emotion column at b24 reads "in both lives."
   Scored as **inference, not fact** — no beat states her present-day knowledge.
-- **RCPI6163 B6–B14** (portrait story) — the role filled by an object; consequence two beats later at
-  B16. **Old entry said:** it treats the portrait as subject matter throughout, never as this role.
+- **RCPI6163 B6–B14** (portrait story) — the role filled by an object; consequence two beats later
+  at B16.
 - Not broken by RCPI3544, RCPI3191, RCPI3543: in all three the Oracle vanishes after the severing
   and no present-day character holds the prologue.
 
 ### 6. Evidence
 **Two different stories break this** — the prologue family (RCPI3567 stated; RCPI3409 by
-inference) and the portrait story (RCPI6163). Not contradicted. The two faces are opposite in direction and identical in cost, which
-is why they are one entry.
+inference) and the portrait story (RCPI6163). Not contradicted. The two faces are opposite in
+direction and identical in cost, which is why they are one entry.
 
 ---
 
 ## What breaks this arc — seen in one story so far
 
 *All three entries below are seen in one story so far, and are therefore leads rather than rules,
-however many scripts back them. *The severance is played as a scene instead of delivered as a
-fact* is nonetheless the most precise material in this file, because
+however many scripts back them. *The severance is played as a scene instead of delivered as a fact*
+is nonetheless the most precise material in this file, because
 the winners and the losers are variants of the same Q1 and the prologue is close to the only
 variable between them.*
 
@@ -389,22 +366,22 @@ listener has watched Damon fight for Talia out loud, the withheld leg is no long
 has been shown and then subtracted, and the pulse in the kitchen at the end is a *downgrade* of
 contact the listener already had rather than the first contact between them.
 
-**(b) Nobody may be shown to owe Talia protection and fail her.** The arc's power structure states it flatly: "Nobody
-owes Talia anything… No character is under any obligation to her, protects her, or is shown to have
-failed her. This is why nobody intervenes: there is no one whose job it was." In RCPI3328 b2
-Cassandra's protest is addressed to **the Council**, not to Talia. Talia never asks anyone for
-anything, so nothing is ever refused her. Route the refusal through her face and you create the one
-obligation the shape keeps empty — and you make the listener's grievance about a person with a
-conscience rather than about a world with nobody in it whose job Talia was. The cruelty in this
-shape is structural; a reluctant agent makes it personal and, oddly, more bearable.
+**(b) Nobody may be shown to owe Talia protection and fail her.** The arc's power structure states
+it flatly: "Nobody owes Talia anything… No character is under any obligation to her, protects her,
+or is shown to have failed her. This is why nobody intervenes: there is no one whose job it was."
+In RCPI3328 b2 Cassandra's protest is addressed to **the Council**, not to Talia. Talia never asks
+anyone for anything, so nothing is ever refused her. Route the refusal through her face and you
+create the one obligation the shape keeps empty — and you make the listener's grievance about a
+person with a conscience rather than about a world with nobody in it whose job Talia was. The
+cruelty in this shape is structural; a reluctant agent makes it personal and, oddly, more bearable.
 
-**(c) The destroyer must be the institution.** See the correction above: both winners, and three of
-the five losers, put the order in the Council's mouth. An institution needs no motive; a jealous
-princess has one, and a motivated rival is a smaller rival — she stops being the arbitrary weather
-of Talia's life and becomes a person with a grievance the listener can follow. RCPI3409's own
-emotion column names the conversion at b24: "the cruelty of forcing the woman you've already
-destroyed to witness you claiming the prize you destroyed her for — in both lives." The asymmetry
-that makes the servitude unbearable flattens into a feud.
+**(c) The destroyer must be the institution.** Both winners, and three of the five losers, put the
+order in the Council's mouth. An institution needs no motive; a jealous princess has one, and a
+motivated rival is a smaller rival — she stops being the arbitrary weather of Talia's life and
+becomes a person with a grievance the listener can follow. RCPI3409's own emotion column names the
+conversion at b24: "the cruelty of forcing the woman you've already destroyed to witness you
+claiming the prize you destroyed her for — in both lives." The asymmetry that makes the servitude
+unbearable flattens into a feud.
 
 **(d) Talia's lifts must have no content in them.** "An unexplained pulse… a pair of golden eyes she
 can't place" (RCPI3190 b6); "a faint echo, a thread of memory she can't name" (RCPI3328 b8); "a
@@ -415,14 +392,14 @@ vivid and the writer reaches for it again at the cut — which closes the listen
 beat of the Q1, where it should be at its widest.
 
 ### 3. What it costs at the hand-over
-The fifth thing this arc has to hand into the base is that "Talia's body has already reacted to him once, without explanation" so
-that the base's recognition is a **second** occurrence, not a first — the base inherits a body that
-already knows and a mind that does not. The sixth is that "nobody has told Talia she
-matters, and nobody owes her protection," so that the base inherits "a woman who will not believe
-an Alpha who tells her she is his." A staged severance breaks both: the body's reaction is now the
-weakest of three contacts the listener has seen, and Talia has already been shown speaking to power
-and being heard — so her disbelief in the base reads as a mood rather than as the only thing she has
-ever learned.
+The fifth thing this arc has to hand into the base is that "Talia's body has already reacted to him
+once, without explanation" so that the base's recognition is a **second** occurrence, not a first —
+the base inherits a body that already knows and a mind that does not. The sixth is that "nobody has
+told Talia she matters, and nobody owes her protection," so that the base inherits "a woman who
+will not believe an Alpha who tells her she is his." A staged severance breaks both: the body's
+reaction is now the weakest of three contacts the listener has seen, and Talia has already been
+shown speaking to power and being heard — so her disbelief in the base reads as a mood rather than
+as the only thing she has ever learned.
 
 ### 4. What to change
 **Scope: price this one story by story, from the arc in hand. There is no single figure for it.**
@@ -445,9 +422,9 @@ corridors carrying laundry"). So:
 - **The lengths to aim at are the winners' own: 2 beats (RCPI3190 b1–b2) or 5 (RCPI3328 b1–b5).**
 
 Count the prologue before pricing the fix. RCPI3544's and RCPI3409's prologues have not been
-counted, so the 8-to-18 range may widen. And note the old entry's own invitation to keep "one or two
-lines of narration": a partially-complying writer reads that as permission to keep the two lines
-that are the emotional heart of the scene, which are exactly the two that must go.
+counted, so the 8-to-18 range may widen. And note the shape of the likeliest partial compliance:
+asked to keep "one or two lines of narration," a writer keeps the two lines that are the emotional
+heart of the scene — which are exactly the two that must go.
 
 - **The pleading, first.** Not: "Talia, despite bruises and chains, meets Cassandra's gaze with
   'haunting calm' and whispers 'Don't do this'" (RCPI3567 b11) followed by "Damon's voice follows —
@@ -472,11 +449,12 @@ that are the emotional heart of the scene, which are exactly the two that must g
   name without sound'"; and note again that the fix is already present in the family — RCPI3544 b30
   ("A pulse. A whisper. A name without sound") and RCPI3191 b26 (the same phrase) keep the
   contentless version and are clean on this point.
-- **What NOT to change — checked, item by item, against the not-a-fault list below:** keep the narrator's promise that the bond will return
-  (RCPI3190 b3 does it); keep the line that she is secretly the most powerful Luna the universe has
-  known (RCPI3328 b8 does it, in the same position); keep the tower-throw (RCPI3328 b5); keep the
-  leads *present* in the prologue (RCPI3190 b1, RCPI3328 b1); keep the handover on the awakening
-  (RCPI3328 b16). None of those five is a fault.
+- **What NOT to change — checked, item by item, against the not-a-fault list below:** keep the
+  narrator's promise that the bond will return (RCPI3190 b3 does it); keep the line that she is
+  secretly the most powerful Luna the universe has known (RCPI3328 b8 does it, in the same
+  position); keep the tower-throw (RCPI3328 b5); keep the leads *present* in the prologue
+  (RCPI3190 b1, RCPI3328 b1); keep the handover on the awakening (RCPI3328 b16). None of those five
+  is a fault.
 
 ### 5. Where this has happened
 All five scripts of the prologue family, in the same way, with the same lines, in the same order.
@@ -491,21 +469,21 @@ All five scripts of the prologue family, in the same way, with the same lines, i
   lift (b26) both clean.
 - **RCPI3543** B4 — "both plead — Talia: 'Don't do this' / Damon: 'you will doom us all'." Everything
   else in this arc is clean, including the destroyer (B3) and the lift (B17).
-- **Old entry said:** its complaint about this scene is its emotional direction ("spectacle of
-  destruction produces grief, not urgency") and its position ("do not open in the past"). Both are
-  about grief and about time. **Neither tells the writer that the couple must not speak, that Talia
-  must not plead, that the destroyer must be an institution, or that the final lift must be
-  contentless.** A writer who deletes the prologue outright loses these faults by accident; a writer
-  who shortens it — the likelier response — keeps every one of them. And on the last of the four the
-  old entry is not silent but **backwards**: its recovery-window section asks for a *stronger,
-  more developed* recovery beat and reads these scripts as failing because their recovery is too
-  weak. The shape wants a *contentless* lift at the cut, not a louder one.
+
+**The trap in this entry.** Shortening the prologue looks like the obvious move and it is the one
+that leaves every fault standing: a writer who deletes the prologue outright loses these faults by
+accident, and a writer who shortens it — the likelier response — keeps every one of them. Length is
+not the variable. The four points are: the couple must not speak, Talia must not plead, the
+destroyer must be an institution, and the final lift must be contentless. And on the last of those,
+the instinct runs backwards: a *stronger, more developed* recovery beat at the cut feels like the
+fix, and the shape wants a **contentless** lift there, not a louder one.
 
 ### 6. Evidence
 **One story, in five scripts that are near-copies of each other (RCPI3567, RCPI3544, RCPI3409,
 RCPI3191, RCPI3543).** Treat it as a lead rather than a rule: one story is one data point, and this
-is that one story breaking one point five times rather than five independent cases. Its precision comes from a different source: the winners are
-variants of the same Q1, so the prologue really is close to the only thing that differs.
+is that one story breaking one point five times rather than five independent cases. Its precision
+comes from a different source: the winners are variants of the same Q1, so the prologue really is
+close to the only thing that differs.
 
 ---
 
@@ -534,11 +512,12 @@ the kitchen and discovers the mess from the dropped bucket, closing in on Talia 
 the boundary cuts."
 
 ### 3. What it costs at the hand-over
-What this arc has to hand into the base includes a standing claim on Damon — social or prophetic — and E-2 carries the social
-one. With no rival, the Q1 hands over with no antagonist in the room, and Damon's arrival reaches
-Talia as generic pack anxiety rather than as the specific pressure of Marcy's claim. The base opens
-on Damon in Marcy's household with Marcy in the scene; a listener who has never met her meets the
-rival for the first time in the base, where she was supposed to arrive pre-loaded.
+What this arc has to hand into the base includes a standing claim on Damon — social or prophetic —
+and E-2 carries the social one. With no rival, the Q1 hands over with no antagonist in the room,
+and Damon's arrival reaches Talia as generic pack anxiety rather than as the specific pressure of
+Marcy's claim. The base opens on Damon in Marcy's household with Marcy in the scene; a listener who
+has never met her meets the rival for the first time in the base, where she was supposed to arrive
+pre-loaded.
 
 ### 4. What to change
 **Scope: one stage — two beats inserted immediately before Damon crosses, plus the closing beat.**
@@ -560,10 +539,8 @@ its simultaneity beat are all intact.
 
 ### 5. Where this has happened
 - **RCPI3191** — across all 26 beats there is no Marcy and no Edward. Verified: neither appears in
-  any beat. The Council is remote and lives in Damon's thread. **Old entry said:** its RCPI3191
-  paragraph is entirely about the destruction and the recovery mechanism. An absent antagonist is
-  not something a grief-direction diagnosis can see, and this gap **survives the old entry's fix** —
-  deleting the prologue makes it worse, since there would then be no antagonist anywhere.
+  any beat. The Council is remote and lives in Damon's thread. Deleting the prologue makes this
+  worse, since there would then be no antagonist anywhere.
 
 ### 6. Evidence
 **Seen in one story, in one script (RCPI3191).** Not contradicted by the other four scripts of that
@@ -595,10 +572,11 @@ In the winners the book is the last want she has not given up. In RCPI6163 it is
 giving it up.
 
 ### 3. What it costs at the hand-over
-The fifth thing this arc has to hand into the base is that "Talia's body has already reacted to him once, without explanation" so that
-the base's recognition is a second occurrence, not a first. RCPI6163 hands the base a heroine whose
-only channel to Damon closed twenty beats earlier and who has rehearsed declining the ending. The
-body that the base scene is built to inherit — one that already knows — is not there.
+The fifth thing this arc has to hand into the base is that "Talia's body has already reacted to him
+once, without explanation" so that the base's recognition is a second occurrence, not a first.
+RCPI6163 hands the base a heroine whose only channel to Damon closed twenty beats earlier and who
+has rehearsed declining the ending. The body that the base scene is built to inherit — one that
+already knows — is not there.
 
 ### 4. What to change
 **Scope: one stage (the arc's final third), not the architecture. The reception beat exists; it is
@@ -620,17 +598,15 @@ in the wrong place.**
 - **The rehearsed refusal.** Not: she "closes it before the prince can find her. She always does"
   (B24). Instead: the book as the want she has not relinquished — RCPI3328 b6, "as her only comfort
   at night." Scope: one beat.
-- **A note on the old entry's own prescription, because following it makes this worse.** It
-  prescribes a 50–60% cut retaining "only the beats from the peak forward," and names the peak as
-  the portrait-scent scene at B11–B17. That retains B16 — the break named in *Damon and the rival get connected to each other* — and deletes B1–B8,
-  which contains the only beats where Talia's body receives anything at all. **The prescribed
-  surgery removes the shape's simultaneity and preserves the break.**
+- **The surgery that looks obvious and empties the arc.** Cutting this arc by half and keeping "only
+  the beats from the peak forward" — the peak being the portrait-scent scene at B11–B17 — retains
+  B16, the break named in *Damon and the rival get connected to each other*, and deletes B1–B8,
+  which contains the only beats where Talia's body receives anything at all. It removes the shape's
+  simultaneity and preserves the break.
 
 ### 5. Where this has happened
 - **RCPI6163 B3–B8** (the only receptions), **B21–B22** (the removal of the lift), **B24** (the
-  rehearsed refusal), **B28** (the handover with no reception). **Old entry said:** it sees the same
-  span and calls it descent — "the punishment sequence and the parallel-world tension of the feast"
-  — and its named fix, above, is the wrong direction.
+  rehearsed refusal), **B28** (the handover with no reception).
 
 ### 6. Evidence
 **Seen in one story, in one script (RCPI6163).** A lead, not a rule. Not contradicted. Note also
@@ -646,12 +622,12 @@ Each line names the winner and the beat. A fix that removes any of these is wron
 
 | The move | Winner and beat | Notes |
 |---|---|---|
-| **Both leads present in one scene, in a century-old prologue** | RCPI3190 b1 ("chained prisoners of the ritual"); RCPI3328 b1 ("chained prisoners Damon and Talia") | The checkable rule is that **neither speaks** inside it, not that they are apart. Kills the "leads must never share a scene" reading. |
-| **Handing the Q1 over on Talia's awakening** | RCPI3328 b16 — she freezes, drops the bucket, feels "a name without sound"; the Q1 cuts mid-word | The rel file's "no file ends her arc on the lift" is wrong as written. What survives: no winner ends on **relief**. RCPI3328 b16's emotion is "startled, unnamed anticipation." |
-| **Throwing Talia's body from the tower** | RCPI3328 b5 — the Council throws her "from the tower window over Damon's anguished howls" | Kills it for RCPI3544 b13 and RCPI3409 b14 both. |
-| **The narrator promising the listener the bond will return** | RCPI3190 b3 — "the narration insists the bond was never truly gone and that prophecy always finds its way back"; listener column: "a promise is planted that this will eventually be undone" | Kills the whole of the "answered by warranty" reading of RCPI3543 B8. |
-| **The narrator stating Talia is secretly the most powerful Luna** | RCPI3328 b8 — "hinting she is secretly the most powerful Luna the universe has known," in the present-day worth beat | Same position as RCPI3543 B11. Kills the second half. |
-| **Talia sensing the connection before any physical encounter — a pull, something in her bones, her wolf stirring** | All five: RCPI3213 b11, RCPI3313 b7, RCPI5981 b7/b9, RCPI3190 b12, RCPI3328 b16 | **This is the shape's structural centre.** See the note below — the old file names it as a Pre-merge fault. |
+| **Both leads present in one scene, in a century-old prologue** | RCPI3190 b1 ("chained prisoners of the ritual"); RCPI3328 b1 ("chained prisoners Damon and Talia") | The checkable rule is that **neither speaks** inside it, not that they are apart. The "leads must never share a scene" reading does not hold. |
+| **Handing the Q1 over on Talia's awakening** | RCPI3328 b16 — she freezes, drops the bucket, feels "a name without sound"; the Q1 cuts mid-word | "No file ends her arc on the lift" is wrong as a rule. What holds: no winner ends on **relief**. RCPI3328 b16's emotion is "startled, unnamed anticipation." |
+| **Throwing Talia's body from the tower** | RCPI3328 b5 — the Council throws her "from the tower window over Damon's anguished howls" | Covers RCPI3544 b13 and RCPI3409 b14 both. |
+| **The narrator promising the listener the bond will return** | RCPI3190 b3 — "the narration insists the bond was never truly gone and that prophecy always finds its way back"; listener column: "a promise is planted that this will eventually be undone" | So an "answered by warranty" reading of RCPI3543 B8 does not hold. |
+| **The narrator stating Talia is secretly the most powerful Luna** | RCPI3328 b8 — "hinting she is secretly the most powerful Luna the universe has known," in the present-day worth beat | Same position as RCPI3543 B11. |
+| **Talia sensing the connection before any physical encounter — a pull, something in her bones, her wolf stirring** | All five: RCPI3213 b11, RCPI3313 b7, RCPI5981 b7/b9, RCPI3190 b12, RCPI3328 b16 | **This is the shape's structural centre.** See the note below — it is the single easiest thing here to mistake for a fault. |
 | **Damon travelling to the rival's pack with intention** | RCPI3190 b8/b11; RCPI3328 b11/b15; RCPI5981 b10, he "orders his caravan prepared to ride for the Red Moon Pack" | Only his **knowing her identity** is a fault. Motion is not. |
 | **Damon being handed the location and acting on it inside the Q1** | RCPI5981 b9–b10 — the pain crosses to him and he rides | Allowed when the signal runs **Talia → Damon**. In E-2 the signal runs Damon → Talia, so he learns nothing and does not change course (RCPI3190 b12, RCPI3543 B16→B17). Condition the read on which of the two stories it is. |
 | **Talia receiving a supernatural message with real content in it** | RCPI3313 b11 — "a voice not her own pours from her mouth reciting the prophecy ('If she loves him, the packs survive... if she does not, the wolf world burns')" | Permitted when the content is **not attached to her** and she ends up disbelieving it — b16, she "privately whispers that the prophecy might have been a lie." |
@@ -662,73 +638,64 @@ Each line names the winner and the beat. A fix that removes any of these is wron
 | **Delivering the severance in five beats rather than two** | RCPI3328 b1–b5 | Length is not the fault; dialogue and confrontation are. |
 | **The worth line, verbatim** | RCPI3328 b7 ("just a burden"); RCPI3543 B10; RCPI3191 b18 | Never a fault in this shape. |
 
-### The most dangerous line in the old file, for this shape
-**Template E, Pre-merge Stage Wrong Move 1** reads: *"Talia senses the connection — feels an
-unexplained pull, hears something in her bones, feels her wolf stir in an unusual way — before
-physically encountering Damon… The base's recognition moment requires Talia's authentic surprise at
-first contact."*
+### The one most easily mistaken for a fault
+It looks wrong for Talia to sense the connection — to feel an unexplained pull, hear something in
+her bones, feel her wolf stir in an unusual way — before she has physically encountered Damon. The
+argument against it is a good one: the base's recognition moment seems to require Talia's authentic
+surprise at first contact.
 
 **Every winner in this shape does exactly that, and it is what the shape is for.** RCPI3213 b11 is
 the final beat of its Q1 and the beat table's listener column calls it "a chill of confirmation —
 the two threads have now visibly, uncannily connected; the Q1 ends on this supernatural hook."
-What the arc has to hand into the base requires it, at its fifth point: "Talia's body has already reacted to him once, without explanation…
-This makes the recognition in the base a **second** occurrence, not a first. The base scene inherits
-a body that already knows." A writer following this instruction deletes the simultaneity beat —
-the one thing that holds the two leads together while the meeting is withheld. The instruction is
-inverted and must not be carried forward.
+What the arc has to hand into the base requires it, at its fifth point: "Talia's body has already
+reacted to him once, without explanation… This makes the recognition in the base a **second**
+occurrence, not a first. The base scene inherits a body that already knows." Cutting the sensing
+beat deletes the one thing that holds the two leads together while the meeting is withheld.
 
 ---
 
 ## Wrong moves, stage by stage
 
-Template E carries six stage-level wrong moves. **Tested against all five ROF-E winners: two
-survive as written, two survive in half, one is wholly wrong (it is in the not-a-fault list above), one restates an entry
-above.** Three derived moves are added from parts 6–7 where the existing list left a stage bare.
-
 ### Opening stage
 
-**The Damon thread is reported instead of shown. This one is real.**
-*(Template E, Opening Wrong Move 1, tested and kept.)* No winner reports Damon's arc as backstory;
-all five run it as a live parallel thread — RCPI3190 b7–b8, RCPI3328 b9–b11, RCPI3213 b6–b10,
-RCPI3313 b3/b8/b14–b16, RCPI5981 b9–b10. **One correction to its scope:** the thread may start
-late. RCPI3213 does not open Damon's thread until b6 of 11 and is a winner. The fault is *reported,
-not shown* — not *shown late*.
+**The Damon thread is reported instead of shown.**
+No winner reports Damon's arc as backstory; all five run it as a live parallel thread — RCPI3190
+b7–b8, RCPI3328 b9–b11, RCPI3213 b6–b10, RCPI3313 b3/b8/b14–b16, RCPI5981 b9–b10. **One point on
+its scope:** the thread may start late. RCPI3213 does not open Damon's thread until b6 of 11 and is
+a winner. The fault is *reported, not shown* — not *shown late*.
 **Winners checked:** all five.
 
-**Damon is given her identity, at any stage. This one is real.**
-*(Template E, Opening Wrong Move 2 and Midpoint Wrong Move 2, both halved and merged here — their
-"moving toward her with intention" and "given the location" halves are things winners do and are in
-the not-a-fault list above.)* No winner lets Damon know who she is. RCPI3313 b15 states it at the handover: "only 30 days
+**Damon is given her identity, at any stage.**
+No winner lets Damon know who she is. RCPI3313 b15 states it at the handover: "only 30 days
 until the next blood moon, and he doesn't even know who he's searching for." RCPI3328 b10 keeps the
 object unnamed: his wolf "keeps searching every stranger's scent and eyes for someone unnamed."
-RCPI3543 B12 does the same. **Note the failure mode this shape actually produces is subtler than
-the old move describes and is covered in *Damon and the rival get connected to each other*: Damon does not learn her identity — he invents a
-wrong one** (RCPI6163 B16).
+RCPI3543 B12 does the same. **Note the failure mode this shape actually produces is subtler and is
+covered in *Damon and the rival get connected to each other*: Damon does not learn her identity —
+he invents a wrong one** (RCPI6163 B16). Moving toward her with intention, and being given the
+location, are separate things, and both are in the not-a-fault list above.
 **Winners checked:** all five.
 
 ### Midpoint stage
 
-**Nothing is spent between the crossing and the cut. Real, but it needs restating.**
-*(Template E, Midpoint Wrong Move 1, restated because its stated endpoint does not exist in this
-shape — no winner's leads ever converge, so "cuts from connected to about to meet" cannot be the
-test.)* What the winners do between the confirmation and the handover is spend beats on
-**non-convergence**: RCPI3213 confirms at b6 and crosses at b11 with rock bottom at b9 in between;
-RCPI3313 crosses at b7 and then spends nine beats on the clock and the failed search (b12, b14,
-b15, b16); RCPI3190 confirms for the listener at b3 and crosses at b12. The fault is spending those
-beats on **approach** rather than on both leads failing to reach each other.
+**Nothing is spent between the crossing and the cut.**
+There is no point in this shape at which the leads converge, so "cuts from connected to about to
+meet" cannot be the test. What the winners do between the confirmation and the handover is spend
+beats on **non-convergence**: RCPI3213 confirms at b6 and crosses at b11 with rock bottom at b9 in
+between; RCPI3313 crosses at b7 and then spends nine beats on the clock and the failed search (b12,
+b14, b15, b16); RCPI3190 confirms for the listener at b3 and crosses at b12. The fault is spending
+those beats on **approach** rather than on both leads failing to reach each other.
 **Winners checked:** all five.
 
 ### The handover stage
 
-**The two leads are in the same room in the present day. This one is real.**
-*(Template E, Pre-merge Wrong Move 2 restates this from the other direction — it warns that the
-convergence is "rushed." There is no correct convergence in this shape to rush; the fault is the
-convergence. Merged here.)* No winner does it. RCPI3190 b11–b12 and RCPI3328 b15–b16 put Damon on
-Red Moon soil and still keep him out of the room — "converged in time but not yet in space."
+**The two leads are in the same room in the present day.**
+No winner does it, and there is no correct convergence in this shape to rush — the fault is the
+convergence itself. RCPI3190 b11–b12 and RCPI3328 b15–b16 put Damon on Red Moon soil and still keep
+him out of the room — "converged in time but not yet in space."
 **Winners checked:** all five. **Not broken by any loser assigned here** — both RCPI3543 and
 RCPI6163 pass.
 
-**Talia is put outside the rival's household, so nothing can send her into the room.** Real.
+**Talia is put outside the rival's household, so nothing can send her into the room.**
 Taken from what this arc has to hand into the base — her work must keep her inside that household.
 All five winners keep her job in doorways: "her servant Talia" (RCPI3190 b10), scrubbing floors
 barefoot as a wolfless omega slave (RCPI3328 b6), scrubbing the pack-house floors (RCPI3213 b2),
@@ -737,31 +704,26 @@ base's first scene is a walk-in; it only works if her work puts her in the doorw
 **Winners checked:** all five. Not broken by any loser here — RCPI6163 B28 keeps her in the
 kitchens, RCPI3543 B9 in the attic and the halls.
 
-**Talia is handed over in relief, rescued, or seen.** Real. Taken from the arc's third
+**Talia is handed over in relief, rescued, or seen.** Taken from the arc's third
 escalation rule — Talia's relationship to her own worth.
 Last Talia beats across the shape: fear at something waking (RCPI3213 b11), doubt (RCPI3313 b16),
 despair with the threat renewed (RCPI5981 b12), a blow about to land (RCPI3190 b13), suspended
-mid-breath (RCPI3328 b16). **Read this against the not-a-fault list:** handing over *on the awakening* is fine; the
-fault is handing over on **relief**, and no winner does. Not broken by any loser here — RCPI3567
-b31, RCPI3409 b26, RCPI3191 b26, RCPI3543 B18 and RCPI6163 B28 all hand over unresolved.
+mid-breath (RCPI3328 b16). **Read this against the not-a-fault list:** handing over *on the
+awakening* is fine; the fault is handing over on **relief**, and no winner does. Not broken by any
+loser here — RCPI3567 b31, RCPI3409 b26, RCPI3191 b26, RCPI3543 B18 and RCPI6163 B28 all hand over
+unresolved.
 **Winners checked:** all five.
 
 **The cruelty is given a motive, or a defender is given to Talia.** Taken from where the arc's
-pressure comes from, and from its power structure. Real for the defender; for the motive, see the
-passage on the destroyer having to be the institution, inside *the severance is played as a scene
-instead of delivered as a fact*.
+pressure comes from, and from its power structure. On the motive, see the passage on the destroyer
+having to be the institution, inside *the severance is played as a scene instead of delivered as a
+fact*.
 No winner explains why Marcy targets Talia specifically — her want is always status: the Alpha, the
 Luna title, the betrothal (RCPI3190 b10, RCPI3328 b14, RCPI5981 b1). And nobody defends Talia at
 any stage in any of the five: the pack is gathered to watch her sentenced and nobody moves
 (RCPI5981 b5); the peer level attacks (RCPI3190 b5, RCPI3328 b7) or is silent; "no one offers to
 help" (RCPI3543 B10, RCPI3191 b18). One ally removes the reason nobody intervenes.
 **Winners checked:** all five.
-
-### The one wrong move on the old list that did not survive
-
-**Template E, Pre-merge Wrong Move 1 — "Talia senses the connection before physically encountering
-Damon" — is wrong, and it sits in the not-a-fault list above.** All five winners do it; it is the shape's structural centre; and
-what this arc hands into the base requires it. It must not be carried forward as a fault.
 
 ---
 
@@ -775,110 +737,26 @@ what this arc hands into the base requires it. It must not be carried forward as
 | *There is no rival and no household antagonist anywhere in the Q1* | 3 | one stage (two beats + the closing beat) | RCPI3190 b5/b10/b11/b13 · RCPI3328 b7/b14/b15/b16 · RCPI3543 B10/B15/B18 |
 | *Talia's body stops receiving, and then she is trained to refuse the lift* | 3 | one stage (the final third) | RCPI3190 b12 · RCPI3328 b6/b16 · RCPI3213 b9/b11 · RCPI3313 b5 · RCPI5981 b9 |
 
-**16 fixes written. 0 "NO WINNER PRECEDENT — fix open."** Every corrective move in this file cites
-at least one winner and one beat, and most cite a precedent from inside the losers' own story,
-which is what makes them cheap to apply.
+**16 fixes.** Every corrective move in this file cites at least one winner and one beat, and most
+cite a precedent from inside the losers' own story, which is what makes them cheap to apply.
 
 ---
 
-# How this was checked
+# What is not known
 
-### What I checked
-1. **Every quoted string** was confirmed against the beat table of the script it is attributed to.
-   All eleven beat tables were opened directly: RCPI3190, RCPI3328, RCPI3313, RCPI5981, RCPI3213,
-   RCPI3543, RCPI6163, RCPI3567, RCPI3544, RCPI3409, RCPI3191. Specifically re-read and confirmed:
-   RCPI3190 b1/b2/b3/b5/b6/b7/b8/b10/b11/b12/b13 · RCPI3328 b1/b2/b3/b5/b6/b8/b9/b10/b11/b12/b13/
-   b14/b15/b16 · RCPI3313 b11/b14/b15/b16 · RCPI5981 b7/b9/b10 · RCPI3213 b11 · RCPI3543
-   B1/B2/B3/B4/B5/B6/B8/B9/B10/B11/B12/B13/B14/B15/B16/B17/B18 · RCPI6163 B3/B5/B6/B8/B11/B13/B14/
-   B16/B17/B21/B22/B24/B27/B28 · RCPI3567 b4/b5/b6/b8/b10/b11/b12/b15/b17/b21/b24/b31 · RCPI3544
-   b5/b7/b8/b13/b30/b31 · RCPI3409 b4/b5/b6/b7/b8/b9/b10/b14/b24/b26 · RCPI3191 b4/b6/b8/b18/b26.
-2. **Every named character** was confirmed to appear in that script's beat table. Specifically:
-   Alpha Edward appears in RCPI3567 (b10) and RCPI3409 (b7) and in **neither RCPI3544 nor
-   RCPI3191**; RCPI3191 contains no Marcy beat and no Edward beat across all 26; RCPI6163's whip is
-   wielded by **Edward** (B21), with Marcy watching from the doorway — not by Marcy; Cassandra
-   appears in RCPI5981 nowhere.
-3. **Every beat index** was confirmed to exist in the script named, and the beat counts were read
-   from the files: RCPI3190 = 13, RCPI3328 = 16, RCPI3313 = 16, RCPI5981 = 12, RCPI3213 = 11,
-   RCPI3543 = 18, RCPI6163 = 28, RCPI3567 = 31, RCPI3544 = 31, RCPI3409 = 26, RCPI3191 = 26.
-4. **Every fix direction** was checked against the not-a-fault list before being written. Five candidate corrections
-   were discarded for inverting this shape's own rules: separating the leads in the prologue,
-   deleting the handover-on-awakening, deleting the tower-throw, deleting the narrator's promise,
-   and deleting the "most powerful Luna" line. *The severance is played as a scene instead of
-   delivered as a fact* carries an explicit "what NOT to change" list
-   for the same reason.
-5. **The two counts in the brief were re-derived.** 18-of-37 is correct for the four severed-bond
-   losers. Across all six, 17 hold — RCPI6163 breaks the simultaneity point on position.
-
-### What I corrected in my own sources
-- **The rule sheet's core-configuration claim — "the leads never share a scene, in all five files,
-  at every beat" — is
-  wrong on its own E-2 winners** (RCPI3190 b1, RCPI3328 b1). The precise rule is recorded above.
-- **The rule sheet's third escalation rule, "no file ends her arc on the lift," is wrong** —
-  RCPI3328 b16 is the lift. Narrowed to "no winner ends on relief."
-- **The gap file's G6 (RCPI3543 answers the listener's question at B8/B11) does not survive.** Both
-  halves have direct winner precedent — RCPI3190 b3 and RCPI3328 b8. This leaves RCPI3543 with no
-  gap of its own, which is why it appears below only inside the shared prologue fault. My own
-  candidate replacement fix ("keep the power claim in the prologue, not the present-day worth beat")
-  was also discarded: RCPI3328 b8 puts it in the present-day worth beat.
-- **The brief's story count is corrected:** RCPI3543 is not a separate story from the other four;
-  it shares their verbatim prologue. Two losing stories, not three.
-
-### What I could not confirm
-1. **RCPI3409's Marcy consciously remembering the severance in the present day.** No beat states
-   it. The emotion column at b24 asserts only that she is the same Marcy "in both lives" (string
-   confirmed present in the file). *The party who holds both ends is either removed or multiplied* is scored accordingly — one loser stated (RCPI3567 b21),
-   one by inference.
-2. **The claim that five other failure entries wrongly routed their scripts to this shape.** Taken
-   from the cross-shape sweep via my brief; I did not open those five entries and did not verify the
-   count. The corrective material — the three-part never-meet rule — is verified independently
-   against the winners and stands regardless of the count.
-3. **RCPI3543's CPI.** Recorded as $7.33 per `gap_ROF-altitude_collapse_a.md`, which flags a
-   disagreement with the retired entry's $9.54. I did not resolve which is right and no claim in
+1. **Whether RCPI3409's Marcy consciously remembers the severance in the present day.** No beat
+   states it. The emotion column at b24 asserts only that she is the same Marcy "in both lives."
+   *The party who holds both ends is either removed or multiplied* is scored accordingly — one loser
+   stated (RCPI3567 b21), one by inference.
+2. **RCPI3543's CPI.** Recorded as $7.33, with a competing figure of $9.54 on record. No claim in
    this file depends on the figure beyond "best of the six," which would also hold at $9.54 only if
    the other five are higher — **that comparison is unverified and should not be relied on.**
-4. **Whether RCPI6163 is correctly assigned to this shape at all.** It is assigned as a closest
-   fit, and its story is nearer the no-Oracle variant (E-3) than to E-2. Its two contributions to the
-   confirmed-across-more-than-one-story section are the only places it carries weight, and both rest on points that hold across
-   the whole shape rather than on E-2 specifics.
-5. **Whether the three-and-two split inside the prologue family on the destroyer's identity tracks
-   CPI.** I did
-   not read the CPI figures for RCPI3567, RCPI3544, RCPI3409 or RCPI3191 and make no performance
-   claim from the split — only an arrangement claim.
-
----
-
-# What changed in this pass
-
-**One correction to the fixes, and it was a wrong price, not a wrong direction.** The fix on the
-severance — *the severance is played as a scene instead of delivered as a fact* — used to size
-itself as "the architecture of the prologue stage, 13 to 17 beats down to 2 to 5," as one figure for
-all five scripts of the prologue family. Two of the five do not fit it. RCPI3543's prologue is
-8 beats (b1–b8; present day opens at B9) and is already correct on the two things that matter most
-here — the Council orders the severance (B3) and the final lift is contentless (B17) — so the only
-change asked of it is the plea beats. RCPI3567's prologue is 18 beats (b1–b18; present day opens at
-b19), above the old top. The fix is now priced story by story, with the winners' own lengths
-(RCPI3190 b1–b2, RCPI3328 b1–b5) as the targets, and with an instruction to count the prologue
-before pricing anything. The direction, the four points underneath it, the precedents, and the
-"what NOT to change" list are all unchanged.
-
-**Nothing else in the file pointed the wrong way.** No fix here asks a writer to remove something
-the winners do, every one of the sixteen names a winner and a beat, and every winner beat cited says
-what the fix claims it says. So the rest of this pass was language: the four sections are now named
-in words rather than lettered, every entry is referred to by its own title, the rule sheet's
-numbered parts are described by what they are about, and the number of stories behind each finding
-is stated in words. Every script code and beat number is untouched — those are addresses a writer
-can go and check.
-
-**The three faults that died when the winners were read** are recorded in the not-a-fault list so
-nobody raises them again: both winners do stage Damon and Talia together in the century-old
-prologue (RCPI3190 b1, RCPI3328 b1); RCPI3328 also hands the Q1 over on Talia's awakening (b16),
-and in it the Council throws Talia's body from the tower window over Damon's anguished howls (b5); and the narrator's promise that the bond will return
-(RCPI3190 b3) and the line that she is secretly the most powerful Luna the universe has known
-(RCPI3328 b8, in the present-day worth beat) are both winner behaviour.
-
-**What is still open.** The prologue lengths of RCPI3544 and RCPI3409 have not been counted, so the
-8-to-18 range may widen. The five other retired entries that wrongly claimed their scripts were
-aiming at this arc were not opened here; the count comes from the cross-shape sweep, while the
-three-part never-meet rule that corrects them is verified against the winners and stands on its own.
-The items already disclosed under *How this was checked* — RCPI3409's Marcy remembering, RCPI3543's
-CPI, whether RCPI6163 belongs to this arc at all — are unchanged.
+3. **Whether RCPI6163 belongs to this arc at all.** It is assigned as a closest fit, and its story
+   is nearer the no-Oracle variant (E-3) than to E-2. Its two contributions to the
+   confirmed-across-more-than-one-story section are the only places it carries weight, and both rest
+   on points that hold across the whole shape rather than on E-2 specifics.
+4. **Whether the three-and-two split inside the prologue family on the destroyer's identity tracks
+   CPI.** The CPI figures for RCPI3567, RCPI3544, RCPI3409 and RCPI3191 have not been read, so the
+   split supports an arrangement claim only — no performance claim.
+5. **The prologue lengths of RCPI3544 and RCPI3409 have not been counted**, so the 8-to-18 beat
+   range may widen.

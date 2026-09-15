@@ -1,12 +1,6 @@
 # What breaks FITP-T5 (Structural Injustice / Suppressed Recognition)
 
-**This replaces everything `failure_signatures.md` said about the two arcs filed against this shape.**
-Those two entries are `FITP — power_destroyed ⚠️ singleton` (RCPI4027) and the RCPI5443 half of
-`FITP — altitude_collapse_defeat_after_peak`. Between them they named 24 faults. **Two survive, both
-narrowed. Twenty do things this shape's winners do as a matter of course, and four of their
-prescriptions would remove the engine.**
-
-Winners this list is tested against, all base `fitp`, all read beat by beat in `rel_FITP-T5.md`:
+Winners this list is tested against, all base `fitp`, all read beat by beat:
 **RCPI5761** (25 beats) · **RCPI3713** (12) · **RCPI5438** (16) · **RCPI5510** (28).
 Losers: **RCPI5443** (24 beats, q1 39.1%) · **RCPI4027** (24 beats, q1 53.8%).
 
@@ -49,14 +43,8 @@ Talia's worth at all, so its beating is a grudge rather than an override.
   this file is "confirmed."** Two concepts means *observed twice, independently, never contradicted.*
 - **A fault broken by one loser rests on one concept and is PROVISIONAL however you count the scripts.**
   Each entry in the one-story section says so in its own words.
-- The gap file's collapses are applied: its second and seventh gaps are written here as **one** entry
-  with three named parts (*the injustice is authored instead of executed*); its third gap absorbs the separate "no peer"
-  finding; its first and fourth gaps are kept separate because the fixes differ, with the compounding
-  stated inside *she reaches the hand-over still holding her worth*.
-- 24 relationship points were tested against the two losers. **23 were broken. 0 were named in either
-  failure entry.** The words **"verdict", "rank", "peer", "spared" and "rescue" appear zero times across
-  both entries** — the vocabulary of this shape's actual mechanism is absent from the file that was
-  supposed to diagnose it.
+- Twenty-three of the twenty-four relationship points this shape runs on are broken by one or both of
+  the two losers.
 
 ---
 
@@ -91,9 +79,9 @@ the base holding a recognition that no character can use. Four winners, four dif
   b26 — all he extracts is "The delegation was of Red Moon." **He exits holding a pack, not a person.**
 
 Why built this way: the shape runs on the listener knowing something no character knows. Every inch the
-contact completes is an inch of that holding handed back. RCPI3713 is the shape's own thin case and the
-rel file says why — Talia was present for her own recognition, so the listener's exclusive holding is
-the smallest of the four.
+contact completes is an inch of that holding handed back. RCPI3713 is the shape's own thin case, and the
+reason is that Talia was present for her own recognition, so the listener's exclusive holding is the
+smallest of the four.
 
 #### What it costs at the hand-over
 The hand-over requires two things this fault destroys. **"Damon does not know who she is, and cannot find her
@@ -133,17 +121,17 @@ prices this rework at the residue alone will skip it.**
 
 #### Where this has happened
 - **RCPI5443** — b18 the hold; b19 she is fully inside the sensation; b23 she reads the bruise; b24 she
-  breathes the trace. **Its old entry calls b18–b20 "a first-contact peak," says "the peak is real and
-  the listener fully holds it," and prescribes moving the bruise beat b23 *earlier*, to sit right after
-  the peak, so she holds the evidence as an active forward question.** That is this shape's central
-  guard rail pointing the wrong way: it preserves the completed contact as the arc's asset and asks the
-  writer to make Talia's reading of it *more* prominent. In a shape whose third leg must fail, the entry
-  prescribes the break.
+  breathes the trace. **This stretch reads as the arc's best writing — a real first-contact peak the
+  listener fully holds — and the obvious move is to protect it and bring her reading of it forward, so
+  she carries the evidence as a live forward question. That is the move that empties the hand-over.** In
+  an arc whose third leg must fail in every winner, a sustained hold that she reads and keeps is the
+  break, not the peak.
 - **RCPI4027** — b14 the world answers his arrival; b15 her bucket crashes; b16 she runs toward him;
   b17 she throws open the doors and sees him; b18 she speaks "Damon?" and the scar flares. The severing
-  at b18 happens *after* the circuit closes, which is the inverse of every winner. **Its entry names
-  none of this** — it files the same beats as "temporal inversion," meaning the content sits earlier than
-  the base places it, which is a scheduling complaint about the beats the winners also have.
+  at b18 happens *after* the circuit closes, which is the inverse of every winner. The complaint that
+  presents itself here is a scheduling one — that the content sits earlier than the base places it — and
+  that is a complaint about beats the winners also have. The fault is the closed circuit, not its
+  position.
 
 #### Evidence
 **Two distinct Q1 concepts, two independent mechanisms** — a sustained physical hold that leaves a mark
@@ -241,18 +229,17 @@ anywhere in its present day; one beat for the guards.**
 - **RCPI4027** — b2, b3 (the Council authors the harm and states its motive); no public verdict on
   Talia's worth is ever rendered in the present-day Q1, because her worth was excised at the origin ten
   years earlier; b24, Edward pronounces and then promises a fate rather than demanding an explanation.
-  **Its entry names none of it.** The old entry instead calls it a fault that "an authority announces
-  the rationale unambiguously" — which all four winners do, in their first beats.
+  Note what is *not* the fault here: an authority announcing its rationale unambiguously is something
+  all four winners do, in their first beats.
 - **RCPI5443** — nothing is ever public, so there is no verdict to confiscate; b22 collapses Marcy's
-  function into the guards'. **Not named. "Verdict", "rank" and "rule" appear zero times across both
-  entries.**
+  function into the guards'.
 
 #### Evidence
 **Two distinct Q1 concepts for parts (a) and (b)** — a villain installed above the law (RCPI4027) and an
 injustice with no public verdict to override (RCPI5443), which are two different ways of removing the
 same engine. **Part (c), the guards authoring injury, rests on ONE concept (RCPI5443 b22) and is
-provisional.** It is filed here rather than among the one-story findings because it is the same fault at a different rank, per
-the collapse the gap file identified.
+provisional.** It is filed here rather than among the one-story findings because it is the same fault at
+a different rank.
 
 ---
 
@@ -339,10 +326,9 @@ above Talia has to be built across the whole arc, with b8 as one instance of it.
 
 #### Where this has happened
 - **RCPI5443** — b4–b5 (Olivia), b7–b11 (Anna carries the Q1's texture), b9/b12/b21 (Marcy distant,
-  then twice). **Not named: "Olivia", "Anna", "friend" and "peer" appear zero times in its entry.**
+  then twice).
 - **RCPI4027** — b8 (peer plus crowd carries the servant-life cruelty); Marcy reduced to one beat; leg
-  (a) absent. **Not named. The old entry instead criticises the opening's grief-type listener
-  states, which all four winners have.**
+  (a) absent.
 
 #### Evidence
 **Two distinct Q1 concepts, two different substitutes for the missing rank** — a named personal tormentor
@@ -415,16 +401,16 @@ base's scene, spent early.
   thing she has, because denial is the survivable answer.** Imposed despair and chosen self-suppression
   leave the listener in different places, and only the second produces the gap this shape runs on.
 - **Keep the punishment-after-recognition that RCPI4027 already has** (b17–b18 recognition → b23–b24
-  Edward's assault). It is the one thing the arc gets right at this stage, and its entry prescribes
-  cutting it — see *What is NOT a fault*, below.
+  Edward's assault). It is the one thing the arc gets right at this stage, and cutting it is one of the
+  moves listed under *What is NOT a fault*, below.
 
 #### Where this has happened
-- **RCPI5443** — b22 → b23 → b24. **Its entry sees b23 purely as an ordering problem and prescribes
-  moving it earlier**, toward the peak, so she holds the evidence as an active forward question. That
-  keeps the recovery and strengthens her reading of it.
-- **RCPI4027** — b24, worth removed by Alpha tone rather than buried by her. **Its entry goes further in
-  the wrong direction: it prescribes cutting "every beat between the peak and the merge that delivers
-  external punishment or interior collapse."**
+- **RCPI5443** — b22 → b23 → b24. The tempting reading is that b23 is simply in the wrong place and
+  should move up toward the peak, so she holds the evidence as an active forward question. That keeps
+  the recovery and strengthens her reading of it, which is the opposite of what this shape needs.
+- **RCPI4027** — b24, worth removed by Alpha tone rather than buried by her. The tempting move here is
+  further off: cutting "every beat between the peak and the merge that delivers external punishment or
+  interior collapse" removes the engine outright.
 
 #### Evidence
 **Two distinct Q1 concepts, opposite mechanisms** — she picks her worth up (RCPI5443) and it is taken
@@ -475,9 +461,8 @@ is not that.
 #### Where this has happened
 **RCPI4027 b24.** Three things break at once: Damon has acted for her and it worked; a debt now runs
 toward her from the most powerful figure in the story; and Edward is visibly overruled inside the Q1.
-**Not named — "spared", "insisted", "rescue", "ceiling" and "outrank" appear zero times in the entry,
-and its four hits for "protect" are all the listener's protectiveness.** The entry instead describes the
-hand-over as "every door closed," which is not what its own final beat delivers.
+The beat reads as though every door has been closed on her, which is what this shape's hand-over needs —
+but a fate deferred to a man who has already intervened is not a closed door.
 
 #### Evidence
 **One concept (RCPI4027). Provisional.** Not contradicted: no winner has any Damon intervention on
@@ -540,7 +525,7 @@ exit. Cassandra keeps the spell.**
   ally with knowledge and no listener is what the base inherits.
 
 #### Where this has happened
-**RCPI4027 b3 → b5.** The ally who can speak and cannot act becomes the one who acts. **Not named.**
+**RCPI4027 b3 → b5.** The ally who can speak and cannot act becomes the one who acts.
 
 #### Evidence
 **One concept (RCPI4027). Provisional.** Not contradicted: in all four winners the divine side is
@@ -566,7 +551,7 @@ she is** — the answer stays inside the base.
 And all four **open in the present, on the rule** (RCPI5761 b3; RCPI3713 b1; RCPI5438 b1; RCPI5510 b1).
 No winner opens in a past-time scene.
 
-This is the distinction the old cluster name missed. **Destroying the power on screen is the shape's
+This is the distinction that is easiest to get backwards. **Destroying the power on screen is the shape's
 engine and the winners do it constantly** — a god is murdered, a diadem goes inert, a scent is carried to
 the wrong woman. What no winner does is *explain* it.
 
@@ -606,29 +591,27 @@ explanation are.**
   you?" and is never answered.
 
 #### Where this has happened
-**RCPI4027 beats 1–6, and b19.** **Its entry names the opposite:** it calls the past-time opening a
-fault (that half survives, and is folded in here), but it files the *destruction* of the power as
-the core fault — which is the engine — and it files the *stating of the rationale* as a fault, which
-all four winners do in their first beats.
+**RCPI4027 beats 1–6, and b19.** The obvious cut here is the destruction itself — it is the loudest
+thing in the opening, and it looks like the arc showing its hand. It is the engine. Cut the explanation
+around it and leave the destruction standing, in the present day.
 
 #### Evidence
-**One concept (RCPI4027). Provisional.** This is the collapsed single statement of the two faults that
-survived the keep test on that entry — the past-time opening and the full explanation, narrowed together: *the Q1 explains the power in full, on screen,
-before the present-day story starts.*
+**One concept (RCPI4027). Provisional.** Stated in one line: *the Q1 explains the power in full, on
+screen, before the present-day story starts.* The past-time opening and the full explanation are two
+halves of that one fault.
 
 ---
 
 ## What is NOT a fault — the winners do this too
 
 **Read this before using any fix, in this file or anywhere else. A fix that removes something below is
-wrong by construction.** Twenty of the twenty-four faults the two old entries named are listed here.
+wrong by construction.**
 
 ### The central guard rail — destroying a power signal on screen IS this shape's engine
 
-The old entry for RCPI4027 is named `power_destroyed`, and its core claim is that a power signal is
-established and then destroyed in front of the listener. **That is the shape.** Not a side effect of it,
-not a permitted variant — the mechanism, stated in the shape file as `recognition → confiscation →
-punishment for the recognition`, and present in all four winners:
+A power signal is established and then destroyed in front of the listener. **That is the shape.** Not a
+side effect of it, not a permitted variant — the mechanism, stated in the shape file as
+`recognition → confiscation → punishment for the recognition`, and present in all four winners:
 
 - **RCPI5438** — the serpent releases Marcy, bows before Talia and names her "Worthy… Daughter — the true
   fated mate of the realm's most powerful Alpha" (b10); Edward slaughters the serpent when it lunges to
@@ -643,14 +626,14 @@ punishment for the recognition`, and present in all four winners:
 - **RCPI3713** — the recognition happens and the structure removes her before it can become anything
   (b10 → b11), and the gown that was hers becomes a theft she is accused of (b8).
 
-**A writer on this shape who is told not to destroy the power on screen has been told to remove the
-engine.** Of the thirteen faults the RCPI4027 entry names, **ten are things the four winners do** — and
-the cluster's own name points at the wrong half of its mechanism. What separates RCPI4027 from the
-winners is not that the power is destroyed; it is that the power is **explained** — see *the power is explained*, above.
+**A writer who softens or removes the on-screen destruction of the power has removed the engine.** The
+destruction looks like the arc giving away its own hand, and it is the one thing that must stay. What
+separates RCPI4027 from the winners is not that the power is destroyed; it is that the power is
+**explained** — see *the power is explained*, above.
 
 ### The rest of the list
 
-| Named as a fault | What the winners actually do | Winners |
+| Looks like a fault | What the winners actually do | Winners |
 |---|---|---|
 | A power signal is destroyed on screen | the shape's engine, above | 4 of 4 |
 | An authority announces the rationale unambiguously, "closing the why question" | the killing rule is stated out loud in the first beats, by narration or an official — "executed on the spot", "executed on sight", "those unworthy who approach her die", "the unworthy will burn" | 4 of 4 |
@@ -678,48 +661,34 @@ gives the listener a full beat of Marcy failing in public — the diadem sears h
 the nuns say the single word "Unworthy." Relief in this shape is Marcy losing, before the verdict. It is
 never Talia winning.
 
-### Four prescriptions in the old entries that invert this shape's rules
+### Four moves that look like repairs and invert this shape's rules
 
 1. **"Cut every beat between the peak and the merge that delivers external punishment or interior
-   collapse."** (RCPI4027 entry.) The shape's rule: *never let a recognition beat be the last thing that
-   happens to her* — all four travel past it into punishment. This would delete the engine, and it would
-   delete the one stage-level thing RCPI4027 currently gets right.
+   collapse."** The shape's rule: *never let a recognition beat be the last thing that
+   happens to her* — all four travel past it into punishment. This deletes the engine, and in RCPI4027 it
+   deletes the one stage-level thing the arc currently gets right.
 2. **"After the peak, Talia takes a concrete forward-directed action; merge within two beats."**
-   (RCPI4027 entry.) The shape's rule: *she does not fight back, answer back, or strike, anywhere in the
+   The shape's rule: *she does not fight back, answer back, or strike, anywhere in the
    four.* She apologises, denies, insists she does not know.
-3. **"The post-peak defeat must be two beats or fewer."** (RCPI5443 entry.) RCPI5510 runs eleven.
+3. **"The post-peak defeat must be two beats or fewer."** RCPI5510 runs eleven.
 4. **"Move the bruise-investigation beat up to just after the peak, so she holds the evidence as an
-   active forward question."** (RCPI5443 entry.) The shape's rule: *if Talia is present for and able to
-   interpret her own recognition, the listener's advantage collapses and the shape thins.* This
-   prescription both preserves the completed contact (*the pull is allowed to complete*) and makes her reading of it more prominent —
-   **the single most damaging line in either entry, because it is the one a writer would most readily
-   act on.**
+   active forward question."** The shape's rule: *if Talia is present for and able to
+   interpret her own recognition, the listener's advantage collapses and the shape thins.* This move
+   both preserves the completed contact (*the pull is allowed to complete*) and makes her reading of it more prominent —
+   **the most damaging of the four, because it is the one a writer would most readily reach for.**
 
 ---
 
 ## Wrong moves, stage by stage
 
-**First, a correction to the assumption this pass was set up under.** FITP-T5 was expected to have no
-stage-level wrong moves. It has **six**, in `winner_templates.md` under `### WHAT BREAKS THIS TEMPLATE`
-(line 3383): two at the Opening, two at the Midpoint, two at Pre-merge. All five FITP shapes have such a
-section (lines 2236, 2516, 2806, 3070, 3383). They had never been tested against the winners. Tested
-here for the first time:
+Five at the stages, and two more the stage list does not cover.
 
-| Stage-level wrong move | Verdict |
-|---|---|
-| Opening — the mechanism's preference is made ambiguous | **survives, narrowed** |
-| Opening — selection and corruption collapsed into one beat | **survives** |
-| Midpoint — the injustice is partly resolved (she fights back; a bystander intervenes) | **survives**, and restates *the rank above Talia is vacated* / *Damon protects her* |
-| Midpoint — the deception is made obviously fragile | **survives, heavily narrowed** — its "remove the witnesses" half is contradicted |
-| Pre-merge — Talia works out the mechanism of the theft before the merge | **survives**, and is the same fault as *the pull is allowed to complete*'s listener half |
-| Pre-merge — Damon acquires correct sensory data before the base entry | **FAILS → moved to *What is NOT a fault***, contradicted by 3 of 4 winners |
-
-### Opening — the verdict is made ambiguous (survives, narrowed)
+### Opening — the verdict is made ambiguous
 
 **The move:** staging the selection so it is unclear whether Talia was really chosen — the object
 hesitates, the declaration is qualified, the scent could belong to either woman.
 
-**Why it survives:** no winner is ambiguous about the *verdict*. The serpent bows and names her (RCPI5438
+**Why it holds:** no winner is ambiguous about the *verdict*. The serpent bows and names her (RCPI5438
 b10); the nuns call her "A true Luna" (RCPI5510 b17); the glove demonstrably "carries Talia's scent"
 (RCPI5761 b23); Damon freezes "as if he'd been struck" (RCPI3713 b10). The listener must be able to hold
 the correct truth as a reference point, or the theft is not a theft.
@@ -732,12 +701,12 @@ be unmistakable to the listener; it need not be spoken, and it must never be exp
 
 **Scope: one beat.** The declaration can be a riddle, a bow, or a scent — it cannot be a maybe.
 
-### Opening — the declaration and the confiscation happen in the same beat (survives)
+### Opening — the declaration and the confiscation happen in the same beat
 
 **The move:** fate acts and is blocked in one continuous motion — the object pulls toward Talia as
 Marcy's hand slams it away in the same sentence.
 
-**Why it survives:** every winner leaves a gap. RCPI5761 b22 (his wolf follows the correct scent) → b23
+**Why it holds:** every winner leaves a gap. RCPI5761 b22 (his wolf follows the correct scent) → b23
 (the false assignment). RCPI3713 b10 (recognition) → b11 (the guard). RCPI5438 b10 (the bow and the name)
 → b13 (the serpent's murder). RCPI5510 b17 (chosen) → b20 (confiscated). **The recognition must complete
 as its own beat before it is taken away**, because a listener who never saw the truth stand alone holds
@@ -749,12 +718,12 @@ lands on the wrong hand (b23).
 
 **Scope: one beat — insert the gap.** It can be a single sentence long.
 
-### Midpoint — the injustice is partly resolved (survives)
+### Midpoint — the injustice is partly resolved
 
 **The move:** Talia fights back effectively, a bystander speaks up for her, or part of the corruption is
 exposed before the midpoint ends.
 
-**Why it survives:** there is no fight-back beat anywhere in the four; she apologises under assault
+**Why it holds:** there is no fight-back beat anywhere in the four; she apologises under assault
 (RCPI5510 b19) and denies and is disbelieved (RCPI5438 b15). No bystander intervenes, because the
 hand-over rules empty her level entirely. This restates *the rank above Talia is vacated* (a peer) and *Damon protects her* (a protector) at the midpoint
 stage — treat them as one finding with three entry points.
@@ -765,17 +734,17 @@ in public.
 
 **Scope: one beat to remove the intervention; one stage if the arc has built her a helper.**
 
-### Midpoint — the lie is left obviously fragile (survives, heavily narrowed)
+### Midpoint — the lie is left obviously fragile
 
 **The move as written:** the corruption visibly cannot hold — witnesses saw the truth and have no reason
 to stay silent — so the listener waits for it to collapse on its own rather than needing a specific
 revelation.
 
-**Why it needed narrowing:** its prescribed recovery is to remove the witnesses, and the winners do the
+**Why it needs narrowing:** the recovery that suggests itself is to remove the witnesses, and the winners do the
 opposite. RCPI5510 has an entire order of nuns who watched the diadem choose Talia, and Mother Mira, who
 believes her — all alive at the hand-over. RCPI3713's whole courtyard watched Damon freeze.
 
-**What survives is the silence, not the absence of witnesses:** no winner leaves a witness who is *free
+**What holds is the silence, not the absence of witnesses:** no winner leaves a witness who is *free
 to speak*. The serpent is dead (RCPI5438 b13). The nuns are threatened into retraction and Mira "yields"
 (RCPI5510 b21), after which "even the servants of the Moon Goddess cannot disobey an alpha." Mira ends up
 alone with the truth, telling it to no one (b27). The courtyard is complicit and laughing (RCPI3713 b11).
@@ -783,21 +752,20 @@ alone with the truth, telling it to no one (b27). The courtyard is complicit and
 
 **Scope: one beat — the beat that enforces the silence.**
 
-### Pre-merge — Talia works out how the theft was done (survives; the same fault as *the pull is allowed to complete*, above)
+### Pre-merge — Talia works out how the theft was done
 
-**Why it survives:** she never does. She is unconscious for the theft and its cover-up (RCPI5438
+**Why it holds:** she never does. She is unconscious for the theft and its cover-up (RCPI5438
 b12–b14) and then denies the gift itself (b15); she cannot name what she feels (RCPI5761 b23); she
 decides not to believe it (RCPI5510 b22); at most she holds that *a* recognition happened, without what
 it means (RCPI3713 b10).
 
 **Merged:** this is the same fault as *the pull is allowed to complete*'s listener half, arriving from the other side. RCPI5443 b23 is
 the worked instance — she moves from "maybe I imagined it" to "someone held me carefully enough to leave
-a mark" — and its own entry prescribes making that beat more prominent. **Scope: one beat.**
+a mark" — and the tempting move there is to make that beat more prominent. **Scope: one beat.**
 
-### Two stage-level moves the six do not cover
+### Two more stage-level moves
 
-These are written here because both are broken by a loser and neither is addressed by any existing
-stage-level rule.
+Both are broken by a loser and neither is covered by the five above.
 
 **Opening — someone at Talia's own level acts.** The opening exit this shape needs: the listener is
 "protective, and aware no one on stage will act." The hand-over rule: no debt, no protector, no peer. No
@@ -813,116 +781,25 @@ b12, RCPI5438 b15–b16, RCPI5510 b28. RCPI5443 ends two beats past its assault,
 
 ---
 
-## How this file was checked
+## What is not settled
 
-**Quotes.** Every quoted string in this file was grepped against the beat table it is attributed to, in
-`beat_evaluator/data/beat_tables/`. All returned a hit in the named script:
-RCPI5443 — "not a grab but a hold", "someone's grip", "forest after rain", "sees no one", "chief
-tormentor", "dreams do come true", "Marcy and guards", the exile law.
-RCPI4027 — "That power must end", "The law bends to us!", "Damon?", "insisted she be spared", "knocks
-into Talia", "Alpha tone", "prisoner, a slave, a burden".
-RCPI5761 — "executed on the spot", "The glove carries Talia's scent", "twists low in her chest", "like
-blush", "omega rat", "demands to know how", "hidden power", "Wait", "Caden".
-RCPI3713 — "executed on sight", "It can't be... You...", "as if he'd been struck", "refuses to explain",
-"Be brave... trust me".
-RCPI5438 — "those unworthy who approach her die", "Worthy… Daughter", "much, much more", "silver
-tongue", "whips her".
-RCPI5510 — "She could not afford to believe what she had felt", "A true Luna", "as if it had never
-chosen her at all", "the unworthy will burn", "worthless slave", "wolfless freak", "Who are you?", "as
-if she has been called", "You touched the diadem", "The delegation was of Red Moon", "Mine", "Unworthy".
-
-**Beat indices.** Every index cited was read out of the named script's own beat array (1-indexed) and
-checked for content match: RCPI5443 b4, b5, b7, b8, b9, b10, b11, b12, b18, b19, b21, b22, b23, b24 (24
-beats total); RCPI4027 b2, b3, b5, b8, b14, b15, b16, b17, b18, b19, b23, b24 (24); RCPI5761 b20, b21,
-b22, b23, b24, b25 (25); RCPI3713 b10, b11, b12 (12); RCPI5438 b10, b13, b14, b15 (16); RCPI5510 b8, b9,
-b17, b20, b21, b22, b27, b28 (28). No index cited exceeds its script's length.
-
-**Characters.** Confirmed present in the script each is attributed to: Olivia, Anna, Marcy, George,
-Edward in RCPI5443; Cassandra, Marcy (one beat only — b18), Edward in RCPI4027; Caden (b20 only), Marcy,
-Edward in RCPI5761; Mother Mira, Marcy, Edward in RCPI5510. **Mira is named once in RCPI5761's table and
-is not cited for that script anywhere in this file** — every Mira claim here is RCPI5510's.
-
-**Fix directions.** Each fix was checked against *What is NOT a fault* before it was written. The four
-old prescriptions that do remove one of those things are quarantined in *What is NOT a fault* rather
-than repeated. **One fix in this file failed that check when a second reader ran it, and has been
-corrected:** the fix on *the power is explained* listed "execute the severing" among the things to
-remove from RCPI4027's opening, at architecture scope, with nothing telling the writer to keep it
-anywhere — which would have deleted the arc's only on-screen destruction of the power, the very thing
-the central guard rail protects. It now removes the explanation and relocates the destruction into the
-present day. As the file now stands, no fix removes a power destruction, a long post-peak defeat, a
-grief-register listener state, a self-disqualification beat, an in-Q1 Damon arrival, an unnamed trace
-carried to the merge, or a living witness.
-
-**Could not confirm — named rather than smoothed over:**
-1. **That the hand at RCPI5443 b18 is Damon's.** The table says Talia "turns and sees no one" (b21). The
-   attribution rests on the scent at b24 and on the old entry naming it "Damon's mate scent." Treated as
-   strongly implied, never stated. The fix in *the pull is allowed to complete* does not depend on whose hand it is.
+1. **Whether the hand at RCPI5443 b18 is Damon's.** The table says Talia "turns and sees no one" (b21).
+   The attribution rests on the scent at b24. Treated as strongly implied, never stated. The fix in *the
+   pull is allowed to complete* does not depend on whose hand it is.
 2. **Anna's rank in RCPI5443.** The table calls her "her chief tormentor" (b7) and never says whether she
-   outranks Talia. *The rank above Talia is vacated* claims only that the table establishes a *personal* relation where the shape
-   needs a positional one.
+   outranks Talia. *The rank above Talia is vacated* claims only that the table establishes a *personal*
+   relation where the shape needs a positional one.
 3. **Marcy's motive at RCPI5443 b21–b22.** The table gives b12 ("the trap is already sprung") and b21's
    accusation of "disrupting everything"; the link between them is the table's framing, not a stated
    motive.
 4. **The Council's rank relative to Edward in RCPI4027.** Never stated. What is stated is that the
    Council can threaten Damon's pack (b11) and that Damon overrules Edward (b24).
-5. **Whether the two losers' q1 percentages are the right cut points.** Both are carried from the
-   inventory (39.1% and 53.8%) and were not re-derived here. An open project-level item.
-6. **Winner beats are cited at one remove for content outside the direct quote checks above.** All
-   winner reasoning comes from `rel_FITP-T5.md`, which quotes the beat tables; the quotes were verified
-   against the tables directly, the surrounding paraphrase was not re-derived beat by beat.
-7. **"A true Luna" sits at RCPI5510 b17** in the truncated remainder of that beat's `what_happens`, and
-   also appears in b28's listener state. Confirmed by targeted search, not by reading b17 end to end.
+5. **Whether the two losers' q1 percentages are the right cut points.** Both are carried at 39.1% and
+   53.8% and have not been re-derived. An open project-level item.
+6. **Winner beats outside the direct quotes are cited at one remove.** The quotes were checked against
+   the beat tables; the paraphrase around them has not been re-derived beat by beat.
 
 **Evidence ceiling, restated because it governs the whole file.** Two Q1 concepts exist for this shape's
 losing side. Four entries rest on both and are "observed twice, never contradicted." Three rest on one
 and are provisional. Every entry in *What is NOT a fault* rests on **four winners doing the named
-thing**, which makes that section the most reliable one here — the old entries' faults were tested against what the winners
-verifiably do, not against what one loser failed to do.
-
----
-
-## What changed in this pass
-
-Five corrections raised by a second reader, all applied.
-
-1. **The inversion, in *the power is explained*.** Its fix listed "execute the severing" among the
-   things to cut from RCPI4027's beats 1–6, at architecture scope, with no instruction to put it
-   anywhere else — so a writer following it would have deleted the arc's only on-screen destruction of
-   the power (b5), which is the confiscation step of this shape's engine and is protected two sections
-   later. The finding stands: the fault is that the power is **explained**. The prescription now strips
-   the explanation, keeps the severing on screen, and relocates it into the present day unexplained,
-   with the two winner precedents that do exactly that (RCPI5438 b13, RCPI5510 b20).
-2. **A miscitation in *the one ally who knows the truth*.** The fix said to give the spell to the
-   Council or an enforcer because "the hand that does the damage belongs to rank" — but the winner it
-   cited shows the opposite: in RCPI5510 b20 the nuns' own hands lift the diadem away from Talia, and in
-   b21 Mother Mira's own mouth certifies the lie, both under coercion. The claim "divine authority is
-   never the hand that does the harm" is deleted. Cassandra keeps the spell; what changes is that the
-   coercion becomes one ranked figure naming one consequence, and that she survives the arc holding
-   knowledge she cannot spend (RCPI5510 b27).
-3. **A miscitation in *the rank above Talia is vacated*.** The fix said "the crowd is present and
-   silent," citing RCPI5510 — where the word "crowd" does not appear at all, and where b19 carries no
-   epithet and no crowd because the chamber has just been cleared. The winners' crowds are loud:
-   RCPI5761 b9–b10 the group howls, RCPI3713 b11 the courtyard laughs. The fix now keeps the crowd
-   audible, moves the naming into Marcy's mouth, and cites it where the naming actually is (RCPI5510 b6
-   and b22, RCPI5761 b7).
-4. **A scope, in *the injustice is authored instead of executed*.** Priced at three beats, when the
-   entry's own diagnosis is that RCPI4027 renders no public verdict on Talia's worth anywhere in its
-   present day. Re-priced to architecture: demote the Council **and** write in a whole
-   recognition-and-override movement (RCPI5438 b10 → b13 → b14, or RCPI5510 b17 → b20 → b21).
-5. **A scope, in *the pull is allowed to complete*.** Its scope line read "two beats in RCPI5443 (the
-   residue, not the grip)" while its own fix rewrote the grip at b19 — the beat that lets the contact
-   complete. Re-priced to three beats with b19 named, and the unusable instruction "reverse the order"
-   replaced with "cut at b19 itself."
-
-**The count.** This file was handed over as 31 fixes; the checker could enumerate only 27, and 27 is
-correct — 20 prescriptive bullets under the seven `What to change` headings, plus 7 stage-level
-prescriptions. The figure 31 does not correspond to any set of prescriptions in the file; the likeliest
-source is the seven scope lines counted separately, or the four quarantined old prescriptions, which
-belong to the superseded entries rather than to this file. After this pass the same enumeration gives
-**33** — three of the corrected fixes were split into separate bullets so that each change is actionable
-on its own.
-
-**Unresolved.** Nothing from the correction list. The open items already named above stand: RCPI5443's
-beat table was not opened by the checker, so every loser quote attributed to that script still rests on
-this file's own grep verification; and the two losers' Q1 cut points (39.1% and 53.8%) are carried from
-the inventory and have not been re-derived.
+thing**, which makes that section the most reliable one here.
