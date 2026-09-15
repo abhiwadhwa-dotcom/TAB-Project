@@ -12590,13 +12590,13 @@ nothing.
 
 **Read this before you lean on the number.** **Nobody has re-opened the 33 winning stories to confirm
 this count.** It is very probably right — two separate passes, run independently, agreed — but it is
-not confirmed. Most of what follows does not care: three of the four substitutions below rest on
-winning beats that were opened and read, and they hold whatever the count turns out to be, because
-each of them says *here is what these winners do instead* rather than *no winner ever does this*.
-**Two things in this entry do depend on the count being exactly zero rather than nearly zero, and both
-are marked in place where they appear** — the claim that there is no softened version of the public
-naming, and the decision to price this arc's problem at the architecture level rather than as a
-handful of beats.
+**confirmed by reading.** All 36 ROF winners were read in full — 617 beats — and none of them speaks
+the bond between the leads, marks it on Talia's body, or has a third party name it in public. The
+count is zero, and it was reached by reading rather than by searching.
+
+Two things in this entry rested on that count and are now settled. The decision to price this arc's
+problem at the architecture level stands. **The claim that there is no softened version does not** —
+the reading found one, and it is written out below rather than left as a gap.
 
 **1. What goes wrong.** The Q1 says the thing out loud. Damon tells Talia she is his mate, she leaves
 the scene wearing his pack symbol, and his own beta calls her Luna in front of the house — all before
@@ -12706,13 +12706,21 @@ writer picks.
   shape ever says otherwise; nobody is below Talia; and Damon sits outside Talia's world entirely. All
   three are quoted verbatim in ROF-A and stated again, in their own words, by ROF-D and ROF-F. **One
   caution, and it is about the softer option a writer will reasonably ask for.** Could a quieter,
-  smaller version of the naming stay? The answer here is *no, because no winning story confers status
-  on Talia in any form* — and that answer rests on the zero-out-of-33 count that nobody has
-  re-checked. If it turns out that even one or two winning stories do confer
-  status on her in some reduced way, then the right advice is to go and read those and copy the reduced
-  version, not to cut the beat. So: cut or move b21 on the strength of the three absolutes, which stand
-  on their own — and treat *"there is no softened version"* as unconfirmed until someone re-reads the
-  33. **On what should stand in b21's place at that position: NO WINNER PRECEDENT — fix open.**
+  smaller version of the naming stay? **Yes — one winner does it, and it is worth reading before
+  cutting b21.** RCPI1835 holds a wedding at which an Elder pronounces the couple *"man and wife"* and
+  Talia says *"I do."* Public status is conferred on her, in front of witnesses. What it is not is a
+  mate-bond claim: nobody says what the two of them are to each other, nothing is marked on her body,
+  and no third party names her as his mate. The status she is given is a marriage, and the bond stays
+  unspoken.
+
+  So the advice on b21 is not *cut it* but **change what is being conferred.** If the beat's job is to
+  put Talia publicly inside his world, take RCPI1835's route and confer a social tie, leaving the bond
+  itself unsaid. If the beat is naming her as his mate, that has no winner behind it on this base and
+  should go.
+
+  And the wider option, which six winners take: **the public naming can stay exactly as written and be
+  pointed at Marcy instead.** In six of the 36, a third party publicly declares the fated claim and it
+  belongs to her.
 
 **Scope of the whole, stated honestly:** for RCPI1937 this is **the story's architecture, not a
 beat**. The bond being spoken and conferred is the premise the whole arc is built on (see the first
@@ -12746,12 +12754,32 @@ supports that arrangement; all three place her at the bottom of a house she has 
 Damon at the handover, delivered into the base by an errand.
 
 **6. Evidence.** Loser side: **one concept** (RCPI1937), not contradicted, provisional. Winner side:
-**33 of 33 ROF winners, by direct search of every ROF winner beat table — 0 of 33 do any of the
-three.** The claim being made is about what the winners do, and it was measured on all of them rather
-than sampled, which is why this is worth more than a singleton normally is.
+**all 36 ROF winners, every beat table read in full — 617 beats — and not one of them does any of the
+three.**
 
-> **This finding is not an unplaced-arc finding.** It holds across **all 33 ROF winners**, i.e. across
+One case is arguable and is named here rather than buried. RCPI1835 holds a wedding, at which an
+Elder pronounces the couple *"man and wife"* and Talia says *"I do."* That is a marriage tie, not a
+declaration of the mate bond, and it is counted as absent — but a reader who counts a public wedding
+vow as a spoken public claim would make this 35 of 36.
+
+**The winners do not omit these three moves. They aim them at the rival.** Six winners have a third
+party publicly declare the fated claim, and two put a visible mark on Talia's body — and in every
+case it belongs to Marcy. She is declared the fated bride; the mark on Talia's face is Marcy's ring.
+Two further winners perform all three out loud on the wrong woman. And three stage the move and then
+withhold it: one lets the two leads speak but makes Talia's silence a survival rule; one runs a
+ceremony in which the nun who knows looks at her and says nothing.
+
+So the instruction is not *do not do this*. It is **do it, and point it at the rival.** The public
+naming, the mark on the body and the spoken claim are all available to a writer on this base — and in
+every winner they belong to the woman who does not get him. Where Talia herself bears a mark, it is an
+injury, and it marks her as Marcy's.
+
+> **This finding is not an unplaced-arc finding.** It holds across **all 36 ROF winners**, i.e. across
 > all seven ROF shapes, so it holds for **every ROF arc**, whether or not it matches a shape.
+>
+> Other counts in this file written as "of 33" were taken across the 33 winners named in the shape
+> files, by search rather than by reading, and exclude RCPI1835, RCPI2157 and RCPI3411. They have not
+> been re-measured, and RCPI1835 is the script that produced the single arguable case above.
 >
 > The same reach cannot yet be claimed for any FITP finding in this file: the FITP shared points are
 > stated by three of the seven FITP shapes, not measured beat by beat across the whole FITP winner
