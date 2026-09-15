@@ -5,6 +5,95 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-14/15] — Beat Evaluator: THE FAILURE FILE RETIRED. Every failure claim in the knowledge base set against the winners; two-thirds did not survive. Everything that breaks an arc now lives inside that arc, in one file.**
+
+**The method, applied to four separate bodies of failure knowledge.** Each was set against the
+winning scripts it was supposed to discriminate from. None had been.
+- **The 28 failure entries** — 277 named faults tested. **184 are things the winners of that shape
+  also do.** Six of its fixes told writers to remove the very thing that wins.
+- **The relationship structure** — 521 points across 55 losing scripts. **199 gaps, 23 covered.** The
+  old file described what characters *felt*, never the arrangement between them. "Outranks",
+  "impunity", "no consequence", "never share a scene": zero occurrences across all 28 entries.
+- **The 30 wrong-arrival seeds and 5 PS signatures** — 35 tested, **2 held as written.**
+- **The 5 general PS rules** — tested across all 53 winning and 61 losing spots. **None holds. Two run
+  against the outcome.**
+
+**ROOT CAUSE, verified in the pipeline and not inferred:** the failure signatures were built by
+comparing losing scripts to each other, never to the winning shape each was trying to be. The
+clustering script reads loser scripts only. Not a mistake at the time — the winner baseline did not
+exist until 2026-09-13.
+
+**WHAT REPLACES IT.** Eleven arcs rebuilt: faults confirmed across more than one story, faults seen in
+one story so far, **what is NOT a fault because the winners do it too**, and the wrong moves stage by
+stage. ~230 fixes, each citing a winner and a beat, 13 left open as `NO WINNER PRECEDENT` rather than
+invented. Merged into `winner_templates.md` under each arc — 1.02 MB → 1.65 MB. `relationships.md`'s
+duplicate what-breaks lists became pointers. Three lists per arc became one.
+
+**THE SPOT LAYER IS NOW DESCRIPTION, NOT DIAGNOSIS — Abhi's call.** Ten things tested at that layer;
+none separates a winner from a loser. **The same spot text has run on both sides of the line** — one
+pair byte-for-byte identical at $5.03 and $8.53, another identical move for move at $5.13 and $7.61,
+four openings and six closes word-for-word on both sides. **One identical text sits $2.68 from
+itself.** The pattern-to-arc pairing was tested too and fires on 6 of 70 scripts with an effect a
+fifth of that noise. Both five-check systems removed — the file's rules and a second set inside the
+prompt, whose first check would have failed winners at $4.23–$4.93.
+
+**FOUR CLAIMS OF MINE RETRACTED, each caught by a control rather than by reasoning.**
+1. The want-ladder fault was reported all day as **6 of 6** concepts, the best-evidenced finding in
+   the corpus. It is **3** — a winner runs the same fifteen-year compression, verified, and that
+   script breaks **0 of 30** relationship points.
+2. "All five FITP shapes have zero stage-level wrong moves" — **false.** They all have six. My parser
+   read the wrong field because the headings carry a colon.
+3. The final-line PS rule "now has winner evidence" — **not universal.** Six winners stop on a bare
+   confirmation, four on the flat phrase "Alpha Damon's fated mate" at $4.23–$5.17.
+4. The ROF-F match verdict on a submitted arc was over-claimed — see below.
+
+**THE 0-OF-33 CLAIM VERIFIED BY READING, AND IT BECAME POSITIVE GUIDANCE.** All ROF winners read in
+full — 617 beats. The count was **36, not 33**; the earlier measurement excluded three scripts and one
+of them held the only arguable case. The claim holds: none speaks the bond between the leads, marks it
+on her body, or has a third party name it. **But three of four agents independently found that the
+winners do not omit these moves — they aim them at the rival.** Six winners have a third party
+publicly declare the fated claim; two mark Talia's body — every time it belongs to Marcy. The
+instruction is not *do not do this*, it is **do it and point it at the rival.** The read also found the
+softened version the file had asked for, closing one open fix.
+
+**TEMPLATE A CONTAMINATION — five fabricated winner attributions, same class as the Template D
+contamination.** Its stage text required Talia to receive an errand, carry towels, follow Anna's
+direction and stand before a door, two of them marked as observed in all three winners. Across those
+three winners: **Anna 0, towel 0, errand 0.** Found by an agent testing the template against a
+submitted arc, which it would otherwise have claimed. My own first check called Template A clean — the
+slice started at a contents-page line and measured 600 KB of the file.
+
+**TWO WINNER RULES CORRECTED AT SOURCE.** ROF-F's "the relationship is established non-verbally" —
+words between the leads are permitted and win; what is withheld is the naming. ROF-D's rung order —
+the returned want may precede the floor, contradicted by its own cited winner.
+
+**THE PROMPT REWRITTEN TO MATCH.** `system_prompt_sandbox_mode3.md` is the live one and the only one
+matching the knowledge base; the other two reference two and three files against the seven that exist.
+Zero references remain to failure signatures, singleton clusters, theoretical entries or the retired
+file. `tab_prose.md` was in the upload and referenced nowhere — now listed.
+
+**A LIVE MATCH TEST, twelve templates each argued independently.** A submitted arc: ROF-B, ROF-E,
+ROF-G, ROF-A and all five FITP templates ruled out on named requirements; ROF-C and ROF-D partial;
+ROF-F strong. **Verdict over-claimed and corrected in-session:** the requirement lists are different
+lengths so the ratios are not comparable, and the handover does not separate ROF-D from ROF-F — both
+arcs' winners hand over at that door, and ROF-F's doorway citation is miscited (a prophecy at a
+pedestal). What actually separates them is that the arc has ROF-F's pre-meeting pull and lacks ROF-D's
+want-ladder. **Nobody tested the two head to head. Unresolved, and first up next session.**
+
+**Close checks.** Git clean. 136 beat tables / 128 Done — the 8 extra are test submissions
+(ARSHITA01, SHLOK01–05, TESTREBUILD, TESTSUB01), and nothing is Done without a table. Inventory: 284
+Pending, 158 SKIP (Other IP), 59 Done Loser, 53 Done Winner, 15 SKIP (Short), 16 pair entries.
+
+**STILL OPEN.** The ROF-D vs ROF-F adjudication · two winners analysed as losers and still unplaced
+(RCPI2157, RCPI3411) · **JUN251355 at $2.87, the cheapest arc in the corpus, belongs to no template
+and is unexplained** · an unresolved canon flag on RCPI1865 b15–b16 needing the script text · one
+misaligned beat-table column (RCPI3381 b14) · two CPIs disagreeing with source · recorded Q1
+boundaries late on four scripts · other counts in the unplaced section still written "of 33" and taken
+by search · **the real-writer gate, open since 2026-09-13 and the only test of whether any of this is
+usable.**
+
+---
+
 **[2026-09-13c] — Beat Evaluator: THE WINNER CORPUS READ IN FULL. Relationship knowledge built for every shape; the failure file diagnosed and found to be grouped on the wrong axis.**
 
 **Three new knowledge files, all read from the corpus rather than composed.** `winning_openings.md`
