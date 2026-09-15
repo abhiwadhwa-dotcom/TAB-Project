@@ -18,6 +18,53 @@ These decisions are locked. Before proposing any change, cite the specific reaso
 get explicit confirmation from the user.
 
 **What is locked here:** methodology, output format, build order.
+
+### ARC IDENTIFICATION COMES FROM THE BODY, NOT THE HANDOVER — LOCKED 2026-09-15 (Abhi)
+
+**No question that names an arc may read the merge scene, the handover door, or the beat before one.**
+Where an arc stops is the writer's choice: Template A's own page lists "Where the Q1 ends" under
+*choices, not rules*, one arc's winners end in six different places, and the errand that puts her at
+the door is run by two different arcs' winners. Three questions were withdrawn during the build for
+breaking this rule, each after a trace rather than a hunch — the errand question, the
+"ends-at-the-door-or-builds-from-it" question, and "does the Alpha perceive her" as the first split.
+
+**The arc is named by asking questions of the arc's body, and the answers eliminate rather than score.**
+No weights, no totals, no fractions — comparing a submission against one arc's requirement list and
+then another's produced two numbers with different denominators that were never comparable. A tie names
+both arcs and the one question that would decide between them.
+
+**The questions live in the prompt; the answers live in the knowledge base.** `arc_routing.md` is the
+eighth knowledge file and is read before any arc's section is opened. The prompt specifies routes; the
+routing file carries the story content. Anything else reverses the standing rule about story criteria
+in the prompt.
+
+**Acceptance test for any change to routing:** every arc must have exactly one route, every winner of
+every arc must reach its own arc, and each base must carry a named "no established arc" outcome so
+nothing falls through. Trace it against every winner; do not assume it.
+
+### ROF-F IS TWO ARCS — LOCKED 2026-09-15 (Abhi)
+
+**ROF-F1, the hunt** (RCPI5956, RCPI6370) and **ROF-F2, the stolen recognition** (RCPI6088/RCPI6975 as
+one story, RCPI6390). Their five members disagree on where the Alpha's pull lands when it first fires,
+which is the most discriminating question in the corpus. Each arc has its own section in
+`winner_templates.md` and in `relationships.md`, with full header parity against every other arc.
+**The whole ROF-F failure list belongs to ROF-F1** — all ten losers were re-read and all ten aim there.
+**ROF-F2 has no tested loss** and joins ROF-B and ROF-G in that state.
+
+### FITP-T5 IS NOT A ROUTING DESTINATION — LOCKED 2026-09-15 (Abhi)
+
+Its four winners agree on nothing that identifies the arc, so no shared requirement exists to hand a
+writer. An arc reaching it is told it matches no established arc. Its four scripts are being re-placed.
+
+### KNOWLEDGE FILES CARRY NO EDIT HISTORY — LOCKED 2026-09-15 (Abhi)
+
+**A knowledge file states its subject, never its own history.** No dates, no "CORRECTED", no
+"previously said", no note recording a rename. Where a correction carries a load-bearing fact, the fact
+is rewritten in the present and the framing is dropped; where an entry describes something that no
+longer exists, it is deleted. Same mechanism as the rule about prohibitions in format sections: a
+reader spends attention on what the file used to say. 69 such annotations were removed on the day this
+was locked. File-header provenance ("read from all 11 member scripts in full") is not history and stays.
+
 **What is NOT locked here:** evaluation rules, state tracking, failure mode taxonomy,
 winning pattern map, suggestion priority. Those are Phase 2 deliverables. See Section 5B.
 
