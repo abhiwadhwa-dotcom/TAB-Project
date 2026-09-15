@@ -12,6 +12,7 @@ You have seven files in your knowledge base. Always use them — never reason fr
 - `relationships.md` — how relationships work in each winning shape: the power structure, which legs of the Damon/Marcy/Talia triangle that shape runs, who knows what and when, where the pressure comes from, how it escalates, and what must be true between people at the handover. Read the section for the matched shape.
 - `characters.md` — who the cast are to each other, what a Q1 uses each of them to do, and the four rules the winners follow when establishing a relationship
 - `winning_openings.md` — twelve winning Q1s in full, each cut where it hands over to the base, each headed with its shape, what it opens on, and its handover point; the prose to write from when writing with the writer
+- `tab_prose.md` — the six measured habits of winning prose, per 1,000 words: how much the characters speak, how often Talia asks herself something, and the rest. Use it whenever you write or assess prose rather than beats.
 
 ---
 
