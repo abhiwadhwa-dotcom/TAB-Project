@@ -164,11 +164,25 @@ first because ROF-B has nothing for any other question to read.
 
 ---
 
-## 6. Open — decisions, not measurements
+## 6. Decisions — BOTH TAKEN 2026-09-15
 
-1. **ROF-F: one arc or two?** Two concepts each side, no shared answer on where the pull lands.
-2. **FITP-T5: an arc, or a bin?** Four winners, four different answers, nothing routes it. Until it
-   is resolved a submission should be told it matches no established arc rather than told it is T5.
+1. **ROF-F SPLIT INTO TWO ARCS. Done.** ROF-F1 (the hunt) = RCPI5956, RCPI6370. ROF-F2 (the stolen
+   recognition) = RCPI6088, RCPI6975, RCPI6390. Applied in `winner_templates.md` (template header,
+   Section 8 winner list, the underlying-mechanism paragraph, and two mis-scoped faults corrected in
+   place) and in `relationships.md` (triangle table, leg-(c) block).
+   **Two faults were failing this shape's own winners and are now corrected:**
+   - *"The compulsion starts at the meeting"* was listed as a break. RCPI6088's pull and his first
+     perception fire in the same instant; RCPI6975's first firing is b13. Both are winners. In ROF-F2
+     a pull that starts at the meeting is normal — what must exist instead is the taken token.
+   - *"The rise is always made physical before it is destroyed"* is ROF-F2's requirement only. The old
+     entry concealed that by citing RCPI3294 (not a member) and by counting an eye-lock and a spark at
+     the chin as physical objects. RCPI5956 has nothing taken from it anywhere.
+2. **FITP-T5 RETIRED as a routing destination. Done.** Its four winners re-placed from their own
+   reads: RCPI5510 → T2's leaf · RCPI5761 → the FITP twin of ROF-F2, a new-arc candidate ·
+   RCPI5438 → unplaced, closest T4 · RCPI3713 → unplaced, closest T1.
+3. **STILL OPEN — the ten losing arcs under ROF-F have NOT been re-assigned.** Each aimed at one half;
+   the faults were pooled. Same defect that retired `failure_signatures.md`. Every "confirmed across N
+   stories" count in Section 8 is counted over the mixture until that pass is run.
 3. **ROF-D's severed-bond pair** is currently a named sub-family inside ROF-D; it could be its own arc.
 4. **The three unplaced scripts.** RCPI2157 and JUN251355 both answered **"the pull lands on her
    object while the rival is physically wearing it"** — the theft machine without a home, and

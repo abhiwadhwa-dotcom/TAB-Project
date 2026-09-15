@@ -4154,10 +4154,49 @@ The PS families most aligned with this template are those that establish the cos
 
 ---
 
-Template F — Damon-Compulsion / Dream-Scent Recognition Arc
-Scripts in this template: RCPI5956, RCPI6370, RCPI6088, RCPI6975, RCPI6390
-REMOVED 2026-09-04: RCPI3294 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
-Distinct concepts: 4 (RCPI6088/RCPI6975 near-twins — same Sylvie-awakening/scent-theft structure; RCPI5956, RCPI6370, RCPI6390, RCPI3294 each distinct)
+Template F — SPLIT INTO TWO ARCS, 2026-09-15. **Do not route a submission to "ROF-F".**
+
+The five members run two different machines. All five beat tables were read independently
+(one reader per script, no template in context) and they disagree on the single most discriminating
+question in the corpus — where the Alpha's pull lands when it first fires.
+
+**ROF-F1 — THE HUNT.** RCPI5956, RCPI6370. Two distinct concepts.
+The pull is his, it is aimed at her, and it reaches her body. RCPI5956: a recurring dream seven beats
+before he first sees her, a seer who withholds her name, territories searched and nothing found.
+RCPI6370: it opens on "an inexplicable hunger for a woman he can't stop thinking about", and at 2am he
+follows her scent to the kitchen "without deciding to". **Nothing of hers is taken and held by the
+rival in either.** RCPI5956's reader: "Nothing is taken. No beat depicts an object, status, name,
+wolf, power, bond or promise of hers being removed within the span."
+
+**ROF-F2 — THE STOLEN RECOGNITION.** RCPI6088, RCPI6975 (near-twins, one concept), RCPI6390.
+Two distinct concepts. The pull is real, it fires on a token that was taken from her, and it lands on
+the rival, who ends the Q1 holding the recognition. RCPI6088 b10-b11: her stolen glove is on Marcy's
+hand and he kisses it — "It's... it's you" — to Marcy. RCPI6975 b13: the same, and Marcy is crowned
+on the strength of it. RCPI6390 b16-b17: scent residue on a pedestal she has already left, re-aimed
+onto the rival within one beat. **In all three the Alpha's pull starts at or after his first
+perception of her — which the old fault list called a break.**
+
+REMOVED 2026-09-04: RCPI3294 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted. **It is still cited as evidence in several places below; every such citation is evidence from a non-member and must not be counted.**
+
+**WHAT THE SPLIT DOES TO THE KNOWLEDGE BELOW — read before using any of it:**
+- **The rival-side material is shared and survives intact.** Items 1-8, 10 and 11 of the every-winner
+  list are about the rival and hold for all five: her claim is always political and never sensed, she
+  acts against Talia on the page, the formal bond between them is never stated, her want is single, no
+  listener line invites sympathy for her, she never learns the truth, and the Alpha is an outsider to
+  the house. Both arcs inherit these unchanged.
+- **The engine-side material splits, and not evenly.** Every claim about when the pull starts, what
+  carries it, what object is taken and who holds it belongs to ONE arc. The concrete moves — the
+  stolen garment, the misattribution device, the rise-and-fall ladder — are ROF-F2's, not shared.
+- **Item 9's clause "words between the leads are permitted, and they win" now rests on ONE member**
+  (RCPI6370 b3-b5) plus RCPI3294, which is not a member. Treat it as a ROF-F1 observation backed by a
+  single script, not as a shape-level permission.
+- **Two entries in the failure list are mis-scoped and are corrected in place below** — see the
+  compulsion entry, part (ii), and "the rise is never made physical".
+- **The ten losing arcs were tested against "ROF-F" as one shape and have NOT been re-assigned.**
+  Each loser aimed at one half; the faults were pooled across both. This is the same defect that
+  retired `failure_signatures.md` — knowledge built by comparing against the wrong target. Until the
+  losers are re-assigned, read every "confirmed across N stories" count in this section as counted
+  over a mixture.
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-F — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
@@ -4413,14 +4452,25 @@ affected by her presence or scent, and Damon must not arrive at any pre-merge be
 correct identification of the compulsion's source in conscious reach.
 
 UNDERLYING MECHANISM:
-This template produces forward-lean urgency by establishing Damon's compulsion through absence — through the pre-encounter signals (dream, scent, seer's warning, plan-dismantlement) that fire before direct proximity. The listener's knowledge advantage is not about the story's outcome but about the compulsion's source: they know whose dream-image he keeps seeing, whose scent he can't stop tracking, whose pain he felt across distance. The specific psychological principle is source-irony: the most powerful Alpha in the realm is being systematically overridden by a force generated by an omega whose name he may not yet know. The listener watches this override as confirmation of the PS's establishment of Talia's cosmic significance — and they watch for the moment of full proximity when the compulsion can no longer be managed, explained away, or misdirected. What would collapse this template is premature proximity without established compulsion: if Damon and Talia are in the same space before the compulsion's pre-encounter signals have been established, there is no source-irony — just a meeting between two characters. The template requires the compulsion to be documented through distance before proximity arrives.
+This template produces forward-lean urgency by establishing Damon's compulsion through absence — through the pre-encounter signals (dream, scent, seer's warning, plan-dismantlement) that fire before direct proximity. The listener's knowledge advantage is not about the story's outcome but about the compulsion's source: they know whose dream-image he keeps seeing, whose scent he can't stop tracking, whose pain he felt across distance. The specific psychological principle is source-irony: the most powerful Alpha in the realm is being systematically overridden by a force generated by an omega whose name he may not yet know. The listener watches this override as confirmation of the PS's establishment of Talia's cosmic significance — and they watch for the moment of full proximity when the compulsion can no longer be managed, explained away, or misdirected. **CORRECTED 2026-09-15.** The paragraph above describes **ROF-F1 only** — the hunt, RCPI5956 and
+RCPI6370. "Premature proximity without established compulsion" collapses that arc and is its real
+fault. **It does not describe ROF-F2** (RCPI6088, RCPI6975, RCPI6390), where the compulsion is NOT
+documented through distance: it fires at or after first perception, on a token taken from her, and
+lands on the rival. ROF-F2's source-irony is not "whose dream-image he keeps seeing" but "whose scent
+he is kissing on the wrong woman's hand."
 
 # Section 8 — ROF-F · Damon-Compulsion / Dream-Scent Recognition Arc
 ## The tested failure list for this shape
 
-**Winners this section is measured against — six, all read in full:**
-RCPI5956 (12 beats, q1 11.6%) · RCPI6370 (16, 36%) · RCPI6088 (15, 36.3%) · RCPI6975 (18, 38.4%) ·
-RCPI6390 (18, 33.2%) · RCPI3294 (22, 47.9%).
+**Winners this section is measured against — FIVE, not six, and they belong to TWO ARCS (split
+2026-09-15; see the template header above):**
+- **ROF-F1, the hunt:** RCPI5956 (12 beats, q1 11.6%) · RCPI6370 (16, 36%)
+- **ROF-F2, the stolen recognition:** RCPI6088 (15, 36.3%) · RCPI6975 (18, 38.4%) · RCPI6390 (18, 33.2%)
+- **NOT A MEMBER:** RCPI3294 (22, 47.9%) — removed 2026-09-04. Every citation of it below is evidence
+  from a non-member.
+
+**Every "confirmed across N stories" count in this section was counted over the mixture of both arcs
+and over RCPI3294. The counts are not re-verified per arc.**
 
 **Losing arcs tested (ten):** RCPI1956 · RCPI3562 · RCPI6240 · RCPI6891 · RCPI5988 · RCPI3223 ·
 RCPI6373 · RCPI6087 · RCPI6630 · RCPI6786.
@@ -4596,9 +4646,24 @@ nobody in the story can see and nobody can discharge.** That entry is the pressu
 
 #### What goes wrong
 
-The pull that the whole Q1 runs on either never exists, or it starts at the moment the two leads meet,
-or it gets spent inside the Q1 — in a conversation with her, in an offer of
-protection, or by an outside authority turning out to be able to switch it off on request. Afterwards the listener holds nothing the characters do not.
+The pull that the whole Q1 runs on either never exists, or it gets spent inside the Q1 — in a
+conversation with her, in an offer of protection, or by an outside authority turning out to be able to
+switch it off on request. Afterwards the listener holds nothing the characters do not.
+
+**PART (ii) CORRECTED 2026-09-15 — "it starts at the moment the two leads meet" is NOT a fault in
+ROF-F2.** As written it failed two of this shape's own winners: RCPI6088's pull and his first
+perception of her fire in the same instant at b10, and RCPI6975's first firing is b13, on the rival's
+glove. Both are winners. The loser instance cited for this part, RCPI6373 b5 ("their eyes meet for
+exactly one second… then Damon's mate bond detonates"), differs from them not in WHEN the pull starts
+but in what stands behind it: RCPI6088 has a garment and gloves taken from her in public three beats
+earlier, and RCPI6975 the same. RCPI6373 has, in the entry's own words, "nothing behind it."
+
+**So the fault splits by arc:**
+- **ROF-F1 (the hunt):** a pull that starts at the meeting IS the break — the arc's whole asymmetry is
+  that he is hunting something he cannot locate. RCPI5956 runs seven beats of it before first sight.
+- **ROF-F2 (the stolen recognition):** a pull that starts at the meeting is NORMAL AND CORRECT. What
+  must exist instead is the token — something of hers, taken in public, in the rival's possession when
+  the pull fires. Its absence is the break, not the timing.
 
 #### What this shape actually needs
 
@@ -5142,11 +5207,22 @@ him reading her letter.
 **What goes wrong.** The lift Talia gets is a conversation, not a thing. When the fall arrives, nothing
 visible is removed from her, and the loss has to be read off the emotional annotation.
 
-**What this shape needs.** "**The rise is always made physical before it is destroyed.**" A gown (6088
-b5; 6975 b7, stitched by candlelight), a glowing diadem (6390 b12), a scent in the body (3294 b10), a
-spark at the chin (6370 b3), an eye-lock (5956 b10). Never an abstraction. The object is then what gets
-taken, torn, stolen or reassigned — 6088 b8, the gown torn off and the gloves stolen; 6975 b11, the same
-act with the labour divided — "which is why the destruction is legible without explanation."
+**What this shape needs — RE-SCOPED 2026-09-15. This is ROF-F2's requirement, not ROF-F's.**
+
+"The rise is always made physical before it is destroyed" holds for **ROF-F2 only**, and there it is
+exact: a gown (6088 b5; 6975 b7, stitched by candlelight) or a glowing diadem (6390 b12), then taken,
+torn, stolen or reassigned — 6088 b8, the gown torn off and the gloves stolen; 6975 b11, the same act
+with the labour divided — "which is why the destruction is legible without explanation."
+
+**It does NOT hold for ROF-F1, and the old version of this entry concealed that three ways.** It
+counted "a scent in the body (3294 b10)" — RCPI3294 is not a member, removed 2026-09-04. It counted
+"a spark at the chin (6370 b3)" and "an eye-lock (5956 b10)" as physical objects; neither is a thing
+that can be taken from her, and RCPI5956's independent read states plainly that **nothing is taken from
+her anywhere in its twelve beats.** So of the six citations, three were ROF-F2, one was a non-member,
+and two were moments rather than objects.
+
+**Do not apply this to a ROF-F1 arc.** An arc where the pull is his, aimed at her, and nothing of hers
+is in the rival's hands is running RCPI5956's machine, and RCPI5956 has no object either."
 
 **What it costs at the hand-over.** The arc's required exit state for Talia's sense of her own worth, and its rule that
 every rise is converted into a larger fall. With no object the ladder has no rungs the listener can see,
@@ -8546,9 +8622,45 @@ The native PS for T4 is world-stakes or loss-stakes: either a cosmic-deadline PS
 
 ## FITP-T5: STRUCTURAL INJUSTICE / SUPPRESSED RECOGNITION ARC
 
-Template T5 — Structural Injustice / Suppressed Recognition
-Scripts in this template: RCPI5761 (stolen scent gloves), RCPI3713 (Luna Trials / bait trap), RCPI5438 (serpent oracle killed), RCPI5510 (diadem suppressed)
-Distinct concepts: 4
+Template T5 — **RETIRED AS A ROUTING DESTINATION, 2026-09-15. Never route a submission here.**
+
+All four beat tables were read independently (one reader per script, no template in context) and
+**they agree on nothing that routes.** Four winners, four different answers to where the Alpha's pull
+first lands, four different carriers, and no agreement on whether he perceives her at all.
+`relationships.md` already said as much in its own words — *"built to fail; (c) misdirects, is severed,
+or never fires — in all four"* — and the measurement adds that nothing else routes it either.
+
+**A submission cannot be told "your arc is T5" because there is no shared requirement to hand it.**
+Until the four are re-placed, an arc that reaches here is told it matches no established arc, which is
+the honest answer.
+
+**WHERE THE FOUR ACTUALLY LAND, from their own reads — placements, not memberships:**
+
+- **RCPI5510 (diadem suppressed) → FITP-T2's leaf. The strongest of the four.** Its carrier is a
+  sacred judging object (the diadem, b13-b17) and its suffering peak is Alpha Edward arriving drunk
+  with a whip — "You touched the diadem" (b28). Both are T2's answers: a sacred object that tests
+  people, and a drunk Edward whose violence outweighs the rival's. Check it against T2's member list
+  before adding it.
+- **RCPI5761 (stolen scent gloves) → NOT T3. It is the FITP twin of ROF-F2.** Its pull fires on her
+  midnight-blue glove while the rival is wearing it — b23, "lifts the gloved hand to his nose" — and
+  the recognition goes to the rival. That is ROF-F2's machine exactly, in the FITP house. T3's leaf is
+  the same answer but T3's own requirements are food-specific (the frying pan, the tiramisu, a fixed
+  six-step escalation), so this is a **new-arc candidate**, not a T3 member.
+- **RCPI5438 (serpent oracle killed) → FITP-T4's leaf on the carrier, but it fails T4's own
+  requirement.** Its pull never fires and a prophecy carries the leg — T4's answers. But T4 requires a
+  Damon thread intercut with hers (T4 item 6, all four winners), and in RCPI5438 the Alpha never
+  appears in any beat. **Unplaced, closest T4.**
+- **RCPI3713 (Luna Trials / bait trap) → FITP-T1's leaf minus the dream.** He perceives her by sight
+  at an eye-lock (b10, "as if he'd been struck") and the pull lands on her — T1's answers. But its
+  carrier is **nothing at all**, where T1's is a dream in all seven, and T1's seventeen requirements
+  are specific to the dream-summons-kitchen sequence. **Unplaced, closest T1.**
+
+**So T5 dissolves: one moves, one is a new-arc candidate, two are unplaced-with-a-nearest-neighbour.**
+
+**What the material below is still good for.** The rival-side and Edward-side observations hold for
+the four scripts they were read from, and the suffering-peak and passivity findings are real about
+those four. **What they are not is a shape** — nothing below can be handed to a submission as "the
+requirements of your arc", because no two of the four share the engine.
 
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T5 — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
