@@ -12,7 +12,7 @@ different bases can give identical answers and that is not a problem.
 
 ## ROF — four questions, in this order.
 
-**Every question here is about the BODY of the arc.** None of them asks where the arc stops, which scene it
+**Every question here is about the BODY of the arc.** None asks where the arc stops, which scene it
 hands over at, or what happens in the beat before the handover. Those are the writer's choices — one
 arc's winners use several different doors, and the errand that puts her at the door is run by two
 different arcs' winners. A question about the handover cannot name the arc.
@@ -25,55 +25,65 @@ different arcs' winners. A question about the handover cannot name the arc.
   beats, which is why this question is first.
 - **Yes** → R2.
 
-### R2. Does the Alpha perceive her inside the Q1 — by sight, sound or scent?
+### R2. Is the rival's claim on the Alpha built on something taken from or denied to her?
 
-Narration the listener receives is never the Alpha perceiving her. A displaced trace counts — a scent
-on a stolen glove, a residue in a room she has left — because he is perceiving something of hers.
+Built on, not merely stolen. Two ways it runs, and both count:
+- **She holds it.** The rival wears, presents or inherits the thing as the ground of her claim — a ring
+  on her finger, a sealed envelope she says is hers, a glove on her hand.
+- **The heroine is deprived of it.** The rival's standing rests on the heroine no longer having it — a
+  wolf silenced, a Luna marking stripped and the record erased, a celestial bond severed. Nobody holds
+  it; the claim rests on its absence.
 
-- **Yes** → R3.
-- **No** → R4.
+A rival who takes something and does nothing with it is neither. The test is whether her standing with
+the Alpha would survive the thing being restored.
 
+- **Yes** → R3. Three arcs live here.
+- **No** → R4. Four arcs live there.
 
-### R3. When his pull first fires, where does it land?
+### R3. The arcs where her loss funds the rival's claim. Whose recognition fires on the thing?
 
-- **On her, in the same beat he first perceives her, with her bodily present** → **ROF-C**.
-  Its three winners fire the scent off her own body as she bolts; no object carries it, and the
-  recognition is his own.
-- **On her, and the pull was already running before he perceived her** → **ROF-F1, the hunt**.
-  RCPI5956 runs seven beats of dream before first sight; RCPI6370 opens on the hunger itself.
-  *(Follow-up that separates F1 from ROF-C, since both land on her: ROF-C's pull fires at the instant
-  of first perception, F1's runs for beats beforehand.)*
-- **On the rival, via a token of hers the rival is physically holding** → **ROF-F2, the stolen
-  recognition**. RCPI6088 and RCPI6975: her stolen glove on the rival's hand, and he says "It's… it's
-  you" to the rival. RCPI6390: scent on a pedestal she has left, re-aimed onto the rival within a beat.
-- **Nowhere — the pull fires unaimed** → **no ROF arc.** Say so, and do not fall through to R4: R4
-  belongs to arcs where he never perceives her, and an arc that reaches R3 has already failed that
-  test. In ROF an unaimed pull appears only where the Alpha never perceives her at all — the
-  severed-bond pair at R4. An arc where he perceives her AND the pull is unaimed matches no ROF winner.
-- **It never fires at all, though he perceives her** → **no ROF arc.** Same rule: say so rather than
-  routing on.
+- **A dying parent's charge sits on the thing, and that charge powers an action of hers inside the
+  Q1 — she goes after it herself — while the Alpha's pull is absent from the whole arc** → **ROF-G**.
+  Its two winners: a ruby ring pressed into a six-year-old's hand with a command to keep her lineage
+  secret, and an emerald necklace with a deathbed instruction that it holds "the key to your future."
+  In both the charge is quoted at the moment she decides to move, and in both the Alpha exists in one
+  beat and perceives nothing.
+  *(A dying parent's gift alone is not enough — RCPI2064's ring comes from a deathbed too and is
+  ROF-D. What makes it ROF-G is the charge driving her to act.)*
+- **The Alpha's own pull fires on the thing while the rival is holding it, and he perceives her** →
+  **ROF-F2, the stolen recognition**. RCPI6088 and RCPI6975: her stolen glove on the rival's hand, and
+  he says "It's… it's you" to the rival. RCPI6390: scent on a pedestal she has left, re-aimed onto the
+  rival within a beat.
+- **The Alpha's pull does not fire on the thing — the recognition is someone else's, or none fires at
+  all** → **ROF-D**. This is the arc's own all-eleven finding: the rival's claim rests on something
+  taken from or denied to her, and the listener knows it before the rival does. A ring (RCPI2064,
+  RCPI2458), an envelope (RCPI3298, RCPI3215, RCPI3251, RCPI3283), a wolf (RCPI3676, RCPI6176), a Luna
+  marking (RCPI6091), a severed celestial bond (RCPI7000, RCPI6061). In five of the eleven the male who
+  performs the recognition is the house Alpha or another visiting Alpha, reading the object and
+  declaring the rival the fated bride while she stands there and receives none of it; in four the pull
+  never fires at all.
+  - Then one follow-up, to place it inside ROF-D: **is the thing a bond torn in infancy, with the
+    Alpha searching for something he cannot name and no object anywhere?** Yes → the **severed-bond
+    pair** (RCPI7000, RCPI6061). No → the main body of ROF-D.
 
-### R4. Who holds the connection, and what carries it physically?
-
-This is the question that separates the arcs where he never perceives her, and there are four of them.
+### R4. The arcs where her loss does not fund the claim. What carries the connection instead?
 
 - **She petitions an off-page divine power, and the listener alone is told the answer was already
   sent** → **ROF-A**. The Alpha exists in one or two beats, as narration, and never perceives her; the
   rival is not her tormentor — the omega collective and the house Alpha are.
-- **A dead parent's charge sits on an heirloom the rival is now wearing, and she acts to get it back**
-  → **ROF-G**. The only ROF arc where she acts to recover something.
 - **A prophecy or an oracle's instrument carries the bond across two threads that never meet** →
   **ROF-E**. All five winners intercut her location with his; the leads never share a scene.
-- **The recognition belongs to someone other than the Alpha — the house Alpha or another visiting
-  Alpha — and it fires on a thing of hers that the rival is holding** → **ROF-D**. Five of its eleven
-  winners run exactly this: Edward or another Alpha examines the stolen ring or the stolen envelope and
-  declares the rival the fated bride, while she stands there and receives none of it. The status
-  transfers to whoever holds the object.
-- **A bond torn in infancy, and the Alpha searches for something he cannot name — no object anywhere**
-  → **ROF-D, severed-bond pair** (RCPI7000, RCPI6061). Both open on an infant's scream as the bond
-  tears.
-
----
+- **His pull lands on her in the same beat he first perceives her, with her bodily present** →
+  **ROF-C**. Its three winners fire the scent off her own body as she bolts; no object carries it, and
+  the recognition is his own.
+- **His pull was already running before he perceived her, and it is aimed at her** → **ROF-F1, the
+  hunt**. RCPI5956 runs seven beats of dream before first sight; RCPI6370 opens on the hunger itself.
+  *(This and ROF-C both land on her. The separator is timing: ROF-C's fires at the instant of first
+  perception, ROF-F1's has been running for beats.)*
+- **His pull fires unaimed, or never fires though he perceives her** → **no ROF arc.** Say so. In ROF
+  an unaimed pull appears only where her loss funds the claim and the recognition is not his — the
+  severed-bond pair at R3. An arc where he perceives her and the pull is aimed at nothing matches no
+  ROF winner.
 
 ## FITP — two questions.
 
@@ -119,10 +129,10 @@ base is wrong rather than the arc — say so and ask the writer before going fur
 
 ## What this routing cannot do
 
-**One ROF-D winner cannot be reached by these questions: RCPI3676.** The Alpha perceives her (b18, a
-gaze across a crowd), the pull lands on her, and no object is involved — so the body answers put it
-with ROF-C or ROF-F1. What identified it was the forced errand, and the errand is a pre-merge beat that
-two arcs' winners run, so it cannot be a route. **This is a known gap, not an oversight:** one script
-misrouting is a smaller cost than a rule that decides the arc from where the writer chose to stop.
-Where an arc answers like ROF-C or ROF-F1 and also runs an accumulated origin — years of abuse
-compressed, a childhood taken — say that ROF-D is a live second reading and name what would settle it.
+**It does not read a merge scene, a handover door, or the beat before one.** Those are the writer's
+choices. Where an arc gives an answer no winner gives, the honest output is "no established arc" and
+the answers that were got — not the nearest-looking label.
+
+**It does not separate the two variants from each other on the body.** FITP-V1 and FITP-V2 are one
+script each, and what distinguishes them is the count of their beats and whether the rival appears in
+narrated past. Say which, and say it rests on one script.
