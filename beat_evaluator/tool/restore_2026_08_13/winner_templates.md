@@ -9668,41 +9668,282 @@ The ROF base has two distinct entry points: kitchen (early entry) and towel (lat
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
-**Wrong arrival type 1 — Grief frame (RCPI3191, $8.97)**
+# Wrong arrival — the ROF kitchen scene and the ROF towel scene
 
-*Construction mistake:* The writer opens Q1 by showing Talia and Damon as adults already bonded, then has an Oracle sever the bond on screen — silver threads of light, Talia screams "No!", Damon roars "Talia!" The only forward signal installed is abstract: "fate never forgets."
+Two handover scenes on the ROF base. Scenes are named by what happens in them. `ROF-A … ROF-G`
+below always means a **winning arc**, never a base scene.
 
-*What the listener holds:* Grief + muted hope with no specific forward thread. The listener's first emotional experience was watching a love destroyed before they had any investment in it.
-
-*What the base moment does:* The slap confirms that Talia's world is cruel, but there is nothing specific to watch for — only a vague promise of reversal. Marcy striking Talia lands as one more beat in a pattern of loss rather than the beginning of a cosmic correction.
-
-*Failure type:* GRIEF FRAME — an abstract forward signal exists but the listener's dominant register is grief, not urgency.
-
----
-
-**Wrong arrival type 2 — Survival/dread frame (RCPI5954, $14.28)**
-
-*Construction mistake:* The writer opens with Talia near-dying in a rogue wolf attack engineered to force her wolf to awaken. The wolf test explicitly fails on screen. Talia is saved by an unrecognized Damon, then ordered to deliver towels while still recovering.
-
-*What the listener holds:* Survival relief + disconnected curiosity about the mysterious black wolf. No mechanism has been established, no forward question planted. The dominant frame is compliance-and-hope-to-go-unnoticed.
-
-*What the base moment does:* The kitchen slap — or in this case, the towel merge — lands into a listener watching Talia try to complete a task without incident. There is no cosmic reading available; the slap is just more cruelty.
-
-*Failure type:* SURVIVAL/DREAD FRAME — Q1 opened with danger and closed with dread; urgency was spent on survival, not redirected toward a forward question.
+- **The kitchen scene** — Marcy beats Talia in the kitchen and tells her to clean it up.
+- **The towel scene** — Anna orders Talia to carry towels to the visiting Alpha's room; Talia
+  arrives at the suite door.
 
 ---
 
-**Wrong arrival type 3 — Hope-crushing plan frame (RCPI6994, $7.61)**
+# 1. The kitchen scene (the beating, "clean it up")
 
-*Construction mistake:* The writer builds Q1 around Talia's plan to engineer Marcy's romance with Damon. The Q1 runs through multiple hope-crush cycles: Talia hopes, tries, gets punished, retreats to numbness, receives an unexpected opening, tries again.
+## What the scene needs the listener to arrive holding
 
-*What the listener holds:* By the kitchen entry, the listener has watched Talia declare "hope is the most dangerous thing I can feel" and retreat to numbness. The dominant state is grief + muted hope with no specific mechanism or thread.
+The base's first scene is the beating itself, played in full. One winning arc hands over here —
+ROF-B, the myth-birth cold open — and its requirements are these:
 
-*What the base moment does:* The slap reads as another confirmation of the pattern, not as the opening beat of the answer. Despite a reasonably constructed PS (dramatic irony + plan), the Q1's repeated hope-crushing erases the PS's forward lean before the base begins.
+1. **Talia is already beatable without surprise.** The listener has been told, twice, that she is
+   beaten and starved as a standing condition (RCPI1919 b4; RCPI2245 b3–b4; RCPI3989 b5–b6).
+   RCPI1919's own note states the contract: "the PS's assertions (beaten/starved) are the promise
+   the base scene then makes good on within its first page." **"The base's first scene must read as
+   confirmation, not as introduction."**
+2. **She has no one to appeal to** — zero allies, zero peers, zero named protectors, so that when
+   the beating lands nobody's absence needs explaining.
+3. **The perpetrator slot is open.** The Q1 names no one as her abuser. The base fills that slot
+   with a specific person in a specific room; if the Q1 named someone, the base's opening would be
+   a repeat rather than a reveal.
+4. **Her non-resistance is already character, not plot** — RCPI2245 b2, "accepted as fact, not
+   complaint."
+5. **Two named parties are pending above her** — the most powerful Alpha in the realm and the cruel
+   royal woman he is to marry, both unnamed, so the base supplies the names as its own information.
+6. **One romance promise is standing and unpaid** — "an Alpha would fall for me," asserted at beat 1
+   and never delivered inside the Q1.
+7. **One mystery is standing and unpaid** — why she cannot shift (b5 / b5 / b7).
+8. **The collision is unspent.** The Q1 stops mid-sentence on an ellipsis.
 
-*Failure type:* PLAN/HOPE-CRUSH FRAME — a plan-based Q1 that cycles through hope and defeat leaves the listener in exhausted resignation, not forward-lean urgency.
+## What genuinely breaks it
+
+- **Leaving the abuse unstated.** Then the base's first scene has to introduce rather than confirm,
+  and it "forces the base scene to do establishing work it is not built to do." *One story.*
+- **Naming her abuser inside the Q1.** It turns the base's reveal into a repeat. *One story.*
+- **Saving the romance outcome for later.** The winners spend "an Alpha would fall for me" in the
+  first sentence; a Q1 that withholds it and substitutes a cosmic promise ("fate never forgets")
+  hands the base a different contract from the one it opens on. *One story.*
+- **Giving Talia a plan she acts on across more than one beat.** This is the one fault here that
+  rests on more than a single story. No ROF winner gives her a standing intention: ROF-B §8.7 —
+  "**Giving Talia an intention.** No winner has her decide, defy, plan, ask, or speak to another
+  character. Her sole act is accidental (RCPI2245 b9: 'accidental transgression, not deliberate
+  defiance')." ROF-D, across eleven winners — "**Do not let Talia win, or even finish, a
+  confrontation**," and the three permitted assertions each cost her: RCPI2064 b11–b12 ("That's my
+  ring!" then she silences herself), the envelope protest that ends in a whipping, RCPI3676 b3
+  ("Leave me alone, Marcy," which only makes Marcy laugh louder). ROF-G §8.5 gives the ceiling —
+  RCPI2470 b17 thinks "I'm done with that conniving bitch" and *immediately flinches at her own
+  thought*. ROF-A's escape is won by nothing she does at all.
+  **The check is a count: how many consecutive beats does Talia pursue something she chose?** More
+  than one is outside every ROF winner. A Q1 built around a scheme she runs — engineering Marcy's
+  romance with Damon, for instance — makes the base's first scene take a strategist and demote her
+  to a servant who is sent. *Four winning arcs.*
+
+## What looks wrong and is not
+
+A writer will cut these on instinct. All of them are what the winners do.
+
+- **Grief as the dominant register at the door.** ROF-E's severed-bond story (RCPI3190, RCPI3328)
+  is exactly that arc — a Council forces Cassandra to sever the bond a century earlier and
+  present-day Talia is a wolfless servant. ROF-E's record of the winners' last Talia beats: "fear
+  (3213 b11), doubt (3313 b16), despair with the threat renewed (5981 b12), a blow about to land
+  (3190 b13), suspended mid-breath (3328 b16)." Not one is forward-lean urgency. ROF-A's three
+  winners hand over on a prayer nobody answers — "Exit: **heard, unconfirmed.** The world moves but
+  nothing addresses her," and "the most any script grants is a narrator's *maybe*."
+- **Hope the listener cannot trust, and Talia's own resignation.** ROF-E §8.8 — "**Having Talia
+  reason her own way to hope.** No winner does. Every lift is external and unsourced, and in three
+  files she is shown actively distrusting it (3190 b6, 3328 b8, 3313 b16)." ROF-A §8 — "the only
+  line that rises is faith… In the same breath she is still reciting 'a curse, a freak, a stain' as
+  if true." ROF-D's own rung 8, "**she stops wanting**," is reached by all eleven winners and is
+  named the floor of the shape.
+- **A forward signal with no named object.** ROF-A hands over on an atmosphere Talia does not dare
+  name; ROF-E's other story hands over on a supernatural obligation with a deadline and no named
+  object (3313 b12, b15). Abstractness is not the thing to fix.
+- **Survival spent on staying alive, with the mechanism unwon.** ROF-A's three winners spend the
+  whole Q1 evading a lethal Blood Moon hunt by their own rank-equals, and the arc requires the
+  arrival to be "**Talia is alive, uncaught, and away from the pack, with nothing resolved.** She
+  evaded one night by divine withdrawal of the hunt, not by winning" — "she does not fight, hide
+  cleverly, or outrun anyone… **Agency in the escape breaks the pre-answered-prayer logic.**"
+- **No mechanism established and no forward question planted.** ROF-A — "still wolfless, still
+  unexplained. **The infant's power is never connected to the woman by anyone but the listener.**"
+  ROF-B — "One mystery must be standing and unpaid. Why she cannot shift. Never explained here."
+  ROF-D — "Do not resolve the token."
+- **Stakes that fall across the cut.** ROF-D's winners contain a public whipping, a hand held in
+  boiling water, a collar and leash before nobility — and then hand into a towel errand. Stakes
+  fall across the cut in the winners too.
+
+## The evidence behind this scene, in stories
+
+**One story, and it contains no dramatised scene.** ROF-B is the only winning arc that hands over
+at the kitchen beating — it states it outright: "The base's first scene is the dramatized kitchen
+beating." Its three scripts (RCPI1919, RCPI2245, RCPI3989) carry the **same PS verbatim**, run
+0.3% / 0.5% / 0.1% of their episodes, are about seventy words long, and contain **no scene
+anywhere in the Q1**. They count as one story.
+
+So the kitchen guidance is thinner than it looks, and it is thin in a particular way: **no winner
+in the corpus arrives at the beating with a dramatised Q1 of any length.** Everything above except
+the agency count rests on a seventy-word cold open. A writer bringing a full dramatised opening to
+this scene is doing something no winning story has done, and there is no winner to measure them
+against. Say so to them rather than grading them.
+
+**RCPI5954 does not belong at this scene.** It is a broken-necklace story — a ROF-C arc — and it
+aims at neither of these two handovers. Anything learned from it belongs with ROF-C.
 
 ---
+
+# 2. The towel scene (Anna's order; the suite door)
+
+## What the scene needs the listener to arrive holding
+
+Four winning arcs hand over here. ROF-D's ten standings are the fullest statement of the delivery:
+
+1. **Talia can be ordered into any room in the house by anyone above her** — "this is what makes a
+   slave's presence in a visiting Alpha's bedroom read as inevitable rather than contrived"
+   (RCPI6091 b12, RCPI3215 b13, RCPI7000 b27).
+2. **The order comes from someone who is neither Marcy nor Edward.** All eleven use Anna, so
+   neither antagonist can be credited or blamed and the base can treat the meeting as fate.
+3. **Talia expects punishment behind the door, not rescue** — "her dread must attach to the room
+   and to what happens to servants in rooms — not to Damon, whom she has no reason to fear
+   specifically" (RCPI3251 b13, RCPI3215 b14, RCPI3298 b15).
+4. **Marcy is publicly attached to Damon and believes she has already won** (RCPI7000 b24,
+   RCPI6176 b1, RCPI3676 b15) — and is not yet his mate, in any script.
+5. **Damon has not chosen Marcy and has told no one why** (RCPI7000 b22, RCPI3251 b10,
+   RCPI3283 b9), so the base's reversal costs him nothing.
+6. **Damon's wolf is already unsettled by the house, before he meets anyone** (RCPI3298 b12,
+   RCPI3215 b10, RCPI3251 b12, RCPI6091 b10, RCPI6061 b15, RCPI7000 b23) — so the scent reaction
+   the base opens on answers a question the Q1 already asked.
+7. **Damon and Talia are strangers.** Ten of eleven deliver zero contact; the exception, RCPI3676,
+   still delivers strangers — the gate recognition is wordless and neither can name it (b18–b20).
+8. **The listener holds the true identity and the theft; no character in the room does.** "The
+   shape's single most load-bearing delivery — the base's first scene plays entirely on the gap."
+9. **The token is still in the wrong hands, unresolved** — the ring on Marcy's finger at the cut
+   (RCPI2064 b22, RCPI2458 b25), the envelope unread, the wolf still silent, the severance scar
+   still unseen (RCPI7000 b17).
+10. **Damon arrives with a functioning mated pair beside him** (Caden and Maya, seven scripts) and
+    no mate of his own.
+
+## What genuinely breaks it
+
+**a. Elapsed time, or one physical event, standing in for the ladder that shrinks what Talia is
+permitted to want.** This is the real arrival fault at this scene and the strongest thing in the
+whole ROF sweep. The escalation into this door is not cruelty and it is not time. It is a ladder in
+which what Talia is *permitted to want* shrinks to zero; she reaches a floor where she has stopped
+wanting anything; and then — after the floor, never before — exactly one want returns, in private,
+seen only by the listener. **The errand at the end is what that single returned want is secretly
+answering.** All eleven ROF-D winners climb it, and rung 8, "she stops wanting," is named the floor
+of the shape. Four losing stories break it, each differently:
+
+- **RCPI6414 substitutes elapsed time.** Beat 11: "Fifteen years pass in this same pattern —
+  humiliation, silence, shrinking." She is already at the floor from beat 4 (the attic) and beat 6
+  (Edward forcing her to her knees, "Your very own pet"). Nothing shrinks, because nothing was ever
+  permitted — a floor with no ladder above it.
+- **RCPI6783 substitutes one physical event.** Beat 4 is her floor; beats 7–13 are a chase. The only
+  candidate for the returned want, beat 12's "idea blooms in Talia's head 'like the first crop after
+  a drought'," is a *plan*, not a want — and what she wants is to escape a wolf, which is a want the
+  base cannot answer.
+- **RCPI3324 runs it backwards.** The private want returns at beat 19 (she romanticises finding her
+  fated mate through college), the arc destroys it across b20–b24, then descends ten further beats
+  to a floor at beat 29 with nothing returned after it.
+- **RCPI6126 runs it out of order too.** The prayer at beat 7 and the vision at beat 14 both return
+  a want; the floor arrives afterwards at beats 23–24 ("cook, serve, clean, survive… keeps her head
+  down"). By the errand at beat 25 there is nothing left to return.
+
+The fix is to build the rungs and put the returned want after the floor. It is not to raise the
+peak. *Eleven winners, one arc.*
+
+**b. Bringing Talia level with the listener.** The ambush is Talia's, not the listener's. ROF-D —
+"**Do not let Talia understand the errand.** In all 11 she reads it as punishment or risk. **The
+listener's knowledge that it is her answered prayer is the entire payload of the handover, and it
+only exists while she does not share it.**" The same delivery is stated by ROF-E, ROF-A and ROF-G.
+The check is one question: in your last three beats, who knows what is behind the door? If Talia
+does, move that knowledge to the listener. *Four winning arcs; eleven scripts in ROF-D alone.*
+
+**c. A channel to Damon.** Her dread at the threshold is required — what may not exist is an
+opinion aimed at him. She may not fear him, want him, or know enough about him to aim a feeling at
+him. ROF-D requires the dread attach to the room and requires them to be strangers; ROF-G §7.2 —
+"**Talia carries no warmth toward him**… Whatever the base does with him, it must start from **fear
+or scorn, not curiosity**"; ROF-A §7.1 — "no warmth, no curiosity, no dread pointed at him —
+**there is no channel**." The check is not "is she avoiding" but "is the thing she is avoiding a man
+she already has an opinion about." *Three winning arcs.*
+
+**d. A plan she acts on across more than one beat** — the same count as at the kitchen scene, with
+the same ceiling lines (RCPI2064 b11–b12; RCPI3676 b3; RCPI2470 b17). *Four winning arcs.*
+
+**Not tested, so not a rule — an open question.** The winners' descents all keep the threat alive
+across the drop: RCPI5981 descends to a chore and renews the threat in the same beat; ROF-D's errand
+is extracted under a raised hand in all eleven; ROF-A's descent replaces the hunt with a prayer that
+is explicitly unanswered, so nothing closes. Whether a descent that *removes* the pressure — a
+recovery skip with the danger resolved — leaves the door with nothing pushing Talia through it has
+not been checked against any losing story. It is worth asking; it is not something to grade on.
+
+## What looks wrong and is not
+
+- **The peak is not the last beat, and the Q1 descends from it.** ROF-A's three winners put the
+  climax — consumption — at 1626 b11, 2173 b11, 2174 b10 of 20 / 22 / 21 beats, roughly halfway,
+  then descend through stumbling into the temple, collapse from exhaustion, prayer, and the howls
+  fading on their own.
+- **Ending on a mundane servant chore after an epic peak.** ROF-E's RCPI5981 peaks on the public
+  whipping Marcy demanded (b6–b8) and the pain crossing the distance so that Damon rides (b9–b10);
+  its **last** beat is b12, Marcy kicking Talia awake and ordering her to clean her own blood off
+  the attic floor with more lashes threatened — "**The last beat of the Q1 is hers**," filed as
+  "**Labor as punishment** — 'Clean it up, or I'll give you a—' … Closes the loop: the harm produces
+  the next chore." All eleven ROF-D winners end on the towel errand itself. ROF-F: RCPI3294 b21,
+  Anna "drags Talia violently awake and forces her to deliver towels"; RCPI6390 b18, "Talia is
+  degraded further by the omega Anna and sent to deliver towels to Damon's room"; RCPI6088 b15,
+  "Talia back in the kitchens." ROF-C's RCPI3388 peaks on the beating at B3–B5 and its B14 is near
+  dawn, Talia sneaking to the kitchen to "drink away her grief over the broken necklace."
+- **Talia dreading the encounter, out loud, as her last expressed wish.** The base writes this beat
+  itself: "Anna, the cruel omega ringleader, steps into her path and orders her to deliver towels to
+  Alpha Damon's room. **Talia freezes — right now, what if he's inside** — and Anna raises a hand to
+  strike. Talia takes the towels and goes." A winner runs the line: RCPI2246 B10 — "Anna corners
+  Talia, orders the towels, and when Talia hesitates — **'what if he's inside?'** — raises her hand
+  to strike"; RCPI2325 B14–15, the same order, the same raised hand, "**Talia flinches and goes,
+  terror building with each step toward the door**," and the reason it works — "she walks toward the
+  danger because the alternative (disobedience) is also danger." ROF-G's RCPI2470 b18–b19 applies
+  scent-masking herbal paste and then dives behind a curtain when the Alpha's voice reaches the
+  door. ROF-A's three winners spend their entire opening evading a hunt to the death. **Avoidance is
+  what the winners do.** Her wanting to complete the task without incident is the state the door
+  needs; the only thing to watch is (c) above.
+- **The listener already knowing the pairing is coming.** The base pre-frames them one scene before
+  the door — Luna Layla "notices the heat in Nora's stare and manoeuvres her daughter — why doesn't
+  Marcy show Alpha Damon to his room so the two of them can talk." Winners pre-frame them inside the
+  Q1: ROF-D — "**Layla manoeuvres them alone together** (RCPI6176 b11, RCPI7000 b25), **Marcy stages
+  a deliberately late entrance calculated for maximum effect** (RCPI7000 b24)"; ROF-C's beat order
+  runs "Damon introduced → fear of Marcy-as-Luna → Anna's towel errand → the doorway"; ROF-G's
+  RCPI3256 b19–b20 has **Marcy behind the oak door laughing** as Talia's hand closes on the knob.
+- **Talia being told the pairing is coming — where the telling is a boast, not information she can
+  use.** ROF-E has Marcy gloat to Talia about becoming his Luna (RCPI3190 b10) and about "winning"
+  him (RCPI3328 b14), both before the handover. What breaks is only (b): her knowing what is
+  happening in *that specific room right now*.
+- **Staging the discovery itself inside the Q1.** Five of eleven ROF-D winners do — "Marcy is in the
+  room with Damon and **Talia has seen it**" (RCPI2064 b22, RCPI6091 b13, RCPI6176 b13, RCPI3283
+  b14, RCPI2458 b25). In nearly half the arc the threshold collision is not reserved for the base.
+- **Exhausted resignation, and hope she distrusts** — as at the kitchen scene: rung 8 is the floor
+  of ROF-D, reached by all eleven.
+
+## The evidence behind this scene, in stories
+
+The best-evidenced handover on the ROF base. Four winning arcs, several distinct stories each:
+
+- **ROF-D** — eleven scripts, several stories, all ending on the towel errand.
+- **ROF-E** — five scripts, three stories.
+- **ROF-C** — three scripts, two stories; RCPI2246 and RCPI2325 run the same beat sequence in the
+  same order at two lengths, so they count as **one** story. Anna's towel errand is in all three.
+- **ROF-F** — RCPI3294 b21, RCPI6390 b18.
+
+**How broadly an arrival rule can be stated.** A rule asserted for *every* arc is the broadest kind
+of claim there is, and it has to hold in every arc it names. The beat pattern in the first two
+entries above — peak in the middle, descent to compliance at the end — is done by four ROF arcs
+across five distinct stories and seven named winner scripts (RCPI1626, RCPI2173, RCPI2174,
+RCPI5981, RCPI3388, RCPI3294, RCPI6390), plus all eleven ROF-D winners. Every statement in these
+two sections is therefore written **for a named arc**, because a writer cannot act on an arrival
+rule without being told which arc it applies to.
+
+---
+
+# Limits
+
+- **The kitchen scene rests on one story, and that story has no scene in it.** ROF-B's three scripts
+  share one PS verbatim and run about seventy words with no dramatised beat. No winning story
+  arrives at the beating with a dramatised Q1, so for a dramatised opening at this scene there is no
+  winner baseline in either direction. The only kitchen statement backed more widely is the agency
+  count, which holds across four arcs.
+- **The towel scene rests on many stories** — four arcs, and the want-ladder on eleven winners.
+- **RCPI5954 belongs at neither scene.** It is a ROF-C arc, a broken-necklace story.
+- **RCPI6994 has no arc assignment.** The agency count is strong across four winning arcs; its
+  application to that script is provisional until the script is placed.
+- **Three losing scripts cited at the kitchen scene — RCPI3191, RCPI5954, RCPI6994 — were not read
+  beat by beat here.** RCPI3191 is a ROF-E arc, which hands over at the suite door, not the kitchen.
+- **The threat-across-the-descent question under the towel scene is untested against losers.**
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -9778,41 +10019,9 @@ A Q1 accidentally targets the kitchen entry when it builds its approach beats ar
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
-**Wrong Arrival 1 — Altitude Collapse (RCPI5954, $14.28)**
-
-*Construction mistake:* Q1 contains a genuine high-drama peak — rogue wolf attack, supernatural revelation, major confrontation — but then resolves to a three-day time-skip and the towel errand assigned as a recovery chore. The errand follows the dramatic collapse rather than being the direct continuation of urgency.
-
-*What the listener holds:* Survival relief from the drama peak, followed by emotional descent to mundane servant routine. RCPI5954 produces this exactly: Damon's black wolf crashes through brush to defeat the rogue (spectacular), then three-day hospital wing, Luna Layla ordering towels delivered. The listener has been walked from epic to resignation; Talia's final beat before the door is "Please don't let him be in his room" — pure avoidance.
-
-*What the base moment does:* The visual shock ("Marcy. On her knees.") arrives to a listener whose posture is avoidance-mirroring rather than forward-lean. The shock lands but cannot convert the state — the base must do all the work of re-establishing urgency that the Q1 gave up.
-
-*Failure type:* ALTITUDE COLLAPSE — the Q1's climactic moment must be its last beat, not a beat from which the Q1 then descends to servant-compliance before merge.
-
----
-
-**Wrong Arrival 2 — Avoidance State**
-
-*Construction mistake:* The Q1 makes Talia's hope for the errand explicit — she prays or hopes or wills that Damon will not be in the room. Her last expressed desire is to complete the task without incident.
-
-*What the listener holds:* Avoidance-mirroring. When Talia is hoping for absence, the listener enters the base hoping for absence — the exact opposite of the forward-lean state the visual shock requires.
-
-*What the base moment does:* The base delivers the opposite of what the listener was hoping for. The shock registers as a disappointment of the wrong expectation rather than the arrival of a charged moment the listener was leaning toward. The mate-recognition beat that follows must reverse the listener's entire orientation inside the base itself — which is too late to function as the entry mechanism.
-
-*Failure type:* AVOIDANCE STATE — a Q1 that ends on Talia's explicit dread-of-encounter installs the wrong emotional posture at the threshold, regardless of what the earlier Q1 beats built.
-
----
-
-**Wrong Arrival 3 — Pre-Framed Discovery**
-
-*Construction mistake:* A beat before the errand tells Talia (or shows the listener) that Damon and Marcy are together in the guest suite — a servant whispers, an Omega makes a joke, a scene cut shows Marcy already in position.
-
-*What the listener holds:* Anticipation of confirmation, not threshold ambush. If Talia knows what she is walking toward, the door-opening is entry into an expected scene rather than a disorienting collision.
-
-*What the base moment does:* The visual delivers correctly ("Marcy. On her knees.") but the threshold ambush has already been discharged. The "world tilted" beat cannot fire because the world was already tilted in the listener's mind. The mate-recognition sequence is received as continuation of a known setup rather than an unexpected pivot.
-
-*Failure type:* PRE-FRAMED DISCOVERY — the ambush quality of the threshold crossing is the towel entry's mechanism; pre-framing neutralizes it before the base begins.
-
----
+See **WHAT WRONG ARRIVAL LOOKS LIKE** under *the ROF kitchen and towel scenes*, earlier in this section —
+it covers this scene alongside the others it shares its evidence with, so that the
+stories they have in common are only counted once.
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -9898,7 +10107,259 @@ FITP-pre-A is the confirmed merge point for Template T1 (Prophetic Dream) script
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
+# Arrival into the base — the wolfsbane beating and the hospital
+
+Two handover scenes in the FITP base. An opening that hands over here is handing into either
+Alpha Edward's drunken descent on the dungeon, or Talia waking alone in the pack hospital four
+days later.
+
 ---
+
+## READ THIS BEFORE THE TWO SCENES
+
+**The fault at both scenes is the same, and it is not a mood. The Alpha is not loaded at all.**
+
+Every losing opening filed at these two scenes contains the word *Damon* **zero times** —
+RCPI3496 across 22 beats, RCPI2600 across 22 beats, RCPI3399 across 24 beats. Not a dream, not
+a scent, not a seer, not a search. Three stories that spend twenty-odd beats on Talia's
+suffering and never put a man in the world who has noticed her.
+
+Both scenes open with Damon's attention already in motion offstage — Edward's line in the
+dungeon is *"my daughter, Marcy, deserves Damon and no one else has the right to catch his
+attention"*, and the hospital's own text is *"Damon appears only in a separate cut elsewhere in
+the pack, searching — he is never in the hospital room."* Neither line means anything to a
+listener who has not met him. That is what goes wrong here. It is not the grief, and it is not
+how spent Talia is when she arrives.
+
+**How much evidence stands behind this, plainly:**
+
+1. **The beating scene's winners are five near-verbatim scripts. They count as ONE story.**
+   RCPI3961, RCPI3962, RCPI3964, RCPI4080 and RCPI4220 share the same opening line, the same
+   recurring dream, the same cavern seer, the same dropped water jug, the same kitchen slap and
+   the same eleven-thirty door. Five addresses, one concept.
+2. **The hospital rests on a single script — RCPI3249 — and that is the whole of its evidence.**
+   No other winning opening in the corpus hands over at the hospital.
+
+So everything below is a **lead a writer can work from, not a rule that has been proved**. Read
+both scenes as open.
+
+---
+
+# SCENE 1 · The wolfsbane beating (FITP-pre-A)
+
+**The base scene.** Half past eleven, the dungeon door slams open. Edward is drunk — *"he drinks
+enough to feel anything, which means he has fought with Luna Layla, which means Talia will pay."*
+A whiskey bottle explodes against the wall by her head, a hand at her throat, the wall, glass
+shards, the boot, then the wolfsbane whip until she passes out. And his line: *"my daughter,
+Marcy, deserves Damon."*
+
+## What the scene needs the listener to arrive holding
+
+**One thing above all: a recognition that has already happened and has cost nothing.** The Alpha
+has identified Talia by a physical marker he cannot mistake — her eyes — has reacted in his body,
+and has then **said nothing to her, learned no name, made no claim, and intervened in nothing.**
+That is exactly what all five scripts of the one winning story deliver, and the seer refuses her
+name in every one of the arc's seven scripts. The name is the thing the opening withholds.
+
+That load is what turns the base's own words into irony. *"My daughter, Marcy, deserves Damon"*
+is ordinary pack jealousy to a listener who knows nothing; to a listener who watched him fix on
+the girl now under Edward's boot, it is a man asserting a claim to attention his captive has
+already received.
+
+The rest of the standing the winning story hands over:
+
+- **Talia does not know what she is to him.** She is afraid of him, or unsettled by something she
+  cannot explain. Never informed.
+- **Marcy is publicly betrothed and publicly ignored, and has already escalated** — she has
+  identified Talia as the cause, struck her, and issued the injunction never to let the Alpha see
+  her face (RCPI3964 b13, RCPI4080 b12, RCPI4220 b14) — without knowing why she is losing.
+- **The Alpha is protective and uninformed.** He has not witnessed Marcy's violence in any of the
+  arc's seven scripts. The base inherits a man whose fury has no target yet.
+- **Talia's suffering reads as routine, not incidental.** The winners install this deliberately in
+  their closing beats, and the base's own premise runs on it.
+- **The knowledge gap is the deliverable.** The listener holds the whole chain; each character
+  holds one link.
+
+## What genuinely breaks it
+
+**NOTHING LOADED BEFORE THE SUFFERING.** An Opening that installs no forward question of any kind
+before Talia's pain starts to accumulate. All five scripts of the winning story open on the
+Alpha — the untouchable man in the courtyard, the recurring dream of a bruised barefoot girl with
+ruby eyes whispering *"Mate… please… help me,"* the seer with *"eyes that hold divinity,"* the
+failed search. Talia does not appear until beat 8 to beat 10. The Opening's entire content **is**
+the forward mechanism.
+
+RCPI3496 spends 22 beats with the Alpha absent from every one of them. Its closing beat is
+near-word-for-word the winners' own, and it still fails, because there is nothing in its opening
+for the beating to be projected onto.
+
+**NO RECOGNITION SURVIVES INTO THE DOOR.** The recognition must still be unspent when the dungeon
+door slams — not discharged, not acted on, not converted into a conversation. In the winning
+story four to six beats separate the recognition from the door, and it is still hanging at the
+cut: RCPI3961 b16 listener state is *"Held-breath tension — cut off right as new violence is about
+to ignite, pulling the listener onward to find out how bad it gets and whether Damon (who just
+recognized her) reaches her in time."* The forward lean at the door is carried by his unspent
+recognition, not by Talia's state.
+
+A longer descent is allowed. It just needs a stronger load to survive it.
+
+## What looks wrong and is not
+
+**A grief turn into the door is allowed. Do not cut it.** The final beat of the winning story is a
+backward-looking grief turn, in all five scripts:
+
+- RCPI3961 b15 — *"The narrative pivots fully into Talia's history: years of nightly beatings from
+  her alcoholic Alpha Edward inside the packhouse dungeon, where she has been discarded and
+  forgotten since he found her as an orphaned baby whose father he killed."* A parent's death,
+  placed between the peak and the dungeon.
+- RCPI3964 b14 — the history pivot **is** the last beat, emotion *"Resigned despair so routine it
+  has become her identity ('that lie became my truth')."*
+- RCPI4080 b13 and RCPI4220 b15 — the same history-then-door construction.
+
+**A descent past the peak is allowed.** Every script of the winning story peaks on the recognition
+and then descends four to six beats into the dungeon — RCPI3961 peaks at b11 and arrives at b16;
+RCPI3962 peaks at b8 and arrives at b13; RCPI3964 peaks at b10 and arrives at b14; RCPI4080 peaks
+at b10 and arrives at b13; RCPI4220 peaks at b12 and arrives at b15. The arc's own instruction is
+that the meeting is never the last beat: all seven of its scripts continue past the eye-lock into
+harm to Talia. An opening that ends on the recognition is the departure from the shape, not the
+descent.
+
+**Arriving in resignation rather than terror is allowed.** The winners deliver flat resignation at
+the merge beat in their own words — RCPI3961 b16 and RCPI3962 b13, *"Flat, exhausted dread — she
+already knows what's coming and has stopped hoping it will be different"*; RCPI4080 b13, *"dread
+and weary resignation to a suffering so routine it barely registers as abnormal anymore"*;
+RCPI4220 b15, *"numbed dread and resignation to expected violence."* The base opens in that same
+register — *"which means Talia will pay"* is a chain Talia already knows. The violence needs to
+read as routine, not as the highest-danger moment.
+
+**Feeling for Talia rather than with her is allowed.** It is the winners' listener position
+throughout: RCPI3961 b14 and RCPI3962 b11, *"Outrage on her behalf, deepening the wish to see her
+rescued"*; RCPI4080 b12, *"visceral outrage and pity"*; RCPI4220 b14, *"outrage and
+protectiveness."*
+
+## The evidence behind this scene
+
+**One winning story**, in five near-verbatim scripts (RCPI3961, RCPI3962, RCPI3964, RCPI4080,
+RCPI4220), plus that arc's two remaining scripts (RCPI3793, RCPI4488) which hand over elsewhere
+and are the source of the all-seven statements about the withheld name and the non-intervening
+Alpha. **One losing script** (RCPI3496, 22 beats), verified Alpha-free.
+
+---
+
+# SCENE 2 · The hospital (FITP-Hospital)
+
+**The base scene.** Talia wakes **alone** to soft beeping. Glass shards removed, ribs and jaw
+reset, a wolfsbane transfusion. The doctor asks who attacked her and she will not say; asks her
+birthday and she does not know; hints that in a mirror she may look a little different, and that
+it is not medically related. Four days. Nurse Diane brings a baseball cap and sunglasses so she
+can go incognito. *"Damon appears only in a separate cut elsewhere in the pack, searching — he is
+never in the hospital room."*
+
+## What the scene needs the listener to arrive holding
+
+**A searcher whose object is unresolved.** The hospital runs on a man loose in the pack looking
+for someone he cannot name, while the girl he is looking for lies in a room he never enters.
+RCPI3249 loads him and keeps him nameless to himself: b9 he catches her freesia scent and is
+transfixed by her eyes; b11 he tells his Beta Caden he feels an undeniable pull but cannot feel
+the mate-bond; b14 he throws Marcy out with *"his mind still fixed only on the copper-haired
+stranger."* Then he is gone — the last two beats (15, 16) contain only Talia, which is the
+personnel the hospital opens on.
+
+**Talia unaware that any of it happened.** She does not know an Alpha noticed her. At b10 Marcy
+snaps at her publicly and sends her off with the pups — emotion *"Talia's practiced swallowing of
+humiliation"*, with no awareness of him in it. The one person he tells is his Beta. This is also
+the project's canon line: no warmth toward him before they meet in the base. A Talia who knows an
+Alpha noticed her has a reason to be watching for him, and the base gives her nothing to watch —
+it gives her a doctor's cryptic hint and a borrowed cap.
+
+**The asymmetry runs both ways, and the scene needs both halves.** She does not know he noticed
+her, *and* he does not know what she is, because the bond will not register. The doctor's mirror
+hint reaches a girl who knows nothing; the search covers a pack for a woman with no name.
+
+The rest of the standing:
+
+- **Talia belongs to the household as property, demonstrated on her body, not asserted** —
+  RCPI3249 b15, the bottle and the wolfsbane-dipped whip.
+- **No one inside the house has contradicted the verdict that she is worth nothing.** The only
+  contradiction comes from children who cannot act (b1).
+- **Marcy's claim is live and unsatisfied** — refused at b14 with the reason withheld from her.
+  The base needs her still believing she can have him.
+- **The transformation is not yet visible.** The base supplies the power itself — the doctor's
+  hint, then the violet eye in the mirror.
+
+## What genuinely breaks it
+
+**NO SEARCHER LOADED.** Nobody offstage looking for her. RCPI3399 seals Talia's power away and
+contains the Alpha in none of its 24 beats; RCPI2600 ($12.16) contains him in none of its 22.
+There is nobody for the doctor's mirror hint to matter to.
+
+This is the same fault as at the beating scene, arriving from the other side: both scenes fail
+for want of a loaded man whose attention has already landed, and neither fails on how Talia
+feels when she gets there.
+
+## What looks wrong and is not
+
+**How spent she is at the cut cannot be the fault — the winner and both losers arrive in the
+same state.**
+
+- RCPI3249 b16 (wins) — *"As she loses consciousness, Talia's detached inner voice muses that
+  death might feel peaceful — 'Is this what being dead is like?'"*, emotion *"Numb dissociation —
+  a coping mechanism worn thin, teetering at the edge of surrender."*
+- RCPI2600 b22 — Talia passes out and floats in a dissociated numbness, joking that at least she
+  does not have to feed the pack, wondering if this is what death is like.
+- RCPI3399 b24 — hovers in unconsciousness, hears soft beeps, wonders if she is dead, notes it is
+  peaceful, wryly thinks at least she won't have to feed the pack tomorrow.
+
+Three openings, one winner, indistinguishable arrivals. Any diagnosis of Talia's or the
+listener's affective state at this handover is naming something the winner shares.
+
+**Failing the mate-bond out loud, on screen, is allowed — the winner does it.** RCPI3249 b11:
+*"Damon admits to his Beta Caden that he feels an undeniable pull to Talia but cannot feel the
+mate-bond, leaving him baffled about what she is to him"*, listener state *"Puzzle-hook curiosity
+— why doesn't the bond register if the pull is this strong?"* The arc's own design is that where
+the leads meet, the bond explicitly refuses to register and the script says so aloud. The failure
+is the question, because the listener holds his pull as counter-evidence and can see the failure
+is wrong.
+
+What cannot arrive is a failure the listener reads as **settled** — a power sealed away with
+nobody left looking, which is RCPI3399.
+
+**Carrying no hidden-power signal into the hospital is allowed.** RCPI3249 carries none: the
+transformation is not yet visible in it, and the base supplies the reveal itself.
+
+**The climax does not have to be the last beat.** RCPI3249's peak is b15, the beating; its last
+beat is b16, a descent into unconsciousness. All five scripts of the beating scene's winning
+story descend four to six beats from their peak into the door. And RCPI5954 cuts at maximum
+tension — *"Talia pushes open the door to Alpha Damon's chambers and freezes in horror — Damon is
+there, and Marcy is on her knees between his legs; the Q1 cuts at the moment of impact,"*
+listener state *"Held breath at maximum tension… suspended in the exact moment before
+catastrophe"* — and it hands over at a different base scene entirely, so the shape of its cut is
+not a lesson for this one either way.
+
+There is no altitude rule at the hospital. Descent into the merge is what the winner does.
+
+## The evidence behind this scene
+
+**One winning script, and it is the whole of the evidence: RCPI3249**, verified at beats 1, 9, 10,
+11, 14, 15, 16. The no-warmth requirement is corroborated across all four scripts of its arc
+(RCPI3249, RCPI3362, RCPI3798, RCPI4272) and by project canon, but the other three hand over at
+other base scenes. **Two losing scripts** (RCPI2600, 22 beats; RCPI3399, 24 beats), both verified
+Alpha-free.
+
+---
+
+# LIMITS
+
+- **The beating scene rests on one story.** Its five scripts are near-verbatim copies of each
+  other, so five addresses buy one concept's worth of confidence.
+- **The hospital rests on one script.** RCPI3249 is the only winning opening in the corpus that
+  hands over there. A single script cannot establish a law.
+- **Neither scene is settled.** Treat every statement above as a lead to test against the next
+  winner that hands over at either point, not as a rule to enforce.
+- **One thing stated here is not checked at the beat level:** the internal content of RCPI2600's
+  middle beats — a secondary character's collapse and death, the hunters, the infant capture.
+  Only that script's Alpha count (zero across 22 beats) and its final beat are verified. No
+  statement above rests on the unchecked part.
 
 ### FITP — Hospital Entry ("constant soft beeps are soothing")
 
@@ -9966,41 +10427,9 @@ FITP has one primary hospital merge entry point (unlike ROF, which has a kitchen
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
-**Wrong Arrival A — Premature Awareness**
-
-*Construction mistake:* Writer includes a beat where Talia observes Damon watching her in the hall, or the narrator reveals that Damon's recognition gaze fell specifically on her. Talia enters the hospital scene carrying the knowledge that a powerful Alpha paid attention to her.
-
-*What the listener holds:* Talia aware of Damon's attention → the irony gap is partially collapsed. The listener knows Talia knows, which removes the information asymmetry the base requires.
-
-*What the base moment does:* The hospital's "I have to leave before the Alpha finds me" reads as evasion of an established connection rather than the ironic misread of a convergence she cannot see. The party-night pantry restocking that eventually brings Talia to the Alpha's suite becomes an implicitly charged errand she is already trying to avoid. The base's recognition beats arrive into a character who is already alert and watching rather than genuinely unknowing.
-
-*Failure type:* PREMATURE AWARENESS — the dread-irony required by the base cannot fire because the information asymmetry has been partially collapsed in Q1.
-
----
-
-**Wrong Arrival B — Closed Loop (RCPI3399)**
-
-*Construction mistake:* Q1 establishes Talia's suffering and then shows the power mechanism failing or being destroyed — power ritually sealed (RCPI3399), or wolf awakening test explicitly fails on screen. No hidden-power signal survives into the merge.
-
-*What the listener holds:* The last impression is absence or loss — the power was tested and wasn't there, or it was shown and then destroyed. There is nothing specific to wait for.
-
-*What the base moment does:* The hospital scene is just more ordinary suffering. The cryptic doctor's warning and violet-eye mirror are received without a prior irony frame to attach them to — standalone mystery beats without a loaded question to answer. Talia's hospital thought ("I have to leave before the Alpha finds me") and the base's subsequent approach sequence produce avoidance-posture rather than urgency because Talia's dread mirrors the listener's own flat state.
-
-*Failure type:* CLOSED LOOP — nothing was loaded for the base to discharge. The base delivers its first beats to a listener with no forward-lean question.
-
----
-
-**Wrong Arrival C — Altitude Collapse (canonical example: RCPI5954, $14.28)**
-
-*Construction mistake:* Q1 peaks at a high-drama moment (rogue wolf battle, spectral rescue), then descends through routine servant beats before merge: three-day time skip, dungeon recovery, ordinary servant routine resuming. The dramatic peak and its aftermath were placed INSIDE the Q1, draining the altitude before the merge fires.
-
-*What the listener holds:* Urgency installed at the Q1's high-drama peak, then actively drained by the descent through three days of survival routine. The listener arrives at the base's starting point in listlessness — they remember the peak but the energy has been spent down to resignation.
-
-*What the base moment does:* The base opens into an already-spent emotional state. Even though the listener may technically know Damon is significant, the altitude drop has converted urgency to avoidance. The walking-in scene arrives without the listener's forward-lean to meet it — it is a new event rather than the discharge of a loaded question.
-
-*Failure type:* ALTITUDE COLLAPSE — the Q1's climactic moment must be its LAST beat. A Q1 that peaks and then descends to servant-compliance before merge cannot recover listener urgency at the door.
-
----
+See **WHAT WRONG ARRIVAL LOOKS LIKE** under *the wolfsbane beating and the hospital*, earlier in this section —
+it covers this scene alongside the others it shares its evidence with, so that the
+stories they have in common are only counted once.
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -10091,14 +10520,316 @@ A Q1 correctly targets FITP-D when: the transformation appears in the Q1 (direct
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
+# Arrival requirements — FITP first contact, servant life, and the delegation/suite encounter
 
-**Wrong arrival type 1 — POWER DISCLOSED:** Q1 already showed Sylvie's voice or named Talia as Moon Goddess's daughter before merge. Sylvie's "Hello!" is then confirmation of known information, not threshold ambush.
+Three places where a Q1 can hand over into the FITP base: the first-contact scene where the voice
+speaks, the servant-life stretch that follows it, and the late delegation/suite encounter with Damon.
 
-**Wrong arrival type 2 — ALTITUDE COLLAPSE INTO DUNGEON:** Q1 peaked at the beating or hospital, then descended through dungeon return to servant-routine resignation. Sylvie's voice lands into a spent, listless listener state without forward urgency.
+**A note on names before anything else.** The letters in `FITP-D`, `FITP-E`, `FITP-F/G` name **scenes
+in the base**. The winning arc shapes are **numbered** — FITP-T1 to FITP-T5, plus the single-script
+variants V1 and V2. A letter and a shape never correspond, and a shape's letter-lookalike is not
+evidence about it. Which shapes actually hand over at each scene below was worked out from each
+shape's own account of what it delivers into the base, then confirmed against the winners' final
+beats.
 
-**Wrong arrival type 3 — ROMANTIC TRACKING OVERRIDE:** Q1 established Damon's recognition of Talia so prominently that the listener's dominant forward question is romantic ("when does Damon find her?"), not power-oriented. Sylvie's arrival reads as a detour from the romantic thread rather than the primary revelation.
+Who hands over where:
+
+| Scene | Arcs that hand over here | Winning scripts | Distinct stories |
+|---|---|---|---|
+| First contact (the voice) | FITP-T2, FITP-T3, and FITP-T4's RCPI4272 | RCPI3963, RCPI4013, RCPI4093, RCPI4397, RCPI4907, RCPI5030, RCPI4272 | **four** |
+| Servant life | the same arcs, read one or two beats later | same seven | **four**, and no true baseline |
+| Delegation / suite | FITP-T4's RCPI3362 only | RCPI3362 | **one** |
+
+Counting: RCPI3963 and RCPI4013 are near-copies of each other in beat sequence and count as **one
+story**. RCPI4397, RCPI4907 and RCPI5030 are declared one story in their own arc file and count as
+**one**. RCPI4093 is its own story (no Damon, the voice unnamed at the cut). RCPI4272 is its own.
+RCPI2122 is used as support only and is never the deciding evidence, because the scene it hands over
+into is inferred from its ending rather than recorded anywhere.
+
+FITP-T1 and FITP-T5 hand over much earlier, at the pre-A entry, and are not evidence for any of these
+three scenes — but T5 settles one question below, so it appears there by name.
 
 ---
+
+## 1. First contact — the scene where the voice speaks
+
+### What the scene needs the listener to arrive holding
+
+**The voice's arrival is the last beat.** All seven winners end there, and every one of them ends
+**mid-sentence or mid-question**, with the voice's identity unsettled.
+
+The voice may name itself. Five of the seven do:
+
+- RCPI3963 B15 — "The voice identifies herself as the Moon Goddess's messenger and offers the name
+  'Sylvie,' just as Talia demands to know who is speaking and whether this could be her long-silent
+  wolf finally waking."
+- RCPI4013 B18 — "identifies herself as 'the messenger of the Moon Goddess' and tells Talia to call
+  her Sylvie. Q1 cuts off as Talia begins to ask who -- or what -- Sylvie really is."
+- RCPI4907 B17 — "a disembodied woman's voice in her head, who identifies herself as 'Sylvie,'
+  messenger of the Moon Goddess."
+- RCPI5030 B16 — "introducing herself as 'Sylvie,' messenger of the Moon Goddess — cutting off
+  mid-introduction at the Q1 boundary."
+- RCPI4272 B27 — "The voice names herself Sylvie, 'messenger of the Moon Goddess'."
+
+Two withhold the name and are winners anyway: RCPI4093 B16 — "an unfamiliar woman's voice call out in
+the empty hallway -- and realizes with a jolt that it is coming from inside her own head" — and
+RCPI4397 B16, the messenger "introducing herself just past the Q1 cutoff". **So naming is optional.**
+
+The voice may go further than naming. RCPI4272 B27 has Sylvie deliver the destiny speech outright —
+"that Talia is a child of the Moon Goddess, a warrior, strong enough to get through this — that the
+packs think she is nothing, yet their fate relies solely on her" — and the arc still cuts inside it,
+mid-word: "...yet their".
+
+**So the requirement is not silence. It is that nothing closes.** In every winner Talia's own question
+is live at the cut, either unanswered or actively deflected:
+
+- RCPI4272 B27, verbatim deflection — "Names don't matter yet. Destiny does."
+- RCPI4907 B18 — "Talia questions whether Sylvie is her guardian angel; Sylvie deflects ('Maybe. Who
+  knows?') and Talia begins to press for real answers about who she is (cut off mid-question at the Q1
+  boundary)."
+- RCPI3963 B15 — the listener is left on "is this her wolf finally awakening?"
+- RCPI4013 B18 — "cut mid-reveal right as the biggest new question of the episode opens."
+
+**The romantic thread may be live, and in most of these winners it is** — Damon committed and
+searching while Talia does not know he exists (RCPI3963 B8, RCPI4013 B11). What decides the arrival is
+which beat is last. The last beat is the voice's, and the question carried across is the voice's.
+
+### What genuinely breaks it
+
+**The voice arriving early enough that the arc continues past it.** This is the one clean losing
+behaviour on the page. RCPI5650 puts the voice at B18 — "The Moon Goddess has awakened you, child.
+Your story is only beginning" — **four beats before** the violet iris appears (B21) and **seven before**
+the power fires (B25), with Sylvie not named until B27. The voice becomes a mid-arc event the listener
+has already absorbed instead of the thing they are leaning toward. One losing story.
+
+**Ending on Damon.** A Q1 whose final beat is his approach, his search, or his arrival announced hands
+the base the wrong question, however charged the beat feels. RCPI5363 ends on the Damon delegation
+announcement. No winner here exits there — all seven exit on the voice. One losing story.
+
+**Letting the introduction complete.** If the voice finishes its sentence, settles what it is, and the
+scene closes, the listener crosses over with the answer instead of the question.
+
+**A multi-period time skip between the power and the voice.** Winners spend **exactly one beat** in
+that gap and it is the same night — RCPI3963 B13→B14, RCPI4013 B17→B18, RCPI4093 B15→B16, RCPI5030
+B15→B16, RCPI4907 B16→B17, RCPI4272 B26→B27. None of them states elapsed time there. Four stories.
+
+### What looks wrong and is not
+
+**Coming down off the peak before the handover — allowed and near-universal.** The power firing is
+**not** the last beat in six of the seven winners. One beat of aftermath always sits between the peak
+and the voice:
+
+| Winner | The power | The beat between | The last beat |
+|---|---|---|---|
+| RCPI3963 | B12 time-freeze, Marcy's hands burned | B13 gratitude prayer | B14–B15 the voice |
+| RCPI4013 | B16 "an involuntary power awakening in self-defense" | B17 "Left alone and unexpectedly unharmed, Talia thanks the Moon Goddess out loud" | B18 the voice |
+| RCPI4093 | B14 time freezes, hands glowing violet | B15 Marcy "punches her in the stomach, and flees -- leaving Talia alone, shaking and sobbing on the dungeon floor" | B16 the voice |
+| RCPI5030 | B14 hands glow purple, freeze time, burn Marcy | B15 "punches her in the stomach, and storms off; alone again, Talia whispers thanks to the Moon Goddess" | B16 the voice |
+| RCPI4907 | B15 the power | B16 "whispers a grateful prayer to the Moon Goddess for the unexplained rescue" | B17–B18 the voice, deflecting |
+| RCPI4272 | B25 "her hands are glowing purple and the tops of Marcy's hands are burned" | B26 "whispers thanks to the Moon Goddess for the 'miracle' and notes she feels calmer, if exhausted" | B27 the voice |
+
+**A gratitude prayer after the power — allowed.** Five of the seven have it, one line each. It is not a
+deflation; it is the tread the voice arrives onto.
+
+**A servant-routine beat between the power and the voice — allowed, and the arc is required to leave
+her standing this low.** RCPI4093 B16 opens "After serving dinner under Edward's murderous glares and
+finally collapsing into bed" — the chore is in the same beat as the voice. Her arc's own delivery
+requirement is that "Talia's social standing is exactly what it was at beat one… RCPI4093 B16 makes it
+literal — she is serving dinner under Edward's glares after having frozen time. The base opens on a
+servant, not on a woman who has just come into power." Cut this and you break the handover.
+
+**A near-death float, or despair deep enough to welcome death — required, not a sag.** RCPI4013 B13,
+near-death limbo, "unsettling calm bordering on relief at the idea of death"; RCPI4093 B10, floating
+darkness, "numb despair edging toward an unspoken death-wish". It is a stated tread of the arc's
+staircase, including on the far side of the arc's high point.
+
+**Running both threads at once — allowed.** RCPI3963 B7's listener column reads "the listener now holds
+two threads clearly about to collide." Dual tracking is a winning listener state, not contamination.
+
+**Total despair at the cut — allowed.** The alliance is brand-new: it has spoken once, answered
+nothing, and done nothing. Her despair should be total; that is what makes the voice land. What cannot
+be in place is an *earlier* version of the alliance that the listener has already watched try and fail,
+because the base's "Thank Goddess for Sylvie. She keeps me going" is the alliance's **first** claim.
+Note the strength here: no winner attempts the failed-alliance version, so that half is reasoned from
+the base text rather than observed.
+
+### Evidence behind this scene
+
+**Four distinct stories** on the winning side, plus two losing stories (RCPI5650 on the early voice,
+RCPI5363 on the Damon exit), each one story and each reported as "not contradicted" rather than
+confirmed. RCPI2122 supports the picture — time stops, "Violet light blazes across Marcy's terrified
+face", Marcy blasted backward, cut — but its handover scene is inferred, so it never decides anything.
+
+---
+
+## 2. Servant life — the stretch after the voice
+
+### This scene has no true baseline. Say so before using anything below.
+
+**No winning story in the corpus cuts after the Sylvie conversation closes.** All seven winners in this
+region cut *inside* the first-contact scene. Two of them (RCPI4093 B16, RCPI4397 B16) cut before the
+name exists at all. So servant life is not a separate arrival state in the winners — it is the
+first-contact handover read one or two beats later, and the only thing that varies is **where inside
+the introduction the cut lands**.
+
+The three that sit nearest a genuine servant-life handover are RCPI4907 B18 (Sylvie deflecting
+mid-question), RCPI4272 B27 (named, mid-declaration) and RCPI5030 B16 (named, mid-introduction) — that
+is the nearest available baseline, not a real one.
+
+### What follows from that
+
+An arc aimed at the six-week servant sequence lands in the same place as one aimed at the voice's
+"Hello!" — inside the introduction. If the base is to open on "Thank Goddess for Sylvie. She keeps me
+going," the name has to have been spoken in the Q1's final beat (RCPI3963, RCPI4013, RCPI4907, RCPI5030,
+RCPI4272 all do). If it has not been spoken, the arc is a first-contact arrival and should be read
+against that scene instead.
+
+**The claim that the base's opening line fails without the name is not directly tested.** No winner
+tries it. That failure is reasoned from the base text, not observed. Give it no more weight than that.
+
+### What looks wrong and is not
+
+Everything in the first-contact looks-wrong list applies here unchanged, because the winners are the
+same seven scripts — in particular the routine-chore beat and the post-peak prayer, both of which this
+scene's own base opening needs.
+
+### Evidence behind this scene
+
+**Four distinct stories, none of which actually hands over here.** No rule on this page is grounded in
+a winner that cuts where this scene begins.
+
+---
+
+## 3. Delegation week / the suite encounter
+
+### One story. Everything below is provisional.
+
+**RCPI3362 is the only winner that hands over here** (FITP-T4, Q1 34.8%). One script, one story. Its
+handover scene is recorded as a label — "the late Damon-encounter merge" — rather than a named entry,
+and the base carries no nursery scene, which is why it is placed at the suite encounter. That placement
+is not confirmed.
+
+Its last two beats:
+
+> **b14** — "Over the following days her transformation spreads — both eyes turning violet and her hair
+> shifting from copper to silver — while she disguises herself with a cap and sunglasses and continues
+> working, avoiding Damon at all costs."
+>
+> **b15** — "Talia returns to the nursery to see the pups and comes face-to-face with Damon for the
+> first time; they exchange names, and as he compliments her strange eyes and reaches to brush her hat
+> aside, electricity passes between them, cut off mid-reaction as the text ends." Emotion: "Talia's
+> breathless, disbelieving wonder — daring to feel seen and beautiful for the first time in her life."
+> Listener: "Peak lean-in … cut at the height of first real contact."
+
+### What the scene needs the listener to arrive holding
+
+**The arc's highest-charge beat is its last beat.** This is the one requirement on this page that holds
+exactly as it stands. In RCPI3362 nothing descends after b15 — the listener column reads "Peak lean-in
+… cut at the height of first real contact." It is also consistent with all seven first-contact winners,
+where the last beat is the voice and the voice is the peak. **Winners checked: RCPI3362 at this scene;
+RCPI3963, RCPI4013, RCPI4093, RCPI4397, RCPI4907, RCPI5030 and RCPI4272 at first contact.** What the
+seven show is that the peak is often *not* the power beat — so the requirement is about ending on your
+charge, not about which beat carries it.
+
+**No prior understanding.** Names exchanged is the ceiling: Damon "has never spoken to her (RCPI3249,
+RCPI3798, RCPI4272) or has exchanged only names (RCPI3362 beat 15). Anything warmer than that at the
+handover breaks the base's later first-encounter scenes." He may not claim her, name what she is to
+him, or give her a reason to expect him.
+
+**The approach is not about him.** What the base's pantry scene needs is ordinary work she expects
+nothing from — the last chore on a list, entered on the assumption the room is empty. This half is
+reasoned from the base text: no winner's Q1 shows the approach at all.
+
+### What genuinely breaks it
+
+**Ending on a routine beat.** Routine before the peak is how this winner works; routine *last* is what
+the arc cannot do.
+
+**Warmth past names, or any claim.** Anything warmer at the handover breaks the base's own
+first-encounter scenes, and it is also where the canon line sits — Talia must not feel warmth toward
+Damon before meeting him in the base. Note that RCPI3362's "daring to feel seen and beautiful for the
+first time in her life" is already **at** that line. Treat it as the edge of what is survivable, not as
+licence.
+
+### What looks wrong and is not
+
+**Putting Damon and Talia in the same room before the base's encounter — allowed.** RCPI3362 b15 is
+that scene at maximum: same room, face to face, names exchanged, a compliment, a hand reaching for her
+hat, electricity between them — and it is the arc's final beat. A prior encounter does not disqualify
+the arrival; a prior *understanding* does.
+
+**Talia deliberately avoiding Damon specifically — allowed.** b14 has her "avoiding Damon at all
+costs", a specific avoidance of this one man.
+
+**Her reading his attention as personal — allowed, at the line.** b15's "daring to feel seen and
+beautiful for the first time in her life" is exactly that reading, in the winner, in the last beat.
+
+**Days of servant routine and transformation before the peak — allowed, and load-bearing.** b14's
+several-day stretch — transformation spreading, cap and sunglasses, "continues working" — is what
+installs the servant-compliance posture the base's opening needs.
+
+### Evidence behind this scene
+
+**One story, provisional**, with its handover placement unconfirmed. Nothing here should be presented
+as established.
+
+---
+
+## 4. The power before the handover — resolved arc by arc
+
+This cannot be one rule. Whether the power may be spent before the handover is decided by the arc, and
+the two answers are opposites.
+
+**In the arcs that hand over at first contact and servant life (FITP-T2, FITP-T3, RCPI4272): the power
+must be spent — exactly once.** Its own delivery requirement: "It has fired exactly once,
+involuntarily, in each script (RCPI3963 B12, RCPI4013 B16, RCPI4093 B14). She cannot summon it and no
+beat shows her trying." And: "It is never summoned, never aimed, never repeated." The firing is
+answered to Marcy's hands going for Talia's eyes — RCPI4397 b14, Marcy "grabs her face and begins
+pressing her thumbs toward Talia's eyes as if to gouge them out"; RCPI5030 B14, she "tries to gouge
+them out to destroy the evidence"; RCPI4272 B25, inside the frozen moment; and RCPI2122's final beat,
+"Marcy grabs Talia's face, thumbs pressing her eyelids". The aggressor then backs down — RCPI4093 B15,
+RCPI5030 B15, RCPI4272 B26 "shrieks and stumbles back … and flees". All three of those elements are
+requirements, not faults. What breaks the arrival is a **second** firing, a firing Talia **aims**, or a
+firing directed at **Edward** rather than Marcy — which is RCPI5363: the palm held over the flame at
+B14, the second burn and the violet flame at B16. One losing story. The voice must also not have acted
+*through* her body, for the structural reason that it has not finished introducing itself.
+
+**In FITP-T5 — which hands over at the pre-A entry, not at any scene on this page: the opposite.**
+Destroying the power on screen is that arc's engine. Recognition, then confiscation, then punishment.
+All four of its winners do it: RCPI5438, where the serpent bows and names her "Worthy… Daughter" (b10)
+before Edward kills the serpent on screen (b13) and hands the blessing to Marcy (b14); RCPI5510, where
+the diadem chooses her (b14–b17) and then goes "cold and inert, 'as if it had never chosen her at all'"
+(b20); RCPI5761, where the scent is stolen by a glove in front of the listener (b23). Its ally is
+required to **fail**: "Talia has an ally who can speak and cannot act. Sylvie accompanies every blow
+and stops none (RCPI5761 b15) and can 'only whisper' during the beating (RCPI3713 b12)." And: "An ally
+with agency dissolves the handover."
+
+**What is true in both, and is the thing actually worth telling a writer:** the power is never
+*explained*. In the first-contact arcs the voice arrives at the cut and does not finish. In T5 the
+nature of the power is withheld from Talia and the listener alike — "hidden power within her,"
+unexplained (RCPI5761 b14); Sylvie "refuses to explain further" (RCPI3713 b5); "Who are you?" left
+unanswered (RCPI5510 b16). The script that fails in T5's shape, RCPI4027, withholds nothing — it names
+the bond, shows its physical form, gives the reason for severing it and executes the severing in its
+first six beats. That, and not the destruction, is what separates it from the four winners.
+
+So: **spend it once and involuntarily, or destroy it on screen — but never say what it is.**
+
+---
+
+## 5. Limits
+
+- **Servant life rests on no story of its own.** No winning arc in the corpus cuts after the Sylvie
+  conversation closes. Its guidance is the first-contact handover read one or two beats later, and the
+  claim that the base's opening line fails without Sylvie's name is reasoned from the base text, never
+  observed.
+- **The delegation/suite scene rests on a single story**, RCPI3362, whose handover placement is
+  inferred from a label rather than recorded. All three of its statements are provisional.
+- **First contact is the only scene with real breadth: four distinct stories.** Two of its seven
+  scripts are near-copies of each other and three more are one declared story, so the script count
+  overstates the evidence by nearly half.
+- Losing-side support is one story per point (RCPI5650, RCPI5363, RCPI4027) and is reported as "not
+  contradicted", never as confirmed.
+- RCPI2122 is support only; the scene it hands over into is inferred from its ending.
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -10200,14 +10931,9 @@ The secondary diagnostic is power scale. A Q1 that ends with the power at wrist-
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
-
-**Wrong arrival type 1 — SYLVIE UNKNOWN:** Q1 ended before Sylvie's introduction; the base's "Thank Goddess for Sylvie" names a character the listener has never met.
-
-**Wrong arrival type 2 — POWER SPENT:** Q1 showed the power firing at George-incident scale (Sylvie speaking through Talia's body to threaten a named aggressor); the base's George incident arrives as repetition rather than escalation.
-
-**Wrong arrival type 3 — HOPE DESTROYED:** Q1 explicitly showed both Talia's will to survive extinguished AND Sylvie's sustaining function failing; the base's "Sylvie keeps me going" has no traction.
-
----
+See **WHAT WRONG ARRIVAL LOOKS LIKE** under *FITP first contact, servant life and the delegation/suite encounter*, earlier in this section —
+it covers this scene alongside the others it shares its evidence with, so that the
+stories they have in common are only counted once.
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -10301,14 +11027,9 @@ At FITP-G, the final Q1 beat must deliver altitude, not descent. It typically cl
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
-
-**Wrong arrival type 1 — PREMATURE ENCOUNTER:** The Q1 already rendered a direct Damon-Talia contact scene; the suite encounter reads as a second meeting, not first contact.
-
-**Wrong arrival type 2 — ALTITUDE COLLAPSE:** The Q1 peaked at a high-drama beat then descended through servant-routine before the merge; the pantry restocking reads as one more chore rather than the loaded approach.
-
-**Wrong arrival type 3 — AWARENESS CONTAMINATION:** The Q1 showed Talia learning that Damon is specifically significant to her, collapsing the ordinary-servant-task irony the suite encounter requires.
-
----
+See **WHAT WRONG ARRIVAL LOOKS LIKE** under *FITP first contact, servant life and the delegation/suite encounter*, earlier in this section —
+it covers this scene alongside the others it shares its evidence with, so that the
+stories they have in common are only counted once.
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -10393,14 +11114,220 @@ The primary diagnostic signal is what the Q1's last confirmed event is. If the l
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
+# Arrival states — ROF: the kitchen at midnight, Damon's search, the attic
 
-**Wrong arrival type 1 — COMPULSION NOT ESTABLISHED:** Q1 showed the ROF-E discovery but Damon's internal "Mate" recognition was cut or omitted; the midnight pursuit reads as coincidence rather than irresistible compulsion.
-
-**Wrong arrival type 2 — PRIOR SEARCH SHOWN (REDUNDANCY):** Q1 ran past ROF-E into the ROF-G/H omega buildings search arc, then ended there; the base's midnight kitchen scene reads as continuation of a failed search rather than the compulsion's breakthrough private moment.
-
-**Wrong arrival type 3 — TALIA FOREWARNED:** Q1 showed Talia warned that the Alpha is specifically looking for her; she approaches the kitchen in evasion mode rather than ordinary-task mode, compromising the "unaware of the danger lurking just behind her" quality.
+Three handover scenes in the ROF episodes. For each: what the listener has to be holding when your
+opening hands over, what genuinely breaks it, what looks wrong and is not, and how many winning
+stories stand behind the scene.
 
 ---
+
+## Read this before you use any of it — the letters are two different systems
+
+The letters after "ROF-" are used for two unrelated things in this project.
+
+- **Base scenes.** ROF-F is *the kitchen at midnight*. ROF-G is *Nora, and the morning after*.
+  ROF-H is *Marcy humiliated, Damon searches*. ROF-I is *the attic encounter*. These are rooms in
+  the show's own episodes.
+- **Winning arcs.** ROF-A through ROF-G are shapes a winning opening can be built in.
+
+They do not line up, scene for arc:
+
+| Handover scene | Which winning arc actually hands over there |
+|---|---|
+| The kitchen at midnight | **arc ROF-C** — RCPI2246 and RCPI3388 at the point; RCPI2325 one scene past it |
+| Marcy humiliated / Damon searches | **RCPI2325 alone** (the long member of arc ROF-C) |
+| The attic encounter | **nothing** |
+
+Two of the three scenes have no arc of their own. And two arcs that share a letter with a scene here
+are about somewhere else entirely: arc **ROF-F** hands over at the towel delivery — its own arrival
+requirements open with "Talia sent on an errand into the room where Damon is with Marcy" — and arc
+**ROF-G** hands over at a threshold, Talia's hand on the knob (RCPI3256 b20) or behind the curtain
+(RCPI2470 b19). **Grading a kitchen-midnight opening against arc ROF-F because the letters match is
+grading it against the wrong story.**
+
+---
+
+## 1. The kitchen at midnight
+
+### What the listener must arrive holding
+
+**A pull that is live and in motion, that nobody has said out loud, carried toward a woman who does
+not know she is being looked for.**
+
+Three things, in the order they matter:
+
+1. **He is moving on it at the cut.** The ROF-C arc's arrival requirements state it as requirement 6:
+   "Damon is in motion on scent alone at the moment of handover, not at rest… **The shape hands over
+   mid-pursuit. A Q1 in this shape that ends with Damon deciding, resolving, or settling has not
+   delivered the handover.**" All three scripts do it — RCPI2246 B19, "his body moves before his mind
+   catches up, drawn into the night"; RCPI2325 B25, "he has lost the internal argument with himself
+   and is now operating on pure compulsion"; RCPI3388 B14, near dawn, catching her scent again.
+
+2. **Nobody has named it, to anybody.** ROF-C requirement 1: "**The bond is known to Damon and to the
+   listener, and to nobody else.**" The knowledge record for the arc says Marcy "never learns it is a
+   bond in any of the three" and that "Bond secrecy holds absolutely across the shape." Arc ROF-F
+   says the same from its own handover: "Damon's compulsion is live, unspent, and **unnamed to
+   anyone**."
+
+   **This is the distinction to hold on to, because it is easy to collapse:** the *listener* must
+   read the pull clearly; no *character* may state it. Where the words exist in the corpus at all,
+   they go to the wrong woman — RCPI6088 b11 and RCPI6975 b13, "It's… it's you," said to Marcy — or
+   they are cut off mid-sentence (RCPI6390 b18), or they are the wrong words entirely (RCPI3294 b14,
+   "Who are you?… WHAT are you?"). Arc ROF-F: "No winner has him speak the bond to her face."
+
+3. **She does not know he is looking for her — and she is not calm.** ROF-C requirement 3: "Talia
+   reads Damon as a threat and has evidence for it… **Her fear must be rational at handover, not
+   skittish** — the base's work is to overturn a reasonable belief, not a nervous one." RCPI2246
+   arrives with her barricaded in the attic behind a shoved cabinet, "Is this the day I die?" (B14).
+   RCPI3388 arrives with her sneaking to the kitchen near dawn to "drink away her grief over the
+   broken necklace" (B14). Neither knows he is hunting her; neither is having an ordinary night.
+
+**The carrier of the pull is your choice.** A dream (RCPI5956 b3–b4), a wolf's voice (RCPI6088 b4,
+RCPI6975 b6), scent in motion with no interior at all (RCPI2246 B19, RCPI3388 B14), or a single fact
+only the listener holds. Rendering Damon's inside is optional: RCPI3294 wins with "no interior at
+all so his motive is opaque to the listener as well as to Talia."
+
+### What genuinely breaks it
+
+- **Handing over with the pull at rest.** A search that ends in "lost hope," a decision taken, a man
+  settled. Arc ROF-F states the same fault in its own terms: "A Q1 that ends with Damon at peace has
+  removed the engine." This is the fault — not how much of the story you showed before it.
+- **Letting any character say the bond aloud, or letting the narration settle it on the record.**
+- **Telling Talia he is looking for her.** Specific to entering here: she may be terrified, but not
+  informed about *him*.
+- **Arriving with no readable mechanism at all** — a witnessed collision and nothing the listener can
+  name as a pull. The scene's opening beat is a payoff, and it discharges nothing if nothing was
+  installed.
+
+### What looks wrong and is not
+
+- **Rendering base scenes inside your own opening — including this very scene.** RCPI6370 plays the
+  kitchen encounter itself: b2, he goes "without deciding to"; b4, "the fridge light reveals a split
+  lip"; b3–b5, he lifts her chin and demands who hurt her and she refuses to answer; b6, "he cannot
+  sense her wolf at all" — and then hands over at the towel delivery, *above* it, so the episodes
+  replay the whole scene afterwards. RCPI2325 renders it too (B26–B29). A scene the listener has
+  already been given does not disqualify your arc.
+- **Showing the search before the merge.** The word that disqualifies is "lost hope," not "three
+  buildings."
+- **A Talia who is already afraid, already marked, already in flight from someone else.** Both
+  winners at this handover are at their most endangered, not their most ordinary.
+- **An opening with no Damon interior anywhere** (RCPI3294).
+
+### The evidence behind this scene
+
+**Two stories.** RCPI2246 and RCPI2325 "run the same beat sequence in the same order… one concept
+with two lengths," so they count as one; RCPI3388 is the second. Of them, RCPI2246 (B19) and
+RCPI3388 (B14) hand over at this point, and RCPI2325 runs through the kitchen scene and past it. The
+never-named clause is additionally carried by the six scripts of arc ROF-F at its own handover, which
+is why it is the firmest statement on this page.
+
+---
+
+## 2. Marcy humiliated, Damon searches
+
+### What the listener must arrive holding
+
+**One prior contact that failed in a way that proved his power insufficient.** Not a count of
+contacts — a defeat.
+
+RCPI2325 is what that looks like: he finds her at the open fridge, "Soft. His." (B26); she jerks
+back, he blocks her escape, he cups her chin and the bond sparks (B27); he sees the bruise,
+"ring-shaped, Marcy's mark," demands who did this, and "Talia flinches and lies 'I fell'" (B28); he
+swears he will not hurt her, she does not believe him and bolts, and he chases into the garden and
+loses her scent among the flowers (B29). The arc names what that buys: "This is a failed first
+contact, and **it escalates by teaching Damon a new emotion — helplessness**," because B29 is "his
+power, which has always resolved every obstacle, cannot make her trust him."
+
+Her side of the handover is thin on purpose: "she knows only that a powerful man cornered her in the
+dark." His side carries one more thing — by B30 his wolf has told him it cannot sense hers.
+
+### What genuinely breaks it
+
+- **A contact that merely happened.** Two encounters that cost him nothing do not build the
+  desperation the search runs on. The count is not the mechanism: elsewhere in the corpus RCPI6088
+  and RCPI6975 win with **"zero contact"** between the leads.
+- **The bond spoken to another character, or confirmed flatly by the narration.** The morning
+  conversation with Caden is built to circle the question; it survives a man who is privately
+  certain, and it does not survive a man who has already said it to someone.
+- **Running the substitution test and letting it succeed.** If Damon tries a substitute, it must
+  fail: "No winner lets Damon settle." RCPI6370 b14–b15 runs it and fails it — "hollow and
+  unsatisfied."
+
+### What looks wrong and is not
+
+- **Spending your opening's altitude on material the episodes themselves cover.** This is allowed,
+  and one winner does it with both of the scenes that sit right here. RCPI6370 renders **the Nora
+  substitution**, b14–b15 — he sleeps with Nora "as a deliberate distraction" and comes out "hollow
+  and unsatisfied," admitting "only the copper-haired girl can ever truly satisfy them" — and **the
+  Marcy humiliation**, b16, where "he commands her to undress," in the same beat as Edward ordering
+  Marcy to act "by any means necessary" while Caden and Maya report no proof. It hands over at the
+  towel delivery, above both, and the episodes re-deliver both afterwards.
+
+  Arc ROF-F does not merely permit that rendering — it calls it the arc's strongest step: the
+  substitution beat "is the strongest rung available in this shape **because it is the only one that
+  *tests* the compulsion instead of describing it.**" If you cut it on instinct you are cutting the
+  best rung on the ladder.
+
+  *One caution when you go and read it: **Nora in RCPI6370 b14–b15 is a different character from
+  Nora in RCPI6975 b11**, who rips Talia's dress. Do not cross the two acts.*
+- **Damon having accepted the bond privately and completely.** RCPI2325 B26 is "Soft. His." —
+  settled, possessive, decided. RCPI6370 b11 goes further and makes secrecy policy, which costs him
+  "the option of ever telling her." Both win. What must not exist is the saying of it.
+- **A Talia who is fully forewarned.** Entering here she has already met him, been cornered by him,
+  lied to him and run from him.
+
+### The evidence behind this scene
+
+**One story, and it should be read as provisional.** RCPI2325 is the only winner whose opening runs
+past the kitchen and stops before the Nora scene, and it is the long half of a twin pair — so it is a
+single data point however you count it. Two of the statements above borrow support from other
+handover points (the zero-contact winners, and the never-spoken clause across arc ROF-F's six
+scripts); the rest rests on this one script.
+
+---
+
+## 3. The attic encounter
+
+**No winning story hands over at this scene. There is nothing to compare an arc against, so nothing
+is known about what the listener must arrive holding, and there are no rules here.**
+
+This is not a thin section. It is an empty one, and the emptiness is the finding:
+
+- No winning arc's arrival requirements describe an attic handover, and there is no arc for this
+  scene at all.
+- Across all fourteen ROF arc records, the scene's own vocabulary appears **zero** times: `midnight`,
+  `futon`, `let me prove it to you`, `analeptic`, the knock at the attic door. Not rare — absent.
+- The one attic-door beat the corpus does hold is **Talia shoving a cabinet against it from the
+  inside** (RCPI2246 B14, RCPI2325 B19), and the arc record is explicit about who acts: "**Talia**,
+  against the attic door… Not Damon."
+
+**A writer aiming an opening at the attic encounter is in unmapped territory.** The scene ends on the
+base's hand-extend — "let me prove it to you" — and an arc submitted against it will be graded
+against nothing, because nothing exists to grade it with. Anything said here about a required search
+length, a required level of Talia's distrust, or a ban on earlier physical contact would be invented,
+not observed.
+
+**Recorded, and explicitly not evidence:** two winners do render sparks-firing contact inside their
+openings — RCPI2325 B27 (he cups her chin, the bond sparks, she jerks back) and RCPI6370 b3–b5 (he
+lifts her chin, demands who hurt her, she refuses to answer) — and in both it is followed by flight,
+and neither hands over at the attic. That is where a future session should look first if a winner
+ever lands here. It says nothing either way today.
+
+---
+
+## Limits
+
+- **The kitchen at midnight rests on two stories** — RCPI2246 and RCPI2325 count as one because they
+  run the same beats in the same order; RCPI3388 is the second. Its never-named clause is stronger
+  than that, carried by arc ROF-F's six scripts as well.
+- **Marcy humiliated / Damon searches rests on one story**, RCPI2325, the long half of a twin pair.
+  Every requirement in that section is provisional on a single script and should be re-read when a
+  second winner is placed there.
+- **The attic encounter rests on no story.** No guidance is given for it.
+- Which beat sits exactly at a handover inherits the open question about recorded Q1 boundaries —
+  RCPI6370 in particular. Claims that a scene is rendered inside an opening *at all* do not depend on
+  that.
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -10480,14 +11407,9 @@ The most common miscalibration: a Q1 that ran through only ROF-E (one contact) a
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
-
-**Wrong arrival type 1 — SINGLE PRIOR CONTACT:** Q1 ran through ROF-E but not ROF-F; listener enters the search arc holding only one failed contact, making Damon's desperation feel sudden rather than the inevitable third step in an established pattern.
-
-**Wrong arrival type 2 — COMPULSION RESOLUTION PRE-SHOWN:** Q1 included a beat where Damon explicitly named or accepted the mate bond; the base's oblique Caden morning conversation and systematic search arc then read as Damon following a known plan rather than being driven by a mechanism he is still resisting.
-
-**Wrong arrival type 3 — ALTITUDE SPENT ON MARCY HUMILIATION OR NORA SCENE:** Q1 built its highest-drama beat around the Marcy humiliation or the Nora scene, rendering those scenes before merge; the base's equivalent scenes then land as repetition with no new information.
-
----
+See **WHAT WRONG ARRIVAL LOOKS LIKE** under *the ROF kitchen at midnight, Damon’s search, and the attic*, earlier in this section —
+it covers this scene alongside the others it shares its evidence with, so that the
+stories they have in common are only counted once.
 
 #### 8. THE DIAGNOSTIC TEST
 
@@ -10593,14 +11515,9 @@ The clearest wrong variant selection: a Q1 that runs through the kitchen midnigh
 
 #### 7. WHAT WRONG ARRIVAL LOOKS LIKE
 
-
-**Wrong arrival type 1 — SEARCH ARC INSUFFICIENT:** Q1 ended before the full search arc accumulated (e.g., at the towel delivery or kitchen midnight only). The base's attic arrival has no accumulated weight — Damon's presence at Talia's door reads as opportunistic rather than the end of a sustained, increasingly desperate search.
-
-**Wrong arrival type 2 — TALIA'S FEAR DEFLATED:** Q1 showed Talia receiving information that Damon means her well (a narrator intrusion, Sylvie's guidance, or Maya's assurance). Talia arrives at the attic already believing Damon is safe. The base's "Please, leave" reads as token resistance, collapsing the tension the extended attic negotiation requires.
-
-**Wrong arrival type 3 — INTIMACY PRE-SHOWN:** Q1 showed a prior intimate moment between Damon and Talia (a touch that produced sparks, a held gaze, a physical proximity without flight). The attic's "he sat beside her and wrapped her in his arms" is then a second intimate moment, not the first.
-
----
+See **WHAT WRONG ARRIVAL LOOKS LIKE** under *the ROF kitchen at midnight, Damon’s search, and the attic*, earlier in this section —
+it covers this scene alongside the others it shares its evidence with, so that the
+stories they have in common are only counted once.
 
 #### 8. THE DIAGNOSTIC TEST
 
