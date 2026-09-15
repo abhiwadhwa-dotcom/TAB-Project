@@ -29,7 +29,7 @@ No shape runs all three the same way. Several do not run the triangle at all.
 | **ROF-C** | **Runs fully.** (c) detonates inside (a)'s own staging — Talia opens a door on the rival making her claim, and that is the moment the bond fires. |
 | **ROF-D** | **Two legs, in all 11.** (a) and (b) run; (c) is withheld in 10 of 11 and appears once only as a wordless mutual look. |
 | **ROF-E** | **Partial and uneven.** (b) in all five, (a) in three of five, (c) in all five — but as a bodily bond routed through Damon's wolf, never as attraction. |
-| **ROF-F** | **Runs, with (c) first.** (a) 6/6, (b) 5/6, (c) 6/6 and always beginning before Damon meets her. |
+| **ROF-F** | **Runs — and leg (c) divides the shape in two.** FIVE member scripts (RCPI3294 removed 2026-09-04), four distinct concepts. (a) and (c) run in all five; (b) runs in all five but in RCPI5956 only in the final beat and as coercion, not landed harm — the old "5/6" was counted over six and is not re-verified. **The pull precedes his first perception of her in ONE member only** (RCPI5956, a dream seven beats ahead); RCPI6370 opens on the pull but presupposes an off-page prior encounter; RCPI6088, RCPI6975 and RCPI6390 start it at or after first perception. **What divides the shape is where the pull first LANDS:** on her (RCPI5956, RCPI6370) or on the rival (RCPI6088, RCPI6975, RCPI6390), who then ends the Q1 holding what was taken from Talia — ROF-D's mechanism. All five beat tables independently re-read 2026-09-15; see `model/arc_identification_roff_result.md`. |
 | **ROF-G** | **Two legs.** (a) and (b) run; (c) is entirely absent from both Q1s. The stolen heirloom carries what the third leg would. |
 | **FITP-T1** | **Runs fully, in all 7.** (c) is established before the meeting, by the dream. |
 | **FITP-T2** | **Never closed.** Each winner carries only two of three — and not the same two. One leg always stays open; the sacred object carries its load. |
@@ -1744,8 +1744,25 @@ strips the gown and takes the gloves **before** Talia can be presented).
   says "A girl the whole pack humiliates. A girl no one protects." The abuser is the pack, not a
   person. **Say this plainly: in RCPI5956 leg (b) exists as rank, not as an act.**
 
-#### Leg (c) — Damon is drawn to Talia: **PRESENT IN ALL SIX — AND IT STARTS BEFORE HE MEETS HER.**
-This is the defining property of ROF-F and it changes the whole arrangement.
+#### Leg (c) — Damon is drawn to Talia: **PRESENT IN ALL FIVE — BUT IT STARTS BEFORE HE PERCEIVES HER IN ONLY ONE.**
+**Corrected 2026-09-15 after an independent read of all five member beat tables. The previous version
+of this section said "in all six winners" and was wrong twice over** — the shape has five members
+(RCPI3294 was removed 2026-09-04) and the property holds for one of them.
+
+- **RCPI5956 — runs it, clean.** Seven beats of pull before his first perception of her.
+- **RCPI6370 — opens on the pull, but it presupposes an off-page prior encounter** (b12 confirms she
+  had already walked in on him with Marcy). The beats never show a pull preceding all perception.
+- **RCPI6088, RCPI6975, RCPI6390 — do not run it.** The pull starts in the same beat as his first
+  perception of her, or later.
+
+**What actually divides this shape is where the pull first LANDS** — on her (RCPI5956, RCPI6370) or on
+the rival (RCPI6088, RCPI6975, RCPI6390). In the second group the rival ends the Q1 holding what was
+taken from Talia, which is ROF-D's mechanism, and is why arcs match both shapes.
+
+**"Meets" is not one thing, and the distinction is load-bearing.** Sight, speech and scent are three
+different onsets. The claim above is about the earliest of them: does anything pull him toward her
+before he has perceived her in any way. A script where he has not yet *spoken* to her, but has
+already seen her, is not running the pre-meeting install.
 
 - RCPI5956: three beats of recurring dream before any contact — b3 "a recurring dream of a barefoot,
   bruised girl with golden eyes"; b4 the dream girl says "Mate... please... help me..."; b6 a
@@ -1754,8 +1771,15 @@ This is the defining property of ROF-F and it changes the whole arrangement.
 - RCPI6370 b1: he is already "consumed by an inexplicable hunger for a woman he can't stop thinking
   about" before the table shows them meet; b2, at 2am, "without deciding to, follows [her scent]
   straight to the kitchen."
-- RCPI6088 b12: "the scent Damon kissed 'would not leave him in peace' and his wolf 'had not stopped
-  searching.'" He has still never met Talia.
+- RCPI6088 — **one of the three that do not run it. Beats 7-12 re-read by hand 2026-09-15; the
+  earlier entry here was wrong.** No beat before b9 shows any awareness of her. The pull's first on-page appearance is b9,
+  "Guards drag Talia away in disgrace — until Damon's voice cuts through the chaos: 'Wait'" — spoken
+  in the room, while she is being dragged out in front of him — and b10, where he "strides toward
+  Talia" and is then drawn past her by her own scent clinging to Marcy's stolen glove. b12's "the
+  scent... would not leave him in peace" and "his wolf had not stopped searching" sits *after* he has
+  seen her and after he has kissed the glove. He has not spoken with her, but the pull does not
+  precede his perception of her, so **this script does not run the pre-meeting install.** What it runs
+  instead is a misdirected onset: the pull is real, fires in her presence, and lands on the rival.
 - RCPI6975 b13: he is "distracted by an intoxicating scent" before he reaches anyone.
 - RCPI6390 b16: "his wolf catches a faint scent of citrus and freesia clinging to the pedestal and
   immediately declares 'That is the one. Our fated mate,'" — Talia has already left the building.
@@ -1765,7 +1789,14 @@ This is the defining property of ROF-F and it changes the whole arrangement.
   "the man's low growl ringing behind her." And in this script **Talia is pulled first**: b10, "a
   scent — chocolate, coffee, cinnamon, forest after rain — attacks her senses."
 
-**What the pre-meeting pull changes about the arrangement — four consequences, all actionable:**
+**Re-read status (2026-09-15): all five member beat tables were independently re-read this session,
+one reader per script, each seeing only its own table.** RCPI3294 was also read and is NOT a member —
+it was removed from this shape on 2026-09-04 and its profile is filed in
+`model/arc_identification_roff_result.md` §4, outside the shape.
+
+**What the pre-meeting pull changes about the arrangement — four consequences, actionable ONLY IN
+RCPI5956 AND RCPI6370, the two members where the pull is aimed at her. In RCPI6088, RCPI6975 and
+RCPI6390 the pull lands on the rival instead and these four consequences do not describe them:**
 
 1. **The first meeting is a confirmation, not a discovery.** The beat to write is recognition, not
    attraction. RCPI5956 b10: "Damon recognizes her golden eyes from his dreams and the silver wolf."

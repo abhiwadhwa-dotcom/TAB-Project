@@ -1,3 +1,10 @@
+> **SUPERSEDED IN ONE RESPECT — 2026-09-15.** This draft states that ROF-F's leg (c) "starts before he
+> meets her, in all six winners". Both halves are wrong: the shape has FIVE members (RCPI3294 was
+> removed 2026-09-04) and the property holds for ONE of them (RCPI5956). Independent reads of all five
+> member beat tables are in `beat_evaluator/model/arc_identification_roff_result.md`; the live files
+> (`tool/restore_2026_08_13/winner_templates.md` and `relationships.md`) carry the correction. Kept as
+> a historical record of the 2026-09-13 pass — do not cite its leg-(c) claim.
+
 # Section 8 — ROF-F · Damon-Compulsion / Dream-Scent Recognition Arc
 ## The tested failure list for this shape
 

@@ -4168,7 +4168,10 @@ These are the qualifications: what is true of EVERY winner in this template, wit
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
 something no winner of this shape was without.
 
-Each item below was checked against every one of the six beat tables.
+Each item below was checked against six beat tables — but RCPI3294 was REMOVED from this shape on
+2026-09-04 (see the header) and that removal was never propagated here. **Read every item below as
+resting on FIVE member scripts and four distinct concepts**, and treat any RCPI3294 citation in it as
+evidence from a script that is not a member. Flagged 2026-09-15.
 
 1. **Marcy is in all six, by name, and she is the only recurring antagonist.** No other
    opposing character appears in more than three of the six.
@@ -4472,7 +4475,10 @@ Talia for walking through the door.
 
 Marcy is **a political obligation plus an abuser. She is never competition.** That is not a tone
 preference; it is what makes the shape's asymmetry work. Because Damon's pull is involuntary and
-started before he met Talia, he is not choosing between two women — he is failing to control himself.
+is not a choice between two women, he is failing to control himself. (The clause that used to stand
+here — "started before he met Talia" — is corrected above: it is true of RCPI5956, and of no other
+member as written on the page. The asymmetry does not depend on it; it depends on the pull being
+involuntary, which holds in all five.)
 Every winner puts his indifference to Marcy on the page **before Talia is ever an option**:
 
 - RCPI5956 b9 — "summoned to the Red Moon Pack for a political alliance marriage to Princess Marcy,
@@ -4596,13 +4602,31 @@ protection, or by an outside authority turning out to be able to switch it off o
 
 #### What this shape actually needs
 
-Leg (c) **starts before he meets her, in all six winners**: three beats of recurring dream (RCPI5956
-b3 "a recurring dream of a barefoot, bruised girl with golden eyes"; b4 the dream girl says "Mate...
-please... help me..."; b6 a wounded silver wolf with "the same honey-gold eyes"); an inexplicable
-hunger at b1 and a 2am scent-follow "without deciding to" (RCPI6370 b1–b2); a scent that "would not
-leave him in peace" while he has still never met her (RCPI6088 b12); a scent before he reaches anyone
-(RCPI6975 b13); freesia on a pedestal after she has already left the building, and the wolf declaring
-"That is the one. Our fated mate" (RCPI6390 b16).
+Leg (c) is present in all five. **The claim that it starts before he meets her — previously written
+here as "in all six winners" — is WRONG, and was corrected 2026-09-15 after an independent read of
+every member beat table.** What the beats show:
+
+- **Before he perceives her at all: one winner, clean.** RCPI5956 — a recurring dream seven beats
+  ahead of first sight (b3 "a recurring dream of a barefoot, bruised girl with golden eyes"; b4 the
+  dream girl says "Mate... please... help me..."; b6 a wounded silver wolf with "the same honey-gold
+  eyes"; b7 the seer; b8 the fruitless search). First perception is b10, sight.
+- **One winner, with a caveat that removes it as evidence.** RCPI6370 b1 is "an inexplicable hunger
+  for a woman he can't stop thinking about" and b2 is the 2am scent-follow "without deciding to" — but
+  b1's pull presupposes an encounter that already happened, and b12 confirms it ("she walked in on him
+  with Marcy, fled in terror"). The beats open *after* first contact, off-page. They never show a pull
+  preceding all perception.
+- **Three winners do NOT run it.** RCPI6088 — beats 1–8 contain no Damon line, thought or unease; the
+  pull and the perception fire in the same instant at b10, and what he perceives is her scent displaced
+  onto another woman's glove. RCPI6975 — he is absent for b1–b7 and at b9 does the opposite of a pull,
+  "coldly rejects one girl after another"; first perception b13, a trace on the rival's glove.
+  RCPI6390 — Damon is not on the page before b16, named only in the rival's exposition at b4; b16 is
+  scent residue on a pedestal she has already left.
+
+**What divides this shape is not when the pull starts but WHERE IT LANDS.** On her in RCPI5956 and
+RCPI6370; **on the rival** in RCPI6088, RCPI6975 and RCPI6390 — and in those three the rival ends the
+Q1 holding what was taken from Talia. That is ROF-D's mechanism (ROF-D every-winner item 10), which is
+why submissions match both shapes. Full evidence and the open decision:
+`beat_evaluator/model/arc_identification_roff_result.md`.
 
 That is what makes **the first meeting a confirmation, not a discovery** — there is no beat in any of
 the six where Damon is gradually won over — and it is why the two leads can go a whole Q1 without
@@ -5230,9 +5254,10 @@ with a balanced split — RCPI6608, half Damon, and the only one carrying any of
 at all — has the **worst cost per install in the group, $9.60**. Giving Talia a generous share of the
 perspective is the most expensive thing anyone in this set did.
 
-Being inside Damon's head is what this arc's engine is made of: the pull is involuntary, it starts
-before he ever meets her, and the listener can only feel it from where it is happening. It cannot be
-the fault.
+Being inside Damon's head is what this arc's engine is made of: the pull is involuntary and the
+listener can only feel it from where it is happening. It cannot be the fault. (The clause "it starts
+before he ever meets her" was removed 2026-09-15 — see the correction above. In three of the five
+members the pull starts in the same beat as his first perception of her, or later.)
 
 The measurement, as the share of beats whose emotion column is written from inside Damon:
 
@@ -5426,8 +5451,10 @@ pressure as satisfaction pointed at the rival (*the rival's state at the hand-ov
 ### Two more, written in full above
 
 - **Opening · Damon meets Talia at the start of Q1 before any compulsion signal has been established,
-  so the recognition fires at first meeting.** All six winners start leg (c) before the meeting, and
-  no winner opens on Damon and Talia together (arc rule 11). Its loser instances (RCPI6373 b5,
+  so the recognition fires at first meeting.** CORRECTED 2026-09-15: only RCPI5956 starts leg (c)
+  before the meeting; three members start it at or after his first perception of her, so
+  "recognition fires at first meeting" is NOT by itself a fault in this shape. What no winner does is
+  open on Damon and Talia together (arc rule 11), and that part stands. Its loser instances (RCPI6373 b5,
   RCPI6240 b13) and its fix are in *the compulsion is never started, starts at the meeting, or gets
   paid out*, parts (i) and (ii). Stage: Opening.
 - **Pre-merge · Talia learns the Alpha has been looking for someone and begins to suspect or hope she
