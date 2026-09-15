@@ -71,9 +71,9 @@ Does the PS reveal the central question the Q1 is supposed to generate? For exam
 
 *Listener entry state (primary):*
 What specific emotional posture and active question does the PS exit state deliver to the listener at Q1 beat 1?
-→ Match against the PS rules in `ps_q1_mapping.md`. Name the match if found.
+→ Name which of the twelve spot patterns the submitted PS most resembles, using `winner_templates.md`'s PS PATTERN LIBRARY. Naming it is the whole of this step.
 → Match against PS winner patterns in `winner_templates.md`. Name the match if found.
-→ If a winner pattern match is found: check `ps_q1_mapping.md` Section 1 (PS Pattern → Q1 Template Compatibility) for this PS pattern's compatible Q1 templates. If the writer's arc is heading toward an incompatible Q1 template, flag a compatibility warning now — the PS exit state will not correctly set up the arc the writer is building.
+→ `ps_q1_mapping.md` section 1 shows which arcs each spot pattern sits with naturally. Use it to say which arc the spot's exit state sets up. It is a description of natural fit, not a prediction of outcome — an unusual pairing is worth naming to the writer and is not a fault.
 
 *Character entry state (consistency check):*
 What state does the PS leave the character in at the threshold of Q1 beat 1? Check whether this is consistent with what the writer has written at beat 1. If the PS ends with Talia in terror and beat 1 shows her in numb resignation — that is a continuity break. Flag it. This is a consistency check only, not a pattern match.
@@ -90,8 +90,12 @@ What information asymmetry does the PS install?
 **Check 5 — Promise compatibility with base**
 Does the PS's emotional promise match what the selected base can deliver? A PS that promises cosmic power revelation needs a base moment that delivers power revelation. A mismatch means the arc is structurally broken even if every individual beat is correct.
 
-**5-rule standalone diagnostic (run on every submitted PS before writing PS EXIT STATE):**
-Use `ps_q1_mapping.md` Section 2. Run all five rules on the submitted PS regardless of whether a pattern match was found. For a matched PS pattern, this supplements the pattern-level guidance. For an unmatched PS, this IS the primary feedback. The five rules are: Drop inside, not outside; Deepen, don't explain; Open and maintain; Watch-for final line; and The gap rule (overarching). State the diagnostic result for each rule before proceeding.
+**The spot itself is not graded.**
+Nothing measurable in a promotional spot separates a winning script from a losing one in this
+corpus — the same spot text has run on both sides of the line, and one identical text sits $2.68
+from itself. So name the pattern, write the exit state, and take the diagnosis to the arc. Where a
+writer asks about the spot, `ps_q1_mapping.md` section 2 describes how winning spots tend to be
+built and section 2a records what a spot is allowed to do — both as description, neither as a test.
 
 **Output of Step 1 — PS EXIT STATE (write this out explicitly before moving to Step 2):**
 - LISTENER entry state: the emotional posture, active question, and irony frame the listener carries into Q1 beat 1
