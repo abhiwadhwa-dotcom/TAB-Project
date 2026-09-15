@@ -4192,11 +4192,25 @@ REMOVED 2026-09-04: RCPI3294 — read in full and found not to run this shape's 
   single script, not as a shape-level permission.
 - **Two entries in the failure list are mis-scoped and are corrected in place below** — see the
   compulsion entry, part (ii), and "the rise is never made physical".
-- **The ten losing arcs were tested against "ROF-F" as one shape and have NOT been re-assigned.**
-  Each loser aimed at one half; the faults were pooled across both. This is the same defect that
-  retired `failure_signatures.md` — knowledge built by comparing against the wrong target. Until the
-  losers are re-assigned, read every "confirmed across N stories" count in this section as counted
-  over a mixture.
+- **THE TEN LOSING ARCS HAVE NOW BEEN RE-ASSIGNED (2026-09-15) AND ALL TEN AIMED AT ROF-F1.** Each
+  was read independently and asked one decisive question: at the moment any pull fires, is a
+  possession of the heroine's in the rival's hands? **Ten out of ten answered no.** Every one runs a
+  pull aimed at her, or at a place or a trace, or at nothing — the hunt, done badly. **So the entire
+  failure list in this section belongs to ROF-F1**, and for the first time it is correctly targeted:
+  eight distinct stories, all aiming at the same arc. Evidence:
+  `beat_evaluator/model/arc_identification_loser_reassignment.md`.
+- **ROF-F2 HAS NO TESTED LOSS.** Three winners, two distinct concepts, and zero losing scripts
+  measured against it. It is in the same position this file already records for ROF-B and ROF-G: the
+  build is drawn from the winners and has not been set against a loss. **Say so if an arc lands
+  there — there is no failure evidence for ROF-F2, which is not the same as ROF-F2 being sound.**
+  Do not hand a ROF-F2 submission any fault from the list below; those faults are ROF-F1's.
+- **The sharpest winner/loser separation in this corpus, with its limit stated.** ROF-F2's three
+  winners put the object in the rival's hands when the pull fires — 3 of 3. All ten ROF-F losers do
+  not — 10 of 10. Nothing else measured here separates that cleanly. **The winner side is three
+  scripts and TWO distinct concepts, so this is a strong lead and not a proven rule.** The loser side
+  is eight distinct stories. Two near-misses show where the move goes wrong: RCPI5988 has the object
+  and the misattribution but ends it in the Alpha's hands, not the rival's; RCPI6630 fires the pull at
+  a decoy wearing her hair, eyes and half her scent.
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-F — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
@@ -4469,8 +4483,13 @@ he is kissing on the wrong woman's hand."
 - **NOT A MEMBER:** RCPI3294 (22, 47.9%) — removed 2026-09-04. Every citation of it below is evidence
   from a non-member.
 
-**Every "confirmed across N stories" count in this section was counted over the mixture of both arcs
-and over RCPI3294. The counts are not re-verified per arc.**
+**THIS FAILURE LIST IS ROF-F1'S. Re-targeted 2026-09-15** — all ten losers below were read
+independently and all ten aim at ROF-F1, the hunt (see the template header). **Do not apply any fault
+below to a ROF-F2 arc.**
+
+**Caveat that remains:** the per-fault "confirmed across N stories" tallies were counted over the
+mixture of both arcs' winners and over RCPI3294, and have NOT been recounted per fault. The losers are
+now correctly targeted; the winner-side grounding inside each fault still needs a pass.
 
 **Losing arcs tested (ten):** RCPI1956 · RCPI3562 · RCPI6240 · RCPI6891 · RCPI5988 · RCPI3223 ·
 RCPI6373 · RCPI6087 · RCPI6630 · RCPI6786.

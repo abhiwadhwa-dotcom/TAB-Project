@@ -216,7 +216,9 @@ Run the failure check against **this arc's own WHAT BREAKS THIS ARC section in `
 
 Each fault states how many distinct stories back it, in words. Where a fault is backed by one story only, the entry says so and names that story, and the state failure diagnosed above stands regardless.
 
-**Two arcs have no losing script aiming at them** — ROF-B and ROF-G. Their sections describe the build, drawn from the winners, and have not been set against a loss. Say so if the arc lands there: there is no failure evidence for that arc, which is not the same as the arc being sound.
+**Three arcs have no losing script aiming at them** — ROF-B, ROF-G and **ROF-F2** (the stolen-recognition half of the former ROF-F, split 2026-09-15; its ten losers were all re-read and all ten aim at ROF-F1). Their sections describe the build, drawn from the winners, and have not been set against a loss. Say so if the arc lands there: there is no failure evidence for that arc, which is not the same as the arc being sound.
+
+**ROF-F no longer exists as a destination, and neither does FITP-T5.** Route to **ROF-F1** (the hunt — the Alpha's pull is his, aimed at her, and reaches her: RCPI5956, RCPI6370) or **ROF-F2** (the stolen recognition — the pull fires on a token of hers that the rival is holding, and lands on the rival: RCPI6088, RCPI6975, RCPI6390). The whole ROF-F failure list belongs to ROF-F1; hand none of it to a ROF-F2 arc. **FITP-T5 is retired as a destination** — its four winners agree on nothing that routes, so an arc reaching it is told it matches no established arc.
 
 If no fault in the arc's section applies: novel failure — the diagnosis from Sub-step 2A is the complete output, and say that the corpus holds no precedent for it rather than implying the arc is sound.
 
