@@ -172,7 +172,7 @@ CHARACTER ARC:
 
   Progression: In the RCPI2173/RCPI1626 arc, the Midpoint's primary action is the narrator intrusion revealing Damon's dispatch and his verbatim introduction. From Talia's perspective, this beats happens outside her awareness — she is still in servant-mode endurance while the listener receives this information over her head. The Midpoint's emotional work is done entirely for the listener's benefit: Damon's character is established (contemptuous, brutal, entangled with Marcy, physically imposing) before any encounter with Talia happens. The character arc in Midpoint is Talia moving from prayer-sincerity toward the ordinary willed endurance of the approach — she receives an errand, she completes it without heroics, she walks toward something she doesn't know is her destiny.
 
-  Exit: Talia enters Pre-merge in servant-mode — she has received an errand (towels, kitchen delivery, the ROF base's entry mechanism), she is completing it with the same willed ordinary endurance that has carried her through 19 years, and she has no knowledge of who she is walking toward. This is the required character state: maximum ordinariness, maximum unawareness. The more routine her approach, the more explosive the eventual recognition.
+  Exit: Talia enters Pre-merge having asked for the one thing in her own words, at its smallest size, and received no visible answer. Nothing has been assigned to her and nobody has sent her anywhere — there is no errand in this arc. She is alive after a night she survived by the hunt being withdrawn, carrying the same willed ordinary endurance that has carried her through 19 years, with no knowledge that Damon exists. This is the required character state: maximum ordinariness, maximum unawareness. The more ordinary her state, the more explosive the eventual recognition.
 
 LISTENER ARC:
   Entry: The listener carries the full irony from Opening's close: prayer heard by the listener but not by Talia, answer already in motion but unknown to her. The Damon reveal has given the listener a specific person with a specific character to hold alongside Talia's specific prayer. The forward lean has shifted from "when does the omen fire?" to "how does this specific, contemptuous man become the answer?"
@@ -182,7 +182,7 @@ LISTENER ARC:
   Exit: Maximum dread-irony achieved. The listener holds Talia's 19-year prayer (to be loved, to be chosen once) alongside Damon's character (contemptuous, brutal, entangled). They know Talia is moving toward him. The question is not whether the convergence happens but what the first moment of this collision looks like — does his wolf respond involuntarily? Does something in him recognize her before his mind does? The listener is watching for the first crack in his contempt, the first moment where his control is overridden by something he cannot name.
 
 WHY THIS ENABLES PRE-MERGE:
-Pre-merge requires every step Talia takes toward the merge point to carry the full weight of the listener's ironic knowledge. The Midpoint has done the work of establishing Damon's character at its most incompatible with her prayer, which means Pre-merge's approach sequence — Talia walking toward a door, carrying towels, completing a routine errand — is loaded with the listener's awareness of what she is walking toward. Without the Midpoint's character establishment, the approach would just be movement. With it, every step is the omen arriving at its destination.
+Pre-merge requires every step Talia takes toward the merge point to carry the full weight of the listener's ironic knowledge. The Midpoint has done the work of establishing Damon's character at its most incompatible with her prayer, which means Pre-merge is loaded with the listener's awareness of what is already on its way to her. Nothing in this arc walks her toward a door — the omen arrives at its destination while she is doing nothing to meet it, which is the point. Without the Midpoint's character establishment, her stillness would just be stillness. With it, the stillness is the omen closing.
 
 ILLUSTRATIVE PATHS:
 
@@ -204,11 +204,21 @@ Midpoint ends when the listener has received the full ironic package: Damon sent
 Pre-merge Stage:
 
 CHARACTER ARC:
-  Entry: Talia is moving through her errand in ordinary servant-mode — carrying towels, proceeding toward Damon's location, executing an assigned task with the willed endurance of someone who has completed a thousand such tasks. The prayer is behind her. She has received no visible divine confirmation. She is not approaching her destiny; she is approaching a door.
+  Entry: Talia has asked for the one thing, in her own words, at its smallest size — one mate who sees
+  her and does not flinch, at any price (1626 b17-b18; 2173 b18-b19; 2174 b17-b18). She has received no
+  visible answer. She is alive and uncaught after a night she survived by the hunt being withdrawn from
+  her, not by winning.
 
-  Progression: The errand mechanism is the template's delivery device — Talia's approach to the merge point is forced by circumstance (the errand, Anna's direction, the pack's serving structure), not chosen. The coercive quality of the approach is essential: Talia is being pushed toward her destiny by the people who are trying to prevent it (Marcy's household, Anna, the pack hierarchy), and she doesn't know that. Her emotional state in Pre-merge beats is willed ordinary endurance, not anticipation. She is completing the task.
+  Progression: Nothing carries her toward the merge. There is no errand and no one sends her — "Anna",
+  "towels" and "errand" appear zero times across all three winner beat tables. She is away from the pack
+  with nothing resolved: the Blood Moon law, Edward's appetite and the Omega girls' violence are all
+  intact and waiting. What moves is the listener's knowledge, not Talia's position.
 
-  Exit: At the exact moment of merge, Talia is at a threshold — standing before a door, carrying towels, about to enter a space she has been assigned to enter. She knows nothing about who is on the other side. She is in the most ordinary possible state: a servant completing a task. This required exit is specific: not frightened anticipation (which would imply she knows something), not nervous hope (which would imply she is expecting something), but willed ordinary endurance colliding invisibly with the machinery of 19 years of omen.
+  Exit: At the moment of merge she has never met Damon and has no feeling toward him of any kind — no
+  warmth, no curiosity, no dread, no channel at all. She does not know his name, his pack, his errand or
+  his existence. In two of the three the base's first scene *is* Damon with Marcy, entered mid-line
+  (2173 b22; 2174 b21), so the handover is a hard cut between two people who have never met.
+
 
 LISTENER ARC:
   Entry: The listener carries the full accumulated irony — the omen, 19 years of compression, the temple prayer, the pre-answered delivery, Damon's contemptuous character — into the final approach. They are ahead of Talia by the maximum possible margin. They know who is behind the door. They know what the omen has been building toward. The question is not whether the convergence happens but what the first moment of recognition looks like.
@@ -224,18 +234,20 @@ The ROF base's entry point lands on a listener carrying 19 years of accumulated 
 
 ILLUSTRATIVE PATHS:
 
-Path 1 — Coercive errand as delivery mechanism [W] (RCPI1626, RCPI2173, RCPI2174): Talia's
-approach to the merge point is forced by circumstance — the errand, Anna's direction, the
-pack's serving structure — and not chosen. She is being pushed toward her destiny by the
-people who are trying to prevent it. What it does: the antagonists become the unwitting
-delivery device for the convergence, which means every step of the approach carries the
-irony of Marcy's household hand-delivering Talia to the answer they have spent 19 years
-denying her. Her emotional state stays willed ordinary endurance, not anticipation.
+Path 1 — Nothing delivers her [W] (RCPI1626, RCPI2173, RCPI2174): no character sends Talia
+anywhere and no task carries her to the merge. "Anna", "towels" and "errand" occur zero
+times across all three winner beat tables. She survives the night because the hunt is
+withdrawn from her, not because she wins or escapes, and she ends away from the pack with
+nothing resolved. What it does: the convergence is the Goddess's doing and nobody in the
+household is even an unwitting part of it, which is why the listener holds the whole
+connection alone. Her emotional state stays willed ordinary endurance, not anticipation.
 
-Path 2 — Threshold arrival in maximum ordinariness [W] (RCPI1626, RCPI2173, RCPI2174): At
-the merge point Talia is standing before a door, carrying towels, about to enter a space
-she has been assigned to enter, knowing nothing about who is on the other side. What it
-does: the required exit state is specific and narrow — not frightened anticipation (which
+Path 2 — Arrival with no channel to him at all [W] (RCPI1626, RCPI2173, RCPI2174): at the
+merge point Talia has never met Damon and has no feeling toward him of any kind — she does
+not know his name, his pack, his errand or his existence, so there is no warmth, no
+curiosity and no dread pointed at him. In two of the three the base's first scene *is*
+Damon with Marcy, entered mid-line (2173 b22; 2174 b21), so the handover is a hard cut
+between two people who have never met. What it does: the required exit state is specific and narrow — not frightened anticipation (which
 would imply she knows something), not nervous hope (which would imply she is expecting
 something), but willed ordinary endurance colliding invisibly with the machinery of 19
 years of omen. The more routine her approach, the more explosive the eventual recognition.
@@ -251,7 +263,7 @@ listener is not watching for warmth; they are watching for the first crack in co
 Path 4 — External trigger between the peak and the door [F] (fix-derived; no winner
 instance observed): The beat immediately after the arc's highest-stakes moment does not
 show Talia processing it or returning to routine — it shows the world moving before she
-can settle: an order given ("Take these towels to the Alpha's room"), a name announced
+can settle: a name announced
 through the pack ("Alpha Damon is coming"), a commotion from the floor above that forces
 her into motion. What it does: the trigger puts Talia in motion toward the Alpha before her
 activated state has time to drain, and makes the collision feel inevitable rather than
