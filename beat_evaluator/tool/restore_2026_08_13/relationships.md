@@ -57,7 +57,8 @@ dream, an heirloom, a plate of food, a prophecy, a wolf's body, or the listener 
 - **ROF-C** — In-Media-Res Inciting Collision + Damon Compulsion Trail
 - **ROF-D** — Accumulated Origin Arc + Passive Forced-Errand Convergence
 - **ROF-E** — Dual-POV Oracle/Prophecy Intercut
-- **ROF-F** — Damon-Compulsion / Dream-Scent Recognition Arc
+- **ROF-F1** — the hunt *(split from ROF-F, 2026-09-15: RCPI5956, RCPI6370)*
+- **ROF-F2** — the stolen recognition *(split from ROF-F, 2026-09-15: RCPI6088, RCPI6975, RCPI6390)*
 - **ROF-G** — Stolen Inheritance + Active Retrieval + Threshold Discovery
 - **FITP-T1** — Damon-Compulsion / Prophetic Dream Arc
 - **FITP-T2** — Sacred Object / Sacred Space Revelation + Transformation
@@ -1624,7 +1625,15 @@ cites. Notes on what was deliberately **not** claimed:
 
 ---
 
-## ROF-F — Damon-Compulsion / Dream-Scent Recognition Arc
+## ROF-F1 and ROF-F2 — split 2026-09-15
+
+**This section was written before the split and is filed under the un-split name. Its rival-side
+blocks — the power structure, the rival's want, who knows what and when — are SHARED and apply to
+both arcs. Its leg-(c) block is split, and each half is marked inside it. Nothing here has been
+rewritten per arc yet, so `winner_templates.md` is the authority on which arc a claim belongs to.**
+
+**ROF-F1 — the hunt:** RCPI5956, RCPI6370. **ROF-F2 — the stolen recognition:** RCPI6088, RCPI6975
+(near-twins, one story), RCPI6390.
 
 ## RELATIONSHIP REFERENCE — how standing, knowledge, and pressure work in this shape
 
