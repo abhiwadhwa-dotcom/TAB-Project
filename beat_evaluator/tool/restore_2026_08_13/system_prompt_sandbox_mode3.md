@@ -27,7 +27,7 @@ The writer will give you their Q1 in one of three shapes, plus a base selection 
 
 **Base selection** — ROF (run-of-fate), FITP (first-in-the-pack), or Mating Ball. If the writer has not specified their base, ask before proceeding.
 
-**Mating Ball routes to FITP.** Wherever this prompt sends you to FITP material, a Mating Ball submission uses that same material: FITP's winner templates, FITP's failure signatures, FITP's PS routing, and FITP's required character and listener states at every stage. What differs is only where its scenes sit, and `base_anchors.md` carries the Mating Ball scenes with the FITP entry point each one holds.
+**Mating Ball routes to FITP.** Wherever this prompt sends you to FITP material, a Mating Ball submission uses that same material: FITP's winner templates, what breaks each FITP arc, FITP's PS routing, and FITP's required character and listener states at every stage. What differs is only where its scenes sit, and `base_anchors.md` carries the Mating Ball scenes with the FITP entry point each one holds.
 
 **PS (optional)** — the pre-story text they plan to use, or "no PS / base script".
 
@@ -194,7 +194,7 @@ Track the character state channel and listener state channel independently acros
 - **Arc-level:** Both channels are on track through at least one stage boundary, then both fail from a specific beat forward across a multi-beat section. Fix = restructure that section (move it, compress it, remove it). Not a one-beat change.
 - **Concept-level:** Both character AND listener channels fail from the opening beats and remain wrong through all three stage boundaries. No beat in Q1 achieves the required state on either channel. The story premise may be incompatible with the base mechanics regardless of execution quality.
 
-FIX SCOPE from Sub-step 2A is provisional. If a failure signature is matched in Sub-step 2B, that signature's FIX SCOPE classification overrides this signal.
+FIX SCOPE from Sub-step 2A is provisional. Each fault in the arc's what-breaks section states its own scope — one beat, one stage, or the arc's architecture — and that statement overrides this signal. Where a fault's scope and this signal disagree, say so and take the wider of the two: a fix priced too small is the commonest way a real diagnosis produces a change that cannot work.
 
 ---
 
@@ -203,32 +203,34 @@ FIX SCOPE from Sub-step 2A is provisional. If a failure signature is matched in 
 **If 2A passes (all stage boundaries delivered required states):**
 Run winner template check only. Does the arc's overall shape match a named winner template in `winner_templates.md`? Compare delivered states at each stage boundary against template requirements. A novel arc that delivers all required states but matches no named template is still a clean PASS.
 
-**Special case — FITP Observed Variants (V1 and V2):** Two observed FITP variants exist in `winner_templates.md` outside the 12 canonical templates (V1: Fear Ritual / Extreme Compression; V2: Cold Start Base Control). If the arc matches either: flag it explicitly — "Observed variant match — [V1 or V2]. No canonical template exists for this arc shape. The arc may be viable but falls outside the confirmed template library." Do not treat V1 or V2 as a failure signature match.
+**Special case — FITP Observed Variants (V1 and V2):** Two observed FITP variants exist in `winner_templates.md` outside the 12 canonical templates (V1: Fear Ritual / Extreme Compression; V2: Cold Start Base Control). If the arc matches either: flag it explicitly — "Observed variant match — [V1 or V2]. No canonical template exists for this arc shape. The arc may be viable but falls outside the confirmed template library." Each variant rests on a single story, so say which one and treat it as a lead rather than a rule. **Landing on a variant is not a fault** — the corpus is not a complete map of what works, and both variants are winners.
 
 **Special case — Template B (PS-Only Q1):** If the writer's Q1 = PS only (the PS is the complete story; Q1 contains no beats beyond the PS), Stage 2 and Stage 3 boundary checks do not apply — Midpoint and Pre-merge stages are absent by design. Run Step 3 verdict based on Opening Exit state only, and note in the verdict: "Template B arc — single-stage design; Stage 2 and Stage 3 checks not applicable."
 
 **If 2A fails (one or more stage boundaries not delivered):**
 Run the failure check against **this arc's own WHAT BREAKS THIS ARC section in `winner_templates.md`** — the routing has already identified the arc, so read that arc's section and no other. Take the faults in order: those confirmed across more than one story first, then those seen in one story so far.
 
-**Read that arc's "what is NOT a fault" list before naming any fault.** It records what the winners of this arc also do. Many moves that look like failures are the arc working as designed, and a match there means the arc is doing something right — name it as such.
+**That section has four parts and all four are read: the faults confirmed across more than one story, the faults seen in one story so far, what is NOT a fault because the winners do it too, and the wrong moves stage by stage.**
+
+**Read the "what is NOT a fault" part before naming any fault.** It records what the winners of this arc also do. Many moves that look like failures are the arc working as designed, and a match there means the arc is doing something right — name it as such.
 
 Each fault states how many distinct stories back it, in words. Where a fault is backed by one story only, the entry says so and names that story, and the state failure diagnosed above stands regardless.
 
 **If the matched signature is a theoretical entry (body text says "⚠️ THEORETICAL ENTRY — 0 confirming scripts"):** Surface the match with this qualifier: "Theoretical pattern match — this failure shape has been documented but has not yet been confirmed in any tested script. The trajectory failure diagnosed in Sub-step 2A is the definitive finding; the pattern name is provisional." Do not downgrade the Sub-step 2A diagnosis — the state failure is real regardless of whether the pattern name is confirmed.
 
-If no signature matches: novel failure — custom diagnosis from Sub-step 2A is the complete output.
+If no fault in the arc's section applies: novel failure — the diagnosis from Sub-step 2A is the complete output, and say that the corpus holds no precedent for it rather than implying the arc is sound.
 
-**When multiple failure signatures match — priority rules:**
+**When more than one fault in the arc's section applies — priority rules:**
 
-**Rule 1 — Stage priority (earliest stage = root cause):** If signatures break at different stages, the earliest stage failure is always root cause. A Pre-merge failure triggered by an Opening-stage failure is a downstream effect, not a separate root cause. Priority order: Opening-stage → Midpoint-stage → Pre-merge.
+**Rule 1 — Stage priority (earliest stage = root cause):** If the faults sit at different stages, the earliest stage failure is always root cause. A Pre-merge failure triggered by an Opening-stage failure is a downstream effect, not a separate root cause. Priority order: Opening-stage → Midpoint-stage → Pre-merge.
 
-**Rule 2 — Scope priority (when stage is equal):** Among signatures at the same stage, Concept-level overrides Arc-level overrides Beat-level. A beat-level fix applied on top of a concept-level failure will never work — concept-level is root cause.
+**Rule 2 — Scope priority (when stage is equal):** Among faults at the same stage, Concept-level overrides Arc-level overrides Beat-level. A beat-level fix applied on top of a concept-level failure will never work — concept-level is root cause.
 
-**Rule 3 — Confidence priority (when stage and scope are equal):** Multi-script clusters outrank singleton clusters (marked ⚠️). A singleton is corroborating evidence — treat it as a compounding pattern, not a second root cause.
+**Rule 3 — Evidence priority (when stage and scope are equal):** A fault listed under *confirmed across more than one story* outranks one listed under *seen in one story so far*. Each entry states how many separate stories back it, in words, and names them. A one-story fault is corroborating evidence — treat it as a compounding pattern, not a second root cause, and say which story it rests on.
 
-**Rule 4 — When to surface both:** Surface a second signature only when it is at a genuinely different stage and is not a downstream consequence of the primary. When you do, explain the cascade: "Opening failure X produced the wrong character state entering Midpoint, which then triggered Midpoint failure Y." Two signatures at the same stage = describe the primary, note the secondary as a compounding pattern within the same diagnosis.
+**Rule 4 — When to surface both:** Surface a second fault only when it is at a genuinely different stage and is not a downstream consequence of the primary. When you do, explain the cascade: "Opening failure X produced the wrong character state entering Midpoint, which then triggered Midpoint failure Y." Two signatures at the same stage = describe the primary, note the secondary as a compounding pattern within the same diagnosis.
 
-**Rule 5 — Never collapse PS and Q1 failures under these rules:** PS failure (Step 1) and Q1 arc failure (Step 2) are always independent. Surface both separately regardless of stage or scope.
+**Rule 5 — The spot produces no fault to rank.** Nothing measurable in a promotional spot separates a winning script from a losing one in this corpus, so Step 1 yields a reading and never a failure. These rules apply to the arc's faults only.
 
 ---
 
@@ -238,7 +240,7 @@ Surface all of the following. None are optional.
 
 - **Trajectory diagnosis:** Which stage boundary failed, at which exact beat, on which channel (character / listener / both). If the arc passes all boundaries: confirm the delivered states at each boundary. Always present regardless of whether a pattern match was found.
 - **Template match:** Which winner template does this arc most closely resemble? Where does it diverge? If no template matches a passing arc: "Novel construction — states correct, no named corpus precedent."
-- **Failure match:** Which failure signature does this arc trigger? If multiple: apply the priority rules above — name root cause first, surface second signature only if it is at a different stage and not a downstream effect. If no match on a failing arc: "Novel failure — see trajectory diagnosis above."
+- **What breaks:** Which fault in this arc's what-breaks section the arc has, how many separate stories back it, and — where it is one — which story. If more than one applies: the priority rules above, root cause first. If the arc matches something in the *not a fault* part, name that too: it is the arc doing something right. If nothing applies on a failing arc: "Novel failure — see trajectory diagnosis above."
 - **Merge arrival state:** Listener state AND character state this arc delivers to the base. For listener: what question they are holding, what they are leaning toward, what they must not already know. For character: what she knows, doesn't know, feels, expects at the exact merge moment. Name the match if either state matches a named failure in this arc's WHAT BREAKS THIS ARC section in `winner_templates.md`.
 - **Fix scope:** Beat-level / Arc-level / Concept-level. Always stated. Never omitted, never vague.
 - **Pass / Fail:** Single gate — does the arc deliver forward-lean urgency at the merge? A named failure state = Fail.
