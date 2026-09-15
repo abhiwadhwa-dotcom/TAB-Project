@@ -46,6 +46,12 @@ on a stolen glove, a residue in a room she has left — because he is perceiving
 - **On the rival, via a token of hers the rival is physically holding** → **ROF-F2, the stolen
   recognition**. RCPI6088 and RCPI6975: her stolen glove on the rival's hand, and he says "It's… it's
   you" to the rival. RCPI6390: scent on a pedestal she has left, re-aimed onto the rival within a beat.
+- **Nowhere — the pull fires unaimed** → **no ROF arc.** Say so, and do not fall through to R4: R4
+  belongs to arcs where he never perceives her, and an arc that reaches R3 has already failed that
+  test. In ROF an unaimed pull appears only where the Alpha never perceives her at all — the
+  severed-bond pair at R4. An arc where he perceives her AND the pull is unaimed matches no ROF winner.
+- **It never fires at all, though he perceives her** → **no ROF arc.** Same rule: say so rather than
+  routing on.
 
 ### R4. Who holds the connection, and what carries it physically?
 
