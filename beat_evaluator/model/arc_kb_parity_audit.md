@@ -59,11 +59,27 @@ ROF-G in the live prompt's "arcs with no losing script aiming at them" list.
 2. **The per-fault winner tallies have not been recounted.** The losers are correctly targeted now.
    But inside each fault, "confirmed across N stories" was counted over both halves' winners AND over
    RCPI3294, which is not a member. Every such count in ROF-F's section is still a mixture count.
-3. **Three genuine gaps unrelated to the split**, pre-existing:
-   - **FITP-T3** has no "What is NOT a fault" header — it uses a differently-worded heading
-     ("what looks like a fault and is not"). Content is present; the header name is inconsistent.
-   - **FITP-T4** has no "Limits / what is not known" section. Every other arc with a failure list has
-     one.
-   - **FITP-T5** has a "confirmed across more than one story" section but no "seen in one story", no
-     "not a fault" and no stage-by-stage wrong moves — consistent with it never having cohered as a
-     shape.
+3. **CORRECTION — I reported one gap that does not exist.** I said FITP-T4 has no limits section.
+   **It has one**, at line 8613, headed *"What is not settled"*. My audit missed it because the
+   keyword list I searched with did not include that phrasing. The audit instrument was wrong, not the
+   file. This is the failure mode the project's own rule warns about — run a control before reporting a
+   measured finding — and the control here would have been to list every heading in the file and read
+   them, which is what I did on the second pass.
+
+4. **What the second pass actually found: the content is all there, and only the WORDING was
+   inconsistent.** Five different names were in use for the same section:
+   - *"What is NOT a fault — the winners do this too"* — 8 arcs · *"What looks like a fault and is
+     not"* — FITP-T3 only
+   - *"Limits on what is known here"* — ROF-A, ROF-C, FITP-T2 · *"What is not known"* — ROF-E, ROF-F,
+     FITP-T1, FITP-T3 · *"What is not yet confirmed"* — ROF-D · *"What is not settled"* — FITP-T4
+   - and two of them (ROF-E, FITP-T1) used a single `#` where every other arc used `##`, which breaks
+     the document's heading hierarchy.
+
+   **All standardised 2026-09-15** to "What is NOT a fault — the winners do this too" and "Limits on
+   what is known here", at the same heading level, with a one-line note under each renamed heading
+   recording its old name. **No content was added, removed or moved** — 11 of each heading now, zero
+   variants remaining.
+
+5. **FITP-T5** has a "confirmed across more than one story" section but no "seen in one story", no
+   "not a fault" and no stage-by-stage wrong moves — consistent with it never having cohered as a
+   shape. Left as is; it is retired as a destination.

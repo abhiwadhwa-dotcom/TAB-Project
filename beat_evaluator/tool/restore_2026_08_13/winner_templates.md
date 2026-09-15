@@ -3069,7 +3069,9 @@ its table and is numbered beat 10 elsewhere; both readings point at the same bea
 
 ---
 
-## What is not yet confirmed
+## Limits on what is known here
+
+*(Headed "What is not yet confirmed" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **RCPI6126 b12 and b27, and RCPI6295 b21** are quoted from this arc's working notes rather than from
    those scripts' own beat tables (b12 and b27 sit outside the ranges held for this file). The RCPI6126
@@ -4118,7 +4120,9 @@ cite a precedent from inside the losers' own story, which is what makes them che
 
 ---
 
-# What is not known
+## Limits on what is known here
+
+*(Headed "# What is not known" — at the wrong heading level — until 2026-09-15. Renamed and re-levelled to match every other arc. Content unchanged.)*
 
 1. **Whether RCPI3409's Marcy consciously remembers the severance in the present day.** No beat
    states it. The emotion column at b24 asserts only that she is the same Marcy "in both lives."
@@ -5601,7 +5605,9 @@ closing beats are partly the ROF base's own content pulled inside the boundary.
 
 ---
 
-## What is not known
+## Limits on what is known here
+
+*(Headed "What is not known" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **RCPI3294's membership in this shape is contested**, and is flagged at first use in every entry
    above. No fix in this file rests on RCPI3294 alone.
@@ -6840,7 +6846,9 @@ Each derived from what no winner in the seven does. Listed by stage.
 
 ---
 
-# What is not known
+## Limits on what is known here
+
+*(Headed "# What is not known" — at the wrong heading level — until 2026-09-15. Renamed and re-levelled to match every other arc. Content unchanged.)*
 
 - **The seer beats, and the phrase "eyes that hold divinity."** Nobody has read those beats directly.
   The seer's *function* (frame given, name withheld, dissolves) is corroborated; the verbatim wording is
@@ -8004,7 +8012,9 @@ The arrangement exists because of what it makes possible downstream. Damon appli
 
 ---
 
-## What looks like a fault and is not — the winners do this too
+## What is NOT a fault — the winners do this too
+
+*(This section was headed "What looks like a fault and is not" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 These are the moves a writer is most likely to reach in and cut. This arc's winners do all of them. They cannot separate a winner from a loser, and **a fix that removes any of them is wrong by construction.**
 
@@ -8089,7 +8099,9 @@ Six stage-level wrong moves for this arc, each derived from what the winners do.
 
 ---
 
-## What is not known
+## Limits on what is known here
+
+*(Headed "What is not known" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 - **Whether Marcy ever learns of Damon's misattribution in RCPI4982.** The b11 declaration is heard by the court and not by Talia; no beat states what Marcy knows. Not claimed either way.
 - **Whether Marcy learns the forged letter worked in RCPI5344.** No beat records it, so the debt at that point is created and never converted. Not claimed as acknowledged.
@@ -8610,7 +8622,9 @@ No winner softens the peak: all four carry Edward's beating to unconsciousness (
 
 ---
 
-## What is not settled
+## Limits on what is known here
+
+*(Headed "What is not settled" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **No winner CPI figures exist for this arc**, so no fix or verdict here is weighted by cost.
 2. **RCPI4162's assignment to this arc is imperfect**, and the imperfection is itself evidence for *the leads are kept apart, correctly, and nothing is installed to carry the withheld leg*: its Q1 is 48.5% against a winner range of 26.2–42.9%, and it carries the never-meet cast with the arrival cast's private cosmology. This is the best available fit, not a clean one.
@@ -9692,7 +9706,9 @@ b12, RCPI5438 b15–b16, RCPI5510 b28. RCPI5443 ends two beats past its assault,
 
 ---
 
-## What is not settled
+## Limits on what is known here
+
+*(Headed "What is not settled" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **Whether the hand at RCPI5443 b18 is Damon's.** The table says Talia "turns and sees no one" (b21).
    The attribution rests on the scent at b24. Treated as strongly implied, never stated. The fix in *the
@@ -13100,7 +13116,9 @@ rather than a rule.
 
 ---
 
-## What looks like a fault and is not — the winners do this too
+## What is NOT a fault — the winners do this too
+
+*(This section was headed "What looks like a fault and is not" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 Everything below is a move a writer would reasonably cut from an unplaced story, and **named winners
 visibly do it**. These are the firmer half of the whole exercise: each one rests on winners visibly
@@ -13297,7 +13315,9 @@ thing your handover cannot do"* is a smaller answer, and it is the true one.
 
 ---
 
-## What is not known
+## Limits on what is known here
+
+*(Headed "What is not known" until 2026-09-15; renamed to match every other arc. Content unchanged.)*
 
 1. **The 0-of-33 count has not been re-run.** It is carried from two independent scans that agree, and
    the 33 ROF and 22 FITP winner beat tables were not re-opened for this file — so every winner beat
