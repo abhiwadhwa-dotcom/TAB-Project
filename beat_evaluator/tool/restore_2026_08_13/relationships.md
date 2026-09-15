@@ -979,6 +979,12 @@ RCPI3676 b9-b13, she asks the statue "Why me? What did I do wrong?" and is answe
 something in her refuses to die and she keeps praying; RCPI7000 b5, a flicker beneath the ashes that
 the witch does not notice — held by the narrator, not by Talia.
 
+**The order of rungs 8 and 9 varies, and the shape wins either way.** RCPI2064 reaches the floor at
+b16 and the want returns at b20, after it. RCPI6176 has the want at b7-b8 — she buries her face in
+the bouquet and asks the Moon Goddess for a mate — and reaches the floor at b9, after it. What the
+shape requires is that both are present, and that the returned want is a single private one the
+listener alone sees. Which comes first is not fixed.
+
 **Rung 10 — the want is placed beside the feast she is not at.** RCPI3298 b14, RCPI3676 b21,
 RCPI3215 b12, RCPI3251 b11, RCPI2064 b16, RCPI7000 b27, RCPI6061 b17. She labours in the kitchen
 until her eyes sting, hoping for scraps, while the house celebrates the arrival of the man who is

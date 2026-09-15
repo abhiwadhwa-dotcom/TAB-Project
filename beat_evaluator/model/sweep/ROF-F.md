@@ -634,11 +634,13 @@ Each item below was checked against every one of the six beat tables.
    She exits each Q1 with her belief in her claim intact, or — where it is damaged (6390,
    6370) — damaged for reasons that have nothing to do with the bond.
 
-9. **In all six, the load-bearing relationship is established non-verbally.** Eyes and a
-   recurring dream (5956 beats 3, 10); scent and a chin-lift (6370 beats 2-3); scent on a
-   stolen glove (6088 beat 10); the same (6975 beat 13); scent on a pedestal (6390 beat 16);
-   scent on a morning run (3294 beat 10). No script has the two leads state what they are
-   to each other.
+9. **In all six, neither lead ever states what they are to each other.** The relationship is
+   carried without ever being named: eyes and a recurring dream (5956 beats 3, 10); scent and a
+   chin-lift (6370 beats 2-3); scent on a stolen glove (6088 beat 10); the same (6975 beat 13);
+   scent on a pedestal (6390 beat 16); scent on a morning run (3294 beat 10).
+   **Words between the two leads are permitted, and they win.** 6370 beats 3-5 — he lifts her chin
+   and demands to know who hurt her, and she refuses to answer. 3294 beat 14 — "Who are you?…
+   WHAT are you?" What is withheld is the naming, not the speech.
 
 10. **Damon is a visiting or summoned outsider to the Talia-figure's household in all six.**
     Summoned to Red Moon (5956 beat 9); sleeping in his enemy's guest bedroom (6370 beat 1);
