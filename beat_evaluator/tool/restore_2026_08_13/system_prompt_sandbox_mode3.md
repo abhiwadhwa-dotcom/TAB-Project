@@ -216,7 +216,7 @@ Run the failure check against **this arc's own WHAT BREAKS THIS ARC section in `
 
 Each fault states how many distinct stories back it, in words. Where a fault is backed by one story only, the entry says so and names that story, and the state failure diagnosed above stands regardless.
 
-**If the matched signature is a theoretical entry (body text says "⚠️ THEORETICAL ENTRY — 0 confirming scripts"):** Surface the match with this qualifier: "Theoretical pattern match — this failure shape has been documented but has not yet been confirmed in any tested script. The trajectory failure diagnosed in Sub-step 2A is the definitive finding; the pattern name is provisional." Do not downgrade the Sub-step 2A diagnosis — the state failure is real regardless of whether the pattern name is confirmed.
+**Two arcs have no losing script aiming at them** — ROF-B and ROF-G. Their sections describe the build, drawn from the winners, and have not been set against a loss. Say so if the arc lands there: there is no failure evidence for that arc, which is not the same as the arc being sound.
 
 If no fault in the arc's section applies: novel failure — the diagnosis from Sub-step 2A is the complete output, and say that the corpus holds no precedent for it rather than implying the arc is sound.
 
