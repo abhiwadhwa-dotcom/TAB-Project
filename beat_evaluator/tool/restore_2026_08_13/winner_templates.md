@@ -55,7 +55,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-A — the p
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -112,7 +112,7 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 The listener enters Q1 carrying a specifically unsettling form of anticipation rooted in the word "omen." Talia survived not through compassion, luck, or divine rescue but because even predators had no choice — the wolves recognized her as a power they could not safely eliminate. This is a colder origin than the typical orphan-hero, and the listener knows it: they are not watching for the moment she is saved, but for what the omen's long-deferred firing will look like when it arrives. The dominant question active at Q1 beat 1 is not "will she be loved?" but "what is this power building toward, and what will it cost her before the world learns what the wolves already knew?" The listener is primed to read every Q1 suffering beat as the omen paying its freight — not as pure injustice but as the world's continuing failure to extinguish something it cannot extinguish. What must NOT be resolved: the cost-question. Any beat that makes the omen feel comfortable, welcome, or already recognized would discharge the tension the PS loaded.
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+HOW THIS SHAPE OPENS — from all 3 member scripts, each read in full (every beat, all three columns).
 
 Every one of the three opens on the SAME thing: a narrator telling the myth of Talia's own birth — an infant abandoned under the Blood Moon, wolves held back by something unnamed. And all three close on a narrator intrusion revealing the Goddess had already sent Damon BEFORE Talia prayed. Both ends verified in all three.
 
@@ -858,7 +858,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-B — the p
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -910,7 +910,7 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 The listener enters Q1 carrying several charged incomplete pieces that the ellipsis crystallized into a single directed question: the declared outcome (Alpha falls for omega), the established contrast (lowest of the low vs. most powerful in the realm), the political weight (a marriage that was supposed to stabilize a realm), and the named but withheld inciting moment (Talia walked in on something she was not supposed to see). Because Q1 = PS, beat 1 is the retrospective hook itself — there is no story content to observe. The listener is not observing Talia in a scene; they are receiving a retrospective confession with a built-in unsatisfied demand. The specific question active at the ellipsis is not "will she be loved?" (declared answered in move 1) but "what did she see in that room, and how did that specific moment become the rupture point where the declared outcome began?" The impossibility of the declared outcome is what makes the withheld scene urgent: the listener needs to understand the mechanism that made the impossible happen.
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+HOW THIS SHAPE OPENS — from all 3 member scripts, each read in full (every beat, all three columns).
 
 All three open identically and the claim about them holds: Talia's retrospective first-person voice, disbelief at her own story laced with buried self-loathing. All three close on the ellipsis, mid-sentence, with the inciting scene named and withheld. Nothing here is a generalisation from one script.
 
@@ -1011,13 +1011,13 @@ The PS family that aligns with this template is exclusively the retrospective-ou
 
 Template C — In-Media-Res Inciting Collision + Damon Compulsion Trail
 Scripts in this template: RCPI2246, RCPI2325, RCPI3388
-REMOVED 2026-09-04: RCPI1835 — read in full and found not to run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`, not deleted.
+NOT A MEMBER: RCPI1835 — read in full; it does not run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`.
 Distinct concepts: 3 (RCPI2246/RCPI2325 near-twins; RCPI3388; RCPI1835)
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-C — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -1085,7 +1085,7 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 For RCPI2246: The listener enters Q1 with a single, clean directed question — what exactly happened between Talia and Damon in the moment she walked in — rather than scattered anticipation. The PS's irony-first structure declared the outcome (Alpha falls for omega) and named the inciting moment (the walk-in) but withheld what happened inside it. Unlike Template B, the listener is entering a Q1 with actual scene content, so the withheld question is the forward lean that drives attention through Q1 scenes rather than the sole forward lean. The listener is watching Q1 with two questions simultaneously: what happened in that room, and how does the answer chain through these Q1 events to arrive at the declared outcome? For RCPI1835 (cold start): the listener enters Q1 with no priming, pulled forward by the first beat's hooked urgency — two disasters colliding at once at a wedding ceremony. Their question is immediate and situational: who does the extraordinary scent belong to, and what happens to the girl who smells it at the worst possible moment?
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+HOW THIS SHAPE OPENS — from all 3 member scripts, each read in full (every beat, all three columns).
 
 What all three share is the mechanism, not the opening: the collision happens ON SCREEN and Damon's POV response fires inside Q1. Verified — each carries four to eight Damon-interiority beats.
 
@@ -1923,13 +1923,13 @@ The PS families that align with this template are those that establish the incit
 
 Template D — Accumulated Origin Arc + Passive Forced-Errand Convergence
 Scripts in this template: RCPI2064, RCPI3298, RCPI3676, RCPI6091, RCPI6176, RCPI3215, RCPI3251, RCPI3283, RCPI2458, RCPI7000, RCPI6061
-REMOVED 2026-09-04: RCPI3411, JUN251355, RCPI2157 — filed here but running no forced errand. Checked every beat of all three; none contains a towel, an order, or Anna sending Talia anywhere. Evidence and reasoning in `beat_evaluator/model/unplaced_scripts.md`; they are held there, not deleted, until all twelve shapes are rebuilt.
-Distinct concepts: NOT RE-DERIVED 2026-09-04. The previous line read "~8" and grouped RCPI2064/RCPI2157 as a ring-MacGuffin near-twin pair; RCPI2157 has been removed from this template, so that pair is now a single script and the count is stale. It is left unstated rather than guessed — a concept count invented to look current is how these numbers drift.
+NOT MEMBERS: RCPI3411, JUN251355, RCPI2157 — they run no forced errand. Checked every beat of all three; none contains a towel, an order, or Anna sending Talia anywhere. Evidence and reasoning in `beat_evaluator/model/unplaced_scripts.md`; they are held there, not deleted, until all twelve shapes are rebuilt.
+Distinct concepts: not stated. No near-twin grouping among the eleven members has been established, so a count would be a guess.
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-D — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -2005,15 +2005,15 @@ The arc produces forward-lean urgency through the specific weight of stolen dest
 
 PS STAGE
 
-PS patterns present: Full PS range — "divine lineage secret" frame (RCPI2064), "explicit PS contract" frame (RCPI6176), "tracking-by-scent" frame (RCPI3294), "co-conspirator dramatic irony" frame (RCPI6091). Base scripts (, RCPI1835, RCPI2458, RCPI3215, RCPI3251, RCPI3283, RCPI6061) have no PS — cold start only. PS patterns vary widely in this template because the template's mechanism (accumulated origin + forced errand) is independent of PS registration; the PS establishes the specific flavor of the listener's entry but the Q1 arc then runs the same structural spine regardless of PS frame.  [RCPI2157, RCPI3411, JUN251355 dropped 2026-09-04 — removed from this template; any PS frame they alone exemplified is no longer evidenced here.]
+PS patterns present: Full PS range — "divine lineage secret" frame (RCPI2064), "explicit PS contract" frame (RCPI6176), "tracking-by-scent" frame (RCPI3294), "co-conspirator dramatic irony" frame (RCPI6091). Base scripts (, RCPI1835, RCPI2458, RCPI3215, RCPI3251, RCPI3283, RCPI6061) have no PS — cold start only. PS patterns vary widely in this template because the template's mechanism (accumulated origin + forced errand) is independent of PS registration; the PS establishes the specific flavor of the listener's entry but the Q1 arc then runs the same structural spine regardless of PS frame.
 
 LISTENER entry state at Q1 beat 1 (from PS exit state):
 For PS scripts: The listener enters Q1 carrying a charged anticipatory package — the specific content varies by PS family (divine lineage, wolf-restoration, tracking frame, co-conspirator irony) but the structural position is consistent: the listener knows there is something significant about Talia (secret identity, hidden power, stolen destiny) that she herself does not know, and they are entering Q1 as co-conspirators holding a secret that will eventually fire. The dominant question at Q1 beat 1 is not "will she meet her mate?" but "when and how does the specific secret the PS established become visible to the characters who need to know it?" For Base scripts (cold start): The listener enters Q1 without priming. Their entry state is immediate protective sympathy driven by the opening beat's injustice — a deathbed, a dying mother's urgent whispered secret, a child being handed a burden far larger than her understanding. The forward lean is generated from beat 1 by the combination of: who is this child, what is in the MacGuffin, and why must it be hidden so urgently?
 
 CHARACTER entry state at Q1 beat 1:
-HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 11 member scripts, each read in full (every beat, all three columns).
+HOW THIS SHAPE OPENS — from all 11 member scripts, each read in full (every beat, all three columns).
 
-THERE IS NO SINGLE OPENING STATE, AND ANY CLAIM OF ONE IS FALSE. The eleven scripts open five different ways, and in four of them Talia is not the character at beat 1 at all. What they share is not the opening: every one arrives at the merge by a forced errand — Anna orders her to Damon's room, under threat, with no agency. That is the shape's mechanism and it is verified across all eleven; three scripts were removed from this template on 2026-09-04 for lacking it (see `beat_evaluator/model/unplaced_scripts.md`).
+THERE IS NO SINGLE OPENING STATE, AND ANY CLAIM OF ONE IS FALSE. The eleven scripts open five different ways, and in four of them Talia is not the character at beat 1 at all. What they share is not the opening: every one arrives at the merge by a forced errand — Anna orders her to Damon's room, under threat, with no agency. That is the shape's mechanism and it is verified across all eleven. A script that lacks the forced errand is not a member of this shape, however closely it otherwise resembles it (see `beat_evaluator/model/unplaced_scripts.md`).
 
 FIVE OPENINGS, EACH WITH ITS SCRIPTS. Read beat 1 of any of them in its beat table — this file does not restate what the beat tables already hold.
 
@@ -2027,7 +2027,6 @@ The antagonist's fear — RCPI6091. Edward realising Talia threatens his own dau
 
 Present-day ordinary life — RCPI3676, RCPI6176. A school courtyard where she keeps her head down; or the mating-season ladder established before the protagonist appears. The listener enters orienting to the world rather than to Talia.
 
-WITHDRAWN 2026-09-04 — the previous text of this field. It described a single deathbed opening and explicitly denied that this shape opens on prophecy material, and it cited two scripts for a claim it made about fourteen. Two of the eleven remaining scripts open on a prophecy announcement, so the sentence stated the opposite of what they do. The retired wording is deliberately not reproduced in full: a withdrawn criterion left on the page is read again.
 
 
 Opening Stage:
@@ -2053,13 +2052,12 @@ ILLUSTRATIVE PATHS:
 
 Path 1 — Deathbed MacGuffin with urgent secrecy instruction (RCPI3251, RCPI3215, RCPI3283, RCPI3298): The mother at her deathbed presses a ring or sealed envelope into the child's hands and whispers that it must be kept hidden until she meets her mate. The child is too young to understand but promises. The listener's hook question fires immediately: what is in this object, and why does it require a mate to unlock? This beat does double work: it establishes the MacGuffin's significance and the stakes of its concealment in one compressed moment, and it creates a structural irony the listener will carry for the entire Q1 — the thing that will save Talia is the thing she has been instructed to hide from everyone, which means her salvation requires exactly the kind of encounter the pack's abuse system is designed to prevent.
 
-Path 2 — MacGuffin theft as witnessed injustice (RCPI2064, RCPI3251, RCPI7000): The listener watches the theft happen — Marcy takes the ring or steals the envelope or intercepts the document — and receives the injustice at full force. The critical quality of this beat is that the theft is not merely sad; it is consequential. The listener knows that the MacGuffin represents Talia's birthright identity, that the theft is what enables all the subsequent abuse, and that the thief will spend the entire story in a position that was meant for someone else. Each cruelty Talia endures can be traced directly back to this theft — the listener carries the causal chain as accumulated outrage.  [JUN251355 dropped 2026-09-04 — removed from this template]
+Path 2 — MacGuffin theft as witnessed injustice (RCPI2064, RCPI3251, RCPI7000): The listener watches the theft happen — Marcy takes the ring or steals the envelope or intercepts the document — and receives the injustice at full force. The critical quality of this beat is that the theft is not merely sad; it is consequential. The listener knows that the MacGuffin represents Talia's birthright identity, that the theft is what enables all the subsequent abuse, and that the thief will spend the entire story in a position that was meant for someone else. Each cruelty Talia endures can be traced directly back to this theft — the listener carries the causal chain as accumulated outrage.
 
-Path 3 — Abuse-years compression as consequence-stack (RCPI2064, RCPI7000, RCPI2458): Q1 compresses years of abuse (public whipping, strip club labor, dungeon punishments, daily servitude) not as isolated episodes but as a continuous consequence-stack from the theft. Each cruelty the listener witnesses is one more entry in the ledger. By the time the present-day action begins, the listener's accumulated outrage is not generalized sympathy but a specific, quantified injustice they are waiting to see balanced. The strip-club beat in RCPI2064 and is the nadir — the listener's outrage peaks here before the "Awakening" pivot, which is the first beat suggesting the ledger may be approaching a balance point.  [RCPI2157 dropped 2026-09-04 — removed from this template]
+Path 3 — Abuse-years compression as consequence-stack (RCPI2064, RCPI7000, RCPI2458): Q1 compresses years of abuse (public whipping, strip club labor, dungeon punishments, daily servitude) not as isolated episodes but as a continuous consequence-stack from the theft. Each cruelty the listener witnesses is one more entry in the ledger. By the time the present-day action begins, the listener's accumulated outrage is not generalized sympathy but a specific, quantified injustice they are waiting to see balanced. The strip-club beat in RCPI2064 and is the nadir — the listener's outrage peaks here before the "Awakening" pivot, which is the first beat suggesting the ledger may be approaching a balance point.
 
 Path 4 — Explicit stakes calibration (RCPI3251, RCPI3298): Beat 10 in RCPI3251 — "Marcy as Luna = death sentence for Talia" — names the specific consequence of the false destiny remaining in place. The listener knows what happens to Talia if the stolen destiny is never corrected. This beat converts accumulated outrage into specific, named stakes: the convergence with Damon is not just emotionally significant, it is existentially required. Without it, Talia dies. The forced errand that follows is therefore not just an ironic delivery mechanism but a life-or-death event the people forcing it cannot see.
 
-[REMOVED 2026-09-04 — this entry described RCPI3411 alone, and RCPI3411 is no longer in this template: it runs no forced errand (see `model/unplaced_scripts.md`). It taught an antagonist-POV prologue, which is precisely the construction that put it outside this shape, so leaving it would teach a pattern this template does not contain.]
 
 Path 6 — Moon Goddess direct-address mid-Q1 (RCPI3676): Unlike other Template D variants where the divine validation of the origin story remains as listener knowledge rather than character knowledge, RCPI3676 has the Moon Goddess speak directly to Talia mid-Q1: "you are chosen; he's coming." This uniquely narrows the knowledge gap between listener and character — Talia also knows she is chosen, though not who is coming or why. The listener's advantage is preserved (they know the content of the PS's promises that Talia does not) but the character is no longer in total unawareness. This variant produces a slightly different forward lean at merge: Talia is not walking toward Damon in pure servant-mode endurance but in a state of tentative belief in the Goddess's promise, which makes the forced errand feel like tentative faith rather than pure passive compulsion.
 
@@ -2089,7 +2087,7 @@ Pre-merge requires the listener to be in a state where every step Talia takes to
 
 ILLUSTRATIVE PATHS:
 
-Path 1 — Damon's arrival rippling through the compound (RCPI3298, RCPI3676): Talia senses that today is different when Damon's arrival sends a ripple through the pack. The other wolves know the Alpha is here; Talia receives this information as threat-context rather than as opportunity. "Today feels different" is a premonition she cannot interpret, and the listener holds the correct interpretation while Talia's interpretation is purely survival-oriented. This beat marks the transition from Midpoint's backstory-stakes to Pre-merge's present-day approach.  [RCPI2157 dropped 2026-09-04 — removed from this template]
+Path 1 — Damon's arrival rippling through the compound (RCPI3298, RCPI3676): Talia senses that today is different when Damon's arrival sends a ripple through the pack. The other wolves know the Alpha is here; Talia receives this information as threat-context rather than as opportunity. "Today feels different" is a premonition she cannot interpret, and the listener holds the correct interpretation while Talia's interpretation is purely survival-oriented. This beat marks the transition from Midpoint's backstory-stakes to Pre-merge's present-day approach.
 
 Path 2 — Anna's forced errand as coercive delivery (RCPI3251, RCPI3215, RCPI3283): Anna issues the towel delivery errand — in RCPI3251, with a physical threat to compel compliance. The coercive mechanism is explicit: Talia is not going to Damon's room because she wants to; she is going because she was pushed. The listener's irony is at maximum here: the people who stole Talia's destiny are accidentally delivering her to it through their own system of coercion.
 
@@ -3099,17 +3097,15 @@ RCPI3251 is the cleanest instance of this template because it demonstrates every
 SUPPORTING SCRIPTS:
 RCPI2064: Ring-MacGuffin variant with the origin wound dramatized in real time at age six — the deathbed scene and ring theft are shown in active scene rather than narrated backstory, making the theft maximally visceral. The "Awakening" beat (Talia's eyes burn staring at the ring on Marcy's finger) is unique to this variant — a physical signal that her suppressed power is beginning to activate before the merge. Demonstrates the emotional force of showing the theft rather than reporting it.
 
-[REMOVED 2026-09-04 — this note's subject was RCPI2157, which is no longer in this template (it runs no forced errand; see `model/unplaced_scripts.md`). Trimming the code from a note whose SUBJECT it was left a description of nothing, so the note is deleted rather than trimmed. A subject-position code cannot be dropped the way a list-position one can — that was a defect in my own trim rule, not in the corpus.]
 
 RCPI7000: Richest dramatic irony in the set — Q1 opens at Talia's birth, includes the full bond-severance conspiracy (a witch hired by Edward to sever the mate bond and drown the infant), the infant's survival, and 15 years of dehumanization while Damon grows strong haunted by a phantom scent he cannot explain. The listener's ledger is the fullest of any Template D script — they hold the complete crime including the infant-drowning attempt. The forced-errand convergence at beat 26 carries the maximum weight of everything that preceded it.
 
 RCPI6061: Cold-start cosmic-prologue variant — the only script in the batch with an omniscient mythic opening framing the mate bond as a celestial fact before Talia is introduced. Damon's phantom restlessness (freesia scent, ghost of a crying girl) is shown from his POV mid-Q1, making the eventual convergence feel mythically inevitable. Demonstrates that Template D can absorb a dual-timeline cross-cut element while maintaining the core accumulated-origin + forced-errand structure.
 
-[REMOVED 2026-09-04 — this entry described RCPI3411 alone, and RCPI3411 is no longer in this template: it runs no forced errand (see `model/unplaced_scripts.md`). It taught an antagonist-POV prologue, which is precisely the construction that put it outside this shape, so leaving it would teach a pattern this template does not contain.]
 
 RCPI3676: Moon Goddess direct-address variant — the divine validation is delivered to Talia in-scene rather than remaining as narrator commentary, partially closing the knowledge gap between listener and character. The Midpoint's "today feels different" premonition has a specific source (the Goddess's promise) rather than being general foreboding. Demonstrates that the template survives partial reduction of the listener's information advantage, provided Talia still does not know who is coming or what specifically awaits her.
 
-RCPI2458, RCPI3215, RCPI3283: Cold-start variants demonstrating that the template's mechanism (accumulated origin + forced errand) generates its own forward lean without PS priming. The listener's entry state is built from beat 1 by the deathbed scene's hook question rather than by a PS.  [JUN251355 dropped 2026-09-04 — removed from this template]
+RCPI2458, RCPI3215, RCPI3283: Cold-start variants demonstrating that the template's mechanism (accumulated origin + forced errand) generates its own forward lean without PS priming. The listener's entry state is built from beat 1 by the deathbed scene's hook question rather than by a PS.
 
 PAIRED PS PATTERN:
 The PS families most compatible with this template are those that establish a specific secret the listener holds that Talia does not — the divine lineage frame (PS establishes Talia has hidden power), the co-conspirator dramatic irony frame (PS reveals what Damon's wolf will do before Talia knows anything), the wolf-restoration arc frame (PS names the specific theft and promises restoration). These PS families add a specific secret to the listener's entry posture without changing the template's structural spine. PSs that front-load the mate-bond outcome (retrospective "I never imagined" frame) create a slightly different entry — the listener knows the ending rather than knowing the secret — which can work with Template D but produces a weaker coercive-delivery irony because the listener's forward lean is about the romantic outcome rather than about the justice of the correction. PSs that establish comfort-irony ("even the strongest Alpha can't resist") are the most misaligned: they tell the listener the mate bond's mechanism will override everything, which makes the stolen-destiny stakes feel less existentially urgent and the forced-errand approach feel like a romantic delivery system rather than an accidental justice correction.
@@ -3123,7 +3119,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-E — the p
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -3218,7 +3214,7 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 The listener enters Q1 carrying a cosmic ultimatum or a centuries-old severed bond as their interpretive frame. For RCPI3213: the Seer has established that Damon must find his mate before his soul burns, the mate is unknown, and Q1 is the opening moment of the search. The listener holds the ticking-clock urgency of an ultimatum with a known deadline and an unknown fulfillment path — every Q1 beat is watched through the lens of "is this the beat that starts the resolution?" For RCPI3328 and RCPI3190: the listener carries "centuries in the making" and "starcrossed" as their frame — this reunion has been severed before, and the weight of the prior loss makes the present-day stakes feel compounded. The question is not "will they meet?" but "will this time be different — will the forces that severed the bond before find a way to sever it again?"
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 5 member scripts, each read in full (every beat, all three columns).
+HOW THIS SHAPE OPENS — from all 5 member scripts, each read in full (every beat, all three columns).
 
 All five run two arcs joined by a supernatural signal with no physical encounter between the characters. Verified — each carries a Damon-or-oracle thread. (RCPI3328 carries one encounter reference at beat 11 of 16; noted, not resolved.)
 
@@ -4166,7 +4162,7 @@ One of the two arcs that share a rival, a house and a handover door, and differ 
 pull lands. All five member beat tables were read independently, one
 reader per script with no template in context, and they disagree on the single most discriminating
 question in the corpus — where the Alpha's pull lands when it first fires. That disagreement is what
-produced the split. RCPI3294 was removed from the shape on 2026-09-04, is held in
+produced the split. RCPI3294 is not a member of either arc; it is held in
 `unplaced_scripts.md` rather than deleted, and is a member of neither arc; it grounds nothing here.
 
 This arc is the hunt. The Alpha's pull is his own, it is aimed at her, and it reaches her. Nothing of
@@ -4722,7 +4718,7 @@ collapses the arc. The signal must exist before the person does.
 # What breaks this arc — ROF-F1, the hunt
 
 The winners this list is measured against are two: RCPI5956 (12 beats, Q1 ends at 11.6%) and
-RCPI6370 (16 beats, 36%). RCPI3294 is not among them — it was removed from the shape on 2026-09-04
+RCPI6370 (16 beats, 36%). RCPI3294 is not among them — it is not a member of this shape
 and is a member of neither arc.
 
 The whole of this list belongs to this arc. All ten losing scripts were re-read independently and
@@ -6073,7 +6069,7 @@ stage of this arc.
    script, and the no-sympathy claim cites RCPI6390 b8 and RCPI6088 b12 but nothing from RCPI6975.
 
 10. **RCPI3294 is not a member of this arc or of ROF-F1.** It was read in full and removed from the
-    shape on 2026-09-04 and is held in `beat_evaluator/model/unplaced_scripts.md`. Any citation of it in
+    member of this shape and is held in `beat_evaluator/model/unplaced_scripts.md`. Any citation of it in
     older material is evidence from a non-member and must not be counted. Its Q1 figure of 47.9% is not
     this corpus's ceiling.
 
@@ -6087,7 +6083,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-G — the p
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -6132,7 +6128,7 @@ LISTENER entry state at Q1 beat 1 (from PS exit state):
 For RCPI3256: The listener enters Q1 carrying the identity-mystery question — who is Talia actually? — as an unanswered content question rather than a mate-discovery question. They know the necklace carries the "truth of who she is" and that Damon knew this secret. They are watching Q1 to see how the necklace functions as the identity mechanism and whether the promised inciting walk-in happens. The entry posture is specifically identity-curiosity rather than romantic anticipation. For RCPI2470: The listener enters Q1 carrying three live questions — the dying mother's secret, the hidden power, and the world-scale legacy — as forward-lean generators. They are watching for when the secret breaks open and for Damon's role in that revelation.
 
 CHARACTER entry state at Q1 beat 1 (from beat 1 underlying_emotion):
-HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 2 member scripts, each read in full (every beat, all three columns).
+HOW THIS SHAPE OPENS — from all 2 member scripts, each read in full (every beat, all three columns).
 
 Both scripts run the mechanism: Talia CHOOSES to pursue the stolen object and arrives at a threshold she must open. Verified in both — the decision beat and the door beat are explicit.
 
@@ -6230,7 +6226,7 @@ LISTENER ARC:
   Exit: The listener arrives at the merge holding the gasp — suspended inside Talia's discovery moment, desperate to know what she sees. The specific quality of this exit state is different from all other templates: it is not irony (the listener knows something Talia doesn't) but co-discovery (the listener and Talia are discovering the threshold content at the same time, and neither knows exactly what has been found). In RCPI2470, the suspended-threshold variant produces a different exit state: the listener knows Damon is in the room (they watched him arrive), but they do not know what happens when he pulls back the curtain. The ROF base's first moments are the threshold discovery — Talia's first sight of what is behind the door, which the listener and Talia receive together.
 
 WHY THIS STATE MAKES THE BASE LAND:
-The ROF base's entry point is ROF-E (the suite encounter). Talia has opened the door and the base's first beat is the discovery — for RCPI3256, the gasp when she enters and finds the room's contents; for RCPI2470, the curtain pulled back to reveal Damon's presence and recognition. The suite encounter fires: Damon's recognition — the wolf's involuntary mate-recognition [base verbatim: *"His inner wolf howled the truth within him, again and again. 'Mate.'"*; corrected 2026-08-18, this file previously quoted the word as "Mine", which appears nowhere in the base]; Talia's flight or frozen state; the chaos that follows. A listener who has watched Talia pay the cost of an active choice (grief-driven courage, active retrieval, punishment accepted) experiences the suite encounter not as a romantic setup but as the consequence of everything she chose and paid for — the door she opened for her mother's legacy is the door that delivers the convergence. The mate-recognition does not land as a stranger's inexplicable fixation on a servant; it lands as the universe's first direct answer to a girl who risked everything for a stolen inheritance, with the Alpha who was the PS-established keeper of the secret being the one whose recognition fires. The maternal grief that drove the approach is the engine that makes the base's suite encounter feel like the beginning of a justified reckoning — not a romantic encounter happening to a passive participant, but the first consequence of a girl's own active choice to take back what was hers.
+The ROF base's entry point is ROF-E (the suite encounter). Talia has opened the door and the base's first beat is the discovery — for RCPI3256, the gasp when she enters and finds the room's contents; for RCPI2470, the curtain pulled back to reveal Damon's presence and recognition. The suite encounter fires: Damon's recognition — the wolf's involuntary mate-recognition [base verbatim: *"His inner wolf howled the truth within him, again and again. 'Mate.'"*]; Talia's flight or frozen state; the chaos that follows. A listener who has watched Talia pay the cost of an active choice (grief-driven courage, active retrieval, punishment accepted) experiences the suite encounter not as a romantic setup but as the consequence of everything she chose and paid for — the door she opened for her mother's legacy is the door that delivers the convergence. The mate-recognition does not land as a stranger's inexplicable fixation on a servant; it lands as the universe's first direct answer to a girl who risked everything for a stolen inheritance, with the Alpha who was the PS-established keeper of the secret being the one whose recognition fires. The maternal grief that drove the approach is the engine that makes the base's suite encounter feel like the beginning of a justified reckoning — not a romantic encounter happening to a passive participant, but the first consequence of a girl's own active choice to take back what was hers.
 
 ---
 
@@ -6351,7 +6347,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T1 — the
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -6419,7 +6415,7 @@ The Prophetic Dream arc engineers forward-lean urgency through a paradox-then-ir
 
 **LISTENER entry state at Q1 beat 1:** The PS delivers a complete, self-contained paradox: the most powerful being in this world cannot be moved by attraction, beauty, or desire, yet fate has bound him to the least powerful girl in the hierarchy. The listener is not waiting for a romance to begin — they are holding a contradiction that has already been declared as fact. They are positioned as voyeuristic observers of the most powerful man in this world, watching from inside his perspective for the moment his constitutional immunity is overridden. The "how" and "when" of the encounter remain open, and these open questions are what pull the listener into Q1 — not whether it will happen, but how the untameable submits to what it cannot refuse.
 
-**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 7 member scripts, each read in full (every beat, all three columns).
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — from all 7 member scripts, each read in full (every beat, all three columns).
 
 All seven open identically and the claim holds: Damon introduced as cold, sovereign and untouchable — no woman has touched his heart. All seven then pivot to Talia's enslavement. This is the most internally consistent shape in either base.
 
@@ -7350,7 +7346,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T2 — the
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -7410,7 +7406,7 @@ The Sacred Object arc creates forward-lean urgency through a revelation-then-sup
 
 **LISTENER entry state at Q1 beat 1:** The PS deposits the listener with awareness that Talia carries something extraordinary that the pack cannot see, combined with an understanding that she is about to encounter either the sacred mechanism (mirror, sacred space) or the public context where her hidden nature will be forced to surface. The listener enters Q1 in a state of anticipatory readiness — they know the revelation is coming, they don't know exactly how it will be triggered, and they are watching for the sacred mechanism to act. Where the PS also establishes a Damon convergence thread (RCPI3963), the listener holds both the "hidden power about to emerge" forward-lean and the "Damon is already tracking her scent from the same temple" dramatic irony simultaneously.
 
-**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — from all 3 member scripts, each read in full (every beat, all three columns).
 
 All three run the mechanism: a supernatural mechanism acts on Talia, the antagonists suppress it, and Sylvie speaks at the Q1 cut. Verified — all three close on Sylvie's first words.
 
@@ -8128,7 +8124,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T3 — the
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -8196,7 +8192,7 @@ The Competition arc creates forward-lean urgency through a status-inversion fant
 
 **LISTENER entry state at Q1 beat 1:** The PS has established food as the recognition vector — Damon's appetite (for the cooking, for the woman who made it) is the mechanism. The listener enters Q1 already knowing that food will trigger the recognition, so they are not waiting for a surprise but for the exact mechanism to fire. Their forward-lean at Q1 beat 1 is specifically oriented toward food context: they are watching every detail of the competition for the moment Talia's cooking reaches Damon. Where the PS also named the "status-inversion" structure explicitly (RCPI5030: "the lowly omega nobody who awakened his insatiable hunger"), the listener enters in a position of already knowing the outcome's nature and watching for the mechanism.
 
-**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 3 member scripts, each read in full (every beat, all three columns).
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — from all 3 member scripts, each read in full (every beat, all three columns).
 
 All three run the mechanism: Talia's skill reaches the highest-status person, his wolf fires before his mind, and Sylvie speaks at the cut. Verified in all three.
 
@@ -8219,7 +8215,7 @@ One opening, and it is DAMON in all three — the previous claim said Talia
 
 **CHARACTER ARC:**
 
-Entry: **CORRECTED 2026-09-06 — this cell described Talia's state as the shape's opening entry, and the same entry's `CHARACTER entry state at Q1 beat 1` already records the opposite: "One opening, and it is DAMON in all three — the previous claim said Talia", rebuilt 2026-09-04 from all three member scripts read in full. The correction was applied there and not here, so one entry asserted both. What follows is the SITUATION Talia occupies once the competition is under way — not who beat 1 tracks.** The competition is staged as Marcy's triumph — she has rigged the cooking trial or entered with entitlement, and Talia is serving her interests (cooking Marcy's dish for her, preparing ingredients at Marcy's direction). Talia is invisible in the competition because she is supposed to be: she is the servant, not the contestant. Her emotional state is resigned competence — she cooks because she must, she does not expect to be noticed.
+Entry: **This cell describes the SITUATION Talia occupies once the competition is under way. It is not who beat 1 tracks — beat 1 is DAMON in all three, and `CHARACTER entry state at Q1 beat 1` carries that.** The competition is staged as Marcy's triumph — she has rigged the cooking trial or entered with entitlement, and Talia is serving her interests (cooking Marcy's dish for her, preparing ingredients at Marcy's direction). Talia is invisible in the competition because she is supposed to be: she is the servant, not the contestant. Her emotional state is resigned competence — she cooks because she must, she does not expect to be noticed.
 
 Progression: Talia's exceptional dish (tiramisu, or equivalent signature recipe) is presented to Damon under Marcy's name. Damon's wolf responds involuntarily — his appetite fires in a way it hasn't for anyone else at the competition. This is not a conscious choice on Damon's part; his body recognizes the mate-scent before his mind processes what it is.
 
@@ -8569,7 +8565,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T4 — the
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -8619,11 +8615,11 @@ The Parallel Convergence arc creates forward-lean urgency by running two narrati
 
 ### PS STAGE
 
-**PS patterns present:** Rejection-backstory / second-chance PS (pups scene + "I'd never have pups of my own" + Marcy's murder of James) — RCPI3249/3362. Dead-whispering / seer-warning world-stakes PS — RCPI3798. **CORRECTED 2026-09-04:** this previously quoted *"The dead are whispering your name, Alpha Damon"*, which is **PS 1 and did not win**. The winning **PS 2** reads *"The dead are whispering **her** name"* and names her — *"The copper-haired slave with no wolf, no worth"* — making her acceptance the world-hinge rather than his search. Blood-Moon world-stakes PS (slave's agency as world-hinge, deadline) — RCPI4272.
+**PS patterns present:** Rejection-backstory / second-chance PS (pups scene + "I'd never have pups of my own" + Marcy's murder of James) — RCPI3249/3362. Dead-whispering / seer-warning world-stakes PS — RCPI3798, **PS 2**: *"The dead are whispering **her** name"*, naming her — *"The copper-haired slave with no wolf, no worth"* — so her acceptance is the world-hinge rather than his search. (RCPI3798's PS 1, *"The dead are whispering your name, Alpha Damon"*, is not the winning variant and is not evidence here.) Blood-Moon world-stakes PS (slave's agency as world-hinge, deadline) — RCPI4272.
 
 **LISTENER entry state at Q1 beat 1:** Varies by sub-type. Rejection-backstory variant: dual-lens posture — grieving resigned woman + emerging warrior; listener is watching whether either dimension survives what is coming. World-stakes variant: listener holds the cosmic deadline and watches for how Talia and Damon are being moved toward each other by something beyond both of them. In all variants, the PS establishes that there are two things happening — Talia's story and a larger force or convergence — and the listener enters Q1 already holding both halves.
 
-**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 4 member scripts, each read in full (every beat, all three columns).
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — from all 4 member scripts, each read in full (every beat, all three columns).
 
 All four run the two-thread structure with a Damon-or-cosmic side moving toward Talia. Verified — each carries seven or more thread beats. (RCPI3362 closes on a face-to-face meeting at its final beat; that is the convergence arriving, not a breach.)
 
@@ -9128,7 +9124,7 @@ HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T5 — the
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
 
-WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full, 2026-09-13
+WHAT EVERY WINNER OF THIS SHAPE DOES — read from all member scripts in full
 
 These are the qualifications: what is true of EVERY winner in this template, with the script codes and
 beat numbers that evidence it. A submission on this shape that is missing one of these is missing
@@ -9228,7 +9224,7 @@ The Structural Injustice arc creates forward-lean urgency through a specific for
 
 **LISTENER entry state at Q1 beat 1:** The PS establishes that a mechanism of fate is active and moving toward an outcome. The listener enters Q1 in a state of informed watching — they know the mechanism exists (the Luna Trials, the serpent, the diadem) and they know from PS framing that the correct answer is Talia. They enter Q1 watching for the mechanism to act AND watching for how Marcy/the establishment will corrupt the result. In the "bait" sub-type (RCPI3713), the listener already knows from the PS that the outcome was pre-corrupted: Talia was never meant to succeed; she was meant to fail publicly. This creates a different entry lean — protective outrage rather than anticipatory watching.
 
-**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — rewritten 2026-09-04 from all 4 member scripts, each read in full (every beat, all three columns).
+**CHARACTER entry state at Q1 beat 1:** HOW THIS SHAPE OPENS — from all 4 member scripts, each read in full (every beat, all three columns).
 
 All four run the mechanism: fate's mechanism declares correctly and a human agent then corrupts the outcome. Verified — all four close on Edward's violence or the dungeon.
 
@@ -12621,7 +12617,7 @@ The superficially similar losing pattern creates listener-above-one-character ir
 - RCPI5981 — CPI $4.97 — Demonstrates the explicit wrong-assumption variant: five moves build Damon's confident charge to Red Moon, and the final move names the specific wrong assumption rather than gesturing at fate — the listener exits holding "the wrong woman" as a directed, specific watch-for whose content Q1 must stage.
 - RCPI3190 — CPI $4.96 — Demonstrates the ancient-stakes bilateral variant: move 3 explicitly installs the listener above Talia with "she didn't know she was actually fated to be with Damon," converting the listener from Talia-aligned witness to bilateral observer, then elevates the stakes to centuries-old cosmic weight that makes the wrong-assumption collision feel historically inevitable.
 - RCPI5956 — CPI $5.74 — Demonstrates the power-beneath-powerlessness variant: the tricolon "A girl the whole pack humiliates. A girl no one protects. A girl destined to shatter kingdoms." positions the listener above the entire pack's perception of Talia simultaneously, not just Damon's — making the bilateral irony social-scale rather than dyadic.
-- **RCPI3388 — WITHDRAWN FROM THIS CLUSTER 2026-09-04.** This entry described the necklace-paradox hook ending "Talia. The omega without a wolf." **That is PS 3, and PS 3 is not the variant that won.** Column AN records **PS 1** — a retrospective walk-in hook ("I never imagined an Alpha would fall for me. Not while being pleasured by the princess. ... Everything changed the moment I accidentally walked in on them"), a different mechanism entirely. RCPI3388 therefore contributes no evidence to this cluster until its PS 1 is analysed. *(The necklace hook itself is real and still evidenced here — RCPI3256 carries the identical text and PS 3 IS its winner.)*
+- **RCPI3388 is not evidence in this cluster.** Its winning variant is **PS 1** (column AN) — a retrospective walk-in hook: "I never imagined an Alpha would fall for me. Not while being pleasured by the princess. ... Everything changed the moment I accidentally walked in on them." That is a different mechanism from this cluster's, and RCPI3388's PS 1 has not been analysed. The necklace-paradox hook this cluster is built on is evidenced by **RCPI3256**, which carries the identical text and whose winner IS that PS.
 - RCPI2157 — CPI $5.99 — Demonstrates the origin-wound variant: six moves build from personal trauma through divine secret to narrative ownership, positioning the listener above both Talia's world (which doesn't know she is heir to the Moon Goddess) and Damon (who has not yet encountered the secret), with the listener's dual-axis knowledge fully assembled before Q1 begins.
 
 ---
@@ -12882,7 +12878,7 @@ The superficially similar losing pattern delivers the full premise inside the PS
 
 RCPI3963 — CPI $5.13 — demonstrates the dual-force structure most explicitly: internal force (stepsister actively plotting) and external force (Damon's wolf refusing to forget her scent, crossing any border) both named and in motion before Q1, with Talia carrying a mirror vision she cannot yet interpret as the third unanswered element at the convergence point.
 
-**RCPI3798 — CORRECTED 2026-09-04.** The withdrawn wording described "the Veil thinning, something ancient crawling through ... a personal ultimatum by the Seer" and a "mate completely unidentified" — **that is PS 1, and PS 1 is not the variant that won.** Column AN records **PS 2**, which moves the stakes off Damon and onto her: *"The dead are whispering **her** name," the Seer warned Alpha Damon. "The copper-haired slave with no wolf, no worth. The Veil is thinning—and if **she** does not accept you as her mate, the Blood Moon will rise, and the wolf world will fall."* The mate is **named and described**, not unidentified, and the hinge is her consent rather than his search. The cosmic-stakes reading survives; the "unidentified mate" and "his ultimatum" readings do not. Re-derive from PS 2 before citing. *(PS 1's text is still legitimately evidenced in this file under RCPI3213/RCPI3313, whose winner IS that hook.)*
+**RCPI3798 — read from PS 2, its winning variant (column AN).** *"The dead are whispering **her** name," the Seer warned Alpha Damon. "The copper-haired slave with no wolf, no worth. The Veil is thinning—and if **she** does not accept you as her mate, the Blood Moon will rise, and the wolf world will fall."* The mate is **named and described**, and the hinge is **her consent**, not his search. The stakes are cosmic and they sit on her. RCPI3798's PS 1 — an unidentified mate and a personal ultimatum to Damon — is not the winning variant and is not evidence here; that hook is legitimately evidenced under RCPI3213/RCPI3313, whose winner IS it.
 
 RCPI5761 — CPI $4.52 — demonstrates the structural injustice variant where one force is the corrupt selection apparatus (the realm's prettiest daughters and their best lies) and the other is Damon's inexplicable recognition firing on the least expected recipient, with the "like he'd been waiting" detail as the specific watch-for irresistible to decode.
 

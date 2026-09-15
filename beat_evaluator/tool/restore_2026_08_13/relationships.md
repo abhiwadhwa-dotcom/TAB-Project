@@ -2673,7 +2673,7 @@ tables it cites. Verified. Notes on what was deliberately **not** claimed, and o
 - **No formal relation between Marcy and Talia is stated in any of the three** — no kinship, no named
   ownership, no household role. The cruelty is stated without origin and is left that way.
 - **Nothing is carried from RCPI5956 or RCPI6370** (ROF-F1) or from **RCPI3294** (removed from this
-  shape on 2026-09-04 and a member of neither arc). Specifically dropped as ROF-F1's property and
+  a member of neither arc). Specifically dropped as ROF-F1's property and
   false of these three: that the compulsion **starts before he meets her**, and that it is
   **documented through distance**. In all three scripts here the pull's first appearance is at or
   after his first perception of her — 6088 b9–b10, 6975 b13, 6390 b16.
