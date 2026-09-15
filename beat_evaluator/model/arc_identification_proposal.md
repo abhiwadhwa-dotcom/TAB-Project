@@ -93,6 +93,21 @@ written 2026-09-13, and **no identification step reads it.** Its own closing lin
 retired, five rewritten, two split in two. Thirteen questions now. Each is answerable from the three
 columns of a beat table; none needs to know where the script stops.
 
+**Q0 — THE FIRST QUESTION, promoted 2026-09-15 after reading all 11 ROF-D and all 5 ROF-F winners.**
+*Does the Alpha perceive the heroine inside the Q1 — by sight, sound or scent — and is the arc's
+recognition event his?* Four answers, and they sort the ROF shapes before any other question is asked:
+- **he never perceives her, and the recognition belongs to someone else** (the house authority or
+  another Alpha, reading an object of hers that the rival is holding) — ROF-D, 5 of 11
+- **he never perceives her, and his pull has no object at all** — ROF-D's severed-bond pair
+  (RCPI7000, RCPI6061)
+- **he perceives her and the pull lands on her** — ROF-F group 1 (RCPI5956, RCPI6370) and ROF-C;
+  separated from each other by Q3a, since ROF-C's fires at the instant of first perception and
+  ROF-F group 1's runs for beats beforehand
+- **he perceives her and the pull lands on the rival** — ROF-F group 2 (RCPI6088, RCPI6975, RCPI6390)
+
+*Grounds: Damon never sees, hears or scents the heroine in 8 of ROF-D's 11 winners, and in all 5 of
+ROF-F's he does. Evidence: `arc_identification_rofd_result.md`, `arc_identification_roff_result.md`.*
+
 **Q1 — which legs run.** For each of (a) the Alpha is promised to or pursued by the rival, (b) the
 rival holds power over her and harms her, (c) the Alpha is drawn to her: `runs on the page` /
 `stated in narration only` / `absent`. Then: which leg is most withheld, and withheld from whom —
