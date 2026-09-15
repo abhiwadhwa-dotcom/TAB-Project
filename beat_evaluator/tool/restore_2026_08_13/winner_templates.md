@@ -4195,10 +4195,11 @@ The two are the same machine in two surfaces: a compulsion that is Damon's own, 
 reaching her, built in one script through a dream and in the other through his strategic plan being
 overridden.
 
-HOW RELATIONSHIPS WORK IN THIS SHAPE:
-No evidence. The only pointer here was a cross-reference to `relationships.md` section ROF-F, which
-cites no script and is filed under the un-split name, so nothing in it has been attributed to this
-arc.
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section **ROF-F1 — the hunt** — the power
+structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
+how it escalates, stage by stage, what is delivered into the base, and what breaks it. That section
+was rebuilt per arc on 2026-09-15 from RCPI5956 and RCPI6370 alone; the stolen-token material that
+used to sit in it belongs to ROF-F2 and was removed.
 
 ---
 
@@ -5425,10 +5426,11 @@ but RCPI5956's mechanism is ROF-F1's, a pull that is his own and reaches her, an
 (stolen scent) and RCPI6390 (the sacred diadem) do not vary that mechanism's surface, they replace it.
 An exemplar for this arc has to be chosen from inside it and has not been.
 
-HOW RELATIONSHIPS WORK IN THIS SHAPE:
-No evidence. The only pointer was to `relationships.md` section ROF-F, written before the 2026-09-15
-split and never attributed to either arc, so nothing in it is known to describe this arc rather than
-ROF-F1.
+HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section **ROF-F2 — the stolen recognition** —
+the power structure, which legs of the triangle run, who knows what and when, where the pressure comes
+from, how it escalates, stage by stage, and what is delivered into the base. That section was rebuilt
+per arc on 2026-09-15 from RCPI6088, RCPI6975 and RCPI6390 alone. Its **WHAT BREAKS THIS SHAPE** is
+empty for the same reason it is empty here: no losing script aims at this arc.
 
 ---
 
@@ -12360,7 +12362,7 @@ In the recognition variant: The listener holds one specific question about the q
 
 *Beat 1 check (recognition variant):* RCPI6975's beat1 — "At the Luna Trials name-reading assembly, the herald calls out 'Talia' — a name that should never have been on the list since omegas are forbidden from entering on pain of death" — picks up the exact suspended moment from the PS: the name being called. The beat1 listener state ("shock hook — who entered her name, and why would anyone do this to her?") demonstrates a clean PS-to-Q1 handoff: the PS exit question (why did Damon turn like he'd been waiting?) is carried into Q1 alongside the new Q1 question (who entered her name?), and both remain active simultaneously without one cancelling the other.
 
-*Opening stage arc check (recognition variant):* Template F — "Damon-Compulsion / Dream-Scent Recognition Arc" — is the compatible opening stage for the recognition variant. Template F explicitly discusses RCPI6088's PS architecture and its listener arc entry: "the PS has established that Damon's wolf 'turned like he'd been waiting for it' when Talia's name was spoken — the listener enters the Opening watching Talia move through her terror of the Luna Trials, the beatings, Sylvie's awakening, the borrowed gown, knowing at every beat that the girl the pack has rendered most powerless is the one whose name already fired recognition in Damon's wolf." Template F's listener arc exit for RCPI6088 states verbatim: "the listener exits Opening after beat 8 (Marcy strips Talia's gown and takes her gloves in front of the crowd) holding the complete causal account for every Midpoint misattribution that follows — the scent on those gloves is Talia's, any wolf-response Damon has to those gloves will be a correctly aimed compulsion redirected to the wrong person through a theft only the listener witnessed, and the forward lean is not 'will they meet?' but 'when will Damon encounter Talia's scent without the stolen mediation, and what event breaks the misattribution first?'" This PS exit state (recognition fired, mechanism unknown to the listener) is directly compatible with Template F's Opening stage, which traces the causal chain from the recognition event through to the mechanism-knowledge exit.
+*Opening stage arc check (recognition variant):* Template **ROF-F2 — the stolen recognition** is the compatible opening stage for the recognition variant. *(Retagged 2026-09-15: every citation in this paragraph is RCPI6088, which is a ROF-F2 member; the un-split "Template F" no longer exists.)* That section explicitly discusses RCPI6088's PS architecture and its listener arc entry: "the PS has established that Damon's wolf 'turned like he'd been waiting for it' when Talia's name was spoken — the listener enters the Opening watching Talia move through her terror of the Luna Trials, the beatings, Sylvie's awakening, the borrowed gown, knowing at every beat that the girl the pack has rendered most powerless is the one whose name already fired recognition in Damon's wolf." ROF-F2's listener arc exit for RCPI6088 states verbatim: "the listener exits Opening after beat 8 (Marcy strips Talia's gown and takes her gloves in front of the crowd) holding the complete causal account for every Midpoint misattribution that follows — the scent on those gloves is Talia's, any wolf-response Damon has to those gloves will be a correctly aimed compulsion redirected to the wrong person through a theft only the listener witnessed, and the forward lean is not 'will they meet?' but 'when will Damon encounter Talia's scent without the stolen mediation, and what event breaks the misattribution first?'" This PS exit state (recognition fired, mechanism unknown to the listener) is directly compatible with ROF-F2's Opening stage, which traces the causal chain from the recognition event through to the mechanism-knowledge exit.
 
 **CHARACTER ENTRY STATE COMPATIBLE**
 

@@ -1625,217 +1625,167 @@ cites. Notes on what was deliberately **not** claimed:
 
 ---
 
-## ROF-F1 and ROF-F2 — split 2026-09-15
+## ROF-F1 — the hunt
 
-**This section was written before the split and is filed under the un-split name. Its rival-side
-blocks — the power structure, the rival's want, who knows what and when — are SHARED and apply to
-both arcs. Its leg-(c) block is split, and each half is marked inside it. Nothing here has been
-rewritten per arc yet, so `winner_templates.md` is the authority on which arc a claim belongs to.**
+**Split from ROF-F on 2026-09-15.** What was filed as one shape under that name was two.
+This one is the hunt: **the Alpha's pull is his own, it is aimed at her, and it reaches her.** Nothing of
+hers is taken and held by the rival — that is the other half of the old shape (ROF-F2, the stolen
+recognition), and none of its material is carried here.
 
-**ROF-F1 — the hunt:** RCPI5956, RCPI6370. **ROF-F2 — the stolen recognition:** RCPI6088, RCPI6975
-(near-twins, one story), RCPI6390.
+**Members — two distinct stories:** RCPI5956, RCPI6370.
 
-## RELATIONSHIP REFERENCE — how standing, knowledge, and pressure work in this shape
+**Scripts read in full (all beats, all three columns):** RCPI5956 (12 beats, q1 11.6%) ·
+RCPI6370 (16 beats, q1 36%).
 
-**Scripts read in full (all beats, all three columns):**
-RCPI5956 (12 beats, q1 11.6%) · RCPI6370 (16 beats, q1 36%) · RCPI6088 (15 beats, q1 36.3%) ·
-RCPI6975 (18 beats, q1 38.4%) · RCPI6390 (18 beats, q1 33.2%) · RCPI3294 (22 beats, q1 47.9%)
-
-**Two citation notes, both load-bearing:**
-1. **RCPI3294's beat table carries no beat numbers** (no `n` field). Every RCPI3294 citation
-   below is *positional* — "b14" means the fourteenth beat as listed in the file. Flagged so no
-   future reader mistakes it for a recorded index.
-2. **RCPI6370 never names the heroine "Talia."** Its table calls her "her," "the copper-haired
-   girl," and (in the PS) "one wolfless omega." Where this file says *the omega* for RCPI6370, that
-   is the table's own language, not a substitution. No name is carried in from another script.
+**One citation note, load-bearing: RCPI6370 never names the heroine "Talia."** Its table calls her
+"her," "the copper-haired girl," and (in the PS) "one wolfless omega." Where this section says *the
+omega* for RCPI6370, that is the table's own language, not a substitution. No name is carried in
+from another script.
 
 ---
 
 ### 1. THE POWER STRUCTURE
 
 The board is a **guest-and-host board**, not a single pack. Damon is an outsider with more power
-than anyone in the house he is standing in, and Talia is the lowest-ranked person in that house.
-Every relationship in the shape is a position on that gap.
+than anyone in the house he is standing in, and the heroine is the lowest-ranked person in that
+house. Every relationship in the shape is a position on that gap.
 
-**The ranks, as the six tables state them:**
+#### The ranks, as the two tables state them
 
 | Tier | Who | Evidence |
 |---|---|---|
-| Outside power (highest, and not governed by the house) | **Alpha Damon** — "the fiercest Alpha," "the world's most powerful Alpha" | 5956 b1; 6088 PS; 6975 PS; 6390 b4 ("Alpha Damon of the Dark Howlers"); 3294 b18 ("the Dark Howler Alpha") |
-| House power | **Alpha Edward** — Marcy's father, head of Red Moon | 6370 b10, b16; 6975 b3, b17; 6390 b2, b4, b9, b14, b18. **Absent from 5956, 6088, 3294.** |
-| House heir | **Princess Marcy** — of the Red Moon Pack | all six |
-| Damon's staff (outranks the whole house socially, owes only Damon) | **Caden** (Beta) 6370 b8, 6975 b10; **Maya** 6370 b16; an unnamed **Beta** 5956 b5; unnamed "Damon's betas" 6975 b17 |
-| Free-standing house residents | **Olivia** (3294 b5-b7, b15, b18) · **Nora** (6975 b11, b17; 6370 b14) · Marcy's clique (6088 b2; 6975 b3-b4) · Marcy's mother (6088 b15) |
-| Sanctioned religious authority (outside the rank ladder entirely) | **Mother Mira** (6390 b9, b14, b17, b18) · the veiled **Luna nuns** (6390 b5) · the **mystic seer** (5956 b7) |
-| Servant class | **Anna, a lead Omega** (3294 b21; 6390 b18) — outranks Talia *inside* the servant class |
-| Bottom | **Talia** — omega, wolfless, servant | all six |
+| Outside power (highest, and not governed by the house) | **Alpha Damon** — "the fiercest Alpha" | 5956 b1. In 6370 his standing is stated from the other side: the PS names "my greatest enemy, Alpha Edward of Red Moon," and his plan is "to destroy their power" |
+| House power | **Alpha Edward** — Marcy's father, head of Red Moon | 6370 b10, b16. **Absent from RCPI5956 — there is no house-Alpha figure in that Q1 at all.** |
+| House heir | **Princess Marcy** — of the Red Moon Pack | both |
+| Damon's staff (owes only Damon) | **Caden** (Beta) 6370 b8, b16 · **Maya** 6370 b16 · an unnamed **Beta** 5956 b5 |
+| Free-standing house resident | **Nora** — 6370 b14, found "waiting naked in [Damon's] bed" |
+| Authority outside the rank ladder | the **mystic seer** — 5956 b7 |
+| Bottom | **Talia** (5956) / **the omega** (6370) — omega, wolfless or wolf-silenced, servant | both |
 
-**Who can hurt whom without consequence.** Marcy can hurt Talia in public, in front of witnesses,
-and nothing happens to Marcy. RCPI6088 b8: Marcy accuses Talia of theft and "has guards tear off
-Talia's gown and steal her gloves in front of the crowd" — the guards obey the accusation, not the
-truth. RCPI6975 b11 is the same act with the labour divided: "guards seize her while Nora rips her
-dress and Marcy steals her long gloves." RCPI3294 b16-b17: Marcy announces Talia's heat "to the
-entire crowd" and then "dumps an entire pitcher of water over Talia in front of the gathering; the
-crowd howls with laughter." RCPI6390 b3: "Marcy slams her heel into Talia's spine and mocks her" —
-with Edward in the same sled. In no beat in any of the six does anyone penalise Marcy for any of it.
+#### Who can hurt whom without consequence
 
-**Edward can hurt Talia by hand and by decree.** 6390 b14: "Edward drags Talia away by the collar."
-6390 b18: he "threatens his household with death for any imperfection." 6975 b3: Marcy's threat is
-*to expose Talia to Edward* — which means Edward is the higher punishment, and Marcy is the lesser
-one. 6370 b12 is the cleanest statement of the mechanism: the omega "was beaten twice afterward —
-once for seeing it, once as fallout from his own comment to Edward" — a word spoken *to* Edward
-lands as a beating *on* her.
+**The rival's hand never lands on the page in either member.** This is the single sharpest rank
+fact in this arc, and it is a finding, not a gap.
+- **RCPI5956: no beat attributes any harm to Marcy.** She exercises authority over Talia — b12, she
+  "drags Talia away into the kitchen" — and that is the whole of it. The abuse is stated and
+  unsourced: b11 gives Talia "learned fear and self-erasure from constant abuse," and the PS says
+  "A girl the whole pack humiliates. A girl no one protects." **The abuser is the pack, not a
+  person.**
+- **RCPI6370: harm is attributed to Marcy at second hand only.** b5, Damon "notices an oval,
+  ring-shaped bruise on her cheek matching Marcy's ring"; b12, she "was beaten twice afterward."
+  **Marcy and the omega are never on the page together in this Q1.**
 
-**Who is invisible to whom.** This is the most productive power fact in the shape, because it is
-what lets the Q1 run without the two leads speaking.
-- **Talia is invisible to Damon's eyes even while his body is hunting her.** RCPI6088 b10: he
-  "strides toward Talia and hope surges — then he walks past her straight to Marcy." RCPI6975 b13:
-  "walks past the entire line of waiting girls and goes straight to Marcy."
-- **Talia is invisible to the room.** RCPI6390 b10: "Left alone and unnoticed in the emptied
-  chamber." RCPI3294 b12: "Olivia's introductions fail one by one — pity and sneers."
-- **Talia is invisible as a *witness*.** RCPI6390 b17: Mother Mira tells Damon that "only Alpha
-  Edward, Princess Marcy, and an unnamed servant girl were present" — Talia is named to him and
-  still does not register as a candidate.
-- **Damon is invisible to Talia *as a fact about herself*.** RCPI3294 b5: "No Alpha will even look
-  at me. I am the broken wolf, remember?" RCPI6390 b15: she "briefly wonders if she could have a
-  fated mate, before dismissing the idea as impossible."
+**Edward hurts her by proxy, and the mechanism is stated once, cleanly.** 6370 b12: the omega "was
+beaten twice afterward — once for seeing it, once as fallout from his own comment to Edward." **A
+word spoken *to* Edward lands as a beating *on* her.** And Edward denies the abuse to Damon's face
+when asked — b10, he "deflects with a polished denial." Nothing in either table penalises Marcy or
+Edward for anything.
 
-**Who owes whom.** Damon owes the alliance (5956 b9 "summoned to the Red Moon Pack for a political
-alliance marriage"; 6390 b4 Edward "brokering an alliance… contingent on the diadem confirming her
-as worthy Luna"). Marcy owes her father the result (6370 b16: "Alpha Edward furiously ordered Marcy
-to 'fix' the situation with Damon 'by any means necessary'"; 6088 b15: "Marcy's mother pushes her to
-take Damon to his room alone"). Talia owes labour to everyone, including people at her own rank
-(3294 b21: Anna "drags Talia violently awake and forces her to deliver towels"). **Nobody owes Talia
-anything** — in all six tables there is no debt, no obligation, and no protection owed to her by any
-character.
+#### What stays invisible in this arc
+
+Not her body — his perception of her is the hinge of both Q1s (5956 b10, 6370 b3). What stays
+invisible is **the bond and the abuser.**
+- **The bond is invisible to the rival.** 5956 b12, Marcy reads it only as "Damon's attention
+  drifting." 6370: the mate bond never reaches her at any beat.
+- **The bond is invisible to Damon's own staff by his decision.** 6370 b8, Caden is asked about
+  mates and is not told whose; b11, "if Edward ever learns she's his mate, she becomes a hostage to
+  be used against him."
+- **The abuser is invisible to everyone except her and the listener.** She knows and refuses to say
+  (6370 b5, "refuses to answer"); Edward denies it (b10); Caden and Maya hunt for proof and find
+  "No photos. No proof… Just whispers" (b16).
+
+#### Who owes whom
+
+- **Damon owes the alliance in RCPI5956 and owes nothing in RCPI6370.** 5956 b9, he is "summoned to
+  the Red Moon Pack for a political alliance marriage to Princess Marcy, which he accepts coldly as
+  a meaningless formality." 6370 PS, Edward "Just offered me his daughter's hand in marriage" and he
+  treats it as an opening: "I planned to destroy their power, disgrace their pack princess, and walk
+  away untouched." **Obligation in one, opportunity in the other — and the shape runs either way.**
+- **Marcy owes her father the result.** 6370 b16, "Alpha Edward furiously ordered Marcy to 'fix' the
+  situation with Damon 'by any means necessary.'"
+- **She owes labour, at hours nobody else keeps.** 6370 b2, he follows her scent "straight to the
+  kitchen" at 2am. 5956 b12, the kitchen is where Marcy takes her.
+- **Nobody owes her anything.** Stated outright in the 5956 PS — "A girl no one protects" — and
+  enacted in 6370, where the one person who could intervene is the man causing the punishment
+  (b12) and the house's Alpha denies there is anything to intervene in (b10). In neither table is
+  any character under an obligation to her, protecting her, or shown to have failed a duty to her.
 
 ---
 
 ### 2. THE CORE CONFIGURATION
 
-**The triangle runs in all six scripts.** All three legs are present in five of six; in RCPI5956
-leg (b) is present as authority but not as stated harm. Take each leg.
+**The triangle runs in both members.** All three legs are present in RCPI6370; in RCPI5956 leg (b)
+is present as authority but not as stated harm. Take each leg.
 
-#### Leg (a) — Damon is promised to or pursued by Marcy: **PRESENT IN ALL SIX.**
-It arrives in one of two forms, and the form changes what Marcy can do.
+#### Leg (a) — Damon is promised to or pursued by Marcy: **present in both, and pre-arranged in both**
 
-- **Pre-arranged (Damon is already promised).** RCPI5956 b9: "summoned to the Red Moon Pack for a
-  political alliance marriage to Princess Marcy, which he accepts coldly as a meaningless
-  formality." RCPI6370 PS: "my greatest enemy, Alpha Edward of Red Moon… Just offered me his
-  daughter's hand in marriage." RCPI6390 b4: the alliance is "contingent on the diadem confirming
-  her as worthy Luna." RCPI3294 b9: Marcy "monologues about her 'fated union' with the visiting
-  Alpha Damon," and b18 names him "Marcy's intended."
-- **Competed-for (Damon is selecting, and Marcy must win him).** RCPI6088 and RCPI6975: the Luna
-  Trials. Marcy is not promised — she is a candidate who wins by theft. 6088 b11: "the crowd crowns
-  her his likely Luna." 6975 b14: "The pack erupts in celebration crowning Marcy as the presumptive
-  Luna and the marriage contract begins."
+He is already promised before the Q1 starts. 5956 b9: "summoned to the Red Moon Pack for a political
+alliance marriage to Princess Marcy, which he accepts coldly as a meaningless formality." 6370 PS:
+"my greatest enemy, Alpha Edward of Red Moon… Just offered me his daughter's hand in marriage."
 
-**The operating difference:** in the pre-arranged form Marcy's danger is *losing what she already
-has*, so her cruelty is defensive and jealous (5956 b12: "Marcy notices Damon's attention drifting
-to Talia, flares with jealousy, and drags Talia away"). In the competed-for form Marcy's danger is
-*being found out*, so her cruelty is pre-emptive and evidence-destroying (6088 b8, 6975 b11 — she
-strips the gown and takes the gloves **before** Talia can be presented).
+**The operating consequence of the pre-arranged form:** Marcy's danger is *losing what she already
+has*, so her pressure is defensive rather than pre-emptive. 5956 b12: "Marcy notices Damon's
+attention drifting to Talia, flares with jealousy, and drags Talia away." 6370 b16: the defence is
+delegated upward — Edward orders her to fix it "by any means necessary." **Her want is single and
+constant in both: the claim she already holds, kept.**
 
-#### Leg (b) — Marcy holds power over or harms Talia: **PRESENT IN FIVE OF SIX.**
-- RCPI6088 b2: "Princess Marcy and her clique corner Talia in the hallway, beat her, tear her dress,
-  and smear her own blood across her cheek 'like blush.'"
-- RCPI6975 b4: "Marcy's group brutally beats Talia — tearing her hair, clawing her skin, splitting
-  her lip, and smearing her own blood on her face 'like blush' before ripping her dress."
-- RCPI6390 b3 (heel in the spine) and b13: "Marcy storms back in… and beats her — striking her face
-  and kicking her ribs."
-- RCPI3294 b8 (cold contempt), b9 (dressing-room objectification), b16 (outs her heat publicly),
-  b17 (the water pitcher).
-- RCPI6370 — harm is present and attributed to Marcy, but **at second hand**: b5, Damon "notices an
-  oval, ring-shaped bruise on her cheek matching Marcy's ring"; b12, she "was beaten twice
-  afterward." **Marcy and the omega are never on the page together in this Q1.**
-- **RCPI5956 is the exception.** Marcy exercises authority over Talia — b12, she "drags Talia away
-  into the kitchen" — but **no beat in RCPI5956 attributes any harm to Marcy.** The abuse is stated
-  and unsourced: b11 gives Talia "learned fear and self-erasure from constant abuse," and the PS
-  says "A girl the whole pack humiliates. A girl no one protects." The abuser is the pack, not a
-  person. **Say this plainly: in RCPI5956 leg (b) exists as rank, not as an act.**
+#### Leg (b) — Marcy holds power over or harms her: **present in both, and dramatised in neither**
 
-#### Leg (c) — **THIS IS WHERE THE SHAPE SPLIT, 2026-09-15.** Present in all five; aimed at her in two (ROF-F1) and misdelivered to the rival in three (ROF-F2). It starts before he perceives her in ONE.
-**Everything in this leg-(c) block belongs to ROF-F1 or ROF-F2, never to both. The rival-side blocks
-above (power structure, the rival's want, who knows what) are shared and survive the split intact.**
-**Corrected 2026-09-15 after an independent read of all five member beat tables. The previous version
-of this section said "in all six winners" and was wrong twice over** — the shape has five members
-(RCPI3294 was removed 2026-09-04) and the property holds for one of them.
+- **RCPI5956 — leg (b) exists as rank, not as an act.** b12 is authority (dragged into the kitchen);
+  b11 and the PS supply the abuse with no agent attached.
+- **RCPI6370 — leg (b) exists as evidence, not as an act.** b5, the ring-shaped bruise matching
+  Marcy's ring — the blow is read off her face, not shown; b12, "beaten twice afterward."
 
-- **RCPI5956 — runs it, clean.** Seven beats of pull before his first perception of her.
-- **RCPI6370 — opens on the pull, but it presupposes an off-page prior encounter** (b12 confirms she
-  had already walked in on him with Marcy). The beats never show a pull preceding all perception.
-- **RCPI6088, RCPI6975, RCPI6390 — do not run it.** The pull starts in the same beat as his first
-  perception of her, or later.
+**Write this plainly: in both members of this arc the rival's cruelty is inferred, remembered, or
+reported — never staged.** The two women share no beat in RCPI6370 at all, and share one in
+RCPI5956 (b12) in which nothing is struck.
 
-**What actually divides this shape is where the pull first LANDS** — on her (RCPI5956, RCPI6370) or on
-the rival (RCPI6088, RCPI6975, RCPI6390). In the second group the rival ends the Q1 holding what was
-taken from Talia, which is ROF-D's mechanism, and is why arcs match both shapes.
+#### Leg (c) — the pull: **his own, aimed at her, and it reaches her**
+
+This is the leg the 2026-09-15 split was made on. In this arc the pull originates in Damon, its
+object is her, and its object is correct.
+
+- **RCPI5956 runs a pre-meeting install, clean: seven beats of pull before his first perception of
+  her.** b3, "a recurring dream of a barefoot, bruised girl with golden eyes"; b4, the dream girl
+  says "Mate... please... help me..."; b6, a wounded silver wolf with "the same honey-gold eyes";
+  b7, a seer names her as "his true mate" while withholding the name; b8, he "tears through
+  territories and packs searching," finding no trace.
+- **RCPI6370 opens on the pull, and it presupposes an off-page prior encounter.** b1, he is already
+  "consumed by an inexplicable hunger for a woman he can't stop thinking about"; b2, at 2am,
+  "without deciding to, follows [her scent] straight to the kitchen." b12 confirms she had already
+  walked in on him with Marcy, so **the beats never show a pull preceding all perception.** The
+  pull is his own and aimed at her from the first beat; it is not demonstrably pre-perception.
 
 **"Meets" is not one thing, and the distinction is load-bearing.** Sight, speech and scent are three
-different onsets. The claim above is about the earliest of them: does anything pull him toward her
-before he has perceived her in any way. A script where he has not yet *spoken* to her, but has
-already seen her, is not running the pre-meeting install.
+different onsets. The pre-meeting claim above is about the earliest of them — does anything pull him
+toward her before he has perceived her in any way. A script where he has not yet *spoken* to her,
+but has already seen her, is not running the pre-meeting install.
 
-- RCPI5956: three beats of recurring dream before any contact — b3 "a recurring dream of a barefoot,
-  bruised girl with golden eyes"; b4 the dream girl says "Mate... please... help me..."; b6 a
-  wounded silver wolf with "the same honey-gold eyes"; b7 a seer names her as "his true mate" while
-  withholding the name; b8 he "tears through territories and packs searching."
-- RCPI6370 b1: he is already "consumed by an inexplicable hunger for a woman he can't stop thinking
-  about" before the table shows them meet; b2, at 2am, "without deciding to, follows [her scent]
-  straight to the kitchen."
-- RCPI6088 — **one of the three that do not run it. Beats 7-12 re-read by hand 2026-09-15; the
-  earlier entry here was wrong.** No beat before b9 shows any awareness of her. The pull's first on-page appearance is b9,
-  "Guards drag Talia away in disgrace — until Damon's voice cuts through the chaos: 'Wait'" — spoken
-  in the room, while she is being dragged out in front of him — and b10, where he "strides toward
-  Talia" and is then drawn past her by her own scent clinging to Marcy's stolen glove. b12's "the
-  scent... would not leave him in peace" and "his wolf had not stopped searching" sits *after* he has
-  seen her and after he has kissed the glove. He has not spoken with her, but the pull does not
-  precede his perception of her, so **this script does not run the pre-meeting install.** What it runs
-  instead is a misdirected onset: the pull is real, fires in her presence, and lands on the rival.
-- RCPI6975 b13: he is "distracted by an intoxicating scent" before he reaches anyone.
-- RCPI6390 b16: "his wolf catches a faint scent of citrus and freesia clinging to the pedestal and
-  immediately declares 'That is the one. Our fated mate,'" — Talia has already left the building.
-- RCPI3294 inverts the channel: **Damon has no POV beat in the entire Q1.** His compulsion is
-  visible only as behaviour — b11 "feeling something chasing her through the trees," b13 "a tall,
-  statue-built shadow stalks toward her," b14 "'Who are you?' then louder, 'WHAT are you?'," b15
-  "the man's low growl ringing behind her." And in this script **Talia is pulled first**: b10, "a
-  scent — chocolate, coffee, cinnamon, forest after rain — attacks her senses."
+**Where the pull lands: on her, in both.** 5956 b10, "Damon recognizes her golden eyes from his
+dreams and the silver wolf." 6370 b3, he lifts her chin and "sparks confirm she is his fated mate."
 
-**Re-read status (2026-09-15): all five member beat tables were independently re-read this session,
-one reader per script, each seeing only its own table.** RCPI3294 was also read and is NOT a member —
-it was removed from this shape on 2026-09-04 and its profile is filed in
-`model/arc_identification_roff_result.md` §4, outside the shape.
-
-**What the pre-meeting pull changes about the arrangement — four consequences, actionable ONLY IN
-RCPI5956 AND RCPI6370, the two members where the pull is aimed at her. In RCPI6088, RCPI6975 and
-RCPI6390 the pull lands on the rival instead and these four consequences do not describe them:**
+#### Three consequences of a pull that is his own and correctly aimed
 
 1. **The first meeting is a confirmation, not a discovery.** The beat to write is recognition, not
-   attraction. RCPI5956 b10: "Damon recognizes her golden eyes from his dreams and the silver wolf."
-   RCPI6370 b3: "sparks confirm she is his fated mate." There is no beat in any of the six where
-   Damon is gradually won over.
-2. **Marcy is not a romantic rival.** Because the pull is involuntary, Damon is not choosing between
-   two women — he is failing to control himself. Every script makes his indifference to Marcy
-   explicit before Talia is ever an option: 5956 b9 "a meaningless formality"; 6370 PS "I planned to
-   destroy their power, disgrace their pack princess, and walk away untouched"; 6975 b9 he "coldly
-   rejects one girl after another"; 6088 b7 the candidates are "paraded before Damon and sent away
-   in tears." **Marcy is a political obligation plus an abuser. She is never competition.**
-3. **The pull can attach to the wrong body.** This is the shape's most distinctive move, and three
-   of six use it: the scent arrives before the person, so it can be stolen. RCPI6088 b10: he goes to
-   Marcy "drawn by Talia's own stolen scent now clinging to Marcy's glove." RCPI6975 b13: he
-   "inhales the stolen scent on her glove, and declares 'It's… it's you.'" RCPI6390 b17: "Damon
-   concludes the scent must belong to Marcy." **A pull that precedes the person is a pull that can
-   be misdirected — that is what the device is for.**
-4. **Talia can be kept ignorant for the whole Q1 without the story stalling**, because the engine is
-   Damon's compulsion rather than their relationship. In RCPI6088 and RCPI6975 the two leads never
-   speak, and both Q1s still run 36%+ of the body.
+   attraction. 5956 b10, the eye-lock recognises the dream. 6370 b3, the spark confirms. **Neither
+   table has a beat in which Damon is gradually won over** — there is no persuasion stage in this
+   arc to write into.
+2. **Marcy is not a romantic rival.** Because the pull is involuntary, he is not choosing between
+   two women — he is failing to control himself. Both scripts make his indifference explicit before
+   the heroine is ever an option: 5956 b9, "a meaningless formality"; 6370 PS, "I planned to destroy
+   their power, disgrace their pack princess, and walk away untouched." **Marcy is a political
+   position plus a source of off-page harm. She is never competition.**
+3. **She can be kept uninformed for the whole Q1 without the story slowing, because the engine is
+   his compulsion rather than their relationship.** RCPI5956 spends b3–b8 on the hunt and runs
+   11.6% of the body; RCPI6370 runs the compulsion as its spine from b1 to b15 and runs 36%. In
+   neither table does she learn what he knows (see §3).
 
 ---
 
 ### 3. WHO KNOWS WHAT, AND WHEN
 
-Read this as the shape's information ledger. In every script the listener ends the Q1 holding more
-than any single character, and **Talia ends it holding the least.**
+Read this as the arc's information ledger. In both scripts the listener ends the Q1 holding more
+than any single character, and **she ends it holding the least.**
 
 #### RCPI5956 — knowledge is correct and withheld
 | Relationship | Talia | Damon | Marcy | Others | Listener |
@@ -1843,11 +1793,12 @@ than any single character, and **Talia ends it holding the least.**
 | Damon↔Talia is the mate bond | never — b11, she "misreads Damon's intense stare as anger and braces for punishment" | b10, on the eye-lock | never — b12 she reads it only as "Damon's attention drifting" | the mystic seer knows at b7 and withholds the name | b7 (named as a class), confirmed b10 |
 | Damon is betrothed to Marcy | not stated in the table | b9 | b9 (implied by the alliance) | — | b9 |
 | Talia is abused | lived, b11 | b7 in the abstract ("humiliated, beaten"), b11 by inference from her flinch | — | — | b7 |
-**At the handover:** Damon knows and has said nothing (b12, "stunned paralysis"). Talia knows nothing
-and expects punishment. Marcy knows only that his eyes moved. **The listener holds the one fact no
-character holds: that the girl Marcy is dragging away is the girl Damon has spent eight beats
-hunting.** b11 listener_state names it — "aching dramatic irony — the listener wants to shout the
-truth across the gap."
+
+**At the handover:** Damon knows and has said nothing (b12, "stunned paralysis"). Talia knows
+nothing and expects punishment. Marcy knows only that his eyes moved. **The listener holds the one
+fact no character holds: that the girl Marcy is dragging away is the girl Damon has spent eight
+beats hunting.** b11's listener_state names it — "aching dramatic irony — the listener wants to
+shout the truth across the gap."
 
 #### RCPI6370 — knowledge is correct and deliberately classified
 | Relationship | The omega | Damon | Marcy | Others | Listener |
@@ -1856,6 +1807,7 @@ truth across the gap."
 | Who is beating her | she knows and **refuses to say** (b5, "refuses to answer") | b5, inferred from the ring-shaped bruise | Marcy knows what she did | Edward "deflects with a polished denial" at b10 | b5, ahead of Damon's certainty |
 | That she is a she-wolf, not a human | not stated | b13, from his wolf | — | — | b13 |
 | That Damon caused her second beating | — | b12, "guilt at realizing his own actions have repeatedly triggered her punishment" | — | — | b12 |
+
 **At the handover (b16):** Damon has chosen secrecy as policy — b11, "if Edward ever learns she's
 his mate, she becomes a hostage to be used against him." Edward does not know. Marcy does not know.
 Caden and Maya are searching for leverage on Marcy and have found none — "No photos. No proof… Just
@@ -1863,122 +1815,73 @@ whispers." **What the listener holds alone: that Marcy is the abuser (from the r
 same moment as knowing Edward has just ordered Marcy to act "by any means necessary" (b16).** The
 listener is the only party holding both halves of the collision.
 
-#### RCPI6088 — knowledge is INCORRECT, and the error is the engine
-| Relationship | Talia | Damon | Marcy | Others | Listener |
-|---|---|---|---|---|---|
-| Whose scent Damon is following | never — she is "dragged back to the attic" (b11) | **believes it is Marcy's** (b10-b11, "It's... it's you") | she knows she stole and is wearing Talia's gloves (b8). **The table does not state that she knows the scent is what drew him** — do not assert she does | — | b10, "the listener knows the truth neither character can see" |
-| Who entered Talia's name in the Trials | no | no | no | **nobody in the Q1 knows.** b1 listener_state: "who entered her name, and why?" — planted, never answered | open |
-| That Talia has a wolf named Sylvie | b3 | no | no | no | b3 |
-| That Sylvie promised "a power within you, greater than you know" | b4 | no | no | no | b4 — still unexplained at the cut |
-**At the handover (b15):** Damon is uneasy — b14, "privately certain 'no one in the Red Moon Pack
-could be trusted'" — but has not connected the unease to a person. **The listener holds two things
-no character holds: that the scent is Talia's, and that Damon's wolf "had not stopped searching"
-(b12) while the pack celebrates.**
+#### The two rules that hold in both
 
-#### RCPI6975 — same error, one extra knower
-| Relationship | Talia | Damon | Marcy | Others | Listener |
-|---|---|---|---|---|---|
-| Whose scent | never; b14, "Talia — back in the attic — has no idea any of it happened" | believes Marcy (b13) | stole the gloves at b11 | **Caden has seen Talia's face and ordered her into the line (b10) and insisted "every girl must be presented" (b12)** — he is the only person in the house who has looked directly at her with authority | b13, "wanting to shout the truth" |
-| That Marcy's scent is wrong | — | **b18 — his own senses tell him and he overrides them:** he "cannot catch her real scent at all, dismisses the wrongness as perfume" and decides her scent "could wait" | — | — | b18 |
-| That Nora wants Damon | — | not stated | not stated | **Nora holds it** — b17, she "openly eyes Damon with covetous desire" | b17 |
-**At the handover (b18):** Damon is one sense-check away from the truth and has consciously
-postponed it. **The listener holds the truth plus the knowledge that he nearly had it.**
-
-#### RCPI6390 — knowledge is incorrect, and one character holds the correction and stays silent
-| Relationship | Talia | Damon | Marcy | Others | Listener |
-|---|---|---|---|---|---|
-| That Talia is the chosen one | **b12 — she is the only one present when "the diadem glows warmly for her"** and shows "a silver wolf and a dark, powerful wolf." She then dismisses it: b15, "before dismissing the idea as impossible" | no | no | **Mother Mira** — b14, she "watches her with a look Talia reads as recognition rather than anger, though nothing is said aloud"; b18, the prophecy "when the diadem chooses the unchosen, fate itself begins to bleed" | b12 |
-| Whose scent is on the pedestal | no | **b17, concludes Marcy** | no | Mother Mira gives him a **technically complete but functionally incomplete list**: "only Alpha Edward, Princess Marcy, and an unnamed servant girl were present" (b17) | b16-b17, "dread-irony — the audience is ahead of Damon" |
-| That Marcy was pronounced Unworthy | b9, present | not stated as told to him | b9, publicly | Edward, Mother Mira, the nuns | b8-b9 |
-**At the handover (b18):** the Q1 runs past the merge into base content and cuts "mid-sentence as he
-shoves Marcy away demanding to know who the girl was." **Damon has now had the scent in person and
-still does not have the name.** Talia has evidence of her own worth and has already refused to
-believe it. Mother Mira holds the answer and has not spoken it.
-
-#### RCPI3294 — Damon's knowledge is a blank the listener must fill
-| Relationship | Talia | Damon | Marcy | Others | Listener |
-|---|---|---|---|---|---|
-| That the forest stranger is Damon | **b18** — "looking back over Lawrence's shoulder, Talia sees the forest stranger standing before the entire gathering — it is Damon, the Dark Howler Alpha, Marcy's intended" | — (no POV) | not stated | Olivia is beside her | b18, "the listener grasps the mate-bond implication Talia cannot" |
-| Why he pursued her | **no — and she says so:** b15, "He sounded angry. But why? Why was he after me?" | **unknown — the table gives Damon no interior beat anywhere in the Q1** | no | no | inferred, not confirmed |
-| That Talia is in heat | b1 | not stated; b5 Olivia warns "Alphas can still smell heat through wolf's bane" | **b16 — and she broadcasts it** | the entire gathering, b16 | b1 |
-| That Damon is "Marcy's intended" | b18 | — | b9, she says it herself | — | b9 |
-**At the handover (b22):** Talia knows he is the Alpha and that he is Marcy's; she reads her own
-response as "impossible and shameful, not meant for her" (b18). She has been sent to his door
-(b21) and opens it: "she registers he is not alone." **The listener holds the mate-bond reading that
-Talia has explicitly refused and that Damon has never confirmed on the page.**
-
-#### The one rule that holds across all six
-**At the handover, Talia has never been told.** Not in one of the six. And in the three scent-theft
-scripts (6088, 6975, 6390) **Damon has not been told either** — he holds a confident wrong answer.
-The listener is the only party with the complete picture in every script.
+1. **At the handover she has never been told.** Not in either script.
+2. **Damon's answer is correct and unspoken.** He holds the truth and withholds it — by paralysis
+   (5956 b12) or by policy (6370 b11). **The gap the listener stares across in this arc is a gap of
+   silence, not of error.** Nobody in either Q1 believes a wrong thing about who she is.
 
 ---
 
 ### 4. WHERE THE PRESSURE COMES FROM
 
-Harm reaches Talia from **three directions**, and the shape uses all three. Which direction is
-active at a given beat is a deliberate choice, because each one costs her something different.
+Harm reaches her from **two directions plus her own body**, and the direction that does the most
+damage is the one nobody would list as an attacker.
 
 #### From above — the ranked, and it is unpunishable
-- **Marcy (house heir).** The primary source in five of six. Means: **fists and public spectacle.**
-  6088 b2 and 6975 b4 are the same act — a hallway beating that ends with Talia's own blood smeared
-  on her face "like blush," which is the shape's signature: the injury is converted into cosmetics,
-  so the harm and the humiliation are the same object. 6390 b3, the heel in the spine, and b13, "her
-  face and kicking her ribs." 3294 b16-b17, the announcement and the water pitcher — no fists at
-  all, pure spectacle, and it lands harder because b1-b7 established that exposure was the one thing
-  she had planned her entire day around avoiding.
-- **Edward (house Alpha).** Means: **decree and collar.** 6390 b14, dragging her by the collar;
-  b18, "threatens his household with death for any imperfection." 6975 b3, Marcy's threat is to
-  "expose her to Alpha Edward" — Edward is the escalation Marcy holds in reserve. 6370 b12, a
-  beating delivered "as fallout from his own comment to Edward."
-- **Damon (outside power) — indirectly, and this is not optional in the shape.** He is a pressure
-  source without intending to be. 6370 b12 states it outright: "guilt at realizing his own actions
-  have repeatedly triggered her punishment." 6088 b10-b11 and 6975 b13: his single word ("Wait")
-  raises her hope and his next four steps destroy it. 3294 b11-b15: his pursuit through the forest
-  is experienced by her as being hunted — "petrified," "she bolts."
 
-#### From her own level — the rivals with no rank but with access
-- **Marcy's clique** — 6088 b2 ("Marcy and her clique"), 6975 b3-b4 ("Marcy's group"). Means:
-  numbers. The beating is always collective, never one-to-one.
-- **Nora** — 6975 b11, "Nora rips her dress." Means: the hands that do what the principal will not
-  do herself. **Nora is a different character in RCPI6370** — there she is found "waiting naked in
-  [Damon's] bed" (b14) and never touches the omega. Do not carry one function into the other.
+- **Marcy (house heir).** Means: **authority and reported violence.** 5956 b12, she "drags Talia
+  away into the kitchen" in a flare of jealousy. 6370 b5, the ring-shaped bruise matching her ring;
+  b12, "beaten twice afterward." Neither table stages the blow.
+- **Edward (house Alpha) — in RCPI6370 only.** Means: **conversion.** Anything said to him becomes
+  a punishment on her (b12, "once as fallout from his own comment to Edward") and anything asked of
+  him becomes a denial (b10). b16, he converts his daughter's failure into an order. **He does not
+  appear in RCPI5956 at all**, and that script runs without a house Alpha.
+- **Damon (outside power) — indirectly, and it is not optional in this arc.** He is a pressure
+  source without intending to be, in both. 5956 b12: his attention drifts and *in the same beat*
+  she is dragged out of the room. 6370 b12 states it outright: "guilt at realizing his own actions
+  have repeatedly triggered her punishment." **In this arc, proximity to him is itself a hazard to
+  her — and it is the only pressure that rises as the Q1 proceeds.**
 
-#### From below — her own class, and this is where the errand comes from
-- **Anna, a lead Omega.** 3294 b21: "Anna, a lead Omega, drags Talia violently awake and forces her
-  to deliver towels to a guest room — no rest, no reprieve." 6390 b18: "Talia is degraded further by
-  the omega Anna and sent to deliver towels to Damon's room." Means: **labour, and the denial of
-  rest.** This pressure is structurally different from the other two: it does not injure her, it
-  *moves her* — it is the mechanism that physically delivers her to the base's first scene.
+#### From her own level — nothing, in either
 
-#### The fourth pressure, which is not a person
-Talia's own body is a source of harm in every script.
-- Wolflessness: 6088 b2 ("no wolf to defend herself"), 3294 b2 ("the only wolfless wolf in her
-  entire pack"), 6390 b6 ("given she has no wolf").
-- A silenced wolf: 6370 b13, "a she-wolf whose inner wolf has been unnaturally silenced, possibly
-  through abuse, starvation, or something darker."
-- The heat: 3294 b1-b3, "body on fire, mind blurred, thoughts unforgivable… 'uncontrollable,
-  insatiable, unquenchable'" — the heat is what will expose her and she cannot switch it off.
-- Withdrawal of the wolf that did come: 6088 b6 and b13, 6975 b8 and b15 — Sylvie "fades entirely"
-  and then, the morning after, there is "only silence."
+**Absence recorded as a finding.** The only same-level figure in either table is **Nora** (6370
+b14), and her function is the opposite of pressure on the heroine: she is found "waiting naked in
+[Damon's] bed" and never touches the omega. No clique, no peer beating, no shove. Whatever harm
+this arc's heroine takes arrives from above or from inside her.
 
-**Rule for writers:** in this shape, the pressure that hurts most is never the strongest pressure.
-It is the one that arrives **immediately after a rise** (see §5) and it is usually delivered by
-somebody with no power at all.
+#### From below — no evidence
+
+Neither table has a character beneath her, and neither runs a below-rank pressure source.
+
+#### The third pressure, which is not a person
+
+Her own body is a source of harm in both.
+- **A silenced wolf.** 6370 b13, "his wolf reveals she isn't a wolfless human but a she-wolf whose
+  inner wolf has been unnaturally silenced, possibly through abuse, starvation, or something
+  darker"; b6, "he cannot sense her wolf at all."
+- **Learned fear, which acts against her.** 5956 b11, "learned fear and self-erasure from constant
+  abuse" — and it is what makes her misread the one beat that could save her, taking his stare for
+  anger and bracing for punishment.
+
+**Rule for writers:** in this arc the pressure that hurts most is never the strongest pressure. It
+is the one that arrives **immediately after a rise** — 5956 b10 recognition into b12 dragged away;
+6370 b3 the spark into b4, where "the fridge light reveals a split lip" in the same instant.
 
 ---
 
 ### 5. HOW IT ESCALATES
 
-Escalation in ROF-F is **not a person getting worse.** Marcy does not become crueler across the Q1.
-What escalates is one of two engines, chosen by POV, and both of them run on the same mechanic:
-**every rise is converted into a larger fall, and the fall is delivered by proximity to Damon.**
+Escalation in ROF-F1 is **not a person getting worse.** Marcy does not become crueller across
+either Q1 — she barely acts in either. What escalates is **Damon's compulsion tightening against
+his own control.** Both members are Damon-POV and both run this single engine; **neither runs a
+heroine-POV worth ladder**, so there is no second engine in this arc to choose between.
 
-#### Engine A — Damon's compulsion tightening against his own control (Damon-POV scripts)
+#### RCPI5956 — seven rungs, each one a further loss of containment
 
-**RCPI5956 — seven rungs, each one a further loss of containment:**
-1. b1-b2, total control — "he never bowed to beauty, never cared for desire," he flatly rejects a
-   she-wolf in the courtyard.
+1. b1–b2, total control — "he never bowed to beauty, never cared for desire," and he flatly rejects
+   a she-wolf in the courtyard.
 2. b3, the crack is private — he "jolt[s] awake from a recurring dream," and the table specifies it
    is "hidden the moment he's alone."
 3. b4, the dream acquires a voice — "Mate... please... help me..."
@@ -1988,77 +1891,39 @@ What escalates is one of two engines, chosen by POV, and both of them run on the
 6. b7, it becomes named by an authority and **withheld** — the seer names the mate and vanishes
    "leaving only the prophecy."
 7. b8, it becomes labour that fails — "tears through territories and packs… finding no trace."
-   Then b10 detonates it at the exact moment he had written the trip off as irrelevant (b9).
 
-**RCPI6370 — the compulsion escalates by costing him something new each time:**
+Then b10 detonates it at the exact moment he had written the trip off as irrelevant (b9).
+
+#### RCPI6370 — the compulsion escalates by costing him something new each time
+
 b1 costs him sleep → b2 costs him self-command ("without deciding to") → b3 gives the payoff → b4
 poisons the payoff in the same instant ("the fridge light reveals a split lip") → b6 costs him his
 instincts ("he cannot sense her wolf at all") → b9 **costs him his plan** ("quietly overriding his
 own plan to leave enemy territory") → b10 **costs him operational safety** (he tips his hand to
 Edward) → b11 costs him the option of ever telling her (secrecy becomes policy) → b12 costs him his
-innocence (he caused her beatings) → b14-b15 **the substitution test, and it fails** — he sleeps
+innocence (he caused her beatings) → b14–b15 **the substitution test, and it fails** — he sleeps
 with Nora "as a deliberate distraction" and comes out "hollow and unsatisfied," admitting "only the
 copper-haired girl can ever truly satisfy them." b16 then converts the whole ladder into a clock:
 Edward orders Marcy to act "by any means necessary" while Caden and Maya report "no proof, just
 whispers."
 
-**The pattern to reuse:** each rung takes one more thing away from Damon that he previously used to
+**The pattern to reuse:** each rung takes one more thing away from him that he previously used to
 control himself — sleep, decision, instinct, plan, safety, speech, self-image, and finally the
-possibility of substitution. The substitution beat (6370 b14-b15) is the strongest rung available
-in this shape because it is the only one that *tests* the compulsion instead of describing it.
+possibility of substitution. **The substitution beat (6370 b14–b15) is the strongest rung available
+in this arc, because it is the only one that *tests* the compulsion instead of describing it.**
 
-#### Engine B — Talia's relationship to her own worth (Talia-POV scripts)
+#### Two escalation rules
 
-This engine runs a **rise-fall ladder where each fall is strictly larger than the rise that preceded
-it**, and the final fall is always the one that involves Damon.
-
-**RCPI6088 — the double gut-punch, stated in the file's own observations:**
-b1 terror → b3 **rise** (Sylvie wakes) → b4 **rise** (a power "greater than you know") → b5 **peak
-rise**, and it is made physical: a gown, gloves, and the line "For the first time in my life, I
-looked... beautiful" → b6 **fall** (Sylvie "fades entirely" before the Trials) → b8 **larger fall**:
-the gown itself is torn off her in public, the gloves stolen → b9 **false rise**, one word, "Wait" →
-b10 **the largest fall**: he "walks past her straight to Marcy" — and he does it *using the thing
-that was stolen from her* → b11 Marcy crowned → b13 the aftershock, Sylvie gone again.
-
-**RCPI6975 — the same ladder with one extra rung, and it is the more punishing version:**
-b5-b7 rise (Sylvie, the promise, the gown stitched by candlelight) → b8 fall (Sylvie vanishes "the
-instant the horns announce Damon's arrival") → **b10 an additional false rise that 6088 does not
-have**: "Damon's Beta, Caden, spots Talia hiding at the back of the crowd and orders her to line
-up" — an authority figure has *chosen her* → b11 fall (gown ripped, gloves stolen) → **b12 a second
-rescue that fails**: "Caden intervenes, insisting every girl must be presented" — and she uses it to
-flee → b13 the largest fall, delivered to Marcy's glove.
-**Note what 6975 proves:** two rescues that arrive and do not land hurt more than no rescue.
-
-**RCPI6390 — the ladder built out of an object instead of a person:**
-b2-b3 floor (used as a literal footrest, heel in the spine) → b8-b9 **rise by proxy** (the diadem
-refuses Marcy; Mother Mira pronounces her "Unworthy") → b10-b11 **the private rise**, and it is the
-most fragile version in the six because she has to *ask for it herself*: "Is there a future for me?"
-→ b12 **peak**: it glows, and shows "a silver wolf and a dark, powerful wolf" → b13 **immediate
-fall, and it is causally attached to the rise**: Marcy beats her "screaming that Talia tried to
-humiliate her" → b15 **the fall she delivers to herself** — she "dismiss[es] the idea as impossible"
-→ b17 the structural fall: Damon assigns her evidence to Marcy.
-
-**RCPI3294 — the ladder runs on the body, not on an ally:**
-b2-b7 floor, and it is stated as belief rather than event: "No wolf would crave me" → b10 **rise**,
-involuntary and physical (the scent) → b11-b13 **rise and terror fused** ("she prays it won't find
-her and prays it will") → b14 **peak contact**: he falls onto her, "'Who are you?' then louder,
-'WHAT are you?'" → b15 it is snatched away (Olivia calls, she runs) → b16-b17 **the largest fall,
-and it is the exact thing she spent b1-b4 preventing**: Marcy announces her heat to the crowd, then
-the pitcher of water → b18 **the fall is then re-labelled as permanent**: the stranger is "Damon,
-the Dark Howler Alpha, Marcy's intended," which she absorbs "as proof that whatever she felt in the
-forest was impossible and shameful" → b20 **she inflicts the last one herself in a dream**, where
-"the prince becomes the Alpha punishing her, beating her."
-
-#### The two escalation rules that hold in all six
-1. **The rise is always made physical before it is destroyed.** A gown (6088 b5, 6975 b7), a glowing
-   diadem (6390 b12), a scent in the body (3294 b10), a spark at the chin (6370 b3), an eye-lock
-   (5956 b10). Never an abstraction. The object is then what gets taken, torn, stolen, or
-   reassigned — which is why the destruction is legible without explanation.
-2. **Every reversal against Marcy is charged to Talia at Marcy's next appearance.** 6390: Marcy is
-   pronounced Unworthy at b9; her next appearance, b13, is the beating. 5956: Damon's attention
-   drifts at b12; in the same beat Marcy "drags Talia away into the kitchen." 3294: Talia covers
-   Marcy in dirt at b16; the heat announcement and the water follow inside the same two beats.
-   **No winner lets Marcy lose and Talia keep the win.**
+1. **The rise is made physical before it is destroyed.** An eye-lock (5956 b10), a spark at the chin
+   (6370 b3). Never an abstraction — and the destruction is attached to the same object: she is
+   pulled out of the eye-lock (5956 b12), and the split lip is revealed by the light in the same
+   beat as the spark (6370 b4).
+2. **A reversal against the rival is charged back, but the two members charge it differently.**
+   RCPI5956 does it inside a single beat: his attention drifts and she is dragged away, b12.
+   RCPI6370 cannot — the two women never share a beat — so it defers the charge into an order:
+   Damon humiliates Marcy at b16 and Edward's response is "by any means necessary," aimed at a
+   collision the Q1 does not stage. **Neither script lets the rival lose and the heroine keep the
+   win.**
 
 ---
 
@@ -2068,115 +1933,655 @@ Read Opening as roughly the first third of the Q1, Midpoint as the middle, Hando
 beats into the base. Each relationship is given entry state and exit state in the same grammar as
 the character and listener arcs.
 
-#### Damon ↔ Talia
+#### Damon ↔ the heroine
 **Opening.**
-  Entry: not a relationship. It is a one-way sensory fact held by Damon and unknown to Talia — a
-  dream (5956 b3-b4), a scent in the halls (6370 b1-b2), or nothing at all if the script is
-  Talia-POV (6088, 6975, 6390 open with Talia alone under Marcy).
-  Exit: the fact has become undeniable to Damon and still costs Talia nothing, because she does not
-  know it exists.
+  Entry: not a relationship. It is a one-way sensory fact held by Damon and unknown to her — a dream
+  (5956 b3–b4) or a scent in the house at 2am (6370 b1–b2).
+  Exit: the fact has become undeniable to him and still costs her nothing, because she does not know
+  it exists.
 **Midpoint.**
-  Entry: the fact demands action — search (5956 b8), pursuit (6370 b2, 3294 b11-b13), attendance
-  at a ceremony (6390 b17).
-  Progression: **contact happens or is refused.** Three outcomes exist in this shape and all three
-  win: (a) contact with recognition and no words exchanged between them — 5956 b10-b11, the eye-lock
-  where "Talia misreads Damon's intense stare as anger"; (b) contact with words and no names —
-  6370 b3-b5 (he lifts her chin, demands who hurt her, she "refuses to answer") and 3294 b14
-  ("Who are you?… WHAT are you?"); (c) **no contact at all**, because he walks past her — 6088 b10,
-  6975 b13.
-  Exit: in every case she leaves the encounter. She slips away (6370 b6), she is dragged away (5956
-  b12, 6088 b11), she flees (6975 b12, 3294 b15), or she is dragged off by the collar (6390 b14).
-  **She is never the one who stays.**
+  Entry: the fact demands action — a search across territories (5956 b8), a walk he does not decide
+  to take (6370 b2).
+  Progression: **contact happens, and the two members take the two available forms.** (a) Contact
+  with recognition and no words exchanged between them — 5956 b10–b11, the eye-lock, where "Talia
+  misreads Damon's intense stare as anger." (b) Contact with words and no names — 6370 b3–b5, he
+  lifts her chin, demands who hurt her, and she "refuses to answer."
+  Exit: in both cases **she leaves the encounter.** She is dragged away (5956 b12) or she slips away
+  (6370 b6). **She is never the one who stays.**
 **Handover.**
-  Entry: Damon's want is live and unspent, and it is pointed at either the right person he cannot
-  name (5956, 6370) or the wrong person he is certain about (6088, 6975, 6390).
-  Exit: **unnamed, unspoken, unconsummated, and physically adjacent.** 6390 b18 cuts "mid-sentence
-  as he shoves Marcy away demanding to know who the girl was." 3294 b22, she opens his door and
-  "registers he is not alone." 6975 b18, he "decid[es] her scent 'could wait.'"
+  Entry: his want is live and unspent, and it is pointed at the right person, whom he cannot name.
+  Exit: **unnamed, unspoken, unconsummated.** 5956 b12, "stunned paralysis, consumed by the memory
+  of Talia's eyes." 6370 b16, he commands Marcy to undress and leaves "the moment she is most
+  exposed."
 
 #### Damon ↔ Marcy
-**Opening.** Entry: an arrangement he did not seek and does not want — 5956 b9 "a meaningless
-formality"; 6370 PS "an opportunity" to "disgrace their pack princess"; 6390 b4 an alliance
-contingent on a ritual; 6088/6975, a selection process he is running with contempt (6975 b9, he
-"coldly rejects one girl after another"). Exit: unchanged — he has invested nothing.
-**Midpoint.** Entry: the arrangement becomes an obstacle to the compulsion. Progression: two
-divergent moves, both winning. Either **he abandons it inwardly** (6370 b9, "they may stay longer";
-5956 b10, the alliance evaporates in an eye-lock) or **he confirms it on false evidence** (6088 b11,
-he kisses Marcy's gloved hand; 6975 b13, "It's… it's you"; 6390 b17, he "resolves to attend the Moon
-Ceremony to pursue her"). Exit: Marcy is either publicly crowned on a lie, or privately written off.
-**Handover.** Entry: Marcy is at maximum public claim and minimum private security. Exit: **she is
-in the room with him and it is not working** — 6975 b18, he "cannot catch her real scent at all";
-6088 b15, her mother has to push her to get him alone; 6370 b16, he commands her to undress and
-leaves "the moment she is most exposed"; 6390 b18, he "shoves Marcy away."
+**Opening.** Entry: an arrangement he did not seek and does not want — 5956 b9, "a meaningless
+formality"; 6370 PS, an opportunity to "disgrace their pack princess, and walk away untouched."
+Exit: unchanged — he has invested nothing.
+**Midpoint.** Entry: the arrangement becomes an obstacle to the compulsion. Progression: **he
+abandons it inwardly, in both** — 5956 b10, the alliance evaporates in an eye-lock; 6370 b9, "they
+may stay longer," "quietly overriding his own plan to leave enemy territory." Exit: privately
+written off while formally standing.
+**Handover.** Entry: Marcy's claim is at its most public and her security at its lowest. Exit:
+**she is with him and it is not working.** 6370 b16, he commands her to undress and walks out at
+her most exposed, and her father has to order her to fix it. 5956 b12, all she has of him is a
+drifting gaze.
 
-#### Marcy → Talia
-**Opening.** Entry: established cruelty with no stated origin — 6088 b2, 6975 b3-b4, 6390 b2-b3,
-3294 b8. Exit: Talia's baseline is set as endurance: 6390 b3, "Talia grunts and answers only 'Yes,
-Princess,' swallowing the pain."
-**Midpoint.** Entry: Talia acquires something — a gown, a wolf's voice, a glowing diadem, a scent.
-Progression: **Marcy's cruelty acquires a motive it did not have in the Opening.** 6088 b8 and 6975
-b11, theft as pre-emption; 6390 b13, punishment for the humiliation Marcy just suffered; 3294 b16,
-weaponising the one secret Talia was hiding. Exit: the acquired thing is gone.
-**Handover.** Entry: Marcy has won publicly. Exit: **Marcy is not in the room with Talia.** In every
-one of the six, the final beats separate them — Talia is in the kitchens (6088 b15), in the attic
-(6975 b15), on the errand (6390 b18, 3294 b21). The collision is saved for the base.
+#### Marcy → the heroine
+**Opening.** Entry: established cruelty with no stated origin, and no agent on the page — 5956 b11,
+"constant abuse," with the PS naming the abuser as "the whole pack"; 6370 b5, a bruise that
+identifies its author by a ring.
+**Midpoint.** Entry: the heroine acquires something — an eye-lock, a spark at the chin.
+Progression: **the cruelty acquires a motive it did not have in the Opening** — jealousy in 5956
+b12, and in 6370 b12 punishment for what she saw and for what he said.
+**Handover.** Exit: **the rival is not in the room with her.** 5956 b12, she is taken to the
+kitchen while he is left in paralysis; in 6370 the two never share a beat at any point, and at b16
+Marcy is in the room with Damon and the omega is elsewhere. **The collision is saved for the base.**
 
-#### Talia ↔ her own worth
-**Opening.** Entry: settled, negative, and **stated by her in her own voice** — 3294 b2 "a
-resignation so thorough she states it without self-pity, as settled fact"; b7 "No wolf would crave
-me"; 6390 b2, she has "fully internalized that she deserves this treatment."
-**Midpoint.** Entry: a non-social source contradicts her — a wolf's voice (6088 b3, 6975 b5), an
-object judged by the Goddess (6390 b12), her own body (3294 b10), a stranger's involuntary reaction
-(6370 b3). Progression: she permits herself the smallest possible amount of belief — 6088 b5, "For
-the first time in my life, I looked... beautiful"; 6390 b11, "fragile, half-suppressed hope she is
-ashamed to even admit to herself." Exit: the belief is taken from her, and in two scripts she
-**takes it from herself first** — 6390 b15, "hope she immediately smothers"; 3294 b18, she reads
-Damon's identity "as proof that whatever she felt in the forest was impossible and shameful."
-**Handover.** Entry: below the Opening baseline, not level with it. Exit: 6975 b15, "'alive did not
-mean saved'"; 6088 b15, "numb resignation to servitude… dreaming only of scraps."
+#### The heroine ↔ her own worth
+**This arc does not run a worth ladder, and that is a finding.** Both members are Damon-POV, and her
+interior is given as fear and refusal rather than as belief tested and taken away: 5956 b11, "learned
+fear and self-erasure from constant abuse," misreading his stare as anger and bracing for
+punishment; 6370 b5, she "flinches, begs to be let go" and "refuses to answer." **Entry and exit are
+the same state in both.** Nothing in either table shows her permitting herself belief and then
+losing it.
 
-#### Talia ↔ her ally
-**Opening.** Entry: **there is no ally**, or the ally is already scheduled to leave — 3294 b6,
-"Olivia — her only friend — is about to leave with her mate."
-**Midpoint.** Entry: the ally arrives and is the source of the rise — Sylvie (6088 b3-b5, 6975
-b5-b7), Olivia's insistence that "some wolf would still crave Talia" (3294 b7).
-Exit: **the ally is removed before the ally can protect her.** 6088 b6, Sylvie "fades entirely,
-gone before the Trials even begin." 6975 b8, "warning she must leave and cannot say why, vanishing
-the instant the horns announce Damon's arrival." The timing is named in both tables as engineered —
-6088 b6 listener_state, "the timing feels cruelly engineered."
-**Handover.** Entry: alone. Exit: 6088 b13 and 6975 b15 are the same beat — she reaches inward the
-next morning and finds "only silence."
+#### The heroine ↔ an ally
+**No evidence. Neither table contains an ally.** No friend, no wolf-voice, no sympathetic servant
+appears in RCPI5956 or RCPI6370 — the 5956 PS states the condition directly, "A girl no one
+protects," and in 6370 the only person who knows she is being harmed is the man causing the
+punishment.
 
-#### Damon ↔ his wolf (a relationship, and it carries the shape's dramatic irony)
-**Opening.** Entry: the wolf knows and Damon resists. 6390 b16, the wolf "immediately declares
-'That is the one. Our fated mate,' though Damon dismisses it as nonsense." 6370 b1, "his wolf urges
-him to go find her and he refuses."
-**Midpoint.** Entry: the wolf supplies information Damon cannot get any other way — 6370 b13, "his
+#### Damon ↔ his wolf
+**Present in RCPI6370; carried by other means in RCPI5956.**
+**Opening.** Entry: the wolf knows and he resists — 6370 b1, "his wolf urges him to go find her and
+he refuses."
+**Midpoint.** Entry: the wolf supplies information he cannot get any other way — 6370 b13, "his
 wolf reveals she isn't a wolfless human but a she-wolf whose inner wolf has been unnaturally
 silenced." Exit: the wolf becomes the accuser — 6370 b15, "his wolf mocks him for the empty
 encounter."
-**Handover.** Exit: the wolf is still right and still unheeded. 6088 b12, "his wolf 'had not stopped
-searching'" while he publicly accepts Marcy.
+**In RCPI5956 the same job is done by the dream and the seer** (b3–b4, b7): a channel that knows
+before he does and cannot be argued with. **The wolf is a role in this arc, not a requirement.**
 
-#### Damon ↔ his second (present in three of six; **absent from 6088, 6390, 3294**)
-**Opening.** Entry: an unnamed Beta as an early witness to the crack — 5956 b5, he "notices his
-distraction during a council meeting."
+#### Damon ↔ his second
+**Opening.** Entry: a Beta as the first witness to the crack — 5956 b5, he "notices his distraction
+during a council meeting," and Damon "snaps that he's fine."
 **Midpoint.** Entry: the second supplies the normal case against which Damon's reaction reads as
 wrong — 6370 b8, Caden says finding a mate "made his life make sense and that you protect a mate,
 you don't run from her," producing "quiet envy and confusion at feeling rage and panic instead."
-In 6975 Caden is not a confidant at all but a **procedural obstacle**: b10, he "orders her to line
-up"; b12, he insists "every girl must be presented."
 **Handover.** Exit: the second delivers a dead end — 6370 b16, Caden and Maya report "no photos, no
 proof, just whispers."
 
-#### The third-party knower (present in three of six; **absent from 6088, 6975, 3294**)
-**Opening/Midpoint.** Entry: an authority outside the rank ladder sees what nobody else sees — the
-veiled nuns (6390 b5), Mother Mira's look "Talia reads as recognition rather than anger" (6390 b14),
-the mystic seer (5956 b7).
-**Exit: the knower withholds.** The seer names the mate and vanishes "leaving only the prophecy"
-(5956 b7). Mother Mira "says nothing aloud" (6390 b14) and answers Damon's question with a list that
-contains the answer and does not point at it (6390 b17). **The knower's function in this shape is
-not to help. It is to prove to the listener that help exists and is being withheld.**
+#### The third-party knower
+**Present in RCPI5956; inverted in RCPI6370.**
+In RCPI5956 an authority outside the rank ladder sees what nobody else sees and **withholds it**:
+b7, the mystic seer names her as "his true mate," withholds the name, and vanishes "leaving only the
+prophecy." **The knower's function there is not to help — it is to prove to the listener that the
+answer exists and is being kept back.**
+RCPI6370 runs the inverse: the people sent to find out (Caden and Maya, b16) come back holding
+nothing — "No photos. No proof… Just whispers." **A knower who withholds, or searchers who come up
+empty: either keeps the answer out of the room.**
+
+---
+
+### 7. WHAT IS DELIVERED INTO THE BASE
+
+These are the standings that must be true at the handover for the base's first scene to land. Each
+is drawn from the beats that actually reach the boundary in RCPI5956 and RCPI6370.
+
+1. **She is in servant standing inside the house where he is a guest.** 5956 b12, Marcy "drags
+   Talia away into the kitchen." 6370 b2, she is in the kitchen at 2am, where his own senses find
+   her. Her position in the household is what puts her in his path without either of them arranging
+   it.
+
+2. **His compulsion is live, unspent, and unnamed to anyone.** 5956 b12, "stunned paralysis,
+   consumed by the memory of Talia's eyes." 6370 b11, secrecy adopted as policy, and b15, "only the
+   copper-haired girl can ever truly satisfy them" — stated *after* a deliberate attempt to spend
+   it elsewhere. **If it is spent, the base's recognition beat has nothing to fire.**
+
+3. **He holds the correct answer and has said it to no one.** Both. This is what this arc hands over
+   instead of a misunderstanding: 5956 b10 he recognises her and b12 says nothing; 6370 b3 he knows
+   and b11 decides never to say. **The base inherits a silence, not an error.**
+
+4. **She does not know, and what she expects instead is harm.** 5956 b11, she "misreads Damon's
+   intense stare as anger and braces for punishment." 6370 b5, she "begs to be let go." **This is
+   what makes her presence near him read as danger to her rather than opportunity.**
+
+5. **The rival's claim is formal and standing, and her security is not.** 5956 b9, the alliance
+   marriage is in place, and b12 she is already reacting to a drifting gaze. 6370 b16, Edward has
+   ordered her to fix it "by any means necessary." Public claim gives her the standing to punish the
+   heroine for the collision; private insecurity gives her the motive.
+
+6. **He is with the rival and it is not satisfying him — in RCPI6370.** b16, he commands her to
+   undress and leaves at the moment she is most exposed, after b14–b15 has already proved a
+   substitute cannot work. RCPI5956 does not stage this at the boundary; its handover leaves him
+   alone in paralysis (b12). **Present in one of the two members.**
+
+7. **The house's higher power converts anything said to it into punishment on her — in RCPI6370.**
+   b10, Edward meets the question with "a polished denial"; b12, Damon's comment to Edward returns
+   as a beating on her; b16, Marcy's failure returns as an order. **Absent from RCPI5956, which has
+   no house Alpha at all** — so this is a support the shape can run without.
+
+8. **The listener enters the base holding at least one fact no character holds.** Who the girl in
+   the dream is (5956 b10), or who the abuser is (6370 b5). **The base's first scene is written for
+   a listener who is ahead; if the listener enters level with the characters, the scene has no
+   charge.**
+
+---
+
+### 8. WHAT BREAKS THIS SHAPE
+
+**Every tested loss in the old ROF-F aims at this arc.** Ten losing scripts — RCPI1956, RCPI3562,
+RCPI6240, RCPI6891, RCPI5988, RCPI3223, RCPI6786, RCPI6373, RCPI6630, RCPI6087 — of which the last
+three are near-copies and count as one story, giving **eight distinct losing stories** set against
+two winning ones. ROF-F2, the stolen-recognition arc, has no tested loss at all, so nothing observed
+here transfers to it.
+
+**The faults themselves live in one place: see `winner_templates.md`, the ROF-F1 template, under**
+**"WHAT BREAKS THIS ARC".** The faults confirmed across more than one story, the ones seen in one
+story so far, what is NOT a fault because RCPI5956 or RCPI6370 does it too, and the wrong moves
+stage by stage are all there. They are kept there rather than here so that a writer's arc is
+compared to the winning build and to its failures in the same place.
+
+---
+
+## Accuracy audit
+
+Every sentence of the form "[Character] did/said/felt X" above was re-read against the RCPI5956 and
+RCPI6370 beat table material in the source section. Notes on what was deliberately **not** claimed:
+
+- **RCPI6370 does not name the heroine "Talia."** All RCPI6370 claims use the table's own terms —
+  "her," "the copper-haired girl," "one wolfless omega." No name was carried in from another script.
+- **RCPI5956: no beat attributes any harm to Marcy.** b12 is authority (dragged into the kitchen),
+  not violence. The abuse at b11 and in the PS has no agent attached — "the whole pack." Leg (b) is
+  recorded as rank, not as an act.
+- **RCPI6370: Marcy and the omega never share a beat.** All harm attributed to Marcy is second-hand
+  — the ring-shaped bruise (b5) and the report of two beatings (b12). No blow is staged.
+- **RCPI6370's opening pull presupposes an off-page prior encounter** (b12). It is recorded as a
+  pull that is his own and aimed at her, **not** as a demonstrated pre-perception install. Only
+  RCPI5956 runs that cleanly (seven beats before his first perception of her).
+- **Nora (6370 b14) is not an aggressor toward the heroine.** She is found "waiting naked in
+  [Damon's] bed" and never touches the omega; no same-level aggressor function was imported onto her.
+- **Alpha Edward does not appear in RCPI5956**, and that Q1 contains no house-Alpha figure. Every
+  Edward claim above is RCPI6370 only.
+- **No stolen-token material is carried.** Claims about a pull that fires on an object taken from
+  her, a recognition landing on the rival, a rival crowned on false evidence, or the rival's
+  knowledge of what drew him are grounded only in ROF-F2's winners and are absent here.
+- **No ally, no below-rank pressure source, and no worth ladder are claimed**, because neither table
+  contains one. Recorded as absence findings, not as gaps.
+- Unverifiable pairings flagged: **none.**
+
+
+---
+
+
+## ROF-F2 — the stolen recognition
+
+**Split from ROF-F on 2026-09-15.** ROF-F carried two mechanisms under one name. This is the second
+of them: the Alpha's pull is real, it fires on a token that was taken from the heroine, and it lands
+on the rival, who ends the Q1 holding the recognition. The other half — the pull that is his own,
+aimed at her, and reaches her — is ROF-F1 and is a separate section. Nothing in this section is
+carried from ROF-F1's members.
+
+**Scripts read in full (all beats, all three columns):**
+RCPI6088 (15 beats, q1 36.3%) · RCPI6975 (18 beats, q1 38.4%) · RCPI6390 (18 beats, q1 33.2%).
+Base = `rof` throughout.
+
+**Evidence weight — read this before treating any count as three independent cases.**
+Three files, **two distinct stories**:
+
+| Story | Scripts | What it is |
+|---|---|---|
+| **F2-1 The Luna Trials glove** | RCPI6088, RCPI6975 | Near-twins, **one story**. Talia's name is entered in the Trials; her wolf wakes and promises her power, then leaves; she is stripped in public and her long gloves are stolen; the Alpha follows her scent on the rival's gloved hand and declares the recognition to the rival, who is crowned on it. Same act, same order, two beat granularities. |
+| **F2-2 The diadem and the pedestal** | RCPI6390 | The diadem refuses the rival and pronounces her Unworthy; alone in the emptied chamber Talia asks it for a future and it glows for her; the Alpha arrives after she has gone, finds her scent on the pedestal she touched, and assigns it to the rival. No stolen garment — the token is the residue she left on an object. |
+
+Where this section says "both stories," it means the pattern holds in F2-1 and in F2-2. Where it
+holds in one only, the story and its scripts are named. Nothing here rests on script count: RCPI6088
+and RCPI6975 are one concept and are never counted as two.
+
+**One property of the old ROF-F is explicitly FALSE of these three and is not carried.** The
+compulsion that precedes the meeting — installed before he has perceived her in any way, documented
+through distance — belongs to ROF-F1 (RCPI5956, RCPI6370). In all three scripts here **the pull
+starts at or after his first perception of her**: RCPI6088's earliest pull beat is b9–b10, in the
+room, while she is being dragged out in front of him; RCPI6975's is b13, on the floor of the
+presentation; RCPI6390's is b16, in a chamber she has already left. Do not write a pre-meeting
+install into this shape. What this shape installs instead is a **misdirected onset** — real pull,
+fired in the space she occupied, delivered to the wrong body.
+
+---
+
+### 1. THE POWER STRUCTURE
+
+The board is a **guest-and-host board**, not a single pack. Damon is an outsider with more power than
+anyone in the house he is standing in, and Talia is the lowest-ranked person in that house. Every
+relationship in this shape is a position on that gap — and the theft only works because the outsider
+does not know the house well enough to check.
+
+#### The board, as the three tables state it
+
+| Tier | Who | Evidence |
+|---|---|---|
+| Outside power (highest, and not governed by the house) | **Alpha Damon** — "the fiercest Alpha," "the world's most powerful Alpha" | 6088 PS; 6975 PS; 6390 b4 ("Alpha Damon of the Dark Howlers") |
+| House power | **Alpha Edward** — Marcy's father, head of Red Moon | 6975 b3, b17; 6390 b2, b4, b9, b14, b18. **Absent from RCPI6088** — see the audit |
+| House heir | **Princess Marcy** — of the Red Moon Pack | all three |
+| Damon's staff (outranks the whole house socially, owes only Damon) | **Caden** (Beta) 6975 b10, b12; unnamed "Damon's betas" 6975 b17. **No second appears in RCPI6088 or RCPI6390** |
+| Free-standing house residents | **Nora** (6975 b11, b17) · Marcy's clique (6088 b2) · Marcy's group (6975 b3–b4) · **Marcy's mother** (6088 b15) |
+| Sanctioned religious authority (outside the rank ladder entirely) | **Mother Mira** (6390 b9, b14, b17, b18) · the veiled **Luna nuns** (6390 b5). **F2-2 only** |
+| Servant class | **Anna, a lead Omega** (6390 b18) — outranks Talia *inside* the servant class |
+| Bottom | **Talia** — omega, wolfless, servant | all three |
+
+#### Who can hurt whom with no consequence
+
+**Marcy can hurt Talia in public, in front of witnesses, and nothing happens to Marcy.**
+RCPI6088 b8: Marcy accuses Talia of theft and "has guards tear off Talia's gown and steal her gloves
+in front of the crowd" — the guards obey the accusation, not the truth. RCPI6975 b11 is the same act
+with the labour divided: "guards seize her while Nora rips her dress and Marcy steals her long
+gloves." RCPI6390 b3: "Marcy slams her heel into Talia's spine and mocks her" — with Edward in the
+same sled. **In no beat of any of the three does anyone penalise Marcy for any of it.**
+
+Note what the public theft buys, because it is the arc's load-bearing power fact: **Marcy's rank is
+what allows the token to change hands in front of witnesses.** The gloves are not stolen in secret.
+They are removed from Talia by guards, on an accusation, before an audience — and it is the same
+audience that later crowns Marcy on the strength of them (6088 b11, 6975 b14). The theft and the
+coronation happen in the same room, in front of the same people.
+
+**Edward can hurt Talia by hand and by decree.** 6390 b14: "Edward drags Talia away by the collar."
+6390 b18: he "threatens his household with death for any imperfection." 6975 b3: Marcy's threat is
+*to expose Talia to Edward* — which means Edward is the higher punishment held in reserve, and Marcy
+is the lesser one she can administer herself.
+
+#### Who is invisible to whom
+
+This is the most productive power fact in the shape, because it is what lets the Q1 run to 33–38% of
+the body with the two leads never in conversation.
+
+- **Talia is invisible to Damon's eyes at the exact moment his body is following her.** RCPI6088 b10:
+  he "strides toward Talia and hope surges — then he walks past her straight to Marcy." RCPI6975 b13:
+  "walks past the entire line of waiting girls and goes straight to Marcy." The gap is not that he
+  cannot find her. It is that he is looking at her and does not resolve her.
+- **Talia is invisible to the room.** RCPI6390 b10: "Left alone and unnoticed in the emptied chamber."
+  The privacy that lets the diadem answer her is the same invisibility that costs her the credit.
+- **Talia is invisible as a *witness*.** RCPI6390 b17: Mother Mira tells Damon that "only Alpha
+  Edward, Princess Marcy, and an unnamed servant girl were present" — Talia is named to him, in a
+  complete list, and still does not register as a candidate.
+- **Damon is invisible to Talia as a fact about herself.** RCPI6390 b15: she "briefly wonders if she
+  could have a fated mate, before dismissing the idea as impossible."
+
+#### Who owes whom
+
+- **Damon owes the alliance.** 6390 b4: Edward is "brokering an alliance… contingent on the diadem
+  confirming her as worthy Luna." In F2-1 the debt is lighter — he owes the Trials a result, not a
+  named bride, which is precisely what leaves the position open for theft.
+- **Marcy owes her house the result.** 6088 b15: "Marcy's mother pushes her to take Damon to his room
+  alone." 6975 b17: she "postures as the future Luna in front of her father and Damon's betas."
+- **Talia owes labour to everyone, including people at her own rank.** 6390 b18: she "is degraded
+  further by the omega Anna and sent to deliver towels to Damon's room."
+- **Nobody owes Talia anything.** In all three tables there is no debt, no obligation, and no
+  protection owed to her by any character. **No formal relation between Marcy and Talia is stated in
+  any of the three** — no kinship, no named ownership. The cruelty has no stated origin (6088 b2,
+  6975 b3–b4, 6390 b2–b3) and is given none.
+
+---
+
+### 2. THE CORE CONFIGURATION
+
+The triangle runs in both stories and all three legs are present in all three scripts. What makes
+this shape its own thing is not the triangle — it is **what happens to leg (c) when the token that
+carries it can be picked up by somebody else.**
+
+#### Leg (a) — Damon is promised to or pursued by Marcy: PRESENT IN BOTH STORIES, in two forms
+
+- **Competed-for (F2-1: RCPI6088, RCPI6975).** The Luna Trials. Marcy is not promised — she is a
+  candidate, and **she wins by theft.** 6088 b11: "the crowd crowns her his likely Luna." 6975 b14:
+  "The pack erupts in celebration crowning Marcy as the presumptive Luna and the marriage contract
+  begins."
+- **Pre-arranged but conditional (F2-2: RCPI6390).** 6390 b4: the alliance is "contingent on the
+  diadem confirming her as worthy Luna" — so the claim exists and can still be revoked. b8–b9: the
+  diadem refuses her and Mother Mira pronounces her **Unworthy**.
+
+**The operating difference, and it changes what her cruelty is for.** In the competed-for form
+Marcy's danger is *being found out*, so her cruelty is **pre-emptive and evidence-destroying** — she
+strips the gown and takes the gloves **before** Talia can be presented (6088 b8, 6975 b11). In the
+conditional form her danger has already materialised, so her cruelty is **retaliatory** — 6390 b13,
+she "storms back in… and beats her — striking her face and kicking her ribs," "screaming that Talia
+tried to humiliate her," for a verdict Talia had no part in.
+
+**In neither form is Marcy competition for Damon's feeling.** He is not choosing between two women.
+6975 b9: he "coldly rejects one girl after another." 6088 b7: the candidates are "paraded before
+Damon and sent away in tears." What Marcy receives from him she receives **under a false
+identification** — 6088 b11 he kisses her gloved hand; 6975 b13 he inhales the stolen scent on her
+glove and declares "It's… it's you"; 6390 b17 he "concludes the scent must belong to Marcy."
+**Marcy is a political obligation plus an abuser, and then an accidental beneficiary. She is never a
+rival for his affection, because he never had a choice to make.**
+
+#### Leg (b) — Marcy holds power over or harms Talia: PRESENT AND PHYSICAL ON THE PAGE, all three
+
+- RCPI6088 b2: "Princess Marcy and her clique corner Talia in the hallway, beat her, tear her dress,
+  and smear her own blood across her cheek 'like blush.'"
+- RCPI6975 b4: "Marcy's group brutally beats Talia — tearing her hair, clawing her skin, splitting
+  her lip, and smearing her own blood on her face 'like blush' before ripping her dress."
+- RCPI6390 b3, the heel in the spine, and b13, "striking her face and kicking her ribs."
+
+The blood-as-blush line is F2-1's signature and it appears in both of its scripts verbatim: the
+injury is converted into cosmetics, so the harm and the humiliation are the same object.
+
+#### Leg (c) — THE DEFINING LEG: the pull is real, fires on a taken token, and lands on the rival
+
+**All three scripts run it. This is the arc.**
+
+- **RCPI6088 — the pull's first on-page appearance is b9.** "Guards drag Talia away in disgrace —
+  until Damon's voice cuts through the chaos: 'Wait'" — spoken in the room, while she is being
+  dragged out in front of him. b10: he "strides toward Talia" and is then drawn past her **by her own
+  scent clinging to Marcy's stolen glove**. b11: he kisses the gloved hand, and the crowd crowns
+  Marcy. b12's "the scent… would not leave him in peace" and "his wolf had not stopped searching"
+  sits *after* he has seen her and *after* he has kissed the glove.
+- **RCPI6975 b13.** He is "distracted by an intoxicating scent" before he reaches anyone in the line,
+  "inhales the stolen scent on her glove, and declares 'It's… it's you.'" b14: the pack crowns Marcy
+  and the marriage contract begins.
+- **RCPI6390 b16–b17.** "His wolf catches a faint scent of citrus and freesia clinging to the pedestal
+  and immediately declares 'That is the one. Our fated mate'" — **Talia has already left the
+  building.** b17: he "concludes the scent must belong to Marcy" and "resolves to attend the Moon
+  Ceremony to pursue her."
+
+**Three properties of this leg, and each one is a writing instruction.**
+
+1. **The token must be separable from her body, and it must be taken in front of him or left where he
+   will come.** A long glove she was made to wear and then had stripped off her (6088 b8, 6975 b11);
+   scent residue on a pedestal she touched while alone (6390 b12 → b16). What makes the
+   misidentification survive is that the token is *genuinely hers* — he is not deceived by a lie, he
+   is reading true evidence off the wrong hand.
+2. **The recognition is instantaneous, and it is wrong.** There is no beat in any of the three where
+   he is gradually won over, and no beat where he doubts in the moment. "It's… it's you" (6975 b13) and
+   "That is the one. Our fated mate" (6390 b16) are both delivered at first contact with the token.
+   **The certainty is what makes it irreversible inside the Q1** — a man who hedged could be corrected
+   by the next beat.
+3. **The misdirection is public, and the rival is upgraded by it.** She does not merely escape
+   exposure; she gains standing she did not have. Crowned (6088 b11), contracted (6975 b14), pursued
+   (6390 b17). **Talia's loss and Marcy's promotion are the same event.**
+
+#### What this buys: the two leads never have to speak
+
+**Talia can be kept ignorant for the whole Q1 without the story stalling**, because the engine is the
+Alpha's compulsion rather than the relationship. **In RCPI6088 and RCPI6975 the two leads never
+speak**, and both Q1s still run past 36% of the body. In RCPI6390 they are not in a room together
+until b18, which runs past the merge point into base content, and even there the Q1 cuts
+"mid-sentence as he shoves Marcy away demanding to know who the girl was" — **he has now had the
+scent in person and still does not have the name.**
+
+---
+
+### 3. WHO KNOWS WHAT, AND WHEN
+
+Read this as the shape's information ledger, and read it knowing that **this arc's knowledge gap is
+four-cornered and unusual:**
+
+> **The listener holds the truth. The Alpha holds a wrong answer he believes. The rival holds the
+> credit. The heroine holds nothing.**
+
+No other distribution in this file puts a confident error in the most powerful character's hands and
+leaves the correct answer with a party who cannot act. It is the whole reason the handover has charge.
+
+#### RCPI6088 — knowledge is INCORRECT, and the error is the engine
+
+| Relationship | Talia | Damon | Marcy | Others | Listener |
+|---|---|---|---|---|---|
+| Whose scent Damon is following | never — she is "dragged back to the attic" (b11) | **believes it is Marcy's** (b10–b11, "It's... it's you") | she knows she stole and is wearing Talia's gloves (b8). **The table does not state that she knows the scent is what drew him** — do not assert she does | — | b10, "the listener knows the truth neither character can see" |
+| Who entered Talia's name in the Trials | no | no | no | **nobody in the Q1 knows.** b1 listener_state: "who entered her name, and why?" — planted, never answered | open |
+| That Talia has a wolf named Sylvie | b3 | no | no | no | b3 |
+| That Sylvie promised "a power within you, greater than you know" | b4 | no | no | no | b4 — still unexplained at the cut |
+
+**At the handover (b15):** Damon is uneasy — b14, "privately certain 'no one in the Red Moon Pack
+could be trusted'" — but has not connected the unease to a person. **The listener holds two things no
+character holds: that the scent is Talia's, and that Damon's wolf "had not stopped searching" (b12)
+while the pack celebrates.**
+
+#### RCPI6975 — the same error, one extra knower, and the Alpha nearly catches it
+
+| Relationship | Talia | Damon | Marcy | Others | Listener |
+|---|---|---|---|---|---|
+| Whose scent | never; b14, "Talia — back in the attic — has no idea any of it happened" | believes Marcy (b13) | stole the gloves at b11 | **Caden has seen Talia's face and ordered her into the line (b10) and insisted "every girl must be presented" (b12)** — he is the only person in the house who has looked directly at her with authority | b13, "wanting to shout the truth" |
+| That Marcy's scent is wrong | — | **b18 — his own senses tell him and he overrides them:** he "cannot catch her real scent at all, dismisses the wrongness as perfume" and decides her scent "could wait" | — | — | b18 |
+| That Nora wants Damon | — | not stated | not stated | **Nora holds it** — b17, she "openly eyes Damon with covetous desire" | b17 |
+
+**At the handover (b18):** Damon is one sense-check away from the truth and has consciously postponed
+it. **The listener holds the truth plus the knowledge that he nearly had it** — which is a different
+and heavier irony than not knowing, and it is the strongest version of the ledger this arc produces.
+
+#### RCPI6390 — knowledge is incorrect, and one character holds the correction and stays silent
+
+| Relationship | Talia | Damon | Marcy | Others | Listener |
+|---|---|---|---|---|---|
+| That Talia is the chosen one | **b12 — she is the only one present when "the diadem glows warmly for her"** and shows "a silver wolf and a dark, powerful wolf." She then dismisses it: b15, "before dismissing the idea as impossible" | no | no | **Mother Mira** — b14, she "watches her with a look Talia reads as recognition rather than anger, though nothing is said aloud"; b18, the prophecy "when the diadem chooses the unchosen, fate itself begins to bleed" | b12 |
+| Whose scent is on the pedestal | no | **b17, concludes Marcy** | no | Mother Mira gives him a **technically complete but functionally incomplete list**: "only Alpha Edward, Princess Marcy, and an unnamed servant girl were present" (b17) | b16–b17, "dread-irony — the audience is ahead of Damon" |
+| That Marcy was pronounced Unworthy | b9, present | not stated as told to him | b9, publicly | Edward, Mother Mira, the nuns | b8–b9 |
+
+**At the handover (b18):** the Q1 runs past the merge into base content and cuts "mid-sentence as he
+shoves Marcy away demanding to know who the girl was." **Damon has now had the scent in person and
+still does not have the name.** Talia has evidence of her own worth and has already refused to
+believe it. Mother Mira holds the answer and has not spoken it.
+
+#### The rules that hold across both stories
+
+1. **At the handover, Talia has never been told.** Not in one of the three.
+2. **At the handover, Damon has not been told either — he holds a confident wrong answer.** This is
+   what separates this arc from ROF-F1, where he holds the right answer and cannot name it. Here he
+   holds a name and it is the wrong one.
+3. **Whether the rival knows what she is holding is not stated in either story.** 6088 and 6975 record
+   only that she stole the gloves. 6390's ledger records her as not knowing whose scent is on the
+   pedestal. **Do not write her as a knowing impostor**; the tables do not support it, and the theft
+   plays as opportunism, not as a plan against the bond.
+4. **No beat in any of the three gives the rival a want other than the position.** She is consistent
+   across the whole Q1: the crown (6088 b11, 6975 b14) or the confirmation (6390 b4). Nothing softens
+   her and nothing complicates her.
+5. **The listener is the only party with the complete picture, in all three.**
+
+---
+
+### 4. WHERE THE PRESSURE COMES FROM
+
+Harm reaches Talia from **three directions plus her own body**, and both stories use all four. Which
+direction is active at a given beat is a deliberate choice, because each one costs her something
+different.
+
+#### From above — the ranked, and it is unpunishable
+
+- **Marcy (house heir).** The primary source in both stories. Means: **fists and public spectacle.**
+  6088 b2 and 6975 b4 are the same act — a hallway beating that ends with Talia's own blood smeared
+  on her face "like blush." 6390 b3, the heel in the spine; b13, "striking her face and kicking her
+  ribs."
+- **Edward (house Alpha).** Means: **decree and collar.** 6390 b14, dragging her by the collar; b18,
+  "threatens his household with death for any imperfection." 6975 b3, Marcy's threat is to "expose
+  her to Alpha Edward" — Edward is the escalation Marcy holds in reserve. He does not appear in
+  RCPI6088 at all; there the household-pressure role is Marcy's mother (b15).
+- **Damon (outside power) — indirectly, and in this arc it is the heaviest blow in the Q1.** He is a
+  pressure source without intending to be, and *without ever learning that he was one*. 6088 b10–b11
+  and 6975 b13: his single word ("Wait") raises her hope, and his next four steps destroy it in front
+  of the same crowd that stripped her. 6390 b17: he takes the one piece of evidence of her worth and
+  assigns it to the woman who beat her.
+
+#### From her own level — the rivals with no rank but with access
+
+- **Marcy's clique / Marcy's group** — 6088 b2, 6975 b3–b4. Means: **numbers.** The beating is always
+  collective, never one-to-one.
+- **Nora** — 6975 b11, "Nora rips her dress." Means: **the hands that do what the principal will not
+  do herself.** Marcy takes the gloves; Nora takes the dress.
+
+#### From below — her own class, and this is where the errand comes from
+
+- **Anna, a lead Omega.** 6390 b18: "Talia is degraded further by the omega Anna and sent to deliver
+  towels to Damon's room." Means: **labour, and the denial of rest.** This pressure is structurally
+  different from the other two: it does not injure her, it **moves her** — it is the mechanism that
+  physically delivers her to the base's first scene. **Only F2-2 shows it on the page.** In F2-1 she
+  ends in the kitchens (6088 b15) and the attic (6975 b15) with no errand issued inside the Q1.
+
+#### The fourth pressure, which is not a person
+
+Talia's own body is a source of harm in both stories.
+- **Wolflessness:** 6088 b2 ("no wolf to defend herself"), 6390 b6 ("given she has no wolf").
+- **Withdrawal of the wolf that did come** — F2-1's cruellest mechanism, and it runs twice in each of
+  its scripts: 6088 b6 and b13, 6975 b8 and b15. Sylvie "fades entirely" before the Trials begin, and
+  then, the morning after, there is "only silence."
+
+**Rule for writers, and it is this arc's version of the rule:** the pressure that hurts most is never
+the strongest pressure and it is never the cruellest character. **It is the one that arrives
+immediately after a rise, and in this shape it is delivered by the most powerful man in the house,
+who does not know he delivered it.** 6088: b9 the false rise, b10 the fall. 6975: b10 and b12 the two
+rescues, b13 the fall. 6390: b12 the peak, b17 the reassignment. Marcy's fists are the floor Talia
+already lives on. Damon's back turning is the new injury.
+
+---
+
+### 5. HOW IT ESCALATES
+
+Escalation here is **not a person getting worse.** Marcy does not become crueller across the Q1 — in
+F2-1 she does not need to, because she wins. What escalates is **Talia's relationship to her own
+worth**, and it runs a rise-fall ladder where **each fall is strictly larger than the rise that
+preceded it, and the final fall is always the one that involves Damon.**
+
+The Alpha's beats in this arc are not a second ladder. **They are the delivery mechanism for the last
+rung.**
+
+**RCPI6088 — the double gut-punch, stated in the file's own observations:**
+b1 terror → b3 **rise** (Sylvie wakes) → b4 **rise** (a power "greater than you know") → b5 **peak
+rise, made physical**: a gown, gloves, and the line "For the first time in my life, I looked...
+beautiful" → b6 **fall** (Sylvie "fades entirely" before the Trials) → b8 **larger fall**: the gown
+itself is torn off her in public, the gloves stolen → b9 **false rise**, one word, "Wait" → b10 **the
+largest fall**: he "walks past her straight to Marcy" — and he does it *using the thing that was
+stolen from her* → b11 Marcy crowned → b13 the aftershock, Sylvie gone again.
+
+**RCPI6975 — the same ladder with one extra rung, and it is the more punishing version:**
+b5–b7 rise (Sylvie, the promise, the gown stitched by candlelight) → b8 fall (Sylvie vanishes "the
+instant the horns announce Damon's arrival") → **b10 an additional false rise that 6088 does not
+have**: "Damon's Beta, Caden, spots Talia hiding at the back of the crowd and orders her to line up"
+— an authority figure has *chosen her* → b11 fall (gown ripped, gloves stolen) → **b12 a second
+rescue that fails**: "Caden intervenes, insisting every girl must be presented" — and she uses it to
+flee → b13 the largest fall, delivered to Marcy's glove.
+**What RCPI6975 proves: two rescues that arrive and do not land hurt more than no rescue.**
+
+**RCPI6390 — the ladder built out of an object instead of a person:**
+b2–b3 floor (used as a literal footrest, heel in the spine) → b8–b9 **rise by proxy** (the diadem
+refuses Marcy; Mother Mira pronounces her "Unworthy") → b10–b11 **the private rise, and it is the
+most fragile version in the arc because she has to ask for it herself**: "Is there a future for me?"
+→ b12 **peak**: it glows, and shows "a silver wolf and a dark, powerful wolf" → b13 **immediate fall,
+causally attached to the rise**: Marcy beats her "screaming that Talia tried to humiliate her" → b15
+**the fall she delivers to herself** — she "dismiss[es] the idea as impossible" → b17 **the structural
+fall**: Damon assigns her evidence to Marcy.
+
+#### The escalation rules
+
+1. **The rise is always made physical before it is destroyed — and in this arc the physical object is
+   then transferred to the rival rather than merely broken.** A gown and gloves (6088 b5, 6975 b7),
+   a glowing diadem (6390 b12). Never an abstraction. **This is the arc's structural signature: the
+   destruction is not a breakage, it is a re-assignment.** The gloves end on Marcy's hand and he
+   kisses them (6088 b10–b11, 6975 b13); the diadem's verdict ends credited to Marcy (6390 b17). A
+   broken object costs Talia the object. A transferred object costs her the object *and* gives it to
+   the person who took it.
+2. **Where the rival takes a public loss, it is charged to Talia at her next appearance.** This is
+   named in **F2-2 only**: 6390, Marcy is pronounced Unworthy at b9 and her next appearance, b13, is
+   the beating. **F2-1 does not test the rule** — Marcy takes no loss anywhere in RCPI6088 or
+   RCPI6975; she is crowned. So the rule stands on one story: state it as available, not as proven.
+3. **The ladder ends below where it started, and she is the one who lowers the last rung.** 6390 b15,
+   the hope "she immediately smothers." 6088 b15, "numb resignation to servitude… dreaming only of
+   scraps." 6975 b15, "'alive did not mean saved.'"
+
+---
+
+### 6. STAGE BY STAGE
+
+Read Opening as roughly the first third of the Q1, Midpoint as the middle, Handover as the final beats
+into the base. Each relationship is given entry state and exit state in the same grammar as the
+character and listener arcs.
+
+#### Damon ↔ Talia
+**Opening.** Entry: **not a relationship, and not even a one-way sensory fact** — all three scripts
+open with Talia alone under Marcy (6088 b2, 6975 b3–b4, 6390 b2–b3) and give him nothing about her.
+Exit: unchanged. He does not know she exists.
+**Midpoint.** Entry: the house assembles and she is put in front of him — entered in the Trials
+(6088), ordered into the line (6975 b10), or present alone in the chamber he will later enter (6390
+b10–b12). Progression: **contact without recognition.** The outcome this arc uses is the one where
+**he walks past her** — 6088 b10, 6975 b13 — or arrives after she has gone (6390 b16). Exit: **she
+leaves the encounter, and never by choice.** She is dragged away (6088 b11), she flees (6975 b12), or
+she is dragged off by the collar (6390 b14). **She is never the one who stays.**
+**Handover.** Entry: his want is live and unspent, and it is **pointed at the wrong person he is
+certain about.** Exit: **unnamed, unspoken, unconsummated, and physically adjacent** — 6975 b18, he
+"decid[es] her scent 'could wait'"; 6390 b18 cuts "mid-sentence as he shoves Marcy away demanding to
+know who the girl was."
+
+#### Damon ↔ Marcy
+**Opening.** Entry: in F2-1, a selection process he is running with contempt — 6975 b9, he "coldly
+rejects one girl after another"; 6088 b7, the candidates are "paraded before Damon and sent away in
+tears." In F2-2, an alliance contingent on a ritual (6390 b4). Exit: unchanged — he has invested
+nothing.
+**Midpoint.** Entry: the pull arrives and the token is in her hand. Progression: **he confirms the
+arrangement on false evidence** — 6088 b11, he kisses Marcy's gloved hand; 6975 b13, "It's… it's
+you"; 6390 b17, he "resolves to attend the Moon Ceremony to pursue her." Exit: **Marcy is publicly
+crowned on a lie (6088 b11, 6975 b14) or privately pursued on one (6390 b17).**
+**Handover.** Entry: Marcy is at maximum public claim and minimum private security. Exit: **she is in
+the room with him and it is not working** — 6975 b18, he "cannot catch her real scent at all"; 6088
+b15, her mother has to push her to get him alone; 6390 b18, he "shoves Marcy away."
+
+#### Marcy → Talia
+**Opening.** Entry: **established cruelty with no stated origin** — 6088 b2, 6975 b3–b4, 6390 b2–b3.
+Exit: Talia's baseline is set as endurance — 6390 b3, "Talia grunts and answers only 'Yes, Princess,'
+swallowing the pain."
+**Midpoint.** Entry: Talia acquires something — a gown and gloves, a wolf's voice, a glowing diadem.
+Progression: **Marcy's cruelty acquires a motive it did not have in the Opening** — 6088 b8 and 6975
+b11, theft as pre-emption; 6390 b13, punishment for the humiliation Marcy has just suffered. Exit:
+the acquired thing is gone, and in F2-1 it is **on Marcy's body**.
+**Handover.** Entry: Marcy has won publicly. Exit: **in F2-1 they are separated and the collision is
+saved for the base** — Talia is in the kitchens (6088 b15) and the attic (6975 b15) while Marcy holds
+the crown. **F2-2 does not save it:** RCPI6390's Q1 runs past its merge point, and at b18 Talia
+"walks in on Marcy and Damon together." Both configurations win; know which one you are writing,
+because F2-2 spends the base's first scene inside the Q1.
+
+#### Talia ↔ her own worth
+**Opening.** Entry: settled, negative, and stated as belief rather than event — 6390 b2, she has
+"fully internalized that she deserves this treatment."
+**Midpoint.** Entry: **a non-social source contradicts her** — a wolf's voice (6088 b3, 6975 b5), or
+an object judged by the Goddess (6390 b12). Progression: she permits herself the smallest possible
+amount of belief — 6088 b5, "For the first time in my life, I looked... beautiful"; 6390 b11,
+"fragile, half-suppressed hope she is ashamed to even admit to herself." Exit: the belief is taken
+from her, and in RCPI6390 **she takes it from herself first** — b15, hope "she immediately smothers."
+**Handover.** Entry: below the Opening baseline, not level with it. Exit: 6975 b15, "'alive did not
+mean saved'"; 6088 b15, "numb resignation to servitude… dreaming only of scraps."
+
+#### Talia ↔ her ally (F2-1 only)
+**Opening.** Entry: **there is no ally.**
+**Midpoint.** Entry: the ally arrives and is the source of the rise — Sylvie (6088 b3–b5, 6975 b5–b7).
+Exit: **the ally is removed before the ally can protect her.** 6088 b6, Sylvie "fades entirely, gone
+before the Trials even begin." 6975 b8, "warning she must leave and cannot say why, vanishing the
+instant the horns announce Damon's arrival." The timing is named in both tables as engineered — 6088
+b6 listener_state, "the timing feels cruelly engineered."
+**Handover.** Entry: alone. Exit: 6088 b13 and 6975 b15 are the same beat — she reaches inward the
+next morning and finds "only silence."
+**F2-2 has no ally at any stage.** RCPI6390's rise comes from an object (b12) and from a silence
+(b14). If you write this arc without an ally, the object must do the ally's job.
+
+#### Damon ↔ his wolf — and it carries this arc's dramatic irony
+**Opening.** Entry: the wolf knows and Damon overrules it. 6390 b16, the wolf "immediately declares
+'That is the one. Our fated mate,' though Damon dismisses it as nonsense."
+**Midpoint.** Entry: the wolf keeps working while the man accepts the wrong answer — 6088 b12, his
+wolf "had not stopped searching" while the pack celebrates Marcy.
+**Handover.** Exit: **the wolf is still right, still unheeded, and now actively contradicted.** 6975
+b18 is the sharpest version: his own senses report the error — he "cannot catch her real scent at
+all" — and he "dismisses the wrongness as perfume" and decides her scent "could wait." **The
+correction is inside him and he declines it.**
+
+#### Damon ↔ his second (F2-1's RCPI6975 only; absent from RCPI6088 and RCPI6390)
+Caden is **not a confidant in this arc — he is a procedural obstacle and an accidental near-rescuer.**
+b10, he "spots Talia hiding at the back of the crowd and orders her to line up"; b12, he intervenes,
+"insisting every girl must be presented." Exit: **he is the only person in the house who has looked
+directly at her with authority, and it produces nothing** — she uses his intervention to flee.
+
+#### The third-party knower (F2-2 only; absent from RCPI6088 and RCPI6975)
+**Opening / Midpoint.** Entry: an authority outside the rank ladder sees what nobody else sees — the
+veiled nuns (6390 b5); Mother Mira's look "Talia reads as recognition rather than anger, though
+nothing is said aloud" (b14).
+**Exit: the knower withholds.** She "says nothing aloud" (b14), and she answers Damon's direct
+question with a list that **contains the answer and does not point at it** (b17). **The knower's
+function in this shape is not to help. It is to prove to the listener that help exists and is being
+withheld** — and in this arc it is what converts his wrong answer from an accident into something
+that was allowed to stand.
 
 ---
 
@@ -2184,76 +2589,99 @@ not to help. It is to prove to the listener that help exists and is being withhe
 
 These are the standings that must be true at the handover for the base's first scene — Talia sent on
 an errand into the room where Damon is with Marcy — to land. Each is drawn from the beats that
-actually reach the boundary in these six.
+actually reach the boundary in these three.
 
-1. **Talia is in unrefusable servant standing, inside the house where Damon is a guest.**
-   3294 b21, Anna "forces her to deliver towels to a guest room… Talia obeys and taps on the fifth
-   door." 6390 b18, "sent to deliver towels to Damon's room." 6088 b15, "Talia back in the kitchens,
-   exhausted." Without this she cannot be *sent*, and the base's first scene has no mechanism.
+1. **The rival enters the base holding the recognition.** This is the delivery that makes this arc its
+   own shape, and it is the one the base then has to undo. 6088 b11, the crowd crowns her on the
+   kissed glove. 6975 b14, "the marriage contract begins." 6390 b17, he "concludes the scent must
+   belong to Marcy" and resolves to pursue her. **The base's recognition beat is not a first
+   recognition — it is a correction.** If the rival ends the Q1 with nothing, this arc has not been
+   written.
 
-2. **The errand is issued by someone at or below her rank, not by Marcy.** Anna in both scripts that
-   show it (3294 b21, 6390 b18). This matters: if Marcy sends her, the collision reads as a trap and
-   the listener stops fearing for her and starts waiting for a reveal.
+2. **The Alpha's answer is wrong, confident, and unspoken to the one person who could correct it.**
+   6088 b12, the scent "would not leave him in peace." 6975 b16, "craving 'Marcy's' scent
+   obsessively"; b18, he postpones the sense-check. 6390 b18, he shoves Marcy away "demanding to know
+   who the girl was." **Live, unspent, and pointed at the wrong body** — if it is spent, or if he is
+   merely searching without a wrong answer, the base's first scene has nothing to correct.
 
-3. **Damon is alone with Marcy, or about to be, and it is not satisfying him.**
-   6975 b18, "he pulls Marcy close but cannot catch her real scent at all." 6088 b15, "Marcy's mother
-   pushes her to take Damon to his room alone 'to talk.'" 6390 b18, Talia "walks in on Marcy and
-   Damon together." 6370 b16, he humiliates Marcy rather than take her. The base's first scene
-   requires him to be *in the wrong room with the wrong woman, unsatisfied* — not merely absent.
+3. **The listener enters the base holding the one fact no character holds: whose scent it is.** 6088
+   b10, "the listener knows the truth neither character can see." 6975 b13, "wanting to shout the
+   truth." 6390 b16–b17, "dread-irony — the audience is ahead of Damon." **Uniform across both
+   stories, and it is the same fact in both.** The base's first scene is written for a listener who is
+   ahead; if the listener enters level with the characters, the scene has no charge.
 
-4. **Damon's compulsion is live, unspent, and unnamed to anyone.** 6088 b12, the scent "would not
-   leave him in peace." 6975 b16, "craving 'Marcy's' scent obsessively." 5956 b12, "stunned
-   paralysis, consumed by the memory of Talia's eyes." If it is spent, the base's recognition beat
-   has nothing to fire.
+4. **Talia is in unrefusable servant standing, inside the house where Damon is a guest.** 6390 b18,
+   "sent to deliver towels to Damon's room." 6088 b15, "Talia back in the kitchens, exhausted." 6975
+   b15, back in the attic. Without this she cannot be *sent*, and the base's first scene has no
+   mechanism.
 
-5. **Talia does not know she is his mate, and has already refused the idea at least once.** 5956
-   b11, she "misreads Damon's intense stare as anger." 6390 b15, she wonders and dismisses it "as
-   impossible." 3294 b18, she reads it as "impossible and shameful, not meant for her." The refusal
-   is what makes her presence in his room read as danger to her rather than opportunity.
+5. **Where the errand is issued inside the Q1, it is issued by someone at or below her rank, not by
+   Marcy.** Anna, 6390 b18 — **the only script of the three that issues it on the page.** This
+   matters: if Marcy sends her, the collision reads as a trap, and the listener stops fearing for her
+   and starts waiting for a reveal. F2-1 hands over with her in the kitchens and the attic and leaves
+   the errand to the base.
 
-6. **Marcy is publicly claimed or near-claimed, and privately insecure.** 6975 b14, "the marriage
-   contract begins"; b17, "Marcy postures as the future Luna in front of her father and Damon's
-   betas." 6088 b11, the crowd crowns her. 6370 b16, Edward has ordered her to fix it "by any means
-   necessary." Public claim gives her the standing to punish Talia for the collision; private
-   insecurity gives her the motive.
+6. **Damon is alone with Marcy, or about to be, and it is not satisfying him.** 6975 b18, "he pulls
+   Marcy close but cannot catch her real scent at all." 6088 b15, "Marcy's mother pushes her to take
+   Damon to his room alone 'to talk.'" 6390 b18, Talia "walks in on Marcy and Damon together." The
+   base's first scene requires him to be *in the wrong room with the wrong woman, unsatisfied* — not
+   merely absent.
 
-7. **The house's higher power is watching for imperfection.** 6390 b18, "Edward learns Damon is
-   coming to Red Moon and threatens his household with death for any imperfection." This converts
-   the errand from a chore into a survival test before Talia opens the door.
+7. **Marcy is publicly claimed and privately insecure.** 6975 b14, the contract begins; b17, she
+   "postures as the future Luna in front of her father and Damon's betas." 6088 b11, the crowd crowns
+   her; b15, her mother must push her to get him alone. Public claim gives her the standing to punish
+   Talia for the collision; private insecurity gives her the motive.
 
-8. **The listener enters the base holding at least one fact no character holds** — whose scent it is
-   (6088 b10, 6975 b13, 6390 b17), who the abuser is (6370 b5), or who the girl in the dream is
-   (5956 b10). The base's first scene is written for a listener who is ahead; if the listener enters
-   level with the characters, the scene has no charge.
+8. **Talia does not know she is his mate — and in F2-2 she has already refused the idea once.** 6390
+   b15, she wonders and dismisses it "as impossible." In F2-1 she is further back than refusal: 6975
+   b14, "Talia — back in the attic — has no idea any of it happened." **Either state works, and they
+   deliver different base openings** — a woman who has refused the idea reads her presence in his room
+   as danger; a woman who never heard the idea reads it as another chore.
+
+9. **The house's higher power is watching for imperfection.** 6390 b18, "Edward learns Damon is coming
+   to Red Moon and threatens his household with death for any imperfection." This converts the errand
+   from a chore into a survival test before Talia opens the door. **Stated in F2-2 only**; in RCPI6088
+   there is no house-Alpha figure in the Q1 at all.
 
 ---
 
 ### 8. WHAT BREAKS THIS SHAPE
 
-**This lives in one place: see `winner_templates.md`, the ROF-F template, under**
-**"WHAT BREAKS THIS ARC".** Everything that breaks ROF-F is there — the faults confirmed across
-more than one story, the ones seen in one story so far, what is NOT a fault because the winners
-do it too, and the wrong moves stage by stage. It is kept there rather than here so that a
-writer's arc is compared to the winning build and to its failures in the same place.
+**No evidence.** This arc has no tested loss: all ten losing scripts previously set against the
+un-split ROF-F were independently re-read on 2026-09-15 and all ten aim at **ROF-F1** — the pull that
+is his own and reaches her — so nothing in the loser corpus has yet been written against the stolen-
+recognition mechanism. ROF-F1's faults are not this arc's faults and are not reproduced here, and no
+fault has been derived by inverting these three winners' behaviour.
 
 ---
 
-## ACCURACY AUDIT
+## Accuracy audit
 
-Every sentence of the form "[Character] did/said/felt X" above was re-read against the six beat
-tables. Verified. Three flags, all disclosed at the point of use rather than hidden here:
+Every sentence of the form "[Character] did/said/felt X" above was re-read against the three beat
+tables it cites. Verified. Notes on what was deliberately **not** claimed, and on what was removed:
 
-- **RCPI3294 beat numbers are positional**, not recorded — its table has no `n` field. Flagged at
-  the top of this file.
-- **RCPI6370 does not name the heroine "Talia."** All RCPI6370 claims use the table's own terms.
-- **RCPI6088: whether Marcy knows the scent on the glove is what drew Damon is NOT STATED.** The
-  table records that she stole the gloves (b8) and that at b10 "the listener knows the truth neither
-  character can see" — which names Damon and Talia. §3 records this as not stated and does not
-  assert her knowledge either way.
+- **RCPI6088: whether Marcy knows the scent on the glove is what drew Damon is NOT STATED.** The table
+  records that she stole the gloves (b8) and that at b10 "the listener knows the truth neither
+  character can see" — which names Damon and Talia. §3 records this as not stated and does not assert
+  her knowledge either way. The same silence holds for RCPI6975.
+- **Alpha Edward does not appear in RCPI6088.** The equivalent household-pressure role is filled by
+  **Marcy's mother** (b15). No Edward material is imported into RCPI6088's read.
+- **No second appears in RCPI6088 or RCPI6390.** Caden's beats are RCPI6975's only (b10, b12), and his
+  function there is procedural, not confidential. No confidant role is imported.
+- **No third-party knower appears in RCPI6088 or RCPI6975.** Mother Mira and the veiled nuns are
+  RCPI6390's only. **Anna appears in RCPI6390 b18 only** among these three.
+- **No formal relation between Marcy and Talia is stated in any of the three** — no kinship, no named
+  ownership, no household role. The cruelty is stated without origin and is left that way.
+- **Nothing is carried from RCPI5956 or RCPI6370** (ROF-F1) or from **RCPI3294** (removed from this
+  shape on 2026-09-04 and a member of neither arc). Specifically dropped as ROF-F1's property and
+  false of these three: that the compulsion **starts before he meets her**, and that it is
+  **documented through distance**. In all three scripts here the pull's first appearance is at or
+  after his first perception of her — 6088 b9–b10, 6975 b13, 6390 b16.
+- **One shared rival-side claim was dropped for want of evidence:** that no listener line invites
+  sympathy for the rival. No listener_state line bearing on it appears in the source material for
+  these three, so it is not asserted in either direction.
+- Unverifiable character-action pairings flagged: **none.**
 
-One absence recorded as a finding: **Alpha Edward does not appear in RCPI5956, RCPI6088, or
-RCPI3294.** In RCPI6088 the equivalent household-pressure role is filled by **Marcy's mother**
-(b15); in RCPI5956 and RCPI3294 there is no house-Alpha figure in the Q1 at all.
 
 ---
 
