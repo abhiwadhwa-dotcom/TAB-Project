@@ -5,6 +5,94 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-15b] — Beat Evaluator: THE ARC IS IDENTIFIED FROM THE BODY, NOT THE DOOR. ROF-F split in two, FITP-T5 retired as a destination, and the whole corpus read on one shared instrument.**
+
+**The defect.** The tool named a submission's arc from the handover door, then scored it against that
+arc's requirement list. One arc came back a STRONG MATCH to ROF-F and a PARTIAL MATCH to ROF-D on the
+same ten beats. Neither step was sound:
+- **The door is a writer's choice.** Template A's own page lists "Where the Q1 ends" under *choices,
+  not rules*. ROF-F's six winners end in six different places. The prompt's door list also filed the
+  towel errand under ROF-D/E while the ROF-F match report claimed it for ROF-F — both could not be right.
+- **The requirement lists do not separate arcs.** All twelve every-winner lists read in full: **eight
+  topics carry the same answer in 8+ shapes** — the rival never changes, no sympathy is invited for
+  her, her cost of failing is never named, her hold is never explained, the listener always knows more.
+  **Eight of ROF-D's eleven items and six of ROF-F's are base-level**, which is why one arc matched both.
+
+**THE PASS.** Every winner in the corpus read on one shared question set — 57 scripts, one reader per
+script, no template in context, controls run before any finding was reported. Eight of ten first-pass
+questions were wrong or unusable and were fixed by the controls, not by reasoning.
+
+**ROF-F WAS TWO ARCS AND IS NOW TWO SECTIONS.** Its five members disagree on the single most
+discriminating question in the corpus — where the Alpha's pull lands when it first fires.
+- **ROF-F1, the hunt** (RCPI5956, RCPI6370): the pull is his, aimed at her, and reaches her.
+- **ROF-F2, the stolen recognition** (RCPI6088/RCPI6975 as one story, RCPI6390): the pull fires on a
+  token taken from her that the rival is holding, and lands on the rival.
+- **The claim the arc rested on is withdrawn.** "Leg (c) starts before he meets her, in all six
+  winners" was wrong twice: the shape has FIVE members (RCPI3294 removed 2026-09-04, never propagated)
+  and the property holds for ONE. Corrected at all five sites that carried it.
+- **TWO FAULTS WERE FAILING THE ARC'S OWN WINNERS.** "The compulsion starts at the meeting" was listed
+  as a break — RCPI6088's and RCPI6975's pulls do exactly that and they won. "The rise is always made
+  physical" is ROF-F2's requirement only; the entry propped it up by citing the non-member and by
+  counting an eye-lock as a physical object. **These are the faults a submitted hunt arc was marked
+  down on.**
+
+**ALL TEN ROF-F LOSERS AIM AT ROF-F1.** Each was re-read and asked one question: when the pull fires,
+is something of hers in the rival's hands? **Ten of ten answered no.** So the whole failure list belongs
+to ROF-F1, correctly targeted for the first time — and **ROF-F2 has no tested loss**, joining ROF-B and
+ROF-G. The sharpest winner/loser separation in this corpus, with its limit stated: 3 of 3 winners put
+the object in the rival's hands, 0 of 10 losers do; the winner side is two distinct concepts, so it is
+a strong lead and not a proven rule.
+
+**FITP-T5 RETIRED AS A DESTINATION.** Four winners, four answers for where the pull lands, four
+carriers, no agreement on whether he perceives her. No shared requirement exists to hand a writer. Its
+four are re-placed from their own reads: RCPI5510 to T2's leaf, RCPI5761 as the FITP twin of ROF-F2 and
+a new-arc candidate, RCPI5438 and RCPI3713 unplaced with a nearest neighbour named.
+
+**THE 283-CLAIM ATTRIBUTION.** ROF-F's 1,487-line section cut into 14 slices, one reader each:
+**ROF-F1 109 · ROF-F2 56 · SHARED 61 · SPLIT 15 · UNSUPPORTED 42.** One claim in seven had no valid
+grounding. **Five readers independently found the same defect: the faults are ROF-F1's and their FIXES
+are ROF-F2's** — a hunt-arc writer was being told to make the stolen-token move their arc does not run.
+Eight places now read "No winner of this arc shows the remedy"; four faults lose their cure entirely.
+
+**THE ROUTING — FOUR BODY QUESTIONS FOR ROF, TWO FOR FITP, NO SCORES.**
+New eighth knowledge file `arc_routing.md`, read before any arc section is opened. Elimination, not
+scoring: the fractions are what produced "11 of 14" against one arc and "8 of 11" against another.
+- **The ROF split is the thing true of all eleven ROF-D winners:** is the rival's claim on the Alpha
+  built on something taken from or denied to her? Two ways count — she holds it, or the heroine is
+  deprived of it. The test: would her standing survive the thing being restored?
+- **Three questions were withdrawn during the build, each after a trace, not a hunch.** The errand
+  question (ROF-C's winners run it too). The "ends at the door or builds from it" question (it is the
+  merge). "Does the Alpha perceive her" as the first split (it scattered ROF-D across both branches and
+  caught at most 6 of its 11).
+- **Traced, not assumed:** all 14 arcs have exactly one route, every winner of every arc reaches its
+  own, and each base has a named "no established arc" outcome so nothing falls through.
+
+**KNOWLEDGE FILES NOW STATE WHAT IS TRUE, NOT WHAT THEY USED TO SAY.** All 69 dated annotations removed
+from `winner_templates.md` and `relationships.md` — today's and the 32 from earlier sessions. The facts
+inside the framing survive, rewritten in the present; five pure tombstones deleted. Same mechanism as
+the standing rule about prohibitions in format sections: a reader spends attention on what the file
+used to say. **Arc section headings standardised** — five names were in use for two section types, two
+arcs used `#` where every other used `##`; now 11 of each, zero variants, no content moved.
+
+**A MEASUREMENT ERROR OF MINE, CORRECTED:** I reported FITP-T4 as missing a limits section. It has one,
+headed "What is not settled" — my keyword list missed the phrasing. The instrument was wrong, not the file.
+
+**THE PROMPT.** `system_prompt_sandbox_mode3.md` is the live one and the only one updated; the other two
+still declare three and four files. The door block is deleted — it duplicated `base_anchors.md` and its
+labels collided with arc names. Step 2 is three sub-steps: 2A names the arc, 2B measures the beats
+against THAT arc's states, 2C reads what breaks it. **New behaviour: where the beats run past the
+handover**, the tool reports the handover beat and asks the writer whether the later beats match the
+base — added as fields in five places, never as a prohibition, with the safe default stated.
+
+**Two founder-facing artifacts published** (private): a how-it-works brief, and a fifteen-arc catalogue
+carrying each arc's triangle, the listener and character state a winner delivers, one real failure and
+its fix, with the four arcs that have no failure evidence marked as such in the card's own form.
+
+**NOT RUN.** Nothing here has been run against a live submission on the current routing. That is the
+next gate, followed by the real-writer test, which has been open since 2026-09-13.
+
+---
+
 **[2026-09-14/15] — Beat Evaluator: THE FAILURE FILE RETIRED. Every failure claim in the knowledge base set against the winners; two-thirds did not survive. Everything that breaks an arc now lives inside that arc, in one file.**
 
 **The method, applied to four separate bodies of failure knowledge.** Each was set against the
