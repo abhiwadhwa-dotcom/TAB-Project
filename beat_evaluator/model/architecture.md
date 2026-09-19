@@ -2130,6 +2130,23 @@ arc." Its Template G entry has not been changed pending Abhi's decision. Newly m
 read: base ROF, Q1 26.8%, hands over at the ROF kitchen-at-midnight scene. RCPI3931 (T2) and MCPI1032
 (unplaced) were both confirmed correctly filed by the same method.
 
+**TWO SCRIPTS EXCLUDED FROM WRITING EVIDENCE ONLY — Abhi's decision, 2026-09-19c.** RCPI2488 and
+RCPI3295 are removed from `winning_openings.md` and are not to be used as writing evidence.
+**Everything else about them stands unchanged** — inventory rows, beat tables, their sections in
+`winner_templates.md` and `relationships.md`, and FITP-V2's two routing lines in `arc_routing.md` are
+all left as they are. The arc FITP-V2 remains a routing destination; it simply has no opening to write
+from. Their cached text is retained.
+
+Grounds. RCPI2488: routed blind from its own beats it reaches no ROF arc — the rival's claim does not
+rest on the necklace, and at first perception the pull is written on Talia's side while Damon's never
+fires. RCPI3295: its base is disputed (records say FITP; a blind read finds the ROF spine running in
+order from Damon's arrival at Red Moon) and its recorded 6.0% boundary is contradicted by that read at
+52.8%. Abhi's ruling: it is a Power Start, and a script whose handover is unsettled is not evidence for
+how to write an opening.
+
+`winning_openings.md` holds **eighteen** entries. **12 of 14 arcs** have an opening: ROF-G and FITP-V2
+now have none.
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc

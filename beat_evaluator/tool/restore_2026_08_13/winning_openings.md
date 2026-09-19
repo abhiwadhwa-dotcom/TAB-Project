@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Nineteen Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Eighteen Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -1325,110 +1325,6 @@ And then everything went black.
   
 
 **\[INTERIOR, PACKHOUSE, ATTIC, RED MOON PACK, DAWN\]**
-```
-
----
-
-## RCPI2488 — ROF
-
-**Shape:** Template G  ·  **Opens on:** Talia, alone in the attic  ·  **Hands over at:** the towel errand  ·  **CPI:** $4.9  ·  **Q1 is 18% of the script**
-
-```
-[Interior: Attic, night. A dim and dusty attic, dilapidated and drafty.]
-
-
-Narrator: 
-“Men never recognize which women are vipers until it’s too late.” I thought to myself. I hope Marcy’s betrothed knows what he’s getting himself into. 
-
-
-Unfortunately, I am not allowed to have an opinion about this whole affair. I am just a servant in this household, and therefore need to be seen and not heard. I try my best to tidy my unruly copper colored hair in the tiny mirror of my small attic bedroom. Sighing, I stare at my reflection. 
-
-
-“I am too skinny.” I whisper to myself. In the human realm, men prefer waifish damsels, who make even the most unimpressive looking man look powerful. But in my world, men like strong, healthy looking women. We’re werewolves, after all, and in order to serve the needs of the pack, everyone must be able to pull their weight. 
-
-
-I’ve always been a runt, which is why I live my life as a servant and an Omega in this pack. Gazing at my plain green dress, I silently wish for another life. 
-
-
-[Interior: Royal Pack Mansion, elaborate decorated for a party, common area]
-
-
-My eyes travel to my collarbone where a delicate gold chain with tasteful emeralds sits. This necklace belonged to my mother, and it is the only thing of value that I own. Today wasn't just Marcy Redmayne’s engagement party —it was also the anniversary of my mother's death. Her grave would be desolate and lonesome while I was forced to attend this celebration.
-
-
-The Red Moon Pack had spared no expense for their princess’s engagement to Alpha Damon, the most powerful Alpha in North America. The pack house was lavishly decorated, important Alphas from all over had gathered, and everyone looked festive.
-
-
-Everyone except me.
-
-
-"Talia, where do you think you're going?" a sharp female voice called out.
-
-
-I turned to see Marcy approaching with her servants. Even in her flowing white party dress, there was nothing gentle about her. Her blonde hair framed her perfect face, but her eyes were cold.
-
-
-"Are you planning to miss an occasion as important as this and embarrass your new Luna?" Marcy demanded.
-
-
-I looked down, too intimidated to meet her gaze. "I was just getting some air," I mumbled.
-"Is that so?" Marcy narrowed her eyes at me before cracking a smile. "Good. I want to talk to you about something."
-
-
-"Why?" I asked cautiously.
-
-
-"Relax," her grin widened. "I just want to borrow the necklace you're wearing. It'll go perfectly with my wedding dress."
-
-
-"Sorry, but no," I refused without hesitation. "This was my mother's."
-
-
-Marcy's gentle facade dropped instantly. "Then don't blame me. I need it!" She signaled to her servants.
-
-
-Before I could react, they grabbed my arms, forcing me to kneel.
-
-
-"What are you doing?" I gasped as Marcy yanked the necklace from my neck. "Give me back my necklace!"
-
-
-"Stop!" I cried out, struggling against their grip. "You can't do this! That's all I have of her!"
-Marcy struck me across my face with brutal force. I hit the ground hard. Pain exploded in my jaw. I tasted blood. My lip was split wide open, and warm, thick blood poured down my chin.
-
-
-I clenched my fists, trembling with rage, but I was powerless. Marcy was now the Luna of our pack. Even if I wanted to fight back, what could I do? A lone girl with no family, no power, no strength against the Alpha's new bride?
-
-
-Marcy reached out and yanked the necklace from off my neck. Holding up to the light I watched as the emeralds twinkled in Marcy’s face. 
-
-
-“Why do you need a servant’s necklace? You are the princess of the Red Moon Pack! Surely, you have many jewels to choose from!” I ask her. Marcy only sneered at me. 
-
-
-"Eww, this necklace is so cheap," Marcy said, examining it casually. "How could your mother leave you such a pathetic thing?"
-
-
-She threw my necklace to the ground, the chain instantly breaking, the gems scattering across the floor.
-
-
-"I am the daughter of a noble Alpha." Marcy stepped on my hand as I tried to gather the pieces. "Learn how to respect your new Luna." With the reflexes of a predator, Marcy dragged me off the ground by the hair and violently slapped me across the face. The blow sent me crashing to the floor, Tears burned at the corners of my eyes, but I forced them back—I wouldn’t give her the satisfaction.
-
-
-My cheek throbbed. The skin around my eye pulsed and burned—I could already feel the bruise forming, swelling. And she just stood there, smirking, while I lay at her feet, bruised, battered, and utterly humiliated.
-
-
-Just then, the party music started. Marcy straightened her dress and walked away haughtily. Gasping for air and fighting back the burn of tears behind my eyes, I continued my search for my mother’s gems. I crawled across the corridor to pick up the last emerald when suddenly the hairs on the back of my neck stood at attention. My head snapped up and noticed a tall figure watching from the shadows—Alpha Damon himself. His blue eyes had darkened as he watched me from a distance.
-
-
- The moment our eyes met, it was like the world fell silent. My heart stuttered—then raced. I’d never felt anything like it before. A pull so fierce, so undeniable, it left me breathless. Like my soul had been waiting for his. It wasn’t just attraction. It was something deeper…Something that shook me to my core.
-On trembling legs, I rose, heart pounding like a war drum in my chest. I kept my eyes down, praying I could slip away unnoticed. But the moment I locked eyes with the Alpha, panic seized me. I wasn’t supposed to be near him—if anyone saw, especially Marcy, I’d be as good as dead.
-I turned and bolted, pushing my way back into the crowded party. My breath hitched, my thoughts a blur. I wasn’t watching where I was going—until I slammed right into someone.
- Marcy. The last person I ever wanted to see.
-I stumbled back.  Her eyes flared with rage, lips curled in disgust like she was ready to slap me across the face. But then—her gaze flicked past me.
-Damon.
-He was still watching her. He was watching me. 
-Marcy’s expression shifted in an instant. The fury didn’t vanish—it sharpened. Her eyes burned with hatred.
 ```
 
 ---
