@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Eighteen Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Twenty Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -20,7 +20,7 @@ into. CPI is raw cost per install; lower is better.
 
 ## RCPI2174 — ROF
 
-**Shape:** Template A — myth-birth  ·  **Opens on:** narration: the birth myth  ·  **Hands over at:** the guest chamber, before Damon dismisses Marcy  ·  **CPI:** $4.18  ·  **Q1 is 10% of the script**
+**Shape:** Template A — myth-birth  ·  **Opens on:** narration: the birth myth  ·  **Hands over at:** the guest chamber, before Damon dismisses Marcy  ·  **CPI:** $4.18  ·  **Q1 is 18% of the script**
 
 ```
 **\[A moon lit forest clearing under a red moon, ash drifting in the air, a crying infant lies surrounded by snarling wolves that do not bite.\]**
@@ -99,6 +99,124 @@ And maybe—just maybe— Tonight, the Moon Goddess heard her prayer.
 What Talia didn’t know was that The Goddess had already heard her prayer and sent her a Dangerous Alpha, Alpha Damon of The Dark Howler’s Pack, who was already engaged to Marcy, The Red Moon’s Pack Princess and negotiations were anything but romantic.
 
 **\[A grand guest chamber lit by low candlelight, a large velvet chair commands the center of the room, with a canopied bed set off to the side.\]**
+
+"Pick up your panties and get out," Damon sneered. 
+
+Marcy stumbled, stunned by how fast lust had turned to disgust. The throne she dreamed of vanished like smoke.
+
+"We both know you're here because I'll be your Luna," Princess Marcy said, her voice a sharp cut against the heavy air.
+
+Damon cocked an eyebrow, the barest movement of his face enough to summon a tremor of dread through the room. "What makes you think you're qualified to be my Luna?" he asked, his tone flat, dangerous.
+
+Marcy lifted her chin, the jewels hanging from her ears catching the light like blood-smeared stars. "I trained my entire life to be a Luna. I can manage the packhouse, the housing, the food, the finances. I will relieve you of your burdens."
+
+Damon's lips curled into a wolfish smile. "You want to relieve me of my burdens," he drawled, each word dragging along the sharp edge of mockery.
+
+Marcy nodded, confident. Too confident.
+
+Damon stepped closer, and the temperature of the room seemed to drop. "Since you're so eager to serve, why don't you put that pretty mouth to better use and offer me some real relief?"
+
+Marcy’s face went pale. The guest quarters, her battlefield, had just become her downfall. For weeks, the estate buzzed with one name: Alpha Damon. The monster king of the most powerful pack on the continent. The Alpha no one could tame.
+
+He was supposed to court her,  he was supposed to fall into line, he was supposed to choose her. Instead, Damon loomed over her like a judgment she couldn't escape.Handsome, terrifying, untouchable.
+
+"So, you require relief?" Marcy whispered, forcing sweetness into her voice like poison into a cup.
+
+Damon’s eyes sharpened, the cruel twist of his mouth warning her she was treading on thin ice.  
+ "I assure you," he said, voice cutting like a blade, "I don’t play by your rules." He inhaled deeply, his nose wrinkling as if catching a scent that offended him. 
+
+"Besides," he said, "your scent isn’t the scent of my fated mate."
+
+Marcy’s heart stumbled. The words landed like fists to her stomach—fated mates, sacred bonds, destiny—none of it would save her now. If Damon rejected her scent, he rejected her soul.
+
+But she refused to lose. Not when her father had staked everything on this match. Not when the throne was within her reach.
+
+She pressed her hand lightly against Damon’s chest, feeling the steady thrum of restrained violence under his skin. "Technically," she whispered against his ear, "we are engaged."
+
+Damon barely spared a glance at the ruby ring glinting on her finger. His wolf recoiled, snarling inside him, but he held himself still.
+
+Marcy leaned in anyway, reckless and desperate, offering her mouth to him.Damon caught her by the back of the head, crushing her lips under his, punishing her with a kiss that tasted like anger instead of desire.There was no tenderness. No bond. Only dominance, contempt, and the bitter promise that she would never be what he wanted.
+
+Before she could draw breath, Damon shoved her onto the bed, his hands tearing at her clothes with brutal indifference.He touched her not with need, but rage.
+
+When she flinched, when she whispered, "Wait, not before marriage..."  
+Damon threw himself back from her with a snarl that made the windows rattle.
+
+He paced away from the bed, fists clenching, disgust radiating from every line of his body.  
+ "You thought a few desperate moans would make you my Luna?" he snapped, voice low and lethal.
+
+Marcy scrambled up, clutching the remains of her dignity around her.  
+ "No," she said quickly, stepping into his path. "Not moans."  
+ She dropped to her knees before him, eyes wide, voice trembling on purpose.  
+ "Let me prove it another way."
+
+Damon stared down at her, chest heaving, muscles tense.  
+The wolf inside him rejected her. Every instinct screamed to send her away.
+
+But Damon was an Alpha, bred for control, and right now he wanted to see her break.
+
+He said nothing.
+
+Marcy reached for the heavy buckle of his belt, her fingers deft, submissive.  
+ "You’re tense," she murmured. "Let me take care of you. Let me show you I can ease your burdens."
+
+For a long moment, Damon didn’t move.
+
+Then, deliberately, he dropped into the massive leather arm chair behind him—the grand chair meant for an Alpha—and spread his legs slightly, his expression unreadable, predatory.
+
+"Then kneel properly," he said, voice sharp as a lash.
+
+Marcy obeyed, smoothing her hands over her thighs, keeping her head bowed in practiced submission.
+
+She thought she was winning, she thought this meant power. But Damon only watched her with cold detachment, already knowing she was nothing but a pawn he would never claim.
+
+How long was he expected to keep playing along with their political bullshit? Another bride candidate, another waste of time. The Elders insisted he meet Alpha Edward’s daughter, Marcy. Fine. He’d take a look, remind them who held the power. Maybe break her in, then toss her aside like the rest of the pack princesses.
+
+And Marcy, desperate and burning with shame, swallowed her pride, along with everything else he demanded.
+
+Not far from the nasty pair, Talia was sneaking back into the Packhouse praying she wouldn't be caught.
+
+**\[A dim, narrow hallway inside the Red Moon Packhouse, walls stained with age, rain dripping from overhead beams, a rickety staircase leading up to the attic.\]**
+
+Talia’s bare feet slapped against the packhouse’s hard wood, trailing rainwater behind her. Her soaked linen dress clung to her skin, copper hair plastered to her cheeks, but she didn’t stop. The attic was close. Just a few more stairs and she’d be safe.
+
+Her fingers brushed the railing, “Look what the storm dragged back in,” Anna the Omega ringleader snarled. 
+
+She froze.The lights overhead buzzed to life with a violent hum, casting flickering light across the second-floor hallway.
+
+And there they were. Anna. Shawna. And the rest of the Omegas who had chased her into the stormy night. A pack of wolves with hate in their hearts. Talia turned to run, too late.
+
+Anna lunged, seizing her by the arm and slamming her against the wall. “Trying to sneak in like the little roach you are?”
+
+Shawna grabbed her from behind, dragging her down the hallway by the hair.
+
+“You’ve got guts, crawling back here after we almost ripped you to pieces,” Anna said, circling her like a predator.
+
+Talia writhed in their grip. “Please—please, just let me go—I’m not—”
+
+“I’m not what?” Shawna mocked, grinning. “A wolf? A real pack member? Not even a decent slave.”
+
+Anna shoved a filthy wad of laundry into Talia’s mouth—wet, sour, reeking. “I thought you were hungry, always trying to steal food,” she hissed. “Eat up.”
+
+Talia choked, gagging, eyes watering. Her limbs flailed but they held her easily. She was too small. Too weak.
+
+Anna leaned in close, her voice like a knife. “We almost caught you tonight, Talia. Would’ve torn you limb from limb under the Blood Moon. You know who told us where to find you?”
+
+She didn’t wait for an answer.
+
+“Alpha Edward.”
+
+Talia’s breath shattered. Her vision blurred with tears and bile.
+
+“Gods,” Shawna laughed. “She really thought someone would miss her.”
+
+Laughter erupted down the hall, cruel and echoing.
+
+**\[A gilded hallway deep within the Red Moon Packhouse, golden sconces flicker against polished floors as clawed footsteps thunder after a fleeing girl.\]**
+
+When they finally tired of the game, they grabbed her by the arms and dragged her into the forbidden guest wing; a marble-floored, velvet-draped corridor reserved for visiting Alphas and their Betas. It was a space of power and prestige, off limits to servants, and lethal to Omegas who crossed its threshold without permission.
+
+And Talia knew, whatever came next would be worse.
 ```
 
 ---
@@ -133,13 +251,9 @@ Background: Royal Pack Kitchen - Interior, a large and elaborate kitchen where s
 
 ## RCPI3388 — ROF
 
-**Shape:** Template C — in-media-res collision  ·  **Opens on:** Talia alone in her attic room, dressing for Marcy's engagement party  ·  **Hands over at:** the kitchen at night, her scent dragging him to her  ·  **CPI:** $5.99  ·  **Q1 is 40.8% of the script**
+**Shape:** Template C — in-media-res collision  ·  **Opens on:** Talia alone in her attic room, dressing for Marcy's engagement party  ·  **Hands over at:** the kitchen at night, her scent dragging him to her  ·  **CPI:** $5.99  ·  **Q1 is 18% of the script**
 
 ```
-**Script:**
-
-
-
 **\[Interior: Attic, night. A dim and dusty attic, dilapidated and drafty.\]**
 
 “Men never recognize which women are vipers until it’s too late.” I thought to myself. I hope Marcy’s betrothed knows what he’s getting himself into.
@@ -275,169 +389,6 @@ After Marcy walked away and took her place next to Damon, pulling him away to th
 All of it was too much to bear. Marcy’s torment. The Anniversary of my mother’s death. Losing her necklace and that Alpha’s cold stare.
 
 I fled to the kitchen. Praying to hide myself in my work and chores, and my prayers were answered in the worst way possible.
-
-Suddenly, I was jolted by intense pain. A hand pulling at my hair.
-
-"There you are, Talia\! I’ve been looking for you\!"
-
-It was Anna, one of the lead Omegas, and Marcy’s personal attack dog.
-
-I yelped as Anna pulled my hair and dragged me toward the door.
-
-“You think you can do whatever you please, don’t you? You think you can just skip out on your duties because there is a party? No way, not on my watch\!”
-
-I tried to explain, but Anna didn’t let me speak.
-
-“I don’t want to hear it\! We all have to do our jobs, and when one pack member doesn't pull their weight, we all suffer\! You have to learn\!”
-
-**\[Hallway, Interior, dimly lit corridor with polished wood floors and ornate doors, two bedrooms facing each other at the end, Night\]**
-
-When Anna finally released my hair, we were on the second floor of the guest house. She grabbed a handful of stacked towels and shoved them into my hands.
-
-
-
-"Fifth door on the right. One of our guests needs fresh towels for their bathroom," Anna gestured in that direction.
-
-I took a step back. "Towels? But I?"
-
-"Are you arguing with me?" Anna hissed
-
-I gave in, I would drop off the towels, the night would be over, and I could go to sleep, so I scurried down the hallway and tried to get the chore over as quickly as possible.
-
-I softly tapped on the door and listened closely. It was silent. I questioned whether it was appropriate to enter if they were asleep, but any wolf would undoubtedly hear a knock.
-
-So I put my hand on the doorknob and slowly opened the door, but the moment I looked inside, my heart stopped, and I froze.
-
-**\[Royal Pack Mansion Guest Suite, Interior, velvet chairs, chandeliers burning low, Night\]**
-It was him. The Alpha Damon\! He was leaning back in the sofa chair with his head tilted up to stare at the ceiling. I felt my body go heavy again, and my palms began to sweat.
-
-Damon was there but he wasn’t alone.
-There was Marcy. On her knees. Between Damon’s legs.
-
-Marcy whipped around, her eyes blazing with fury as they locked onto mine.
-A jolt of fear shot up my spine. Retribution would be certain.
-
-Damon’s eyes snapped to me.
-“Stop\!” he barked.
-
-But I bolted from the room, too terrified to look back.
-
-What I didn’t know, what I couldn’t have known, was that in that moment, Damon’s world had shifted. My scent hit his veins like a spark of kindling, igniting something primal within him.
-
-Could it be? His inner wolf howled the truth at him, again and again. Me—a lowly omega, a serving girl without a friend—was his fated mate?
-
-\[SFX: FOOTSTEPS POUNDING UP THE STAIRS\]
-
-**\[Attic, Interior, dank cramped space with sparse furnishings and moonlight through cracks, Night\]**
-His booming voice echoed as I ran, ignoring the mocking laughter of Anna and the others, I ran until I reached the attic, shoving the cabinet against the door before collapsing in the corner, struggling to quiet my frantic breathing.
-
-
-‘Is this it? Is this the day I die?’ I thought to myself, heart racing, never realizing I had just lit a fire that would ripple through the entire pack house.
-
-\[SFX: SMACK AS MARCY HITS THE FLOOR, ZIP OF DAMON’S ZIPPER\]
-
-Back in Damon’s room, Marcy landed clumsily on her backside as Damon shoved her away, his expression thunderous and unreadable.
-
-
-"Who was that girl? The one from the party?" he demanded, hastily buttoning his pants.
-
-Marcy knew exactly who I was. The wolf-less bitch. How dare I step into an Alpha’s chambers uninvited? And worse, if word got out that she had been pleasuring Damon before he’d even proposed… Marcy would be humiliated. A laughingstock. Her reputation would be in ruins..
-
-Marcy’s jaw clenched with fury. She should’ve done more than just humiliate me at the party.
-
-But Damon didn’t notice Marcy’s simmering rage. He was too distracted, his mind replaying the moment when I walked in. How my freesia-and-citrus scent struck him, same as it had in the ballroom, he was sure of it now, his wolf had confirmed it the moment I entered the room, howling wild and urgent. Mate. All he could think about was pulling me into his arms.
-
-‘Mate,’ his wolf howled again.
-He had never expected to hear that word. Never wanted to. And yet, the moment I entered the room, something inside him had shifted, changed.
-
-His wolf snarled inside him. ‘Find her\!’
-
-Damon clenched his jaw. "Find her,” he ordered. “Now."
-
-Marcy hesitated, confusion flickering. Why would an Alpha give a shit about a slave? But Damon’s Alpha energy rolled off him, forcing her head to bow.
-
-
-"Yes, Alpha Damon," she said.
-
-But Marcy already knew who I was, and when she found me, she wouldn’t just stop there—she’d make me pay for interrupting her, pay with my own blood.
-
-Meanwhile, Damon paced in his room, running his tongue over his teeth, irritated beyond reason. His body still ached with unfinished release, but the thought of Marcy’s coconut scent made him recoil. It wasn’t her scent he wanted. It wasn’t her body he needed. It was mine.
-
-The girl with the smart doe eyes and copper-colored hair.
-
-\[SFX: HEAVY FOOTSTEPS ECHOING DOWN THE HALLWAY\]
-
-Damon prowled through the packhouse, inhaling deeply. Nothing. No trace of my scent.
-
-His wolf snarled. ‘Find her\!’
-
-‘If she was really my mate, why did she run? Why didn’t she feel it too?’ he asked himself.
-
-‘You had another shewolf on her knees in front of you,’ his wolf sneered. ‘What did you expect? That she’d throw herself into your arms?’
-
-Damon scowled. His instincts screamed at him to chase, but logic held him back. He knew that if he revealed too much and Marcy discovered the truth; that I was his fated mate, there was no telling what horrors she and her father Alpha Edward would unleash on me.For now, he would wait.
-
-\[SFX: KNOCKS ON THE DOOR\]
-
-Later that night, Marcy returned to Damon’s chambers. She couldn’t wait to tell him how she put me in my place, that wretched wolf-less slave.
-
-But when she saw Damon standing there, Marcy forgot all about me.
-And she utilized ALL her assets to make him forget me too.
-
-But Damon barely acknowledged her, his mind consumed by the memory of that freesia scent.
-
-Marcy advanced, “Hello, Damon.”
-
-Damon swiftly turned toward the door to see her peeking in. Damon hadn’t noticed if she had even knocked; his thoughts were tangled with visions of me, my scent, my gaze drowning out everything else.
-
-He never felt this distracted. He hadn’t even acknowledged our mating bond. If we didn’t either consummate it or reject it, he wouldn’t be able to function, because once the bond locked into our souls, he wouldn’t be able to think of anything or anyone else. And with his mind fixed on me, that left Alpha Damon open to attack.
-
-"Why are you here Marcy?" Damon growled dryly.
-
-"You look tense..." Marcy said, reluctantly placing her palms on his chest. "I can help you relax."
-
-Damon’s lips lifted into a cruel half-smirk. "And how would you do that?"
-
-"I know we aren’t mated yet, but we *are* engaged," Marcy purred.
-
-Damon observed her fingers trailing over his shirt. He noticed the big ruby ring on her hand, glittering in the low light.
-
-She was objectively beautiful—blue almond-shaped eyes, straight nose, full lips. But his wolf’s anger and dejection growled loud, and Damon shoved it down.
-
-Unaware of the storm inside him, Marcy inched closer, smiling seductively.
-"I can—"
-
-Before she could finish, Damon’s hand landed at the back of her head. He pulled her close for a kiss, dragging her toward the bed.
-
-“Wait,” Marcy breathed.
-
-"Wait?” Damon echoed. “What happened to ‘we’re engaged’? Get out."
-
-Marcy froze. “What?”
-
-"I said… GET OUT\!" Damon roared.
-
-What was he thinking? Taking marcy wouldn’t silence his thoughts of me. Now that he has seen his true mate the thought of Marcy touching him disgusted him. No, he needed to try to sleep. But his mind never stopped wandering back to me.
-
-\[SFX: CLOCK CHIMING\]
-
-**\[Royal Pack Mansion Royal Guest Suite, Interior, opulent chamber with canopied bed, gilded furniture, crystal chandelier, Night\]**
-
-The clock struck two. Damon lay restless, tension coiled in his muscles, his thoughts tangled in torment. Alpha Damon was suffocating in the stillness of our packhouse. He wanted air, control, escape from the new emotions burning in his chest.
-
-And then it happened. He caught it. My scent.
-
-Freesia, citrus. Me.
-
-I should have stayed in bed, but my foolish heart needed something to help me survive this day and numb the pain.
-
-**\[Interior: Royal Pack Mansion, night The grand hallways of the mansion\]**
-
- Later that night, I slipped through the packhouse's shadow-filled corridors toward the kitchen. With everyone either celebrating or sleeping, it was the perfect time to sneak into the butler's pantry where I knew I could find some much-needed liquid relief.
-
-
-
-I hadn't meant to leave such a trail. But my scent betrayed me, dragging him to me like prey to a predator.
 ```
 
 ---
@@ -1408,7 +1359,7 @@ Meanwhile, Damon stood frozen… unable to process what he had just seen. Those 
 
 ## RCPI2470 — ROF
 
-**Shape:** Template G — stolen inheritance  ·  **Opens on:** Talia at six, her dying mother pressing a ruby ring into her hand  ·  **Hands over at:** the guest suite, Talia behind the curtain with the towels  ·  **CPI:** $5.48  ·  **Q1 is 41.6% of the script**
+**Shape:** Template G — stolen inheritance  ·  **Opens on:** Talia at six, her dying mother pressing a ruby ring into her hand  ·  **Hands over at:** the guest suite, Talia behind the curtain with the towels  ·  **CPI:** $5.48  ·  **Q1 is 36.9% of the script**
 
 ```
 **\[Interior forest, a dark lush forest, night\]**
@@ -1777,52 +1728,107 @@ Talia applied the paste she wore every day to mask her smell. She had a distinct
 “Another esteemed guest who would rather spit on me than look me in the eye, and another thing Marcy gets that I don’t…a mate…” she whispered. “I’ve got to get my hands on that ring before she goes,” she swore to herself as she left the comforts of her cramped quarters to hang up Marcy’s crusty sex swing.
 
 But nestled between two squares of satin, lay the ring in Marcy’s special hiding place. It bided its time, waiting for her, too.
+```
 
-**\[Exterior of Large Estate, daytime. Large ornate cast iron gate, Huge stone Gothic mansion in the background, lush grass.\]**
+---
 
-Alpha Damon’s arrival sent a ripple through the compound. The air crackled with tension.
+## RCPI3256 — ROF
 
-Though Luna Layla and Marcy greeted him with wide, hospitable smiles, Damon’s instincts spiked… something wasn’t right. Their smiles were too polished, their eyes too sharp. He watched as Layla elbowed Marcy to step forward like a prized pig at the country fair. 
+**Shape:** Template G — stolen inheritance, told close  ·  **Opens on:** Talia at the attic mirror on the anniversary of her mother’s death  ·  **Hands over at:** the guest suite, her hand on the door knob  ·  **CPI:** $4.41  ·  **Q1 is 18.4% of the script**
 
-“This pack’s desperation couldn’t make me any softer,” he whispered to his right hand man and Beta, Caden through their mind link, who snickered. 
+```
+[Interior, Attic, dim dusty rafters with cobwebs drifting in a drafty space, Night]
+“Men never recognize which women are vipers until it’s too late.” I thought to myself. I hope Marcy’s betrothed knows what he’s getting himself into. 
 
-“This girl isn’t Luna material,” he said. “She’s the kind I fuck and forget. Alpha Edward is going to have to offer more than just an alliance between our packs if he wants me to bring *that* home,” he added.
 
-**\[Exterior of Large Estate, daytime. Large ornate cast iron gate, Huge stone Gothic mansion in the background, lush grass.\]**
+Unfortunately, I am not allowed to have an opinion about this whole affair. I am just a servant in this household, and therefore need to be seen and not heard. I try my best to tidy my unruly copper colored hair in the tiny mirror of my small attic bedroom. Sighing, I stare at my reflection. 
 
-Later that evening, Marcy dressed scantily, clearly for the sole purpose to appeal to Damon’s gaze, Layla insisted that Marcy and Damon take a garden stroll. Damon agreed, a smirk tugging at his lips. He never turned down an opportunity to get his rocks off.
 
-Marcy flirted shamelessly, fingers trailing down his arm, drawing attention to the ruby ring on her finger. It vibrated when she touched him.
+“I am too skinny.” I whisper to myself. In the human realm, men prefer waifish damsels, who make even the most unimpressive looking man look powerful. But in my world, men like strong, healthy looking women. We’re werewolves, after all, and in order to serve the needs of the pack, everyone must be able to pull their weight. 
 
-“What’s that?” he asked, nodding at the ring.
 
-“A family heirloom,” Marcy said sweetly, her smile too rehearsed.
+I’ve always been a runt, which is why I live my life as a servant and an Omega in this pack.
+No one knows why my wolf never came. Some say it’s because of starvation. The endless beatings. Others say I was simply born wrong.
+But I can’t help but wonder: Is there another reason? Something deeper, darker, they’re not telling me? 
+Why hasn’t my wolf awakened? And is there any force on Earth - fire, war, love… - that can awaken it?
+Gazing at my plain green dress, I silently wish for another life. 
+[Interior, Royal Pack Mansion, lavishly decorated common hall glowing with ornate party décor, Evening]
+My eyes travel to my collarbone where a delicate gold chain with tasteful emeralds sits. This necklace belonged to my mother, and it is the only thing of value that I own. Today wasn't just Marcy Redmayne’s engagement party —it was also the anniversary of my mother's death. Her grave would be desolate and lonesome while I was forced to attend this celebration.
+[Interior, Servants’ Quarters Bedroom, sparse and worn room with a narrow bed and faded walls, Day]
+My mother had given me the necklace on her deathbed, when I was still a child.
+Her voice was weak, but her words burned into me, “This necklace holds the key to your future, my girl. To your power. Everything will be revealed. When the time is right.”
+She made me swear that I would never lose it. That I would hold on, stay patient. For something, or someone, was coming. And, then, I would finally know the truth. 
+What truth that was, I had no idea.
+It didn’t seem like I had any future beyond taking orders, washing blood and feces off the pack’s underwear, and scrubbing the floors until my knees bled. 
+[Interior, Royal Pack Mansion, lavishly decorated common hall glowing with ornate party décor, Evening]
+That night, the Red Moon Pack had spared no expense for their princess’s engagement to Alpha Damon, the most powerful Alpha in North America. The pack house was lavishly decorated, important Alphas from all over had gathered, and everyone looked festive.
+Everyone except me.
 
-But inside, Marcy was feeling anything but sweetness towards Talia’s treasured ring.
 
-*This piece of shit should be blinding Damon with its beauty, with the amount I polished it tonight,* she lamented.
+"Talia, where do you think you're going?" a sharp female voice called out.
 
-As she’d been getting ready that evening, Marcy felt like it looked extra dull that night and no matter how hard she had polished it, she couldn't get it to sparkle for her. 
 
-  
+I turned to see Marcy approaching with her servants. Even in her flowing white party dress, there was nothing gentle about her. Her blonde hair framed her perfect face, but her eyes were cold.
 
-She underestimated the power and knowledge of the ring. It knew it didn’t belong to her and wouldn’t shine until it was back on the hand of its rightful owner.
 
-“Enough of this foreplay,” Damon demanded with a sly grin. “Let’s go to my bedroom and discuss our potential future. I want to see how badly you want to be my Luna.”
+"Are you planning to miss an occasion as important as this and embarrass your new Luna?" Marcy demanded.
 
-  
-**\[Royal Pack Mansion Royal Guest Suite, daytime. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furnishings.\]**
 
-Meanwhile, Talia was delivering fresh towels to Marcy’s room begrudgingly as her final duty of readying Marcy’s room. It was getting late so she almost didn’t deliver them, but knew Marcy would be angry if she didn’t. Just as she set them down, she heard the telltale sound of her shrill voice, along with a deep male voice she’d never heard before.
+I looked down, too intimidated to meet her gaze. "I was just getting some air," I mumbled.
+"Is that so?" Marcy narrowed her eyes at me before cracking a smile. "Good. I want to talk to you about something."
 
-*Alpha Damon\!* Talia realized. Before she could drop the towels and leave, she heard the doorknob turning. Talia threw aside the curtain and hid inside, flattening herself against the window.
+
+"Why?" I asked cautiously.
+
+
+"Relax," her grin widened. "I just want to borrow the necklace you're wearing. It'll go perfectly with my wedding dress."
+
+
+"Sorry, but no," I refused without hesitation. "This was my mother's."
+
+
+Marcy's gentle facade dropped instantly. "Then don't blame me. I need it!" She signaled to her servants.
+
+
+Before I could react, they grabbed my arms, forcing me to kneel.
+
+
+"What are you doing?" I gasped as Marcy yanked the necklace from my neck. "Give me back my necklace!"
+
+
+"Stop!" I cried out, struggling against their grip. "You can't do this! That's all I have of her!"
+Marcy struck me across my face with brutal force. I hit the ground hard. Pain exploded in my jaw. I tasted blood. My lip was split wide open, and warm, thick blood poured down my chin.
+
+
+I clenched my fists, trembling with rage, but I was powerless. Marcy was now the Luna of our pack. Even if I wanted to fight back, what could I do? A lone girl with no family, no power, no wolf... I had no strength against the Alpha's new bride. 
+
+
+Marcy reached out and yanked the necklace from off my neck. Holding up to the light I watched as the emeralds twinkled in Marcy’s face. 
+
+
+“Why do you need a servant’s necklace? You are the princess of the Red Moon Pack! Surely, you have many jewels to choose from!” I asked her. Marcy only sneered at me. 
+Then her fist collided with my jaw. A white flash burst behind my eyes, followed by a ringing in my ears so loud I thought my skull had cracked in two. Pain radiated down my spine. The world tilted sideways. The last thing I saw was Marcy’s satisfied smirk looming above me. Then blackness swallowed me whole.
+When I came to, I had no idea how long I’d been out. The world spun around me, my cheek throbbing, the taste of blood heavy in my mouth. 
+Then I looked down. I froze. The necklace. My mother’s necklace. It was gone. Torn from me. Stolen by Marcy.
+Panic rose in my chest as my mother’s last words ran in my ears, impossible to ignore,“You must never lose it…”
+Panic clawed at my chest. I had to get it back. No matter the cost. No matter what it meant.
+I had to find Marcy. 
+Gritting my teeth, I forced myself upright, head pounding, vision swimming. The halls stretched out before me, dim and silent. Every step was cautious, every shadow a potential threat. 
+My pulse thundered as I moved, searching.
+It wasn't just a necklace. It was the last fragment of my mother, the last piece of a past I clung to. And, though I didn’t fully understand how, I knew it was my only hope for a future beyond the beatings and the shame. Without it, I had nothing.
+Fear gnawed at me. Confronting Marcy could mean my end. But losing the necklace… that wasn’t an option.
+Then I heard it. Muffled laughter drifting from the royal guest quarters. Marcy’s laughter.
+I stopped in front of a heavy oak door, heart hammering against my ribs. My hand hovered in the air, trembling. Did I dare risk it?
+“Never lose it.” My mother’s voice whispered again, fierce and urgent, echoing in my bones.
+I swallowed hard, steeling myself. I needed the necklace. I needed her.
+With shaking fingers, I reached out, gripped the cold knob, and turned it.
 ```
 
 ---
 
 ## RCPI6975 — ROF
 
-**Shape:** Template ROF-F2 — the stolen recognition  ·  **Opens on:** the herald calling Talia’s name at the Luna Trials, a name that should not be on the list  ·  **Hands over at:** Damon’s room, Marcy’s scent wrong in his arms  ·  **CPI:** $4.87  ·  **Q1 is 38.4% of the script**
+**Shape:** Template ROF-F2 — the stolen recognition  ·  **Opens on:** the herald calling Talia’s name at the Luna Trials, a name that should not be on the list  ·  **Hands over at:** Damon’s room, Marcy’s scent wrong in his arms  ·  **CPI:** $4.87  ·  **Q1 is 32% of the script**
 
 ```
 **\[Exterior, Pack Courtyard, a vast stone plaza filled with anxious onlookers beneath a crimson banner fluttering in tense silence, Day\]**  
@@ -2275,56 +2281,851 @@ It never did.
 So she forced herself to stand.
 
 Bruised. Alone.   
-**\[Royal Pack Mansion, day. The grand hallways of the mansion where subjects skitter about.\]****  
-**The moment Alpha Damon stepped into the Red Moon Packhouse after the Luna trials, something felt off. His wolf stirred uneasily beneath the surface. His Betas, Caden and Maya looked around, wary. 
+```
 
-Damon didn’t need confirmation, he already knew: no one in the Red Moon Pack could be trusted.
+---
 
-But he was desperate to smell Marcy again. A heady mix of Freesia and citrus. His wolf was rabid for that intoxicating scent. He would weather this insufferable pack if it meant being near her.  
-**\[Lavish Dining Hall, night. lavish dining hall with a long table and prepared feast.\]** **  
-**Seated in the dining hall, Damon couldn’t help but think its gaudy opulence a reflection of Red Moon’s inflated ego.
+## RCPI6390 — ROF
 
-Only a day had passed since the Luna Trials, but the pack was already celebrating as if the matter were settled.
+**Shape:** Template ROF-F2 — the stolen recognition, told wide  ·  **Opens on:** Crescent City’s sacred diadem, which judges who is worthy to be Luna  ·  **Hands over at:** the Red Moon dining hall, as word comes that Damon is riding in  ·  **CPI:** $4.91  ·  **Q1 is 23% of the script**
 
-As if Marcy was already his Luna.
+```
+**\[Exterior, Crescent City, Sacred District, towering white stone temples under a pale moon, Day\]**
 
-As if the contract were nothing more than a formality.
+  
 
-Alpha Edward sat at the head of the table, smiling like a man who had just won. 
+Deep within the snowcapped mountains of the werewolf realm stood Crescent City.
 
-Damon said little. The stolen scent from Marcy’s glove still lingered in his mind.
+  
 
-Marcy arrived fashionably late, every detail of her appearance sharpened like a blade. Shimmering blond hair, a sculpted figure. She was the type of girl who got what she wanted.
+The sacred enclave. The seat of faith. The place where Lunas were not chosen by men… but judged by the Moon Goddess herself.
 
-Marcy sat across from Damon, offering him a reserved smile. He couldn’t smell her. He wanted her closer, he wanted to pull her in his lap and just inhale her, but he supposed a princess wouldn’t think that was proper at her father’s table.
+  
 
-Her friend, Nora, wasn’t as restrained. She eyed Damon with hunger, her gaze sliding over him like a caress. The rumors had reached her ears: about his appetite, his stamina, *his size*. She didn’t care that Marcy was supposed to win the Alpha’s hand. Nora wanted a taste for herself.
+Within the city's sacred walls lay a legendary diadem: old magic, older than memory. She-wolves from across the realm dreamed of receiving its blessing. They said the diadem would reveal only the most worthy of Lunas.
 
-Marcy’s mother, Luna Layla, noticed the heat in Nora’s stare… and the flicker of fury in her daughter’s eyes.
+  
 
-“Marcy,” Layla said, too sweetly, “Now that you two are nearly engaged, why don’t you show Alpha Damon to his room so you two can… talk?”
+Pure of heart. Spirit. And wolf.
 
-“Gladly, Mother.” Marcy replied sweetly.
+  
 
-**\[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furnishings.\]**
+Only the worthy left blessed.
 
-As soon as the door to his chamber was closed, Damon pulled Marcy closer to him. 
+  
 
-He still couldn’t catch her scent. No freesia, no citrus. She must have doused herself in perfume to impress him. Foolish girl. If she was to be his Luna, he wouldn’t allow that going forward.
+The unworthy… well… they left broken.
 
-He pulled at the collar of her dress, searching every inch of her skin.
+  
 
-Marcy was flattered by Damon’s enthusiasm, but she wanted to stay in control. She wanted to show him the kind of Luna she would be.
+**\[Interior, Red Moon Sled, velvet-lined cabin, Day\]**
 
-With his face buried in her neck, Marcy led Damon deeper into the room. 
+  
 
-“I’ve been training my whole life to be the perfect Luna for you, Alpha Damon,” Marcy purred, “And the most perfect Lunas need to be able to surprise their alphas.”
+Inside a lavish sled rode Alpha Edward, leader of the Red Moon Pack, and Princess Marcy — spoiled, cruel, and born to get her way.
 
-She pushed Damon back into a chair. 
+  
 
-Damon supposed her scent could wait. He smirked as Marcy kneeled before him.  
-**\[Royal Pack Kitchen, night. A large and elaborate kitchen mostly empty for the night.\]****  
-**While the Red Moon Pack celebrated Marcy’s future as Damon’s Luna, elsewhere in the kitchens, Talia worked until the sweat stung her eyes. All she could dream of was the scraps she might scavenge when the feast was over.
+And at their feet… knelt Talia, a girl no one bothered to look at twice.
+
+  
+
+A wolfless omega.
+
+  
+
+A servant.
+
+  
+
+A mistake.
+
+  
+
+The shame of the Red Moon Pack.
+
+  
+
+They'd dragged her along so that Marcy could use her as a footrest during the long, bumpy journey across the mountain.
+
+  
+
+"Stop squirming, you worthless slave. You should be honored I'm even resting my feet on your filthy omega back," Marcy snapped, slamming her heel down on Talia's spine.
+
+  
+
+Talia grunted, stomaching the pain the best she could.
+
+  
+
+"Yes, Princess."
+
+  
+
+Marcy scoffed, leaning back in her seat.
+
+  
+
+She had begged for this journey since childhood, eager to confirm she was worthy as Luna.
+
+  
+
+The timing couldn't be better, especially because Edward had approached Alpha Damon of the Dark Howlers for an alliance.
+
+  
+
+They just needed the diadem's blessing.
+
+  
+
+"And you," she said, glaring down at Talia. "Try not to embarrass me. I didn't drag you all the way to Crescent City just to watch you humiliate me."
+
+  
+
+Alpha Edward chuckled.
+
+  
+
+"Let her be, darling. You don't want to ruin your shoes for the crowning. Plus, an omega's only purpose is to serve. And today…" he glanced at Talia coldly, "she will witness greatness."
+
+  
+
+Talia gulped, clutching the offering basket tighter.
+
+  
+
+She had no idea why she'd been brought here. She only knew one thing.
+
+  
+
+Nothing good ever happened when Marcy was in a good mood.
+
+  
+
+**\[Exterior, Crescent City Temple Steps, Day\]**
+
+  
+
+The sled compartment opened.
+
+  
+
+White-robed figures waited at the top of the marble stairs, their faces covered by intricate sheets of lace in reverence of the Moon Goddess.
+
+  
+
+Luna nuns.
+
+  
+
+Silent. Still. Watching.
+
+  
+
+Marcy barely waited for the sled to stop before stepping out.
+
+  
+
+"Finally," she muttered. "Took long enough."
+
+  
+
+Talia followed behind, head down, carrying the offerings as was customary.
+
+  
+
+The moment her foot touched the steps… a strange feeling washed over her.
+
+  
+
+Even though she couldn't see their faces behind the veils, it felt like she wFas being watched.
+
+  
+
+Judged.
+
+  
+
+Measured.
+
+  
+
+"Welcome to Crescent City, my princess. I am Mother Mira," one of the nuns said calmly. "We are grateful for your journey to the Crescent. The Moon Goddess sees all who enter."
+
+  
+
+Marcy waved her off.
+
+  
+
+"Save the theatrics. I'm here for the diadem."
+
+  
+
+The nun didn't react.
+
+  
+
+"Of course."
+
+  
+
+**\[Interior, Crescent Temple Sanctum, Day\]**
+
+  
+
+The temple's stone doors creaked open, revealing a torch-lit basilica.
+
+  
+
+Inside, the air shimmered with quiet power.
+
+  
+
+Ancient murals lined the walls. Alphas and Lunas of old.
+
+  
+
+Wars. Bonds. Bloodlines.
+
+  
+
+Talia glanced up as she walked.
+
+  
+
+For a second… she forgot to look down.
+
+  
+
+Images of silver wolves. Black wolves. Crowns. Flames.
+
+  
+
+Something about it felt… familiar.
+
+  
+
+But how could that be? Talia had no wolf. She was severed from the wolf world. No better than a human.
+
+  
+
+Perhaps even lower.
+
+  
+
+"Move," Marcy snapped, shoving her forward.
+
+  
+
+Talia stumbled. "Sorry."
+
+  
+
+**\[Interior, Crescent Temple Sanctum, Day\]**
+
+  
+
+At the center of the chamber stood a pedestal bathed in candlelight. And atop it, the Diadem of Artemis.
+
+  
+
+Silver. Luminous. Alive.
+
+  
+
+The most sacred of artifacts.
+
+  
+
+The nuns circled it with intense devotion.
+
+  
+
+Talia stepped forward, laying the offerings at its base: petals, moon water, and folded linens.
+
+  
+
+"One truth governs all Lunas," the Luna Mother said. "To stand beside the strongest Alpha… is not a privilege, my princess."
+
+  
+
+She turned.
+
+  
+
+"It is a holy burden."
+
+  
+
+Marcy stepped forward confidently.
+
+  
+
+"Good. Then let's get this over with."
+
+  
+
+The nun nodded. "The worthy will be revealed," said the Luna Mother, her voice commanding respect.
+
+  
+
+Respect Marcy was incapable of giving.
+
+  
+
+"And the unworthy… they will be remembered as they are. Nothing."
+
+  
+
+Marcy smirked.
+
+  
+
+"Then it's good my wolfless freak of an omega isn't trying it on."
+
+  
+
+Talia grimaced, partly because Marcy's words stung, but mostly because they were true.
+
+  
+
+She was a wolfless freak. She had no business being in Crescent City.
+
+  
+
+Marcy shoved past her and walked forward, chin high, and lifted the diadem.
+
+  
+
+Without hesitation, she placed it on her head and closed her eyes. A big grin was plastered on her face as she waited for the proof she already knew.
+
+  
+
+For one second… nothing happened.
+
+  
+
+And then… still nothing.
+
+  
+
+The diadem did not glow. It did not hum. It did not react at all.
+
+  
+
+It just sat there. Cold and lifeless.
+
+  
+
+Marcy's smile faltered.
+
+  
+
+"…What?"
+
+  
+
+Her eyes flicked to the nuns. Then back up to the diadem. Waiting.
+
+  
+
+Nothing.
+
+  
+
+"No," she said quickly, forcing a laugh. "It… it takes a second. Right?"
+
+  
+
+Silence. The chamber held its breath.
+
+  
+
+Marcy's composure cracked.
+
+  
+
+"Why isn't it doing anything?" Her voice sharpened. "Why isn't it working?"
+
+  
+
+Still nothing. The diadem remained dull… like it was unimpressed.
+
+  
+
+Marcy's chest began to rise and fall, faster now. Panic slipping in beneath the fury.
+
+  
+
+"This is wrong," she snapped. "Something is interfering."
+
+  
+
+Her gaze snapped sideways.
+
+  
+
+To Talia.
+
+  
+
+"You," she hissed. "Your filthy omega presence is contaminating the ritual."
+
+  
+
+Talia froze.
+
+  
+
+"But Princess Marcy…"
+
+  
+
+"Silence\!" Marcy shrieked. "You don't even have a wolf\! You shouldn't even be in this room\!"
+
+  
+
+She turned on the nuns, wild now. Unraveling.
+
+  
+
+"What is this?" she demanded. "You said the diadem reveals worth. You said it chooses."
+
+  
+
+Her hands trembled as she pointed at it.
+
+  
+
+"Well it's not choosing\! It's not doing anything\!"
+
+  
+
+Mother Mira finally stepped forward.
+
+With quiet devotion and an almost divine reverence, she removed the diadem from Marcy’s head and gently placed it back upon the pedestal.
+
+  
+
+"The diadem is sacred," she said evenly. "It does not fail."
+
+  
+
+Marcy stared at her.
+
+  
+
+"Unworthy."
+
+  
+
+A miserable cry ripped from her throat as she ran out of the chamber in tears.
+
+  
+
+"This isn't over," she wailed.
+
+  
+
+Alpha Edward pursued her. Anything for his princess.
+
+  
+
+And just like that, the chamber fell silent again.
+
+  
+
+Talia stood there, petrified. She knew Marcy would blame this on her later.
+
+  
+
+In the chaos, no one noticed Talia. She was, after all, best at being unseen.
+
+  
+
+She should have left. She should have followed them out. But something held her feet to the stone.
+
+  
+
+The diadem still sat on its pedestal. Still shimmering faintly, still warm from Marcy's failure.
+
+  
+
+Talia didn't understand what drew her toward it. The air around the pedestal shimmered… alive, electric. Her curiosity piqued.
+
+  
+
+She moved closer, quiet as a shadow. She looked at the diadem and saw only what she'd always seen reflected in its silver surface… someone small, someone forgettable.
+
+  
+
+*Why would it respond to me? I'm wolfless… I'm weak.*
+
+  
+
+It was foolish to hope, yet the words escaped her anyway. "Is there a future for me?"
+
+  
+
+Her hand trembled as she reached out and touched the crown.
+
+  
+
+For a moment… nothing.
+
+  
+
+"Nothing's going to happen," she whispered to herself. "I was born unworthy."
+
+  
+
+But then… the diadem started to glow.
+
+  
+
+Not blinding. Not majestic. Just… warm. A faint silver pulse, like a heartbeat.
+
+  
+
+The silver surface darkened, black as midnight. After a second, a shape began to emerge. A silver wolf appeared in the metal's reflection. Radiant, and calm.
+
+  
+
+Talia froze, unsure of what she was seeing, and then it shifted again… From the dark void behind the silver wolf, another wolf appeared — dark, powerful… It stood behind the silver wolf. The image pulsed, almost like a heartbeat.
+
+  
+
+Talia gasped, stumbling back.
+
+  
+
+*Her wolf had gone silent years ago — what did this silver wolf mean?\!*
+
+  
+
+When she blinked, the vision was gone. The diadem was cold again. And a thin crack had spidered across the surface of the pedestal beneath it.
+
+  
+
+The diadem tumbled from the pedestal and clattered onto the stone floor.
+
+  
+
+Mother Mira stared at her, lips parted, but said nothing.
+
+  
+
+It wasn't anger in her eyes… it was recognition.
+
+  
+
+*Why is she looking at me like that? Does she know something I don't?*
+
+  
+
+From behind came a shriek.
+
+  
+
+"WHAT IS THIS?\!"
+
+  
+
+Marcy's voice shattered the silence.
+
+  
+
+She stormed back inside… and saw Talia standing over the fallen diadem.
+
+  
+
+"No\!" Marcy shouted. "No, no, no\!"
+
+  
+
+Her face twisted with rage.
+
+  
+
+"You disgusting little insect\!"
+
+  
+
+She crossed the space in an instant and struck Talia in the face.
+
+  
+
+"You think you're important enough to touch that?"
+
+  
+
+Talia fell sideways, stunned.
+
+  
+
+"I… I didn't."
+
+  
+
+A kick to her ribs cut her off.
+
+  
+
+"You tried to humiliate me," she hissed. "In front of them\!"
+
+  
+
+Talia curled herself into a ball.
+
+  
+
+"I'm sorry Princess Marcy. I didn't mean to\!"
+
+  
+
+Edward turned, saw Talia standing near the pedestal and the diadem on the floor, and his face drained of color. "What did she do?"
+
+  
+
+"Nothing\!" Talia cried, trembling.
+
+  
+
+Edward grabbed Talia by her collar, biting his lip. "I'm terribly sorry, Mother Mira… we'll deal with her when we return home."
+
+  
+
+Mother Mira didn't answer. Her gaze lingered on Talia… steady, almost reverent.
+
+  
+
+It wasn't anger in her eyes… it was recognition.
+
+  
+
+*Why is she looking at me like that?*
+
+  
+
+Marcy leaned in close as Talia was dragged past her.
+
+  
+
+"You don't get to be special," she hissed. "Not in my world. Because here, you're nothing. And I'm going to make sure you never forget that again."
+
+  
+
+And just like that, they were gone. Back to the Red Moon. 
+
+  
+
+**\[Interior, Carriage , Night\]**
+
+  
+
+The ride home, all Talia could think of was the wolves she saw. Silver. Dark. Together.
+
+  
+
+*What could it mean? Was I one of those wolves? Was another wolf destined for me?\! Could I have a fated mate?\!*
+
+  
+
+No, she thought. That was impossible.
+
+  
+
+**\[Exterior, country hillside, quiet slopes under a star-strewn sky, Night\]**
+
+  
+
+Far from Red Moon territory, deep within the frost-bitten forests of the north, another delegation made its way to Crescent City. The Dark Howlers. They were paying their respects to the temple.
+
+  
+
+**\[Interior, Crescent Temple Sanctum, Night\]**
+
+  
+
+Inside, the air was heavy, a spiral of incense floating up to the vaulted ceiling.
+
+  
+
+Alpha Damon, the leader of the Dark Howlers — the most powerful Alpha in the realm — strode into the chamber.
+
+  
+
+"Alpha Damon," Mother Mira bowed. "You've come to receive the Moon's blessing."
+
+  
+
+Damon said nothing. He stepped forward. Calm. Controlled.
+
+  
+
+But then he paused.
+
+  
+
+He sniffed the air.
+
+  
+
+His wolf surged forward. A scent. Faint. Sweet. Impossible. With notes of citrus and freesia.
+
+  
+
+"This scent…" his wolf whispered from within. "That is the one. Our fated mate."
+
+  
+
+"Nonsense," Damon thought. "It means nothing."
+
+  
+
+"Don't question the bond. You need to trust me."
+
+  
+
+Damon's wolf was never wrong, something he hated to admit. But the idea of a bond, a fated mate — it was childish to him. Yet something about this scent felt different.
+
+  
+
+It clung to the pedestal. To the diadem.
+
+  
+
+"Was anybody of significance in the temple today?" Damon inquired.
+
+  
+
+Mother Mira hesitated. Whatever she had seen in Talia, she still couldn't make sense of. All she knew was that the girl was special — but wasn't quite sure why.
+
+  
+
+"Alpha Edward of Red Moon and his daughter, Princess Marcy," she replied. "And a servant girl accompanied them. We did not get her name."
+
+  
+
+Damon's jaw tightened. "No one else?"
+
+  
+
+"No one else."
+
+  
+
+Caden, Damon's Beta, stepped up. He pointed to the diadem on its pedestal. "And that?"
+
+  
+
+Mother Mira followed his gaze. The diadem sat in its usual place… but something about its surface seemed different. Duller. As if it had spent its light on something it wasn't meant to.
+
+  
+
+"There was a rite," Mother Mira whispered. "What happened during it… is a mystery, even to me."
+
+  
+
+Damon didn't give second thought to relics. But his wolf was pacing now, restless, howling at the edges of his mind.
+
+  
+
+Damon stepped closer to the pedestal. The scent was strongest here. His wolf surged. *She was here. Our mate.*
+
+  
+
+Damon stiffened. "No. That's not possible."
+
+  
+
+*It's her.*
+
+  
+
+He inhaled. That scent again… freesia. It had burned itself into him.
+
+  
+
+"Inform the Red Moon Pack," Damon ordered coldly. "I will attend the Moon Ceremony. We will remain there."
+
+  
+
+Damon was convinced the truth lay with Alpha Edward's daughter, Marcy. The scent was unmistakable… ancient, compelling, resonant with the pull of a fated bond. Everything about it pointed to her.
+
+  
+
+Or so he believed.
+
+diadem
+
+What Damon did not know… was that the scent did not belong to the Alpha's daughter.
+
+  
+
+It belonged to a servant.
+
+  
+
+To Talia.
+
+  
+
+The wolfless omega who moved unseen through the pack halls, whose presence was dismissed as insignificant, whose existence no one bothered to remember.
+
+  
+
+Yet her scent had crossed borders. Signalled his wolf. And stirred a power the diadem itself had recognized.
+
+  
+
+Now Damon was coming to the Red Moon Pack… not for ceremony, not for politics… but for truth.
+
+  
+
+To uncover what the diadem's silence truly meant. To face the reality of his mate.
+
+  
+
+**\[Interior, Dungeon bedroom, Night\]**
+
+  
+
+And somewhere far away, beyond borders and bloodlines, in the Red moon Talia stirred in her sleep.
+
+  
+
+Her brow furrowed. Her breath faltered.
+
+  
+
+As if a call had crossed the distance and found her heart.
+
+  
+
+**\[Interior, Crescent Temple Sanctum, Night\]**
+
+  
+
+Back inside the temple, Mother Mira approached the diadem, fingertips trembling.
+
+  
+
+"The prophecy warned of this," she murmured. "When the diadem chooses the unchosen, fate itself begins to bleed. Her chosen will awaken."
+
+  
+
+A single crack appeared on the surface of the pedestal… thin as a hair, spreading slowly outward.
+
+  
+  
+
+**MERGE**
+
+  
+
+**\[Interior, Red Moon Pack, Dungeon bedroom, Day\]**
 ```
 
 ---
