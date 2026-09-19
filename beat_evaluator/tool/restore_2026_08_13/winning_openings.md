@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Seventeen Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Nineteen Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -99,6 +99,21 @@ And maybe—just maybe— Tonight, the Moon Goddess heard her prayer.
 What Talia didn’t know was that The Goddess had already heard her prayer and sent her a Dangerous Alpha, Alpha Damon of The Dark Howler’s Pack, who was already engaged to Marcy, The Red Moon’s Pack Princess and negotiations were anything but romantic.
 
 **\[A grand guest chamber lit by low candlelight, a large velvet chair commands the center of the room, with a canopied bed set off to the side.\]**
+```
+
+---
+
+## RCPI1919 — ROF
+
+**Shape:** Template B — PS-only ellipsis  ·  **Opens on:** nothing — the base's first scene is the script's first scene  ·  **Hands over at:** the kitchen, at Marcy's blow  ·  **CPI:** $3.83  ·  **Q1 is 0.3% of the script**
+
+> **This one has no Q1 at all.** The PS runs, and then the base begins — the inciting scene is
+> withheld and named only in the PS, which ends mid-sentence on an ellipsis. All three scripts in
+> this shape run between 0.1% and 0.5% of the script as story. There is no opening to learn from
+> here; what the shape does, it does in the PS.
+
+```
+Background: Royal Pack Kitchen - Interior, a large and elaborate kitchen where serving girls prepare elaborate feats, Day
 ```
 
 ---
@@ -4651,6 +4666,52 @@ Somewhere inside the chaos, Sylvie’s voice broke through in my mind, steady bu
 I tried to hold on to those words while Edward’s anger kept coming.
 
 My vision blurred until the edges swallowed everything, sound turning distant and underwater. The last thing I felt was numbness crawling in, and then I drifted into black.
+```
+
+---
+
+## RCPI3295 — FITP
+
+**Shape:** V2 — the cold-start control  ·  **Opens on:** narration: Talia rejected as weak, and the lie inside that  ·  **Hands over at:** the dingy bedroom, Sylvie's ‘Hello, moonshine!’  ·  **CPI:** $5.12  ·  **Q1 is 6% of the script**
+
+> **One script, and no PS.** This variant rests on a single script and is recorded as an observed
+> variant rather than a template. Its opening is narration only — no scene, no dialogue — running
+> straight into the base.
+
+```
+**\[Exterior. Gothic mansion. Night\]**
+
+He rejected her because he thought she was weak. Little does he know it is all a façade. Talia’s wolf is unlike any other. She is a silver wolf, the very incarnation of the Moon Goddess herself, and destined to change the world they know.
+
+**\[Interior. Gothic mansion kitchen. Day\]**
+
+“Miss Talia\! Miss Talia\!”
+
+The chorus of excited squeals greeted her as she entered the packhouse kitchen. Talia smiled, sinking to her knees as the ten young pups ranging from four to thirteen rushed to greet her. She laughed, hugging each of them tight, rubbing noses with a few she was particularly close to.
+
+“Thank you so much for taking them today,” one of the female wolves said carrying a two-year-old.
+
+Talia stood accepting the pup who giggled at her and said, “It’s no problem at all. This is my favorite part of the day. Alright everyone let’s go on a scavenger hunt\!”
+
+“Yay\!” the pups exclaimed.
+
+**\[Exterior. Forest. Day\]**
+
+Talia herded the pups out of the packhouse and led them to the woods. This was how all her days started since her rejection. How Talia longed for the day she and her fated mate could have pups of their own.
+
+The Red Moon Pack was located in the southwest of Washington State about forty miles from Mount Rainier.  The pack used the city for most of their needs including shopping and schooling though their pups sometimes had a difficult time adjusting to a human-run school. Pack members who went on to college generally only went as far as Seattle or, more rarely, Portland, and Talia was no exception.
+
+**\[Exterior. Gothic mansion. Day\]**
+
+Their pack was not overly large, about four hundred members, a respectable size carefully nurtured by their previous leader, Alpha Edward. While most pack members lived in the packhouse, Talia was forced to live in the dungeon where she was mercilessly abused by Alpha Edward and his daughter Marcy. They would punish her for any slight flaw or mistake that Talia made. They enjoyed torturing her, even cutting her with a sharp silver blade, leaving streaking scars all over her back. Talia learned to blend in and stay unnoticed, like a walking secret. Eventually, she was moved to the dingy bedroom, further away from anyone in the pack. 
+
+Like the majority of pack members she was one of the unranked masses: the nameless cogs without which the pack would cease to function. Her parents had been fated mates and also unranked members though not without their own bit of prestige. When Talia was very little, both her parents died under mysterious circumstances, leaving her under Alpha Edward’s rule.
+
+Human beauty standards didn’t mean much to wolves who skewed more toward voluptuous profiles. High-ranking wolves were fit, muscular and aggressive whether male or female especially if they were warriors. The unranked members below them were not quite as extreme muscle-wise but still physically strong. Below them omegas lacked physical prowess and stamina. Though they didn’t stand a chance in a fight against a high-ranking wolf or even most unranked ones, omegas were still far stronger than humans, but they still stood no chance of being fated mates to anyone above their rank.
+
+As an unranked member Talia was…average. She was average height, if somewhat petite by wolf standards. Her form was pleasingly curvy though her breasts were only B-cup. Like most wolves she had a mane of thick copper-colored hair that reached just past her shoulders though her skin was on the pale side. Her only notable physical feature was her silver-gray eyes. Talia was average in every way: except her wolf.
+
+Wolf spirits usually awakened in their mid-to-late teens. The more powerful the wolf the sooner it emerged. Alphas, betas and some gammas awakened as early as sixteen while omegas might awakened as late as their early twenties. Talia, however, was an especially late bloomer. Even by age twenty she still didn’t have her wolf.
 ```
 
 ---
