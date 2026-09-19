@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Twenty-two Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Twenty-four Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -1411,6 +1411,195 @@ And then everything went black.
 
 ---
 
+## RCPI3328 — ROF
+
+**Shape:** Template E — dual-POV oracle  ·  **Opens on:** narration: a spell cast centuries ago, and the bond it shattered  ·  **Hands over at:** the kitchen, at Marcy’s blow  ·  **CPI:** $4.88  ·  **Q1 is 27.4% of the script**
+
+**Told:** third, roving off her · a chronicling narrator, Talia, Damon, Cassandra the Oracle · ahead of her throughout — about seventy per cent of the Q1 is scenes she is absent from · a century, closing on one day · opens on a law
+
+```
+Centuries ago… a spell was cast. A betrayal so deep, it shattered the strongest fated mating bond the realm of Wolves had ever seen before.
+
+To Break their bond…To break their power. To let the Moon Goddess lose her chosen Lovers to lead them all was a crime of the darkest of hearts.
+
+To feed the greed of a council of aging Alphas, the Seer broke the fated mating bond between the Moon’s chosen….Talia and Damon. The strongest Alpha Luna couple ever existing.
+
+Their memories stolen.
+
+Their hearts shattered.
+
+Their love buried alive beneath betrayal and time.  
+**\[Interior, Underground Stone Hall, circular chamber carved from rock with faint shafts of light filtering down, Day\]**  
+A circular stone hall deep beneath the earth. Torches blaze along blood-marked pillars. At the center, two figures kneel…Alpha Damon and Talia, bound in iron-forged chains laced with wolfsbane and moonroot, their heads lowered but their spirits unbroken.
+
+Around them, the Council of Alphas stand in a circle, robed in black, their faces hidden beneath silver masks of power. At the far end stands a woman cloaked in white…Cassandra, the Oracle. The air vibrates with ancient magic.
+
+A bowl of still water sits in front of her. The waters of Vision. The binding spell waits.
+
+The Council President, a man with eyes like rusted steel, stepped forward, voice slicing through the silence.
+
+“Do you understand, Oracle?” he asked sharply. “Just break them. We don’t care how. All we know is that together, they’re unstoppable. That power must end.”
+
+Cassandra’s voice cracked as she whispered, “I cannot do this. You ask me to go against the laws of the Moon. To break a bond blessed by destiny itself.”
+
+“You will do it,” the president snapped. “Or you’ll be cast out…exiled from every sacred circle. Your gifts stripped. Your name erased.”
+
+Her hands clenched, nails biting into her palms as a tremor ran through her spine. She shook her head slowly. “This bond was born of light. To sever it will come at a price. You are inviting ruin.”
+
+The council roared in unison, their chant rhythmic and deafening, “You must obey. You must obey. The law bends to us. The world bends to us\!”
+
+Cassandra’s lips quivered. She looked once more at Damon…his jaw tight, eyes burning with fury….and then at Talia, who, despite her bruises and chains, met her gaze with haunting calm.
+
+Talia whispered, her voice dry from thirst and pain. “Don’t do this.”
+
+Damon’s voice followed, low and guttural, filled with rage barely restrained. “You break this bond, you unleash chaos. The goddess will punish us, you will doom us all.”
+
+But the chamber did not care for warnings. It only demanded obedience.
+
+Cassandra exhaled sharply, and with shaking arms, she raised her hands over the bowl. Ancient symbols began to glow along her wrists and forearms, reacting to the spell only she could cast. The waters began to churn. Light bled from the edges of the bowl, illuminating the room in a ghostly glow.
+
+“By the will of the Circle…” she began, voice cracking under the weight of guilt, “By the silence of the Moon… Let what was written… be undone.”
+
+From Damon’s chest, a thread of silver light emerged…glowing, pulsing like a heartbeat. Another thread floated from Talia. They twisted in the air like lovers reaching out…desperate, unwilling to part.
+
+Talia screamed. “No\!”
+
+Damon roared, his entire body convulsing. “Talia\!”
+
+And then, with a sound like breaking bone and thunder, the thread snapped.
+
+A blinding light flooded the chamber. Both Damon and Talia collapsed, motionless. Their mating bond, their memories, their love… gone.
+
+The Council stood satisfied, masks hiding their smug relief.
+
+“It is done,” the president declared coldly.
+
+But even as the spell faded, and the magic settled into stillness, the air in the chamber felt… wrong. Empty. As if something sacred had been ripped from the world. 
+
+But the council wasn't done yet, they picked up Talia’s frail barely breathing body and against the Laws of the Moon Goddess, against the laws of wolves, regardless of Demon’s Howls and screams they threw her out the tower’s window.
+
+And far above, where the Moon Goddess watched in silence… clouds began to gather.
+
+Because some bonds were never meant to be broken.
+
+Because prophecy always finds a way back.
+
+They may have forgotten, and Talia may have died, but fate…never forgets.
+
+It had been a century since the ritual. A hundred years since fate was fractured, since the Moon wept and the bond between Talia and Damon was torn by force. The world had changed, but time had not healed what had been broken.
+
+**\[Interior, Red Moon Pack Servants’ Quarters, cramped room with worn cots and dim daylight seeping through small windows, Day\]**
+
+Reborn into the Red Moon Pack, Talia was no longer a daughter of the Moon but an omega slave. She moved barefoot through the stone corridors with a basket of laundry, her blistered hands raw, her back aching from endless work.Once chosen, once cherished, now branded as nothing—an Omega, a nobody, the lowest of the low. A wolfless girl with no name, no lineage, no worth.
+
+She lived in the shadows. Beaten, starved, shoved into the attic like trash. Days blurred into scrubbing floors, carrying loads, obeying orders. Nights ended on a moldy mattress, a tattered copy of *Cinderella* clutched to her chest—the last relic of a life stolen long ago.
+
+Her wolf had gone silent, snuffed out by years of hunger and abuse. Without it, she was little more than human in a world ruled by predators. And every day, the pack reminded her of it.
+
+“Watch it, rat,” a young she-wolf sneered, slamming into her shoulder. The basket tipped, laundry scattering across the dirt floor. Laughter filled the hall.
+
+Talia dropped to her knees, gathering the clothes with shaking fingers. No one offered to help.
+
+“She doesn’t even have a mate,” another voice spat. “No wolf, no power. Just a burden on this pack.”
+
+The words cut, but deep in her chest something still stirred—a faint echo, a thread of memory she couldn’t name. A pair of golden eyes that haunted her dreams.
+
+Fate was whispering, a truth buried but not erased. That she was more than a slave. That she was the most powerful Luna the universe had ever known. That she was fated to the greatest Alpha who had ever lived.
+
+She just didn’t know it yet  
+**\[Interior, Stormfang Court, grand stone chamber with banners draped along towering walls and sunlight cutting through high windows, Day\]**  
+Far away, in the towering halls of the Stormfang Court, Alpha Damon stood before the Council of Alphas. Age hadn’t softened him…his presence was fierce, his body battle-scarred, and his wolf restless beneath his skin. He ruled a powerful pack, but power without connection had grown hollow.
+
+Damon was now the leader of the Dark Howlers, the fiercest pack in the realm. He was the most powerful Alpha in all of North America. Women threw themselves at him. Rulers feared him. He could seduce a she-wolf with a glance, or tear out a man’s throat just as easily.
+
+Damon was untouchable. 
+
+He scorned the idea of love. Rejected every political match. Not a single potential bride, no matter how noble or well-bred, could stir his affection. None were worthy of being his Luna, none fit to rule by his side.
+
+Love, to Damon, was weakness. A chain meant to bind and tame him. And Damon would never be tamed.
+
+But the council demanded he choose.
+
+“You’ve been unbonded long enough,” the Council President declared. “The time has come. You will take a mate.”
+
+Damon’s jaw tensed. “I will not be forced.”
+
+“You mistake this as a choice, Alpha Damon,” another elder replied. “The balance of power demands it. Your isolation unsettles the other packs. A lone Alpha with unmatched strength… it threatens stability.”
+
+“Stability,” Damon echoed, his voice a growl. “Or your control?”
+
+The President stepped forward, cold and unflinching. “We have selected candidates. Daughters of high-ranking Alphas. Noble blood. Loyal. Obedient.”
+
+Damon’s lip curled. “None of them call to my wolf.”
+
+And it was true. What Damon himself had forgotten, his wolf had never lost. A century ago in a past life, his bond to Talia had been ripped away, buried under blood and time. 
+
+Damon’s mind no longer remembered the devotion he had felt for her, but his wolf still searched for her—in the scent of strangers, in the eyes of every woman he met. Silent. Waiting. Refusing to speak until it was certain. Until it found her again.
+
+  
+
+A council member leaned forward, his tone silk-wrapped in authority.
+
+ “A bonded Alpha pair becomes more than rulers,” he said, voice carrying across the chamber like a warning wrapped in fact. “They become unstoppable. We cannot risk that again. Which is why we've selected carefully.”
+
+He paused, letting the implication settle.  
+ “We’ve searched for a Luna-worthy girl in the Red Moon Pack… Go and meet her.”
+
+Damon’s eyes narrowed, but he didn’t face them. His voice came low, controlled, like the coil of a predator moments before it strikes.  
+ “Meeting doesn’t mean I agree to whatever bond you try to put upon me.”
+
+A long silence followed. No one challenged him. But the air grew dense with unspoken guilt… and something colder: strategy.
+
+The council remembered the last time. The last girl. The power that surged when love wasn’t assigned, but destined.  
+**\[Exterior, Castle Grounds, towering fortress walls veiled in steady rainfall, Day\]**  
+Back in the Red Moon Pack, rain began to fall. Talia stood outside the servant quarters, letting the cold water soak her torn dress. Her fingers brushed the scar near her collarbone—the ghost of a wound from another lifetime, where something powerful had lived and died. But in this lifetimeTalia was weak, wolfless, and on her own.
+
+She often wondered why she hadn’t shifted yet. Why the Moon had stayed silent. Why her dreams were filled with fragments of faces and voices she had never known. Visions not of this life, but of the one before—the life she could no longer remember.
+
+**\[Interior, Royal Pack Mansion, morning. The grand hallways of the mansion where servants skitter about.\]**
+
+But that day, something was different. Whispers ran through the pack—electric, hushed, breathless. A visitor was coming.
+
+Alpha Damon.
+
+He too had walked away from his past life, reborn as the feared Alpha of the Dark Howlers. The memories of who he had once been, and of the love he had lost, stolen from him. But his wolf still remembered—searching, restless, waiting for the mate it had once sworn to protect.
+
+Little did Talia know, the stranger about to enter her world was no ordinary Alpha. He was her fated mate, bound to her across lifetimes. Neither of them remembered the past life, and fated mating bond they had shared… but fate never forgets.  
+**\[Interior, Royal Pack Mansion, day. the throne room\]**  
+Alpha Edward, leader of the Red Moon pack, was desperate to secure his political power. He invited Damon to meet his daughter, Princess Marcy, beautiful, cunning, cruel. She intended to make him hers.  
+**\[Interior, Royal Pack Kitchen, Day. A large and elaborate kitchen where serving girls prepare elaborate feats.\]**  
+Talia feared their union. *Would Marcy succeed where so many others had failed? Would Marcy’s cruelty only intensify as Luna to such a powerful Alpha?*   
+**\[Interior, Alpha Mansion Bedroom, lavish chamber with ornate furnishings and sunlight spilling through tall windows, Day\]****  
+**Inside the Alpha mansion, Marcy twirled in front of a mirror in a silk gown gloating in front of her servant Talia. She rejoiced, Alpha Damon is coming…the fiercest Alpha of all….
+
+The most powerful Alpha in the realm. Soon to be hers.  
+**\[Exterior, Castle Grounds, towering fortress walls veiled in steady rainfall, Day\]**  
+As Alpha Damon crossed the threshold into Red Moon Pack territory with his mated Betas, Caden and Maya, a strange stillness swept through the air. The skies darkened, not with storm—but with memory. It wasn’t seen, but felt. Ancient. Alive. Like a current pulling threads back into place.
+
+His boots landed heavily on Red Moon soil, but what struck harder was the silence that followed…an eerie quiet, as if the earth itself had inhaled.
+
+His wolf stirred uneasily beneath the surface. Damon didn’t need confirmation, he already knew: no one in the Red Moon Pack could be trusted.  
+**\[Interior, Royal Pack Kitchen, day. a large and elaborate kitchen where serving girls prepare elaborate feats.\]**  
+In the kitchen, on the other side of the estate, Talia froze mid-step.
+
+The bucket in her hand slipped, crashing to the ground. Water spread across the stone floor, but she didn’t move.
+
+Her breath caught.  
+Her fingers trembled, though she didn’t know why.
+
+Something inside her—something long buried, torn apart in another lifetime—was beginning to stir.  
+A pulse. A whisper. A name without sound.
+
+Neither she nor Damon remembered who they had once been, or the bond the Moon Goddess had forged between them. But as their paths drew closer, the cut threads of that bond began to twitch, raw ends reaching for each other across the void of time.
+
+Fate was waking. Their wolves could feel it even if they could not—an ancient pull dragging them back together, as if the universe itself demanded their reunion.
+
+What will happen when Talia and Damon finally meet again?  
+Will their wolves remember before it’s too late… before Princess Marcy claims him as her own?
+```
+
+---
+
 ## RCPI5956 — ROF
 
 **Shape:** Template ROF-F1 — the hunt  ·  **Opens on:** Damon: the Alpha every she-wolf wants and none can reach  ·  **Hands over at:** the packhouse kitchen, at Marcy’s blow  ·  **CPI:** $5.74  ·  **Q1 is 11.6% of the script**
@@ -1486,6 +1675,436 @@ She couldn't tolerate his attention drifting to anyone else… especially not to
 A flicker of fear crossed Marcy's eyes… a fear she refused to name.
 She grabbed Talia's arm and dragged her into the kitchen.
 Meanwhile, Damon stood frozen… unable to process what he had just seen. Those eyes… they were the same ones that haunted his dreams. That face… the one that had refused to fade from his memory for years.
+```
+
+---
+
+## RCPI6370 — ROF
+
+**Shape:** Template ROF-F1 — the hunt  ·  **Opens on:** Damon in his own voice, throwing open a window in his enemy’s house  ·  **Hands over at:** Nora waiting in his room  ·  **CPI:** $5.91  ·  **Q1 is 19.5% of the script**
+
+**Told:** first, Damon · Damon and his wolf, which argues with him as a separate voice · ahead of Talia for all of it — she is watched, never entered · two nights and the day between · opens on a person
+
+```
+Deep in the halls of my greatest enemy, I threw open the guest-room window and dragged in a breath of cold air.
+
+  
+
+I had never wanted a woman so badly.
+
+  
+
+“Damn it. What is wrong with me?”
+
+  
+
+“You know,” my wolf said. “Find her.”
+
+  
+
+“No.”
+
+  
+
+I lived by control. This mate bond felt like betrayal—my body, my instincts, even my wolf turning against me.
+
+  
+
+I had come to Red Moon to wed the princess. 
+
+  
+
+But not even she could silence my wolf. 
+
+  
+
+Nothing could rip the girl’s scent out of me. No matter how far I tried to bury my desire in lust, anger, or duty, my wolf kept turning back to the same copper-haired girl.
+
+  
+
+No shower could wash her scent away.
+
+  
+
+But why? I’m still a free man, a bachelor and the realm’s fiercest alpha… Aren’t I?
+
+  
+
+At two in the morning, I gave up on sleep and went to run.
+
+  
+
+Crossing the main floor toward the garden, I caught it—
+
+  
+
+Freesia. Citrus. Her.
+
+  
+
+Without thinking, I turned and followed her scent straight to the kitchen.
+
+  
+
+**\[Interior, Red Moon Pack House Kitchen, Night\]**
+
+  
+
+The kitchen was dark except for the refrigerator’s pale glow.
+
+  
+
+She was bent inside it, small and unaware. I stepped closer and breathed her in. Her scent hit like strong liquor, and my wolf surged—hungry to touch, taste, claim.
+
+  
+
+It was her. The girl who ran. I couldn’t scare her away again.
+
+  
+
+I cleared my throat.
+
+  
+
+She jolted, hit her head, and spun toward me, fear flooding her face. “I’m sorry,” she whispered, dropping her gaze as if bracing for pain.
+
+  
+
+The fridge light cut across her features. I lifted her chin.
+
+  
+
+Sparks shot through me.
+
+  
+
+Mate.
+
+  
+
+Then I saw the bruises.
+
+  
+
+A split lip. Shadow beneath one eye. Finger marks on her throat.
+
+  
+
+Rage exploded. Someone had laid hands on my mate.
+
+  
+
+“Who did this?”
+
+  
+
+She trembled. “No one. Please. Can I go?”
+
+  
+
+I caught her shoulder, barely holding myself in check—and then I saw the mark on her cheek. Oval. Ringed. Marcy’s ring.
+
+  
+
+My jaw locked.
+
+  
+
+Only then did I really see her: too thin, too fragile, terrified of me.
+
+  
+
+“I won’t hurt you,” I said.
+
+  
+
+She didn’t believe me.
+
+  
+
+I closed my eyes, trying to bury my frustration, breathing her in.
+
+  
+
+By the time I controlled myself, she was gone.
+
+  
+
+Damnit\!
+
+  
+
+I followed her scent into the garden, but the wind tore it apart among roses and wet earth until nothing remained.
+
+  
+
+Then the real question struck me: if she was my mate, why hadn’t she felt it?
+
+  
+
+My wolf went still. “I can’t feel her wolf.”
+
+  
+
+What? Was my fated mate… Wolfless?
+
+  
+
+**\[Interior, Red Moon Pack House Guest Room, Dawn\]**
+
+  
+
+That night, sleep came in scraps. When it did, I dreamed of the copper-haired girl trapped behind an invisible wall while shadows beat and choked her. I threw myself at it and never reached her.
+
+  
+
+By dawn, I called my beta Caden through our mindlink. “My room. Alone.”
+
+  
+
+He took one look at me, at Marcy’s torn lace on the floor, and said, “You look like hell.”
+
+  
+
+I ignored it. “How did it feel when you met Maya?”
+
+  
+
+“Like my life finally made sense.”
+
+  
+
+Mine didn’t. Mine felt like rage, panic, and the memory of bruises.
+
+  
+
+“Did you ever want to fight it?”
+
+  
+
+He looked horrified. “No. If she were in danger, I’d protect her. You don’t survive this by walking away. You face it together.”
+
+  
+
+Together.
+
+  
+
+Impossible.
+
+  
+
+When he asked if we were still leaving after breakfast, I hesitated.
+
+  
+
+“We may stay longer,” I said.
+
+  
+
+**\[Interior, Red Moon Pack House Study, Morning\]**
+
+  
+
+The moment breakfast ended, I went to Alpha Edward.
+
+  
+
+Yesterday, I had tried baiting him. He gave me nothing—too smooth, too careful. So this time I came at him directly.
+
+  
+
+“Do you know how your omegas are treated?”
+
+  
+
+His answer was polished: shelter, food, kitchen access, discipline no harsher than laps or push-ups. No abuse. No cruelty.
+
+  
+
+I let him finish.
+
+  
+
+Then I cut in. “Explain this. I saw an omega untouched. Hours later, she was bruised, with a handprint on her throat.”
+
+  
+
+Edward hardly blinked. “Perhaps they fought among themselves.”
+
+  
+
+“Why don’t we ask your daughter?”
+
+  
+
+His expression sharpened.
+
+  
+
+“A Luna protects the weak,” I said. “She does not strike them.”
+
+  
+
+He begrudgingly promised to investigate.
+
+  
+
+I left with no truth—but now he knew I had seen enough to become dangerous.
+
+  
+
+**\[Interior, Red Moon Pack House Hall / Damon’s Room, Later\]**
+
+  
+
+Later that night, my wolf would not let it rest.
+
+  
+
+“Are you thinking of rejecting her?”
+
+  
+
+“I’m thinking of protecting her.”
+
+  
+
+“Keeping her close protects her. Rejection does not.”
+
+  
+
+I hated that he was right.
+
+  
+
+If Edward learned she was my mate, she would become leverage at once—an Omega hidden in his pack, easy to lock away, threaten, hurt, and use against me.
+
+  
+
+No one could know.
+
+  
+
+But if her wolf had truly retreated, then she might not feel the bond at all. At most, she would feel a simple pull. If I wanted her, I would have to win her the human way.
+
+  
+
+Romance.
+
+  
+
+The thought offended me.
+
+  
+
+I had never courted a woman. I had never needed to.
+
+  
+
+Still, one truth remained: whether I rejected her or not, I had to keep her safe.
+
+  
+
+But I had to find her first.
+
+  
+
+I ran through the halls of the packhouse of my greatest enemy.
+
+  
+
+I was desperate. I’d seen her twice, caught her scent - but she eluded me still.
+
+  
+
+*Was she a ghost come to torture me?* 
+
+  
+
+I had never been this anxious before. 
+
+Who was that girl? Why did her scent set my heart ablaze?
+
+And what the hell was I going to do to find her?
+
+I had to be quiet... I sensed Edward was already growing suspicious... No one in the Red Moon pack, especially their Alpha, could be trusted. I was in enemy territory after all... 
+
+*What would happen if they caught me? What would I say if I found her?*
+
+Maybe I was too close to it all. Maybe… I needed to take a step back. Maybe… I needed to go back to the garden.
+
+**\[Royal Pack Mansion Garden Courtyard, nighttime, Snow-covered formal gardens with iron gates, bare tree branches outlined in white, moonlight reflecting off pristine snow.\]**
+
+I halted in the middle of the garden, nostrils flaring as I inhaled deeply, searching for her scent.
+
+The freesia and citrus still lingered in the air, but it was interwoven with the overpowering fragrance of hydrangeas and roses, scattered wildly by the wind.
+
+"Shit\!" I cursed, my fists clenching. "I lost her. I'm an alpha, damnit\! Why can't I find her?"
+
+'Maybe because you scared the soul out of her last night,' My wolf growled.
+
+I frowned. 'I scared her?'
+
+'You grabbed her, cornered her, demanded answers... You think she's not used to being mistreated?’
+
+I cursed under my breath. I hadn't considered it from that angle.
+
+Two nights before, the girl had entered my room unannounced.
+
+I was there — but I wasn't alone. Marcy. On her knees. Between my legs.
+
+The girl's eyes went wide before Marcy whipped around, fury blazing.
+
+I saw the fear shoot up her spine before I even had a chance to speak.
+
+"Stop\!" I barked. But she was already gone. That was the moment my world had shifted.
+
+Her scent hit my veins like a spark of kindling, igniting something primal. My wolf howled the truth again and again.
+
+Two nights later, the girl's face still lived in my mind. Her wide, fearful eyes. The bruises marring her delicate face. The way she shrank when I spoke. It made something primal inside me snap.
+
+'If she's my mate, why didn't she feel it? She should have wanted to be near me, not running for her life.'
+
+'Maybe she doesn't know you're her mate.'
+
+'Is she too young?'
+
+'No, she's small and malnourished, but she's definitely over eighteen.' My wolf hesitated. 'The problem is... I can't sense her wolf.'
+
+My body stiffened. 'She's a human?'
+
+That thought made me recoil. A human? The Moon Goddess paired a fragile human with an Alpha like me? That was insanity.
+
+'No,' my wolf corrected. 'She's a she-wolf. But for some reason, her inner wolf hasn't awakened. It could be abuse. Starvation. Or something darker. Maybe… her wolf has been silenced."
+
+Silenced? Who would do such a thing? What reason could they possibly have to justify such cruelty? Ripping a wolf from her other half, severing the sacred bond between soul and beast. I couldn't imagine a fate more brutal. More inhumane.
+
+I raked a hand through my hair, my frustration mounting. I'd frightened her. I let her leave without food. And now, she was out there—alone, vulnerable.
+
+'How do I fix this?'
+
+My wolf growled. 'Fix what?
+
+You came here to seduce Marcy, ruin Alpha Edward's plans, and leave.
+
+What changed? You want to apologize for being an ass and take her out for dinner?'
+
+I scowled, staring at the darkened tree line in the distance.
+
+\[SFX: TREES RUSTLING IN THE WIND\]
+
+I wasn't the kind of man to coddle or chase after anyone. I told myself to forget her, to move on.
+
+**\[Royal Pack Mansion, night. Grand Stairway, Interior, A large staircase lined with ancestral portraits, burgundy carpet, wall sconces mounted with dim lighting.\]**
+
+I stormed up the stairs, each step heavier than the last. My blood ran hot, my chest tight with frustration I couldn't shake.
+
+She ran from me.
+
+The copper-haired girl with those wide, frightened eyes and the scent that still clung to my skin. Like she wanted nothing to do with me.
+
+Fine. Let her go. If she was rejecting me… I would simply replace her. I was the damn alpha. I had no shortage of willing candidates.
 ```
 
 ---

@@ -2183,6 +2183,40 @@ lines above.
 FITP-T4 (3). Twelve scripts, of which nine need fetching. FITP-V1 and FITP-V2 are single scripts with
 nothing to compare.
 
+**STYLE SPREAD COMPLETE — all 14 arcs, 51 winners read, 2026-09-19c.** `winning_openings.md` holds
+**twenty-four** entries, each with a **Told** line. Every winner's Q1 was established from scene order
+rather than from its recorded figure.
+
+**Arcs holding one telling — one entry each.** ROF-A (three submissions of one Q1) · ROF-B (all three
+have NO Q1 at all: the base's first scene is the script's first scene; RCPI2245 and RCPI3989 are one
+text differing only in their tails) · ROF-C (two of three have no Q1; only RCPI3388 writes an opening) ·
+FITP-T3 (three dated drafts by one writer) · FITP-T4 (RCPI3249, RCPI3362, RCPI4272, RCPI3798 — four
+unrelated stories, all told roving with the listener ahead for ~60%).
+
+**Arcs holding two instruments — both entered.** ROF-D (close/level RCPI2458 · roving/ahead RCPI3215,
+RCPI6091) · ROF-E (**added this pass**: first-person Talia, level, one day RCPI5981 · chronicle,
+roving, a century, opens on a law RCPI3328 — RCPI3190 is the same writing as RCPI3328 at 79%, the
+revision changing amnesia to reincarnation without changing the telling; RCPI3313 is roving too) ·
+ROF-F1 (**added this pass**: third roving RCPI5956 · **first person Damon throughout** RCPI6370, in
+which Talia is never entered) · ROF-F2 (RCPI6975 · RCPI6390) · ROF-G (RCPI2470 · RCPI3256) · FITP-T1
+(the shared Q1 RCPI3962 · RCPI4220, which narrates Damon's half as "I") · FITP-T2 (roving RCPI3931 ·
+close RCPI4093; RCPI3963 and RCPI4013 are told as RCPI3931 is).
+
+**What separates tellings, measured across all 51:** person and distance · whose heads · how much of
+the Q1 keeps the listener ahead of Talia · time covered · whether it opens on a person or on a
+place/law. Person did not vary inside ROF-D or FITP-T4; heads and listener position did. Full method:
+`style_spread_questions.md`.
+
+**Findings recorded, not acted on.**
+- RCPI4272 carries `PS0: Produce Base Script as is` and a `BASE SCRIPT:` heading, yet holds 2,057 words
+  of the writer's own material above the base. The label is wrong.
+- RCPI3313 (ROF-E), RCPI3798 and RCPI4272 (FITP-T4) open on the identical sentence — one "Parallel
+  Prophecies" story written once for each base, filed in two arcs.
+- RCPI3213's body heading is `BASE SCRIPT:`, not `Script:` — anything keying on the literal string
+  misses it.
+- **The Write tool strips end-of-line whitespace**, destroying the hard-break markers Drive exports
+  carry. Cached scripts must be written through the shell, not Write.
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc
