@@ -56,7 +56,9 @@ it, all 5 FITP templates have it, and **FITP-V1 and FITP-V2 have NEITHER** — z
 zero merge-target entries. An arc routed to a variant sent the tool looking for something absent. The
 cold-start instruction already handled both by name; the stage checks did not. One sentence added.
 
-**RESULT: v2 carries 96 negatives against the live prompt's 103** — seven fewer, while carrying two
+**RESULT: v2 carries 96 negatives against the live prompt's 103** (counted one per INSTRUCTION
+carrying a negative, not per word — a plain word-occurrence grep reads 57 against 62, same direction,
+different scale; recount the same way or the figures are not comparable) — seven fewer, while carrying two
 jobs the live prompt does not have. Zero edit history. 447 lines against 429. All eight files traced
 from where they are read to where their product lands in the output.
 
