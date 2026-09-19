@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Nineteen Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Twenty-one Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -127,6 +127,317 @@ Background: Royal Pack Kitchen - Interior, a large and elaborate kitchen where s
 
 ```
 **[Royal Pack Kitchen, day. a large and elaborate kitchen where serving girls prepare elaborate feats.]**
+```
+
+---
+
+## RCPI3388 — ROF
+
+**Shape:** Template C — in-media-res collision  ·  **Opens on:** Talia alone in her attic room, dressing for Marcy's engagement party  ·  **Hands over at:** the kitchen at night, her scent dragging him to her  ·  **CPI:** $5.99  ·  **Q1 is 40.8% of the script**
+
+```
+**Script:**
+
+
+
+**\[Interior: Attic, night. A dim and dusty attic, dilapidated and drafty.\]**
+
+“Men never recognize which women are vipers until it’s too late.” I thought to myself. I hope Marcy’s betrothed knows what he’s getting himself into.
+
+
+
+Unfortunately, I am not allowed to have an opinion about this whole affair. I am just a servant in this household, and therefore need to be seen and not heard. I try my best to tidy my unruly copper colored hair in the tiny mirror of my small attic bedroom. Sighing, I stare at my reflection.
+
+
+
+“I am too skinny.” I whisper to myself. In the human realm, men prefer waifish damsels, who make even the most unimpressive looking man look powerful. But in my world, men like strong, healthy looking women. We’re werewolves, after all, and in order to serve the needs of the pack, everyone must be able to pull their weight.
+
+
+
+I’ve always been a runt, which is why I live my life as a servant and an Omega in this pack. Gazing at my plain green dress, I silently wish for another life.
+
+**\[Interior: Royal Pack Mansion, elaborate decorated for a party, common area\]**
+
+My eyes travel to my collarbone where a delicate gold chain with tasteful emeralds sits. This necklace belonged to my mother, and it is the only thing of value that I own. Today wasn't just Marcy Redmayne’s engagement party —it was also the anniversary of my mother's death. Her grave would be desolate and lonesome while I was forced to attend this celebration.
+
+**\[Interior, Royal Pack Mansion, lavishly decorated common hall glowing with ornate party décor, Evening\]**
+
+That night, The Red Moon Pack had spared no expense for their princess’s engagement to Alpha Damon, the most powerful Alpha in North America. The pack house was lavishly decorated, important Alphas from all over had gathered, and everyone looked festive.
+
+
+
+Everyone except me.
+
+
+
+"Talia, where do you think you're going?" a sharp female voice called out.
+
+
+
+I turned to see Marcy approaching with her servants. Even in her flowing white party dress, there was nothing gentle about her. Her blonde hair framed her perfect face, but her eyes were cold.
+
+
+
+"Are you planning to miss an occasion as important as this and embarrass your new Luna?" Marcy demanded.
+
+
+
+I looked down, too intimidated to meet her gaze. "I was just getting some air," I mumbled.
+
+"Is that so?" Marcy narrowed her eyes at me before cracking a smile. "Good. I want to talk to you about something."
+
+
+
+"Why?" I asked cautiously.
+
+
+
+"Relax," her grin widened. "I just want to borrow the necklace you're wearing. It'll go perfectly with my wedding dress."
+
+
+
+"Sorry, but no," I refused without hesitation. "This was my mother's."
+
+
+
+Marcy's gentle facade dropped instantly. "Then don't blame me. I need it\!" She signaled to her servants.
+
+
+
+Before I could react, they grabbed my arms, forcing me to kneel.
+
+
+
+"What are you doing?" I gasped as Marcy yanked the necklace from my neck. "Give me back my necklace\!"
+
+
+
+"Stop\!" I cried out, struggling against their grip. "You can't do this\! That's all I have of her\!"
+
+Marcy struck me across my face with brutal force. I hit the ground hard. Pain exploded in my jaw. I tasted blood. My lip was split wide open, and warm, thick blood poured down my chin.
+
+
+
+I clenched my fists, trembling with rage, but I was powerless. Marcy was to be the Luna of our pack. Even if I wanted to fight back, what could I do? A lone girl with no family, no power, no wolf... I had no strength against the Alpha's bride to be.
+
+
+
+Marcy reached out and yanked the necklace from off my neck. Holding up to the light I watched as the emeralds twinkled in Marcy’s face.
+
+
+
+“Why do you need a servant’s necklace? You are the princess of the Red Moon Pack\! Surely, you have many jewels to choose from\!” I ask her. Marcy only sneered at me.
+
+
+
+"Eww, this necklace is so cheap," Marcy said, examining it casually. "How could your mother leave you such a pathetic thing?"
+
+
+
+She threw my necklace to the ground, the chain instantly breaking, the gems scattering across the floor.
+
+
+
+"I am the daughter of a noble Alpha." Marcy stepped on my hand as I tried to gather the pieces. "Learn how to respect your new Luna." With the reflexes of a predator, Marcy dragged me off the ground by the hair and violently slapped me across the face. The blow sent me crashing to the floor, Tears burned at the corners of my eyes, but I forced them back—I wouldn’t give her the satisfaction.
+
+
+
+My cheek throbbed. The skin around my eye pulsed and burned—I could already feel the bruise forming, swelling. And she just stood there, smirking, while I lay at her feet, bruised, battered, and utterly humiliated.
+
+
+
+Just then, the party music started. Marcy straightened her dress and walked away haughtily. Gasping for air and fighting back the burn of tears behind my eyes, I continued my search for my mother’s gems. I crawled across the corridor to pick up the last emerald when suddenly the hairs on the back of my neck stood at attention. My head snapped up and noticed a tall figure watching from the shadows—Alpha Damon himself. His blue eyes had darkened as he watched me from a distance.
+
+
+
+ The moment our eyes met, it was like the world fell silent. My heart stuttered—then raced. I’d never felt anything like it before. A pull so fierce, so undeniable, it left me breathless. Like my soul had been waiting for his. It wasn’t just attraction. It was something deeper…Something that shook me to my core.
+
+On trembling legs, I rose, heart pounding like a war drum in my chest. I kept my eyes down, praying I could slip away unnoticed. But the moment I locked eyes with the Alpha, panic seized me. I wasn’t supposed to be near him—if anyone saw, especially Marcy, I’d be as good as dead.
+
+I turned and bolted, pushing my way back into the crowded party. My breath hitched, my thoughts a blur. I wasn’t watching where I was going—until I slammed right into someone.
+
+ Marcy. The last person I ever wanted to see.
+
+I stumbled back.  Her eyes flared with rage, lips curled in disgust like she was ready to slap me across the face. But then—her gaze flicked past me.
+
+Damon.
+
+He was still watching. He was watching me.
+
+Marcy’s expression shifted in an instant. The fury didn’t vanish—it sharpened. Her eyes burned with hatred. I just stood there—small, silent, and shaking.
+
+Before I could react, her fingers clamped around my wrist, digging into my skin like iron claws. I gasped. She leaned in close, her breath hot with rage, her voice a venomous whisper against my ear.
+
+“Don’t even look at him,” she snarled. “He’s mine. If you don’t stay away, you’ll simply... vanish. And no one will even ask where you went.”
+
+After Marcy walked away and took her place next to Damon, pulling him away to the stairs, but I could still feel his gaze burning into me…Why? Why was such a powerful Alpha staring at me? Did he wish to punish me as well? Or was it something else?
+
+All of it was too much to bear. Marcy’s torment. The Anniversary of my mother’s death. Losing her necklace and that Alpha’s cold stare.
+
+I fled to the kitchen. Praying to hide myself in my work and chores, and my prayers were answered in the worst way possible.
+
+Suddenly, I was jolted by intense pain. A hand pulling at my hair.
+
+"There you are, Talia\! I’ve been looking for you\!"
+
+It was Anna, one of the lead Omegas, and Marcy’s personal attack dog.
+
+I yelped as Anna pulled my hair and dragged me toward the door.
+
+“You think you can do whatever you please, don’t you? You think you can just skip out on your duties because there is a party? No way, not on my watch\!”
+
+I tried to explain, but Anna didn’t let me speak.
+
+“I don’t want to hear it\! We all have to do our jobs, and when one pack member doesn't pull their weight, we all suffer\! You have to learn\!”
+
+**\[Hallway, Interior, dimly lit corridor with polished wood floors and ornate doors, two bedrooms facing each other at the end, Night\]**
+
+When Anna finally released my hair, we were on the second floor of the guest house. She grabbed a handful of stacked towels and shoved them into my hands.
+
+
+
+"Fifth door on the right. One of our guests needs fresh towels for their bathroom," Anna gestured in that direction.
+
+I took a step back. "Towels? But I?"
+
+"Are you arguing with me?" Anna hissed
+
+I gave in, I would drop off the towels, the night would be over, and I could go to sleep, so I scurried down the hallway and tried to get the chore over as quickly as possible.
+
+I softly tapped on the door and listened closely. It was silent. I questioned whether it was appropriate to enter if they were asleep, but any wolf would undoubtedly hear a knock.
+
+So I put my hand on the doorknob and slowly opened the door, but the moment I looked inside, my heart stopped, and I froze.
+
+**\[Royal Pack Mansion Guest Suite, Interior, velvet chairs, chandeliers burning low, Night\]**
+It was him. The Alpha Damon\! He was leaning back in the sofa chair with his head tilted up to stare at the ceiling. I felt my body go heavy again, and my palms began to sweat.
+
+Damon was there but he wasn’t alone.
+There was Marcy. On her knees. Between Damon’s legs.
+
+Marcy whipped around, her eyes blazing with fury as they locked onto mine.
+A jolt of fear shot up my spine. Retribution would be certain.
+
+Damon’s eyes snapped to me.
+“Stop\!” he barked.
+
+But I bolted from the room, too terrified to look back.
+
+What I didn’t know, what I couldn’t have known, was that in that moment, Damon’s world had shifted. My scent hit his veins like a spark of kindling, igniting something primal within him.
+
+Could it be? His inner wolf howled the truth at him, again and again. Me—a lowly omega, a serving girl without a friend—was his fated mate?
+
+\[SFX: FOOTSTEPS POUNDING UP THE STAIRS\]
+
+**\[Attic, Interior, dank cramped space with sparse furnishings and moonlight through cracks, Night\]**
+His booming voice echoed as I ran, ignoring the mocking laughter of Anna and the others, I ran until I reached the attic, shoving the cabinet against the door before collapsing in the corner, struggling to quiet my frantic breathing.
+
+
+‘Is this it? Is this the day I die?’ I thought to myself, heart racing, never realizing I had just lit a fire that would ripple through the entire pack house.
+
+\[SFX: SMACK AS MARCY HITS THE FLOOR, ZIP OF DAMON’S ZIPPER\]
+
+Back in Damon’s room, Marcy landed clumsily on her backside as Damon shoved her away, his expression thunderous and unreadable.
+
+
+"Who was that girl? The one from the party?" he demanded, hastily buttoning his pants.
+
+Marcy knew exactly who I was. The wolf-less bitch. How dare I step into an Alpha’s chambers uninvited? And worse, if word got out that she had been pleasuring Damon before he’d even proposed… Marcy would be humiliated. A laughingstock. Her reputation would be in ruins..
+
+Marcy’s jaw clenched with fury. She should’ve done more than just humiliate me at the party.
+
+But Damon didn’t notice Marcy’s simmering rage. He was too distracted, his mind replaying the moment when I walked in. How my freesia-and-citrus scent struck him, same as it had in the ballroom, he was sure of it now, his wolf had confirmed it the moment I entered the room, howling wild and urgent. Mate. All he could think about was pulling me into his arms.
+
+‘Mate,’ his wolf howled again.
+He had never expected to hear that word. Never wanted to. And yet, the moment I entered the room, something inside him had shifted, changed.
+
+His wolf snarled inside him. ‘Find her\!’
+
+Damon clenched his jaw. "Find her,” he ordered. “Now."
+
+Marcy hesitated, confusion flickering. Why would an Alpha give a shit about a slave? But Damon’s Alpha energy rolled off him, forcing her head to bow.
+
+
+"Yes, Alpha Damon," she said.
+
+But Marcy already knew who I was, and when she found me, she wouldn’t just stop there—she’d make me pay for interrupting her, pay with my own blood.
+
+Meanwhile, Damon paced in his room, running his tongue over his teeth, irritated beyond reason. His body still ached with unfinished release, but the thought of Marcy’s coconut scent made him recoil. It wasn’t her scent he wanted. It wasn’t her body he needed. It was mine.
+
+The girl with the smart doe eyes and copper-colored hair.
+
+\[SFX: HEAVY FOOTSTEPS ECHOING DOWN THE HALLWAY\]
+
+Damon prowled through the packhouse, inhaling deeply. Nothing. No trace of my scent.
+
+His wolf snarled. ‘Find her\!’
+
+‘If she was really my mate, why did she run? Why didn’t she feel it too?’ he asked himself.
+
+‘You had another shewolf on her knees in front of you,’ his wolf sneered. ‘What did you expect? That she’d throw herself into your arms?’
+
+Damon scowled. His instincts screamed at him to chase, but logic held him back. He knew that if he revealed too much and Marcy discovered the truth; that I was his fated mate, there was no telling what horrors she and her father Alpha Edward would unleash on me.For now, he would wait.
+
+\[SFX: KNOCKS ON THE DOOR\]
+
+Later that night, Marcy returned to Damon’s chambers. She couldn’t wait to tell him how she put me in my place, that wretched wolf-less slave.
+
+But when she saw Damon standing there, Marcy forgot all about me.
+And she utilized ALL her assets to make him forget me too.
+
+But Damon barely acknowledged her, his mind consumed by the memory of that freesia scent.
+
+Marcy advanced, “Hello, Damon.”
+
+Damon swiftly turned toward the door to see her peeking in. Damon hadn’t noticed if she had even knocked; his thoughts were tangled with visions of me, my scent, my gaze drowning out everything else.
+
+He never felt this distracted. He hadn’t even acknowledged our mating bond. If we didn’t either consummate it or reject it, he wouldn’t be able to function, because once the bond locked into our souls, he wouldn’t be able to think of anything or anyone else. And with his mind fixed on me, that left Alpha Damon open to attack.
+
+"Why are you here Marcy?" Damon growled dryly.
+
+"You look tense..." Marcy said, reluctantly placing her palms on his chest. "I can help you relax."
+
+Damon’s lips lifted into a cruel half-smirk. "And how would you do that?"
+
+"I know we aren’t mated yet, but we *are* engaged," Marcy purred.
+
+Damon observed her fingers trailing over his shirt. He noticed the big ruby ring on her hand, glittering in the low light.
+
+She was objectively beautiful—blue almond-shaped eyes, straight nose, full lips. But his wolf’s anger and dejection growled loud, and Damon shoved it down.
+
+Unaware of the storm inside him, Marcy inched closer, smiling seductively.
+"I can—"
+
+Before she could finish, Damon’s hand landed at the back of her head. He pulled her close for a kiss, dragging her toward the bed.
+
+“Wait,” Marcy breathed.
+
+"Wait?” Damon echoed. “What happened to ‘we’re engaged’? Get out."
+
+Marcy froze. “What?”
+
+"I said… GET OUT\!" Damon roared.
+
+What was he thinking? Taking marcy wouldn’t silence his thoughts of me. Now that he has seen his true mate the thought of Marcy touching him disgusted him. No, he needed to try to sleep. But his mind never stopped wandering back to me.
+
+\[SFX: CLOCK CHIMING\]
+
+**\[Royal Pack Mansion Royal Guest Suite, Interior, opulent chamber with canopied bed, gilded furniture, crystal chandelier, Night\]**
+
+The clock struck two. Damon lay restless, tension coiled in his muscles, his thoughts tangled in torment. Alpha Damon was suffocating in the stillness of our packhouse. He wanted air, control, escape from the new emotions burning in his chest.
+
+And then it happened. He caught it. My scent.
+
+Freesia, citrus. Me.
+
+I should have stayed in bed, but my foolish heart needed something to help me survive this day and numb the pain.
+
+**\[Interior: Royal Pack Mansion, night The grand hallways of the mansion\]**
+
+ Later that night, I slipped through the packhouse's shadow-filled corridors toward the kitchen. With everyone either celebrating or sleeping, it was the perfect time to sneak into the butler's pantry where I knew I could find some much-needed liquid relief.
+
+
+
+I hadn't meant to leave such a trail. But my scent betrayed me, dragging him to me like prey to a predator.
 ```
 
 ---
@@ -4666,6 +4977,471 @@ Somewhere inside the chaos, Sylvie’s voice broke through in my mind, steady bu
 I tried to hold on to those words while Edward’s anger kept coming.
 
 My vision blurred until the edges swallowed everything, sound turning distant and underwater. The last thing I felt was numbness crawling in, and then I drifted into black.
+```
+
+---
+
+## RCPI2122 — FITP
+
+**Shape:** V1 — fear ritual, extreme compression  ·  **Opens on:** Talia sealed in a coffin of starving rats on her eighteenth birthday  ·  **Hands over at:** Alpha Edward's summons, the delegation week  ·  **CPI:** $5.25  ·  **Q1 is 45.2% of the script**
+
+> **One script, one concept.** This variant rests on a single script and is recorded as an observed
+> variant rather than a template. Damon does not appear in it at all.
+
+```
+**SCRIPT****:**
+
+**They buried me alive in a coffin full of rats.**
+
+**It was a Fear Ritual, to awaken my wolf.**
+
+**“Alpha Edward is sick of waiting for you to shift\! Tonight your wolf awakens, or you die\!”**
+
+**Deep in the woods, under the blood moon, the Red Moon Omega boys forced me into the wooden box.**
+
+**The Omegas filled the coffin with starving rats.**
+
+**They tore into my flesh, inch by inch.** 
+
+**And I realized, if I didn’t shift, I was not only going to be buried alive, but eaten alive too.**
+
+**My name is Talia. I'm the weakest werewolf in the Red Moon pack. I’m a low-born, an Orphan who couldn’t even shapeshift. My womb was healthy, but without a wolf, I would never be anyone’s mate. So I was useless, expendable…. killable.**
+
+**I was getting hysterical as they covered me with dirt.** 
+
+**I let out a scream but it was choked.**
+
+**My fingers clawed at the coffin… But I don’t have claws… so my finger tips are ripped open and bleeding.**
+
+**And that’s when the drugs kick in…**
+
+**They fed me wolfsbane, a powerful hallucinogenic, before burying me.** 
+
+**It was part of the ritual. It had worked on them, during their initiations.**
+
+**But I wasn’t the same. I was something different.**
+
+**The story I had been told was that my real parents left me to die — a newborn, still twitching, still steaming, tossed into a forest full of starving wolves.** 
+
+  
+
+**One bit down on my ankle, another clawed my side.**
+
+  
+
+**But just before they could rip me open, the Blood Moon flared—and they backed away, trembling, whining, afraid of me, because I glowed moonlight silver.**
+
+  
+
+**I didn’t die, but the wolves adapted me into their pack.**
+
+  
+
+**It sounds like a fairytale, right? But years of mistreatment have taught me that fairytales weren’t real. I grew up a slave, beaten and abused by them.**
+
+  
+
+**I had forgotten all that... Forgot what I was. Until now.** 
+
+**But it was too late. All I felt was utter despair at the end of a lonely, terrible life.** 
+
+**I was running short of breath.**
+
+**The rats were eating me alive.**
+
+**I started convulsing.**
+
+**Something shifted inside me.**
+
+**Was it my wolf finally awakening?**
+
+**No. It was my organs shutting down.**
+
+**I go limp, my mind goes blurry…**
+
+  
+
+**Then something amazing happened:**
+
+  
+
+**In the haze, I saw a vision staring down at me:**
+
+***It was an Alpha, strong, with raven dark hair and piercing eyes, reaching for me…***
+
+**Seeing him suddenly created a new sensation in me, an ache between my legs.**
+
+**Then I heard a woman’s lilting voice:**
+
+***“Daughter of the Moon, you will awaken soon…”***
+
+**The Alpha seemed to float toward me, reaching for me.**
+
+***“But only if you let him mark and devour you…”***
+
+**The vision of the Alpha bared its teeth and lunged at me\!**
+
+**The terrifying energy of him shot through me like an explosion\! And then it settled into something else… something I had never felt before…**
+
+**There, on the brink of death, in my final resting place.… I finally got to experience it for the first time…**
+
+***I was in heat*****.** 
+
+**But it didn’t last long.**
+
+**Because then I died…**
+
+**\[SFX: MORNING BIRDS CHIRPING\]**
+
+**I woke up in the dirt, covered in blood.**
+
+  
+
+**Was it my blood?**
+
+  
+
+**No. It was the rats. Disembowled rat carcasses littered the ground around me.** 
+
+  
+
+**Who did that?** ***What*** **did that?**
+
+  
+
+**My mind slowly cleared, and I realized I wasn't dead. How?** 
+
+  
+
+**I saw the coffin –  It was torn apart by something large. I could see the claw marks that had ripped into the lid. They were huge. Monstrous, even.**
+
+  
+
+**What had happened? Was that a vision I had, or was it real?**
+
+  
+
+**I steadied myself and stood. Reborn.**
+
+  
+
+**If the Moon Goddess granted a second chance at life, it surely meant I had something special to give, right? I had always told myself I will figure out how to get out of this place, to find someone that could actually love me for who I was, to find a mate.**
+
+  
+
+**Was now the time?**
+
+  
+
+**I walked back toward the compound to try to figure out my next move.**
+
+  
+
+**I made it back to my dank, disgusting dungeon space. Home sweet home, I guess. I have a cot, an old tattered blanket, and a lamp I pulled from the trash.** 
+
+  
+
+**I washed up at the sink. I splash cold water on my face and look in the grungy mirror.** 
+
+  
+
+**And what I saw almost made me scream –**
+
+  
+
+**The iris of my left eye was violet\!** 
+
+  
+
+**I blink my eyes hard, praying it would disappear, and when I open them, it is gone.**
+
+  
+
+**“What is happening to me?” I thought, “Am I going crazy?”** 
+
+  
+
+**That’s when I heard the woman's voice again, faint but audible:**
+
+***“Daughter of the Moon, you will awaken soon…”***
+
+**“Hello?” I whispered. Nobody answered.**
+
+  
+
+**I quickly scrambled to my feet, looking for who it could be. I was the only one in the room.** 
+
+  
+
+**But not for long…**
+
+  
+
+**I suddenly heard the door of the dungeon slam open. Instantly, I freeze. The only person who slammed the door like that was Alpha Edward. He was the leader of our pack, and he was brutal. He was the one who authorized the burial, and the rats.** 
+
+  
+
+**“Well,” I thought to myself, “I’ve already died once today, may as well do it again…”**
+
+  
+
+**I heard two sets of footsteps.** 
+
+  
+
+**I snuck a peek down the hall… and my guts twisted. He was with Marcy, the Alpha's Daughter, Princess to the Redmoon pack. She was even worse than Alpha Edward – she had tormented me for my whole life.**
+
+  
+
+**Why would he bring her here?**
+
+  
+
+**Instinctively, I scramble and stand in the middle of the room.**
+
+  
+
+**“Alpha Edward, what can I do for you?” I ask, my hands clasped in front of me, trying to look as small as possible.**
+
+  
+
+**“Show me,” he demands with a gravelly voice.**
+
+  
+
+**“I'm sorry? Show you what?” I have no idea what he is talking about.**
+
+  
+
+**He lunged forward – “I SAID SHOW ME\!\!” He growled, baring his teeth. “SHOW ME YOUR WOLF\!\!”**
+
+  
+
+**“I… I don’t have one,” I said.**
+
+  
+
+**“Don’t lie, you little Orphan bitch\!” Suddenly, he grabs my shoulders, shaking me violently. “Why won’t you just let your wolf out\!?” he hissed. “I know it’s in there\! There’s no other way you could have gotten out of that coffin\!”** 
+
+  
+
+**He was so angry that he was starting to shift – I felt his claws, saw his fangs.**
+
+  
+
+**He finally let go, breathing heavily, trying to calm himself. And then I realized – that’s why he brought Princess Marcy; He could pass the baton of torment down to her, he could watch her punish me like the sadist he is.**
+
+  
+
+**“Lying to the Alpha of your pack is treason,” Marcy said.**
+
+  
+
+**“I’m not lying\!” I cried.**
+
+  
+
+**“Then how did you get out of the coffin? How did you climb out of the dirt?” Alpha Edward asked.**
+
+  
+
+**“I don’t know, I swear\! I just… woke up. I don’t remember anything else… except for the vision.” As soon as I said it, I regretted it.**
+
+  
+
+**“You had a vision?” Edward became urgently curious.**
+
+  
+
+**“No, well, I mean, it must have been the wolfsbane.”**
+
+  
+
+**Edward looked me up and down, as if trying to decipher something.**
+
+  
+
+**“I think you are planning something–”**
+
+  
+
+**“I’m not\!” I interrupted.**
+
+  
+
+**“HOW DARE YOU INTERRUPT THE ALPHA\!” Marcy growled as she grabbed the back of my neck and forced me to bow. “You should be grateful my father doesn't banish you\!”** 
+
+  
+
+**“Ah, but perhaps that’s what she wants,” Alpha Edward said. “To be banished, to get out of here, so she could try to retaliate against us from the outside. Isn’t that right, you skinny little mutt?”**
+
+  
+
+**My hands trembled so badly I needed to hide them behind my back.**
+
+  
+
+**“Marcy, teach her a lesson,” he said.**
+
+  
+
+**“Yes, Father,” she says, a sadistic smile coming over her as her claws started to dig into my skin.**
+
+  
+
+**A squeak escapes my throat. I am so scared, I feel like I'm going to pass out again.**
+
+  
+
+**Then I heard the dungeon door open, and footsteps running down the hallway\!**
+
+  
+
+**“Alpha Edward\!” An Omega soldier hurries in. “The Elders are here, they said they need to talk to you right now\!”**
+
+  
+
+**“What? Why?” Alpha Edward suddenly seemed worried.**
+
+  
+
+**“It’s about the Dark Howler pack, and the mating process.”**
+
+  
+
+**Edward and Marcy looked at each other. “Is it finally happening?”**
+
+  
+
+**The Dark Howler pack was the only one bigger than the Red Moon pack. The rumor was that the Elders were forcing their Alpha to find a mate. The entire kingdom had been a flutter since this was announced. The Dark Howler Alpha was the most powerful Alpha in the country.**
+
+  
+
+**If he chose Princess Marcy to be his mate, it would unite the Red Moon clan and the Dark Howler clan.**
+
+  
+
+**Marcy turns to her father. “Go handle the Elders, I'll deal with the orphan.”** 
+
+  
+
+**“Don’t take too long, Marcy. We must discuss the plan for Alpha Damon…”**
+
+  
+
+**Before he left, Edward turned toward me, “Whatever your secrets, whatever you are planning, I will find out. You will not leave my sight. You will be watched at all times. You will work for the rest of your life as my personal slave.”**
+
+  
+
+**With that, Alpha Edward walks down the hallway, his bootsteps echoing like thunder.** 
+
+  
+
+**Marcy punched me in the stomach, knocking the air out of my lungs, bringing me to my knees.**
+
+  
+
+**She grabs me by the chin, forcing me to look into her cold grey eyes…**
+
+  
+
+**She moves her hands up from my chin to just below my eyes, her fingers firm against my face.** 
+
+  
+
+**I feel her thumbs pressing against my lower eyelids.** ***Oh no, no, no, she's going to pull my eyes out. She is going to blind me.*** 
+
+  
+
+**I place my hands on top of hers, trying to pull her away.**
+
+  
+
+**But she screamed, letting go of my face\!**
+
+  
+
+**“What happened to your eyes?” She yelps as I see a violet glow on her terrified face\!**
+
+  
+
+**Then, like magic, everything stopped, the clocks stopped, drips of water paused in mid-air, time had stopped.**
+
+  
+
+**Everything except for Marcy, who was forced backwards with a burst of violet heat.**
+
+  
+
+**Then time resumed again.**
+
+  
+
+**What? Did the Moon Goddess have mercy on me? Did she actually have a plan for me?**
+
+  
+
+**I shut my eyes tight, waiting for Marcy to retaliate, but she didn’t.** 
+
+  
+
+**“I don’t know what you’re playing at, but if you try that trick again, I will kill you\!” she said in my ear and I heard her footsteps running down the hall and then out the door.**
+
+  
+
+**I don't know how long I sat there, but when I finally opened my eyes, I breathed a sigh of relief. I sniffed the air, but her scent was gone. I had been spared. Goddess, thank you for saving me.**
+
+  
+
+**But then I remembered… I am less than an Omega now. I am a slave, under Alpha Edward’s watchful eye.**
+
+  
+
+**Hours later, after I had composed myself, I helped serve dinner in the packhouse, and did my best to dodge Alpha Edward’s murderous glares, as Marcy pretended I wasn’t there.** 
+
+  
+
+**I kept my eyes to the floor, praying they would not betray me again.**
+
+  
+
+**After dinner, I finished stocking the pantries, cleaned the kitchen, and finally returned to my dungeon. It was well after midnight. I flopped down on my bed and closed my eyes, ready to dream of a better life.**
+
+  
+
+**I'm almost asleep when I hear a woman's voice.** 
+
+  
+
+***‘Soon.’***
+
+  
+
+**“Hello?” I whispered. But nobody answered, it was coming from within me.** 
+
+  
+
+**Was I going mad? Or was something bigger at play?**
+
+  
+
+**Maybe the Arrival of Alpha Damon would finally give me the answer...**
+
+  
+
+The following morning, any bit of freedom I ever had was gone. Every moment of my day was filled with work from the moment I opened my eyes.
+
+  
+
+Marcy encouraged the other pack members to bully me, to mock me verbally, and the abuse is now worse than ever.
+
+  
+
+**She and her father now come to my room multiple times to beat and berate me for imaginary offenses. A couple of times, Marcy even got the whip for her father. And I swear I see him smiling while he watches.**
+
+  
+
+Each day is an endless cycle of exhaustion and beatings.
 ```
 
 ---

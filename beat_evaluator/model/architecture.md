@@ -2049,6 +2049,36 @@ FITP-T1, FITP-T2, FITP-T3, FITP-T4. Not covered: ROF-B (nothing to write — its
 the script as story), ROF-C (its entry, RCPI2246, is a member but declares it has no opening to learn
 from), FITP-V1 and FITP-V2 (one script each, observed variants rather than templates).
 
+**BATCH 3, 2026-09-19c — ALL 14 ROUTABLE ARCS NOW HAVE AN OPENING.** `winning_openings.md` holds
+**twenty-one** entries. Added in this batch: **RCPI1919** for ROF-B · **RCPI3388** for ROF-C ·
+**RCPI2122** for FITP-V1 · **RCPI3295** for FITP-V2. Two further scripts were fetched to
+`script_cache/` (RCPI3388, RCPI2122).
+
+**Arc → entry, complete:** ROF-A RCPI2174 · ROF-B RCPI1919 · ROF-C RCPI3388 · ROF-D RCPI3215 +
+RCPI6091 · ROF-E RCPI5981 · ROF-F1 RCPI5956 · ROF-F2 RCPI6975 · ROF-G RCPI2470 · FITP-T1 RCPI3962 ·
+FITP-T2 RCPI4093 (+ RCPI3931, the scaled pick, label still untested) · FITP-T3 RCPI4907 · FITP-T4
+RCPI3249 · FITP-V1 RCPI2122 · FITP-V2 RCPI3295.
+
+**Two entries state a limit on their own face, because the limit is the arc's, not the file's.**
+ROF-B's entry (RCPI1919) records that the arc has no Q1 at all — the PS runs, ends mid-sentence on an
+ellipsis, and the base's kitchen scene is the script's first scene; all three of its scripts run
+0.1–0.5% of the script as story. FITP-V1 and FITP-V2's entries each record that the variant rests on
+one script and is an observed variant rather than a template.
+
+**ROF-C was reachable after all.** Its existing entry (RCPI2246) hands over at 0.3% and says it has no
+opening to learn from, but a third roster member, RCPI3388, carries a full 40.8% Q1 and simply had no
+cached text. Fetched and entered; the arc is properly covered.
+
+**RCPI2122's cut is a scene boundary, not the recorded percentage.** Its beat table has only six beats
+(extreme compression) and the last ends at 34% of the body, while the recorded `q1_pct` of 45.2 falls
+inside the delegation-week dialogue — a documented FITP base door. The entry is cut at the scene break
+immediately before Edward's summons (41.8%), so no base scene is included. Note that the servant-life
+narration just above that break is itself a documented base door: if a later read places the handover
+there instead, this entry shortens by about 8%.
+
+**Prose verification, all twenty-one:** every entry fragment-checked against `script_cache/`; 20 of 21
+return 6/6 matched fragments, and the twenty-first (RCPI1919) is a single line, hand-checked.
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc
