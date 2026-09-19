@@ -5,6 +5,74 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-19] — Beat Evaluator: `system_prompt_v2.md` — three of eight knowledge files were doing no work, four output fields asked for findings from tests that no longer run, and my own additions carried 22 new prohibitions.**
+
+**THE AUDIT.** Counting every knowledge-file reference by zone of the prompt found three of eight
+with no job:
+- **`relationships.md` (450 KB)** — named in the file list and in one sentence saying to read it, with
+  nothing saying what to take from it. Before this session it appeared in the file list ALONE: the
+  largest per-arc file after the templates had been uploaded and never reached.
+- **`tab_prose.md`** — named once, in the file list, whose description told the tool to use it
+  "whenever you write or assess prose." A job statement in a place that is not a step.
+- **The OUTPUT FORMAT named no file at all**, across six sections and a hundred lines. This is why a
+  writer saw the relationship read in one submission and not the next: the four checks ran and had
+  nowhere to land, so whether they reached him depended on whether the model volunteered them.
+
+**RELATIONSHIPS IS THE ARC-SPECIFIC VERSION OF A CHECK ALREADY RUNNING.** The four relationship
+checks read `characters.md`, the general rules for the whole show. The arcs do not share one
+arrangement — in ROF-A the rival never touches the heroine and is not her tormentor; in ROF-F1 her
+hand never lands on the page. So "is the Alpha promised to the woman who holds power over Talia" is
+wrong for ROF-A, and **a general rule run against an arc that withholds that leg manufactures a fault**
+— the same class of error as ROF-F's fault list being handed to the wrong half. The checks now read
+the named arc's own section, and report into a named field in PART 4. Output stays at SIX sections.
+
+**TAB_PROSE CANNOT BE A CHECK.** Its own first line: six habits measured in the winning openings, no
+losing comparison. A habit winners have says nothing about whether a loser lacks it, so grading
+against it would repeat the promotional-spot mistake exactly. Wired into the writing mode only.
+
+**FOUR DEAD OUTPUT FIELDS REMOVED.** "PS fixes — for each failed rule from PART 1" asked for failures
+of a test that no longer exists (Step 1 has zero rules, PART 1 zero failures); the independent-diagnosis
+rule spoke of a spot failure for the same reason; PART 5 named the winner template, which the first
+step already names and the header already carries; and PART 3 demanded "one failing script from the
+knowledge base" for every flagged beat — **impossible for five of fifteen arcs**, so the tool had to
+invent one or borrow a neighbour's, which is the defect this rework removed.
+
+**THEN I CAUGHT MYSELF DOING THE SAME THING.** Counting negative instructions: the live prompt carries
+103; my first v2 carried 122. **I had added 22.** That is the pattern the standing rule records — 81
+became 299 in three weeks because each session added and none removed. Six passages rewritten as
+descriptions of what to produce, and **story content removed from the prompt** (my relationship block
+had named ROF-A's omega collective and ROF-F1's ring-shaped bruise; anything named in the prompt comes
+back out in the output, and the knowledge base already carries both).
+
+**A FULL PASS OVER EVERY NEGATIVE IN THE FILE** then found four genuine duplications: the
+no-tested-loss point stated twice inside the same sub-step eleven lines apart; the spot-is-not-graded
+point made in FOUR places; "Always stated. Never omitted, never vague." Most negatives were kept —
+"stakes amplified, not resolved", "read that arc's section and no other", and the four definitions of
+what forward-lean is not, which ARE the reference the tool classifies listener state against.
+
+**ONE REAL DIRECTION ERROR, FOUND BY COUNTING LABELS PER ARC.** The stage checks say ROF arcs carry an
+"Opening Stage:" section and FITP arcs carry the same under "ARC STAGES". Measured: all 8 ROF arcs have
+it, all 5 FITP templates have it, and **FITP-V1 and FITP-V2 have NEITHER** — zero stage sections and
+zero merge-target entries. An arc routed to a variant sent the tool looking for something absent. The
+cold-start instruction already handled both by name; the stage checks did not. One sentence added.
+
+**RESULT: v2 carries 96 negatives against the live prompt's 103** — seven fewer, while carrying two
+jobs the live prompt does not have. Zero edit history. 447 lines against 429. All eight files traced
+from where they are read to where their product lands in the output.
+
+**A CHECKER WAS CONSIDERED AND DECLINED.** A harness that reads a run's output and confirms every
+file's analysis appears would catch only a model ignoring a clear instruction — a failure with no
+evidence behind it in this project, where every output problem traced to the prompt. Three harnesses
+already exist (`verify.py`, `check_output.py`, `mutation_test.py`) and the line that follows them in
+the record is "nothing committed is run-verified." **Run the prompt first; build the instrument when
+there is a failure to aim it at.** Noted for whoever picks it up: `check_output.py` points at
+`model/knowledge_base`, the shelved sixteen-file architecture, rather than the live eight.
+
+**`system_prompt_sandbox_mode3.md` remains the live prompt and is untouched.** v2 is a candidate, and
+neither has been run against a submission on the current routing.
+
+---
+
 **[2026-09-15b] — Beat Evaluator: THE ARC IS IDENTIFIED FROM THE BODY, NOT THE DOOR. ROF-F split in two, FITP-T5 retired as a destination, and the whole corpus read on one shared instrument.**
 
 **The defect.** The tool named a submission's arc from the handover door, then scored it against that
