@@ -81,3 +81,17 @@ spread directly instead of leaving it to be diffed afterwards.
 Two checks that caught things worth catching: ask for the scene-order handover and the verbatim
 handover separately, so a wrong recorded boundary shows up as the gap between them; and ask the reader
 to say plainly when scripts are the same document, because several are.
+
+---
+
+## Where the answers live
+
+Every entry in `winning_openings.md` carries a **Told** line in the same five parts as the questions
+above — person and distance · heads · listener position and how much of the Q1 it occupies · time
+covered · pace. The **Shape** line on every entry is the arc's name and nothing else, so two entries of
+one arc read under the same name and *Told* is what tells them apart.
+
+**Pace is measured here, not by the reader.** Words-per-beat is not comparable between readings — one
+reader grouped 89 paragraphs into 29 beats while another used 126 beats for a similar length. The
+figure recorded is the median words per line of the entry's own prose, computed the same way for every
+entry: 12 or fewer reads fast-cut, 19 or more reads long-lined.

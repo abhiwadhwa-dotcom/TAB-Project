@@ -12,7 +12,12 @@ the same Q1 — every pair was checked, and where two scripts told the same stor
 the magic mirror, the deathbed envelope, the attic vipers) only one was kept. Where a script has
 scaled in production it was preferred over a cheaper one that had only tested well.
 
-**Reading the header of each entry.** *Opens on* is who the first beat follows — Talia, Damon, or
+**Reading the header of each entry.** *Told* is how the opening is written, in five parts: person and
+distance · whose heads the Q1 enters · whether the listener is kept level with Talia or given what she
+lacks, and how much of the Q1 that occupies · how much time the opening covers · how fast it cuts, with
+the median words per line. Where an arc holds two entries, *Told* is what separates them.
+
+**The rest of the header.** *Opens on* is who the first beat follows — Talia, Damon, or
 narration before any person appears. *Hands over at* is the base scene the writer was steering
 into. CPI is raw cost per install; lower is better.
 
@@ -21,6 +26,8 @@ into. CPI is raw cost per install; lower is better.
 ## RCPI2174 — ROF
 
 **Shape:** Template A — myth-birth  ·  **Opens on:** narration: the birth myth  ·  **Hands over at:** the guest chamber, before Damon dismisses Marcy  ·  **CPI:** $4.18  ·  **Q1 is 18% of the script**
+
+**Told:** first person, then third from the seventh paragraph · Talia, Damon, Marcy — Marcy the deepest · ahead of her throughout; the whole Damon–Marcy wing is knowledge she never gets, near half the Q1 · one night, after nineteen years compressed · medium, 18 words a line
 
 ```
 **\[A moon lit forest clearing under a red moon, ash drifting in the air, a crying infant lies surrounded by snarling wolves that do not bite.\]**
@@ -225,6 +232,8 @@ And Talia knew, whatever came next would be worse.
 
 **Shape:** Template B — PS-only ellipsis  ·  **Opens on:** nothing — the base's first scene is the script's first scene  ·  **Hands over at:** the kitchen, at Marcy's blow  ·  **CPI:** $3.83  ·  **Q1 is 0.3% of the script**
 
+**Told:** no Q1 to describe — the base's first scene is the script's first scene
+
 > **This one has no Q1 at all.** The PS runs, and then the base begins — the inciting scene is
 > withheld and named only in the PS, which ends mid-sentence on an ellipsis. All three scripts in
 > this shape run between 0.1% and 0.5% of the script as story. There is no opening to learn from
@@ -238,7 +247,9 @@ Background: Royal Pack Kitchen - Interior, a large and elaborate kitchen where s
 
 ## RCPI2246 — ROF
 
-**Shape:** Template C — kitchen collision  ·  **Opens on:** Talia, struck in the kitchen  ·  **Hands over at:** the kitchen, at Marcy’s blow  ·  **CPI:** $3.67  ·  **Q1 is 0% of the script**
+**Shape:** Template C — in-media-res collision  ·  **Opens on:** Talia, struck in the kitchen  ·  **Hands over at:** the kitchen, at Marcy’s blow  ·  **CPI:** $3.67  ·  **Q1 is 0% of the script**
+
+**Told:** no Q1 to describe — the base's first scene is the script's first scene
 
 > **This one has almost no Q1.** It hands over at 0.3% — a PS and then the base. It is here
 > for its PS, which is where its power sits; there is no opening of its own to learn from.
@@ -252,6 +263,8 @@ Background: Royal Pack Kitchen - Interior, a large and elaborate kitchen where s
 ## RCPI3388 — ROF
 
 **Shape:** Template C — in-media-res collision  ·  **Opens on:** Talia alone in her attic room, dressing for Marcy's engagement party  ·  **Hands over at:** the kitchen at night, her scent dragging him to her  ·  **CPI:** $5.99  ·  **Q1 is 18% of the script**
+
+**Told:** first person throughout, opening in present and settling to past · Talia only · level with her — no listener-ahead device anywhere in the Q1 · one evening · long-lined, 25 words a line
 
 ```
 **\[Interior: Attic, night. A dim and dusty attic, dilapidated and drafty.\]**
@@ -396,6 +409,8 @@ I fled to the kitchen. Praying to hide myself in my work and chores, and my pray
 ## RCPI3215 — ROF
 
 **Shape:** Template D — accumulated origin  ·  **Opens on:** Talia, at her mother’s deathbed  ·  **Hands over at:** the towel errand  ·  **CPI:** $3.45  ·  **Q1 is 18% of the script**
+
+**Told:** third, roving freely off her · Talia, Damon, Nora, Layla · ahead of her in a sustained closing strand, about a third · years, from age six to the present · medium, 15 words a line
 
 ```
 **\[Interior, Orphanage, run-down, dirty, rats on floor. Day\]**
@@ -575,6 +590,8 @@ Marcy's mother, Luna Layla, noticed the heat in Nora's stare… and the flicker 
 
 **Shape:** Template D — accumulated origin  ·  **Opens on:** narration: the Moon marks her at birth  ·  **Hands over at:** the towel errand  ·  **CPI:** $4.96  ·  **Q1 is 11% of the script**
 
+**Told:** third, roving, and it does not open on her · Edward, Talia, Damon, Nora, Layla · ahead of her from the first line and again at the close, over half · years, from birth to the present · fast-cut, 12 words a line
+
 ```
 **\[Interior. Celestial sky. Milky, glazed, white, luminous sky. NIGHT.\]**
 
@@ -700,7 +717,9 @@ Marcy’s mother, Luna Layla, noticed the heat in Nora’s stare… and the flic
 
 ## RCPI5981 — ROF
 
-**Shape:** Template E  ·  **Opens on:** Talia, accused of ruining the dress  ·  **Hands over at:** the attic, waking to Marcy’s boot  ·  **CPI:** $4.97  ·  **Q1 is 15% of the script**
+**Shape:** Template E — dual-POV oracle  ·  **Opens on:** Talia, accused of ruining the dress  ·  **Hands over at:** the attic, waking to Marcy’s boot  ·  **CPI:** $4.97  ·  **Q1 is 15% of the script**
+
+**Told:** first person · Talia, plus Damon in one cutaway · level with her but for one cutaway block, about an eighth · one day, a few continuous hours · fast-cut, 8 words a line
 
 ```
 **\[EXTERIOR, COURTYARD, REDMOON PACK, DAY\]**
@@ -1284,6 +1303,8 @@ And then everything went black.
 
 **Shape:** Template ROF-F1 — the hunt  ·  **Opens on:** Damon: the Alpha every she-wolf wants and none can reach  ·  **Hands over at:** the packhouse kitchen, at Marcy’s blow  ·  **CPI:** $5.74  ·  **Q1 is 11.6% of the script**
 
+**Told:** third, roving; on Damon for four-fifths · Damon, Talia late and briefly, Marcy a flicker · ahead of her throughout, a sustained strand · years, closing on one day · medium, 14 words a line
+
 ```
 Alpha Damon did not bend for anyone. He fought without blinking, commanded without mercy, and walked through life without a single woman ever touching his heart. She-wolves whispered that he was carved from stone. Men whispered that he was carved from war.
 Yet still… every woman wanted him.
@@ -1360,6 +1381,8 @@ Meanwhile, Damon stood frozen… unable to process what he had just seen. Those 
 ## RCPI2470 — ROF
 
 **Shape:** Template G — stolen inheritance  ·  **Opens on:** Talia at six, her dying mother pressing a ruby ring into her hand  ·  **Hands over at:** the guest suite, Talia behind the curtain with the towels  ·  **CPI:** $5.48  ·  **Q1 is 36.9% of the script**
+
+**Told:** third, close on her but roving · Talia, Marcy, Edward, and the ring itself · ahead of her almost throughout · fifteen years · long-lined, 26 words a line
 
 ```
 **\[Interior forest, a dark lush forest, night\]**
@@ -1734,7 +1757,9 @@ But nestled between two squares of satin, lay the ring in Marcy’s special hidi
 
 ## RCPI3256 — ROF
 
-**Shape:** Template G — stolen inheritance, told close  ·  **Opens on:** Talia at the attic mirror on the anniversary of her mother’s death  ·  **Hands over at:** the guest suite, her hand on the door knob  ·  **CPI:** $4.41  ·  **Q1 is 18.4% of the script**
+**Shape:** Template G — stolen inheritance  ·  **Opens on:** Talia at the attic mirror on the anniversary of her mother’s death  ·  **Hands over at:** the guest suite, her hand on the door knob  ·  **CPI:** $4.41  ·  **Q1 is 18.4% of the script**
+
+**Told:** first person · Talia only · level with her — it names a gap and does not fill it · one evening · long-lined, 20 words a line
 
 ```
 [Interior, Attic, dim dusty rafters with cobwebs drifting in a drafty space, Night]
@@ -1829,6 +1854,8 @@ With shaking fingers, I reached out, gripped the cold knob, and turned it.
 ## RCPI6975 — ROF
 
 **Shape:** Template ROF-F2 — the stolen recognition  ·  **Opens on:** the herald calling Talia’s name at the Luna Trials, a name that should not be on the list  ·  **Hands over at:** Damon’s room, Marcy’s scent wrong in his arms  ·  **CPI:** $4.87  ·  **Q1 is 32% of the script**
+
+**Told:** first person, then third once she is back in the attic · Talia, then a narrator above her; Caden for one beat · ahead of her and opened early — she runs before he looks at her · three days compressed · fast-cut, 11 words a line
 
 ```
 **\[Exterior, Pack Courtyard, a vast stone plaza filled with anxious onlookers beneath a crimson banner fluttering in tense silence, Day\]**  
@@ -2287,7 +2314,9 @@ Bruised. Alone.
 
 ## RCPI6390 — ROF
 
-**Shape:** Template ROF-F2 — the stolen recognition, told wide  ·  **Opens on:** Crescent City’s sacred diadem, which judges who is worthy to be Luna  ·  **Hands over at:** the Red Moon dining hall, as word comes that Damon is riding in  ·  **CPI:** $4.91  ·  **Q1 is 23% of the script**
+**Shape:** Template ROF-F2 — the stolen recognition  ·  **Opens on:** Crescent City’s sacred diadem, which judges who is worthy to be Luna  ·  **Hands over at:** the Red Moon dining hall, as word comes that Damon is riding in  ·  **CPI:** $4.91  ·  **Q1 is 23% of the script**
+
+**Told:** third throughout, roving · Talia, Marcy, Mother Mira, Damon and his wolf · ahead of her twice at length, about a quarter, both while she is elsewhere · one continuous day · fast-cut, 10 words a line
 
 ```
 **\[Exterior, Crescent City, Sacred District, towering white stone temples under a pale moon, Day\]**
@@ -3134,6 +3163,8 @@ A single crack appeared on the surface of the pedestal… thin as a hair, spread
 
 **Shape:** T1 — Damon’s dream  ·  **Opens on:** Damon, cold in the courtyard  ·  **Hands over at:** the dungeon, before the beating  ·  **CPI:** $4.68  ·  **Q1 is 15% of the script**
 
+**Told:** third on Damon for four-fifths, then first person Talia to the end · Damon, Talia as “I”, Marcy from outside · ahead of her for the Damon strand, level once “I” starts · years, closing on one evening · fast-cut, 12 words a line
+
 ```
 Alpha Damon did not bend for anyone. He fought without blinking, commanded without mercy, and walked through life without a single woman ever touching his heart. She-wolves whispered that he was carved from stone. Men whispered that he was carved from war.
 Yet still… every woman wanted him.
@@ -3238,7 +3269,9 @@ Our next meeting already haunted me, fear curling tight in my chest.
 
 ## RCPI3931 — FITP
 
-**Shape:** T2 — the magic mirror  ·  **Opens on:** Talia, at the temple  ·  **Hands over at:** Sylvie’s first contact  ·  **CPI:** $4.52  ·  **Q1 is 22.7% of the script**
+**Shape:** T2 — sacred object  ·  **Opens on:** Talia, at the temple  ·  **Hands over at:** Sylvie’s first contact  ·  **CPI:** $4.52  ·  **Q1 is 22.7% of the script**
+
+**Told:** third, roving off her · Talia, Marcy, Damon and his wolf, Gideon · ahead of her in a sustained strand, about two-fifths · one day and the night after · medium, 13 words a line
 
 ```
 At the edge of the world stood an ancient temple,  built by Moon-Goddess priests, its stones glowing silver under every rise of the moon. Within its sacred walls lay a legendary mirror: old magic, older than memory. Lunas from across the realm made pilgrimages to see it. They said the mirror would give secrets: future mates, hidden wolves, the shape of destiny itself.
@@ -3368,7 +3401,9 @@ The fracture shimmered, widening, until silver liquid, like blood, dripped out o
 
 ## RCPI4093 — FITP
 
-**Shape:** T2 — the school and the Moon Festival  ·  **Opens on:** Talia crossing the Red Moon High courtyard, head down, her wolf said to have died  ·  **Hands over at:** Sylvie’s first words inside her head  ·  **CPI:** $5.96  ·  **Q1 is 12.2% of the script**
+**Shape:** T2 — sacred object  ·  **Opens on:** Talia crossing the Red Moon High courtyard, head down, her wolf said to have died  ·  **Hands over at:** Sylvie’s first words inside her head  ·  **CPI:** $5.96  ·  **Q1 is 12.2% of the script**
+
+**Told:** third, close on Talia and never off her · Talia only · level with her but for the last line · years · medium, 16 words a line
 
 ```
 The courtyard of Red Moon High School was alive with laughter and pride.
@@ -3477,7 +3512,9 @@ As she slowly drifted to sleep after another grueling day or labor, menacing foo
 
 ## RCPI4907 — FITP
 
-**Shape:** T3 — the contest won by the wrong woman  ·  **Opens on:** Damon’s rigged Luna trials, run for years for his own amusement  ·  **Hands over at:** Sylvie’s first words inside her head  ·  **CPI:** $4.93  ·  **Q1 is 24.0% of the script**
+**Shape:** T3 — the contest  ·  **Opens on:** Damon’s rigged Luna trials, run for years for his own amusement  ·  **Hands over at:** Sylvie’s first words inside her head  ·  **CPI:** $4.93  ·  **Q1 is 24.0% of the script**
+
+**Told:** third, standing above everyone rather than close · Talia, Damon, Marcy, and Damon's wolf · ahead of her — it is the engine; she ends the Q1 knowing none of it · one day · medium, 16 words a line
 
 ```
   
@@ -4001,6 +4038,8 @@ Between groans of pain, she picked up a toothbrush and started brushing her teet
 
 **Shape:** T4 — parallel convergence  ·  **Opens on:** Talia, swarmed by the pups  ·  **Hands over at:** the hospital  ·  **CPI:** $4.23  ·  **Q1 is 26% of the script**
 
+**Told:** third, roving widely — separate Damon and Marcy strands · Talia lightly, Damon, Marcy, James · ahead of her in a sustained strand, about half · years into one night · medium, 17 words a line
+
 ```
 [Interior, packhouse kitchen, warm rustic space filled with the sounds of laughter and young energy, Day]
 "Miss Talia! Miss Talia!"
@@ -4176,6 +4215,8 @@ but her mind continued, spiraling.
 ## RCPI5761 — FITP
 
 **Shape:** T5 — suppressed recognition  ·  **Opens on:** Talia, watching from inside  ·  **Hands over at:** the hospital  ·  **CPI:** $4.52  ·  **Q1 is 28% of the script**
+
+**Told:** first person, retrospective, not strictly limited · Talia, one slip into Damon, one into the crowd · level on facts, ahead of her in understanding for the closing block · about four days · fast-cut, 11 words a line
 
 ```
 **\[Exterior, Pack Courtyard, a vast stone plaza filled with anxious onlookers beneath a crimson banner fluttering in tense silence, Day\]**  
@@ -4588,7 +4629,9 @@ My vision blurred until the edges swallowed everything, sound turning distant an
 
 ## RCPI2122 — FITP
 
-**Shape:** V1 — fear ritual, extreme compression  ·  **Opens on:** Talia sealed in a coffin of starving rats on her eighteenth birthday  ·  **Hands over at:** Alpha Edward's summons, the delegation week  ·  **CPI:** $5.25  ·  **Q1 is 45.2% of the script**
+**Shape:** V1 — fear ritual  ·  **Opens on:** Talia sealed in a coffin of starving rats on her eighteenth birthday  ·  **Hands over at:** Alpha Edward's summons, the delegation week  ·  **CPI:** $5.25  ·  **Q1 is 45.2% of the script**
+
+**Told:** first person, tense sliding between past and present · Talia only · level with her throughout · several days · fast-cut, 12 words a line
 
 > **One script, one concept.** This variant rests on a single script and is recorded as an observed
 > variant rather than a template. Damon does not appear in it at all.
@@ -5054,6 +5097,8 @@ Each day is an endless cycle of exhaustion and beatings.
 ## MCPI1032 — FITP
 
 **Shape:** unplaced  ·  **Opens on:** Talia, buried in a coffin of rats  ·  **Hands over at:** the hospital  ·  **CPI:** $—  ·  **Q1 is 11% of the script**
+
+**Told:** first person, sealed inside her body · Talia only · level with her throughout · one scene, minutes long · fast-cut, 11 words a line
 
 ```
 They buried me alive in a coffin full of rats.
