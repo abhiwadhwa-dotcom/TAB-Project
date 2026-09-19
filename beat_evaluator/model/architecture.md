@@ -2144,8 +2144,9 @@ order from Damon's arrival at Red Moon) and its recorded 6.0% boundary is contra
 52.8%. Abhi's ruling: it is a Power Start, and a script whose handover is unsettled is not evidence for
 how to write an opening.
 
-`winning_openings.md` holds **eighteen** entries. **12 of 14 arcs** have an opening: ROF-G and FITP-V2
-now have none.
+`winning_openings.md` holds **eighteen** entries. **13 of 14 arcs** have an opening; only FITP-V2 has
+none. (Correction to a claim made in this session: ROF-G was NOT emptied by RCPI2488's removal — the
+arc's verified member RCPI2470 was entered earlier the same day and still holds it.)
 
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
