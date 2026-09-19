@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Fourteen Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Sixteen Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -2173,6 +2173,515 @@ Meanwhile, Talia was delivering fresh towels to Marcy’s room begrudgingly as h
 
 ---
 
+## RCPI6975 — ROF
+
+**Shape:** Template ROF-F2 — the stolen recognition  ·  **Opens on:** the herald calling Talia’s name at the Luna Trials, a name that should not be on the list  ·  **Hands over at:** Damon’s room, Marcy’s scent wrong in his arms  ·  **CPI:** $4.87  ·  **Q1 is 38.4% of the script**
+
+```
+**\[Exterior, Pack Courtyard, a vast stone plaza filled with anxious onlookers beneath a crimson banner fluttering in tense silence, Day\]**  
+Every girl in the Red Moon Pack gathered to hear the list of chosen names. The air buzzed with giddy anticipation.   
+  
+They were all dreaming of the same thing. The chance to stand before Alpha Damon of the Dark Howlers, the strongest, richest, most desired Alpha in the realm. And maybe, just maybe, be chosen as his Luna.
+
+But for me? I wanted to disappear.
+
+I was a lowly omega. A servant. An orphan. The girl who scrubbed the floors and begged for scraps.   
+  
+It was strictly forbidden for an omega to enter the Luna trials. Punishable by death. If one dared present herself, she’d be executed on the spot.
+
+I would never be that reckless. Never that stupid.
+
+So the moment I heard my name called, my heart stopped.
+
+*“Talia.”*
+
+The herald’s voice sliced through the crowd, echoing across the courtyard like a death knell.
+
+I thought I’d imagined it. There had to be another Talia. Someone else. Anyone else. Because for me, being called by the herald wasn’t an honor. It was a death sentence.
+
+*How did my name get on the list? Who entered me?* 
+
+A chill crawled up my spine.
+
+Even if it weren’t forbidden for me to enter, Alpha Damon would never look my way. 
+
+I was the weakest she-wolf in the pack. Wolfless. Alone. No one knew why my wolf had never awakened. They only knew they hated me for it. They beat me, humiliated me, forced me to live in the attic like a roach.
+
+And now, Damon, the Alpha who had never lost a battle, the man every she-wolf wanted but none could claim, was searching the realm for his Luna. A proud, noble she-wolf to rule by his side.
+
+Not me. A wolfless omega. 
+
+I stood frozen, clutching my broom, wishing the ground would swallow me whole.
+
+My name, spoken aloud, witnessed by everyone, had sealed my fate.
+
+If I didn’t show up, they’d punish me for defying a royal summons.
+
+If I did, Alpha Damon would kill me for daring to stand before him.  
+  
+The Luna Trials were only three days away. Three days until I faced my fate. My death.
+
+The questions clawed at me, relentless. *Who had entered my name? And worse… what would Alpha Damon do when he saw me?**  
+***\[Interior, Pack House Hallway, dim corridor strewn with dust and shadows as distant laughter echoes from marble halls, Evening\]***  
+*I dropped the broom and bolted for the attic… the dingy, crumbling space they forced me to call a room. I hadn’t made it five steps before I heard that voice. The one that always found me.
+
+“Well, well. Look at the omega rat who thinks she’s special now.”
+
+Princess Marcy. 
+
+My tormentor since birth. Only daughter of Alpha Edward, ruler of the Red Moon Pack. Raised for one purpose: to marry Alpha Damon, become the most powerful Luna in the realm… and make her father untouchable.
+
+Marcy stood in the doorway, flanked by her clique of noble she-wolves, her golden hair gleaming like a crown. Her beauty was legendary, but her cruelty was worse.
+
+Beside her, as always, was Nora. Marcy’s favorite lackey. She carried out the princess’s darkest orders with pleasure. 
+
+Marcy smiled, a slow, poisonous curve. “Tell me, worm, how did you sneak your way onto that list? You really think Alpha Damon would waste a second on trash like you?
+
+“I don’t know,” I stammered. “I swear, I didn’t…”
+
+Marcy’s hand caught my hair and yanked. “Don’t lie to me\! Omegas are forbidden. Maybe I should tell my father you’re trying to deceive the Alpha.”
+
+“Please… please don’t\!” I gasped.
+
+Nora stepped closer, her grin sharpening. “Or maybe we should let Damon kill her himself."
+
+Marcy’s eyes glittered. “One whiff of your filthy omega scent, and he’ll tear you apart.”
+
+Her friends burst into cruel laughter.
+
+Marcy leaned in, her breath venomous. “Besides, Damon will choose me. He always chooses the best. Everyone knows I’m the most beautiful she-wolf in the realm.”
+
+She glanced down at my ragged dress and smirked. “But don’t worry, Talia. We’ll help you look your best.”
+
+I tried to run, but Nora moved first.
+
+She caught my arm and shoved me backward into the others.
+
+The girls surrounded me like wolves. My hair was pulled from the roots, their claws slashed my skin. A blow split my lip. Blood filled my mouth.
+
+Marcy crouched beside me, eyes glittering with amusement. She dragged her thumb through the blood and smeared it across my cheek like blush.
+
+“There,” she said grinning. “A touch of color. You’ll need it.”
+
+Her friends howled with laughter. Someone kicked dirt onto my skirt. Another grabbed the collar of my dress and ripped it down the middle.
+
+The sound of tearing fabric cut through the air.
+
+When they finally left, I was on my knees, clutching the shredded pieces to my chest, half-naked, humiliated, and wishing I could disappear.  
+**\[Interior, Dungeon Bedroom, Night\]**  
+I crawled back to the attic, clutching what was left of my gown. My body ached. My heart ached more. I whispered, “Moon Goddess, please… help me.”
+
+But the night was silent. Cold.
+
+Until…
+
+A warmth bloomed in my chest. Ancient, alive. I gasped, collapsing to my knees. The air shimmered, humming with power. And then…
+
+“Yikes,” a voice said dryly. “That dress will never do. I knew you were an orphan, but I didn’t know you were blind.”
+
+I froze. “Who… Who’s there?”
+
+“It’s me, silly.”
+
+I looked around the room, but there was no one. The voice came from *inside* me.
+
+“I’m your wolf,” it said. “You can call me Sylvie.”
+
+My breath caught. *My wolf? How was it possible?**  
+**  
+*“Well, it’s nice to finally meet you, Sylvie”, I whispered. “But you’re a little late, seeing as I’m probably going to die in three days at the Luna Trials.”
+
+“Take heart, Talia,” Sylvie whispered in my mind. “There is a power within you, greater than you know. All will be revealed soon. Trust in the Moon Goddess.”
+
+*Power? What power could a girl like me possibly hold?*  
+**\[Interior, Servants’ Quarters, dim dungeon bathed in soft dawn light where dust motes swirl through the still air, Morning\]**  
+From that moment on, time slipped by in a blur of pain and dread, each passing minute dragging me closer to the Luna Trials. My likely execution.
+
+Only Sylvie kept me from falling apart.
+
+“You’ve got this, Talia,” she would say, her voice like sunlight, “You are more than you know.” 
+
+She was with me in every moment. Whispering as I scrubbed the floors. Murmuring comfort when Marcy’s hand struck my face. For the first time, I wasn’t completely alone.
+
+Yet as the Luna Trials drew closer, fear clawed at my chest.
+
+*What would happen when Alpha Damon saw me? When he realized I was nothing but a lowly omega?*
+
+The clock ticked on, every beat a countdown to my own demise.*  
+***\[Interior, Dungeon Bedroom, Night\]***  
+*The last night before the trials, as the moonlight filtered through the cracks of the attic, Sylvie surprised me with a gift. “We’re going to make you fit for a Luna.”
+
+I frowned. “With what? I don’t even own a comb.”
+
+She only laughed and guided me toward the old trunk. Beneath the rags and broken shoes, my fingers brushed something smooth.
+
+Midnight-blue silk. Soft as breath. Glimmering like the night sky.
+
+“How… how did this get here?” I whispered.
+
+Sylvie’s voice smiled. “The Moon Goddess provides.”
+
+By candlelight, I stitched through the night. My eyes burned. My fingers pricked and bled. But Sylvie kept me going. 
+
+Slowly, the gown took shape. Fitted bodice, flowing skirt, silk that caught the light like liquid dusk.
+
+And then, the finishing touch.
+
+Long, elegant gloves. Elbow-length. Smooth and regal, the kind noble she-wolves wore.
+
+I slid one over my arm, watching the fabric climb my skin.
+
+If the Alpha was going to kill me, I thought grimly, then at least I’d die in style.
+
+The gown was complete.
+
+A real dress. Not rags. Not shame.
+
+When I slipped it on, I barely recognized myself. My hair, brushed and braided, shimmered like auburn gold. The midnight silk clung perfectly to my shape, glowing faintly in the candlelight. The long gloves made my hands look delicate instead of calloused.
+
+For the first time in my life, I looked… beautiful.
+
+For a heartbeat, I even let myself dream.
+
+Maybe, just maybe, Alpha Damon would see me. Would choose me. 
+
+*Could it ever be?* 
+
+Then, I felt Sylvie’s warmth flickered.
+
+I stiffened. “Sylvie?”
+
+Her voice was softer now. Farther away.
+
+“My time is almost up, Talia.”
+
+Panic tightened my chest. “What? No. What does that mean?”
+
+“It means I’ve done what I came to do. I cannot stay. Not yet. Our connection is too powerful. Too dangerous… for now.”
+
+I pressed a hand to my heart, as if I could hold her there by force. “Please don’t leave me.”
+
+“I will return again, my girl” she whispered. “When you need me most.”
+
+Tears burned behind my eyes. “I need you now.”
+
+For a moment, her presence wrapped around me like moonlight. Gentle. Ancient. Fading.
+
+“You are more than you know,” Sylvie said softly. “The truth awaits.”
+
+Her voice thinned until it was barely more than a breath.
+
+“I will see you again… someday.”
+
+“Sylvie,” I whispered.
+
+But only silence answered.
+
+Outside in the early morning light, the horns blared.
+
+My time had run out. 
+
+He was here.
+
+Alpha Damon.
+
+My salvation… or my death sentence.
+
+And, now, I would have to face him alone.   
+**\[Exterior, Pack Courtyard, a vast stone plaza filled with anxious onlookers beneath a crimson banner fluttering in tense silence, Day\]**  
+The courtyard erupted in chaos. Every noble she-wolf was out, preening, whispering. The air reeked of perfume and desperation.
+
+I watched from the corner as Alpha Damon stepped down from his carriage, a crowd of women surging forward like a tide. They reached for him, fawning, pleading, desperate to be noticed.
+
+“Choose me, Alpha\!” one shrieked, waving a scrap of lace in the air.
+
+“No, choose me\!” another cried, blowing him a kiss.
+
+“Choose *these\!*” a third yelled, lifting her shirt with a wicked grin.
+
+Damon growled, forcing his way through the crowd of howling admirers. Their perfume was suffocating. Their voices grated like claws on glass.  
+  
+“Enough\!” he barked, shoving past them.   
+  
+He pushed through the sea of she-wolves without a glance, his presence alone enough to part them. With measured strides, he ascended the stage and took his throne, ready for the Luna Trials. Ready to pass his judgment.
+
+One by one, the nervous she-wolves were lined up, trembling with hope, each praying to the Moon Goddess that it would be them. That they would be the one to catch Damon’s piercing gaze.
+
+From the back, I watched, heart hammering, as each girl was paraded to the stage and presented before him. 
+
+One by one, they returned broken, tears streaking their faces, snot-streaked, utterly devastated by Damon’s searing assessment. Too skinny. Too stupid. Too hairy, even for she-wolf standards.
+
+And all the while, I stayed hidden, watching, terrified. *What would happen when it was my turn?*
+
+I wished Sylvie was here. Even just to tell me to breathe.
+
+But there was only silence.
+
+I tried to keep to the back. But Damon’s Beta, Caden, noticed me.
+
+For a heartbeat, he paused, studying me as if he recognized something within me.
+
+Then his brow lifted, “You there,” he called. “You’re on the list, aren’t you?”
+
+I nodded, my throat too tight for words. 
+
+*Did he know I was an omega? Would he drag me out and punish me here, before everyone?*
+
+But all he said was, “Line up. Alpha Damon will see each of you in turn.”
+
+I nodded and stepped forward, forcing my shaking legs to obey.
+
+My heart slammed against my ribs.
+
+The moment had come. When Damon would look upon me and decide my fate. 
+
+*What would he do when he saw me?*
+
+I forced my feet forward, trembling. Each step felt heavier, each breath tighter, as if it could be my last. 
+
+In front of me, a beautiful she-wolf trembled as she knelt at Damon’s throne, barely able to get out a word when the Alpha’s roar of disapproval cut through her. 
+
+He barked for her to leave, flinging a goblet of wine at her feet. She stumbled back, humiliated, shivering, as she ran past me in tears.
+
+*What would Damon possibly think of me?* My calloused hands, scarred from years of servitude. My lowly status as an Omega. 
+
+*Would he dismiss me, humiliate me, or, worse… destroy me?*
+
+Caden’s voice cut through the noise. “Next\!”
+
+My heart pounded in my chest. The line had emptied. There was no one left. My turn had come.
+
+*My time was up.*
+
+I drew in a shaky breath, clutching what little courage I had left, and stepped forward. 
+
+That’s when I felt it. The prickling heat of someone’s gaze burning into me from behind. 
+
+*Marcy.*
+
+When I turned, her eyes widened in disbelief… then narrowed in fury.
+
+“Where did you get that gown?” she hissed. “Did you steal it? You can wrap a mutt in silk, but it’s still a mutt.”
+
+Her friends snickered behind her, the sound sharp and cruel. Nora’s laughter rose above the rest. 
+
+I wished I had the strength inside me to ignore them, to keep my head held high. 
+
+But Marcy wasn’t finished. “You think Alpha Damon will choose you?” she taunted, circling me like a viper. “You think he’d even *look* at you? Pathetic.”
+
+Before I could move, Nora seized my arms from behind. Marcy lunged forward, her jeweled hands gripping the hem of my gown. With a vicious tug, the fabric tore, the sound splitting the air like a scream.
+
+My beautiful gown, my one hope, ripped apart in her hands. 
+
+Laughter erupted around me. My heart broke with every cruel giggle.
+
+I dropped to my knees, clutching the torn fabric, trembling.
+
+Marcy looked down at me with open disgust.
+
+Then her gaze slid to my long midnight-blue gloves, shimmering in the light.
+
+A smile curved her lips.
+
+“Oh,” she murmured. “These will look better on me anyway.”
+
+Before I could pull away, she yanked them from my arms. She slipped the gloves onto her own hands, smoothing the fabric over her fingers.
+
+“Seize her,” Marcy ordered coolly.
+
+Red Moon guards surged forward. Rough hands clamped around my arms. My torn gown slipped lower as they dragged me through the courtyard—broken, exposed, humiliated before the entire pack.
+
+The cruel laughs from Marcy and her friends caught the attention of the hopeful girls. 
+
+The beta Caden swiftly cut through the crowd, forcing the Red Moon guards to let me go.
+
+“No one can leave until Alpha Damon has a chance to see every girl\!”
+
+“I promise you, she doesn’t count.” Marcy sneered.
+
+“You don’t decide who counts.” Caden scolded.
+
+If felt like every single eye was on me. I dared to sneak a glance in Alpha Damon’s direction. 
+
+Tall. Broad-shouldered. Dark hair fell across a face carved from stone, every line radiating power. But it wasn’t his size, his presence, that stole my breath. It was his eyes, ice blue. 
+
+He scanned the crowd, watching his beta, soon his eyes would land on me. 
+
+Before he got the chance, I turned and ran.
+
+And then…
+
+“Wait.”
+
+A voice cut through the chaos.
+
+Deep. Commanding. Dangerous.
+
+Everything stopped.
+
+I forced myself to keep running. 
+
+The courtyard fell silent.
+
+“Stop her\!” Caden yelled after me, but I had enough of a head start.
+
+“We’ll bring her back, Alpha. You must meet every girl.”
+
+But Caden could see that Damon was distracted. His gaze was wide. Searching.
+
+“That scent…” he breathed.
+
+He stepped down from the stage.
+
+Damon walked toward the line of waiting girls.
+
+Hope flared, wild and desperate…
+
+But then he walked past them.
+
+*Straight to Marcy.*
+
+He took her hand in his. The one wearing the stolen glove. Covered in a stolen scent. 
+
+He lifted it slowly.
+
+Brought it to his nose.
+
+And inhaled.
+
+Deep.
+
+He closed his eyes for a heartbeat, as if savoring something rare.
+
+Then he pressed a slow kiss to Marcy’s gloved hand.
+
+And looked up at her.
+
+“It’s… it’s you.”
+
+Marcy beamed, radiant, victorious.
+
+The crowd erupted.
+
+Damon held Marcy’s hand with the silk glove stretched over her fingers.
+
+He had no idea that the scent that called to his wolf did not belong to the girl by his side. 
+
+Cheers thundered… crowning a Luna in a stolen scent. 
+
+But Talia couldn’t hear them once she was back in the dingy attic. 
+
+She didn’t know what became of the celebration after she ran.
+
+She didn’t know that Princess Marcy stood beside Damon like a future queen.
+
+That Alpha Edward smiled as if his greatest ambition had already been secured.
+
+That Damon agreed to remain at the Red Moon Pack while the marriage contract was prepared.
+
+To everyone watching, it looked like fate had chosen Marcy.
+
+But fate was only beginning to move. 
+
+Because the scent Damon had kissed from Marcy’s glove would not leave him in peace.
+
+And somewhere beneath all the perfume, lies, and silk… Damon’s wolf had not stopped searching.  
+**\[Attic - Day. A dim and dusty attic, dilapidated and drafty\]**   
+Talia woke the next morning, sore from another day of hard labor, aching from her beating. 
+
+For one impossible second, she was surprised to be alive.
+
+Then the attic came back into focus. The cracked ceiling. The mold in the walls.
+
+The torn remains of her midnight-blue gown crumpled in the corner like a dead dream.
+
+Alive, she realized, did not mean saved.
+
+She pushed herself upright, pain blooming through every rib, and wiped the dried blood from the corner of her mouth.
+
+She had survived the Luna Trials.
+
+Now she had to survive the life they had thrown her back into.
+
+Instinctively, she reached inward for the familiar warmth of Sylvie’s voice.
+
+But there was only silence.
+
+The emptiness hollowed her out all over again.
+
+Without Sylvie, what was left?
+
+A wolfless omega. A servant.  A girl too weak to fight, too trapped to run, too invisible to be mourned.
+
+*Why had her inner wolf come and then abandoned her? And was there any force on Earth - fire, war, love… - that could bring it back?*
+
+Below, someone shouted for more linens.
+
+Another voice snapped her name.
+
+Talia flinched.
+
+The world had not paused for her heartbreak.
+
+It never did.
+
+So she forced herself to stand.
+
+Bruised. Alone.   
+**\[Royal Pack Mansion, day. The grand hallways of the mansion where subjects skitter about.\]****  
+**The moment Alpha Damon stepped into the Red Moon Packhouse after the Luna trials, something felt off. His wolf stirred uneasily beneath the surface. His Betas, Caden and Maya looked around, wary. 
+
+Damon didn’t need confirmation, he already knew: no one in the Red Moon Pack could be trusted.
+
+But he was desperate to smell Marcy again. A heady mix of Freesia and citrus. His wolf was rabid for that intoxicating scent. He would weather this insufferable pack if it meant being near her.  
+**\[Lavish Dining Hall, night. lavish dining hall with a long table and prepared feast.\]** **  
+**Seated in the dining hall, Damon couldn’t help but think its gaudy opulence a reflection of Red Moon’s inflated ego.
+
+Only a day had passed since the Luna Trials, but the pack was already celebrating as if the matter were settled.
+
+As if Marcy was already his Luna.
+
+As if the contract were nothing more than a formality.
+
+Alpha Edward sat at the head of the table, smiling like a man who had just won. 
+
+Damon said little. The stolen scent from Marcy’s glove still lingered in his mind.
+
+Marcy arrived fashionably late, every detail of her appearance sharpened like a blade. Shimmering blond hair, a sculpted figure. She was the type of girl who got what she wanted.
+
+Marcy sat across from Damon, offering him a reserved smile. He couldn’t smell her. He wanted her closer, he wanted to pull her in his lap and just inhale her, but he supposed a princess wouldn’t think that was proper at her father’s table.
+
+Her friend, Nora, wasn’t as restrained. She eyed Damon with hunger, her gaze sliding over him like a caress. The rumors had reached her ears: about his appetite, his stamina, *his size*. She didn’t care that Marcy was supposed to win the Alpha’s hand. Nora wanted a taste for herself.
+
+Marcy’s mother, Luna Layla, noticed the heat in Nora’s stare… and the flicker of fury in her daughter’s eyes.
+
+“Marcy,” Layla said, too sweetly, “Now that you two are nearly engaged, why don’t you show Alpha Damon to his room so you two can… talk?”
+
+“Gladly, Mother.” Marcy replied sweetly.
+
+**\[Royal Pack Mansion Royal Guest Suite, night. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furnishings.\]**
+
+As soon as the door to his chamber was closed, Damon pulled Marcy closer to him. 
+
+He still couldn’t catch her scent. No freesia, no citrus. She must have doused herself in perfume to impress him. Foolish girl. If she was to be his Luna, he wouldn’t allow that going forward.
+
+He pulled at the collar of her dress, searching every inch of her skin.
+
+Marcy was flattered by Damon’s enthusiasm, but she wanted to stay in control. She wanted to show him the kind of Luna she would be.
+
+With his face buried in her neck, Marcy led Damon deeper into the room. 
+
+“I’ve been training my whole life to be the perfect Luna for you, Alpha Damon,” Marcy purred, “And the most perfect Lunas need to be able to surprise their alphas.”
+
+She pushed Damon back into a chair. 
+
+Damon supposed her scent could wait. He smirked as Marcy kneeled before him.  
+**\[Royal Pack Kitchen, night. A large and elaborate kitchen mostly empty for the night.\]****  
+**While the Red Moon Pack celebrated Marcy’s future as Damon’s Luna, elsewhere in the kitchens, Talia worked until the sweat stung her eyes. All she could dream of was the scraps she might scavenge when the feast was over.
+```
+
+---
+
 ## RCPI3962 — FITP
 
 **Shape:** T1 — Damon’s dream  ·  **Opens on:** Damon, cold in the courtyard  ·  **Hands over at:** the dungeon, before the beating  ·  **CPI:** $4.68  ·  **Q1 is 15% of the script**
@@ -2532,6 +3041,738 @@ Every corridor polished.
 Every banner raised.
 Every corner of the pack adorned for the Alpha’s arrival.
 With that declaration, he left.
+```
+
+---
+
+## RCPI4907 — FITP
+
+**Shape:** T3 — the contest won by the wrong woman  ·  **Opens on:** Damon’s rigged Luna trials, run for years for his own amusement  ·  **Hands over at:** Sylvie’s first words inside her head  ·  **CPI:** $4.93  ·  **Q1 is 43.4% of the script**
+
+```
+**SCRIPT:**
+
+  
+
+For years, Alpha Damon had been holding degrading Luna trials disguised as competitions to find his future queen.
+
+  
+
+The first year it had been Luna Duels, forcing potential mates to wrestle for his amusement. 
+
+  
+
+The following year, it was the Luna Feats of Strength, asking the she-wolves to accomplish such Herculean tasks that many still have not recovered. 
+
+  
+
+And the year after that - the Luna Swim, forcing the trembling wet wolves across a river filled with were-sharks and were-alligators alike.
+
+  
+
+Though he said he held these contests to appease the pack elders’ desire for him to court a Luna, it was really all amusement to Damon. 
+
+  
+
+He never intended to find a Luna. No. These competitions were held to give him a reason to reject any potential mate.
+
+  
+
+This year’s contest was not supposed to be any different.   
+  
+
+Alpha Damon had woken up hungry one day and decided that, if he must find a Luna, then she might as well be able to cook.
+
+  
+
+**\[Interior, Dark Howler Elder Council Chamber, shadowed gothic hall of stone arches, candlelit symbols, looming atmosphere, Night\]**
+
+  
+
+“She will need to feed the whole pack, won’t she? So why not test her cooking skills?” Alpha Damon asked Elder Parker. The elder nodded his consent.
+
+  
+
+“But I warn you, Alpha Damon,” Alpha Parker stopped him before he could leave the Council chambers, “The Elders grow tired of your stalling. This better be the last Luna competition - or we will force you to marry a Luna of our choosing.”
+
+  
+
+Alpha Damon had no choice but to agree.
+
+  
+
+“As you wish, Elder Parker. The rules will be simple. No help, no mothers, no omegas. It has to be the cooking of the potential Luna - no one else.”
+
+  
+
+At Damon’s word, the invitations were sent. Soon, all the potential future Lunas of the realm had arrived, hungry to please Alpha Damon.
+
+**\[Interior, Dark Howler Private Kitchen, narrow gothic kitchen of dark stone, iron fixtures, low candlelight and heavy shadows, Day\]**
+
+The Dark Howlers had arranged for private kitchens in the packhouse for all of their she-wolf contestants. One by one, the would-be Lunas began to cook.
+
+  
+
+The Lightclaw princess was preparing smoked venison tartare with juniper oil and blood-orange zest, a recipe she’d created herself.
+
+  
+
+The future Luna of the Midnight Guardians was fixing charred bone marrow with black garlic, wild thyme, and embered sourdough. It was a dark magic recipe passed down from one of her pack’s witches.
+
+  
+
+Not to be outdone, Princess Steel Bite pushed her culinary skills to the limit, gathering the ingredients to slow moon-roast an elk loin served with forest mushroom ragout and a silver-sage reduction.
+
+  
+
+But in the kitchen of the future Red Moon Luna, Princess Marcy was cooking up quite a different plot.
+
+  
+
+“Hurry up, Talia\! I brought you here to cook, not to complain\!”
+
+  
+
+Talia, Marcy’s pet omega, barely dodged the frying pan as it flew past her ear. 
+
+  
+
+Talia was scared. She’d never been outside of the Red Moon pack. She didn’t know where she was, or why. But that didn’t stop Marcy from stuffing Talia inside a case and sneaking her into the Dark Howlers’ packhouse.
+
+  
+
+All Talia knew was that she needed to cook - and she needed to do it fast.
+
+  
+
+“Y-yes, Marcy\!” Talia stammered, quickly grabbing the frying pan from the ground and tossing it on the burner. 
+
+  
+
+“That’s better\!” Marcy sneered, sitting on the counter nearby. “Don’t make me tell you this again\! You are making a dark chocolate mocha tiramisu. That is all you need to know for now.”
+
+  
+
+With a nod, Talia instinctually grabbed a handful of cherries and sugar, allowing them to simmer in red wine down to a thick, glossy, blood-red reduction. This would go nicely with Marcy’s dessert.
+
+  
+
+“This tiramisu is for a very important competition, Talia. If you win this cooking contest for me, I will promote your rank within the pack.”
+
+  
+
+Talia looked up from laying out the ladyfingers that she’d baked before they left. She couldn’t believe what she was hearing.
+
+  
+
+“Improve my rank? But I’m just a wolfless omega nobody…”
+
+  
+
+Marcy shot her a look. Talia hastily returned to dipping the ladyfingers into the smooth and richly bitter espresso dark chocolate. Marcy continued.
+
+  
+
+“But if you fail… If you fail, Talia, I will chop you down to size, banish you to the dungeon, and torture you for the rest of your pathetic little life\! How do you like that?\!”
+
+  
+
+Marcy cackled. Talia quickly but softly folded the mascarpone with sugar and whipped cream until it was soft and pale, her heart racing at the sound of Marcy’s laugh.
+
+  
+
+As quick as lightning, Marcy leapt from the counter and pinned Talia to the kitchen table by her neck. As Talia struggled for air, she could feel Marcy’s hot breath on her lips.
+
+  
+
+“It’s a win-win for me, Talia. Either you win this for me and I get what I want… Or you lose, and I get to have my other favorite thing - listening to you scream.”
+
+  
+
+“But Marcy, I don’t even know where I am\! I don’t know who I’m cooking for\!” Talia choked out.
+
+  
+
+Marcy inhaled Talia’s scent. She had always liked it.
+
+  
+
+“Then you better make a damn good tiramisu.”
+
+  
+
+Marcy released her, hopping back on the counter and checking her nails like nothing happened.
+
+  
+
+“Chop, chop, Talia\! Time is of the essence\!”
+
+  
+
+Talia had no choice. She was used to the abuse, used to working through trauma. 
+
+  
+
+Without a question, she brushed herself off, and returned to layering the mascarpone cream mixture with the mocha-soaked ladyfingers. She had to make it right.
+
+  
+
+After drizzling the dough in the blood cherry reduction, she hand dusted her confectionary creation in dark cocoa, the perfect finishing touch. 
+
+  
+
+She set it to rest in the fridge, allowing the flavors to bind into something lush, dangerous, and irresistible.
+
+  
+
+Chocolate. Mocha. Cherry. Citrus. Freesia.
+
+  
+
+Talia’s scent. Talia had no clue - but she’d left her scent in the dish. 
+
+  
+
+A scent that would change everything.
+
+  
+
+**\[Exterior, Howler Courtyard, enclosed gothic stone courtyard with towering walls, worn cobblestones, muted daylight and brooding atmosphere, Day\]**
+
+  
+
+Alpha Damon tried the future Lunas’ dishes, one by one, more unimpressed with each passing plate than the last.
+
+  
+
+He scoffed at the Midnight Guardians' marrow - too charred.
+
+  
+
+The Lightclaw princess’s smoked venison tartare made him gag - too rare.
+
+  
+
+And he wouldn’t even touch the moon-roasted elk loin, much less the mushroom ragout. 
+
+  
+
+Pushing every plate away, Alpha Damon shook his head.
+
+  
+
+It was all too little, and somehow all too much.
+
+  
+
+“Of all the years for me to need to finally actually find a mate…” Thought Alpha Damon in disgust. None of these potential Lunas were worthy. 
+
+  
+
+*Beauty fades, but cookery lasts forever.* 
+
+  
+
+The thought deepened Alpha Damon’s frown.
+
+  
+
+“I have to choose someone,” he told his inner wolf. “If not, the Elder Council will choose the worst.”
+
+  
+
+Only the most powerful Alphas could commune with their inner wolves. Alpha Damon was the most powerful of all.
+
+  
+
+“Patience, Damon,” His wolf advised, “All in due time.”
+
+  
+
+“Speaking of the worst…” 
+
+  
+Alpha Damon winced as he watched the final competitor approach with dessert.
+
+  
+
+Marcy Redmayne. The future Luna of the pack Alpha Damon hated the most - Red Moon.
+
+  
+
+“Alpha Damon,” Marcy cooed, swinging her hips as she swayed toward him, “Thank you for saving the best for last.”
+
+  
+
+“Let’s hurry up and get this over with,” he muttered under his breath. He hated all things Red Moon - their manipulative Alpha Edward, their lust for power, their arrogance - why should this be any different?
+
+  
+
+“Allow me to give you a taste of how sweet life can be with me as your Luna - tonight’s dessert is a dark chocolate mocha tiramisu drizzled in my special blood cherry reduction. And don’t forget…”
+
+  
+
+She leaned in close as she delivered the plate, whispering in his ear, making sure her best assets were well within his view,
+
+  
+
+“There’s plenty more to come.”
+
+  
+
+Alpha Damon brushed Marcy aside, uninterested in her little games. Something else had already caught his attention.
+
+  
+
+Something foreign. Something instinctual. Something… that made his stomach growl.
+
+  
+
+He breathed in the espresso-soaked ladyfingers, rich with dark chocolate mocha, layered between cloud-soft dollops of mascarpone cream, lightly dusted in the most heavenly cocoa.
+
+  
+
+Chocolate. Mocha. Cherry. Citrus. Freesia.
+
+  
+
+Alpha Damon’s breath hitched. He breathed it in again.
+
+  
+
+Citrus. Freesia.
+
+  
+
+*What the hell was that?\!*
+
+  
+
+Damon’s wolf barked:
+
+  
+
+*“Mate\! It’s your fated mate\!”*
+
+  
+
+Alpha Damon couldn’t believe what his inner wolf was howling. Driven by instinct, he took a bite. He nearly dropped his fork.
+
+  
+
+Sound faded, edges blurred, and bitter coffee and dark chocolate pulled him inward while the silky cream lifted Damon cleanly out of his body.
+
+For a heartbeat, he was elsewhere, weightless and undone. Floating in a whipped cream cloud of decadent desire, Alpha Damon couldn’t believe what he was about to say.
+
+“It’s… It’s the greatest thing I’ve ever eaten.”
+
+Alpha Damon wolfed down the tiramisu like he hadn’t eaten in days. He licked the plate clean.
+
+  
+
+The entire court was shocked. 
+
+  
+
+A wicked grin came to Marcy’s lips - she’d done it. Her plan had worked. She’d won. 
+
+  
+
+Even Alpha Damon’s betas, Caden and Maya, were stunned to silence. Only Alpha Damon’s wolf howled in response -
+
+  
+
+“That scent\! That flavor\!\! It’s your fated mate\! Citrus and freesia - your fated mate\!”
+
+  
+
+“Impossible\! There’s no such thing\!” Alpha Damon thought furiously. But his inner wolf pressed on –
+
+  
+
+“Don’t argue with me, Damon\! Whoever baked this dish… Is your fated mate\!”
+
+  
+
+Alpha Damon looked at Marcy in disbelief.
+
+  
+
+“Marcy Redmayne of the Red Moon pack… You are the winner.”
+
+  
+
+“Alpha Damon\! Are you sure?\!” His beta Caden asked through their mindlink.
+
+  
+
+“I am sure of two things.” Damon answered back in his mind so only Caden could hear. “One - my wolf is never wrong. And two - If fated mates do exist… Then mine made that dish.”
+
+  
+
+Caden’s jaw dropped as Marcy bowed before her future king.
+
+  
+
+“Thank you, Alpha Damon. I am quite pleased. Allow me to return to my pack to tell my father, Alpha Edward, the good news. We will host the Dark Howlers for a marriage ball in a few short weeks.”
+
+  
+
+Alpha Damon, wiping the cream from his face but not the scowl, nodded his consent.
+
+  
+
+As Marcy turned and marched victoriously back to the private kitchen, Alpha Damon turned to his other beta Maya and shook his head.
+
+  
+
+Alpha Damon rose to his feet, looking at the empty plate that changed his life one last time. 
+
+  
+
+Chocolate. Mocha. Cherry. Citrus. Freesia. Somehow, it all worked together.
+
+  
+
+But still, he couldn’t believe it. All signs pointed to one horrible truth:
+
+  
+
+*Could Marcy really be his fated mate?*
+
+**\[Interior, Dark Howler Private Kitchen, narrow gothic kitchen of dark stone, iron fixtures, low candlelight and heavy shadows, Day\]**
+
+Meanwhile, in the kitchen where the fated dessert had been prepared, Talia hid in the pantry, just as Marcy had instructed.
+
+  
+
+Shivering in the dark and shadowy corner, Talia hoped that her pastry was liked, whoever it was for.
+
+  
+
+She sighed - Is this all that life is? She’d never known anything beyond Marcy and Alpha Edward’s torture. She’d blocked out the traumas of her childhood. All she knew was pain.
+
+  
+
+She prayed,
+
+  
+
+“Why me, Moon Goddess? Why does Marcy get to have it all - power, respect, a fated mate - while I get nothing? Are you really out there? Do you have a plan for me?”
+
+  
+
+Lost in thought, Talia hadn’t heard someone returning to the kitchen. She screamed in terror when the pantry door swung open, letting all the light in.
+
+  
+
+Into the light stepped Marcy’s domineering shadow, towering over Talia as always. She was smiling ear to ear.
+
+  
+
+A slim shimmer of hope sparked in Talia’s chest. She was unfamiliar with the feeling. 
+
+  
+
+She asked,
+
+  
+
+“Did we do it, Marcy? Did the tiramisu win the cooking competition?”
+
+  
+
+Marcy’s wicked, calculated grin didn’t match her words.
+
+  
+
+As she slowly began to shake her head, Talia’s spark of hope dimmed to despair.
+
+  
+
+“No, Talia. We didn’t win. You lost. He hated it. And now, you’re going to pay.”
+
+  
+
+Without warning, Marcy took a pan from the ground, the same one Talia used to prepare the blood cherry reduction, and raised it in the air.
+
+  
+
+“Like I said, Talia. Your loss is my win.”
+
+  
+
+Before Talia could even react, Marcy cracked the pan forcefully against the side of Talia’s forehead.
+
+  
+
+She swung with all her might, not looking to harm, but to silence. 
+
+  
+
+She didn't care when Talia’s body went limp on the floor. Marcy unceremoniously began to stuff her body back in the case…
+
+  
+
+Not that Talia noticed. She couldn’t. Her world had already gone black, lifeless…
+
+**\[Black screen, void, total darkness\]**
+
+The flash of the pan and Marcy’s sadistic smile was the last thing Talia remembered before everything went black.
+
+Before sudden darkness.
+
+Blackness. Nothingness. Pure void.
+
+She was no longer her body. Knocked out to the brink of death, she had dissolved into the essence of her being.
+
+Her spirit drifted somewhere weightless and numb, free from pain for the first time she could remember. She thought:
+
+“If this is death, it isn’t frightening. Just quiet. A little boring, maybe—but at least I don’t have to feed the pack anymore.”
+
+For the first time in years, Talia truly and completely rested for what felt like an eternity. It was the happiest she could ever remember being.
+
+Then, she thought she heard a woman’s voice, somewhere faint in the distance.
+
+She searched through the blackness, but only saw two piercing blue eyes staring back at her.
+
+The shadows around those impossible eyes formed into a large black wolf. It took her breath away.
+
+It was the most beautiful and terrifying thing she’d ever seen…
+
+**\[interior, dungeon, talia’s room, day\]**
+
+With a sharp gasp, Talia finally awakened.
+
+She sat straight up in bed in shock, gasping for air.
+
+“Bed?” She thought, “But what about that unknown kitchen and the cooking competition?” 
+
+“What about the afterlife? What about that black wolf, that woman's voice? What did it all mean?”
+
+To her immense surprise, she wasn't in her bedroom in the attic. She had been locked in the Red Moon dungeon. Bloody, broken, and alone.
+
+Her aching head raced with jumbled memories, serving to only confuse her more. She wondered:
+
+"Did the Moon Goddess save me? Was it all some horrible dream?"
+
+Then, a terrifying thought entered her mind:
+
+"Marcy… Did she really try to kill me?\!"
+
+The pain in her body told her it was all too real. As did the scent of cherry and mocha, still in her fingernails.
+
+The penetrating sun shining through her small dungeon window told her that she better start serving the pack—or else.
+
+But before she faced the day, she needed to clean herself.
+
+She painfully hurried to the bathroom to wash up.
+
+Between groans of pain, she picked up a toothbrush and started brushing her teeth.
+
+But when she looked in the mirror, she dropped everything.
+
+Her face was still covered in bruises, but that's not what took her breath away.
+
+The iris of her left eye was violet. Not like a shade of blue that could be a little purple in the right light. No.
+
+Her right pupil was still the silver gray she was used to, but her left pupil looked crazy. Bright, conspicuous, violently violet…
+
+She blinked her eyes hard a few times. Still the same.
+
+She tried rubbing her eye, but it didn't make a difference.
+
+There was no mistaking it. Her eye was bright… practically glowing… violet.
+
+Was this a bruise from Marcy? Or something more?
+
+She splashed her face, hoping to wash it off. She looked again—her right eye seemed to be turning violet as well. She gasped out loud –
+
+"What the hell?"
+
+But there was nothing she could do about it. Alpha Edward - or even worse, Marcy - would be looking for her soon. It was clear Marcy had thrown her down here for losing the competition. So she decided to hurry up and get to work before things got any worse and hopped in the shower.
+
+As she tilted her head to the side to brush her hair, she noticed a chunk of her hair had also changed color. Instead of her normal copper color, it was a silvery gray. 
+
+She started to panic.
+
+"Seriously now… what is going on?\! What is happening to me?\! Is this a trick?\! Is there bleach in the shampoo or something?” If it was a trick, Talia didn’t find it funny.
+
+She picked up the bottle and smelled it. It smelled like strawberries, not bleach. 
+
+She had never heard of a wolf's eye or hair color changing. She turned off the shower. This was getting too weird.
+
+When she returned to the dungeon, Marcy was already there… waiting.
+
+The pack princess didn't look curious. She looked like she had come to finish what she had started in that kitchen. 
+
+Marcy had only returned from a long stint in Europe a few days ago. But she was already making Talia's life a living hell.
+
+She took a step closer, and Talia's arms began to shake. 
+
+Tears burned at the corners of Talia’s eyes as the reality of her fate set in.
+
+She'd failed. She'd lost the competition. Now, she didn't just have to deal with being tortured by Alpha Edward and the rest of the Red Moon pack. Now, she would face Marcy's wrath. And the pack princess looked like she planned to enjoy it.
+
+"Sweet little Talia," Marcy snarled. "Red Moon's most reliable cook. Tell me, omega - what are your secret ingredients?"
+
+Talia's entire body trembled. Marcy moved closer, calculating each step as carefully as she measured her words.
+
+"I see how you pray to the Moon Goddess, how you long for a different life. Well guess what, Talia? I'm more powerful than the Moon Goddess, and I'm going to give you the life you deserve. Congratulations. You are no longer an omega in the Red Moon."
+
+“What?\!” thought Talia, “Is Marcy moving up my rank in the pack?\! But I lost the cooking competition… Didn't I?”
+
+Marcy reached forward and clapped the back of Talia's neck. She forced her down into a bowing position and growled deeply, "You are less than an omega now. You are my slave. And if you refuse, you will give me the pleasure of ending your life."
+
+"As future Luna of the realm, I have that power, Talia. It is my destiny as the one true daughter of Red Moon. And once I marry Alpha Damon… I won't ever let you ever forget it."
+
+The last bit of hope escaped Talia's throat in a faint squeak. She was so scared that she felt like she was going to pass out. Her last flicker of hope had been extinguished - she was lower than an omega now. She was a slave.
+
+It made Marcy laugh. "Don't worry, Talia. Even though you lost me the cooking competition, daddy doesn't want me to kill you… Not yet."
+
+Just when Talia thought she was going to pass out, Marcy released Talia’s neck and knelt in front of her. Marcy’s face was contorted with anger. She grabbed Talia's shoulders, shaking her roughly. 
+
+Why was Marcy so vindictive? Was it hatred? Or was it fear?
+
+"I will make sure you never forget your place in the pack again. I am the Red Moon Princess, the future Luna. You? Just a pathetic, wolfless slave. One who I will never let see the light of day again." Marcy spat.
+
+A thought drifted into Talia's mind:
+
+"Why is she so determined to keep me hidden?"
+
+Talia stiffened her whole body, avoiding eye contact. She was shaking. She couldn't even speak now.
+
+The thought of Marcy doing something bad to her regularly for the rest of her life—it just couldn't be real.
+
+Still, she had to wonder –
+
+Why did Marcy and Alpha Edward hate her so much? How could the Moon Goddess allow this to happen?
+
+And what the hell was Marcy's problem?
+
+Talia wanted to leave the world. She wasn’t exaggerating. She wasn’t being dramatic. She silently prayed:
+
+"Please, Moon Goddess, if this is a nightmare, wake me up. I don't even know what I'm being punished for. Please, if you are real, if you have a plan for me - save me."
+
+Talia shook so badly that she fell to her knees. She started to sob hysterically, her brain shutting down, unable to think rationally.
+
+Marcy grabbed her chin and forced her to look up into her cold gray eyes. She stared at Talia in horror for a moment.
+
+"What happened to your eyes?"
+
+She moved her hands from Talia's chin to just below her eyes. Marcy’s hands trembled against Talia's face. "What are you hiding?\! What aren't you telling me?\!"
+
+All Talia could manage was to shake her head and sputter out, "I don't know," between sobs. As she did, she felt Marcy begin pressing her thumbs against her lower eyelids, obstructing her vision.
+
+Oh no. Marcy was going to poke Talia’s eyes out. She'd seen the violet color. She was going to blind her.
+
+Talia placed her hands on top of Marcy's, trying to push her away. She heard herself screaming, "NO\! STOP\!\! Don't take my eyes out\! PLEASE\!\!\!"
+
+For just a moment, time froze.
+
+Not the way it feels when everything slows down in a traumatic moment—no. Time was frozen. Frozen for everything except Talia. She could feel it in the air. It only lasted a moment.
+
+She pulled Marcy's hands away from her face easily. The look of anger mixed with confusion was stuck on the princess’s face.
+
+Next to her, a fly was suspended mid-air. The second hand on the clock behind her had stopped. Drips of water hung weightlessly, leaving umbrella-shaped splashes frozen in puddles on the floor.
+
+What?
+
+Had the Moon Goddess heard Talia’s prayer?
+
+She looked back at Marcy with wide eyes. Talia’s hands were glowing purple.
+
+As quickly as it had stopped, time started again.
+
+Marcy screamed and pushed herself away from Talia. The tops of her hands—where Talia had touched her—were burned.
+
+Talia looked down at her own hands. They were normal again. Not glowing purple.
+
+Seriously… what had just happened?
+
+Talia shut her eyes tight, waiting for Marcy to retaliate. But all she heard was –
+
+"If you tell anyone about this, I will kill you. If you ever touch me again, I will kill you. If you ever think about being anything more than my slave ever again…" Marcy's lips curved into a sadistic grin.
+
+"Well, you know what will happen then, don't you?"
+
+Without warning, she punched Talia in the stomach, knocking the air from her lungs. Marcy stood over Talia like prey.
+
+"I… Will… Kill… You\! And this time… It won't be with a frying pan."
+
+Talia couldn't even look at her. She only heard Marcy's footsteps running down the hall and then out the door.
+
+She didn't know how long she sat there, but when she finally opened her eyes, she breathed a shaky sigh of relief. Talia leaned forward, curling in on herself, sobbing, shaking, trying to catch her breath.
+
+That's it? 
+
+Surely Marcy was coming back for more.
+
+Talia sniffed the air, but Marcy's scent was gone. She listened carefully. There were no sounds anywhere else in the dungeon.
+
+She was alone.
+
+"Moon Goddess, thank you for saving me. Thank you," Talia whispered out loud, just in case the miracle she'd just experienced had truly been because of her.
+
+Talia couldn’t think about that right now. She felt exhausted… But starting to feel calmer.
+
+**\[Interior, Gothic mansion kitchen, Night\]**
+
+She soothed herself in her mind, as she so often had to:
+
+"Okay, Talia, focus."
+
+No more mistakes. After losing the cooking competition, she was walking on thin ice, and she never learned how to swim.
+
+She needed to make dinner for the pack or Alpha Edward would find her and kill her. She had no doubt that he would, too. And if she tried to run away, Alpha Edward would release Marcy on her before she could get off the territory.
+
+Talia took a few deep breaths and made herself go down the hall to wash up at the sink.
+
+**\[Interior, Packhouse Bathroom, Night\]**
+
+She splashed cold water on her face and stared into the grungy mirror.
+
+Both her eyes were pure violet now. Silver streaks had taken over her hair, glistening in the low light of the dungeon. Not the dull gray of age, but something bright, almost shimmering.
+
+Too strange. Too much.
+
+There was no way Talia was ever getting used to this face looking back at her.
+
+**\[Interior, Dungeon bedroom, Night\]**
+
+She went back to her room and got dressed in leggings and a T-shirt. She put on a cap she found on the ground, pulling the brim low to hide her eyes.
+
+**\[Interior, Packhouse Dining Hall. Large tables, Night\]** 
+
+For dinner, she prepared a three-moon feast for the pack - moon-salt seared venison strips, fire roasted roots and onions, and rotisserie roasted boar hearts. It all paired well with dark mead and fermented bloodwine.
+
+Throughout dinner service, Alpha Edward's glares burn holes through Talia. She kept her gaze on the floor, avoiding his eyes. Marcy's glares follow her, as do the stares of Marcy's best friend, Nora, seated next to Marcy. And right next to Alpha Edward, too.
+
+Luna Layla, seated on Edward's other side, seems to ignore her, as does the heir to the Red Moon throne, Edward's son James.
+
+They all devour their meals, practically polishing their plates. “Funny,” Talia thought, “At least the Red Moons still liked my cooking.”
+
+**\[Interior, Dungeon bedroom, Night\]**
+
+It was well after midnight when she flopped down on her bed and closed her eyes.
+
+Talia’s entire body ached, just like it always did after eighteen-hour work days. But it was worse now. Ever since Marcy knocked her unconscious after the cooking competition, her pain had been much, much worse.
+
+She was almost asleep when she heard a woman's voice.
+
+"Hello\!"
+
+She quickly scrambled to her feet, looking everywhere for who it could be. She was the only one in the room.
+
+She peeked into the hallway and looked around, but no one was there either.
+
+"Hello?" she whispered loudly down the hallway.
+
+"Ugh, Talia. This is no way for a warrior to behave. Get yourself together," the voice chided.
+
+Talia realized the voice was coming from inside her head.
+
+"Who… who are you?" she asked hesitantly, worried that she'd gone insane.
 ```
 
 ---
