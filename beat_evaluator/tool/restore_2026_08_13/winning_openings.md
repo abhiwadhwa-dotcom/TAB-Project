@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Twenty Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Twenty-two Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -711,6 +711,118 @@ Marcy arrived fashionably late, every detail of her appearance sharpened like a 
 Her friend, Nora, wasn’t as restrained. She eyed Damon with hunger, her gaze sliding over him like a caress. The rumors had reached her ears: about his appetite, his stamina, *his size*. She didn’t care that Marcy was supposed to win the Alpha’s hand. Nora wanted a taste for herself.
 
 Marcy’s mother, Luna Layla, noticed the heat in Nora’s stare… and the flicker of fury in her daughter’s eyes.
+```
+
+---
+
+## RCPI2458 — ROF
+
+**Shape:** Template D — accumulated origin  ·  **Opens on:** Talia at six, at her mother’s hospital bedside  ·  **Hands over at:** Damon’s arrival at the compound  ·  **CPI:** $5.98  ·  **Q1 is 21.7% of the script**
+
+**Told:** third, close on Talia and staying with her · Talia alone · level with her, except one short block naming Marcy’s intent before the theft · years, from age six to the day Damon arrives · opens on a person
+
+```
+Talia was only six years old when her mother lay dying on a hospital bed.
+
+Her mother reached for her hand. "Promise me something," she whispered through the pain.
+
+"Anything, Mama," Talia replied.
+
+The frail woman placed an ancient ring in Talia's hand. It was an oval ruby encircled by tiny diamonds. The little girl had never seen anything so beautiful. It sparkled so bright.
+
+"Never lose this, keep it safe," her mother said. "It'll unlock your future. You come from a timeless bloodline with a destiny you cannot begin to imagine. But you must keep it a secret, from everyone!"
+
+Tears streamed down Talia's face. "I promise, Mama.  But what is my destiny?"
+
+Before her mother could answer, the heart monitor blared. Nurses and doctors swarmed in. Talia's mother was dead, her inner wolf was gone, and the secrets about her family and future had disappeared.
+
+[Interior:  Filthy Orphanage.  Filthy, decrepit orphanage.  Night.]
+
+Before 6-year-old Talia could even hug her mother goodbye, an orderly pulled her kicking and screaming out of the hospital, and took her to a savage orphanage for wayward wolf shifters. A filthy, horrific place. Life was hell, but every night Talia would dig out the secret ring she'd hidden in her mattress, and hold it to her face.  The gem seemed to glow brighter, and it was as though she could feel her mother there with her, promising that one day, all would be revealed.
+
+But what Talia didn't know was that an orphan named Marcy had been watching her from across the room.  There were rumors that Marcy had murdered her own parents, and now she had Talia's ring in her sights.
+
+"Where is it?!"  Talia yelled the next day, as she desperately searched her mattress, only to turn around and see Marcy sliding the ring on her finger with an evil laugh, "Looking for this?"
+
+"That's mine," yelled Talia. "My dying mother gave it to me.  It's all I have left!"
+
+But before she could take it back, an orphanage worker stormed over. "What's going on?"
+
+"Marcy stole my ring," Talia cried.
+
+"Not true! It's mine!" screamed Marcy. "My dying mother gave this to me, it's all I have left.  The new girl is a liar and a thief!"
+
+"Neither one of you should have a ring like this, you're both poor orphan trash," the man snapped. "I'd take it, but there's a man out front asking for a girl with a ring just like this one.  You probably stole it from him!"
+
+Talia's mind raced. Was this the moment her mother prophesied? When her family lineage and destiny would finally be revealed?
+
+However, she was shocked when the worker grabbed Marcy's hand and led her to the lobby instead.
+
+"But…  But…
+
+Talia watched as a powerfully built Alpha in an expensive suit examined the ruby ring on Marcy's hand. "That's the one, the ancient artifact," he said definitively. "Which means this lucky little girl is the rightful heir."
+
+Talia was about to yell that they had the wrong orphan, that the ring opened her destiny, not Marcy's, but at that moment, she was grabbed by two workers, taken to a dungeon, and whipped repeatedly for stealing and lying. While her back was lashed with leather straps, she peered out a window and saw Marcy getting into a fancy limousine with the Alpha.
+
+Marcy looked up, spotting Talia looking at her through the filthy glass. An evil grin spread across Marcy's face, as she held up the ring, and blew Talia a kiss goodbye.
+
+For Talia, the beatings continued for another year, until she was finally adopted into the notorious Red Moon pack, the very same pack that Marcy had been adopted into.
+
+Marcy had been adopted by the Alpha.  Talia had been adopted by an evil, abusive family, brimming with hatred.
+
+[Interior:  Red Moon Pack Omega Slave Quarters. Stark chamber with thin cot, rough stone walls, dim lighting, minimal furnishings, scent of damp earth.  Day.]
+
+Talia's new den mother and sister immediately resented Talia's beauty and tormented her mercilessly, taking out their misery on her every chance they got.
+
+They also blamed Talia for their family's place in the pack's hierarchy, plummeting. They'd always been upper middle class. But their reputation took a hit when they adopted Talia, the runt, who never fit in.
+
+"You're pathetic," Talia's new sister, Anna hissed at her.  "Your parents are lucky they died and never had to raise you."
+
+And yet, for reasons Talia never understood, Alpha Edward continued to send her to a private school for the more esteemed kids, from more esteemed families.  One of these kids was Marcy, who had become the princess, and proudly wore Talia's mother's ring for all to see.
+
+"She left it for me on her death bed," Marcy would tell anyone who would listen.  "And it's blessed my destiny ever since!"
+
+[Interior:  Red Moon Pack Omega Slave Quarters. Stark chamber with thin cot, rough stone walls, dim lighting, minimal furnishings, scent of damp earth.  Day.]
+
+Talia returned from school that first day, after having seen Marcy with the ring, filled with rage, and planning how to get it back.  But she found out that Anna and her new den mother, Rosie, had plans of their own.
+
+"You think you're special just because Edward pays for your fancy school," Rosie shouted.  "Well, we adopted you, you're our property, which means you work for us."
+
+They weren't gonna let Talia feel like she was better than them, so when she wasn't in class, they put her to work, forcing her to do the most demeaning job they could find.
+
+[Interior:  Underground Strip Club. A strip club.  Neon lights flicker over a velvet stage.  Night.]
+
+Stripping at a local flophouse for the sweaty, horny dregs of the pack.  Shaking her ass for money, that she didn't even get to keep.
+
+It was called The Pink Pony, a seedy club that brought out the worst in men, and yet, because Talia was skinny, with big eyes, full lips, and perky breasts, she was a hit. She earned two thousand dollars per night for Anna and Rosie… But as she peeled off her clothes, it was as though she were peeling off her soul.
+
+"Just dance, girl, keep going, imagine you are anywhere but here."
+
+[Interior:  Royal Pack Mansion Kitchen Workers Area.  A bustling kitchen workspace, wall-to-wall pantry shelves stocked with preserves and ingredients.  Day.]
+
+As Talia stripped, or worked tirelessly in the packhouse kitchen, she'd often pray for her mother's promise to finally come true, for something, someone to save her, but she knew it wouldn't happen, not without the ring…  The ring that had been stolen from her, dooming her to this hellish existence!
+
+[Exterior:  Red Moon Pack Mansion Garden.  Lush, overgrown paths winding through moonlit flowers, stone benches nestled beneath ancient trees.  Day.]
+
+She'd spy on Marcy through the kitchen window, staring at the ruby ring on her finger and brimming with rage…  If only she could get it off.  Hell, she'd even take the finger off with it if it meant righting the wrong that had been done to her.  She at least owed her dead mother that.
+
+[Interior:  Royal Pack Mansion Kitchen Workers Area. A bustling kitchen workspace, wall-to-wall pantry shelves stocked with preserves and ingredients.  Day.]
+
+One day when she was spying, while scrubbing spilled meat off the floor, Talia was caught by Anna, who'd just come stomping in with a tray of ale.  Anna slammed the tray down, enjoying how the loud sound made Talia flinch.
+
+"You stupid rat," Anna sneered, "Why are you always staring at Marcy, you think she wants your filthy eyes on her!?" she shouted.  "She's the pack princess, you're the runt, you don't even deserve to look at her."
+
+Talia clenched her jaw but stayed silent—silence was safer. In the Red Moon Pack, she ranked below a rat: an orphaned Omega with no wolf to protect her.
+
+"Anyway, slave, an Alpha's chosen Princess Marcy as his Luna, and he's on his way here so you better stay out of sight if you know what's good for you!  And keep your filthy eyes to yourself!"
+
+Talia sighed and hurried back to her small attic bedroom, feeling Anna's shoe cruelly kicking her in the ass she went.
+
+[Interior:  Attic Space.  A dilapidated, dank attic space, sparsely furnished. Day.]
+
+"Another esteemed guest who would rather spit on me than look me in the eye, and another thing Marcy gets that I don't…a mate…" Talia whispered to herself, shaking with anger.
+
+But something about today felt… off. The air crackled with tension.  To Talia, it felt like hope, even though that didn't really exist around here.
 ```
 
 ---
@@ -3263,6 +3375,186 @@ I scrubbed the floor, bruises blooming across my knees, mirroring those already 
 I was spared this time…only because Marcy was in a hurry to attend Alpha Damon.
 But the relief was brief, fragile. Because I knew what came next.
 Our next meeting already haunted me, fear curling tight in my chest.
+```
+
+---
+
+## RCPI4220 — FITP
+
+**Shape:** T1 — Damon’s dream  ·  **Opens on:** Damon in his own voice: “I did not bend for anyone”  ·  **Hands over at:** the dungeon, before the beating  ·  **CPI:** $5.17  ·  **Q1 is 13.3% of the script**
+
+**Told:** first throughout — Damon as “I” for the first stretch, then Talia as “I” · Damon, Talia, Marcy · ahead of her for all of it · years of dreams and searching, closing on one evening · opens on a legend
+
+```
+As Alpha of the Dark Howlers, I did not bend for anyone. I fought without blinking, commanded without mercy, and walked through life without a single woman ever touching my heart. She-wolves whispered that I was carved from stone. Men whispered that I was carved from war.
+
+Yet still… every woman wanted me.
+
+**\[Exterior, Palace Courtyard, marble pathways circling fountains with blooming lilies, guards stationed near grand arches, Night\]**
+
+One day, I moved through the Dark Howlers’ courtyard like a storm…cold, focused, untouchable. Every she-wolf standing near the training grounds straightened as I passed. One of them whispered to her friend, “Maybe he’ll talk to us today…” Another giggled nervously, “Just one smile from him is enough.”
+
+I didn’t look at a single one of them.
+
+Someone tried again. A she-wolf stepped forward, asking softly if I would join their evening run. I brushed past her, my voice flat as ice as I replied, “Not interested.”
+
+**\[Interior, Bedroom Chamber, tall windows draped in velvet framing a carved wooden bed and glowing sconces, Night\]**
+
+But the moment I entered my chambers and the door closed behind me, my cold façade cracked.
+
+I fell onto the bed, exhausted, only to jolt awake moments later…heart pounding, breath sharp. The same dream hit me again.
+
+A girl stood in the darkness… barefoot, shaking. Her skin bruised. Her lips trembling. And her eyes...ruby red, glowing with unbearable pain.
+
+Her broken whisper echoed inside me:
+
+“Mate… please… help me…”
+
+I sat up, rubbing my face as I muttered under my breath, “Who are you? Why do I keep seeing you?”
+
+I tried to shake it off. I told myself it was nothing. A trick of the mind. Some leftover energy from battles.
+
+But every night, the girl returned. Her tears. Her voice. Her eyes.
+
+Those eyes.
+
+**\[Interior, Council Chamber, long stone table beneath crest banners and flickering torches, Day\]**
+
+Even during council, my Beta noticed the tension and asked if something was troubling me. 
+
+I answered sharply, “I said I’m fine.” But deep inside, I felt anything but fine. Something inside me clawed at my chest every time the dream replayed.
+
+Then came the night of the Blood Moon.
+
+**\[Exterior, Dense Woods, towering pines with scattered sunlight cutting through misty undergrowth, Night\]**
+
+I was patrolling the border when I suddenly froze. A scent cut through the air… faint, bleeding, familiar. 
+
+I murmured to myself, “That smell… I know it.”
+
+A soft whimper followed.
+
+From between the trees, a silver wolf stumbled out, collapsing in front of me. My eyes widened.
+
+Because the wolf lifted her head… and her eyes glowed the same ruby-red as the girl in my dreams.
+
+“This can’t be real,” I whispered to myself.
+
+But the wolf backed away, looking at me with a plea I didn’t understand…until she turned and limped deeper into the forest, pausing every few steps as if telling me to follow.
+
+I followed without resisting. Something in my chest dragged me forward.
+
+**\[Exterior, Forest Cavern with Seer’s Mystic Oracle, crystal-lit altar amid swirling mist and ancient runes glowing on stone walls, Night\]**
+
+She led me to a cavern lit by moonlight. Inside, a frail seer sat on cold stone, her voice trembling as she spoke before I could even demand answers.
+
+She told me I was dreaming of my mate.
+
+She told me the silver wolf was a guide.
+
+She told me my mate lived humiliated, beaten, and hidden in a pack that feared her power.
+
+My jaw clenched. “Tell me her name,” I demanded.
+
+The seer only shook her head.
+
+“You will know her by her eyes,” she whispered. “Eyes that hold divinity.”
+
+I took one step forward...but in the blink of an eye, the cavern dissolved into mist. The seer was gone. The wolf was gone. Only the prophecy remained burning in my mind.
+
+**\[Exterior, Dense Woods, towering pines with scattered sunlight cutting through misty undergrowth, Day\]**
+
+From that night onward, I tore through territories searching for her. I questioned Alphas, stormed slave quarters, overturned borders…looking for the girl with those impossible eyes. But no matter how many packs I entered, I found nothing. No trace. No wolf. No girl.
+
+**\[Exterior, Palace Gate, towering golden arch with armored guards flanking ornate iron doors under bright daylight, Day\]**
+
+Until I was summoned to the Red Moon Pack for an alliance marriage with Marcy, the daughter of Alpha Edward.
+
+I accepted coldly. It meant nothing to me. Just another political step.
+
+**\[Interior, Hall, wide polished corridor with high ceilings, tall pillars, and soft sunlight spilling through arched windows, Day\]**
+
+But the moment I entered the grand hall of Red Moon… everything changed.
+
+I was just a servant girl of the Red Moon Pack, unprepared for his sudden presence.
+
+The jug fell from my grasp, water flooding the floor as I sank to my knees, my hands shaking while I tried desperately to clean the mess.
+
+Damon barely glanced at me… until I lifted my face.
+
+His breath stopped.
+
+His eyes locked with mine. I didn't know it then, couldn't understand why he held my stare like he was looking into my soul.
+
+But my eyes were ruby.
+
+The same ruby eyes from his dreams. The same eyes the silver wolf had carried.
+
+Damon stared at me like the earth itself had shifted. His heart slammed against his ribs. His wolf roared inside him…
+
+I flinched under his gaze, lowering my head again as if I expected punishment for simply existing. Anger, that's what I saw in his eyes. Little did I know what burned beneath was something else entirely.
+
+A foreign surge hit him. Rage, but not at me Rage at my fear. Fury at whatever had made me tremble like this. A terrifying, protective pull he'd never known he was capable of.
+
+But in that moment, I felt nothing except for fear. Fear of the strongest Alpha in the realm, staring at me like some unknown prey.
+
+My  heart began to race, beating faster for reasons I couldn’t fully understand. 
+
+Marcy walked toward him with a bright smile, greeting him loudly, but Damon didn’t even look at her.
+
+He was still staring at me, the girl kneeling on the floor.
+
+A slave.
+
+An omega.
+
+A girl everyone ignored.
+
+A girl who lived in chains.
+
+Marcy’s jealousy flared. 
+
+She couldn’t tolerate his attention drifting to anyone else… especially not to the one whose voice had been silenced. 
+
+A flicker of fear crossed her eyes… a fear she refused to name.
+
+She grabbed my arm and dragged me into the kitchen.
+
+Meanwhile, Damon stood frozen… unable to process what he had just seen. Those eyes… they were the same ones that haunted his dreams. That face… the one that had refused to fade from his memory for years.
+
+At that moment, Luna Layla, Marcy’s mother, stepped in… her presence commanding the room. 
+
+“Alpha Damon, your room is ready. Please rest.”
+
+Damon gave a brief nod… and walked away.
+
+**\[Royal Pack Kitchen, night. A large and elaborate kitchen mostly empty for the night.\]**
+
+But in the kitchen, a very different storm raged.
+
+Marcy’s jeweled hand cracked sharply against my face.
+
+“Can’t you handle a simple job of serving?” she hissed, her pride wounded, her control slipping.
+
+Blood spilled from my mouth and pooled onto the kitchen floor.
+
+“Clean it up,” Marcy ordered.
+
+“And don’t you dare show your filthy face to the Alpha. If he sees you again, you’ll regret it.”
+
+The princess had always been cruel—but this time, it was her wounded pride that burned hottest.
+
+How could an Alpha who came for *her* let his attention drift to an Omega?
+
+I scrubbed the floor, bruises blooming across my knees, mirroring those already carved into my body.
+
+I had no way of knowing my fate was about to change.
+
+No way of knowing that Alpha Damon… the most powerful pack leader in the realm… had caught my scent.
+
+They said I was born a slave, meant to suffer and bow my head forever.
+
+And somewhere along the way, that lie became my truth.
 ```
 
 ---

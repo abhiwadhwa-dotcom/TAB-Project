@@ -2148,6 +2148,41 @@ how to write an opening.
 none. (Correction to a claim made in this session: ROF-G was NOT emptied by RCPI2488's removal — the
 arc's verified member RCPI2470 was entered earlier the same day and still holds it.)
 
+**STYLE SPREAD MEASURED — 7 of 14 arcs, 2026-09-19c.** Method and questions: `style_spread_questions.md`.
+`winning_openings.md` holds **twenty-two** entries; every entry carries a **Told** line in one fixed
+shape, and **Shape** is now the arc's name alone so two entries of one arc read under the same name.
+
+**Arcs with no spread — one telling, one entry is enough.** ROF-A: its three winners are one Q1
+submitted three times, two byte-identical and the third nine words apart. FITP-T3: three dated drafts
+by one writer six weeks apart. ROF-C: two of its three have no Q1 at all (the base's first scene is the
+script's first scene); only RCPI3388 writes an opening.
+
+**Arcs with spread — both instruments now entered.** ROF-G (RCPI2470 roving/ahead/fifteen years vs
+RCPI3256 first person/one head/one evening) · ROF-F2 (RCPI6975 first-then-third vs RCPI6390 third
+throughout, four heads, a separate act for Damon) · **ROF-D, added this pass**: eleven members read,
+and they sit at two ends of one axis — RCPI3298, RCPI3251 and RCPI2458 stay close on Talia, enter no
+other head and keep the listener level with her, while RCPI6061, RCPI7000, RCPI3283, RCPI6091 and
+RCPI3215 rove through Edward, Damon and Marcy and hand the listener the secret history she never
+learns. Both library entries were from the roving end; **RCPI2458 added** as the close/level
+instrument. **FITP-T1, added this pass**: seven members, all one shared Q1 (a cluster of eight cached
+scripts carry it near line-for-line), with two variations — **RCPI4220 added**, which narrates Damon's
+half as "I" rather than third.
+
+**A canon pair worth keeping.** RCPI3793 and RCPI4488 are the same script at first contact except that
+3793 gives Talia the pull herself — *"a strange sensation that filled me with an unfamiliar warmth"* —
+and 4488 moves that warmth out of her head into the listener's, leaving her only fear. Same beat, one
+breaks the standing canon rule and one does not. RCPI3388, the ROF-C entry, carries the same violation.
+
+**Boundary corrections found in passing.** Every script read had its Q1 established from scene order,
+not from its recorded figure. Notable: RCPI3283 has NO base in it at all — the whole submission is the
+writer's own work, and it is filed inside ROF-D like the rest. RCPI2064 runs 45.9%. RCPI6176's own
+in-body "ROF BASE BEGINS" marker sits 54 lines below where the base actually starts; RCPI3961's sits 45
+lines above.
+
+**Still unmeasured for spread: 5 arcs** — ROF-B (2 unread), ROF-E (4), ROF-F1 (1), FITP-T2 (2),
+FITP-T4 (3). Twelve scripts, of which nine need fetching. FITP-V1 and FITP-V2 are single scripts with
+nothing to compare.
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc
