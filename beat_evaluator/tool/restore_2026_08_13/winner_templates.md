@@ -3114,7 +3114,7 @@ The PS families most compatible with this template are those that establish a sp
 
 Template E — Dual-POV Oracle/Prophecy Intercut
 Scripts in this template: RCPI3213, RCPI3313, RCPI5981, RCPI3190, RCPI3328
-Distinct concepts: 4 (RCPI3213/RCPI3313 near-twins — same oracle intercut structure; RCPI5981, RCPI3190, RCPI3328 each distinct)
+Distinct concepts: 3 (RCPI3213/RCPI3313 near-twins — same oracle intercut structure; RCPI3190/RCPI3328 near-twins — the same severed-bond story, differing only in the premise, memory-wipe against rebirth; RCPI5981 separate concept)
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-E — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
