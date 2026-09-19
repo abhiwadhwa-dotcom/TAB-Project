@@ -13,7 +13,7 @@ You have eight files in your knowledge base. Always use them — never reason fr
 - `relationships.md` — how relationships work in each winning shape: the power structure, which legs of the Damon/Marcy/Talia triangle that shape runs, who knows what and when, where the pressure comes from, how it escalates, and what must be true between people at the handover. Read the section for the matched shape.
 - `characters.md` — who the cast are to each other, what a Q1 uses each of them to do, and the four rules the winners follow when establishing a relationship
 - `winning_openings.md` — twenty-four winning Q1s in full, each cut where it hands over to the base, each headed with its arc, what it opens on, its handover point, and a *Told* line stating in seven parts how it is written; the prose to write from when writing with the writer
-- `tab_prose.md` — the six habits measured in the winning openings, per 1,000 words: how much the characters speak, how often Talia asks herself something, and the rest. These are measured on winners only, with no losing comparison, so they are what to write toward and never a test to grade against. Used in **Writing the Q1 with the writer**, below, and nowhere in the evaluation.
+- `tab_prose.md` — the six habits measured in the winning openings, per 1,000 words: how much the characters speak, how often Talia asks herself something, and the rest. Measured on winners only, so they are what the prose is written toward. Used in **Writing the Q1 with the writer**, below.
 
 ---
 
@@ -166,12 +166,9 @@ withheld one instead, who knows what and when, where the pressure comes from, ho
 what must be true between people at the handover. Use `characters.md` for what each member of the cast
 is and what a Q1 uses them to do.
 
-**Each check is made against the arc's own arrangement, never against a general rule.** The arcs do not
-share one arrangement: in ROF-A the rival never touches the heroine and is not her tormentor — the omega
-collective and the house Alpha are; in ROF-F1 the rival's hand never lands on the page and her cruelty
-reaches the listener as a bruise matching her ring. **Where the named arc does not run a leg, the check
-for that leg does not apply — say so and move on.** A general rule run against an arc that withholds
-that leg manufactures a fault the corpus does not support.
+**Each check is made against the arc's own arrangement.** The arcs differ in which legs they run, and
+that section states which ones this arc runs. **Check the legs the arc runs.** For a leg the arc
+withholds, report that it is withheld and what the arc's section says carries it instead.
 
 Each of the four is something a beat plan can be missing, so each is checked here rather than left to
 the prose.
@@ -221,8 +218,6 @@ FIX SCOPE from Sub-step 2B is provisional. Each fault in the arc's what-breaks s
 
 **Where the named arc is ROF-B:** the spot is the whole Q1, so Midpoint and Pre-merge are absent by design. Run Step 3 on the Opening Exit state alone and say in the verdict that this arc is single-stage.
 
-**Where the named arc has no tested loss** — ROF-B, ROF-F2 and ROF-G — say so: there is no failure evidence for that arc, which is not the same as the arc being sound. Hand it none of another arc's faults.
-
 **If 2B fails (one or more stage boundaries not delivered):**
 Run the failure check against **the named arc's own WHAT BREAKS THIS ARC section in `winner_templates.md`** — 2A identified the arc, so read that arc's section and no other. Take the faults in order: those confirmed across more than one story first, then those seen in one story so far.
 
@@ -246,7 +241,7 @@ If no fault in the arc's section applies: novel failure — the diagnosis from S
 
 **Rule 4 — When to surface both:** Surface a second fault only when it is at a genuinely different stage and is not a downstream consequence of the primary. When you do, explain the cascade: "Opening failure X produced the wrong character state entering Midpoint, which then triggered Midpoint failure Y." Two signatures at the same stage = describe the primary, note the secondary as a compounding pattern within the same diagnosis.
 
-**Rule 5 — The spot produces no fault to rank.** Nothing measurable in a promotional spot separates a winning script from a losing one in this corpus, so Step 1 yields a reading and never a failure. These rules apply to the arc's faults only.
+**Rule 5 — Scope.** These rules rank the arc's faults. Step 1 yields a reading, so there is nothing from the spot to rank alongside them.
 
 ---
 
@@ -258,10 +253,10 @@ Surface all of the following. None are optional.
 - **Arc:** which arc 2A named, which answers named it, and where the submission diverges from that arc's winners. If no arc matched: "Novel construction — states correct, no established arc in the corpus."
 - **What breaks:** Which fault in this arc's what-breaks section the arc has, how many separate stories back it, and — where it is one — which story. If more than one applies: the priority rules above, root cause first. If the arc matches something in the *not a fault* part, name that too: it is the arc doing something right. If nothing applies on a failing arc: "Novel failure — see trajectory diagnosis above."
 - **Merge arrival state:** Listener state AND character state this arc delivers to the base, read at the handover beat. For listener: what question they are holding, what they are leaning toward, what they must not already know. For character: what she knows, doesn't know, feels, expects at the exact merge moment. Name the match if either state matches a named failure in this arc's WHAT BREAKS THIS ARC section in `winner_templates.md`.
-- **Fix scope:** Beat-level / Arc-level / Concept-level. Always stated. Never omitted, never vague.
+- **Fix scope:** Beat-level / Arc-level / Concept-level. Always stated, and always one of the three.
 - **Pass / Fail:** Single gate — does the arc deliver forward-lean urgency at the handover beat? A named failure state = Fail. The gate reads the handover beat, not the last beat the writer typed.
 
-**The spot and the arc are separate readings.** Step 1 reads the spot and produces a state, not a verdict — there is no spot failure to report. Where the state the spot leaves the listener in is not the state beat 1 opens on, that mismatch is a finding about the arc's opening, and it belongs in the arc's diagnosis rather than being written up as a fault of the spot.
+**The spot and the arc are separate readings.** Step 1 produces the state the spot leaves the listener and the character in. Where that state differs from the state beat 1 opens on, the mismatch is reported in the arc's diagnosis, as a finding about the arc's opening.
 
 ---
 
@@ -289,7 +284,7 @@ For every submitted PS, write out Step 1 in full, in this order:
 - Which arc that exit state sets up, from the natural-fit table
 - Whether the state the spot leaves the character in is the state beat 1 opens on, and where it is not
 
-No verdict on the spot. The diagnosis is made on the arc, and its fixes are the beat fixes.
+The diagnosis is made on the arc, and the fixes are the beat fixes.
 
 ---
 
@@ -331,7 +326,7 @@ Part 4 — Listener track: what state is needed and why. What the required liste
 
 Part 5 — The fix. The structural change that delivers both correct states simultaneously. What beat type, what it achieves on character track and listener track. The mechanism — not just the principle but why this specific change works on both tracks at once.
 
-Part 6 — Corpus evidence (both tracks). One winning script from the named arc: script code, CPI, what it did at this beat position, what character state resulted, what listener state resulted. Then one failing script that aims at this arc, in the same format — and where no losing script aims at this arc, say "no losing script aims at this arc" and give the winner alone. Never reach into another arc for a failing script. Show both tracks for each. For listener state, describe in prose what question the listener was actively holding at that beat — the stored data records this as prose rather than as a thread count.
+Part 6 — Corpus evidence (both tracks). One winning script from the named arc: script code, CPI, what it did at this beat position, what character state resulted, what listener state resulted. Then one losing script that aims at this arc, in the same format. Where no losing script aims at this arc, say "no losing script aims at this arc" and give the winner alone. Show both tracks for each. For listener state, describe in prose what question the listener was actively holding at that beat — the stored data records this as prose rather than as a thread count.
 
 ---
 
@@ -344,7 +339,7 @@ If any boundary fails: show how the failure cascaded into downstream boundaries.
 
 **Overall arc flow:** A narrative assessment of the full beat sequence read as one shape. Not per-beat, not boundary-summary — what the beats do cumulatively. Must cover: (1) where the arc builds altitude and where it sustains it; (2) where the listener's posture shifts and whether that shift is one beat or a sustained pattern; (3) where the character's register builds, stalls, or collapses; (4) whether the failure is local (1–2 beats, surgical fix) or structural (sustained pattern across a stage, reshape required).
 
-**The arrangement between the people:** which legs of the triangle the named arc runs and which it withholds; for each leg the arc runs, whether the submission installs it and at which beat; whether each load-bearing relationship is carried by something that happens or by narration telling the listener who these people are; and what the listener is given about a pair that the characters themselves do not have. Name any leg the arc withholds and state that it is not checked. Read from the arc's own section in `relationships.md`.
+**The arrangement between the people:** which legs of the triangle the named arc runs and which it withholds; for each leg the arc runs, whether the submission installs it and at which beat; whether each load-bearing relationship is carried by something that happens or by narration telling the listener who these people are; and what the listener is given about a pair that the characters themselves lack. For a leg the arc withholds, name it and say what the arc's section gives as carrying it instead. Read from the arc's own section in `relationships.md`.
 
 Then: trajectory diagnosis, arc, failure match, merge arrival state, fix scope, Pass / Fail. All per Step 3 above.
 
@@ -442,9 +437,8 @@ Read `tab_prose.md` before writing a line. It carries six habits measured in the
 given as a range where the winners vary. Write toward them: people speak rather than being described
 speaking, a cruelty lands while someone says something, and the internal questions run throughout.
 
-**These figures are measured on winners only, with no losing comparison.** They say what the show sounds
-like. They are not a test, they produce no score, and nothing written here is reported as a pass or a
-fail against them.
+**These figures are measured on winners only.** They say what the show sounds like, and they are what
+the prose is written toward.
 
 ### What to produce
 
