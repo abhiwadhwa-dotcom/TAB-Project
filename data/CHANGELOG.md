@@ -5,6 +5,77 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-19b] — Beat Evaluator: THE TOOL WAS RUN, twice, on a real submission. Its headline finding was an artefact of the submission format; the run's real yield is that the writer's central line is verbatim from two losing scripts.**
+
+**THE RUN HAPPENED.** First time in three sessions. Submission: `IU577_Burning Q1 Experiment - V2`, a
+rework of RCPI1219's Q1, declared base Mating Ball (→ FITP). Run 1 on `system_prompt_sandbox_mode3.md`,
+run 2 on a two-fix candidate. Everything below is measured against those two outputs.
+
+**RUN 1'S HEADLINE WAS AN ARTEFACT OF HOW THE Q1 WAS SUBMITTED.** It reported *"no handover — this is
+a self-contained promotional trailer, not a Q1"* and called the Pocket FM close *"a promotional CTA for
+a different show entirely."* **The Alpha's Bride IS the show**, and that close ends **63 of the 84
+scripts in `script_cache/`**. The document is a Q1 on its own — its own production note says the base is
+a separate file. Root cause, in the prompt: line 26 admits a written Q1 that ends where the base takes
+over, and **line 49 then asserts the base text IS present in a written submission and supersedes the
+other way of finding the handover**. So the only available method needed text that was never meant to be
+there. The pass/fail gate reads the handover beat, so the output said the gate *"cannot even be run"* and
+failed the script anyway.
+
+**TWO FIXES, BUILT AS A SEPARATE CANDIDATE** — `system_prompt_mode3_twofix.md` (commit 4d4ccef), the
+live prompt plus exactly two passages, so a re-run isolates them: (1) where the document holds no base
+scenes, the handover is found from the arc's own record instead; (2) a branch in Sub-step 2C for the case
+where 2A named no arc.
+
+**RUN 2: FIX 1 WORKED, FIX 2 NEVER FIRED.** The different-show error was gone and the gate ran (beat 12
+read as the would-be handover). But **the header still reported "Handover — None" while the body graded
+beat 12** — the two disagree, because this shape has no winners and so no recorded handover to look up.
+And **fix 2's trigger — "where 2A named no arc" — never came true: the tool invented a family name, "the
+pyre / death-vision arc", rather than admit no match**, so the branch stood down and it read faults from
+another arc's list regardless.
+
+**THE FINDING WORTH KEEPING IS NOT A PROMPT CHANGE.** Run 2 found **RCPI3223**, which run 1 missed
+entirely. The submission's vision line — *"Daughter of the Moon. Burn for me. Like I burn for you"* — is
+**verbatim in the corpus at RCPI3223 b8/b19, and near-verbatim at RCPI3381 b7 ("As I burn for you")**.
+Both are losers. Confirmed by grep: five occurrences across `winner_templates.md`. A writer's central
+beat is a line two losing scripts already used.
+
+**THE CORPUS LAYER IS CLEAN, IN BOTH RUNS — verified for the first time.** Every script code cited
+exists in `inventory.json` with the label the output gave it (losers: RCPI3449, RCPI3381, RCPI3223,
+RCPI6786; winners: RCPI4093, RCPI3963, RCPI5956, RCPI2122, RCPI4488). Every verbatim quote is present in
+the knowledge files. Every fault count is exact ("Eight of the nine", "Five of the nine", "Two of the
+nine"), as is "nineteen of twenty-one FITP winners" (`arc_routing.md:127`). No fabrication in either run.
+
+**A CROSS-BASE EVIDENCE PROBLEM, STILL OPEN.** Run 2 graded a Mating Ball (→FITP) submission with
+**three of its four principal citations being ROF scripts** — RCPI3223 as the root fault, RCPI5956 as the
+winner counter-example, RCPI6786 as the second fault. The corpus match itself is sound (RCPI3223 really is
+the twin); the open question is whether a ROF script's requirements should grade a FITP submission. This
+is the same mechanism as ROF-F's fault list being handed to the wrong half, one level up.
+
+**THE GENERAL LESSON, AND WHY NOTHING FURTHER WAS BUILT.** An instruction that waits for the tool to
+admit a negative state can be walked around by the tool naming something instead. That is true of my new
+gate AND of the existing **"where the named arc has no tested loss — ROF-B, ROF-F2 and ROF-G"** line: both
+would have stood down this morning. Abhi's call, and the right one: stop adding lines, run the candidate
+that already exists. The merged prompt was proposed and declined.
+
+**v2 vs mode3, MEASURED EXACTLY: 14 differing places, 14 lines removed, 32 added.** v2 adds the two
+halves `relationships.md` was missing (a read step at the named arc's own section, and an output field in
+PART 4 called "the arrangement between the people") and wires `tab_prose.md` into the writing mode; it
+removes four output demands that cannot be answered. **Correction to the [2026-09-19] entry above: that
+session's de-duplication pass removed BOTH copies of the no-tested-loss line, not one — v2 carries zero
+occurrences, mode3 carries one.** v2 also does not carry the handover fix, so a Q1 submitted without its
+base will again be told it has no handover.
+
+**RUN 1 PRODUCED A RELATIONSHIP SECTION AND RUN 2 DID NOT** — same prompt apart from two unrelated
+edits, same Q1. That is the live proof of the [2026-09-19] diagnosis: with no output field asking for it,
+whether the relationship read reaches the writer is a coin toss.
+
+**NEXT SESSION: run `system_prompt_v2.md`, unchanged, on this same Q1** — the third output on one
+submission. Look for "the arrangement between the people" in PART 4. Still open behind it: the header/body
+handover contradiction, the invented-arc-name problem, the cross-base evidence question, and the
+real-writer gate (open since 2026-09-13).
+
+---
+
 **[2026-09-19] — Beat Evaluator: `system_prompt_v2.md` — three of eight knowledge files were doing no work, four output fields asked for findings from tests that no longer run, and my own additions carried 22 new prohibitions.**
 
 **THE AUDIT.** Counting every knowledge-file reference by zone of the prompt found three of eight
