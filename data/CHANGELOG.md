@@ -75,8 +75,12 @@ deterministic difference between two prompts, not variance within one. **v2's fi
 — Abhi re-ran v2 the same day and the section appeared again. Consequence: **the two fixes were built on
 the wrong base file**, so `system_prompt_mode3_twofix.md` is a regression from v2 on everything v2 added.
 
-**NEXT: v2 IS THE BASE TO BUILD ON** — its relationship field is confirmed working across two runs.
-The open change is the handover fix, which v2 does not carry and which v2's own run needed. Look for "the arrangement between the people" in PART 4. Still open behind it: the header/body
+**DECISION, same day: `system_prompt_v2.md` IS FINAL, UNCHANGED.** Its relationship field is confirmed
+working across two runs. Three changes were offered and all three declined — the handover fix, the
+cross-family evidence search, and the arc gate. Two accepted consequences, both seen in v2's own run: a
+Q1 submitted without its base text is told it has no handover, and failing-script evidence stays inside
+the declared family, so a twin filed under the other base is not surfaced. `system_prompt_mode3_twofix.md`
+is superseded. Look for "the arrangement between the people" in PART 4. Still open behind it: the header/body
 handover contradiction, the invented-arc-name problem, the cross-base evidence question, and the
 real-writer gate (open since 2026-09-13).
 
