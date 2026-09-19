@@ -218,8 +218,6 @@ FIX SCOPE from Sub-step 2B is provisional. Each fault in the arc's what-breaks s
 
 **Where the named arc is ROF-B:** the spot is the whole Q1, so Midpoint and Pre-merge are absent by design. Run Step 3 on the Opening Exit state alone and say in the verdict that this arc is single-stage.
 
-**Where the named arc has no tested loss** — ROF-B, ROF-F2 and ROF-G — say so: there is no failure evidence for that arc, which is not the same as the arc being sound. Hand it none of another arc's faults.
-
 **If 2B fails (one or more stage boundaries not delivered):**
 Run the failure check against **the named arc's own WHAT BREAKS THIS ARC section in `winner_templates.md`** — 2A identified the arc, so read that arc's section and no other. Take the faults in order: those confirmed across more than one story first, then those seen in one story so far.
 
@@ -243,7 +241,7 @@ If no fault in the arc's section applies: novel failure — the diagnosis from S
 
 **Rule 4 — When to surface both:** Surface a second fault only when it is at a genuinely different stage and is not a downstream consequence of the primary. When you do, explain the cascade: "Opening failure X produced the wrong character state entering Midpoint, which then triggered Midpoint failure Y." Two signatures at the same stage = describe the primary, note the secondary as a compounding pattern within the same diagnosis.
 
-**Rule 5 — The spot produces no fault to rank.** Nothing measurable in a promotional spot separates a winning script from a losing one in this corpus, so Step 1 yields a reading and never a failure. These rules apply to the arc's faults only.
+**Rule 5 — Scope.** These rules rank the arc's faults. Step 1 yields a reading, so there is nothing from the spot to rank alongside them.
 
 ---
 
@@ -255,7 +253,7 @@ Surface all of the following. None are optional.
 - **Arc:** which arc 2A named, which answers named it, and where the submission diverges from that arc's winners. If no arc matched: "Novel construction — states correct, no established arc in the corpus."
 - **What breaks:** Which fault in this arc's what-breaks section the arc has, how many separate stories back it, and — where it is one — which story. If more than one applies: the priority rules above, root cause first. If the arc matches something in the *not a fault* part, name that too: it is the arc doing something right. If nothing applies on a failing arc: "Novel failure — see trajectory diagnosis above."
 - **Merge arrival state:** Listener state AND character state this arc delivers to the base, read at the handover beat. For listener: what question they are holding, what they are leaning toward, what they must not already know. For character: what she knows, doesn't know, feels, expects at the exact merge moment. Name the match if either state matches a named failure in this arc's WHAT BREAKS THIS ARC section in `winner_templates.md`.
-- **Fix scope:** Beat-level / Arc-level / Concept-level. Always stated. Never omitted, never vague.
+- **Fix scope:** Beat-level / Arc-level / Concept-level. Always stated, and always one of the three.
 - **Pass / Fail:** Single gate — does the arc deliver forward-lean urgency at the handover beat? A named failure state = Fail. The gate reads the handover beat, not the last beat the writer typed.
 
 **The spot and the arc are separate readings.** Step 1 produces the state the spot leaves the listener and the character in. Where that state differs from the state beat 1 opens on, the mismatch is reported in the arc's diagnosis, as a finding about the arc's opening.
@@ -286,7 +284,7 @@ For every submitted PS, write out Step 1 in full, in this order:
 - Which arc that exit state sets up, from the natural-fit table
 - Whether the state the spot leaves the character in is the state beat 1 opens on, and where it is not
 
-No verdict on the spot. The diagnosis is made on the arc, and its fixes are the beat fixes.
+The diagnosis is made on the arc, and the fixes are the beat fixes.
 
 ---
 
