@@ -108,7 +108,7 @@ for (let i = 0; i < batches.length; i++) {
 
 1. Use ToolSearch with query "select:mcp__claude_ai_Google_Drive__read_file_content" to load the Drive tool
 2. Call mcp__claude_ai_Google_Drive__read_file_content with file_id: ${script.file_id}
-3. Write the returned fileContent to /tmp/${script.code}.txt using the Write tool
+3. Save the returned fileContent to /tmp/${script.code}.txt through the shell (a Bash heredoc), not the Write tool — Write strips end-of-line whitespace, and these documents use trailing spaces as in-paragraph line breaks
 4. Run via Bash: python3 /Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/tools/detect_script.py < /tmp/${script.code}.txt
 5. Parse the JSON output and return {code, base, q1_pct}
 

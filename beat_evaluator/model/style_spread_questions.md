@@ -78,6 +78,12 @@ Q1 first and then answer the six with quotes. One reader across the whole arc ra
 script: the question is the comparison, and a reader who has all of them in front of it reports the
 spread directly instead of leaving it to be diffed afterwards.
 
+**Two things to get right in the instruction itself.** When a reader is asked where a script's body
+starts, name both spellings — some scripts head it `Script:` and some `BASE SCRIPT:`. The project's own
+skills already accept either; a reader told only the first walks past the second and begins in the
+wrong place. And when a fetched script is saved to the cache, save it through the shell: the Write tool
+strips end-of-line whitespace, and these documents use trailing spaces as in-paragraph line breaks.
+
 Two checks that caught things worth catching: ask for the scene-order handover and the verbatim
 handover separately, so a wrong recorded boundary shows up as the gap between them; and ask the reader
 to say plainly when scripts are the same document, because several are.
