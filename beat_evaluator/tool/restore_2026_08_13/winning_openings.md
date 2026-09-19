@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Sixteen Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Seventeen Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -3041,6 +3041,295 @@ Every corridor polished.
 Every banner raised.
 Every corner of the pack adorned for the Alpha’s arrival.
 With that declaration, he left.
+```
+
+---
+
+## RCPI4093 — FITP
+
+**Shape:** T2 — the school and the Moon Festival  ·  **Opens on:** Talia crossing the Red Moon High courtyard, head down, her wolf said to have died  ·  **Hands over at:** Sylvie’s first words inside her head  ·  **CPI:** $5.96  ·  **Q1 is 32.4% of the script**
+
+```
+**SCRIPT:**
+
+**\[Interior, High School courtyard, Morning sun filters through tall trees, morning\]**
+
+The courtyard of Red Moon High School was alive with laughter and pride.
+Young wolves moved through the crowd with confidence….radiating power, dominance, and belonging. And then… there was Talia.
+
+The orphan girl adopted by the pack, walking with her head low, clutching her books close as if they could protect her from the world.
+
+Around her, whispers traveled faster than the wind.
+
+“She’s still wolfless?”
+
+“Maybe her wolf died before birth.”
+
+“Can you imagine living without one?”
+
+**\[Exterior, School Courtyard Corner, a row of metal lockers beside the brick wall, students chatting and moving around in the open courtyard, Day\]**
+
+Marcy, Alpha Edward’s daughter, leaned lazily against her locker with that cruel smile she wore like a crown. “Well, look who’s still human,” she said, her tone dripping with mock sweetness. “Did your wolf get lost again, Talia?”
+
+Talia’s voice came out small. “Leave me alone, Marcy.”
+
+But Marcy only laughed louder. “Oh, come on. Don’t be so serious. It’s not my fault you’re a broken toy. Maybe the Moon Goddess just… forgot about you.”
+
+Her friends laughed. The sound followed Talia as she turned away, trying not to cry. But the laughter grew louder when George walked past.
+
+George….her classmate, her secret crush.
+
+For a second, their eyes met, and she thought maybe… he’d defend her.
+But instead, he smirked. “She’s still here? I thought the pack would’ve sent her to the humans by now.”
+
+A few chuckles echoed. Marcy smirked in victory.
+
+Talia could only whisper, “I should get to class,” before walking away…her heart heavy and breaking.
+
+No matter how many times it happened, the humiliation never hurt less.
+
+**\[Exterior, Festival Ground, vibrant tents and food stalls scattered across the open field, colorful lights, Night\]**
+
+The Moon Harvest Festival was the most awaited night of the year….the celebration of first shifts, of young wolves embracing their true form. Torches burned bright, music echoed through the clearing, and one by one, wolves emerged under the goddess’s silver gaze.
+
+Marcy’s transformation drew gasps of awe. Her silver wolf shimmered beneath the moonlight.
+The crowd cheered her name. And then all eyes turned to Talia.
+
+She stood still at the edge of the field. Her hands trembled. Her heart pounded. She waited for something to happen….anything. But nothing did.
+
+Marcy’s laughter broke the silence. “Come on, Talia\! Show us your wolf….if you have one\!”
+
+Laughter erupted all around.
+
+Talia felt the sting of tears, the burn of shame. She turned and ran….past the festival lights, past the noise, until her feet carried her to the only place that had ever felt safe.
+
+**\[Exterior, Temple of the Moon Goddess, ancient stone structure bathed in soft silver light, surrounded by blooming nightflowers and flickering torches, Night\]**
+
+Talia fell to her knees before the towering statue of the Moon Goddess. Her sobs echoed through the empty temple.
+
+“Why me?” she cried softly. “Why am I different? What did I do wrong?”
+
+Her tears fell onto the marble floor, and for a long time, there was nothing…no answer, no sound.
+
+Then… the candles flickered. The air shifted. A soft, radiant voice filled the silence.
+
+“My child,” it whispered, “You are not cursed. You are chosen. You were born for a greater cause. Wait for your turn. The time is near. You will soon know who you truly are. He’s coming to you, my child. He’ll show you the way.”
+
+The voice faded like a breeze, but its warmth lingered in her chest.
+
+Talia looked up at the statue, wide-eyed. The moonlight around the goddess’s face shimmered, almost as if she was smiling.
+
+Her eyes fluttered open, heart pounding.
+
+*“Was this real… or just another illusion of my restless mind? What did the Goddess mean? He’s coming?”*
+
+Confusion clouded her thoughts. Who was this mysterious man*,* the Moon Goddess spoke of?
+
+And why did her words sound like a promise…one that would change Talia’s fate forever?
+
+That night, Talia walked home barefoot, her tears replaced by something she hadn’t felt in years…hope.
+
+**\[Interior, Dungeon Turned Bedroom, stone walls draped with velvet curtains, faint candlelight reflecting off a metal bedframe and old chains, Day\]**
+
+Time passed. The girl who once cried in the temple was now grown… but still quiet, still wolfless… and because of this, Talia was reduced to being the pack servant.
+
+An omega without a wolf brought shame to the entire Red Moon Pack and Alpha Edward never let her forget it.
+
+She spent her days serving every member, scrubbing floors, dusting halls, working until her bones ached… and enduring the constant humiliation of being the girl with no wolf.
+
+And not just that…Marcy had made a new sport of finding ways to torment her.
+
+Without a wolf to protect her, Talia couldn’t resist, couldn’t defend, couldn’t even scream without consequence.
+
+Then the whispers started.
+
+Alpha Damon…the strongest Alpha of the Northern Territories…was arriving soon.
+
+Marcy had already spread the word…. “Damon had sent a proposal.”  She spoke of it loudly and proudly… how a future Alpha King would soon be hers. How her position in the pack was about to become untouchable.
+
+And Talia understood, with a sick twist in her stomach, that Damon’s arrival wasn’t just about politics. It was about Marcy getting everything she wanted.
+
+As Talia survived day in and day out, the Moon Goddess’s promise had never quite left her. ‘*He’s coming. You will soon know who you truly are.’*
+
+For years, those words were the only thing keeping her heart beating… words she carried with her throughout the day and as she laid down to sleep.
+
+As she slowly drifted to sleep after another grueling day or labor, menacing footsteps began to approach her.
+
+**\[Interior, Talia’s Bedroom, small bedroom, basic cot, nightstand, cold concrete dungeon walls, Night\]**
+
+Just before midnight, Talia awoke in her small, dungeon room to the sound of the metal door slamming open. Her stomach dropped.
+
+*‘What did I do now?’* She thought.
+
+It didn’t take much guessing. Alpha Edward was an alcoholic. She could smell the whiskey the minute the door flew open. Just another Tuesday night… where Alpha Edward would find any excuse to take out his anger on the pack embarrassment.
+
+Talia was already on her feet when he entered, eyes fixed on the floor, hands clasped in front of her. She made herself small.
+
+“Alpha Edward,” she said softly, the words practiced and automatic. “What can I do for you?”
+
+She never saw the bottle leave his hand.
+
+It flew past her ear and shattered against the wall above her cot. She flinched, instinctively wrapping her arms around herself as her body began to tremble. This was going to be worse than usual.
+
+He could barely get words out. Then again, he didn’t need words… he only needed his whip.
+
+Tears formed at the corners of Talia’s eyes. She knew the sting of his whip all too well.
+
+She noticed it dripping in wolfsbane, Edward’s personal, vindictive touch. The sensation would burn even worse, not to mention slow down the healing.
+
+**SFX: WHIP CRACK**
+
+**SFX: WHIP CRACK**
+
+It lashed across her back again and again. The combined pain was too much. Her vision blurred, numbness creeping in as the world faded.
+
+Darkness swallowed her whole. Darkness felt… peaceful.
+
+Talia drifted somewhere weightless and numb, but her mind continued spiraling.
+
+**\[Exterior, Infinite Body of Water, Talia’s Body floats in an abyss, Day\]**
+
+“Is this what being dead was like? It's peaceful, but a little boring’, she thought. ‘At least I don't have to feed the pack tomorrow. I don't know how long I've been dead, but I feel like I want to open my eyes….ready to take on the afterlife.”
+
+With a sharp gasp, Talia finally opened her eyes.
+
+**\[Interior, Dungeon Bedroom, Day\]**
+
+Still in the dungeon. Bloody and broken.
+
+Before she faced the day, she needed to clean herself.
+
+Talia snuck into a guest room and washed up.
+
+Then she picked up a toothbrush and started brushing her teeth, but what she saw made her drop the toothbrush.
+
+Her face was still covered in bruises, but that's not what made her drop the brush.
+
+Talia’s iris of her left eye is violet. Not like a shade of blue that could be a little purple in the right light. No. Her right pupil is still the silver gray she was used to, but her left pupil looked crazy.
+
+She blinked her eyes hard a few times. Still the same.
+
+She tried rubbing her eye but it didn't make a difference.
+
+There was no mistaking it. Her eye was bright…. Practically glowing… violet.
+
+By evening, when she looked again, her right eye seemed to be turning violet as well. There was nothing she could do about it. So she decided to not worry about it.
+
+As she tilted her head to the side to brush her hair, she noticed a chunk of her hair had also changed color. Instead of her normal copper color, it was a silvery gray.
+
+‘Seriously now… what is going on’, she thought. ‘What is happening to me?\! Is this a trick?\! Is there bleach in the shampoo or something?’
+
+If it was a trick, it certainly wasn’t funny.
+
+She picked up the bottle and smelled it. It smelled like strawberries, not bleach. Weird.
+
+Talia had never heard of a wolf’s eye or hair color changing.
+
+When she returned to the dungeon, Marcy was already there… waiting.
+
+She didn't look curious. She looked like she had come to finish what her father had started.
+
+She took a step closer, and Talia’s arms began to shake.
+
+Marcy reached forward and clapped the back of Talia’s neck. She forced her down into a bowing position and growled deeply, “Alpha Damon is on his way here, and you’re going to stay out of the way or else\! The last thing he needs to see is a wolfless stain like you\! You should be grateful my father doesn’t banish you. If you were a rogue, I would make sure you never made it to the border of the territory.”
+
+A squeak escaped Talia’s throat. She was so scared she felt like she was going to pass out.
+
+Marcy released her neck and knelt in front of her. Her face was contorted with anger. She grabbed Talia’s shoulders, shaking her roughly.
+
+“Still the weak, wolfless bitch\! Marcy jeered.
+
+Talia stiffened her whole body, avoiding eye contact. She was shaking. She couldn’t even speak now.
+
+How could the Moon Goddess allow this to happen? How had her life continued to get worse since high school?. She wanted to leave the world. That wasn’t an exaggeration. That wasn’t her being dramatic.
+
+‘Please, Moon Goddess, don’t let this happen. Just let me go’ Talia prayed.
+
+She shook so badly that she fell to her knees. She started to sob hysterically, her brain shutting down, unable to think rationally.
+
+Marcy grabbed her chin and forced her to look up into her cold gray eyes. Marcy stared at her in horror for a moment.
+
+“What happened to your eyes?”
+
+She moved her hands from Talia’s chin to just below her eyes. Her hands trembled against Talia’s face. “A-are you a mixed-blood or something?”
+
+All Talia could manage was to shake her head “no” between sobs. As she did, she felt Marcy begin pressing her thumbs against her lower eyelids, obstructing her vision.
+
+Oh no. She was going to poke her eyes out. She’d seen the violet color. She was going to blind her.
+
+Talia placed her hands on top of Marcy’s, trying to push her away. She heard herself screaming, “NO\! STOP\!\! Don’t take my eyes out\! PLEASE\!\!\!”
+
+Suddenly, time froze. She could feel the stillness pressing against her skin like a living thing.
+
+Marcy’s expression was carved mid-rage, mid-confusion. A fly hovered inches away, wings motionless. The clock on the wall had forgotten how to tick. Water droplets hung in the air, suspended like tiny glass beads.
+
+Had the Moon Goddess heard her? Had she shown mercy? Was she beginning to reveal something to Talia?
+
+Talia looked back at Marcy with wide eyes. Her hands were glowing purple.
+
+As quickly as it had stopped, time started again.
+
+Marcy screamed and pushed herself away from her. The tops of Marcy’s hands—where Talia had touched her—were burned.
+
+Talia looked down at her own hands. They were normal again. Not glowing purple.
+
+*Seriously… what had just happened?*
+
+She shut her eyes tight, waiting for Marcy to retaliate.
+
+“If you tell anyone, I will kill you,” Marcy whispered into her ear.
+
+Then she punched Talia in the stomach, knocking the air from her lungs. Talia heard her footsteps running down the hall and then out the door.
+
+She didn’t know how long she sat there, but when she finally opened her eyes, she breathed a shaky sigh of relief. She leaned forward, curling in on herself, sobbing, shaking, trying to catch her breath.
+
+Surely Marcy is coming back.
+
+Talia sniffed the air, but Marcy’s scent was gone. She listened carefully. There were no sounds anywhere else in the dungeon.
+
+She was alone.
+
+“Moon Goddess, thank you for saving me. Thank you,” Talia whispered out loud, just in case the miracle she’d just experienced had truly been because of her.
+
+Talia felt exhausted, but she was starting to feel calmer.
+
+**\[Interior, Packhouse mansion kitchen, Night\]**
+
+“Okay, Talia, focus”.
+
+She needed to make dinner for the pack or Alpha Edward would find her and punish her. And even if she tried to run away, either he or Marcy would find her before she could get off the territory.
+
+She took a few deep breaths and made herself go down the hall to wash up at the sink.
+
+**\[Interior, Packhouse Bathroom, Night\]**
+
+She splashed cold water on her face and looked in the grungy mirror. Both of her eyes were pure violet now. The silver streaks were starting to take over her hair now. It wasn’t like an old person’s hair. It was silvery and almost shimmered, even in the low light of the dungeon.
+
+So weird. There was no way she was going to be able to get used to this new look.
+
+**\[Interior, Dungeon bedroom, Night\]**
+
+She went back to her room and got dressed. She threw on an old baseball cap to hide her silver hair.
+
+**\[Interior, Packhouse Dining Hall. Large tables, Night\]**
+
+Throughout dinner, she received murderous glares from Alpha Edward. She made sure to keep her eyes to the floor so Alpha Edward would avoid seeing the color. Marcy glared at her every chance she got.
+
+**\[Interior, Dungeon bedroom, Night\]**
+
+It was well after midnight when she flopped down on her bed and closed her eyes. She wallowed in self-pity for a bit before she rolled over and tried to fall asleep. She was almost asleep when she heard a woman’s voice.
+
+“Hello\!”
+
+Talia quickly scrambled to her feet, looking everywhere for who it could be. She was the only one in the room.
+
+She peeked into the hallway and looked around, but no one was there either.
+
+“Hello?” she whispered loudly down the hallway.
+
+“Ugh, Talia. This is no way for a warrior to behave. Get yourself together,” the voice chided.
+
+Talia realized the voice was coming from inside her head.
 ```
 
 ---

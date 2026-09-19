@@ -2020,6 +2020,35 @@ concept inside T2. Confirming it needs RCPI3931's beat table, not another entry.
 member for T2 would be **RCPI4093** (school / Moon Festival — a different concept in the same arc), which
 has no cached text and sits in the fetch batch.
 
+**BATCH 2, 2026-09-19c — three more arcs given a verified member's opening; seven scripts fetched to
+`script_cache/`.** `winning_openings.md` now holds **seventeen** entries. Added: **RCPI6975** for ROF-F2
+(opens on the herald calling Talia's name at the Luna Trials; hands over with Damon unable to catch
+Marcy's real scent; 3,730 words, 38.3% against the recorded 38.4) · **RCPI4907** for FITP-T3 (opens on
+Damon's rigged Luna trials; hands over at Sylvie's first words; 4,470 words, 42.6% against 43.4) ·
+**RCPI4093** for FITP-T2 (opens in the Red Moon High courtyard; hands over at Sylvie's first words;
+2,556 words, 32.5% against 32.4). Each cut at the boundary recorded in the script's own beat table and
+fragment-checked against `script_cache/`.
+
+**One entry per story, measured not assumed.** ROF-F2's RCPI6088 and RCPI6975 run 63.4% identical — the
+arc file's "one story told twice" confirmed — so only RCPI6975 is entered. FITP-T3's three members run
+39–58% identical to each other; only RCPI4907 is entered. In both cases the entered script is the
+cheapest of its group on CPI. RCPI4093 is a genuinely different concept from RCPI3931 inside FITP-T2
+(school / Moon Festival vs the mirror), so both stand.
+
+**HELD BACK — RCPI6390, a boundary our own records contradict.** It is a third, non-twin ROF-F2 story,
+but its beat table places the merge at Mother Mira's prophecy and the crack across the pedestal (line
+944, 22.7% of the body) while its recorded `q1_boundary_text` and `q1_pct` both point to Marcy's fear of
+humiliation (line 1070, 31.7% against a recorded 33.2). No entry was cut. Resolving it needs the merge
+read by hand; the arc is covered meanwhile by RCPI6975.
+
+**Cached this session (7 new files in `script_cache/`):** RCPI6088, RCPI6975, RCPI6390, RCPI4397,
+RCPI4907, RCPI5030, RCPI4093. Four are alternates now available without a fetch.
+
+**Verified-member coverage is now 10 of 14 arcs** — ROF-A, ROF-D ×2, ROF-E, ROF-F1, ROF-F2, ROF-G,
+FITP-T1, FITP-T2, FITP-T3, FITP-T4. Not covered: ROF-B (nothing to write — its winners run 0.1–0.5% of
+the script as story), ROF-C (its entry, RCPI2246, is a member but declares it has no opening to learn
+from), FITP-V1 and FITP-V2 (one script each, observed variants rather than templates).
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc
