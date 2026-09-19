@@ -50,7 +50,7 @@
 
 Template A — Myth-Birth + Sacred Act + Pre-Answered Prayer
 Scripts in this template: RCPI1626, RCPI2173, RCPI2174
-Distinct concepts: 2 (RCPI2173/2174 near-twins — same PS structure, different closing register; RCPI1626 prophecy-frame variant)
+Distinct concepts: 1 at the Q1 (one story, told three times — RCPI2173 and RCPI2174 are byte-identical across the whole Q1; RCPI1626 differs in three places only, 1,946 words against 1,955: one extra clause in a line of Damon's, one bridging sentence, three paragraph breaks). They diverge below the merge, in their Power Starts and cliffhangers. Where the beat tables differ, it is because they are cut at different lengths — 6.2%, 9.3% and 10.5% of the body.
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-A — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
@@ -1012,7 +1012,7 @@ The PS family that aligns with this template is exclusively the retrospective-ou
 Template C — In-Media-Res Inciting Collision + Damon Compulsion Trail
 Scripts in this template: RCPI2246, RCPI2325, RCPI3388
 NOT A MEMBER: RCPI1835 — read in full; it does not run this shape's mechanism. Held in `beat_evaluator/model/unplaced_scripts.md`.
-Distinct concepts: 3 (RCPI2246/RCPI2325 near-twins; RCPI3388; RCPI1835)
+Distinct concepts: 2 (RCPI2246/RCPI2325 near-twins; RCPI3388)
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section ROF-C — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
 how it escalates, stage by stage, what is delivered into the base, and what breaks it.
