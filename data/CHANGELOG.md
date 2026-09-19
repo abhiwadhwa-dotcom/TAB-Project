@@ -5,6 +5,92 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-19c] — Beat Evaluator: the writing mode (Mode 3) is specified, wired and unrunnable for most arcs — its example library covers 5 of the 14 arcs the router can name.**
+
+**No prompt, knowledge file or data file was changed this session.** This entry is a measurement of the
+state Mode 3 is actually in, taken because the next step proposed was to build it.
+
+**THE EIGHT UPLOADED FILES ARE IN ORDER.** `system_prompt_v2.md` (live, final per Abhi 2026-09-19) names
+exactly eight knowledge files — `arc_routing.md`, `winner_templates.md`, `relationships.md`,
+`base_anchors.md`, `characters.md`, `tab_prose.md`, `ps_q1_mapping.md`, `winning_openings.md`. All eight
+exist in `tool/restore_2026_08_13/`; each is named both in the file list and at a read step in the body;
+the retired `failure_signatures.md` is referenced nowhere. Not verified from here: what the Claude.ai
+project itself holds — only the folder the prompt points at was checked.
+
+**MODE 3 IS ALREADY WRITTEN.** `system_prompt_v2.md` lines 363–435 carry the full writing section — when
+it runs, settling the beats first, choosing an entry from `winning_openings.md` by shape and handover,
+what the entry supplies, what `characters.md` supplies, the PS, `tab_prose.md` as the target, and four
+things to produce. It has never been run. The build question was therefore never "write Mode 3" — it is
+whether the library it writes from can answer.
+
+**THE NAMING MISMATCH IS NOT A DEFECT — CLAIM WITHDRAWN.** It was asserted mid-session that
+`winning_openings.md` is filed under labels the evaluator no longer uses. False. `winner_templates.md`'s
+own TOC and roster lines still read `Template A … Template G` and `T1 … V2`; `arc_routing.md` uses the
+prefixed `ROF-A … ROF-G` form; the letters map 1:1, and `system_prompt_v2.md` line 101 already mixes both
+forms. The labels route fine. The defect is membership, not naming.
+
+**THE PROSE LAYER IS CLEAN — verified, first time.** All twelve entries' prose was checked fragment by
+fragment against `beat_evaluator/data/script_cache/<code>.txt` (six long prose lines per entry,
+whitespace/quote-normalised): 66 of 66 fragments matched verbatim. The thirteenth, RCPI2246, has a
+single stage-direction line and declares in its own entry that it hands over at 0.3% and has "no opening
+of its own to learn from." No fabricated prose anywhere in the file.
+
+**WHAT DOES NOT HOLD IS ARC MEMBERSHIP.** The twelve entries were chosen in July from the then-current
+12-template set. The September rebuild re-derived arc membership from the winners' own beat tables, and
+five of the twelve no longer sit where their label says.
+- **RCPI2488** (labelled Template G) — ROF-G's members are RCPI2470 and RCPI3256 (`winner_templates.md`
+  L6080). RCPI2488 is cited nowhere in that file and is `Pending` in `inventory.json` with base Unknown.
+- **RCPI3931** (labelled T2) — FITP-T2's members are RCPI3963, RCPI4013, RCPI4093 (L7342). RCPI3931 is
+  cited nowhere in that file and is `Pending` in inventory.
+- **MCPI1032** (labelled "unplaced") — absent from `inventory.json` entirely (585 rows; the only
+  MCPI-prefixed row is MCPI1434).
+- **RCPI3294** (labelled Template F) — read in full in September and removed from BOTH halves of the
+  split arc. `winner_templates.md` L4165: "not a member of either arc … it grounds nothing here"; L6071
+  repeats it. This one is a straightforward error.
+- **RCPI5761** (labelled T5) — FITP-T5 is "NOT A ROUTING DESTINATION" (`winner_templates.md` L9083) and
+  `arc_routing.md` instructs the tool never to name it. The entry is unreachable by routing.
+
+**THREE OF THOSE FIVE WERE DELIBERATE, NOT ACCIDENTS.**
+`beat_evaluator/data/incoming_scripts/README.md` (committed the same day as the openings file) records
+RCPI2488 and MCPI1032 as "scaled — never read / not in our data" and RCPI3931 as "Magic Mirror — your
+pick over RCPI3963". The openings file's own header states the rule: "Where a script has scaled in
+production it was preferred over a cheaper one that had only tested well." So those three entries are
+scaled-in-production scripts chosen on purpose — and their SHAPE LABELS are inherited assumptions that
+no beat table has ever tested, because none of the three has one. The consequence, not the choice, is
+what this entry records.
+
+**COVERAGE — the number that decides whether Mode 3 can run.** The router can name 14 arcs (ROF-A, B, C,
+D, E, F1, F2, G; FITP-T1, T2, T3, T4, V1, V2 — T5 excluded by instruction).
+- **5 arcs have an opening that is a verified member of that arc:** ROF-A (RCPI2174), ROF-D (RCPI3215,
+  RCPI6091), ROF-E (RCPI5981), FITP-T1 (RCPI3962), FITP-T4 (RCPI3249).
+- **1 arc has an entry that declares itself unusable:** ROF-C (RCPI2246 — 0.3% Q1, PS only).
+- **2 arcs have an entry whose label is untested:** ROF-G (RCPI2488), FITP-T2 (RCPI3931).
+- **6 arcs have no opening at all:** ROF-B, ROF-F1, ROF-F2, FITP-T3, FITP-V1, FITP-V2.
+For 9 of 14 arcs, a writer asking the tool to write would get prose modelled on nothing, on a script
+that belongs to another arc, or on an entry that says it has nothing to teach.
+
+**TWO ARCS CAN BE FIXED FROM MATERIAL ALREADY IN THE CORPUS** — ROF-G has RCPI2470 and RCPI3256, FITP-T2
+has RCPI3963, RCPI4013 and RCPI4093, all verified members with beat tables. ROF-F1 (RCPI5956, RCPI6370),
+ROF-F2 (RCPI6088, RCPI6975, RCPI6390) and FITP-T3 (RCPI4397, RCPI4907, RCPI5030) have members too but no
+entry yet. ROF-B's three winners run 0.1–0.5% of the script as story — whether that arc needs a written
+opening at all is a judgement, not a gap. FITP-V1 (RCPI2122) and FITP-V2 (RCPI3295) rest on one script
+each and are recorded as observed variants, not prescriptive templates.
+
+**NOTHING WAS WRITTEN INTO THE KNOWLEDGE FILE.** Per the standing rule that a knowledge file states its
+subject and never its own edit history, this finding is recorded here, in the session state and in
+`beat_evaluator/model/architecture.md` (build state). `winning_openings.md` gets repaired, not annotated.
+
+**DEAD REFERENCES, low severity, noted not fixed.** The uploaded `winner_templates.md` cites five files
+that are not uploaded — `unplaced_scripts.md` (5×), `rof_templates_raw.md`, `beat_learnings.md`,
+`base_verbatim_extracts.md`, `arc_identification_loser_reassignment.md`; `base_anchors.md` cites
+`base_scene_map.md`; `tab_prose.md` cites `tab_prose_log.md`; `ps_q1_mapping.md` cites `architecture.md`.
+All are provenance citations rather than read steps, except `winner_templates.md` L10228, which flags a
+genuinely missing ROF section in the merge-targets area ("rof_templates_raw.md was missing from scratchpad
+at assembly time"). Also stale: `tool/restore_2026_08_13/README.md` still describes four knowledge files
+and the retired failure file, and `mode3_readfile_test.md` predates the writing section it tests for.
+
+---
+
 **[2026-09-19b] — Beat Evaluator: THE TOOL WAS RUN, twice, on a real submission. Its headline finding was an artefact of the submission format; the run's real yield is that the writer's central line is verbatim from two losing scripts.**
 
 **THE RUN HAPPENED.** First time in three sessions. Submission: `IU577_Burning Q1 Experiment - V2`, a

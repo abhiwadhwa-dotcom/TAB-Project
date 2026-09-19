@@ -1967,3 +1967,43 @@ Passes when the output would genuinely help a writer improve their script before
     Drive → generate PS aligned to the Q1 template. Writer gets both PS + Q1, paired.
 13. Build writer-tool alignment flow (how writer and tool discuss and agree on beats)
 14. Add merge readiness module (after merge-point analysis is complete)
+
+---
+
+### Phase 5 — build state as measured 2026-09-19
+
+**Steps 9 and 11 above are superseded.** They assume the tool fetches exemplar prose live from Drive at
+generation time. The live tool cannot reach Drive, so the openings are carried as an uploaded knowledge
+file, `winning_openings.md` — twelve Q1s as prose, each cut at its handover, with a header giving shape,
+what it opens on, where it hands over, CPI and Q1%.
+
+**Steps 10, 12 and 13 are written and unrun.** `system_prompt_v2.md` carries the whole writing section:
+when it runs, settling the beats before writing, choosing an entry by shape and handover (handover
+decides a tie), what the entry supplies (register, pace, interiority/action balance, the approach to the
+handover), what `characters.md` supplies, the PS route via `ps_q1_mapping.md`, `tab_prose.md` as the
+target, and four things to produce. No writing run has happened.
+
+**The blocking condition is coverage of the example library.** `arc_routing.md` can name 14 arcs (ROF-A,
+B, C, D, E, F1, F2, G; FITP-T1, T2, T3, T4, V1, V2 — FITP-T5 is excluded by instruction). Against the
+arc rosters in `winner_templates.md`:
+
+- **Verified member of the arc its label names — 5 arcs.** ROF-A (RCPI2174), ROF-D (RCPI3215, RCPI6091),
+  ROF-E (RCPI5981), FITP-T1 (RCPI3962), FITP-T4 (RCPI3249).
+- **Entry declares itself unusable — 1 arc.** ROF-C (RCPI2246: hands over at 0.3%, PS only).
+- **Label untested — 2 arcs.** ROF-G (RCPI2488) and FITP-T2 (RCPI3931) are scaled-in-production scripts
+  chosen deliberately over roster members; neither has a beat table, so neither shape label has been
+  measured. ROF-G's members are RCPI2470 and RCPI3256; FITP-T2's are RCPI3963, RCPI4013, RCPI4093.
+- **Entry belongs to no arc — 2 entries.** RCPI3294 (labelled Template F) was read in full and removed
+  from both ROF-F1 and ROF-F2. MCPI1032 is absent from `inventory.json`.
+- **Entry unreachable — 1 entry.** RCPI5761 is labelled T5, and no submission is routed to T5.
+- **No opening at all — 6 arcs.** ROF-B, ROF-F1, ROF-F2, FITP-T3, FITP-V1, FITP-V2.
+
+**The prose itself is sound.** All twelve entries were checked fragment by fragment against
+`script_cache/` on 2026-09-19: 66 of 66 prose fragments verbatim. The problem is which arc each entry is
+filed under, not what the entries contain.
+
+**What has to be true before a writing run means anything:** an arc the router can reach has an opening
+that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
+in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc
+needs a written opening is a judgement, not a gap. FITP-V1 (RCPI2122) and FITP-V2 (RCPI3295) rest on one
+script each and are recorded as observed variants rather than prescriptive templates.
