@@ -2091,6 +2091,45 @@ none has ever had its beats read, which is why its arc is an inherited assumptio
 measurement. All three are cached, so settling them is a reading job with no fetch. Doing so would
 also give three scaled winners the beat tables the corpus lacks. Agreed as the next piece of work.
 
+**BOUNDARY FAILURE FOUND AND ACTED ON, 2026-09-19c — four scripts checked, four recorded boundaries
+wrong.** Three entries were re-cut and one was removed. `winning_openings.md` holds **nineteen**
+entries and **13 of 14 arcs** are covered (FITP-V2 now has none).
+
+**The mechanism.** A recorded `q1_pct` is found by matching the base's exact wording. Where a writer
+re-voices the base's early scenes, nothing matches until much later, so the recorded figure places the
+handover well past where it is — and a Q1 cut at it carries base scenes. The deciding rule is already
+project standing: *a base scene rewritten in the writer's own voice is still the base.* Each check was
+run blind — the reader was given neither the recorded figure nor our cut — and asked for the
+scene-order point and the verbatim point separately, so the gap is visible.
+
+| script | recorded | read | gap |
+|---|---|---|---|
+| RCPI3931 | 46.0% | 22.7% | base's pre-A, B, C re-voiced; verbatim first hits at Sylvie |
+| RCPI4093 | 32.4% | 12.2% | 178 lines / 4 base scenes late |
+| RCPI4907 | 43.4% | 24.0% | scenes above the cut deleted and replaced, not re-voiced — the two methods agree here |
+| RCPI3295 | 6.0% | 52.8% (92.3% under a stricter reading) | recorded figure far too EARLY; only one verbatim hit in the whole document |
+
+**RCPI3295 IS ALSO FILED UNDER THE WRONG BASE — unresolved.** Inventory, its beat table and
+`winner_templates.md` all call it FITP, and the arc file names it *FITP-V2: cold start base control*,
+"the baseline against which all other FITP Q1 architectures should be measured." The blind read finds
+the ROF spine running in order from Damon's arrival at Red Moon: ROF-B arrival → ROF-C feast → ROF-E
+suite encounter (Marcy kneeling, Talia at the door with towels) → ROF-H "a girl living in the attic" →
+ROF-I. Its entry was removed rather than re-cut, because a wrong base is not a cut problem. **One
+blind read is not enough to overturn a corpus record — this needs a second, independent read before
+anything in the arc file or the inventory is changed.**
+
+**Corpus-level consequence, NOT fixed here.** All 136 beat tables were cut at these recorded figures.
+[[session_state_2026-09-13]] found the same disagreement on 3 of 5 held-out scripts and set it aside;
+it is now 4 of 4 on a different sample. This belongs in its own workstream, not inside the library.
+
+**Also open: RCPI2488's label is wrong.** Routed blind from its own beats: the rival takes the
+necklace but her standing rests on being a noble Alpha's daughter and his betrothed, so R2 answers No
+and the stolen-inheritance question is never reached; and at first perception the pull is written
+entirely on Talia's side while Damon shows interest without his own firing — which R4 sends to "no ROF
+arc." Its Template G entry has not been changed pending Abhi's decision. Newly measured from the same
+read: base ROF, Q1 26.8%, hands over at the ROF kitchen-at-midnight scene. RCPI3931 (T2) and MCPI1032
+(unplaced) were both confirmed correctly filed by the same method.
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc
