@@ -9,9 +9,13 @@ and what stage the project is in. Read this before starting any session.
 
 **THE RUN HAPPENED.** First time in three sessions. Submission: `IU577_Burning Q1 Experiment - V2`, a
 rework of RCPI1219's Q1, declared base Mating Ball (→ FITP). Run 1 on `system_prompt_sandbox_mode3.md`,
-run 2 on a two-fix candidate. Everything below is measured against those two outputs.
+run 2 on a two-fix candidate built from mode3. **CORRECTED AFTER THE FACT: run 1 was v2, not mode3 — I
+had it the wrong way round for most of the session.** Abhi said so, and the output proves it twice over:
+run 1 carries a section headed "The arrangement between the people" (v2's output field, absent from
+mode3) and lists the winner before the loser in Part 6 (v2's ordering; mode3 asks for the failing script
+first, and run 2 does exactly that). Everything below is measured against those two outputs.
 
-**RUN 1'S HEADLINE WAS AN ARTEFACT OF HOW THE Q1 WAS SUBMITTED.** It reported *"no handover — this is
+**RUN 1 — v2 — PRODUCED A HEADLINE THAT WAS AN ARTEFACT OF HOW THE Q1 WAS SUBMITTED.** It reported *"no handover — this is
 a self-contained promotional trailer, not a Q1"* and called the Pocket FM close *"a promotional CTA for
 a different show entirely."* **The Alpha's Bride IS the show**, and that close ends **63 of the 84
 scripts in `script_cache/`**. The document is a Q1 on its own — its own production note says the base is
@@ -65,12 +69,14 @@ session's de-duplication pass removed BOTH copies of the no-tested-loss line, no
 occurrences, mode3 carries one.** v2 also does not carry the handover fix, so a Q1 submitted without its
 base will again be told it has no handover.
 
-**RUN 1 PRODUCED A RELATIONSHIP SECTION AND RUN 2 DID NOT** — same prompt apart from two unrelated
-edits, same Q1. That is the live proof of the [2026-09-19] diagnosis: with no output field asking for it,
-whether the relationship read reaches the writer is a coin toss.
+**THE RELATIONSHIP READ IS NOT A COIN TOSS — THAT CLAIM IS WITHDRAWN.** It appeared in run 1 and not in
+run 2 because run 1 was v2, which has the output field, and run 2 was built on mode3, which has none. A
+deterministic difference between two prompts, not variance within one. **v2's field is confirmed working**
+— Abhi re-ran v2 the same day and the section appeared again. Consequence: **the two fixes were built on
+the wrong base file**, so `system_prompt_mode3_twofix.md` is a regression from v2 on everything v2 added.
 
-**NEXT SESSION: run `system_prompt_v2.md`, unchanged, on this same Q1** — the third output on one
-submission. Look for "the arrangement between the people" in PART 4. Still open behind it: the header/body
+**NEXT: v2 IS THE BASE TO BUILD ON** — its relationship field is confirmed working across two runs.
+The open change is the handover fix, which v2 does not carry and which v2's own run needed. Look for "the arrangement between the people" in PART 4. Still open behind it: the header/body
 handover contradiction, the invented-arc-name problem, the cross-base evidence question, and the
 real-writer gate (open since 2026-09-13).
 
