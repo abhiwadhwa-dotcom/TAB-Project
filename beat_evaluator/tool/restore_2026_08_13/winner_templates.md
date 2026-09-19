@@ -8558,8 +8558,8 @@ The native PS for this template establishes food as the specific recognition vec
 ## FITP-T4: PARALLEL CONVERGENCE / COSMIC STAKES ARC
 
 Template T4 — Parallel Convergence / Cosmic Stakes
-Scripts in this template: RCPI3249, RCPI3362 (rejection backstory — 1 concept), RCPI3798 (simultaneous bond — 1 concept), RCPI4272 (cosmic stakes hybrid — 1 concept)
-Distinct concepts: 3
+Scripts in this template: RCPI3249, RCPI3362 (rejection backstory — 1 concept), RCPI3798, RCPI4272 (prophecy / world-stakes — same Q1, 1 concept)
+Distinct concepts: 2
 
 HOW RELATIONSHIPS WORK IN THIS SHAPE: `relationships.md` section FITP-T4 — the power
 structure, which legs of the triangle run, who knows what and when, where the pressure comes from,
@@ -8896,7 +8896,7 @@ Why it is built this way: the beating is not one violent option among several, i
 
 **5. Where this has happened.** RCPI4042 b18 (all four jobs on one sentence; the decay clock at b13–b14 is never measured either). RCPI4162 — no Seer, no deadline, no clock; its single prophecy-cast instrument, recognition by scent, is not installed but **fired**, at b22. RCPI4057 runs neither arrangement. This is the fault most easily mistaken for a working arc: RCPI4042's two threads cut against each other exactly the way this arc's winners do, so the structure reads as the characteristic dual-POV convergence and looks complete. The threads are there; nothing is running between them.
 
-**6. How many stories back this.** **Three different stories**, with the four carriers each measurable against two named prophecy-cast winners. The requirement is well evidenced even where a single story carries a particular fault.
+**6. How many stories back this.** **Three different stories** on the failing side. On the winning side the four carriers rest on **one** story: RCPI3798 and RCPI4272 are the same Q1, so each carrier is cited twice from one text, not once from each of two. The failing side is well evidenced; the winning side is one data point.
 
 ---
 
@@ -9068,7 +9068,7 @@ RCPI3249 [CPI: $4.23]: Canonical second-chance variant — cleanest version of t
 
 RCPI3362 [CPI: $5.74]: Near-twin of RCPI3249; extends the Q1 past the death-peace dissociation to include the Damon scent-recognition moment — Damon catches Talia's freesia scent at the welcome party and his wolf reacts before Marcy intercepts and removes Talia from his view. Differs from RCPI3249 in that the near-miss is more kinetically active: Damon has already felt the compulsion AND seen Talia before Marcy's interference, making the thwarted convergence a witnessed, active interruption rather than a timing gap; the listener arrives at the base knowing Damon caught the scent, responded, and was physically prevented from following it. Shows uniquely: that the rejection-backstory sub-type can achieve the same fundamental base-arrival state (maximum convergence weight) from two different architectural routes — RCPI3249 by leaving Damon's recognition unresolved within Q1 so the base becomes the first recognition event, RCPI3362 by having the recognition fire and be immediately interrupted so the base becomes the first unobstructed continuation of what was started.
 
-RCPI3798 [CPI: $5.89]: Simultaneous bond variant — cleanest version of the two-threads-forming-at-the-same-time structure, demonstrating that Thread B can be activated on Damon's side through a seer ritual (Cassandra's blood-and-chant ceremony in beats 4-6) rather than through direct scent-recognition of Talia. Differs from the canonical exemplar in that world-stakes are explicit and named within Q1: the Blood Moon deadline (wolf world falls if Talia doesn't accept Damon within 30 days) is delivered to Damon at beat 10, giving the Pre-merge's violence a ticking-clock quality that personal-stakes T4 scripts lack. Shows uniquely: the simultaneous-bond firing in beat 5 where Talia in the catacombs feels the exact words of Cassandra's ritual vibrate through her bones "without hearing them spoken," confirming the bond as physical and bilateral from the moment it forms — the template's most direct proof that both characters are already cosmically linked before their threads have converged geographically.
+RCPI3798 [CPI: $5.89]: Simultaneous bond variant — cleanest version of the two-threads-forming-at-the-same-time structure, demonstrating that Thread B can be activated on Damon's side through a seer ritual (Cassandra's blood-and-chant ceremony in beats 4-6) rather than through direct scent-recognition of Talia. World-stakes are explicit and named within Q1: the Blood Moon deadline (wolf world falls if Talia doesn't accept Damon within 30 days) is delivered to Damon at beat 10 here and at beat 12 in RCPI4272, the same text, giving the Pre-merge's violence a ticking-clock quality that personal-stakes T4 scripts lack. Shows uniquely: the simultaneous-bond firing in beat 5 where Talia in the catacombs feels the exact words of Cassandra's ritual vibrate through her bones "without hearing them spoken," confirming the bond as physical and bilateral from the moment it forms — the template's most direct proof that both characters are already cosmically linked before their threads have converged geographically.
 
 ### PAIRED PS PATTERN
 
