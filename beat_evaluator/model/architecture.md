@@ -2002,6 +2002,24 @@ arc rosters in `winner_templates.md`:
 `script_cache/` on 2026-09-19: 66 of 66 prose fragments verbatim. The problem is which arc each entry is
 filed under, not what the entries contain.
 
+**REPAIR, 2026-09-19c — two arcs given a verified member's opening.** `winning_openings.md` now holds
+fourteen entries. Added: **RCPI5956** for ROF-F1 (the hunt; opens on Damon, hands over at the packhouse
+kitchen at Marcy's blow; 1,129 words, 11.8% of the script against the recorded 11.6) and **RCPI2470** for
+ROF-G (opens on Talia at six with her dying mother's ruby ring, hands over at the guest suite with Talia
+behind the curtain; 3,698 words, 42.5% of the body against the recorded 41.6). Both spans were cut at the
+boundary recorded in the script's own beat table, and every prose fragment was checked back against
+`script_cache/`. Verified-member coverage is now **7 of 14 arcs** (ROF-A, ROF-D ×2, ROF-E, ROF-F1, ROF-G,
+FITP-T1, FITP-T4).
+
+**FITP-T2 was attempted and withdrawn — the roster member is the same story as the entry already there.**
+RCPI3963 was written in and then removed: its prose opens byte-identically to RCPI3931's, both hand over
+at Sylvie's first contact, and the two run 47.6% identical overall. The file's own rule is one entry per
+story, so keeping both would break it. What this settles is the opposite of a gap: **RCPI3931's T2 label
+is almost certainly right**, since the arc file files the mirror family (RCPI3963, RCPI4013) as one
+concept inside T2. Confirming it needs RCPI3931's beat table, not another entry. A non-duplicate verified
+member for T2 would be **RCPI4093** (school / Moon Festival — a different concept in the same arc), which
+has no cached text and sits in the fetch batch.
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc

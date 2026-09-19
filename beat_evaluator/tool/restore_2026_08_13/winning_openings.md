@@ -1,6 +1,6 @@
 # Winning Openings — the Q1 prose itself
 
-**What this file is.** Twelve Q1s that won, each one the writer's own opening, cut where it hands
+**What this file is.** Fourteen Q1s that won, each one the writer's own opening, cut where it hands
 over to the base. Not summaries of them — the text as it was written and voiced.
 
 **What it is for.** When the tool writes a Q1 with a writer, it finds the openings here whose beats
@@ -1678,6 +1678,497 @@ So I put my hand on the doorknob and slowly opened the door, but the moment I lo
 It was him. The handsome Alpha with a head full of raven-black hair! He was leaning back in the sofa chair with his head tilted up to stare at the ceiling. I felt my body go heavy again, and my palms began to sweat.
 When I stepped into the room, I froze. Damon was here. But he wasn’t alone.
 There was Marcy.
+```
+
+---
+
+## RCPI5956 — ROF
+
+**Shape:** Template ROF-F1 — the hunt  ·  **Opens on:** Damon: the Alpha every she-wolf wants and none can reach  ·  **Hands over at:** the packhouse kitchen, at Marcy’s blow  ·  **CPI:** $5.74  ·  **Q1 is 11.6% of the script**
+
+```
+Alpha Damon did not bend for anyone. He fought without blinking, commanded without mercy, and walked through life without a single woman ever touching his heart. She-wolves whispered that he was carved from stone. Men whispered that he was carved from war.
+Yet still… every woman wanted him.
+[Exterior, Palace Courtyard, marble pathways circling fountains with blooming lilies, guards stationed near grand arches, Night]
+One day, Alpha Damon moved through the Dark Howlers’ courtyard like a storm…cold, focused, untouchable. Every she-wolf standing near the training grounds straightened as he passed. One of them whispered to her friend, “Maybe he’ll talk to us today…” Another giggled nervously, “Just one smile from him is enough.”
+Damon didn’t look at a single one of them.
+Someone tried again. A she-wolf stepped forward, asking softly if he would join their evening run. Damon brushed past her, his voice flat as ice as he replied, “Not interested.”
+[Interior, Bedroom Chamber, tall windows draped in velvet framing a carved wooden bed and glowing sconces, Night]
+But the moment he entered his chambers and the door closed behind him, the cold façade cracked.
+He fell onto the bed, exhausted, only to jolt awake moments later...heart pounding, breath sharp. The same dream hit him again.
+A girl stood in the darkness… barefoot, shaking. Her skin bruised. Her lips trembling. And her eyes… golden like honey, glowing with unbearable pain.
+Her broken whisper echoed inside him:
+“Mate… please… help me…”
+Damon sat up, rubbing his face as he muttered under his breath, “Who are you? Why do I keep seeing you?”
+He tried to shake it off. He told himself it was nothing. A trick of the mind. Some leftover energy from battles. 
+But every night, the girl returned. Her tears. Her voice. Her eyes.
+Those eyes.
+[Interior, Council Chamber, long stone table beneath crest banners and flickering torches, Day]
+Even during council, Damon’s Beta noticed the tension and asked if something was troubling him. 
+Damon answered sharply, “I said I’m fine.” But deep inside, he felt anything but fine. Something inside him clawed at his chest every time the dream replayed.
+Then came the night of the Blood Moon.
+[Exterior, Dense Woods, towering pines with scattered sunlight cutting through misty undergrowth, Night]
+Damon was patrolling the border when he suddenly froze. A scent cut through the air… faint, bleeding, familiar. 
+He murmured to himself, “That smell… I know it.”
+A soft whimper followed.
+From between the trees, a silver wolf stumbled out, collapsing in front of him. Damon’s eyes widened.
+Because the wolf lifted her head… and her eyes glowed the same honey-golden as the girl in his dreams.
+“This can’t be real,” Damon whispered to himself.
+But the wolf backed away, looking at him with a plea he didn’t understand… until she turned and limped deeper into the forest, pausing every few steps as if telling him to follow.
+Damon followed without resisting. Something in his chest dragged him forward.
+[Exterior, Forest Cavern with Seer’s Mystic Oracle, crystal-lit altar amid swirling mist and ancient runes glowing on stone walls, Night]
+She led him to a cavern lit by moonlight. Inside, a frail seer sat on cold stone, her voice trembling as she spoke before Damon could even demand answers.
+She told him he was dreaming of his mate.
+She told him the silver wolf was a guide.
+She told him his mate lived humiliated, beaten, and hidden in a pack that feared her power.
+Damon’s jaw clenched. “Tell me her name,” he demanded.
+The seer only shook her head.
+“You will know her by her eyes,” she whispered. “Eyes that hold divinity.”
+Damon took one step forward...but in the blink of an eye, the cavern dissolved into mist. The seer was gone. The wolf was gone. Only the prophecy remained burning in his mind.
+[Exterior, Dense Woods, towering pines with scattered sunlight cutting through misty undergrowth, Day]
+From that night onward, Damon tore through territories searching for her. He questioned Alphas, stormed slave quarters, overturned borders… looking for the girl with those impossible eyes. But no matter how many packs he entered, he found nothing. No trace. No wolf. No girl.
+[Exterior, Palace Gate, towering golden arch with armored guards flanking ornate iron doors under bright daylight, Day]
+Until he was summoned to the Red Moon Pack for an alliance marriage with Marcy, the daughter of Alpha Edward.
+He accepted coldly. It meant nothing to him. Just another political step.
+[Interior, Hall, wide polished corridor with high ceilings, tall pillars, and soft sunlight spilling through arched windows, Day]
+But the moment he entered the grand hall of Red Moon… everything changed.
+Talia was just a servant girl of the Red Moon Pack, unprepared for his sudden presence.
+The jug fell from her grasp, water flooding the floor as Talia sank to her knees, her hands shaking while she tried desperately to clean the mess.
+Damon barely glanced at her… until Talia lifted her face.
+His breath stopped.
+His eyes locked with hers. Talia didn't know it then, couldn't understand why he held her stare like he was looking into her soul.
+But her eyes were gold.
+The same honey eyes from his dreams. The same eyes the silver wolf had carried.
+Damon stared at Talia like the earth itself had shifted. His heart slammed against his ribs. His wolf roared inside him…
+Talia flinched under his gaze, lowering her head again as if she expected punishment for simply existing. Anger, that's what she saw in his eyes. Little did Talia know what burned beneath was something else entirely.
+A foreign surge hit him. Rage, but not at her. Rage at her fear. Fury at whatever had made Talia tremble like this. A terrifying, protective pull he'd never known he was capable of.
+But in that moment, Talia felt nothing except for fear. Fear of the strongest Alpha in the realm, staring at her like some unknown prey.
+Talia’s heart began to race, beating faster for reasons she couldn't fully understand.
+Marcy walked toward Damon with a bright smile, greeting him loudly, but Damon didn't even look at her.
+He was still staring at Talia, the girl kneeling on the floor.
+A slave.
+An omega.
+A girl everyone ignored.
+A girl who lived in chains.
+Marcy's jealousy flared.
+She couldn't tolerate his attention drifting to anyone else… especially not to the one whose voice had been silenced.
+A flicker of fear crossed Marcy's eyes… a fear she refused to name.
+She grabbed Talia's arm and dragged her into the kitchen.
+Meanwhile, Damon stood frozen… unable to process what he had just seen. Those eyes… they were the same ones that haunted his dreams. That face… the one that had refused to fade from his memory for years.
+```
+
+---
+
+## RCPI2470 — ROF
+
+**Shape:** Template G — stolen inheritance  ·  **Opens on:** Talia at six, her dying mother pressing a ruby ring into her hand  ·  **Hands over at:** the guest suite, Talia behind the curtain with the towels  ·  **CPI:** $5.48  ·  **Q1 is 41.6% of the script**
+
+```
+**\[Interior forest, a dark lush forest, night\]**
+
+Talia was only six years old when her mother lay dying on the ground.
+
+Her mother reached for her hand. “Promise me something,” she whispered through the pain.
+
+“Anything, Mama,” Talia replied. 
+
+The woman, covered in lesions, bruises and open wounds she would succumb to, placed a ruby ring in Talia’s hand. It was an oval ruby encircled by tiny diamonds. The little girl had never seen anything so beautiful, so precious. She had no idea the true weight it carried.
+
+“Keep this safe,” her mother said. “When the time is right, this will save you. No matter what, never tell anyone you come from a powerful family. Someday, everything will be revealed. Promise me\!”
+
+Tears streamed down Talia’s face. “I promise, Mama.”  
+
+Just then, her mother took her last shuddering breath, succumbing to the injuries her own father had brutally inflicted on her. Talia’s mother was dead, her inner wolf was gone. 
+
+**\[Interior, filthy orphanage that looks more like a dungeon or a prison than a nice place, night\]**
+
+Five days later, 6-year-old Talia was found clinging to her mother’s rotting frame in the woods where she’d been abandoned. She’d tried to fight but exhausted, starving, and dehydrated, she was no match for her rescuers. Soon she found herself at the orphanage for wayward wolf shifters. A filthy, horrific place. Once there, Talia kept to herself, hiding the ruby ring under her thin mattress.
+
+Until one day, a girl named Marcy noticed the lump in Talia’s bed. When Talia wasn’t looking, the girl snatched the shiny ruby ring and put it on, laughing.
+
+“That’s mine,” yelled Talia. “My mother gave it to me.” 
+
+An orphanage worker ran over. He grabbed Marcy’s hand roughly, who looked at him with surprise and fear in her eyes.
+
+“Where did you get this?” he demanded.
+
+Before Talia could speak up and tell the worker Marcy had stolen it from her, he grabbed Marcy’s hand and led her to the lobby instead. 
+
+“There’s a man out front asking for someone with a ring just like this,” he said excitedly. 
+
+Talia trailed behind, not about to give up the only thing left of her mother. Her mind raced. Was this the moment her mother prophesied? When her family lineage would be revealed?
+
+Talia watched as an Alpha in an expensive suit examined the ruby ring on Marcy’s hand. “That’s the ring,” he said definitively. “This girl is the heir.” 
+
+“Marcy stole my ring,” Talia cried out, no longer able to hold in her anger and frustration at the little thief. “That ring is mine\!”
+
+“Not true\! It’s mine\!” screamed Marcy. “The new girl is a liar and a thief\!”
+
+“*You’re* the liar\!” Talia countered. “Look, sir\! Look how dull the ring is on her finger. If you let me hold it, or even get closer, it’ll glow brightly. It only glows on its rightful owner\! You’ll see\!”
+
+But the Alpha didn’t waste his time on fantastical notions of a child. He raised his eyebrows and looked at the worker. “Well, whose is it?” he snapped. “I don’t have all day.”
+
+The worker glared at Talia as he responded to the Alpha. “This girl was found in the woods, barely wearing clothing suitable for the weather. We searched her from head to toe when she arrived and all she had to her name was the stench of death and a first name. I’m sorry for the confusion, but she is lying.”
+
+ At that moment, she was grabbed by two workers and whipped repeatedly for stealing. While her back was lashed with leather straps, she saw the Alpha staring intently at her. Was he going to step in and save her?
+
+Talia should have known better than to wish for a fairytale ending. The Alpha’s mouth stretched into a conniving smirk as his mind raced at the little girl’s stoic expression as she was ruthlessly whipped.
+
+*She’s got spirit but look how easily she was subdued? She’s not even trying to resist her punishment,* he thought to himself. *What a fine slave she’d make for our pack. The latest batch of omegas have a mouth on them. This one’s already been beaten into submission.*
+
+“I’ll take them both,” he finally said. The worker raised his eyebrows and tried to protest, but the Alpha quickly shut him down with a look. Alpha’s decisions weren’t openly challenged.
+
+Marcy looked crestfallen for a minute until Alpha Edward revealed why he wanted Talia, too.
+
+“Marcy will be adopted as my daughter,” he informed the worker. “But I’d like to take this little one too. She will do exceptionally well as an omega slave in my packhouse.”
+
+He looked at Marcy kindly. “Marcy, how would you like a new pet or perhaps a personal maid?” Marcy beamed and hugged the man, while she looked at Talia triumphantly.
+
+Talia paled. She tried to look on the bright side. *At least I’ll be close to mama’s ring,* she thought to herself.
+
+They both got into a fancy limousine with the man. Talia was forced to sit on the ground, like a dog, while Marcy lounged on the buttery leather seats, eating sweets and drinking hot chocolate.
+
+Marcy looked over, as if she could feel Talia staring at her. An evil grin spread across Marcy’s face as Talia instinctively licked her lips. She hadn’t had a chance to eat today.
+
+Marcy dropped a single sweet on the ground and Talia hated how quickly she reached for it and popped it in her mouth. This was the first time Talia would be degraded but it would be far from the last.
+
+“Good doggy,” Marcy sneered condescendingly. She patted Talia on the head, hard enough for Talia to understand she was her master.
+
+Talia was adopted into the Red Moon pack, the second largest pack in the country, but as a lowly omega slave. The beating she endured at the hands of the orphanage worker would soon become a distant memory.
+
+  
+
+**\[Red Moon Pack Omega Slave Quarters, Stark chamber with thin cot, rough stone walls, dim lighting, minimal furnishings, dirt floor, night\]**
+
+  
+
+Except the abuse didn’t stop there. Fifteen years later, the memory of the orphanage beating had faded, replaced by far worse beatings at the hands of Marcy. 
+
+  
+
+One such morning, Marcy had pain on her mind and hate in her heart.
+
+  
+
+“Get over here, you stealing bitch\!”
+
+  
+
+Talia sighed and looked up from the kitchen floors she was scrubbing at Marcy, only to see the bottom of her shoe as it connected with her face. Immediately, she knew her nose was broken.
+
+  
+
+“When I told you to polish my jewelry last night, not to steal it. My diamond tennis bracelet is missing.”
+
+  
+
+“Marcy, I didn’t steal anything from you,” Talia said tiredly. She wasn’t in the mood for Marcy’s antics today.
+
+  
+
+But Marcy only grabbed Talia’s hand roughly and pulled her upright. She dragged Talia over to the stove, where a pot was boiling. Talia had just put in the eggs she was hardboiling for the pack minutes earlier.
+
+  
+
+“Marcy?” Talia asked, starting to panic. She tried to wrench her hand free, but Marcy’s grip was strong.
+
+  
+
+“Those filthy thieving hands need to be taught a lesson,” she hissed, and then plunged Talia’s hand in the boiling pot.
+
+  
+
+As she did, Talia couldn’t help but notice the supposed missing bracelet sitting prettily on Marcy’s very own wrist.
+
+  
+
+At first, Talia felt nothing, and then all at once, the most pain she’d ever felt. She fainted immediately. 
+
+  
+
+She awoke hours later to a tender hand, practically stripped of its skin.
+
+  
+
+But this was just another day of torment for Talia. Marcy abused her servitude, and continued her savage punishments, sometimes in public, but the worst of it was always done in private, away from Alpha Edward and the other pack members.
+
+  
+
+“Talia, wash my panties\!” 
+
+  
+
+“Talia, you dumb bitch, clean my room. It’s filthy in there\!”
+
+  
+
+“Talia, why aren’t the floors swept and mopped? I know you don’t have anything better to do, servant girl.”
+
+  
+
+But Talia was smart, she used every grueling task as an opportunity of being Marcy’s slave to search for the ring, but she never found it and never saw it on Marcy’s ugly sausage finger.
+
+  
+
+Meanwhile, Marcy used every opportunity to activate Talia’s special ring. She kept it hidden away, taking it out only when she knew Talia was out on errands, remembering young Talia’s words to Alpha Edward when she’d tried to convince him Marcy was lying.
+
+  
+
+“*It’ll only glow for the rightful owner\!”*
+
+  
+
+“I am the rightful owner, goddamnit\! It’s been years\!” Marcy angrily thought to herself every time what she tried and failed to make it glow for her.
+
+  
+
+“Talia is a liar,” Marcy eventually concluded. “There’s no way this ring glows. Magic doesn’t exist in this old thing.”
+
+  
+
+But its significance to Talia and Alpha Edward wasn’t lost on her, so she kept it hidden and undetectable.
+
+  
+  
+
+Nevertheless, she bit her lip and kept going day after day, night after night. Every night ended the same way: Marcy would dismiss Talia from her duties and bid her goodnight with a malicious threat.
+
+  
+
+“Don’t forget what the pack does to liars and thieves,” she warned. “If you say anything about *my* ring, they won’t believe you. Mark my words, Talia, mine will be the last face you see before the pack tears you apart.”
+
+  
+  
+  
+
+**\[Interior, luxurious and well furnished room with elegant decor and exquisite bedding and a vanity with a velvet chair, night\]**
+
+  
+
+One evening, Talia was snooping in Marcy’s vanity during the time she was supposed to be scrubbing the floors, hoping to catch a glimpse of the red glimmer from her mother’s ring.
+
+  
+
+Talia worked quickly, her heart beating fast as the threat of being caught loomed over her.
+
+  
+
+*It’s not just a ring. It represents the last part of my mother’s soul.* 
+
+  
+
+Though the ring had only been in Talia’s possession a short time, ​​she’d felt its great power, but she had no idea the power it would hold when the rightful owner was reunited with it.
+
+  
+
+*Marcy’s always going to find a way to hurt me, so why am I so worried about getting caught? I’m so sick of sneaking around trying to find something that belongs to* ***me,*** Talia lamented in her head. 
+
+  
+
+“You bitch,” a voice hissed.
+
+  
+
+Too exhausted and lost in her thoughts, Talia jumped as Marcy revealed herself. She hadn’t noticed Marcy’s dark silhouette hiding in the shadows of her cramped attic room. 
+
+  
+
+“Found anything interesting in there?” Marcy asked innocently, but Talia knew what usually followed this sickly sweet tone of voice.
+
+  
+
+“I–I–What are you talking about?” Talia stammered, “I was just polishing your vanity\!” But she knew she’d been caught.
+
+  
+
+Marcy grabbed a handful of Talia’s hair and yanked her head backward. Her neck let out a shuddering crack and pain instantly followed.
+
+  
+
+“You can’t hide anything from me,” Marcy hissed in Talia’s ear. “I know what you’ve been doing, snooping around my room. You’re looking for that stupid ruby ring.”
+
+  
+
+To Talia’s surprise, Marcy let her go. But soon, she’d regret the fleeting feeling of relief. Marcy’s eyes had gone straight to the bottle of wine peeking out of Talia’s canvas shopping bag.
+
+  
+
+Slowly, Marcy’s lips curled into a sick smile. 
+
+  
+
+“Talia, Talia. I really wish you’d just forgotten about the ring when I told you to keep your mouth shut when we were kids. But you didn’t listen, and now you’ve given me no choice but to give you a punishment fit for the crime.”
+
+  
+
+Marcy grabbed the wine bottle and hit Talia over the head with it, enough to send her falling to the ground, but not hard enough to knock her out. Marcy wanted to feel every moment of what she was going to inflict next.
+
+  
+
+Purposefully kept underfed, Talia struggled to no avail against Marcy as Marcy attempted to flip her on her stomach. Marcy sat on Talia’s back while she struggled in vain.
+
+  
+
+“Marcy, no\!” Talia pleaded. “I promise I’ll never look for the ring again.”
+
+  
+
+“You’re right,” Marcy responded, terrifyingly calm, the wine bottle raised above her head. “You wasted your time, trying to find that old thing. I threw that stupid ring out years ago.”
+
+  
+
+Talia was startled by a low, guttural scream of despair, until she realized it came from her.
+
+  
+
+“Shut up\!” Marcy hissed, and she hit Talia on the back of the neck. Miraculously, the bottle didn’t break.
+
+  
+
+Marcy brought down the bottle again and again until it finally shattered. No place on Talia’s body was safe from Marcy’s blows.
+
+  
+
+As Talia faded in and out of consciousness, the pain excruciating, Talia felt the warm trickle of blood pooling around her battered body.
+
+  
+
+When she was finished with her brutal assault, Talia lay lifeless on the ground. Marcy hadn’t killed her, but Talia wished she had.
+
+  
+
+Marcy turned and left Talia to tend to her own injuries or succumb to them.
+
+  
+
+“Shame on you, Talia. You know how much I hate to get my hands dirty.”
+
+  
+
+Marcy held up her hands, speckled with Talia’s blood. 
+
+  
+
+Talia didn’t move. She couldn’t. Pain overwhelmed her and stole her thoughts.
+
+  
+
+Marcy left Talia curled on the floor, shaking with pain and sorrow.
+
+  
+
+She’d lost all hope, dignity, and the rest of her self worth that night. 
+
+  
+
+Her will to live had been ripped away from her with the knowledge her mother’s ring was sitting in a landfill, impossible to find, so she couldn’t have known escape was on the horizon. But moments after being beaten within inches of her life, Talia was sure of one thing. Just because Talia was alive today, didn’t mean Marcy would let her stay that way.
+
+  
+
+“I’m sorry, mama,” Talia whispered. “I’ve failed the only person who ever loved me.”
+
+  
+
+**\[Royal Pack Mansion Kitchen Workers Area, daytime. A typical kitchen workspace, wall-to-wall pantry shelves stocked with preserves and ingredients.\]**
+
+The next morning, Talia was sore and traumatized as she tried her best to scrub the floors of the main pack house, her thoughts clouded by pain. 
+
+Talia heard Marcy before she saw her and she trembled, panicking, looking for a place to hide.
+
+Marcy was chatting excitedly with the pack’s Luna, Layla.  
+
+“I can’t believe Alpha Damon has arranged a visit today. I just know he’ll choose me as his Luna, father promised me they’d come to an arrangement for my hand.”
+
+“But Alpha Damon never takes women to live in the packhouse,” Layla countered. “That man’s got more trust issues than Vogue and baggage that could fill an airplane hangar,” Layla warned.
+
+But Marcy’s words made her pause in shock.
+
+“Pfft, that’s just gossip. One look at me and these rubies sparkling on the ring on my finger and Alpha Damon will be stumbling all over himself.”
+
+While the ring sparkled naturally, it hid its true power, biding its time, waiting for its rightful owner. It would emit a blinding light, signifying this bond, if it could find its way back to Talia’s finger.
+
+Passed down for centuries, every master of the ring, each a biological child of the moon goddess, had risen to immeasurable power. The power it prepared to unleash for Talia was no different.
+
+Until then, it had sat useless and refused to allow Marcy to become its master.  
+
+*Rubies?* Talia couldn’t believe her ears. *Could it be? My mother’s ring?*
+
+As Marcy and Layla walked into the room, Talia had not yet found a dark corner to slip into. As soon as Marcy saw Talia, Talia watched her immediately hide her right hand behind her back. 
+
+*Marcy is definitely hiding something from me,* Talia thought suspiciously. *That bitch didn’t throw away my mother’s ring. I knew it\! She wouldn’t have thrown out a ring that made her so important, she became a princess.*
+
+“Didn’t your mother ever teach you not to eavesdrop?” Marcy hissed, smacking Talia hard against her face. 
+
+What surprised Talia wasn’t the sting, no, that was too familiar, it was the red glow that streaked across Talia’s field of vision as Marcy struck her.
+
+“Oh, wait. Of course she didn’t\! Your mother’s dead,” Marcy cackled. As Talia held her hand up to her stinging cheek, she froze in shock. She suddenly felt a feeling she didn’t think she’d feel again: hope.
+
+Marcy had hidden her hand behind her back, but her anger had gotten the better of her. When she’d slapped Talia across the face, her cheek revealed Marcy’s secret. There, raised and swollen, was the outline of the crest on Talia’s mother’s ruby ring. 
+
+*Of course Marcy kept it,* Talia thought to herself. *If it was important enough for Alpha Edward, enough to adopt her, I can only imagine what she thinks it can show Alpha Damon.* 
+
+All of a sudden, anger surged through her. *I’m done with that conniving bitch\!* Talia thought to herself, immediately flinching. Though the thought was in her head, she was so traumatized she was too scared to even think a negative thought about her tormentor. 
+
+“Make sure my room is ready for Alpha Damon’s visit,” Marcy added. Talia knew what that meant. Marcy was about to put on a sexy show to attempt to woo Damon. Gross.
+
+“You’d better stay out of sight if you know what’s good for you, runt,” Layla said cruelly. 
+
+“Once you’re prepared my room, stay the hell away from Alpha Damon and I,” Marcy added. “Your stench is vile. I don’t want him running away screaming the moment he steps foot on our estate.”
+
+Marcy and Layla continued on their way, their conversation still on Alpha Damon’s visit.
+
+*Maybe Alpha Damon will take her away. I can handle the other pack members. Maybe this is a good thing after all,* Talia thought to herself. As usual, she tried to find the smallest of silver linings. 
+
+Talia sighed and hurried up to her small attic bedroom to gather the supplies she needed to prepare Marcy’s room, happy to be called away from her floor scrubbing duties. She was in desperate need of a salve to soothe her wounds.
+
+**\[Interior a dilapidated, dank attic space, sparsely furnished. Night.\]**
+
+Years of beatings and malnourishment had forced Talia to seek other methods of treatment and sustenance and she’d become an unofficial expert on herbal medicines.
+
+Talia applied the paste she wore every day to mask her smell. She had a distinct smell as someone who hadn’t gotten her inner wolf yet and Marcy had made her self conscious about it. She’d concocted a paste that would disguise her scent, but it was time to reapply. It served as her camouflage, a way to stay hidden from the rest of the cruel pack.
+
+“Another esteemed guest who would rather spit on me than look me in the eye, and another thing Marcy gets that I don’t…a mate…” she whispered. “I’ve got to get my hands on that ring before she goes,” she swore to herself as she left the comforts of her cramped quarters to hang up Marcy’s crusty sex swing.
+
+But nestled between two squares of satin, lay the ring in Marcy’s special hiding place. It bided its time, waiting for her, too.
+
+**\[Exterior of Large Estate, daytime. Large ornate cast iron gate, Huge stone Gothic mansion in the background, lush grass.\]**
+
+Alpha Damon’s arrival sent a ripple through the compound. The air crackled with tension.
+
+Though Luna Layla and Marcy greeted him with wide, hospitable smiles, Damon’s instincts spiked… something wasn’t right. Their smiles were too polished, their eyes too sharp. He watched as Layla elbowed Marcy to step forward like a prized pig at the country fair. 
+
+“This pack’s desperation couldn’t make me any softer,” he whispered to his right hand man and Beta, Caden through their mind link, who snickered. 
+
+“This girl isn’t Luna material,” he said. “She’s the kind I fuck and forget. Alpha Edward is going to have to offer more than just an alliance between our packs if he wants me to bring *that* home,” he added.
+
+**\[Exterior of Large Estate, daytime. Large ornate cast iron gate, Huge stone Gothic mansion in the background, lush grass.\]**
+
+Later that evening, Marcy dressed scantily, clearly for the sole purpose to appeal to Damon’s gaze, Layla insisted that Marcy and Damon take a garden stroll. Damon agreed, a smirk tugging at his lips. He never turned down an opportunity to get his rocks off.
+
+Marcy flirted shamelessly, fingers trailing down his arm, drawing attention to the ruby ring on her finger. It vibrated when she touched him.
+
+“What’s that?” he asked, nodding at the ring.
+
+“A family heirloom,” Marcy said sweetly, her smile too rehearsed.
+
+But inside, Marcy was feeling anything but sweetness towards Talia’s treasured ring.
+
+*This piece of shit should be blinding Damon with its beauty, with the amount I polished it tonight,* she lamented.
+
+As she’d been getting ready that evening, Marcy felt like it looked extra dull that night and no matter how hard she had polished it, she couldn't get it to sparkle for her. 
+
+  
+
+She underestimated the power and knowledge of the ring. It knew it didn’t belong to her and wouldn’t shine until it was back on the hand of its rightful owner.
+
+“Enough of this foreplay,” Damon demanded with a sly grin. “Let’s go to my bedroom and discuss our potential future. I want to see how badly you want to be my Luna.”
+
+  
+**\[Royal Pack Mansion Royal Guest Suite, daytime. Opulent chamber with canopied bed, gilded furniture, crystal chandelier, private sitting area with velvet furnishings.\]**
+
+Meanwhile, Talia was delivering fresh towels to Marcy’s room begrudgingly as her final duty of readying Marcy’s room. It was getting late so she almost didn’t deliver them, but knew Marcy would be angry if she didn’t. Just as she set them down, she heard the telltale sound of her shrill voice, along with a deep male voice she’d never heard before.
+
+*Alpha Damon\!* Talia realized. Before she could drop the towels and leave, she heard the doorknob turning. Talia threw aside the curtain and hid inside, flattening herself against the window.
 ```
 
 ---
