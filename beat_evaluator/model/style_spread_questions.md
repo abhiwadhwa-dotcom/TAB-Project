@@ -92,9 +92,12 @@ to say plainly when scripts are the same document, because several are.
 
 ## Where the answers live
 
-Every entry in `winning_openings.md` carries a **Told** line in the same five parts as the questions
-above — person and distance · heads · listener position and how much of the Q1 it occupies · time
-covered · pace. The **Shape** line on every entry is the arc's name and nothing else, so two entries of
+Every entry in `winning_openings.md` carries a **Told** line in the same seven parts, identical for
+every entry — person and distance · heads · where the listener stands against Talia · time covered ·
+how much of the page Talia is on · what the last beat cuts on · pace. The last two were added after the
+first pass: they are the two things a writer cannot infer from the other five, and one of them —
+Talia's share of the page — runs from "on the page throughout" to "absent from the first three-fifths"
+inside a single arc. The **Shape** line on every entry is the arc's name and nothing else, so two entries of
 one arc read under the same name and *Told* is what tells them apart.
 
 **Pace is measured here, not by the reader.** Words-per-beat is not comparable between readings — one
