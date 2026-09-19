@@ -2079,6 +2079,18 @@ there instead, this entry shortens by about 8%.
 **Prose verification, all twenty-one:** every entry fragment-checked against `script_cache/`; 20 of 21
 return 6/6 matched fragments, and the twenty-first (RCPI1919) is a single line, hand-checked.
 
+**RCPI3294 REMOVED, 2026-09-19c (Abhi's decision).** It was filed as Template F; September read it in
+full and placed it in neither ROF-F1 nor ROF-F2, and `winner_templates.md` states it "grounds nothing
+here." With ROF-F1 (RCPI5956) and ROF-F2 (RCPI6975) both now carrying a real member's opening, the
+entry offered a writer a register under a label the corpus has disowned. `winning_openings.md` holds
+**twenty** entries. Its text remains in `script_cache/RCPI3294.txt`.
+
+**Three entries still carry an untested shape label** — RCPI2488 (Template G), RCPI3931 (T2) and
+MCPI1032 (unplaced). All three are scripts that scaled in production and were chosen on that basis;
+none has ever had its beats read, which is why its arc is an inherited assumption rather than a
+measurement. All three are cached, so settling them is a reading job with no fetch. Doing so would
+also give three scaled winners the beat tables the corpus lacks. Agreed as the next piece of work.
+
 **What has to be true before a writing run means anything:** an arc the router can reach has an opening
 that belongs to it. ROF-F1, ROF-F2, ROF-G, FITP-T2 and FITP-T3 can each be supplied from members already
 in the corpus with beat tables. ROF-B's winners run 0.1–0.5% of the script as story — whether that arc
