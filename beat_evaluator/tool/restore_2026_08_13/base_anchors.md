@@ -149,7 +149,7 @@ Then, as they apply:
 ### FITP-G · Suite encounter, party night
 **Entry point:** FITP — Delegation Week / Suite Encounter
 **The scene:** After dinner there is a party in the ballroom. Talia slips out to restock the guest suite pantries, works through the upper floors, and comes last to the Alpha's suite. She knocks, hears nothing, unlocks the door and stops: Damon is inside with an icy blonde undoing his belt. He shouts at her to stop, then pins her to the floor outside the room, puts his face to her neck and inhales, snarls a guard back, and growls *mine*. Behind him Marcy stares daggers, Edward shouts in the hall, and it turns to chaos — Damon snaps Marcy's wrist when she reaches for Talia, a fight breaks out. Talia crawls away and down the stairs, bleeding, and loses consciousness as Damon roars asking where his mate is.
-**Resumes at:** *"I opened the door, but the moment I looked inside, my heart stopped, and I froze."*
+**Resumes at:** *"I put my ear against the door and heard nothing, so I slipped my key in the lock and opened the door, but the moment I looked inside, my heart stopped, and I froze."*
 **Fragments:** *(none recorded)*
 
 ---
