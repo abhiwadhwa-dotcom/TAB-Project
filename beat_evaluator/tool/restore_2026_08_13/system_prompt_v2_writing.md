@@ -413,15 +413,19 @@ Name the entry before writing: its code, its arc, its *Told* line, and the base 
 - **Person and distance** — first or third, and how close the narration sits to the character.
 - **Whose heads it enters, and how often** — one consciousness or several, whose, and how often the
   prose goes inside.
-- **Where the listener stands against Talia** — level with her, or holding what she does not, and for
-  how much of the opening.
-- **How the time is handled** — one evening, or years compressed into a page.
-- **How much of the page Talia is on** — in several winners another character holds half the opening
-  before she appears.
+- **How the listener is held against Talia** — the means by which the narration keeps her level with
+  Talia or ahead of her.
+- **How time is handled** — how a long stretch is compressed, how a single evening is held open.
 - **How it ends** — the shape of the approach to the handover, so the base's first line lands on a
   listener already leaning toward it, and what the final beat cuts on: a person choosing, a person
   being acted upon, an object left in shot, or a line of narration.
 - **Pace** — how much happens per line, how long a beat runs before the next begins.
+
+Each of these is a manner, and the manner is what the entry lends. The facts are the beats': who is on
+the page, in what order, and for how long. Where an entry's *Told* line and the agreed beats describe
+different distributions — the entry holding Talia off the page for four-fifths while the beats open on
+her, say — the beats stand and the entry's register is written over them as they are. The *Told* line
+earns its keep at the choosing, not at the writing.
 
 Where the entry's own opening line makes a move the writer's beats hold back — a reveal
 their arc keeps closed, a question their arc leaves open — say so, and write the register without
