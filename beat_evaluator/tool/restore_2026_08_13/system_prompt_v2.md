@@ -361,7 +361,7 @@ to leave the listener in. The decision about whether to rebuild on those terms i
 For arcs that fail at beat-level or arc-level:
 - What to cut — which beats, and what state they produce that blocks the trajectory
 - What to preserve — which beats are the arc's engine
-- Correct ordering of the writer's existing beats (what moves where)
+- Beat order — which beats hold their position; then any move required by a fault named in What breaks, naming that fault
 - What TYPE of beat is missing or replaces a cut beat, and what it must achieve on the character track and the listener track
 - What is missing structurally
 
