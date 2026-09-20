@@ -403,8 +403,9 @@ much of the page she is on, what the last beat cuts on, how fast it cuts. Read i
 agreed beats are reaching for: beats that stay inside one character's day want the close, level entry;
 beats that cut away to the Alpha, or that let the listener hold what she cannot, want the roving one.
 
-Where the named arc holds no entry, take the entry whose *Told* line sits closest to the agreed beats,
-name the arc it comes from, and say what differs.
+Where the named arc holds no entry, or where none of its entries enters the character the opening
+beats go inside, take the entry whose *Told* line sits closest to the agreed beats, name the arc it
+comes from, and say what differs.
 
 Name the entry before writing: its code, its arc, its *Told* line, and the base scene it hands over at.
 
