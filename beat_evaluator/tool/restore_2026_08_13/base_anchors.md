@@ -8,6 +8,10 @@
 
 ## Finding the handover
 
+**What each scene carries.** *The scene* describes it; *Resumes at* is its own first line, quoted from
+the base document, which is the line a writer's script resumes from where their Q1 has replaced
+everything above it; *Fragments* are the short strings for locating it in a submission.
+
 **Method 1 — the base's wording.** Search the document for the fragments listed against each scene below. They are short, so that a scene keeps its fragment through light rewriting.
 
 **Method 2 — the base's scenes.** Read the document for the point at which it begins following the scenes below, in the order they appear here.
@@ -164,48 +168,56 @@ Two scenes of the base lie above its first entry point — the eve-of-the-ball f
 **Corresponds to:** FITP-pre-A · Dungeon, the wolfsbane beating
 **Entry point:** FITP — FITP-pre-A Entry
 **The scene:** Talia has ruined the gown Marcy meant to wear to claim Alpha Damon. Marcy has her carried out to the balcony above the courtyard, where George holds her over the rail by the throat with the spiked iron gates below. Marcy weighs the dress against her and finds the dress worth more, and orders George to open his hand. Talia falls and the spikes catch her. As she bleeds on the iron a voice reaches her through the moonlight, tells her she is more than she knows, and says that at the peak of the full moon fate's plan will begin and *he* is coming. She loses consciousness.
+**Resumes at:** *"George dragged me through the open glass doors. To the open balcony."*
 **Fragments:** `shoved me over the balcony rail` · `do you have any idea how much that dress cost` · `more than your life` · `george opened his hand` · `my body jerked against the iron spikes`
 
 ### MB-Temple · Waking healed at the Moon Temple
 **Corresponds to:** FITP-Hospital · Hospital recovery
 **Entry point:** FITP — Hospital Entry
 **The scene:** Talia wakes coughing on the stone altar of the Moon Temple at dawn, whole. No spike, no wound, no blood, and no wolf that could have healed her. She does not know who moved her there. It is the same temple where she was left as a baby, wrapped in a blanket with her name stitched into it. She has no explanation, and the ball is tonight.
+**Resumes at:** *"Until, I woke up coughing."*
 **Fragments:** `i woke up coughing` · `dead girls usually stayed dead` · `lying on the stone altar of the moon temple`
 
 ### MB-B · The silver eyes
 **Corresponds to:** FITP-B · Transformation discovery
 **Entry point:** *(none of its own)*
 **The scene:** At the moon pond in the temple courtyard Talia leans over the water and sees her own eyes shining silver — not grey, not dull, bright as moonlight. She stumbles back and the colour flickers out, and her ordinary eyes look up at her from the water.
+**Resumes at:** *"I stumbled toward the moon pond at the center of the courtyard."*
 **Fragments:** `my eyes were shining silver` · `bright as moonlight`
 
 ### MB-C · The kitchen, Edward and Marcy
 **Corresponds to:** FITP-C · Return to the packhouse, Edward and Marcy
 **Entry point:** *(none of its own)*
 **The scene:** Talia slips back into the packhouse and works the feast alone in the kitchen, where she is caught in a moment of imagining the ball and set upon by Marcy, Nora and their friends — beaten to the floor and forced down toward a pot of boiling water. Alpha Edward and Luna Layla arrive, angry at the mess rather than the cruelty; Edward makes Talia Marcy's handmaiden and tells his daughter to use her, because Marcy must end the night bonded to Damon. Alone with Talia, Marcy locks the door and promises to hand her to Damon as a wedding present, a chew toy. Talia's power fires without her understanding it: a pot bursts, a kettle flies into the wall, the pans rattle overhead, and Marcy runs.
+**Resumes at:** *"I slipped into the kitchen and shut the door behind me."*
 **Fragments:** `what the hell is going on` · `as your new handmaiden` · `as a chew toy` · `a kettle shrieked`
 
 ### MB-D · Liseli names herself
 **Corresponds to:** FITP-D · Sylvie's first contact
 **Entry point:** FITP — Sylvie First Contact Entry
 **The scene:** Alone in the wrecked kitchen, Talia hears the voice again and it answers her aloud from inside her. It gives its name — Liseli, the moon's breath within her, her divine light — and tells her she is and always was her wolf, waiting, hidden to protect her from her own power. Talia watches her bruises fade in the reflection of a dented copper pot. For the first time she is not alone, and Liseli tells her that all will be revealed when the full moon peaks, when *he* arrives.
+**Resumes at:** *"A gentle laugh filled my mind."*
 **Fragments:** `my name is liseli` · `i am the moon's breath within you` · `you were never wolfless` · `we have each other`
 
 ### MB-E · The servitude stretch
 **Corresponds to:** FITP-E · Servant life, the six weeks
 **Entry point:** FITP-E — Servant Life
 **The scene:** The day's grind under threat, compressed. Edward summons Talia to his study to tell her she is disposable and that if Marcy does not end the night bonded to Damon it will be her head. Sent to attend Marcy, she opens the door on Marcy in bed with George, runs, and is caught in the hallway — and when George corners her over what she saw, Liseli rises in her and snaps his wrist. Marcy, exposed, rejects George as her fated mate in front of them both and steps over him. She then locks Talia in her chambers and carves her initials into her collarbone with a dagger, until Talia's power rises and she refuses for the first time. On the rooftop afterward Liseli tells her she has spent herself and will fade at the peak of the moon; Talia looks over the edge at the courtyard four storeys down, and Liseli talks her back and asks her to hold on for one more night. The carved initials dissolve into a crescent moon at her collarbone and her torn smock becomes a gown of pale silver.
+**Resumes at:** *"He yanked me toward the hall."*
 **Fragments:** `because you are disposable` · `i can sense something within him` · `reject george as my fated mate` · `carved her initials into my skin` · `promise me you will hold on for one more night` · `you can't go to a ball without a gown`
 
 ### MB-F · The Dark Howlers arrive, and the ball
 **Corresponds to:** FITP-F · Delegation week, Damon's arrival
 **Entry point:** FITP — Delegation Week / Suite Encounter
 **The scene:** Black cars come through the gates at dusk and the Mating Ball begins beneath the glass ceiling. Talia works the floor with a tray while Liseli thins inside her. On the terrace she is sneered at by Nora and the she-wolves, and then a scent crosses the courtyard — coffee, chocolate, smoke after rain — and she sees Alpha Damon for a single moment before he goes back inside. Later Maya, the Beta's mate, takes food from her tray, tells her she is an amazing cook, takes in her thin wrists and her bruises and asks whether this is how Red Moon treats its omegas; Caden's attention catches on Talia a beat too long while he says Damon has been restless and distracted since they arrived.
+**Resumes at:** *"Below, engines purred."*
 **Fragments:** `the dark howlers had arrived` · `the mating ball had officially begun` · `coffee and chocolate and smoke after rain` · `what an amazing cook you are` · `is this how red moon treats its omegas`
 
 ### MB-G · Damon's door, and the corridor
 **Corresponds to:** FITP-G · Suite encounter, party night
 **Entry point:** FITP — Delegation Week / Suite Encounter
 **The scene:** The moon peaks, bonds ignite across the ballroom, and Liseli fades out of her. Edward's eyes find Talia across the hall and Marcy is missing, so Talia searches the upper floors and comes last to the largest guest room. She knocks, hears nothing, pushes the door open and finds Marcy on her knees at Damon's belt. Damon's eyes lock onto hers and she runs; he catches her in the corridor and pins her to the wall, searching her face like he is trying to place her from a dream. Marcy follows and buries a dagger in Talia's side; Damon twists Marcy's wrist until the blade drops and throws her back, throws George into a wall when he charges, and disappears under a pile of Red Moon guards. Talia crawls away bleeding, unseen, and passes out — and does not hear Damon throw off the guards and roar through the packhouse asking where his mate is.
+**Resumes at:** *"I raced upstairs to Marcy’s chambers and pressed my ear to the door."*
 **Fragments:** `marcy was on her knees in front of alpha damon` · `do not touch her` · `marcy's blade was buried inside me`
 
 ---
