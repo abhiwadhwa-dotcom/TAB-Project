@@ -439,7 +439,7 @@ the prose is written toward.
 At the merge point, the listener is holding one specific unresolved question that they need the base to answer. They are actively leaning toward the encounter — not observing from a distance, not grieving, not waiting passively.
 
 Key characteristics:
-- **One specific direction:** not "what happens next generally" but "will the specific thing Talia deserves / Damon can't control actually play out?" The question has a shape.
+- **One specific direction:** not "what happens next generally" but one named outcome the listener wants settled, drawn from the submission's own material. The question has a shape.
 - **Active, not passive:** listener is emotionally invested. Leaning in, not watching from outside.
 - **Not grief:** grief means the bad thing already happened and is being mourned. Nothing to lean toward — only a wound to observe. Listener is present but not pulled forward.
 - **Not confusion:** too many open threads means the listener doesn't know which question the base is answering. Lean has no direction.
