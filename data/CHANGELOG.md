@@ -5,6 +5,87 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-20] — Beat Evaluator: THE WRITING MODE RAN, three times. The openings library rebuilt and measured for style spread across all 14 arcs; four arc-file counts corrected; every base scene given its own resume line; the prompt taught to stop at a concept-level verdict.**
+
+**THREE WRITING RUNS HAPPENED**, on `system_prompt_v2_writing.md` — the first prose the tool has ever
+produced. Run 1 (the Luna-trials beat plan, ROF-F1) reworked the writer's beats and stopped at the
+landing, correctly refusing to write beat 10 because beat 10 is the base's own suite encounter. Run 2
+(the Magician, concept-level) replaced the premise entirely. Run 3 (arc-level) reworked without
+touching the premise. **Behaviour tracked the fix scope, not the prompt** — which is what the last
+change of the day makes explicit rather than emergent.
+
+**TWO CLAIMS I MADE AND WITHDREW, both caught by reading the document I had not been given.**
+(1) I reported the tool had bled corpus content into a writer's prose — the ring-shaped bruise in
+beat 5. It was a deliberate, correct **seam repair**: the writer's Q1 replaces the base's kitchen-slap
+scene, and the base later has Damon cup her chin and demand who gave her that bruise. Without it
+planted, the base asks about a mark that does not exist. The tool explained this in a fourth document
+and cited RCPI6370 b5 as precedent. (2) I reported that `winning_openings.md` was filed under labels
+the evaluator no longer uses. False — the arc file's own headings still read `Template A … Template G`,
+and the letters map 1:1. The defect was membership, not naming.
+
+**ONE MEASUREMENT INSTRUMENT WAS WRONG ALL DAY.** Python's `SequenceMatcher` was run with its default
+junk heuristic, which badly understates long comparisons. Re-measured with it disabled (controls:
+known twins 89.9%, unrelated 2.6%): the contest arc's three scripts are 83–94% alike, not 39–58%; the
+two mirror scripts 64%, not 48%; the fear-ritual pair 16%, not 0.4%. **Every conclusion those figures
+supported was re-checked and none flipped.** All later similarity work uses word-level comparison with
+the heuristic off.
+
+**`winning_openings.md` — 12 entries → 24, and every one described.** Four entries were re-cut because
+they carried base scenes (the myth-birth one was cut at 10% when its Q1 runs to 18%; the kitchen-
+collision one at 40.8% when its Q1 ends at 18%). Three were removed: RCPI3294 (filed under an arc that
+had disowned it), and RCPI2488 and RCPI3295 (excluded from writing evidence only, at Abhi's direction;
+everything else about them stands). Nine entries were added. **Every entry now carries a `Told` line in
+the same seven parts** — person and distance · whose heads · where the listener stands against Talia ·
+time covered · how much of the page Talia is on · what the last beat cuts on · pace — and **`Shape` is
+now the arc's name alone**, so two entries of one arc read under the same name and `Told` separates
+them. Prose verified fragment-by-fragment against `script_cache/` at every stage.
+
+**STYLE SPREAD MEASURED ACROSS ALL 14 ARCS — 51 winners read.** Method and questions:
+`beat_evaluator/model/style_spread_questions.md` (new). **Most arcs hold one telling, not several:**
+ROF-A's three winners are one Q1 submitted three times (nine words apart); FITP-T3's three are three
+dated drafts by one writer; ROF-B's three have no Q1 at all; FITP-T4's four are four unrelated stories
+told the same way. **Seven arcs hold two instruments and all seven now have both**, including
+ROF-F1 (third roving vs **first-person Damon throughout**, Talia never entered) and ROF-E (first-person
+Talia over one day vs a century-long chronicle opening on a law).
+
+**Four counts in `winner_templates.md` corrected, each validated first against every claim in its own
+arc section.** ROF-A: 2 → 1 at the Q1 (the three winners are one story; they diverge below the merge).
+ROF-C: 3 → 2 (it was counting a script the line above declares NOT A MEMBER). ROF-E: 4 → 3 (the
+severed-bond pair is one story). FITP-T4: 3 → 2 (RCPI3798 and RCPI4272 are 99.6% the same Q1) — **and
+the evidence paragraph that rested on them now says the winning side is one story, not two.** A fifth
+change was refused on the rule: adding ROF-D's two-instrument finding would have contradicted an
+11/11-verified claim about Marcy's interiority and a requirement no close-told opening can satisfy.
+
+**`base_anchors.md` — every scene now carries the base's own resume line.** All 25 scenes across ROF,
+FITP and Mating Ball, quoted verbatim from the base documents (now cached as `BASE_ROF.txt`,
+`BASE_FITP.txt`, `BASE_MB.txt`), each one checked back against its source. One was wrong on the first
+pass and corrected. **Five fragments in that file do not appear in their base at all** — two FITP
+(written third-person past against a first-person present base) and three Mating Ball — so they would
+fail a search of the base. Recorded, not fixed.
+
+**PROMPT CHANGES.** `system_prompt_v2_writing.md` created from v2: choosing an entry goes arc first
+then `Told` line (the old tie-break on the handover door was the move withdrawn in September); the
+entry supplies seven things rather than four; the entry's manner is named when it is cited; and the
+base pick-up quotes the scene's `Resumes at` line. **Both prompts** then gained: the forward-lean
+reference asks for a named outcome from the submission's own material rather than naming Talia and
+Damon; and **a concept-level verdict now states its scope in the header, gives one Part 3 entry naming
+what the premise cannot deliver and stops, and says in Part 5 what the piece is** — because the
+six-part shape had been filling a fix field against a premise it had just declared unfixable, twice in
+one run. Beat-level and arc-level are untouched.
+
+**A SYNC HAZARD, FOUND AND FIXED.** The live `system_prompt_v2.md` on this machine had been silently
+overwritten by an 18 September copy from Abhi's other laptop — detectable because the older text still
+carried the no-tested-loss line removed on the 19th. The writing prompt had been built from it and was
+rebuilt from the restored version. **Abhi's project ran the 18-September-based copy for the first two
+runs.** Standing position: this machine only, no sync, until Abhi says otherwise.
+
+**Also recorded.** `detect-inventory/SKILL.md` corrected: fetched scripts are saved through the shell,
+never the Write tool, which strips the trailing whitespace these documents use as in-paragraph line
+breaks. RCPI4272's `q1_pct` corrected 42.9 → 22.9 (its `PS0: Produce Base Script as is` label is wrong;
+it holds 2,057 words of the writer's own material). **The Google Sheet is one row behind as a result.**
+
+---
+
 **[2026-09-19c] — Beat Evaluator: the writing mode (Mode 3) is specified, wired and unrunnable for most arcs — its example library covers 5 of the 14 arcs the router can name.**
 
 **No prompt, knowledge file or data file was changed this session.** This entry is a measurement of the
