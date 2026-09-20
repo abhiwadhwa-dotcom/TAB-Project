@@ -407,6 +407,11 @@ Name the entry before writing: its code, its shape, what it opens on, and where 
 - **How the last beats reach the handover** — the shape of the approach, so the base's first line
   lands on a listener already leaning toward it.
 
+Each of these is a manner, and the manner is what the entry lends. The facts are the beats': who is on
+the page, in what order, and for how long. Where an entry and the agreed beats describe different
+distributions — the entry holding Talia off the page for four-fifths while the beats open on her, say
+— the beats stand and the entry's register is written over them as they are.
+
 Where the entry's own opening line makes a move the writer's beats hold back — a reveal
 their arc keeps closed, a question their arc leaves open — say so, and write the register without
 that move.
