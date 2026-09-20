@@ -5,6 +5,68 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-20c] — Beat Evaluator: the tool restructured beats it had itself marked clean. Traced to one line in the fix list, fixed in both prompts, confirmed fixed on a re-run.**
+
+**THE REPORT.** On a ROF-F1 beat plan (the erased-registry submission) the tool moved the writer's
+opening — Talia at the registry, the attic, Marcy on the marble — behind Damon's two beats, having
+written *"Clean as a beat"* against beat 1 and *"Not a break"* against beat 4. Its stated reason was
+conformity: *"so the engine runs from the top the way both winners run it."*
+
+**THE CAUSE, TRACED IN THE DOCUMENT.** Two gaps compounding. (1) The divergence-from-the-winners
+observation has one proper home, PART 4's Arc field, and the sheet never said it was the only one — so
+it took the overflow in the beat table's Problem column. Visible one row apart: beat 3's cell routed it
+correctly (*"divergence noted in Part 4"*), beat 1's and beat 4's sent it to PART 5. (2) PART 5's line
+read *"Correct ordering of the writer's existing beats (what moves where)"* — a slot that presupposes a
+move, so anything reaching it came out as one. Clean beat → Problem column → PART 5 → reorder.
+
+**THE FIX — one line, both prompts.** PART 5's third item now reads: *Beat order — which beats hold
+their position; then any move required by a fault named in What breaks, naming that fault.* It closes
+the exit rather than the entrance: a divergence may still be written anywhere and cannot become a move
+without a named fault behind it. **Abhi re-ran the submission and confirmed the opening now holds.**
+
+**A SECOND EDIT WAS PROPOSED AND WITHDRAWN.** The first draft added *differences from the winners go in
+the notes, never in the Problem column* — a prohibition inside a format section, which the 2026-09-10
+standing rule rules out. Abhi rejected it independently. Recorded because the same mistake is easy to
+repeat while fixing exactly this class of defect.
+
+**THE REORDER HAD NO BASIS IN THE ARC FILE.** ROF-F1's *what is NOT a fault* section states:
+*"Damon's perspective dominating is not the fault… The winners sit inside the same band as the losers,
+so the band tells a writer nothing. What is wrong in those losers is one missing beat: Talia never
+ruling herself out in her own voice."* The submission already carried that beat at position 2.
+
+**RESIDUAL RISK, NOT CHANGED.** ROF-F1's build block says twice that the compulsion *"runs from beat 1"*
+and calls it the arc's opening entry state — a description of two scripts, in a file that elsewhere says
+the related pull-before-the-meeting claim *"rests on RCPI5956 alone — one script, one concept."* That
+sentence is where the tool got the idea. Left alone on the principle that the prompt edit cuts off what
+feeds it; it is the next thing to open if position leaks again.
+
+**STILL OPEN, SAME DOCUMENT, NOT COVERED BY THIS FIX.** The corrected beat table removed the writer's
+one-short registry count at beat 6 — against the tool's own written fix (*"Keep the question, keep the
+one-short answer"*) and against PART 5 calling that beat *"the best beat in the submission."* The reason
+given, that no winner gives Damon a name or a location, belongs to the creak, not the count; the arc's
+worked failure is a script where he finds her by name in her attic. Cause: the writer asked the tool to
+*build the correct beats* and no section of the sheet describes that step, so it improvised against the
+winners. Unverified whether the ordering fix reaches it.
+
+**ARC DETERMINATION — ROF-F1, the hunt, confirmed.** Four independent reads: a cold route from
+`arc_routing.md` alone, an R2 calibration against the corpus, and membership tests of ROF-F1 and ROF-D.
+Deciding fact: the pull starts at the border five beats before he perceives her. Findings worth keeping:
+- **The submission is a composite.** Its Talia opening and its convergence are ROF-D's material — the
+  forced errand is ROF-D's named mechanism, used by all eleven of its winners and by neither hunt winner
+  (in RCPI5956 she collapses at his feet; in RCPI6370 he follows the scent to her). The engine is F1's.
+- **ROF-C is excluded on order, not only on the routing file's timing clause.** Its winners run
+  doorway-then-hunt (RCPI2246 b11→b19, RCPI3388 b10→b14); the scent first reaches Damon *at* the
+  doorway. The submission runs hunt-then-doorway and stops there.
+- **R2's deprivation branch, standard derived from three ROF-D winners.** A Yes needs the rival and the
+  deprivation to run on one currency that is on the page: stated causally (RCPI6091 — the mark stripped
+  and the record erased *because* it threatened Marcy's ascension), enforced by the rival and tied to
+  whom an Alpha chooses (RCPI6176), or the rival outranking her on the exact axis she is missing
+  (RCPI3676). Co-presence is not enough. The submission answers No — restore the name and Marcy is still
+  the betrothed princess — and one unwritten fact, *was she erased so Marcy's line could stand*, makes it
+  RCPI6091 exactly. The writer's own text hints at it three times.
+
+---
+
 **[2026-09-20b] — Beat Evaluator: two more writing runs. One exposed a defect I had introduced; a concept-level verdict now stops instead of manufacturing fixes.**
 
 **RUN 3 (ROF-F1 beat plan, arc-level) DROPPED THREE OF THE WRITER'S NINE BEATS** — the registry search,
