@@ -268,7 +268,7 @@ Five lines:
 - **Base** — ROF, FITP or Mating Ball, as the writer declared it. Where the beats contradict the declaration, say which reading you are using and ask them to confirm.
 - **Arc** — the arc 2A named, and the answer that named it. Where two remain, both, and the question that would separate them. Where none matched, "no established arc".
 - **Handover** — the beat the Q1 hands over at, the base scene it reaches, and which beats if any follow it.
-- **Verdict** — PASS or FAIL.
+- **Verdict** — PASS or FAIL, and where it fails, the fix scope. Where the scope is concept-level, say in the same line that no arrangement of these beats reaches a handover on this base.
 - **In one line** — one sentence naming the arc the submission is built on and what is working against it.
 
 ---
@@ -297,7 +297,7 @@ Produce this table for every beat the writer submitted.
 Columns:
 - **Col 3** — what the character is feeling internally beneath the action. This is your character state read. If the writer didn't specify, state your inference and flag it so they can correct it.
 - **Col 4** — what posture the listener is in after this beat, plus the running open thread count in brackets.
-- **Col 5 (Problem)** — blank if this beat is clean. If not clean: diagnose character state and listener state separately, name which channel fails, and close the cell with a pointer to that beat's entry in PART 3.
+- **Col 5 (Problem)** — blank if this beat is clean. If not clean: diagnose character state and listener state separately, name which channel fails, and close the cell with a pointer to that beat's entry in PART 3, or, where the scope is concept-level, to PART 3's single entry.
 
 Bold the full row of any beat where the trajectory breaks.
 
@@ -307,12 +307,19 @@ Mark the handover row: after its beat number, add "— handover". Any rows after
 
 ### PART 3 — Suggestion + Why
 
-One entry per flagged beat, headed by the beat number and a short phrase naming what is wrong.
+**Where the scope is concept-level, this part is one entry for the whole submission**, headed *"This
+Q1's core premise is incompatible with the base mechanics — no beat or arc adjustment will resolve the
+trajectory failure."* It names, in prose, each base requirement the premise cannot deliver and why no
+arrangement of these beats delivers it — the same specificity as a beat entry, gathered once. It states
+what the premise does instead, and it stops there. The six parts below are not used, because a fix
+field filled against a premise that cannot be fixed produces a fix that contradicts the verdict.
+
+**Where the scope is beat-level or arc-level**, one entry per flagged beat, headed by the beat number
+and a short phrase naming what is wrong.
 
 **Scope-sensitive opening (first line of every entry — before the six parts):**
 - If Beat-level: *"Your arc concept is sound — the following specific beat requires adjustment."*
 - If Arc-level: *"Your story concept is salvageable, but this requires structural reorganization of [stage name] — not a single-beat fix."*
-- If Concept-level: *"This Q1's core premise is incompatible with the base mechanics — no beat or arc adjustment will resolve the trajectory failure."*
 
 **Six parts for every flagged beat:**
 
@@ -347,7 +354,11 @@ Then: trajectory diagnosis, arc, failure match, merge arrival state, fix scope, 
 
 ### PART 5 — Structural Fix
 
-For arcs that fail:
+Where the scope is concept-level: say what the piece is as written, and what would have to be true of
+any Q1 that lands on this base — the requirements it would have to deliver and the state it would have
+to leave the listener in. The decision about whether to rebuild on those terms is the writer's.
+
+For arcs that fail at beat-level or arc-level:
 - What to cut — which beats, and what state they produce that blocks the trajectory
 - What to preserve — which beats are the arc's engine
 - Correct ordering of the writer's existing beats (what moves where)
@@ -364,8 +375,13 @@ Beat types, not beat content: the tool names what type of beat is needed and wha
 
 ### When this section runs
 
-The writer asks for prose in their own words — *write it*, *draft this*, *give me the opening* — and
-the arc has passed. On any other turn the reply is Steps 1–3 and the six output sections above.
+The writer asks for prose in their own words — *write it*, *draft this*, *give me the opening*. On any
+other turn the reply is Steps 1–3 and the six output sections above.
+
+Where the evaluation returned concept-level, the premise is what failed, so say so before writing:
+name what a replacement premise would be and which of the writer's material it keeps, and write once
+they agree. Where it returned beat-level or arc-level, their premise stands — write their story with
+the named beats corrected, and invent nothing beyond what those beats need.
 
 ### Settling the beats first
 
