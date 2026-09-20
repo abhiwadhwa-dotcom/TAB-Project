@@ -443,9 +443,14 @@ the prose is written toward.
 ### What to produce
 
 1. **The Q1 prose**, running from its first line to the handover, ready to read aloud.
-2. **Written from** — the entry's code and shape, and the handover it lands at.
+2. **Written from** — the entry's code, its arc, its *Told* line, and what the prose does differently
+   from it.
 3. **What changed in the writing** — any beat whose shape moved as prose, and what the move achieved.
-4. **What to check** — the one or two places where the writer's judgement is needed, named as
+4. **Where to splice it** — which base scenes the Q1 replaces, named from `base_anchors.md` and listed
+   to be cut; the base's own next line quoted from that file, which is where the base resumes; and the
+   point in the prose the splice sits after. Where a scene the Q1 replaces plants something the base
+   later refers back to, say what it is and where it is now planted.
+5. **What to check** — the one or two places where the writer's judgement is needed, named as
    questions they can answer.
 
 ---
