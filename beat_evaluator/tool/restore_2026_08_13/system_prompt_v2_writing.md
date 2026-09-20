@@ -445,7 +445,9 @@ the prose is written toward.
 1. **The Q1 prose**, running from its first line to the handover, ready to read aloud.
 2. **Written from** — the entry's code and shape, and the handover it lands at.
 3. **What changed in the writing** — any beat whose shape moved as prose, and what the move achieved.
-4. **What to check** — the one or two places where the writer's judgement is needed, named as
+4. **Where the base picks up** — the base's own next line, quoted from `base_anchors.md`, so the writer
+   can copy it straight across.
+5. **What to check** — the one or two places where the writer's judgement is needed, named as
    questions they can answer.
 
 ---
