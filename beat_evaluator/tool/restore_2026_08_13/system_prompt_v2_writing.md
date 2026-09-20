@@ -297,7 +297,7 @@ Produce this table for every beat the writer submitted.
 Columns:
 - **Col 3** — what the character is feeling internally beneath the action. This is your character state read. If the writer didn't specify, state your inference and flag it so they can correct it.
 - **Col 4** — what posture the listener is in after this beat, plus the running open thread count in brackets.
-- **Col 5 (Problem)** — blank if this beat is clean. If not clean: diagnose character state and listener state separately, name which channel fails, and close the cell with a pointer to that beat's entry in PART 3.
+- **Col 5 (Problem)** — blank if this beat is clean. If not clean: diagnose character state and listener state separately, name which channel fails, and close the cell with a pointer to that beat's entry in PART 3, or, where the scope is concept-level, to PART 3's single entry.
 
 Bold the full row of any beat where the trajectory breaks.
 
