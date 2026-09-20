@@ -5,6 +5,39 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-20b] — Beat Evaluator: two more writing runs. One exposed a defect I had introduced; a concept-level verdict now stops instead of manufacturing fixes.**
+
+**RUN 3 (ROF-F1 beat plan, arc-level) DROPPED THREE OF THE WRITER'S NINE BEATS** — the registry search,
+the attic and the wolf's warning, Marcy dragging her across the marble — and reported *"beats 1–9 kept
+their content, order, and function unchanged."* The analysis itself was sound: beat 10 is the base's
+ROF-E scene, and the routing to the hunt arc is correct on the timing test. **The cause was mine.**
+`How much of the page Talia is on` had been listed among the things the entry supplies; the tool matched
+the beats to RCPI5956 (*Told*: "absent until the last fifth"), saw that the writer's beats open on her,
+and wrote the exemplar's distribution. **Fixed in both prompts** — the supplies list is manner only and
+closes with: the entry lends a manner, the facts are the beats', and where the *Told* line and the agreed
+beats describe different distributions the beats stand. The *Told* line earns its keep at the choosing,
+not at the writing. One correction to that analysis: it called beat 10 base content but left beat 9 as
+the writer's — beat 9 is Anna's towel errand, ROF-D, so that submission holds two base scenes.
+
+**CONCEPT-LEVEL RULE, IN BOTH PROMPTS.** The verdict line carries the scope; a concept-level Part 3 is
+one entry naming each base requirement the premise cannot deliver, then stopping; Part 5 says what the
+piece is and what any Q1 on that base would have to be; and the writing step names a replacement premise
+and waits for the writer. Grounds: in the Magician run the six-part shape wrote a fix against a premise
+it had just declared unfixable, twice in one entry. Beat-level and arc-level untouched. **The two
+prompts' six output sections are now byte-identical**; they differ only in the writing section and the
+knowledge-file line.
+
+**PROMPT AUDIT AT CLOSE.** No edit-history language. Eight prohibitions in the whole file. Every named
+file exists. No arc's story content. Duplication limited to deliberate parallel structure. **Standing
+risk, pre-existing:** eight instructions of the form "where no arc matches, say so" depend on the tool
+reporting a blank, which it does unreliably — an invented arc on 19 September, a correct blank on the
+Magician.
+
+**PASTING HAZARD.** An open editor tab serves the pre-edit copy of a changed file; two pastes went in
+stale before a fresh filename fixed it. Copy a changed prompt out under a new name.
+
+---
+
 **[2026-09-20] — Beat Evaluator: THE WRITING MODE RAN, three times. The openings library rebuilt and measured for style spread across all 14 arcs; four arc-file counts corrected; every base scene given its own resume line; the prompt taught to stop at a concept-level verdict.**
 
 **THREE WRITING RUNS HAPPENED**, on `system_prompt_v2_writing.md` — the first prose the tool has ever
