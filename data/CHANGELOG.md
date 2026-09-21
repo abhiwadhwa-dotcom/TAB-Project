@@ -5,6 +5,47 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-21b] — First session on the new primary machine: the handover verified, iCloud damage inside `.git` found and repaired, and the project backed up to a private GitHub repository.**
+
+**THE HANDOVER ARRIVED INTACT.** Both prompts with the beat-order and register fixes, `world_rules.md`,
+all nine knowledge files, 747 commits, clean tree. The session notes were six days behind on this
+machine and were brought current (87 files). One rule file had drifted — this machine's copy of the
+no-prohibitions rule was the 10 September version, missing fifteen lines including the instruction to
+count the negatives before and after every prompt edit.
+
+**THE REPOSITORY WAS DAMAGED, AND `git fsck` IS WHAT FOUND IT.** The working files showed nothing
+wrong. Inside `.git` iCloud had left three conflict copies: `.git/index 2` (which explains the
+half-written index this session opened with), `.git/info/refs 2`, and
+`.git/objects/e6/9de29bb...391 2` — and that last one had been **renamed rather than copied, so the
+object was missing from the store**. A stale `index.lock` carried from the other machine was also
+blocking every git command. The missing object was the empty blob; the misnamed file was verified
+byte-identical, restored under its correct name, and all three strays removed. `git fsck` now reports
+no bad objects, and **no conflict copies exist anywhere else in the project** — the damage was
+confined to `.git` and touched no prompt, knowledge file, beat table or data file. **This is the
+hazard named in ONE MACHINE AT A TIME, now evidenced rather than predicted.**
+
+**BACKUP — `github.com/abhiwadhwa-dotcom/TAB-Project`, private.** All 747 commits and the one tag
+pushed and verified identical to local. Authentication is an SSH key generated on this machine; only
+the public half left it. **Nothing local moved — Abhi's instruction is that everything stays as is and
+the repository is a backup only.** So the project remains inside iCloud with both machines sharing one
+folder and one `.git`: **the backup makes iCloud damage recoverable, it does not prevent it.** Moving
+out of iCloud is deliberately deferred. Refresh with `git push` at the end of a session; it is not
+automatic.
+
+**TRANSCRIPTS — 13 of 13 now on this machine.** The missing one was `685f5342`, a session running
+19-21 August. The `cp` that appeared to fail had worked: only the three files already in the transport
+folder errored, because macOS would not overwrite them. **Use `cp -n` at both ends** — no errors, and
+a live session's own transcript cannot be written over.
+
+**RULE EXTENDED.** `ONE MACHINE AT A TIME` gained a *Conversation transcripts* paragraph: where they
+live, that they do not sync, how they travel, and that the copy must be done with Claude closed.
+`claude-transcripts/` is gitignored, verified by test.
+
+**NO TOOL WORK THIS SESSION.** The Powerstart question from [2026-09-21] is still unanswered and is
+the next piece of work: one Powerstart, or two or three against the same beats for testing.
+
+---
+
 **[2026-09-21] — Beat Evaluator: the ordering fix confirmed on a re-run; the prose voice freed from the arc; `world_rules.md` added as the ninth knowledge file; the project found to be living in iCloud.**
 
 **THE ORDERING FIX HELD.** Abhi re-ran the erased-registry submission against the changed prompt and
