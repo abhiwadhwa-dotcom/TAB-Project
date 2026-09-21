@@ -5,6 +5,86 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-21] — Beat Evaluator: the ordering fix confirmed on a re-run; the prose voice freed from the arc; `world_rules.md` added as the ninth knowledge file; the project found to be living in iCloud.**
+
+**THE ORDERING FIX HELD.** Abhi re-ran the erased-registry submission against the changed prompt and
+PART 5 came back *"Beats 1 through 7 hold their positions… No beat moves."* The Problem column was
+clean dashes throughout, so the divergence note never entered it and the second edit considered
+yesterday was never needed — **Abhi rejected that edit on his own judgement before it was made**, and
+he was right twice over: it was also a prohibition inside a format section, which the 2026-09-10 rule
+forbids.
+
+**ARC CONFIRMED FOUR WAYS — ROF-F1, the hunt.** A cold route from `arc_routing.md` alone, an R2
+calibration against the corpus, and independent membership tests of ROF-F1 and ROF-D. Three findings
+worth keeping. **The submission is a composite:** its Talia opening and its convergence are ROF-D's
+material — the forced errand is ROF-D's named mechanism, used by all eleven of its winners and by
+neither hunt winner — while the engine is F1's. **ROF-C is excluded on order, not only on the routing
+file's timing clause:** its winners run doorway-then-hunt (RCPI2246 b11→b19, RCPI3388 b10→b14) and the
+scent first reaches Damon *at* the doorway. **R2's deprivation branch now has a derived standard:** a
+Yes needs rival and deprivation running on one currency that is on the page — stated causally
+(RCPI6091), enforced by the rival and tied to whom an Alpha chooses (RCPI6176), or the rival
+outranking her on the exact axis she lacks (RCPI3676); co-presence is not enough.
+
+**THE PROSE VOICE IS NO LONGER LOCKED TO THE ARC.** The re-run's prose went flat on Talia's three
+opening beats. Cause: the tool copies one winning script's register and had to pick it from the named
+arc, and both of ROF-F1's entries hold Talia outside — RCPI6370's *Told* line says *"she is never
+entered even when present."* Her interior beats were written by a narrator forbidden to enter her.
+**Fixed in the writing prompt only** (v2.md's version of that rule carries no arc lock): the entry may
+come from elsewhere *"where none of its entries enters the character the opening beats go inside"*.
+The openings library's own header already said entries are chosen by closeness to the agreed beats —
+the prompt had been stricter than the file it reads. **Watch:** 4 of the 24 entries change voice
+partway through, so a mid-Q1 voice switch is now reachable; the "Written from" block declares it
+before any prose. **One claim withdrawn:** I attributed the flatness partly to `tab_prose.md`'s
+short-sentence target; measured, only one of the three sentences is short enough to count.
+
+**`world_rules.md` — the ninth knowledge file.** Built because the tool invented freesia soap *issued
+to every omega*, which would make the scent identify nobody. Nothing in the knowledge base stated how
+the world works, so it was inferring mechanics scene by scene. Three readers, one per base document
+(~30,000 words); **238 lines, twelve sections, 38 quotes, every one machine-verified against its
+base.** Scope is deliberately narrow — it governs what the TOOL writes, not what it says about a
+writer's beats, so the July "canon violations are out of tool scope" rule is untouched. Findings that
+change the tool's writing: **scent is individual**, proved by ROF's *"Not a single whiff of freesia
+appeared, no matter how much he searched"* across four omega buildings · **the mind-link differs by
+base** — ROF has one joined by ceremony, FITP has only the private one with your own wolf, Mating Ball
+has none · **no marking act exists anywhere** — no bite, no mark, no ceremony, the claim is spoken ·
+**nobody fully shifts in any base**, and **the Moon Goddess never speaks in any base** (one winning Q1
+does have her speak; that is the Q1's move). Wired into both prompts as the ninth file and as its own
+section in the writing step: nine declared, nine listed, all nine present, prohibition count unchanged
+at 58, no edit-history language. Also corrected while checking the list: v2.md still described the
+openings library as *"twelve winning Q1s… headed with its shape"* — it holds twenty-four, headed by
+arc, each with a *Told* line.
+
+**STILL OPEN, FROM THE SAME RUN.** The tool told the writer to delete the base's ROF-C (the dining
+hall) *"since your Q1 now carries all three"* — it does not, it cut that beat, and its own analysis
+says so a page earlier. Deleting it leaves Marcy with no reason to be in Damon's room, so the suite
+scene the Q1 hands into is empty. Proposed and not yet made: the *What to cut* line should also ask
+what each cut beat was carrying that a later beat or the base's next scene depends on. Separately, the
+two runs disagree on whether beat 3 satisfies *"Damon costs her nothing"* — Abhi's call, unresolved.
+
+**POWERSTART — DIAGNOSED, NOTHING BUILT.** The Q1 side of the writing step has four things: 24 real
+openings, a choosing rule, a statement of what the entry lends, and a statement of what the prose aims
+at. The PS side has **one sentence and zero examples** — not one winning Powerstart sits in the nine
+files, only structural descriptions of the twelve patterns. A Powerstart must answer to three things
+and the tool is pointed at one: the state beat 1 opens on · what the Q1 delivers · **what the base pays
+after the handover**, which no step examines. Unused evidence measured this session: **73 cached
+scripts carry numbered Powerstarts, 190 variants in total, most scripts carrying two or three against
+the same body**, with the sheet recording which won. Open question put to Abhi: one Powerstart, or two
+or three against the same beats for testing.
+
+**THE PROJECT LIVES IN iCLOUD — PERMANENT RULE ADDED.** `~/Documents` on this account **is** the iCloud
+Documents folder, verified by inode: both machines open the same files, not copies. iCloud does not
+merge, which is the full explanation for the 18-September copy that silently replaced the live prompt.
+The `.git` folder sits inside the synced tree and there is no remote, so two machines writing at once
+can damage the repository rather than one file. **New standing rule in CLAUDE.md — ONE MACHINE AT A
+TIME**, and as of today the **other machine is primary**; the "this machine only, no sync" position is
+replaced. **83 memory files copied** from `~/.claude/projects/.../memory/` into the project's own
+`memory/` folder, which does travel; one clash left alone (`session_state_2026-08-12b.md`, differing by
+95 lines with a different origin session — evidence of an August divergence, neither copy deleted).
+**Not done, deliberately:** moving the project out of iCloud onto a private remote. That is the proper
+fix and doing it from here would remove the folder from the machine being switched to.
+
+---
+
 **[2026-09-20c] — Beat Evaluator: the tool restructured beats it had itself marked clean. Traced to one line in the fix list, fixed in both prompts, confirmed fixed on a re-run.**
 
 **THE REPORT.** On a ROF-F1 beat plan (the erased-registry submission) the tool moved the writer's
