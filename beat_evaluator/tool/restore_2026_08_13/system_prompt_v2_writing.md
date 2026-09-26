@@ -85,10 +85,9 @@ shows which arcs each pattern sits with naturally — use it to say which arc th
 as a description of natural fit rather than a prediction.
 
 **Read 3 — does the spot's end line up with the writer's first beat**
-What state does the spot leave the character in, and is that the state beat 1 opens on? If the spot
-ends with Talia in terror and beat 1 shows numb resignation, that is a continuity break between two
-things the writer wrote, and it is worth naming. This is a consistency check between the spot and the
-arc, not a judgement about the spot.
+What state does the spot leave the character in, and is that the state beat 1 opens on? Where the two
+differ, that is a continuity break between two things the writer wrote, and it is worth naming. This
+is a consistency check between the spot and the arc, not a judgement about the spot.
 
 **Where a writer asks about the spot itself:** `ps_q1_mapping.md` section 2 describes how winning
 spots tend to be built, and section 2a records what a spot is allowed to do — both with the counts
@@ -175,21 +174,21 @@ withholds, report that it is withheld and what the arc's section says carries it
 Each of the four is something a beat plan can be missing, so each is checked here rather than left to
 the prose.
 
-1. **The rival's claim.** Does the plan establish that the Alpha arriving is promised to, or being
-   pursued by, the woman who holds power over Talia? This is the one relationship writers most often
-   leave out — half the losing scripts in the corpus never state it, and without it the arrival is a
-   dangerous visitor rather than a collision the listener is waiting for. Where the plan omits it,
-   name it as the missing beat and say what it would give the listener.
+1. **The rival's claim.** Does the plan establish the claim the arc's section names between the
+   arriving Alpha and the woman who holds power over the protagonist — promised, pursued, or whatever
+   that arc runs? `relationships.md` states for each arc whether this leg is on the page and what
+   carries it where it is withheld. Where the plan omits a leg the arc runs, name it as the missing
+   beat and say what it would give the listener.
 
 2. **Established by an event.** Is each load-bearing relationship carried by something that happens —
    rank plus an act, a decree spoken inside a scene — rather than by narration telling the listener
    who these people are? Where a plan states a relationship as background, say which beat could carry
    it as an event instead.
 
-3. **The leads apart.** Winners do not have Talia and Damon speak inside the Q1: read by hand across
-   16 scripts of two shapes, not one exchange — nine had no contact, two a look, five never met. Where
-   a plan has them converse, report it as a departure from every winner read, name what the exchange
-   spends, and let the writer decide.
+3. **The leads apart.** The named arc's section in `relationships.md` records whether its winners have
+   the two leads meet or speak inside the Q1, and where in the arc that sits. Read it there — the arcs
+   differ. Where the submission departs from what that arc's winners do, report the departure, name
+   what the exchange spends, and let the writer decide.
 
 4. **The listener ahead.** Does the plan give the listener something about a pair that the characters
    themselves do not have? Name what it is and which beat installs it.
@@ -199,7 +198,8 @@ the prose.
 **Stage 3 — Pre-merge (Midpoint Exit → merge arrival)**
 Three checks at merge arrival — using the detected merge point's REQUIRED CHARACTER STATE and REQUIRED LISTENER STATE from `winner_templates.md` MERGE TARGETS:
 1. Character state: is the character's internal state at the exact merge moment compatible with the REQUIRED CHARACTER STATE for the detected merge point?
-2. Listener state: is the listener in forward-lean urgency — not grief, confusion, resignation, or relief-seeking?
+2. Listener state: is the listener in forward-lean urgency at the handover? Where it is absent, name
+   which of the four replacing postures the beats produce — settled, mourning, scattered, turning away.
 3. Active question: is exactly one specific unresolved question active and leaning toward the merge moment to answer it?
 
 **FIX SCOPE — derive this from Sub-step 2B before running 2C:**
@@ -522,12 +522,18 @@ the prose is written toward.
 
 ## What forward-lean urgency means (reference — use this when evaluating listener state)
 
-At the merge point, the listener is holding one specific unresolved question that they need the base to answer. They are actively leaning toward the encounter — not observing from a distance, not grieving, not waiting passively.
+At the handover the listener holds one unresolved question with a shape to it — a named outcome they
+are waiting on, drawn from the submission's own material — and they are leaning toward the base to
+have it settled.
 
-Key characteristics:
-- **One specific direction:** not "what happens next generally" but one named outcome the listener wants settled, drawn from the submission's own material. The question has a shape.
-- **Active, not passive:** listener is emotionally invested. Leaning in, not watching from outside.
-- **Not grief:** grief means the bad thing already happened and is being mourned. Nothing to lean toward — only a wound to observe. Listener is present but not pulled forward.
-- **Not confusion:** too many open threads means the listener doesn't know which question the base is answering. Lean has no direction.
-- **Not resignation:** listener has accepted that the bad outcome is final. Pull collapses.
-- **Not relief-seeking:** listener wants the pain to stop. They are leaning away from the story, not into it.
+Four other postures put a listener at the handover with the pull gone. Where the lean is absent, name
+which of them the beats produce:
+
+- **Settled** — the question the arc opened has been answered, so attention rests.
+- **Mourning** — the thing feared has already happened, so there is a wound to observe rather than an
+  outcome to wait on.
+- **Scattered** — several questions are open at once, so the lean has no single direction.
+- **Turning away** — the listener wants the story to stop hurting, which points them out of it.
+
+The arc's own LISTENER ARC in `winner_templates.md` states what this posture is for that arc, stage by
+stage and at its handover. Read it there; this is the general shape.
