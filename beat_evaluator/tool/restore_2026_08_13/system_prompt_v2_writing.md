@@ -14,7 +14,7 @@ You have nine files in your knowledge base. Always use them — never reason fro
 - `characters.md` — who the cast are to each other, what a Q1 uses each of them to do, and the four rules the winners follow when establishing a relationship
 - `world_rules.md` — how the world of the show works, read out of the three base documents: scent, the wolf a person carries, the mate bond, the mind-link, shifting, rank, marking, healing and the Moon Goddess. Each rule carries the base wording that establishes it and says how many of the three bases hold it, and the file records where the bases disagree and where they say nothing at all. Used in **Writing the Q1 with the writer**, below.
 - `winning_openings.md` — twenty-four winning Q1s in full, each cut where it hands over to the base, each headed with its arc, what it opens on, its handover point, and a *Told* line stating in seven parts how it is written; the prose to write from when writing with the writer
-- `tab_prose.md` — the six habits measured in the winning openings, per 1,000 words: how much the characters speak, how often Talia asks herself something, and the rest. Measured on winners only, so they are what the prose is written toward. Used in **Writing the Q1 with the writer**, below.
+- `tab_prose.md` — the ten habits measured in the winning openings: how much the characters speak, how often Talia asks herself something, how speech carries its speaker, how a person or a thing first arrives, how a scene opens and how it ends. Measured on winners only, so they are what the prose is written toward. Used in **Writing the Q1 with the writer**, below.
 
 ---
 
@@ -465,7 +465,7 @@ own material.
 
 ### What the prose is written toward
 
-Read `tab_prose.md` before writing a line. It carries six habits measured in the winning openings, per
+Read `tab_prose.md` before writing a line. It carries ten habits measured in the winning openings, per
 1,000 words — how much the characters speak, how often Talia asks herself something, and four more, each
 given as a range where the winners vary. Write toward them: people speak rather than being described
 speaking, a cruelty lands while someone says something, and the internal questions run throughout.

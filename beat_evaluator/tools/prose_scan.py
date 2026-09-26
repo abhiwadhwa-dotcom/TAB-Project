@@ -5,8 +5,10 @@ Usage:
     python3 beat_evaluator/tools/prose_scan.py <draft.txt> [more.txt ...]
     python3 beat_evaluator/tools/prose_scan.py --winners     # just print the baseline
 
-Prints every figure in tool/restore_2026_08_13/tab_prose.md — per 1,000 words —
-next to the winners' median and full range, and flags anything outside that range.
+Prints every figure in tool/restore_2026_08_13/tab_prose.md next to the winners'
+median and full range, and flags anything outside that range. Habits 1-6 are
+densities per 1,000 words; habits 7-10 are percentages, measured on the raw text
+because they depend on scene markers and line breaks that strip_markup removes.
 
 The baseline is read live from tool/restore_2026_08_13/winning_openings.md, so it
 updates by itself whenever an entry is added to or removed from that file.
@@ -33,6 +35,103 @@ def sentences(text):
     return [s.strip() for s in re.split(r"(?<=[.!?…])\s+", text) if len(s.strip()) > 1]
 
 
+SPEECH_TAG = (r"\b(said|asked|replied|snapped|whispered|shouted|murmured|growled|barked|muttered"
+              r"|purred|hissed|called|answered|added|repeated|spat|sneered|demanded|ordered|breathed"
+              r"|laughed|screamed|cried|roared|told|insisted|continued|stammered|sobbed|yelled|echoed"
+              r"|commanded|scoffed|chuckled|smirked|urged|warned|declared|decreed)\b")
+CAST = r"\b(Talia|Damon|Marcy|Anna|Layla|Edward|Nora|Caden|Maya|Rosie)\b"
+ROLE = (r"\b(omega|alpha|luna|princess|prince|beta|elder|ringleader|sister|daughter|mother|father"
+        r"|friend|maid|cook|leader|head|betrothed|servant|guard|pack|whipping girl)\b")
+SCENE_MARKER = r"(?m)^\**\\?\[[^\]]{5,400}\\?\]\**\s*$"
+
+
+def _normalise(raw):
+    """Keep scene markers and line breaks; only smooth escapes and curly quotes."""
+    for a, b in [("\\[", "["), ("\\]", "]"), ("\\!", "!"),
+                 ("\u2019", "'"), ("\u2018", "'"), ("\u201c", '"'), ("\u201d", '"')]:
+        raw = raw.replace(a, b)
+    return raw
+
+
+def _speech_lines(raw):
+    """Each line that is primarily speech, with whether its owner is named on that line."""
+    out = []
+    for line in raw.split("\n"):
+        clean = line.strip().lstrip("*_ ").strip()
+        if not clean.startswith('"'):
+            out.append(None)          # narration or blank: it breaks a bare run
+            continue
+        outside = re.sub(r'"[^"]*"', "", clean)
+        tagged = bool(re.search(SPEECH_TAG, outside, re.I) or re.search(CAST, outside))
+        quoted = re.findall(r'"([^"]+)"', clean)
+        out.append((tagged, len(quoted[0].split()) if quoted else 0))
+    return out
+
+
+def _scenes(raw):
+    parts = re.split(SCENE_MARKER, raw)
+    return [p for p in parts[1:] if p.strip()]
+
+
+def _first_line(body):
+    for line in body.split("\n"):
+        line = line.strip().lstrip("*_# ").strip()
+        if len(line) > 2:
+            return line
+    return ""
+
+
+def _last_line(body):
+    lines = [l.strip() for l in body.split("\n") if l.strip()]
+    return lines[-1] if lines else ""
+
+
+def orientation(raw):
+    """Habits 7-10: the four that decide whether a listener can follow the scene."""
+    raw = _normalise(raw)
+    seq = _speech_lines(raw)
+    speech = [s for s in seq if s]
+    runs, cur = [], 0
+    for item in seq:
+        if item and not item[0]:
+            cur += 1
+        else:
+            if cur:
+                runs.append(cur)
+            cur = 0
+    if cur:
+        runs.append(cur)
+    in_long_run = sum(r for r in runs if r >= 3)
+    tiny_bare = sum(1 for tagged, n in speech if not tagged and n <= 2)
+
+    scenes = _scenes(raw)
+    opens_speech = sum(1 for s in scenes if _first_line(s).startswith('"'))
+    ends_inward = 0
+    for s in scenes:
+        last = _last_line(s)
+        if last.startswith("*") and not last.startswith("**"):
+            ends_inward += 1
+
+    firsts_total = firsts_labelled = 0
+    for name in ["Anna", "Nora", "Edward", "Layla", "Caden", "Maya", "Rosie", "Marcy", "Damon"]:
+        m = re.search(r"\b" + name + r"\b", raw)
+        if not m:
+            continue
+        firsts_total += 1
+        if re.search(ROLE, raw[max(0, m.start() - 90):m.end() + 90], re.I):
+            firsts_labelled += 1
+
+    pct = lambda a, b: 100.0 * a / b if b else 0.0
+    return {
+        "7 speech in 3+ bare run %": pct(in_long_run, len(speech)),
+        "7 longest bare run": float(max(runs) if runs else 0),
+        "7 bare 1-2 word speech %": pct(tiny_bare, len(speech)),
+        "8 first mentions unlabelled %": pct(firsts_total - firsts_labelled, firsts_total),
+        "9 scenes opening on speech %": pct(opens_speech, len(scenes)),
+        "10 scenes ending inward %": pct(ends_inward, len(scenes)),
+    }
+
+
 def measure(raw):
     text = strip_markup(raw)
     words = len(text.split())
@@ -50,6 +149,7 @@ def measure(raw):
         "short sentences %": 100.0 * sum(1 for n in lengths if n <= 4) / max(len(lengths), 1),
         "em-dashes": text.count("—") * per_k,
         "ellipses": (text.count("…") + text.count("...")) * per_k,
+        **orientation(raw),
     }
 
 
