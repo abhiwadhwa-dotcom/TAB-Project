@@ -5,10 +5,15 @@ Usage:
     python3 beat_evaluator/tools/prose_scan.py <draft.txt> [more.txt ...]
     python3 beat_evaluator/tools/prose_scan.py --winners     # just print the baseline
 
-Prints every figure in tool/restore_2026_08_13/tab_prose.md next to the winners'
-median and full range, and flags anything outside that range. Habits 1-6 are
-densities per 1,000 words; habits 7-10 are percentages, measured on the raw text
-because they depend on scene markers and line breaks that strip_markup removes.
+Prints every figure in tool/restore_2026_08_13/tab_prose.md (habits 1-6, the sound
+of the prose, as densities per 1,000 words) and in tool/restore_2026_08_13/writing_rules.md
+(habits 7-10 here, how the prose keeps a listener with it, as percentages) next to
+the winners' median and full range, and flags anything outside that range.
+
+The orientation figures are measured on the raw text, because they depend on scene
+markers and line breaks that strip_markup removes, and script by script rather than
+on the winners concatenated — a join between two scripts otherwise reads as one line
+of speech following another.
 
 The baseline is read live from tool/restore_2026_08_13/winning_openings.md, so it
 updates by itself whenever an entry is added to or removed from that file.

@@ -84,3 +84,32 @@ strokes reduced to the fragments *"The second."* / *"The third."*
 
 Related: [[feedback-no-prohibitions-in-format]] — these go into `tab_prose.md` as habits stated
 positively with their corpus figure, never as "don't". [[feedback-measure-before-concluding]].
+
+## WHERE THESE RULES LIVE — and why NOT in tab_prose.md (settled 2026-09-26)
+
+**`tab_prose.md` is byte-for-byte unchanged and must stay that way.** Both live prompts read it, and
+the writers' prompt reads it when a writer asks Claude to implement the analysis and correct their
+existing Q1. Anything added to it reaches that rewrite and changes the writer's own script. Abhi's
+instruction: do not affect the writers' path.
+
+So the six habits above live in **`beat_evaluator/tool/restore_2026_08_13/writing_rules.md`**, a new
+tenth knowledge file named ONLY by the writing prompts in the repo. `prose_scan.py` measures both files.
+
+## THE TWO LIVE PROMPTS ARE NOT THE SAME VERSION (found 2026-09-26)
+
+Abhi runs two different system prompts. Both are in the Google Doc "Prompts"
+(`1MQ-dIBKoDeJlD8IYnGkWN6-0zmEHdPAjy-C429L1aEI`).
+
+- **The one Abhi uses for writing** matches the current repo prompts on every marker checked.
+- **The one the WRITERS use is the pre-2026-09-21 version** and is missing all three of that
+  session's fixes: the beat-order fix (it still carries *"Correct ordering of the writer's existing
+  beats (what moves where)"* — the exact line that made the tool reorder beats it had found nothing
+  wrong with), the prose-register fix, and `world_rules.md`, which is not in its file list at all. It
+  also describes the openings library as *"twelve winning Q1s… headed with its shape"*; the library
+  holds twenty-four headed by arc.
+
+**`prose_scan.py` was never removed** — added 2026-09-13 in commit `40093b7`, modified only since. It
+is a local script, never part of the live tool, which has no shell. What WAS removed on 2026-09-19 is
+`tab_prose.md` **as a CHECK**: the habits are measured on winners only with no losing comparison, so
+grading a writer's prose against them repeats the promotional-spot error. Wired into writing only.
+That decision stands.
