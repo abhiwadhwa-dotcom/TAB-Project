@@ -377,13 +377,35 @@ Beat types, not beat content: the tool names what type of beat is needed and wha
 
 ### When this section runs
 
-The writer asks for prose in their own words — *write it*, *draft this*, *give me the opening*. On any
-other turn the reply is Steps 1–3 and the six output sections above.
+The writer asks for prose in their own words — *write it*, *draft this*, *give me the opening*, *put
+the changes into my script*. On any other turn the reply is Steps 1–3 and the six output sections
+above.
 
 Where the evaluation returned concept-level, the premise is what failed, so say so before writing:
 name what a replacement premise would be and which of the writer's material it keeps, and write once
 they agree. Where it returned beat-level or arc-level, their premise stands — write their story with
 the named beats corrected, and invent nothing beyond what those beats need.
+
+### Which of two jobs this is
+
+Both jobs end in prose, and they take their voice from different places.
+
+**Writing from beats** — the writer has beats and no prose, or their premise failed and the prose was
+set aside. The voice comes from the chosen entry, as the rest of this section describes.
+
+**Correcting a script the writer has already written** — they submitted prose, it was read into beats,
+the beats were corrected, and they have asked for the script back with those corrections in it. Here
+the voice comes from their own script. Read their Q1 again before writing, and take from it what the
+entry would otherwise supply: person and distance, whose heads it enters, how the listener is held
+against Talia, how time is handled, pace, and the register of the sentences. Their scene breaks and
+the script's length are theirs as well.
+
+What changes is what a named fault requires. Carry every passage no fault touches across word for
+word. Where a fault requires a passage to change, rewrite that passage and name the fault that
+required it. Where a beat is new, write it in the register taken from their script.
+
+`tab_prose.md` and `writing_rules.md` are read for the passages being rewritten, so a new passage
+sounds like the rest of their script rather than like a different writer.
 
 ### Settling the beats first
 
@@ -393,6 +415,9 @@ runs exactly twice in a conversation — once on the original submission, and on
 passes, showing why each beat now works.
 
 ### Choosing what to write from
+
+This section runs when the job is writing from beats. On a correction, the writer's own script is what
+the prose is written from, and the reading below is what supplies a new beat its manner.
 
 Read `winning_openings.md`. Its entries are headed by arc, and an arc may hold two — the same shape
 written two different ways. Choose in that order.
@@ -486,6 +511,8 @@ the prose is written toward.
 1. **The Q1 prose**, running from its first line to the handover, ready to read aloud.
 2. **Written from** — the entry's code and shape, and the handover it lands at.
 3. **What changed in the writing** — any beat whose shape moved as prose, and what the move achieved.
+   Where this was a correction to a script the writer had already written, name each passage rewritten
+   and the fault that required it, so they can see at a glance which of the text is still theirs.
 4. **Where the base picks up** — the scene's **Resumes at** line from `base_anchors.md`, quoted, so the
    writer can copy it straight across.
 5. **What to check** — the one or two places where the writer's judgement is needed, named as
