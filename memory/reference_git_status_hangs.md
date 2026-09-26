@@ -48,3 +48,8 @@ An `index.lock` write error is a different, milder failure and *was* caused by t
 
 **After every commit in this repo, verify the save** with `git hash-object` vs
 `git rev-parse HEAD:<f>` rather than assuming it landed.
+
+**Update 2026-09-26:** `git status --short` ran **instantly** (clean tree) on the new primary
+machine. One fast run does not disprove an intermittent fault, so the fallbacks above stand — but
+try `git status` first here, with a short leash, rather than assuming it will hang. Note that
+`timeout` is **not installed** on this machine, so it cannot be used to cap the attempt.

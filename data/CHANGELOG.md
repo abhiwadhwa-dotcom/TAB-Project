@@ -5,6 +5,71 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-26] — A third workstream opened: cracked assets from other shows and other genres, as a source of Q1 beat shapes for TAB. Method proposed, pilot blocked on data access, nothing built.**
+
+**THE ASK.** Take a sheet of cracked assets from other shows — including other genres — review those
+scripts, and see whether TAB's Q1 beats can be generated from what they teach, across our different
+bases. Abhi's instruction was to settle the basis of evaluation and the selection method **before**
+reading anything.
+
+**THE METHOD PROPOSED — NOT APPROVED, NOT LOCKED, NOT WRITTEN ANYWHERE BUT THE SESSION NOTES.**
+A cracked asset from another show cracked into *that show's own base*, so its handover cannot travel
+to TAB. What can travel is the layer beneath the events. Our beat tables already split every beat
+three ways — what happens · the character's underlying emotion · the listener's state. **Column one
+is the show's world and does not travel; columns two and three do.** So a cross-show asset is read
+into our own three-column form, column one is set aside, and only the emotion-and-listener curve is
+compared against the fourteen arcs in `arc_routing.md`. Each asset then lands in one of three places:
+a shape we already have (kept as cross-genre confirmation that the shape does not depend on wolves),
+one of ours with a single move changed (highest yield — a controlled test against an arc that already
+has winners), or a shape we have never run.
+
+**FOUR SELECTION FILTERS, only the last requiring a read.** (1) Is "cracked" comparable? CPI is not
+comparable across shows or genres — rank each asset against its OWN show's median, never a fixed
+dollar figure, and keep the existing rule that spend under $150 is validation only. (2) Is the crack
+in the opening at all? If the show's other assets with the same opening also crack, the opening is
+not what is doing it. (3) Can the shape survive in TAB's world — checked against `world_rules.md`.
+(4) Can its landing state fit any TAB base? A shape that lands nowhere is a shape for a base we do
+not own.
+
+**THE HONESTY CONSTRAINT, STATED UP FRONT.** A cross-show win is a **hypothesis for TAB, not evidence
+about TAB**. The distinct-Q1-concept rule already makes one concept one provisional data point; a
+concept from a different world is weaker than that. The output is a **candidate shape library** —
+nothing may enter `beat_learnings.md` or be claimed as a pattern until a TAB script built on a
+borrowed shape has actually run. Proposed to live in its own folder, separate from both existing
+tools. Abhi has not ruled on the folder or on any of the above.
+
+**THE PILOT WAS ASKED FOR AND COULD NOT RUN — DATA ACCESS, NOT METHOD.** Abhi asked for the first
+five scripts of *The Duke's Masked Bride*. The sheet is **"Cracked Scripts"**
+(`1WGKIw2Z_ft6-0T2-OLlppZ-jZasOQJCX7l5q7kVukL0`, 8.39 MB). Its **"DR scripts"** tab
+(`gid=1359789420`) is the Drama/Romance cracked list — **373 assets across ~55 shows, with The Duke's
+Masked Bride at 27**. **The Drive connector cannot deliver it:** `read_file_content` returns the whole
+workbook as 1.57 M characters and **truncates each tab by character budget**, so the DR tab arrives as
+**73 of 373 rows, newest first** — and all 27 Duke rows fall outside that window. The dump also
+carries **no tab names**, so tabs must be identified by header row and contents. An xlsx export is
+refused as too large; the direct CSV export URL returns **HTTP 401**. The ask left with Abhi is a CSV
+export of that one tab into the project folder. Two things that will matter when it lands: the tab
+**does** carry a `Script Link` column with real Drive URLs on many rows, and the show's base document
+is already findable in Drive.
+
+**TWO TRAPS FOUND, RECORDED SO THEY ARE NOT RE-ENTERED.** A *different* tab in the same workbook holds
+seven Duke's Masked Bride rows with CPIs of **$7.40 to $26.00** — that tab is all TESTED assets, not
+cracked ones, and must not be mistaken for the cracked list. And the DR pivot carries **duplicate show
+names** — "Heir In Hiding" (33) against "Heir is Hiding" (12), "The Royal Accident" (27) against "The
+Royal Accident " (1, trailing space). These must be merged before any show's median CPI is computed,
+or the first selection filter is simply wrong.
+
+**NOTHING IN THE PROJECT CHANGED.** Working tree clean at close; all session working files were
+written to the scratchpad. Beat-table cross-check: 136 files against 128 Done in `inventory.json`,
+zero Done records missing a file; the 8 files without a Done record are `ARSHITA01`, `SHLOK01`–`05`,
+`TESTREBUILD`, `TESTSUB01` — submissions run through the tool, not corpus scripts, and the expected
+steady state rather than a defect. Inventory baseline: 284 Pending · 158 SKIP (Other IP) · 59 Done —
+Loser Pass · 53 Done — Winner Pass · 15 SKIP (Short) · 20 pair-labelled rows.
+
+**STILL OPEN, THIRD SESSION RUNNING:** the Powerstart question from [2026-09-21] — one Powerstart, or
+two or three against the same beats for testing.
+
+---
+
 **[2026-09-21b] — First session on the new primary machine: the handover verified, iCloud damage inside `.git` found and repaired, and the project backed up to a private GitHub repository.**
 
 **THE HANDOVER ARRIVED INTACT.** Both prompts with the beat-order and register fixes, `world_rules.md`,
