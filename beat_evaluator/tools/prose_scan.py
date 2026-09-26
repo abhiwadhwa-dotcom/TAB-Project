@@ -5,9 +5,9 @@ Usage:
     python3 beat_evaluator/tools/prose_scan.py <draft.txt> [more.txt ...]
     python3 beat_evaluator/tools/prose_scan.py --winners     # just print the baseline
 
-Prints every figure in tool/restore_2026_08_13/tab_prose.md (habits 1-6, the sound
-of the prose, as densities per 1,000 words) and in tool/restore_2026_08_13/writing_rules.md
-(habits 7-10 here, how the prose keeps a listener with it, as percentages) next to
+Prints every figure in tool/restore_2026_08_13/tab_prose.md (the sound of the
+prose, as densities per 1,000 words) and in tool/restore_2026_08_13/writing_rules.md
+(how a scene is built and how the prose keeps a listener with it, as percentages) next to
 the winners' median and full range, and flags anything outside that range.
 
 The orientation figures are measured on the raw text, because they depend on scene
@@ -92,7 +92,7 @@ def _last_line(body):
 
 
 def orientation(raw):
-    """Habits 7-10: the four that decide whether a listener can follow the scene."""
+    """The measures that depend on scene markers and line breaks, from writing_rules.md."""
     raw = _normalise(raw)
     seq = _speech_lines(raw)
     speech = [s for s in seq if s]
@@ -128,12 +128,12 @@ def orientation(raw):
 
     pct = lambda a, b: 100.0 * a / b if b else 0.0
     return {
-        "7 speech in 3+ bare run %": pct(in_long_run, len(speech)),
-        "7 longest bare run": float(max(runs) if runs else 0),
-        "7 bare 1-2 word speech %": pct(tiny_bare, len(speech)),
-        "8 first mentions unlabelled %": pct(firsts_total - firsts_labelled, firsts_total),
-        "9 scenes opening on speech %": pct(opens_speech, len(scenes)),
-        "10 scenes ending inward %": pct(ends_inward, len(scenes)),
+        "voice: speech in 3+ bare run %": pct(in_long_run, len(speech)),
+        "voice: longest bare run": float(max(runs) if runs else 0),
+        "voice: bare 1-2 word speech %": pct(tiny_bare, len(speech)),
+        "arrival: first mentions unlabelled %": pct(firsts_total - firsts_labelled, firsts_total),
+        "scene open: on speech %": pct(opens_speech, len(scenes)),
+        "scene end: on a private thought %": pct(ends_inward, len(scenes)),
     }
 
 

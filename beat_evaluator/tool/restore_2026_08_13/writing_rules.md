@@ -1,11 +1,12 @@
-# Writing rules — how the prose keeps a listener with it
+# Writing rules — what a scene is, and how the prose keeps a listener with it
 
-**What this file is.** Six habits measured in the winning Q1s in `winning_openings.md`, all of them
-about one thing: whether someone hearing the script, once, in order, can follow who is speaking, who
-that person is, and where they now are.
+**What this file is.** What a scene has to do, and five habits measured in the winning Q1s in
+`winning_openings.md` covering whether someone hearing the script, once, in order, can follow who is
+speaking, who that person is, and where they now are.
 
 **What it is for.** Writing a Q1 as prose from beats the writer has agreed. It sits beside
-`tab_prose.md`, which carries how the prose sounds; this file carries how it is followed.
+`tab_prose.md`, which carries how the prose sounds; this file carries what it is built out of and how
+it is followed.
 
 **Why these are separate from the sound of the prose.** The show is heard. A reader sees a line break
 and knows the speaker changed, meets a name and can look back for it, and can re-read a sentence that
@@ -14,6 +15,39 @@ lost in the ear.
 
 Figures are measured script by script across the twenty-four winners, never on the scripts
 concatenated — joining them makes the seam between two scripts look like one line following another.
+
+
+## What a scene is
+
+A beat becomes a scene when something changes in it.
+
+Before writing one, four things are settled: who is present and what each of them wants; what each of
+them is allowed to do — a princess may strike, a servant may not refuse, a visiting Alpha may walk
+out; what happens that leaves things different from how they started; and what the next scene takes
+from that difference.
+
+The change can be small. A bowl tipped onto the floor. A name learned. A want said out loud for the
+first time. What makes it a scene is that things are not the same at the end as they were at the
+start, and the scene after it begins from the new state.
+
+A scene's last line carries that change — something that has just happened, or something the listener
+now holds and the character does not:
+
+> *The seam tore.* · *Then came the night of the Blood Moon.* · *Damon gave a brief nod… and walked
+> away.* · *And Talia knew, whatever came next would be worse.* · *What Talia didn't know was that The
+> Goddess had already heard her prayer…*
+
+Talia's own questions belong inside a scene, where they are the show's irony engine. A scene closing
+on one, or on her going back to her work, leaves the next scene nothing to begin from.
+
+A test worth running on a draft: if two scenes could swap places and nothing breaks, neither has
+changed anything yet, and the Q1 is a set of illustrations of one situation rather than a story.
+
+**How the winners are built.** Of the twenty winners carrying more than one scene, fourteen end most
+of their scenes on something that has just happened rather than on a state that was already true, and
+sixteen open the next scene on something the last one just used. Sixteen of the twenty build to at
+least one scene where the pressure comes out loud — the median winner's busiest scene carries eighteen
+lines of speech, and the loudest carries fifty.
 
 ---
 
@@ -33,7 +67,8 @@ then between every counted line sits one line of narration.
 > it.* · *The second strike came faster, harder, stealing the air from my lungs.* · *By the third, my
 > body was shaking so badly I could barely hold myself up.*
 
-"One." and "Two." survive there because the room is rebuilt around them each time.
+"One." and "Two." survive there because a line of narration sits between them saying what the whip
+just did, so the listener never loses who is speaking or what is happening.
 
 The one-word order is where this bites hardest. Speech of one or two words with nobody attached runs
 at a median of 5% of a winner's dialogue, and the highest any winner reaches is 16%. Where a character
@@ -55,7 +90,7 @@ sits — before anyone picks it up or is struck with it. *A slim riding crop lay
 does work that *Black leather* cannot, because a fragment names a texture while the listener is still
 waiting for the noun.
 
-## 3. A scene puts the listener in the room before anyone speaks
+## 3. A scene says where we are and who is there before anyone speaks
 
 Most winners never open a scene on a line of speech, and the highest any of them reaches is one scene
 in three. The rest open on narration that says where we are and who is here, and about a third carry
@@ -68,29 +103,15 @@ the link to the scene before in the first sentence:
 The bracketed scene line is a production note. The listener never hears it, so the place, the hour and
 the company are established in the prose or not at all.
 
-## 4. A scene leaves something running
-
-A scene ends on something that happened, or on something the listener now holds and the character does
-not:
-
-> *The seam tore.* · *Then came the night of the Blood Moon.* · *Damon gave a brief nod… and walked
-> away.* · *And Talia knew, whatever came next would be worse.* · *What Talia didn't know was that The
-> Goddess had already heard her prayer…*
-
-Half the winners never close a scene on the character's private thought, and the highest any of them
-reaches is one scene in six. An interior question points inward and hands the next scene nothing to
-pick up; a scene that ends with her going back to her work has shut its own door. Talia's questions
-belong inside a scene, where they are the show's irony engine.
-
-## 5. The very short lines are narration
+## 4. The very short lines are narration
 
 About a quarter of winning sentences run four words or fewer, and only a fifth of those are someone
 speaking. The rest report what just happened — *The whip cracked.* · *Marcy saw.* · *Then it was
 gone.* — which is what lets a listener stay oriented while the rhythm tightens.
 
-Long sentence to build, short sentence to land, and the short one carries the room.
+Long sentence to build, short sentence to land, and the short one says what just happened.
 
-## 6. Say what the thing is, not what it resembles
+## 5. Say what the thing is, not what it resembles
 
 The sentence that compares a thing to itself — *"the kitchen went quiet in the pleased way a kitchen
 goes quiet"* — appears zero times in the winners' 38,000 words.
@@ -108,10 +129,11 @@ Before handing prose to a writer, read the draft four more times, each time for 
 1. The dialogue alone. Does any stretch run more than one line with no name and no action attached?
    Does a one-word order stand on its own?
 2. Every name and every object at its first appearance. Does it arrive with what it is?
-3. The first sentence of each scene. Is the listener in the room before anyone speaks?
-4. The last line of each scene. Does something happen in it, or does it close the door?
+3. The first sentence of each scene. Does it say where we are and who is there before anyone speaks?
+4. The last line of each scene. Does something happen in it that the next scene starts from?
+5. The scenes in pairs. Could any two swap places with nothing breaking?
 
-`beat_evaluator/tools/prose_scan.py` prints all six figures for any draft beside the winners' range.
+`beat_evaluator/tools/prose_scan.py` prints the figures for any draft beside the winners' range.
 
 ---
 
