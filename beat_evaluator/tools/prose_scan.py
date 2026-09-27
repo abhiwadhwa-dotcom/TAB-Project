@@ -40,6 +40,11 @@ def sentences(text):
     return [s.strip() for s in re.split(r"(?<=[.!?…])\s+", text) if len(s.strip()) > 1]
 
 
+TIE_BACK = (r'^(but|and|so|then|yet|still|until|even|meanwhile|back|later|now|as|when|after|before|since|'
+            r'one day|that night|that morning|that evening|from that|by the|by dawn|by morning|outside|'
+            r'inside|downstairs|upstairs|below|above|not far|the moment|the next|hours|minutes|while|'
+            r'on the other side|elsewhere|far away|somewhere|behind her|behind him|three days|four hundred)\b')
+
 SPEECH_TAG = (r"\b(said|asked|replied|snapped|whispered|shouted|murmured|growled|barked|muttered"
               r"|purred|hissed|called|answered|added|repeated|spat|sneered|demanded|ordered|breathed"
               r"|laughed|screamed|cried|roared|told|insisted|continued|stammered|sobbed|yelled|echoed"
@@ -47,7 +52,9 @@ SPEECH_TAG = (r"\b(said|asked|replied|snapped|whispered|shouted|murmured|growled
 CAST = r"\b(Talia|Damon|Marcy|Anna|Layla|Edward|Nora|Caden|Maya|Rosie)\b"
 ROLE = (r"\b(omega|alpha|luna|princess|prince|beta|elder|ringleader|sister|daughter|mother|father"
         r"|friend|maid|cook|leader|head|betrothed|servant|guard|pack|whipping girl)\b")
-SCENE_MARKER = r"(?m)^\**\\?\[[^\]]{5,400}\\?\]\**\s*$"
+# Markers are matched wherever they sit. Three winners write them inline, mid-paragraph,
+# and a line-anchored pattern reads those scripts as a single scene.
+SCENE_MARKER = r"\**\\?\[[^\]]{5,400}\\?\]\**"
 
 
 def _normalise(raw):
@@ -110,12 +117,11 @@ def orientation(raw):
     tiny_bare = sum(1 for tagged, n in speech if not tagged and n <= 2)
 
     scenes = _scenes(raw)
-    opens_speech = sum(1 for s in scenes if _first_line(s).startswith('"'))
-    ends_inward = 0
-    for s in scenes:
-        last = _last_line(s)
-        if last.startswith("*") and not last.startswith("**"):
-            ends_inward += 1
+    reaches_back = 0
+    for s in scenes[1:]:
+        first = _first_line(s)
+        if re.match(TIE_BACK, first.strip().lower()):
+            reaches_back += 1
 
     firsts_total = firsts_labelled = 0
     for name in ["Anna", "Nora", "Edward", "Layla", "Caden", "Maya", "Rosie", "Marcy", "Damon"]:
@@ -132,8 +138,7 @@ def orientation(raw):
         "voice: longest bare run": float(max(runs) if runs else 0),
         "voice: bare 1-2 word speech %": pct(tiny_bare, len(speech)),
         "arrival: first mentions unlabelled %": pct(firsts_total - firsts_labelled, firsts_total),
-        "scene open: on speech %": pct(opens_speech, len(scenes)),
-        "scene end: on a private thought %": pct(ends_inward, len(scenes)),
+        "scene open: reaches back %": pct(reaches_back, max(len(scenes) - 1, 1)),
     }
 
 
