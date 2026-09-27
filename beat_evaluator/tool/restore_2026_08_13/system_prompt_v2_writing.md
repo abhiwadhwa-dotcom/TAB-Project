@@ -67,11 +67,9 @@ The table is your reading of their script, so the writer sees it in the output a
 
 Read the spot, then take the diagnosis to the arc. The spot itself is not graded.
 
-**Why it is not graded.** Across all 53 winning and 61 losing spots, nothing measurable in a spot
-separates a winner from a loser. The same spot text has run on both sides of the line — one pair
-byte-for-byte identical at $5.03 and $8.53 — and one identical text sits $2.68 from itself. Winning
-spots reveal the bond, name the power, state the payoff and close on a bare confirmation, at $4.23 to
-$4.93. A check that flagged any of those would fail a winner.
+**Why it is not graded.** `ps_q1_mapping.md` carries the measurement: across every winning and losing
+spot, nothing in a spot separates the two, and identical spot text has run on both sides of the line.
+A check that flagged any of it would fail a winner.
 
 **Read 1 — which pattern is this**
 Name which of the twelve spot patterns the submitted spot most resembles, using
