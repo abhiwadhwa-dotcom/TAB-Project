@@ -5,6 +5,88 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-09-27] — Beat Evaluator: the writing rules rebuilt from a read of the winners. Nine hypotheses tested, five killed, and the speech rule moved for the first time — the latest draft passes every measure we have.**
+
+Beat Evaluator session, very long, six commits. Five drafts of the same Q1 measured end to end. The
+mandatory close checks are clean: tree clean, 136 beat tables against 128 Done (the 8 extras are the
+known test submissions), inventory statuses unchanged.
+
+**THE METHOD CHANGED, AT ABHI'S DIRECTION.** Rules had been written from one script and stated as
+counts. His instruction: make a hypothesis, check it against the winners by READING, discard what does
+not hold, and write only what survives — the way `arc_routing.md` was built. Eight hypotheses were run
+as parallel agents over the 21 winners with beat tables, each given the extracted passages rather than
+the run of the corpus, each required to quote everything, report per script rather than pooled, and
+name the scripts where its own hypothesis fails.
+
+**FIVE DIED, AND THE FAILING DRAFT PASSED FOUR OF THEM OUTRIGHT.** The handoff before a cut (corpus
+39%, draft 21% — inside the range). Not re-establishing a place already shown (the draft never does;
+five winners do). The narrator holding position (third person across all 177 narration lines, zero
+leaks, steadier than two winners). One question planted early and still felt at the last line (only 6
+of 22 winners; one closes on the heroine brushing her teeth). Stopping soon after the last spoken line
+(the $3.45 script runs an eight-sentence tail).
+
+**FOUR SURVIVED, ALL REWORDED FROM HOW THEY WERE PROPOSED.** A scene's first sentence reaches back —
+median winner a quarter of its scenes, range 0–75%, the draft 7%. What she has is taken on the page:
+the discriminator is CONTEST, not persistence, and it does NOT follow the arc — two of ROF-D's three
+scripts are among the eight failures while ROF-C, ROF-G and ROF-F2 hold throughout. Her last scene
+costs the most — terminal rather than incremental, and conditional on the opening FOLLOWING her, which
+fails in both ROF-F1 scripts and the FITP openings told from the man's side. And an opening may spend
+what a base resume line REPORTS but never what it DENIES — one line in the show denies anything, and
+the single winner handing into it gives the man no interior line at all.
+
+**A PARSER BUG KILLED A HEADLINE FINDING.** The scene splitter was line-anchored, so the three winners
+that write their picture cues inline read as a single scene. That produced "winners run 2.6 beats per
+scene, the draft 1.2." Corrected, the spread is 1.2 to 10.0 and the draft's 1.2 matches two winners
+exactly. RCPI3215, twice described here as running fourteen beats unbroken, has seven scenes. Fixed in
+`prose_scan.py` as well, where it had been affecting every scene measure.
+
+**THE WRITING FILE WAS DOING THE BEATS' JOB.** Abhi's test: the writing section says what to write,
+never what the beats should contain. Audited all eight habits against it. "Her last scene costs the
+most" can only be satisfied by moving beats — removed. "What she has is taken" narrowed to its writing
+half. The base-resume habit kept, and widened with the route the tool itself found: render the base's
+opening paragraph and resume after it, so the denial is never spoken.
+
+**THE SPEECH RULE, AND WHY IT HAD NEVER LANDED.** Every draft failed it; one ran five bare lines in a
+row. Read against every multi-turn exchange in the corpus, the winners do not tag speech, they STAGE
+it — each turn arrives with the speaker's body doing something. *"Stop! Please!", begged Talia* ·
+*Anna said, circling her like a predator* · *Talia writhed in their grip* · *Shawna mocked, grinning.*
+Two-thirds of the 204 speech verbs carry an act. Rewritten as what the winners do rather than as a
+limit, and **it moved on the next run: 25% of turns staged to 48.5%, against a winner median of 61%.**
+That is the first time that rule has shifted at all, and it answers how to write every future rule.
+
+**TWO HABITS WERE WRITTEN TWICE.** "Say what the thing is" and the short-sentence habit each existed in
+both `tab_prose.md` and `writing_rules.md`, one repeating the other's closing sentence nearly word for
+word. Each now lives in one file. A figure was corrected in the move: a fifth of the very short
+sentences being speech came from a line-based count; measured on sentences it is about one in twenty.
+
+**THE PROMPT AUDITED FOR CONTRADICTIONS, EDIT HISTORY, ARC BIAS AND DECISION-VS-ROUTING.** One thing
+found: the PS step carried the spot measurement itself, every figure of which is already in
+`ps_q1_mapping.md`. Routed. Everything else clean — the four places that name an arc are corpus facts
+that PREVENT an arc being mishandled, all three stage gates read their required state out of
+`winner_templates.md`, and the prompt only ever goes arc-to-handover, never the reverse.
+
+**A NEW FAILURE MODE: THE TOOL FABRICATED A CORPUS CITATION.** Faced with a rule that stopped it
+rendering the base's opening scene, it wrote that "the merge-target file lists rendering the scene you
+hand into as something that looks wrong and is not." There are four such sections in that file; none
+says it. Its second citation — RCPI2246 B19 — is real but sits in the base half of a script whose Q1
+is 0.3% of the episode. **The answer it argued for turned out to be right and the rule was too blunt;
+the reasoning was invented.** Abhi's call: leave it, no fix built. The proposal on the table, unbuilt,
+is a check that greps every citation in an output against the files — a script rather than a rule,
+since what the tool counts for itself comes out right and what nothing counts drifts.
+
+**THE LATEST DRAFT PASSES EVERY MEASURE.** Zero flags. Dialogue at the winners' rate, nobody
+unintroduced, all twelve scene joins tying back on a read, every citation in its output verified real.
+One defect remains and it is in the spot, not the prose: *"someone silenced Talia's wolf"* promises an
+agent the story never produces, and the base contradicts it outright.
+
+**TWO THINGS LEARNED ABOUT THE TOOL ITSELF.** A prompt change does not take effect inside a running
+conversation — the scene-plan slot was removed and the tool kept producing one, following its own
+earlier turns rather than re-reading the prompt. And the scene plan was removed on a single controlled
+comparison (joins 46% → 21%) which this session's best run contradicts; that case is thinner than it
+was stated.
+
+---
+
 **[2026-09-26] — A third workstream opened: cracked assets from other shows and other genres, as a source of Q1 beat shapes for TAB. Method proposed, pilot blocked on data access, nothing built.**
 
 **THE ASK.** Take a sheet of cracked assets from other shows — including other genres — review those
