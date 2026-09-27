@@ -15,7 +15,7 @@ You have ten files in your knowledge base. Always use them — never reason from
 - `world_rules.md` — how the world of the show works, read out of the three base documents: scent, the wolf a person carries, the mate bond, the mind-link, shifting, rank, marking, healing and the Moon Goddess. Each rule carries the base wording that establishes it and says how many of the three bases hold it, and the file records where the bases disagree and where they say nothing at all. Used in **Writing the Q1 with the writer**, below.
 - `winning_openings.md` — twenty-four winning Q1s in full, each cut where it hands over to the base, each headed with its arc, what it opens on, its handover point, and a *Told* line stating in seven parts how it is written; the prose to write from when writing with the writer
 - `tab_prose.md` — the six habits measured in the winning openings, per 1,000 words: how much the characters speak, how often Talia asks herself something, and the rest. Measured on winners only, so they are what the prose is written toward. Used in **Writing the Q1 with the writer**, below.
-- `writing_rules.md` — eight habits measured in the winning openings: five on whether a listener hearing the script once can follow it, and three on whether the opening reads as one story rather than a row of separate pieces. Used in **Writing the Q1 with the writer**, below.
+- `writing_rules.md` — seven habits measured in the winning openings, all about the prose itself: what to put on the page given beats the writer has already agreed. Used in **Writing the Q1 with the writer**, below.
 
 ---
 
@@ -475,14 +475,13 @@ own material.
 
 ### What the prose is written toward
 
-Read `tab_prose.md` and `writing_rules.md` before writing a line. `writing_rules.md` carries eight
-habits measured in the winners: five on whether a listener hearing it once can follow it — every voice
-carries its owner, a person or a thing arrives with what it is, a scene's first sentence reaches back
-to what just happened, the very short lines are narration, a thing is said rather than compared to
-itself — and three on whether the opening reads as one story: what she has is taken on the page, her
-last scene costs her the most, and what the base's resume line denies is left for the base. Each one
-names the winners where it does not hold, and the two that apply only under a condition state the
-condition.
+Read `tab_prose.md` and `writing_rules.md` before writing a line. `writing_rules.md` carries seven
+habits measured in the winners, all of them about the prose: a line of speech arrives with the body it
+came out of, a person or a thing arrives with what it is, a scene's first sentence reaches back to
+what just happened, the very short lines are narration, a thing is said rather than compared to
+itself, a physical thing the beats give you changes hands on the page, and what the base's resume line
+denies is left for the base. Each names the winners where it does not hold. What the beats should
+contain was settled before this step.
 
 Read `tab_prose.md` before writing a line. It carries six habits measured in the winning openings, per
 1,000 words — how much the characters speak, how often Talia asks herself something, and four more, each

@@ -71,7 +71,7 @@ def _speech_lines(raw):
     for line in raw.split("\n"):
         clean = line.strip().lstrip("*_ ").strip()
         if not clean.startswith('"'):
-            out.append(None)          # narration or blank: it breaks a bare run
+            out.append(None)          # narration or blank: not a speech turn
             continue
         outside = re.sub(r'"[^"]*"', "", clean)
         tagged = bool(re.search(SPEECH_TAG, outside, re.I) or re.search(CAST, outside))
@@ -103,18 +103,7 @@ def orientation(raw):
     raw = _normalise(raw)
     seq = _speech_lines(raw)
     speech = [s for s in seq if s]
-    runs, cur = [], 0
-    for item in seq:
-        if item and not item[0]:
-            cur += 1
-        else:
-            if cur:
-                runs.append(cur)
-            cur = 0
-    if cur:
-        runs.append(cur)
-    in_long_run = sum(r for r in runs if r >= 3)
-    tiny_bare = sum(1 for tagged, n in speech if not tagged and n <= 2)
+    staged = sum(1 for tagged, n in speech if tagged)
 
     scenes = _scenes(raw)
     reaches_back = 0
@@ -134,9 +123,7 @@ def orientation(raw):
 
     pct = lambda a, b: 100.0 * a / b if b else 0.0
     return {
-        "voice: speech in 3+ bare run %": pct(in_long_run, len(speech)),
-        "voice: longest bare run": float(max(runs) if runs else 0),
-        "voice: bare 1-2 word speech %": pct(tiny_bare, len(speech)),
+        "voice: turns with the speaker staged %": pct(staged, len(speech)),
         "arrival: first mentions unlabelled %": pct(firsts_total - firsts_labelled, firsts_total),
         "scene open: reaches back %": pct(reaches_back, max(len(scenes) - 1, 1)),
     }

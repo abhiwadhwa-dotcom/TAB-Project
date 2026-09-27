@@ -1,8 +1,8 @@
 # Writing rules — how a Q1 reads as one story
 
-**What this file is.** Eight habits measured in the winning Q1s in `winning_openings.md`. Five are
-about whether someone hearing the script once, in order, can follow it. Three are about whether the
-opening reads as one story rather than a row of separate pieces.
+**What this file is.** Seven habits measured in the winning Q1s in `winning_openings.md`, all of them
+about the prose itself — what to put on the page, given beats the writer has already agreed. What the
+beats should contain is settled before this file is read.
 
 **What it is for.** Writing a Q1 as prose from beats the writer has agreed. It sits beside
 `tab_prose.md`, which carries how the prose sounds; this file carries how it holds together.
@@ -18,28 +18,38 @@ condition, the condition is on the page rather than in the arc's name.
 
 ---
 
-## 1. Every voice has an owner
+## 1. A line of speech arrives with the body it came out of
 
-In the winners a bare line of speech almost never follows another bare line. Of 183 stretches of
-unattributed speech, 180 are a single line and three are a pair. **Three bare lines in a row occurs in
-none of the twenty-four.**
+The winners stage speech rather than label it. Each turn in an exchange comes with the speaker doing
+something:
 
-Give each exchange its owner — a tag (*"Count," Marcy said*), a name in the narration beside it, or a
-line of narration between two speeches saying what just happened.
+> *"Stop! Please!", begged Talia* · *"Are you keeping secrets?" teased Marcy* · *"That's mine!" yelled
+> Talia. "My mother gave it to me."* · *An orphanage worker ran over.* · *"Not true, this is my
+> letter!" screamed Marcy. "The new girl is a liar and a thief."* · *"Give it to me!" demanded the
+> orphanage worker.*
 
-A winner runs the punishment count as its own scene: *"Twenty lashes," decreed Alpha Edward* — and
-then between every counted line sits one line of narration.
+> *"You've got guts, crawling back here after we almost ripped you to pieces," Anna said, circling her
+> like a predator.* · *Talia writhed in their grip. "Please—please, just let me go—I'm not—"* · *"I'm
+> not what?" Shawna mocked, grinning.* · *Anna shoved a filthy wad of laundry into Talia's mouth—wet,
+> sour, reeking. "I thought you were hungry, always trying to steal food," she hissed. "Eat up."*
 
-> *The whip cracked.* · *The first strike hit, and the scream ripped out of me before I could stop
-> it.* · *The second strike came faster, harder, stealing the air from my lungs.* · *By the third, my
-> body was shaking so badly I could barely hold myself up.*
+Circling, writhing, grinning, shoving. Four turns, four bodies.
 
-"One." and "Two." survive there because a line of narration sits between them saying what the whip
-just did, so the listener never loses who is speaking or what is happening.
+The verb carries the act too. Of 204 speech verbs across the winners, two-thirds are ones that do
+something — *whispered, hissed, demanded, snapped, cried, sneered, yelled, barked, growled, begged,
+teased, screamed* — and a third are plain *said*, *asked* or *replied*.
 
-The one-word order is where this bites hardest. Speech of one or two words with nobody attached runs
-at a median of 5% of a winner's dialogue, and the highest any winner reaches is 16%. Where a character
-gives a short order, put a hand on it: who said it, or what it did.
+Where an exchange runs without bodies, the listener hears voices with nobody attached to them and
+loses track of who is in the room:
+
+> *"Her name." · "We don't learn their names, Alpha." · "Find it out. Tonight. Bring it to me." · "Of
+> course, Alpha."*
+
+A winner runs a punishment count the same way — *"Twenty lashes," decreed Alpha Edward*, and between
+every counted line a piece of narration saying what the whip just did: *The whip cracked.* · *The
+first strike hit, and the scream ripped out of me before I could stop it.* · *The second strike came
+faster, harder, stealing the air from my lungs.* "One." and "Two." survive there because something is
+happening around them.
 
 ## 2. A person or a thing arrives with what it is
 
@@ -102,46 +112,21 @@ Where a room goes quiet, say what the quiet was: who stopped talking, who looked
 Where the character cannot name a feeling, give the sensation — what it felt like, where in the body
 it sat, what it reminded her of.
 
-## 6. What she has is taken, on the page
+## 6. A thing the beats give you changes hands on the page
 
-Fourteen of the twenty-two winners run one physical thing through the opening — a ring, an envelope, a
-necklace, a mark on a face. What makes it live is not that it reappears. It is that **two people want
-it**, and every time it comes back, it changes hands or it marks somebody's body.
+Where the agreed beats put a physical thing between two people — a ring, an envelope, a necklace, a
+mark — the winners show it moving rather than reporting that it moved. Fourteen of the twenty-two run
+one such thing, and each time it returns it is in somebody's hands or on somebody's skin.
 
-The clearest version runs a theft and its consequence in one image: the rival seizes the envelope and
-is believed, the heroine is dragged to the dungeon and whipped, and *"While her back was lashed with
-leather straps, she peered out a window and saw Marcy getting into a fancy limousine with the man."*
-Her loss and the rival's reward arrive in the same sentence.
+The clearest version puts the loss and the rival's reward in one image: *"While her back was lashed
+with leather straps, she peered out a window and saw Marcy getting into a fancy limousine with the
+man."*
 
-A typical holder brings the thing back about eight times and is never silent about it for more than
-two scenes.
+Eight winners have no such thing at all — RCPI2174, RCPI3249, RCPI3328, RCPI3215, RCPI4093, RCPI6091,
+RCPI6370 and MCPI1032 — so whether a Q1 has one is the beats' business and not the prose's. What the
+prose decides is whether the thing the beats gave it is handled, taken and worn, or only described.
 
-**Eight winners have nothing of the kind** — RCPI2174, RCPI3249, RCPI3328, RCPI3215, RCPI4093,
-RCPI6091, RCPI6370 and MCPI1032 — and three of those glance at an object once and let it go. It does
-not follow the arc either: two of ROF-D's three scripts here are among the eight, while ROF-C, ROF-G
-and ROF-F2 hold at every script. So this is what most winners do, not what a Q1 must do.
-
-Where an object only describes a condition — a crop that sits on a table, a book that is only read —
-it dies where it is planted, however heavily it was planted.
-
-## 7. The last scene she is in costs her the most
-
-In fifteen winners the final scene the heroine appears in is the one that costs her most, or it names
-the worse thing now coming. The cost need not rise steadily to get there: eight of the fifteen drop
-the level part-way with a kindness or a quiet beat, and the violence is often at its worst in scene
-one. What rises is what the harm **takes** — an object, then her body, then her standing, then the
-thing she was owed.
-
-**This applies where the opening follows her.** Six winners do not do it, and they are the ones that
-watch her instead: both ROF-F1 scripts and the FITP openings told from the man's side, where her
-suffering is reported by a seer or read off her bruises. Two others put the worst thing in scene one
-and never return to that level. Where the opening is told from his side, the rising cost is not hers
-to carry and this habit does not apply.
-
-Where her last scene is a threat that does not arrive, and the scenes after it belong to someone else,
-the opening ends having done her harm without it having cost her anything.
-
-## 8. What the base's first line denies
+## 7. What the base's first line denies
 
 The base scene a Q1 hands into has its own first line, in `base_anchors.md`. An opening may spend what
 that line **reports** — four winners announce news the base was about to announce, and the base's line
@@ -157,19 +142,22 @@ leaves the heroine in the kitchen.
 Read the resume line before writing the last scene, and separate what it reports from what it denies.
 What it reports is spendable. What it denies is the base's to deliver.
 
+There is a second way through, and it is clean: render the base's opening paragraph yourself and
+resume the base **after** it. The denial is then never spoken, nothing is heard twice, and the Q1 ends
+mid-motion. Where that is the choice, say which line the base resumes at and quote it, so the writer
+can see where the splice falls.
+
 ---
 
 ## The scan
 
 Before handing prose to a writer, read the draft for each of these in turn:
 
-1. The dialogue alone. Does any stretch run more than one line with no name and no action attached?
-   Does a one-word order stand on its own?
+1. The dialogue alone. Does every turn come with somebody doing something?
 2. Every name and every object at its first appearance. Does it arrive with what it is?
 3. The first sentence of each scene. Does it start from what just happened?
-4. The physical things. Which one does someone else want, and where does it change hands?
-5. The last scene she is in. Is it the costliest, or does it name what is coming?
-6. The base's resume line. What does it report, and what does it deny?
+4. The physical things the beats gave you. Are they handled and taken, or only described?
+5. The base's resume line. What does it report, and what does it deny?
 
 `beat_evaluator/tools/prose_scan.py` prints the countable figures for any draft beside the winners'
 range.
