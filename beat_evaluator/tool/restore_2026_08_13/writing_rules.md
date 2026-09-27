@@ -1,11 +1,9 @@
 # Writing rules — how a Q1 reads as one story
 
-**What this file is.** Seven habits measured in the winning Q1s in `winning_openings.md`, all of them
+**What this file is.** Five habits measured in the winning Q1s in `winning_openings.md`, all of them
 about the prose itself — what to put on the page, given beats the writer has already agreed. What the
-beats should contain is settled before this file is read.
-
-**What it is for.** Writing a Q1 as prose from beats the writer has agreed. It sits beside
-`tab_prose.md`, which carries how the prose sounds; this file carries how it holds together.
+beats should contain is settled before this file is read. How the prose sounds is in `tab_prose.md`;
+this file carries how it is followed and how it joins up.
 
 **Why these are separate from the sound of the prose.** The show is heard. A reader sees a line break
 and knows the speaker changed, meets a name and can look back for it, and can re-read a sentence that
@@ -95,24 +93,7 @@ Where a scene instead opens by saying what a place is — *the kitchens ran unde
 attic ran the length of the servants' stair* — the listener is set down somewhere new with nothing
 carried in, and the opening becomes a row of separate pieces.
 
-## 4. The very short lines are narration
-
-About a quarter of winning sentences run four words or fewer, and only a fifth of those are someone
-speaking. The rest report what just happened — *The whip cracked.* · *Marcy saw.* · *Then it was
-gone.* — which is what lets a listener stay oriented while the rhythm tightens.
-
-Long sentence to build, short sentence to land, and the short one says what just happened.
-
-## 5. Say what the thing is, not what it resembles
-
-The sentence that compares a thing to itself — *"the kitchen went quiet in the pleased way a kitchen
-goes quiet"* — appears zero times in the winners' 38,000 words.
-
-Where a room goes quiet, say what the quiet was: who stopped talking, who looked away, who enjoyed it.
-Where the character cannot name a feeling, give the sensation — what it felt like, where in the body
-it sat, what it reminded her of.
-
-## 6. A thing the beats give you changes hands on the page
+## 4. A thing the beats give you changes hands on the page
 
 Where the agreed beats put a physical thing between two people — a ring, an envelope, a necklace, a
 mark — the winners show it moving rather than reporting that it moved. Fourteen of the twenty-two run
@@ -126,7 +107,7 @@ Eight winners have no such thing at all — RCPI2174, RCPI3249, RCPI3328, RCPI32
 RCPI6370 and MCPI1032 — so whether a Q1 has one is the beats' business and not the prose's. What the
 prose decides is whether the thing the beats gave it is handled, taken and worn, or only described.
 
-## 7. What the base's first line denies
+## 5. What the base's first line denies
 
 The base scene a Q1 hands into has its own first line, in `base_anchors.md`. An opening may spend what
 that line **reports** — four winners announce news the base was about to announce, and the base's line

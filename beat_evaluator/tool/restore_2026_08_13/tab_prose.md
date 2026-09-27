@@ -36,10 +36,18 @@ the highest any winner reaches is 0.9 per 1,000 words.
 Write what the thing actually is. Where the character cannot name it, give the sensation: what it
 felt like, where in the body it sat, what it reminded her of.
 
+The same holds for the sentence that compares a thing to itself — *"the kitchen went quiet in the
+pleased way a kitchen goes quiet."* That shape appears zero times in the winners' 38,000 words. Where
+a room goes quiet, say what the quiet was: who stopped talking, who looked away, who enjoyed it.
+
 ## 4. A quarter of the sentences are very short
 
 About a quarter of all sentences in winning prose run four words or fewer — median 25%, one winner as
 high as 45%. They carry the hits: *Marcy saw.* · *Then it was gone.* · *Silence.*
+
+Those short sentences are narration. Only about one in twenty of them is someone speaking; the rest
+report what just happened — *The whip cracked.* · *Marcy saw.* · *Then it was gone.* — which is what
+keeps a listener oriented while the rhythm tightens.
 
 Long sentence to build, short sentence to land. The variation is the rhythm.
 
