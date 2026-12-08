@@ -19,10 +19,14 @@ or the point-of-view character changes. For each scene give:
   short Python command rather than estimated
 - `what_happens` — one sentence
 
-**3. The first turn.** The first moment in the base where a powerful presence turns toward the heroine
-— recognises her, claims her, or takes her side. Give the scene number, the line where it happens
-(quoted), who turns toward her, and one sentence on why this is the first such moment and not an
-earlier one.
+**3. The first turn.** The first moment in the base where anything turns in the heroine's favour —
+the first time the listener sees things turn her way, whether or not the heroine herself knows it
+yet, in any of three ways: her own strength (a power of
+hers acts, or she forces someone above her to back down), an ally (someone or something arrives on her
+side and stays there), or a claim (someone powerful recognises her or claims her). Kindness that leaves
+her situation unchanged is not this moment. Give the scene number, the line where it happens (quoted),
+which of the three kinds it is, who or what brings it, and one sentence on why nothing earlier in the
+base qualifies.
 
 **4. The merge points.** Every scene from the first scene up to and including the scene holding the
 first turn. For each, give:
@@ -41,7 +45,7 @@ Write a single JSON object to the path you are given:
 {
   "heroine": {"name": "...", "quote": "..."},
   "scenes": [{"n": 1, "first_line": "...", "position": 0.0, "what_happens": "..."}],
-  "first_turn": {"scene": 5, "quote": "...", "who": "...", "why_first": "..."},
+  "first_turn": {"scene": 5, "quote": "...", "kind": "strength | ally | claim", "who": "...", "why_first": "..."},
   "merge_points": [{"n": 1, "takes_for_granted": [{"item": "...", "quote": "..."}], "turn_ahead": 4}]
 }
 ```

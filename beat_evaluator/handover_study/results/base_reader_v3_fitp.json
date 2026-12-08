@@ -1,0 +1,243 @@
+{
+  "heroine": {
+    "name": "Talia",
+    "quote": "Alpha Edward has been using me as his punching bag for years, but this was way more intense than it has ever been before."
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "first_line": "Most people don't even remember the packhouse has a dungeon.",
+      "position": 0.0,
+      "what_happens": "In her dungeon cell, Talia is strangled, kicked, cut on glass and whipped with wolfsbane by a drunk Alpha Edward until she passes out."
+    },
+    {
+      "n": 2,
+      "first_line": "Numbness surrounds me.",
+      "position": 0.0711,
+      "what_happens": "Talia wakes in the pack hospital, the doctor asks who hurt her and when her birthday is, she tells her orphan story, and she finds her left eye has turned violet."
+    },
+    {
+      "n": 3,
+      "first_line": "The two days seem to last forever.",
+      "position": 0.2146,
+      "what_happens": "Over two more days in hospital her other eye starts turning violet and her hair streaks silver, and Nurse Diane sends her off with a cap and sunglasses."
+    },
+    {
+      "n": 4,
+      "first_line": "Something smells different as I walk down the hall of the dungeon, like a cleaning solution.",
+      "position": 0.248,
+      "what_happens": "Talia finds her cell refurnished; Alpha Edward makes her a lifelong debt-slave and hands her to Marcy, and when Marcy goes for her eyes time freezes and Talia's glowing hands burn Marcy, who flees."
+    },
+    {
+      "n": 5,
+      "first_line": "Throughout dinner, I receive murderous glares from Alpha Edward.",
+      "position": 0.4129,
+      "what_happens": "Talia serves dinner under Edward's and Marcy's glares and restocks the pantries until after midnight."
+    },
+    {
+      "n": 6,
+      "first_line": "It is well after midnight when I flop down on my and close my eyes.",
+      "position": 0.419,
+      "what_happens": "A voice in her head introduces herself as Sylvie, messenger of the Moon Goddess, calls Talia a warrior, and says she helped activate her power."
+    },
+    {
+      "n": 7,
+      "first_line": "The next month and a half are the worst of my life.",
+      "position": 0.4493,
+      "what_happens": "Six weeks of slavery and beatings pass with Sylvie as her only comfort, while Sylvie insists Talia is the Moon Goddess's literal child and must shift."
+    },
+    {
+      "n": 8,
+      "first_line": "One day, Alpha Edward's personal omega comes running up to me while I'm making lunch and tells me the Alpha wants to see me in his office right away.",
+      "position": 0.5025,
+      "what_happens": "Alpha Edward orders Talia to cater a week-long visit by the Dark Howlers delegation and their Alpha, threatening to let that Alpha harm her if he is displeased."
+    },
+    {
+      "n": 9,
+      "first_line": "I get to George's office and knock on the door.",
+      "position": 0.5539,
+      "what_happens": "Talia walks in on George having sex with Marcy and flees."
+    },
+    {
+      "n": 10,
+      "first_line": "I'm about to take the platters out to the dining room, George comes charging into the kitchen.",
+      "position": 0.5766,
+      "what_happens": "George punches and chokes Talia, Sylvie takes over her body, burns his wrists and drives him off, then explains she cannot act against the Alpha or his daughter."
+    },
+    {
+      "n": 11,
+      "first_line": "I decided to go to the stockroom and put supplies on the pantry cart for later.",
+      "position": 0.64,
+      "what_happens": "Marcy corners Talia in the stockroom, confesses her desire to own and torture her, and sexually assaults her; Sylvie promises she will find her mate soon."
+    },
+    {
+      "n": 12,
+      "first_line": "The next four days go without incident.",
+      "position": 0.7143,
+      "what_happens": "Talia stands at the roof's edge several times but cannot end her life because of Sylvie."
+    },
+    {
+      "n": 13,
+      "first_line": "Sunday after dinner service, I see Marcy in the hallway while I'm refilling pantries.",
+      "position": 0.7208,
+      "what_happens": "Marcy threatens her again, Talia shows her violet eyes and defies her, Sylvie withdraws, and Talia prepares the guest suites expecting to die."
+    },
+    {
+      "n": 14,
+      "first_line": "To my surprise, my alarm wakes me in the morning.",
+      "position": 0.7649,
+      "what_happens": "Her hair is fully silver; the Dark Howlers delegation arrives and their Beta's mate Maya orders drinks from her."
+    },
+    {
+      "n": 15,
+      "first_line": "In the evening, I go to each guest suite to make sure everyone is happy with their accommodations.",
+      "position": 0.7876,
+      "what_happens": "Maya makes Talia remove her hat, sees her silver hair, violet eyes and broken nose, and warns her Alpha Damon does not tolerate seeing injuries."
+    },
+    {
+      "n": 16,
+      "first_line": "Alpha Edward comes down later and whips me for not having all the items our guests wanted.",
+      "position": 0.8479,
+      "what_happens": "Whipped again, Talia serves breakfast and lunch, learns the unmated Alpha has arrived, and catches his coffee-and-chocolate scent from the back stoop."
+    },
+    {
+      "n": 17,
+      "first_line": "I make a four-course meal of Caesar salad, bacon-wrapped shrimp appetizers, beef wellington with braised Brussels sprouts for the main dish, and a key lime pie for dessert.",
+      "position": 0.8869,
+      "what_happens": "Talia cooks the formal dinner and party food with pride, Maya winks at her, and she helps set up the ballroom before slipping out."
+    },
+    {
+      "n": 18,
+      "first_line": "I head upstairs to the stockroom and load the cart up.",
+      "position": 0.9207,
+      "what_happens": "Humming in a rare good mood, Talia restocks the ranked members' rooms and the guest suites."
+    },
+    {
+      "n": 19,
+      "first_line": "It was almost midnight, by the time I was wrapping up, and everyone was still in the ballroom.",
+      "position": 0.9364,
+      "what_happens": "Talia opens the Alpha's suite, Damon pins her, scents her and growls Mine, snaps Marcy's wrist, war is declared, and as Talia crawls away bleeding he roars for his mate."
+    }
+  ],
+  "first_turn": {
+    "scene": 4,
+    "quote": "The tops of her hands where my hands were touching her were burnt.",
+    "kind": "strength",
+    "who": "Talia's own power: time freezes and her glowing purple hands burn Marcy, who runs from her",
+    "why_first": "Everything before it is either suffering or kindness that leaves her position unchanged (the doctor's care, Diane's gifts, the refurnished cell), and the violet eye and silver hair are signs of change rather than anything acting in her favour; this is the first time something of hers acts and someone above her retreats."
+  },
+  "merge_points": [
+    {
+      "n": 1,
+      "takes_for_granted": [
+        {
+          "item": "She lives in a converted cell in the packhouse dungeon",
+          "quote": "I have a little room in the back that used to be a solitary confinement cell."
+        },
+        {
+          "item": "She belongs to the Red Moon pack, which the scene names as a known place",
+          "quote": "I'm a werewolf in the Red Moon pack."
+        },
+        {
+          "item": "She is an orphan servant at the bottom of the pack",
+          "quote": "Also, I'm an omega which means I'm a servant."
+        },
+        {
+          "item": "Alpha Edward holds power over her and routinely beats her",
+          "quote": "Which means he has come down to take out his anger on me."
+        },
+        {
+          "item": "Luna Layla is treated as already known",
+          "quote": "This means he probably had a fight with Luna Layla about his drinking."
+        },
+        {
+          "item": "Years of whipping with wolfsbane have already been done to her",
+          "quote": "In the past couple of years, he started dipping the whip in wolfsbane, which makes me heal slower, so now I have gnarly scars across my back and arms."
+        }
+      ],
+      "turn_ahead": 3
+    },
+    {
+      "n": 2,
+      "takes_for_granted": [
+        {
+          "item": "She was beaten unconscious by the Alpha in the previous scene",
+          "quote": "I need to leave before the Alpha finds me outside the dungeon."
+        },
+        {
+          "item": "She is now in the pack hospital",
+          "quote": "I'm in the pack hospital."
+        },
+        {
+          "item": "Tony is named as if already familiar",
+          "quote": "Tony went to get you and found you on the ground in your...uh...room"
+        },
+        {
+          "item": "Alpha Edward still holds power and she cannot expose him",
+          "quote": "How can I tell him Alpha Edward is the one who caused this?"
+        },
+        {
+          "item": "She does not know her birthday or her real origins",
+          "quote": "I never found out when my actual birthday was."
+        },
+        {
+          "item": "Her wolf has not woken",
+          "quote": "My wolf hasn't woken up yet."
+        }
+      ],
+      "turn_ahead": 2
+    },
+    {
+      "n": 3,
+      "takes_for_granted": [
+        {
+          "item": "She is still in the hospital, two days on",
+          "quote": "The two days seem to last forever."
+        },
+        {
+          "item": "Her left eye has already turned violet",
+          "quote": "I can't get over how weird my purple eye looks."
+        },
+        {
+          "item": "The doctor's theory that this is her coming of age is already known",
+          "quote": "that's what the doctor thinks is happening"
+        },
+        {
+          "item": "Nurse Diane is treated as familiar",
+          "quote": "Diane comes in just after lunch with paperwork and pamphlets for me."
+        }
+      ],
+      "turn_ahead": 1
+    },
+    {
+      "n": 4,
+      "takes_for_granted": [
+        {
+          "item": "She is back in her dungeon cell, released from hospital",
+          "quote": "I turn on my lamp to find the room has been transformed."
+        },
+        {
+          "item": "Diane is familiar and the only visitor to her room while she was away",
+          "quote": "As far as I know, Diane is the only one who came down here while I was in the hospital."
+        },
+        {
+          "item": "Alpha Edward hates her and holds power over her",
+          "quote": "Then I remember she doesn't know how much the Alpha hates me."
+        },
+        {
+          "item": "Her eyes have changed colour and she hides them",
+          "quote": "I do not want him to see my new eye color shining through."
+        },
+        {
+          "item": "Her surgery and hospital stay have happened",
+          "quote": "Surgery and hospital stays aren't cheap, Talia"
+        },
+        {
+          "item": "She still means to leave once she is seventeen",
+          "quote": "Once I am seventeen, I will figure out a way to get out of this place."
+        }
+      ],
+      "turn_ahead": 0
+    }
+  ]
+}

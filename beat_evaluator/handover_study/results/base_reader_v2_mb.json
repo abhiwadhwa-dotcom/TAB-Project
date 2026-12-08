@@ -1,0 +1,349 @@
+{
+  "heroine": {
+    "name": "Talia",
+    "quote": "Because I was the wolfless runt of the Red Moon Pack."
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "first_line": "It was the eve of the Mating Ball.",
+      "position": 0.0436,
+      "what_happens": "On the eve of the Mating Ball, Talia frames the night of fated mates as sacred for everyone but her."
+    },
+    {
+      "n": 2,
+      "first_line": "Because I was the wolfless runt of the Red Moon Pack.",
+      "position": 0.0512,
+      "what_happens": "In the packhouse dungeon Talia introduces herself as a wolfless orphan omega slave kept alive to be tortured."
+    },
+    {
+      "n": 3,
+      "first_line": "And tomorrow night, while every beautiful she-wolf in the pack dressed in silk and waited for fate to choose her, I would attend the Mating Ball too.",
+      "position": 0.0653,
+      "what_happens": "Talia notes she will attend the ball only as the servant carrying the wine."
+    },
+    {
+      "n": 4,
+      "first_line": "The night before the ball, I was summoned to Princess Marcy’s chambers.",
+      "position": 0.0714,
+      "what_happens": "During a dress fitting Marcy and Nora stab and slap Talia, Marcy reveals the dress is for Alpha Damon, Talia's chest stirs at his name, she spills wine on the dress, and Marcy calls George, who grabs her by the neck."
+    },
+    {
+      "n": 5,
+      "first_line": "George dragged me through the open glass doors.",
+      "position": 0.1638,
+      "what_happens": "George dangles Talia over the balcony above the spiked gates while Marcy taunts her, then Marcy orders him to let her go."
+    },
+    {
+      "n": 6,
+      "first_line": "For half a breath, I hung there.",
+      "position": 0.187,
+      "what_happens": "Talia falls onto the iron spikes, and as she dies a moonlit voice tells her she is more than she knows and that he is coming."
+    },
+    {
+      "n": 7,
+      "first_line": "Until, I woke up coughing.",
+      "position": 0.2144,
+      "what_happens": "Talia wakes healed on the Moon Temple altar where she was found as a baby, sees her eyes flash silver in the moon pond, and runs back fearing Alpha Edward."
+    },
+    {
+      "n": 8,
+      "first_line": "I picked myself up and ran.",
+      "position": 0.258,
+      "what_happens": "Talia runs back through the grove toward the packhouse, toward her fate."
+    },
+    {
+      "n": 9,
+      "first_line": "By the time I slipped back into the packhouse, the sun had already started climbing over the mountains.",
+      "position": 0.2637,
+      "what_happens": "Talia cooks the feast and dances with a broom, Marcy's group beats her and pushes her face toward boiling water, Edward makes her Marcy's handmaiden, Marcy threatens to gift her to Damon as a chew toy, Talia's power explodes the kitchen, and her wolf Liseli speaks, heals her, and promises all will be revealed when he arrives."
+    },
+    {
+      "n": 10,
+      "first_line": "He yanked me toward the hall.",
+      "position": 0.5333,
+      "what_happens": "As George drags her to Edward, Liseli senses that George is hiding a twisted secret tied to Marcy."
+    },
+    {
+      "n": 11,
+      "first_line": "George shoved me into Alpha Edward’s study and released me so abruptly I almost fell.",
+      "position": 0.5512,
+      "what_happens": "Edward calls Talia disposable and warns that if Marcy is not bonded to Damon by night's end it will be her head."
+    },
+    {
+      "n": 12,
+      "first_line": "The second the door shut behind me, I ran toward Marcy’s chambers, my heart pounding so hard I could feel it in my throat.",
+      "position": 0.581,
+      "what_happens": "Liseli vows Edward will pay, and Talia hears a male groan behind Marcy's door and opens it."
+    },
+    {
+      "n": 13,
+      "first_line": "And there she was.",
+      "position": 0.5972,
+      "what_happens": "Talia finds Marcy in bed with George and runs."
+    },
+    {
+      "n": 14,
+      "first_line": "I made it halfway down the hall before George slammed into me.",
+      "position": 0.6058,
+      "what_happens": "George chokes Talia, she senses he is Marcy's true mate, her power breaks his hand, and Marcy rejects George as her mate in front of her."
+    },
+    {
+      "n": 15,
+      "first_line": "She shoved me back into her room and locked the door.",
+      "position": 0.6679,
+      "what_happens": "Marcy threatens Talia and carves her initials into her collarbone until Talia, with Liseli's power, stops her hand and declares she is done being her toy; horns announce the Dark Howlers and Marcy flees."
+    },
+    {
+      "n": 16,
+      "first_line": "I ran until I found air.",
+      "position": 0.7071,
+      "what_happens": "On the roof Liseli says she will fade at the moon's peak, Talia considers jumping, promises to hold on one more night, and Liseli heals the carving into a crescent moon and mends her smock into a silver gown."
+    },
+    {
+      "n": 17,
+      "first_line": "Below, engines purred.",
+      "position": 0.7579,
+      "what_happens": "The Dark Howlers' black cars roll through the gates."
+    },
+    {
+      "n": 18,
+      "first_line": "I gripped the roof’s edge and looked down as guards opened the doors.",
+      "position": 0.7629,
+      "what_happens": "Talia watches the arrival and tells herself to hold on one more night."
+    },
+    {
+      "n": 19,
+      "first_line": "Downstairs, The Mating Ball had officially begun.",
+      "position": 0.7712,
+      "what_happens": "Talia serves at the ball while Liseli fades as the moon climbs."
+    },
+    {
+      "n": 20,
+      "first_line": "I slipped outside to deliver a tray of drinks to the terrace, mostly because I needed one second where no one was sneering at me over a stuffed mushroom.",
+      "position": 0.7984,
+      "what_happens": "On the terrace Nora mocks Talia, then Damon's scent reaches her and she glimpses him for a moment before he goes inside."
+    },
+    {
+      "n": 21,
+      "first_line": "Later, I stood along the side of the ballroom with a tray of bacon wrapped dates and watched the wolves dance.",
+      "position": 0.8363,
+      "what_happens": "Maya praises Talia's cooking and questions her treatment, Caden says Damon is restless and eyes Talia, the moon peaks, Liseli fades away, and Talia sees Edward watching her and Marcy gone."
+    },
+    {
+      "n": 22,
+      "first_line": "I checked the powder room.",
+      "position": 0.9279,
+      "what_happens": "Talia searches the rooms for Marcy in rising panic."
+    },
+    {
+      "n": 23,
+      "first_line": "I raced upstairs to Marcy’s chambers and pressed my ear to the door.",
+      "position": 0.9357,
+      "what_happens": "Talia walks in on Marcy undoing Damon's belt, Damon pins her and growls mine, snaps Marcy's wrist, Edward declares war, Talia crawls away bleeding, and Damon roars for his mate."
+    }
+  ],
+  "first_turn": {
+    "scene": 9,
+    "quote": "Then, suddenly, the warmth in my chest exploded.",
+    "kind": "strength",
+    "who": "Talia's own hidden power (her wolf, Liseli, not yet named) bursting out against Marcy",
+    "why_first": "Earlier she survives the spikes but wakes alone with nothing changed, her eyes flash silver earlier in the same kitchen without anything acting, and Edward's interruption in the kitchen makes her Marcy's handmaiden, leaving her more owned rather than raised; here her power acts for the first time and Marcy screams and stumbles back."
+  },
+  "merge_points": [
+    {
+      "n": 1,
+      "takes_for_granted": [
+        {
+          "item": "Talia is on the eve of the Mating Ball",
+          "quote": "It was the eve of the Mating Ball."
+        },
+        {
+          "item": "The Mating Ball and its reveal of fated mates at the full moon are a known tradition",
+          "quote": "The night when the full moon would peak and fated mates would finally be revealed."
+        },
+        {
+          "item": "The heroine is shut out of what the night promises",
+          "quote": "For everyone but me."
+        }
+      ],
+      "turn_ahead": 8
+    },
+    {
+      "n": 2,
+      "takes_for_granted": [
+        {
+          "item": "She belongs to the Red Moon Pack and has no wolf",
+          "quote": "Because I was the wolfless runt of the Red Moon Pack."
+        },
+        {
+          "item": "She is an orphan omega slave kept alive to be abused by an unnamed 'they' who hold power over her",
+          "quote": "The girl they kept alive just to torture and abuse for their own amusement."
+        },
+        {
+          "item": "She lives in the packhouse dungeon",
+          "quote": "They forced me to stay in the packhouse dungeon with nothing but a cot, a cracked washbasin, and one blanket that smelled like mildew and regret."
+        },
+        {
+          "item": "She believes she can never have a mate",
+          "quote": "Without a wolf, I would never have a mate."
+        }
+      ],
+      "turn_ahead": 7
+    },
+    {
+      "n": 3,
+      "takes_for_granted": [
+        {
+          "item": "The ball is tomorrow night and the pack's she-wolves will attend",
+          "quote": "And tomorrow night, while every beautiful she-wolf in the pack dressed in silk and waited for fate to choose her, I would attend the Mating Ball too."
+        },
+        {
+          "item": "She serves the pack",
+          "quote": "As the servant carrying their wine."
+        }
+      ],
+      "turn_ahead": 6
+    },
+    {
+      "n": 4,
+      "takes_for_granted": [
+        {
+          "item": "Princess Marcy is a known tormentor with power over her",
+          "quote": "My greatest tormentor."
+        },
+        {
+          "item": "She can be summoned at will",
+          "quote": "The night before the ball, I was summoned to Princess Marcy’s chambers."
+        },
+        {
+          "item": "Abuse is routine and she has learned to stay silent",
+          "quote": "Screaming only made it worse."
+        },
+        {
+          "item": "Alpha Damon is known by reputation only; she has never seen him",
+          "quote": "I didn’t know him. I had never seen him. But everyone knew of him."
+        },
+        {
+          "item": "George is a known enforcer who answers Marcy",
+          "quote": "He always did when Marcy called."
+        }
+      ],
+      "turn_ahead": 5
+    },
+    {
+      "n": 5,
+      "takes_for_granted": [
+        {
+          "item": "She has just ruined Marcy's dress and been doused in wine",
+          "quote": "Cold night air slapped my wet face."
+        },
+        {
+          "item": "George holds her by the neck at Marcy's command",
+          "quote": "George shoved me over the balcony rail and held me there by my neck, choking for breath."
+        },
+        {
+          "item": "The dress was meant to win Alpha Damon",
+          "quote": "That dress was supposed to help me secure Alpha Damon."
+        },
+        {
+          "item": "The stirring in her chest at Damon's name is already familiar",
+          "quote": "The mysterious stirring in my chest surged again."
+        }
+      ],
+      "turn_ahead": 4
+    },
+    {
+      "n": 6,
+      "takes_for_granted": [
+        {
+          "item": "She has just been released from the balcony",
+          "quote": "For half a breath, I hung there."
+        },
+        {
+          "item": "Nora is above watching",
+          "quote": "Nora’s laughter scattered into the night."
+        },
+        {
+          "item": "Damon's name has already echoed in her before",
+          "quote": "And as the iron spikes rushed up below, Alpha Damon’s name rang through my skull again."
+        }
+      ],
+      "turn_ahead": 3
+    },
+    {
+      "n": 7,
+      "takes_for_granted": [
+        {
+          "item": "She was impaled on the front gate and believes she died",
+          "quote": "The temple sat silent in the grove beyond the packhouse, old and sacred and very far from the front gate where I had definitely died."
+        },
+        {
+          "item": "Wolfless wolves cannot heal",
+          "quote": "Without a wolf, I shouldn’t be able to heal."
+        },
+        {
+          "item": "She heard the moonlight voice's prophecy",
+          "quote": "The words from the moonlight echoed in my mind."
+        },
+        {
+          "item": "The Moon Temple is where she was found abandoned as a baby",
+          "quote": "This place was where they found me as a baby."
+        },
+        {
+          "item": "Alpha Edward holds power over her and is treated as already known",
+          "quote": "If Alpha Edward realized I was missing, if I was shirking my responsibilities, he would have me impaled all over again."
+        },
+        {
+          "item": "The Mating Ball is tonight",
+          "quote": "It was tonight."
+        }
+      ],
+      "turn_ahead": 2
+    },
+    {
+      "n": 8,
+      "takes_for_granted": [
+        {
+          "item": "She is at the Moon Temple, beyond the grove from the packhouse",
+          "quote": "I picked myself up and ran. Back through the grove. Back toward the packhouse."
+        }
+      ],
+      "turn_ahead": 1
+    },
+    {
+      "n": 9,
+      "takes_for_granted": [
+        {
+          "item": "She has been gone overnight and must slip back unseen",
+          "quote": "Maybe no one noticed that I had been gone at all."
+        },
+        {
+          "item": "She does not know who saved her or whose voice spoke",
+          "quote": "Who had saved me? Whose voice was that in my head?"
+        },
+        {
+          "item": "She is Marcy's abused omega slave",
+          "quote": "Because, as far as I knew, I was an omega slave that Marcy used as a pin cushion."
+        },
+        {
+          "item": "Alpha Edward and Luna Layla rule her and have worked her in the kitchen since childhood",
+          "quote": "Alpha Edward and Luna Layla had put me to work in the kitchens as soon as I was old enough to stand."
+        },
+        {
+          "item": "Alpha Damon is arriving tonight",
+          "quote": "And with the Mating Ball tonight, and Alpha Damon himself arriving, Edward would expect everything to be perfect."
+        },
+        {
+          "item": "Her fall is known to Marcy, who assumed she was dead",
+          "quote": "“Well,” she said. “I guess some cockroaches just don’t stay dead.”"
+        },
+        {
+          "item": "Her silver eyes and the iron spikes are already familiar",
+          "quote": "Do not think about silver eyes."
+        }
+      ],
+      "turn_ahead": 0
+    }
+  ]
+}
