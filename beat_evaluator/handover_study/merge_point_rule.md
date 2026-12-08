@@ -1,62 +1,48 @@
-# The merge point rule
+# Finding where a base can take over
 
-**Locked 2026-12-08 as the working rule for finding where a base can take over.** Built from two bases,
-ROF and FITP. Not yet tested on a base it was not built from — Mating Ball is the first candidate.
+## The words this file uses
+
+- **Base** — the show's opening episodes, as written. A promotional script ends by running the base.
+- **Opening** — the new story a promotional script tells before the base begins.
+- **Merge point** — a scene start in the base where the opening can hand over, so that the base runs
+  from that scene onward.
+- **Protagonist** — the character whose suffering and rise the base follows.
 
 ## The rule
 
-**The base takes over before the first moment anything turns in the heroine's favour.**
+**The base takes over before the first moment the listener sees anything turn the protagonist's way —
+whether or not the protagonist knows it yet.**
 
-That moment is the first time the listener sees things turn her way — whether or not the heroine
-herself knows it yet — in any of three ways:
-- **her own strength** — a power of hers acts, or she forces someone above her to back down
-- **an ally** — someone, or something, arrives on her side and stays there
-- **a claim** — someone powerful recognises her or claims her
+That moment takes one of three forms:
+- **Their own strength** — a power of theirs acts, or they force someone who holds power over them to
+  back down.
+- **An ally** — someone or something arrives on their side and stays there.
+- **A claim** — someone powerful recognises them or claims them, openly or in private.
 
-Kindness that leaves her situation unchanged — a nurse's care, a doctor's hint — is not that moment.
+The moment is the line where the turn happens in the scene. A line that foretells it — a narrator
+saying it will come — places nothing. Kindness that leaves the protagonist's situation as it was is
+part of the suffering, and the turn is still ahead.
 
-Every scene start from the base's first scene up to the scene holding that moment is a merge point.
-The scene that holds the moment is the last one on the list. Which of them an opening hands into is the
-writer's choice: winners use several.
+**The merge points are every scene start from the base's first scene up to and including the scene
+that holds that moment.** Which of them the opening hands into is the writer's choice.
 
-For each merge point, what the opening must establish is what that scene takes for granted when it
-starts — where the heroine is, what has been done to her, who holds power over her, what she knows, and
-who or what the scene treats as already familiar.
+## How to apply it to a base
 
-## What it rests on
+1. **Name the protagonist**, with one quoted line from the base that shows them suffering.
+2. **Split the base into scenes.** A new scene starts where the place, the time, or the
+   point-of-view character changes. Number them in order and quote each one's first sentence.
+3. **Read the scenes in order for the first moment** the listener sees anything turn the protagonist's
+   way, in any of the three forms. Record the scene, the line (quoted), the form, who or what brings
+   it, and why nothing earlier qualifies.
+4. **List the merge points** — scene 1 through the scene holding that moment.
+5. **For each merge point, write what that scene takes for granted when it starts:** where the
+   protagonist is, what has been done to them, who holds power over them, what they know and do not
+   know, and who or what the scene treats as already familiar to the listener. Each item cites the
+   line that assumes it, quoted. This is what the opening has to establish before it hands over at
+   that point.
 
-Read from 60 winners and 25 losers with spend of $150 or more. Evidence per script: `merged.json`.
+## What the opening builds toward
 
-- **ROF.** The first moment in her favour is Damon catching her scent. Nothing earlier goes her way.
-  ROF winners hand over at Marcy's slap, Damon's arrival, the towel errand, or the scent scene itself.
-- **FITP.** Three moments rise in order — the time-freeze (her own strength), Sylvie (an ally), Damon's
-  "Mine" (a claim). The first is the time-freeze. All 23 FITP winners with a base scene hand over
-  before it — at the dungeon beating, the hospital, or the violet eye.
-- Of all 60 winners, 56 hand over before or at the base's turn. Three of the four others contain no
-  base scene; the fourth retells the whole base.
-
-## The tool can apply it blind
-
-Given only the base script and the rule, a fresh reader found the turn by itself on all three bases
-(run 3, `results/base_reader_v3_*.json`):
-- ROF — scene 11 of 31, Damon's wolf catching her scent. 11 merge points.
-- FITP — scene 4 of 19, the time-freeze. 4 merge points.
-- Mating Ball — scene 10 of 24, her power bursting in the kitchen as Liseli wakes. 10 merge points.
-
-Of the 57 ROF and FITP winners with a base scene, 56 hand over at a merge point on the reader's list.
-The one that does not, RCPI6370, retells the base from Damon's side and was marked low confidence.
-
-Earlier wordings failed: phrased as the heroine's standing changing, the reader skipped Damon's scent
-in ROF because she does not know of it. The rule is about what the listener sees.
-
-## What it does not say
-
-- It does not separate winners from losers: TAB's losers hand over in the same places. It says where a
-  base can take over, not what makes an opening win.
-- It does not choose among the merge points.
-
-## Where the opening moves towards
-
-Most winners write a turn of their own inside the opening, before the base takes over — someone
-powerful turns toward the heroine (all 24 FITP winners, around the middle of the opening; 22 of 36 ROF
-winners). The base then delivers its own turn afterwards. Detail: `FINDINGS.md`.
+An opening that hands over at a merge point usually carries a turn of its own: somewhere around its
+middle, someone or something powerful turns toward the protagonist, inside the writer's new story. The
+opening then hands over, and the base delivers its own turn soon after.
