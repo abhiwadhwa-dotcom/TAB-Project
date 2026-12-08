@@ -1,0 +1,396 @@
+{
+  "heroine": {
+    "name": "Talia",
+    "quote": "Talia was the lowest of the low. An omega, beaten, starved, too weak to even shift."
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "first_line": "Princess Marcy’s jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "position": 0.0158,
+      "what_happens": "In the Red Moon kitchen Princess Marcy strikes Talia, leaving a ring-shaped bruise, and orders her to clean up her own blood while the pack awaits a powerful guest."
+    },
+    {
+      "n": 2,
+      "first_line": "Talia lived in the shadows.",
+      "position": 0.0287,
+      "what_happens": "In the attic, the narration sets out Talia's life of labour, her copy of Cinderella, and the inner wolf that went silent years ago."
+    },
+    {
+      "n": 3,
+      "first_line": "She woke from another day of hard labor, aching from her beating.",
+      "position": 0.0394,
+      "what_happens": "A one-line attic beat: Talia wakes aching from her beating."
+    },
+    {
+      "n": 4,
+      "first_line": "There were whispers through the pack.",
+      "position": 0.0421,
+      "what_happens": "In the mansion hallways the servants whisper that a visitor is coming: Alpha Damon."
+    },
+    {
+      "n": 5,
+      "first_line": "Leader of the Dark Howlers, fiercest pack in the realm.",
+      "position": 0.045,
+      "what_happens": "At his own castle, Damon is introduced as the most powerful Alpha, who scorns love and has rejected every bride."
+    },
+    {
+      "n": 6,
+      "first_line": "Alpha Edward, leader of the Red Moon pack, was desperate to secure his political power.",
+      "position": 0.0569,
+      "what_happens": "In the throne room, Alpha Edward invites Damon to meet his daughter Marcy, who means to make him hers."
+    },
+    {
+      "n": 7,
+      "first_line": "Talia feared their union.",
+      "position": 0.0621,
+      "what_happens": "Back in the kitchen, Talia fears what Marcy will become as Luna to such an Alpha."
+    },
+    {
+      "n": 8,
+      "first_line": "The moment Alpha Damon stepped onto Red Moon Pack grounds with his mated Betas, Caden and Maya, something felt off.",
+      "position": 0.0661,
+      "what_happens": "Damon arrives with Caden and Maya and senses that no one in the Red Moon Pack can be trusted."
+    },
+    {
+      "n": 9,
+      "first_line": "They all sat down in the dining hall, its gaudy opulence a reflection of Red Moon’s inflated ego.",
+      "position": 0.0719,
+      "what_happens": "At the welcome dinner Marcy makes her entrance, Nora eyes Damon, and Luna Layla sends Marcy to show Damon to his room."
+    },
+    {
+      "n": 10,
+      "first_line": "While the Red Moon Pack celebrated Damon’s arrival, elsewhere in the kitchens, Talia worked until the sweat stung her eyes.",
+      "position": 0.0862,
+      "what_happens": "In the night kitchen Anna and the Omegas bully Talia into delivering towels to Damon's room."
+    },
+    {
+      "n": 11,
+      "first_line": "When Talia entered the room, she froze.",
+      "position": 0.1034,
+      "what_happens": "Talia walks in on Marcy pleasuring Damon, flees, and Damon catches her scent and his wolf names her his fated mate."
+    },
+    {
+      "n": 12,
+      "first_line": "Ignoring the mocking laughter of Anna and the others, Talia ran until she reached the attic, shoving the cabinet against the door before collapsing in the corner, struggling to quiet her frantic breathing.",
+      "position": 0.1182,
+      "what_happens": "Talia barricades herself in the attic, sure she will die for what she saw."
+    },
+    {
+      "n": 13,
+      "first_line": "Back in Damon’s room, Marcy landed clumsily on her backside as Damon shoved her away, his expression thunderous and unreadable.",
+      "position": 0.126,
+      "what_happens": "Damon shoves Marcy off, his wolf confirms 'Mate', and he orders Marcy to find the girl while Marcy plans worse."
+    },
+    {
+      "n": 14,
+      "first_line": "Damon prowled through the packhouse, inhaling deeply.",
+      "position": 0.1553,
+      "what_happens": "Damon searches the packhouse for her scent, finds nothing, and decides to wait to keep her safe from Marcy."
+    },
+    {
+      "n": 15,
+      "first_line": "Later that night, Marcy returned to Damon’s chambers.",
+      "position": 0.1651,
+      "what_happens": "Marcy comes to seduce Damon; he kisses her, she says wait, and he throws her out."
+    },
+    {
+      "n": 16,
+      "first_line": "The clock struck two.",
+      "position": 0.1981,
+      "what_happens": "Restless at two in the morning, Damon sets out for a run and catches the freesia scent."
+    },
+    {
+      "n": 17,
+      "first_line": "And there she was.",
+      "position": 0.2104,
+      "what_happens": "In the dark kitchen Damon corners Talia at the fridge, feels the mate sparks, sees Marcy's ring-shaped bruise, and she runs from him again."
+    },
+    {
+      "n": 18,
+      "first_line": "Damon halted in the middle of the garden, nostrils flaring as he inhaled deeply, searching for her scent.",
+      "position": 0.2492,
+      "what_happens": "Damon loses her scent in the garden and his wolf tells him she cannot feel the bond because her wolf has not awakened, perhaps silenced."
+    },
+    {
+      "n": 19,
+      "first_line": "Damon stormed up the stairs, each step heavier than the last.",
+      "position": 0.2925,
+      "what_happens": "Damon climbs the stairs, telling himself to let her go."
+    },
+    {
+      "n": 20,
+      "first_line": "Nora was already there, draped across his bed like she belonged, wearing nothing but a wicked smirk.",
+      "position": 0.302,
+      "what_happens": "Damon finds Nora waiting naked in his bed and takes her as a distraction."
+    },
+    {
+      "n": 21,
+      "first_line": "Damon sat on the edge of the bed later, running a hand through his damp hair.",
+      "position": 0.3133,
+      "what_happens": "After Nora, Damon finds the encounter empty and his wolf insists only the copper-haired girl can satisfy them."
+    },
+    {
+      "n": 22,
+      "first_line": "The next morning, Damon contacted Caden and Maya through their mind link.",
+      "position": 0.3315,
+      "what_happens": "Damon asks Caden what meeting a mate felt like, weighs rejecting her to protect her, and asks Caden to dig up dirt on Marcy."
+    },
+    {
+      "n": 23,
+      "first_line": "After breakfast, Damon met with Alpha Edward in his office.",
+      "position": 0.3972,
+      "what_happens": "Damon confronts Edward about how his Omegas are treated and points him at Marcy."
+    },
+    {
+      "n": 24,
+      "first_line": "Later when Marcy entered Edward’s study, he cut straight to the point.",
+      "position": 0.4127,
+      "what_happens": "Edward rages at Marcy for beating an Omega in front of Damon and orders her to win him by any means."
+    },
+    {
+      "n": 25,
+      "first_line": "Marcy rushed to her room, slamming the door shut behind her.",
+      "position": 0.4357,
+      "what_happens": "Marcy blames Talia and dresses to seduce Damon."
+    },
+    {
+      "n": 26,
+      "first_line": "She found him outside his room, speaking with his mated betas Caden and Maya.",
+      "position": 0.448,
+      "what_happens": "Marcy finds Damon cold and asks to talk alone."
+    },
+    {
+      "n": 27,
+      "first_line": "Once they were alone, Marcy stepped forward and, without hesitation, wrapped her arms around Damon’s waist.",
+      "position": 0.4637,
+      "what_happens": "Damon has Marcy strip, slaps her, and walks out, leaving her naked and humiliated."
+    },
+    {
+      "n": 28,
+      "first_line": "Damon used his mind link to check on Caden and Maya.",
+      "position": 0.5043,
+      "what_happens": "Caden and Maya have no dirt on Marcy but hand Damon a sealed envelope about a copper-haired servant girl, and he sets off to find her."
+    },
+    {
+      "n": 29,
+      "first_line": "As Damon searched the grounds more desperately, he hatched an idea.",
+      "position": 0.5274,
+      "what_happens": "With Nora as escort Damon searches the Omega buildings in vain, reasons about the girl, and alarms his Betas with his indecision."
+    },
+    {
+      "n": 30,
+      "first_line": "Oblivious to Caden's and Maya's plans, Damon thought about his situation and realized that there was only one thing for him to do.",
+      "position": 0.6551,
+      "what_happens": "Damon waits all night in the kitchen; at dawn an Omega tells him a girl lives in the attic."
+    },
+    {
+      "n": 31,
+      "first_line": "Damon climbed to the attic faster than the wind and his lips curved into a smile when he inhaled the scent of freesia he was craving for.",
+      "position": 0.7062,
+      "what_happens": "Damon finds Talia in the attic, learns Marcy beat her because of him, holds her, tends her wound, and asks her to come to his pack, extending his hand: 'Let me prove it to you.'"
+    }
+  ],
+  "first_turn": {
+    "scene": 11,
+    "quote": "What Talia didn’t know, what she couldn’t have known, is that in that moment, Damon’s world had shifted.",
+    "who": "Alpha Damon",
+    "why_first": "Before this scene every powerful figure who meets Talia (Marcy, Anna) harms her, and Damon has not yet laid eyes on her; the line in scene 1 that he 'would soon catch her irresistible scent' is a forecast, not a turn."
+  },
+  "merge_points": [
+    {
+      "n": 1,
+      "takes_for_granted": [
+        {
+          "item": "Talia is a servant in the Royal Pack kitchen",
+          "quote": "Talia scrubbed the floor, the bruises on her knees mirroring those across her body."
+        },
+        {
+          "item": "Princess Marcy holds power over her and beats her as routine",
+          "quote": "Talia was resigned to the abuse."
+        },
+        {
+          "item": "She is an omega, an orphan, and cannot shift",
+          "quote": "An omega, a lowly servant, an orphaned she-wolf too weak to shift."
+        },
+        {
+          "item": "A powerful guest is expected",
+          "quote": "with whispers of a powerful guest’s arrival"
+        },
+        {
+          "item": "She does not know Damon will catch her scent",
+          "quote": "She had no way of knowing her fate was about to change"
+        }
+      ],
+      "turn_ahead": 10
+    },
+    {
+      "n": 2,
+      "takes_for_granted": [
+        {
+          "item": "Talia sleeps in the attic",
+          "quote": "shoved into the attic like trash"
+        },
+        {
+          "item": "She is beaten and starved",
+          "quote": "Beaten, starved"
+        },
+        {
+          "item": "The Cinderella book is a relic of a life taken from her",
+          "quote": "a tattered copy of Cinderella, the last piece of a life stolen long ago"
+        },
+        {
+          "item": "Her wolf is silent and she does not know why",
+          "quote": "Why had her inner wolf abandoned her?"
+        }
+      ],
+      "turn_ahead": 9
+    },
+    {
+      "n": 3,
+      "takes_for_granted": [
+        {
+          "item": "She is still in the attic",
+          "quote": "She woke from another day of hard labor"
+        },
+        {
+          "item": "She has been beaten",
+          "quote": "aching from her beating"
+        }
+      ],
+      "turn_ahead": 8
+    },
+    {
+      "n": 4,
+      "takes_for_granted": [
+        {
+          "item": "She lives among the pack whose servants whisper",
+          "quote": "There were whispers through the pack."
+        },
+        {
+          "item": "Alpha Damon's name is taken as known to the pack",
+          "quote": "Alpha Damon."
+        }
+      ],
+      "turn_ahead": 7
+    },
+    {
+      "n": 5,
+      "takes_for_granted": [
+        {
+          "item": "The listener knows of packs, Alphas and Lunas",
+          "quote": "None were worthy of being his Luna, the proud she-wolf to rule by his side."
+        },
+        {
+          "item": "Damon is already named from the scene before",
+          "quote": "Damon was untouchable."
+        }
+      ],
+      "turn_ahead": 6
+    },
+    {
+      "n": 6,
+      "takes_for_granted": [
+        {
+          "item": "Damon is familiar to the listener",
+          "quote": "He invited Damon to meet his daughter"
+        },
+        {
+          "item": "Marcy is cruel and wants Damon",
+          "quote": "Princess Marcy, beautiful, cunning, cruel. She intended to make him hers."
+        }
+      ],
+      "turn_ahead": 5
+    },
+    {
+      "n": 7,
+      "takes_for_granted": [
+        {
+          "item": "Talia is in the kitchen, under Marcy",
+          "quote": "Talia feared their union."
+        },
+        {
+          "item": "Marcy's cruelty toward Talia is established",
+          "quote": "Would Marcy’s cruelty only intensify as Luna to such a powerful Alpha?"
+        }
+      ],
+      "turn_ahead": 4
+    },
+    {
+      "n": 8,
+      "takes_for_granted": [
+        {
+          "item": "Damon is arriving at the Red Moon Pack",
+          "quote": "The moment Alpha Damon stepped onto Red Moon Pack grounds"
+        },
+        {
+          "item": "Caden and Maya are his mated Betas",
+          "quote": "his mated Betas, Caden and Maya"
+        }
+      ],
+      "turn_ahead": 3
+    },
+    {
+      "n": 9,
+      "takes_for_granted": [
+        {
+          "item": "Marcy is presented to Damon as a match",
+          "quote": "She didn’t care that Marcy was supposed to win the Alpha’s hand."
+        },
+        {
+          "item": "Damon's reputation is known",
+          "quote": "The rumors had reached her ears: about his appetite, his stamina, his size."
+        }
+      ],
+      "turn_ahead": 2
+    },
+    {
+      "n": 10,
+      "takes_for_granted": [
+        {
+          "item": "Talia is working in the kitchen at night, hungry",
+          "quote": "All she could dream of was the scraps she might scavenge when the feast was over."
+        },
+        {
+          "item": "The other Omegas, led by Anna, hold power over her",
+          "quote": "Anna, their cruel ringleader, stepped into Talia’s path"
+        },
+        {
+          "item": "She has no wolf to defend herself",
+          "quote": "Without her wolf, she was defenseless against the bullies."
+        },
+        {
+          "item": "Damon has a room in the house",
+          "quote": "You’re going to deliver towels to Alpha Damon’s room."
+        }
+      ],
+      "turn_ahead": 1
+    },
+    {
+      "n": 11,
+      "takes_for_granted": [
+        {
+          "item": "Talia has been sent to Damon's room",
+          "quote": "When Talia entered the room, she froze."
+        },
+        {
+          "item": "Damon is in his room",
+          "quote": "Damon was in his room."
+        },
+        {
+          "item": "Marcy has gone to Damon",
+          "quote": "There was Marcy. On her knees. Between Damon’s legs."
+        },
+        {
+          "item": "Marcy will punish her",
+          "quote": "Retribution would be certain."
+        },
+        {
+          "item": "Talia does not know she is his mate",
+          "quote": "What Talia didn’t know, what she couldn’t have known"
+        }
+      ],
+      "turn_ahead": 0
+    }
+  ]
+}
