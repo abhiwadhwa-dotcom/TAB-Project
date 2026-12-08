@@ -1,0 +1,100 @@
+{
+ "rof_1": [
+  "RCPI1626",
+  "RCPI2130",
+  "RCPI2246",
+  "RCPI3191",
+  "RCPI3294",
+  "RCPI3409",
+  "RCPI3621",
+  "RCPI6061",
+  "RCPI6295",
+  "RCPI7000"
+ ],
+ "rof_2": [
+  "RCPI1835",
+  "RCPI2157",
+  "RCPI2325",
+  "RCPI3213",
+  "RCPI3298",
+  "RCPI3411",
+  "RCPI3676",
+  "RCPI6088",
+  "RCPI6372"
+ ],
+ "rof_3": [
+  "RCPI1937",
+  "RCPI2173",
+  "RCPI2458",
+  "RCPI3251",
+  "RCPI3313",
+  "RCPI3543",
+  "RCPI3989",
+  "RCPI6091",
+  "RCPI6390"
+ ],
+ "rof_4": [
+  "RCPI1956",
+  "RCPI2174",
+  "RCPI2470",
+  "RCPI3256",
+  "RCPI3328",
+  "RCPI3562",
+  "RCPI5956",
+  "RCPI6163",
+  "RCPI6975"
+ ],
+ "rof_5": [
+  "RCPI2064",
+  "RCPI2245",
+  "RCPI3190",
+  "RCPI3283",
+  "RCPI3388",
+  "RCPI3567",
+  "RCPI5981",
+  "RCPI6176",
+  "RCPI6994"
+ ],
+ "fitp_1": [
+  "RCPI2122",
+  "RCPI3399",
+  "RCPI3798",
+  "RCPI3963",
+  "RCPI4042",
+  "RCPI4220",
+  "RCPI4787",
+  "RCPI5438",
+  "RCPI5761"
+ ],
+ "fitp_2": [
+  "RCPI3295",
+  "RCPI3496",
+  "RCPI3862",
+  "RCPI3964",
+  "RCPI4080",
+  "RCPI4272",
+  "RCPI5030",
+  "RCPI5510",
+  "RCPI5782"
+ ],
+ "fitp_3": [
+  "RCPI3362",
+  "RCPI3713",
+  "RCPI3961",
+  "RCPI3978",
+  "RCPI4093",
+  "RCPI4397",
+  "RCPI5311",
+  "RCPI5564"
+ ],
+ "fitp_4": [
+  "RCPI3381",
+  "RCPI3793",
+  "RCPI3962",
+  "RCPI4013",
+  "RCPI4162",
+  "RCPI4488",
+  "RCPI5344",
+  "RCPI5650"
+ ]
+}

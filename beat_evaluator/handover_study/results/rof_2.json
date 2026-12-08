@@ -1,0 +1,290 @@
+[
+  {
+    "code": "RCPI1835",
+    "base": "rof",
+    "handover": {
+      "scene": null,
+      "q1_last_sentence": null,
+      "base_first_sentence": null,
+      "position": null,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "before",
+      "scenes_after_handover": null,
+      "q1_writes_own_version": true,
+      "quote": "A growl erupted from my mate's chest at the action",
+      "position": 0.3757
+    },
+    "first_turn": {
+      "who": "Sylvie (Talia's wolf)",
+      "where": "q1",
+      "quote": "\"I guess so. But his wolf told me...\"",
+      "position": 0.0154
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "low",
+    "note": "No ROF base scene appears anywhere in this script (it is an arranged-wedding story taking Talia to the Dark Howlers), so there is no handover; base_turn quote is the Q1's own Damon-takes-her-side moment, Damon's \"I do\" claim follows Sylvie's first line, and the nearest strength moment (\"You mean, you take no pleasure in touching me when it's not violent.\") does not count because Edward is interrupted rather than backing down."
+  },
+  {
+    "code": "RCPI2157",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "The air crackled with tension.",
+      "base_first_sentence": "Alpha Damon's arrival sent a ripple through the compound.",
+      "position": 0.1946,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "\"Mate!\" His wolf howled in confirmation.",
+      "position": 0.2786
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "\"Mate!\" His wolf howled in confirmation.",
+      "position": 0.2786
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "ROF-B through ROF-E are retold in the writer's words with the ruby-ring thread woven in, then the base runs verbatim from ROF-F; Talia's \"That's mine\" to Marcy in the Q1 is defiance that does not make Marcy back down."
+  },
+  {
+    "code": "RCPI2325",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "",
+      "base_first_sentence": "Princess Marcy’s jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "position": 0.0032,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.1674
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.1674
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "There is no Q1: the body opens on the ROF-A slap and runs the base in order, with the writer's new chapter only as the ending after ROF-I."
+  },
+  {
+    "code": "RCPI3213",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "Shallow. Quiet. Burning.",
+      "base_first_sentence": "And that’s when he walked in.",
+      "position": 0.3718,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "A swirl of freesia and citrus petals brushing his face.",
+      "position": 0.485
+    },
+    "first_turn": {
+      "who": "Cassandra (the Seer)",
+      "where": "q1",
+      "quote": "“But your mate is.”",
+      "position": 0.12
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "low",
+    "note": "ROF-B, C, D, E and F are all retold in the writer's words with the prophecy thread running through them and verbatim base text starts only at ROF-G (Nora), so the handover could arguably be placed at ROF-G; Talia spitting blood at Marcy's boots is defiance that Marcy answers with a harder beating."
+  },
+  {
+    "code": "RCPI3298",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "It only worsened.",
+      "base_first_sentence": "Talia lived in the shadows, beaten, starved, shoved into the attic like trash.",
+      "position": 0.0842,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.2168
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.2168
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "The handover enters ROF-A at its situation half (attic, moldy mattress, Cinderella, silent wolf) without the Marcy slap; Talia's \"That's mine!\" in the orphanage does not make Marcy back down."
+  },
+  {
+    "code": "RCPI3411",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "She went down to the kitchens to start cleaning when…",
+      "base_first_sentence": "Talia was slapped hard in the face by Marcy’s jeweled hand, carving a ring-shaped bruise into Talia’s cheek.",
+      "position": 0.2363,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.3172
+    },
+    "first_turn": {
+      "who": "the spirit wolf of her dreams",
+      "where": "q1",
+      "quote": "“Do not surrender hope. For you are more than you know. And he is coming. Your mate is coming…”",
+      "position": 0.2175
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "But Talia’s tiny eyes locked onto the serpent’s. They flared, white and blinding, as radiant as the full moon itself.",
+      "position": 0.0466
+    },
+    "confidence": "high",
+    "note": "The base runs in order from ROF-A but the writer keeps interleaving the Edward-orb and ghost-wolf thread between base scenes; Edward's hostile claim (\"Talia, your soul belongs to me now.\") precedes the spirit wolf but is not a turn toward her."
+  },
+  {
+    "code": "RCPI3676",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "While Marcy had only become more radiant, her arrogance sharper than ever.",
+      "base_first_sentence": "And today, the entire pack buzzed with excitement.",
+      "position": 0.1181,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.2421
+    },
+    "first_turn": {
+      "who": "the Moon Goddess",
+      "where": "q1",
+      "quote": "“My child,” it whispered, “you are not cursed. You are chosen.",
+      "position": 0.0783
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "ROF-B is retold in the writer's words with an added gaze-lock between Damon and Talia at the gate, then the base runs verbatim from ROF-C."
+  },
+  {
+    "code": "RCPI6088",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "And somewhere beneath all the perfume, lies, and silk… Damon’s wolf had not stopped searching.",
+      "base_first_sentence": "Talia woke the next morning, sore from another day of hard labor, aching from her beating.",
+      "position": 0.294,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.3825
+    },
+    "first_turn": {
+      "who": "Sylvie (Talia's wolf)",
+      "where": "q1",
+      "quote": "“I’m your wolf,” it said.",
+      "position": 0.099
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "The handover enters ROF-A at its situation half without the slap; the Q1 has its own scent moment at the Luna Trials but Damon turns to Marcy wearing Talia's glove, not to Talia."
+  },
+  {
+    "code": "RCPI6372",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-E",
+      "q1_last_sentence": "Everything changed the moment she came to deliver towels to my room.",
+      "base_first_sentence": "When Talia entered the room, she froze.",
+      "position": 0.0693,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "at",
+      "scenes_after_handover": 0,
+      "q1_writes_own_version": null,
+      "quote": "Mate.' His wolf howled in confirmation.",
+      "position": 0.0943
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "My wolf growled whenever I thought about rejecting her.",
+      "position": 0.0103
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "For a brief moment, her silver-grey eyes turned violet. I felt a shift of power in the room I had never felt before.",
+      "position": 0.0475
+    },
+    "confidence": "high",
+    "note": "The Q1 is Damon's first-person flash-forward to the attic (ROF-H tip and ROF-I opening retold) plus a bridge, so those base scenes sit inside the Q1; the strength moment is a brief power flicker seen through Damon's eyes."
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "code": "RCPI3793",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "No way of knowing that Alpha Damon….the most powerful pack leader in the realm….had caught my scent.",
+      "base_first_sentence": "It’s eleven-thirty p.m. when I hear the dungeon door slam open.",
+      "position": 0.1441,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.4434
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon stared at me like the earth itself had shifted.",
+      "position": 0.091
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.3516
+    },
+    "confidence": "high",
+    "note": "The writer's 'Merge' marker sits before a kitchen-slap bridge (Marcy) and a short dungeon-room framing passage; the base beating (pre-A) takes over at the dungeon door line, and the scene list then runs Hospital, B, C, D, E, F, G in order."
+  },
+  {
+    "code": "RCPI3962",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "No way of knowing that Alpha Damon….the most powerful pack leader in the realm….had caught my scent.",
+      "base_first_sentence": "It’s eleven-thirty p.m. when I hear the dungeon door slam open.",
+      "position": 0.1594,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.3844
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon stared at me like the earth itself had shifted.",
+      "position": 0.0977
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.2853
+    },
+    "confidence": "high",
+    "note": "The writer's 'Merge' marker sits before a kitchen-slap bridge (Marcy); pre-A takes over at the dungeon door line, the Hospital scene is reduced to a dungeon wake-up, then B, C, D, E, F, G run in order."
+  },
+  {
+    "code": "RCPI4488",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "No way of knowing that Alpha Damon… the most powerful pack leader in the realm… had caught my scent.",
+      "base_first_sentence": "It’s eleven-thirty p.m. when I hear the dungeon door slam open.",
+      "position": 0.1485,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.4537
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon stared at me like the earth itself had shifted.",
+      "position": 0.0937
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.3604
+    },
+    "confidence": "high",
+    "note": "No explicit merge marker; a Marcy kitchen-slap bridge and short dungeon-room framing precede pre-A, which takes over at the dungeon door line, then Hospital, B, C, D, E, F, G run in order."
+  },
+  {
+    "code": "RCPI3381",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "They took me toward the dark of the packhouse.",
+      "base_first_sentence": "Most people don’t even know the packhouse has a dungeon.",
+      "position": 0.1749,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "*“He’s coming. The one the fire called. The Wolf King.”*",
+      "position": 0.4569
+    },
+    "first_turn": {
+      "who": "Damon (a vision of a raven-haired Alpha in the smoke)",
+      "where": "q1",
+      "quote": "*“Daughter of the Moon. Burn for me. As I burn for you.”*",
+      "position": 0.0662
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "A surge of power, ancient and wild, flooded through me.",
+      "position": 0.1014
+    },
+    "confidence": "low",
+    "note": "The whole script is rewritten in the writer's words with invented material interleaved throughout (Oracle scenes, Lunar Council, Damon's ride); base scenes pre-A (retold dungeon beating), C (Marcy's thumbs, time freeze), D, E, F and G appear in order but Hospital and B are skipped, and Sylvie's voice first speaks inside the retold pre-A ('Stay alive, Talia') — scenes_after_handover counts by the base scene list."
+  },
+  {
+    "code": "RCPI4013",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "The fracture shimmered, widening, until silver liquid, like blood, dripped out of the mirror and onto the floor.",
+      "base_first_sentence": "Just before midnight, Talia awakened to the sound of her door slamming open.",
+      "position": 0.2324,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "It was well after midnight when Talia flopped down on her bed and closed her eyes.",
+      "position": 0.419
+    },
+    "first_turn": {
+      "who": "Damon (his wolf naming her mate from her scent at the temple)",
+      "where": "q1",
+      "quote": "*His wolf whispered. “That scent… that is the one of our fated mate.”*",
+      "position": 0.1697
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time froze.",
+      "position": 0.3506
+    },
+    "confidence": "high",
+    "note": "Pre-A is retold in third person (Edward whips her for touching the mirror, no whiskey bottle) and the Hospital scene is replaced by a short near-death passage before B; the steward Gideon looks at her 'with recognition' earlier (0.127) but is not counted as a powerful presence turning toward her."
+  },
+  {
+    "code": "RCPI4162",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-Hospital",
+      "q1_last_sentence": "She hadn’t finished preparing the Red Moon’s next meal.",
+      "base_first_sentence": "Soft beeping noises slowly pulled her back.",
+      "position": 0.193,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "She was almost asleep when she heard a woman’s voice.",
+      "position": 0.4743
+    },
+    "first_turn": {
+      "who": "Damon (his wolf naming her mate from her scent at the clearing)",
+      "where": "q1",
+      "quote": "“Mate. Mate. Mate.”",
+      "position": 0.1409
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "The ground shook as that light grew, a living pulse that pushed the wolves backward.",
+      "position": 0.0914
+    },
+    "confidence": "high",
+    "note": "The Q1 replaces the pre-A beating with the Ironfang attack, but its closing near-death void passage is adapted from pre-A's ending; the shaman Gideon kneels to help her earlier (0.113) but is not counted as a powerful presence turning toward her."
+  },
+  {
+    "code": "RCPI5344",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-B",
+      "q1_last_sentence": "I would sit up.",
+      "base_first_sentence": "I collected myself and slunk out of the dungeon to clean Marcy’s room.",
+      "position": 0.2543,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 2,
+      "q1_writes_own_version": null,
+      "quote": "Sleep is just starting to pull me under when a voice cuts through the quiet.",
+      "position": 0.4336
+    },
+    "first_turn": {
+      "who": "Sylvie (an unidentified voice in the dungeon, later echoed by Sylvie)",
+      "where": "q1",
+      "quote": "*“Only a child of the Moon Goddess could stand beside the Alpha.”*",
+      "position": 0.1211
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Not metaphorically. Time actually froze.",
+      "position": 0.3401
+    },
+    "confidence": "low",
+    "note": "A night-time dungeon visit by Marcy (0.189) loosely echoes pre-A but with a different abuser and no beating scene, so the handover is placed at the mirror discovery (B), after which C, D, E, F, G run in order."
+  },
+  {
+    "code": "RCPI5650",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-B",
+      "q1_last_sentence": "Sleep. The only hours in my life where I truly found peace.",
+      "base_first_sentence": "The next morning, the pain wakes me before anything else does.",
+      "position": 0.272,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 2,
+      "q1_writes_own_version": null,
+      "quote": "That night, I'm almost asleep when I hear a woman's voice.",
+      "position": 0.4363
+    },
+    "first_turn": {
+      "who": "Sylvie (a female voice in the dungeon, unnamed in the Q1)",
+      "where": "q1",
+      "quote": "“The Moon Goddess has awakened you, child. Your story is only beginning.”",
+      "position": 0.2622
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Time stops.",
+      "position": 0.3647
+    },
+    "confidence": "high",
+    "note": "The switch from third to first person marks the handover; the B scene is set in the dungeon rather than the hospital, and the C time-freeze is written twice in a row in the script."
+  }
+]

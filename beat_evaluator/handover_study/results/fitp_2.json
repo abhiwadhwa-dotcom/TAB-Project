@@ -1,0 +1,290 @@
+[
+  {
+    "code": "RCPI3295",
+    "base": "fitp",
+    "handover": {
+      "scene": null,
+      "q1_last_sentence": "",
+      "base_first_sentence": "",
+      "position": null,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "before",
+      "scenes_after_handover": null,
+      "q1_writes_own_version": true,
+      "quote": "Talia was in a deep sleep when Sylvie suddenly woke her up with a bright, ‘Hello, moonshine\\!’",
+      "position": 0.058
+    },
+    "first_turn": {
+      "who": "Sylvie",
+      "where": "q1",
+      "quote": "Talia was in a deep sleep when Sylvie suddenly woke her up with a bright, ‘Hello, moonshine\\!’",
+      "position": 0.058
+    },
+    "strength": {
+      "kind": "defiance",
+      "where": "q1",
+      "quote": "James involuntarily shuddered as her anger washed over him. It made his wolf completely withdraw.",
+      "position": 0.362
+    },
+    "confidence": "low",
+    "note": "No FITP base scenes run in order anywhere in this script (third-person Second Chance Luna rework); the only base-like moment is a retold suite intrusion (Talia walks in on Damon with Marcy, ~0.746) followed by writer's own material to the end, so no handover exists and the whole body is treated as Q1; Sylvie's first words are the Q1's own version of FITP-D."
+  },
+  {
+    "code": "RCPI3496",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Tonight will be no different.",
+      "base_first_sentence": "Right now, it's eleven-thirty p.m. when I hear the door of the dungeon slam open.",
+      "position": 0.162,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.468
+    },
+    "first_turn": {
+      "who": "Sylvie",
+      "where": "base",
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.468
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.41
+    },
+    "confidence": "high",
+    "note": "Base opening line ('Most people don't even remember the packhouse has a dungeon') is replaced by a writer bridge; the base scene resumes at the dungeon-door line."
+  },
+  {
+    "code": "RCPI3862",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Tonight would be no different.",
+      "base_first_sentence": "It’s eleven-thirty p.m. when I hear the dungeon door slam open.",
+      "position": 0.159,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.462
+    },
+    "first_turn": {
+      "who": "Moon Goddess",
+      "where": "q1",
+      "quote": "“My child,” it whispered, “you are not cursed. You are chosen.",
+      "position": 0.055
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.374
+    },
+    "confidence": "high",
+    "note": "Damon also recognises her in the Q1 (~0.104) but the Moon Goddess's voice in the temple comes first."
+  },
+  {
+    "code": "RCPI3964",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Tonight would be no different.",
+      "base_first_sentence": "It’s eleven-thirty p.m. when I hear the dungeon door slam open.",
+      "position": 0.147,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.45
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon stared at me like the earth itself had shifted.",
+      "position": 0.093
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.357
+    },
+    "confidence": "high",
+    "note": "Damon dreams of her and searches for her earlier in the Q1 (from ~0.02) without knowing who she is; the quoted mark is his first recognition of her face to face in the Red Moon hall."
+  },
+  {
+    "code": "RCPI4080",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Tonight would be no different.",
+      "base_first_sentence": "It’s eleven-thirty p.m. when I hear the dungeon door slam open.",
+      "position": 0.147,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.445
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon stared at me like the earth itself had shifted.",
+      "position": 0.093
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.353
+    },
+    "confidence": "high",
+    "note": "Damon dreams of her and searches for her earlier in the Q1 (from ~0.02) without knowing who she is; the quoted mark is his first recognition of her face to face in the Red Moon hall."
+  },
+  {
+    "code": "RCPI4272",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Or sheer cosmic coincidence?",
+      "base_first_sentence": "Talia barely had time to rest after returning to her room.",
+      "position": 0.244,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I’m almost there when I hear a voice.",
+      "position": 0.421
+    },
+    "first_turn": {
+      "who": "Cassandra (the Seer)",
+      "where": "q1",
+      "quote": "She nodded, her eyes darkening, \"She is a child of the moon goddess.”",
+      "position": 0.095
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Suddenly, time freezes.",
+      "position": 0.358
+    },
+    "confidence": "high",
+    "note": "The beating scene is the base pre-A retold in third person; the Hospital scene is skipped (she wakes in the dungeon), so the count of 4 follows the base scene list; Talia spits at Marcy in the Q1 but Marcy does not back down."
+  },
+  {
+    "code": "RCPI5030",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-B",
+      "q1_last_sentence": "Sunlight speared through the dungeon window—time to serve the pack, or suffer.",
+      "base_first_sentence": "She staggered to the sink to wash up.",
+      "position": 0.27,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 2,
+      "q1_writes_own_version": null,
+      "quote": "She was almost asleep when she heard a woman's voice.",
+      "position": 0.39
+    },
+    "first_turn": {
+      "who": "Damon's wolf",
+      "where": "q1",
+      "quote": "*“Mate\\! It’s your fated mate\\!”*",
+      "position": 0.151
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time froze.",
+      "position": 0.31
+    },
+    "confidence": "high",
+    "note": "The Q1 replaces the pre-A beating with Marcy's frying-pan blow and borrows the base's near-death musing, and the Hospital scene is skipped, so the base takes over at the mirror."
+  },
+  {
+    "code": "RCPI5510",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "The diadem shimmered, its metal glowing as if fresh from a forge, the heat pulsing through it until molten light illuminated the dark chasm of The Crescent, as if it were filled by the presence of the Moon Goddess herself.",
+      "base_first_sentence": "Just before midnight, Talia awakened to the sound of her door slamming open.",
+      "position": 0.328,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.514
+    },
+    "first_turn": {
+      "who": "Mother Mira",
+      "where": "q1",
+      "quote": "“You are exactly where you are meant to be,” Mother Mira replied.",
+      "position": 0.142
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "Instead, she felt power.",
+      "position": 0.176
+    },
+    "confidence": "high",
+    "note": "Pre-A is retold (Edward whips her over the diadem); the Hospital is reduced to a void with monitor beeps and waking in the dungeon; the Q1 strength mark is the diadem igniting on her head, after which the nuns bow to her."
+  },
+  {
+    "code": "RCPI5782",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-B",
+      "q1_last_sentence": "Something is different.",
+      "base_first_sentence": "I cross to the small mirror above the wash basin, cracked in one corner, spotted with age, the kind of mirror that tells you exactly as little as possible about yourself.",
+      "position": 0.351,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 2,
+      "q1_writes_own_version": null,
+      "quote": "That night, I'm almost asleep when I hear a woman's voice.",
+      "position": 0.49
+    },
+    "first_turn": {
+      "who": "Damon's wolf",
+      "where": "q1",
+      "quote": "*“Mine.”*",
+      "position": 0.12
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Time stops.",
+      "position": 0.421
+    },
+    "confidence": "high",
+    "note": "Edward's wolfsbane whipping (~0.248) resembles pre-A but writer material (the hawk letter, Cinderella) resumes after it, so it sits in the Q1; the Hospital scene is skipped; the time-freeze passage is duplicated in the file."
+  }
+]

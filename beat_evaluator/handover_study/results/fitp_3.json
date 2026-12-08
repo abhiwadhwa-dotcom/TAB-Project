@@ -1,0 +1,258 @@
+[
+  {
+    "code": "RCPI3362",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Or what was about to happen to me.",
+      "base_first_sentence": "Down in the dungeon, I folded my worn blanket tight around my shoulders, sinking into my cot.",
+      "position": 0.218,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I almost drift off when I hear a woman's voice.",
+      "position": 0.5003
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "She's here. My mate.",
+      "position": 0.0984
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "And then, for just a moment, time freezes.",
+      "position": 0.4385
+    },
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "code": "RCPI3713",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Amongst the booing of the crowds, the laughter of my pack, and the noise of the ceremony, I heard Sylvie whisper to me:” Be strong Talia… trust me.”",
+      "base_first_sentence": "They dragged me down, shoving me through corridors and stairs like dead weight, and when the sack finally came off I was thrown into the packhouse dungeon.",
+      "position": 0.2401,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "‘You’re awake’, Sylvie says, louder now… No longer a distant whisper, but a steady presence in my chest.",
+      "position": 0.5292
+    },
+    "first_turn": {
+      "who": "Sylvie",
+      "where": "q1",
+      "quote": "“Yikes,” a voice said dryly.",
+      "position": 0.0853
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.4673
+    },
+    "confidence": "high",
+    "note": "The Q1 already delivers Sylvie's first words (she names herself in the attic), so the base's FITP-D slot survives only as a rewritten night scene where an already-known Sylvie speaks louder; the scene is still in base position but its turn was pre-empted by the Q1."
+  },
+  {
+    "code": "RCPI3961",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "And somewhere along the way, that lie became my truth.",
+      "base_first_sentence": "For years, I grew up in the depths of the packhouse…",
+      "position": 0.1454,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.456
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon stared at me like the earth itself had shifted.",
+      "position": 0.0924
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.3586
+    },
+    "confidence": "high",
+    "note": "The script carries a 'Merge' marker at about 0.12, but the kitchen slap that follows it is the writer's own material, so the handover is taken at the dungeon scene; in the file the word 'I' in the base first sentence is wrapped in bold markup."
+  },
+  {
+    "code": "RCPI3978",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-Hospital",
+      "q1_last_sentence": "“I don't know how long I've been dead,” Talia thought, “but I feel like I want to open my eyes…”",
+      "base_first_sentence": "With a sharp gasp, Talia finally awakened.",
+      "position": 0.215,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "She was almost asleep when she heard a woman’s voice.",
+      "position": 0.4378
+    },
+    "first_turn": {
+      "who": "Gideon (shaman)",
+      "where": "q1",
+      "quote": "“The Moon Goddess lives within this Luna,” he murmured.",
+      "position": 0.1385
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "Suddenly, Talia shot straight forward, her fetal position inversing.",
+      "position": 0.0969
+    },
+    "confidence": "high",
+    "note": "No Edward beating in the dungeon (the writer's Ironfang attack replaces FITP-pre-A) and the hospital is replaced by waking in the dungeon, which is labelled FITP-Hospital as the waking-after-the-beating scene; if that is not counted the handover is FITP-B at the mirror. Gideon is taken as the first turn; Damon's wolf naming her mate ('Mate. Mate. Mate.', 0.19) is the first turn by the love interest, also in the Q1."
+  },
+  {
+    "code": "RCPI4093",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "As she slowly drifted to sleep after another grueling day or labor, menacing footsteps began to approach her.",
+      "base_first_sentence": "Just before midnight, Talia awoke in her small, dungeon room to the sound of the metal door slamming open.",
+      "position": 0.1314,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "She was almost asleep when she heard a woman’s voice.",
+      "position": 0.3205
+    },
+    "first_turn": {
+      "who": "Moon Goddess (voice in the temple)",
+      "where": "q1",
+      "quote": "You are not cursed. You are chosen.",
+      "position": 0.0735
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Suddenly, time froze.",
+      "position": 0.2534
+    },
+    "confidence": "high",
+    "note": "The hospital scene is cut (she wakes in the dungeon), so the count of 4 is by the scene list; three base scenes are actually delivered between the handover and FITP-D."
+  },
+  {
+    "code": "RCPI4397",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-Hospital",
+      "q1_last_sentence": "“It’s the most beautiful and terrifying thing I’ve ever seen…”",
+      "base_first_sentence": "With a sharp gasp, I finally awakened.",
+      "position": 0.2437,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "I was almost asleep when I heard a woman’s voice.",
+      "position": 0.4331
+    },
+    "first_turn": {
+      "who": "Damon's wolf",
+      "where": "q1",
+      "quote": "It’s your fated mate",
+      "position": 0.1502
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time froze.",
+      "position": 0.3576
+    },
+    "confidence": "high",
+    "note": "No Edward dungeon beating (Marcy's frying pan replaces FITP-pre-A, and the void sequence adds the writer's own woman's voice and black wolf), and the hospital is replaced by waking in the dungeon, labelled FITP-Hospital; if that is not counted the handover is FITP-B at the mirror. Damon's wolf names the dish's scent as his mate while Damon credits Marcy."
+  },
+  {
+    "code": "RCPI5311",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Was he real? And, if so… who was he?",
+      "base_first_sentence": "I flinched at the sound of my door slamming open.",
+      "position": 0.305,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.5019
+    },
+    "first_turn": {
+      "who": "Cassandra (seer)",
+      "where": "q1",
+      "quote": "It does not belong to Marcy. It belongs… to you, Talia.",
+      "position": 0.1458
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.4096
+    },
+    "confidence": "high",
+    "note": "Read only the first version (the document's top tab) from RCPI5311_first_version.txt. FITP-pre-A is retold (Edward whips her in the dungeon for the seer incident, no whiskey bottle), the hospital is cut, so the count of 4 is by the scene list; Damon's wolf says 'Mate' later in the Q1."
+  },
+  {
+    "code": "RCPI5564",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Talia had just enough strength to push herself up from the ground, spitting out dirt.",
+      "base_first_sentence": "Suddenly, a long silver whip slipped from Edward’s hand and clattered to the cold ground.",
+      "position": 0.1909,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "She's almost asleep when she hears a woman's voice.",
+      "position": 0.4482
+    },
+    "first_turn": {
+      "who": "Divine Silver Serpent",
+      "where": "q1",
+      "quote": "Your fate is coming. The Black Wolf is coming for you",
+      "position": 0.1395
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Then… For a single, impossible moment, the world stopped.",
+      "position": 0.3579
+    },
+    "confidence": "high",
+    "note": "FITP-pre-A is retold at the forest edge rather than the dungeon (Edward whips her until she passes out), taken as that scene by its situation; the hospital is cut, so the count of 4 is by the scene list. Gideon's searching stare comes slightly earlier but only the serpent clearly turns toward her."
+  }
+]

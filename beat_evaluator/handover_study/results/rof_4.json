@@ -1,0 +1,290 @@
+[
+  {
+    "code": "RCPI1956",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-D",
+      "q1_last_sentence": "“A favor? After all this… I will do anything for you. What do you want?”",
+      "base_first_sentence": "She leaned in, so close I could feel her breath on my skin.",
+      "position": 0.4411,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 1,
+      "q1_writes_own_version": null,
+      "quote": "He had her scent, and he wouldn’t stop until she was his.",
+      "position": 0.5518
+    },
+    "first_turn": {
+      "who": "Damon (unnamed stranger in her dream)",
+      "where": "q1",
+      "quote": "And then, he looked at me—like really looked—and that strange warmth in my chest deepened.",
+      "position": 0.3042
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "ROF-D is retold with Nora (not Anna) setting the towel errand as a favour after rescuing Talia from the lake; Talia's defiance of Marcy at the lake does not make Marcy back down."
+  },
+  {
+    "code": "RCPI2174",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-D",
+      "q1_last_sentence": "And Talia knew, whatever came next would be worse.",
+      "base_first_sentence": "Anna shoved a stack of towels into Talia’s arms with a grin that promised new horrors.",
+      "position": 0.2462,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 1,
+      "q1_writes_own_version": null,
+      "quote": "Inside him, Damon's wolf roared so loudly it was like a physical blow:",
+      "position": 0.2864
+    },
+    "first_turn": {
+      "who": "Moon Goddess",
+      "where": "q1",
+      "quote": "What Talia didn’t know was that The Goddess had already heard her prayer",
+      "position": 0.0973
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Light poured from her eyes.",
+      "position": 0.3512
+    },
+    "confidence": "high",
+    "note": "A Damon-Marcy guest-room scene sits inside the Q1 before ROF-D; the opening legend of wolves slinking away from the infant Talia was not counted as her acting; the strength moment is a writer-added power flash inside the base run (after ROF-E)."
+  },
+  {
+    "code": "RCPI2470",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "But nestled between two squares of satin, lay the ring in Marcy’s special hiding place.",
+      "base_first_sentence": "Alpha Damon’s arrival sent a ripple through the compound.",
+      "position": 0.3621,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "The delicious and enticing smell of freesias had overwhelmed his senses and a feeling he’d only heard about but never felt flooded him.",
+      "position": 0.4256
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "The delicious and enticing smell of freesias had overwhelmed his senses and a feeling he’d only heard about but never felt flooded him.",
+      "position": 0.4256
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Damon held the ring up to Talia's eye level and it now glowed brighter than ever, buzzing with energy.",
+      "position": 0.4422
+    },
+    "confidence": "low",
+    "note": "All of ROF-B to ROF-E is retold in the writer's words (garden stroll for ROF-C, towels to Marcy's room with no Anna for ROF-D); a ring-bruise slap echoing ROF-A sits inside the Q1; the strength mark is the mother's ring firing for Talia, which is arguably the ring's power rather than her own act."
+  },
+  {
+    "code": "RCPI3256",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-E",
+      "q1_last_sentence": "With shaking fingers, I reached out, gripped the cold knob, and turned it.",
+      "base_first_sentence": "I entered the room.",
+      "position": 0.1815,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "at",
+      "scenes_after_handover": 0,
+      "q1_writes_own_version": null,
+      "quote": "His piercing blue eyes found mine.",
+      "position": 0.1939
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "His piercing blue eyes found mine.",
+      "position": 0.1939
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "First-person retelling with a necklace overlay; ROF-E and ROF-F are retold, and the scent/mate beat is moved into the ROF-F kitchen scene; Talia refuses Marcy the necklace but Marcy takes it anyway."
+  },
+  {
+    "code": "RCPI3328",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "Princess Marcy entered the room to see the mess that Talia had made, the floor covered in dirty mop water.",
+      "base_first_sentence": "Her jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "position": 0.2757,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "And for a heartbeat, the world fell away.",
+      "position": 0.356
+    },
+    "first_turn": {
+      "who": "Damon (past-life mate)",
+      "where": "q1",
+      "quote": "Damon’s voice followed, low and guttural, filled with rage barely restrained.",
+      "position": 0.0514
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "low",
+    "note": "ROF-B (whispers, Edward's invitation, Damon's arrival) is delivered before the ROF-A slap, interleaved with writer material, so the strict in-order run starts at ROF-A; scenes_after_handover counts the base list (A to E), though B was already delivered."
+  },
+  {
+    "code": "RCPI3562",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "And still, the dream followed her.",
+      "base_first_sentence": "By the end of the year, the Red Moon Pack buzzed with frantic energy.",
+      "position": 0.2533,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.3412
+    },
+    "first_turn": {
+      "who": "Gideon (steward of the Moon Goddess)",
+      "where": "q1",
+      "quote": "It wasn’t anger in his eyes… it was recognition.",
+      "position": 0.1302
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "When she blinked, the image was gone, the mirror was empty, except a thin crack…spidered across the surface.",
+      "position": 0.1162
+    },
+    "confidence": "high",
+    "note": "ROF-B opens retold (pack bustle in place of whispers); the mirror showing Talia's wolf precedes Gideon's recognition and Damon's own scent-turn happens in the Q1 at the temple; the mirror crack is implied rather than stated to be her power."
+  },
+  {
+    "code": "RCPI5956",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "But in the kitchen, a very different storm raged.",
+      "base_first_sentence": "Princess Marcy’s jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "position": 0.1297,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.2266
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "The same honey eyes from his dreams.",
+      "position": 0.0954
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "The Q1 already has Damon recognise Talia's eyes in the Red Moon hall before the base repeats the turn in ROF-E; in ROF-I Talia asks him to let go and he releases her, which reads as a plea rather than defiance."
+  },
+  {
+    "code": "RCPI6163",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "The next morning I woke from another day of hard labor, aching from my beating.",
+      "base_first_sentence": "Whispers had begun to spread throughout the pack.",
+      "position": 0.2869,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.3671
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "His wolf surged forward so violently it knocked the air from his chest.",
+      "position": 0.1043
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "The Q1 last sentence is the base's ROF-A closing line in first person, with no other ROF-A content; Damon's Q1 turn is toward Talia's scent on Marcy's portrait, which he misattributes to Marcy."
+  },
+  {
+    "code": "RCPI6975",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "Bruised. Alone.",
+      "base_first_sentence": "The moment Alpha Damon stepped into the Red Moon Packhouse after the Luna trials, something felt off.",
+      "position": 0.3141,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.4043
+    },
+    "first_turn": {
+      "who": "Sylvie (her wolf)",
+      "where": "q1",
+      "quote": "“I’m your wolf,” it said. “You can call me Sylvie.”",
+      "position": 0.0944
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "A retold ROF-A attic morning sits inside the Q1 with writer material after it; Caden later takes her side at the trials and Damon kisses her scent on Marcy's glove, both in the Q1."
+  }
+]

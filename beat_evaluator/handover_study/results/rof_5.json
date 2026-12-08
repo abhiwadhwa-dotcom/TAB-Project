@@ -1,0 +1,290 @@
+[
+  {
+    "code": "RCPI2064",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-D",
+      "q1_last_sentence": "But her dream died in an instant.",
+      "base_first_sentence": "\"Ow!\" Talia woke with a sharp jab to her ribs.",
+      "position": 0.2457,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 1,
+      "q1_writes_own_version": null,
+      "quote": "\"Mate!\" His wolf howled in confirmation.",
+      "position": 0.3645
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "\"Mate!\" His wolf howled in confirmation.",
+      "position": 0.3645
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Her eyes didn't just burn—they blazed, glowing fierce red—the same fiery shade as her mother's ring.",
+      "position": 0.3224
+    },
+    "confidence": "high",
+    "note": "ROF-D is retold (Anna wakes Talia in the attic, not the kitchen) and ROF-A/B/C are absent; Edward taking child Talia into his pack in the Q1 was not counted as a turn because he takes her as a slave; the strength mark is an involuntary eye-glow that alters no one else's behaviour, so 'power' is a generous reading."
+  },
+  {
+    "code": "RCPI2245",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": null,
+      "base_first_sentence": "Princess Marcy’s jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "position": 0.0027,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.1409
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.1409
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "The story body opens on the base itself (the Q1 lives only in the PS blocks), so there is no Q1 last sentence."
+  },
+  {
+    "code": "RCPI3190",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "Princess Marcy entered the room to see the mess that Talia had made, the floor covered in dirty mop water.",
+      "base_first_sentence": "Her jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "position": 0.2302,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.3093
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon roared, his entire body convulsing. “Talia\\!”",
+      "position": 0.0616
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "ROF-B text (whispers, Edward, Damon arriving) appears before ROF-A with the writer’s own bucket/bond scene after it, so B sits inside the Q1 and the in-order run starts at A (A, C, D, E…); first turn is Damon crying out for Talia in the prologue bond-severing ritual."
+  },
+  {
+    "code": "RCPI3283",
+    "base": "rof",
+    "handover": {
+      "scene": null,
+      "q1_last_sentence": null,
+      "base_first_sentence": null,
+      "position": null,
+      "how_found": "fragments"
+    },
+    "base_turn": {
+      "relation": "before",
+      "scenes_after_handover": null,
+      "q1_writes_own_version": true,
+      "quote": "Their eyes met. Just for a breath, the world stilled.",
+      "position": 0.7162
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Their eyes met. Just for a breath, the world stilled.",
+      "position": 0.7162
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "low",
+    "note": "No ROF base text appears anywhere in the body (Q1-only asset, no merge), so there is no handover; the Q1 writes its own scent-and-recognition moment at the riverside."
+  },
+  {
+    "code": "RCPI3388",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-D",
+      "q1_last_sentence": "Losing her necklace and that Alpha’s cold stare.",
+      "base_first_sentence": "I fled to the kitchen.",
+      "position": 0.1764,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 1,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth at him, again and again.",
+      "position": 0.2394
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "My head snapped up and noticed a tall figure watching from the shadows—Alpha Damon himself.",
+      "position": 0.1248
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "ROF-D is retold in first person (Anna drags Talia by the hair to the guest-house towels); Talia refuses Marcy the necklace in the Q1 but Marcy takes it anyway, so it is not a strength moment."
+  },
+  {
+    "code": "RCPI3567",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "Princess Marcy entered the room to see the mess that Talia had made, the floor covered in dirty mop water.",
+      "base_first_sentence": "Her jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "position": 0.319,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "His wolf roared the truth again and again.",
+      "position": 0.4119
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "Damon roared, his entire body convulsing. “Talia\\!”",
+      "position": 0.0772
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "ROF-B text (whispers, throne room, Damon arriving) appears before ROF-A with writer material after it, so B sits inside the Q1 and the in-order run starts at A (A, C, D, E…)."
+  },
+  {
+    "code": "RCPI5981",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "And then everything went black.",
+      "base_first_sentence": "Talia woke up on the cold floor of the attic, her body barely responding.",
+      "position": 0.1491,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.257
+    },
+    "first_turn": {
+      "who": "voice inside Talia (Moon Goddess)",
+      "where": "q1",
+      "quote": "“Survive, child. Survive. The Moon Goddess watches over you.”",
+      "position": 0.1123
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "The fifth strike came down, and something inside me pushed back.",
+      "position": 0.115
+    },
+    "confidence": "high",
+    "note": "ROF-A is retold (Marcy kicks Talia awake in the attic, blood, clean it up); Damon also turns toward her in the Q1 by feeling her pain from afar; the power makes the guard hesitate but Edward orders the whipping to continue."
+  },
+  {
+    "code": "RCPI6176",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "Thinking was dangerous.",
+      "base_first_sentence": "Then the whispers started.",
+      "position": 0.1822,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.2467
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "His inner wolf howled the truth within him, again and again.",
+      "position": 0.2467
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "ROF-B is retold (whispers of Damon coming, delegation with Caden and Maya) and ROF-C/D follow before the writer’s own “ROF BASE BEGINS” marker at ROF-E; ROF-A is absent."
+  },
+  {
+    "code": "RCPI6994",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "Marcy secretly believed Talia, but she didn’t want her to know that.",
+      "base_first_sentence": "Princess Marcy's jeweled hand cracked across Talia's face.",
+      "position": 0.1943,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Mine. The word thundered through him.",
+      "position": 0.3049
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "The scent hit him before he had read a single word.",
+      "position": 0.1576
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "The candles flickered. All of them, simultaneously, in a room with no breeze.",
+      "position": 0.0767
+    },
+    "confidence": "high",
+    "note": "A whisper of Damon’s coming opens the Q1 but the writer’s matchmaking story resumes after it; the strength mark is an involuntary manifestation (flowers, candles, glasses) that Marcy interrupts, so “power” is a generous reading."
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "code": "RCPI2122",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-B",
+      "q1_last_sentence": "I washed up at the sink.",
+      "base_first_sentence": "And what I saw almost made me scream –",
+      "position": 0.152,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 2,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.396
+    },
+    "first_turn": {
+      "who": "a vision of an Alpha",
+      "where": "q1",
+      "quote": "It was an Alpha, strong, with raven dark hair and piercing eyes, reaching for me…",
+      "position": 0.082
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "afraid of me, because I glowed moonlight silver.",
+      "position": 0.054
+    },
+    "confidence": "low",
+    "note": "Base scenes B, C and D are heavily rewritten (Elders interruption invented inside C; D cut to a single word 'Soon.' with no Sylvie introduction) and base wording only resumes at FITP-E, so the handover could alternatively be read as FITP-E; strength is a recounted infant backstory glow, the first strength in present action is the C time-stop in the base."
+  },
+  {
+    "code": "RCPI3399",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "And everything was about to change.",
+      "base_first_sentence": "Down in the dungeon, I folded my worn blanket tight around my shoulders, sinking into my cot.",
+      "position": 0.214,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.46
+    },
+    "first_turn": {
+      "who": "the wolf from her dreams",
+      "where": "q1",
+      "quote": "But in her dreams, a wolf came to her.",
+      "position": 0.146
+    },
+    "strength": {
+      "kind": "power",
+      "where": "q1",
+      "quote": "They flared, violet and blinding, as radiant as the full moon itself.",
+      "position": 0.045
+    },
+    "confidence": "high",
+    "note": "Pre-A is retold with Marcy, not Edward, doing the beating; strength is the infant Talia's eyes making the serpent recoil."
+  },
+  {
+    "code": "RCPI3798",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "Or sheer cosmic coincidence?",
+      "base_first_sentence": "Talia barely had time to rest after returning to her room.",
+      "position": 0.209,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "She was almost asleep when she heard a voice",
+      "position": 0.482
+    },
+    "first_turn": {
+      "who": "Cassandra (the Seer)",
+      "where": "q1",
+      "quote": "She is a child of the moon goddess.",
+      "position": 0.082
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Suddenly, time froze.",
+      "position": 0.418
+    },
+    "confidence": "high",
+    "note": "First turn is the Seer naming Talia as Damon's mate to Damon; no Talia strength in the Q1 changes a scene (her spitting at Marcy gets her thrown in the catacombs)."
+  },
+  {
+    "code": "RCPI3963",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "The fracture shimmered, widening, until silver liquid, like blood, dripped out of the mirror and onto the floor.",
+      "base_first_sentence": "Just before midnight, Talia awakened to the sound of her door slamming open.",
+      "position": 0.244,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.422
+    },
+    "first_turn": {
+      "who": "Gideon (steward of the Moon Goddess)",
+      "where": "q1",
+      "quote": "It wasn’t anger in his eyes… it was recognition.",
+      "position": 0.129
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.355
+    },
+    "confidence": "high",
+    "note": "Pre-A is retold as a whipping for touching the mirror; the hospital scene is skipped, so D is the third base scene present after the handover (4 in base order)."
+  },
+  {
+    "code": "RCPI4042",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "The last person Alpha Damon would’ve expected to be his fated mate.",
+      "base_first_sentence": "Talia collapsed, hearing Edward and Marcy’s cruel laughter...",
+      "position": 0.221,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I was almost asleep when I heard a woman’s voice.",
+      "position": 0.415
+    },
+    "first_turn": {
+      "who": "the Moon Goddess",
+      "where": "q1",
+      "quote": "she knew that elsewhere, far far away, some lowly omega was watching the same blood moon",
+      "position": 0.217
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time froze.",
+      "position": 0.344
+    },
+    "confidence": "high",
+    "note": "The body opens on the pre-A dungeon beating, cuts away to the writer's Damon/Moon Goddess court, then returns to the beating's end, so the handover is the return; hospital is skipped."
+  },
+  {
+    "code": "RCPI4220",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "And somewhere along the way, that lie became my truth.",
+      "base_first_sentence": "For years, I grew up in the depths of the packhouse",
+      "position": 0.14,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.444
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "His eyes locked with mine.",
+      "position": 0.087
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.351
+    },
+    "confidence": "high",
+    "note": "Damon-narrated Q1 has him searching for the girl from his dreams before the hall recognition quoted as first turn."
+  },
+  {
+    "code": "RCPI4787",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "As cheers thundered above… crowning a Luna in a stolen scent.",
+      "base_first_sentence": "The guards dragged me down, shoving me through corridors and stairs like dead weight.",
+      "position": 0.251,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "It is well after midnight when I flop down on my bed and close my eyes.",
+      "position": 0.551
+    },
+    "first_turn": {
+      "who": "Sylvie",
+      "where": "q1",
+      "quote": "I’m your wolf,” it said. “You can call me Sylvie.",
+      "position": 0.091
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.473
+    },
+    "confidence": "high",
+    "note": "Pre-A is retold as Edward beating her in the dungeon after the Luna Trials; the base D scene is still present but Sylvie's first words were moved into the Q1, so D here is a later conversation, not first contact."
+  },
+  {
+    "code": "RCPI5761",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "As cheers thundered above… crowning a Luna in a stolen scent.",
+      "base_first_sentence": "The guards dragged me down, shoving me through corridors and stairs like dead weight.",
+      "position": 0.241,
+      "how_found": "scene order"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "It is well after midnight when I flop down on my bed and close my eyes.",
+      "position": 0.529
+    },
+    "first_turn": {
+      "who": "Sylvie",
+      "where": "q1",
+      "quote": "I’m your wolf,” it said. “You can call me Sylvie.",
+      "position": 0.087
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.454
+    },
+    "confidence": "high",
+    "note": "Pre-A is retold as Edward beating her in the dungeon after the Luna Trials; the base D scene is still present but Sylvie's first words were moved into the Q1, so D here is a later conversation, not first contact."
+  },
+  {
+    "code": "RCPI5438",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "It’s the most beautiful and terrifying thing I’ve ever seen…",
+      "base_first_sentence": "Numbness surrounds me.",
+      "position": 0.24,
+      "how_found": "both"
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.422
+    },
+    "first_turn": {
+      "who": "the divine silver serpent",
+      "where": "q1",
+      "quote": "It was bowing to its true queen.",
+      "position": 0.118
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.357
+    },
+    "confidence": "high",
+    "note": "The pre-A whipping is retold at the limousine and followed by the writer's black-wolf vision, so the handover is the return to the base's passing-out line; the Q1 also has its own voice in her head ('Daughter of the Goddess… Awaken')."
+  }
+]

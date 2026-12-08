@@ -1,0 +1,162 @@
+[
+  {
+    "code": "RCPI3215",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "It only worsened.",
+      "base_first_sentence": "Talia lived in the shadows, beaten, starved, shoved into the attic like trash.",
+      "how_found": "scene order",
+      "position": 0.091
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.222
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.222
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "The script joins ROF-A mid-scene at its attic/situation paragraph (the Marcy slap is omitted); B-I then follow in order. The Q1's orphanage alpha claims Marcy, not Talia, and Talia's 'That's mine!' to Marcy does not make anyone back down."
+  },
+  {
+    "code": "RCPI6370",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-F",
+      "q1_last_sentence": "Maybe… I needed to go back to the garden.",
+      "base_first_sentence": "I halted in the middle of the garden, nostrils flaring as I inhaled deeply, searching for her scent.",
+      "how_found": "both",
+      "position": 0.136
+    },
+    "base_turn": {
+      "relation": "before",
+      "scenes_after_handover": null,
+      "q1_writes_own_version": true,
+      "quote": "Sparks shot through me.",
+      "position": 0.037
+    },
+    "first_turn": {
+      "who": "Damon (his wolf)",
+      "where": "q1",
+      "quote": "“You know,” my wolf said. “Find her.”",
+      "position": 0.007
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "low",
+    "note": "This is a first-person Damon rewrite of the base. The Q1 replays ROF-F's kitchen and then pulls in G/H material (the Caden talk and Edward's study), so the base only runs in order from the garden part of ROF-F onward. ROF-E survives only as a flashback in the garden after the handover, and the Q1's own version of the turn is the midnight kitchen 'Sparks shot through me. / Mate.'"
+  },
+  {
+    "code": "RCPI1919",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "",
+      "base_first_sentence": "Princess Marcy’s jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "how_found": "both",
+      "position": 0.003
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.146
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.146
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": "",
+      "position": null
+    },
+    "confidence": "high",
+    "note": "There is no writer's Q1: the body opens on the first line of ROF-A, and the writer's own material starts only after ROF-I's 'Let me prove it to you' (the dungeon meeting, Marcy's clinic and Nora's ambush)."
+  },
+  {
+    "code": "RCPI4907",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-B",
+      "q1_last_sentence": "Her face was still covered in bruises, but that's not what took her breath away.",
+      "base_first_sentence": "The iris of her left eye was violet.",
+      "how_found": "both",
+      "position": 0.254
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 2,
+      "q1_writes_own_version": null,
+      "quote": "She was almost asleep when she heard a woman's voice.",
+      "position": 0.424
+    },
+    "first_turn": {
+      "who": "Damon (his wolf)",
+      "where": "q1",
+      "quote": "“Mate\\! It’s your fated mate\\!”",
+      "position": 0.143
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time froze.",
+      "position": 0.349
+    },
+    "confidence": "high",
+    "note": "The base is rewritten in third person with cooking-contest details, so FITP-C/E carry no fragment matches; they were placed by reading the scene order. In the Q1, Damon's wolf recognises Talia's scent in the tiramisu while Damon credits Marcy."
+  },
+  {
+    "code": "RCPI3249",
+    "base": "fitp",
+    "handover": {
+      "scene": "FITP-pre-A",
+      "q1_last_sentence": "And, most importantly, where was she now?",
+      "base_first_sentence": "Down in the dungeon, Talia folded her worn blanket tight around her shoulders, sinking into her cot.",
+      "how_found": "scene order",
+      "position": 0.202
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "I'm almost asleep when I hear a woman's voice.",
+      "position": 0.46
+    },
+    "first_turn": {
+      "who": "Damon (his wolf)",
+      "where": "q1",
+      "quote": "There was no mistaking it: she's here.",
+      "position": 0.087
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "For just a moment, time freezes.",
+      "position": 0.401
+    },
+    "confidence": "high",
+    "note": "FITP-pre-A is retold in third person with a writer's lead-in, so its fragments do not match; the handover was placed by scene order and confirmed by the Hospital, B, C and D fragments that follow."
+  }
+]

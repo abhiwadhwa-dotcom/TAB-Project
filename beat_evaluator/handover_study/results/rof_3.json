@@ -1,0 +1,290 @@
+[
+  {
+    "code": "RCPI1937",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-E",
+      "q1_last_sentence": "Because no one had touched her gently in years.",
+      "base_first_sentence": "And her body remembered, remembered the moment she had opened that door to Alpha Damon’s room only a day before,",
+      "how_found": "scene order",
+      "position": 0.177
+    },
+    "base_turn": {
+      "relation": "at",
+      "scenes_after_handover": 0,
+      "q1_writes_own_version": null,
+      "quote": "But what Talia didn’t know was that her aching desire wasn’t the only thing calling out to the Alpha in that moment",
+      "position": 0.21
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "q1",
+      "quote": "But when Alpha Damon offered a way out, she grabbed it like a lifeline.",
+      "position": 0.01
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "Q1 is a flash-forward (SUV ride, mating night); the base resumes as a remembered retelling of the suite encounter (with an added heat motif), then F onward run in order; the script returns to the flash-forward bedroom for its ending."
+  },
+  {
+    "code": "RCPI2173",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-D",
+      "q1_last_sentence": "And Talia knew, whatever came next would be worse.",
+      "base_first_sentence": "Anna shoved a stack of towels into Talia’s arms with a grin that promised new horrors.",
+      "how_found": "both",
+      "position": 0.218
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 1,
+      "q1_writes_own_version": null,
+      "quote": "Inside him, Damon's wolf roared so loudly it was like a physical blow",
+      "position": 0.254
+    },
+    "first_turn": {
+      "who": "Moon Goddess",
+      "where": "q1",
+      "quote": "Tonight, the Moon Goddess heard her prayer.",
+      "position": 0.082
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Light poured from her eyes.",
+      "position": 0.311
+    },
+    "confidence": "high",
+    "note": "D is retold in the writer's words (towels handed in the guest-wing hallway after an Omega assault that belongs to the Q1); the Q1 also adds a Damon-Marcy guest-room scene before D that is not a base scene."
+  },
+  {
+    "code": "RCPI2458",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "To Talia, it felt like hope, even though that didn't really exist around here.",
+      "base_first_sentence": "Alpha Damon's arrival sent a ripple through the compound.",
+      "how_found": "scene order",
+      "position": 0.216
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "\"Mate!\" His wolf howled in confirmation.",
+      "position": 0.321
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "\"Mate!\" His wolf howled in confirmation.",
+      "position": 0.321
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "B, C and D are retold in the writer's words with the stolen-ring thread woven through (an added garden stroll after C); in the Q1 Alpha Edward pays for her schooling, which was not counted as a turn toward her."
+  },
+  {
+    "code": "RCPI3251",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "The abuse didn’t stop there. It only worsened.",
+      "base_first_sentence": "Talia lived in the shadows, beaten, starved, shoved into the attic like trash.",
+      "how_found": "both",
+      "position": 0.08
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.228
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.228
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "Only the second half of ROF-A (her situation: attic, moldy mattress, Cinderella, silent wolf) appears, without Marcy's slap; if the slap is required to count as A, the handover is ROF-B at \"There were whispers through the pack.\""
+  },
+  {
+    "code": "RCPI3313",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "Shallow. Quiet. Burning.",
+      "base_first_sentence": "The sun stood high in the sky, bold and unbothered.",
+      "how_found": "scene order",
+      "position": 0.296
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "Damon’s wolf responded, Mate! She’s your mate!",
+      "position": 0.42
+    },
+    "first_turn": {
+      "who": "Cassandra (the Seer)",
+      "where": "q1",
+      "quote": "She nodded, her eyes darkening, \"She is a child of the moon goddess.”",
+      "position": 0.097
+    },
+    "strength": {
+      "kind": "power",
+      "where": "base",
+      "quote": "Silver light poured from her eyes, her skin glowing as though the moon itself had set her alight.",
+      "position": 0.866
+    },
+    "confidence": "low",
+    "note": "Whole run is retold in the writer's words; a retold ROF-A slap opens the body but the prophecy Q1 resumes after it; B-C-D-E-F then run in order, but the back half diverges heavily from the base (fort, blood-moon war), and earlier Q1 moments (spitting blood at Marcy, a prophecy voice through her) were not counted as strength because nothing backed down or changed."
+  },
+  {
+    "code": "RCPI3543",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "Princess Marcy entered the room to see the mess that Talia had made, the floor covered in dirty mop water.",
+      "base_first_sentence": "Her jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "how_found": "both",
+      "position": 0.276
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? Could this lowly omega, this serving girl scorned by all, truly be the fated mate he had once lost to time itself?",
+      "position": 0.372
+    },
+    "first_turn": {
+      "who": "Damon (past life)",
+      "where": "q1",
+      "quote": "Damon roared, his entire body convulsing. “Talia\\!”",
+      "position": 0.07
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "low",
+    "note": "ROF-B (whispers, Damon arriving with his Betas) plays before ROF-A inside the Q1, so the in-order run starts at A; scenes_after_handover counts the base list A to E although B was already used; first_turn is ambiguous between the past-life Damon and the Moon Goddess who chose them."
+  },
+  {
+    "code": "RCPI3989",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-A",
+      "q1_last_sentence": "",
+      "base_first_sentence": "Princess Marcy’s jeweled hand cracked across Talia’s face, carving a ring-shaped bruise into her cheek.",
+      "how_found": "both",
+      "position": 0.003
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 4,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.151
+    },
+    "first_turn": {
+      "who": "Damon",
+      "where": "base",
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.151
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "The body opens directly on the base (no writer Q1); the writer's changes are an extended alternate ending after the base run."
+  },
+  {
+    "code": "RCPI6091",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "But even buried beneath degradation, something inside her refused to die.",
+      "base_first_sentence": "On the other side of that very same palace, there were whispers through the pack.",
+      "how_found": "both",
+      "position": 0.058
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.147
+    },
+    "first_turn": {
+      "who": "the Moon",
+      "where": "q1",
+      "quote": "The Moon marked Talia at birth, making her an all powerful Luna.",
+      "position": 0.002
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "high",
+    "note": "first_turn is the Moon marking her at birth in the Q1 opening line; if a narrated birthright does not count, the first turn is Damon in ROF-E."
+  },
+  {
+    "code": "RCPI6390",
+    "base": "rof",
+    "handover": {
+      "scene": "ROF-B",
+      "q1_last_sentence": "Marcy and her best friend Nora shot daggers at her every chance they got.",
+      "base_first_sentence": "Then, in the middle of the tense silence, a messenger burst into Alpha Edward’s hall, breathless and urgent.",
+      "how_found": "scene order",
+      "position": 0.255
+    },
+    "base_turn": {
+      "relation": "after",
+      "scenes_after_handover": 3,
+      "q1_writes_own_version": null,
+      "quote": "Could it be? His inner wolf howled the truth within him, again and again.",
+      "position": 0.319
+    },
+    "first_turn": {
+      "who": "the Diadem of Artemis (sacred relic)",
+      "where": "q1",
+      "quote": "But then… the diadem started to glow.",
+      "position": 0.134
+    },
+    "strength": {
+      "kind": "none",
+      "where": null,
+      "quote": null,
+      "position": null
+    },
+    "confidence": "low",
+    "note": "The writer marks MERGE slightly earlier (at \"Next morning, Talia woke\"), but that waking and lunch passage carries on the Q1's beating; B is retold as a messenger announcing Damon; in the Q1 Mother Mira recognises her and Damon's wolf names her mate at the temple; the diadem glowing at her touch was treated as recognition, not as her own power, so strength is none."
+  }
+]
