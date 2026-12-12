@@ -18,9 +18,9 @@ is true to the show is read against `05_true_to_show.md`, whatever the shape.
 ## Before the questions — where the base begins
 
 Find the handover first (`01_base_anchors.md`). Every shape here hands over at base scene 1, 2 or 3. An
-opening whose base begins later than scene 3 has replaced more of the base than any opening that kept its
-listeners on this show, or any winner on the show these shapes were borrowed from; report it, and ask the
-writer before going further. The questions below still name its shape.
+opening whose base begins later than scene 3 has replaced more of the base than the one opening on this
+show that kept its listeners, or any winner on the show these shapes were borrowed from; report it, and ask
+the writer before going further. The questions below still name its shape.
 
 ## What the questions mean by "a stretch on another side"
 
@@ -91,7 +91,7 @@ A new shape is not a fault.
 Routed with these questions, the thirteen openings that drew cheap downloads fall as follows
 (`borrowing/routing_test.md`):
 - **Bride Auction** — RCPI8818, which kept its listeners; and RCPI8858, NCPI8698, RCPI8442, RCPI8645,
-  which lost theirs on what they sold around the turn. The four that lost also handed over past scene 3.
+  which lost theirs on what they sold around the turn. Of those four, RCPI8442 and RCPI8645 handed over at scene 6, past every merge point; RCPI8858 and NCPI8698 midway through scene 3.
 - **The stolen throne** — RCPI8820, NCPI9469, RCPI8612, all of which lost their listeners.
 - **Two threads closing** — NCPI8867, RCPI8967, both of which lost their listeners.
 - **The Retrieval** and **The price already taken** — none.

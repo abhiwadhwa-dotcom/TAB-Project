@@ -11,7 +11,7 @@ them — *The stolen throne* and *Two threads closing* — have run on this show
 their listeners on what they sold around the turn; two have not run here at all. *Bride Auction* itself
 also ran inside four promos that lost their listeners. Each entry's status line gives the scripts.
 
-**What they share.** Every shape hands over at base scene 1, the throne room. Every shape has a turn of
+**What they share.** Every shape's example path hands over at base scene 1, the throne room; scenes 2 and 3 are also merge points, and an opening handing in there meets what those scenes take for granted (`01_base_anchors.md`; `11_writing_rules.md`, habit 5). Every shape has a turn of
 its own before the handover, and every turn is the show's premise — Isobel given to the Dragon King —
 rather than anything about what she is. That kind of turn does not by itself keep listeners: two promos
 with it lost theirs on bloodline and curse claims sold around it. What keeps listeners is the whole
@@ -37,7 +37,7 @@ show* at the end of each list.
 
 ## 1. Bride Auction
 
-**Status.** Ran on this show once (RCPI8818, CPI $3.34 on $114 spend). It drew downloads and kept its listeners — the only one of thirteen cheap-download promos to do so. One script: a single observation, not proof. The same shape — Isobel present as she is bought or claimed — also ran in RCPI8858, NCPI8698, RCPI8442 and RCPI8645, which drew cheap downloads and lost their listeners on what they sold around the turn; all four also handed over past scene 3 (`10_shape_routing.md`).
+**Status.** Ran on this show once (RCPI8818, CPI $3.34 on $114 spend). It drew downloads and kept its listeners — the only one of thirteen cheap-download promos to do so. One script: a single observation, not proof. The same shape — Isobel present as she is bought or claimed — also ran in RCPI8858, NCPI8698, RCPI8442 and RCPI8645, which drew cheap downloads and lost their listeners on what they sold around the turn; two of them (RCPI8442, RCPI8645) handed over at scene 6, past every merge point, and two (RCPI8858, NCPI8698) midway through scene 3 (`07_winning_openings.md`).
 
 **The shape.** The listener is dropped blind into Isobel's terror — hooded, bound, on a platform,
 hearing herself sold — and is made to feel the full humiliation of a princess priced like livestock
@@ -476,9 +476,9 @@ Scene 1's own event, Gareth telling her she has been sold and threatening Myron 
 - **She goes willingly.** *(from TAB)* She asks to be taken up, or chooses to face Gareth. Without the jailer's threat she has agency, and the listener stops feeling that she is being delivered to her fate by the man who wronged her. *(Not seen on this show.)*
 - **Selling what she is.** *(this show)* The turn or any beat before it shows her hidden nature: the pendant as a power or key, her grandmother's voice or promise, her bloodline, a secret in her blood from her mother, or signs in her body. Listeners download for it and leave, because episodes 6–20 do not give it. The bloodline is first named in ch 27, the grandmother first mentioned in ch 43, the pendant arrives in ch 76, and the blood secret is never given in 100 chapters (`05_true_to_show.md`, held-back table and "Claims that broke the promos"; `07_winning_openings.md`, 12 scripts). *(On this show: consistent with what lost listeners after download.)*
 - **Damon needs her to lift his curse.** *(this show)* Damon buys her because only a bride his dragon accepts can cure him, or for what her bloodline might cure. This is invented and contradicts the show, where his illness is only hinted in the first 20 chapters and nothing makes a bride its cure (`05_true_to_show.md`, "Invented and contradicting the show", six of the twelve). *(On this show: consistent with what lost listeners after download.)*
-- **His mother on a pyre.** *(this show)* If the opening touches why Damon hates her line, his mother's body must not be burned in the courtyard. In the show her grave is empty and her body never came back (`05_true_to_show.md`, NCPI8867; ch 49).
+- **His mother on a pyre.** *(this show)* If the opening touches why Damon hates her line, his mother's body must not be burned in the courtyard. In the show her grave is empty and her body never came back (`05_true_to_show.md`, NCPI8867; ch 49). *(On this show: consistent with what lost listeners after download.)*
 
---- *(On this show: consistent with what lost listeners after download.)*
+---
 
 #### Not a fault on this show — the opening that kept its listeners does it
 
@@ -713,13 +713,13 @@ Gareth's summoned prisoner — he has sent for her.
 - **Damon needs a bride to cure him** *(this show)*. The envoy explains that the king needs a bride to
   lift a curse. Six of the twelve losing promos invented this, and it contradicts the show
   (`05_true_to_show.md`, "Invented and contradicting the show"). *(On this show: consistent with what lost listeners after download.)*
+- **The ring can be found again.** *(this show)* If the ring survives the turn whole — set in a chest, on a cushion, among the bridal goods — the listener learns in scene 1 that the bride is her and expects to find the ring in Drakovia. Episodes 6–20 never return to it. It ends at the turn, destroyed. *(Not tested as a fault on this show: RCPI8818 loses its keepsake whole and kept its listeners, but the keepsake is not what its opening builds to; in this shape the ring is.)*
+- **The ring reads as the pendant.** *(this show)* Losing promos used a mother's heirloom hidden on her body and torn from her as the pendant beat (`07_winning_openings.md`: RCPI8442, RCPI8819, RCPI8820, NCPI8867), and the show holds the pendant back to ch 76. The ring is plain gold, never emerald, never scaled, never her grandmother's, never called a pendant, not handed to her at the murders as a losing promo's pendant was (NCPI8867), not hidden on her body and not thrown into flames as RCPI8820's pendant was. The show has a second ring later — Gareth sends her brother's ring (ch 89) — so hers is her mother's, named as such. *(On this show: consistent with what lost listeners after download — the pendant beat of the losing promos.)*
 
 #### Not a fault on this show — the opening that kept its listeners does it
 
 RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
 
-- **The ring can be found again.** *(this show)* If the ring survives the turn whole — set in a chest, on a cushion, among the bridal goods — the listener learns in scene 1 that the bride is her and expects to find the ring in Drakovia. Episodes 6–20 never return to it. It ends at the turn, destroyed.
-- **The ring reads as the pendant.** *(this show)* Losing promos used a mother's heirloom hidden on her body and torn from her as the pendant beat (`07_winning_openings.md`: RCPI8442, RCPI8819, RCPI8820, NCPI8867), and the show holds the pendant back to ch 76. The ring is plain gold, never emerald, never scaled, never her grandmother's, never called a pendant, not handed to her at the murders as a losing promo's pendant was (NCPI8867), not hidden on her body and not thrown into flames as RCPI8820's pendant was. The show has a second ring later — Gareth sends her brother's ring (ch 89) — so hers is her mother's, named as such.
 - **The past is rewritten** *(this show)*. She was raised somewhere other than Gareth's dungeon (an
   orphanage, a servants' hall) after the murders. The show has months in his dungeon (ch 1), and
   RCPI8612's orphanage contradicted it (`05_true_to_show.md`).
@@ -846,7 +846,7 @@ It is an event the show delivers. Gareth sells her to Damon, and Damon hates her
 
 RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
 
-- **The camera lingers on Gareth's or the jailer's pleasure.** *(from TAB, one story only — a lead, not a rule)* Several beats sit with Gareth gloating over her suffering. The listener starts expecting to see him paid back inside the opening, and the base does not give that.
+- **The camera lingers on Gareth's or the jailer's pleasure.** *(from TAB, one story only — a lead, not a rule; RCPI8818's beats 11–12 rest on Gareth smiling at the sale)* Several beats sit with Gareth gloating over her suffering. The listener starts expecting to see him paid back inside the opening, and the base does not give that.
 - **It invents something the show contradicts.** *(this show)* Damon's mother burned on a pyre (her grave is empty, ch 49), or Isobel raised in an orphanage (she was in Gareth's dungeon, ch 1) (`05_true_to_show.md`, "Invented and contradicting the show").
 
 ---

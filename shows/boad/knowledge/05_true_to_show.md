@@ -73,7 +73,10 @@ Each of these appeared in one or more of the twelve cheap-download promos whose 
   blood, a beacon fire bends to her, her hair burns back to gold, a rat bows to her blood (RCPI8612,
   RCPI8298, RCPI8819, RCPI8820, NCPI8867, NCPI9469).
 
-**Invented and contradicting the show:**
+**Invented and contradicting the show.** The first is a promise — a reason to keep listening — and is
+part of what lost these listeners. The last two are facts stated in passing; RCPI8818 carries one such
+line (an orphanage) and kept its listeners, so a contradicted fact is a correction for the writer, not on
+its own what loses the listener:
 - Damon is dying of a curse that only a bride his dragon accepts can lift, so he needs her to survive
   (six of the twelve). In the show his illness is only hinted in the first twenty chapters, and nothing
   makes a bride its cure.
