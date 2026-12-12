@@ -23,8 +23,15 @@ The moment is the line where the turn happens in the scene. A line that foretell
 saying it will come — places nothing. Kindness that leaves the protagonist's situation as it was is
 part of the suffering, and the turn is still ahead.
 
-**The merge points are every scene start from the base's first scene up to and including the scene
-that holds that moment.** Which of them the opening hands into is the writer's choice.
+**The base also has to carry the promo.** A long promo is mostly base: the opening is a short run-in
+and the base takes the listener to the cliffhanger. So the handover comes within the first quarter of
+the base, measured by its length — the base still runs for at least three-quarters of itself after it.
+
+**The merge points are every scene start from the base's first scene that meets both conditions:
+before the scene holding that moment, or that scene itself, and starting within the first quarter of the
+base.** Which of them the opening hands into is the writer's choice. Where the moment falls inside the
+first quarter, the list ends at its scene; where it falls later, the list ends at the last scene starting
+within the first quarter.
 
 ## How to apply it to a base
 
@@ -34,7 +41,9 @@ that holds that moment.** Which of them the opening hands into is the writer's c
 3. **Read the scenes in order for the first moment** the listener sees anything turn the protagonist's
    way, in any of the three forms. Record the scene, the line (quoted), the form, who or what brings
    it, and why nothing earlier qualifies.
-4. **List the merge points** — scene 1 through the scene holding that moment.
+4. **List the merge points** — scene 1 onward, up to whichever comes first: the scene holding that
+   moment, or the last scene that starts within the first quarter of the base. Give each scene's start as a
+   fraction of the base's length, computed rather than estimated.
 5. **For each merge point, write what that scene takes for granted when it starts:** where the
    protagonist is, what has been done to them, who holds power over them, what they know and do not
    know, and who or what the scene treats as already familiar to the listener. Each item cites the

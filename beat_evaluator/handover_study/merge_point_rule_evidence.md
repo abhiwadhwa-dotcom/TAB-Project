@@ -32,6 +32,23 @@ The one that does not, RCPI6370, retells the base from Damon's side and was mark
 Earlier wordings failed: phrased as the heroine's standing changing, the reader skipped Damon's scent
 in ROF because she does not know of it. The rule is about what the listener sees.
 
+## The length condition (added 2026-12-12)
+
+Applied to Bride of a Dragon, the turn rule alone listed every scene of the base as a merge point,
+because that base's turn is its cliffhanger. A handover there would leave almost no base to run, and
+the promo would no longer be a long promo on that base (raised by Abhi). Measured on the winners, by the
+share of the base text each one skips:
+
+- ROF, 34 winners with a base scene: median 4%; most skip 2% or 4%; the furthest 20% (RCPI6370, the
+  full retelling marked low confidence), the next 10%.
+- FITP, 23 winners: 19 skip nothing; the furthest 21% (three winners handing over at the violet eye).
+- Bride of a Dragon's cracked promo, RCPI8818: skips nothing.
+
+No winner skips more than about a fifth of its base. The limit is set at a quarter, so that every winner
+sits inside it — the three FITP winners at 21% included — and the condition removes no evidence the rule
+was built on. On Bride of a Dragon it leaves scenes 1–3
+(starting at 0%, 13% and 15% of the base); scene 4 starts at 32%.
+
 ## What it does not say
 
 - It does not separate winners from losers: TAB's losers hand over in the same places. It says where a
