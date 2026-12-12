@@ -15,30 +15,44 @@ is true to the show is read against `05_true_to_show.md`, whatever the shape.
 
 ---
 
+## Before the questions — where the base begins
+
+Find the handover first (`01_base_anchors.md`). Every shape here hands over at base scene 1, 2 or 3. An
+opening whose base begins later than scene 3 has replaced more of the base than any opening that kept its
+listeners on this show, or any winner on the show these shapes were borrowed from; report it, and ask the
+writer before going further. The questions below still name its shape.
+
+## What the questions mean by "a stretch on another side"
+
+A stretch on another side is a run of beats in which Isobel is not present and the listener is with
+someone else — Damon in Drakovia, Gareth on his throne, an envoy, a court. A prologue before Isobel first
+appears counts as a stretch. A narrator jumping ahead in Isobel's own telling — *"What I didn't know…"* —
+is not a stretch on another side; it stays with her.
+
 ## Five questions, in this order
 
-Every question is about the body of the opening — its beats from the first line to the handover. None
-asks which base scene it hands into.
+Every question is about the body of the opening — its beats from the first line to the handover.
 
-### Q1. Is Isobel there when she is sold — does she see or hear herself bought, before the base begins?
+### Q1. Is Isobel there when she is sold, knowing it is her — does she see or hear herself bought or claimed, before the base begins?
 
 - **Yes** → **Bride Auction**. Stop here.
   She stands in the room where the Dragon King, or his envoy, takes her: bid for, bought, claimed in
-  front of others. The listener learns the sale with her, not ahead of her.
+  front of others. The listener learns the sale with her, not ahead of her. Seeing part of a sale without
+  knowing it is hers is a No.
 - **No** → Q2.
 
-### Q2. Does the opening cut away from Isobel to the Dragon King's side more than once?
+### Q2. Does the opening give the Dragon King's side two or more separate stretches?
 
 - **Yes** → **Two threads closing**. Stop here.
   Her story and Damon's run side by side — scenes of him, in his court, hearing whose daughter is
   offered and voicing his hatred — and only the listener sees them closing.
 - **No** → Q3.
 
-### Q3. Does the opening cut away from her once, to the scene where the sale is settled without her?
+### Q3. Does the opening give one stretch on another side — Gareth's or the Dragon King's — in which the sale is settled without her?
 
 - **Yes** → **The stolen throne**. Stop here.
-  The opening stays with her through what was taken from her, then shows the sale agreed on Gareth's
-  side, away from her. The listener knows where she is being sent; she does not.
+  The opening stays with her through what was taken from her, and in one stretch away from her the sale
+  is offered and accepted — on Gareth's side or on the Dragon King's. The listener knows where she is being sent; she does not.
 - **No** → Q4.
 
 ### Q4. Does Isobel go after something taken from her, and reach the turn through her own pursuit?
@@ -72,14 +86,17 @@ run the rest of the evaluation on what holds for every shape here, from `09_open
 
 A new shape is not a fault.
 
-## The check on the base
-
-Every shape here hands over at base scene 1, 2 or 3 (`01_base_anchors.md`). An opening whose base
-begins later than scene 3 has replaced more of the base than any opening on this show or on the show
-these shapes were borrowed from has done; say so and ask the writer before going further.
-
 ## Where each shape's evidence stands
 
-- **Bride Auction** ran on this show once (RCPI8818) and kept its listeners.
-- **The other four** are borrowed from *The Alpha's Bride* and are untested here. Their entries say
-  which of their devices have run on this show inside promos that lost their listeners for other reasons.
+Routed with these questions, the thirteen openings that drew cheap downloads fall as follows
+(`borrowing/routing_test.md`):
+- **Bride Auction** — RCPI8818, which kept its listeners; and RCPI8858, NCPI8698, RCPI8442, RCPI8645,
+  which lost theirs on what they sold around the turn. The four that lost also handed over past scene 3.
+- **The stolen throne** — RCPI8820, NCPI9469, RCPI8612, all of which lost their listeners.
+- **Two threads closing** — NCPI8867, RCPI8967, both of which lost their listeners.
+- **The Retrieval** and **The price already taken** — none.
+- **No shape** — RCPI8298, RCPI8819, RCPI9087.
+
+Every shape that has run on this show has run in promos that lost their listeners; only Bride Auction
+has also run in one that kept them. The shape names how an opening is built. Whether it keeps listeners
+is read against `05_true_to_show.md`.

@@ -6,9 +6,10 @@ stage ends, and what the stage tells the listener, checked against the show. Eac
 path, beat by beat.
 
 **Where the evidence comes from.** One shape ran on this show and kept its listeners (*Bride Auction*,
-RCPI8818 — one script). Four are borrowed from *The Alpha's Bride*, rebuilt in this show's terms, and not
-yet tested here. Each entry's status line says which, and where a borrowed device has already run on
-this show inside a promo that lost its listeners.
+RCPI8818 — one script). Four are borrowed from *The Alpha's Bride* and rebuilt in this show's terms. Two of
+them — *The stolen throne* and *Two threads closing* — have run on this show only inside promos that lost
+their listeners on what they sold around the turn; two have not run here at all. *Bride Auction* itself
+also ran inside four promos that lost their listeners. Each entry's status line gives the scripts.
 
 **What they share.** Every shape hands over at base scene 1, the throne room. Every shape has a turn of
 its own before the handover, and every turn is the show's premise — Isobel given to the Dragon King —
@@ -36,7 +37,7 @@ show* at the end of each list.
 
 ## 1. Bride Auction
 
-**Status.** Ran on this show once (RCPI8818, CPI $3.34 on $114 spend). It drew downloads and kept its listeners — the only one of thirteen cheap-download promos to do so. One script: a single observation, not proof.
+**Status.** Ran on this show once (RCPI8818, CPI $3.34 on $114 spend). It drew downloads and kept its listeners — the only one of thirteen cheap-download promos to do so. One script: a single observation, not proof. The same shape — Isobel present as she is bought or claimed — also ran in RCPI8858, NCPI8698, RCPI8442 and RCPI8645, which drew cheap downloads and lost their listeners on what they sold around the turn; all four also handed over past scene 3 (`10_shape_routing.md`).
 
 **The shape.** The listener is dropped blind into Isobel's terror — hooded, bound, on a platform,
 hearing herself sold — and is made to feel the full humiliation of a princess priced like livestock
@@ -389,7 +390,7 @@ Quoted lines in this path are example wording for a writer to build from, not te
 
 ## 3. The stolen throne
 
-**Status.** Borrowed from TAB's arc ROF-D, which rests on 11 distinct winning stories there at most (its file counts 11 scripts and leaves the distinct count unstated). Not yet tested on Bride of a Dragon as a whole. Its turn-side beat — the sale settled on Gareth's side, away from her — ran inside two promos that lost their listeners on other claims (NCPI9469, RCPI8967; `07_winning_openings.md`).
+**Status.** Borrowed from TAB's arc ROF-D, which rests on 11 distinct winning stories there at most (its file counts 11 scripts and leaves the distinct count unstated). On this show the shape — one stretch away from her in which the sale is settled — ran in RCPI8820, NCPI9469 and RCPI8612, each with a curse, pendant or hidden-nature claim, and all three lost their listeners (`10_shape_routing.md`; `07_winning_openings.md`). It has not been run without those claims.
 
 **The shape.** The opening makes the listener a witness to a theft and keeps a ledger of it. It starts on the night Isobel's parents are murdered in front of her, then shows her uncle Gareth on her father's throne in her father's crown, calling her father a traitor while nobody speaks for her. Her punishment is months in his dungeon, and her love for her brother is what keeps her obedient. Everything she is allowed to want shrinks until one private want comes back, and only the listener sees it: Myron alive, Gareth destroyed. Then, away from her, the turn: Gareth's offer is answered — the Dragon King accepts the princess of Valmere, and his brides die. From that point the listener knows where she is going and she does not. A jailer drags her up toward the throne room. She expects a beating or death and braces to face the man she dreams of destroying. The listener walks her in knowing he is about to hand her to someone worse.
 
@@ -745,7 +746,7 @@ Quoted lines in this path are example wording for a writer to build from, not te
 
 ## 5. Two threads closing
 
-**Status.** Borrowed from TAB's arc FITP-T4, which rests on 2 distinct winning stories there. On this show the two-thread structure has run twice (RCPI8820, NCPI8867), each with a curse or pendant claim, and both lost their listeners (`07_winning_openings.md`). It has not been run without those claims.
+**Status.** Borrowed from TAB's arc FITP-T4, which rests on 2 distinct winning stories there. On this show the two-thread structure has run twice (NCPI8867, RCPI8967), each with a curse or bloodline claim, and both lost their listeners (`10_shape_routing.md`; `07_winning_openings.md`). It has not been run without those claims.
 
 **The shape.** The opening runs two stories that never touch. One is Isobel in her uncle's dungeon, starved, beaten, holding on for her brother. The other is in Drakovia: Gareth's envoy offers the Dragon King a bride, and the Dragon King hears whose daughter she is. Isobel cannot see the second story. The listener is the only one who holds both, and the feeling is watching the gap between them close. First the listener simply has both stories. Then comes the ache of watching her small hope run toward a man who already hates her by name. Then the dread peaks as the bargain is struck and she is beaten in her cell, unaware of it. The opening hands over as she is dragged into the throne room. The listener knows more than at any earlier point: the sale is done, the buyer wants her to suffer, and she is about to learn it. They are dreading the moment she finds out and want to see her face when she does.
 
