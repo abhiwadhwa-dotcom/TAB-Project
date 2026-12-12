@@ -1,0 +1,136 @@
+{
+  "base": "BOAD",
+  "protagonist": "Isobel, princess of Valmere, starved and beaten after a year in her uncle's dungeon",
+  "opening_situation": "Isobel is shoved onto her knees in her father's throne room before her uncle Gareth, who killed her parents, and he sells her as a bride to the Dragon King, whose five earlier brides never came back, holding her brother's life over her so she cannot refuse.",
+  "scenes": [
+    {
+      "n": 1,
+      "events": "Gareth, on her father's throne, tells Isobel he has traded her to Damon the Dragon King to spare the kingdom, chokes her, and threatens to skin her brother Myron alive if she refuses.",
+      "protagonist_feels": "defiant rage collapsing into helpless terror, held up by love for her brother",
+      "listener_state": "outraged at Gareth and dreading the Dragon King; wants Isobel to survive and Gareth to pay",
+      "power": "Gareth holds everything: the throne, her body, and her brother's life, and uses the threat to Myron to force her compliance",
+      "threat": "her life, sold to a king whose brides all died, and her brother's life if she resists",
+      "assumes": "nothing beyond what the scene itself sets up; it opens on her arrival before Gareth and explains the sale and the threat",
+      "quote": "And my uncle had just sold me to a monster."
+    },
+    {
+      "n": 2,
+      "events": "Isobel is washed, powdered and dressed so the marks of starvation and beating are hidden, and sees herself as a ghost bride.",
+      "protagonist_feels": "numb, already-dead resignation",
+      "listener_state": "pity and dread; waiting for the Dragon King to arrive",
+      "power": "Gareth's household, preparing her as goods to hand over",
+      "threat": "her life, as the bride being delivered to a king who kills his brides",
+      "assumes": "that she has been sold to the Dragon King and has been starved and beaten in captivity",
+      "quote": "Like a corpse someone had dressed up and propped against a wall."
+    },
+    {
+      "n": 3,
+      "events": "Damon arrives, hears Gareth call her father a traitor, looks at Isobel with open hatred, has her locked in a cage, and tells her she will pay for her father's sins with her life.",
+      "protagonist_feels": "silenced fury at Gareth's lie and cold bewilderment at Damon's hatred",
+      "listener_state": "shocked that the new captor is worse and hates her personally; wants to know why",
+      "power": "passes from Gareth to Damon, who owns her outright and treats her as an object to be punished",
+      "threat": "her life, now forfeit to a man who wants her dead for something her father did",
+      "assumes": "that Gareth is her parents' murderer, that she has been sold to the feared Dragon King, and that her brother's life binds her silence",
+      "quote": "This is not a marriage, it is your prison. You are my prisoner, little princess, and you will pay for the sins of your father, with your life."
+    },
+    {
+      "n": 4,
+      "events": "From the cage Isobel sees Damon's cliffside castle, carved with dragons and built like a trap.",
+      "protagonist_feels": "awed fear",
+      "listener_state": "foreboding; senses the castle hides something",
+      "power": "Damon, carrying her caged into his realm",
+      "threat": "her life, inside a castle built to trap",
+      "assumes": "that she is Damon's caged prisoner being taken from home",
+      "quote": "It was built to contain secrets."
+    },
+    {
+      "n": 5,
+      "events": "A guard yanks her from the cage; Damon orders her kept in her chambers until it is time and no one answers her question.",
+      "protagonist_feels": "disoriented, ignored",
+      "listener_state": "uneasy suspense; wants to know what she is being kept for",
+      "power": "Damon, giving orders about her without speaking to her",
+      "threat": "an unnamed fate waiting at 'the time'",
+      "assumes": "that Damon is her captor and hates her",
+      "quote": "Nobody answered. I entered the chamber with a thousand questions."
+    },
+    {
+      "n": 6,
+      "events": "Lira dresses her in crimson for the Trial by Fire, tells her no princess has survived it, says she cannot help, and whispers that Isobel's father killed Damon's mother.",
+      "protagonist_feels": "fear hardened into the will to live for her brother, then the ground falling away at her father's crime",
+      "listener_state": "dread now has a name; the hatred has a reason; wants to know if the accusation is true",
+      "power": "Damon, through the trial he has arranged; Lira is kind but powerless",
+      "threat": "death in a trial no one has survived",
+      "assumes": "that she has been carried to the Dragon King's castle as his prisoner and does not know why he hates her",
+      "quote": "\"Your father murdered the King's mother. In the Drakovian war. Eleven years ago.\""
+    },
+    {
+      "n": 7,
+      "events": "Selene slaps her to her knees before the court; Damon declares she will be his wife; the council demands the Trial by Fire and Damon smiles coldly and sets it for dawn.",
+      "protagonist_feels": "humiliated, then hopeless as she understands she was brought here to die",
+      "listener_state": "anger at Selene and Damon, and a sharpened question of what Damon is planning; dawn is now a deadline",
+      "power": "Damon, with the court, Selene, the Dowager and Ronan all ranged against her",
+      "threat": "her life at dawn, with three new enemies at court",
+      "assumes": "that Damon caged her and blames her for her father's sins",
+      "quote": "He had brought me here to die."
+    },
+    {
+      "n": 8,
+      "events": "Isobel lies awake fearing the trial and what will happen to Myron if she dies, and prays.",
+      "protagonist_feels": "dread, and refusal to die because her brother needs her",
+      "listener_state": "held breath before the trial; wants her to find a way",
+      "power": "no one in the room; the trial and Gareth's threat hang over her",
+      "threat": "her life at dawn, and Myron's life if she dies",
+      "assumes": "that the Trial by Fire comes at dawn and that her brother's life depends on her",
+      "quote": "If I died tomorrow, who would protect Myron?"
+    },
+    {
+      "n": 9,
+      "events": "Damon drags her off the bed and warns that refusing the trial would be worse than the dragon.",
+      "protagonist_feels": "pleading fear, then shock at the word dragon",
+      "listener_state": "the threat has grown a body; wants to see what waits below",
+      "power": "Damon, physically, and through the trial he forces on her",
+      "threat": "death by a dragon, or worse if she refuses",
+      "assumes": "that Damon hates her for her father and that a trial awaits her",
+      "quote": "There was a dragon beneath this castle. Were they going to let it devour me?"
+    },
+    {
+      "n": 10,
+      "events": "Guards take her down sweltering, glowing tunnels and mock her weakness.",
+      "protagonist_feels": "exhausted humiliation, afraid they are right",
+      "listener_state": "rising dread as the heat builds; quiet anger at the guards",
+      "power": "the guards, who handle and mock her",
+      "threat": "a quick death in the trial",
+      "assumes": "that she is the princess of Valmere, a year in a dungeon, being taken to a trial with a dragon",
+      "quote": "\"Just pray it kills you quick,\" the first one said, yanking me forward."
+    },
+    {
+      "n": 11,
+      "events": "Before the council, a smiling Selene and an unmoved Damon, Isobel accepts the trial for Myron's sake, is told to bring back a golden scale, and is shoved through as the gate locks.",
+      "protagonist_feels": "last hope in Damon dying, then lonely acceptance of death",
+      "listener_state": "maximum dread; wants someone to stop it and knows no one will",
+      "power": "Damon and the council, who send her in and lock the gate",
+      "threat": "her life, alone with whatever is behind the gate",
+      "assumes": "that the Crucible has killed five brides, who the court figures are, and that Gareth will kill Myron if she refuses",
+      "quote": "I was alone."
+    },
+    {
+      "n": 12,
+      "events": "The dragon emerges and its tail throws her into the wall; a black dragon scale pierces her flesh, she yanks it out bleeding and screams at the dragon to get it over with; the dragon stops, sniffs her blood, and breathes molten-gold fire.",
+      "protagonist_feels": "terror breaking into rage, then surrender",
+      "listener_state": "at the dragon's halt, a jolt: something about her blood matters; wants to know what the dragon smelled and whether she lives",
+      "power": "the dragon, which holds her life and then pauses over her blood",
+      "threat": "death by fire",
+      "assumes": "that she is alone in the trial and has come for a scale, and that Damon and the council wait beyond the gate",
+      "quote": "It sniffed again, slower this time. More careful. Its eyes narrowed, focusing on something. On me. On my blood.",
+      "quote_source": "story_bible.md section 6 (show's own ending; the base file's last scene is the promo writer's)"
+    }
+  ],
+  "first_turn": {
+    "scene": 12,
+    "form": "claim",
+    "quote": "The dragon stopped.",
+    "quote_source": "story_bible.md section 6"
+  },
+  "curve": "The base opens at full injustice — sold, choked, her brother's life held over her — and the listener's outrage at Gareth is immediately overtaken by fear when Damon proves worse and hates her personally. From scene 3 to scene 7 the feeling rises in steps of new knowledge rather than new suffering: the trial no one survives, her father's alleged murder of Damon's mother, and the court's realisation that she was brought here to die, with dawn set as a deadline. Scenes 8 to 11 hold the dread at a slow descent with no relief, every possible rescuer (Lira, Damon's mercy, the council) refusing her, until she is locked in alone. The listener is waiting for one thing to go her way, and the first is the dragon stopping at her blood.",
+  "engine": "Why did the dragon stop at the smell of Isobel's blood — what is in her that it recognised?"
+}

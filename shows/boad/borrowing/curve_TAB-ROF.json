@@ -1,0 +1,134 @@
+{
+  "base": "TAB-ROF",
+  "protagonist": "Talia",
+  "opening_situation": "Talia, a wolfless orphaned omega serving in the Red Moon pack kitchen, is struck across the face by Princess Marcy and ordered to clean up her own blood from the floor.",
+  "scenes": [
+    {
+      "n": 1,
+      "events": "Marcy slaps Talia bloody in the kitchen and orders her to clean it up, while the narrator foretells that Alpha Damon will soon catch her scent.",
+      "protagonist_feels": "numb resignation to abuse",
+      "listener_state": "outrage at the casual cruelty and pity for Talia, held up by a promise that her fate is about to change; wants the change to arrive",
+      "power": "Marcy, the princess, holds total power and uses it by hitting Talia and making her scrub up her own blood",
+      "threat": "her body and safety under daily beatings; nothing yet to lose beyond that",
+      "assumes": "nothing beyond the genre; the scene introduces Talia, Marcy and the abuse itself",
+      "quote": "Talia was resigned to the abuse."
+    },
+    {
+      "n": 2,
+      "events": "Talia's life in the attic is laid out: labor, starvation, a tattered Cinderella book, and a wolf that went silent years ago.",
+      "protagonist_feels": "hopeless loneliness, a buried longing",
+      "listener_state": "deep pity and a sharpened wish for rescue; wants to know what could bring her wolf back",
+      "power": "the whole pack, through years of beating and starving her into the attic",
+      "threat": "any remaining hope or self; her wolf is already gone",
+      "assumes": "that Talia is the abused servant the listener should care for",
+      "quote": "She knew fairytales didn’t come true. Not for her."
+    },
+    {
+      "n": 3,
+      "events": "Talia wakes in the attic aching from her beating.",
+      "protagonist_feels": "physical exhaustion and pain",
+      "listener_state": "the suffering holds; the listener waits for something to break the routine",
+      "power": "her abusers, offstage, through the beating she carries",
+      "threat": "her health under continuing labor and beatings",
+      "assumes": "who 'she' is and that she is beaten and worked daily",
+      "quote": "She woke from another day of hard labor, aching from her beating."
+    },
+    {
+      "n": 4,
+      "events": "Whispers run through the pack that a visitor, Alpha Damon, is coming.",
+      "protagonist_feels": "not shown; the pack's breathless anticipation",
+      "listener_state": "a lift of anticipation; the foretold rescuer is named and the listener wants him to arrive",
+      "power": "no one acts on Talia here; the coming Alpha is the new weight in the house",
+      "threat": "unchanged; her place under the pack",
+      "assumes": "the pack Talia serves in, and that Damon's name should carry weight",
+      "quote": "There were whispers through the pack. Electric, hushed, breathless. A visitor was coming."
+    },
+    {
+      "n": 5,
+      "events": "Damon is introduced as the most powerful, untouchable Alpha who scorns love and rejects every bride.",
+      "protagonist_feels": "absent from the scene",
+      "listener_state": "awe and attraction to Damon, and a romantic challenge: wants to see this man undone by love",
+      "power": "Damon holds power over the whole realm, used to refuse and intimidate",
+      "threat": "for Talia, nothing new; the listener senses the man who could save or crush her",
+      "assumes": "a world of packs, Alphas and Lunas",
+      "quote": "Love was a distraction, an attempt to tame him. And Damon would never be tamed."
+    },
+    {
+      "n": 6,
+      "events": "Alpha Edward invites Damon to meet his daughter Marcy, who means to make him hers.",
+      "protagonist_feels": "absent from the scene",
+      "listener_state": "dread and rivalry: Talia's tormentor is aimed at the hero; wants Marcy to fail",
+      "power": "Edward and Marcy hold political power and use it to bid for Damon",
+      "threat": "that Talia's abuser gains a powerful mate",
+      "assumes": "Damon is known and Marcy is the cruel princess",
+      "quote": "He invited Damon to meet his daughter, Princess Marcy, beautiful, cunning, cruel. She intended to make him hers."
+    },
+    {
+      "n": 7,
+      "events": "Talia, in the kitchen, fears what Marcy will become as Damon's Luna.",
+      "protagonist_feels": "fear of worse cruelty to come",
+      "listener_state": "dread for Talia's future; wants the match to fail",
+      "power": "Marcy, whose cruelty could grow with a powerful mate",
+      "threat": "worse abuse if Marcy becomes Luna",
+      "assumes": "Marcy's cruelty, the planned union, and the failed brides before",
+      "quote": "Would Marcy’s cruelty only intensify as Luna to such a powerful Alpha?"
+    },
+    {
+      "n": 8,
+      "events": "Damon arrives on Red Moon grounds with his Betas Caden and Maya and senses no one there can be trusted.",
+      "protagonist_feels": "absent from the scene",
+      "listener_state": "relief that Damon sees through the pack; wants him to see what they do to Talia",
+      "power": "Damon, a wary outsider whose wolf reads the pack as untrustworthy",
+      "threat": "unchanged for Talia",
+      "assumes": "Damon, the Red Moon pack, and the visit are already known",
+      "quote": "Damon didn’t need confirmation, he already knew: no one in the Red Moon Pack could be trusted."
+    },
+    {
+      "n": 9,
+      "events": "At the feast Marcy and Nora both hunger for Damon, and Luna Layla sends Marcy to his room.",
+      "protagonist_feels": "absent from the scene",
+      "listener_state": "rising tension and distaste at the rivals closing on Damon; wants them thwarted",
+      "power": "Layla and Marcy, who steer Damon toward Marcy's bed",
+      "threat": "that Marcy wins Damon",
+      "assumes": "Damon has arrived and Marcy means to win him",
+      "quote": "She was the type of girl who got what she wanted."
+    },
+    {
+      "n": 10,
+      "events": "In the kitchen, Anna threatens Talia and forces her to deliver towels to Damon's room.",
+      "protagonist_feels": "fear and helplessness",
+      "listener_state": "anger at the bullies and dread, tightened by knowing Marcy was just sent to that room; wants to see what happens behind the door",
+      "power": "Anna, the omegas' ringleader, by a raised hand and command",
+      "threat": "a beating if she refuses, and unknown punishment if she walks in on the Alpha",
+      "assumes": "Talia is wolfless, starved and bullied, and the listener knows Marcy is in Damon's room",
+      "quote": "Without her wolf, she was defenseless against the bullies."
+    },
+    {
+      "n": 11,
+      "events": "Talia walks in on Marcy kneeling before Damon; Damon barks 'Stop' and she bolts in terror.",
+      "protagonist_feels": "terror of retribution",
+      "listener_state": "a spike of fear for Talia and the charge of first contact; wants to know why Damon called out",
+      "power": "Marcy, whose fury promises punishment; Damon's command lands as threat",
+      "threat": "certain retribution from Marcy",
+      "assumes": "the towel errand and Marcy's pursuit of Damon",
+      "quote": "A jolt of fear shot up Talia’s spine. Retribution would be certain."
+    },
+    {
+      "n": 12,
+      "events": "In the same moment from Damon's side, her scent hits him and his wolf names the lowly omega his fated mate.",
+      "protagonist_feels": "absent; she is fleeing, unaware",
+      "listener_state": "a surge of vindication and romantic thrill, laced with irony that Talia does not know; wants Damon to find and claim her",
+      "power": "Damon, now bound to her by the mate bond; his power turns toward her",
+      "threat": "that she is lost to him in her flight, and still faces Marcy's retribution",
+      "assumes": "the walk-in has just happened and Talia is a friendless low omega",
+      "quote": "She, a lowly omega, a serving girl without a friend, was his fated mate?"
+    }
+  ],
+  "first_turn": {
+    "scene": 12,
+    "form": "claim",
+    "quote": "Could it be? His inner wolf howled the truth within him, again and again. She, a lowly omega, a serving girl without a friend, was his fated mate?"
+  },
+  "curve": "The base opens on flat, resigned suffering, pity held up only by the narrator's promise that Damon will catch her scent. That promise lifts the feeling when Damon is named and built up as untouchable, and from there the listener waits for him to reach her. Marcy's bid for Damon and Talia's fear of her as Luna add dread. The forced towel errand and the walk-in sharpen that dread into terror, and the release comes at once in scene 12, when Damon's wolf claims her as his mate while she flees, unaware.",
+  "engine": "Will Damon find and claim the wolfless omega who fled from him, before Marcy and the pack make her pay?"
+}

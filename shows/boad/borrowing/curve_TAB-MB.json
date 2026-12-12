@@ -1,0 +1,114 @@
+{
+  "base": "TAB-MB",
+  "protagonist": "Talia",
+  "opening_situation": "Talia, the wolfless omega slave of the Red Moon Pack, is shut out of the coming Mating Ball and kept in the packhouse dungeon to be tortured, serving the pack she-wolves as their wine-carrier.",
+  "scenes": [
+    {
+      "n": 1,
+      "events": "Narration opens on the ballroom on the eve of the Mating Ball, the sacred night fated mates are revealed — sacred for everyone except the narrator.",
+      "protagonist_feels": "resigned exclusion",
+      "listener_state": "Senses an outsider shut out of the big night; wants to know who she is and why she is excluded.",
+      "power": "No one acts yet; the pack's mating custom itself excludes her.",
+      "threat": "Any share in the night of fate — she has none to lose yet.",
+      "assumes": "Nothing beyond the premise that a Mating Ball reveals fated mates; the scene sets that itself.",
+      "quote": "For everyone but me."
+    },
+    {
+      "n": 2,
+      "events": "In the packhouse dungeon Talia names herself: a wolfless runt, orphan and omega slave kept alive to be tortured.",
+      "protagonist_feels": "worthlessness worn with dry humour",
+      "listener_state": "Sympathy for an underdog at the bottom; wants someone to see her or something to change.",
+      "power": "The Red Moon Pack holds her as a slave and abuses her for amusement.",
+      "threat": "She has nothing — no wolf, no mate, no future beyond servitude.",
+      "assumes": "That being wolfless means no mate and no standing — stated in the scene.",
+      "quote": "The girl they kept alive just to torture and abuse for their own amusement."
+    },
+    {
+      "n": 3,
+      "events": "Back on the ballroom, Talia says she will attend tomorrow's ball only as the servant carrying wine.",
+      "protagonist_feels": "bitter acceptance",
+      "listener_state": "Feels the sting of her being made to serve at the night meant for love; wants the ball to be where her fate turns.",
+      "power": "The pack's she-wolves, whom she serves.",
+      "threat": "Being invisible on the one night that could matter.",
+      "assumes": "That the listener knows she is the wolfless slave of scene 2.",
+      "quote": "As the servant carrying their wine."
+    },
+    {
+      "n": 4,
+      "events": "In Marcy's chambers Marcy and Nora stab her with pins and slap her; Damon's name stirs a warmth that makes her spill wine on Marcy's dress; she is kicked, doused, and Marcy calls George, who lifts her by the neck.",
+      "protagonist_feels": "pained endurance, then strange stirring, then terror",
+      "listener_state": "Anger at Marcy's cruelty and curiosity at the warmth Damon's name wakes in her; fears what George will do.",
+      "power": "Marcy and Nora torture her at will; Marcy summons George to punish her.",
+      "threat": "Her body and possibly her life, for ruining the dress meant to win Damon.",
+      "assumes": "That Marcy is her known tormentor and pain is routine — both stated in the scene.",
+      "quote": "No bond. No mate. No one to ever look at you and say mine."
+    },
+    {
+      "n": 5,
+      "events": "George holds Talia over the balcony above the spiked gates while Marcy says the dress cost more than her life and orders him to let go.",
+      "protagonist_feels": "pleading terror",
+      "listener_state": "Horror and outrage; wants rescue that does not come.",
+      "power": "Marcy decides life or death; George carries it out.",
+      "threat": "Her life.",
+      "assumes": "That she ruined the dress meant for Damon and that Damon's name stirs her — carried from scene 4.",
+      "quote": "Do you have any idea how much that dress cost?... More than your life."
+    },
+    {
+      "n": 6,
+      "events": "Talia falls and is impaled on the iron gates; dying, a moonlit voice tells her she is more than she knows and that he is coming, and she falls into darkness.",
+      "protagonist_feels": "agony fading into bewildered surrender",
+      "listener_state": "Shock at her death, then a lift of hope at the voice; wants to know what she is and who is coming.",
+      "power": "Marcy's order has killed her; a mysterious voice now speaks over her.",
+      "threat": "Her life — seemingly already lost.",
+      "assumes": "That George has let her drop and Damon's name has rung in her before.",
+      "quote": "You are more than you know, my girl."
+    },
+    {
+      "n": 7,
+      "events": "Talia wakes healed on the Moon Temple altar where she was found as a baby; her eyes shine silver in the moon pond then fade, and she remembers the ball is tonight and Edward's wrath.",
+      "protagonist_feels": "stunned confusion turning to fear of punishment",
+      "listener_state": "Wonder that she is alive and marked by something; wants the silver to mean power — and dread as she heads back to her abusers.",
+      "power": "Alpha Edward, who will punish her if she is missed.",
+      "threat": "Being punished — impaled again — for her absence.",
+      "assumes": "That she was impaled and should be dead, that she is wolfless and cannot heal, and that a voice spoke to her.",
+      "quote": "If Alpha Edward realized I was missing, if I was shirking my responsibilities, he would have me impaled all over again."
+    },
+    {
+      "n": 8,
+      "events": "Talia runs back through the grove toward the packhouse, and the narrator says she is running toward her fate.",
+      "protagonist_feels": "urgent fear",
+      "listener_state": "Anticipation; the narration promises fate is coming and the listener wants to reach it.",
+      "power": "The duty Edward imposes pulls her back.",
+      "threat": "Punishment if she is late.",
+      "assumes": "That she is at the Moon Temple after surviving the fall.",
+      "quote": "I ran back toward my fate"
+    },
+    {
+      "n": 9,
+      "events": "Talia creeps in through the servants' entrance unnoticed, turning over the night's questions and dismissing the voice.",
+      "protagonist_feels": "wary relief and self-doubt",
+      "listener_state": "Wants her to believe the voice; holds the open questions of who saved her and what she is.",
+      "power": "The packhouse's masters, whose notice she is avoiding.",
+      "threat": "Being caught missing.",
+      "assumes": "That she was away all night, Marcy abuses her, and a voice called her more than she knew.",
+      "quote": "Surely, the voice must be wrong."
+    },
+    {
+      "n": 10,
+      "events": "Cooking the feast, Talia dances with a broom; Marcy's group beat her and force her face toward boiling water; Edward makes her Marcy's handmaiden; locked in, Marcy threatens to give her to Damon as a chew toy, and Talia's power explodes — a pot bursts, a kettle flies, Marcy stumbles back — then her wolf Liseli speaks and heals her.",
+      "protagonist_feels": "longing, then terror, then astonished hope",
+      "listener_state": "Rage at the cruelty, then release as her power finally strikes back and she learns she has a wolf; wants Marcy exposed and wants 'him' to arrive tonight.",
+      "power": "Marcy and her friends hold her down; Edward hands her to Marcy as property — until her own power makes Marcy back off.",
+      "threat": "Her face, her freedom (now Marcy's property), and being given to Damon as a chew toy.",
+      "assumes": "That Marcy, Edward and Nora are her tormentors, she survived the fall, ruined the dress, and Damon arrives tonight.",
+      "quote": "A pot of water burst apart on the stove."
+    }
+  ],
+  "first_turn": {
+    "scene": 10,
+    "form": "strength",
+    "quote": "A pot of water burst apart on the stove."
+  },
+  "curve": "The feeling starts low and flat — exclusion and pity for a slave with no wolf and no mate — then climbs steeply through Marcy's torture and peaks in horror when Talia is dropped onto the spikes. The moonlit voice and her healing lift a thin thread of hope and curiosity (silver eyes, 'He is coming'), but scenes 7 to 9 hold that hope in suspension while dread rebuilds as she walks back into the same abuse. Scene 10 drives the cruelty to a new high — boiling water, being handed to Marcy as property, the chew-toy threat — so the listener is waiting for her to strike back, and the burst pot is the release.",
+  "engine": "What is the power awakening in Talia — and what will happen tonight when 'he', Alpha Damon, arrives at the Mating Ball?"
+}

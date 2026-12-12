@@ -1,0 +1,54 @@
+{
+  "base": "TAB-FITP",
+  "protagonist": "Talia",
+  "opening_situation": "Talia, a wolfless orphan omega living in a dungeon cell under the packhouse, is choked, thrown into broken glass, kicked and whipped with wolfsbane by the drunk Alpha Edward until she passes out.",
+  "scenes": [
+    {
+      "n": 1,
+      "events": "Talia introduces herself as the dungeon-dwelling Wolfless servant, and drunk Alpha Edward comes down, chokes her, throws her into broken glass, breaks her ribs and jaw and whips her with wolfsbane until she blacks out.",
+      "protagonist_feels": "resigned dread turning to helpless terror",
+      "listener_state": "horror and outrage at the cruelty, pity for her, wanting someone to stop him and wanting to know if she survives",
+      "power": "Alpha Edward holds total power and uses it as drunken physical violence she cannot resist or report",
+      "threat": "her life itself",
+      "assumes": "nothing; the scene introduces her, her home and her status itself",
+      "quote": "I feel my ribs snap when his foot makes contact."
+    },
+    {
+      "n": 2,
+      "events": "Talia wakes in the pack hospital, panics and tries to flee, refuses to name her abuser to the kind doctor, tells how she came to the pack, and in the mirror finds her left eye has turned violet.",
+      "protagonist_feels": "fear and shame, then wary wonder at kindness, then shock",
+      "listener_state": "relief that she lives and that someone is kind, ache that no one will protect her, and a new hook: what is happening to her body",
+      "power": "Edward's power is absent but still governs her, as she fears he will find her and dares not name him; the doctor and nurse hold gentle, caretaking power",
+      "threat": "her place in the pack, the only home she has, if she speaks or is caught outside the dungeon",
+      "assumes": "that she has just been beaten unconscious, and that the Alpha who controls her is the one who did it",
+      "quote": "There's no mistaking it - my eye is bright, practically glowing...violet."
+    },
+    {
+      "n": 3,
+      "events": "Over two days in hospital her right eye starts turning violet and a lock of her hair goes silver, and Nurse Diane sends her off with a cap and sunglasses to stay incognito.",
+      "protagonist_feels": "bewildered unease softened by small comforts",
+      "listener_state": "a held breath of respite and growing curiosity about what she is becoming, with dread of her return to the dungeon",
+      "power": "no one acts on her; Diane offers a small protective kindness",
+      "threat": "being seen and singled out for the changes she cannot explain",
+      "assumes": "that she is recovering in hospital and her eye has already turned violet",
+      "quote": "Okay seriously now. What is going on? What is happening to me?"
+    },
+    {
+      "n": 4,
+      "events": "Talia finds her cell furnished by an unknown helper, but Edward turns it and the hospital bill into a lifelong debt, ends her schooling and sets Marcy on her; when Marcy goes for her eyes, time freezes, Talia's hands glow purple and burn Marcy, who flees after threatening to kill her.",
+      "protagonist_feels": "brief awe, then despair and wanting to die, then stunned relief",
+      "listener_state": "crushed as hope is taken from her, then a jolt of triumph and wonder as her power strikes back, wanting to know what she is and whether it will come again",
+      "power": "Edward enslaves her with his Alpha tone and hands his cruelty to Marcy; at the turn her own power briefly overrides Marcy's",
+      "threat": "her eyes, her freedom for the rest of her life, and her life if the secret of her power gets out",
+      "assumes": "that she lives in the dungeon under an Alpha who hates her, that her eyes have changed and she hides them, and that Diane has been kind",
+      "quote": "Did the Moon Goddess hear me? Did she have mercy on me?"
+    }
+  ],
+  "first_turn": {
+    "scene": 4,
+    "form": "strength",
+    "quote": "For just a moment, time freezes."
+  },
+  "curve": "The base opens at maximum suffering: the listener watches Talia beaten nearly to death and wants only for her to survive and for someone to stop Edward. Scenes 2 and 3 lower the pain into a held breath of safety and small kindnesses, while the violet eye and silver hair plant a rising question about what she is becoming. Scene 4 lifts hope with the furnished room and then crushes it harder than before, as Edward enslaves her for life and Marcy reaches for her eyes, driving the listener's need for rescue to its peak. The turn arrives at that peak, not from an ally but from inside her, as time freezes and her hands burn her attacker.",
+  "engine": "What is Talia, and will the power that just saved her come back strong enough to free her from Edward and Marcy?"
+}
