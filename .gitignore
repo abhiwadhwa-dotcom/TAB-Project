@@ -73,3 +73,6 @@ beat_evaluator/Yadhu's Project/
 # conversation transcripts — carried between machines by hand, never committed
 claude-transcripts/
 **/claude-transcripts/
+
+# Per-show source material (scripts, chapters, sheet exports) — same treatment as script_cache
+shows/*/inputs/
