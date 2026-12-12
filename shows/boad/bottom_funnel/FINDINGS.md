@@ -28,6 +28,10 @@ RCPI9085 runs the same PS as RCPI8612 — "My mother always told me there was a 
 and closes on "what is really hidden in my blood". On this reading, its listeners should stop the same
 way RCPI8612's did. Its after-download result decides the reading.
 
+**Prediction, written down 2026-12-12 while RCPI9085 is still in bottom-funnel testing:** RCPI9085's
+downloaders will pay at a rate closer to RCPI8612's than to RCPI8818's. If they pay like RCPI8818's,
+this reading is wrong.
+
 ## Limits
 
 One promo that converts against five that do not. No listening data, so where listeners actually stop
