@@ -1,0 +1,337 @@
+{
+  "protagonist": {
+    "name": "Isobel, princess of Valmere",
+    "quote": "I had nothing left. No strength. No pride."
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "first_line": "As soon as I entered the Throne room.",
+      "position": 0.0036,
+      "what_happens": "Isobel is shoved before her uncle Gareth on her father's throne; he reveals he has sold her to Damon, the Dragon King, and threatens her brother Myron if she refuses."
+    },
+    {
+      "n": 2,
+      "first_line": "Two hours later, they brought me down.",
+      "position": 0.1268,
+      "what_happens": "Isobel is washed and dressed to hide the marks of starvation and beating; she sees herself as a ghost bride."
+    },
+    {
+      "n": 3,
+      "first_line": "His soldiers came first.",
+      "position": 0.1483,
+      "what_happens": "Damon arrives; Gareth lies that her father was a traitor; Damon shows hatred, has her locked in a cage and tells her she will pay for her father's sins with her life."
+    },
+    {
+      "n": 4,
+      "first_line": "Drakovia announced itself before I could see it properly.",
+      "position": 0.3193,
+      "what_happens": "From the cage Isobel sees Damon's cliffside castle, carved with dragons and built like a trap."
+    },
+    {
+      "n": 5,
+      "first_line": "My cage door swung open and a guard's rough hand yanked me out.",
+      "position": 0.3403,
+      "what_happens": "She is pulled from the cage; Damon orders her kept in her chambers until it is time, and no one answers her."
+    },
+    {
+      "n": 6,
+      "first_line": "I sat on the edge of the bed and I let myself feel it for exactly three seconds.",
+      "position": 0.3712,
+      "what_happens": "The maid Lira dresses her in crimson for the Trial by Fire, says no princess has survived it, cannot help her, and whispers that her father killed Damon's mother."
+    },
+    {
+      "n": 7,
+      "first_line": "The throne room was vast.",
+      "position": 0.456,
+      "what_happens": "Selene slaps her to her knees; Damon declares she will be his wife; the council demands the Trial by Fire and Damon smiles coldly: at dawn."
+    },
+    {
+      "n": 8,
+      "first_line": "That night, I did not sleep.",
+      "position": 0.595,
+      "what_happens": "Alone in her chamber Isobel lies awake fearing the trial and what will happen to Myron if she dies, and prays."
+    },
+    {
+      "n": 9,
+      "first_line": "Next morning.",
+      "position": 0.6289,
+      "what_happens": "Damon drags her off the bed and warns her that refusing the trial is worse than the dragon."
+    },
+    {
+      "n": 10,
+      "first_line": "The guards came for me an hour later.",
+      "position": 0.668,
+      "what_happens": "Guards take her down through glowing, sweltering tunnels, mocking her weakness."
+    },
+    {
+      "n": 11,
+      "first_line": "We were finally here.",
+      "position": 0.7171,
+      "what_happens": "Before the council, Selene and an unmoved Damon, Isobel accepts the trial; she must bring back a golden scale; she is shoved through and the gate locks."
+    },
+    {
+      "n": 12,
+      "first_line": "The air inside was a living thing.",
+      "position": 0.8109,
+      "what_happens": "The dragon emerges, knocks her across the cavern; she screams at it in rage and it stops; she finds an emerald dragon scale like her grandmother's pendant, warm in her palm; the dragon breathes fire."
+    }
+  ],
+  "first_turn": {
+    "scene": 12,
+    "quote": "Half-buried in the ash was a small emerald dragon scale.",
+    "form": "claim",
+    "who": "An emerald dragon scale that matches her grandmother's pendant, found under the dragon's gaze",
+    "why_first": "Every earlier moment leaves her where she was. Lira's help is kindness with no change: 'There is nothing I can do.' Damon's 'Enough, Selene.' and 'She is to be my wife.' make her a sacrifice: 'He had brought me here to die.' The dragon stopping at her scream is retracted in the scene itself: 'The pause wasn't mercy.' The scale is the first thing that turns her way: the trial asks for a scale, and this one ties the dragon to her own bloodline ('It looked just like my grandmother's pendant'), warm in her hand as the dragon watches her. 'The most unbelievable thing happened!' and the closing questions only foretell, so they place nothing."
+  },
+  "merge_points": [
+    {
+      "n": 1,
+      "takes_for_granted": [
+        {
+          "item": "where she is: dragged before the throne, a prisoner from the dungeon",
+          "quote": "The man I had spent every waking moment in the dungeon dreaming of destroying."
+        },
+        {
+          "item": "who holds power: her uncle Gareth on her father's throne",
+          "quote": "He sat on my father's throne. Wearing my father's crown."
+        },
+        {
+          "item": "what was done to her: her parents were killed by Gareth",
+          "quote": "You had no courage to win the throne so you decided to kill my parents."
+        },
+        {
+          "item": "treated as familiar: Gareth as her uncle and enemy",
+          "quote": "That evil man, whom I once called my uncle."
+        }
+      ],
+      "turn_ahead": 11
+    },
+    {
+      "n": 2,
+      "takes_for_granted": [
+        {
+          "item": "what was done to her: months of starvation and beating",
+          "quote": "the gauntness that months of near-starvation had carved into my face"
+        },
+        {
+          "item": "where she is: being readied as the bride sold to the Dragon King",
+          "quote": "Dressed. Cleaned. Prepared for the slaughter."
+        },
+        {
+          "item": "treated as familiar: the Dragon King bargain",
+          "quote": "I looked exactly like a ghost bride."
+        }
+      ],
+      "turn_ahead": 10
+    },
+    {
+      "n": 3,
+      "takes_for_granted": [
+        {
+          "item": "who holds power: Gareth, handing her over",
+          "quote": "Gareth's hand clamped around my arm and dragged me forward."
+        },
+        {
+          "item": "treated as familiar: the Dragon King as an awaited, feared figure",
+          "quote": "And he stepped out. The one whom they called The Dragon King!"
+        },
+        {
+          "item": "treated as familiar: her dead father, King Alaric",
+          "quote": "Princess Isobel of Valmere. Pure-blooded daughter of the late King Alaric."
+        },
+        {
+          "item": "what binds her: her brother's life",
+          "quote": "Because my brother, Myron was still out there."
+        }
+      ],
+      "turn_ahead": 9
+    },
+    {
+      "n": 4,
+      "takes_for_granted": [
+        {
+          "item": "where she is: in a cage on Damon's convoy",
+          "quote": "Wind tearing through the cage bars."
+        },
+        {
+          "item": "what was done to her: taken from home as Damon's prisoner",
+          "quote": "Isobel's breath catching in the cage."
+        },
+        {
+          "item": "treated as familiar: Drakovia as the Dragon King's realm",
+          "quote": "Drakovia announced itself before I could see it properly."
+        }
+      ],
+      "turn_ahead": 8
+    },
+    {
+      "n": 5,
+      "takes_for_granted": [
+        {
+          "item": "where she is: arriving in a cage at Damon's castle",
+          "quote": "My cage door swung open and a guard's rough hand yanked me out."
+        },
+        {
+          "item": "treated as familiar: Damon and his golden eyes",
+          "quote": "His golden eyes swept the courtyard once and then found me"
+        },
+        {
+          "item": "who holds power: Damon",
+          "quote": "Take her. Keep her in her chambers until it is time."
+        }
+      ],
+      "turn_ahead": 7
+    },
+    {
+      "n": 6,
+      "takes_for_granted": [
+        {
+          "item": "where she is: locked in a chamber in Drakovia",
+          "quote": "Door slamming shut. Lock turning."
+        },
+        {
+          "item": "what was done to her: taken from one captivity into another",
+          "quote": "The disorientation of being ripped out of one nightmare and dropped into another that I understood even less."
+        },
+        {
+          "item": "what she does not know: what the trial is",
+          "quote": "What trial?"
+        },
+        {
+          "item": "treated as familiar: the king as her captor",
+          "quote": "His Majesty sent me."
+        }
+      ],
+      "turn_ahead": 6
+    },
+    {
+      "n": 7,
+      "takes_for_granted": [
+        {
+          "item": "treated as familiar: Damon on the throne",
+          "quote": "Damon sat on the throne, a crown resting against his hair"
+        },
+        {
+          "item": "what was done to her: caged and condemned by Damon",
+          "quote": "Who had locked me in a cage."
+        },
+        {
+          "item": "what she knows: Damon blames her for her father",
+          "quote": "Who had told me through iron bars that I would pay for my father's sins with my life."
+        },
+        {
+          "item": "what she does not know: the rest of the court",
+          "quote": "I was looking at everyone there for the first time. Except Damon."
+        }
+      ],
+      "turn_ahead": 5
+    },
+    {
+      "n": 8,
+      "takes_for_granted": [
+        {
+          "item": "where she is: her stone chamber, the night before the trial",
+          "quote": "I lay on the narrow bed in my stone chamber"
+        },
+        {
+          "item": "what she knows: the Trial by Fire comes at dawn",
+          "quote": "That night, I did not sleep. What would happen to me, at the dawn?"
+        },
+        {
+          "item": "what she does not know: what the trial involves",
+          "quote": "What actually happened in the Trial by Fire?"
+        },
+        {
+          "item": "what binds her: Myron's life",
+          "quote": "If I died tomorrow, who would protect Myron?"
+        }
+      ],
+      "turn_ahead": 4
+    },
+    {
+      "n": 9,
+      "takes_for_granted": [
+        {
+          "item": "who holds power: Damon, forcing the trial",
+          "quote": "You will be prepared soon. For the trial."
+        },
+        {
+          "item": "what she knows: Damon names her father his enemy",
+          "quote": "Seeing as your father — my enemy — is already dead."
+        },
+        {
+          "item": "what she does not know: that there is a dragon",
+          "quote": "The dragon?"
+        }
+      ],
+      "turn_ahead": 3
+    },
+    {
+      "n": 10,
+      "takes_for_granted": [
+        {
+          "item": "treated as familiar: Lira",
+          "quote": "No Lira. No warning."
+        },
+        {
+          "item": "what was done to her: a year in Gareth's dungeon",
+          "quote": "Heard she was locked in a dungeon for a year, Eating rats probably."
+        },
+        {
+          "item": "who she is to them: the princess of Valmere",
+          "quote": "This is the princess of Valmere."
+        }
+      ],
+      "turn_ahead": 2
+    },
+    {
+      "n": 11,
+      "takes_for_granted": [
+        {
+          "item": "treated as familiar: the Crucible and the dead brides",
+          "quote": "The place five women had walked into and never walked out of."
+        },
+        {
+          "item": "treated as familiar: the council, the Queen Dowager, Selene",
+          "quote": "The Queen Dowager behind them."
+        },
+        {
+          "item": "who holds power: Damon",
+          "quote": "His arms at his sides. His golden eyes finding mine the moment I entered."
+        },
+        {
+          "item": "what binds her: Gareth's threat to Myron",
+          "quote": "And Gareth who would kill him, If I refused this."
+        }
+      ],
+      "turn_ahead": 1
+    },
+    {
+      "n": 12,
+      "takes_for_granted": [
+        {
+          "item": "where she is: alone beyond the locked gate",
+          "quote": "The air inside was a living thing."
+        },
+        {
+          "item": "treated as familiar: the red trial dress",
+          "quote": "My thin red dress was already soaked through with sweat."
+        },
+        {
+          "item": "what she does not know: what she is looking for",
+          "quote": "I don't even know what I am looking for,"
+        },
+        {
+          "item": "treated as familiar: Damon's golden eyes",
+          "quote": "the same exact colour as Damon's."
+        },
+        {
+          "item": "who holds power: Damon beyond the gate",
+          "quote": "At Damon standing somewhere beyond the gate."
+        }
+      ],
+      "turn_ahead": 0
+    }
+  ]
+}
