@@ -38,7 +38,7 @@
 
 #### Run-up — her lowest point, with the bargain already struck
 
-- *The listener* — Anger on her behalf and the urge to warn her. She is being beaten, and the listener knows what is waiting for her is worse. Then urgency when the guards come: the listener knows it is not death she is walking toward.
+- *The listener* — Anger on her behalf and the urge to warn her. She is being beaten, and the listener knows what is waiting for her is worse. Then urgency when the guards come: the listener knows what waits is not Gareth's axe but the Dragon King, whose brides do not live.
 - *Isobel* — Defiance paid for in pain, and a refusal to beg. Then she is braced for execution, and defiance is the last thing she owns.
 - *Who stands where* — Gareth's jailer has power over her body and uses it. The guards drag her out. Damon is absent, and so are Gareth's reasons. No one comes to help her.
 - *Leaving the stage* — The beating has been shown on her body. She is being taken up from the dungeon, sure she is going to die. Nothing has eased: no rescue, no kindness, no news.
@@ -71,7 +71,7 @@ It is an event the show delivers. Gareth sells her to Damon, and Damon hates her
 
 **Merge point: scene 1, the throne room.** First line: *"As soon as I entered the Throne room."*
 
-**The opening's last beat.** She is dragged up the stairs and through the throne-room doors. She is sure she is about to die and means to spit in Gareth's face first.
+**The opening's last beat.** She is dragged up the stairs to the throne-room doors. She is sure she is about to die and means to spit in Gareth's face first.
 
 **What scene 1 takes for granted, and where the opening has established it:**
 - *Where she is: dragged before the throne, a prisoner from the dungeon.* Every beat on her side of the cut is in the dungeon (beats 1, 2, 5, 7). The guards take her from the cell (beat 8), and the last beat drags her through the doors (beat 9).
@@ -113,5 +113,5 @@ Quoted lines in this path are example wording for a writer to build from, not te
 | 5 | Back in the cell, she whispers to herself that Gareth will not hold her forever. She will get out, find Myron, and come back for the throne. | A stubborn, small hope. | Ache: her hope runs straight toward a worse captor, and only the listener knows. |
 | 6 | **THE TURN.** Damon tells the envoy to tell Gareth he accepts. Five brides before her; none lived. Let Alaric's daughter be the next. | (Isobel absent; the turn happens to her without her.) | The collision is locked in; the show's premise has arrived; dread rising. |
 | 7 | A jailer comes with the day's water. She defies him, and he beats her for it. | Defiance, paid for in pain; refusal to beg. | Anger on her behalf, and the urge to warn her: the bargain is already struck, and what waits is worse than this. |
-| 8 | Guards unlock her cell at an hour they never come. She is sure she is being taken to die, and resolves to spit in Gareth's face first. | Braced for execution; defiance as the last thing she owns. | Knows it is not death she is walking toward but a man who wants her to suffer; urgent to see the collision. |
-| 9 | **HANDOVER.** She is dragged up the stairs and through the doors of the throne room. Merge point: scene 1, *"As soon as I entered the Throne room."* | Hatred rising at the sight of her father's throne. | The two stories about to meet in the room; wanting to see her face when she learns. |
+| 8 | Guards unlock her cell at an hour they never come. She is sure she is being taken to die, and resolves to spit in Gareth's face first. | Braced for execution; defiance as the last thing she owns. | Knows what waits is not Gareth's axe but the Dragon King, whose brides do not live; urgent to see the collision. |
+| 9 | **HANDOVER.** She is dragged up the stairs to the throne-room doors. Merge point: scene 1, *"As soon as I entered the Throne room."* | Hatred rising as the doors of her father's throne room open. | The two stories about to meet in the room; wanting to see her face when she learns. |

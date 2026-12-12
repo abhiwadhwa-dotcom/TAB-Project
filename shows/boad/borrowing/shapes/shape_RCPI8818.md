@@ -64,10 +64,14 @@ early: the Dragon King takes her.
   - The Dragon King's brides die — five princesses died in the trial before her —
     `02_world_rules.md`, The Trial by Fire (ch 3, ch 5); `03_characters.md`, Damon, "a feared king with
     five dead brides behind him" (ch 1).
-  - The emerald pendant from her mother and her grandmother Alora, and Gareth taking it, are ahead of
-    the show — the pendant reaches the listener only at ch 76 and the grandmother is first mentioned at
-    ch 43 (`05_true_to_show.md`, What the show holds back). Here it is planted in passing as a family
-    keepsake, is not in the PS, and is not what the opening builds to, so it is harmless
+  - Her mother's pendant, and Gareth taking it, are planted in passing as a family keepsake: not in the
+    PS, and not what the opening builds to. The script names it her grandmother Alora's; the grandmother
+    is held back to ch 43 and the pendant itself reaches the show only at ch 76 (`05_true_to_show.md`,
+    What the show holds back), so a writer keeps it nameless — her mother's pendant — or leaves it out.
+    It pays off only in RCPI8818's own ending of scene 12, which the writer invented: the emerald scale
+    *"like her grandmother's pendant"* (`01_base_anchors.md`, scene 12). The show's own ending has no
+    pendant (`01_base_anchors.md`, How the base ends). A promo that keeps the show's ending drops the
+    pendant from the opening; one that keeps RCPI8818's ending trims "grandmother's" and "years ago" from that line (the show says months, ch 1).
     (`07_winning_openings.md`, RCPI8818, Ahead of the show, and harmless here).
 
 ### Run-up — beats 10–12 (the doors open, the envoy bids for King Damon, the gavel falls)
@@ -75,7 +79,7 @@ early: the Dragon King takes her.
 - *The listener* — feels the power in the story turn toward her: the question of the buyer is
   answered, and a bigger fear opens. By the end feels her fate sealed, resents Gareth, and dreads what
   lies beyond the room.
-- *Isobel* — her heart pounding as fear sharpens as she hears the Dragon King's name; terror crystallising into
+- *Isobel* — her heart pounding, her fear sharpening as she hears the Dragon King's name; terror crystallising into
   understanding ("A bride? A trial? Damon?"); then finality — the sale is irreversible and it was what
   Gareth wanted all along.
 - *Who stands where* — Damon now holds her, through his envoy in black armour with Drakovia's
@@ -114,7 +118,7 @@ early: the Dragon King takes her.
 
 ## The turn
 
-Beat 10 of 14 — past the middle, where the show's cheap-download openings place it
+Beat 10 of 14 — past the middle, where most of the show's cheap-download openings place it
 (`07_winning_openings.md`). The doors open, a man in black armour bearing
 Drakovia's insignia walks to the platform, and when the auctioneer asks on whose behalf he bids, the
 answer is: *"King Damon of Drakovia."* The Dragon King claims her through his envoy.
@@ -188,7 +192,7 @@ give it or do not.
 
 ## An example path
 
-RCPI8818's own 14 beats (`07_winning_openings.md`, RCPI8818), with the lines a writer drops marked *[drop]*: they contradict or run ahead of the show.
+RCPI8818's own 14 beats (`07_winning_openings.md`, RCPI8818), edited in four places (beat 5 drops "the true heir"; beat 6 drops "emerald" and the grandmother, and rewrites the listener's state; beats 10 and 13 reword the listener's and Isobel's states) and with the lines a writer drops marked *[drop]*: they contradict or run ahead of the show.
 
 | # | What happens | Underlying emotion | Listener state |
 |---|---|---|---|

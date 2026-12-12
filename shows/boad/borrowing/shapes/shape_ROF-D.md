@@ -36,7 +36,7 @@
 - *Who stands where* — this happens away from her. Gareth's offer of the princess is answered: the Dragon King accepts, and Gareth has his peace and his throne. Damon appears only as a name and a set of terms, a feared king. Isobel is absent from the scene where her fate is decided.
 - *Leaving the stage* — the sale is agreed. The listener knows the Dragon King's brides die, with five before her. Isobel knows nothing.
 - *True to the show* —
-  - Gareth sells her to Damon for peace and his own throne (`03_characters.md`, Gareth, ch 1): Gareth offers, and Damon has agreed — *"The Dragon King has agreed to spare this kingdom."* (`01_base_anchors.md`, scene 1). How the answer arrives is invented circumstance. `05_true_to_show.md` records RCPI8818's invented auction as harmless.
+  - Gareth sells her to Damon for peace and his own throne (`03_characters.md`, Gareth, ch 1): Gareth offers, and Damon has agreed — *"The Dragon King has agreed to spare this kingdom."* (ch 1). How the answer arrives is invented circumstance. `05_true_to_show.md` records RCPI8818's invented auction as harmless.
   - Damon is a feared king with five dead brides behind him (`03_characters.md`, Damon). Five princesses died in the Trial before Isobel (`02_world_rules.md`, The Trial by Fire, ch 3, ch 5).
 
 **Handover — the stairs (beat 7)**

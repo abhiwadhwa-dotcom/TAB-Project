@@ -8,10 +8,12 @@
 ties it to her mother's last order — in the example wording, *"Find your brother. Keep him alive."* Then it lets the listener
 watch the ring taken from her in real time, by Gareth's jailer, in the crown's name. At her lowest
 point, waking robbed and with her mother's words running through her, Isobel chooses to go after it.
-She pays for that choice in her body on the way up and reaches the throne-room doors. What drives her
-is grief and duty, never a plan. Through the gap she sees the ring laid among bridal silks for the
-Dragon King's bride. The listener sees it at the same moment she does, and neither knows yet whose
-bride it is. Guards throw her through the doors, and the base answers the question: it is her. The
+She pays for that choice in her body on the way up and reaches a lit antechamber off the landing below
+the throne room. What drives her is grief and duty, never a plan. Through the gap of its door, left ajar, she
+sees her mother's ring cut apart on a goldsmith's bench and weighed as scrap into Valmere's tribute gold,
+which a man in black armour carries away *"For the Dragon King's bride."* The ring is gone for good;
+the listener sees it at the same moment she does, and neither knows yet whose bride it is. Guards catch
+her on the landing and drag her up to the throne room, and the base answers the question: it is her. The
 listener moves from curiosity, to outrage, to willing her forward, to held breath, and is carried into
 the throne room by one question: whose bride?
 
@@ -39,7 +41,7 @@ the throne room by one question: whose bride?
     `01_base_anchors.md`, scene 1).
   - Her younger brother escaped and is hunted (`03_characters.md`, Isobel's brother, ch 1); Gareth
     holds her through his life (`02_world_rules.md`, "What bonds the people of this world", ch 1).
-  - The ring, the hem and the mother's dying words are invented circumstances; inventing the
+  - The ring, its hiding place in the cell wall and the mother's dying words are invented circumstances; inventing the
     circumstances is allowed (`05_true_to_show.md`, "Invented and harmless").
 
 #### Middle — the theft, the low point, the choice (beats 3–5)
@@ -68,21 +70,22 @@ the throne room by one question: whose bride?
     begins"); the show advances it through her own choices (`05_true_to_show.md`, ch 8, 9, 12).
   - The jailer, the search and the unbarred cell are invented circumstances (`05_true_to_show.md`).
 
-#### Run-up — the stair, the doors, the turn (beats 6–8)
+#### Run-up — the stair, the antechamber, the turn (beats 6–8)
 
-- *The listener* — cost confirmed when the guard beats her on the stair; investment in what the doors
-  hold rises; at the doors, held breath, level with her rather than ahead of her. At the turn they
+- *The listener* — cost confirmed when the guard beats her on the stair; investment in where the ring has gone
+  rises; at the antechamber door, held breath, level with her rather than ahead of her. At the turn they
   receive the show's premise arriving and want to know whose bride.
-- *Isobel* — pain, then stubbornness; at the doors she is fully afraid and crossing anyway, held there
-  by her dead mother's *"Keep him alive"* and not by courage; then shock that her mother's ring is
-  being sent to the feared Dragon King as part of some bride's price.
-- *Who stands where* — a guard on the stair holds power by force, and she slips him. Behind the doors
-  is the Dragon King's envoy, a man in black armour with a dragon on his cloak, who does not see her.
-  Through him the Dragon King's kingdom is in the room before Damon is. Damon himself is absent.
-  Gareth is not shown.
-- *Leaving the stage* — she has seen the ring among the bridal goods and heard *"For the Dragon
-  King's bride."* She does not know the bride is her. She is outside a room she has no right to enter,
-  still has not recovered the ring, and is still owed her mother's charge.
+- *Isobel* — pain, then stubbornness; at the antechamber door she is fully afraid and going on anyway, held there
+  by her dead mother's *"Keep him alive"* and not by courage; then shock as her mother's ring is cut
+  up as tribute sent with some bride for the feared Dragon King.
+- *Who stands where* — a guard on the stair holds power by force, and she slips him. In the antechamber,
+  Gareth's goldsmith works at his bench and the Dragon King's envoy, a man in black armour with a dragon on
+  his cloak, waits for the gold and leaves with it without seeing her. Through him the Dragon King's
+  kingdom reaches the palace before Damon does; he is gone before scene 1, and no one from Drakovia is
+  in the throne room. Damon himself is absent. Gareth is not shown.
+- *Leaving the stage* — she has seen the ring cut apart into Valmere's tribute, sent with the bride, and heard *"For the Dragon
+  King's bride."* The ring is gone for good. She does not know the bride is her. She is out of her cell
+  where she has no right to be, and still owed her mother's charge.
 - *True to the show* —
   - The Dragon King is a feared, awaited figure (`01_base_anchors.md`, scene 3; `03_characters.md`,
     Damon, ch 1).
@@ -100,9 +103,9 @@ the throne room by one question: whose bride?
   they carry into the throne room is whose bride, and her brother. Scene 1 answers: hers.
 - *Isobel* — caught out of her cell and terrified; she does not know why Gareth has sent for her.
 - *Who stands where* — the guards who catch her on the landing drag her on to the throne room: Gareth has
-  sent for her. Gareth on the throne, is about
+  sent for her. Gareth on the throne is about
   to hold everything: the sale and her brother's life. Damon is still absent; he arrives at scene 3.
-- *Leaving the stage* — she is inside the throne room as a prisoner from the dungeon, in the wrong by
+- *Leaving the stage* — she is at the throne-room doors as a prisoner from the dungeon, in the wrong by
   the palace's law, physically marked, with no ally, and the ring gone to the Dragon King's bride.
 - *True to the show* —
   - Scene 1 assumes she is dragged before the throne, a prisoner from the dungeon
@@ -114,12 +117,13 @@ the throne room by one question: whose bride?
 
 ### The turn
 
-**Where:** beat 8 of 9, past the middle and at the end of the Run-up. This is where the show's own
+**Where:** beat 8 of 9, past the middle and at the end of the Run-up. This is where most of the show's own
 cheap-download openings place their turn (`07_winning_openings.md`).
 
-**What:** through the open door of an antechamber off the landing below the throne room, Isobel sees her
-mother's ring on a velvet cushion among bridal silks, and a man in black armour with a dragon on his
-cloak closing the chest and leaving with it: *"For the Dragon King's bride."* No one from Drakovia is in
+**What:** through the gap of an antechamber door, left ajar, off the landing below the throne room,
+Isobel sees her mother's ring cut apart on a goldsmith's bench and weighed as scrap into Valmere's
+tribute gold, which a man in black armour with a dragon on his cloak carries away: *"For the Dragon King's bride."*
+Cut apart and weighed as scrap, the ring leaves nothing for the listener to expect her to find again. No one from Drakovia is in
 the throne room when scene 1 begins (`01_base_anchors.md`, scene 1; Drakovia first appears in scene 3).
 
 **Why it is an event the show delivers:** it is the sale to the Dragon King, the show's premise
@@ -133,6 +137,8 @@ around it. What keeps them is the whole opening selling nothing the show holds b
 ---
 
 ### The handover
+
+**Scene 12's pendant line.** If a promo keeps RCPI8818's own ending of scene 12 — *"the last relic of my family I had owned before Gareth had stolen it years ago"* — that line contradicts this opening's ring and the show's months; keep the show's own ending (`01_base_anchors.md`, How the base ends), which has no pendant.
 
 **Merge point:** scene 1, *"As soon as I entered the Throne room."* (`01_base_anchors.md`).
 
@@ -148,7 +154,7 @@ Gareth's summoned prisoner — he has sent for her.
   in her uncle Gareth's dungeon, under the throne he took from her father; beat 3 has the jailer take
   the ring because everything of Alaric's belongs to the crown now.
 - *What was done to her: her parents were killed by Gareth.* Beat 2: the night of the murders, her
-  mother pressing the ring into her palm as Gareth's men came.
+  mother's last words to her as Gareth's men came.
 - *Treated as familiar: Gareth as her uncle and enemy.* Beat 1 names him as her uncle; beats 1–3 make him
   her enemy.
 
@@ -156,7 +162,8 @@ Gareth's summoned prisoner — he has sent for her.
 
 ### What breaks it
 
-- **The ring reads as the pendant.** *(this show)* Losing promos used a mother's heirloom hidden on her body and torn from her as the pendant beat (`07_winning_openings.md`: RCPI8442, RCPI8819, RCPI8820, NCPI8867), and the show holds the pendant back to ch 76. The ring is plain gold, never emerald, never scaled, never her grandmother's, and never called a pendant. The show has a second ring later — Gareth sends her brother's ring (ch 89) — so hers is her mother's, named as such.
+- **The ring can be found again.** *(this show)* If the ring survives the turn whole — set in a chest, on a cushion, among the bridal goods — the listener learns in scene 1 that the bride is her and expects to find the ring in Drakovia. Episodes 6–20 never return to it. It ends at the turn, destroyed.
+- **The ring reads as the pendant.** *(this show)* Losing promos used a mother's heirloom hidden on her body and torn from her as the pendant beat (`07_winning_openings.md`: RCPI8442, RCPI8819, RCPI8820, NCPI8867), and the show holds the pendant back to ch 76. The ring is plain gold, never emerald, never scaled, never her grandmother's, never called a pendant, not handed to her at the murders as a losing promo's pendant was (NCPI8867), not hidden on her body and not thrown into flames as RCPI8820's pendant was. The show has a second ring later — Gareth sends her brother's ring (ch 89) — so hers is her mother's, named as such.
 
 - **The theft is told, not shown** *(from TAB)*. The opening says the jailer took her mother's ring
   months ago, in a line of narration, instead of letting the listener watch it happen. The listener
@@ -165,20 +172,20 @@ Gareth's summoned prisoner — he has sent for her.
 - **She goes after the ring as a plan** *(from TAB)*. The opening has Isobel know what the ring will
   get her (a bargaining piece, a way to buy her brother's freedom, a key to anything) and go after it
   for that. The listener watches a schemer rather than a daughter keeping faith with a dead mother,
-  and the doors stop being a surprise she walks into because of love.
+  and the antechamber stops being a surprise she walks into because of love.
 - **She decides not to go** *(from TAB)*. The opening weighs the risk and has her stay in the cell.
-  The listener watches her choose not to act, and nothing carries her to the doors except being
+  The listener watches her choose not to act, and nothing carries her to the antechamber except being
   fetched, which is a different, passive shape.
-- **She gets the ring back before the doors** *(from TAB)*. The opening lets her snatch the ring from
-  the jailer or the chest before she sees what it is for. The listener's need, *will she get it back?*,
-  is spent early. The bridal goods then become a second, separate event instead of the end of her
+- **She gets the ring back before the antechamber** *(from TAB)*. The opening lets her snatch the ring
+  from the jailer before she sees what it is for. The listener's need, *will she get it back?*,
+  is spent early. The tribute then becomes a second, separate event instead of the end of her
   pursuit, and the pull goes slack just before the handover.
-- **She is told what is behind the doors** *(from TAB)*. A guard or the jailer says the Dragon King's
-  man is in the throne room, or that she has been sold, before she reaches the doors. The turn comes
-  too early, as information, and the gap in the doors shows nothing new. Her shock is a performance,
+- **She is told what the gold is for** *(from TAB)*. A guard or the jailer says the Dragon King's man
+  is in the palace, or that she has been sold, before she reaches the antechamber. The turn comes too
+  early, as information, and the open door shows nothing new. Her shock is a performance,
   and scene 1's reveal is already spent.
-- **She stalls at the doors** *(from TAB)*. Three or four beats of her building courage with her hand
-  on the doors. The listener has already watched her choose in the Middle; the repeated resolve delays
+- **She stalls at the antechamber door** *(from TAB)*. Three or four beats of her building courage
+  with her hand on the door. The listener has already watched her choose in the Middle; the repeated resolve delays
   the turn without adding anything, and the held breath goes stale.
 - **The ring has power** *(this show)*. The ring glows, warms, burns the jailer, or is called the key to
   her future or her power. The show gives nothing of the kind in episodes 6–20: the pendant arrives at
@@ -197,7 +204,7 @@ Gareth's summoned prisoner — he has sent for her.
   never paid (`05_true_to_show.md`, "What episodes 6–20 deliver"). The ring is the vehicle; the
   question the listener carries out is the sale and her brother, both of which the show pays (brother
   ch 8, 9, 12; Damon's hatred ch 6–18).
-- **Damon appears or softens** *(this show)*. Damon himself is behind the doors, sees her, or is
+- **Damon appears or softens** *(this show)*. Damon himself is in the antechamber, sees her, or is
   given any warmth. Their first meeting belongs to base scene 3, and his hatred must arrive personal and
   immediate, unsoftened by anything before it (`04_relationships.md`, "What must be true when the base
   begins").
@@ -216,12 +223,12 @@ Quoted lines in this path are example wording for a writer to build from, not te
 
 | # | What happens | Underlying emotion | Listener state |
 |---|---|---|---|
-| 1 | Months into her uncle Gareth's dungeon, under the throne he took from her father, Isobel turns her mother's ring in the dark. It is hidden in her hem, the only thing of her family left. | Bitter, wry endurance; the ring is the one thing she is still loyal to | Curious about a sharp, starved narrator; registers the ring as precious |
-| 2 | She remembers the night of the murders: her mother pressing the ring into her palm as Gareth's men came, *"Find your brother. Keep him alive."* | Grief folded into duty; the charge feels like an order she is still failing | Holds the charge with her; the ring now means Myron |
-| 3 | The jailer finds the ring on a search. *"It's all I have left of her."* is her first refusal. He strikes her across the face and takes it: everything of Alaric's belongs to the crown now. | Defiance before fear; then the face-blow and the loss | Outrage at a theft watched in real time, dressed up as the crown's right |
+| 1 | Months into her uncle Gareth's dungeon, under the throne he took from her father, Isobel turns her mother's ring in the dark. It is hidden in a gap between the stones of her cell wall, the one thing of her mother's she has kept. | Bitter, wry endurance; the ring is the one thing she is still loyal to | Curious about a sharp, starved narrator; registers the ring as precious |
+| 2 | She remembers the night of the murders: the ring her mother gave her as a child was on her hand, and her mother's last words to her as Gareth's men came were *"Find your brother. Keep him alive."* | Grief folded into duty; the charge feels like an order she is still failing | Holds the charge with her; the ring now means Myron |
+| 3 | The jailer finds the ring when he searches the cell. *"It's all I have left of her."* is her first refusal. He strikes her across the face and takes it: everything of Alaric's belongs to the crown now. | Defiance before fear; then the face-blow and the loss | Outrage at a theft watched in real time, dressed up as the crown's right |
 | 4 | She wakes on the stone floor with a split lip, her hand empty. Her mother's words run through her. | The broken charge lands like a second death of her mother; this is the low point, and it is a loss of meaning, not a blow | Inside her loss; needs her to move |
 | 5 | The jailer is drunk and the cell bar is not dropped. She chooses to go after the ring, knowing it could mean her end. | Fragile, terrified resolve; love overriding self-preservation | Admiration and dread; willing her forward |
-| 6 | On the servants' stair a guard catches and beats her, and she slips him and keeps climbing. | Pain, then stubbornness; the cost is real and paid | Cost confirmed; investment in what the doors hold rises |
-| 7 | On the landing below the throne room she hears voices she does not know through an antechamber door. Her hand hovers; her mother's *"Keep him alive"* holds her there when her body wants to run. | Afraid and crossing anyway; held by the dead, not by bravery | Held breath; level with her, not ahead |
-| 8 | **THE TURN.** Through the gap she sees her mother's ring set on a velvet cushion among bridal silks, and a man in black armour with a dragon on his cloak closing the chest and carrying it out: *"For the Dragon King's bride."* | Shock: her mother's ring is being sent to the feared Dragon King as part of some bride's price | The show's premise arriving: the Dragon King's kingdom is reaching toward her, and she does not yet know it is her. Wants to know whose bride. |
+| 6 | On the servants' stair a guard catches and beats her, and she slips him and keeps climbing. | Pain, then stubbornness; the cost is real and paid | Cost confirmed; investment in where the ring has gone rises |
+| 7 | On the landing below the throne room she hears voices she does not know behind an antechamber door left ajar. She edges toward the gap; her mother's *"Keep him alive"* holds her there when her body wants to run. | Afraid and crossing anyway; held by the dead, not by bravery | Held breath; level with her, not ahead |
+| 8 | **THE TURN.** Through the gap she sees her mother's ring cut apart on a goldsmith's bench and weighed as scrap into Valmere's tribute gold, which a man in black armour with a dragon on his cloak carries out: *"For the Dragon King's bride."* | Shock: her mother's ring cut up as tribute sent with some bride for the feared Dragon King | The show's premise arriving: the Dragon King's kingdom is reaching toward her, and she does not yet know it is her. Wants to know whose bride. |
 | 9 | **THE HANDOVER.** Guards catch her on the landing and drag her up to the throne room — Gareth has sent for her. Base scene 1 follows (*"As soon as I entered the Throne room."*): Gareth reveals she is the bride he has sold and threatens Myron. | Caught, terrified, not knowing why she is summoned | The ring is gone to the Dragon King's bride; carries "whose bride?" and her brother into the room. Scene 1 answers and turns the brother-charge into Gareth's leverage |
