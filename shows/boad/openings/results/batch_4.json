@@ -1,0 +1,461 @@
+[
+  {
+    "code": "NCPI8867",
+    "ps_that_ran": "PS 2",
+    "ps_text": "Damon, the strongest Dragon king watched his mother die on a funeral pyre\nand swore to destroy King Alaric’s bloodline.\nBut Alaric’s daughter, Princess Isobel, had already lost her parents\nand throne to her treacherous uncle,\nsurviving ten years as a nameless servant.\nNow, sold to Damon as his doomed bride,\nIsobel must face his deadly Trial by Fire.\nBound by revenge and divided by bloodshed,\nthe ruthless Dragon King and the lost princess\nare destined to become each other’s greatest enemies—\nand most unexpected lovers.",
+    "handover": {
+      "q1_last_sentence": "\"Keep moving,\" he said. \"Or I'll kill you here before the king gets the chance.\"",
+      "base_first_sentence": "As soon as I entered the throne room, it hit me like a physical blow.",
+      "note": "The base begins at the second VALMERE PALACE — THRONE ROOM — NIGHT heading, with the base's throne-room arrival lightly re-punctuated (the base's 'As soon as I entered the Throne room. / The throne room hit me like a physical blow.' is merged into one sentence). Gareth's 'In exchange for you.' line is printed twice in a row — once split across lines, then again as the base's single line — a paste duplicate a listener would hear unless cut. The opening runs Damon's and Isobel's stories in parallel across ten years, so the listener reaches the base already knowing Damon's motive, his curse, and Kaelion's plan for the trial."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Ten years earlier, Damon's mother comes home from the war dead in a cart under a banner whose dragon is cut in half; Damon stands silent at her pyre while the castle's dragon screams for three nights and stops eating.",
+        "underlying_emotion": "Damon's grief frozen into silence; the dragon carries the grief he will not show.",
+        "listener_state": "Gripped by a cold, grand image of loss; curious why the dragon mourns and what this king will become."
+      },
+      {
+        "n": 2,
+        "what_happens": "A soldier tells Damon it was King Alaric's men; Damon orders him to find out whether Alaric gave the order himself.",
+        "underlying_emotion": "Damon's grief turning into a target.",
+        "listener_state": "Learns the enemy's name; senses a revenge story beginning."
+      },
+      {
+        "n": 3,
+        "what_happens": "Damon presses his palm into the hot ash without flinching and vows 'Alaric's line ends with me.' The narrator reveals that the girl who will pay for Alaric's name is herself — Isobel.",
+        "underlying_emotion": "Damon: grief hardened into an oath. Isobel (narrating): foreboding.",
+        "listener_state": "Jolt — the narrator is the target of the vow; dread that Isobel is marked before her story starts."
+      },
+      {
+        "n": 4,
+        "what_happens": "At eight, Isobel is dragged into the throne room: her father bleeding on the marble, her mother on her knees, Gareth smiling behind them.",
+        "underlying_emotion": "A child's terror and incomprehension.",
+        "listener_state": "Horror; sympathy for the child; fixes Gareth as the villain."
+      },
+      {
+        "n": 5,
+        "what_happens": "Her mother secretly presses an emerald pendant into her palm — her grandmother Alora's, 'tied to your blood… to the power sleeping inside you' — and whispers that her blood knows its name.",
+        "underlying_emotion": "The mother's last act of love and urgency; the child clutching the only thing left.",
+        "listener_state": "A secret is planted; wants to know what power sleeps in her blood."
+      },
+      {
+        "n": 6,
+        "what_happens": "Gareth sneers about weak blood and cuts her mother's throat in front of her.",
+        "underlying_emotion": "Isobel's shock and helpless grief.",
+        "listener_state": "Rage at Gareth; pity for Isobel."
+      },
+      {
+        "n": 7,
+        "what_happens": "Her dying father mouths something urgent twice, but she cannot hear it over the noise; he dies with the secret.",
+        "underlying_emotion": "Desperation to understand; the agony of a message lost.",
+        "listener_state": "A second mystery hooks in — what was he trying to tell her?"
+      },
+      {
+        "n": 8,
+        "what_happens": "Gareth orders 'The princess dies of fever tonight. Find me a body her size.'",
+        "underlying_emotion": "Isobel's confusion — why bury a living girl?",
+        "listener_state": "Chilled by Gareth's calculation; curious what he intends."
+      },
+      {
+        "n": 9,
+        "what_happens": "Three days later her golden hair is dyed with walnut and she is named Ash; a small coffin carved 'Princess Isobel' rolls past while Valmere weeps.",
+        "underlying_emotion": "Erasure — watching her own funeral.",
+        "listener_state": "Poignant irony; the hidden princess premise lands."
+      },
+      {
+        "n": 10,
+        "what_happens": "She keeps two secrets — her name and the stone in her hem; her brother Myron, the true heir, vanished that night. Gareth tells her that whoever hears her real name dies.",
+        "underlying_emotion": "Fear, and the quiet defiance of keeping secrets.",
+        "listener_state": "Tension — a deadly rule is set, and the listener expects it to be broken."
+      },
+      {
+        "n": 11,
+        "what_happens": "At ten, lonely, she tells the kitchen boy Tam her real name; by morning his cot is empty and the cook scrubs their table with lye.",
+        "underlying_emotion": "Loneliness, then guilt and terror.",
+        "listener_state": "Gut-punch; the rule is proven real; she is now dangerous to anyone kind to her."
+      },
+      {
+        "n": 12,
+        "what_happens": "In Drakovia, Damon is crowned and the curse finds him: black veins from his heart. Kaelion warns the dragon must accept a bride or Damon's blood and throne fail.",
+        "underlying_emotion": "Damon's controlled dread over his own body.",
+        "listener_state": "Damon's weakness revealed; the bride stakes are set before she is sold."
+      },
+      {
+        "n": 13,
+        "what_happens": "Over nine years, five princesses walk alone to the Crucible gate; five times it opens on ash while Damon watches without moving his face.",
+        "underlying_emotion": "Damon's hardened indifference.",
+        "listener_state": "Dread of the trial; a coldness to Damon that makes him a threat."
+      },
+      {
+        "n": 14,
+        "what_happens": "At thirteen, the dye will not hold — near the ovens her gold hair burns back through, and the stone, now on a cord at her neck, warms at the same moment.",
+        "underlying_emotion": "Bewilderment at her own body.",
+        "listener_state": "Thrill — her power is stirring; something in her is waking."
+      },
+      {
+        "n": 15,
+        "what_happens": "The cook sees it, crosses herself, and throws her out of the kitchen.",
+        "underlying_emotion": "Hurt and confusion at being feared.",
+        "listener_state": "Unease; the mystery of what she is deepens."
+      },
+      {
+        "n": 16,
+        "what_happens": "A guard tears the pendant from her neck and takes it to the hall; her mother's words come back.",
+        "underlying_emotion": "Loss of her last link to her mother; quiet resolve.",
+        "listener_state": "Wants the pendant back; holds on to the promise in her blood."
+      },
+      {
+        "n": 17,
+        "what_happens": "At seventeen, pouring wine at Gareth's feast, she sees her grandmother's pendant at Gareth's collar, worn like a trophy.",
+        "underlying_emotion": "Silent fury and humiliation.",
+        "listener_state": "Anger; a score to settle."
+      },
+      {
+        "n": 18,
+        "what_happens": "Old Lord Orrin recognises her father's eyes and whispers 'Princess…?'; Gareth makes her deny her name; at dawn Orrin is dead anyway, and she realises the rule was never protection but a trap.",
+        "underlying_emotion": "Guilt, then a cold realisation.",
+        "listener_state": "Shock and anger; Gareth is crueller than the listener thought."
+      },
+      {
+        "n": 19,
+        "what_happens": "Gareth throws her in the dungeon for a year; guards whip her for Myron's whereabouts and she tells them nothing; her hair grows back gold and she whispers her name to the walls.",
+        "underlying_emotion": "Endurance; clinging to her identity.",
+        "listener_state": "Admiration for her strength; aching for rescue."
+      },
+      {
+        "n": 20,
+        "what_happens": "Ten years after the pyre, the curse has reached Damon's throat; Kaelion brings a rumour: Alaric's daughter never died and Gareth has kept her.",
+        "underlying_emotion": "Damon's hatred finding its target at last.",
+        "listener_state": "Dread — the two stories are converging and he wants her dead."
+      },
+      {
+        "n": 21,
+        "what_happens": "Kaelion proposes taking her as a bride and putting her through the Trial — if the dragon burns her, Damon's revenge is finished. Damon agrees: 'Tell Gareth he may keep his kingdom… For her.'",
+        "underlying_emotion": "Cold satisfaction.",
+        "listener_state": "Fear for Isobel; dramatic irony — the listener knows the plan she cannot."
+      },
+      {
+        "n": 22,
+        "what_happens": "A week later Gareth visits her cell, cheerful: Myron was a good reason to keep her alive, but 'Today I have a better one.'",
+        "underlying_emotion": "Isobel's dread and defiance — she vows she will die before betraying Myron.",
+        "listener_state": "Anxious anticipation; knows what the 'better reason' is."
+      },
+      {
+        "n": 23,
+        "what_happens": "Strange guards drag her up from the dungeon; one says 'You're being sold'; she stops in disbelief and is yanked forward.",
+        "underlying_emotion": "Disbelief and fear.",
+        "listener_state": "Dread peaks as she is pulled toward the throne room and the sale the listener already knows about."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "A power of Isobel's own — her gold hair burning back through the dye while her grandmother's stone warms against her skin",
+      "beat": 14,
+      "position": "14 of 23 (61%)",
+      "quote": "It did not look like the dye fading. It looked like something underneath was too hot to hold."
+    },
+    "damon_in_the_opening": {
+      "role": "threat",
+      "quote": "\"Alaric's line ends with me.\""
+    },
+    "what_is_she": {
+      "planted": true,
+      "how": "A power sleeps in her blood, tied to her grandmother's emerald pendant; it shows as gold burning through the dye and the stone warming near fire.",
+      "explained": "Yes — by the mother, who names the cause as the grandmother Alora's pendant tied to her blood (bloodline + grandmother + pendant).",
+      "quote": "\"Your grandmother Alora's,\" my mother breathed against my ear. \"Her last words. It is tied to your blood… to the power sleeping inside you.\""
+    },
+    "true_to_show": [
+      {
+        "claim": "(PS) Damon watched his mother die on a funeral pyre.",
+        "against_bible": "contradicts",
+        "bible_point": "Cast: Damon's mother — said killed by Alaric in the war (ch 2), body never returned, grave empty (ch 49); secrets §5 item 3"
+      },
+      {
+        "claim": "(PS + opening) Damon's mother's body came home from the war and was burned on a pyre in the castle courtyard.",
+        "against_bible": "contradicts",
+        "bible_point": "Cast: Damon's mother — 'her body was never returned and her grave is empty' (ch 49)"
+      },
+      {
+        "claim": "(PS + opening) Damon swore to end Alaric's bloodline because Alaric's men killed his mother.",
+        "against_bible": "consistent",
+        "bible_point": "§7 payoff 2 (ch 2); §5 item 3 — whether Alaric really did it stays open"
+      },
+      {
+        "claim": "(PS + opening) Gareth murdered Isobel's parents and took the throne.",
+        "against_bible": "consistent",
+        "bible_point": "Cast: King Alaric murdered by Gareth (ch 1)"
+      },
+      {
+        "claim": "(PS + opening) Isobel survived ten years as a nameless servant, her death faked.",
+        "against_bible": "consistent",
+        "bible_point": "Not addressed by the bible; base ch 1 has her in Gareth's dungeon, which the opening also reaches"
+      },
+      {
+        "claim": "(PS) Isobel must face Damon's deadly Trial by Fire.",
+        "against_bible": "consistent",
+        "bible_point": "§4 rules — Trial by Fire (ch 4)"
+      },
+      {
+        "claim": "(PS) The Dragon King and the princess will become enemies and lovers.",
+        "against_bible": "ahead_of_show",
+        "bible_point": "§7 payoff 22 (first chosen intimacy, ch 22), payoff 47 (ch 47)"
+      },
+      {
+        "claim": "The castle's dragon mourned Damon's mother.",
+        "against_bible": "consistent",
+        "bible_point": "Not addressed; §4 Damon has a dragon (ch 57)"
+      },
+      {
+        "claim": "Her mother's emerald pendant belonged to her grandmother Alora and is tied to a power sleeping in her blood.",
+        "against_bible": "ahead_of_show",
+        "bible_point": "§5 item 15 — Alora wears the grandmother's emerald necklace (ch 76), revealed as her grandmother ch 94; her powers (scale ch 7, projection ch 93)"
+      },
+      {
+        "claim": "Her father died trying to tell her a secret.",
+        "against_bible": "consistent",
+        "bible_point": "Not addressed by the bible"
+      },
+      {
+        "claim": "Her brother Myron escaped the night of the murders and is the true heir.",
+        "against_bible": "consistent",
+        "bible_point": "Cast: Soren/Myron escaped before Gareth killed their parents (ch 1); named Myron ch 21"
+      },
+      {
+        "claim": "Damon is cursed — black veins spreading from his heart, reaching his throat.",
+        "against_bible": "consistent",
+        "bible_point": "§4 — attack turns veins and eyes black (ch 43); §5 item 5 illness revealed ch 5"
+      },
+      {
+        "claim": "Only Kaelion knows of Damon's curse.",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 5 — Kaelion already knows (ch 5); not told to anyone else"
+      },
+      {
+        "claim": "The curse can be broken (or Damon's blood saved) only by a bride the dragon accepts.",
+        "against_bible": "contradicts",
+        "bible_point": "§4 — the dragon blood has no known cure (ch 42); the hoped-for cure is the Lunaria vitae flower (ch 50)"
+      },
+      {
+        "claim": "Five princesses before her died in the Crucible.",
+        "against_bible": "consistent",
+        "bible_point": "§4 rules (ch 3, ch 5)"
+      },
+      {
+        "claim": "Damon takes her as bride intending the dragon to burn her as revenge on Alaric's line.",
+        "against_bible": "consistent",
+        "bible_point": "§7 payoff 1–2; §5 item 6 — Damon means her to pay (ch 5)"
+      },
+      {
+        "claim": "Gareth wears her grandmother's pendant at his collar.",
+        "against_bible": "consistent",
+        "bible_point": "Not addressed by the bible"
+      }
+    ]
+  },
+  {
+    "code": "NCPI9469",
+    "ps_that_ran": "PS 1",
+    "ps_text": "My uncle kept me alive just to sell me to a monster.\nI was Princess Isobel of Valmere, until Gareth murdered my parents and took my father's throne.\nHe threw me into his dungeon and tortured me every single day.\nAnd when I tried to help a little girl going through the same torture as me, Gareth decided to get rid of me once and for all.\nHe sold me to Damon, the Dragon King of Drakovia.\nFive princesses had already been sent to him. Not one had returned.\nHe thought I would have the same fate as the rest.\nBut little did the Dragon King know that he had far more to fear from me than I had to fear from him.",
+    "handover": {
+      "q1_last_sentence": "He rose from the throne and walked toward me with his hands folded behind his back. He looked down at me the way a man looks at something he has already decided the value of.",
+      "base_first_sentence": "\"The Dragon King has agreed to spare this kingdom.\" He paused, letting the silence do his work for him. \"In exchange for you.\"",
+      "note": "The writer marks MERGE POINT immediately before Gareth's 'In exchange for you.' line. The throne-room arrival that precedes it is the writer's rewrite of the base's opening (Isobel now accuses Gareth of drowning children, the Wren thread), though the last sentence of the opening, 'He rose from the throne…', is the base's own line. The base's earlier throne-room lines (the 'Save your strength, niece' exchange) are cut. The topsheet calls the base 'Damon's Compulsion Base', but the text from the merge point matches base_RCPI8818's throne-room scene."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Ten months into her uncle's dungeon, Isobel scratches a mark on the wall; a drop of her blood falls and the rat at her foot backs away, almost bowing.",
+        "underlying_emotion": "Weary endurance; a familiar, unspoken strangeness.",
+        "listener_state": "Hooked by an eerie detail — why do animals bow to her?"
+      },
+      {
+        "n": 2,
+        "what_happens": "Flashback: at nine, her father's hunting hounds break loose and the grey brute charges her; she falls and tears her palm.",
+        "underlying_emotion": "Terror.",
+        "listener_state": "Fear for the child."
+      },
+      {
+        "n": 3,
+        "what_happens": "The hound smells her blood, goes still, and lies down at her feet; every hound follows. She never tells anyone and knows only it 'lived in my blood.'",
+        "underlying_emotion": "Awe and fear of herself; secrecy.",
+        "listener_state": "Thrill — she has a hidden power; curious what she is."
+      },
+      {
+        "n": 4,
+        "what_happens": "Back in the dungeon, a six-year-old girl sobs in the next cell and asks 'Are you the princess?' — 'Mama said the princess would save us.' Isobel whispers she cannot even save herself.",
+        "underlying_emotion": "Helpless shame.",
+        "listener_state": "Pity; the child raises the stakes."
+      },
+      {
+        "n": 5,
+        "what_happens": "Flashback a year earlier: the night Gareth took the throne, her frightened mother tells her 'Get your brother out.'",
+        "underlying_emotion": "Shock at her mother's fear; responsibility.",
+        "listener_state": "Urgency; the coup begins."
+      },
+      {
+        "n": 6,
+        "what_happens": "She shoves her little brother Myron down the servants' stair, refuses to go with him, and runs the other way loudly to draw the guards; they catch her by the hair.",
+        "underlying_emotion": "Sacrificial courage.",
+        "listener_state": "Admiration; tension for both siblings."
+      },
+      {
+        "n": 7,
+        "what_happens": "In the throne room Gareth sneers about weak blood and kills her mother; her father, King Alaric, dies as she watches, held by guards.",
+        "underlying_emotion": "Helpless grief.",
+        "listener_state": "Rage at Gareth."
+      },
+      {
+        "n": 8,
+        "what_happens": "Gareth throws her in the dungeon; for months guards beat, starve, and question her about where her brother would run, and she gives them silence. Two secrets keep her alive: where Myron ran and what her blood can do.",
+        "underlying_emotion": "Defiant endurance; hidden purpose.",
+        "listener_state": "Respect for her; the mystery of her blood is restated."
+      },
+      {
+        "n": 9,
+        "what_happens": "The girl is Wren, daughter of Lord Corvin who refused to kneel; Isobel tells her stories, gives her half her daily bread, and stitches her split knee with a bone needle.",
+        "underlying_emotion": "Tenderness; a sister's protectiveness revived.",
+        "listener_state": "Warmth; fear that this kindness will be punished."
+      },
+      {
+        "n": 10,
+        "what_happens": "A guard sees the bread pass; Isobel throws herself at the bars — 'Kick me. She's six.' — and is beaten until she cannot breathe; Wren holds her hand till morning.",
+        "underlying_emotion": "Self-sacrifice; pain.",
+        "listener_state": "Heartbreak and admiration; anger at the guards."
+      },
+      {
+        "n": 11,
+        "what_happens": "Gareth comes down and reveals he put Wren in the next cell to test her; he offers Wren's safety for her brother's whereabouts or the cistern; she refuses.",
+        "underlying_emotion": "Horror at the trap, then an agonised choice.",
+        "listener_state": "Gut-wrenched by the dilemma; hates Gareth."
+      },
+      {
+        "n": 12,
+        "what_happens": "Rain fills the cistern; Wren is thrown in and Isobel goes after her, holding the child on her shoulders as the water rises to her chin; Gareth offers to pull her out for one name; she sings her mother's song.",
+        "underlying_emotion": "Desperate love and bodily agony.",
+        "listener_state": "Breathless suspense — will they drown?"
+      },
+      {
+        "n": 13,
+        "what_happens": "Near dawn, as her knees fold, an unknown voice says 'Isobel…' — not Gareth, not Wren. She holds on.",
+        "underlying_emotion": "Exhaustion, then a flicker of strange support.",
+        "listener_state": "Chills — something unseen is with her."
+      },
+      {
+        "n": 14,
+        "what_happens": "At dawn they are hauled out; guards pry Wren from her numb hands and carry her off; Isobel crawls after them and no one tells her where Wren went.",
+        "underlying_emotion": "Loss and powerlessness.",
+        "listener_state": "Grief; worry for Wren."
+      },
+      {
+        "n": 15,
+        "what_happens": "Isobel asks Gareth what is left to take; he answers 'You.' and says her suffering is about to end, 'Just not the way you hope.'",
+        "underlying_emotion": "Dread under exhausted defiance.",
+        "listener_state": "Ominous anticipation."
+      },
+      {
+        "n": 16,
+        "what_happens": "Upstairs, Gareth reads that the Dragon King seeks a royal bride because his throne is failing; five princesses never returned. He writes the offer — 'He hates Alaric's blood more than any man alive' — and a black-waxed reply comes back: Accepted.",
+        "underlying_emotion": "Gareth's cold calculation.",
+        "listener_state": "Dramatic irony — the listener knows of the sale before she does; dread of the Dragon King."
+      },
+      {
+        "n": 17,
+        "what_happens": "In the straw, Isobel reasons she is bait for Myron, senses something bigger, and swears never to be the reason he is caught.",
+        "underlying_emotion": "Suspicion and resolve.",
+        "listener_state": "Tension; knows more than she does."
+      },
+      {
+        "n": 18,
+        "what_happens": "Three weeks later unfamiliar guards drag her up the stairs; one grins 'You're being sold'; she stops and is yanked forward.",
+        "underlying_emotion": "Disbelief and fear.",
+        "listener_state": "Dread as the sale arrives."
+      },
+      {
+        "n": 19,
+        "what_happens": "Thrown onto the marble where her mother died, before the court, she spits at Gareth's feet and accuses him aloud: 'You murdered my parents in this room. And you drown children beneath it.' Gareth rises and walks toward her.",
+        "underlying_emotion": "Defiant fury with nothing left to lose.",
+        "listener_state": "Pride in her defiance; braced for Gareth's answer."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "A power of Isobel's own — her blood makes a rat back away as if bowing",
+      "beat": 1,
+      "position": "1 of 19 (5%)",
+      "quote": "Then it backed away. Slowly. Almost like it was bowing."
+    },
+    "damon_in_the_opening": {
+      "role": "threat",
+      "quote": "\"He hates Alaric's blood more than any man alive,\" he murmured."
+    },
+    "what_is_she": {
+      "planted": true,
+      "how": "Beasts bow to her blood — a rat in the dungeon, her father's hunting hounds when they smell her blood — and an unknown voice calls her name in the cistern.",
+      "explained": "No — no cause is given; it 'lived in my blood' and she still does not know what she is.",
+      "quote": "What was I? Why did every beast bow to it?"
+    },
+    "true_to_show": [
+      {
+        "claim": "(PS) Gareth murdered her parents and took her father's throne.",
+        "against_bible": "consistent",
+        "bible_point": "Cast: King Alaric murdered by Gareth (ch 1)"
+      },
+      {
+        "claim": "(PS + opening) Gareth threw her in his dungeon and tortured her.",
+        "against_bible": "consistent",
+        "bible_point": "Base ch 1 — Isobel kept in Gareth's dungeon; cast: Gareth her jailer (ch 1)"
+      },
+      {
+        "claim": "(PS) Gareth sold her to Damon for helping a little girl.",
+        "against_bible": "consistent",
+        "bible_point": "Not addressed; the sale itself is base ch 1"
+      },
+      {
+        "claim": "(PS + opening) Five princesses were sent to Damon and none returned.",
+        "against_bible": "consistent",
+        "bible_point": "§4 rules (ch 3, ch 5)"
+      },
+      {
+        "claim": "(PS) The Dragon King had far more to fear from her than she from him.",
+        "against_bible": "consistent",
+        "bible_point": "§7 payoff 12 — her counter-plan to use Damon (ch 12–13); her powers and betrayal come later (§5 items 8, 41)"
+      },
+      {
+        "claim": "Beasts bow to her blood.",
+        "against_bible": "consistent",
+        "bible_point": "§7 payoff 4 — the dragon reacted to her blood before it breathed (ch 4)"
+      },
+      {
+        "claim": "Her brother Myron escaped the night of the coup, helped by Isobel.",
+        "against_bible": "consistent",
+        "bible_point": "Cast: Soren/Myron escaped before Gareth killed their parents (ch 1); named Myron ch 21"
+      },
+      {
+        "claim": "Guards beat her to learn where her brother would run.",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 1 — Gareth vows to hunt the brother (ch 1)"
+      },
+      {
+        "claim": "An unseen voice calls her name.",
+        "against_bible": "ahead_of_show",
+        "bible_point": "§5 item 15 — a voice screams her name ch 14; revealed as Alora, her grandmother, ch 94"
+      },
+      {
+        "claim": "The Dragon King's throne is failing and will not outlive him without a bride.",
+        "against_bible": "ahead_of_show",
+        "bible_point": "§4 — if Damon dies without an heir the throne passes to Ronan (ch 64); his illness revealed ch 5, 'months' ch 98"
+      },
+      {
+        "claim": "Damon hates Alaric's blood more than any man alive.",
+        "against_bible": "consistent",
+        "bible_point": "§7 payoff 2 (ch 2)"
+      },
+      {
+        "claim": "Gareth hopes, if she lives, to have a niece in the Dragon King's court.",
+        "against_bible": "ahead_of_show",
+        "bible_point": "§5 item 26 — Gareth blackmails her to spy on Damon (ch 36)"
+      }
+    ]
+  }
+]

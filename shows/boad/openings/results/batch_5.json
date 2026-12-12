@@ -1,0 +1,384 @@
+[
+  {
+    "code": "RCPI8612",
+    "ps_that_ran": "PS 2",
+    "ps_text": "My mother always told me there was a secret in my blood.\nI never understood what she meant.\nNot when my uncle imprisoned me.\nNot when he took my family, my home, and everything I had left.\nAnd not even when he sold me to the most feared king in the realm.\nThe Dragon King.\nI thought I was being sent to die.\nI had no idea that something sleeping inside me had already begun to awaken...\nor that the Dragon King would be the first person to bring it to the surface.\nThis is how I found my way into Damon’s kingdom.",
+    "handover": {
+      "q1_last_sentence": "\"Keep moving,\" he said. \"Or I'll kill you here before the king gets the chance.\"",
+      "base_first_sentence": "As soon as I entered the Throne room.",
+      "note": "No MERGE marker in the doc; the base begins at the Valmere throne-room scene (line 'As soon as I entered the Throne room.'), which matches base_RCPI8818 word for word including 'That evil man' and the spit. The dungeon 'strange boots' / 'You're being sold' scene just before it is the writer's run-in (the same scene appears in RCPI8967 after its MERGE marker). The opening is long: a full Damon/Kaelion POV scene, then Isobel's eleven-year backstory, then the dungeon. Topsheet says the pendant/grandma tie-in is crumbed back in at the end of the base (the Crucible), where Alora's voice says the pendant is tied to her blood."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Damon paces before the fire in Drakovia, hand on the pain under his ribs: an ancient curse is killing him, and if he dies before his dragon accepts a bride his throne dies with him. Five princesses entered the Trial by Fire; all five died, rejected by his dragon.",
+        "underlying_emotion": "Damon's dread and desperation under a king's control",
+        "listener_state": "Hooked by a powerful man on a clock; wants to know who the next bride will be and whether she can survive."
+      },
+      {
+        "n": 2,
+        "what_happens": "Kaelion brings a summons from King Gareth of Valmere offering a 'peace offering'. Damon laughs it off: Valmere's king murdered his family, and Valmere will answer for what Alaric did.",
+        "underlying_emotion": "Damon's old hatred, raw and bitter",
+        "listener_state": "Learns the feud; senses that whoever comes from Valmere will be hated on arrival."
+      },
+      {
+        "n": 3,
+        "what_happens": "The letter offers Alaric's daughter, his only surviving child. Damon sees the opportunity: revenge and a possible bride for his dragon in one.",
+        "underlying_emotion": "Damon's cold, hungry calculation",
+        "listener_state": "Dread for a girl not yet met; the offer is plainly a death sentence."
+      },
+      {
+        "n": 4,
+        "what_happens": "Kaelion proposes: take her, put her through the Trial; if she dies, revenge; meanwhile keep searching for the pure-blooded princess the dragon will truly accept. Damon accepts — 'We leave at dawn.'",
+        "underlying_emotion": "Damon's grim satisfaction; Kaelion's pragmatism",
+        "listener_state": "Sees the trap fully set before the victim speaks; wants to meet her and see her beat it."
+      },
+      {
+        "n": 5,
+        "what_happens": "Narration turns: neither man knew the woman they had agreed to bring — 'That child was me. My name is Isobel.' Jump back eleven years to Isobel at eight in Valmere's palace.",
+        "underlying_emotion": "Isobel's quiet, knowing bitterness",
+        "listener_state": "Dramatic irony switches on; curious what the men do not know about her."
+      },
+      {
+        "n": 6,
+        "what_happens": "Gareth's guards drag eight-year-old Isobel into the throne room; her father bleeds on the marble; Gareth smiles, says weak blood sits on a throne, and cuts her mother's throat as her mother cries, 'Never forget the secret in your blood. Our family's blood.'",
+        "underlying_emotion": "Isobel's terror and grief; Gareth's triumph",
+        "listener_state": "Horror and outrage at Gareth; the 'secret in your blood' plants the show's central question."
+      },
+      {
+        "n": 7,
+        "what_happens": "Her dying father mouths something urgent twice; in the noise she never hears it. She screams, held back, and loses everything; Gareth sends her to an orphanage that same night.",
+        "underlying_emotion": "Isobel's helpless desperation and loss",
+        "listener_state": "A second withheld secret; aches for the child and wants Gareth punished."
+      },
+      {
+        "n": 8,
+        "what_happens": "The orphanage is filthy and cruel; the women whip, starve and lock up the children and hate Isobel for having been a princess. She learns to stop crying where anyone can see.",
+        "underlying_emotion": "Isobel's hardening loneliness",
+        "listener_state": "Sympathy deepens; watches her build armour."
+      },
+      {
+        "n": 9,
+        "what_happens": "Isobel keeps one thing — her grandmother Alora's emerald pendant. Maisy snatches it and is burned by it; when Isobel picks it up, nothing happens to her.",
+        "underlying_emotion": "Isobel's protectiveness, then bewilderment",
+        "listener_state": "First sign she is not ordinary; delighted and curious what the pendant is."
+      },
+      {
+        "n": 10,
+        "what_happens": "Maisy, frightened, knocks her down and runs off with the pendant, then accuses Isobel of theft; the mistresses give Maisy the pendant and whip Isobel until her back bleeds.",
+        "underlying_emotion": "Isobel's injustice and grief",
+        "listener_state": "Outrage at the injustice; wants the pendant to come back."
+      },
+      {
+        "n": 11,
+        "what_happens": "Years pass. At seventeen Gareth returns in a black carriage wearing her father's crown; for a moment she thinks he has come to save her, but he takes her home as his prisoner.",
+        "underlying_emotion": "Isobel's brief hope, then crushing betrayal",
+        "listener_state": "The hope is snatched away; tension rises again."
+      },
+      {
+        "n": 12,
+        "what_happens": "Two years in Valmere's dungeon: chains, starvation, whippings, beatings, garbage and animal waste — all to make her reveal where her brother Myron, the true heir, is hiding. She tells them nothing.",
+        "underlying_emotion": "Isobel's defiant endurance and love for her brother",
+        "listener_state": "Respects her strength; fears for her; learns Myron is the leash."
+      },
+      {
+        "n": 13,
+        "what_happens": "She reasons that Myron cannot be the only reason she is kept alive and fed — Gareth has a bigger plan for her.",
+        "underlying_emotion": "Isobel's suspicion and resolve",
+        "listener_state": "Senses the plan the listener already knows (the sale to Damon) closing in."
+      },
+      {
+        "n": 14,
+        "what_happens": "Strange boots on the stairs; two unknown guards drag her up. One announces, 'You're being sold.' 'Sold? To whom?' No one answers.",
+        "underlying_emotion": "Isobel's confusion turning to fear",
+        "listener_state": "Knows the buyer when she does not; anticipation for the reveal."
+      },
+      {
+        "n": 15,
+        "what_happens": "She stops dead in disbelief; the guard yanks her on and threatens to kill her before the king gets the chance.",
+        "underlying_emotion": "Isobel's shock and helplessness",
+        "listener_state": "Braced to enter the room where she learns her fate."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "Her grandmother's emerald pendant — it burns the girl who takes it and leaves Isobel untouched",
+      "beat": 9,
+      "position": "9 of 15 (0.60)",
+      "quote": "She held out her palm. A bright red mark was already spreading across her skin."
+    },
+    "damon_in_the_opening": {
+      "role": "threat",
+      "quote": "“As long as I rule Drakovia,” Damon said, “Valmere will answer for what Alaric did.”"
+    },
+    "what_is_she": {
+      "planted": true,
+      "how": "Something in her blood sets her apart: her mother's dying words name a secret in the family's blood, her father dies trying to tell her something, and her grandmother's pendant burns another girl but not her. Damon's scene adds that neither man knows the woman they are bringing.",
+      "explained": "Partly — it points to the bloodline (mother: 'our family's blood') and to the grandmother Alora's pendant, but gives no actual cause; what the secret is stays withheld.",
+      "quote": "“Isobel! Never forget the secret in your blood. Our family’s blood. Never—”"
+    },
+    "true_to_show": [
+      {
+        "claim": "PS: her mother always told her there was a secret in her blood",
+        "against_bible": "contradicts",
+        "bible_point": "Not in the bible: the show never has her mother tell her of a secret in her blood. The blood itself does matter (§5 item 4, ch 4: the dragon smells her blood) — the mother's telling is the invention."
+      },
+      {
+        "claim": "PS: her uncle imprisoned her, took her family and home, and sold her to the Dragon King",
+        "against_bible": "consistent",
+        "bible_point": "§7 item 1 (ch 1); §5 item 1 (ch 1)"
+      },
+      {
+        "claim": "PS: something sleeping inside her had begun to awaken, and the Dragon King would be the first to bring it to the surface",
+        "against_bible": "consistent",
+        "bible_point": "§7 items 4, 6, 7 (ch 4 the dragon reacts to her blood; ch 6 impossible healing; ch 7 the scale) — the dragon is Damon's, so loosely consistent"
+      },
+      {
+        "claim": "Damon is being killed slowly by an ancient curse",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 5 (ch 5); §4 (ch 42 the dragon blood is a curse with no known cure)"
+      },
+      {
+        "claim": "If Damon dies before his dragon accepts a bride, his throne dies with him; a bride the dragon accepts is what he needs",
+        "against_bible": "contradicts",
+        "bible_point": "§4: the curse has no known cure (ch 42), the hoped-for cure is Lunaria vitae (ch 50), and if he dies without an heir the throne passes to Ronan (ch 64). No rule that a dragon-accepted bride saves him or his throne."
+      },
+      {
+        "claim": "Five princesses entered the Trial by Fire and all five died",
+        "against_bible": "consistent",
+        "bible_point": "§4 (ch 3, ch 5); §7 item 3"
+      },
+      {
+        "claim": "Alaric, Valmere's king, murdered Damon's family; Damon hates Valmere for it",
+        "against_bible": "consistent",
+        "bible_point": "§7 item 2 and §5 item 3 (ch 2: her father is said to have killed Damon's mother). The opening says 'family'; the show says his mother."
+      },
+      {
+        "claim": "Damon takes Isobel as a disposable bride for revenge while still looking for another",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 6 (ch 5: kept for use, meant to pay)"
+      },
+      {
+        "claim": "Gareth murdered her parents in front of her when she was eight",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 1 (ch 1); §7 item 1"
+      },
+      {
+        "claim": "Her father died trying to tell her a secret she never heard",
+        "against_bible": "contradicts",
+        "bible_point": "Not in the bible: no dying secret from her father appears in chapters 1–100 (§5)."
+      },
+      {
+        "claim": "Gareth sent her to an orphanage after the murders",
+        "against_bible": "contradicts",
+        "bible_point": "Not in §4/5/7; the bible records no orphanage."
+      },
+      {
+        "claim": "Her grandmother Alora's emerald pendant, passed down from her mother, is tied to her family",
+        "against_bible": "ahead_of_show",
+        "bible_point": "§5 item 15: the spirit Alora wears the grandmother's necklace (ch 76) and is revealed as her grandmother (ch 94)"
+      },
+      {
+        "claim": "The pendant burned another girl's hand and did nothing to Isobel",
+        "against_bible": "contradicts",
+        "bible_point": "Not in the bible: no pendant in her childhood; in the show's Crucible she is pierced by a black scale and comes out with an emerald dragon scale (§6 ch 4–5), not a pendant."
+      },
+      {
+        "claim": "Gareth kept her alive in the dungeon to find her brother Myron, the true heir",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 1 (ch 1, Gareth vows to hunt her brother); the brother is named Myron in the ch 21–40 part and Soren from ch 43 (§5 item 1)"
+      }
+    ]
+  },
+  {
+    "code": "RCPI8967",
+    "ps_that_ran": "PS 3",
+    "ps_text": "They sent Isobel to die in a dragon's palace, never knowing the dying dragon king might need her to survive.\nDamon was the most powerful king alive, feared for his dragon fire. But his powers were fading, his throne was slipping away, and five brides had already died in his deadly Trial by Fire.\nThen came Isobel—the daughter of the man Damon hated, the bloodline he wanted to destroy, and the perfect target for his revenge.\nHe wanted her dead. Her uncle wanted her gone.\nBut neither king knew what truly ran in Isobel's blood — a secret even she had never been told.\nAnd the very woman Damon swore to destroy might be the one thing standing between him and ruin.",
+    "handover": {
+      "q1_last_sentence": "\"Keep moving,\" he said. \"Or I'll kill you here before the king gets the chance.\"",
+      "base_first_sentence": "As soon as I entered the Throne room.",
+      "note": "The writer's MERGE marker sits earlier, before the dungeon 'strange boots' scene ('One week later, Back in the dungeon, I awoke to strange boots.'); the base as it begins (base_RCPI8818) starts at the throne room, so the opening is taken to the line before 'As soon as I entered the Throne room.' Unusual: the base's throne-room scene is trimmed (no 'That evil man' lines, no spit or insult), Gareth calls her 'Pure-blooded daughter' instead of 'True daughter', and a 'Merge-2 (V3)' insert inside the base replaces Damon's courtyard face-to-face with a Damon-POV passage (curse, dragon, pure-blooded bride) before 'Lock it in the cage.' The grandmother's line at the Crucible is also reworded."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Damon sits on Drakovia's dragon throne before the court, cold and unreadable — a bastard who took the throne through the power of the dragon, feared by all.",
+        "underlying_emotion": "Damon's iron control",
+        "listener_state": "Impressed and wary; wants to see what lies under the power."
+      },
+      {
+        "n": 2,
+        "what_happens": "He settles the northern and southern business with a few curt words and ends the court; to them he is invincible — but the narration says the truth behind closed doors is more dangerous.",
+        "underlying_emotion": "Damon's impatience and dominance",
+        "listener_state": "Told there is a hidden weakness; leans in for it."
+      },
+      {
+        "n": 3,
+        "what_happens": "Alone at a mirror, his hands tremble; a golden glow pulses under his skin, something enormous stirs behind his eyes, and his grip cracks the table before he forces it down — 'Enough!' The power that won his crown is slipping out of his control, and no one may know.",
+        "underlying_emotion": "Damon's fear and strained self-mastery",
+        "listener_state": "Thrill of a secret; the invincible king is unstable — wonders what the dragon wants."
+      },
+      {
+        "n": 4,
+        "what_happens": "The Queen Dowager comes privately: nobles question his succession; he has no queen and no heir; he must choose a queen before the next blood moon or she will back her son Ronan.",
+        "underlying_emotion": "Damon's cold anger under threat; the Dowager's veiled menace",
+        "listener_state": "Feels the walls closing on Damon; a deadline is set."
+      },
+      {
+        "n": 5,
+        "what_happens": "Alone, Damon accepts he needs a queen — but five princesses already died in the Trial by Fire, his dragon rejecting each one, and the court is running out of explanations.",
+        "underlying_emotion": "Damon's grim pressure",
+        "listener_state": "Dread for whoever comes next."
+      },
+      {
+        "n": 6,
+        "what_happens": "His eye stops on the map: Valmere, kingdom of King Alaric, the man he believes caused his mother's death. Alaric is dead, but his bloodline remains — a way to settle an old debt.",
+        "underlying_emotion": "Damon's resurfacing hatred",
+        "listener_state": "Sees the target before she appears; fears for Alaric's child."
+      },
+      {
+        "n": 7,
+        "what_happens": "In Valmere's throne room, Isobel kneels before Gareth, held by guards. He demands Myron's whereabouts after two years; she refuses and defends her brother; he grips her chin, strikes her, and hints another kingdom will teach her obedience.",
+        "underlying_emotion": "Isobel's defiance under pain; Gareth's menace",
+        "listener_state": "Sympathy and admiration; catches the hint of where she is going."
+      },
+      {
+        "n": 8,
+        "what_happens": "As she is dragged out, she recalls: Gareth murdered her parents when she was eight, took the kingdom and sent her away, and brought her back at sixteen only to imprison her for Myron's whereabouts. At eighteen she still refuses.",
+        "underlying_emotion": "Isobel's grief hardened into resolve",
+        "listener_state": "Full picture of her wrong; wants Gareth to pay."
+      },
+      {
+        "n": 9,
+        "what_happens": "In his study Gareth watches her go, unsettled: there are things about her he never understood — strange signs, survivals he could not explain — and he fears what might wake in her and turn against him.",
+        "underlying_emotion": "Gareth's hidden fear",
+        "listener_state": "First hint she is more than she seems; intrigued that her tormentor is afraid of her."
+      },
+      {
+        "n": 10,
+        "what_happens": "Gareth decides to send her to Damon: a marriage alliance that removes her and places her with a man who hates her bloodline — if Damon kills her, so much the better. He writes, seals, and dispatches the letter.",
+        "underlying_emotion": "Gareth's cold satisfaction",
+        "listener_state": "Watches the trap close from both sides."
+      },
+      {
+        "n": 11,
+        "what_happens": "Two days later, Damon receives the letter alone: an alliance sealed by marriage to Isobel, Alaric's daughter. A bitter smile — even in death Alaric's family crosses his path.",
+        "underlying_emotion": "Damon's bitter amusement and hatred",
+        "listener_state": "The two threads meet; dread that both kings want her harmed."
+      },
+      {
+        "n": 12,
+        "what_happens": "Damon weighs it: if his dragon rejects her she dies and he has revenge; if she survives, a queen and the Valmere alliance secure him. He sends word he will come to Valmere himself.",
+        "underlying_emotion": "Damon's calculation, almost hope",
+        "listener_state": "Sees her one way out — survival would make her useful to him."
+      },
+      {
+        "n": 13,
+        "what_happens": "Narration: Damon means no welcome, only a cruel plan; he does not know the woman he means to destroy may be more than Alaric's daughter, or that her blood may hold something neither kingdom understands — and his destiny is about to collide with hers.",
+        "underlying_emotion": "Fated foreboding",
+        "listener_state": "Dramatic irony locked in; wants to see them meet."
+      },
+      {
+        "n": 14,
+        "what_happens": "A week later, in the dungeon, Isobel wakes to unfamiliar boots; two guards drag her up the stairs; one announces 'You're being sold.' 'Sold? To whom?' No one replies.",
+        "underlying_emotion": "Isobel's confusion turning to fear",
+        "listener_state": "Knows the buyer when she does not; anticipation."
+      },
+      {
+        "n": 15,
+        "what_happens": "She stops dead in disbelief; the guard yanks her forward and threatens to kill her before the king gets the chance.",
+        "underlying_emotion": "Isobel's shock and helplessness",
+        "listener_state": "Braced for the throne room."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "Gareth — her jailer — turns toward her in fear, recognising signs of something in her he cannot explain",
+      "beat": 9,
+      "position": "9 of 15 (0.60)",
+      "quote": "He had seen strange signs around me—moments he could neither explain nor afford to investigate too closely."
+    },
+    "damon_in_the_opening": {
+      "role": "both",
+      "quote": "Yet if she survived, her marriage to him would strengthen his position."
+    },
+    "what_is_she": {
+      "planted": true,
+      "how": "Gareth has seen strange signs and unexplained survivals around her and fears something in her may wake; the narration says her blood may hold something neither kingdom understands.",
+      "explained": "No — no cause is given. 'Her blood' is named as where it lies, but no bloodline, mother, grandmother, pendant or curse is offered inside the opening (the PS also calls it a secret 'even she had never been told').",
+      "quote": "He had no idea that the woman he intended to destroy might be far more than Alaric's daughter — or that her blood might hold something neither kingdom understood."
+    },
+    "true_to_show": [
+      {
+        "claim": "PS: Damon is a dying dragon king whose powers are fading and whose throne is slipping",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 5 (ch 5, dying); §7 item 5 (ch 5, fighting for his throne against the Dowager and Ronan)"
+      },
+      {
+        "claim": "PS: five brides already died in his Trial by Fire",
+        "against_bible": "consistent",
+        "bible_point": "§4 (ch 3, ch 5)"
+      },
+      {
+        "claim": "PS: Isobel is the daughter of the man Damon hated; he wanted her dead and her uncle wanted her gone",
+        "against_bible": "consistent",
+        "bible_point": "§7 items 1–2 (ch 1–2); §5 item 6 (ch 5)"
+      },
+      {
+        "claim": "PS: neither king knew what ran in her blood — a secret even she had never been told",
+        "against_bible": "consistent",
+        "bible_point": "§5 items 4 and 8 (ch 4 the dragon reacts to her blood; her scale hidden from every character through ch 100)"
+      },
+      {
+        "claim": "PS: the dying king might need her to survive; she may be the one thing between him and ruin",
+        "against_bible": "ahead_of_show",
+        "bible_point": "Not established by ch 100: §5 item 23 (ch 27, the 'light' in her that will end the cursed bloodline) and item 46 (ch 97, Damon secretly feels for her) are hints only."
+      },
+      {
+        "claim": "Damon is a bastard who took the throne through the power of the dragon",
+        "against_bible": "ahead_of_show",
+        "bible_point": "§4 (ch 42: the dragon blood made a bastard son heir); §5 item 25 (hinted ch 35–42)"
+      },
+      {
+        "claim": "Damon's dragon power is slipping out of his control — a golden glow under his skin, trembling hands",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 5 (ch 5, the cursed dragon blood is killing him). The show's visible attack is black veins and eyes (§4, ch 43), not a golden glow."
+      },
+      {
+        "claim": "The Queen Dowager presses him on succession and will back her son Ronan",
+        "against_bible": "consistent",
+        "bible_point": "§7 item 5 (ch 5); §4 (ch 11, ch 64 Ronan's line in succession)"
+      },
+      {
+        "claim": "He must choose a queen before the next blood moon",
+        "against_bible": "contradicts",
+        "bible_point": "Not in the bible: no blood-moon deadline in §4; the succession rules are crowning (ch 11) and an heir (ch 64)."
+      },
+      {
+        "claim": "His dragon rejected all five princesses who died in the trial",
+        "against_bible": "consistent",
+        "bible_point": "§4 (ch 3, ch 5); §6 ch 4"
+      },
+      {
+        "claim": "Damon believes King Alaric was responsible for his mother's death",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 3 and §7 item 2 (ch 2)"
+      },
+      {
+        "claim": "Gareth murdered her parents when she was eight and imprisoned her to find her brother Myron",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 1 (ch 1); brother named Myron in the ch 21–40 part, Soren from ch 43"
+      },
+      {
+        "claim": "Gareth has seen strange signs around her, failed to dispose of her, and fears something in her",
+        "against_bible": "contradicts",
+        "bible_point": "Not in the bible: §5 gives Gareth no knowledge or fear of her power; he uses her as a spy (item 26, ch 36)."
+      },
+      {
+        "claim": "Her blood may hold something neither kingdom understands",
+        "against_bible": "consistent",
+        "bible_point": "§5 item 4 (ch 4); §7 item 4"
+      }
+    ]
+  }
+]
