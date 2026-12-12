@@ -121,5 +121,5 @@ continues from:
 - The dragon breathed fire on her; her last memory is gold fire; her hand was pierced and bleeding.
 - Damon is cold, hates her, and has already hurt her arm.
 - No one has ever survived the trial.
-- A council judges her, and black magic is something she can be accused of.
+- A council judges her, and black magic is something she can be accused of. (The base itself does not plant the black magic; episode 6 raises it. It is not the opening's to plant.)
 - Lira is already known to her.
