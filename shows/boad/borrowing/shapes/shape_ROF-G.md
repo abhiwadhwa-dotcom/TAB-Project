@@ -99,14 +99,14 @@ the throne room by one question: whose bride?
 
 #### Handover — thrown in (beat 9)
 
-- *The listener* — the ring's pull has ended at the turn: it is gone to the Dragon King's bride. What
+- *The listener* — the ring's pull has ended at the turn: it was cut up as scrap. What
   they carry into the throne room is whose bride, and her brother. Scene 1 answers: hers.
 - *Isobel* — caught out of her cell and terrified; she does not know why Gareth has sent for her.
 - *Who stands where* — the guards who catch her on the landing drag her on to the throne room: Gareth has
   sent for her. Gareth on the throne is about
   to hold everything: the sale and her brother's life. Damon is still absent; he arrives at scene 3.
 - *Leaving the stage* — she is at the throne-room doors as a prisoner from the dungeon, in the wrong by
-  the palace's law, physically marked, with no ally, and the ring gone to the Dragon King's bride.
+  the palace's law, physically marked, with no ally, and the ring cut up as scrap.
 - *True to the show* —
   - Scene 1 assumes she is dragged before the throne, a prisoner from the dungeon
     (`01_base_anchors.md`, scene 1).
