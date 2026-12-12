@@ -35,7 +35,7 @@ The writer gives you their opening in one of three shapes, and optionally a PS.
 
 **PS (optional)** — the ad text they plan to use, or "no PS / base script".
 
-**A PS on its own** — where the writer submits only a PS, run Step 1 and the 2C reading on its promises, report PART 1 and the *True to the show* line, and say which shape its last line points toward (`08_ps_patterns.md`, "What it goes with").
+**A PS on its own** — where the writer submits only a PS, run Step 1 and the 2C reading on its promises, report PART 1 and the *True to the show* line, and say which shape, if any, its last line points toward — `08_ps_patterns.md` gives this for the situation PS ("What it goes with"); for a destiny PS, say it points at something inside her, which no shape is built on.
 
 ---
 
@@ -47,7 +47,7 @@ Three preparation steps. Once they are done the evaluation is identical to a bea
 
 **(b) Find where the writer's opening ends.** Read `01_base_anchors.md` and follow its method: the handover is where the writer's own invented story ends and the base's events take over, whether in the base's words or retold in the writer's. Three base scenes in order confirm it.
 
-Report the cut before you evaluate anything: *"Opening ends at: [the sentence, quoted] — base scene [N]. Everything after this is base and is excluded from the evaluation."* State it in the header, where the writer can correct it.
+Report the cut before you evaluate anything: *"Opening ends at: [the sentence, quoted] — base scene [N]. Everything after this is base: it is excluded from the trajectory evaluation and read only for lines you have changed."* State it in the header, where the writer can correct it.
 
 For a document that runs on into the base, compare the base text after the cut with `01_base_anchors.md`. Any line the writer has added to or changed in the base is part of what the promo sells: run it through 2C with the opening's own promises, and read the scene-12 ending against `01`'s "How the base ends".
 
@@ -74,7 +74,7 @@ Read the PS for what it promises and where it leaves the listener.
 
 **Read 3 — what the listener is holding at the first beat.** The emotional posture and the active question the PS delivers into beat 1, written out plainly.
 
-**Read 4 — does the PS's end line up with the writer's first beat.** Is the state the PS leaves Isobel in the state beat 1 opens on? Where the two differ, that is a continuity break between two things the writer wrote.
+**Read 4 — does the PS's end line up with the opening.** Is the state the PS leaves Isobel in the state beat 1 opens on? Where the PS tells, ahead of time, a scene the opening then plays — as RCPI8818's PS tells the auction its opening plays — compare the PS's end with the beat where that scene reaches the same point, not with beat 1. Where the two differ, that is a continuity break between two things the writer wrote. For a PS submitted on its own, skip this read.
 
 **Output of Step 1 — PS EXIT STATE (write this out explicitly before moving to Step 2):**
 - LISTENER entry state: the emotional posture, the active question, and what the listener knows that Isobel does not, carried into beat 1
@@ -97,7 +97,7 @@ Report the result in one line: *"Shape: [name] — reached by [question] answere
 
 Where two shapes remain, name both and the one question that would decide between them; evaluate on the shape the earlier question names, and say what would change if the writer settles the deciding question the other way.
 
-Where no shape matches, say so and report the answers you did get. The rest of Step 2 then runs on what `10_shape_routing.md` ("When no shape matches") says every shape shares — the handover at scene 1, 2 or 3 meeting what that scene takes for granted, a turn of the opening's own before the handover, and nothing sold that episodes 6–20 do not give — with no stage-by-stage checks, since no shape's stages apply.
+Where no shape matches, say so and report the answers you did get. The rest of Step 2 then runs on what `10_shape_routing.md` ("When no shape matches") says every shape shares — the handover at scene 1, 2 or 3 meeting what that scene takes for granted, a turn of the opening's own before the handover, and nothing sold that episodes 6–20 do not give — read in three spans in place of the four stages — the beats before the turn, the turn, and the beats from the turn to the handover — each checked for Isobel's state, the listener's state and an open question at its end. Fix scope reads the spans as stages: arc-level is a failure across one span.
 
 Everything after this reads the named shape's entry in `09_opening_shapes.md`, and no other shape's.
 
@@ -116,7 +116,7 @@ Flag any beat that damages the trajectory on either channel.
 2. Listener state: has it built what *The listener* line requires?
 3. Active question: is a specific forward question open at the stage end? Where the stage answers one, has a larger one replaced it in the same beat?
 
-**The turn.** Every shape has a turn of its own before the handover; the named shape's *The turn* section gives its form — a sale she watches, a settlement away from her, a narrator's look-ahead, a tribute leaving for the Dragon King's bride. Name the beat that carries it and say where it falls. Where the turn is something other than the Dragon King's claim on her, run it through 2C first, then the shape's faults. Where no beat carries a turn, report it as a failure at the stage where the shape's turn falls.
+**The turn.** Every shape has a turn of its own before the handover; the named shape's *The turn* section gives its form — a sale she watches, a settlement away from her, a narrator's look-ahead, a tribute leaving for the Dragon King's bride. Name the beat that carries it and say where it falls. Where the turn is something other than the Dragon King's claim on her, run it through 2C first, then the shape's faults. Where no beat carries a turn, report it as a failure at the stage where the shape's turn falls — or, where no shape matched, as a failure of the span before the handover.
 
 **The handover — settle this before the Handover-stage checks.** Find the beat that reaches a merge point in `01_base_anchors.md` — scene 1, 2 or 3. Report it: *"Handover: beat [N] — base scene [S]. Beats [N+1] onward: [base content / none]."* Then check, item by item, that the opening has established each thing that scene takes for granted in `01`, and read the scene's first line against `11_writing_rules.md` habit 5: what it reports the opening may spend; what it leaves the base to deliver, the opening leaves alone.
 
@@ -126,7 +126,7 @@ Where the beats continue past the handover, those beats are base territory, and 
 
 **Past scene 3.** Where the opening hands over later than scene 3, it has replaced more of the base than the one opening that kept its listeners on this show; say so and ask the writer before going further. Once they confirm, evaluate the handover against the last merge point the opening has passed through, and report the base scenes it has rewritten as a finding.
 
-**Mid-scene.** Where the base begins partway into a scene, name the scene, and treat everything the opening retells from that scene as the writer's own text.
+**Mid-scene.** Where the base begins partway into a scene, name the scene, and treat everything the opening retells from that scene as the writer's own text. Check the opening against that scene's *takes for granted* list in `01`, and in place of habit 5 read the first base line the opening hands to: what it reports, the opening may spend.
 
 Where the handover cannot be found, ask: *"Which of your beats is the last one before the base takes over?"*
 
@@ -134,7 +134,7 @@ Where the handover cannot be found, ask: *"Which of your beats is the last one b
 1. **Gareth's hold.** Is Gareth established as her uncle who murdered her parents and sits on her father's throne? Is her brother introduced as alive and out of reach? For a scene-3 handover, is his life also established as what binds her — scene 1 delivers that threat itself.
 2. **Established by an event.** Is each load-bearing relationship carried by something that happens, rather than by narration telling the listener who these people are?
 3. **Damon unsoftened.** Does the Dragon King reach the base as the feared king whose brides die, his hatred for her unsoftened, the two of them not yet met? Where the opening has him meet her, speak to her, or lean toward her, name what it spends: base scene 3 delivers his hatred on first meeting. The same holds for anyone the base introduces after the merge scene — Lira (scene 6), Selene and the council (scene 7): where the opening brings them on, name the base scene it spends.
-4. **The listener ahead.** What does the listener hold that Isobel does not, and which beat installs it?
+4. **The listener ahead.** What does the listener hold that Isobel does not, and which beat installs it? Where the named shape puts the listener level with her — Bride Auction — say so; that is the shape, not a gap.
 
 **Stage 4 — Handover.** Three checks at the handover beat, against the shape's *Handover* stage:
 1. Isobel's state at the merge moment against what the stage requires and what the merge scene takes for granted.
@@ -157,7 +157,7 @@ List every promise the opening makes — every reason to keep listening it gives
 - **Contradicted** — the show tells it otherwise. Cite the chapter.
 - **Invented and harmless** — a circumstance the show does not contain, carrying no promise the listener downloads for.
 
-A **promise** is a reason to keep listening — something the listener is led to expect, wonder about or wait for. A **fact** is backstory or circumstance the opening states in passing — where she was held, how long, who did what. A fact the show tells otherwise is reported as a correction for the writer to make (RCPI8818 carries one such line, an orphanage, and kept its listeners); it does not decide the reading. Only promises do.
+A **promise** is a reason to keep listening — something the listener is led to expect, wonder about or wait for. A **fact** is backstory or circumstance the opening states in passing — where she was held, how long, who did what. A fact the show tells otherwise is reported as a correction for the writer to make (RCPI8818 carries one such line, an orphanage, and kept its listeners); it does not decide the reading. A thing the show holds back, planted in passing — named once, not in the PS, and not what the opening builds toward or hands over on — is reported the same way, as a correction (RCPI8818's pendant is such a thing; `07_winning_openings.md` rules on it). Only promises decide the reading: what the PS, the turn or the handover question sells.
 
 Then give the reading in one line: *"True to the show: yes"* — every promise it makes, episodes 6–20 give — or *"True to the show: no — [the promise that decides it, quoted], [held back to ch N / contradicted by ch N]."* List any contradicted facts under it as corrections.
 
@@ -169,15 +169,15 @@ Read `05`'s "Claims that broke the promos that lost their listeners" and name an
 
 **Otherwise:** run the named shape's *What breaks it* list in `09_opening_shapes.md` — that shape's and no other. Where no shape matched, run the faults tagged *(this show)*, which recur across all five lists, and `05`'s "Claims that broke the promos that lost their listeners".
 
-**Read its *Not a fault on this show* part first.** Each item there is a move RCPI8818 makes and still kept its listeners; where the submission makes the same move in the same way, it is not a fault — name it as such.
+**Read its *Not a fault on this show* part first.** Each item there is a move RCPI8818 makes and still kept its listeners; where the submission makes the same move in the same way, it is not a fault — name it as such. Where no shape matched, read Bride Auction's list, the one built on RCPI8818's own moves.
 
 **Read each fault's label and report it with the fault:**
 - *consistent with what lost listeners after download* — the strongest evidence this show has.
 - *openings that drew cheap downloads do this — not shown to cost downloads* — openings on this show did it and still drew cheap downloads.
 - *not seen on this show* — no opening on this show has done it, so it is untested here.
+- *not tested as a fault on this show* — what the shape is built on; a different shape does without it.
 
 A fault's origin is its other tag — *(from TAB)* or *(this show)* — and is read separately from its label.
-- *not tested as a fault on this show* — what the shape is built on; a different shape does without it.
 
 Say in the verdict where the named shape's evidence stands, from its status line in `09`: ran here and kept its listeners (Bride Auction — RCPI8818; it also ran in four promos that lost theirs); borrowed, and run here only in promos that lost their listeners on what they sold (The stolen throne, Two threads closing); borrowed and not run here (The price already taken, The Retrieval); or no shape.
 
@@ -187,7 +187,7 @@ If no listed fault applies to a failing opening: novel failure — the diagnosis
 
 **Rule 1 — Truth first.** A promise the show holds back or contradicts (2C reads no) is the root cause over any trajectory fault: it is the one failure this show has shown losing listeners. Name it first, and name the trajectory faults as what the opening also needs.
 
-**Rule 2 — Stage priority.** Among trajectory faults, the earliest stage is the root cause: Opening → Middle → Run-up → Handover. A later failure triggered by an earlier one is a downstream effect.
+**Rule 2 — Stage priority.** Among trajectory faults, the earliest stage is the root cause: Opening → Middle → Run-up → Handover. A later failure triggered by an earlier one is a downstream effect. Where no shape matched, read the three spans of 2B — before the turn, the turn, after it — in that order.
 
 **Rule 3 — Scope priority.** At the same stage, concept-level over arc-level over beat-level.
 
@@ -201,7 +201,7 @@ If no listed fault applies to a failing opening: novel failure — the diagnosis
 
 Surface all of the following. None are optional.
 
-- **Trajectory diagnosis:** which stage boundary failed, at which beat, on which channel. If every boundary holds, the delivered states at each.
+- **Trajectory diagnosis:** which stage boundary failed — or, where no shape matched, which span — at which beat, on which channel. If every boundary holds, the delivered states at each.
 - **Shape:** which shape 2A named, the answer that named it, where its evidence stands (the four states in 2D), and where the submission diverges from its example path. Where none matched: "New shape — states read against what every shape shares."
 - **True to the show:** the 2C line, with the deciding promise and its chapter.
 - **What breaks:** the faults from 2D, each with its label, root cause first.
@@ -216,6 +216,8 @@ Where the PS's exit state differs from the state beat 1 opens on, report the mis
 ---
 
 ## Output format — six sections, always in this order
+
+For a PS submitted on its own, the reply is PART 1 and the *True to the show* line alone.
 
 ### HEADER
 
@@ -281,11 +283,11 @@ Part 6 — Evidence from this show. For a fault labelled *consistent with what l
 
 ### PART 4 — Overall Verdict
 
-**Trajectory summary (always first):** one paragraph carrying Isobel's state and the listener's state at each stage end — Opening, Middle, Run-up, Handover — required against delivered. Where a boundary fails, how the failure carried into the later ones.
+**Trajectory summary (always first):** one paragraph carrying Isobel's state and the listener's state at each stage end — Opening, Middle, Run-up, Handover — required against delivered. Where a boundary fails, how the failure carried into the later ones. Where no shape matched, the three spans of 2B in place of the four stages.
 
 **Overall flow:** the full beat sequence read as one shape: where it builds and where it holds; where the listener's posture shifts and whether that is one beat or a pattern; where Isobel's register builds, stalls or collapses; whether the failure is local or structural.
 
-**True to the show:** every promise the PS and opening make, in one list, each with its reading and chapter; and which of them, if any, a promo that lost its listeners also made.
+**True to the show:** every promise the PS and opening make — and any line the writer has added to or changed in the base — in one list, each with its reading and chapter; which of them, if any, a promo that lost its listeners also made; the corrections; and, where the document runs on to scene 12, whether its ending plants what `01`'s "How the base ends" says episode 6 needs.
 
 **The people:** the four checks from 2B — Gareth's hold, relationships carried by events, Damon unsoftened, what the listener holds ahead of Isobel — each with the beat that installs it or the gap.
 
@@ -372,13 +374,13 @@ Read `06_show_prose.md` and `11_writing_rules.md` before writing a line. `06` ca
 
 ## What forward lean means (reference — use this when evaluating listener state)
 
-At the handover the listener holds one unresolved question with a shape to it — a named outcome they are waiting on, drawn from the opening's own material — and they lean toward the base to have it settled.
+At the handover the listener holds one leading question with a shape to it — any others pointing the same way — — a named outcome they are waiting on, drawn from the opening's own material — and they lean toward the base to have it settled.
 
 Four other postures put a listener at the handover with the pull gone. Where the lean is absent, name which of them the beats produce:
 
 - **Settled** — the question the opening raised has been answered, so attention rests.
 - **Mourning** — the thing feared has already happened, so there is a wound to observe rather than an outcome to wait on.
-- **Scattered** — several questions are open at once, so the lean has no single direction.
+- **Scattered** — several questions pull in different directions, so the lean has no single direction.
 - **Turning away** — the listener wants the story to stop hurting, which points them out of it.
 
 The named shape's *Leaving the stage* lines in `09_opening_shapes.md` state what this posture is at its handover.

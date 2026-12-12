@@ -94,7 +94,7 @@ that scene — it is recognised by its situation and the turn inside it, not by 
 
 
 ### Scene 12 — base, not a merge point
-**The scene:** The dragon emerges, knocks her across the cavern; she screams at it in rage and it stops; she finds an emerald dragon scale like her grandmother's pendant, warm in her palm; the dragon breathes fire.
+**The scene:** The dragon emerges, knocks her across the cavern; she screams at it in rage and it stops; the dragon breathes fire. In RCPI8818's version she also finds an emerald dragon scale like her grandmother's pendant — RCPI8818's own rewrite of the ending; the show's version, which episode 6 continues from, is under "How the base ends" below.
 **First line:** *"The air inside was a living thing."*
 
 

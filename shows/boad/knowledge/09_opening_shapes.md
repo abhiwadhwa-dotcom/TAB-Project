@@ -221,7 +221,7 @@ give it or do not.
 
 #### Not a fault on this show — the opening that kept its listeners does it
 
-RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+RCPI8818 does each of these, or a move of the same kind, and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
 
 - **Inventing a past that contradicts the show** — Gareth sending her to an orphanage after the
   murders (the show: months in his dungeon, ch 1), or Damon's mother's body burned on a pyre (the show:
@@ -360,7 +360,7 @@ Scene 1 then delivers the irony in the base's own terms: Gareth tells her she is
 
 #### Not a fault on this show — the opening that kept its listeners does it
 
-RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+RCPI8818 does each of these, or a move of the same kind, and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
 
 - **The facts of her past are changed.** *(this show)* She is sent to an orphanage after the murders, or Damon's mother burns on a pyre. The show has months in Gareth's dungeon (ch 1) and an empty grave (ch 49) (`05_true_to_show.md`).
 
@@ -476,13 +476,13 @@ Scene 1's own event, Gareth telling her she has been sold and threatening Myron 
 - **She goes willingly.** *(from TAB)* She asks to be taken up, or chooses to face Gareth. Without the jailer's threat she has agency, and the listener stops feeling that she is being delivered to her fate by the man who wronged her. *(Not seen on this show.)*
 - **Selling what she is.** *(this show)* The turn or any beat before it shows her hidden nature: the pendant as a power or key, her grandmother's voice or promise, her bloodline, a secret in her blood from her mother, or signs in her body. Listeners download for it and leave, because episodes 6–20 do not give it. The bloodline is first named in ch 27, the grandmother first mentioned in ch 43, the pendant arrives in ch 76, and the blood secret is never given in 100 chapters (`05_true_to_show.md`, held-back table and "Claims that broke the promos"; `07_winning_openings.md`, 12 scripts). *(On this show: consistent with what lost listeners after download.)*
 - **Damon needs her to lift his curse.** *(this show)* Damon buys her because only a bride his dragon accepts can cure him, or for what her bloodline might cure. This is invented and contradicts the show, where his illness is only hinted in the first 20 chapters and nothing makes a bride its cure (`05_true_to_show.md`, "Invented and contradicting the show", six of the twelve). *(On this show: consistent with what lost listeners after download.)*
-- **His mother on a pyre.** *(this show)* If the opening touches why Damon hates her line, his mother's body must not be burned in the courtyard. In the show her grave is empty and her body never came back (`05_true_to_show.md`, NCPI8867; ch 49). *(On this show: consistent with what lost listeners after download.)*
+- **His mother on a pyre.** *(this show)* If the opening touches why Damon hates her line, his mother's body must not be burned in the courtyard. In the show her grave is empty and her body never came back (`05_true_to_show.md`, NCPI8867; ch 49). *(On this show: a contradicted fact — a correction for the writer, not on its own what loses the listener; RCPI8818 carried a contradicted fact of the same kind, an orphanage, and kept its listeners.)*
 
 ---
 
 #### Not a fault on this show — the opening that kept its listeners does it
 
-RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+RCPI8818 does each of these, or a move of the same kind, and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
 
 - **An orphanage instead of the dungeon.** *(this show)* Any origin that sends her somewhere other than Gareth's dungeon after the murders contradicts ch 1 (`05_true_to_show.md`, RCPI8612).
 
@@ -713,12 +713,12 @@ Gareth's summoned prisoner — he has sent for her.
 - **Damon needs a bride to cure him** *(this show)*. The envoy explains that the king needs a bride to
   lift a curse. Six of the twelve losing promos invented this, and it contradicts the show
   (`05_true_to_show.md`, "Invented and contradicting the show"). *(On this show: consistent with what lost listeners after download.)*
-- **The ring can be found again.** *(this show)* If the ring survives the turn whole — set in a chest, on a cushion, among the bridal goods — the listener learns in scene 1 that the bride is her and expects to find the ring in Drakovia. Episodes 6–20 never return to it. It ends at the turn, destroyed. *(Not tested as a fault on this show: RCPI8818 loses its keepsake whole and kept its listeners, but the keepsake is not what its opening builds to; in this shape the ring is.)*
+- **The ring can be found again.** *(this show)* If the ring survives the turn whole — set in a chest, on a cushion, among the bridal goods — the listener learns in scene 1 that the bride is her and expects to find the ring in Drakovia. Episodes 6–20 never return to it. It ends at the turn, destroyed. *(On this show: consistent with what lost listeners after download — a keepsake sold as something to find or unlock lost listeners in five promos; RCPI8818 loses its keepsake whole in passing and kept them, but never builds toward it, where this shape builds toward the ring.)*
 - **The ring reads as the pendant.** *(this show)* Losing promos used a mother's heirloom hidden on her body and torn from her as the pendant beat (`07_winning_openings.md`: RCPI8442, RCPI8819, RCPI8820, NCPI8867), and the show holds the pendant back to ch 76. The ring is plain gold, never emerald, never scaled, never her grandmother's, never called a pendant, not handed to her at the murders as a losing promo's pendant was (NCPI8867), not hidden on her body and not thrown into flames as RCPI8820's pendant was. The show has a second ring later — Gareth sends her brother's ring (ch 89) — so hers is her mother's, named as such. *(On this show: consistent with what lost listeners after download — the pendant beat of the losing promos.)*
 
 #### Not a fault on this show — the opening that kept its listeners does it
 
-RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+RCPI8818 does each of these, or a move of the same kind, and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
 
 - **The past is rewritten** *(this show)*. She was raised somewhere other than Gareth's dungeon (an
   orphanage, a servants' hall) after the murders. The show has months in his dungeon (ch 1), and
@@ -796,7 +796,7 @@ Quoted lines in this path are example wording for a writer to build from, not te
 #### Handover — the throne room
 
 - *The listener* — The two stories are about to meet in one room. The listener wants to see her face when she learns.
-- *Isobel* — Hatred rising at the sight of her father's throne with her uncle on it.
+- *Isobel* — Hatred rising as she is dragged toward the doors of her father's throne room, where her uncle waits.
 - *Who stands where* — Gareth on the throne, holding her and holding her brother's life. Damon not yet in the room.
 - *Leaving the stage* — She is dragged in from the dungeon and the throne-room scene begins.
 - *True to the show* —
@@ -820,7 +820,7 @@ It is an event the show delivers. Gareth sells her to Damon, and Damon hates her
 **The opening's last beat.** She is dragged up the stairs to the throne-room doors. She is sure she is about to die and means to spit in Gareth's face first.
 
 **What scene 1 takes for granted, and where the opening has established it:**
-- *Where she is: dragged before the throne, a prisoner from the dungeon.* Every beat on her side of the cut is in the dungeon (beats 1, 2, 5, 7). The guards take her from the cell (beat 8), and the last beat drags her through the doors (beat 9).
+- *Where she is: dragged before the throne, a prisoner from the dungeon.* Every beat on her side of the cut is in the dungeon (beats 1, 2, 5, 7). The guards take her from the cell (beat 8), and the last beat drags her up the stairs to the throne-room doors (beat 9).
 - *Who holds power: her uncle Gareth on her father's throne.* Beat 2 names him as the uncle who now sits on her father's throne. Beat 5 has her vow to come back for it. Beat 9 has her see it with him on it.
 - *What was done to her: her parents were killed by Gareth.* Beat 2: she remembers her parents killed in front of her by her uncle.
 - *Treated as familiar: Gareth as her uncle and enemy.* Beat 1: she spends every waking moment dreaming of destroying the uncle who caged her.
@@ -844,7 +844,7 @@ It is an event the show delivers. Gareth sells her to Damon, and Damon hates her
 
 #### Not a fault on this show — the opening that kept its listeners does it
 
-RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+RCPI8818 does each of these, or a move of the same kind, and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
 
 - **The camera lingers on Gareth's or the jailer's pleasure.** *(from TAB, one story only — a lead, not a rule; RCPI8818's beats 11–12 rest on Gareth smiling at the sale)* Several beats sit with Gareth gloating over her suffering. The listener starts expecting to see him paid back inside the opening, and the base does not give that.
 - **It invents something the show contradicts.** *(this show)* Damon's mother burned on a pyre (her grave is empty, ch 49), or Isobel raised in an orphanage (she was in Gareth's dungeon, ch 1) (`05_true_to_show.md`, "Invented and contradicting the show").
@@ -865,4 +865,4 @@ Quoted lines in this path are example wording for a writer to build from, not te
 | 6 | **THE TURN.** Damon tells the envoy to tell Gareth he accepts. Five brides before her; none lived. Let Alaric's daughter be the next. | (Isobel absent; the turn happens to her without her.) | The collision is locked in; the show's premise has arrived; dread rising. |
 | 7 | A jailer comes with the day's water. She defies him, and he beats her for it. | Defiance, paid for in pain; refusal to beg. | Anger on her behalf, and the urge to warn her: the bargain is already struck, and what waits is worse than this. |
 | 8 | Guards unlock her cell at an hour they never come. She is sure she is being taken to die, and resolves to spit in Gareth's face first. | Braced for execution; defiance as the last thing she owns. | Knows what waits is not Gareth's axe but the Dragon King, whose brides do not live; urgent to see the collision. |
-| 9 | **HANDOVER.** She is dragged up the stairs to the throne-room doors. Merge point: scene 1, *"As soon as I entered the Throne room."* | Hatred rising as the doors of her father's throne room open. | The two stories about to meet in the room; wanting to see her face when she learns. |
+| 9 | **HANDOVER.** She is dragged up the stairs to the throne-room doors. Merge point: scene 1, *"As soon as I entered the Throne room."* | Hatred rising at the closed doors of her father's throne room, where her uncle waits. | The two stories about to meet in the room; wanting to see her face when she learns. |
