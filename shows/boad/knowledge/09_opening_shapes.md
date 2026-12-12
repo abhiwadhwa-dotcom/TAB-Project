@@ -16,6 +16,12 @@ rather than anything about what she is. That kind of turn does not by itself kee
 with it lost theirs on bloodline and curse claims sold around it. What keeps listeners is the whole
 opening, from PS to handover, selling nothing the show holds back (`05_true_to_show.md`).
 
+**How to read *What breaks it*.** Each fault carries a label from this show's own evidence: *consistent
+with what lost listeners after download*; *openings that drew cheap downloads do this — not shown to
+cost downloads*; *not seen on this show*; or, for faults that define a shape, *not tested as a fault on
+this show*. Faults that RCPI8818 commits — and still kept its listeners — sit under *Not a fault on this
+show* at the end of each list.
+
 **Quoted lines in example paths** are example wording for a writer, not the show's text, unless cited.
 
 ## Contents
@@ -195,23 +201,27 @@ pendant was gone" in the cell, as if discovered for the first time.
 Each of these is named by `05_true_to_show.md` as a claim that broke the promos whose listeners did
 not pay. A listener lands at episode 6; whatever the opening led them to expect, episodes 6–20 either
 give it or do not.
-
 - **The turn shows her hidden nature instead of the Dragon King taking her** — the pendant burns
   another girl, a dragon skull warms to her blood, a beacon fire bends to her, her hair burns back to
   gold, a rat bows to her blood. The listener downloads to learn what she is; episodes 6–20 answer
-  with her body changing after the trial, never with the power the opening showed. *(this show)*
+  with her body changing after the trial, never with the power the opening showed. *(this show)* *(On this show: consistent with what lost listeners after download.)*
 - **The pendant as a power or a key.** The listener expects the pendant to unlock something; the
   show does not reach the pendant until ch 76. In this shape the pendant stays a keepsake that is
-  taken. *(this show)*
+  taken. *(this show)* *(On this show: consistent with what lost listeners after download.)*
 - **Her grandmother's promise or voice, or her destiny awakening.** The listener waits for the
   grandmother; she is first mentioned at ch 43, and the spirit is named as her only at ch 94.
-  *(this show)*
+  *(this show)* *(On this show: consistent with what lost listeners after download.)*
 - **A secret in her blood from her mother.** The listener waits for the secret; in 100 chapters the
-  show never gives it. *(this show)*
+  show never gives it. *(this show)* *(On this show: consistent with what lost listeners after download.)*
 - **A sacred bloodline that might cure Damon, or Damon dying of a curse only an accepted bride can
   lift.** The listener expects Damon to need her alive; in the show he hates her for her father's
   crime, his illness is only hinted in the first twenty chapters, and nothing makes a bride its cure.
-  *(this show)*
+  *(this show)* *(On this show: consistent with what lost listeners after download.)*
+
+#### Not a fault on this show — the opening that kept its listeners does it
+
+RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+
 - **Inventing a past that contradicts the show** — Gareth sending her to an orphanage after the
   murders (the show: months in his dungeon, ch 1), or Damon's mother's body burned on a pyre (the show:
   her grave is empty, ch 49). The listener carries a history the episodes then contradict. RCPI8818
@@ -335,17 +345,22 @@ Scene 1 then delivers the irony in the base's own terms: Gareth tells her she is
 
 ### What breaks it
 
-- **The narration gets ahead of her too early, and the opening keeps going.** *(from TAB)* The beat that tells the listener she has already been sold is followed by more story — she hears of the sale, meets Damon, someone else learns of it. The listener is no longer the only one holding the secret, and the ache of watching her pray for something already taken drains away; the throne room then has nothing left to reveal. The look-ahead belongs at the end, with nothing after it but the walk up to the throne room.
-- **Something answers her on the page.** *(from TAB)* A voice speaks back in the cell, a warmth or light comes over her, she is comforted or promised. She knows she has been heard, so the listener's question becomes "when will she find out" instead of "she has no idea what she has just paid for" — and the dread turns into waiting. On this show it also spends something held back: the voice that calls her is first heard ch 14 and named only ch 76 (`05_true_to_show.md`, held-back table).
-- **The danger comes back after the prayer.** *(from TAB)* A second beating, a closer call, worse than the first. The listener's attention goes back to her body and away from her ask, and the inner climb — shame, floor, faith, the small ask, the price — is overwritten by outer action.
-- **There is no prayer.** *(from TAB)* The opening has the murders, the dungeon and the look-ahead, but she never asks for anything. Then the sale has nothing to be the price of, and the listener learns a fact instead of feeling a blow.
-- **She stops asking.** *(from TAB)* She decides there is no point asking for anything. The ache at the look-ahead exists only because she is still asking; let her give up first and the last beat lands on nothing.
-- **She knows she is special.** *(from TAB)* She narrates that she always knew she was meant for something, that her survival had a purpose. The prayer becomes performance, the listener is no longer ahead of her, and the sale reads as something she expected.
-- **The months are staged instead of compressed.** *(from TAB)* The dungeon months become a series of full scenes. The listener watches incidents instead of feeling the weight of time, and the night's danger stops feeling like the end of a long silence.
-- **The price is made hopeful.** *(from TAB)* Damon is shown as the rescuer, tender, or longing — the man who will save her from Gareth. The listener stops dreading him and starts hoping, so the cold Damon of scene 3 reads as a contradiction rather than the price she was always going to pay. On this show his hatred must arrive unsoftened (`04_relationships.md`, What must be true) and holds through ch 20 (`05_true_to_show.md`).
-- **Her hidden nature shows.** *(this show)* A pendant burns, her blood stirs a dragon relic, a fire bends to her, her hair burns gold. It draws downloads and loses the listener, because episodes 6–20 do not explain her nature (`05_true_to_show.md`, "Claims that broke the promos").
-- **A secret in her blood, her bloodline, or her grandmother is the reason to listen.** *(this show)* Any of these is held back — bloodline first named ch 27, grandmother ch 43 and ch 94, the pendant ch 76, a secret in her blood never (`05_true_to_show.md`, held-back table). The listener is sold something the first episodes do not give.
-- **Damon is dying of a curse only a bride can lift.** *(this show)* Invented, and it contradicts the show, where his illness is only hinted in the first twenty chapters and nothing makes a bride its cure (`05_true_to_show.md`).
+- **The narration gets ahead of her too early, and the opening keeps going.** *(from TAB)* The beat that tells the listener she has already been sold is followed by more story — she hears of the sale, meets Damon, someone else learns of it. The listener is no longer the only one holding the secret, and the ache of watching her pray for something already taken drains away; the throne room then has nothing left to reveal. The look-ahead belongs at the end, with nothing after it but the walk up to the throne room. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **Something answers her on the page.** *(from TAB)* A voice speaks back in the cell, a warmth or light comes over her, she is comforted or promised. She knows she has been heard, so the listener's question becomes "when will she find out" instead of "she has no idea what she has just paid for" — and the dread turns into waiting. On this show it also spends something held back: the voice that calls her is first heard ch 14 and named only ch 76 (`05_true_to_show.md`, held-back table). *(On this show: consistent with what lost listeners after download.)*
+- **The danger comes back after the prayer.** *(from TAB)* A second beating, a closer call, worse than the first. The listener's attention goes back to her body and away from her ask, and the inner climb — shame, floor, faith, the small ask, the price — is overwritten by outer action. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **There is no prayer.** *(from TAB)* The opening has the murders, the dungeon and the look-ahead, but she never asks for anything. Then the sale has nothing to be the price of, and the listener learns a fact instead of feeling a blow. *(Not tested as a fault on this show: RCPI8818, a different shape, does this and kept its listeners. It stays here because it is what this shape is built on.)*
+- **She stops asking.** *(from TAB)* She decides there is no point asking for anything. The ache at the look-ahead exists only because she is still asking; let her give up first and the last beat lands on nothing. *(Not seen on this show.)*
+- **She knows she is special.** *(from TAB)* She narrates that she always knew she was meant for something, that her survival had a purpose. The prayer becomes performance, the listener is no longer ahead of her, and the sale reads as something she expected. *(On this show: consistent with what lost listeners after download.)*
+- **The months are staged instead of compressed.** *(from TAB)* The dungeon months become a series of full scenes. The listener watches incidents instead of feeling the weight of time, and the night's danger stops feeling like the end of a long silence. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **The price is made hopeful.** *(from TAB)* Damon is shown as the rescuer, tender, or longing — the man who will save her from Gareth. The listener stops dreading him and starts hoping, so the cold Damon of scene 3 reads as a contradiction rather than the price she was always going to pay. On this show his hatred must arrive unsoftened (`04_relationships.md`, What must be true) and holds through ch 20 (`05_true_to_show.md`). *(On this show: consistent with what lost listeners after download.)*
+- **Her hidden nature shows.** *(this show)* A pendant burns, her blood stirs a dragon relic, a fire bends to her, her hair burns gold. It draws downloads and loses the listener, because episodes 6–20 do not explain her nature (`05_true_to_show.md`, "Claims that broke the promos"). *(On this show: consistent with what lost listeners after download.)*
+- **A secret in her blood, her bloodline, or her grandmother is the reason to listen.** *(this show)* Any of these is held back — bloodline first named ch 27, grandmother ch 43 and ch 94, the pendant ch 76, a secret in her blood never (`05_true_to_show.md`, held-back table). The listener is sold something the first episodes do not give. *(On this show: consistent with what lost listeners after download.)*
+- **Damon is dying of a curse only a bride can lift.** *(this show)* Invented, and it contradicts the show, where his illness is only hinted in the first twenty chapters and nothing makes a bride its cure (`05_true_to_show.md`). *(On this show: consistent with what lost listeners after download.)*
+
+#### Not a fault on this show — the opening that kept its listeners does it
+
+RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+
 - **The facts of her past are changed.** *(this show)* She is sent to an orphanage after the murders, or Damon's mother burns on a pyre. The show has months in Gareth's dungeon (ch 1) and an empty grave (ch 49) (`05_true_to_show.md`).
 
 ---
@@ -450,20 +465,25 @@ Scene 1's own event, Gareth telling her she has been sold and threatening Myron 
 
 ### What breaks it
 
-- **No private want, only cruelty.** *(from TAB)* Months of starvation and beating pile up, but the listener never sees Isobel hold on to something she cares about and never watches it being taken. When she stops hoping, there was nothing on the page to stop hoping for. What the listener feels instead is general pity, not a ledger. When scene 1 comes, the sale crushes nothing, because no want was alive for it to crush.
-- **The opening ends at the floor.** *(from TAB, seen in one TAB story, so a lead)* The dungeon beats bottom out, with no hope left, and the opening stops there. No want returns, no sale is agreed, and no one moves her. The listener is left holding despair instead of dread and has nothing pointing at the throne room.
-- **She learns about the sale before scene 1.** *(from TAB)* A guard tells her, a rumour reaches the cell, or Gareth announces it inside the opening. Scene 1 exists to give her that news. If she already knows, the scene is a continuation, and the listener loses the gap that made the walk up the stairs unbearable.
-- **Damon appears, speaks, or is drawn to her before the base.** *(from TAB)* Any contact, look, or pull from his side spends what the base's scene 3 is built to deliver: his hatred, personal and immediate on first meeting. The listener gets a softer man than the one they are about to hear.
-- **The listener holds nothing she does not.** *(from TAB, seen in one TAB story, so a lead)* If the sale is never shown away from her, the listener knows only what Isobel knows. The last beat can only be suspense about the next five seconds, not dread of where she is being sent.
-- **Someone who hurts her visibly loses.** *(from TAB)* Gareth is humiliated in front of the court, a jailer is punished, or she wins a confrontation in the cell. It feels like a small justice, and it spends what the opening is selling. This show also does not pay Gareth back in episodes 6–20: his next moves are the blackmail (ch 36) and the box with the finger and her brother's ring (ch 89) (`03_characters.md`, Gareth; `04_relationships.md`, "Isobel and Gareth"). A promised reckoning is a promise the first episodes break.
-- **Hope at the door instead of fear.** *(from TAB)* She walks up the stairs hoping for rescue, release, or a kind stranger. The listener's dread turns into expectation of relief, and this base has none. Her fear has to be of the room.
-- **She goes willingly.** *(from TAB)* She asks to be taken up, or chooses to face Gareth. Without the jailer's threat she has agency, and the listener stops feeling that she is being delivered to her fate by the man who wronged her.
-- **Selling what she is.** *(this show)* The turn or any beat before it shows her hidden nature: the pendant as a power or key, her grandmother's voice or promise, her bloodline, a secret in her blood from her mother, or signs in her body. Listeners download for it and leave, because episodes 6–20 do not give it. The bloodline is first named in ch 27, the grandmother first mentioned in ch 43, the pendant arrives in ch 76, and the blood secret is never given in 100 chapters (`05_true_to_show.md`, held-back table and "Claims that broke the promos"; `07_winning_openings.md`, 12 scripts).
-- **Damon needs her to lift his curse.** *(this show)* Damon buys her because only a bride his dragon accepts can cure him, or for what her bloodline might cure. This is invented and contradicts the show, where his illness is only hinted in the first 20 chapters and nothing makes a bride its cure (`05_true_to_show.md`, "Invented and contradicting the show", six of the twelve).
-- **An orphanage instead of the dungeon.** *(this show)* Any origin that sends her somewhere other than Gareth's dungeon after the murders contradicts ch 1 (`05_true_to_show.md`, RCPI8612).
+- **No private want, only cruelty.** *(from TAB)* Months of starvation and beating pile up, but the listener never sees Isobel hold on to something she cares about and never watches it being taken. When she stops hoping, there was nothing on the page to stop hoping for. What the listener feels instead is general pity, not a ledger. When scene 1 comes, the sale crushes nothing, because no want was alive for it to crush. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **The opening ends at the floor.** *(from TAB, seen in one TAB story, so a lead)* The dungeon beats bottom out, with no hope left, and the opening stops there. No want returns, no sale is agreed, and no one moves her. The listener is left holding despair instead of dread and has nothing pointing at the throne room. *(Not seen on this show.)*
+- **She learns about the sale before scene 1.** *(from TAB)* A guard tells her, a rumour reaches the cell, or Gareth announces it inside the opening. Scene 1 exists to give her that news. If she already knows, the scene is a continuation, and the listener loses the gap that made the walk up the stairs unbearable. *(Not tested as a fault on this show: RCPI8818, a different shape, does this and kept its listeners. It stays here because it is what this shape is built on.)*
+- **Damon appears, speaks, or is drawn to her before the base.** *(from TAB)* Any contact, look, or pull from his side spends what the base's scene 3 is built to deliver: his hatred, personal and immediate on first meeting. The listener gets a softer man than the one they are about to hear. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **The listener holds nothing she does not.** *(from TAB, seen in one TAB story, so a lead)* If the sale is never shown away from her, the listener knows only what Isobel knows. The last beat can only be suspense about the next five seconds, not dread of where she is being sent. *(Not tested as a fault on this show: RCPI8818, a different shape, does this and kept its listeners. It stays here because it is what this shape is built on.)*
+- **Someone who hurts her visibly loses.** *(from TAB)* Gareth is humiliated in front of the court, a jailer is punished, or she wins a confrontation in the cell. It feels like a small justice, and it spends what the opening is selling. This show also does not pay Gareth back in episodes 6–20: his next moves are the blackmail (ch 36) and the box with the finger and her brother's ring (ch 89) (`03_characters.md`, Gareth; `04_relationships.md`, "Isobel and Gareth"). A promised reckoning is a promise the first episodes break. *(Not seen on this show.)*
+- **Hope at the door instead of fear.** *(from TAB)* She walks up the stairs hoping for rescue, release, or a kind stranger. The listener's dread turns into expectation of relief, and this base has none. Her fear has to be of the room. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **She goes willingly.** *(from TAB)* She asks to be taken up, or chooses to face Gareth. Without the jailer's threat she has agency, and the listener stops feeling that she is being delivered to her fate by the man who wronged her. *(Not seen on this show.)*
+- **Selling what she is.** *(this show)* The turn or any beat before it shows her hidden nature: the pendant as a power or key, her grandmother's voice or promise, her bloodline, a secret in her blood from her mother, or signs in her body. Listeners download for it and leave, because episodes 6–20 do not give it. The bloodline is first named in ch 27, the grandmother first mentioned in ch 43, the pendant arrives in ch 76, and the blood secret is never given in 100 chapters (`05_true_to_show.md`, held-back table and "Claims that broke the promos"; `07_winning_openings.md`, 12 scripts). *(On this show: consistent with what lost listeners after download.)*
+- **Damon needs her to lift his curse.** *(this show)* Damon buys her because only a bride his dragon accepts can cure him, or for what her bloodline might cure. This is invented and contradicts the show, where his illness is only hinted in the first 20 chapters and nothing makes a bride its cure (`05_true_to_show.md`, "Invented and contradicting the show", six of the twelve). *(On this show: consistent with what lost listeners after download.)*
 - **His mother on a pyre.** *(this show)* If the opening touches why Damon hates her line, his mother's body must not be burned in the courtyard. In the show her grave is empty and her body never came back (`05_true_to_show.md`, NCPI8867; ch 49).
 
----
+--- *(On this show: consistent with what lost listeners after download.)*
+
+#### Not a fault on this show — the opening that kept its listeners does it
+
+RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+
+- **An orphanage instead of the dungeon.** *(this show)* Any origin that sends her somewhere other than Gareth's dungeon after the murders contradicts ch 1 (`05_true_to_show.md`, RCPI8612).
 
 ### An example path
 
@@ -646,55 +666,59 @@ Gareth's summoned prisoner — he has sent for her.
 
 ### What breaks it
 
-- **The ring can be found again.** *(this show)* If the ring survives the turn whole — set in a chest, on a cushion, among the bridal goods — the listener learns in scene 1 that the bride is her and expects to find the ring in Drakovia. Episodes 6–20 never return to it. It ends at the turn, destroyed.
-- **The ring reads as the pendant.** *(this show)* Losing promos used a mother's heirloom hidden on her body and torn from her as the pendant beat (`07_winning_openings.md`: RCPI8442, RCPI8819, RCPI8820, NCPI8867), and the show holds the pendant back to ch 76. The ring is plain gold, never emerald, never scaled, never her grandmother's, never called a pendant, not handed to her at the murders as a losing promo's pendant was (NCPI8867), not hidden on her body and not thrown into flames as RCPI8820's pendant was. The show has a second ring later — Gareth sends her brother's ring (ch 89) — so hers is her mother's, named as such.
-
 - **The theft is told, not shown** *(from TAB)*. The opening says the jailer took her mother's ring
   months ago, in a line of narration, instead of letting the listener watch it happen. The listener
   knows the ring was stolen but did not see it, so her choice to go after it reads as a plot step
-  rather than something they need her to do. That witnessed outrage cannot be added later.
+  rather than something they need her to do. That witnessed outrage cannot be added later. *(Not tested as a fault on this show: RCPI8818, a different shape, does this and kept its listeners. It stays here because it is what this shape is built on.)*
 - **She goes after the ring as a plan** *(from TAB)*. The opening has Isobel know what the ring will
   get her (a bargaining piece, a way to buy her brother's freedom, a key to anything) and go after it
   for that. The listener watches a schemer rather than a daughter keeping faith with a dead mother,
-  and the antechamber stops being a surprise she walks into because of love.
+  and the antechamber stops being a surprise she walks into because of love. *(Not seen on this show.)*
 - **She decides not to go** *(from TAB)*. The opening weighs the risk and has her stay in the cell.
   The listener watches her choose not to act, and nothing carries her to the antechamber except being
-  fetched, which is a different, passive shape.
+  fetched, which is a different, passive shape. *(Not seen on this show.)*
 - **She gets the ring back before the antechamber** *(from TAB)*. The opening lets her snatch the ring
   from the jailer before she sees what it is for. The listener's need, *will she get it back?*,
   is spent early. The tribute then becomes a second, separate event instead of the end of her
-  pursuit, and the pull goes slack just before the handover.
+  pursuit, and the pull goes slack just before the handover. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
 - **She is told what the gold is for** *(from TAB)*. A guard or the jailer says the Dragon King's man
   is in the palace, or that she has been sold, before she reaches the antechamber. The turn comes too
   early, as information, and the open door shows nothing new. Her shock is a performance,
-  and scene 1's reveal is already spent.
+  and scene 1's reveal is already spent. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
 - **She stalls at the antechamber door** *(from TAB)*. Three or four beats of her building courage
   with her hand on the door. The listener has already watched her choose in the Middle; the repeated resolve delays
-  the turn without adding anything, and the held breath goes stale.
+  the turn without adding anything, and the held breath goes stale. *(Not seen on this show.)*
 - **The ring has power** *(this show)*. The ring glows, warms, burns the jailer, or is called the key to
   her future or her power. The show gives nothing of the kind in episodes 6–20: the pendant arrives at
   ch 76, and the promos that sold the grandmother's pendant as a power or a key lost their listeners
   (`05_true_to_show.md`, table and "Claims that broke the promos": RCPI8298, RCPI8612, RCPI8819,
-  RCPI8858, NCPI8867).
+  RCPI8858, NCPI8867). *(On this show: consistent with what lost listeners after download.)*
 - **The mother's charge is a secret about her blood** *(this show)*. Her mother tells her there is a
   secret in her blood, or to hide what she is. The show never gives that in 100 chapters, and RCPI8612
   sold exactly that and lost its listeners (`05_true_to_show.md`). The charge stays *"Find your
-  brother. Keep him alive."*, which the show does advance (ch 8, 9, 12).
+  brother. Keep him alive."*, which the show does advance (ch 8, 9, 12). *(On this show: consistent with what lost listeners after download.)*
 - **Her hidden nature shows** *(this show)*. Anything in the opening that answers to her blood (a
   dragon mark warming, the ring reacting to her, a beast bowing) is the turn that draws downloads and
-  loses the listener (`05_true_to_show.md`; `07_winning_openings.md`, twelve scripts).
+  loses the listener (`05_true_to_show.md`; `07_winning_openings.md`, twelve scripts). *(On this show: consistent with what lost listeners after download.)*
 - **The ring becomes the question** *(this show)*. The opening ends with the listener wondering what the
   ring is or whether she will get it back. Episodes 6–20 never return to a ring, so that question is
   never paid (`05_true_to_show.md`, "What episodes 6–20 deliver"). The ring is the vehicle; the
   question the listener carries out is the sale and her brother, both of which the show pays (brother
-  ch 8, 9, 12; Damon's hatred ch 6–18).
+  ch 8, 9, 12; Damon's hatred ch 6–18). *(On this show: consistent with what lost listeners after download.)*
 - **Damon appears or softens** *(this show)*. Damon himself is in the antechamber, sees her, or is
   given any warmth. Their first meeting belongs to base scene 3, and his hatred must arrive personal and
   immediate, unsoftened by anything before it (`04_relationships.md`, "What must be true when the base
-  begins").
+  begins"). *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
 - **Damon needs a bride to cure him** *(this show)*. The envoy explains that the king needs a bride to
   lift a curse. Six of the twelve losing promos invented this, and it contradicts the show
-  (`05_true_to_show.md`, "Invented and contradicting the show").
+  (`05_true_to_show.md`, "Invented and contradicting the show"). *(On this show: consistent with what lost listeners after download.)*
+
+#### Not a fault on this show — the opening that kept its listeners does it
+
+RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+
+- **The ring can be found again.** *(this show)* If the ring survives the turn whole — set in a chest, on a cushion, among the bridal goods — the listener learns in scene 1 that the bride is her and expects to find the ring in Drakovia. Episodes 6–20 never return to it. It ends at the turn, destroyed.
+- **The ring reads as the pendant.** *(this show)* Losing promos used a mother's heirloom hidden on her body and torn from her as the pendant beat (`07_winning_openings.md`: RCPI8442, RCPI8819, RCPI8820, NCPI8867), and the show holds the pendant back to ch 76. The ring is plain gold, never emerald, never scaled, never her grandmother's, never called a pendant, not handed to her at the murders as a losing promo's pendant was (NCPI8867), not hidden on her body and not thrown into flames as RCPI8820's pendant was. The show has a second ring later — Gareth sends her brother's ring (ch 89) — so hers is her mother's, named as such.
 - **The past is rewritten** *(this show)*. She was raised somewhere other than Gareth's dungeon (an
   orphanage, a servants' hall) after the murders. The show has months in his dungeon (ch 1), and
   RCPI8612's orphanage contradicted it (`05_true_to_show.md`).
@@ -806,17 +830,22 @@ It is an event the show delivers. Gareth sells her to Damon, and Damon hates her
 
 ### What breaks it
 
-- **The second story only starts after her worst moment.** *(from TAB)* The opening beats her down before anyone in Drakovia has heard of her. The listener feels plain pity for a prisoner. The beating should land while they already know what is coming for her, with the dread of knowing more than she does. The cut to Drakovia has to come before the beating.
-- **Her lowest point is softened or summarised.** *(from TAB)* The beating is reported in a line, or someone binds her wounds afterwards, or she is spared. The listener's urge to warn her goes slack, and the throne room arrives as the next scene rather than the moment everything has been closing toward.
-- **Someone eases her before the handover.** *(from TAB)* A guard slips her food, a fellow prisoner promises help, word comes that she is to be freed. The listener feels relief and loses the dread the base depends on. She has to reach the throne room with no ally and no comfort (`04_relationships.md`, "no ally").
-- **She learns the second story before scene 1.** *(from TAB)* A jailer taunts her with the news that she has been sold, or to whom. A passing mention of the Dragon King's name is what the show itself does in chapter 1 and spends nothing. The gap the whole opening has built closes too early, and the listener has nothing left to wait for. Gareth's reveal in scene 1 arrives already spent.
-- **She talks herself into being safe or worth saving.** *(from TAB)* Her hope grows into certainty, or a voice tells her she will be fine. The listener is reassured when they should be carrying a question. Her hope must stay small, and it must point the wrong way.
-- **The opening starts at its highest point and then goes back in time.** *(from TAB, one story only — a lead, not a rule)* Beat one is the throne room or the sale, and then the story jumps back to the dungeon. The listener has nowhere to lean. Start at the bottom and cut sideways to Drakovia, never backward.
+- **The second story only starts after her worst moment.** *(from TAB)* The opening beats her down before anyone in Drakovia has heard of her. The listener feels plain pity for a prisoner. The beating should land while they already know what is coming for her, with the dread of knowing more than she does. The cut to Drakovia has to come before the beating. *(Not tested as a fault on this show: RCPI8818, a different shape, does this and kept its listeners. It stays here because it is what this shape is built on.)*
+- **Her lowest point is softened or summarised.** *(from TAB)* The beating is reported in a line, or someone binds her wounds afterwards, or she is spared. The listener's urge to warn her goes slack, and the throne room arrives as the next scene rather than the moment everything has been closing toward. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **Someone eases her before the handover.** *(from TAB)* A guard slips her food, a fellow prisoner promises help, word comes that she is to be freed. The listener feels relief and loses the dread the base depends on. She has to reach the throne room with no ally and no comfort (`04_relationships.md`, "no ally"). *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **She learns the second story before scene 1.** *(from TAB)* A jailer taunts her with the news that she has been sold, or to whom. A passing mention of the Dragon King's name is what the show itself does in chapter 1 and spends nothing. The gap the whole opening has built closes too early, and the listener has nothing left to wait for. Gareth's reveal in scene 1 arrives already spent. *(Not tested as a fault on this show: RCPI8818, a different shape, does this and kept its listeners. It stays here because it is what this shape is built on.)*
+- **She talks herself into being safe or worth saving.** *(from TAB)* Her hope grows into certainty, or a voice tells her she will be fine. The listener is reassured when they should be carrying a question. Her hope must stay small, and it must point the wrong way. *(On this show: consistent with what lost listeners after download.)*
+- **The opening starts at its highest point and then goes back in time.** *(from TAB, one story only — a lead, not a rule)* Beat one is the throne room or the sale, and then the story jumps back to the dungeon. The listener has nowhere to lean. Start at the bottom and cut sideways to Drakovia, never backward. *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **Damon softens, or the two meet, before scene 3.** *(this show)* Damon hesitates over taking her, pities her, or meets her before the base. The hatred the base opens on has been weakened, and episodes 6–20 are built on asking whether it will turn (`04_relationships.md`, "What must be true"; `05_true_to_show.md`, "Will Damon's hatred turn?"). *(On this show: openings that drew cheap downloads do this — not shown to cost downloads.)*
+- **Damon wants her because he is dying, or because she can cure him.** *(this show)* His thread says a curse is killing him and that only a bride the dragon accepts can lift it. Six of the twelve promos that lost their listeners sold this, and the show contradicts it: his illness is only hinted in the first twenty chapters, and nothing makes a bride its cure (`05_true_to_show.md`, "Invented and contradicting the show"). The same goes for anything that says he keeps her alive for use (ch 5 / ch 60, `05` table). *(On this show: consistent with what lost listeners after download.)*
+- **The turn is her hidden nature showing.** *(this show)* Something in the dungeon or in Drakovia reacts to her: her blood, a pendant, a voice, the dragon. This is the turn that drew downloads and lost listeners in six of the twelve promos that lost them (`05_true_to_show.md`). Episodes 6–20 answer "how did she survive" with her body changing, never with an explanation (`05_true_to_show.md`, "Claims that broke the promos"; `07_winning_openings.md`). *(On this show: consistent with what lost listeners after download.)*
+- **The opening sells a secret the show holds back.** *(this show)* A secret in her blood from her mother (never given in 100 chapters), her grandmother (first mentioned ch 43), the pendant (ch 76), her bloodline (ch 27), a seer's prophecy (ch 27). The listener downloads for something the first twenty episodes do not give (`05_true_to_show.md`, table). *(On this show: consistent with what lost listeners after download.)*
+
+#### Not a fault on this show — the opening that kept its listeners does it
+
+RCPI8818 does each of these and kept its listeners, so none is shown to lose them here. Where one also departs from the show, `05_true_to_show.md` still says what is true; it is not, on its own, what loses the listener.
+
 - **The camera lingers on Gareth's or the jailer's pleasure.** *(from TAB, one story only — a lead, not a rule)* Several beats sit with Gareth gloating over her suffering. The listener starts expecting to see him paid back inside the opening, and the base does not give that.
-- **Damon softens, or the two meet, before scene 3.** *(this show)* Damon hesitates over taking her, pities her, or meets her before the base. The hatred the base opens on has been weakened, and episodes 6–20 are built on asking whether it will turn (`04_relationships.md`, "What must be true"; `05_true_to_show.md`, "Will Damon's hatred turn?").
-- **Damon wants her because he is dying, or because she can cure him.** *(this show)* His thread says a curse is killing him and that only a bride the dragon accepts can lift it. Six of the twelve promos that lost their listeners sold this, and the show contradicts it: his illness is only hinted in the first twenty chapters, and nothing makes a bride its cure (`05_true_to_show.md`, "Invented and contradicting the show"). The same goes for anything that says he keeps her alive for use (ch 5 / ch 60, `05` table).
-- **The turn is her hidden nature showing.** *(this show)* Something in the dungeon or in Drakovia reacts to her: her blood, a pendant, a voice, the dragon. This is the turn that drew downloads and lost listeners in six of the twelve promos that lost them (`05_true_to_show.md`). Episodes 6–20 answer "how did she survive" with her body changing, never with an explanation (`05_true_to_show.md`, "Claims that broke the promos"; `07_winning_openings.md`).
-- **The opening sells a secret the show holds back.** *(this show)* A secret in her blood from her mother (never given in 100 chapters), her grandmother (first mentioned ch 43), the pendant (ch 76), her bloodline (ch 27), a seer's prophecy (ch 27). The listener downloads for something the first twenty episodes do not give (`05_true_to_show.md`, table).
 - **It invents something the show contradicts.** *(this show)* Damon's mother burned on a pyre (her grave is empty, ch 49), or Isobel raised in an orphanage (she was in Gareth's dungeon, ch 1) (`05_true_to_show.md`, "Invented and contradicting the show").
 
 ---
