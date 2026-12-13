@@ -77,3 +77,6 @@ claude-transcripts/
 # Per-show source material (scripts, chapters, sheet exports) — same treatment as script_cache
 shows/*/inputs/
 shows/*/blind/openings/
+shows/*/truth_test/openings/
+shows/*/truth_test/b[0-9]/
+shows/*/truth_test/excluded_*.txt

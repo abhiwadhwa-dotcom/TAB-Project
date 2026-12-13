@@ -1,0 +1,167 @@
+{
+ "T01": {
+  "code": "RCPI3676",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T02": {
+  "code": "RCPI3215",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T03": {
+  "code": "RCPI3962",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T04": {
+  "code": "RCPI2325",
+  "base": "rof",
+  "cut": "EXCLUDED: PS text not in saved script"
+ },
+ "T05": {
+  "code": "RCPI3964",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T06": {
+  "code": "RCPI6975",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T07": {
+  "code": "RCPI3713",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T08": {
+  "code": "RCPI7000",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T09": {
+  "code": "RCPI4272",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T10": {
+  "code": "RCPI3298",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T11": {
+  "code": "RCPI2246",
+  "base": "rof",
+  "cut": "PS only (no opening of its own)"
+ },
+ "T12": {
+  "code": "RCPI2174",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T13": {
+  "code": "RCPI3190",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T14": {
+  "code": "RCPI3213",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T15": {
+  "code": "RCPI1919",
+  "base": "rof",
+  "cut": "PS only (no opening of its own)"
+ },
+ "T16": {
+  "code": "RCPI3251",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T17": {
+  "code": "RCPI3793",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T18": {
+  "code": "RCPI2064",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T19": {
+  "code": "RCPI6091",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T20": {
+  "code": "RCPI3256",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T21": {
+  "code": "RCPI4080",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T22": {
+  "code": "RCPI3328",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T23": {
+  "code": "RCPI3411",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T24": {
+  "code": "RCPI3283",
+  "base": "rof",
+  "cut": "first 30% (script never joins the base)"
+ },
+ "T25": {
+  "code": "RCPI6390",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T26": {
+  "code": "RCPI4488",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T27": {
+  "code": "RCPI5761",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T28": {
+  "code": "RCPI3313",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T29": {
+  "code": "RCPI4787",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T30": {
+  "code": "RCPI3294",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T31": {
+  "code": "RCPI3249",
+  "base": "fitp",
+  "cut": "handover"
+ },
+ "T32": {
+  "code": "RCPI5981",
+  "base": "rof",
+  "cut": "handover"
+ },
+ "T33": {
+  "code": "RCPI4907",
+  "base": "fitp",
+  "cut": "handover"
+ }
+}
