@@ -36,3 +36,13 @@ or be claimed as a pattern until a TAB script built on a borrowed shape has actu
 **Scope.** Proposed to live in its own folder, separate from both `beat_evaluator/` and `diagnostic/`,
 so the TOOL SEPARATION RULE keeps holding. Abhi has not ruled on the folder. Source data:
 [[reference-cracked-scripts-sheet]].
+
+**2026-12-08 — the reverse direction, now the main ask.** Abhi wants the tool to reach NEW shows without
+first gathering ~54 winners. Proposed (not yet run): keep a fixed engine plus a per-show knowledge pack.
+For a new show with a cracked base and only failed attempts, read the base's first scene, name the
+listener state it demands, match it to a known base (TAB's ROF/FITP now; more shows later), and borrow
+that base's arcs as emotion-and-listener curves, rebuilt with the new show's cast. **Validation without winners:**
+read each failed attempt using the borrowed arcs, predict why it failed (hook, watch-through,
+or install), and compare with the recorded funnel result before writing new Q1s. Abhi confirmed the
+team can share full data for every tested script. Same honesty constraint: borrowed knowledge is a
+hypothesis until it explains the new show's failures.

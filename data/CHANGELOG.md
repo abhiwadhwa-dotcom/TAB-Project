@@ -5,6 +5,27 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-12-13] — Multi-show tool begun: Bride of a Dragon pack built; merge-point rule locked; truth check out of the pipeline; rule test says the files describe, not diagnose.**
+
+Sessions 2026-12-08 → 2026-12-13. New top-level folders: `shows/` (one per show; `inputs/` gitignored) and
+`pipeline/` (show-agnostic briefs and tools).
+
+- **Merge-point rule LOCKED** (`beat_evaluator/handover_study/merge_point_rule.md`): the base takes over before
+  the first moment the listener sees anything turn the protagonist's way, and within the first quarter of the
+  base. From 85 TAB scripts; blind-applied to ROF, FITP, Mating Ball and BOAD.
+- **BOAD (Bride of a Dragon) pack**: 13 files in `shows/boad/knowledge/`, system prompt routes-only (rule
+  reinforced: the prompt names files and sections, never story content). Three independent reviews per file
+  set; two dry runs gave the right verdicts (RCPI8818 PASS, RCPI8612 FAIL).
+- **Truth check**: fails 28 of 32 TAB winners → removed from the company pipeline; a warning (not a gate) in BOAD.
+- **Rule test**: 56 of 57 BOAD faults are done by winners (BOAD or TAB); shared habits do not separate;
+  hidden-nature "faults" are done more by BOAD winners on CPI. Files are sound for building, weak for diagnosis.
+- **Settings (Abhi)**: win = CPI < $5 at $100+ spend; loser = CPI > $6 at $50+ spend; $5–6 never decides a rule;
+  no after-download data in future shows; PS deferred; story bible goes to a human only when critical.
+- **Open**: confirm dropping loser reading from the pipeline (TAB's losers also yielded little); build the pipeline;
+  run Lunar Curse. BOAD pack not yet loaded into a Claude.ai Project. RCPI9085 after-download result pending.
+
+---
+
 **[2026-09-27] — Beat Evaluator: the writing rules rebuilt from a read of the winners. Nine hypotheses tested, five killed, and the speech rule moved for the first time — the latest draft passes every measure we have.**
 
 Beat Evaluator session, very long, six commits. Five drafts of the same Q1 measured end to end. The
