@@ -581,8 +581,6 @@ Quoted lines in this path are example wording for a writer to build from, not te
 
 **Status.** *Borrowed from TAB's arc ROF-G, which rests on 2 distinct winning stories there. Not yet tested on Bride of a Dragon.*
 
-**How it differs from its neighbours.** Its turn uses the same device as *Bride Auction* — the Dragon King's envoy in black armour, before scene 1 — inside a different shape: not a public sale watched from the platform, but her own chase after something taken from her.
-
 **The shape.** The opening hands the listener one small thing Isobel still owns, her mother's ring, and
 ties it to her mother's last order — in the example wording, *"Find your brother. Keep him alive."* Then it lets the listener
 watch the ring taken from her in real time, by Gareth's jailer, in the crown's name. At her lowest
@@ -595,6 +593,29 @@ the listener sees it at the same moment she does, and neither knows yet whose br
 her on the landing and drag her up to the throne room, and the base answers the question: it is her. The
 listener moves from curiosity, to outrage, to willing her forward, to held breath, and is carried into
 the throne room by one question: whose bride?
+
+**How it differs from its neighbours.** Its turn uses the same device as *Bride Auction* — the Dragon King's envoy in black armour, before scene 1 — inside a different shape: not a public sale watched from the platform, but her own chase after something taken from her.
+
+---
+
+### What every winner of this shape does
+
+**Borrowed.** Read from TAB's two winners of this shape (RCPI2470, RCPI3256 — two separate stories) and rewritten in this show's terms. Not yet confirmed by a winner on this show. In TAB the rival takes the heirloom, the heroine goes after it, and the door she opens leads to the hero, whose recognition of her as his mate opens the base. Here the jailer takes the ring, Isobel goes after it, and the door leads to the Dragon King's envoy and the ring's end. Damon is behind no door. All 12 of TAB's items come across; three are re-aimed, and say so.
+
+1. **A dead, unnamed mother hands her a keepsake with a charge attached, and the keepsake drives the story.** Here: her mother's ring. *Re-aimed:* in TAB the charge is a secret about who she is, or the keepsake is *"the key to your future… to your power"*; here the charge is *"Find your brother. Keep him alive."*, because a keepsake with hidden power is held back to ch 76 (`05_true_to_show.md`, held-back table).
+2. **The keepsake is taken from her and put towards a match with a powerful man.** In TAB the rival wears it to win the hero; here it is weighed into Valmere's tribute gold for the Dragon King's bride.
+3. **The listener knows what the keepsake means; the one who takes it does not care.** *Re-aimed:* in TAB the listener knows it holds power or lineage; here the listener knows it carries her mother's last order about Myron, and the jailer treats it as metal.
+4. **The taker calls it his right, not theft.** Here: everything of Alaric's belongs to the crown now.
+5. **The violence is physical, specific, and aimed at her face or head.** Here: the jailer's blow that splits her lip.
+6. **She is a captive, the taker acts with authority over her, and the gap is said outright.**
+7. **The taker has no inner life on the page** — wants and acts, never a thought or a fear.
+8. **The taker faces no risk and pays nothing.**
+9. **Her suffering is shown on her body,** not only in her feelings: split lip, the beating on the stair.
+10. **She goes after the keepsake herself.** No one sends her.
+11. **She ends at a threshold, and what it means for her is held back for the base.** *Re-aimed:* in TAB the cut lands as she opens a door onto the hero, and the base opens on his recognising her. Here she sees through the door to the envoy carrying the gold *"For the Dragon King's bride"*, and the base's scene 1 answers whose bride: hers.
+12. **Her mother's charge is what moves her at the moment she decides,** quoted or recalled at that point.
+
+**Where its winners differ — choices, not rules.** Translated from TAB's list: when the taker first appears; whether the night the keepsake was given is shown; what the taker wants it for; how it is taken; whether authority backs the taking (here it does — the crown); how much time the opening covers.
 
 ---
 
@@ -622,6 +643,9 @@ the throne room by one question: whose bride?
     holds her through his life (`02_world_rules.md`, "What bonds the people of this world", ch 1).
   - The ring, its hiding place in the cell wall and the mother's dying words are invented circumstances; inventing the
     circumstances is allowed (`05_true_to_show.md`, "Invented and harmless").
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **The keepsake is given at a deathbed.** *(TAB: RCPI2470.)* The opening starts at the moment the ring is pressed into her hand, with the charge spoken. The listener enters on grief for a child, and the ring means her mother from its first appearance.
+  - **A sharp present-day voice, the keepsake already precious.** *(TAB: RCPI3256.)* The opening starts in the cell, months in, with Isobel's wry, clear-eyed voice — not resigned, watching. The ring and the charge are given as memory. This is how the example path runs.
 
 #### Middle — the theft, the low point, the choice (beats 3–5)
 
@@ -648,6 +672,10 @@ the throne room by one question: whose bride?
   - Protecting her brother is why she obeys (`04_relationships.md`, "What must be true when the base
     begins"); the show advances it through her own choices (`05_true_to_show.md`, ch 8, 9, 12).
   - The jailer, the search and the unbarred cell are invented circumstances (`05_true_to_show.md`).
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **Her first refusal, and it fails.** *(TAB: RCPI3256.)* When the keepsake is taken she refuses out loud for the first time — here, *"It's all I have left of her."* — and loses anyway. The listener learns she will push back when this one thing is threatened. In TAB the taking is also a theft of who she is; that part does not come across, because what she is stays held back on this show.
+  - **She sees the keepsake again, and the distance closes.** *(TAB: RCPI2470.)* In TAB the heroine, years after the theft, spots the ring on the rival's hand, and the old wrong becomes something she can act on now. Here a writer can do the same: after the theft she glimpses the ring again — in the jailer's fist as he leaves, on the goldsmith's tray carried past her cell — and knows where it is going. Her choice follows from the sight.
+  - **The choice is hers, made for her mother.** *(TAB: both winners.)* She decides to go after it knowing the cost. No one pushes, pulls or orders her. What drives her is grief and duty to a dead woman, never a plan for what the ring could get her.
 
 #### Run-up — the stair, the antechamber, the turn (beats 6–8)
 
@@ -675,6 +703,13 @@ the throne room by one question: whose bride?
   - An envoy of the buyer before the throne room is invented, as RCPI8818's buyer was, and RCPI8818
     is the promo that keeps its listeners (`07_winning_openings.md`; `05_true_to_show.md`, "Invented
     and harmless").
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **She is beaten on the way, and keeps going.** *(TAB: RCPI2470.)* She is punished for going after it before she gets there — here, the guard on the stair. The listener learns the risk was real, then watches her go on. Having paid already, the door she reaches has to be worth it.
+  - **Her dead mother's words hold her at the door.** *(TAB: RCPI3256.)* At the threshold every part of her wants to run, and what keeps her there is her mother's charge, not courage. The listener sees she is fully afraid and staying anyway.
+  - **Already inside when they come in.** *(TAB: RCPI2470.)* In TAB the heroine has found the ring in the rival's room and hides behind a curtain as the hero and the rival come in. Here a writer can put her inside the antechamber, searching, when the goldsmith and the envoy enter; she hides and watches the ring cut and weighed. The envoy never sees her. The hero coming through the door does not come across — Damon is behind no door on this show.
+  - **The discovery is one beat.** *(TAB: RCPI3256.)* She looks and sees, and the opening moves on; no lingering at the gap.
+  - **She has not got it back when she sees where it went.** *(TAB: both winners.)* The pursuit is still running when the turn hits, so the turn is the end of her chase, not a second event after it.
+  - **She and the listener find out together.** *(TAB: RCPI3256.)* The listener is beside her, not ahead: both see the ring cut up at the same moment, and neither knows whose bride it is for. In TAB what they find together is the hero, and the base opens on his recognising her; here it is the Dragon King's tribute, and the base opens on Gareth telling her the bride is her.
 
 #### Handover — thrown in (beat 9)
 
@@ -691,6 +726,7 @@ the throne room by one question: whose bride?
     (`01_base_anchors.md`, scene 1).
   - Gareth reveals he has sold her to Damon and threatens Myron if she refuses (`01_base_anchors.md`,
     scene 1; `03_characters.md`, Gareth, ch 1).
+- *Illustrative paths* — none carried over. TAB's two winners end at the threshold itself, and the base opens on the hero behind it. On this show the base opens in the throne room, so this stage is this show's own: she is caught and taken there.
 
 ---
 
