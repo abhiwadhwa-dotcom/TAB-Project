@@ -4,8 +4,7 @@
 and until when. A listener lands at episode 6. Whatever the promo led them to expect, episodes 6–20
 either give it or do not, and that decides whether they pay.
 
-**What it is for.** Every promise a promo makes — in its PS, its opening, or its closing questions —
-is checked here: is it something episodes 6–20 deliver?
+**What it is for.** Every promise a promo makes — in its PS, its opening, or its closing questions — is checked here: is it something the episodes a listener hears first deliver? The evaluation reports the answer as a warning beside its verdict, not as part of it: on this show, promos that broke it lost their listeners after download; on *The Alpha's Bride*, most winners broke it and kept theirs (`shows/tab/truth_test/RESULT.md`).
 
 **Why it matters on this show.** Twelve of the thirteen cheapest promos drew downloads and lost the
 listener. Read against the chapters, they had sold something the first episodes do not give. The one
