@@ -119,6 +119,8 @@ Where the beats continue past the handover, those beats are base territory, and 
 
 **The people.** Run each check in `04_relationships.md`'s "What an opening is checked for, between people", against the named shape's *Who stands where* lines and `03_characters.md`. For each, give the beat that installs it, or the gap.
 
+**The shape's winners' habits.** For each item in the named shape's *What every winner of this shape does*, give the beat that does it, or say the opening does without it. Items under *Where its winners differ* are the writer's choice. This is a description of the opening for the writer; the verdict rests on the stage checks and the handover.
+
 **The handover stage.** Three checks at the handover beat, against the named shape's *Handover* stage, or the scene's list where `01` says to read that instead:
 1. The protagonist's state at the merge moment.
 2. Is the listener leaning forward into the base? Where the lean is absent, name which of the four replacing postures the beats produce (reference at the end).
@@ -250,7 +252,7 @@ Part 3 — Listener track: what your beat produced and why it is wrong — what 
 
 Part 4 — Listener track: the state needed and why it matters at the handover.
 
-Part 5 — The fix. The change that delivers both states at once, and why it works on both tracks. Where the fault is a promise, what the beat can sell instead that the show gives, with the chapter.
+Part 5 — The fix. The change that delivers both states at once, and why it works on both tracks. Draw it from the *Illustrative paths* of the stage the beat sits in, in the named shape's entry in `09`: name the path and the script it comes from, and for a borrowed path, that it has not yet run on this show. Paths marked *not carried over* explain why a TAB move is absent here and are outside the offer. Where no path fits the beat, or no shape was named, the fix is your own, and say so. Where the fault is a promise, what the beat can sell instead that the show gives, with the chapter.
 
 Part 6 — Evidence from this show, from `07`. For a fault whose label rests on promos that lost their listeners: those promos, what each did at this point, and its CPI — and the opening that kept its listeners at the same point, for contrast. For a fault whose label says openings here did it and still drew cheap downloads: name one. For a fault no opening here has tested: say so. Where the submission is itself one of the openings in `07`, leave it out of its own evidence and say so.
 
@@ -266,6 +268,8 @@ Part 6 — Evidence from this show, from `07`. For a fault whose label rests on 
 
 **The people:** each check from `04`'s list, with the beat that installs it or the gap.
 
+**The shape's winners' habits:** each item from the named shape's *What every winner of this shape does*, with the beat that does it or "not in this opening"; borrowed items marked as borrowed.
+
 Then: trajectory diagnosis, shape, the warning, what breaks, merge arrival state, fix scope, Pass / Fail — as in Step 3.
 
 ---
@@ -278,7 +282,7 @@ For beat-level or arc-level:
 - What to cut — which beats, and what they produce that blocks the trajectory or breaks faith with the show
 - What to keep — which beats are the opening's engine
 - Beat order — which beats hold their position, and any move a named fault requires
-- What type of beat is missing or replaces a cut beat, and what it achieves on both tracks
+- What type of beat is missing or replaces a cut beat, and what it achieves on both tracks — taken from that stage's *Illustrative paths* where one fits, named with its source
 - What is missing structurally
 
 For passing openings: what is working, and where the submission diverges from its shape's example path.
@@ -307,7 +311,7 @@ While the writer is still revising beats, each revised beat gets a short judgeme
 
 ### Choosing what to write from
 
-On a job writing from beats: the named shape's example path in `09` gives the stages and the turn — or, with no shape, the writer's beats and `01`'s list for the merge scene — and `07` gives the manner and what stays out. Name what you are writing from before writing: the shape, the merge point, and the manner's source.
+On a job writing from beats: the named shape's example path in `09` gives the stages and the turn — or, with no shape, the writer's beats and `01`'s list for the merge scene — and `07` gives the manner and what stays out. Where the writer wants a stage played another way than the example path plays it, take one of that stage's *Illustrative paths*. Name what you are writing from before writing: the shape, the merge point, the manner's source, and any path used.
 
 ### What the files supply
 
@@ -327,7 +331,7 @@ Where the writer has a PS, write the opening to arrive from the listener state i
 ### What to produce
 
 1. **The opening prose**, from its first line to the handover, ready to read aloud.
-2. **Written from** — the shape, the merge point, and the manner's source.
+2. **Written from** — the shape, the merge point, the manner's source, and any illustrative path used, with its source script and, for a borrowed one, that it has not yet run on this show.
 3. **What changed in the writing** — any beat whose shape moved as prose, and what the move achieved. Where this corrected the writer's own script, each passage rewritten and the fault that required it.
 4. **True to the show** — every promise the prose makes, each with the chapter that gives it.
 5. **What to check** — the one or two places where the writer's judgement is needed, as questions they can answer.
