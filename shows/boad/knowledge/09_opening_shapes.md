@@ -433,9 +433,28 @@ Quoted lines in this path are example wording for a writer to build from, not te
 
 ---
 
+### What every winner of this shape does
+
+**Borrowed.** Read from TAB's eleven winners of this shape (RCPI2064, RCPI3298, RCPI3676, RCPI6091, RCPI6176, RCPI3215, RCPI3251, RCPI3283, RCPI2458, RCPI7000, RCPI6061) and rewritten in this show's terms. Not yet confirmed by a winner on this show. In TAB the thief is a rival who takes what was meant for the heroine, and the household's housekeeper forces her towards the hero's door. Here Gareth is the thief and his jailer is the one who moves her. TAB's list has 11 items; nine come across, below. One does not: TAB's thief is never the heroine's relative, and this show makes the thief her uncle. One is changed: in TAB the hero and heroine may share a look, and here they share nothing.
+
+1. **The thief is established by what he does to her, before anything else is said about him.** Here: the murders and the throne taken.
+2. **The thief holds one note.** Gareth has no change of heart and no inner life on the page.
+3. **The thief's want is status.** Here: the throne, and the peace the sale buys him.
+4. **Nothing says what failing would cost the thief.**
+5. **The listener is never asked to feel anything on the thief's behalf.** Every listener state about Gareth is outrage, hatred or the wish to see him fall.
+6. **She is moved towards the handover by force, under threat, and never chooses to go.** Here the jailer hauls her up the stairs.
+7. **The one who moves her and the one who wronged her never share a beat.** The jailer and Gareth are never on the page together.
+8. **She and Damon never meet, speak or see each other in the opening.** In TAB six of the eleven winners allow a wordless look or a glimpse, and five allow nothing. Here nothing: his first sight of her, and his hatred, belong to base scene 3 (`04_relationships.md`, What must be true).
+9. **She is a captive inside the thief's house before the sale, and at the handover the listener knows more about her situation than she does.**
+
+**Where its winners differ — choices, not rules.** Translated from TAB's list, keeping only what has a counterpart here: whether the murder night is shown or told; whether her mother leaves her a last charge; how many of Gareth's men share the work of hurting her; whether the brother pressure comes from Gareth's men or the jailer.
+
+---
+
 ### Stages
 
-**Opening — the theft (beats 1–2)**
+#### Opening — the theft (beats 1–2)
+
 - *The listener* — begins with protective ache for a girl in an impossible moment. By the end it is directed outrage at a named theft with a named thief and a lie that the court believes. They want the theft answered.
 - *Isobel* — terror and grief, held together by one thought: Myron got away. That turns into disbelief and then hatred as the court accepts the lie.
 - *Who stands where* — Gareth takes everything in one move: her parents, the throne and the crown, and the record of who her father was. The court watches and says nothing. Myron is gone and out of reach. Damon is only a legend in her world: the feared king whose wives die, who she has heard hated her parents (ch 1).
@@ -444,8 +463,12 @@ Quoted lines in this path are example wording for a writer to build from, not te
   - Her parents were murdered in front of her, and her younger brother escaped before the murders and is hunted by Gareth (`03_characters.md`, Isobel and Isobel's brother, ch 1).
   - Gareth murdered her parents and sits on her father's throne (`03_characters.md`, Gareth, ch 1; `01_base_anchors.md` scene 1: *"He sat on my father's throne. Wearing my father's crown."*).
   - Gareth calls her father a traitor (`01_base_anchors.md` scene 3, where he tells Damon this lie). Placing the lie before the court is invented circumstance. It contradicts nothing.
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **The theft is watched, not told.** *(TAB: RCPI2064, RCPI3251, RCPI7000.)* The listener sees the throne taken — Gareth in her father's crown, the court silent — rather than hearing it summed up later. Every cruelty after this can be traced back to it, so the listener's anger is aimed at one man for one act, not spread as general pity.
+  - **A parent's last charge, with no object and no secret.** *(TAB: RCPI3251, RCPI3215, RCPI3283, RCPI3298.)* In TAB the dying mother presses a ring or a sealed envelope into the child's hand and tells her to hide it until she meets her mate. Here only the charge comes across — in example wording, her mother's *"Keep your brother alive"* as Gareth's men come. The object and the secret are dropped: a keepsake with a hidden meaning, or a secret in her blood, is what the show holds back (`05_true_to_show.md`, held-back table), and "until you meet your mate" points the listener at Damon as a rescuer.
 
-**Middle — the dungeon (beats 3–5)**
+#### Middle — the dungeon (beats 3–5)
+
 - *The listener* — the ledger grows, because she is being punished for a crime done to her. The pressure stops needing a jailer in the room: her own love for Myron is the lock on the cell. At her lowest point the listener is the only witness to the one want she lets herself have, and leans in for it.
 - *Isobel* — endurance that hardens into hatred. Fury she swallows for her brother's sake. Then she stops expecting anything, until she privately lets herself want two things.
 - *Who stands where* — Gareth rules her through his men and through Myron's life: her obedience is what keeps her brother alive. Nobody intervenes. Myron is still out of reach and she has no news of him. Damon is still only a legend to her.
@@ -454,8 +477,16 @@ Quoted lines in this path are example wording for a writer to build from, not te
   - Months in her uncle's dungeon, starved and beaten (`03_characters.md`, Isobel, ch 1; `01_base_anchors.md` scene 2: *"the gauntness that months of near-starvation had carved into my face"*).
   - Gareth holds her brother's life over her, and protecting him is why she obeys (`03_characters.md`, Gareth, ch 1; `04_relationships.md`, "What must be true when the base begins").
   - Her want to destroy Gareth (`01_base_anchors.md` scene 1: *"The man I had spent every waking moment in the dungeon dreaming of destroying."*). Her want to protect her brother and make Gareth pay (`03_characters.md`, Isobel, ch 1). Her brother's life binds her (`01_base_anchors.md` scene 3: *"Because my brother, Myron was still out there."*).
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **The months as a stack of consequences.** *(TAB: RCPI2064, RCPI7000, RCPI2458.)* The dungeon months come as a quick run of cruelties — starving, beatings, Myron used against her — each one plainly a result of the theft. The listener is counting what Gareth owes her, not feeling general sympathy.
+  - **She sees the stolen thing on the thief.** *(TAB: RCPI2064.)* In TAB the heroine sees her stolen ring blazing on the rival's finger, and her eyes sharpen as something in her wakes. Here she sees her father's crown on Gareth's head. Only the sight comes across; the waking does not, because anything that stirs in her body sells what this show holds back (`05_true_to_show.md`).
+  - **One private wish, at her lowest.** *(TAB: RCPI6176.)* In TAB, locked in a cell, the heroine whispers a prayer for a mate and to know what love feels like. Here her wish is re-aimed: Myron alive, Gareth destroyed. A wish for love would set the Dragon King up as its answer, and his hatred has to reach her unsoftened.
+  - **Word of the Dragon King reaches the dungeon, and she misreads it.** *(TAB: RCPI3298, RCPI3676.)* In TAB the hero's arrival ripples through the pack and the heroine feels that today is different. Here the guards mutter that the Dragon King has agreed to spare the kingdom — the show's own chapter 1 has that news. She hears it as news about Valmere, not about herself; the listener hears it right. It names no bride and no sale, so scene 1's reveal is not spent.
+  - **Not carried over: Damon's side senses something wrong.** *(TAB: RCPI6091.)* In TAB the hero's wolf feels a disturbance as he arrives, sensing the heroine's suffering before he meets her. That is the hero being drawn to her before the base, and on this show he must reach scene 3 with nothing but hatred.
+  - **Not carried over: a voice tells her she is chosen.** *(TAB: RCPI3676.)* In TAB a goddess tells the heroine *"you are chosen; he's coming."* Here the voice that calls her is held back to ch 14 and named only at ch 76 (`05_true_to_show.md`, held-back table), and "he's coming" promises a rescuer.
 
-**Run-up — the sale (beat 6, the turn)**
+#### Run-up — the sale (beat 6, the turn)
+
 - *The listener* — dread, which is now ahead of her. They know where she is being sent and what happens to the brides sent there. She does not. They want to warn her and cannot.
 - *Isobel* — she does not know this has happened. Her feelings are still the dungeon's: hatred, endurance, Myron.
 - *Who stands where* — this happens away from her. Gareth's offer of the princess is answered: the Dragon King accepts, and Gareth has his peace and his throne. Damon appears only as a name and a set of terms, a feared king. Isobel is absent from the scene where her fate is decided.
@@ -463,8 +494,11 @@ Quoted lines in this path are example wording for a writer to build from, not te
 - *True to the show* —
   - Gareth sells her to Damon for peace and his own throne (`03_characters.md`, Gareth, ch 1): Gareth offers, and Damon has agreed — *"The Dragon King has agreed to spare this kingdom."* (ch 1). How the answer arrives is invented circumstance. `05_true_to_show.md` records RCPI8818's invented auction as harmless.
   - Damon is a feared king with five dead brides behind him (`03_characters.md`, Damon). Five princesses died in the Trial before Isobel (`02_world_rules.md`, The Trial by Fire, ch 3, ch 5).
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **The stakes are named outright.** *(TAB: RCPI3251, RCPI3298.)* In TAB one beat says plainly that the rival becoming Luna is a death sentence for the heroine. Here the sale beat says plainly what the Dragon King's brides come to: five before her, all dead. The listener's anger becomes a named danger — she is being sent somewhere that kills women like her.
 
-**Handover — the stairs (beat 7)**
+#### Handover — the stairs (beat 7)
+
 - *The listener* — the dread-irony is at its peak. She walks toward the man she dreams of destroying, and the listener knows he is about to give her to someone worse. They want to see her face when she finds out.
 - *Isobel* — afraid of the room, expecting another beating or her death, and bracing herself with hatred. She is not hoping for anything.
 - *Who stands where* — a jailer moves her, under threat, with no choice on her side. Gareth waits above on her father's throne. Damon is not present.
@@ -472,6 +506,11 @@ Quoted lines in this path are example wording for a writer to build from, not te
 - *True to the show* —
   - She is shoved before her uncle and arrives dragged before the throne as a prisoner from the dungeon (`01_base_anchors.md` scene 1).
   - Damon must not be softened by anything before they meet. They are strangers, or as good as (`04_relationships.md`, "What must be true when the base begins").
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **The people who wronged her deliver her.** *(TAB: RCPI3251, RCPI3215, RCPI3283.)* In TAB the housekeeper forces the heroine, under threat, to carry towels to the hero's room. Here Gareth's jailer forces her up the stairs to Gareth's throne room. Either way the people who wronged her are the ones moving her towards what happens next, and she has no say.
+  - **The walk is something done to her, and she expects only the usual.** *(TAB: all eleven winners.)* In TAB it is a chore carried down a corridor. Here she expects a beating or her death — what she always gets, only worse. What this walk really is exists only in the listener's mind.
+  - **The listener waits for her face, not for his.** *(TAB: all eleven winners, re-aimed.)* In TAB the last beats point the listener at the hero: will his wolf respond, will he recognise her. Here they point at Isobel: the listener wants to see her face when Gareth tells her she has been sold, and then what the Dragon King's hatred will be when he arrives.
+  - **Not carried over:** three TAB paths for this stage come from fixes we wrote for losing scripts — the errand naming a room rather than the hero, nothing but movement between the order and the door, warmth held back once she is safe. No winner did them.
 
 ---
 
