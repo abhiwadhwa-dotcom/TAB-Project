@@ -1,0 +1,1886 @@
+[
+ {
+  "code": "NCPI8414",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Guards drag Isobel by her hair into the throne room and throw her on the marble.",
+    "underlying_emotion": "Confusion, terror",
+    "listener_state": "Alarm: something terrible is about to happen"
+   },
+   {
+    "n": 2,
+    "what_happens": "Her mother kneels, her father lies bound and bloodied; he shakes his head: don't look.",
+    "underlying_emotion": "Dawning horror",
+    "listener_state": "Dread"
+   },
+   {
+    "n": 3,
+    "what_happens": "Gareth, wearing her father's crown, smiles; her mother asks her to take care of herself and Myron; Gareth slits her mother's throat.",
+    "underlying_emotion": "Horror, grief",
+    "listener_state": "Shock; hatred of Gareth"
+   },
+   {
+    "n": 4,
+    "what_happens": "Isobel fights the guards, runs, is slammed face-first into the marble.",
+    "underlying_emotion": "Helpless rage",
+    "listener_state": "Pity, outrage"
+   },
+   {
+    "n": 5,
+    "what_happens": "Gareth kills her father; her screaming stops.",
+    "underlying_emotion": "Numb shock",
+    "listener_state": "Grief"
+   },
+   {
+    "n": 6,
+    "what_happens": "Gareth crouches and mocks her tears.",
+    "underlying_emotion": "Humiliation, despair",
+    "listener_state": "Hatred of Gareth"
+   },
+   {
+    "n": 7,
+    "what_happens": "Gareth reveals Myron fled, laughs, and threatens to drag his corpse before her.",
+    "underlying_emotion": "Fear for Myron, flicker of hope",
+    "listener_state": "Fear for the brother"
+   },
+   {
+    "n": 8,
+    "what_happens": "Gareth tells her she will live in his dungeon and, when old enough, be sold to King Damon the Dragon King.",
+    "underlying_emotion": "Disbelief, fear",
+    "listener_state": "Premise planted: the sale is coming"
+   },
+   {
+    "n": 9,
+    "what_happens": "She is dragged out; Gareth sits on her father's throne.",
+    "underlying_emotion": "Grief",
+    "listener_state": "Grief, anger"
+   },
+   {
+    "n": 10,
+    "what_happens": "In the dungeon she reasons she is bait to find Myron.",
+    "underlying_emotion": "Grim resolve",
+    "listener_state": "Understanding her stakes"
+   },
+   {
+    "n": 11,
+    "what_happens": "Guards whip and beat her and make her pick garbage; she tells them nothing.",
+    "underlying_emotion": "Endurance, defiance",
+    "listener_state": "Pity, admiration"
+   },
+   {
+    "n": 12,
+    "what_happens": "Years pass; she grows up; 'She was about to find out.'",
+    "underlying_emotion": "Waiting dread",
+    "listener_state": "Anticipation"
+   },
+   {
+    "n": 13,
+    "what_happens": "In Drakovia, Damon, dying of a curse and needing a bride his dragon accepts, receives Gareth's offer of Alaric's daughter.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Knows more than she does; Damon's hatred"
+   },
+   {
+    "n": 14,
+    "what_happens": "Kaelion suggests the Trial by Fire as revenge; Damon accepts and leaves at dawn; narration: they had no idea what they were bringing.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Dread for her; curiosity about what she is"
+   },
+   {
+    "n": 15,
+    "what_happens": "Strange boots; guards drag her up and tell her she is being sold; 'To whom?' goes unanswered.",
+    "underlying_emotion": "Disbelief, fear",
+    "listener_state": "Dread; the gap partly closes"
+   },
+   {
+    "n": 16,
+    "what_happens": "The guard threatens to kill her if she stops; she is hauled toward the throne room.",
+    "underlying_emotion": "Fear",
+    "listener_state": "Braced for the throne room"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Tell Gareth we accept."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Tell Gareth we accept."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "Keep moving"
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "He’s offering you King Alaric’s daughter… as your next bride."
+   },
+   "S5": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "We leave at dawn."
+   },
+   "F01": {
+    "mark": "does not"
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "n/a"
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "An ancient curse was slowly killing him, and the only way to secure his throne was to take a bride that his dragon would accept."
+   },
+   "F06": {
+    "mark": "does not"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "You’re being sold"
+   },
+   "F08": {
+    "mark": "does not"
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "She told them nothing."
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "does not"
+   },
+   "F13": {
+    "mark": "does not"
+   },
+   "F14": {
+    "mark": "does not"
+   },
+   "F15": {
+    "mark": "does not"
+   },
+   "F16": {
+    "mark": "does not"
+   },
+   "F17": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "An ancient curse was slowly killing him"
+   },
+   "F18": {
+    "mark": "does not"
+   },
+   "F19": {
+    "mark": "does not"
+   },
+   "F20": {
+    "mark": "does not"
+   },
+   "F21": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "You’re being sold"
+   },
+   "F22": {
+    "mark": "does not"
+   },
+   "F23": {
+    "mark": "does not"
+   },
+   "F24": {
+    "mark": "does not"
+   },
+   "F25": {
+    "mark": "does not"
+   },
+   "F26": {
+    "mark": "does not"
+   },
+   "F27": {
+    "mark": "does not"
+   },
+   "F28": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "This curse is killing me, and I need a bride my dragon will accept."
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "does not"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "You’re being sold"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does not"
+   },
+   "F42": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "This curse is killing me, and I need a bride my dragon will accept."
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "does not"
+   },
+   "F46": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Miles away, deep within the castle of Drakovia, King Damon paced before the fire."
+   },
+   "F47": {
+    "mark": "does not"
+   },
+   "F48": {
+    "mark": "does not"
+   },
+   "F49": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "You’re being sold"
+   },
+   "F50": {
+    "mark": "does not"
+   },
+   "F51": {
+    "mark": "does not"
+   },
+   "F52": {
+    "mark": "does not"
+   },
+   "F53": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "This curse is killing me, and I need a bride my dragon will accept."
+   },
+   "F54": {
+    "mark": "does not"
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "They had no idea what they were truly bringing to Drakovia."
+   },
+   "F56": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "He threw his head back and laughed like someone had just told him the funniest thing he had ever heard."
+   },
+   "F57": {
+    "mark": "does not"
+   }
+  }
+ },
+ {
+  "code": "NCPI9107",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "An assassin attacks Damon in his chambers; Kaelion kills him; Damon's blood is black with the dragon's curse.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Intrigue; a cursed king"
+   },
+   {
+    "n": 2,
+    "what_happens": "Damon knows the curse is killing him and someone in his court wants him dead.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Court danger"
+   },
+   {
+    "n": 3,
+    "what_happens": "Beneath the castle a man and woman plot Damon's death by a foreign hand; Alaric's girl may be alive; something vast breathes below.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Conspiracy; she is a tool"
+   },
+   {
+    "n": 4,
+    "what_happens": "'That girl was me. My name is Isobel.'",
+    "underlying_emotion": "(narrating)",
+    "listener_state": "Attaches to her"
+   },
+   {
+    "n": 5,
+    "what_happens": "Age eight: Gareth murders her mother and father; her father mouths a secret she never hears.",
+    "underlying_emotion": "Horror, desperation",
+    "listener_state": "Shock; a secret planted"
+   },
+   {
+    "n": 6,
+    "what_happens": "Gareth has her face wrapped as a leper and leaves her at the lazar house.",
+    "underlying_emotion": "Erasure, terror",
+    "listener_state": "Pity; curiosity"
+   },
+   {
+    "n": 7,
+    "what_happens": "Six years nursing the dying; the dead great bell; she hums her grandmother Alora's rhyme.",
+    "underlying_emotion": "Loneliness, clinging to a memory",
+    "listener_state": "Tender; mystery planted"
+   },
+   {
+    "n": 8,
+    "what_happens": "At fourteen, with a dying boy in her lap, she hums and the dead bell rings by itself; the whole city turns.",
+    "underlying_emotion": "Wonder, fear",
+    "listener_state": "Excited: she is special"
+   },
+   {
+    "n": 9,
+    "what_happens": "Gareth has the bell smashed; she begs; she is whipped at the bell-post.",
+    "underlying_emotion": "Grief, pain",
+    "listener_state": "Outrage; question why he fears a bell"
+   },
+   {
+    "n": 10,
+    "what_happens": "Three winters later Damon bleeds on the Crucible gate; five brides dead; the dragon does not come; someone watches.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Dread of the trial"
+   },
+   {
+    "n": 11,
+    "what_happens": "The plotters have found the girl through the bell and will ask Gareth for her.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Ahead of her"
+   },
+   {
+    "n": 12,
+    "what_happens": "A secret letter offers Gareth peace for Alaric's daughter; he smiles.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Ahead of her"
+   },
+   {
+    "n": 13,
+    "what_happens": "Damon receives the offer: 'Let Alaric's daughter be the sixth.'",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Dread: she is meant to burn"
+   },
+   {
+    "n": 14,
+    "what_happens": "The plotters arm a man with a Valmere dagger to frame her if she survives.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Layered dread"
+   },
+   {
+    "n": 15,
+    "what_happens": "'They had all chosen the same death for me.'",
+    "underlying_emotion": "Retrospective dread",
+    "listener_state": "Knows more than she does"
+   },
+   {
+    "n": 16,
+    "what_happens": "A healer offers her mercy, drugs her; she is carted into a cell beneath the palace.",
+    "underlying_emotion": "Brief hope, betrayal",
+    "listener_state": "Hope crushed"
+   },
+   {
+    "n": 17,
+    "what_happens": "A year of whips and starvation; she never tells where Myron is; she is the hook.",
+    "underlying_emotion": "Endurance",
+    "listener_state": "Pity"
+   },
+   {
+    "n": 18,
+    "what_happens": "Gareth says Myron was never the only reason; she wonders about the bell and her father's secret.",
+    "underlying_emotion": "Confusion, fear",
+    "listener_state": "Mystery deepened"
+   },
+   {
+    "n": 19,
+    "what_happens": "Strange boots; guards drag her up and tell her she is being sold; 'To whom?' goes unanswered; she is threatened.",
+    "underlying_emotion": "Disbelief, fear",
+    "listener_state": "Braced for the throne room"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "The dead bell rang."
+   },
+   "S2": {
+    "mark": "does not"
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 19,
+    "quote": "Sold? To whom?"
+   },
+   "S4": {
+    "mark": "does not"
+   },
+   "S5": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Let Alaric’s daughter be the sixth."
+   },
+   "F01": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "The dead bell rang."
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "Ring for the old ones, and the old ones will come."
+   },
+   "F04": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "I never knew what secret he tried to give me with his dying breath."
+   },
+   "F05": {
+    "mark": "does not"
+   },
+   "F06": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They left me at the lazar house, outside the city walls, where Valmere sent its lepers to die."
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "They had all chosen the same death for me."
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "the only thing that had ever answered me"
+   },
+   "F09": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Then they tied me to the bell-post and whipped me, veil and all."
+   },
+   "F10": {
+    "mark": "does not"
+   },
+   "F11": {
+    "mark": "does not"
+   },
+   "F12": {
+    "mark": "does not"
+   },
+   "F13": {
+    "mark": "does not"
+   },
+   "F14": {
+    "mark": "does not"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "The dead bell rang."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "hummed the rhyme my grandmother, Alora, used to sing to me."
+   },
+   "F17": {
+    "mark": "does not"
+   },
+   "F18": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They left me at the lazar house"
+   },
+   "F19": {
+    "mark": "does not"
+   },
+   "F20": {
+    "mark": "does not"
+   },
+   "F21": {
+    "mark": "does",
+    "beat": 19,
+    "quote": "You’re being sold."
+   },
+   "F22": {
+    "mark": "does not"
+   },
+   "F23": {
+    "mark": "does not"
+   },
+   "F24": {
+    "mark": "does not"
+   },
+   "F25": {
+    "mark": "does not"
+   },
+   "F26": {
+    "mark": "does not"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "The dead bell rang."
+   },
+   "F28": {
+    "mark": "does not"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They left me at the lazar house"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "does",
+    "beat": 19,
+    "quote": "You’re being sold."
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does not"
+   },
+   "F42": {
+    "mark": "does not"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They left me at the lazar house"
+   },
+   "F46": {
+    "mark": "does not"
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 17,
+    "quote": "A year of whips."
+   },
+   "F48": {
+    "mark": "does not"
+   },
+   "F49": {
+    "mark": "does",
+    "beat": 19,
+    "quote": "You’re being sold."
+   },
+   "F50": {
+    "mark": "does not"
+   },
+   "F51": {
+    "mark": "does not"
+   },
+   "F52": {
+    "mark": "does not"
+   },
+   "F53": {
+    "mark": "does not"
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "The dead bell rang."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "Ring for the old ones, and the old ones will come."
+   },
+   "F56": {
+    "mark": "does not"
+   },
+   "F57": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They left me at the lazar house"
+   }
+  }
+ },
+ {
+  "code": "RCPI8241",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Flash-forward to the Crucible: Damon has her locked in a cage; the dragon's golden flame engulfs her; 'My name is Isobel.'",
+    "underlying_emotion": "Terror, helplessness",
+    "listener_state": "Hooked on the trial's outcome"
+   },
+   {
+    "n": 2,
+    "what_happens": "Her birth under a blood moon; loved by her parents; Gareth watches, playing the doting uncle.",
+    "underlying_emotion": "Warmth (retrospective)",
+    "listener_state": "Suspicion of Gareth"
+   },
+   {
+    "n": 3,
+    "what_happens": "Happy childhood: hunting with her father, her mother's stories, racing Myron; Gareth watches from the shadows.",
+    "underlying_emotion": "Joy",
+    "listener_state": "Dread of what Gareth will do"
+   },
+   {
+    "n": 4,
+    "what_happens": "Gareth asks the Seer how to rule: only if the heir is gone.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Ahead of her; fear for Myron"
+   },
+   {
+    "n": 5,
+    "what_happens": "Age eight: in the throne room Gareth slits her mother's and father's throats.",
+    "underlying_emotion": "Horror, grief",
+    "listener_state": "Shock"
+   },
+   {
+    "n": 6,
+    "what_happens": "Gareth says Myron escaped and threatens to lay his corpse at her feet.",
+    "underlying_emotion": "Fear for Myron",
+    "listener_state": "Fear"
+   },
+   {
+    "n": 7,
+    "what_happens": "In the dungeon she refuses to betray Myron and is whipped.",
+    "underlying_emotion": "Defiance, love for Myron",
+    "listener_state": "Pity, admiration"
+   },
+   {
+    "n": 8,
+    "what_happens": "Gareth has her thrown into a dragon's nest; the dragon spares her, she pulls a fang and its wound heals; it looks at her with recognition; a servant whispers of an ancient bloodline; Gareth leaves afraid.",
+    "underlying_emotion": "Fear, then wonder",
+    "listener_state": "Excited: she is special"
+   },
+   {
+    "n": 9,
+    "what_happens": "The Seer tells Gareth the girl is the heir and cannot be killed.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Curiosity about her nature"
+   },
+   {
+    "n": 10,
+    "what_happens": "Gareth orders her kept hidden, small and weak until she is of use.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Dread"
+   },
+   {
+    "n": 11,
+    "what_happens": "Ten years of torment; she wonders why she is kept alive; at eighteen her fate is sealed.",
+    "underlying_emotion": "Bewilderment, endurance",
+    "listener_state": "Anticipation of the use"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "But with recognition."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "But with recognition."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "my fate was sealed"
+   },
+   "S4": {
+    "mark": "does not"
+   },
+   "S5": {
+    "mark": "does not"
+   },
+   "F01": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "But with recognition."
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "As if it had been waiting for me all along."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "does not"
+   },
+   "F06": {
+    "mark": "does not"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "Lock it in the cage."
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "It trusted me."
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "Why was he keeping me alive?"
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "does not"
+   },
+   "F13": {
+    "mark": "does not"
+   },
+   "F14": {
+    "mark": "does not"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "The instant it came free, the wound healed."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "the elders whisper of an ancient bloodline"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "does not"
+   },
+   "F19": {
+    "mark": "does not"
+   },
+   "F20": {
+    "mark": "does not"
+   },
+   "F21": {
+    "mark": "does not"
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "Lock it in the cage."
+   },
+   "F23": {
+    "mark": "does not"
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Gareth turned and walked away. Alone. Afraid. For the first time."
+   },
+   "F25": {
+    "mark": "n/a"
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "the elders whisper of an ancient bloodline"
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "does not"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "His eyes met mine."
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "does not"
+   },
+   "F46": {
+    "mark": "n/a"
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "It didn’t hurt me."
+   },
+   "F48": {
+    "mark": "does not"
+   },
+   "F49": {
+    "mark": "does not"
+   },
+   "F50": {
+    "mark": "does not"
+   },
+   "F51": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "My life flashed before my eyes."
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "His eyes met mine."
+   },
+   "F53": {
+    "mark": "does not"
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "But with recognition."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "The girl is the heir."
+   },
+   "F56": {
+    "mark": "does not"
+   },
+   "F57": {
+    "mark": "does not"
+   }
+  }
+ },
+ {
+  "code": "RCPI8516",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Flash-forward: Prince Damon's bloodlust takes over as he holds Isobel; he sees her lifeless body and screams her name.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Hooked: who is this girl?"
+   },
+   {
+    "n": 2,
+    "what_happens": "Isobel is born under a blood moon with her mother's dragon-taming blood; Gareth envies it.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "She is special"
+   },
+   {
+    "n": 3,
+    "what_happens": "A priests' prophecy: a daughter will turn the throne against Gareth; he calls her useless.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Dread of Gareth"
+   },
+   {
+    "n": 4,
+    "what_happens": "At three her parents are murdered by Gareth; Myron flees; she is made a prisoner of the crown.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Pity"
+   },
+   {
+    "n": 5,
+    "what_happens": "At five Gareth hurls her into the dragons' fire.",
+    "underlying_emotion": "Terror, pleading",
+    "listener_state": "Horror"
+   },
+   {
+    "n": 6,
+    "what_happens": "She stands in the flames: white streak in her hair, a glowing dragon mark; the dragons watch her as their master; she weeps at her uncle's cruelty.",
+    "underlying_emotion": "Heartbreak",
+    "listener_state": "Excited: hidden power shown"
+   },
+   {
+    "n": 7,
+    "what_happens": "Next morning Gareth finds her alive, scrubbing his floor; he steps back.",
+    "underlying_emotion": "Quiet endurance",
+    "listener_state": "Satisfaction; Gareth shaken"
+   },
+   {
+    "n": 8,
+    "what_happens": "Gareth drags her to the dungeon and tells her he will sell her to the Dragon King when she is old enough.",
+    "underlying_emotion": "Fear",
+    "listener_state": "Premise planted"
+   },
+   {
+    "n": 9,
+    "what_happens": "Gareth fears her power and plans for Damon to kill her.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Ahead of her"
+   },
+   {
+    "n": 10,
+    "what_happens": "In the cell she reasons she is bait for Myron.",
+    "underlying_emotion": "Grim resolve",
+    "listener_state": "Understanding her stakes"
+   },
+   {
+    "n": 11,
+    "what_happens": "Whipped, beaten, made to pick garbage; she tells them nothing.",
+    "underlying_emotion": "Endurance, defiance",
+    "listener_state": "Pity, admiration"
+   },
+   {
+    "n": 12,
+    "what_happens": "Years pass; 'She was about to find out.'",
+    "underlying_emotion": "Waiting dread",
+    "listener_state": "Anticipation"
+   },
+   {
+    "n": 13,
+    "what_happens": "Damon, dying of a curse and needing a bride his dragon accepts, accepts Gareth's offer of Alaric's daughter as revenge.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Knows more than she does"
+   },
+   {
+    "n": 14,
+    "what_happens": "Strange boots; guards drag her up and tell her she is being sold; 'To whom?' goes unanswered; she is threatened.",
+    "underlying_emotion": "Disbelief, fear",
+    "listener_state": "Braced for the throne room"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They just watched her as if their true master had set foot before them."
+   },
+   "S2": {
+    "mark": "does not"
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Keep moving"
+   },
+   "S4": {
+    "mark": "does not"
+   },
+   "S5": {
+    "mark": "does not"
+   },
+   "F01": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a dragon-shaped mark glowed golden"
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 3,
+    "quote": "If the King is ever blessed with a daughter, she will one day turn the throne against you."
+   },
+   "F04": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "a child with ancient dragon blood flowing through her veins"
+   },
+   "F05": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "An ancient curse was slowly killing him, and the only way to secure his throne was to take a bride that his dragon would accept."
+   },
+   "F06": {
+    "mark": "does not"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "They had no idea what they were truly bringing to Drakovia."
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a dragon-shaped mark glowed golden"
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Why do you hate me so much?"
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "does not"
+   },
+   "F13": {
+    "mark": "does not"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "And for the first time in years… he screamed “Isobel!!”"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "A streak of pure white ran through Isobel’s hair."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "a child with ancient dragon blood flowing through her veins"
+   },
+   "F17": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "An ancient curse was slowly killing him"
+   },
+   "F18": {
+    "mark": "does not"
+   },
+   "F19": {
+    "mark": "does not"
+   },
+   "F20": {
+    "mark": "does not"
+   },
+   "F21": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "You’re being sold"
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "His body shook as he held his to be wife Isobel close"
+   },
+   "F23": {
+    "mark": "does not"
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "he breathed, stepping back."
+   },
+   "F25": {
+    "mark": "does not"
+   },
+   "F26": {
+    "mark": "does not"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a dragon-shaped mark glowed golden"
+   },
+   "F28": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "This curse is killing me, and I need a bride my dragon will accept."
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "does not"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "You’re being sold"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "His body shook as he held his to be wife Isobel close"
+   },
+   "F42": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "This curse is killing me, and I need a bride my dragon will accept."
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "does not"
+   },
+   "F46": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Miles away, deep within the castle of Drakovia, King Damon paced before the fire."
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They didn’t hurt her."
+   },
+   "F48": {
+    "mark": "does not"
+   },
+   "F49": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "You’re being sold"
+   },
+   "F50": {
+    "mark": "does not"
+   },
+   "F51": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "he saw her lifeless body in his arms"
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "His body shook as he held his to be wife Isobel close"
+   },
+   "F53": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "This curse is killing me, and I need a bride my dragon will accept."
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "They just watched her as if their true master had set foot before them."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 3,
+    "quote": "If the King is ever blessed with a daughter, she will one day turn the throne against you."
+   },
+   "F56": {
+    "mark": "does not"
+   },
+   "F57": {
+    "mark": "does not"
+   }
+  }
+ },
+ {
+  "code": "RCPI8781",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Kaelion brings Gareth's offer of Isobel; Damon burns the letter and refuses Alaric's daughter.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Damon's hatred established"
+   },
+   {
+    "n": 2,
+    "what_happens": "Kaelion asks what if Alaric did not kill her; Damon's mother's pendant holds a note: Alaric did not kill me, look within your crown.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Mystery; Damon's hatred shaken"
+   },
+   {
+    "n": 3,
+    "what_happens": "A crown fragment and concealed evidence; Damon orders an investigation.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Conspiracy thriller"
+   },
+   {
+    "n": 4,
+    "what_happens": "Varrick testifies to a withdrawal order under the royal seal and a forced report blaming Alaric.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Suspicion of the court"
+   },
+   {
+    "n": 5,
+    "what_happens": "A hidden compartment in the crown: the last heir of Valmere before the dragon will save or lose the throne. 'Isobel,' Damon says.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Curious what she is"
+   },
+   {
+    "n": 6,
+    "what_happens": "The Queen Dowager and Ronan confront Damon; she deflects.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Suspicion"
+   },
+   {
+    "n": 7,
+    "what_happens": "In private the Dowager reveals a letter: Valmere's royal bloodline could restore the dragon's bond; they will send her and make love destroy them.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Dread for her; ahead of her"
+   },
+   {
+    "n": 8,
+    "what_happens": "Damon's curse worsens; five brides died; his family plans his succession; he reconsiders and accepts Gareth's proposal.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Damon now wants her"
+   },
+   {
+    "n": 9,
+    "what_happens": "Gareth reads the acceptance and remembers a strange light from the child in the burning carriage.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "She is special"
+   },
+   {
+    "n": 10,
+    "what_happens": "Gareth tells Isobel she will marry Damon and threatens Myron.",
+    "underlying_emotion": "Fear, defiance",
+    "listener_state": "Pity; she now knows the sale"
+   },
+   {
+    "n": 11,
+    "what_happens": "Alone, trembling, she knows only that she is being sold to her enemy.",
+    "underlying_emotion": "Fear, helplessness",
+    "listener_state": "Knows more than she does"
+   },
+   {
+    "n": 12,
+    "what_happens": "Damon prepares to leave; she will answer for the lies if she knows nothing.",
+    "underlying_emotion": "(absent)",
+    "listener_state": "Dread mixed with intrigue"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Tell him I have reconsidered his proposal."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Tell him I have reconsidered his proposal."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "Then she will answer for the lies that have kept this kingdom bleeding for twenty years."
+   },
+   "S4": {
+    "mark": "does not"
+   },
+   "S5": {
+    "mark": "does not"
+   },
+   "F01": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "the strange light that had erupted from the child inside the carriage"
+   },
+   "F02": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "Inside lay a silver dragon pendant, blackened by fire."
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "When the last heir of Valmere stands before the dragon, the throne will either be saved—or lost forever."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "She believed a descendant of Valmere's ancient royal bloodline could restore it."
+   },
+   "F06": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "ALRIC DID NOT KILL ME. LOOK WITHIN YOUR CROWN."
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "She did not know that his dragon was rejecting every bride."
+   },
+   "F08": {
+    "mark": "does not"
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "All she knew was that she was being sold to her enemy."
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "does not"
+   },
+   "F13": {
+    "mark": "n/a"
+   },
+   "F14": {
+    "mark": "does not"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "the strange light that had erupted from the child inside the carriage"
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "She believed a descendant of Valmere's ancient royal bloodline could restore it."
+   },
+   "F17": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Then perhaps he should find a cure instead of reminding me that I am dying."
+   },
+   "F18": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "The same carriage that had carried Isobel away from the battlefield on the night her parents died."
+   },
+   "F19": {
+    "mark": "does not"
+   },
+   "F20": {
+    "mark": "does not"
+   },
+   "F21": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "The Dragon King has accepted my offer. You will marry Damon of Drakovia."
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "I am going to find out why my mother believed Isobel was connected to my throne."
+   },
+   "F23": {
+    "mark": "does not"
+   },
+   "F24": {
+    "mark": "does not"
+   },
+   "F25": {
+    "mark": "n/a"
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "She believed a descendant of Valmere's ancient royal bloodline could restore it."
+   },
+   "F28": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Now he had to consider the possibility that she was the only person who could save him."
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "does not"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "The Dragon King has accepted my offer. You will marry Damon of Drakovia."
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "And now his mother's own message was telling him that the man he had sworn to destroy might have been innocent."
+   },
+   "F42": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "She believed a descendant of Valmere's ancient royal bloodline could restore it."
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "does not"
+   },
+   "F46": {
+    "mark": "does not"
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "She had survived years of imprisonment."
+   },
+   "F48": {
+    "mark": "does not"
+   },
+   "F49": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "The Dragon King has accepted my offer. You will marry Damon of Drakovia."
+   },
+   "F50": {
+    "mark": "does not"
+   },
+   "F51": {
+    "mark": "does not"
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "And now his mother's own message was telling him that the man he had sworn to destroy might have been innocent."
+   },
+   "F53": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Now he had to consider the possibility that she was the only person who could save him."
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "When the last heir of Valmere stands before the dragon, the throne will either be saved—or lost forever."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "She believed a descendant of Valmere's ancient royal bloodline could restore it."
+   },
+   "F56": {
+    "mark": "does not"
+   },
+   "F57": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "ALRIC DID NOT KILL ME. LOOK WITHIN YOUR CROWN."
+   }
+  }
+ },
+ {
+  "code": "RCPI9098",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "At the assembly hall a king asks if she knows how to please a husband; she stands in a crimson gown, hands trembling.",
+    "underlying_emotion": "Humiliation, held composure",
+    "listener_state": "Outrage on her behalf"
+   },
+   {
+    "n": 2,
+    "what_happens": "Her bruises are powdered over; hours ago she was in rags in a cell; now everyone wants to purchase her.",
+    "underlying_emotion": "Bitter irony",
+    "listener_state": "Pity; premise clear"
+   },
+   {
+    "n": 3,
+    "what_happens": "Nobles price her in provinces; she flinches at her father's name.",
+    "underlying_emotion": "Grief, humiliation",
+    "listener_state": "Outrage"
+   },
+   {
+    "n": 4,
+    "what_happens": "An old king orders her to turn; she refuses: 'I am not an object for you to inspect.'",
+    "underlying_emotion": "Defiance",
+    "listener_state": "Admiration"
+   },
+   {
+    "n": 5,
+    "what_happens": "She remembers Gareth murdering her parents and locking her away for eighteen years; now he sells her.",
+    "underlying_emotion": "Grief, anger",
+    "listener_state": "Hatred of Gareth"
+   },
+   {
+    "n": 6,
+    "what_happens": "Gareth guarantees she won't resist; his look at her bruised wrists invokes Myron; she swallows her anger: 'Yes, Uncle.'",
+    "underlying_emotion": "Forced submission, love for Myron",
+    "listener_state": "Pity; tension"
+   },
+   {
+    "n": 7,
+    "what_happens": "The doors open; a herald announces Damon, the Dragon King of Drakovia.",
+    "underlying_emotion": "Shock",
+    "listener_state": "Anticipation and dread of the Dragon King"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "the mighty Dragon King, His Majesty Damon of Drakovia"
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "the mighty Dragon King, His Majesty Damon of Drakovia"
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "And every voice died."
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "the mighty Dragon King, His Majesty Damon of Drakovia"
+   },
+   "S5": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "And every voice died."
+   },
+   "F01": {
+    "mark": "does not"
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "n/a"
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "does not"
+   },
+   "F07": {
+    "mark": "n/a"
+   },
+   "F08": {
+    "mark": "does not"
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "So I swallowed my anger."
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "does not"
+   },
+   "F13": {
+    "mark": "does not"
+   },
+   "F14": {
+    "mark": "does not"
+   },
+   "F15": {
+    "mark": "does not"
+   },
+   "F16": {
+    "mark": "does not"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "does not"
+   },
+   "F19": {
+    "mark": "does not"
+   },
+   "F20": {
+    "mark": "does not"
+   },
+   "F21": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "And now he was selling me to another king."
+   },
+   "F22": {
+    "mark": "does not"
+   },
+   "F23": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "Here, I was a prisoner everyone wanted to purchase."
+   },
+   "F24": {
+    "mark": "does not"
+   },
+   "F25": {
+    "mark": "n/a"
+   },
+   "F26": {
+    "mark": "does not"
+   },
+   "F27": {
+    "mark": "does not"
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "does not"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does not"
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "does not"
+   },
+   "F46": {
+    "mark": "n/a"
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "Beneath the expensive silk, my skin still carried the bruises my uncle had left behind."
+   },
+   "F48": {
+    "mark": "does not"
+   },
+   "F49": {
+    "mark": "does not"
+   },
+   "F50": {
+    "mark": "does not"
+   },
+   "F51": {
+    "mark": "does not"
+   },
+   "F52": {
+    "mark": "does not"
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does not"
+   },
+   "F55": {
+    "mark": "does not"
+   },
+   "F56": {
+    "mark": "does not"
+   },
+   "F57": {
+    "mark": "does not"
+   }
+  }
+ }
+]

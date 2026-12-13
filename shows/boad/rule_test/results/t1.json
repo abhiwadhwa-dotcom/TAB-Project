@@ -1,0 +1,3641 @@
+[
+ {
+  "code": "T01",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Courtyard: the wolfless orphan Talia walks head low while students whisper that her wolf died before birth.",
+    "underlying_emotion": "shame, wanting to disappear",
+    "listener_state": "pity for her"
+   },
+   {
+    "n": 2,
+    "what_happens": "Marcy, Alpha Edward's daughter, mocks her: 'Did your wolf get lost again, Talia?'",
+    "underlying_emotion": "humiliation, small resistance",
+    "listener_state": "anger at Marcy"
+   },
+   {
+    "n": 3,
+    "what_happens": "George, her secret crush, smirks and joins the mockery.",
+    "underlying_emotion": "heartbreak",
+    "listener_state": "the sting of a want crushed"
+   },
+   {
+    "n": 4,
+    "what_happens": "Moon Harvest Festival: Marcy shifts to applause; Talia waits and nothing happens; laughter.",
+    "underlying_emotion": "shame, despair",
+    "listener_state": "ache for her"
+   },
+   {
+    "n": 5,
+    "what_happens": "She runs to the Moon Goddess temple and sobs 'Why me?'",
+    "underlying_emotion": "despair, pleading",
+    "listener_state": "leaning in, waiting for an answer"
+   },
+   {
+    "n": 6,
+    "what_happens": "The candles flicker and the Goddess's voice answers: she is chosen, 'He's coming to you, my child.'",
+    "underlying_emotion": "awe, wonder",
+    "listener_state": "curiosity about who is coming; hope"
+   },
+   {
+    "n": 7,
+    "what_happens": "She walks home barefoot, her tears replaced by hope.",
+    "underlying_emotion": "hope",
+    "listener_state": "expecting rescue"
+   },
+   {
+    "n": 8,
+    "what_happens": "Time passes: still wolfless, she is reduced to the pack's slave; Marcy and Edward use her as a punching bag.",
+    "underlying_emotion": "endurance, powerlessness",
+    "listener_state": "pity, waiting for the promised man"
+   },
+   {
+    "n": 9,
+    "what_happens": "Handover: Marcy has only grown more radiant and arrogant.",
+    "underlying_emotion": "resignation",
+    "listener_state": "braced for more cruelty"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "He’s coming to you, my child."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "He’s coming to you, my child."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "While Marcy had only become more radiant, her arrogance sharper than ever."
+   },
+   "S4": {
+    "mark": "does not",
+    "beat": 6,
+    "quote": "You are chosen. You were born for a greater cause."
+   },
+   "S5": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "But worst of all she is now reduced to the pack’s slave."
+   },
+   "F01": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "You are chosen. You were born for a greater cause."
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "You will soon know who you truly are"
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does not",
+    "beat": 6
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "A soft, radiant voice filled the silence."
+   },
+   "F09": {
+    "mark": "does not",
+    "beat": 8
+   },
+   "F10": {
+    "mark": "does not",
+    "beat": 5,
+    "quote": "Why am I different? What did I do wrong?"
+   },
+   "F11": {
+    "mark": "does not",
+    "beat": 6
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "does not",
+    "beat": 8,
+    "quote": "Time passed."
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "He’ll show you the way."
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "The moonlight around the goddess’s face shimmered, almost as if she was smiling."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "You will soon know who you truly are"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does not",
+    "beat": 3,
+    "quote": "George….her classmate, her secret crush."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F21": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "He’s coming to you, my child."
+   },
+   "F22": {
+    "mark": "n/a"
+   },
+   "F23": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Who was this mysterious man, the Moon Goddess spoke of?"
+   },
+   "F24": {
+    "mark": "does not",
+    "beat": 2
+   },
+   "F25": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "You are chosen."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "n/a"
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "n/a"
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Marcy and Alpha Edward used her as a punching bag for their anger and frustration."
+   },
+   "F48": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "its warmth lingered in her chest."
+   },
+   "F49": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "He’s coming to you, my child."
+   },
+   "F50": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "her tears replaced by something she hadn’t felt in years…hope."
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "n/a"
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "the candles flickered. The air shifted."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "You will soon know who you truly are"
+   },
+   "F56": {
+    "mark": "does not",
+    "beat": 2
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T05",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Narration: Alpha Damon bends for no one; every woman wants him.",
+    "underlying_emotion": "(Talia not yet present)",
+    "listener_state": "intrigue about a cold man"
+   },
+   {
+    "n": 2,
+    "what_happens": "Courtyard: she-wolves fawn; Damon brushes one off: 'Not interested.'",
+    "underlying_emotion": "(Talia not yet present)",
+    "listener_state": "his coldness established"
+   },
+   {
+    "n": 3,
+    "what_happens": "In his chambers the recurring dream: a bruised girl with ruby eyes whispers 'Mate… please… help me…'",
+    "underlying_emotion": "(her suffering, seen through his dream)",
+    "listener_state": "pity for the girl; curiosity"
+   },
+   {
+    "n": 4,
+    "what_happens": "At council Damon snaps 'I said I'm fine' while the dream gnaws at him.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "his armour cracking"
+   },
+   {
+    "n": 5,
+    "what_happens": "Blood Moon: a bleeding silver wolf with the same ruby eyes leads him into the forest.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "mystery deepening"
+   },
+   {
+    "n": 6,
+    "what_happens": "A seer tells him he dreams of his mate, who lives humiliated, beaten and hidden in a pack that fears her power: 'You will know her by her eyes.'",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "the listener now knows she exists and suffers"
+   },
+   {
+    "n": 7,
+    "what_happens": "He tears through territories searching and finds nothing.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "frustrated anticipation"
+   },
+   {
+    "n": 8,
+    "what_happens": "He is summoned to the Red Moon Pack for an alliance marriage with Marcy and accepts coldly.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "irony: he is walking toward her"
+   },
+   {
+    "n": 9,
+    "what_happens": "In the grand hall, servant Talia drops a jug and kneels; she lifts her face; his breath stops — her eyes are ruby.",
+    "underlying_emotion": "fear, startled",
+    "listener_state": "recognition — the payoff of the dream"
+   },
+   {
+    "n": 10,
+    "what_happens": "Damon feels a protective rage at her fear; she sees only anger and is terrified of him.",
+    "underlying_emotion": "fear",
+    "listener_state": "the listener knows more than she does"
+   },
+   {
+    "n": 11,
+    "what_happens": "Marcy greets him; he ignores her, still staring at the kneeling slave; Marcy drags Talia to the kitchen.",
+    "underlying_emotion": "fear",
+    "listener_state": "Marcy's jealousy as a threat"
+   },
+   {
+    "n": 12,
+    "what_happens": "Luna Layla tells Damon his room is ready; he walks away.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "separation"
+   },
+   {
+    "n": 13,
+    "what_happens": "Kitchen: Marcy slaps her, blood on the floor, 'If he sees you again, you'll regret it.'",
+    "underlying_emotion": "pain, humiliation",
+    "listener_state": "anger at Marcy; worry"
+   },
+   {
+    "n": 14,
+    "what_happens": "She scrubs the floor; narration: she had no way of knowing Damon had caught her scent.",
+    "underlying_emotion": "numb endurance",
+    "listener_state": "dread mixed with anticipation"
+   },
+   {
+    "n": 15,
+    "what_happens": "Backstory: born a slave, grew up in the mould-ridden depths of the packhouse; Edward's nightly beatings are routine. Handover: 'Tonight would be no different.'",
+    "underlying_emotion": "resignation",
+    "listener_state": "dread of tonight's beating"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His breath stopped."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His breath stopped."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "Tonight would be no different."
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His wolf roared inside him"
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 10,
+    "quote": "protective pull"
+   },
+   "F01": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Eyes that hold divinity."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "No way of knowing that Alpha Damon"
+   },
+   "F08": {
+    "mark": "does not",
+    "beat": 10,
+    "quote": "I felt nothing except for fear."
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "I scrubbed the floor, bruises blooming across my knees"
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "does not",
+    "beat": 15,
+    "quote": "For years, I grew up in the depths of the packhouse"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "protective pull"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "But my eyes were ruby."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a pack that feared her power"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Blood spilled from my mouth and pooled onto the kitchen floor."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F23": {
+    "mark": "does not",
+    "beat": 6
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "Damon didn’t even look at her."
+   },
+   "F25": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "But my eyes were ruby."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F48": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a pack that feared her power"
+   },
+   "F56": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T08",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Narration: Damon and Talia were destined at her birth beneath a celestial alignment to rule together.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "awe; a grand destiny promised"
+   },
+   {
+    "n": 2,
+    "what_happens": "Alpha Edward intends his daughter Marcy to be Damon's Luna and will not yield to prophecy.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "a villain set against her"
+   },
+   {
+    "n": 3,
+    "what_happens": "Edward hires a rogue witch: 'Then break it.'",
+    "underlying_emotion": "(infant)",
+    "listener_state": "dread"
+   },
+   {
+    "n": 4,
+    "what_happens": "The witch severs the bond; Talia's divine force and wolf are stripped — but something flickers beneath the ashes; baby Damon screams.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "outrage; a seed of hidden power"
+   },
+   {
+    "n": 5,
+    "what_happens": "The witch throws the infant into a frozen lake.",
+    "underlying_emotion": "(infant, near death)",
+    "listener_state": "horror"
+   },
+   {
+    "n": 6,
+    "what_happens": "Red Moon wolves pull her out and bring her to Edward's palace.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "irony: delivered to her enemy"
+   },
+   {
+    "n": 7,
+    "what_happens": "Edward makes her a debtor: 'We saved you'; narration: he never knew she was the girl he tried to kill.",
+    "underlying_emotion": "fear, indebtedness",
+    "listener_state": "the listener knows more than everyone"
+   },
+   {
+    "n": 8,
+    "what_happens": "Childhood montage: she works from the moment she can walk, chained at night, fed scraps, mocked.",
+    "underlying_emotion": "fear, invisibility",
+    "listener_state": "pity"
+   },
+   {
+    "n": 9,
+    "what_happens": "Edward gives Talia to Marcy as a gift: 'I want to watch you grow stronger as she becomes weaker.'",
+    "underlying_emotion": "dread",
+    "listener_state": "anger at Edward"
+   },
+   {
+    "n": 10,
+    "what_happens": "Marcy's abuse: staircase, broken glass, boiler room; 'you will be our slave' — Talia believes every word.",
+    "underlying_emotion": "hopelessness, belief in her worthlessness",
+    "listener_state": "anger, pity"
+   },
+   {
+    "n": 11,
+    "what_happens": "Marcy parades her bruises before nobles.",
+    "underlying_emotion": "shame",
+    "listener_state": "disgust at Marcy"
+   },
+   {
+    "n": 12,
+    "what_happens": "Edward never sees the severance scar; Damon's tie was not erased cleanly.",
+    "underlying_emotion": "(unaware)",
+    "listener_state": "anticipation"
+   },
+   {
+    "n": 13,
+    "what_happens": "Damon grows strong; he feels Talia's suffering — chest pain, freesia, a crying girl — his wolf paces.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "hope that he will find her"
+   },
+   {
+    "n": 14,
+    "what_happens": "Damon resists marriage; beds noblewomen who all smell wrong.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "he is searching without knowing"
+   },
+   {
+    "n": 15,
+    "what_happens": "The elders press the alliance with Princess Marcy; he agrees because it means nothing.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "irony: he is sent toward her"
+   },
+   {
+    "n": 16,
+    "what_happens": "Handover: Damon and his pack travel to Red Moon territory.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "anticipation of their meeting"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "He felt Talia’s suffering."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "He felt Talia’s suffering."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "So Damon and his pack traveled to the Red Moon territory."
+   },
+   "S4": {
+    "mark": "does not",
+    "beat": 13,
+    "quote": "He felt Talia’s suffering."
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 13,
+    "quote": "his wolf paced restlessly beneath his skin."
+   },
+   "F01": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "Their prophecy was written in the stars the night Talia was born."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "He had no idea that the girl marked by the Moon Goddess was now his servant"
+   },
+   "F08": {
+    "mark": "does not",
+    "beat": 4
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "She believed every word of it."
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "does not",
+    "beat": 8,
+    "quote": "The years slipped by"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "He felt Talia’s suffering."
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 4,
+    "quote": "but something flickered beneath the ashes."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "A girl had been born beneath a celestial alignment that had not occurred in five hundred years."
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "From the moment she could walk, she worked."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 16
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 16
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "his wolf paced restlessly beneath his skin."
+   },
+   "F23": {
+    "mark": "does not",
+    "beat": 3
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "one day those decisions would become his deepest regrets."
+   },
+   "F25": {
+    "mark": "n/a"
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 4,
+    "quote": "but something flickered beneath the ashes."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "He felt Talia’s suffering."
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "does not",
+    "beat": 2
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "She was fed scraps. She was mocked openly."
+   },
+   "F48": {
+    "mark": "does not",
+    "beat": 8
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "He felt Talia’s suffering."
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "A girl had been born beneath a celestial alignment that had not occurred in five hundred years."
+   },
+   "F56": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Edward beamed."
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T11",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "PS opening line in Talia's voice: she never imagined an Alpha would fall for her while being pleasured by the princess.",
+    "underlying_emotion": "disbelief",
+    "listener_state": "intrigued, scandalised"
+   },
+   {
+    "n": 2,
+    "what_happens": "Talia is the lowest of the low: an omega, beaten, starved, too weak to shift.",
+    "underlying_emotion": "powerlessness",
+    "listener_state": "pity"
+   },
+   {
+    "n": 3,
+    "what_happens": "The most powerful Alpha comes to marry the cruel princess to unite the realm.",
+    "underlying_emotion": "(dread of the princess)",
+    "listener_state": "anticipation of a triangle"
+   },
+   {
+    "n": 4,
+    "what_happens": "Handover: everything changes the moment Talia accidentally walks in on them.",
+    "underlying_emotion": "shock",
+    "listener_state": "cliffhanger curiosity"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "I never imagined an Alpha would fall for me"
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 4,
+    "quote": "Everything changed the moment Talia accidentally walked in on them"
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 4,
+    "quote": "Everything changed the moment Talia accidentally walked in on them"
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "I never imagined an Alpha would fall for me"
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 1,
+    "quote": "I never imagined an Alpha would fall for me"
+   },
+   "F01": {
+    "mark": "n/a"
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "n/a"
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "n/a"
+   },
+   "F08": {
+    "mark": "n/a"
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "n/a"
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "n/a"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "I never imagined an Alpha would fall for me"
+   },
+   "F15": {
+    "mark": "n/a"
+   },
+   "F16": {
+    "mark": "n/a"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "n/a"
+   },
+   "F20": {
+    "mark": "n/a"
+   },
+   "F21": {
+    "mark": "n/a"
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "I never imagined an Alpha would fall for me"
+   },
+   "F23": {
+    "mark": "n/a"
+   },
+   "F24": {
+    "mark": "n/a"
+   },
+   "F25": {
+    "mark": "n/a"
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does not",
+    "beat": 2
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "I never imagined an Alpha would fall for me"
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "n/a"
+   },
+   "F47": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "An omega, beaten, starved, too weak to even shift."
+   },
+   "F48": {
+    "mark": "n/a"
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "n/a"
+   },
+   "F51": {
+    "mark": "n/a"
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "I never imagined an Alpha would fall for me"
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "n/a"
+   },
+   "F55": {
+    "mark": "n/a"
+   },
+   "F56": {
+    "mark": "n/a"
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T14",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Marcy backhands Talia; she is starved, whipped, 'No wolf. No family. No value.'",
+    "underlying_emotion": "pain, defiance",
+    "listener_state": "pity, anger"
+   },
+   {
+    "n": 2,
+    "what_happens": "Talia spits blood at Marcy's boots and is thrown into the catacombs; narration: a prophecy older than the packs is waking.",
+    "underlying_emotion": "defiance then fear",
+    "listener_state": "dread; told fate is moving"
+   },
+   {
+    "n": 3,
+    "what_happens": "Across the realm Damon stands before the seer Cassandra, who slashes his hand.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "intrigue"
+   },
+   {
+    "n": 4,
+    "what_happens": "Talia is hauled down into the catacombs, the door slams; she cries and wants to die.",
+    "underlying_emotion": "despair",
+    "listener_state": "deep pity"
+   },
+   {
+    "n": 5,
+    "what_happens": "Cassandra drips his blood on the orb and chants a binding verse.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "mystery"
+   },
+   {
+    "n": 6,
+    "what_happens": "In the catacombs Talia feels the same chant vibrate in her bones: something is waking inside her.",
+    "underlying_emotion": "fear, bewilderment",
+    "listener_state": "thrill: she is connected to him"
+   },
+   {
+    "n": 7,
+    "what_happens": "Damon insists he fears nothing.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "waiting for his armour to break"
+   },
+   {
+    "n": 8,
+    "what_happens": "Talia limps deeper, drawn to a rune-carved door, and shoves it open.",
+    "underlying_emotion": "fear, compulsion",
+    "listener_state": "suspense"
+   },
+   {
+    "n": 9,
+    "what_happens": "Cassandra: 'your mate is' the hero — 'She is a child of the moon goddess.'",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "revelation of what she is"
+   },
+   {
+    "n": 10,
+    "what_happens": "In a black mirror Talia sees him; a voice speaks through her lips: the Wolf King is broken; the Moon's child will mend him or end him.",
+    "underlying_emotion": "terror, confusion",
+    "listener_state": "awe; question of who she is"
+   },
+   {
+    "n": 11,
+    "what_happens": "Cassandra: if she does not love him by the next blood moon, the wolf world burns.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "stakes raised"
+   },
+   {
+    "n": 12,
+    "what_happens": "Talia, cheek on stone, asks who she is; feels a pull as if someone is demanding her name.",
+    "underlying_emotion": "longing, confusion",
+    "listener_state": "anticipation"
+   },
+   {
+    "n": 13,
+    "what_happens": "Cassandra: he will smell her and bow; 'Pray she chooses you.'",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "anticipation of meeting"
+   },
+   {
+    "n": 14,
+    "what_happens": "Outside, Damon counts thirty days: somewhere a girl had to love him.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "ticking clock"
+   },
+   {
+    "n": 15,
+    "what_happens": "Two weeks: Talia hides and is beaten; 'Maybe I was a fool to hope' — yet a spark flickers in her blood.",
+    "underlying_emotion": "hopelessness with a spark",
+    "listener_state": "pity, waiting"
+   },
+   {
+    "n": 16,
+    "what_happens": "Damon searches allied packs and returns empty-handed.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "frustration"
+   },
+   {
+    "n": 17,
+    "what_happens": "The elders order him to marry the Red Moon princess next week; he agrees from exhaustion, never asking her name.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "irony"
+   },
+   {
+    "n": 18,
+    "what_happens": "Narration: his betrothed is the princess who abused his secret mate.",
+    "underlying_emotion": "(unaware)",
+    "listener_state": "the listener holds the secret"
+   },
+   {
+    "n": 19,
+    "what_happens": "Red Moon prepares; Marcy runs room to room choosing her dress.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "contempt for Marcy"
+   },
+   {
+    "n": 20,
+    "what_happens": "Marcy throws Talia from her bed — 'You filthy, dirty Omega.' Handover: Talia's breathing, shallow, quiet, burning.",
+    "underlying_emotion": "quiet fury",
+    "listener_state": "dread and anticipation of Damon's arrival"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Somewhere out there was a girl, fragile and hidden, and she had to love him."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Somewhere out there was a girl, fragile and hidden, and she had to love him."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 20,
+    "quote": "Shallow. Quiet. Burning."
+   },
+   "S4": {
+    "mark": "does not",
+    "beat": 9,
+    "quote": "She is a child of the moon goddess."
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 14,
+    "quote": "Somewhere out there was a girl, fragile and hidden, and she had to love him."
+   },
+   "F01": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Something was waking."
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "a prophecy older than the packs was waking"
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "If she doesn’t fall in love with you by the next blood moon, the entire wolf world will burn."
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "She didn’t know it yet"
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Words she could not hear, yet somehow echoed through her bones."
+   },
+   "F09": {
+    "mark": "does",
+    "beat": 20,
+    "quote": "She hit the floor, hard."
+   },
+   "F10": {
+    "mark": "does not",
+    "beat": 15,
+    "quote": "Why would I ever think I could get out of this hell?"
+   },
+   "F11": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "Maybe I was a fool to hope."
+   },
+   "F12": {
+    "mark": "does not",
+    "beat": 12
+   },
+   "F13": {
+    "mark": "does not",
+    "beat": 15,
+    "quote": "For the next two weeks"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Somewhere out there was a girl, fragile and hidden, and she had to love him."
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "a voice surged through her lips, not her own"
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "She is a child of the moon goddess."
+   },
+   "F17": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "The Wolf King is broken."
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "No wolf. No family. No value."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 20
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 20
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Somewhere out there was a girl, fragile and hidden, and she had to love him."
+   },
+   "F23": {
+    "mark": "does not",
+    "beat": 18
+   },
+   "F24": {
+    "mark": "does not",
+    "beat": 2
+   },
+   "F25": {
+    "mark": "does not",
+    "beat": 20
+   },
+   "F26": {
+    "mark": "does not",
+    "beat": 20
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Something was waking."
+   },
+   "F28": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "If she doesn’t fall in love with you by the next blood moon, the entire wolf world will burn."
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F42": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "If she doesn’t fall in love with you by the next blood moon, the entire wolf world will burn."
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "Blood spilled from Talia’s mouth as Princess Marcy backhanded her across the face."
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 4
+   },
+   "F48": {
+    "mark": "does not",
+    "beat": 15
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "does not",
+    "beat": 15
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F53": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Darkness will swallow you whole"
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Something was waking."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "She is a child of the moon goddess."
+   },
+   "F56": {
+    "mark": "does not",
+    "beat": 19
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T17",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Narration: Alpha Damon bends for no one; every woman wants him.",
+    "underlying_emotion": "(Talia not yet present)",
+    "listener_state": "intrigue about a cold man"
+   },
+   {
+    "n": 2,
+    "what_happens": "Courtyard: she-wolves fawn; Damon brushes one off: 'Not interested.'",
+    "underlying_emotion": "(Talia not yet present)",
+    "listener_state": "his coldness established"
+   },
+   {
+    "n": 3,
+    "what_happens": "In his chambers the recurring dream: a bruised girl with ruby eyes whispers 'Mate… please… help me…'",
+    "underlying_emotion": "(her suffering, seen through his dream)",
+    "listener_state": "pity for the girl; curiosity"
+   },
+   {
+    "n": 4,
+    "what_happens": "At council Damon snaps 'I said I'm fine' while the dream gnaws at him.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "his armour cracking"
+   },
+   {
+    "n": 5,
+    "what_happens": "Blood Moon: a bleeding silver wolf with the same ruby eyes leads him into the forest.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "mystery deepening"
+   },
+   {
+    "n": 6,
+    "what_happens": "A seer tells him he dreams of his mate, who lives humiliated, beaten and hidden in a pack that fears her power: 'You will know her by her eyes.'",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "the listener now knows she exists and suffers"
+   },
+   {
+    "n": 7,
+    "what_happens": "He tears through territories searching and finds nothing.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "frustrated anticipation"
+   },
+   {
+    "n": 8,
+    "what_happens": "He is summoned to the Red Moon Pack for an alliance marriage with Marcy and accepts coldly.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "irony: he is walking toward her"
+   },
+   {
+    "n": 9,
+    "what_happens": "In the grand hall, servant Talia drops a jug and kneels; she lifts her face for a heartbeat; his breath stops — the same ruby eyes.",
+    "underlying_emotion": "fear, startled",
+    "listener_state": "recognition — the payoff of the dream"
+   },
+   {
+    "n": 10,
+    "what_happens": "Damon feels rage at her fear and a protective pull; she feels a pull too — an unfamiliar warmth, almost happiness.",
+    "underlying_emotion": "fear giving way to warmth",
+    "listener_state": "the listener sees both drawn together"
+   },
+   {
+    "n": 11,
+    "what_happens": "Marcy greets him; he ignores her, still staring at the kneeling slave; Marcy drags Talia to the kitchen.",
+    "underlying_emotion": "fear",
+    "listener_state": "Marcy's jealousy as a threat"
+   },
+   {
+    "n": 12,
+    "what_happens": "Luna Layla tells Damon his room is ready; he walks away.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "separation"
+   },
+   {
+    "n": 13,
+    "what_happens": "Kitchen: Marcy slaps her, blood on the floor, 'If he sees you again, you'll regret it.'",
+    "underlying_emotion": "pain, humiliation",
+    "listener_state": "anger at Marcy; worry"
+   },
+   {
+    "n": 14,
+    "what_happens": "She scrubs the floor; narration: she had no way of knowing Damon had caught her scent. Handover.",
+    "underlying_emotion": "numb endurance",
+    "listener_state": "anticipation"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His breath stopped."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His breath stopped."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "had caught my scent."
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His wolf roared inside him"
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 10,
+    "quote": "protective pull"
+   },
+   "F01": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Eyes that hold divinity."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "A strange sensation that filled me with an unfamiliar warmth, almost happiness."
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "I scrubbed the floor, bruises blooming across my knees"
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "n/a"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "protective pull"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Those were the same ruby eyes."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a pack that feared her power"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Blood spilled from my mouth and pooled onto the kitchen floor."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F23": {
+    "mark": "does not",
+    "beat": 6
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "Damon didn’t even look at her."
+   },
+   "F25": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "almost happiness."
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Those were the same ruby eyes."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F48": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "A strange sensation that filled me with an unfamiliar warmth, almost happiness."
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a pack that feared her power"
+   },
+   "F56": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T20",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "In her attic Talia thinks Marcy is a viper; she is a servant, to be seen and not heard.",
+    "underlying_emotion": "bitterness, suppressed",
+    "listener_state": "sympathy"
+   },
+   {
+    "n": 2,
+    "what_happens": "Too skinny, a runt; no one knows why her wolf never came — she wonders if there is a darker reason.",
+    "underlying_emotion": "insecurity, curiosity",
+    "listener_state": "curiosity about her wolf"
+   },
+   {
+    "n": 3,
+    "what_happens": "She silently wishes for another life.",
+    "underlying_emotion": "longing",
+    "listener_state": "tenderness"
+   },
+   {
+    "n": 4,
+    "what_happens": "Her mother's emerald necklace, her only possession; today is Marcy's engagement party and her mother's death anniversary.",
+    "underlying_emotion": "grief",
+    "listener_state": "a want established"
+   },
+   {
+    "n": 5,
+    "what_happens": "Flashback: on her deathbed her mother says the necklace holds the key to her future and power; never lose it.",
+    "underlying_emotion": "grief, reverence",
+    "listener_state": "curiosity about the truth"
+   },
+   {
+    "n": 6,
+    "what_happens": "The pack celebrates Marcy's engagement to Alpha Damon; everyone is festive except her.",
+    "underlying_emotion": "isolation",
+    "listener_state": "pity"
+   },
+   {
+    "n": 7,
+    "what_happens": "Marcy demands to borrow the necklace for her wedding dress; Talia refuses — it was her mother's.",
+    "underlying_emotion": "fear, defiance",
+    "listener_state": "tension"
+   },
+   {
+    "n": 8,
+    "what_happens": "Servants force her to kneel; Marcy yanks the necklace and strikes her; her lip splits.",
+    "underlying_emotion": "pain, outrage",
+    "listener_state": "anger at Marcy"
+   },
+   {
+    "n": 9,
+    "what_happens": "She trembles with rage but has no power against the Alpha's new bride.",
+    "underlying_emotion": "powerless rage",
+    "listener_state": "frustration"
+   },
+   {
+    "n": 10,
+    "what_happens": "Marcy's fist; blackout under Marcy's satisfied smirk.",
+    "underlying_emotion": "pain",
+    "listener_state": "shock"
+   },
+   {
+    "n": 11,
+    "what_happens": "She wakes; the necklace is gone; her mother's words 'You must never lose it…'",
+    "underlying_emotion": "panic",
+    "listener_state": "urgency"
+   },
+   {
+    "n": 12,
+    "what_happens": "She resolves to get it back no matter the cost and searches the dim halls.",
+    "underlying_emotion": "determination, fear",
+    "listener_state": "rooting for her"
+   },
+   {
+    "n": 13,
+    "what_happens": "Marcy's laughter from the royal guest quarters; at the heavy door her hand hovers — does she dare?",
+    "underlying_emotion": "fear, hesitation",
+    "listener_state": "suspense"
+   },
+   {
+    "n": 14,
+    "what_happens": "Her mother's voice again; she steels herself and turns the knob. Handover.",
+    "underlying_emotion": "resolve",
+    "listener_state": "held breath at the door"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "I just want to borrow the necklace you're wearing."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "I just want to borrow the necklace you're wearing."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "gripped the cold knob, and turned it."
+   },
+   "S4": {
+    "mark": "does not",
+    "beat": 7,
+    "quote": "I just want to borrow the necklace you're wearing."
+   },
+   "S5": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Alpha Damon, the most powerful Alpha in North America"
+   },
+   "F01": {
+    "mark": "does not",
+    "beat": 8
+   },
+   "F02": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "This necklace holds the key to your future, my girl. To your power."
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "Everything will be revealed. When the time is right."
+   },
+   "F04": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "And, then, I would finally know the truth."
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "n/a"
+   },
+   "F08": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F09": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "Marcy struck me across my face with brutal force."
+   },
+   "F10": {
+    "mark": "does not",
+    "beat": 3,
+    "quote": "I silently wish for another life."
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "does not",
+    "beat": 2,
+    "quote": "Is there another reason?"
+   },
+   "F13": {
+    "mark": "n/a"
+   },
+   "F14": {
+    "mark": "n/a"
+   },
+   "F15": {
+    "mark": "does not",
+    "beat": 5
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "This necklace holds the key to your future, my girl. To your power."
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does not",
+    "beat": 4,
+    "quote": "This necklace belonged to my mother, and it is the only thing of value that I own."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F22": {
+    "mark": "n/a"
+   },
+   "F23": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Everyone except me."
+   },
+   "F24": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F25": {
+    "mark": "does not",
+    "beat": 13,
+    "quote": "Fear gnawed at me."
+   },
+   "F26": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "I had to find Marcy."
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "This necklace holds the key to your future, my girl. To your power."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "does not",
+    "beat": 8
+   },
+   "F32": {
+    "mark": "does not",
+    "beat": 12,
+    "quote": "It was the last fragment of my mother"
+   },
+   "F33": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F34": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F35": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F36": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "My hand hovered in the air, trembling. Did I dare risk it?"
+   },
+   "F37": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "This necklace holds the key to your future, my girl. To your power."
+   },
+   "F38": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "Everything will be revealed. When the time is right."
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "I needed the necklace."
+   },
+   "F41": {
+    "mark": "n/a"
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "Stolen by Marcy."
+   },
+   "F44": {
+    "mark": "does",
+    "beat": 4,
+    "quote": "a delicate gold chain with tasteful emeralds"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "n/a"
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F48": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "does not",
+    "beat": 12
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "n/a"
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "n/a"
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "This necklace holds the key to your future, my girl. To your power."
+   },
+   "F56": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T23",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "An Oracle tells Alpha Edward he is not the chosen one; a she-wolf will lead.",
+    "underlying_emotion": "(not yet born)",
+    "listener_state": "intrigue"
+   },
+   {
+    "n": 2,
+    "what_happens": "Prophecy: his brother's daughter, Talia, will claim her mate and break his reign.",
+    "underlying_emotion": "(not yet born)",
+    "listener_state": "a heroine promised"
+   },
+   {
+    "n": 3,
+    "what_happens": "Edward vows to kill his brother, his brother's mate and the child.",
+    "underlying_emotion": "(not yet born)",
+    "listener_state": "dread"
+   },
+   {
+    "n": 4,
+    "what_happens": "Weeks later in the cabin, giant snakes attack; Clara casts a protection spell and hides baby Talia in a drawer.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "fear for the baby"
+   },
+   {
+    "n": 5,
+    "what_happens": "The last serpent nears the drawer; the baby's eyes flare white and it recoils, then bites Clara.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "awe at her power; grief"
+   },
+   {
+    "n": 6,
+    "what_happens": "Edward arrives in wolf form and shoots his brother Charles.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "horror"
+   },
+   {
+    "n": 7,
+    "what_happens": "Edward reaches for the baby's neck; the protective spell paralyses him; he vows to mould her into his servant.",
+    "underlying_emotion": "(infant)",
+    "listener_state": "relief and dread"
+   },
+   {
+    "n": 8,
+    "what_happens": "On a cliff altar the oracles rip Talia's spirit wolf into an orb.",
+    "underlying_emotion": "(infant, screaming)",
+    "listener_state": "outrage"
+   },
+   {
+    "n": 9,
+    "what_happens": "Edward whispers to the infant: 'Talia, your soul belongs to me now.'",
+    "underlying_emotion": "(infant)",
+    "listener_state": "chill"
+   },
+   {
+    "n": 10,
+    "what_happens": "She is raised as a worthless omega slave from age five, told nothing of who she is.",
+    "underlying_emotion": "ignorance, suffering",
+    "listener_state": "pity, irony"
+   },
+   {
+    "n": 11,
+    "what_happens": "In her dreams a silent wolf runs with her.",
+    "underlying_emotion": "comfort, secrecy",
+    "listener_state": "curiosity"
+   },
+   {
+    "n": 12,
+    "what_happens": "Edward gloats nightly over the orb and feeds his snakes; he trains Marcy to torment her.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "the listener knows where her wolf is"
+   },
+   {
+    "n": 13,
+    "what_happens": "Age six: Marcy cages her with snakes for three days; a vision of the cabin.",
+    "underlying_emotion": "terror",
+    "listener_state": "pity; a memory stirs"
+   },
+   {
+    "n": 14,
+    "what_happens": "Age sixteen: everyone shifts but her; Marcy's pack hunts her up a tree; she begs the night 'Why has my wolf abandoned me?'; 'You'll die alone.'",
+    "underlying_emotion": "despair, pleading",
+    "listener_state": "anger, pity"
+   },
+   {
+    "n": 15,
+    "what_happens": "In the attic she hides a stolen fairytale book; she knows love will never be hers and cries herself to sleep.",
+    "underlying_emotion": "hopelessness",
+    "listener_state": "ache"
+   },
+   {
+    "n": 16,
+    "what_happens": "Dream: the wolf speaks — 'Do not surrender hope… Your mate is coming…'",
+    "underlying_emotion": "wonder",
+    "listener_state": "hope; anticipation"
+   },
+   {
+    "n": 17,
+    "what_happens": "Years drag; at eighteen, scarred, the dream's words smoulder like embers.",
+    "underlying_emotion": "faint hope",
+    "listener_state": "waiting"
+   },
+   {
+    "n": 18,
+    "what_happens": "Handover: she wakes for another day and goes down to the kitchens to clean.",
+    "underlying_emotion": "routine endurance",
+    "listener_state": "anticipation"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Talia, your soul belongs to me now."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Talia, your soul belongs to me now."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 18,
+    "quote": "She went down to the kitchens to start cleaning when…"
+   },
+   "S4": {
+    "mark": "does not",
+    "beat": 2,
+    "quote": "One who will rise above all."
+   },
+   "S5": {
+    "mark": "does",
+    "beat": 18,
+    "quote": "Talia woke for another day of hard labor."
+   },
+   "F01": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "They flared, white and blinding, as radiant as the full moon itself."
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "Do not surrender hope. For you are more than you know."
+   },
+   "F04": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "Your witch mother cast a protective spell on you."
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Completely unaware that her wolf lay imprisoned within the packhouse"
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "its voice filled her mind."
+   },
+   "F09": {
+    "mark": "does not",
+    "beat": 16
+   },
+   "F10": {
+    "mark": "does not",
+    "beat": 14,
+    "quote": "Why has my wolf abandoned me?"
+   },
+   "F11": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "Love would never be hers."
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "At just six years old, Marcy had shoved Talia into a cage."
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "Your mate is coming…"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "They flared, white and blinding, as radiant as the full moon itself."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "their union will awaken her power"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does not",
+    "beat": 15,
+    "quote": "her one treasure, a tattered book of fairytales"
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 18
+   },
+   "F21": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "Your mate is coming…"
+   },
+   "F22": {
+    "mark": "n/a"
+   },
+   "F23": {
+    "mark": "does not",
+    "beat": 12
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "his body locked in place, paralyzed, as if turned to stone."
+   },
+   "F25": {
+    "mark": "does",
+    "beat": 17,
+    "quote": "Yet the words from her dreams smoldered like embers"
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "They flared, white and blinding, as radiant as the full moon itself."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "does not",
+    "beat": 4
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "n/a"
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F48": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "Do not surrender hope."
+   },
+   "F49": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "Your mate is coming…"
+   },
+   "F50": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "Do not surrender hope. For you are more than you know."
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "n/a"
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 5,
+    "quote": "The serpent froze, hissing, recoiling in terror"
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 2,
+    "quote": "their union will awaken her power"
+   },
+   "F56": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "a dark smile curling across his lips"
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T26",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Narration: Alpha Damon bends for no one; every woman wants him.",
+    "underlying_emotion": "(Talia not yet present)",
+    "listener_state": "intrigue about a cold man"
+   },
+   {
+    "n": 2,
+    "what_happens": "Courtyard: she-wolves fawn; Damon brushes one off: 'Not interested.'",
+    "underlying_emotion": "(Talia not yet present)",
+    "listener_state": "his coldness established"
+   },
+   {
+    "n": 3,
+    "what_happens": "In his chambers the recurring dream: a bruised girl with ruby eyes whispers 'Mate… please… help me…'",
+    "underlying_emotion": "(her suffering, seen through his dream)",
+    "listener_state": "pity for the girl; curiosity"
+   },
+   {
+    "n": 4,
+    "what_happens": "At council Damon snaps 'I said I'm fine' while the dream gnaws at him.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "his armour cracking"
+   },
+   {
+    "n": 5,
+    "what_happens": "Blood Moon: a bleeding silver wolf with the same ruby eyes leads him into the forest.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "mystery deepening"
+   },
+   {
+    "n": 6,
+    "what_happens": "A seer tells him he dreams of his mate, who lives humiliated, beaten and hidden in a pack that fears her power: 'You will know her by her eyes.'",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "the listener now knows she exists and suffers"
+   },
+   {
+    "n": 7,
+    "what_happens": "He tears through territories searching and finds nothing.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "frustrated anticipation"
+   },
+   {
+    "n": 8,
+    "what_happens": "He is summoned to the Red Moon Pack for an alliance marriage with Marcy and accepts coldly.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "irony: he is walking toward her"
+   },
+   {
+    "n": 9,
+    "what_happens": "In the grand hall, servant Talia drops a jug and kneels; she lifts her face; his breath stops — her eyes are ruby.",
+    "underlying_emotion": "fear, startled",
+    "listener_state": "recognition — the payoff of the dream"
+   },
+   {
+    "n": 10,
+    "what_happens": "Damon feels a protective rage at her fear; she sees only anger and is terrified of him.",
+    "underlying_emotion": "fear",
+    "listener_state": "the listener knows more than she does"
+   },
+   {
+    "n": 11,
+    "what_happens": "Marcy greets him; he ignores her, still staring at the kneeling slave; Marcy drags Talia to the kitchen.",
+    "underlying_emotion": "fear",
+    "listener_state": "Marcy's jealousy as a threat"
+   },
+   {
+    "n": 12,
+    "what_happens": "Luna Layla tells Damon his room is ready; he walks away.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "separation"
+   },
+   {
+    "n": 13,
+    "what_happens": "Kitchen: Marcy slaps her, blood on the floor, 'If he sees you again, you'll regret it.'",
+    "underlying_emotion": "pain, humiliation",
+    "listener_state": "anger at Marcy; worry"
+   },
+   {
+    "n": 14,
+    "what_happens": "She scrubs the floor; narration: she had no way of knowing Damon had caught her scent.",
+    "underlying_emotion": "numb endurance",
+    "listener_state": "dread mixed with anticipation"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His breath stopped."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His breath stopped."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "had caught my scent."
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "His wolf roared inside him"
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 10,
+    "quote": "protective pull"
+   },
+   "F01": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "Eyes that hold divinity."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F08": {
+    "mark": "does not",
+    "beat": 10,
+    "quote": "I felt nothing except for fear."
+   },
+   "F09": {
+    "mark": "n/a"
+   },
+   "F10": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "I scrubbed the floor, bruises blooming across my knees"
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "n/a"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "protective pull"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "But my eyes were ruby."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a pack that feared her power"
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Blood spilled from my mouth and pooled onto the kitchen floor."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F23": {
+    "mark": "does not",
+    "beat": 6
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "Damon didn’t even look at her."
+   },
+   "F25": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "But my eyes were ruby."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F48": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "does not",
+    "beat": 10
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Damon stared at me like the earth itself had shifted."
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does not",
+    "beat": 9
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "a pack that feared her power"
+   },
+   "F56": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T29",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Red Moon girls gather for the Luna Trials list; omega Talia wants to disappear — an omega who enters is executed.",
+    "underlying_emotion": "fear",
+    "listener_state": "tension"
+   },
+   {
+    "n": 2,
+    "what_happens": "The herald calls her name: 'Talia.'",
+    "underlying_emotion": "terror",
+    "listener_state": "shock; who entered her?"
+   },
+   {
+    "n": 3,
+    "what_happens": "She cannot refuse the summons, and Damon may kill her for standing before him; three days remain.",
+    "underlying_emotion": "dread",
+    "listener_state": "ticking clock"
+   },
+   {
+    "n": 4,
+    "what_happens": "Marcy and her clique beat her, smear her blood like blush and rip her dress.",
+    "underlying_emotion": "humiliation, pain",
+    "listener_state": "anger at Marcy"
+   },
+   {
+    "n": 5,
+    "what_happens": "In the dungeon she whispers 'Moon Goddess, please… help me.'",
+    "underlying_emotion": "despair, pleading",
+    "listener_state": "leaning in"
+   },
+   {
+    "n": 6,
+    "what_happens": "A warmth blooms; her wolf Sylvie speaks inside her: there is a power within you.",
+    "underlying_emotion": "astonishment",
+    "listener_state": "delight; curiosity about her power"
+   },
+   {
+    "n": 7,
+    "what_happens": "Days blur; Sylvie comforts her through every blow.",
+    "underlying_emotion": "fear eased by companionship",
+    "listener_state": "relief"
+   },
+   {
+    "n": 8,
+    "what_happens": "Last night: Sylvie leads her to midnight-blue silk in a trunk; she sews a gown and long gloves.",
+    "underlying_emotion": "hope, effort",
+    "listener_state": "a want built on the page"
+   },
+   {
+    "n": 9,
+    "what_happens": "She looks beautiful for the first time and dares to dream Damon might choose her.",
+    "underlying_emotion": "hope",
+    "listener_state": "hopeful, fearing the fall"
+   },
+   {
+    "n": 10,
+    "what_happens": "Horns: Damon has arrived — 'My salvation… or my death sentence.'",
+    "underlying_emotion": "fear and hope",
+    "listener_state": "anticipation"
+   },
+   {
+    "n": 11,
+    "what_happens": "Damon shoves through fawning she-wolves, takes his throne and humiliates each girl presented.",
+    "underlying_emotion": "fear",
+    "listener_state": "dread of her turn"
+   },
+   {
+    "n": 12,
+    "what_happens": "Beta Caden notices her and tells her to line up.",
+    "underlying_emotion": "fear",
+    "listener_state": "suspense"
+   },
+   {
+    "n": 13,
+    "what_happens": "Her turn; Marcy tears her gown, takes her gloves onto her own hands and orders the guards to seize her.",
+    "underlying_emotion": "heartbreak, humiliation",
+    "listener_state": "outrage"
+   },
+   {
+    "n": 14,
+    "what_happens": "Damon: 'Wait.' 'That scent…' He steps down and walks toward her; hope flares.",
+    "underlying_emotion": "desperate hope",
+    "listener_state": "thrill — is he coming for her?"
+   },
+   {
+    "n": 15,
+    "what_happens": "He walks past her to Marcy, inhales the glove, kisses it: 'It's… it's you.'",
+    "underlying_emotion": "devastation, confusion",
+    "listener_state": "the listener sees the stolen scent; outrage"
+   },
+   {
+    "n": 16,
+    "what_happens": "Handover: guards drag her back into the dungeon as the crowd crowns a Luna in a stolen scent.",
+    "underlying_emotion": "despair",
+    "listener_state": "dread and need for justice"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Damon walked toward us."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Damon walked toward us."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 16,
+    "quote": "crowning a Luna in a stolen scent."
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "It’s… it’s you."
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 14,
+    "quote": "That scent…"
+   },
+   "F01": {
+    "mark": "does not",
+    "beat": 15
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "There is a power within you, greater than you know."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "n/a"
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "A warmth bloomed in my chest."
+   },
+   "F09": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "Marcy ordered coolly."
+   },
+   "F10": {
+    "mark": "does not",
+    "beat": 5
+   },
+   "F11": {
+    "mark": "does not",
+    "beat": 6
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "does not",
+    "beat": 7,
+    "quote": "time slipped by in a blur of pain and dread"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Hope flared, wild and desperate…"
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "You can call me Sylvie."
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "There is a power within you, greater than you know."
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does not",
+    "beat": 13,
+    "quote": "My beautiful gown, my one hope, ripped apart in her hands."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 16
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 16
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "That scent…"
+   },
+   "F23": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "He took her hand in his. The one wearing my glove. My scent."
+   },
+   "F24": {
+    "mark": "does not",
+    "beat": 15
+   },
+   "F25": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Hope flared, wild and desperate…"
+   },
+   "F26": {
+    "mark": "does not",
+    "beat": 12,
+    "quote": "I nodded and stepped forward, forcing my shaking legs to obey."
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "There is a power within you, greater than you know."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "does not",
+    "beat": 13
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "does not",
+    "beat": 16
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Damon walked toward us."
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "does",
+    "beat": 15,
+    "quote": "The one wearing my glove."
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "n/a"
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 4
+   },
+   "F48": {
+    "mark": "does",
+    "beat": 7,
+    "quote": "Only Sylvie kept me from falling apart."
+   },
+   "F49": {
+    "mark": "does not",
+    "beat": 16
+   },
+   "F50": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Maybe, just maybe, Alpha Damon would see me. Would choose me."
+   },
+   "F51": {
+    "mark": "does not",
+    "beat": 1
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "Damon walked toward us."
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "A warmth bloomed in my chest. Ancient, alive."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 6,
+    "quote": "There is a power within you, greater than you know."
+   },
+   "F56": {
+    "mark": "does not",
+    "beat": 15
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ },
+ {
+  "code": "T32",
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Opening line: she was whipped before the whole pack for ruining her step-sister's wedding dress — because she is a wolfless omega.",
+    "underlying_emotion": "bitter shame",
+    "listener_state": "shock; how did it come to this?"
+   },
+   {
+    "n": 2,
+    "what_happens": "Marcy is the future Luna promised to Damon; Talia has no wolf, no rank, only survival rules.",
+    "underlying_emotion": "resignation",
+    "listener_state": "pity"
+   },
+   {
+    "n": 3,
+    "what_happens": "In the attic she finishes the betrothal gown after three sleepless days; it is perfect.",
+    "underlying_emotion": "anxious exhaustion",
+    "listener_state": "dread of what comes"
+   },
+   {
+    "n": 4,
+    "what_happens": "Marcy inspects, slaps her, and tears the seam herself — 'Proof.'",
+    "underlying_emotion": "terror, disbelief",
+    "listener_state": "outrage at the setup"
+   },
+   {
+    "n": 5,
+    "what_happens": "Marcy: 'Less than human'; she calls guards, accuses sabotage, points to Talia's blood on the silk.",
+    "underlying_emotion": "panic",
+    "listener_state": "anger"
+   },
+   {
+    "n": 6,
+    "what_happens": "She is dragged to the courtyard; the pack gathers for entertainment.",
+    "underlying_emotion": "fear, numbness",
+    "listener_state": "dread"
+   },
+   {
+    "n": 7,
+    "what_happens": "Edward decrees twenty lashes; she whispers 'Please' — no one answers.",
+    "underlying_emotion": "helplessness",
+    "listener_state": "horror"
+   },
+   {
+    "n": 8,
+    "what_happens": "Strikes one to three; she counts.",
+    "underlying_emotion": "agony",
+    "listener_state": "wincing pity"
+   },
+   {
+    "n": 9,
+    "what_happens": "Something wakes inside her; a voice: 'Survive, child. Survive. The Moon Goddess watches over you.'",
+    "underlying_emotion": "shock, strength",
+    "listener_state": "thrill; curiosity"
+   },
+   {
+    "n": 10,
+    "what_happens": "Strikes continue; something pushes back; the guard hesitates; she is still standing.",
+    "underlying_emotion": "pain with rising strength",
+    "listener_state": "awe"
+   },
+   {
+    "n": 11,
+    "what_happens": "Narration: far away, Alpha Damon has just stopped in his packhouse.",
+    "underlying_emotion": "(unaware)",
+    "listener_state": "the listener knows more than she does"
+   },
+   {
+    "n": 12,
+    "what_happens": "Damon feels her pain — 'Not ours'; Protect. Find. Claim.; he orders the caravan to Red Moon now.",
+    "underlying_emotion": "(Talia not present)",
+    "listener_state": "hope that rescue is coming"
+   },
+   {
+    "n": 13,
+    "what_happens": "The whip again; she does not fall; Marcy, furious, orders more.",
+    "underlying_emotion": "defiant endurance",
+    "listener_state": "satisfaction at Marcy's fury"
+   },
+   {
+    "n": 14,
+    "what_happens": "Something surges inside her; everything goes black. Handover.",
+    "underlying_emotion": "collapse",
+    "listener_state": "suspense"
+   }
+  ],
+  "marks": {
+   "S1": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "We leave for Red Moon now."
+   },
+   "S2": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "We leave for Red Moon now."
+   },
+   "S3": {
+    "mark": "does",
+    "beat": 14,
+    "quote": "And then everything went black."
+   },
+   "S4": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "Protect. Find. Claim."
+   },
+   "S5": {
+    "mark": "does not",
+    "beat": 12,
+    "quote": "Protect. Find. Claim."
+   },
+   "F01": {
+    "mark": "does not",
+    "beat": 12
+   },
+   "F02": {
+    "mark": "n/a"
+   },
+   "F03": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Survive, child. Survive. The Moon Goddess watches over you."
+   },
+   "F04": {
+    "mark": "n/a"
+   },
+   "F05": {
+    "mark": "n/a"
+   },
+   "F06": {
+    "mark": "n/a"
+   },
+   "F07": {
+    "mark": "does",
+    "beat": 11,
+    "quote": "Little did I know, far away, Alpha Damon"
+   },
+   "F08": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Survive, child. Survive. The Moon Goddess watches over you."
+   },
+   "F09": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "The whip came down again."
+   },
+   "F10": {
+    "mark": "does not",
+    "beat": 7
+   },
+   "F11": {
+    "mark": "n/a"
+   },
+   "F12": {
+    "mark": "n/a"
+   },
+   "F13": {
+    "mark": "n/a"
+   },
+   "F14": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "Protect. Find. Claim."
+   },
+   "F15": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "even the guard hesitated for a fraction of a second"
+   },
+   "F16": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "like something waking up in response to it."
+   },
+   "F17": {
+    "mark": "n/a"
+   },
+   "F18": {
+    "mark": "n/a"
+   },
+   "F19": {
+    "mark": "does",
+    "beat": 3,
+    "quote": "Because I wasn’t allowed mistakes. Only consequences."
+   },
+   "F20": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F21": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F22": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "Like he was bonded to it."
+   },
+   "F23": {
+    "mark": "does not",
+    "beat": 11
+   },
+   "F24": {
+    "mark": "does",
+    "beat": 13,
+    "quote": "And that… made Marcy furious."
+   },
+   "F25": {
+    "mark": "does not",
+    "beat": 14
+   },
+   "F26": {
+    "mark": "n/a"
+   },
+   "F27": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "like something waking up in response to it."
+   },
+   "F28": {
+    "mark": "n/a"
+   },
+   "F29": {
+    "mark": "n/a"
+   },
+   "F30": {
+    "mark": "n/a"
+   },
+   "F31": {
+    "mark": "n/a"
+   },
+   "F32": {
+    "mark": "n/a"
+   },
+   "F33": {
+    "mark": "n/a"
+   },
+   "F34": {
+    "mark": "n/a"
+   },
+   "F35": {
+    "mark": "n/a"
+   },
+   "F36": {
+    "mark": "n/a"
+   },
+   "F37": {
+    "mark": "n/a"
+   },
+   "F38": {
+    "mark": "n/a"
+   },
+   "F39": {
+    "mark": "n/a"
+   },
+   "F40": {
+    "mark": "n/a"
+   },
+   "F41": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "Protect. Find. Claim."
+   },
+   "F42": {
+    "mark": "n/a"
+   },
+   "F43": {
+    "mark": "n/a"
+   },
+   "F44": {
+    "mark": "n/a"
+   },
+   "F45": {
+    "mark": "n/a"
+   },
+   "F46": {
+    "mark": "does",
+    "beat": 8,
+    "quote": "The first strike hit, and the scream ripped out of me before I could stop it."
+   },
+   "F47": {
+    "mark": "does not",
+    "beat": 8
+   },
+   "F48": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "Like I wasn’t carrying it alone anymore."
+   },
+   "F49": {
+    "mark": "n/a"
+   },
+   "F50": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "The Moon Goddess watches over you."
+   },
+   "F51": {
+    "mark": "does",
+    "beat": 1,
+    "quote": "I was whipped in front of the entire pack because I ruined my step-sister’s wedding dress."
+   },
+   "F52": {
+    "mark": "does",
+    "beat": 12,
+    "quote": "Protect. Find. Claim."
+   },
+   "F53": {
+    "mark": "n/a"
+   },
+   "F54": {
+    "mark": "does",
+    "beat": 10,
+    "quote": "something inside me pushed back."
+   },
+   "F55": {
+    "mark": "does",
+    "beat": 9,
+    "quote": "like something waking up in response to it."
+   },
+   "F56": {
+    "mark": "does",
+    "beat": 4,
+    "quote": "Just savoring every minute of it."
+   },
+   "F57": {
+    "mark": "n/a"
+   }
+  }
+ }
+]

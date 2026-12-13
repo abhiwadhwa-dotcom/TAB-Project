@@ -1,0 +1,64 @@
+scripts audited: BOAD winners 13 · TAB winners 32 · BOAD losers 44
+faults: {'NOT A FAULT': 56, 'NEVER SEEN': 1}
+S1   SHARED HABIT — winners 100% vs losers 95%                    BW13 TW32 BL42 | all | The opening has a turn of its own before the handover: someone or something powerful turns
+S2   SHARED HABIT — winners 78% vs losers 82%                     BW 9 TW26 BL36 | all | The opening's turn falls past the middle of the opening.
+S3   SHARED HABIT — winners 91% vs losers 100%                    BW11 TW30 BL44 | all | The opening hands over to the base early: within the base's first quarter (its first few s
+S4   SHARED HABIT — winners 60% vs losers 68%                     BW11 TW16 BL30 | all | The opening's turn is the premise of the show arriving early (the heroine being given, sol
+S5   SHARED HABIT — winners 38% vs losers 84%                     BW 8 TW 9 BL37 | all | The man she is given to arrives in the base unsoftened: the opening does not have him meet
+F01  NOT A FAULT — a winner does it                               BW 5 TW15 BL15 | Bride Auction | The turn shows her hidden nature instead of the Dragon King taking her — — the pendant bur
+F02  NOT A FAULT — a winner does it                               BW 8 TW 5 BL18 | Bride Auction | The pendant as a power or a key. — The listener expects the pendant to unlock something; t
+F03  NOT A FAULT — a winner does it                               BW 8 TW25 BL25 | Bride Auction | Her grandmother's promise or voice, or her destiny awakening. — The listener waits for the
+F04  NOT A FAULT — a winner does it                               BW 4 TW 6 BL14 | Bride Auction | A secret in her blood from her mother. — The listener waits for the secret; in 100 chapter
+F05  NOT A FAULT — a winner does it                               BW 5 TW 3 BL13 | Bride Auction | A sacred bloodline that might cure Damon, or Damon dying of a curse only an accepted bride
+F06  NOT A FAULT — a winner does it                               BW10 TW 3 BL24 | Bride Auction | Inventing a past that contradicts the show — — Gareth sending her to an orphanage after th
+F07  NOT A FAULT — a winner does it                               BW 5 TW14 BL20 | The price already  | The narration gets ahead of her too early, and the opening keeps going. — *(from TAB)* The
+F08  NOT A FAULT — a winner does it                               BW 5 TW19 BL10 | The price already  | Something answers her on the page. — *(from TAB)* A voice speaks back in the cell, a warmt
+F09  NOT A FAULT — a winner does it                               BW 0 TW14 BL 2 | The price already  | The danger comes back after the prayer. — *(from TAB)* A second beating, a closer call, wo
+F10  NOT A FAULT — a winner does it                               BW 8 TW11 BL40 | The price already  | There is no prayer. — *(from TAB)* The opening has the murders, the dungeon and the look-a
+F11  NOT A FAULT — a winner does it                               BW 2 TW 7 BL 3 | The price already  | She stops asking. — *(from TAB)* She decides there is no point asking for anything. The ac
+F12  NOT A FAULT — a winner does it                               BW 5 TW 5 BL14 | The price already  | She knows she is special. — *(from TAB)* She narrates that she always knew she was meant f
+F13  NOT A FAULT — a winner does it                               BW 4 TW 2 BL10 | The price already  | The months are staged instead of compressed. — *(from TAB)* The dungeon months become a se
+F14  NOT A FAULT — a winner does it                               BW 4 TW26 BL 6 | The price already  | The price is made hopeful. — *(from TAB)* Damon is shown as the rescuer, tender, or longin
+F15  NOT A FAULT — a winner does it                               BW10 TW24 BL19 | The price already  | Her hidden nature shows. — *(this show)* A pendant burns, her blood stirs a dragon relic, 
+F16  NOT A FAULT — a winner does it                               BW12 TW25 BL33 | The price already  | A secret in her blood, her bloodline, or her grandmother is the reason to listen. — *(this
+F17  NOT A FAULT — a winner does it                               BW 5 TW 3 BL12 | The price already  | Damon is dying of a curse only a bride can lift. — *(this show)* Invented, and it contradi
+F18  NOT A FAULT — a winner does it                               BW10 TW 3 BL24 | The price already  | The facts of her past are changed. — *(this show)* She is sent to an orphanage after the m
+F19  NOT A FAULT — a winner does it                               BW 1 TW16 BL 3 | The stolen throne | No private want, only cruelty. — *(from TAB)* Months of starvation and beating pile up, bu
+F20  NOT A FAULT — a winner does it                               BW 0 TW 4 BL 1 | The stolen throne | The opening ends at the floor. — *(from TAB, seen in one TAB story, so a lead)* The dungeo
+F21  NOT A FAULT — a winner does it                               BW13 TW 9 BL39 | The stolen throne | She learns about the sale before scene 1. — *(from TAB)* A guard tells her, a rumour reach
+F22  NOT A FAULT — a winner does it                               BW 5 TW23 BL 7 | The stolen throne | Damon meets her, speaks to her, or is drawn to her before the base. — *(from TAB)* A scene
+F23  NOT A FAULT — a winner does it                               BW 6 TW 8 BL23 | The stolen throne | The listener holds nothing she does not. — *(from TAB, seen in one TAB story, so a lead)* 
+F24  NOT A FAULT — a winner does it                               BW 0 TW12 BL 9 | The stolen throne | Someone who hurts her visibly loses. — *(from TAB)* Gareth is humiliated in front of the c
+F25  NOT A FAULT — a winner does it                               BW 0 TW 3 BL 1 | The stolen throne | Hope at the door instead of fear. — *(from TAB)* She walks up the stairs hoping for rescue
+F26  NOT A FAULT — a winner does it                               BW 0 TW 5 BL 0 | The stolen throne | She goes willingly. — *(from TAB)* She asks to be taken up, or chooses to face Gareth. Wit
+F27  NOT A FAULT — a winner does it                               BW12 TW28 BL33 | The stolen throne | Selling what she is. — *(this show)* The turn or any beat before it shows her hidden natur
+F28  NOT A FAULT — a winner does it                               BW 4 TW 3 BL12 | The stolen throne | Damon needs her to lift his curse. — *(this show)* Damon buys her because only a bride his
+F29  NOT A FAULT — a winner does it                               BW 1 TW 0 BL 1 | The stolen throne | His mother on a pyre. — *(this show)* If the opening touches why Damon hates her line, his
+F30  NOT A FAULT — a winner does it                               BW 8 TW 2 BL22 | The stolen throne | An orphanage instead of the dungeon. — *(this show)* Any origin that sends her somewhere o
+F31  NOT A FAULT — a winner does it                               BW 1 TW 0 BL 2 | The Retrieval | The theft is told, not shown — *(from TAB)*. The opening says the jailer took her mother's
+F32  NEVER SEEN                                                   BW 0 TW 0 BL 0 | The Retrieval | She goes after the ring as a plan — *(from TAB)*. The opening has Isobel know what the rin
+F33  NOT A FAULT — a winner does it                               BW 0 TW 1 BL 0 | The Retrieval | She decides not to go — *(from TAB)*. The opening weighs the risk and has her stay in the 
+F34  NOT A FAULT — a winner does it                               BW 2 TW 0 BL 0 | The Retrieval | She gets the ring back before the antechamber — *(from TAB)*. The opening lets her snatch 
+F35  NOT A FAULT — a winner does it                               BW11 TW 2 BL38 | The Retrieval | She is told what the gold is for — *(from TAB)*. A guard or the jailer says the Dragon Kin
+F36  NOT A FAULT — a winner does it                               BW 0 TW 2 BL 0 | The Retrieval | She stalls at the antechamber door — *(from TAB)*. Three or four beats of her building cou
+F37  NOT A FAULT — a winner does it                               BW 8 TW 5 BL17 | The Retrieval | The ring has power — *(this show)*. The ring glows, warms, burns the jailer, or is called 
+F38  NOT A FAULT — a winner does it                               BW 6 TW 5 BL11 | The Retrieval | The mother's charge is a secret about her blood — *(this show)*. Her mother tells her ther
+F39  NOT A FAULT — a winner does it                               BW10 TW15 BL15 | The Retrieval | Her hidden nature shows — *(this show)*. Anything in the opening that answers to her blood
+F40  NOT A FAULT — a winner does it                               BW 2 TW 4 BL 1 | The Retrieval | The ring becomes the question — *(this show)*. The opening ends with the listener wonderin
+F41  NOT A FAULT — a winner does it                               BW 5 TW22 BL 7 | The Retrieval | Damon appears or softens — *(this show)*. Damon himself is in the antechamber, sees her, o
+F42  NOT A FAULT — a winner does it                               BW 5 TW 3 BL12 | The Retrieval | Damon needs a bride to cure him — *(this show)*. The envoy explains that the king needs a 
+F43  NOT A FAULT — a winner does it                               BW 6 TW 8 BL11 | The Retrieval | The ring can be found again. — *(this show)* If the ring survives the turn whole — set in 
+F44  NOT A FAULT — a winner does it                               BW10 TW 5 BL17 | The Retrieval | The ring reads as the pendant. — *(this show)* Losing promos used a mother's heirloom hidd
+F45  NOT A FAULT — a winner does it                               BW 8 TW 3 BL22 | The Retrieval | The past is rewritten — *(this show)*. She was raised somewhere other than Gareth's dungeo
+F46  NOT A FAULT — a winner does it                               BW 4 TW10 BL20 | Two threads closin | The second story only starts after her worst moment. — *(from TAB)* The opening beats her 
+F47  NOT A FAULT — a winner does it                               BW 7 TW11 BL18 | Two threads closin | Her lowest point is softened or summarised. — *(from TAB)* The beating is reported in a li
+F48  NOT A FAULT — a winner does it                               BW 2 TW 9 BL 8 | Two threads closin | Someone eases her before the handover. — *(from TAB)* A guard slips her food, a fellow pri
+F49  NOT A FAULT — a winner does it                               BW13 TW 4 BL39 | Two threads closin | She learns the second story before scene 1. — *(from TAB)* A jailer taunts her with the ne
+F50  NOT A FAULT — a winner does it                               BW 2 TW10 BL 4 | Two threads closin | She talks herself into being safe or worth saving. — *(from TAB)* Her hope grows into cert
+F51  NOT A FAULT — a winner does it                               BW 2 TW 2 BL 8 | Two threads closin | The opening starts at its highest point and then goes back in time. — *(from TAB, one stor
+F52  NOT A FAULT — a winner does it                               BW 5 TW22 BL 7 | Two threads closin | Damon softens, or the two meet, before scene 3. — *(this show)* Damon hesitates over takin
+F53  NOT A FAULT — a winner does it                               BW 5 TW 3 BL13 | Two threads closin | Damon wants her because he is dying, or because she can cure him. — *(this show)* His thre
+F54  NOT A FAULT — a winner does it                               BW 6 TW17 BL15 | Two threads closin | The turn is her hidden nature showing. — *(this show)* Something in the dungeon or in Drak
+F55  NOT A FAULT — a winner does it                               BW12 TW28 BL34 | Two threads closin | The opening sells a secret the show holds back. — *(this show)* A secret in her blood from
+F56  NOT A FAULT — a winner does it                               BW 4 TW11 BL15 | Two threads closin | The camera lingers on Gareth's or the jailer's pleasure. — *(from TAB, one story only — a 
+F57  NOT A FAULT — a winner does it                               BW10 TW 3 BL24 | Two threads closin | It invents something the show contradicts. — *(this show)* Damon's mother burned on a pyre

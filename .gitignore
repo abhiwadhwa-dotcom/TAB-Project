@@ -80,3 +80,6 @@ shows/*/blind/openings/
 shows/*/truth_test/openings/
 shows/*/truth_test/b[0-9]/
 shows/*/truth_test/excluded_*.txt
+
+shows/*/rule_test/w[0-9]/
+shows/*/rule_test/l[0-9]/
