@@ -34,7 +34,7 @@ Everything you say about the show, its people, its base and what has already run
 
 ## Job 2 — Turning a chosen premise into a beat plan
 
-When the writer chooses a premise, build its beats in the form the Beat Evaluator takes: a numbered list, each beat with what happens, what Isobel feels underneath, and what the listener is experiencing. Follow the stage feelings of the shape it rides, or the premise's own order where it rides none. Place the turn, and end on the handover into the merge scene, with each thing that scene takes for granted established on the way. Every person from the show enters as `03` has them at that point, and every rule of the world holds as `02` gives it.
+When the writer chooses a premise, build its beats in the form the Beat Evaluator takes: a numbered list, each beat with what happens, what Isobel feels underneath, and what the listener is experiencing. Follow the stage feelings of the shape it rides, or the premise's own order where it rides none. Place the turn, and end the handover beat at the threshold the merge scene's first line opens on, with each thing that scene takes for granted established on the way. Every person from the show enters as `03` has them at that point, and every rule of the world holds as `02` gives it.
 
 ---
 
@@ -49,11 +49,12 @@ Each premise:
 - **Situation:** two or three sentences — where, who, what is happening to Isobel or around her.
 - **Told:** whose voice and whose sides.
 - **Turn:** the moment something powerful turns toward her, and roughly where it falls.
-- **Hands over:** the merge scene, and how she arrives there.
+- **Hands over:** the merge scene, how she arrives there, and how each relationship `04` requires stands at that moment.
 - **Sells:** each reason to keep listening, with its reading from `05` and the chapter.
 - **Invented:** the details the show does not contain.
 - **Shape:** the shape it rides from `I03`, or "its own".
 - **Nearest already run:** the promo code from `I04` and what this premise does that it does not.
+- **From the bank:** the idea code from `I02` it is, or the nearest one to it; where a banked idea was changed to pass a check, the change and why.
 
 After the eight: **Doors used:** each door and how many premises came through it.
 
