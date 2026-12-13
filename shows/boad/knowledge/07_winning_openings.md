@@ -15,6 +15,14 @@ in, and each is tagged with the promise that lost them; `05_true_to_show.md` hol
 
 ## The opening that is true to the show
 
+**The manner to write from.** RCPI8818 is the one opening on this show that kept its listeners, so it is
+the manner a new opening is written in: first person, past tense, close inside Isobel; scenes played as
+they happen rather than summarised; its pace; how its last beats reach the handover. The facts are the
+writer's beats. Every line its example path in `09_opening_shapes.md` marks *[drop]* or corrects stays out,
+and the two seams `09` names — the pendant lost twice, the sale heard as news in scene 1 — are not carried
+over. The other twelve openings below are read for craft only — how a scene is staged, how a hook is
+placed — never for what they promise.
+
 ### RCPI8818 — Bride Auction
 
 **CPI** $3.34 on $113.69 spend · **PS that ran:** PS 1 · **Beats in the opening:** 14 · **Damon in the opening:** threat

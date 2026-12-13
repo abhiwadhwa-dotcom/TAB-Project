@@ -82,6 +82,9 @@ back past chapter 20, or never gives it (`05_true_to_show.md`).
   to fear from him."* It names no secret, but promises a power in her that the first twenty episodes do
   not show her using.
 
+**What a destiny PS goes with.** It points at something inside her. No shape in `09_opening_shapes.md`
+is built on that; the opening it sets up is one that sells what the show holds back.
+
 ## What separates them
 
 The situation PS ends on the person coming for her. Every destiny PS ends on something inside her. The

@@ -72,3 +72,20 @@ jailed (ch 84).
 
 A voice (ch 14); a glowing woman (ch 64); a named guide (ch 76); revealed as her dead grandmother
 (ch 94).
+
+## What an opening is checked for, between people
+
+An evaluation reads each submitted opening for these, at its handover.
+
+1. **Gareth's hold.** Gareth is established as her uncle who murdered her parents and sits on her father's
+   throne, and her brother as alive and out of reach. For a handover at scene 3, his life is also
+   established as what binds her; scene 1 delivers that threat itself, so an opening handing in at scene 1
+   or 2 need not.
+2. **Established by an event.** Each load-bearing relationship is carried by something that happens, not by
+   narration telling the listener who these people are.
+3. **Damon unsoftened.** The Dragon King reaches the base as the feared king whose brides die, his hatred
+   for her unsoftened, the two of them not yet met. Base scene 3 delivers his hatred on first meeting; an
+   opening that has him meet her, speak to her or lean toward her spends it. The same holds for anyone the
+   base introduces after the merge scene: Lira (scene 6), Selene and the council (scene 7).
+4. **The listener ahead.** What the listener holds that Isobel does not, and which beat installs it. In
+   *Bride Auction* the listener learns the sale with her; level with her is that shape, not a gap.

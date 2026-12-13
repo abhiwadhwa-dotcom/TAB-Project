@@ -71,6 +71,16 @@ Every question is about the body of the opening — its beats from the first lin
 
 ---
 
+## Where a shape's evidence stands — four states
+
+Report the named shape in one of these, from its status line in `09_opening_shapes.md`:
+- **Ran here and kept its listeners** — *Bride Auction* (RCPI8818; it also ran in four promos that lost
+  theirs).
+- **Borrowed, and run here only in promos that lost their listeners** on what they sold — *The stolen
+  throne*, *Two threads closing*.
+- **Borrowed and not run here** — *The price already taken*, *The Retrieval*.
+- **No shape.**
+
 ## When two shapes remain
 
 Name both, and name the one question that would decide between them. Never pick by weight — there are
@@ -84,7 +94,9 @@ run the rest of the evaluation on what holds for every shape here, from `09_open
 - the opening has a turn of its own before the handover;
 - nothing in the PS or the opening sells what episodes 6–20 do not give (`05`).
 
-A new shape is not a fault.
+A new shape is not a fault. Its faults are read from the faults tagged *(this show)* across the five
+lists in `09`, and `05`'s "Claims that broke the promos that lost their listeners"; its *Not a fault on
+this show* list is *Bride Auction*'s, the one built on RCPI8818's own moves.
 
 ## Where each shape's evidence stands
 

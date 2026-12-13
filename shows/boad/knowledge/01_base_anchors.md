@@ -20,6 +20,19 @@ handover. Everything from the handover on is base and is not part of the evaluat
 in order. Three scenes in order confirm it. A base scene retold in the writer's own words is still
 that scene — it is recognised by its situation and the turn inside it, not by its wording.
 
+## Where the handover falls — how each case is read
+
+- **Scene 1.** The shapes in `09_opening_shapes.md` describe this case: their *Handover* stages are a walk
+  to the throne room.
+- **Scene 2 or 3.** The handover is read against that scene's *What it takes for granted* list below and its
+  first line (`11_writing_rules.md`, habit 5), in place of a shape's *Handover* stage.
+- **Past scene 3.** The opening has replaced more of the base than the one opening that kept its listeners.
+  The writer is asked to confirm; the handover is then read against the last merge point the opening has
+  passed through, and the base scenes it has rewritten are reported.
+- **Partway into a scene.** The scene is named; everything the opening retells from it counts as the
+  writer's own text. The opening is read against that scene's list, and in place of habit 5, against the
+  first base line it hands to: what that line reports, the opening may spend.
+
 ---
 
 # The base — scenes in order

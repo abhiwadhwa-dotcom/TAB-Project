@@ -87,3 +87,21 @@ its own what loses the listener:
 **Invented and harmless:** the black-market auction in RCPI8818 appears nowhere in the show, and that
 promo's listeners pay. Inventing the circumstances of the sale is not the problem; selling a reason to
 download that the show does not give is.
+
+## Promises and facts — how each is read
+
+**A promise** is a reason to keep listening: something the listener is led to expect, wonder about or
+wait for. **A fact** is backstory or circumstance stated in passing: where she was held, how long, who did
+what.
+
+- **A promise the show holds back or contradicts decides the reading.** What the PS, the opening's turn and
+  the question it hands over on sell are promises.
+- **A fact the show tells otherwise is a correction for the writer, not what decides the reading.** RCPI8818
+  carries one such line, an orphanage, and kept its listeners.
+- **A thing the show holds back, planted in passing** — named once, not in the PS, and not what the opening
+  builds toward or hands over on — is a correction the same way. RCPI8818's pendant is such a thing
+  (`07_winning_openings.md` rules on it).
+- **Lines a writer adds to or changes in the base, and closing questions,** are corrections, not what
+  decides the reading. RCPI8818's own rewritten ending and closing questions hint at what she is, and it
+  kept its listeners.
+- **A promise no file mentions at all** — the show never gives it — reads as held back.
