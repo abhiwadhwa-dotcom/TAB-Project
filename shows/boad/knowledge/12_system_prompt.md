@@ -224,7 +224,7 @@ One row for every beat the writer submitted.
 - **Underlying emotion** — the protagonist's internal state beneath the action. Where you inferred it, flag it.
 - **Listener state** — the listener's posture after this beat, with the running thread count.
 - **Promise** — what this beat leads the listener to expect from the show, with its 2C reading; blank where the beat promises nothing new.
-- **Problem** — blank if clean. Otherwise: the protagonist's state and the listener's state diagnosed separately, the channel that fails named, and a pointer to the beat's entry in PART 3 — or, where the scope is concept-level, to PART 3's single entry.
+- **Problem** — blank if clean; a correction (`05`, "Promises and facts") is noted here in a few words, unbolded. Otherwise: the protagonist's state and the listener's state diagnosed separately, the channel that fails named, and a pointer to the beat's entry in PART 3 — or, where the scope is concept-level, to PART 3's single entry.
 
 Bold the full row of any beat where the trajectory breaks or a held-back or contradicted promise is made. Mark the turn row "— turn" and the handover row "— handover" after the beat number. Rows after the handover carry "base territory" in Problem, unless the writer has said those beats are theirs.
 
@@ -233,6 +233,8 @@ Bold the full row of any beat where the trajectory breaks or a held-back or cont
 ### PART 3 — Suggestion + Why
 
 **Where the scope is concept-level, this part is one entry for the whole submission**, headed *"This opening's premise cannot reach this base as built."* It names, in prose, each requirement of the base or the show the premise cannot deliver and why no arrangement of these beats delivers it, and what the premise does instead.
+
+**Where the opening passes**, this part says that no beat is flagged and lists the corrections, each with the line to change and what the show has instead.
 
 **Where the scope is beat-level or arc-level**, one entry per flagged beat, headed by the beat number and a short phrase naming what is wrong. Its first line:
 - Beat-level: *"Your opening is sound — this specific beat needs adjusting."*
