@@ -264,6 +264,27 @@ RCPI8818's own 14 beats (`07_winning_openings.md`, RCPI8818), edited in four pla
 
 ---
 
+### What every winner of this shape does
+
+**Borrowed.** Read from TAB's three winners of this shape (RCPI1626, RCPI2173, RCPI2174 — one story told three times) and rewritten in this show's terms. Not yet confirmed by a winner on this show. TAB's list has 24 items. Fourteen have a counterpart here and are folded into the 12 below. The other 10 are about a rival already engaged to the hero, and this show has no such person.
+
+1. **The story is told from outside before she is named, then she claims it as hers.** Here: a princess of Valmere watched her uncle murder her parents — then *"I was that princess."*
+2. **Being kept alive is told as captivity, not mercy.** Here: Gareth did not spare her; he kept her.
+3. **Isobel is the only developed character.** Every beat before the turn is hers, and she is the feeling in every one.
+4. **Few people are named, and most never share a scene with her.** Here: Isobel, Gareth, Myron and the Dragon King. Gareth, Myron and the Dragon King are told, never on the page with her.
+5. **The person behind the danger never appears in it.** The guards carry out the night's danger; Gareth is named as its source and never seen.
+6. **The only relationship played out with her on the page is her prayer.** The guards come as a group with no names; everyone else is told.
+7. **Nothing answers her in words.** The only response is the room — in the example path, the torch gutters.
+8. **She runs herself down before she asks.** An apology for asking at all, then a recital of what she has become: a daughter who could not save her mother, a sister who could not follow, a princess in rags.
+9. **She keeps asking though nothing has ever answered, and that is where the listener commits to her.**
+10. **Her want is made as small as she can make it, then priced at everything.** Here: Myron alive, and her own life offered for it.
+11. **The listener learns before she does that the price was already taken.** Here: she had already been sold to the Dragon King. This gap is the whole of the handover.
+12. **At the turn the beat carries the narrator's knowledge, not her feeling.**
+
+**Where its winners differ — choices, not rules.** Translated from TAB's list, keeping only what has a counterpart here: whether the guards are said to be Gareth's on the night they come; whether one beat of tentative hope comes between the prayer and the look-ahead (one of the three TAB winners has it); how far past the look-ahead the opening runs.
+
+---
+
 ### Stages
 
 #### Opening (beats 1–4)
@@ -280,6 +301,9 @@ RCPI8818's own 14 beats (`07_winning_openings.md`, RCPI8818), edited in four pla
   - Gareth sits on her father's throne in her father's crown — `01_base_anchors.md` scene 1.
   - She narrates in the first person — `03_characters.md`, Isobel; `06_show_prose.md`. The snap from outside telling into her voice is this shape's own device, not the show's.
   - Invented and harmless: the line "He didn't spare me. He kept me." The opening states no reason she is kept; the show does not either until the sale (`03_characters.md`, Gareth, ch 1).
+- *Illustrative paths* — borrowed from TAB's RCPI1626 and RCPI2173 (one story), rewritten for this show; not yet run here.
+  - **The outside telling snaps into her voice.** It opens as a story about a princess of Valmere and, without warning, becomes *"I was that princess."* The listener learns mid-telling that they are hearing from the girl it happened to, so the murders land as her memory rather than a legend. In TAB the snap comes mid-sentence; here it can be a sentence of its own.
+  - **The months are felt, not watched.** The dungeon months take a beat or two — starvation, beatings, Gareth on her father's throne — specific enough to be real, too quick to become scenes. The listener carries the weight of the time, so the night that follows feels like the end of a long silence. In TAB it is nineteen years; here it is months, because the show says months (ch 1).
 
 #### Middle (beats 5–9)
 
@@ -292,6 +316,10 @@ RCPI8818's own 14 beats (`07_winning_openings.md`, RCPI8818), edited in four pla
   - The show has gods only as oaths — *"Gods help me, I knew what was waiting for me."* (ch 4) — and no god acts or answers in chapters 1–20; she prays, as she does in base scene 8, and nothing answers. The only presence that will later call her is a voice first heard ch 14 and named far later — `05_true_to_show.md`, held-back table ("The voice calling her": ch 14, named ch 76); `03_characters.md`, Later arrivals. So she prays to no named power and nothing answers.
   - The beating — `01_base_anchors.md` scene 2 (*"the marks of starvation and beating"*). The beating on this particular night is invented and harmless, in the way `05_true_to_show.md` allows ("Invented and harmless").
   - She has no ally — `04_relationships.md`, What must be true ("no ally").
+- *Illustrative paths* — borrowed from TAB's RCPI1626, RCPI2173 and RCPI2174 (one story), rewritten for this show; not yet run here.
+  - **The danger is withdrawn, not beaten.** The night's danger rises to its worst and then goes away by the guards' choice. She wins nothing. The listener is left uneasy rather than relieved, and her position is unchanged. In TAB the danger is a supernatural chase that pulls her towards the temple; that part does not make the trip, because anything that answers to what she is sells what this show holds back (`05_true_to_show.md`). Only the withdrawal comes across.
+  - **She apologises before she asks.** Her prayer opens with shame at asking at all. Everything after it reaches the listener as a small ask from someone who expects to be refused, which is what makes the price, when it comes, land hard.
+  - **She asks into silence, meaning it.** She is not performing devotion; she believes no one is listening. Her sincerity is at its height because she has no idea the answer has already been given, and that is what turns the look-ahead from information into a blow.
 
 #### Run-up (beats 10–12)
 
@@ -306,6 +334,10 @@ RCPI8818's own 14 beats (`07_winning_openings.md`, RCPI8818), edited in four pla
   - Five brides before her died — `03_characters.md`, Damon ("five dead brides behind him"); `02_world_rules.md`, The Trial by Fire (five princesses died, ch 3, ch 5). The opening says only that they did not live, not how.
   - The Dragon King is feared and awaited — `01_base_anchors.md` scene 3.
   - The listener leaves wanting to know whether Myron will be safe — advanced through episodes 6–20 — `05_true_to_show.md`, "Will her brother be safe?"
+- *Illustrative paths* — borrowed from TAB's RCPI1626, RCPI2173 and RCPI2174 (one story), rewritten for this show; not yet run here.
+  - **The look-ahead gives the buyer at his worst.** The narration jumps ahead of her and gives the listener the man the price went to at his worst. In TAB he speaks one contemptuous line of his own; here he is given by what has happened to his brides — five before her, none lived — and is not given a voice, because his hatred arrives in base scene 3 and nothing before it may soften or spend it (`04_relationships.md`, What must be true).
+  - **The answer comes from inside what destroyed her.** The sale is her uncle's bargain: the man who killed her parents is the one who set her price. In TAB the hero is already engaged to a woman of the pack that tormented the heroine; here Gareth plays that part. The listener sees that what she prayed against and what she has been given are the same hand.
+  - **One beat of "maybe" before the blow.** *(One of the three TAB winners, RCPI2173.)* Between the prayer and the look-ahead, the narrator allows a single tentative hope — in example wording, *"Maybe someone heard."* The next beat answers it with the sale. The listener feels the hope for one beat before it turns. Nothing answers her in this beat; it is the narrator's hope, not a reply.
 
 #### Handover (beat 13)
 
@@ -317,6 +349,9 @@ RCPI8818's own 14 beats (`07_winning_openings.md`, RCPI8818), edited in four pla
   - She is brought before the throne as a prisoner from the dungeon — `01_base_anchors.md` scene 1.
   - She and Damon are strangers, or as good as, when the base begins — `04_relationships.md`, What must be true.
   - Nothing in the opening makes the listener hope Damon will love her; his hatred must arrive unsoftened — `04_relationships.md`, What must be true ("not softened by anything before it"); his hatred holds through ch 20 — `05_true_to_show.md`, "Will Damon's hatred turn?"
+- *Illustrative paths* — borrowed from TAB's RCPI1626, RCPI2173 and RCPI2174 (one story), rewritten for this show; not yet run here.
+  - **She takes no step towards it.** Nothing she does moves her towards the throne room. In TAB nobody fetches her at all; here the base opens with her dragged before the throne (`01_base_anchors.md`, scene 1), so she is fetched — but by guards, on someone else's order, while she is doing nothing to meet it.
+  - **She arrives with no feeling pointed at the buyer.** At the handover she gives no thought to the Dragon King: no dread of him, no curiosity, nothing. Her fear is of the room and of Gareth. The plainer her state, the harder the throne room lands.
 
 ---
 
