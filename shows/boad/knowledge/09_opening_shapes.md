@@ -1,9 +1,18 @@
 # Opening shapes — Bride of a Dragon
 
-**What this file is.** The shapes a promo's opening can follow before the show's base takes over, each
-stage by stage: what the listener feels, what Isobel feels, who stands where, what must be true when the
-stage ends, and what the stage tells the listener, checked against the show. Each ends in an example
-path, beat by beat.
+**What this file is.** The shapes a promo's opening can follow before the show's base takes over. Each
+shape carries the same sections in the same order: its status; the shape in one paragraph; how it
+differs from its neighbours; what every winner of the shape does, and where its winners differ; its
+stages, each with what the listener feels, what Isobel feels, who stands where, what must be true when
+the stage ends, what the stage tells the listener checked against the show, and illustrative paths —
+the ways winners have played that stage; the turn; the handover; what breaks it; and an example path,
+beat by beat.
+
+**Borrowed and confirmed.** In a shape borrowed from *The Alpha's Bride*, the checklist and the paths
+are read from TAB's winners and told in this show's world; each names the TAB scripts it comes from and
+is marked as not yet run here. Where a TAB move depends on something this show does not have — a rival
+engaged to the hero, a mate recognised by scent, a power in her blood — the path is marked *not carried
+over* with the reason. A borrowed item becomes this show's own when a winner on this show plays it.
 
 **Where the evidence comes from.** One shape ran on this show and kept its listeners (*Bride Auction*,
 RCPI8818 — one script). Four are borrowed from *The Alpha's Bride* and rebuilt in this show's terms. Two of
@@ -49,11 +58,32 @@ listener waits with her for the Dragon King's men, so the throne room arrives as
 are leaning toward. Nothing in it explains what Isobel is; the turn is the show's own premise arriving
 early: the Dragon King takes her.
 
+**How it differs from its neighbours.** Every shape in this file builds to the same turn, the Dragon King taking her. This is the only one in which the sale happens in public with Isobel present, hearing herself sold. *The Retrieval* uses the same device for its turn — the Dragon King's envoy in black armour, before scene 1 — but she sees him from hiding, at the end of her own chase.
+
+---
+
+### What every winner of this shape does
+
+**From this show.** One winner: RCPI8818. Every item below is what that one script does; a second winner may show that some of them are choices rather than rules.
+
+1. **It opens blind, inside her terror,** hooded and bound, before she or the listener knows where she is (beat 1).
+2. **Her humiliation peaks before anyone tells her who did this to her** (beats 2–4).
+3. **Gareth is named, and the murders and the stolen throne are told, in one backstory beat** (beat 5).
+4. **Gareth watches the door, not the bids** — a question is set for the listener: who is he waiting for? (beat 9).
+5. **The Dragon King arrives first as rumour, then through an envoy.** Damon himself is never in the room and never speaks (beats 8, 10–11).
+6. **The turn is the Dragon King claiming her,** past the middle (beat 10 of 14).
+7. **The threat gets a name and a mechanism straight after the turn:** the Trial by Fire, and the brides who died in it (beat 11).
+8. **Nothing in it explains what she is.**
+9. **She is sent back to the cell with nothing,** the last thing of her family gone (beat 13).
+10. **It ends with her waiting, and the listener leaning into the next scene** — footsteps approaching (beat 14).
+
+**Where its winners differ — choices, not rules.** One winner, so nothing yet.
+
 ---
 
 ### Stages
 
-### Opening — beats 1–4 (blind on the platform, hood ripped away, mocked)
+#### Opening — beats 1–4 (blind on the platform, hood ripped away, mocked)
 
 - *The listener* — sits in the dark with her, then sees the room she is sold in. By the end feels the
   violation and the shame on her behalf and wants someone to stop it.
@@ -76,8 +106,9 @@ early: the Dragon King takes her.
   - The black-market auction itself appears nowhere in the show and is harmless: inventing the
     circumstances of the sale is not what loses listeners — `05_true_to_show.md`, Invented and
     harmless.
+- *Illustrative paths* — one so far: RCPI8818's own, beats 1–4 in the example path below. Paths from further winners on this show go here.
 
-### Middle — beats 5–9 (Gareth seen, the backstory, the pendant, the bidding, the Drakovia rumour)
+#### Middle — beats 5–9 (Gareth seen, the backstory, the pendant, the bidding, the Drakovia rumour)
 
 - *The listener* — has a villain to hate and stakes that widen to a stolen kingdom and a missing
   brother; feels the dread deepen as they learn the sale was planned. By the end is asking one
@@ -110,8 +141,9 @@ early: the Dragon King takes her.
     pendant (`01_base_anchors.md`, How the base ends). A promo that keeps the show's ending drops the
     pendant from the opening; one that keeps RCPI8818's ending trims "grandmother's" and "years ago" from that line (the show says months, ch 1).
     (`07_winning_openings.md`, RCPI8818, Ahead of the show, and harmless here).
+- *Illustrative paths* — one so far: RCPI8818's own, beats 5–9 in the example path below. Paths from further winners on this show go here.
 
-### Run-up — beats 10–12 (the doors open, the envoy bids for King Damon, the gavel falls)
+#### Run-up — beats 10–12 (the doors open, the envoy bids for King Damon, the gavel falls)
 
 - *The listener* — feels the power in the story turn toward her: the question of the buyer is
   answered, and a bigger fear opens. By the end feels her fate sealed, resents Gareth, and dreads what
@@ -134,8 +166,9 @@ early: the Dragon King takes her.
   - When they meet, Damon's hatred for her is personal and immediate, for her father's crime, and must
     not be softened by anything before it — `04_relationships.md`, What must be true when the base
     begins. This stage keeps him at the distance of an envoy, so nothing softens it.
+- *Illustrative paths* — one so far: RCPI8818's own, beats 10–12 in the example path below. Paths from further winners on this show go here.
 
-### Handover — beats 13–14 (back in the cell, the pendant gone, footsteps)
+#### Handover — beats 13–14 (back in the cell, the pendant gone, footsteps)
 
 - *The listener* — grieves with her, then leans forward: the Dragon King who bought her is already on
   his way.
@@ -150,6 +183,7 @@ early: the Dragon King takes her.
     `01_base_anchors.md`, scene 1, "a prisoner from the dungeon".
   - She is a captive bride with no ally — `04_relationships.md`, What must be true when the base
     begins.
+- *Illustrative paths* — one so far: RCPI8818's own, beats 13–14 in the example path below. Paths from further winners on this show go here.
 
 ---
 
@@ -864,6 +898,23 @@ Quoted lines in this path are example wording for a writer to build from, not te
 
 ---
 
+### What every winner of this shape does
+
+**Borrowed.** Read from TAB's four winners of this shape (RCPI3249, RCPI3362, RCPI3798, RCPI4272 — two separate stories) and rewritten in this show's terms. Not yet confirmed by a winner on this show. In TAB the second thread is the hero being drawn to a mate he cannot name, or a cosmic bond forming on both sides at once. Here the second thread is a bargain: the Dragon King hears whose daughter is offered and accepts her out of hatred. TAB's list has 10 items; eight come across, two of them re-aimed. Two do not: both are about a rival who holds the seat meant for the heroine and never learns she is the hero's mate, and this show has no such rival and no mate secret in its opening.
+
+1. **The one who torments her on the page does it with his hands, not only in words.** Here: the jailer's beating.
+2. **Her loss of everything is set down in the first two beats.** Here: her parents killed, her father's throne taken, months in a cell. (TAB also makes her wolfless; that half has no counterpart.)
+3. **The peak of her suffering is a beating by the man who holds her,** and it comes after the bargain is struck.
+4. **The two threads are cut together, and the listener is ahead of her on how they connect.**
+5. **Damon speaks about her to a named third party, never to her.** *Re-aimed:* in TAB he voices his confusion about a mate he cannot place; here he voices his hatred of Alaric's daughter, to Kaelion.
+6. **The last beat sits inside her experience.**
+7. **The one who torments her is never given a feeling the listener shares.**
+8. **The listener holds a decisive fact about her that she does not.** *Re-aimed:* in TAB the fact is what she is — the hero's mate, the goddess's child, a change in her body. Here it is the bargain: she has been given to a king who hates her. What she is stays held back (`05_true_to_show.md`, held-back table).
+
+**Where its winners differ — choices, not rules.** Translated from TAB's list: who the tormentor on her side is and what he is to her; whether he has a history with her; whether the opening starts on her side or on the Drakovia side; how many times it cuts away. One TAB choice is closed here: in TAB the leads may meet at the last beat; on this show they meet in base scene 3 and not before.
+
+---
+
 ### Stages
 
 #### Opening — her story, then the first cut away
@@ -878,6 +929,13 @@ Quoted lines in this path are example wording for a writer to build from, not te
   - Gareth sits on her father's throne. (`01_base_anchors.md`, scene 1)
   - She wants to survive, protect her brother and make Gareth pay. (`03_characters.md`, Isobel, ch 1)
   - Gareth sells her to Damon for peace and his own throne. (`03_characters.md`, Gareth, ch 1) The envoy scene is an invented circumstance of that sale. `05_true_to_show.md` ("Invented and harmless") clears that kind of invention when nothing is sold on it.
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **Months of the same, then the cut.** *(TAB: RCPI3249, RCPI3362.)* Her side is set down as a state she has been in for a long time — here, months in the cell — so the first cut away lands as change arriving after a long stillness. In TAB the stillness follows a former mate's rejection; that part has no counterpart here.
+  - **The narrator announces the second thread before showing it.** *(TAB: RCPI3798, RCPI4272.)* Inside her scene the narration steps outside her and says that elsewhere her fate is moving — in example wording, *"Far from here, in Drakovia, a man was saying my father's name."* Then the cut shows it. The listener is waiting for the second thread before they see it. In TAB the announcement is of a mate bleeding in a bond ritual; only the device comes across.
+  - **Open on the Drakovia side, before she is on the page.** *(TAB: RCPI3798.)* Beat 1 is the envoy kneeling before the Dragon King; Isobel enters at beat 2 or 3. The listener meets the danger before the girl it is aimed at. In TAB the first beat is a seer warning the hero; here it is the offer itself.
+  - **Not carried over: a bond forming on both sides at once.** *(TAB: RCPI3798, RCPI4272.)* In TAB both leads go through rituals at the same moment and she feels his in her bones. That is a pull between them before they meet, and something stirring in her body — both held back on this show.
+  - **Not carried over: his wolf reacts to her and he cannot name why.** *(TAB: RCPI3249, RCPI3362.)* This is the scent moment. Damon has no pull towards her here; he has hatred.
+  - **Not carried over: she sees something she should not have.** *(TAB: RCPI3249, RCPI3362.)* In TAB she witnesses the rival's secret affair and becomes a danger to her. A secret she holds against her tormentors is a question this show's episodes 6–20 do not take up (`05_true_to_show.md`, What episodes 6–20 deliver).
 
 #### Middle — the second story locks onto her
 
@@ -891,6 +949,11 @@ Quoted lines in this path are example wording for a writer to build from, not te
   - Five brides died before her. (`03_characters.md`, Damon: *"five dead brides behind him"*; `02_world_rules.md`, The Trial by Fire, ch 3 and ch 5) The Trial itself is not named, so the trial reveal in base scenes 6–7 is left to the base.
   - "She will pay for her father's sins" stays inside what Damon himself says in base scene 3: that she will pay for her father's sins with her life. (`01_base_anchors.md`, scene 3) It does not go on to say that he means to keep her for use. That is held back until ch 5 and ch 60. (`05_true_to_show.md`, table)
   - Isobel herself learns why Damon hates her from Lira in base scene 6. (`01_base_anchors.md`, scene 6) The opening gives it to the listener only.
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **The bargain locks the collision in.** *(TAB: RCPI3798, RCPI4272.)* In TAB the worn-out hero agrees to marry the rival for an alliance, and the narration reveals his bride is the woman who has been destroying his mate. Here Damon agrees to Gareth's offer, and the listener knows the man he is dealing with is the man who has been starving her. The meeting is now certain, and it is set up by the very people who hurt her. Damon agrees out of hatred, not weariness — that is what this show's base scene 3 delivers.
+  - **Not carried over: he catches her scent and someone pulls her away.** *(TAB: RCPI3249, RCPI3362.)* This is the scent moment itself. On this show he does not see her before scene 3.
+  - **Not carried over: he turns the rival away, faithful to a bond he cannot name.** *(TAB: RCPI3249, RCPI3362.)* This makes him loyal to her before they meet, which softens the hatred the base opens on.
+  - **Not carried over: both of them lose hope at once.** *(TAB: RCPI3798, RCPI4272.)* In TAB both leads give up on a prophecy at the same time. Damon is not looking for her here, so there is nothing on his side to lose hope in.
 
 #### Run-up — her lowest point, with the bargain already struck
 
@@ -902,6 +965,10 @@ Quoted lines in this path are example wording for a writer to build from, not te
   - Months of starvation and beating. (`01_base_anchors.md`, scene 2: *"the gauntness that months of near-starvation had carved into my face"*; `03_characters.md`, Isobel, ch 1) The show does not say who beats her. A jailer is an invented circumstance, harmless under `05_true_to_show.md` ("Invented and harmless").
   - She defies him. Defiance is who she is. (`03_characters.md`, Isobel: *"Or the next time you raise your hand, I will break it."*, ch 16)
   - No ally. (`04_relationships.md`, "What must be true": *"no ally"*)
+- *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
+  - **The beating is worse than usual, and she did nothing to cause it.** *(TAB: RCPI3249.)* The man who holds her comes in and the violence is sudden and beyond what she is used to, set off by his own temper rather than anything she did. Coming straight after the bargain, it lands as the moment the listener can no longer bear knowing what she does not. The example path has her defy him first; this is the other way to play it.
+  - **Her mind goes quiet at the bottom.** *(TAB: RCPI3249.)* As the beating ends, her inner voice drifts somewhere strange and calm — in example wording, *"If this is dying, it's quieter than I thought."* The listener cannot tell how badly she is hurt and needs the next beat. Here the guards then come for her, because the base opens with her dragged before the throne; in TAB the opening ends on that thought.
+  - **Not carried over: she wakes changed.** *(TAB: RCPI3798, RCPI4272.)* In TAB she wakes in a hospital and finds her eye violet and her hair streaked silver, or power in her hands. A change in her body is the claim that lost this show's listeners (`05_true_to_show.md`, Claims that broke the promos).
 
 #### Handover — the throne room
 
@@ -912,6 +979,7 @@ Quoted lines in this path are example wording for a writer to build from, not te
 - *True to the show* —
   - Scene 1 opens on her dragged before the throne from the dungeon, with Gareth on her father's throne. (`01_base_anchors.md`, scene 1)
   - Gareth holds her through her brother's life. (`03_characters.md`, Gareth, ch 1)
+- *Illustrative paths* — none carried over. TAB's winners of this shape hand over into a base that keeps the two threads apart for a long while. This show's base brings her into the throne room at scene 1 and Damon at scene 3, so this stage is this show's own.
 
 ---
 
