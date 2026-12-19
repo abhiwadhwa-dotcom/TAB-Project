@@ -21,9 +21,8 @@
 7. **Closes the loop at the rejection and picks up after it, without telling it twice.** Midnight, the bonds revealed, Marc's face going cold — and then *"Now his words were finished, and so was the bond."* (beat 10).
 8. **Strips her further once the loop closes.** Cora rips the rag from her face, shreds it, and the ballroom gasps at the scar (beat 11).
 9. **Puts the turn inside Merida, unnamed.** A voice she has never heard — *"Chin up, little moon."* — gives her the strength to lift her chin and walk (beat 12). It is never said what the voice is.
-10. **Keeps Darian out of the opening entirely.** He is not seen, sensed or named before the handover (`results/winners.json`: hero in the opening, absent).
+10. **Keeps Darian out of the opening entirely.** He is not seen, sensed or named before the handover (`07`: hero in the opening, absent).
 11. **Ends on a last small humiliation on her way out, not on a rescue.** Marc toasts *"To my real mate"* and does not watch her go (beat 13); halfway to the doors she bends for the biggest scrap of her rag, the only cover she has left (beat 14).
-12. **The PS opens on the same moment the opening loops around — her acceptance — and promises what waits beyond the doors.** *"“I, Merida Cooper of the Lunarstone Pack, accept your rejection.” The words left her lips, and tears from her eyes."* … *"But she had no idea, beyond those doors waited an Alpha powerful enough to make every wolf in that ballroom bow before him, and he would do anything to keep her."*
 
 **Where its winners differ — choices, not rules.** One winner so far; there are no choices to compare yet.
 
@@ -37,7 +36,7 @@
 - *Merida* — enters stunned and humiliated, the bond still pulling at her; under the chant she half-believes she deserves it. She turns to defiance through fear — if the bond breaks, she breaks it — and ends in physical agony held down by dignity: she grips a table but does not fall.
 - *Who stands where* — Marc holds the bond and speaks the formula; the whole Lunar Ball takes his side; her family stands in the crowd — Gerry chanting, Monique and Mabel laughing, her mother looking away, her father unmoved. Cora is beside Marc. Darian is absent.
 - *Leaving the stage* — the rejection is spoken and accepted and the bond has broken; the listener has been told she is cursed and wolfless and that her family is against her; the jump back in time is announced.
-- *True to the show* — a mate is rejected by a spoken formula in public and the bond snaps (`02_world_rules.md`, ch 1); Marc Harris is the future Beta of Lunarstone and her fated mate (`03_characters.md`, ch 1); at sixteen the curse took her wolf and left a crescent mark on her shoulder (`02_world_rules.md`, ch 1; base scene 4); Gerry, Monique and Mabel are her brother and sisters and mock her (`03_characters.md`, ch 1). Merida speaking the acceptance herself is not in the show and not against it — invented and harmless (`results/winners.json`, promises). She feels the bond tug and snap; the show later says a person without a wolf cannot feel the mate bond (`02_world_rules.md`, ch 56).
+- *True to the show* — a mate is rejected by a spoken formula in public and the bond snaps (`02_world_rules.md`, ch 1); Marc Harris is the future Beta of Lunarstone and her fated mate (`03_characters.md`, ch 1); at sixteen the curse took her wolf and left a crescent mark on her shoulder (`02_world_rules.md`, ch 1; base scene 4); Gerry, Monique and Mabel are her brother and sisters and mock her (`03_characters.md`, ch 1). Merida speaking the acceptance herself is not in the show and not against it — invented and harmless (`07`, promises). She feels the bond tug and snap; the show later says a person without a wolf cannot feel the mate bond (`02_world_rules.md`, ch 56).
 - *Illustrative paths* — from this show's RCPI8942.
   - **She speaks the acceptance.** *(RCPI8942.)* Marc's formula is the first line; the chant spreads *"like fire in dry grass"*; the curse is told as her own *"Maybe they were right"*; Marc folds his arms and waits for her to beg, and she answers with the formula in her own name. The listener gets a win the size of a breath inside total defeat — enough to cheer, not enough to hope.
 
@@ -96,7 +95,11 @@ Beat 12 of 14. With the rag torn away and her knees about to give, a voice from 
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_4.md`). No losing opening on this show sits on this shape, so no fault on its list has been made by one. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_4.md`). No losing opening on this show sits on this shape; the faults below are about the base, made by losing openings that hand over in scene 4. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+
+- **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
+- **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose before the ball.
 
 #### Not a fault on this show — a winner of this shape does it
 

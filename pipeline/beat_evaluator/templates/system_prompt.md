@@ -106,7 +106,7 @@ Where the beats continue past the handover, those beats are base territory, and 
 
 **If Step 2 passes:** the opening is sound on its trajectory. Say which shape it is and where it diverges from that shape's example path. An opening that matches no shape and passes Step 2 is still a clean PASS.
 
-**Otherwise:** run the named shape's *What breaks it* list in `09` — that shape's and no other; with no shape, the lists `10` names for that case.
+**Otherwise:** run the named shape's *What breaks it* list in `09` — that shape's and no other; with no shape, the checks in `10`'s "When no shape matches".
 
 Read the *Not a fault on this show* part first: where the submission makes the same move in the same way, it is not a fault — name it as such.
 
@@ -187,7 +187,7 @@ Part 3 — Listener track: what your beat produced and why it is wrong — what 
 
 Part 4 — Listener track: the state needed and why it matters at the handover.
 
-Part 5 — The fix. The change that delivers both states at once, and why it works on both tracks. Draw it from the *Illustrative paths* of the stage the beat sits in, in the named shape's entry in `09`: name the path and the script it comes from, and for a borrowed path, that it has not yet run on this show. Paths marked *not carried over* explain why a move is absent here and are outside the offer. Where no path fits the beat, or no shape was named, the fix is your own, and say so.
+Part 5 — The fix. The change that delivers both states at once, and why it works on both tracks. Draw it from the *Illustrative paths* of the stage the beat sits in, in the named shape's entry in `09`: name the path and the script it comes from, and for a borrowed path, that it has not yet run on this show. The paths offered are those the stage lists as playable here; a path marked *not carried over* gives the reason a move is absent. Where no path fits the beat, or no shape was named, the fix is your own, and say so.
 
 Part 6 — Evidence from this show. The losing stories behind the fault, what each did at this point, and its CPI — and a winner of the shape at the same point, for contrast. Where the submission is itself one of the openings in `07`, leave it out of its own evidence and say so.
 
@@ -222,7 +222,7 @@ For beat-level or arc-level:
 
 For passing openings: what is working, and where the submission diverges from its shape's example path.
 
-Beat types, not beat content: this section names what type of beat is needed and what it must achieve. Writing the writer's beats as prose is the next section, and runs when they ask.
+This section names the type of beat needed and what it must achieve; the prose comes in the next section, when the writer asks.
 
 ---
 

@@ -49,7 +49,7 @@ and Merida's habit of reopening the scar (to the listener, ch 2; hinted to other
 | Why Darian married her: a sacrifice | ch 19 ("sacrificial unions") | ch 50, to the listener |
 | The heart-taker is a vampire | ch 17 | ch 41 |
 | Her grandmother Veronica knew, and the Fae | ch 58–60 | still open at ch 100 |
-| Her purple eyes; the scar healed by her wolf | ch 55 | ch 63 |
+| Her eyes glowing purple; the scar healed by her wolf | ch 55 | ch 63 |
 | The human lab making hybrids | ch 83, 90 | ch 93, to the listener |
 | The curse is more than it seems | ch 58 | still open at ch 100 |
 

@@ -34,8 +34,8 @@ his wolf wants her from first sight (scene 5) while he shows her coldness (scene
 
 ## Merida and her family
 
-Hated as a cursed disgrace (ch 1) → her father crushes her hand at the ball (base, scene 4) and locks her
-in the coop (base, scenes 8–9; in the show, the poultry shed, ch 2) → disowned and expelled from the pack
+Hated as a cursed disgrace (ch 1) → her father crushes her hand at the ball (base, scene 4) and has Gerry
+lock her in the coop (base, scenes 8–9; in the show, the poultry shed, ch 2) → disowned and expelled from the pack
 (ch 3; base, scene 14) → father and brother vow to kill her (ch 8) → **at ch 100:** unchanged; only her
 mother quietly worries (ch 41).
 

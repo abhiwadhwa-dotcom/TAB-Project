@@ -84,7 +84,7 @@ Blood, pack and the mate bond. A wolf belongs to a family and a pack, and losing
 Merida's father disowns her and expels her from the Lunarstone Pack in one breath (ch 3). Above both
 sits the mate bond the Moon Goddess reveals: Marc's rejection of it is a public ruin (ch 1), and the
 claim Darian makes in its place is first a matter of rank and possession — *"She belongs to me now."*
-(base, scene 6) — before his wolf names it a bond (ch 11).
+(base, scene 6) — before his wolf names it a bond — in the base itself (scenes 16, 23), and in the show at ch 11.
 
 ## Spelling
 

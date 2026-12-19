@@ -1,6 +1,6 @@
 ## 6. The answered prayer
 
-**Status.** *Borrowed from TAB's arc ROF-A, which rests on 1 distinct winning story there (RCPI1626, RCPI2173 and RCPI2174 are one story told three times). Not yet run on this show.* **Changed from every source winner of it:** in all three TAB winners the man who will claim her was sent by the Goddess and is already promised to another woman, and the listener learns that the answer to her prayer belongs to someone else. Here no one else holds a claim on him: before she prays he is under his father's order to leave tomorrow's Lunar Ball with a wife, he wants no wife, and the narration gives the Goddess no part in sending him. No source winner is without the promised rival, so there is no evidence the shape holds without one. This is the biggest risk in the rebuild. Three more things change. The story of her birth, which in TAB marks her as chosen, becomes the night the curse marked her, which marks her as condemned. The law that lets a pack kill its weakest becomes the curse read as the Goddess's judgment. The hunters of her own rank become her own brother and sisters. Her ask names Marc, where no TAB winner names a man. None of Lunar Curse's eleven winners hands over at scene 1. The only evidence on this show that scene 1 holds a listener is the base itself, run with no opening (NCPI5886, $4.33). Whether the shape wins with these changes is untested.
+**Status.** *Borrowed from TAB's arc ROF-A, which rests on 1 distinct winning story there (RCPI1626, RCPI2173 and RCPI2174 are one story told three times). Not yet run on this show.* **Changed from every source winner of it:** in all three TAB winners the man who will claim her was sent by the Goddess and is already promised to another woman, and the listener learns that the answer to her prayer belongs to someone else. Here no one else holds a claim on him: before she prays he is under his father's order to leave tomorrow's Lunar Ball with a wife, he wants no wife, and the narration gives the Goddess no part in sending him. No source winner is without the promised rival, so there is no evidence the shape holds without one. This is the biggest risk in the rebuild. Three more things change. The story of her birth, which in TAB marks her as chosen, becomes the night the curse marked her, which marks her as condemned. The law that lets a pack kill its weakest becomes the curse read as the Goddess's judgment. The hunters of her own rank become her own brother and sisters. Her ask names Marc, where no TAB winner names a man. One winner, RCPI8622 (shape 5), hands over at scene 1. The base itself, run with no opening, won once (NCPI5886) and appears among the losers three times (RCPI5668, RCPI5687, RCPI5927). Whether the shape wins with these changes is untested.
 
 **The shape.** The opening begins as the pack's story of a Cooper girl whose wolf never came, then snaps into Merida's own voice: that girl was her. Seven years of being kept like a stain go by in a line. On the night before the Lunar Ball her brother and sisters shift and hunt her through the woods for sport, and the danger rises to its worst and then fades without her beating it. She collapses at an old shrine of the Moon Goddess, the power that cursed her, and the climb from there is all inside her. She apologises for asking, recites what she is as fact, says she still believes, shrinks her ask to Marc keeping his promise, and prices it at everything. Nothing answers. Then the narration gets ahead of her. Across the territory, Alpha Darian, the most feared wolf alive, already has his father's order to leave tomorrow's Ball with a wife, and he wants no wife. The listener hands over into the Ball holding, alone, the knowledge that the man coming for her was set moving before she prayed and is not the one she prayed for.
 
@@ -10,7 +10,7 @@
 
 ### What every winner of this shape does
 
-**Borrowed.** Read from TAB's three winners of this shape (RCPI1626, RCPI2173, RCPI2174 — one story told three times), rewritten in this show's terms. Not yet confirmed by a winner on this show. TAB's list for this shape has 24 items. Sixteen have a counterpart here and are folded into items 1–2 and 4–17 below; three more (items 3, 5 and 6) come from the same source file's account of how the shape escalates, each shown there in all three winners. Eight are dropped. Seven are about the hero's promised rival — she has no tie to the heroine, no line, no want, appears only in the last beat, and the rivalry is never drawn — and this rebuild has no rival, because Darian has no betrothed and must find a wife at the Ball itself (`03_characters.md`, Darian, ch 2; `01_base_anchors.md`, scene 6). One is about a pack Alpha named once in the list of why she is hunted, and Lunar Curse has no such figure.
+**Borrowed.** Read from TAB's three winners of this shape (RCPI1626, RCPI2173, RCPI2174 — one story told three times), rewritten in this show's terms. Not yet confirmed by a winner on this show. TAB's list for this shape has 24 items. Sixteen have a counterpart here and are folded into items 1–2, 4 and 7–17 below; three more (items 3, 5 and 6) come from the same source file's account of how the shape escalates, each shown there in all three winners. Eight are dropped. Seven are about the hero's promised rival — she has no tie to the heroine, no line, no want, appears only in the last beat, and the rivalry is never drawn — and this rebuild has no rival, because Darian has no betrothed and must find a wife at the Ball itself (`03_characters.md`, Darian, ch 2; `01_base_anchors.md`, scene 6). One is about a pack Alpha named once in the list of why she is hunted, and Lunar Curse has no such figure.
 
 1. **The story is told from outside before she is named, then she claims it.** *(RCPI1626 b3; RCPI2173 b3; RCPI2174 b2.)* Here it is the pack's story of the night a Cooper girl turned sixteen and her wolf never came, claimed in one line as hers.
 2. **Being kept is told as the punishment, not a mercy.** *(Refused in all three: RCPI1626 b4; RCPI2173 b4; RCPI2174 b3.)* Here her family did not cast her out. They kept her the way you keep a stain, and kept her face hidden.
@@ -66,7 +66,7 @@
   - Gerry is the violent one; her sisters mock her — `03_characters.md`, Gerry, Monique and Mabel (base scene 9; ch 1, 6, 7).
   - The Lunar Ball is where unmated wolves find their mates — `02_world_rules.md`, *Mates and the Lunar Ball* (ch 1).
   - Invented and harmless: the hunt itself, and the line that no one is punished for what is done to a cursed wolf. Neither is in the show, and the show does not contradict either. The family threats the hunt previews come in the episodes a new listener hears first: Gerry chokes her (ch 7), and her father and brother vow to kill her (ch 8) — `05_true_to_show.md`, *What episodes 6–21 deliver*.
-  - Invented and harmless: a shrine to the Moon Goddess. A winner on this show uses one (RCPI8932, a vision at a shrine — `openings/FINDINGS.md`).
+  - Invented and harmless: a shrine to the Moon Goddess. A winner on this show uses one.
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The cruelty comes across, as sport.** *(RCPI1626 b8; RCPI2173 b8; RCPI2174 b7.)* The hunters have nothing over her except a wolf. RCPI1626 lets the listener know it is sport through sound alone — howls, snarls and laughter. In TAB the hunters are girls of her own rank; here they are her own brother and sisters, so the cruelty comes from her own blood.
   - **The danger rises to one ceiling.** *(RCPI1626 b9–b11; RCPI2173 b9–b11; RCPI2174 b8–b10.)* Pursuit, then the hunters revealed, then her own admission that she cannot win, then the worst case: this time they might not stop. Nothing after it is more dangerous. There is no second wave and no closer call.
@@ -84,15 +84,15 @@
 - *True to the show* —
   - She still hopes the Moon Goddess will forgive her and bless her bond with Marc — `01_base_anchors.md`, scene 2 (*"Perhaps the Moon Goddess would finally forgive me tonight and bless my mate bond with Marc Harris, the future Beta of the Lunarstone pack."*).
   - Marc is her mate and promised to claim her at the Ball — `04_relationships.md`, *What must be true* (base scene 2); `03_characters.md`, Marc Harris (ch 1).
-  - She prays to the Moon Goddess in the base too, in the coop — `01_base_anchors.md`, scene 9. She renounces the Goddess only at ch 22 — `story_bible/story_bible.md`, Merida, ch 22.
-  - The Goddess stays silent. The voice belongs to the base — *"Soon."* in scene 9 (`01_base_anchors.md`) — and what it is stays held back to ch 58 (`05_true_to_show.md`; `openings/FINDINGS.md`, *The voice inside her*).
+  - She prays to the Moon Goddess in the base too, in the coop — `01_base_anchors.md`, scene 9.
+  - The Goddess stays silent. The voice belongs to the base — *"Soon."* in scene 9 (`01_base_anchors.md`) — and what it is stays held back to ch 58 (`05_true_to_show.md`).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **She apologises before she asks.** *(RCPI1626, RCPI2173, RCPI2174.)* The prayer opens with shame at asking at all — in example wording, *"I know what I am. I know I have no right to ask you for anything."* Everything after it reaches the listener as a small ask from someone who expects to be refused.
   - **She asks into silence, meaning it.** *(RCPI2173, RCPI1626.)* She is not performing devotion; she believes no one is listening. Her sincerity is at its height because she has no idea anything is already moving, and that is what turns the last beat into a blow rather than a piece of information.
   - **She says she still believes, to the face that cursed her.** *(RCPI1626 b16; RCPI2173 b17; RCPI2174 b16.)* The line comes while she is still reciting what she is as if it were true, so both truths sit in the same breath. In two of the three she raises her eyes to the statue to say it.
   - **The ask names one man and one look.** *(RCPI1626 b17; RCPI2173 b18; RCPI2174 b17.)* She turns down the large version first and lands on the smallest thing she can ask for. In TAB she asks for an unnamed mate; here she asks for Marc to keep his promise, because she must reach the Ball still hoping for him (`04_relationships.md`, *What an opening is checked for*).
   - **The reply is weather.** *(RCPI1626 b19; RCPI2173 b20; RCPI2174 b19.)* The howls fade on their own and moonlight comes through the clouds. Writer's choice: the howls simply fade (RCPI1626), or she is shown not daring to name what she senses (RCPI2174).
-  - **Not carried over: the narrator's "maybe the Goddess heard her."** *(RCPI2173 b21.)* The rebuild drops it: two of the three source winners do without it, and on this show it would hand the Goddess a part in what comes next. The Goddess choosing Merida is held back to ch 70 (`story_bible/story_bible.md`, Valmora, ch 70; `02_world_rules.md`, *Rules the show introduces later*).
+  - **Not carried over: the narrator's "maybe the Goddess heard her."** *(RCPI2173 b21.)* The rebuild drops it: two of the three source winners do without it, and on this show it would hand the Goddess a part in what comes next. The Goddess choosing Merida is held back to ch 70 (`02_world_rules.md`, *Rules the show introduces later*, ch 70).
 
 #### Handover — the narration gets ahead of her (beat 17)
 
@@ -103,17 +103,17 @@
 - *True to the show* —
   - Darian is the most feared Alpha alive and the next Werewolf King — `03_characters.md`, Darian (ch 1); `02_world_rules.md`, *Packs, rank and the Crown* (ch 1, 25).
   - He despises the Ball and is not there for a Luna — `01_base_anchors.md`, scene 5's first line (*"Darian never liked the Lunar Ball."*); `13_base_text.md`, scene 5 (*"He wasn't here to find a Luna. None of these women meant anything to him."*).
-  - His father's order was given before the Ball — `03_characters.md`, Randolf (ch 2; base scene 6); `story_bible/story_bible.md`, Randolf, ch 2 (*"Darian, this was your last chance. I gave you an ultimatum: leave this ball with a wife."*).
+  - His father's order was given before the Ball — `03_characters.md`, Randolf (ch 2; base scene 6).
   - He has no betrothed — `03_characters.md`, Darian (ch 2); `01_base_anchors.md`, scene 6.
   - Merida knows him only by name and rank — `04_relationships.md`, *What must be true* (base scene 4).
-  - The narration gives the Goddess no part in sending him, because the Goddess choosing Merida is held back to ch 70 — `story_bible/story_bible.md`, Valmora, ch 70; `05_true_to_show.md`, table.
+  - The narration gives the Goddess no part in sending him, because the Goddess choosing Merida is held back to ch 70 — `02_world_rules.md`, *Rules the show introduces later*; `05_true_to_show.md`, table.
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The narration gets ahead of her, and that is the end.** *(RCPI1626 b20; RCPI2173 b22; RCPI2174 b20–21.)* The voice moves from her prayer to plain present fact: across the territory, a man has his orders. The listener stops being a witness and becomes the keeper of something she does not know. In TAB the Goddess has sent him; here his father's order has. The base itself makes the same move, crossing from Merida to Darian with *"But what I didn't know was that a storm was raging inside him."* (`13_base_text.md`, scene 19), so the look-ahead can stay in her own looking-back voice.
   - **The answer given at his coldest, with no line of his own.** *(RCPI1626 b20.)* RCPI1626 gives the man no line — only that he is dangerous and already bound elsewhere — and still won. Here he is cold through what he wants: no wife, no Ball, a duty he resents.
   - **Nothing carries her, and she has no channel to him.** *(RCPI1626, RCPI2173, RCPI2174.)* No one sends her anywhere and no errand brings her to the Ball. She is alone at the shrine with nothing resolved and no feeling of any kind toward the man coming. The plainer her state, the harder the Ball lands.
-  - **Not carried over: his contempt for the woman he is promised to.** *(RCPI2173 b22; RCPI2174 b21.)* He has no betrothed (`03_characters.md`). Contempt aimed at Merida herself would not carry over either: in scene 5 he resolves to save her, and fear of him as her enemy is not what this base builds on (`borrowing/base_match.md`, *What this means for borrowing*).
+  - **Not carried over: his contempt for the woman he is promised to.** *(RCPI2173 b22; RCPI2174 b21.)* He has no betrothed (`03_characters.md`). Contempt aimed at Merida herself would not carry over either: in scene 5 he resolves to save her, and fear of him as her enemy is not what this base builds on (`01_base_anchors.md`, scene 5).
   - **Not carried over: the answer already bound to another woman.** *(RCPI1626, RCPI2173, RCPI2174.)* Same reason; his father's order takes its place.
-  - **Not carried over: the Goddess sent him.** *(RCPI1626, RCPI2173, RCPI2174.)* Held back to ch 70 (`story_bible/story_bible.md`, Valmora).
+  - **Not carried over: the Goddess sent him.** *(RCPI1626, RCPI2173, RCPI2174.)* Held back to ch 70 (`02_world_rules.md`, *Rules the show introduces later*; `05_true_to_show.md`, table).
   - **Not carried over: a hard cut into the hero's own room.** *(RCPI2173 b22; RCPI2174 b21.)* This base opens on Merida's own first line, not on Darian (`01_base_anchors.md`, scene 1).
   - **Not carried over: an outside trigger between the peak and the door — a name announced, a commotion that puts her in motion.** TAB built this path as a fix for losing scripts; no winner does it.
 
@@ -123,7 +123,7 @@
 
 It falls at beat 17 of 17, the last beat, which is also the handover. Across the territory, Alpha Darian Oaksmith already has his father's order to leave tomorrow's Lunar Ball with a wife. He despises the Ball, he wants no wife, and he will take one anyway. This is where power moves toward her: the man who will claim her was set moving before she prayed, and he is not the man she prayed for.
 
-TAB's source file marks her line of faith, in example wording *"But I still believe in you"* (beat 13 here), as the turn. That is a change inside her that reveals nothing about her. Here it is where the listener commits.
+Her line of faith, in example wording *"But I still believe in you"* (beat 13 here), is a change inside her that reveals nothing about her. It is where the listener commits; the turn comes at beat 17.
 
 The turn is an event the show delivers: the order (ch 2; base scene 6), the Ball, and his claim (base scenes 5–6). It reveals nothing about what Merida is. The narration gives the Goddess no part in it, so nothing points at her wolf, the Wolf Queen, or the curse being more than it seems (`05_true_to_show.md`, *What the show holds back*). Nothing turns her way on the page. She does not know, and he does not want her. The first turn she can feel is still the base's own, his wolf in scene 5.
 
@@ -142,15 +142,13 @@ The turn is an event the show delivers: the order (ch 2; base scene 6), the Ball
 - *What she knows and does not know: she goes to the Ball with hope and does not know how it will go* — beats 14–16: her ask is for Marc to keep his promise tomorrow, and she ends in a stillness she does not dare name.
 - *Treated as familiar: her mother, already controlling how she is seen* — beat 3: her mother hides the scar under a rag.
 
-Marc's broken promise, the torn veil and the father's boot are left for the base to deliver (`borrowing/base_match.md`, *What this means for borrowing*).
+Marc's broken promise, the torn veil and the father's boot are left for the base to deliver (`01_base_anchors.md`, scenes 2–4).
 
 ---
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_6.md`). No losing opening on this show sits on this shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
-
-- **She meets Darian or glimpses him.** The listener is no longer alone with the knowledge. Her hope points at him instead of Marc, and scene 1's *"I never imagined an Alpha would choose me"* contradicts what the opening has shown. Darian is a stranger to her until the base brings him in. *(the base — `04_relationships.md`, What must be true, base scene 4.)* *(Seen once: RCPI8825, b21–22.)*
+Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_6.md`). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -163,6 +161,9 @@ These are TAB's winners of this shape; none has run on this show yet.
 - **The curse is left unexplained at the handover.** In all three she is still wolfless and nothing explains it (RCPI1626 b2; RCPI2173 b2; RCPI2174 b1).
 - **Nobody helps her.** No friend, sibling or kind servant intervenes in any of the three.
 - **No errand or approach carries her to the merge.** None of the three has an errand or a door; the last beat is the narration's reveal (RCPI1626 b20; RCPI2173 b22; RCPI2174 b20–21).
+
+This show's own winners of other shapes make two more of the base's moves:
+
 - **Hearing that Darian might come.** RCPI8929, beat 13 (a rumour that the future Werewolf King might come).
 - **Darian senses her, dreams of her, or his wolf names her before the handover.** RCPI8857 b3 (the dream); RCPI8906 b5 (Rhovan: he will smell her first); RCPI8932 b8 (Rhovan lifts his head at nothing); and, handing over at scene 1, RCPI8622 b8–9 (eyes on her from the dark garden, a scent she has never smelled).
 
@@ -170,7 +171,7 @@ These are TAB's winners of this shape; none has run on this show yet.
 
 ### An example path
 
-Quoted lines are example wording for a writer, not the show's text. This is the rebuilt table approved at checkpoint 3 (`borrowing/arc_verdicts/batch_1.md`, ROF-A; `decisions.md`, checkpoint 3), with two edits. The turn is marked at beat 17, where the verdict's own note puts it; beat 13, which the source file called the turn, is marked as where the listener commits. And beat 17's look-ahead is put in Merida's own looking-back voice, the way the base crosses to Darian (`13_base_text.md`, scenes 16 and 19).
+Quoted lines are example wording for a writer, not the show's text. The turn is at beat 17; beat 13 is where the listener commits. Beat 17's look-ahead is in Merida's own looking-back voice, the way the base crosses to Darian (`13_base_text.md`, scenes 16 and 19).
 
 | # | What happens | Underlying emotion (Merida's) | Listener state |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 ## 3. A sign before the ball
 
-**Status.** *From this show. 1 winner: RCPI8932 — CPI $4.55 on $168.34 spend* (`knowledge/07_winning_openings.md`, RCPI8932). Written on TAB's *Magic Mirror* skeleton (`openings/FINDINGS.md`); it follows TAB's arc **FITP-T2**, which has been rebuilt for this show (`borrowing/arc_verdicts/batch_5.md`, `FITP-T2`). That rebuilt version is added below as a path *borrowed from TAB's FITP-T2, not yet run here*. The same opening ran again with another PS and lost (RCPI9119, $8.29 — `FINDINGS`, *The same opening can win and lose*).
+**Status.** *From this show. 1 winner: RCPI8932 — CPI $4.55 on $168.34 spend* (`07`, RCPI8932). Written on TAB's *Magic Mirror* skeleton; it follows TAB's arc **FITP-T2**, which has been rebuilt for this show. That rebuilt version is added below as a path *borrowed from TAB's FITP-T2, not yet run here*. The same opening ran again with another PS and lost.
 
 **The shape.** Before the ball, on the road to it, the opening stops at a sacred place of the Moon Goddess and lets the listener watch it refuse the girl with rank and answer the girl with none. The listener enters pitying a girl kept on the floor of her own family's car and quietly rooting for the promise she is holding; Cora's dark water gives them the pleasure of seeing the cruel girl refused; then, alone and unveiled, Merida asks whether she has a future and the water answers her with a sign she cannot read. From that beat the listener holds a private certainty that she is marked for something — and that certainty is what the ball then tests: the sign is punished as theft, the ball takes Marc and the veil, and the crack the water drew along her scar comes back in Cora's mouth as the cloth is torn away. The listener reaches the handover on her knees with her, in pain for her, waiting for the sign to mean something.
 
@@ -10,7 +10,7 @@
 
 ### What every winner of this shape does
 
-**From this show.** Read from RCPI8932, the shape's one winner (`openings/results/winners.json`; script `inputs/RCPI8932.txt`).
+**From this show.** Read from RCPI8932, the shape's one winner (`07`).
 
 1. **It starts before the ball, with her kept at the bottom by her own family and by Cora.** RCPI8932 beat 1: she rides *"on the floor of my father's car"* at her sisters' feet, Cora's heels on her borrowed dress; beat 3: her father twists her wrist — *"Tonight is not about you. It will never be about you."* — and her mother says only *"People can see."*
 2. **It plants Marc's promise privately, before the ball, so the listener carries the same hope she does.** Beat 2: under Cora's taunt she stays silent, holding Marc's promise — *"At the Lunar Ball, Merida. I'll claim you in front of everyone. No matter what anyone says, I will choose you."*
@@ -21,9 +21,9 @@
 7. **Darian's wolf stirs from far away, from Darian's side, and does not reach her.** Beat 8: on the mountain road *"Alpha Darian Oaksmith felt his wolf, Rhovan, lift his head at nothing"*; Darian blames nerves over his father's order not to come home without a wife.
 8. **It retells the base's ball in order, in its own words: the veil order, her mother disowning her, Gerry, Marc, the rejection formula, the veil torn.** Beats 9–12 (base scenes 1–3, `knowledge/01_base_anchors.md`).
 9. **It ties the sign to her ruin at the ball.** The crack the water drew along her scar (beat 6) becomes Cora's threat (beat 7) and returns as Cora tears the veil away: *"There’s your crack"* (beat 12).
-10. **It hands over with the sign unexplained and no one on her side.** Beat 12: on her knees, scrabbling for the scraps of the veil; the read gives the listener as waiting for rescue and for the vision to mean something (`openings/results/winners.json`, RCPI8932 beat 12).
+10. **It hands over with the sign unexplained and no one on her side.** Beat 12: on her knees, scrabbling for the scraps of the veil; the read gives the listener as waiting for rescue and for the vision to mean something (`07`, RCPI8932 beat 12).
 
-**Where its winners differ — choices, not rules.** One winner so far, so no choices between winners yet. The borrowed FITP-T2 version (below) makes three choices differently from RCPI8932: what the water shows (a pair of golden eyes looking at her, not a silver wolf with a black wolf behind it); when her father hurts her (after the sign, as its sentence, not before it); and where the voice inside her speaks (at the cut, *"Look up."*, not at the sign).
+**Where its winners differ — choices, not rules.** One winner so far, so no choices between winners yet. The borrowed FITP-T2 version (below) makes two choices differently from RCPI8932: what the water shows (a pair of golden eyes looking at her, not a silver wolf with a black wolf behind it); and when her father hurts her (after the sign, as its sentence, not before it).
 
 ---
 
@@ -50,8 +50,9 @@
 - *Illustrative paths* — from this show's RCPI8932; and one borrowed from TAB's FITP-T2, not yet run here.
   - **A silver wolf with a black wolf behind it.** *(RCPI8932.)* The water shows a pale silver wolf looking at her and a great black wolf standing at its back; something in her chest *"turned over in its sleep"* and a faint voice says *Remember this*; a crack runs across the reflection exactly where her scar is. Cora accuses her of stealing her blessing and threatens to carve the crack into her face; then a cut to Darian's car. The sign hints at what is inside her without naming it, and the listener links the black wolf to the Alpha on the road.
   - **A pair of golden eyes.** *(Borrowed from TAB's FITP-T2, rebuilt for this show; not yet run here.)* The water shows a pair of golden eyes looking at her face, scar and all, and holding; the crack runs along her scar. Cora slaps her and promises to open the scar; then her father, told she touched the water first, twists her wrist — *"Tonight is not about you."* — so the rival accuses and the father sentences. Then the cut to Darian's car, Rhovan lifting his head at nothing. The sign points at Darian's gaze, which the base delivers in scene 4.
-  - **Not carried over: the mark appearing on her body.** *(FITP-T2.)* In the source the sign shows on her body after the beating. Here her silver-white hair and violet eyes are already hers (`03`, Merida, ch 2), and her purple eyes and healed scar are held back to ch 55–63 (`05`, table).
-  - **Not carried over: a power that fires and hurts the rival.** *(FITP-T2.)* The strange power in her is not answered in the window; its first surge is at the wedding, after the base (`05`, ch 6–7). Her only involuntary power in the base is her pheromones, and they turn the room against her (`01` scene 4).
+  - **Not carried over: the mark appearing on her body.** *(FITP-T2.)* In the source the sign shows on her body after the beating. Here her silver-white hair and violet eyes are already hers (`03`, Merida, ch 2), and her eyes glowing purple and her healed scar are held back to ch 55–63 (`05`, table).
+  - **Not carried over: a power that fires and hurts the rival.** *(FITP-T2.)* In the source show this is not a fault: all three source winners make it (RCPI3963 b12, RCPI4013 b16, RCPI4093 b14). It is not carried over here because the strange power in her is not answered in the window; its first surge is at the wedding, after the base (`05`, ch 6–7). Her only involuntary power in the base is her pheromones, and they turn the room against her (`01` scene 4).
+  - **Not carried over: the sign answered or confirmed.** *(FITP-T2.)* In the source show this is not a fault: in RCPI4093 a voice answers her from the temple (b6), telling her she is "not cursed" but "chosen" and that "he" is coming. It is not carried over here because an answer naming her chosen points at what she is, held back to ch 58 and ch 70 (`05` table); the base's own answer is *"Soon."*, after the ball (`01` scene 9).
   - **Not carried over: the voice named.** *(FITP-T2.)* Her wolf is named Valmora at ch 58 (`03`, *Later arrivals*).
 
 #### Run-up — the ball breaks her (beats 9–11)
@@ -74,7 +75,8 @@
 - *True to the show* — scene 4 takes for granted that she is on the floor reaching for her torn veil, her mate has just rejected her, her father holds power, his cruelty is long-standing, and she believes no one is coming (`01` scene 4); an opening that hands into scene 4 has her already on the floor, her veil torn away (`04`, *What an opening is checked for*). The handover at scene 4 is read against that scene's list and first line (`01`, *Where the handover falls*).
 - *Illustrative paths* — from this show's RCPI8932; and one borrowed from TAB's FITP-T2, not yet run here.
   - **Cora's claws on the knot.** *(RCPI8932.)* Cora slashes the knot of the veil, not the skin; the scar is bare under the chandelier light; *"There’s your crack"*; Merida drops to her knees for the scraps. The script then retells scene 4's first line in its own words (*"A shadow fell across my hand."*) and the base's wording resumes inside scene 4.
-  - **Dragged to the doors, a voice at the cut.** *(Borrowed from TAB's FITP-T2, rebuilt for this show; not yet run here.)* The opening runs on through scene 4 in its own words — the boot, the curse told, her pheromones bursting, her father dragging her toward the doors — and as she is dragged a voice inside her she has never heard says *"Look up."*; it hands over at *"But then something happened that I will never forget for as long as I live."* (`01` scene 4). The listener ends on one question: who is speaking?
+  - **Dragged to the doors.** *(Borrowed from TAB's FITP-T2, rebuilt for this show; not yet run here.)* The opening runs on through scene 4 in its own words — the boot, the curse told, her pheromones bursting, her father dragging her toward the doors — and hands over at *"But then something happened that I will never forget for as long as I live."* (`01` scene 4).
+  - **Not carried over: a voice inside her at the cut.** *(FITP-T2.)* In the source a voice she has never heard speaks inside her as she is dragged (*"Look up."*), and the listener ends on who is speaking. The voice points at what is inside her, held back to ch 58 (`05` table). This show's own RCPI8932 has a faint voice at the sign (beat 6), and that path stands as the winner's.
 
 ---
 
@@ -101,22 +103,22 @@ Beat 6 of 12: the water darkens and *"Where my reflection had been, stood a silv
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_3.md`). No losing story sits on this shape: RCPI9119 is the winner's own opening run again. This shape is TAB's FITP-T2 played on this show, so FITP-T2's source winners (RCPI3963, RCPI4013, RCPI4093) count as winners of the shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_3.md`). No losing story sits on this shape: RCPI9119 is the winner's own opening run again. The faults below are about the base, made by losing openings that hand over in scene 4. This shape is TAB's FITP-T2 played on this show, so FITP-T2's source winners (RCPI3963, RCPI4013, RCPI4093) count as winners of the shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
-- **Darian reaches her, or she knows him, inside the opening.** Scene 4 has him a stranger she knows only by name and rank (`04`); a meeting or recognition inside the opening spends the base's first contact and its turn. *(the base.)* *(Seen once: RCPI8825, b21–22.)*
+- **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
+- **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose before the ball.
 
 #### Not a fault on this show — a winner of this shape does it
 
 - **The sign shows a wolf of her own, a thing the show holds back to ch 58.** RCPI8932, beat 6 (silver wolf with a black wolf behind it).
-- **A voice inside her speaks at the sign, mid-opening, not at the cut.** RCPI8932, beat 6 (*Remember this*).
+- **A voice inside her speaks at the sign.** RCPI8932, beat 6 (*Remember this*).
 - **She feels the mate bond snap though she is wolfless.** RCPI8932, beat 11 (*"The bond I never had to begin with still managed to snap."*).
 - **Her father hurts her before the sign, not as its punishment.** RCPI8932, beat 3.
 - **Cora rides in the Cooper family's car; an invented shrine and shrine-keeper.** RCPI8932, beats 1 and 3.
 - **The scar's origin hinted (*"from the Academy, from a day I don't talk about"*).** RCPI8932, beat 5.
 - **The opening ends before scene 4's first line and retells it in its own words.** RCPI8932, beat 12 and handover.
-- **The sign answered or confirmed before the handover.** TAB, FITP-T2: RCPI4093 b6 — a voice answers her from the temple, telling her she is "not cursed" but "chosen" and that "he" is coming.
-- **A power fires from inside her and saves her.** TAB, FITP-T2: all three source winners (RCPI3963 b12, RCPI4013 b16, RCPI4093 b14). On this show her power is still held back past the window (`05_true_to_show.md`), which is checked separately.
 - **The sacred place does not refuse Cora first.** TAB, FITP-T2: RCPI4093 b5–6, where the temple voice answers her and no rival is refused.
 - **No cut to Darian's side.** TAB, FITP-T2: RCPI4093, whose only mention of the hero is word that he is arriving (b8).
 
@@ -124,7 +126,7 @@ Each candidate was tested against this show's losing openings (`borrowing/fault_
 
 ### An example path
 
-RCPI8932's own twelve beats (`openings/results/winners.json`), unedited. Where it reaches past what the show has given by the window — the silver wolf, the voice, the bond felt — the winner won with it, and a move made in an opening that won once is not a fault (`FINDINGS`, *The same opening can win and lose*).
+RCPI8932's own twelve beats (`07`), unedited. Where it reaches past what the show has given by the window — the silver wolf, the voice, the bond felt — the winner won with it, and a move made in an opening that won once is not a fault.
 
 | # | What happens | Underlying emotion (Merida's) | Listener state |
 |---|---|---|---|

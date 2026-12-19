@@ -10,6 +10,10 @@ that the show holds back past episode 21, and *Against the show* what the show c
 story bible's point. These are read from `05_true_to_show.md` and the story bible; the listener-keeping
 figures behind them are not available for this show, so they describe each opening and do not grade it.
 
+**Darian's part in her story** says what he is to her in the opening, not whether he is on the page: *hope*
+(the listener is shown him as her rescue), *both* (her rescue and a threat to her), *absent* (no part). In
+RCPI8622 he is never named or seen — an unseen watcher at her window, both pull and fear.
+
 ---
 
 ## The opening the writing takes its manner from
@@ -25,7 +29,7 @@ given in the first episodes.
 
 ### RCPI8906 — Two Roads
 
-**CPI** $3.88 on $131.78 spend · **PS that ran:** PS 3 · **Beats in the opening:** 19 · **Darian in the opening:** both
+**CPI** $3.88 on $131.78 spend · **PS that ran:** PS 3 · **Beats in the opening:** 19 · **Darian's part in her story:** both
 
 **The PS:**
 
@@ -67,7 +71,7 @@ given in the first episodes.
 
 ### RCPI8983 — The Closing
 
-**CPI** $3.55 on $276.97 spend · **PS that ran:** PS 2 · **Beats in the opening:** 14 · **Darian in the opening:** absent
+**CPI** $3.55 on $276.97 spend · **PS that ran:** PS 2 · **Beats in the opening:** 14 · **Darian's part in her story:** absent
 
 **The PS:**
 
@@ -100,7 +104,7 @@ given in the first episodes.
 
 ### RCPI9205 — Moonbloom
 
-**CPI** $4.01 on $293.01 spend · **PS that ran:** PS 1 · **Beats in the opening:** 17 · **Darian in the opening:** absent
+**CPI** $4.01 on $293.01 spend · **PS that ran:** PS 1 · **Beats in the opening:** 17 · **Darian's part in her story:** absent
 
 **The PS:**
 
@@ -140,7 +144,7 @@ given in the first episodes.
 
 ### RCPI8942 — I Accept
 
-**CPI** $4.33 on $351.00 spend · **PS that ran:** PS 2 · **Beats in the opening:** 14 · **Darian in the opening:** absent
+**CPI** $4.33 on $351.00 spend · **PS that ran:** PS 2 · **Beats in the opening:** 14 · **Darian's part in her story:** absent
 
 **The PS:**
 
@@ -177,7 +181,7 @@ given in the first episodes.
 
 ### RCPI8932 — Moon Water
 
-**CPI** $4.55 on $168.34 spend · **PS that ran:** PS 1 · **Beats in the opening:** 12 · **Darian in the opening:** hope
+**CPI** $4.55 on $168.34 spend · **PS that ran:** PS 1 · **Beats in the opening:** 12 · **Darian's part in her story:** hope
 
 **The PS:**
 
@@ -209,7 +213,7 @@ given in the first episodes.
 
 ### RCPI8853 — Bait
 
-**CPI** $4.57 on $205.77 spend · **PS that ran:** PS 1 · **Beats in the opening:** 17 · **Darian in the opening:** hope
+**CPI** $4.57 on $205.77 spend · **PS that ran:** PS 1 · **Beats in the opening:** 17 · **Darian's part in her story:** hope
 
 **The PS:**
 
@@ -247,7 +251,7 @@ given in the first episodes.
 
 ### RCPI8857 — Dream Girl
 
-**CPI** $4.64 on $120.51 spend · **PS that ran:** PS 4 · **Beats in the opening:** 19 · **Darian in the opening:** hope
+**CPI** $4.64 on $120.51 spend · **PS that ran:** PS 4 · **Beats in the opening:** 19 · **Darian's part in her story:** hope
 
 **The PS:**
 
@@ -287,7 +291,7 @@ given in the first episodes.
 
 ### RCPI8929 — The Cursed One
 
-**CPI** $4.73 on $127.76 spend · **PS that ran:** PS 3 · **Beats in the opening:** 22 · **Darian in the opening:** hope
+**CPI** $4.73 on $127.76 spend · **PS that ran:** PS 3 · **Beats in the opening:** 22 · **Darian's part in her story:** hope
 
 **The PS:**
 
@@ -328,7 +332,7 @@ given in the first episodes.
 
 ### RCPI9158 — The Washing Stones
 
-**CPI** $4.82 on $159.05 spend · **PS that ran:** PS 3 · **Beats in the opening:** 17 · **Darian in the opening:** absent
+**CPI** $4.82 on $159.05 spend · **PS that ran:** PS 3 · **Beats in the opening:** 17 · **Darian's part in her story:** absent
 
 **The PS:**
 
@@ -370,7 +374,7 @@ given in the first episodes.
 
 ### RCPI8622 — HEAT
 
-**CPI** $4.83 on $251.08 spend · **PS that ran:** PS 1 · **Beats in the opening:** 10 · **Darian in the opening:** both
+**CPI** $4.83 on $251.08 spend · **PS that ran:** PS 1 · **Beats in the opening:** 10 · **Darian's part in her story:** both
 
 **The PS:**
 
@@ -405,7 +409,7 @@ given in the first episodes.
 
 ### RCPI8900 — A Hundred Liars
 
-**CPI** $4.90 on $166.65 spend · **PS that ran:** PS 1 · **Beats in the opening:** 16 · **Darian in the opening:** both
+**CPI** $4.90 on $166.65 spend · **PS that ran:** PS 1 · **Beats in the opening:** 16 · **Darian's part in her story:** both
 
 **The PS:**
 

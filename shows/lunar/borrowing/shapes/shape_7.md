@@ -1,10 +1,10 @@
 ## 7. The ending told first
 
-**Status.** *Borrowed from TAB's arc ROF-B, which rests on 1 distinct winning story there: one opening text run three times — RCPI1919 ($3.83), RCPI2245 and RCPI3989. Not yet run on this show.* (The source file's header counts two stories; its own findings say the three carry the same text word for word, and the arc's verdict reads it as one — `borrowing/arc_verdicts/batch_1.md`, ROF-B.) Approved as rebuilt at checkpoint 3 (`decisions.md`). **Changed from every source winner of it:** the declared ending says the hero *claimed* her, not that he fell for her; the hero's betrothed rival in the hook line is gone, and her impossibility becomes her own mate's public rejection; the planned marriage meant to hold a whole world together becomes his father's order to leave the Lunar Ball with a wife, and that no one tells him no; hunger as a rung of her suffering is gone, replaced by her scar and the rag over it; her deepest rung, no wolf, is closed by the curse instead of left as a question; the withheld moment is turned around — she does not walk in on him, his eyes find her; and the handover moves from a beating by a not-yet-named abuser to the base's first scene. Every source winner had each of these, so no winner shows the shape holding up without them: **the shape is untested here.**
+**Status.** *Borrowed from TAB's arc ROF-B, which rests on 1 distinct winning story there: one opening text run three times — RCPI1919 ($3.83), RCPI2245 and RCPI3989. Not yet run on this show.* **Changed from every source winner of it:** the declared ending says the hero *claimed* her, not that he fell for her; the hero's betrothed rival in the hook line is gone, and her impossibility becomes her own mate's public rejection; the planned marriage meant to hold a whole world together becomes his father's order to leave the Lunar Ball with a wife, and that no one tells him no; hunger as a rung of her suffering is gone, replaced by her scar and the rag over it; her deepest rung, no wolf, is closed by the curse instead of left as a question; the withheld moment is turned around — she does not walk in on him, his eyes find her; and the handover moves from a beating by a not-yet-named abuser to the base's first scene. Every source winner had each of these, so no winner shows the shape holding up without them: **the shape is untested here.**
 
 **The shape.** The whole opening is a short block of narration, about seventy words, with no scene in it. It starts by giving the ending away — the future Werewolf King claimed her — and in the same breath sets against it the thing that makes that impossible: the same night, her own mate rejected her in front of the pack. The voice then steps back from her and lowers her rung by rung — the Beta's cursed daughter, struck, scarred, her face hidden under a rag, no wolf since sixteen — until there is nothing below. Then it turns and raises the world above her: the most feared Alpha alive comes to the Lunar Ball under an order to leave it with a wife, and no one tells him no. It stops on the moment everything changed — his eyes finding her on the ballroom floor — and keeps that moment back. The listener goes into the base knowing how the night ends and hungry for one particular scene, which the base plays at the end of its scene 4 and in scene 5.
 
-**How it differs from its neighbours.** The nearest is *4. The rejection told first*, which also starts on what the night did to her — but plays Marc's rejection as a scene, loops back through the ball and hands over in scene 4; this shape tells the ending, not the rejection, plays no scene at all, and hands over at the base's first line. Every other shape in this file carries story of its own before the base; this one carries none, which is how the base itself opens when it runs with no opening (NCPI5886, `openings/FINDINGS.md`; `01`, scene 1).
+**How it differs from its neighbours.** The nearest is *4. The rejection told first*, which also starts on what the night did to her — but plays Marc's rejection as a scene, loops back through the ball and hands over in scene 4; this shape tells the ending, not the rejection, plays no scene at all, and hands over at the base's first line. Every other shape in this file carries story of its own before the base; this one carries none, which is how the base itself opens when it runs with no opening (`01`, scene 1).
 
 ---
 
@@ -54,6 +54,7 @@ The source winners are one block with no separate middle or run-up; the stages b
 - *True to the show* — the Beta's youngest daughter (`03`, Merida, ch 1); struck — her father's boot at the ball (`03`, Gabriel; base scene 4) and at home (`03`, Gabriel, ch 2); scarred, her face under a rag (`03`, Merida; base scene 1); the pack's laughing stock (`03`, Merida, ch 1); cursed at sixteen, wolfless, a crescent mark on her shoulder (`02`, *The Lunar Curse*, ch 1; base scene 4). That she has a wolf is held back to ch 58 (`05`, table).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **Her suffering in three quick phrases.** *(RCPI1919, RCPI2245.)* The rungs come in rapid accumulation, each narrowing her by one degree — proposed wording: *struck, scarred, her face hidden under a rag* — then the last rung on its own: no wolf. The contrast with the Alpha who comes next is at its widest once all of them have landed. The source's three were a beating, hunger and a failure to shift; hunger has no source in this show's files and becomes the scar, and the failure to shift becomes the curse that took her wolf.
+  - **Not carried over: the deepest rung left open as a question about her wolf.** *(RCPI2245 b5, RCPI3989 b7.)* In the source show this is not a fault: those runs let the failure to shift open a question. It is not carried over here because what is inside her is held back to ch 58 (`05`, table); here the curse closes it.
 
 #### Run-up — the world rising against her (beats 6–8)
 
@@ -63,7 +64,7 @@ The source winners are one block with no separate middle or run-up; the stages b
 - *Leaving the stage* — the most powerful wolf alive must leave the ball with a wife, and nothing can stop him; she has not yet been placed in his sight.
 - *True to the show* — the most feared Alpha alive and the next Werewolf King (`03`, Darian, ch 1; `02`, ch 1, 25); his father's ultimatum to leave the ball with a wife (`03`, Darian and Randolf, ch 2; base scene 6); no one tells him no (`01`, *What a promo has to have planted*). Darian is a stranger to Merida, known only by name and rank (`04`, base scene 4).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
-  - **Scale first, then the weight that closes off escape.** *(RCPI1919, RCPI2245, RCPI3989 — read from the source's escalation, `source_arcs/ROF-B.md`, §5 phase 2.)* Three steps up: a man of the greatest power exists and is coming; he is coming for a wife; something larger than any person stands behind it. Here the third step is his father's order and that no one tells him no. The source's third step was a planned marriage meant to hold a whole world together; the job — ruling out the hope that the night simply passes — is the same.
+  - **Scale first, then the weight that closes off escape.** ** Three steps up: a man of the greatest power exists and is coming; he is coming for a wife; something larger than any person stands behind it. Here the third step is his father's order and that no one tells him no. The source's third step was a planned marriage meant to hold a whole world together; the job — ruling out the hope that the night simply passes — is the same.
   - **Not carried over: "was supposed to" — the planned match told as already failing.** *(RCPI1919, RCPI2245, RCPI3989.)* The source said the hero's marriage *was supposed to* hold the world together, so the listener knew the plan would break before it was described. It rests on a betrothal Darian does not have (`03`, Darian). The one hope in this show that was supposed to come true that night — Marc's claim (base scene 2) — is already spent in beat 2, told as broken.
 
 #### Handover — the moment named and held back (beat 9)
@@ -88,7 +89,7 @@ There is none inside the opening; the shape keeps it back. The block names the m
 
 **Merge point:** scene 1 — first line: *"I never imagined an Alpha would choose me."*
 
-**The opening's last beat:** the moment named and cut off — his eyes finding her on the ballroom floor. The base's first line then starts the night over from its beginning, in Merida's own voice, looking back from after the choice. The seam to watch: scene 1 declares the ending again, so the block's first line is worded away from it, and the base's line lands as her voice taking over rather than as a repeat (`borrowing/arc_verdicts/batch_1.md`, ROF-B).
+**The opening's last beat:** the moment named and cut off — his eyes finding her on the ballroom floor. The base's first line then starts the night over from its beginning, in Merida's own voice, looking back from after the choice. The seam to watch: scene 1 declares the ending again, so the block's first line is worded away from it, and the base's line lands as her voice taking over rather than as a repeat.
 
 **What scene 1 takes for granted, and where the opening establishes it:**
 - *where she is: a werewolf territory where she-wolves throw themselves at Alphas* — beats 6–7: the most feared Alpha alive comes to the Lunar Ball to leave with a wife — the reason every she-wolf there would want him.
@@ -101,22 +102,18 @@ There is none inside the opening; the shape keeps it back. The block names the m
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_7.md`). No losing opening on this show sits on this shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
-
-- **Darian reaches her, speaks to her, or is known to her inside the opening.** The base brings him to her as a stranger known only by name and rank in scene 4; the listener meets their first contact twice, and the withheld moment is spent. *(the base — `04`.)* *(Seen once: RCPI8825, b21–22.)*
-- **The opening says she has a wolf inside her.** The base tells her as wolfless, the curse fixed and no one coming; the listener holds a fact the base denies at once. *(the base — `01`, scene 4 and *What a promo has to have planted*.)* *(Seen once: RCPI8884 b1, where the narrator states the Moon Goddess marked her at birth as an all-powerful Luna.)* RCPI8929 tells Darian her power is locked behind a curse (b8) — a power, not a wolf.
+Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_7.md`). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
 - **No turn inside the opening.** All three source winners (RCPI1919, RCPI2245, RCPI3989) keep the turn back for the base, ending on the cut at their last beat.
-- **The deepest rung left open as a question about her wolf.** RCPI2245 (beat 5) and RCPI3989 (beat 7) let the failure to shift open a question. On this show the answer is held back to ch 58 (`05`, table); the rebuilt version closes it, but leaving it open is a move a winner made. Saying outright that she has a wolf is a different move, and stays a candidate fault above.
 - **The declared ending says he fell for her.** TAB: all three source winners (RCPI1919 b1, RCPI2245 b1, RCPI3989 b1). The ending declaring her his fated mate is untested.
 
 ---
 
 ### An example path
 
-Quoted lines are example wording for a writer, not the show's text. The path is the arc's rebuilt Lunar Curse table (`borrowing/arc_verdicts/batch_1.md`, ROF-B).
+Quoted lines are example wording for a writer, not the show's text. The path is the arc's rebuilt Lunar Curse table.
 
 | # | What happens | Underlying emotion (Merida's) | Listener state |
 |---|---|---|---|

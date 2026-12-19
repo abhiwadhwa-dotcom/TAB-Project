@@ -17,8 +17,8 @@ how the opening is built; whether it works is read against the shape's entry.
 
 ## Before the questions — where the base begins
 
-Find the handover first (`01_base_anchors.md`). Every shape here hands over at base scene 1 or partway
-into scene 4, before Darian's scent reaches the room. An opening whose base begins past scene 4 has
+Find the handover first (`01_base_anchors.md`). Every shape here hands over at base scene 1, at scene 4's first line (her father's boot), or partway into scene 4 around the moment
+Darian's scent reaches the room — always before his eyes land on her. An opening whose base begins past scene 4 has
 replaced the base's first turn; report it, and ask the writer before going further. The questions below
 still name its shape.
 
@@ -121,20 +121,19 @@ no weights.
 ## When no shape matches
 
 Say so plainly: the opening matches none of the shapes in this file. Report the answers you did get, and
-run the rest of the evaluation on what holds for every winning opening on this show
-(`openings/FINDINGS.md`, as `09`'s opening notes give it):
-- the handover is at base scene 1 or partway into scene 4, before Darian's scent reaches the room, and
-  sets up what that scene takes for granted (`01`);
-- Darian does not reach her inside the opening;
-- what the opening promises is given in the first episodes, or harmless (`05`).
+run the rest of the evaluation on the two things that hold for every winning opening on this show:
+- the handover is at base scene 1, at scene 4's first line (her father's boot), or partway into scene 4 around the moment
+Darian's scent reaches the room — always before his eyes land on her, and the opening sets up everything that scene takes for granted
+  (`01_base_anchors.md`, the scene's list);
+- Darian does not reach her inside the opening.
 
 A new shape is not a fault. Report the record as it stands: on this show every winning opening matches a
-shape, and nineteen separate losing and near-miss stories match none (`borrowing/routing_test.md`).
+shape, and nineteen separate losing and near-miss stories match none.
 
 ## Where each shape's evidence stands
 
 Routed with these questions, blind to which shape each was written under, the eleven winning openings
-fall as follows (`borrowing/routing_test.md`):
+fall as follows:
 - **1. Darian on his way** — RCPI8906, RCPI8929, RCPI8857, RCPI8900.
 - **2. A rite turned against her** — RCPI8983, RCPI9205, RCPI9158, RCPI8853.
 - **3. A sign before the ball** — RCPI8932.

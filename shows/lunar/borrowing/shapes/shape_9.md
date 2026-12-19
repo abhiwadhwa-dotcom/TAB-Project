@@ -1,6 +1,6 @@
 ## 9. The stolen keepsake
 
-**Status.** *Borrowed from TAB's arc ROF-G, which rests on 2 distinct winning stories there (RCPI2470, RCPI3256). Not yet run on this show.* Approved as rebuilt by the show's owner, with one change: the keepsake carries no tie to her mother, because her mother's hidden care is held back to episode 100 (`decisions.md`, checkpoint 3; `03` Margaret; `04` *Merida and her mother*, ch 41). **Changed from every source winner of it:**
+**Status.** *Borrowed from TAB's arc ROF-G, which rests on 2 distinct winning stories there (RCPI2470, RCPI3256). Not yet run on this show.* The keepsake carries no tie to her mother, because her mother's hidden care is hinted in the base (scene 24) and the window, never confirmed by ch 100 (`03` Margaret; `04` *Merida and her mother*, ch 41). **Changed from every source winner of it:**
 - *The keepsake came from her dead mother* (both) → it came from Azul, her childhood maid, who is alive and was sent away the day the curse marked her (`03` Azul, ch 6). No source winner has a living giver.
 - *The keepsake holds a power or a lineage, and the listener knows it while the rival does not* (both) → the keepsake carries only care: proof that one person in that house once protected her. What Merida is stays held back (`05` table).
 - *The rival wears it to win the man behind the door* (both) → Cora wears it for Marc, the base's own match (`01` scene 3); Darian arrives claimed by no one.
@@ -17,7 +17,7 @@ These changes leave the shape untested here: the feeling it carries is the sourc
 
 ### What every winner of this shape does
 
-**Borrowed.** Read from TAB's 2 winners of ROF-G (RCPI2470, RCPI3256 — two separate stories), rewritten in this show's terms. Not yet confirmed by a winner on this show. The source lists 12 habits. 11 have a counterpart here, four of them changed (items 1, 5, 10, 11 below). 1 is dropped: the listener knowing the keepsake holds a power or a lineage that the rival does not know about — what Merida is (her wolf, ch 58; the Wolf Queen, ch 70) and what the curse is (open at ch 100) are held back (`05` table), and the owner's change rules out a keepsake about her mother.
+**Borrowed.** Read from TAB's 2 winners of ROF-G (RCPI2470, RCPI3256 — two separate stories), rewritten in this show's terms. Not yet confirmed by a winner on this show. The source lists 12 habits. 11 have a counterpart here, four of them changed (items 1, 5, 10, 11 below). 1 is dropped: the listener knowing the keepsake holds a power or a lineage that the rival does not know about — what Merida is (her wolf, ch 58; the Wolf Queen, ch 70) and what the curse is (open at ch 100) are held back (`05` table), and a keepsake about her mother would point at her mother's hidden care, hinted in the base (scene 24) and the window, never confirmed by ch 100.
 
 1. **A keepsake given in love, with a charge attached, and the keepsake drives the opening.** Source: an heirloom pressed into the source heroine's hand by her dying mother (RCPI2470 beat 1; RCPI3256 beat 7). Here: a plain silver comb Azul pinned in her hair the day the curse marked her and Azul was sent away — Azul, *"the only person in that entire house who ever protected me"* (ch 6; `03` Azul) — with the charge never to take it off. *Changed:* the giver is not her mother and is alive.
 2. **The rival takes it and wears it to win, or celebrate, a match with a powerful man.** (RCPI2470 beats 4, 16; RCPI3256 beat 12.) Here: Cora slides it into her own hair on the night Marc names her his choice (`01` scenes 2–3).
@@ -81,14 +81,14 @@ These changes leave the shape untested here: the feeling it carries is the sourc
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **Cut at the instant before the doors.** *(RCPI3256.)* The source cut the opening inside the moment she saw what was behind the door. Here the opening ends on the drag and hands to the base at the line just before Darian appears; she has not yet seen him.
   - **The pursuit still unfinished when the power arrives.** *(RCPI2470, RCPI3256.)* The comb is in her hand but she is being taken away from the ball with it — the pursuit has not ended in safety, so Darian's arrival lands on a girl still holding on, not one who has already won.
-  - **Level with her, not ahead.** *(RCPI3256.)* The listener does not know what is about to come through the doors any more than she does. On this show that needs a PS that does not promise an Alpha's choice, as RCPI8983's does not (`FINDINGS` *What they promise*), and an opening that does not retell the base's first line.
+  - **Level with her, not ahead.** *(RCPI3256.)* The listener does not know what is about to come through the doors any more than she does. On this show that needs an opening that does not retell the base's first line.
   - **Not carried over: hidden inside his room.** *(RCPI2470.)* The source heroine hid behind a curtain in the room the Alpha walked into. Here the base has her on the ballroom floor when Darian arrives (`01` scene 4), so she cannot be hidden in a private room.
 
 ---
 
 ### The turn
 
-None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse winner carries none (RCPI8983, `FINDINGS` *Who turns toward her*). The turn falls after beat 12, in the base: Darian in the doorway (scene 4) and his wolf naming her in his own chapter — *"Recognition. Possession. Mine."* It is an event the show delivers, a powerful wolf turning toward her; nothing in the opening, and nothing about the comb, reveals what Merida is.
+None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse winner carries none. The turn falls after beat 12, in the base: Darian in the doorway (scene 4) and his wolf naming her in his own chapter — *"Recognition. Possession. Mine."* It is an event the show delivers, a powerful wolf turning toward her; nothing in the opening, and nothing about the comb, reveals what Merida is.
 
 ---
 
@@ -109,10 +109,13 @@ None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_9.md`). One losing story sits on this shape, *TornVeil* (RCPI9127; its near-miss RCPI8881 is the same story). Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_9.md`). One losing story sits on this shape, *TornVeil* (RCPI9127; its near-miss RCPI8881 is the same story). Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **The keepsake has no charge, or the charge never comes back.** The comb is just a pretty thing she owns, or Azul's words are never heard again when she decides. The pursuit reads as wanting jewellery back, and the listener has nothing to will her forward with. *(the shape — items 1, 11.)* *(Seen once: RCPI9127 — the veil cut from her grandmother's shawl carries her love but no word from her; what moves her on the floor is an inner "Survive" (b10).)*
 - **Cora takes it as plain theft.** She grabs it with no claim of right. The listener loses the sting of a thief who believes the thing is hers to take. *(the shape — item 3.)* *(Seen once: RCPI9127 — Cora orders the veil off and destroys it with no claim that it is hers (b5, b7).)*
+- **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
+- **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose before the ball.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -127,7 +130,7 @@ Each candidate was tested against this show's losing openings (`borrowing/fault_
 
 ### An example path
 
-Quoted lines are example wording for a writer, not the show's text. Built from the rebuilt table in `borrowing/arc_verdicts/batch_5.md` (ROF-G), with the owner's change: the comb comes from Azul, not her mother, and the low point is the broken promise, not her mother turning away.
+Quoted lines are example wording for a writer, not the show's text. The comb comes from Azul, not her mother, and the low point is the broken promise, not her mother turning away.
 
 | # | What happens | Underlying emotion (Merida's) | Listener state |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 ## 5. The night before the ball
 
-**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same opening ran twice more and lost (NCPI9048, $14.66; RCPI9044, $6.03 — `openings/FINDINGS.md`, *The same opening can win and lose*); a move it makes is still not a fault, because it won once.
+**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same opening ran twice more and lost (NCPI9048, $14.66); a move it makes is still not a fault, because it won once.
 
 **The shape.** The opening never reaches the ball. It stays in Merida's own room the day and night before it. Her body starts to betray her, and she hides it the way she always has. A girl who has always scorned her turns kind and talks her into hoping that Marc will claim her in front of everyone. The listener sees the trap that Merida refuses to see. Then, alone at her open window in the dark, she feels someone unseen watching her. A scent she has never smelled reaches her, and something stirs where her wolf should be. She tells herself it is nothing and lies awake. The listener goes into the ball carrying two open questions: when the trap will spring, and who was out there. The base then opens on the night of the ball.
 
@@ -10,7 +10,7 @@
 
 ### What every winner of this shape does
 
-**From this show.** Read from its one winner, RCPI8622 (`openings/results/winners.json`; `knowledge/07_winning_openings.md`; script `inputs/RCPI8622.txt`).
+**From this show.** Read from its one winner, RCPI8622 (`07`; `07`).
 
 1. **It stays on the eve of the ball and leaves the ball to the base.** All ten beats happen the day and night before, in her bedroom at the Cooper estate. The opening ends as she lies awake (beat 10), and the next thing the listener hears is the ball.
 2. **It opens on a private trouble in her own body that threatens tomorrow.** Her heat starts the day before. Other she-wolves' wolves keep their scent in check, but the curse took hers: *"Now my body did whatever it wanted, whenever it wanted."* She begs the empty room, *"Not tomorrow."* (beat 1). Then she goes through her practised hiding: she scrubs her skin raw, uses perfume, drinks her mother's bitter herbs, and lays out the veil her mother makes her wear (beat 2).
@@ -38,7 +38,7 @@
   - At sixteen the Lunar Curse took her wolf (`02`, *The Lunar Curse*, ch 1; base scene 4).
   - Her pheromones burst against her will (`02`; base scene 4).
   - Her mother keeps the lower half of her face covered to hide the scar (`01_base_anchors.md`, scene 1).
-  - The heat the night before is read as given in the first episodes. Her mother's bitter herbs are invented and harmless (`winners.json`, RCPI8622 promises; `02`, *Rules the show introduces later*, ch 48).
+  - The base gives the leak: *"My pheromones regularly leaked out against my will, a heat overcoming my body"* (`13_base_text.md`, scene 4). Her heat starting the night before and her mother's bitter herbs are invented and harmless.
 - *Illustrative paths* — from this show's RCPI8622.
   - **The body that won't obey.** *(RCPI8622.)* The heat starts on the worst possible day. She explains it through the curse, begs the empty room, then goes through her routine of hiding. The listener's first question is about her own body, before anyone has harmed her.
 
@@ -51,7 +51,7 @@
 - *True to the show* —
   - Marc Harris is the future Beta of the Lunarstone Pack and her fated mate. He promised to claim her (`03_characters.md`, *Marc Harris*, ch 1; base scene 2).
   - Cora of the Nightshade Clan is her tormentor from school. She takes Marc and rips the rag from Merida's face (`03`, *Cora*, ch 1; base scenes 2–3).
-  - Cora's befriending is invented. It is read as harmless because it sets up the betrayal the base delivers (`winners.json`, RCPI8622 promises).
+  - Cora's befriending is invented. It is read as harmless because it sets up the betrayal the base delivers (`07`, RCPI8622 promises).
   - In the base, Merida does not know Marc is with Cora (`04_relationships.md`, *What must be true when the base begins*).
 - *Illustrative paths* — from this show's RCPI8622.
   - **The kindness that came out of nowhere.** *(RCPI8622.)* A few weeks of small kindnesses — a hello in the market, a walk, a laugh *"Not at me. With me."* Then Cora turns up at her door with a garment bag. She sits on the bed, takes Merida's hands and says Marc told her he will do it in front of everyone. She gives her a silver dress that is too big. At the door she makes Merida promise. Each gift tightens the trap, and each tell lets the listener see it.
@@ -92,7 +92,7 @@ Beat 9 of 10: *"And deep inside me, in the hollow place where my wolf should hav
 
 It is an event, not a revelation. Something happens to her body in answer to a scent, and she can neither name it nor explain it — she tells herself it is the heat (beat 10). The show itself delivers events of this kind in the window. Her pheromones go quiet for Darian at the ball (base scene 4). A voice says *"Soon."* in the coop (base scene 9). In episode 6 a voice tells her to flip the wedding table (`05`, ch 6–7). What the stir *is* — her wolf — is held back until ch 58 (`05`), and the opening never says it.
 
-The watcher in beat 8 is not the turn: he watches her but does not recognise her, claim her or take her side (`winners.json`, RCPI8622 `opening_turn` note).
+The watcher in beat 8 is not the turn: he watches her but does not recognise her, claim her or take her side (`07`, RCPI8622 `opening_turn` note).
 
 ---
 
@@ -106,7 +106,7 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 **What scene 1 takes for granted, and where the opening establishes it:**
 - *Where she is: a werewolf territory where she-wolves throw themselves at Alphas* — beat 1, partly. The ball is *"the one night of the year when the Moon Goddess revealed mate bonds. The night every she-wolf in the Lunarstone Pack dreamed about."* Alphas are not mentioned.
-- *What was done to her: the first line looks back from after an Alpha has already chosen her* — not inside the opening. The PS carries it: *"I never would have dreamed I would be claimed at the Lunar ball!"*
+- *What was done to her: the first line looks back from after an Alpha has already chosen her* — not set up inside the opening; the base's own first line gives it.
 - *Who holds power: the noble wolves of her pack* — beats 3 and 5. Cora, the most popular girl in the pack, *"for years she'd looked straight through me"*. There are pitying whispers in the halls, and her family *"couldn't stand to look at her"*.
 - *What she knows and does not know: she goes to the ball with hope and does not know how it will go* — beats 5–7. She believes Marc will claim her, and she has promised to walk up to him.
 - *Treated as familiar: her mother, already controlling how she is seen* — beat 2. She lays out *"the veil… the one my mother insisted on so no one would have to look at the scar on my left cheek"*, and drinks her mother's bitter herbs.
@@ -115,9 +115,7 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_5.md`). No losing story sits on this shape: NCPI9048 is the winner's own opening run again with the same PS. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
-
-- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose before the ball: RCPI8622 keeps it in her room (b2), and RCPI9158's burst comes at the Crossing, which stands in for the ball (b13).
+Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_5.md`). No losing story sits on this shape: NCPI9048 is the winner's own opening run again with the same PS. None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -126,17 +124,14 @@ Each candidate was tested against this show's losing openings (`borrowing/fault_
 - **Cora as a false friend rather than an open tormentor, inside the opening.** RCPI8622, beats 3–7.
 - **Her heat named the night before, with her mother's bitter herbs.** RCPI8622, beats 1–2.
 - **Something stirring where her wolf should be, left unnamed.** RCPI8622, beat 9.
-- **Told straight from the day before, with no look-back from after the ball.** RCPI8622, beats 1–10. The look-back is carried by the PS.
+- **Told straight from the day before, with no look-back from after the ball.** RCPI8622, beats 1–10.
 - **Cora as the one who first brings Marc's promise.** RCPI8622, beat 5.
 
 ---
 
 ### An example path
 
-RCPI8622's own beats, edited where they depart from the show:
-- **Edit 1 (beat 3):** Cora is the girl who made Merida's Academy years a misery and has lately turned kind. In RCPI8622 she had only looked straight through her. The edit fits the base's scene 2, *"made my life at the Academy a living hell"*.
-- **Edit 2 (beat 5):** Marc made the promise to Merida himself, and Cora only confirms it. In RCPI8622, Cora brings it as news. The edit fits scene 2, *"He'd looked me in the eyes and told me"*.
-- **Edit 3 (beats 8–10):** The watcher stays unseen and unnamed, and nothing after the handover says the scent was Darian's. The show has no watcher before the ball (`07`, RCPI8622 *Against the show*).
+RCPI8622's own beats, unedited. Beside the base: scene 2 has Cora as the girl who *"made my life at the Academy a living hell"*, and Marc giving the promise himself (*"He'd looked me in the eyes and told me"*); in this winner Cora is the pack's most popular girl, lately kind, and she brings the promise as news (beats 3, 5). The watcher stays unseen and unnamed in the opening, and nothing after the handover says the scent was Darian's.
 
 The slugline's Lunar Academy auditorium is not used, because the text plays in her bedroom.
 
@@ -144,11 +139,11 @@ The slugline's Lunar Academy auditorium is not used, because the text plays in h
 |---|---|---|---|
 | 1 | The day before the Lunar Ball, Merida's heat starts. Other she-wolves' wolves keep their scent in check, but the Lunar Curse took hers at sixteen, so her body does what it wants. She begs the empty room: not tomorrow. | Dread and shame at a body she cannot control, on the one night that matters. | Sympathy for her, and an expectation that the heat will wreck the ball; wants to know how bad it will get. |
 | 2 | She runs her routine: scrubs her skin raw, douses herself in perfume, forces down her mother's bitter herbs, and lays out the veil her mother makes her wear over the scar. | Grim, practised self-erasure; fighting to hide herself. | Feels how long she has lived hiding; the veil and scar are planted for the ball. |
-| 3 | A knock: Cora, who made her years at the Academy a misery and who, only weeks ago, began greeting her, walking with her, laughing with her. *(Edit 1.)* | Startled wariness giving way to loneliness that wants the friendship to be real. | Suspicion of Cora's sudden kindness while hoping, with Merida, that it is genuine. |
+| 3 | A knock: Cora, the most popular girl in the pack, who only weeks ago began greeting her, walking with her, laughing with her. | Startled wariness giving way to loneliness that wants the friendship to be real. | Suspicion of Cora's sudden kindness while hoping, with Merida, that it is genuine. |
 | 4 | Cora smells the heat, catches herself, and instead of mocking sits on the bed beside her. | Braced humiliation turning into relief when the laugh never comes. | Disarmed for a moment, but registers the wrinkled nose as a tell. |
-| 5 | Cora says it is fate: Marc Harris, the future Beta and Merida's mate, told her he means to keep his promise and claim Merida at the ball in front of everyone. Merida begs her not to joke, knows better, and believes it anyway. *(Edit 2.)* | Hope she knows is dangerous, overriding everything she knows about herself. | Fear for her; the higher she lets herself hope, the harder the fall the listener expects. |
+| 5 | Cora says it is fate: Marc Harris, the future Beta and Merida's mate, told her he will claim Merida at the Ball in front of everyone. Merida begs her not to joke, knows better, and believes it anyway. | Hope she knows is dangerous, overriding everything she knows about herself. | Fear for her; the higher she lets herself hope, the harder the fall the listener expects. |
 | 6 | Cora gives her a pale silver dress; it is too big and slips off her shoulders, but Merida says nothing so it will not be taken back. | Overwhelmed gratitude for the most beautiful gift she has ever had, and a fear of losing it. | Tenderness for her and growing certainty the dress is part of a set-up. |
 | 7 | At the door Cora makes her promise to walk straight up to Marc in front of everyone; something flickers across Cora's face and Merida tells herself she imagined it. | A flash of unease she pushes away to keep the hope. | Sees the trap Merida will not let herself see, and waits for it to spring. |
-| 8 | That night, the heat building, she opens her window and feels eyes on her from the dark garden, though she can see no one. *(Edit 3.)* | Fear of being watched while exposed and unable to hide her scent. | A new, sharper question: who is out there, and is it danger? |
+| 8 | That night, the heat building, she opens her window and feels eyes on her from the dark garden, though she can see no one. | Fear of being watched while exposed and unable to hide her scent. | A new, sharper question: who is out there, and is it danger? |
 | 9 **— THE TURN** | A scent she has never smelled drifts in — cedar and cold mint and something darker; her knees go weak and, in the hollow where her wolf should be, something stirs. | Fear and pull at once; her body answers someone she cannot see. | Thrill and curiosity: something powerful is near her, and something in her is not as empty as she thinks. |
-| 10 **— HANDOVER** | She slams the window, tells herself it is only the heat, and lies awake all night still feeling watched. … Merge: scene 1 — *"I never imagined an Alpha would choose me."* | Denial wrapped around lingering unease; still hoping for Marc. | Carries the trap, the unanswered watcher and the stir into the ball; waiting for all three to pay off. |
+| 10 **— HANDOVER** | She slams the window, tells herself it is only the heat, and lies awake all night feeling still watched. … Merge: scene 1 — *"I never imagined an Alpha would choose me."* | Denial wrapped around lingering unease. | Carries the unanswered watcher and the stir into the Ball; waiting for both to pay off. |

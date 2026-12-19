@@ -6,7 +6,8 @@ the writer has already agreed. How the prose sounds — speech density, question
 
 **Where each habit comes from.** Each was put to the eleven winning openings, read script by script, and
 kept only where it holds. Each is stated as what this show's winners do, with any winner it fails in named.
-The scan `pipeline/beat_evaluator/tools/prose_scan_show.py` was run with this show's cast; its counts of
+The scan `pipeline/beat_evaluator/tools/prose_scan_show.py` (speech staging, first mentions, scene openings) was
+run with this show's cast — the sound figures in `06` come from its companion `beat_evaluator/tools/prose_scan.py`; its counts of
 first mentions miss a role given in the sentence after the name — this show's usual way — so those were
 read by hand.
 
@@ -36,7 +37,7 @@ In every winner, each named person enters with what they are to Merida — in th
   The most feared Alpha alive."* Rhovan arrives as *"his wolf"*, Jeffery as *"his Beta"*.
 
 A thing the scene will use enters the same way — what it is and whose: the silver pin *"Grandmother Veronica had
-pressed into my palm"* (RCPI8853), *"someone else's clutch"* (RCPI8932), the rag *"tied over the lower half of my face"*.
+pressed into my palm"* (RCPI8853 names the grandmother; `09`, shape 2, keeps her nameless, since she is held back), *"someone else's clutch"* (RCPI8932), the rag *"tied over the lower half of my face"*.
 
 ## 2. Every line of speech has a speaker the listener already knows
 
@@ -85,15 +86,17 @@ into Cora's hair (RCPI8853); the moonbloom stem is ground under Gerry's heel (RC
 Each handover line takes something for granted. The winners end their openings exactly there:
 
 - **At *"But then something happened that I will never forget for as long as I live."*** The line assumes
-  she is being dragged out and the night is lost. Six winners hand over here, and five end on that loss in
+  she is being dragged out and the night is lost. Six winners hand over here, and four end on that loss in
   her own words — *"No one was coming for me."* (RCPI8900, RCPI8983) · *"Nobody stepped out of the line for
-  me. Nobody ever would."* (RCPI9158). RCPI8857 ends on a first stir she cannot name — *"I didn't
-  understand it."* — and RCPI8906 on the room's first heads turning. The scent, the silence and the man in
+  me. Nobody ever would."* (RCPI9158) · *"There was nothing left in that hall that wanted me."* (RCPI9205).
+  RCPI8857 ends on a stir she cannot name — *"I didn't understand it."* — and RCPI8906 outside, on Darian's
+  boots hitting the gravel — *"Then another."* The scent, the silence and the man in
   the doorway are the base's in all six.
 - **At *"It was over."*** (RCPI8853) The line assumes her father is already dragging her; the opening ends
   on the drag across the marble.
-- **At the father's boot** (RCPI8932, RCPI8942) The line assumes her hand is reaching for the torn rag; the
-  opening ends on the reach: *"I bent and reached for it."*
+- **At the father's boot** (RCPI8932, RCPI8942) The line assumes her hand is reaching for the torn rag; each
+  opening ends on the reach: *"I dropped to my knees, scrabbling for the scraps."* (RCPI8932) · *"I bent and
+  reached for it."* (RCPI8942)
 - **After the scent has arrived** (RCPI8929) The base's next line, in RCPI8929's third person — *"But Merida felt something different"* — assumes the
   room has gone silent for him; the opening plays his convoy arriving and ends on the room's hush.
 - **At scene 1, *"I never imagined an Alpha would choose me."*** The base retells her walk into the ball

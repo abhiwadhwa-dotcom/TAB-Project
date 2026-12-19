@@ -56,7 +56,7 @@ above 1.3). RCPI8906's opening: 0. A pause here is a full stop or a new line.
 ## 6. Almost no trailing off
 
 Ellipses run a median of 0 per 1,000 words in episodes 6–21 (never above 0.7); the base, 1.9. The
-winning openings run a median of 0.5, but range widely — none in RCPI8983, RCPI9205 and RCPI8942, 6 to 7
+winning openings run a median of 0.5, but range widely — none in RCPI8983, RCPI9205 and RCPI8942, 6 to 7.4
 in RCPI8857 and RCPI8929. RCPI8906's opening: 0.5. A thought here ends rather than trails away.
 
 ---

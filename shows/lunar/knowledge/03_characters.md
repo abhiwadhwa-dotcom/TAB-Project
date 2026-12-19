@@ -48,7 +48,7 @@ the chapter a listener first meets them.
 - **At the base's start:** Beta of the Lunarstone Pack, Merida's father (ch 1).
 - **Wants:** his name and position protected; Merida punished or gone (ch 2–3).
 - **Holds over Merida:** her body and her place. In the base he crushes her hand under his boot at the
-  ball (scene 4) and locks her in the chicken coop (scenes 8–9); in the show he strikes her at home and
+  ball (scene 4) and has Gerry lock her in the chicken coop (scenes 8–9), which Darian holds him to account for (scene 13); in the show he strikes her at home and
   locks her in the poultry shed (ch 2). He disowns her and expels her from the pack (ch 3; base,
   scene 14), and later threatens to *"finish what the curse started"* (ch 8).
 

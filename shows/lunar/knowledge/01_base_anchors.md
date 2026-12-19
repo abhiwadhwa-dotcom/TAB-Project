@@ -42,8 +42,9 @@ the first scene below it follows, and three scenes in order confirm it.
 - **Past scene 4.** The opening has replaced base scenes past the point where anything turns Merida's
   way. The writer is asked to confirm; the handover is then read against the last merge point the
   opening has passed through, and the base scenes it has rewritten are reported.
-- **Partway into a scene** — the usual case here, partway into scene 4, just before Darian's scent
-  reaches the room. The scene is named; everything
+- **Partway into a scene** — the usual case here, partway into scene 4, around the moment Darian's
+  scent reaches the room and before his eyes land on her: most winners at *"But then something happened
+  that I will never forget for as long as I live."*, one a few lines after it. The scene is named; everything
   the opening retells from it counts as the writer's own text. The opening is read against that scene's
   list and against the first base line it hands to: what that line reports, the opening may spend.
 
@@ -96,11 +97,6 @@ Scene positions are the share of the base's length at which each scene begins.
 - who holds power: her father — *"I looked up and saw my own father glaring down at me with sheer rage."*
 - what she knows and does not know: she believes her curse is fixed and no one will come; she does not know why she was cursed — *"I knew the answer. I knew the truth, this was a plight, my fate,  nothing could change it, and no one was coming for me."*
 - treated as familiar: her father's cruelty, long-standing — *"But the truth is, I'd stopped feeling surprised at my father's cruelty a long time ago."*
-
-**An opening that retells this stretch before handing over** keeps the base's order and its people: Marc's
-rejection, then the veil torn, then her father's boot. Every winning opening that plays them does. Two
-separate losing stories tear the veil before the rejection (RCPI9127 b7 then b13; RCPI9135 b13 then b14), and
-two give the boot to her brother Gerry (RCPI9127 b9; RCPI8982 b13) — confirmed in losers, for every shape.
 
 ### Scene 5 — base, not a merge point (the first turn)
 **The scene:** Darian's side: he despises the Lunar Ball; her scent stops him; his wolf names her — *"Recognition. Possession. Mine."* — and he resolves to save her. (0.30)
