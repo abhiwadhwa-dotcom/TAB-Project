@@ -23,7 +23,7 @@ The source arc files, one per arc: `<show>/borrowing/source_arcs/<ARC>.md` — t
 Every element an arc depends on is checked against all three:
 1. **World rules** (`02`). Can it happen in {SHOW}'s world?
 2. **The base** (`01`, `04`). Does it lead the listener toward something this base delivers — its first turn, its relationships as they stand when it begins — or toward something the base contradicts?
-3. **The first episodes** (`05`). Does it lead the listener to expect something the first episodes give, or something the show holds back?
+3. **The first episodes** (`05`). Does it lead the listener to expect something the first episodes give, or something the show holds back? An element that points toward what the show holds back — what the protagonist secretly is, a keepsake's power, a change in her body — is cut and listed as *not carried over*.
 
 ## What to produce — one markdown section per arc
 

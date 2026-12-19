@@ -34,22 +34,23 @@ Each line was learned the hard way on *The Alpha's Bride* or *Bride of a Dragon*
 19. **A knowledge file states what is true now** — no dates, no "corrected", no record of what it used to say.
 20. **A defect is corrected where it lives.** A second rule negating the first is never added; moving a criterion to another file the tool reads is not removing it.
 21. **PS learning and PS writing are a later step.** The pack has no `08`; the tool sets a submitted PS aside.
-22. **"True to the show" is not a check.** It failed 28 of 32 TAB winners. `05` is built for facts and for the ideas tool; the tool does not grade on it.
+22. **"True to the show" is not a check on a writer's opening.** It failed 28 of 32 TAB winners. `05` is built for facts and for the ideas tool; the tool does not grade an opening on it.
+23. **Borrowing does use it.** A borrowed arc's moves that point toward what the receiving show holds back — what the protagonist secretly is, a keepsake's power, a change in her body — are cut and listed as *not carried over*, even where the source show's winners make them. This is the show owner's decision for every show.
 
 ## The instructions
 
-23. **The instructions carry routes only** — which file, which section, in what order, and the output's fields. No story content, no script codes, no character names, no shape names, no examples. Anything named in the instructions becomes the output.
-24. **The output format describes the shape of the output only;** nothing in it is a prohibition. What should be absent is absent because no field asks for it.
-25. **No instruction waits for the tool to admit something is absent.** The tool always names something; an instruction asks for a positive act — answer from this list, name the list.
-26. **Fixes are delivered from the files, not composed.** The fix for a flagged beat comes from that stage's illustrative paths, named with its source; where none fits, the tool says the fix is its own.
-27. **The order holds:** beats, then stage boundaries, then the pattern, then the verdict, then the fixes. Marking beats clean while reading makes the right diagnosis unreachable.
-28. **Writing is for the ear.** The prose rules (`11`) are measured on the show's own winners with its own cast.
+24. **The instructions carry routes only** — which file, which section, in what order, and the output's fields. No story content, no script codes, no character names, no shape names, no examples. Anything named in the instructions becomes the output.
+25. **The output format describes the shape of the output only;** nothing in it is a prohibition. What should be absent is absent because no field asks for it.
+26. **No instruction waits for the tool to admit something is absent.** The tool always names something; an instruction asks for a positive act — answer from this list, name the list.
+27. **Fixes are delivered from the files, not composed.** The fix for a flagged beat comes from that stage's illustrative paths, named with its source; where none fits, the tool says the fix is its own.
+28. **The order holds:** beats, then stage boundaries, then the pattern, then the verdict, then the fixes. Marking beats clean while reading makes the right diagnosis unreachable.
+29. **Writing is for the ear.** The prose rules (`11`) are measured on the show's own winners with its own cast.
 
 ## Checking the work
 
-29. **Every beat table has three columns:** what happens, underlying emotion, listener state. Every beat table and script is read in full; nothing is sampled.
-30. **Every quote a helper writes is checked by script against its source** (`tools/check_quotes.py`, `pipeline/tools/check_bible_quotes.py`). Every sentence where a named person does, says or feels something is checked against its source by the helper before it finishes.
-31. **Every count is tested on a known answer first.** A checker run on a case whose answer is already known, before its count is trusted.
-32. **Every fix round gets a fresh review,** by a reviewer who did not write the files and did not review the last round. Fix rounds introduce new faults.
-33. **Helpers write to files and return a few lines;** results are compared by script. Each helper has a tool-call cap and returns `success=false` when it runs out, rather than guessing.
-34. **The finished tool is run blind** before it is loaded: on this show's winners it should pass, and on a loser chosen to test a fault it should find that fault; the same submission twice should give the same verdict.
+30. **Every beat table has three columns:** what happens, underlying emotion, listener state. Every beat table and script is read in full; nothing is sampled.
+31. **Every quote a helper writes is checked by script against its source** (`tools/check_quotes.py`, `pipeline/tools/check_bible_quotes.py`). Every sentence where a named person does, says or feels something is checked against its source by the helper before it finishes.
+32. **Every count is tested on a known answer first.** A checker run on a case whose answer is already known, before its count is trusted.
+33. **Every fix round gets a fresh review,** by a reviewer who did not write the files and did not review the last round. Fix rounds introduce new faults.
+34. **Helpers write to files and return a few lines;** results are compared by script. Each helper has a tool-call cap and returns `success=false` when it runs out, rather than guessing.
+35. **The finished tool is run blind** before it is loaded: on this show's winners it should pass, and on a loser chosen to test a fault it should find that fault; the same submission twice should give the same verdict.
