@@ -2,7 +2,7 @@
 
 Every promo this show has run, as one line: the situation and how it is told. The ideas tool checks every new idea against this list; an idea whose situation and telling already sit here is a repeat, whatever source it came from.
 
-72 promos: 13 described in `07_winning_openings.md`, 48 read for this map (full entries below), 11 known only by ad name. Cost per download and spend are from the show's ad sheet; they were added after the reading, and the entries describe the openings, not their results.
+72 promos: 13 described in `07_winning_openings.md`, 48 read for this map (full entries below), 11 known only by ad name. Cost per download and spend are from the ad sheet; they were added after the reading, and the entries describe the openings, not their results.
 
 | Code | In one line | Result | Source |
 |---|---|---|---|

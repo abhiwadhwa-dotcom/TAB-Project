@@ -87,7 +87,7 @@ From `story_bible.md` and `01_base_anchors.md`:
 ---
 
 
-## TAB's arcs, and why eleven were not borrowed
+## TAB's arcs, and why some were not borrowed
 
 Fifteen TAB arcs checked 2026-12-12 against BoaD's world rules, secrets timeline, payoff map, base
 match and its own openings. Full reasoning and the rebuilt beat tables: `batch_1.md` … `batch_5.md`.
@@ -124,7 +124,7 @@ In the four rebuilt shapes, the bloodline, grandmother, pendant, curse and a sec
 only in statements that they are absent; every one hands over at scene 1.
 
 
-## The eleven arcs not borrowed, each with what it depends on and why it was set aside
+## The arcs not borrowed, each with what it depends on and why it was set aside
 
 ### `ROF-B` — PS-Only Ellipsis / Withheld Inciting Scene
 
