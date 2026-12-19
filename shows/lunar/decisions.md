@@ -18,8 +18,15 @@ Not decisions; things in the scripts or the sheet worth fixing at source.
 - **The sheet and the script disagree on which PS ran:** RCPI9044 (sheet: PS 3; the script has only PS 1 and 2); RCPI9349 (sheet: PS 2; the script marks PS 3 "(tested)"). The reads follow the sheet.
 - **A name from another show:** RCPI8853, a winner, has Cora call Merida "Talia".
 - **Older scripts with no opening:** NCPI5477, RCPI5668, RCPI5687 and RCPI5927 run the base from its first line ("Produce the base as a separate asset"); they test PS only.
-- **Same opening, different PS, different result:** A Hundred Liars, Moon Water, The Closing, Dream Girl, HEAT and The Torn Veil each ran more than once (`openings/FINDINGS.md`). They are counted as one story each.
+- **Same opening, different result:** A Hundred Liars, Moon Water, The Closing, Dream Girl, HEAT and The Torn Veil each ran more than once (`openings/FINDINGS.md`). They are counted as one story each. Three ran again with the same opening and the same PS: The Closing and HEAT lost on the later run, and A Hundred Liars came in just over the line. Whatever moved those results lies outside the script — worth checking what differed between the runs (audience, placement, format, date).
 - **Handovers:** read on one rule for every script — the handover is the line from which the script follows the base's own text to the end. For RCPI8900 and RCPI9119 that put the handover after a stretch of the writer's own retelling of scene 4, at "But then something happened that I will never forget for as long as I live."; that stretch is part of their openings.
 
 ## Checkpoint 3 — borrowed arcs (2026-12-20)
 Abhi approved the list in `borrowing/arc_verdicts/SUMMARY.md`: ten arcs carry over rebuilt, three are dropped (ROF-F2, FITP-T3, BOAD Bride Auction), with one change — the stolen keepsake (ROF-G) carries no tie to her mother, because the mother's hidden care is held back to episode 100.
+
+## Step 9 — the fault test (2026-12-20)
+
+- **Which losers can confirm a fault.** A fault about the shape is confirmed only by losing openings built on that shape: an opening on another shape lacks this shape's moves by being another shape. A fault about the base is confirmed by any losing opening handing over at the same base scene, and a winner of any shape handing over there protects it. Where a shape follows a TAB arc, that arc's winners protect its moves. Written into `pipeline/beat_evaluator/briefs/fault_test.md`.
+- **Result.** Most shapes have short lists: few losing openings sit on the shapes the winners use. Shape 2 has one fault confirmed from the base and two found in losers; shape 8 has two confirmed and one found in losers; shape 5 one confirmed; shapes 1, 3, 6, 7 and 9 only faults seen once; shape 4 none. Two moves are confirmed for every shape and sit in `01_base_anchors.md`, scene 4: the veil torn before the rejection, and the boot given to Gerry.
+- **For the owner to look at.** RCPI8983's mother lights the last flame *"with shaking hands"* — if that counts as her family shown sorry, shape 2's confirmed fault moves under *Not a fault*. TAB's ROF-D file says its winners were checked for *what was done to her, with nothing she wants*; two of its beat tables (RCPI7000, RCPI6061) show no want of hers.
+

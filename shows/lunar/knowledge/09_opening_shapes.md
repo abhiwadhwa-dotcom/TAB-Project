@@ -30,10 +30,13 @@ opening sells may contradict the show's first episodes or give away what it hold
 what the merge scene takes for granted or sets up what the base contradicts; *(the shape)*, an opening that
 drops a move every winner of the shape makes; *(found in losers)*, a move two or more separate losing stories
 make and no winner of the shape does — and its evidence from this show's losing openings: *confirmed in N
-separate losing stories*, *seen once*, or, where no losing opening on this show has the shape, *no loser on
-this show to test it*. Near-copies count as one story. A losing opening that commits a fault does not show
-the fault cost it the result; it shows the move is not one a winner made. Moves a winner of the shape makes
-sit under *Not a fault on this show* at the end of each list.
+separate losing stories* or *seen once*. A fault about the shape counts only losing openings built on that
+shape; a fault about the base counts any losing opening that hands over at the same base scene. A candidate
+no losing opening has made is not listed; it waits in `borrowing/fault_tests/`, so a shape with few losers
+has a short list. Near-copies count as one story. A losing opening that commits a fault does not show
+the fault cost it the result; it shows the move is not one a winner made. Moves a winner of the shape makes —
+on this show, or on the show a borrowed shape comes from — sit under *Not a fault on this show* at the end of
+each list.
 
 **Quoted lines in example paths** are example wording for a writer, not the show's text, unless cited.
 
@@ -53,7 +56,7 @@ sit under *Not a fault on this show* at the end of each list.
 
 ## 1. Darian on his way
 
-**Status.** *From this show. 4 winners: RCPI8906 ($3.88 on $131.78), RCPI8857 ($4.64 on $120.51), RCPI8929 ($4.73 on $127.76), RCPI8900 ($4.90 on $166.65).* Four separate stories; no two are near-copies (`openings/FINDINGS.md`). These promos were written on TAB skeletons. The shape was built on TAB's **ROF-E** and **FITP-T4** (RCPI8906 and RCPI8929, both on the *Parallel Prophecies* skeleton), and on **FITP-T1** and **ROF-F1** (RCPI8857, on *Damon's Dream*). TAB's **ROF-C** supplies the final stage, which RCPI8929 runs. RCPI8900 (on *The Wolves Who Cried Mate*) follows none of the five rebuilt arcs whole (`borrowing/arc_verdicts/batch_4.md`, ROF-F1). Two of the four openings ran again with a different PS and came in just over the line: Dream Girl as RCPI9349 at $5.36 and A Hundred Liars as RCPI9328 at $5.43. Both were near-misses, not losses (`FINDINGS`, *The same opening can win and lose*).
+**Status.** *From this show. 4 winners: RCPI8906 ($3.88 on $131.78), RCPI8857 ($4.64 on $120.51), RCPI8929 ($4.73 on $127.76), RCPI8900 ($4.90 on $166.65).* Four separate stories; no two are near-copies (`openings/FINDINGS.md`). These promos were written on TAB skeletons. The shape was built on TAB's **ROF-E** and **FITP-T4** (RCPI8906 and RCPI8929, both on the *Parallel Prophecies* skeleton), and on **FITP-T1** and **ROF-F1** (RCPI8857, on *Damon's Dream*). TAB's **ROF-C** supplies the final stage, which RCPI8929 runs. RCPI8900 (on *The Wolves Who Cried Mate*) follows none of the five rebuilt arcs whole (`borrowing/arc_verdicts/batch_4.md`, ROF-F1). Two of the four openings ran again and came in just over the line: Dream Girl as RCPI9349 at $5.36, with a different PS, and A Hundred Liars as RCPI9328 at $5.43, with the same PS. Both were near-misses, not losses (`FINDINGS`, *The same opening can win and lose*).
 
 **The shape.** Two roads run toward the same room. On one, Merida walks into the Lunar Ball expecting Marc to claim her and is taken apart instead, piece by piece, in the order the base gives. On the other, Darian is on his way there under his father's order to come home with a wife. He is a man who has sworn off kneeling, wanting, or believing in mates. Early on, something tells the listener that she is what is waiting for him at the end of that road, before either of them knows it. From then on every humiliation is heard twice: as what it does to her, and as one more thing he is too late to stop. The listener spends the opening wanting him to get there faster. At the handover she is on the floor sure no one is coming, and the listener knows he is at the door.
 
@@ -169,17 +172,9 @@ Beat 5 of 19. In the car, Rhovan stops pacing and tells Darian that something is
 
 ### What breaks it
 
-Candidate faults, built from what scene 4 takes for granted and from what every winner of this shape does. **The fault test against this show's losers (Step 9) has not yet been run**, so no fault below carries evidence yet. Each will be confirmed, seen once, or moved under *Not a fault on this show*.
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_1.md`). One losing story sits on this shape, RCPI9203, and it commits none of the list. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **Darian reaches her inside the opening.** Their eyes meet, he speaks to her, or he stands over her before the handover. The base's own arrival is spent early, and scenes 4–5 are replaced past the last merge point. The listener loses the gap between *he is coming* and *she does not know*. *(the base; the shape.)* *(Fault test not yet run.)*
-- **Merida knows Darian, or hopes for him.** She thinks of him as more than a name and a rank, or pins her hope on the Alpha rather than on Marc. The base needs him a stranger (`04`, *What must be true*), and the irony that carries the shape — her hope aimed at the wrong man — is gone. The listener has nothing to know that she does not. *(the base; the shape.)* *(Fault test not yet run.)*
-- **The run-up is skipped, summarised, or out of order before a scene-4 handover.** The rejection, the torn veil, the boot or the pheromones are missing, or the opening hands over before she is on the floor. Scene 4 takes all of it for granted (`01` scene 4). The listener arrives at the base's line without having gone down with her, so the rescue has nothing under it. *(the base; the shape.)* *(Fault test not yet run.)*
-- **Darian's road starts late.** He first appears near the end, or only as a name in the crowd's mouth. The opening plays as her ruin with a rescuer added at the door. The listener spends the run-up only in pity, with no one to want to arrive. *(the shape.)* *(Fault test not yet run.)*
-- **He goes to the ball for her, not under his father's order.** He sets out already looking for his mate at the ball, with no order pushing him there. The formality that carries him to her by accident disappears, and with it the listener's pleasure in watching the plan go wrong. *(the shape.)* *(Fault test not yet run.)*
-- **He arrives open.** He longs for a mate or is already softened, with no rule against kneeling, wanting or believing. Nothing is waiting to break, and the listener has no pride to see brought down. *(the shape.)* *(Fault test not yet run.)*
-- **The listener is not told she is what waits at the end of his road.** His scenes run with no wolf, sign, narrator or cut that ties him to her. His road reads as a second story, and the listener is not ahead of either lead. *(the shape.)* *(Fault test not yet run.)*
-- **Merida never answers back.** She takes every blow without one moment of defiance. The listener pities her but has no one to root for, and the next blow lands as more of the same rather than as a price. *(the shape.)* *(Fault test not yet run.)*
-- **The PS does not sell the Alpha who will want her.** The opening's whole road leads to a man the PS never promised, and the listener arrives with no reason to want him on it. *(the shape.)* *(Fault test not yet run.)*
+- **Darian reaches her inside the opening.** Their eyes meet, he speaks to her, or he stands over her before the handover. The base's own arrival is spent early, and scenes 4–5 are replaced past the last merge point. The listener loses the gap between *he is coming* and *she does not know*. *(the base; the shape.)* *(Seen once: RCPI8825, b21–22, which hands over past scene 4, after Darian has reached her.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -226,7 +221,7 @@ RCPI8906's own beats (Two Roads, $3.88 on $131.78, the winner the writing takes 
 
 ## 2. A rite turned against her
 
-**Status.** *From this show. 4 winners: RCPI8983 ($3.55 on $276.97 spend), RCPI9205 ($4.01 on $293.01), RCPI8853 ($4.57 on $205.77), RCPI9158 ($4.82 on $159.05).* Four separate stories — no two are near-copies (`openings/FINDINGS.md`). RCPI8983's opening, *The Closing*, also ran as RCPI9397 at $6.58 and lost; a move made in an opening that won once is still not a fault (`openings/FINDINGS.md`, *The same opening can win and lose*).
+**Status.** *From this show. 4 winners: RCPI8983 ($3.55 on $276.97 spend), RCPI9205 ($4.01 on $293.01), RCPI8853 ($4.57 on $205.77), RCPI9158 ($4.82 on $159.05).* Four separate stories — no two are near-copies (`openings/FINDINGS.md`). RCPI8983's opening, *The Closing*, also ran as RCPI9397 at $6.58, with the same PS, and lost; a move made in an opening that won once is still not a fault (`openings/FINDINGS.md`, *The same opening can win and lose*).
 
 **The shape.** Before the ball can break her, the pack stages a rite in public — her own funeral, a feast to crown her sister, a river crossing where mates are shown, a procession where each girl's name is read — and the opening tells the listener the rite's rules first, so they can watch it being turned on her. Her own family runs the rite, baits it or profits from it, and her mother stands with it rather than with her. Inside the rite one hope is set for her — Marc's promise, her old room, a night of being invisible — and the listener holds it with her while the rite counts down. Then the rite reaches its public peak and breaks the hope: Marc rejects her by the formula with Cora at his side, the veil is torn, her father's boot comes down on her hand, her pheromones burst, and she is dragged toward the way out with nobody stepping in. Darian never reaches her. The listener is left at the bottom of the night, wanting someone to arrive — which is the base's next line.
 
@@ -364,22 +359,20 @@ The base's scene 4 also tells the curse and the pheromone burst before the hando
 
 ### What breaks it
 
-Candidate faults, from what the base needs and from what every winner of the shape does. The fault test against this show's losers has not yet run, so none carries evidence yet.
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_2.md`). Six
+separate losing stories sit on this shape: RCPI8825, RCPI9134, RCPI9135, RCPI9177, RCPI9232, RCPI9233.
+Candidates no losing story makes are kept in that file until one does.
 
-- **Hands over before Marc's public rejection.** The opening ends with the hope still open or the rejection still to come; the listener meets Darian's arrival with no public ruin for it to answer, and the base's scene 4 assumes one. *(the base.)* *(Fault test not yet run.)*
-- **Hands over with her veil still on, or standing on her own feet.** Scene 4 starts with her on the floor reaching for the torn veil; the listener hears the base describe a state the opening never put her in. *(the base.)* *(Fault test not yet run.)*
-- **No pheromone burst before the handover.** The base's next lines have her pheromones vanish when Darian's eyes land; with no burst, the moment has nothing to quiet and the listener misses the first sign that he is different. *(the base.)* *(Fault test not yet run.)*
-- **Someone steps in, or the rite's hope comes true, before the handover.** A rescuer, a kind word that holds, an escape on her own — the listener is lifted before Darian arrives, his arrival answers a want already met, and the first turn in her favour no longer belongs to the base. Every winner ends with nobody stepping in. *(the base; the shape.)* *(Fault test not yet run.)*
-- **Darian reaches her, speaks to her, or she knows him beyond name and rank.** The base has her know him only by name and rank (`04_relationships.md`); the listener hears their first meeting twice. *(the base.)* *(Fault test not yet run.)*
-- **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is in a hall of mourners or on a frozen river, then hears the base speak of the ballroom. Every winner that moved the night changed the setting words of the base text after the handover. *(the base.)* *(Fault test not yet run.)*
-- **The rite is held in private, with no pack and no Alphas watching, when the base takes over.** The show plants that Darian claimed her publicly, after Marc rejected her (`01_base_anchors.md`, How the base ends); without a crowd, his claim has no one to defy. *(the base.)* *(Fault test not yet run.)*
-- **Her family is shown sorry, reluctant or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Fault test not yet run.)*
-- **The rite is named but its rules are not told before it runs.** The listener cannot see the moment it turns on her, and the humiliation reads as cruelty at random rather than a machine closing. *(the shape.)* *(Fault test not yet run.)*
-- **The rite is done to her by strangers alone, her family outside it.** The betrayal by her own blood, which every winner builds into the rite, is missing; the listener feels pity without outrage. *(the shape.)* *(Fault test not yet run.)*
-- **No hope set inside the rite.** The listener gets steady misery with no drop — nothing to hold with her and nothing to lose. *(the shape.)* *(Fault test not yet run.)*
-- **She never speaks against it.** The listener has no defiance to cheer and fear for, and her silence reads as acceptance. *(the shape.)* *(Fault test not yet run.)*
-- **The curse is not told before the handover.** The listener does not know why the pack treats her this way, and the base's telling of it sits before the handover line. *(the shape; the base.)* *(Fault test not yet run.)*
-- **Marc's rejection is told in passing, off the rite's public moment, or without the formula.** The rite's peak loses its break; the listener does not feel the bond snapped in front of everyone. *(the shape.)* *(Fault test not yet run.)*
+- **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)* The nearest a winner comes is RCPI8983's mother lighting the last flame *"with shaking hands"* (b11): a tremor, with no word or act toward her.
+- **She is deaf to the pack link, and her family's cruelty passes over her head in it.** The family's contempt is reported as happening where neither she nor the listener can hear it, instead of said to her face. *(found in losers.)* *(Confirmed in 2 separate losing stories: RCPI9177 b1, b9–10; RCPI9233 b5, b7.)* The two are worded closely and may share a writer.
+- **Before the rite she is sent through the pack, door by door, to be humiliated by every household.** The humiliation is spread across the whole pack and weeks of time, so the rite's public peak arrives as more of the same. *(found in losers.)* *(Confirmed in 2 separate losing stories: RCPI9134 b3, b6; RCPI9233 b8.)* The nearest winner, RCPI9158, keeps it to one scene at the river with her mother in charge (b1–2).
+- **Someone steps in, or the rite's hope comes true, before the handover.** A rescuer, a kind word that holds, an escape on her own — the listener is lifted before Darian arrives, and the first turn in her favour no longer belongs to the base. *(the base; the shape.)* *(Seen once: RCPI8825, where Darian's wolf breaks the circle around her, b15.)*
+- **Darian reaches her, speaks to her, or she knows him beyond name and rank.** The base has her know him only by name and rank (`04_relationships.md`); the listener hears their first meeting twice. *(the base.)* *(Seen once: RCPI8825 b16–22, which hands over past scene 4, after Darian has reached her.)*
+- **The rite is done to her by strangers alone, her family outside it.** The betrayal by her own blood, which every winner builds into the rite, is missing; the listener feels pity without outrage. *(the shape.)* *(Seen once: RCPI8825 — Marc, Cora and the pack's wolves, b7–13; her family appears only after Darian arrives, b17.)*
+- **Marc's rejection is told off the rite's public moment, or without the formula.** The rite's peak loses its break; the listener does not feel the bond snapped in front of everyone. *(the shape.)* *(Seen once: RCPI8825, in a side clearing with only Cora, b7–9.)*
+- **She never speaks against it.** The listener has no defiance to cheer and fear for, and her silence reads as acceptance. *(the shape.)* *(Seen once: RCPI9134, from its beat table.)*
+- **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is somewhere else, then hears the base speak of the ballroom. *(the base.)* *(Seen once, borderline: RCPI9134 leaves one base line unchanged — "The ballroom erupted.")*
+- **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the shape; the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -522,21 +515,10 @@ Beat 6 of 12: the water darkens and *"Where my reflection had been, stood a silv
 
 ### What breaks it
 
-The fault test has not yet run on this shape (`PROCESS.md` Step 9). Every fault below is a candidate, labelled by its source, with no losing story yet placed against it.
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_3.md`). No losing story sits on this shape: RCPI9119 is the winner's own opening run again. This shape is TAB's FITP-T2 played on this show, so FITP-T2's source winners (RCPI3963, RCPI4013, RCPI4093) count as winners of the shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **She is not on the floor, veil torn, when scene 4 begins.** The opening hands into scene 4 with the veil still on or her still standing; the boot comes down on nothing, and the listener feels the base skip a step. *(the base.)* *(Not yet tested.)*
-- **Marc's rejection is missing or comes after the handover.** Scene 4 takes the public rejection for granted; without it the father's cruelty at the ball has no trigger and the listener loses the night's worst blow. *(the base.)* *(Not yet tested.)*
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Not yet tested.)*
-- **Darian reaches her, or she knows him, inside the opening.** Scene 4 has him a stranger she knows only by name and rank (`04`); a meeting or recognition inside the opening spends the base's first contact and its turn. *(the base.)* *(Not yet tested.)*
-- **The sign is answered or confirmed before the handover — someone takes her side, or the sign is explained to her.** Scene 4 has her believing no one is coming and not knowing why she was cursed; an explained sign contradicts it, and the listener stops waiting for the vision to mean something. *(the base.)* *(Not yet tested.)*
-- **A power fires from inside her and saves her from Cora or her father.** The base's only power in her at the ball is her pheromones, which turn the room against her (`01` scene 4); a rescue from inside her answers the night before Darian does. *(the base.)* *(Not yet tested.)*
-- **The sacred place does not refuse Cora first.** The sign answers Merida with no one of rank refused; the listener loses the pleasure of the reversal and the sign reads as luck, not as the Goddess choosing between them. *(the shape.)* *(Not yet tested.)*
-- **The sign comes in public, or answers no question of hers.** The sign arrives in front of others, or without her alone and unveiled asking about her own future; the listener loses the private certainty they share only with her. *(the shape.)* *(Not yet tested.)*
-- **The sign goes unpunished.** No one accuses her of taking what was not hers; the listener has nothing to hold the sign against, and the stretch to the ball goes slack. *(the shape.)* *(Not yet tested.)*
-- **Marc's promise is not planted before the ball.** The listener never carries her hope, so his walk past her lands as cruelty without the fall. *(the shape.)* *(Not yet tested.)*
-- **No cut to Darian's side.** Without his wolf stirring on the road, the listener has no one to connect the sign to and enters the ball with no rescue in view. *(the shape.)* *(Not yet tested.)*
-- **The sign is not tied back into the ball.** Nothing the water showed returns when the veil is torn; the shrine and the ball become two stories, and the listener reaches the handover without the sign in hand. *(the shape.)* *(Not yet tested.)*
-- **The base's ball is not retold in order.** The veil order, her mother's disowning line, Gerry, Marc's rejection and the torn veil are cut or reordered; the base's run-up to scene 4 arrives incomplete. *(the shape.)* *(Not yet tested.)*
+- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Darian reaches her, or she knows him, inside the opening.** Scene 4 has him a stranger she knows only by name and rank (`04`); a meeting or recognition inside the opening spends the base's first contact and its turn. *(the base.)* *(Seen once: RCPI8825, b21–22.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -547,6 +529,10 @@ The fault test has not yet run on this shape (`PROCESS.md` Step 9). Every fault 
 - **Cora rides in the Cooper family's car; an invented shrine and shrine-keeper.** RCPI8932, beats 1 and 3.
 - **The scar's origin hinted (*"from the Academy, from a day I don't talk about"*).** RCPI8932, beat 5.
 - **The opening ends before scene 4's first line and retells it in its own words.** RCPI8932, beat 12 and handover.
+- **The sign answered or confirmed before the handover.** TAB, FITP-T2: RCPI4093 b6 — a voice answers her from the temple, telling her she is "not cursed" but "chosen" and that "he" is coming.
+- **A power fires from inside her and saves her.** TAB, FITP-T2: all three source winners (RCPI3963 b12, RCPI4013 b16, RCPI4093 b14). On this show her power is still held back past the window (`05_true_to_show.md`), which is checked separately.
+- **The sacred place does not refuse Cora first.** TAB, FITP-T2: RCPI4093 b5–6, where the temple voice answers her and no rival is refused.
+- **No cut to Darian's side.** TAB, FITP-T2: RCPI4093, whose only mention of the hero is word that he is arriving (b8).
 
 ---
 
@@ -669,31 +655,7 @@ Beat 12 of 14. With the rag torn away and her knees about to give, a voice from 
 
 ### What breaks it
 
-Each fault: what the opening does, what the listener feels instead, and its label —
-- *(the base)* — the opening leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts;
-- *(the shape)* — the opening drops a move every winner of the shape makes;
-- *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
-
-and its evidence from the fault test — *confirmed in <N> separate losing stories* or *seen once*, with the stories named.
-
-The fault test with this show's losers has not yet run; every fault below is a candidate waiting for it.
-
-- **She ends somewhere other than the ballroom floor — out of the doors, or still standing at the rejection.** Scene 4's boot comes down on her hand as she reaches for her veil; the listener is jolted from one place to another and the boot lands on nothing. *(the base.)* *(Fault test not yet run.)*
-- **Her veil is still on her face at the handover.** Scene 4 takes the torn veil for granted; the listener meets a girl reaching for something she has not lost. *(the base.)* *(Fault test not yet run.)*
-- **The rejection is left unspoken, or is hers instead of Marc's — she rejects him before he speaks.** Scene 4 starts *"seconds after being rejected"*; the listener is handed a girl the base treats as thrown away when the opening showed her doing the throwing. *(the base.)* *(Fault test not yet run.)*
-- **Her father is kind, absent or unmentioned before the boot.** Scene 4 treats his cruelty as long-standing; the boot reads as a sudden swerve, not the last blow of a family that has always done this. *(the base.)* *(Fault test not yet run.)*
-- **Someone is coming for her, or she learns why she was cursed.** Scene 4 has her sure that nothing can change it and no one is coming; the listener already has the answer the base is about to ask. *(the base.)* *(Fault test not yet run.)*
-- **Darian reaches her, or she knows him beyond his name and rank.** He is a stranger until scene 4 brings him in (`04_relationships.md`); the base's first sight of him is spent. *(the base.)* *(Fault test not yet run.)*
-- **The opening begins before the rejection — at home, or at the doors — and tells the night in order.** The listener is not thrown into her worst moment, and the flashback has no ending to cast dread over. *(the shape.)* *(Fault test not yet run.)*
-- **She begs, collapses or is dragged at the rejection — no act of her own inside it.** The listener gets defeat with nothing to cheer, and the first stage has no lift before the long fall of the flashback. *(the shape.)* *(Fault test not yet run.)*
-- **The jump back in time is not marked.** The listener loses track of whether they are before or after the rejection, and the dread that depends on knowing the ending never forms. *(the shape.)* *(Fault test not yet run.)*
-- **The flashback carries no hope — no promise from Marc, no tenderness.** With nothing to be broken, the replay is only more cruelty, and the listener's knowledge of the ending has nothing to work on. *(the shape.)* *(Fault test not yet run.)*
-- **The loop closes by telling the rejection a second time.** The listener hears the same scene twice and the opening stalls where it should move on. *(the shape.)* *(Fault test not yet run.)*
-- **Nothing more is taken from her after the loop closes — the rag is not torn away.** The run-up lands on a moment the listener has already heard, and there is no fresh low for the voice to answer. *(the shape.)* *(Fault test not yet run.)*
-- **The turn comes from someone outside her, or the voice is named as her wolf.** Naming it gives away what the show holds until ch 58 (`05_true_to_show.md`); a rescuer from outside spends the base's first turn before the base arrives. *(the shape.)* *(Fault test not yet run.)*
-- **Darian is seen, sensed or named inside the opening.** The one winner of the shape keeps him wholly out; the listener's only hope in it is something inside her. *(the shape.)* *(Fault test not yet run.)*
-- **The opening ends on her leaving with dignity, or on a lift, rather than one more small humiliation.** The listener is not braced for the boot, and scene 4's first line lands without a set-up. *(the shape.)* *(Fault test not yet run.)*
-- **The PS opens on a different moment from the one the opening loops around.** The listener's first picture and the opening's first scene do not meet, and the ending-first effect is split in two. *(the shape.)* *(Fault test not yet run.)*
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_4.md`). No losing opening on this show sits on this shape, so no fault on its list has been made by one. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -846,26 +808,9 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 ### What breaks it
 
-Each fault: what the opening does, what the listener feels instead, and its label —
-- *(the base)* — the opening leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts;
-- *(the shape)* — the opening drops a move every winner of the shape makes;
-- *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_5.md`). No losing story sits on this shape: NCPI9048 is the winner's own opening run again with the same PS. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-and its evidence from the fault test. The fault test has not yet run for this shape, so every fault below is a candidate.
-
-- **The trap springs inside the opening.** Marc rejects her, or Cora's betrayal is revealed, before the ball. Scene 1 needs her still hoping for Marc, and the listener has nothing left to wait for. *(the base.)* *(Not yet tested.)*
-- **Darian at the window.** The watcher is named as Darian, is seen as him, speaks to her or meets her. Darian is a stranger until the base brings him in, and he first sees her on the ballroom floor (`04`; `01`, scene 5). The listener gets an answer the base then contradicts. *(the base.)* *(Not yet tested.)*
-- **No family contempt, no covered face.** The opening never shows her family's scorn or her mother keeping her scar hidden. Scene 1 names her father, mother and brother without introduction and treats her mother's control as familiar. Without it, the listener meets the family at the doors as strangers. *(the base.)* *(Not yet tested.)*
-- **The curse and her place left out.** She is not shown as cursed, wolfless and the pack's lowest. Scene 1 opens on *"the lowest of the low"* and scene 2 on *"a wolfless, cursed freak"* as known facts. The listener does not understand why the night is dangerous for her. *(the base.)* *(Not yet tested.)*
-- **A Cora the base contradicts.** Cora is set up as a long-standing true friend, or as the one who first brings Marc's promise. In the base's scene 2, Cora and her gang made her Academy years *"a living hell"*, mock her at the doors, and Marc made the promise to her face. Handed into the base's own text, the listener hears two different Coras and two different promises. *(the base.)* *(Not yet tested.)*
-- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base.)* *(Not yet tested.)*
-- **A quiet eve.** The opening starts on the false friend or the window with no trouble of her own — no heat, no hiding. The night before then carries no pressure of its own, and the listener has no reason to fear tomorrow before Cora arrives. *(the shape.)* *(Not yet tested.)*
-- **The trap told in summary.** Cora's scheme is reported rather than played out with her kindness, the promise, the gift and the vow. The listener is told the trap exists instead of watching it close around her. *(the shape.)* *(Not yet tested.)*
-- **No tells.** Cora's kindness shows no crack, so the listener believes her along with Merida. The listener is no longer ahead of her and waiting, and the rejection lands as a surprise rather than a sprung trap. *(the shape.)* *(Not yet tested.)*
-- **Hope held low.** Merida refuses to believe Cora, or believes her only half-heartedly. With nothing to fall from, the listener feels no dread for her. *(the shape.)* *(Not yet tested.)*
-- **The watcher answered.** The watcher is seen, comes closer, speaks, or turns out to be harmless. The night's second question closes before the ball, and the listener carries in only one thread. *(the shape.)* *(Not yet tested.)*
-- **The stir named.** The opening says it is her wolf, or explains what woke inside her. This reaches past the window, since her wolf arrives at ch 58 (`05`), and it trades the listener's curiosity for an answer. *(the shape.)* *(Not yet tested.)*
-- **A settled ending.** She sleeps easily, or her fear resolves, or the night ends on comfort. The listener goes into the ball with nothing pulling at them. *(the shape.)* *(Not yet tested.)*
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose before the ball: RCPI8622 keeps it in her room (b2), and RCPI9158's burst comes at the Crossing, which stands in for the ball (b13).
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -875,6 +820,7 @@ and its evidence from the fault test. The fault test has not yet run for this sh
 - **Her heat named the night before, with her mother's bitter herbs.** RCPI8622, beats 1–2.
 - **Something stirring where her wolf should be, left unnamed.** RCPI8622, beat 9.
 - **Told straight from the day before, with no look-back from after the ball.** RCPI8622, beats 1–10. The look-back is carried by the PS.
+- **Cora as the one who first brings Marc's promise.** RCPI8622, beat 5.
 
 ---
 
@@ -1052,27 +998,9 @@ Marc's broken promise, the torn veil and the father's boot are left for the base
 
 ### What breaks it
 
-Each fault: what the opening does, what the listener feels instead, and its label —
-- *(the base)* — the opening leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts;
-- *(the shape)* — the opening drops a move every winner of the shape makes;
-- *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_6.md`). No losing opening on this show sits on this shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-and its evidence from the fault test. The fault test has not yet run on this show (`pipeline/beat_evaluator/PROCESS.md`, Step 9), so every fault below is a candidate. Where TAB tested the same move against its losers, that result is given for reference.
-
-- **The ball is played in the opening.** Marc rejects her, the veil is torn away, or her father's boot comes down before the handover. She then reaches scene 1 already broken, and scene 1's hope (*"not in the way I had hoped"*) rings false. The listener hears the base retell what they have just been told. An opening that hands into scene 1 must leave her still hoping for Marc. *(the base — `01_base_anchors.md`, scene 1; `04_relationships.md`, What an opening is checked for.)* *(Candidate; fault test not yet run.)*
-- **She meets Darian, glimpses him, hears he is coming, or hopes for him.** The listener is no longer alone with the knowledge. Her hope points at him instead of Marc, and scene 1's *"I never imagined an Alpha would choose me"* contradicts what the opening has shown. Darian is a stranger to her until the base brings him in. *(the base — `04_relationships.md`, What must be true, base scene 4.)* *(Candidate; fault test not yet run. In TAB the same move — she hears an Alpha is coming, or learns his name, and starts to hope — appears in RCPI3621 and RCPI2201.)*
-- **Darian senses her, dreams of her, or his wolf names her before the handover.** The base's first turn, his wolf's *"Recognition. Possession. Mine."* in scene 5, is spent in the opening. The listener stops dreading the cold man and starts waiting for the reunion. *(the base — `01_base_anchors.md`, Where the base takes over.)* *(Candidate; fault test not yet run. In TAB a hero shown as tender or as her deliverance in the reveal appears in RCPI3621.)*
-- **Her family's contempt is left out.** The opening gives the hunt but not a family that hides her and treats her as a stain. Scene 1 names her father, mother and brother without introduction, and the listener meets their cruelty cold. *(the base — `04_relationships.md`, What an opening is checked for; `01_base_anchors.md`, scene 1.)* *(Candidate; fault test not yet run.)*
-- **The narration gets ahead of her and the opening keeps going.** After the look-ahead to Darian comes more story — the ball retold, the rejection, Darian arriving. The listener stops being the only one who knows, the ache drains, and the base has nothing left to reveal. Two openings are joined at a seam, and both may be well made. *(the shape — habit 16.)* *(Candidate; fault test not yet run. In TAB: confirmed in two separate losing stories, RCPI2201 and RCPI6608.)*
-- **Something answers her on the page.** A voice speaks in the shrine, warmth or light comes over her, or the stone face softens. She knows she has been heard, and the listener's question becomes *when will she find out* instead of an ache over what she does not know. On this show it also spends the base's own first voice, *"Soon."* in scene 9, and points at what the voice is, held back to ch 58. *(the shape — habit 10.)* *(Candidate; fault test not yet run. In TAB: confirmed in four separate losing stories, RCPI3621, RCPI3454, RCPI6608 and RCPI2201.)*
-- **There is no prayer.** The opening has the curse, the years, the hunt and the look-ahead, but she never asks for anything. The last beat then has nothing to be measured against, and the listener learns a fact instead of feeling a blow. *(the shape — habits 11–13.)* *(Candidate; fault test not yet run. In TAB: confirmed in two separate losing stories, RCPI6608 and RCPI3621.)*
-- **One person authors all the harm, and Darian arrives as the rescue from him.** Her father or Gerry does everything to her, so the problem has one solution, and the man coming becomes it. The listener hopes for him instead of fearing what he is, and his coldness at the Ball reads as a contradiction. *(the shape — habits 4 and 14.)* *(Candidate; fault test not yet run. In TAB: confirmed in two separate losing stories, RCPI3621 and RCPI3454.)*
-- **The danger comes back after the shrine.** A second attack or a closer call follows the prayer. The listener's attention goes back to her body, and the climb inside her is overwritten by outward action. *(the shape — habit 5.)* *(Candidate; fault test not yet run. In TAB: seen once, RCPI2201, after its seam.)*
-- **She beats the danger, or chooses the shrine.** She outruns them, hides cleverly, or goes to the shrine on purpose. If she saved herself, the prayer had nothing to ask for, and the listener stops feeling that she is in someone else's hands. *(the shape — habits 5 and 6.)* *(Candidate; fault test not yet run.)*
-- **She stops believing.** She decides the Goddess does not hear girls like her. The ache at the last beat exists only because she still believes, so let the faith go first and the last beat lands on nothing. On this show she renounces the Goddess only at ch 22. *(the shape — habit 12.)* *(Candidate; fault test not yet run. In TAB: seen once, RCPI2201.)*
-- **She asks for something large.** She asks for an Alpha, a crown, revenge on her family, or her wolf back. The smallness that shows the wound is gone, and an ask for an Alpha has the opening sell her the man the listener is about to learn of. *(the shape — habit 13.)* *(Candidate; fault test not yet run.)*
-- **She tells the curse as a sign she is meant for something.** She narrates that she always knew she was different and that her suffering had a purpose. The prayer becomes performance, the listener is no longer ahead of her, and the last beat reads as what she expected. *(the shape — habits 11 and 16.)* *(Candidate; fault test not yet run. In TAB no losing story tested made this move; it rests on the winners alone.)*
-- **The years are staged as scenes.** The seven years become a run of real-time incidents. The listener watches events instead of feeling time pass, and the night before the Ball stops feeling like the end of a long silence. *(the shape — habit 3.)* *(Candidate; fault test not yet run. In TAB no losing story tested made this move.)*
+- **She meets Darian or glimpses him.** The listener is no longer alone with the knowledge. Her hope points at him instead of Marc, and scene 1's *"I never imagined an Alpha would choose me"* contradicts what the opening has shown. Darian is a stranger to her until the base brings him in. *(the base — `04_relationships.md`, What must be true, base scene 4.)* *(Seen once: RCPI8825, b21–22.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -1085,6 +1013,8 @@ These are TAB's winners of this shape; none has run on this show yet.
 - **The curse is left unexplained at the handover.** In all three she is still wolfless and nothing explains it (RCPI1626 b2; RCPI2173 b2; RCPI2174 b1).
 - **Nobody helps her.** No friend, sibling or kind servant intervenes in any of the three.
 - **No errand or approach carries her to the merge.** None of the three has an errand or a door; the last beat is the narration's reveal (RCPI1626 b20; RCPI2173 b22; RCPI2174 b20–21).
+- **Hearing that Darian might come.** RCPI8929, beat 13 (a rumour that the future Werewolf King might come).
+- **Darian senses her, dreams of her, or his wolf names her before the handover.** RCPI8857 b3 (the dream); RCPI8906 b5 (Rhovan: he will smell her first); RCPI8932 b8 (Rhovan lifts his head at nothing); and, handing over at scene 1, RCPI8622 b8–9 (eyes on her from the dark garden, a scent she has never smelled).
 
 ---
 
@@ -1217,34 +1147,16 @@ There is none inside the opening; the shape keeps it back. The block names the m
 
 ### What breaks it
 
-Each fault: what the opening does, what the listener feels instead, and its label —
-- *(the base)* — the opening leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts;
-- *(the shape)* — the opening drops a move every winner of the shape makes;
-- *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_7.md`). No losing opening on this show sits on this shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-and its evidence from the fault test — *confirmed in <N> separate losing stories* or *seen once*, with the stories named.
-
-Candidate faults, built from the base and from what every source winner does. The fault test (Step 9) has not yet run on this shape, and no losing TAB script aims at ROF-B, so none yet carries evidence and none is *found in losers*.
-
-- **The rejection is played as a scene, or Merida inside the story already knows Marc has chosen Cora.** The base's scenes 1–2 then have her hoping for Marc's claim; the listener hears the base rewind over something they have watched, and her hope reads as a contradiction. *(the base — `04`, *What an opening is checked for*; `01`, scene 2.)* *(Not yet tested.)*
-- **Darian reaches her, speaks to her, or is known to her inside the opening.** The base brings him to her as a stranger known only by name and rank in scene 4; the listener meets their first contact twice, and the withheld moment is spent. *(the base — `04`.)* *(Not yet tested.)*
-- **The declared ending says he loves her, or that she is his fated mate.** The base has him claim her as a possession and keep her at a cold distance while only his wolf wants her; the listener is promised a love the base answers with coldness. *(the base — `04`, *Merida and Darian*; `01`, scenes 6, 14, 21.)* *(Not yet tested.)*
-- **The opening says she has a wolf inside her.** The base tells her as wolfless, the curse fixed and no one coming; the listener holds a fact the base denies at once. *(the base — `01`, scene 4 and *What a promo has to have planted*.)* *(Not yet tested.)*
-- **The opening gives her someone on her side — a friend, a protector, a hope other than Marc.** Scene 1 takes for granted that she is the lowest of her pack, and scene 4 that no one is coming for her; the listener waits for an ally the base never brings. *(the base — `01`, scenes 1 and 4.)* *(Not yet tested.)*
-- **The block opens on Merida in a present-tense scene before the ending is declared.** The declared ending then sounds like a hope rather than a confession from after the fact; the listener is watching a girl having thoughts, not holding an ending, and the cut at the end reads as an ordinary cliffhanger. *(the shape — items 1–2.)* *(Not yet tested.)*
-- **The withheld moment is told — what Darian did when he saw her, what his wolf said, what he said to the room.** The scene the listener was made hungry for is served inside the opening; they enter the base asking only *and then what?* *(the shape — item 12.)* *(Not yet tested.)*
-- **Any moment is played as a scene, with dialogue.** The block stops being a set board and becomes a story the base then retells; the listener's attention moves from the one withheld moment to events. *(the shape — items 1 and 9.)* *(Not yet tested.)*
-- **Her abuser is named — her father's boot, Gerry's word, her mother's order.** The base's first scene then repeats what the listener already holds instead of filling an empty place. *(the shape — items 6–7.)* *(Not yet tested.)*
-- **Darian is named.** He enters as a person rather than as a size, and the gap between the floor and the top of the world narrows; the base's own naming of him in scene 4 is spent. *(the shape — items 8 and 10.)* *(Not yet tested.)*
-- **Nothing closes off escape — no father's order, no "no one tells him no."** The listener can hope the night simply passes; the claim loses its weight. *(the shape — item 11.)* *(Not yet tested.)*
-- **The descent is skipped or stops short of the floor — no wolf is never reached.** The contrast with the Alpha never reaches its widest; the declared ending feels possible rather than impossible. *(the shape — item 5.)* *(Not yet tested.)*
-- **The voice stays in Merida's first person throughout.** The listener stays her confidant and is never stepped back into witness; the descent reads as complaint, not condition. *(the shape — item 4.)* *(Not yet tested.)*
-- **The listener is asked to feel for someone else's loss — Marc's, Cora's, her family's standing.** The forward lean splits away from Merida and the withheld moment. *(the shape — item 13.)* *(Not yet tested.)*
+- **Darian reaches her, speaks to her, or is known to her inside the opening.** The base brings him to her as a stranger known only by name and rank in scene 4; the listener meets their first contact twice, and the withheld moment is spent. *(the base — `04`.)* *(Seen once: RCPI8825, b21–22.)*
+- **The opening says she has a wolf inside her.** The base tells her as wolfless, the curse fixed and no one coming; the listener holds a fact the base denies at once. *(the base — `01`, scene 4 and *What a promo has to have planted*.)* *(Seen once: RCPI8884 b1, where the narrator states the Moon Goddess marked her at birth as an all-powerful Luna.)* RCPI8929 tells Darian her power is locked behind a curse (b8) — a power, not a wolf.
 
 #### Not a fault on this show — a winner of this shape does it
 
 - **No turn inside the opening.** All three source winners (RCPI1919, RCPI2245, RCPI3989) keep the turn back for the base, ending on the cut at their last beat.
 - **The deepest rung left open as a question about her wolf.** RCPI2245 (beat 5) and RCPI3989 (beat 7) let the failure to shift open a question. On this show the answer is held back to ch 58 (`05`, table); the rebuilt version closes it, but leaving it open is a move a winner made. Saying outright that she has a wolf is a different move, and stays a candidate fault above.
+- **The declared ending says he fell for her.** TAB: all three source winners (RCPI1919 b1, RCPI2245 b1, RCPI3989 b1). The ending declaring her his fated mate is untested.
 
 ---
 
@@ -1387,18 +1299,11 @@ Scene 1 retells the rag and her family's words at the ball. Beat 10 should estab
 
 ### What breaks it
 
-The fault test has not run. Each fault below is a candidate, waiting to be kept or set aside by this show's losers.
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_8.md`). Four separate losing stories open on this shape's years: RCPI8879, RCPI8884, RCPI9079, RCPI9080. None follows it whole — each runs on through the ball and hands over partway into scene 4. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **The broken promise is told inside the opening.** The opening has Marc take Cora's arm, reject her, or hint that he will. Scenes 2–3 exist to break this hope in front of the listener. Spent early, the listener walks in already knowing, and the want the whole ledger narrowed down to has nothing left to lose (`04_relationships.md`, *What an opening is checked for*). *(the base.)* *(Not yet tested on this show's losers. In TAB, the fault of opening what the base's first scene exists to open is confirmed in three losing stories.)*
-- **Darian meets her, sees her, or is drawn to her before the base.** He glimpses her, catches her scent, or Rhovan names her or her face. Scene 5's *"Recognition. Possession. Mine."* is then a repeat rather than the turn, and the listener gets an answer before the base asks the question. Darian is a stranger until scene 4 (`04_relationships.md`; `01_base_anchors.md` scene 5). *(the base; the shape, item 7.)* *(Not yet tested on this show's losers.)*
-- **She reaches the ball with someone on her side.** Azul stays, a friend shields her, or someone in her family softens. Base scene 1 sends her in alone among people who despise her, and scene 24 gives Azul back as a wedding gift (`01_base_anchors.md` scenes 1, 24; `04_relationships.md`, *What must be true when the base begins*). The base's first claim on her only means something if no one has taken her side. *(the base.)* *(Not yet tested on this show's losers. A TAB lead from one losing story.)*
-- **What was done to her, with nothing she wants.** The cruelty and the years pile up, but the listener never sees her hold on to Marc's promise or her prayer. When she stops hoping there was nothing to stop hoping for. The listener feels general pity rather than a ledger, and scenes 2–3 break nothing. *(the shape, item 9 and the returned want.)* *(Not yet tested on this show's losers. In TAB, confirmed in three losing stories.)*
-- **The opening ends at the floor.** No want comes back, the house never prepares, and no one moves her. The listener ends on despair, with nothing pointing at the ballroom doors. *(the shape.)* *(Not yet tested on this show's losers. A TAB lead from one losing story.)*
-- **Someone who hurts her visibly loses, or softens.** Cora is shamed, Gerry is checked, or her mother's care shows. It feels like a small justice, and it spends what the base sells. Her mother's care is also held back to the show's later episodes (`03_characters.md`, *Margaret Cooper*). *(the shape, items 2 and 5.)* *(Not yet tested on this show's losers. In TAB, confirmed in three losing stories.)*
-- **One person both decides what she is and hurts her body.** Her father beats her in private through the years, and no one else does either job. The oppression reads as one bully instead of a family and a pack. In the shape her parents decide what she is, and Gerry and Cora hurt her body in front of others. *(the shape.)* *(Not yet tested on this show's losers. In TAB, confirmed in three losing stories.)*
-- **No one in her house wants the King.** Her sisters' hopes for the future King are missing or reduced to one line. Darian's order then lands on no one, and the listener's suspicion of which girl he will take has nothing to stand against. *(the shape, item 3.)* *(Not yet tested on this show's losers. In TAB, confirmed in two losing stories.)*
-- **She chooses to go, or goes hoping for Darian.** She asks to attend, goes to catch the King's eye, or feels pulled toward the man she will meet. The listener stops feeling that the family who hid her is delivering her. Her fear at the doors has to be of the room. Her hope is Marc's. *(the shape, item 6.)* *(Not yet tested on this show's losers. In TAB, giving the errand to no one or to an antagonist is confirmed in two losing stories.)*
-- **The listener holds nothing she does not.** Darian's order never reaches the listener, through his side or through the PS. The listener knows only what Merida knows, and the last beat is suspense about the next minute, not dread of where she is going. *(the shape, item 8.)* *(Not yet tested on this show's losers. A TAB lead from one losing story.)*
+- **The broken promise is told inside the opening.** The opening has Marc take Cora's arm, reject her, or hint that he will. Scenes 2–3 exist to break this hope in front of the listener. Spent early, the listener walks in already knowing, and the want the whole ledger narrowed down to has nothing left to lose (`04_relationships.md`, *What an opening is checked for*). *(the base.)* *(Confirmed in 4 separate losing stories: RCPI8879, RCPI8884, RCPI9079, RCPI9080, each of which runs on through the ball to scene 4; TAB's winners of the shape stop at the door.)* A fault only for an opening handing over at scene 1, as this shape does: an opening handing over in scene 4 must have told it (`01_base_anchors.md`, scene 4).
+- **No one in her house wants the King.** Her sisters' hopes for the future King are missing or reduced to one line. Darian's order then lands on no one, and the listener's suspicion of which girl he will take has nothing to stand against. *(the shape, item 3.)* *(Seen once, in the shape's own terms: RCPI8884, where Darian's coming is on the page, b11, and no one in her house wants him. The other three never put his order on the page at all.)*
+- **Someone is on her side during the years.** Her grandmother takes her in after the curse, and the family later takes her back; the ledger of what was taken is partly paid back before the base, and the listener's anger at her family loosens. *(found in losers.)* *(Confirmed in 3 separate losing stories: RCPI8879 b8, RCPI9079 b4, RCPI9080 b4 — Grandmother Veronica each time.)* No TAB winner of the shape gives her an ally after the taking; RCPI3676's one would-be ally fails her (b4).
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -1411,6 +1316,8 @@ The fault test has not run. Each fault below is a candidate, waiting to be kept 
 - **A PS that promises a pull from his side that the opening never shows.** TAB: the PS of RCPI6091 and of RCPI6176.
 - **Not naming what the night will cost her as her death.** Ten of the eleven TAB winners do not.
 - **No PS, and a long backward biography.** TAB: RCPI3215, RCPI3251, RCPI3283, RCPI2458, RCPI6061 run with no PS.
+- **Darian meets her, sees her, or is drawn to her before the base.** TAB: RCPI3676 b18, b20; RCPI2458 b26. The base's own reason still holds: his wolf's recognition in scene 5 is the first turn (`01_base_anchors.md`).
+- **What was done to her, with nothing she wants.** TAB: RCPI7000 (b12–16) and RCPI6061 (b8–10) give her no want of her own before the errand. (The source arc file says this was checked against its winners; these two beat tables show otherwise.)
 
 ---
 
@@ -1545,21 +1452,10 @@ None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse
 
 ### What breaks it
 
-No losing story has been placed on this shape yet, and the source arc had none either. Every fault below is a candidate, waiting for the fault test.
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_9.md`). One losing story sits on this shape, *TornVeil* (RCPI9127; its near-miss RCPI8881 is the same story). Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **Darian reaches her inside the opening.** He notices her, touches her, or she feels anything warm toward him before the doors. The listener receives the base's first meeting as a repeat, and the turn arrives already spent. *(the base — `04` *What must be true*: a stranger she knows only by name; `FINDINGS`: in no winner does he reach her in the opening.)* *(Fault test not yet run.)*
-- **Someone takes her side before the doors.** Her family softens, Marc relents, someone in the crowd helps her, or Azul returns. The base's scene 4 starts from *"no one was coming for me"*; with an ally already there, Darian's arrival stops being the answer to that, and the listener's want for someone at the doors is already met. *(the base — `01` scene 4; `04` her family's cruelty is familiar.)* *(Fault test not yet run.)*
-- **She knows the Alpha is coming.** She is told, or senses, that Darian is about to come through the doors. Her shock at his arrival becomes a performance, and the base's scene 4 has her believing no one will come. *(the base — `01` scene 4.)* *(Fault test not yet run.)*
-- **The opening hands into scene 4 before the rejection or the torn veil.** Scene 4 opens on a girl already rejected and already on the floor; an opening that stops short leaves the base starting mid-story. *(the base — `04` *What an opening is checked for*.)* *(Fault test not yet run.)*
-- **The keepsake has no charge, or the charge never comes back.** The comb is just a pretty thing she owns, or Azul's words are never heard again when she decides. The pursuit reads as wanting jewellery back, and the listener has nothing to will her forward with. *(the shape — items 1, 11.)* *(Fault test not yet run.)*
-- **The taking is told, not shown.** A line of narration says Cora took it years ago, and the opening moves on. The listener understands the loss but did not watch it, so the pursuit is a plot step rather than something they need. *(the shape — item 2; both source winners put the taking on the page, RCPI2470 beat 4, RCPI3256 beat 14.)* *(Fault test not yet run.)*
-- **Cora takes it as plain theft.** She grabs it with no claim of right. The listener loses the sting of a thief who believes the thing is hers to take. *(the shape — item 3.)* *(Fault test not yet run.)*
-- **Cora gets an inner beat or pays a cost.** A moment of her doubt, fear or punishment. The listener's outrage softens into understanding, and the pressure on Merida drops. *(the shape — items 6, 7.)* *(Fault test not yet run.)*
-- **The harm is vague.** Cruelty in words only, or hurt that never lands on her body or face. The listener's protectiveness stays abstract. *(the shape — items 4, 8.)* *(Fault test not yet run.)*
-- **The rank gap is never stated.** Cora and Merida read as two girls quarrelling. The listener does not feel that Merida cannot answer back. *(the shape — item 5.)* *(Fault test not yet run.)*
-- **She never goes after it herself.** She lets it go, or someone hands it back. The shape's spine — a girl who never fights back choosing to — is gone, and the listener is watching another passive night. *(the shape — item 9.)* *(Fault test not yet run.)*
-- **The pursuit is over before the doors.** She has the comb back and the danger is past before her father drags her out. The want to see it recovered is spent, and Darian's arrival becomes a second, separate event rather than landing on a girl still holding on. *(the shape — item 10; in both source winners the pursuit is unresolved when the presence arrives, RCPI2470 beat 19, RCPI3256 beat 20.)* *(Fault test not yet run.)*
-- **She lets go.** The opening ends with her limp and the comb dropped. The base receives a girl mid-collapse, and nothing of her own will is left for Darian's arrival to answer. *(the shape — items 9–10; both source winners end on her own action, RCPI2470 beats 18–19, RCPI3256 beat 20.)* *(Fault test not yet run.)*
+- **The keepsake has no charge, or the charge never comes back.** The comb is just a pretty thing she owns, or Azul's words are never heard again when she decides. The pursuit reads as wanting jewellery back, and the listener has nothing to will her forward with. *(the shape — items 1, 11.)* *(Seen once: RCPI9127 — the veil cut from her grandmother's shawl carries her love but no word from her; what moves her on the floor is an inner "Survive" (b10).)*
+- **Cora takes it as plain theft.** She grabs it with no claim of right. The listener loses the sting of a thief who believes the thing is hers to take. *(the shape — item 3.)* *(Seen once: RCPI9127 — Cora orders the veil off and destroys it with no claim that it is hers (b5, b7).)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -1568,6 +1464,7 @@ No losing story has been placed on this shape yet, and the source arc had none e
 - **No one with authority backs the rival.** RCPI3256: no authority is named in any beat.
 - **The listener ahead of her at the handover, or level with her.** RCPI2470 beat 19 (ahead); RCPI3256 beat 20 (level).
 - **The rival's match barely appears.** RCPI3256: he is watched from a distance in beat 1 and never acts.
+- **She knows the Alpha is coming.** TAB: RCPI2470 b16, where she overhears that the Alpha is coming — for the rival, not for her.
 
 ---
 

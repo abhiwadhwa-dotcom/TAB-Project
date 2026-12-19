@@ -104,16 +104,18 @@ outright.
 
 ## The same opening can win and lose
 
-Six openings ran more than once with a different PS, or with small changes:
+Six openings ran more than once:
 
-| Opening | Won | Ran again |
-|---|---|---|
-| A Hundred Liars | RCPI8900, $4.90 | RCPI9328, $5.43 (near-miss) |
-| Moon Water | RCPI8932, $4.55 | RCPI9119, $8.29 (lost) |
-| The Closing | RCPI8983, $3.55 | RCPI9397, $6.58 (lost) |
-| Dream Girl | RCPI8857, $4.64 | RCPI9349, $5.36 (near-miss) |
-| HEAT | RCPI8622, $4.83 | NCPI9048, $14.66; RCPI9044, $6.03 (both lost) |
-| The Torn Veil | — | RCPI8881, $5.24 (near-miss); RCPI9127, $10.82 (lost) |
+| Opening | Won | Ran again | PS on the later run |
+|---|---|---|---|
+| A Hundred Liars | RCPI8900, $4.90 | RCPI9328, $5.43 (near-miss) | the same PS |
+| Moon Water | RCPI8932, $4.55 | RCPI9119, $8.29 (lost) | a different PS |
+| The Closing | RCPI8983, $3.55 | RCPI9397, $6.58 (lost) | the same PS |
+| Dream Girl | RCPI8857, $4.64 | RCPI9349, $5.36 (near-miss) | a different PS |
+| HEAT | RCPI8622, $4.83 | NCPI9048, $14.66 on $58.63 spend (lost); RCPI9044, $6.03 (lost) | NCPI9048 the same PS; RCPI9044 a PS 3 the script does not carry |
+| The Torn Veil | — | RCPI8881, $5.24 (near-miss); RCPI9127, $10.82 (lost) | a different PS text on each run |
 
-So an opening's result carries its PS with it. **A move made in an opening that won once is not a
+The same opening with the same PS won and later lost twice (The Closing, HEAT), and came in just over the
+line once (A Hundred Liars). So a result carries more than the script's words: the same words win on one
+run and lose on another. **A move made in an opening that won once is not a
 fault**, even where the same opening lost on another run.

@@ -101,34 +101,16 @@ There is none inside the opening; the shape keeps it back. The block names the m
 
 ### What breaks it
 
-Each fault: what the opening does, what the listener feels instead, and its label —
-- *(the base)* — the opening leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts;
-- *(the shape)* — the opening drops a move every winner of the shape makes;
-- *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_7.md`). No losing opening on this show sits on this shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-and its evidence from the fault test — *confirmed in <N> separate losing stories* or *seen once*, with the stories named.
-
-Candidate faults, built from the base and from what every source winner does. The fault test (Step 9) has not yet run on this shape, and no losing TAB script aims at ROF-B, so none yet carries evidence and none is *found in losers*.
-
-- **The rejection is played as a scene, or Merida inside the story already knows Marc has chosen Cora.** The base's scenes 1–2 then have her hoping for Marc's claim; the listener hears the base rewind over something they have watched, and her hope reads as a contradiction. *(the base — `04`, *What an opening is checked for*; `01`, scene 2.)* *(Not yet tested.)*
-- **Darian reaches her, speaks to her, or is known to her inside the opening.** The base brings him to her as a stranger known only by name and rank in scene 4; the listener meets their first contact twice, and the withheld moment is spent. *(the base — `04`.)* *(Not yet tested.)*
-- **The declared ending says he loves her, or that she is his fated mate.** The base has him claim her as a possession and keep her at a cold distance while only his wolf wants her; the listener is promised a love the base answers with coldness. *(the base — `04`, *Merida and Darian*; `01`, scenes 6, 14, 21.)* *(Not yet tested.)*
-- **The opening says she has a wolf inside her.** The base tells her as wolfless, the curse fixed and no one coming; the listener holds a fact the base denies at once. *(the base — `01`, scene 4 and *What a promo has to have planted*.)* *(Not yet tested.)*
-- **The opening gives her someone on her side — a friend, a protector, a hope other than Marc.** Scene 1 takes for granted that she is the lowest of her pack, and scene 4 that no one is coming for her; the listener waits for an ally the base never brings. *(the base — `01`, scenes 1 and 4.)* *(Not yet tested.)*
-- **The block opens on Merida in a present-tense scene before the ending is declared.** The declared ending then sounds like a hope rather than a confession from after the fact; the listener is watching a girl having thoughts, not holding an ending, and the cut at the end reads as an ordinary cliffhanger. *(the shape — items 1–2.)* *(Not yet tested.)*
-- **The withheld moment is told — what Darian did when he saw her, what his wolf said, what he said to the room.** The scene the listener was made hungry for is served inside the opening; they enter the base asking only *and then what?* *(the shape — item 12.)* *(Not yet tested.)*
-- **Any moment is played as a scene, with dialogue.** The block stops being a set board and becomes a story the base then retells; the listener's attention moves from the one withheld moment to events. *(the shape — items 1 and 9.)* *(Not yet tested.)*
-- **Her abuser is named — her father's boot, Gerry's word, her mother's order.** The base's first scene then repeats what the listener already holds instead of filling an empty place. *(the shape — items 6–7.)* *(Not yet tested.)*
-- **Darian is named.** He enters as a person rather than as a size, and the gap between the floor and the top of the world narrows; the base's own naming of him in scene 4 is spent. *(the shape — items 8 and 10.)* *(Not yet tested.)*
-- **Nothing closes off escape — no father's order, no "no one tells him no."** The listener can hope the night simply passes; the claim loses its weight. *(the shape — item 11.)* *(Not yet tested.)*
-- **The descent is skipped or stops short of the floor — no wolf is never reached.** The contrast with the Alpha never reaches its widest; the declared ending feels possible rather than impossible. *(the shape — item 5.)* *(Not yet tested.)*
-- **The voice stays in Merida's first person throughout.** The listener stays her confidant and is never stepped back into witness; the descent reads as complaint, not condition. *(the shape — item 4.)* *(Not yet tested.)*
-- **The listener is asked to feel for someone else's loss — Marc's, Cora's, her family's standing.** The forward lean splits away from Merida and the withheld moment. *(the shape — item 13.)* *(Not yet tested.)*
+- **Darian reaches her, speaks to her, or is known to her inside the opening.** The base brings him to her as a stranger known only by name and rank in scene 4; the listener meets their first contact twice, and the withheld moment is spent. *(the base — `04`.)* *(Seen once: RCPI8825, b21–22.)*
+- **The opening says she has a wolf inside her.** The base tells her as wolfless, the curse fixed and no one coming; the listener holds a fact the base denies at once. *(the base — `01`, scene 4 and *What a promo has to have planted*.)* *(Seen once: RCPI8884 b1, where the narrator states the Moon Goddess marked her at birth as an all-powerful Luna.)* RCPI8929 tells Darian her power is locked behind a curse (b8) — a power, not a wolf.
 
 #### Not a fault on this show — a winner of this shape does it
 
 - **No turn inside the opening.** All three source winners (RCPI1919, RCPI2245, RCPI3989) keep the turn back for the base, ending on the cut at their last beat.
 - **The deepest rung left open as a question about her wolf.** RCPI2245 (beat 5) and RCPI3989 (beat 7) let the failure to shift open a question. On this show the answer is held back to ch 58 (`05`, table); the rebuilt version closes it, but leaving it open is a move a winner made. Saying outright that she has a wolf is a different move, and stays a candidate fault above.
+- **The declared ending says he fell for her.** TAB: all three source winners (RCPI1919 b1, RCPI2245 b1, RCPI3989 b1). The ending declaring her his fated mate is untested.
 
 ---
 

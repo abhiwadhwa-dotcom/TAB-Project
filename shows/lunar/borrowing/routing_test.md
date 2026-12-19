@@ -64,11 +64,11 @@ The same eight questions, run on every losing opening (38 read; four promos carr
 
 | Shape | Losing openings | Near-misses | Note |
 |---|---|---|---|
-| **1. Darian on his way** | RCPI9203 | RCPI9328, RCPI9349 | RCPI9328 is *A Hundred Liars* (winner RCPI8900) and RCPI9349 is *Dream Girl* (winner RCPI8857), run again with another PS. RCPI9203 gives Darian two scenes of his own (b1–2, his council chamber and his father). |
-| **2. A rite turned against her** | RCPI8825, RCPI9134, RCPI9135, RCPI9177, RCPI9232, RCPI9233, RCPI9397 | — | RCPI9397 is *The Closing* (winner RCPI8983) run again. RCPI8825's rite is the Run of the Moon; it hands over at base scene 6, after Darian has reached her inside the opening (b14–22) — past scene 4, so reported. |
-| **3. A sign before the ball** | RCPI9119 | — | *Moon Water* (winner RCPI8932) run again. |
+| **1. Darian on his way** | RCPI9203 | RCPI9328, RCPI9349 | RCPI9328 is *A Hundred Liars* (winner RCPI8900) run again with the same PS; RCPI9349 is *Dream Girl* (winner RCPI8857) run again with a different PS. RCPI9203 gives Darian two scenes of his own (b1–2, his council chamber and his father). |
+| **2. A rite turned against her** | RCPI8825, RCPI9134, RCPI9135, RCPI9177, RCPI9232, RCPI9233, RCPI9397 | — | RCPI9397 is *The Closing* (winner RCPI8983) run again with the same PS. RCPI8825's rite is the Run of the Moon; it hands over at base scene 6, after Darian has reached her inside the opening (b14–22) — past scene 4, so reported. |
+| **3. A sign before the ball** | RCPI9119 | — | *Moon Water* (winner RCPI8932) run again with a different PS. |
 | **4. The rejection told first** | — | — | No losing opening. |
-| **5. The night before the ball** | NCPI9048 | — | *HEAT* (winner RCPI8622) run again. |
+| **5. The night before the ball** | NCPI9048 | — | *HEAT* (winner RCPI8622) run again with the same PS. |
 | **6. The answered prayer** | — | — | No losing opening. |
 | **7. The ending told first** | — | — | No losing opening. |
 | **8. What was taken from her** | RCPI8879, RCPI8884, RCPI9079, RCPI9080 | — | Four separate stories, each opening years before the ball with the curse and what followed it played as scenes. None cuts to Darian's side as the shape does, and all four hand over partway into scene 4 with her hope already broken. |

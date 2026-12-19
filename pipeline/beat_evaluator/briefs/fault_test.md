@@ -19,7 +19,8 @@ A losing promo can lose for many reasons — its hook, its PS, its opening, its 
 From the beat tables:
 - **Winners of this shape** — on this show and, for a borrowed shape, on its source show: does any commit the fault? Quote the beat (show, code, number, text).
 - **Winners of other shapes** — does any commit it? Quote the beat.
-- **Losers** — which commit it? Code and beat quoted, and how many separate stories that is.
+- **Losers** — which commit it? Code and beat quoted, and how many separate stories that is. For a fault labelled *(the shape)*, count the losing openings the routing places on your shape. For a fault labelled *(the base)*, count any losing opening that hands over at the same base scene; a winner of any shape that hands over at that scene and makes the move protects it, as a winner of your shape does.
+- **The shape's source** — where your shape's status line says it follows a TAB arc, that arc's winners are winners of your shape, on another show.
 
 A fault is committed when the opening does what the fault describes, at the stage the fault names. Where a fault is written around one shape's particular events, test what it does to the listener, not the object.
 

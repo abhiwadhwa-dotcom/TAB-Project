@@ -109,21 +109,10 @@ None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse
 
 ### What breaks it
 
-No losing story has been placed on this shape yet, and the source arc had none either. Every fault below is a candidate, waiting for the fault test.
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_9.md`). One losing story sits on this shape, *TornVeil* (RCPI9127; its near-miss RCPI8881 is the same story). Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **Darian reaches her inside the opening.** He notices her, touches her, or she feels anything warm toward him before the doors. The listener receives the base's first meeting as a repeat, and the turn arrives already spent. *(the base — `04` *What must be true*: a stranger she knows only by name; `FINDINGS`: in no winner does he reach her in the opening.)* *(Fault test not yet run.)*
-- **Someone takes her side before the doors.** Her family softens, Marc relents, someone in the crowd helps her, or Azul returns. The base's scene 4 starts from *"no one was coming for me"*; with an ally already there, Darian's arrival stops being the answer to that, and the listener's want for someone at the doors is already met. *(the base — `01` scene 4; `04` her family's cruelty is familiar.)* *(Fault test not yet run.)*
-- **She knows the Alpha is coming.** She is told, or senses, that Darian is about to come through the doors. Her shock at his arrival becomes a performance, and the base's scene 4 has her believing no one will come. *(the base — `01` scene 4.)* *(Fault test not yet run.)*
-- **The opening hands into scene 4 before the rejection or the torn veil.** Scene 4 opens on a girl already rejected and already on the floor; an opening that stops short leaves the base starting mid-story. *(the base — `04` *What an opening is checked for*.)* *(Fault test not yet run.)*
-- **The keepsake has no charge, or the charge never comes back.** The comb is just a pretty thing she owns, or Azul's words are never heard again when she decides. The pursuit reads as wanting jewellery back, and the listener has nothing to will her forward with. *(the shape — items 1, 11.)* *(Fault test not yet run.)*
-- **The taking is told, not shown.** A line of narration says Cora took it years ago, and the opening moves on. The listener understands the loss but did not watch it, so the pursuit is a plot step rather than something they need. *(the shape — item 2; both source winners put the taking on the page, RCPI2470 beat 4, RCPI3256 beat 14.)* *(Fault test not yet run.)*
-- **Cora takes it as plain theft.** She grabs it with no claim of right. The listener loses the sting of a thief who believes the thing is hers to take. *(the shape — item 3.)* *(Fault test not yet run.)*
-- **Cora gets an inner beat or pays a cost.** A moment of her doubt, fear or punishment. The listener's outrage softens into understanding, and the pressure on Merida drops. *(the shape — items 6, 7.)* *(Fault test not yet run.)*
-- **The harm is vague.** Cruelty in words only, or hurt that never lands on her body or face. The listener's protectiveness stays abstract. *(the shape — items 4, 8.)* *(Fault test not yet run.)*
-- **The rank gap is never stated.** Cora and Merida read as two girls quarrelling. The listener does not feel that Merida cannot answer back. *(the shape — item 5.)* *(Fault test not yet run.)*
-- **She never goes after it herself.** She lets it go, or someone hands it back. The shape's spine — a girl who never fights back choosing to — is gone, and the listener is watching another passive night. *(the shape — item 9.)* *(Fault test not yet run.)*
-- **The pursuit is over before the doors.** She has the comb back and the danger is past before her father drags her out. The want to see it recovered is spent, and Darian's arrival becomes a second, separate event rather than landing on a girl still holding on. *(the shape — item 10; in both source winners the pursuit is unresolved when the presence arrives, RCPI2470 beat 19, RCPI3256 beat 20.)* *(Fault test not yet run.)*
-- **She lets go.** The opening ends with her limp and the comb dropped. The base receives a girl mid-collapse, and nothing of her own will is left for Darian's arrival to answer. *(the shape — items 9–10; both source winners end on her own action, RCPI2470 beats 18–19, RCPI3256 beat 20.)* *(Fault test not yet run.)*
+- **The keepsake has no charge, or the charge never comes back.** The comb is just a pretty thing she owns, or Azul's words are never heard again when she decides. The pursuit reads as wanting jewellery back, and the listener has nothing to will her forward with. *(the shape — items 1, 11.)* *(Seen once: RCPI9127 — the veil cut from her grandmother's shawl carries her love but no word from her; what moves her on the floor is an inner "Survive" (b10).)*
+- **Cora takes it as plain theft.** She grabs it with no claim of right. The listener loses the sting of a thief who believes the thing is hers to take. *(the shape — item 3.)* *(Seen once: RCPI9127 — Cora orders the veil off and destroys it with no claim that it is hers (b5, b7).)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -132,6 +121,7 @@ No losing story has been placed on this shape yet, and the source arc had none e
 - **No one with authority backs the rival.** RCPI3256: no authority is named in any beat.
 - **The listener ahead of her at the handover, or level with her.** RCPI2470 beat 19 (ahead); RCPI3256 beat 20 (level).
 - **The rival's match barely appears.** RCPI3256: he is watched from a distance in beat 1 and never acts.
+- **She knows the Alpha is coming.** TAB: RCPI2470 b16, where she overhears that the Alpha is coming — for the rival, not for her.
 
 ---
 

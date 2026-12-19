@@ -101,21 +101,10 @@ Beat 6 of 12: the water darkens and *"Where my reflection had been, stood a silv
 
 ### What breaks it
 
-The fault test has not yet run on this shape (`PROCESS.md` Step 9). Every fault below is a candidate, labelled by its source, with no losing story yet placed against it.
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_3.md`). No losing story sits on this shape: RCPI9119 is the winner's own opening run again. This shape is TAB's FITP-T2 played on this show, so FITP-T2's source winners (RCPI3963, RCPI4013, RCPI4093) count as winners of the shape. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **She is not on the floor, veil torn, when scene 4 begins.** The opening hands into scene 4 with the veil still on or her still standing; the boot comes down on nothing, and the listener feels the base skip a step. *(the base.)* *(Not yet tested.)*
-- **Marc's rejection is missing or comes after the handover.** Scene 4 takes the public rejection for granted; without it the father's cruelty at the ball has no trigger and the listener loses the night's worst blow. *(the base.)* *(Not yet tested.)*
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Not yet tested.)*
-- **Darian reaches her, or she knows him, inside the opening.** Scene 4 has him a stranger she knows only by name and rank (`04`); a meeting or recognition inside the opening spends the base's first contact and its turn. *(the base.)* *(Not yet tested.)*
-- **The sign is answered or confirmed before the handover — someone takes her side, or the sign is explained to her.** Scene 4 has her believing no one is coming and not knowing why she was cursed; an explained sign contradicts it, and the listener stops waiting for the vision to mean something. *(the base.)* *(Not yet tested.)*
-- **A power fires from inside her and saves her from Cora or her father.** The base's only power in her at the ball is her pheromones, which turn the room against her (`01` scene 4); a rescue from inside her answers the night before Darian does. *(the base.)* *(Not yet tested.)*
-- **The sacred place does not refuse Cora first.** The sign answers Merida with no one of rank refused; the listener loses the pleasure of the reversal and the sign reads as luck, not as the Goddess choosing between them. *(the shape.)* *(Not yet tested.)*
-- **The sign comes in public, or answers no question of hers.** The sign arrives in front of others, or without her alone and unveiled asking about her own future; the listener loses the private certainty they share only with her. *(the shape.)* *(Not yet tested.)*
-- **The sign goes unpunished.** No one accuses her of taking what was not hers; the listener has nothing to hold the sign against, and the stretch to the ball goes slack. *(the shape.)* *(Not yet tested.)*
-- **Marc's promise is not planted before the ball.** The listener never carries her hope, so his walk past her lands as cruelty without the fall. *(the shape.)* *(Not yet tested.)*
-- **No cut to Darian's side.** Without his wolf stirring on the road, the listener has no one to connect the sign to and enters the ball with no rescue in view. *(the shape.)* *(Not yet tested.)*
-- **The sign is not tied back into the ball.** Nothing the water showed returns when the veil is torn; the shrine and the ball become two stories, and the listener reaches the handover without the sign in hand. *(the shape.)* *(Not yet tested.)*
-- **The base's ball is not retold in order.** The veil order, her mother's disowning line, Gerry, Marc's rejection and the torn veil are cut or reordered; the base's run-up to scene 4 arrives incomplete. *(the shape.)* *(Not yet tested.)*
+- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Darian reaches her, or she knows him, inside the opening.** Scene 4 has him a stranger she knows only by name and rank (`04`); a meeting or recognition inside the opening spends the base's first contact and its turn. *(the base.)* *(Seen once: RCPI8825, b21–22.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -126,6 +115,10 @@ The fault test has not yet run on this shape (`PROCESS.md` Step 9). Every fault 
 - **Cora rides in the Cooper family's car; an invented shrine and shrine-keeper.** RCPI8932, beats 1 and 3.
 - **The scar's origin hinted (*"from the Academy, from a day I don't talk about"*).** RCPI8932, beat 5.
 - **The opening ends before scene 4's first line and retells it in its own words.** RCPI8932, beat 12 and handover.
+- **The sign answered or confirmed before the handover.** TAB, FITP-T2: RCPI4093 b6 — a voice answers her from the temple, telling her she is "not cursed" but "chosen" and that "he" is coming.
+- **A power fires from inside her and saves her.** TAB, FITP-T2: all three source winners (RCPI3963 b12, RCPI4013 b16, RCPI4093 b14). On this show her power is still held back past the window (`05_true_to_show.md`), which is checked separately.
+- **The sacred place does not refuse Cora first.** TAB, FITP-T2: RCPI4093 b5–6, where the temple voice answers her and no rival is refused.
+- **No cut to Darian's side.** TAB, FITP-T2: RCPI4093, whose only mention of the hero is word that he is arriving (b8).
 
 ---
 

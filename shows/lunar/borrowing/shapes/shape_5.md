@@ -115,26 +115,9 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 ### What breaks it
 
-Each fault: what the opening does, what the listener feels instead, and its label —
-- *(the base)* — the opening leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts;
-- *(the shape)* — the opening drops a move every winner of the shape makes;
-- *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_5.md`). No losing story sits on this shape: NCPI9048 is the winner's own opening run again with the same PS. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-and its evidence from the fault test. The fault test has not yet run for this shape, so every fault below is a candidate.
-
-- **The trap springs inside the opening.** Marc rejects her, or Cora's betrayal is revealed, before the ball. Scene 1 needs her still hoping for Marc, and the listener has nothing left to wait for. *(the base.)* *(Not yet tested.)*
-- **Darian at the window.** The watcher is named as Darian, is seen as him, speaks to her or meets her. Darian is a stranger until the base brings him in, and he first sees her on the ballroom floor (`04`; `01`, scene 5). The listener gets an answer the base then contradicts. *(the base.)* *(Not yet tested.)*
-- **No family contempt, no covered face.** The opening never shows her family's scorn or her mother keeping her scar hidden. Scene 1 names her father, mother and brother without introduction and treats her mother's control as familiar. Without it, the listener meets the family at the doors as strangers. *(the base.)* *(Not yet tested.)*
-- **The curse and her place left out.** She is not shown as cursed, wolfless and the pack's lowest. Scene 1 opens on *"the lowest of the low"* and scene 2 on *"a wolfless, cursed freak"* as known facts. The listener does not understand why the night is dangerous for her. *(the base.)* *(Not yet tested.)*
-- **A Cora the base contradicts.** Cora is set up as a long-standing true friend, or as the one who first brings Marc's promise. In the base's scene 2, Cora and her gang made her Academy years *"a living hell"*, mock her at the doors, and Marc made the promise to her face. Handed into the base's own text, the listener hears two different Coras and two different promises. *(the base.)* *(Not yet tested.)*
-- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base.)* *(Not yet tested.)*
-- **A quiet eve.** The opening starts on the false friend or the window with no trouble of her own — no heat, no hiding. The night before then carries no pressure of its own, and the listener has no reason to fear tomorrow before Cora arrives. *(the shape.)* *(Not yet tested.)*
-- **The trap told in summary.** Cora's scheme is reported rather than played out with her kindness, the promise, the gift and the vow. The listener is told the trap exists instead of watching it close around her. *(the shape.)* *(Not yet tested.)*
-- **No tells.** Cora's kindness shows no crack, so the listener believes her along with Merida. The listener is no longer ahead of her and waiting, and the rejection lands as a surprise rather than a sprung trap. *(the shape.)* *(Not yet tested.)*
-- **Hope held low.** Merida refuses to believe Cora, or believes her only half-heartedly. With nothing to fall from, the listener feels no dread for her. *(the shape.)* *(Not yet tested.)*
-- **The watcher answered.** The watcher is seen, comes closer, speaks, or turns out to be harmless. The night's second question closes before the ball, and the listener carries in only one thread. *(the shape.)* *(Not yet tested.)*
-- **The stir named.** The opening says it is her wolf, or explains what woke inside her. This reaches past the window, since her wolf arrives at ch 58 (`05`), and it trades the listener's curiosity for an answer. *(the shape.)* *(Not yet tested.)*
-- **A settled ending.** She sleeps easily, or her fear resolves, or the night ends on comfort. The listener goes into the ball with nothing pulling at them. *(the shape.)* *(Not yet tested.)*
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose before the ball: RCPI8622 keeps it in her room (b2), and RCPI9158's burst comes at the Crossing, which stands in for the ball (b13).
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -144,6 +127,7 @@ and its evidence from the fault test. The fault test has not yet run for this sh
 - **Her heat named the night before, with her mother's bitter herbs.** RCPI8622, beats 1–2.
 - **Something stirring where her wolf should be, left unnamed.** RCPI8622, beat 9.
 - **Told straight from the day before, with no look-back from after the ball.** RCPI8622, beats 1–10. The look-back is carried by the PS.
+- **Cora as the one who first brings Marc's promise.** RCPI8622, beat 5.
 
 ---
 

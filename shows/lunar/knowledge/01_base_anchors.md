@@ -97,6 +97,11 @@ Scene positions are the share of the base's length at which each scene begins.
 - what she knows and does not know: she believes her curse is fixed and no one will come; she does not know why she was cursed — *"I knew the answer. I knew the truth, this was a plight, my fate,  nothing could change it, and no one was coming for me."*
 - treated as familiar: her father's cruelty, long-standing — *"But the truth is, I'd stopped feeling surprised at my father's cruelty a long time ago."*
 
+**An opening that retells this stretch before handing over** keeps the base's order and its people: Marc's
+rejection, then the veil torn, then her father's boot. Every winning opening that plays them does. Two
+separate losing stories tear the veil before the rejection (RCPI9127 b7 then b13; RCPI9135 b13 then b14), and
+two give the boot to her brother Gerry (RCPI9127 b9; RCPI8982 b13) — confirmed in losers, for every shape.
+
 ### Scene 5 — base, not a merge point (the first turn)
 **The scene:** Darian's side: he despises the Lunar Ball; her scent stops him; his wolf names her — *"Recognition. Possession. Mine."* — and he resolves to save her. (0.30)
 **First line:** *"Darian never liked the Lunar Ball."*

@@ -96,31 +96,7 @@ Beat 12 of 14. With the rag torn away and her knees about to give, a voice from 
 
 ### What breaks it
 
-Each fault: what the opening does, what the listener feels instead, and its label —
-- *(the base)* — the opening leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts;
-- *(the shape)* — the opening drops a move every winner of the shape makes;
-- *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
-
-and its evidence from the fault test — *confirmed in <N> separate losing stories* or *seen once*, with the stories named.
-
-The fault test with this show's losers has not yet run; every fault below is a candidate waiting for it.
-
-- **She ends somewhere other than the ballroom floor — out of the doors, or still standing at the rejection.** Scene 4's boot comes down on her hand as she reaches for her veil; the listener is jolted from one place to another and the boot lands on nothing. *(the base.)* *(Fault test not yet run.)*
-- **Her veil is still on her face at the handover.** Scene 4 takes the torn veil for granted; the listener meets a girl reaching for something she has not lost. *(the base.)* *(Fault test not yet run.)*
-- **The rejection is left unspoken, or is hers instead of Marc's — she rejects him before he speaks.** Scene 4 starts *"seconds after being rejected"*; the listener is handed a girl the base treats as thrown away when the opening showed her doing the throwing. *(the base.)* *(Fault test not yet run.)*
-- **Her father is kind, absent or unmentioned before the boot.** Scene 4 treats his cruelty as long-standing; the boot reads as a sudden swerve, not the last blow of a family that has always done this. *(the base.)* *(Fault test not yet run.)*
-- **Someone is coming for her, or she learns why she was cursed.** Scene 4 has her sure that nothing can change it and no one is coming; the listener already has the answer the base is about to ask. *(the base.)* *(Fault test not yet run.)*
-- **Darian reaches her, or she knows him beyond his name and rank.** He is a stranger until scene 4 brings him in (`04_relationships.md`); the base's first sight of him is spent. *(the base.)* *(Fault test not yet run.)*
-- **The opening begins before the rejection — at home, or at the doors — and tells the night in order.** The listener is not thrown into her worst moment, and the flashback has no ending to cast dread over. *(the shape.)* *(Fault test not yet run.)*
-- **She begs, collapses or is dragged at the rejection — no act of her own inside it.** The listener gets defeat with nothing to cheer, and the first stage has no lift before the long fall of the flashback. *(the shape.)* *(Fault test not yet run.)*
-- **The jump back in time is not marked.** The listener loses track of whether they are before or after the rejection, and the dread that depends on knowing the ending never forms. *(the shape.)* *(Fault test not yet run.)*
-- **The flashback carries no hope — no promise from Marc, no tenderness.** With nothing to be broken, the replay is only more cruelty, and the listener's knowledge of the ending has nothing to work on. *(the shape.)* *(Fault test not yet run.)*
-- **The loop closes by telling the rejection a second time.** The listener hears the same scene twice and the opening stalls where it should move on. *(the shape.)* *(Fault test not yet run.)*
-- **Nothing more is taken from her after the loop closes — the rag is not torn away.** The run-up lands on a moment the listener has already heard, and there is no fresh low for the voice to answer. *(the shape.)* *(Fault test not yet run.)*
-- **The turn comes from someone outside her, or the voice is named as her wolf.** Naming it gives away what the show holds until ch 58 (`05_true_to_show.md`); a rescuer from outside spends the base's first turn before the base arrives. *(the shape.)* *(Fault test not yet run.)*
-- **Darian is seen, sensed or named inside the opening.** The one winner of the shape keeps him wholly out; the listener's only hope in it is something inside her. *(the shape.)* *(Fault test not yet run.)*
-- **The opening ends on her leaving with dignity, or on a lift, rather than one more small humiliation.** The listener is not braced for the boot, and scene 4's first line lands without a set-up. *(the shape.)* *(Fault test not yet run.)*
-- **The PS opens on a different moment from the one the opening loops around.** The listener's first picture and the opening's first scene do not meet, and the ending-first effect is split in two. *(the shape.)* *(Fault test not yet run.)*
+Each candidate was tested against this show's losing openings (`borrowing/fault_tests/shape_4.md`). No losing opening on this show sits on this shape, so no fault on its list has been made by one. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
