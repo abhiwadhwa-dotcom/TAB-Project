@@ -1,0 +1,273 @@
+[
+ {
+  "code": "RCPI9156",
+  "ps_that_ran": "ps3",
+  "ps_text": "Men wanted my body because of my cursed pheromones, but none of them wanted my face. My jagged scar disgusted them. My missing wolf made me worthless. Even my destined mate rejected me like a piece of rotten meat.\nThen Alpha Darian appeared.\nThe man every she-wolf fantasized about. The man who could have chosen a royal beauty with perfect skin and a powerful wolf.\nInstead, he picked up the dirty rag covering my face and told the entire pack I belonged to him.\nBut what could the most desirable Alpha in the kingdom possibly see in a girl whose own father couldn't even bear to look at her?\nFor as long as I could remember, my father had treated the sight of me as something shameful.",
+  "handover": {
+   "q1_last_sentence": "I let myself believe him. It was the last time I ever did.",
+   "base_first_sentence": "On Pairing Night, every unmated wolf in the territory crowded through the doors of the pack hall in silk and velvet and borrowed jewels, chattering, laughing, breathless with hope.",
+   "base_scene": 1,
+   "note": "The base is retold in the writer's own words from here, in a changed setting: the Lunar Ball is renamed Pairing Night and moved to the Lunarstone pack hall under the painted-over family portrait. Scene 1 is entered partway (father knots the rag tighter at the doors and orders it kept on; mother gives a second cup of brew; the borrowed dress was given earlier in the opening as Monique's old gown). Scenes 2-4 follow in order but rewritten: whispers instead of Cora's gang at the doors, Marc's rejection, Gerry (not Cora) tears off the rag, the scent bursts through two cups of brew, the father's boot. The base's own wording only resumes partway into scene 4 at 'But then something happened that I will never forget for as long as I live.', and scene 5 is lightly edited ('Darian never liked Pairing Night'). The portrait motif ('Three children and a vase of lilies') is carried into the retold scenes."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "At midnight Merida holds a heavy brass lamp while a painter paints her out of the family portrait, layering lilies where she stood; when her arm shakes her father lifts her elbow back into place: “Higher,” he said. “He’s missing a spot.”",
+    "underlying_emotion": "Numbed obedience; she has learned silence makes it end sooner",
+    "listener_state": "Shock and outrage at the cruelty; wants to know what she did to deserve being erased"
+   },
+   {
+    "n": 2,
+    "what_happens": "Flashback nine evenings: the portrait marks her father's twenty years as Beta and she is only in it to stop talk; the curse is told (no wolf at sixteen, a crescent on her shoulder, a scent she cannot control) and the unhealed wound on her cheek that her father covers with a rag he knots himself.",
+    "underlying_emotion": "Long-settled shame; turning away from the memory of how she got the scar",
+    "listener_state": "Pity; grasps her place in the family; curious about the scar she will not remember"
+   },
+   {
+    "n": 3,
+    "what_happens": "During the sittings Monique and Mabel mock her (“Behind a curtain,” Mabel giggled. “Or a potted plant.”) and no one stops them; she tries to take up as little space as possible.",
+    "underlying_emotion": "Making herself small; resignation",
+    "listener_state": "Indignation at the whole family's complicity"
+   },
+   {
+    "n": 4,
+    "what_happens": "On the ninth evening her mother's monthly brew fails under the full moon; heat climbs through her, her scent floods the studio, the painter's eyes flash gold with lust and he backs out of the room.",
+    "underlying_emotion": "Panic and helplessness as her body betrays her",
+    "listener_state": "Rising tension; dread of what the family will do"
+   },
+   {
+    "n": 5,
+    "what_happens": "Gerry beats the painter in the yard; her father says quietly, “You embarrassed me. In my house,” her mother defends her recipe, and her father looks at the portrait and decides; at midnight he pays the painter double and hands her the lamp.",
+    "underlying_emotion": "Fear of her father's quiet anger",
+    "listener_state": "Dread; realises the erasure in the first scene was her punishment"
+   },
+   {
+    "n": 6,
+    "what_happens": "She makes herself watch until nothing of her is left and asks why the Goddess gave her this body and took her wolf; she answers that there is no answer.",
+    "underlying_emotion": "Despair and self-blame",
+    "listener_state": "Grief for her; wants someone to break this cycle"
+   },
+   {
+    "n": 7,
+    "what_happens": "At the unveiling in the pack hall her father makes her pull the cord; the pack applauds a family with a vase of lilies, an elder asks about the fourth child, and her father says “Lilies don’t shame a house, Elder.” The hall laughs, her mother with it.",
+    "underlying_emotion": "Public humiliation endured by holding perfectly still",
+    "listener_state": "Anger; craving retribution against the father"
+   },
+   {
+    "n": 8,
+    "what_happens": "Weeks later a rumour reaches the house that Marc Harris has told friends his mate is the Beta's silver-haired daughter; for the first time in seven years her father looks at her as if she might be worth something.",
+    "underlying_emotion": "Aching longing for her father's approval",
+    "listener_state": "Wary hope, sensing it is conditional"
+   },
+   {
+    "n": 9,
+    "what_happens": "Her father throws Monique's old gown on her bed: “Get claimed by Harris at Pairing Night,” he said, “and I’ll have you painted back in.” Pairing Night is explained, and this year it falls on the full moon.",
+    "underlying_emotion": "Hope bound to a bargain",
+    "listener_state": "Anticipates disaster (the full moon); suspense over whether Marc will claim her"
+   },
+   {
+    "n": 10,
+    "what_happens": "Her mother starts the brew three days early; Merida slips into the empty pack hall and stands before the portrait where the lilies glow, imagining herself painted back in, and lets herself believe her father for the last time.",
+    "underlying_emotion": "Fragile, desperate hope",
+    "listener_state": "Dread from the foreshadowed betrayal; wants to see Pairing Night"
+   }
+  ],
+  "opening_turn": {
+   "present": false,
+   "who": "",
+   "beat": null,
+   "position": "",
+   "quote": ""
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "PS: her destined mate rejected her like rotten meat",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world's rules (rejection formula, ch 1); §7 payoff map ch 1"
+   },
+   {
+    "claim": "PS: Darian picked up the dirty rag covering her face and told the entire pack she belonged to him",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 episodes 1–6 (base scene 6: 'She belongs to me now', he covers her face with the veil); §7 ch 1–2"
+   },
+   {
+    "claim": "PS: what could the most desirable Alpha possibly see in her — why he chose her",
+    "reading": "held back",
+    "bible_point": "§5 secret 6 (why Darian really married her: ch 2, 14, 19 hints; ch 23, 50, 54 revealed to listener; Merida never told)"
+   },
+   {
+    "claim": "PS and opening: her father treats the sight of her as shameful",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Cooper family; §7 ch 1, ch 3 (father casts her out)"
+   },
+   {
+    "claim": "Her father had her painted out of the family portrait and replaced with lilies, unveiled before the pack",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Cooper family; not in chs 1–100"
+   },
+   {
+    "claim": "Seven years ago at sixteen the Moon Goddess took her wolf and left a crescent on her shoulder and a scent she cannot control",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world's rules (Lunar Curse, ch 1)"
+   },
+   {
+    "claim": "What she did at sixteen that the Goddess took her wolf — why she was cursed",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (she has a wolf, revealed ch 58) and secret 48 (the curse is more than it seems, open at ch 100)"
+   },
+   {
+    "claim": "The wound on her cheek never healed and she never told anyone how she got it",
+    "reading": "held back",
+    "bible_point": "§5 secret 3 (she keeps the scar from healing, revealed to listener ch 2) and secret 13 (attempted assault at the Academy, ch 14)"
+   },
+   {
+    "claim": "Her healer mother brews a bitter monthly mixture that dulls her scent by half before the full moon, and it fails",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules (bitter herbal brew cuts the scent about half, ch 48; Lunarstone the Healers, ch 6)"
+   },
+   {
+    "claim": "Marc told friends she was his mate and her father promised to paint her back in if Marc claimed her",
+    "reading": "invented and harmless",
+    "bible_point": "§2 cast; §7 ch 1 (Marc rejects her publicly)"
+   },
+   {
+    "claim": "Mates are named at 'Pairing Night', a yearly Lunarstone rite held in the Lunarstone pack hall before visiting Alphas",
+    "reading": "contradicted",
+    "bible_point": "§4 world's rules (unmated wolves find their mates by scent at the Lunar Ball, ch 1); §6 episodes 1–6"
+   }
+  ]
+ },
+ {
+  "code": "RCPI5668",
+  "ps_that_ran": "base",
+  "ps_text": "",
+  "handover": {
+   "q1_last_sentence": "",
+   "base_first_sentence": "I never imagined an Alpha would choose me.",
+   "base_scene": 1,
+   "note": "No opening. The story body begins directly with base scene 1's first line under the 'Base:' label; the file is headed 'Produce the base as a separate asset' and the base runs in its own wording from scene 1."
+  },
+  "beats": [],
+  "opening_turn": {
+   "present": false,
+   "who": "",
+   "beat": null,
+   "position": "",
+   "quote": ""
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": []
+ },
+ {
+  "code": "RCPI9023",
+  "ps_that_ran": "ps2",
+  "ps_text": "The future Werewolf King chose me as his bride for one reason.\nWhen the time comes to sacrifice me, nobody will cry.\nNot my father. He broke my hand the night I was chosen. Not my family. They threw me out the next morning. Not my pack. They’ve called me cursed for seven years.\nI wasn’t his queen. I was his price.\nAnd that whole night began with me choking down something vile, just so I could stand in a room full of wolves.",
+  "handover": {
+   "q1_last_sentence": "\"Tie it tighter,\" she said. \"Your father's already in the car.\"",
+   "base_first_sentence": "\"You little freak.\"",
+   "base_scene": 1,
+   "note": "Hands into scene 1 partway, at the father's veil order on the ballroom steps; the opening replaces scene 1's retrospective start (the rag and the mother's reason for it are given in the bedroom instead). From here the base is retold closely in the writer's own wording: scene 1 (father, mother, sisters, Gerry), scene 2 (Cora's laughter, Marc's hand on Cora's back), scene 3 ('Marc?'), scene 4 ('And a leather boot came down on my hand.'). The event is placed at Alpha Magnus's estate."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "In a narrow back bedroom she drinks her mother's numbing tea, left outside her door every year before the Lunar Ball “the way you'd leave food for a stray”, douses herself in perfume and ties the grey rag over the lower half of her face, then looks at the girl in the cracked mirror.",
+    "underlying_emotion": "Resigned routine; self-erasure",
+    "listener_state": "Sympathy; curious what the tea and the rag are for"
+   },
+   {
+    "n": 2,
+    "what_happens": "Backstory: seven years ago she was the golden girl of the Lunarstone Pack, expected to have the strongest wolf of her generation; at sixteen her wolf never came, a crescent burned into her shoulder and her scent began driving males into a frenzy. “Overnight, the golden girl became the pack's dirty joke.”",
+    "underlying_emotion": "Loss and shame",
+    "listener_state": "Pity and a sense of injustice; wonders why the wolf never came"
+   },
+   {
+    "n": 3,
+    "what_happens": "The scar came later, and she has never told anyone how she got it. “They never asked.”",
+    "underlying_emotion": "Guarded hurt; loneliness",
+    "listener_state": "Curiosity about a buried secret; sympathy for her isolation"
+   },
+   {
+    "n": 4,
+    "what_happens": "She thinks of Marc Harris, who three weeks ago told her she was his fated mate and promised to claim her at the Lunar Ball in front of everyone, making her swear to tell no one; tonight, for the first time in seven years, she has hope.",
+    "underlying_emotion": "Hope and love",
+    "listener_state": "Wary hope; the enforced secrecy reads as a warning"
+   },
+   {
+    "n": 5,
+    "what_happens": "Her mother pauses in the doorway and, for one second, Merida thinks she might say something kind; instead: “Tie it tighter,” she said. “Your father's already in the car.”",
+    "underlying_emotion": "A flicker of longing crushed into rejection",
+    "listener_state": "Hurt on her behalf; dread for the night ahead"
+   }
+  ],
+  "opening_turn": {
+   "present": false,
+   "who": "",
+   "beat": null,
+   "position": "",
+   "quote": ""
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "PS: the future Werewolf King chose her as his bride for one reason — to sacrifice her when the time comes; 'I wasn't his queen. I was his price.'",
+    "reading": "held back",
+    "bible_point": "§5 secret 6 (pawn to be sacrificed: hinted ch 2, 14, 19; revealed to listener ch 50, 54; Merida never told); §7 ch 50"
+   },
+   {
+    "claim": "PS: her father broke her hand the night she was chosen",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 episodes 1–6 (base scene 4); §7 ch 1"
+   },
+   {
+    "claim": "PS: her family threw her out the next morning",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 episodes 1–6 (base scene 14: disowned and expelled); §7 ch 3"
+   },
+   {
+    "claim": "PS: the pack has called her cursed for seven years",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world's rules (Lunar Curse, ch 1)"
+   },
+   {
+    "claim": "PS and opening: the night began with her choking down something vile — her mother's yearly numbing tea before the Lunar Ball",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules (bitter herbal brew cuts the scent about half, ch 48)"
+   },
+   {
+    "claim": "Everyone said she would have the strongest wolf of her generation",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (she has a wolf, revealed ch 58) and secret 27 (Valmora the Wolf Queen, ch 70)"
+   },
+   {
+    "claim": "At sixteen her wolf never came; a crescent burned into her shoulder and her scent drives males into a frenzy when she is frightened or hurt",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world's rules (Lunar Curse, ch 1); §7 ch 1"
+   },
+   {
+    "claim": "She never told anyone how she got the scar",
+    "reading": "held back",
+    "bible_point": "§5 secret 13 (attempted assault at the Academy, revealed to listener ch 14) and secret 3 (she keeps it from healing, ch 2)"
+   },
+   {
+    "claim": "Marc secretly told her she was his fated mate and promised to claim her at the Ball",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 episodes 1–6 (base scenes 2–3: Marc's promise, then his rejection); §7 ch 1"
+   },
+   {
+    "claim": "Her mother might say something kind — a hint of hidden care",
+    "reading": "held back",
+    "bible_point": "§5 secret 4 (Margaret cares more than she shows: ch 3, 6, 8, 13; open at ch 100)"
+   }
+  ]
+ }
+]

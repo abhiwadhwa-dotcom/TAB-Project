@@ -1,0 +1,384 @@
+[
+  {
+    "code": "RCPI8622",
+    "ps_that_ran": "ps1",
+    "ps_text": "I never would have dreamed I would be claimed at the Lunar ball! I was just a scarred, wolfless loser. Ever since the Moon Goddess cursed me on my sixteenth birthday, I’d been the kind of girl no one looks at but everyone abuses. My own family couldn’t stand the sight of me. The pack spat on me, mocked me, and whispered that I should never have been born.\nSo when Cora, the most popular girl in the pack, suddenly started being nice to me, I didn’t question it. I was too lonely to question it.\nThe night before the Ball, she showed up at my door with a beautiful dress and a promise: Marc Harris, the future Beta, my fated mate, was going to claim me in front of everyone.\nThat same night, my heat started. And as I stood alone at my bedroom window, I felt eyes on me in the dark. A scent drifted in on the wind, powerful, dangerous, and unlike anything I’d ever known. Something deep inside me stirred.\nSomeone was watching me. And I had no idea who.\nBut everything changed the night of the ball, they all thought I was nothing, but they didn't know the truth about who I really am and that my heat was only the beginning…",
+    "handover": {
+      "q1_last_sentence": "And all night long, I couldn’t shake the feeling that whoever was out there was still watching.",
+      "base_first_sentence": "The next night, I stood at the doors of the Lunar Ball in Cora’s silver dress and my mother’s veil, the weight of a thousand stares pressing down on me.",
+      "base_scene": 1,
+      "note": "The base begins at scene 1 retold in the writer's words: the arrival at the Ball doors with father's veil order, mother's \"No one has to know she’s ours.\", the sisters and Gerry. Scene 1's own first line is absent. The PS block is labelled \"PS1:\" on its own line, after \"PS 0: Run base as is\". The opening's slugline names the Lunar Academy auditorium with Merida at 16, but the text is in her bedroom the day before the Ball. The retold base carries the opening's threads: Cora's dress and nod send her to Marc, Cora rips the veil, the heat bursts as her pheromones, there is no boot on her hand (though the coop scene later says her father stomped it), and Darian's arrival scent is the cedar-and-cold-mint scent from the window, named as the same scent. Later the script adds a civil-war dream, a voice at the altar urging her to accept, and ends on her refusal."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "The day before the Lunar Ball, Merida's heat starts. She explains that other she-wolves' wolves keep their scent in check, but the Lunar Curse took hers at sixteen, so her body does what it wants. She begs the empty room: not tomorrow.",
+        "underlying_emotion": "Dread and shame at a body she cannot control, on the one night that matters.",
+        "listener_state": "Sympathy for her, and an expectation that the heat will wreck the Ball; wants to know how bad it will get."
+      },
+      {
+        "n": 2,
+        "what_happens": "She runs her routine: scrubs her skin raw, douses herself in perfume, forces down her mother's bitter herbs, and lays out the veil her mother makes her wear over the scar.",
+        "underlying_emotion": "Grim, practised self-erasure; fighting to hide herself.",
+        "listener_state": "Feels how long she has lived hiding; the veil and scar are planted for the Ball."
+      },
+      {
+        "n": 3,
+        "what_happens": "A knock: Cora, the most popular girl in the pack, who only weeks ago began greeting her, walking with her, laughing with her.",
+        "underlying_emotion": "Startled wariness giving way to loneliness that wants the friendship to be real.",
+        "listener_state": "Suspicion of Cora's sudden kindness while hoping, with Merida, that it is genuine."
+      },
+      {
+        "n": 4,
+        "what_happens": "Cora smells the heat, catches herself, and instead of mocking sits on the bed beside her.",
+        "underlying_emotion": "Braced humiliation turning into relief when the laugh never comes.",
+        "listener_state": "Disarmed for a moment, but registers the wrinkled nose as a tell."
+      },
+      {
+        "n": 5,
+        "what_happens": "Cora says it is fate: Marc Harris, the future Beta and Merida's mate, told her he will claim Merida at the Ball in front of everyone. Merida begs her not to joke, knows better, and believes it anyway.",
+        "underlying_emotion": "Hope she knows is dangerous, overriding everything she knows about herself.",
+        "listener_state": "Fear for her; the higher she lets herself hope, the harder the fall the listener expects."
+      },
+      {
+        "n": 6,
+        "what_happens": "Cora gives her a pale silver dress; it is too big and slips off her shoulders, but Merida says nothing so it will not be taken back.",
+        "underlying_emotion": "Overwhelmed gratitude for the most beautiful gift she has ever had, and a fear of losing it.",
+        "listener_state": "Tenderness for her and growing certainty the dress is part of a set-up."
+      },
+      {
+        "n": 7,
+        "what_happens": "At the door Cora makes her promise to walk straight up to Marc in front of everyone; something flickers across Cora's face and Merida tells herself she imagined it.",
+        "underlying_emotion": "A flash of unease she pushes away to keep the hope.",
+        "listener_state": "Dramatic irony: the listener sees the trap Merida will not let herself see, and waits for it to spring."
+      },
+      {
+        "n": 8,
+        "what_happens": "That night, the heat building, she opens her window and feels eyes on her from the dark garden, though she can see no one.",
+        "underlying_emotion": "Fear of being watched while exposed and unable to hide her scent.",
+        "listener_state": "A new, sharper question: who is out there, and is it danger?"
+      },
+      {
+        "n": 9,
+        "what_happens": "A scent she has never smelled drifts in, cedar and cold mint and something darker; her knees go weak and, in the hollow where her wolf should be, something stirs.",
+        "underlying_emotion": "Fear and pull at once; her body answers someone she cannot see.",
+        "listener_state": "Thrill and curiosity: something powerful is near her, and something in her is not as empty as she thinks."
+      },
+      {
+        "n": 10,
+        "what_happens": "She slams the window, tells herself it is only the heat, and lies awake all night feeling still watched.",
+        "underlying_emotion": "Denial wrapped around lingering unease.",
+        "listener_state": "Carries the unanswered watcher and the stir into the Ball; waiting for both to pay off."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "A power inside Merida: in the hollow where her wolf should be, something stirs in answer to the unseen watcher's scent",
+      "beat": 9,
+      "position": "9 of 10 (0.90)",
+      "quote": "And deep inside me, in the hollow place where my wolf should have been, something stirred.",
+      "note": "The unseen watcher's attention at beat 8 was not counted as the turn: it watches her but does not recognise, claim or side with her inside the opening."
+    },
+    "hero_in_the_opening": {
+      "role": "both",
+      "quote": "I didn’t know whether to run or to lean closer.",
+      "note": "Darian is not named in the opening. He figures as the unseen watcher whose scent both frightens and pulls her; the script names him as the scent's owner only after the handover, at the Ball."
+    },
+    "promises": [
+      {
+        "claim": "PS: she will be claimed at the Lunar Ball.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 2 (Darian claims her, ch 2); §7 payoff 1–2"
+      },
+      {
+        "claim": "PS and opening: the Moon Goddess cursed her on her sixteenth birthday, the Lunar Curse took her wolf, and her family and pack despise her.",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 world's rules (Lunar Curse, ch 1); §6 Ep 1"
+      },
+      {
+        "claim": "PS and opening: Cora, the most popular girl in the pack, befriends her, brings her a dress, and promises that Marc will claim her at the Ball.",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1 (Cora of the Nightshade Clan rips off her veil, ch 1); the befriending is not in the bible and sets up the betrayal the base delivers"
+      },
+      {
+        "claim": "PS and opening: Marc Harris, the future Beta, is her fated mate and will claim her in front of everyone.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1: he is her mate and rejects her before the room instead (ch 1)"
+      },
+      {
+        "claim": "PS and opening: her heat starts the night before the Ball and her scent is beyond her control.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (her pheromones explode, ch 1); §5 secret 2 (ch 45: Rhovan suppressed her Heat at the Ball through the new bond)"
+      },
+      {
+        "claim": "PS: her heat was only the beginning.",
+        "reading": "held back",
+        "bible_point": "§4 world's rules on a wolfless female's Heat (ch 48); §7 payoffs 48–55 (the Heat arc, ch 48–55), outside the Ep 6–21 window"
+      },
+      {
+        "claim": "PS and opening: someone powerful watched her through her window the night before the Ball; she does not know who. The script later names it as Darian's scent.",
+        "reading": "contradicted",
+        "bible_point": "§6 Ep 1–2: Darian first encounters her when he walks into the Ball and his wolf recognises her on sight (ch 1–2); no watcher before the Ball. The bible's unseen watcher is in the woods at ch 16 (§2 Merida changes)"
+      },
+      {
+        "claim": "PS and opening: something deep inside her stirred, in the hollow where her wolf should be.",
+        "reading": "held back",
+        "bible_point": "§5 secret 1: hinted ch 1, 2, 6; revealed to Merida ch 58"
+      },
+      {
+        "claim": "PS: they did not know the truth about who she really is.",
+        "reading": "held back",
+        "bible_point": "§5 secrets 1 and 27: her wolf, revealed ch 58; Valmora as the Wolf Queen, ch 70"
+      },
+      {
+        "claim": "Opening: her mother's bitter herbs damp her scent.",
+        "reading": "invented and harmless",
+        "bible_point": "§4 world's rules: a bitter herbal brew cuts the Heat scent by about half (ch 48)"
+      }
+    ]
+  },
+  {
+    "code": "RCPI8900",
+    "ps_that_ran": "ps1",
+    "ps_text": "Alpha Darian had rejected every she-wolf who claimed to be his fated mate. Eventually, he stopped believing destiny existed at all.\nSo when his father and the Elders demanded he leave the Lunar Ball with a political bride to stop the bleeding of a failing territory, he accepted.\nThen one impossible scent made his wolf stake a claim on someone else.\nAnd, for the first time in twenty-seven years, Darian found himself hunting for destiny instead of running from it. Somewhere inside the ballroom, the wolfless girl carrying that impossible scent had no idea the strongest Alpha in the werewolf world had already started searching for her.",
+    "handover": {
+      "q1_last_sentence": "He had no idea that, after years of silence about fated mates, his wolf was finally about to wake.",
+      "base_first_sentence": "At that very moment, I was standing beneath those chandeliers with a rag tied over my face, and the whole of Lunarstone was calling me a liar.",
+      "base_scene": 1,
+      "note": "The opening is in Darian's point of view in his car, framed by one line of Merida's narration. The base begins at scene 1 heavily retold: she is already inside the ballroom with the rag; father's veil order, mother's \"Let the pack think she wandered in alone.\", Gerry's threat. Scenes 1–3 are rewritten around a new thread: Marc secretly promised three weeks earlier to claim her, the hall calls her a liar for saying so, and Marc himself tears the rag. Grandmother Veronica is named. Scene 4 returns close to the base's wording (\"That was when the black boot came down on my hand.\"). Darian's scene 5 and the night scene 23 are reworded to point back to the car's treaty-wife plan. The script ends before her answer at the altar."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Merida, looking back, says even a wolfless girl who scrubbed Lunarstone's streets knew Alpha Darian's name, and that it was long before she learned why he no longer believed a word a she-wolf told him.",
+        "underlying_emotion": "Retrospective awe and foreboding about the man who will shape her life.",
+        "listener_state": "Curious about Darian's distrust and why it will matter to her."
+      },
+      {
+        "n": 2,
+        "what_happens": "Darian's rise is told: undefeated by sixteen, the largest territory in history by twenty-five, heir to the throne by twenty-seven. To him only power is real; the Moon Goddess, destiny and fated mates are stories he once believed.",
+        "underlying_emotion": "Cold certainty laid over buried disillusionment.",
+        "listener_state": "Impressed and intrigued; wants to know what broke his belief."
+      },
+      {
+        "n": 3,
+        "what_happens": "The false mates: a she-wolf with a forged prophecy, removed before sunrise; then staged bonds, a staged attack, a shaman's ritual, all aimed at the Mystic Fury throne. His wolf Rhovan never stirs for any of them.",
+        "underlying_emotion": "Contempt and weariness hardening into conviction that mate bonds are weapons.",
+        "listener_state": "Understands his cynicism; expects that someone real will finally make the wolf stir."
+      },
+      {
+        "n": 4,
+        "what_happens": "He treats she-wolves as temporary, takes women to bed without promises, and ignores years of Jeffery saying the pack needs a Luna; his wolf stays silent year after year.",
+        "underlying_emotion": "Guarded detachment; control over anything that could make him vulnerable.",
+        "listener_state": "Sees the wall that will have to come down; anticipation of the woman who breaks it."
+      },
+      {
+        "n": 5,
+        "what_happens": "In the black car Jeffery relays his father's one-line message: find a wife by the end of the Lunar Ball. Darian calls it a sentence and plans a treaty wife from a border pack, done before midnight.",
+        "underlying_emotion": "Resentful compliance masked by dry control.",
+        "listener_state": "Stakes set: he must choose a wife tonight; the listener wonders who it will be."
+      },
+      {
+        "n": 6,
+        "what_happens": "Jeffery teases: what if a woman swears she is his fated mate tonight? Darian laughs that she will be liar number one hundred and one and still not the woman he marries.",
+        "underlying_emotion": "Mocking certainty.",
+        "listener_state": "Dramatic irony: the listener expects him to be proved wrong, and enjoys waiting for it."
+      },
+      {
+        "n": 7,
+        "what_happens": "Out of habit he reaches inward for his wolf, like thumbing an old scar; Rhovan is silent, as he has been for years.",
+        "underlying_emotion": "A quiet, unacknowledged ache of loneliness.",
+        "listener_state": "Sympathy for him; the silence makes the coming break feel larger."
+      },
+      {
+        "n": 8,
+        "what_happens": "The car rounds the last bend and Lunarstone's Grand Ballroom glows below. The narration says he has no idea what waits inside, and that his wolf is about to wake.",
+        "underlying_emotion": "Unknowing calm on the edge of upheaval.",
+        "listener_state": "Eager anticipation of the meeting; wants to see who wakes the wolf."
+      }
+    ],
+    "opening_turn": {
+      "present": false,
+      "who": "",
+      "beat": null,
+      "position": "",
+      "quote": "",
+      "note": "Merida is not in the opening's scenes. The narration that his wolf is about to wake points toward the Ball, not toward her."
+    },
+    "hero_in_the_opening": {
+      "role": "both",
+      "quote": "Then she'll be liar number one hundred and one. And she still won't be the woman I marry.",
+      "note": "Darian is the opening's point of view. He is set up as a man who disbelieves mates and plans a treaty wife, which is the threat; the narration promises his silent wolf is about to wake, which is the hope."
+    },
+    "promises": [
+      {
+        "claim": "PS and opening: Darian rejected every she-wolf who claimed to be his fated mate, as they were all schemers, and stopped believing in destiny.",
+        "reading": "invented and harmless",
+        "bible_point": "§7 payoff 18 (Darian has never had a mate or wife, ch 18); the false-mate history is not in the bible"
+      },
+      {
+        "claim": "PS: his father and the Elders demanded he leave the Ball with a political bride.",
+        "reading": "contradicted",
+        "bible_point": "§6 Ep 2: the ultimatum is Randolf's alone (ch 2); §4: the Council of Elders has never forced a King's choice of wife (ch 25), and it opposes the match (ch 5)"
+      },
+      {
+        "claim": "PS: the bride is needed to stop the bleeding of a failing territory.",
+        "reading": "contradicted",
+        "bible_point": "§6 Ep 5: the political reason is avoiding a civil war among the royal packs (ch 5); the opening itself says Mystic Fury controls more territory than any pack in history"
+      },
+      {
+        "claim": "Opening: his father's message is to find a wife by the end of the Lunar Ball.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 2: 'leave this ball with a wife' (ch 2)"
+      },
+      {
+        "claim": "Opening: Darian means the wife to be a treaty, nothing more.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 5 (Oscar's political reason, ch 5); §5 secret 6 (smokescreen, ch 23)"
+      },
+      {
+        "claim": "PS: one impossible scent made his wolf stake a claim on someone else.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 2: 'Recognition. Possession. Mine.' (ch 2); §5 secret 2"
+      },
+      {
+        "claim": "PS: for the first time Darian is hunting for destiny instead of running from it.",
+        "reading": "held back",
+        "bible_point": "§5 secret 2 and §7 payoffs 11, 28: Darian refuses to hear that she is his mate; he accepts the bond privately only in ch 55–56"
+      },
+      {
+        "claim": "PS: the wolfless girl with the scent does not know the strongest Alpha is already searching for her.",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1–2: he walks in and sees her; there is no search before the meeting (ch 1–2)"
+      },
+      {
+        "claim": "Opening: his wolf Rhovan has been silent for years and is about to wake.",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 2 and Ep 6: Darian's wolf reacts to Merida (ch 2, 6); the years of silence are not in the bible"
+      },
+      {
+        "claim": "Opening: Darian is the heir to the Werewolf throne and the most powerful Alpha alive.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1); §4: Darian is the next King (ch 25)"
+      },
+      {
+        "claim": "Opening: Merida will learn why he no longer believes a word a she-wolf tells him.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible's secrets timeline (§5)"
+      }
+    ]
+  },
+  {
+    "code": "RCPI9044",
+    "ps_that_ran": "ps3",
+    "ps_text": "",
+    "ps_note": "The script holds no PS 3. Only PS1 and PS 2 are present before BASE:, so ps_text is left empty and the promises below come from the opening alone.",
+    "handover": {
+      "q1_last_sentence": "And all night long, I couldn’t shake the feeling that whoever was out there was still watching.",
+      "base_first_sentence": "The next night, I stood at the doors of the Lunar Ball in Cora’s silver dress and my mother’s veil, the weight of a thousand stares pressing down on me.",
+      "base_scene": 1,
+      "note": "Same opening as RCPI8622 without the scent at the window or the stir inside her. The base begins at scene 1 retold: the Ball doors, father's veil order, mother's \"No one has to know she’s ours.\", the sisters, Gerry's threat. Scene 1's own first line is absent. The opening's slugline names the Lunar Academy auditorium with Merida at 16, but the text is in her bedroom. The retold base carries the opening's threads: Cora's dress and nod, Cora rips the veil, the heat bursts as her pheromones, there is no boot on her hand (her arm is bruised instead), the heat is gone after he looks at her, and in the coop the window's weight returns as Darian's convoy arrives. The script ends before her answer at the altar."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "The day before the Lunar Ball, Merida's heat starts. She explains that other she-wolves' wolves keep their scent in check, but the Lunar Curse took hers at sixteen, so her body does what it wants. She begs the empty room: not tomorrow.",
+        "underlying_emotion": "Dread and shame at a body she cannot control, on the one night that matters.",
+        "listener_state": "Sympathy for her, and an expectation that the heat will wreck the Ball; wants to know how bad it will get."
+      },
+      {
+        "n": 2,
+        "what_happens": "She runs her routine: scrubs her skin raw, douses herself in perfume, forces down her mother's bitter herbs, and lays out the veil her mother makes her wear over the scar.",
+        "underlying_emotion": "Grim, practised self-erasure; fighting to hide herself.",
+        "listener_state": "Feels how long she has lived hiding; the veil and scar are planted for the Ball."
+      },
+      {
+        "n": 3,
+        "what_happens": "A knock: Cora, the most popular girl in the pack, who only weeks ago began greeting her, walking with her, laughing with her.",
+        "underlying_emotion": "Startled wariness giving way to loneliness that wants the friendship to be real.",
+        "listener_state": "Suspicion of Cora's sudden kindness while hoping, with Merida, that it is genuine."
+      },
+      {
+        "n": 4,
+        "what_happens": "Cora smells the heat, catches herself, and instead of mocking sits on the bed beside her.",
+        "underlying_emotion": "Braced humiliation turning into relief when the laugh never comes.",
+        "listener_state": "Disarmed for a moment, but registers the wrinkled nose as a tell."
+      },
+      {
+        "n": 5,
+        "what_happens": "Cora says it is fate: Marc Harris, the future Beta and Merida's mate, told her he will claim Merida at the Ball in front of everyone. Merida begs her not to joke, knows better, and believes it anyway.",
+        "underlying_emotion": "Hope she knows is dangerous, overriding everything she knows about herself.",
+        "listener_state": "Fear for her; the higher she lets herself hope, the harder the fall the listener expects."
+      },
+      {
+        "n": 6,
+        "what_happens": "Cora gives her a pale silver dress; it is too big and slips off her shoulders, but Merida says nothing so it will not be taken back.",
+        "underlying_emotion": "Overwhelmed gratitude for the most beautiful gift she has ever had, and a fear of losing it.",
+        "listener_state": "Tenderness for her and growing certainty the dress is part of a set-up."
+      },
+      {
+        "n": 7,
+        "what_happens": "At the door Cora makes her promise to walk straight up to Marc in front of everyone; something flickers across Cora's face and Merida tells herself she imagined it.",
+        "underlying_emotion": "A flash of unease she pushes away to keep the hope.",
+        "listener_state": "Dramatic irony: the listener sees the trap Merida will not let herself see, and waits for it to spring."
+      },
+      {
+        "n": 8,
+        "what_happens": "That night, the heat building, she opens her window and feels eyes on her from the dark garden, a heavy, patient weight, though she can see no one; she wonders if her mind is playing tricks.",
+        "underlying_emotion": "Fear of being watched while exposed, and doubt of her own senses.",
+        "listener_state": "A new question: who is out there, and is it danger?"
+      },
+      {
+        "n": 9,
+        "what_happens": "She slams the window, tells herself it is only the heat, and lies awake all night feeling still watched.",
+        "underlying_emotion": "Denial wrapped around lingering unease.",
+        "listener_state": "Carries the unanswered watcher into the Ball; waiting to learn who it was."
+      }
+    ],
+    "opening_turn": {
+      "present": false,
+      "who": "",
+      "beat": null,
+      "position": "",
+      "quote": "",
+      "note": "The unseen watcher at beat 8 watches her but does not recognise, claim or side with her inside the opening, and nothing in her answers."
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": "",
+      "note": "Darian is not named or sensed by scent in the opening. An unseen watcher appears at beat 8; the script links that watcher's weight to Darian's arrival only after the handover, at the coop."
+    },
+    "promises": [
+      {
+        "claim": "Opening: the Lunar Curse took her wolf on her sixteenth birthday, and her family cannot stand to look at her.",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 world's rules (Lunar Curse, ch 1); §6 Ep 1"
+      },
+      {
+        "claim": "Opening: her heat starts the day before the Ball and her scent is beyond her control.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (her pheromones explode, ch 1); §5 secret 2 (ch 45: Rhovan suppressed her Heat at the Ball through the new bond)"
+      },
+      {
+        "claim": "Opening: Cora, the most popular girl in the pack, befriends her, brings her a dress, and says Marc will claim her at the Ball.",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1 (Cora of the Nightshade Clan rips off her veil, ch 1); the befriending is not in the bible and sets up the betrayal the base delivers"
+      },
+      {
+        "claim": "Opening: Marc Harris, the future Beta, is her mate and will choose her in front of everyone.",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1: he is her mate and rejects her before the room instead (ch 1)"
+      },
+      {
+        "claim": "Opening: someone unseen watched her through her window the night before the Ball. The script later ties it to Darian's arrival.",
+        "reading": "contradicted",
+        "bible_point": "§6 Ep 1–2: Darian first encounters her when he walks into the Ball (ch 1–2); no watcher before the Ball. The bible's unseen watcher is in the woods at ch 16 (§2 Merida changes)"
+      },
+      {
+        "claim": "Opening: her mother's bitter herbs damp her scent.",
+        "reading": "invented and harmless",
+        "bible_point": "§4 world's rules: a bitter herbal brew cuts the Heat scent by about half (ch 48)"
+      }
+    ]
+  }
+]

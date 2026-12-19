@@ -1,0 +1,647 @@
+[
+ {
+  "code": "RCPI9328",
+  "ps_that_ran": "ps1",
+  "ps_text": "Alpha Darian had rejected every she-wolf who claimed to be his fated mate. Eventually, he stopped believing destiny existed at all.\nSo when his father and the Elders demanded he leave the Lunar Ball with a political bride to stop the bleeding of a failing territory, he accepted.\nThen one impossible scent made his wolf stake a claim on someone else.\nAnd, for the first time in twenty-seven years, Darian found himself hunting for destiny instead of running from it. Somewhere inside the ballroom, the wolfless girl carrying that impossible scent had no idea the strongest Alpha in the werewolf world had already started searching for her.",
+  "handover": {
+   "q1_last_sentence": "No one was coming for me.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4, at the moment Darian's scent cuts through the ballroom; from this line the script follows the base text in order to the end. The hint line (\"I should have felt shocked\") sits INSIDE the opening, not at the handover: the base's own resignation passage runs near word for word from \"I should have felt angry\" to \"my pheromones exploded\", but the next twelve lines (the crowd calling her a liar, Gerry, the sisters, the drag on her knees, Marc and Cora watching, \"No one was coming for me.\") are the writer's own rewrite, so the unbroken run starts only at the scent. What the retold scenes change: scene 1 - the rag is the one she scrubbed the gutters with that morning, knotted by her mother with the order to keep her mouth shut; her father threatens she will pay if it slips; her mother says to let the pack think she wandered in alone; Gerry threatens to drag her home by her hair (the base's 'slut' line is left out), and the scar is given its own origin (a claw in an Academy restroom when her pheromones spiked). Scene 2 - Cora's toilet-cloth taunt is left out; the crowd calls her a liar; Marc's promise gets a backstory (three weeks earlier he helped her up after Cora spat on her, then met her secretly at sunset); she sees Marc laughing with Cora, their eyes meet and he looks away; her mother grabs her wrist. Scene 3 - Merida herself demands in public \"Tell them, Marc\"; Marc denies any promise and calls her a liar before rejecting her; at Cora's prompting MARC (not Cora) rips the rag and shreds it; the scar whispers and Cora's 'seduce my man' line are left out. Scene 4 - she knows the boot because she polishes it; her father says that tonight she made them rejects too; the curse exposition is shortened; the pheromone whispers are rewritten around 'liar'; Gerry, the sisters and her mother are added to the crowd; she is dragged across the marble on her knees; \"It's not my fault\" / \"Shut your whore mouth\" are left out. Before all of this the writer adds a whole Darian section (his rise, a hundred fake-mate claimants, his father's order to find a wife, his treaty plan in the car). After the handover the base carries small additions: scene 5 adds the treaty-wife clause and \"Rhovan, silent for years\"; scene 9's prayer says the goddess \"tied my heart to Marc's\"; scene 22 adds a recap paragraph; scene 23 adds Rhovan's silence through \"a hundred liars\" and ties Darian's stated reason to his plan in the car."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Merida, looking back, says even she knew Darian's name, but only later learned why he no longer believed a word a she-wolf told him; Darian's rise is told - undefeated at sixteen, heir to the throne by twenty-seven - and his creed that only power is real and fated mates are fabricated stories.",
+    "underlying_emotion": "Darian: cold certainty built over old disappointment (he believed once).",
+    "listener_state": "Intrigued by a hard, guarded hero; wants to know what broke his belief and who will break it again.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "The fake-mate claimants: a she-wolf with a forged prophecy (Jeffery finds the receipt, Darian has her removed before sunrise), staged encounters, a self-arranged attack, a shaman's ritual - all after the throne. Rhovan never stirs. Darian concludes mate bonds are a weapon, takes women to bed without promises, and ignores Jeffery's push for a Luna.",
+    "underlying_emotion": "Darian: contempt and weariness hardened into a rule; a buried wound under the coldness.",
+    "listener_state": "Amused and wary; senses the setup - the one woman who is real will be disbelieved. Wants to see Rhovan finally stir.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "In the black car Jeffery relays his father's one-line message: \"Find a wife by the end of the Lunar Ball.\" Darian plans a treaty wife from a border pack and mocks the idea of a fated mate: she'll be liar number one hundred and one and still won't be the woman he marries.",
+    "underlying_emotion": "Darian: resentful obedience, dry scorn.",
+    "listener_state": "Dramatic irony starts: the listener knows a mate is coming and that he has pre-decided to disbelieve her; wants him proven wrong.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Out of habit Darian reaches inward for Rhovan and finds silence; the car rounds the bend and the ballroom glows below; narration says his wolf was finally about to wake.",
+    "underlying_emotion": "Darian: an old ache he won't name.",
+    "listener_state": "Anticipation - something is about to wake inside those doors; leans toward the ballroom.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "Cut to Merida under the chandeliers with a rag over her face while all of Lunarstone calls her a liar; the rag is the one she scrubbed the gutters with that morning, knotted on by her mother (\"Cover the scar... And keep your mouth shut.\"); the scar's origin (a claw in an Academy restroom) and the curse at sixteen are told.",
+    "underlying_emotion": "Merida: worn-down shame held flat, a habit of hiding.",
+    "listener_state": "Pity and indignation; the word 'liar' links her to Darian's prejudice - fears he will see her as one more liar.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 6,
+    "what_happens": "Her family at the edge of the floor: her father warns the rag stays on or she will pay; her mother says to let the pack think she wandered in alone; both walk off; Gerry whispers that if her scent leaks he will drag her home by her hair.",
+    "underlying_emotion": "Merida: fear, especially of Gerry; loneliness inside her own family.",
+    "listener_state": "Anger at the family; dread of the scent leaking, now planted as a threat.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 7,
+    "what_happens": "The crowd stares and whispers - the Cooper runt, the cursed girl with the scar, a wolfless freak who must have forced her way in.",
+    "underlying_emotion": "Merida: humiliation endured in silence.",
+    "listener_state": "Wants someone to stand up for her; waits to learn the 'different reason' she is here.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 8,
+    "what_happens": "Her secret: three weeks ago Marc Harris helped her up after Cora spat on her and kicked dirty water over her, gave her a dress, met her at sunset by the hedges, and promised to claim her at the Lunar Ball so no one would call her cursed again.",
+    "underlying_emotion": "Merida: tender, desperate hope - the first kindness in years.",
+    "listener_state": "Suspicious of Marc (Cora saw them together); hopes for her but braces for betrayal.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 9,
+    "what_happens": "She searches the hall and finds Marc under the brightest chandelier beside Cora, who whispers and makes him laugh; his eyes meet hers and her hope rekindles - then he looks away.",
+    "underlying_emotion": "Merida: hope flaring, then a cold drop.",
+    "listener_state": "Dread confirmed; knows what's coming and wants her to see it.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 10,
+    "what_happens": "Her mother's fingers close on her wrist (\"Don't you dare.\"); Merida pulls free, crosses the marble and demands in front of everyone, \"Tell them, Marc... Tell them what you promised me.\" The music dies.",
+    "underlying_emotion": "Merida: defiance born of having nothing left to lose.",
+    "listener_state": "Admires her nerve and fears the cost; the whole room is watching.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 11,
+    "what_happens": "Marc denies any promise, calls her a wolfless freak, rejects her as his mate with the formal words, tells the room not to believe a word she says, and names Cora his choice.",
+    "underlying_emotion": "Merida: heart torn out; disbelief at being made the liar.",
+    "listener_state": "Outrage at the injustice - she told the truth and is branded a liar.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 12,
+    "what_happens": "Cora, arm through Marc's, tells him to show them what the freak's been hiding; Marc rips the rag away, tears it again and again, and tosses the strips at her feet.",
+    "underlying_emotion": "Merida: violated, stripped of her only shield by the boy she trusted.",
+    "listener_state": "Revulsion at Marc; the betrayal is now physical.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 13,
+    "what_happens": "Her scar is bared; gasps and laughter; Cora says even the Moon Goddess can't stand to look at her; Merida's knees buckle and she snatches at the shredded pieces.",
+    "underlying_emotion": "Merida: panic, naked shame.",
+    "listener_state": "Pain on her behalf; wants the cruelty to stop.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "Her father's black boot comes down on her hand - a boot she has polished every morning since she was sixteen - and grinds until her fingers give; she screams; he says she has made the family a joke for seven years and rejects tonight.",
+    "underlying_emotion": "Merida: agony, and the deeper wound of whose boot it is.",
+    "listener_state": "Fury at the father; the low point deepens.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 15,
+    "what_happens": "She should have felt angry or shocked but has stopped being surprised by his cruelty; in her world your wolf is everything; she is certain her fate is fixed and no one is coming for her - but the night is about to change her fate.",
+    "underlying_emotion": "Merida: numb resignation.",
+    "listener_state": "Heartbreak at her hopelessness; the forward hint makes them lean in for the change.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 16,
+    "what_happens": "Her pheromones explode; every male turns, eyes flashing gold; the crowd calls her a liar and a shameless slut; Gerry laughs that the whole pack can smell her; Monique and Mabel shriek; her mother turns her face away.",
+    "underlying_emotion": "Merida: shame at her own body's betrayal.",
+    "listener_state": "Gerry's threat from beat 6 has come true; dreads what the family will do now.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 17,
+    "what_happens": "Her father hauls her up and drags her toward the doors; she trips on the oversized dress and he drags her across the marble on her knees, her broken hand clutching the veil scraps; Marc never looks back, Cora raises her glass; it is over - no one is coming for her.",
+    "underlying_emotion": "Merida: total defeat.",
+    "listener_state": "At the floor of despair; wants a rescuer and remembers the car on the road - waits for Darian to walk in.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": false,
+   "who": "",
+   "beat": null,
+   "position": "",
+   "quote": ""
+  },
+  "hero_in_the_opening": {
+   "role": "both",
+   "quote": "Then she'll be liar number one hundred and one. And she still won't be the woman I marry."
+  },
+  "promises": [
+   {
+    "claim": "Darian rejected every she-wolf who claimed to be his fated mate and stopped believing destiny existed (a hundred fake claimants, a forged prophecy, a shaman's ritual).",
+    "reading": "invented and harmless",
+    "bible_point": "§7 payoff map ch 18 (Darian has never had a mate or wife); no claimants appear in §2 or §5"
+   },
+   {
+    "claim": "His father demanded he leave the Lunar Ball with a wife.",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Randolf Oaksmith ch 2 (ultimatum: leave this ball with a wife); base scene 6"
+   },
+   {
+    "claim": "The Elders joined the demand for a political bride to stop the bleeding of a failing territory.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Council of Elders ch 5 (against the marriage, see Merida as a threat); §5 secret 6 ch 5 (Oscar's political reason: avoiding civil war)"
+   },
+   {
+    "claim": "Darian plans a treaty wife - a title for her, peace for him; nothing more.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 6 ch 5, ch 23 (political reason / smokescreen); base scene 23 (his stated reason is a lie he tells himself)"
+   },
+   {
+    "claim": "One impossible scent makes his wolf stake a claim on the wolfless girl; Rhovan, silent for years, is about to wake.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 2 ch 2 (\"Recognition. Possession. Mine.\"); base scene 5. Rhovan's years of silence are not in the bible (invented and harmless)"
+   },
+   {
+    "claim": "For the first time in twenty-seven years Darian hunts for destiny instead of running from it, and is already searching for her.",
+    "reading": "contradicted",
+    "bible_point": "§7 payoff map ch 11, ch 28 (Darian's wolf names her mate; Darian refuses to hear it / resists); §5 secret 2 (accepts the bond privately only ch 55-56). His age is not in the bible."
+   },
+   {
+    "claim": "The pack calls Merida a liar over Marc; Marc denies he ever promised anything.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Marc Harris ch 1 (her fated mate; rejects her publicly)"
+   },
+   {
+    "claim": "Marc secretly befriended her and promised to claim her at the Ball.",
+    "reading": "given in the first episodes",
+    "bible_point": "base scene 2 (Marc's promise); §2 Marc Harris ch 1"
+   },
+   {
+    "claim": "The scar is a werewolf's claw from an Academy restroom, the day her pheromones spiked and a classmate stopped seeing her as a person.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 13 ch 14 (attempted assault at the Academy, a claw; revealed to the listener ch 14)"
+   },
+   {
+    "claim": "Cursed at sixteen: her wolf never came and a crescent moon was burned into her left shoulder.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world's rules ch 1 (the Lunar Curse brands a crescent and takes her wolf)"
+   },
+   {
+    "claim": "Grandmother Veronica, out in her lavender field, is someone Merida might confide in.",
+    "reading": "held back",
+    "bible_point": "§2 Veronica; §3 Merida and Veronica ch 60, ch 70"
+   },
+   {
+    "claim": "Gerry threatens to drag her home by her hair if her scent leaks; her family is hostile.",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Gerry Cooper ch 1, ch 3, ch 7; base scenes 8-9"
+   }
+  ]
+ },
+ {
+  "code": "RCPI8906",
+  "ps_that_ran": "ps3",
+  "ps_text": "My father spent seven years beating me like a filthy street dog. He thought nobody would ever give a damn if I lived or died. But what happens when the most feared Alpha alive decides he wants me? Will he save my miserable life, or make my father wish he'd killed me?\nThat night, though, my father wasn't the only one who thought he could do whatever he wanted to me.",
+  "handover": {
+   "q1_last_sentence": "Then another.",
+   "base_first_sentence": "And then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4, at the moment Darian's scent cuts through the ballroom (the base's \"But then\" changed to \"And then\"); from this line the script follows the base text in order to the end with no changes found. The hint line (\"Darian never liked the Lunar Ball\", scene 5) is after the handover. Before it, the base's resignation passage (\"I should have felt angry\" to \"my pheromones exploded\") runs near word for word but is followed by the writer's own rewrite of the pheromone burst and the drag, so it sits inside the opening. The opening intercuts the ball with Darian's car journey (own material: his father's sealed letter, Rhovan's pacing and prophecy, the list of 'gentle' candidates, his vow to reject any mate, Rhovan's \"Let me out\", Darian rushing from the car). What the retold scenes change: scene 1 - her family simply walks in ahead and nobody turns; the father's veil order, the mother's 'no one has to know' and Gerry's slut line are left out. Scene 2 - Cora backhands her at the doors instead of mocking the veil; Merida spits blood on Cora's white shoes (added); her father makes her kneel and clean Cora's shoes with her hem while her mother murmurs \"Not here, Gabriel\" (added); Marc's promise is set behind the Academy library; the goddess's mate pull drags her toward Marc and he feels it too (added). Scene 3 - Cora holds up the bloodstained shoe and Marc 'decides'; the rejection speech is kept; the bond tears slowly; at Cora's prompting Marc rips the veil off and Cora shreds it with her claws (base: Cora tugs it off); the scar whispers are rewritten and 'seduce my man' is left out. Scene 4 - her father turns his heel on her hand like putting out a cigarette; the 'in my world, your wolf is everything' paragraph is left out; the pheromone whispers are rewritten; Gerry's pheromone line moves here; she is dragged across the marble on her knees while Cora laughs, Marc holds her and her mother looks away; \"It's not my fault\" / \"Shut your whore mouth\" are left out; a whisper inside her - \"Not yet\" - is added."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Blood fills Merida's mouth before she crosses the threshold: Cora backhands her so hard her ear rings and the rag over her face soaks red; Cora asks if she really thought they'd let her through these doors. Ahead, her family keeps walking; nobody turns. Her backstory: the golden girl cursed at sixteen, now the runt who scrubs the streets.",
+    "underlying_emotion": "Merida: shock and pain, then the familiar loneliness of being abandoned by her family.",
+    "listener_state": "Jolted by the violence in the first line; outraged that the family walks on.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 2,
+    "what_happens": "Cora whispers \"No wolf... No worth.\" Something in Merida that has been on its knees for seven years stands up: she pulls the rag down and spits blood onto Cora's white satin shoes. The doorway goes silent. 'My first choice of the night' - every choice after will cost more.",
+    "underlying_emotion": "Merida: a burst of defiance and pride.",
+    "listener_state": "Thrilled to see her fight back; immediately uneasy about the price.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Forty miles away Darian rides down the mountain; Jeffery hands him his father's black-sealed envelope: he will leave the Ball with a wife, any she-wolf of good blood, and not come home alone. Darian grips the door handle until the metal groans: \"As if I'm buying a horse.\"",
+    "underlying_emotion": "Darian: anger at being ordered, pride offended.",
+    "listener_state": "Senses the collision course (\"the very doors I was bleeding in\"); waits for him to arrive.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Cora screams as a performance; heads turn; her father strides back, sees blood on Alpha Aiden's daughter's shoes, and orders \"Apologise.\" Merida, lip split, says Cora hit her first. His hand closes on the back of her neck.",
+    "underlying_emotion": "Merida: defiance meeting fear.",
+    "listener_state": "Dread - her one act of resistance is about to be punished.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "In the car Rhovan will not settle; Darian calls the ball a meat market with chandeliers; Rhovan stops pacing and says something is waiting for them - he will smell her first and, when he does, he'll kneel. Darian laughs: \"I kneel to no one.\"",
+    "underlying_emotion": "Darian: scornful disbelief over unease. Rhovan: certainty.",
+    "listener_state": "Delighted irony; knows who 'her' is and wants to see the proud Alpha brought down.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "\"Kneel,\" her father says, and she kneels at Cora's feet in front of half the pack; he pushes her head down and orders her to clean the shoes; she rubs her own blood off with the hem of her borrowed dress while Cora sips champagne (\"You missed a spot\"). Her mother passes: \"Not here, Gabriel... People are looking.\"",
+    "underlying_emotion": "Merida: crushing humiliation; the sting of a mother who objects only to the audience.",
+    "listener_state": "The 'kneel' rhyme with Darian's car lands; anger at the family; wants the Alpha to walk in now.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "Jeffery reads Darian a list of his father's suggested brides; Darian sneers that they're all gentle until the door closes - and Merida's narration says how right he was: the gentle girl in white satin had just made her scrub her own blood off her shoes.",
+    "underlying_emotion": "Darian: cynical boredom.",
+    "listener_state": "Bitter irony; the two threads are being tied together.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "Split lip, stained hem, standing at the back - and she doesn't care, because Marc is here. Three weeks ago behind the Academy library he promised to claim her in front of everyone when the goddess revealed the bonds.",
+    "underlying_emotion": "Merida: fragile hope, held like a candle in the wind.",
+    "listener_state": "Hopes for her but distrusts Marc; braces.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 9,
+    "what_happens": "Silver light pours through the dome; the goddess speaks through scent and pull - it hooks her behind the ribs and drags her toward Marc. He feels it too: goes rigid, turns, finds her eyes.",
+    "underlying_emotion": "Merida: overwhelming longing, vindication - the bond is real.",
+    "listener_state": "A flicker of hope that the promise will hold.",
+    "retells": "own"
+   },
+   {
+    "n": 10,
+    "what_happens": "Cora steps into Marc's line of sight holding up the bloodstained shoe: \"She spat on me, Marc.\" Marc looks at the shoe, at Merida, at her father - and decides. He rejects her as his mate with the formal words and names Cora his chosen.",
+    "underlying_emotion": "Merida: disbelief, the floor dropping out.",
+    "listener_state": "Fury at Marc's cowardice; her one act of defiance has been used to cost her the bond.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 11,
+    "what_happens": "The bond doesn't snap; it tears slowly, thread by thread, from inside her chest. Cora leans into Marc, radiant.",
+    "underlying_emotion": "Merida: physical, tearing grief.",
+    "listener_state": "Aches with her.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 12,
+    "what_happens": "In the car Darian folds the list: if the goddess hands him a mate tonight he will reject her before she can say her name. Rhovan snarls so violently Darian's eyes flash gold - \"Say that again... and I'll make you eat it.\" Darian is shocked; the car sweeps through the Lunarstone gates.",
+    "underlying_emotion": "Darian: arrogant resolve, then surprise at his wolf. Rhovan: fierce protectiveness.",
+    "listener_state": "Tension: the hero has just vowed to do to her what Marc did; trusts the wolf, fears the man.",
+    "retells": "own"
+   },
+   {
+    "n": 13,
+    "what_happens": "Cora tells Marc to take the rag off her; after one heartbeat he rips the veil away, the knot tearing hair from her scalp; Cora shreds it with her claws like confetti. The scar is bared; the crowd whispers that she is cursed right through; Cora says even the Moon Goddess can't stand to look at her; people laugh; Merida drops to the floor grabbing for the scraps.",
+    "underlying_emotion": "Merida: exposed, panicking, desperate to cover herself.",
+    "listener_state": "Revulsion and pity; wants it to end.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "Her father's black boot comes down on her reaching hand; he stands on it and turns his heel like putting out a cigarette until the small bones give; she screams; \"Useless bitch... Ugly, wolfless freak.\"",
+    "underlying_emotion": "Merida: agony.",
+    "listener_state": "Horror at the father; the punishment for the spit has arrived.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 15,
+    "what_happens": "Outside, halfway up the drive, Rhovan goes silent - the silence before a lunge - then, raw and urgent, \"Let me out.\" Darian rushes from the car with no scent to follow, only a pull in his chest like a rope hauled tight.",
+    "underlying_emotion": "Darian: alarm, an unnamed pull overriding his control.",
+    "listener_state": "Urgent hope - he is coming for her right now; wants him to get there faster.",
+    "retells": "own"
+   },
+   {
+    "n": 16,
+    "what_happens": "Her father lifts his boot and spits at her; she should have felt angry or shocked but stopped being surprised long ago; the curse is recalled; she is sure no one is coming - yet the night is about to change her fate.",
+    "underlying_emotion": "Merida: hopeless resignation.",
+    "listener_state": "Dramatic irony at its height - she believes no one is coming while the listener knows Darian is on the steps.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 17,
+    "what_happens": "Her pheromones explode; every male turns and growls; the crowd calls her a shameless slut; Gerry says he can smell her disgusting pheromones; her father hauls her toward the exit, she falls in her stained hem and he drags her on her knees across the marble; Cora laughs, Marc holds Cora close, her mother looks away.",
+    "underlying_emotion": "Merida: shame at her body, total abandonment.",
+    "listener_state": "At the bottom with her; desperate for the doors to open.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 18,
+    "what_happens": "She wants to die. \"Not yet,\" something whispers from deep inside her, so faint she thinks she dreamed it.",
+    "underlying_emotion": "Merida: despair touched by something she can't name.",
+    "listener_state": "Curious - something lives inside her; a thread of hope.",
+    "retells": "own"
+   },
+   {
+    "n": 19,
+    "what_happens": "Someone is marching toward the ballroom: the rear door swings open; a boot hits the gravel, then another.",
+    "underlying_emotion": "(Darian, unseen) purpose; Merida unaware.",
+    "listener_state": "Held breath - the rescuer's footsteps; waits for him to enter.",
+    "retells": "own"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "Rhovan, Darian's wolf, foreseeing her before Darian has met her",
+   "beat": 5,
+   "position": "5/19 (0.26)",
+   "quote": "Something is waiting for us there, the wolf said. You'll smell her first. And when you do, you'll kneel."
+  },
+  "hero_in_the_opening": {
+   "role": "both",
+   "quote": "I'll reject her before she can say her name."
+  },
+  "promises": [
+   {
+    "claim": "Her father has beaten her like a street dog for seven years and thinks no one would care if she lived or died.",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Merida ch 2 (beaten by her father, locked in the poultry shed); base scenes 4, 7, 14"
+   },
+   {
+    "claim": "The most feared Alpha alive decides he wants her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Darian ch 2 (claims her); base scene 6"
+   },
+   {
+    "claim": "Will Darian save her life or make her father wish he'd killed her?",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Darian, power over Gabriel Cooper ch 3; base scenes 13-14 (he takes her from her father, who disowns her)"
+   },
+   {
+    "claim": "Others besides her father think they can do whatever they want to her (Cora).",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 minor characters, Cora (Nightshade) ch 1 (rips off her veil and shoves her)"
+   },
+   {
+    "claim": "Darian's father orders him not to come home without a wife - any she-wolf of good blood.",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Randolf Oaksmith ch 2 (ultimatum); base scene 6"
+   },
+   {
+    "claim": "Rhovan foresees her: Darian will smell her first and kneel; Rhovan defends her before they meet.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 2 ch 2 (\"Recognition. Possession. Mine.\"); base scene 5"
+   },
+   {
+    "claim": "Darian vows to reject any mate the goddess hands him before she can say her name.",
+    "reading": "given in the first episodes",
+    "bible_point": "§7 payoff map ch 11, ch 28 (Darian refuses to hear his wolf / resists the bond); base scene 6 (he claims her as wife instead)"
+   },
+   {
+    "claim": "The goddess reveals mates by scent and pull at the Ball; Marc feels the pull toward Merida too, then rejects her and the bond tears.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world's rules ch 1 (mates found by scent at the Ball; rejection by spoken formula); §2 Marc Harris ch 1 (his wolf knows her before he rejects her)"
+   },
+   {
+    "claim": "Her spit is her first choice of the night and every choice after will cost her more.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Merida, wants ch 2-4 (to keep control of her own life)"
+   },
+   {
+    "claim": "Something deep inside her whispers \"Not yet\".",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (Merida has a wolf; revealed to her ch 58); the voice recurs as \"Soon.\" in base scene 9"
+   },
+   {
+    "claim": "Darian's father sends a list of suggested 'gentle' brides.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Randolf Oaksmith ch 2, ch 5"
+   }
+  ]
+ },
+ {
+  "code": "RCPI8879",
+  "ps_that_ran": "ps3",
+  "ps_text": "I was the ugliest, most worthless she-wolf in my pack. My own father called me a slut, and my fated mate rejected me in front of hundreds. But that same night, the most feared Alpha in the kingdom looked straight at my scarred face and declared, “She belongs to me.”\nTo understand why those five words turned my entire world upside down, you need to know how I became the girl nobody wanted.",
+  "handover": {
+   "q1_last_sentence": "Whatever the Moon Goddess was waiting for, she was too late.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4, at the moment Darian's scent cuts through the ballroom; from this line the script follows the base text in order to the end. The hint line (\"Darian never liked the Lunar Ball\", scene 5) is after the handover. Before it, part of the base's resignation passage (\"I should have felt angry\" to \"something the pack steps over\") runs word for word but is followed by the writer's own rewrite of the pheromone burst and the drag, so it sits inside the opening. The opening begins seven years earlier with its own backstory: the wolf that never came, the Academy, Marc's cruelty and secret promise behind the greenhouse, the paper bag at the first shift, and the Moon Goddess at the shrine (\"You are not cursed, child. You are chosen.\" / \"He's coming.\"). What the retold scenes change: scene 1 - kept close (father's knife line, mother's 'no one has to know', sisters, Gerry's pheromone/slut line) but preceded by a new recap (two years at Grandmother Veronica's, Marc's promise renewed last week); the other she-wolves' finery is left out. Scene 2 - the laughter at the doors and Cora's gang taunts are left out; inside, Merida feels the mate pull toward Marc (\"Mate.\") and takes it as the goddess's \"He's coming\"; she walks straight across to him. Scene 3 - Marc feels the pull too; Cora arrives and takes his arm (\"The runt came to find her mate\"); Marc smirks; the refusal speech and rejection are kept; the bond tears out 'like a root'; added: \"But you promised... Behind the greenhouse\" / \"I was just having fun watching you get all giddy\"; Cora claws the veil to ribbons (base: tugs it off), with an echo of the claws that made the scar; the scar whispers are left out. Scene 4 - boot and \"Useless bitch\" kept; the curse exposition is left out (told in the backstory); added: her father's \"You couldn't stay at the back for one night\", Marc watching and turning away as at the first shift, \"Even now you find new ways to shame us\"; the pheromone whispers are rewritten; she is dragged on her knees; \"It's not my fault\" / \"Shut your whore mouth\" are left out; the shrine voice returns: \"The time is near.\" After the handover the base carries small additions: a line as Darian walks toward her (\"He's coming. The goddess's words from the shrine rose in my mind...\"), scene 9's prayer reworded (\"You told me I was chosen\"), and a line tying the coop voice to the shrine voice."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Seven years ago, the morning after her sixteenth birthday, every sixteen-year-old in the pack woke with a wolf; Merida woke screaming with a crescent moon burned into her shoulder and silence where her wolf should be. The priests told her father she was cursed by the Moon Goddess.",
+    "underlying_emotion": "Merida: terror and bewildered loss.",
+    "listener_state": "Pulled into a mystery - why her? Feels the injustice of a curse she did nothing to earn.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "She walks through the Academy gates as the golden girl and learns that girl is gone; wolves smell her absence; whispers that she's wolfless, cursed, and that her own father won't look at her - 'That last one was true.'",
+    "underlying_emotion": "Merida: dawning isolation, a wound from her father.",
+    "listener_state": "Sympathy; dislike of the father planted.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Cora and her gang mock her at her locker; Merida sees Marc - the boy she has loved since twelve - and thinks he'll stop it; instead he smirks and joins in.",
+    "underlying_emotion": "Merida: hope crushed into humiliation.",
+    "listener_state": "Marc marked as untrustworthy; wants her to see it.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Three days later Marc catches her wrist behind the herb greenhouse, says he only joined in to protect himself, and promises one day at the Lunar Ball to claim her in front of everyone. She believes him.",
+    "underlying_emotion": "Merida: longing, a hope she wants too badly to doubt.",
+    "listener_state": "Distrust of the promise; dread of how it will be broken.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "The first full-moon shift in the Moon Clearing: her classmates shift to cheers - Cora a grey wolf, Marc a brown one; Merida steps into the moonlight and nothing happens. Someone shoves a paper bag with a charcoal wolf face over her head; Cora: \"Now you've got one.\"",
+    "underlying_emotion": "Merida: public shame, desperate pleading.",
+    "listener_state": "Pain on her behalf; anger at Cora.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "Inside the bag she chooses not to cry: she lifts it off, folds it flat, sets it at Cora's feet and walks out chin up. She looks back once for Marc - his wolf has already turned away. She breaks only in the trees.",
+    "underlying_emotion": "Merida: dignity, then private heartbreak.",
+    "listener_state": "Admires her; Marc's turning away confirms him as a betrayer.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "At the Moon Goddess's shrine she sobs \"Why me?\"; every candle bends without wind and a voice says she is not cursed but chosen, to wait for her time - and, after a pause, \"He's coming.\" She is sure it means Marc; older Merida says she was wrong.",
+    "underlying_emotion": "Merida: awe and renewed hope.",
+    "listener_state": "Strong pull: a destiny promised, and the listener (who knows from the PS an Alpha claims her) suspects 'he' is not Marc. Wants to see who comes.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "Seven years later: the cursed runt scrubs streets and picks gutters; wolves spit at her; Gerry no longer hides the bruises; a second Academy 'misfortune' left the scar on her cheek; two years with Grandmother Veronica - the only one who held her - then her father called her home.",
+    "underlying_emotion": "Merida: worn endurance, a flicker of warmth for her grandmother.",
+    "listener_state": "Weight of her suffering; curiosity about the scar she won't touch.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 9,
+    "what_happens": "Tonight is the Lunar Ball; last week Marc caught her wrist in an alley and promised again to choose her. She is sure he will take her away; she wears a borrowed dress two sizes too big and a dirty rag over her face on her mother's order.",
+    "underlying_emotion": "Merida: fervent hope.",
+    "listener_state": "Dread - the listener expects the promise to break.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 10,
+    "what_happens": "At the doors her father orders the rag stay on even at knifepoint; her mother tells her not to stand near them; her sisters giggle past; Gerry calls her a slut and says he can smell her pheromones. Her family walks into the light and leaves her alone on the steps.",
+    "underlying_emotion": "Merida: rejected by her own blood.",
+    "listener_state": "Anger at the family; pity.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 11,
+    "what_happens": "Inside she sees Marc under the brightest light and the mate pull hits her - \"Mate.\" She takes it as the goddess's 'He's coming'; instinct tells her to stay back and wait, but after seven years she walks straight across the floor in her rag and calls his name.",
+    "underlying_emotion": "Merida: dizzying certainty, courage.",
+    "listener_state": "Torn - the bond seems real, but the warning instinct and the PS say danger; braces.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 12,
+    "what_happens": "Marc turns and she sees he feels the pull too - then Cora glides up and takes his arm (\"The runt came to find her mate\"); Marc doesn't pull away; he smirks as he did in the corridor; Merida stammers \"Marc... you said...\" and he cuts her off: \"I didn't say anything.\"",
+    "underlying_emotion": "Merida: hope curdling into horror.",
+    "listener_state": "The betrayal is coming exactly as feared.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 13,
+    "what_happens": "Marc says he would never claim her even if the goddess chose her, then rejects her with the formal words; the bond tears out of her chest like a root; he pulls Cora close and calls her a real she-wolf.",
+    "underlying_emotion": "Merida: shattering grief, breathless.",
+    "listener_state": "Outrage; the goddess's promise seems broken.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "She whispers \"But you promised... Behind the greenhouse.\" Marc says he was just having fun watching her get giddy over his words and would never choose a cursed freak in a rag.",
+    "underlying_emotion": "Merida: seven years of hope revealed as a joke.",
+    "listener_state": "Hatred for Marc; the backstory pays off as cruelty.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 15,
+    "what_happens": "Cora's claws slide out and rake her veil into ribbons; the scar - left by claws once before - is bared; the crowd gasps; Cora spits \"How dare you try to seduce my man with a face like that?\" and says even the Moon Goddess can't stand to look at her.",
+    "underlying_emotion": "Merida: naked panic, an old trauma touched.",
+    "listener_state": "Pity and a hint of a hidden story behind the scar.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 16,
+    "what_happens": "She drops to her knees for the scraps; a leather boot crushes her hand; she looks up - her own father, grinding her fingers into the marble: \"Useless bitch... When will you stop embarrassing this family?\"",
+    "underlying_emotion": "Merida: agony and betrayal by her father.",
+    "listener_state": "Fury at the father.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 17,
+    "what_happens": "She should have felt angry or shocked but stopped being surprised long ago; in her world, your wolf is everything, and without it she is a stray the pack steps over.",
+    "underlying_emotion": "Merida: numb resignation.",
+    "listener_state": "Heartbreak at how normal this is for her.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 18,
+    "what_happens": "Her father presses harder: she couldn't stay at the back for one night. Over his shoulder she finds Marc watching - and, as at the first shift, he turns away.",
+    "underlying_emotion": "Merida: the last hope in Marc dying.",
+    "listener_state": "Marc's betrayal sealed; the listener stops hoping for him.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 19,
+    "what_happens": "Her pheromones explode in one desperate wave; every male head snaps toward her; the crowd calls her a shameless slut fishing for their males; her father snarls that she finds new ways to shame them, hauls her toward the exit, and drags her on her knees across the marble when she falls, the veil scraps crushed in her broken hand.",
+    "underlying_emotion": "Merida: shame at her own body, total defeat.",
+    "listener_state": "At the bottom with her; wants rescue.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 20,
+    "what_happens": "Beneath the roaring, faintly, the voice from the shrine: \"The time is near.\" She thinks she has nothing left - no mate, no family, not even a rag - and whatever the goddess was waiting for, she was too late.",
+    "underlying_emotion": "Merida: bitter despair, a spark she refuses to trust.",
+    "listener_state": "Hope rekindled against her despair - the listener believes the 'he' is about to arrive; waits for the door.",
+    "retells": "own"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "The Moon Goddess, at her shrine",
+   "beat": 7,
+   "position": "7/20 (0.35)",
+   "quote": "You are not cursed, child. You are chosen. Wait for your time."
+  },
+  "hero_in_the_opening": {
+   "role": "hope",
+   "quote": "\"He's coming.\""
+  },
+  "promises": [
+   {
+    "claim": "She was the ugliest, most worthless she-wolf in her pack and her own father called her a slut.",
+    "reading": "given in the first episodes",
+    "bible_point": "§1 show in brief (family treats her as a disgrace); base scene 4. In this script's opening the word 'slut' comes from Gerry and the crowd; her father says \"Useless bitch\""
+   },
+   {
+    "claim": "Her fated mate rejected her in front of hundreds.",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Marc Harris ch 1; §4 world's rules ch 1 (rejection formula)"
+   },
+   {
+    "claim": "That same night the most feared Alpha looked at her scarred face and declared \"She belongs to me.\"",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Darian ch 2; base scene 6"
+   },
+   {
+    "claim": "The Moon Goddess told her she is not cursed but chosen, and to wait for her time.",
+    "reading": "held back",
+    "bible_point": "§2 Moon Goddess (cursed Merida ch 14, 98; chose her as host ch 70); §4 world's rules ch 70"
+   },
+   {
+    "claim": "\"He's coming\" - the one the goddess promised is her true mate, and it is not Marc.",
+    "reading": "held back",
+    "bible_point": "§5 secret 2 (Darian is her fated mate; Rhovan names her ch 11; Merida learns from Valmora ch 58)"
+   },
+   {
+    "claim": "The shrine voice returns at the ball: \"The time is near.\"",
+    "reading": "given in the first episodes",
+    "bible_point": "base scene 9 (the voice: \"Soon.\"); §6 the voice in her mind at the end of ep 6; what it is - §5 secret 1, ch 58"
+   },
+   {
+    "claim": "Marc is her mate: she feels the pull at the Ball and he feels it too before rejecting her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§2 Marc Harris ch 1 (his wolf knows her before he rejects her); §4 ch 1 (mates found by scent at the Ball)"
+   },
+   {
+    "claim": "Marc mocked her for years and secretly promised to claim her, only for fun.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Marc Harris ch 1"
+   },
+   {
+    "claim": "The first shift in the Moon Clearing and the paper bag with a charcoal wolf face.",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules ch 1 (the curse takes her wolf at sixteen)"
+   },
+   {
+    "claim": "Her scar came from claws in another Academy 'misfortune' she never lets herself touch.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 13 ch 14 (attempted assault at the Academy, a claw; revealed to the listener ch 14)"
+   },
+   {
+    "claim": "Grandmother Veronica, by the lavender field, was the only one who held her; her father sent her there for two years.",
+    "reading": "held back",
+    "bible_point": "§2 Veronica; §3 Merida and Veronica ch 60, ch 70 (the only family who loved her)"
+   },
+   {
+    "claim": "Cursed at sixteen: a crescent moon burned into her left shoulder, her wolf gone.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world's rules ch 1"
+   }
+  ]
+ }
+]

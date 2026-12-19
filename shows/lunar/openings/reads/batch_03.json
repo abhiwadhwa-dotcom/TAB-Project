@@ -1,0 +1,502 @@
+[
+  {
+    "code": "RCPI9205",
+    "ps_that_ran": "ps1",
+    "ps_text": "Every night, my father chained me in the freezing garden because the Moon Goddess's flowers only grew where I slept.\nEvery morning, he stole them for my sister and told the entire pack she was blessed. Meanwhile, I was the cursed, wolfless daughter he kept hidden behind a veil.\nI thought my only purpose was to grow miracles for someone else.\nThen the future Werewolf King arrived and claimed me instead of my crowned sister.\nHe could have chosen any woman in the realm. So why did he choose the one everyone else was ashamed of?\nFor seven years, I believed the Moon Goddess had abandoned me, just like everyone else.",
+    "handover": {
+      "q1_last_sentence": "There was nothing left in that hall that wanted me. Not my family. Not my mate. Not even the Goddess.",
+      "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+      "base_scene": 4,
+      "note": "The base takes over partway into scene 4, at Darian's arrival. Before it, the opening retells the situations of scenes 1-4 in a new setting - a Blessing Feast in the Cooper moon hall, not the Lunar Ball: the veil order at the doors (father and mother), Marc's public rejection and his choice of Cora, the veil torn off (by her father, not Cora), the boot on her hand, the pheromone burst and her father dragging her to the doors. Those retold parts count as the writer's text. The base after the handover is lightly adapted to the new setting (the empty chair is revealed as Darian's; Darian's side says he came to a Beta's feast to admire his daughter's flowers)."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "On the first hard frost she wakes on the poultry-shed floor where her father locks her most nights and finds a ring of glowing silver flowers pushed up through the frozen ground in the exact shape of where she lay; the coop smells of lavender.",
+        "underlying_emotion": "Numb habit giving way to awe, and fear of touching the one good thing in case it vanishes.",
+        "listener_state": "Intrigue - something magical has happened to a girl who has nothing; wants to know what it means and whether it will be taken."
+      },
+      {
+        "n": 2,
+        "what_happens": "Her sister Mabel opens the door with the slop bucket, sees the ring, drops the bucket and whispers \"What did you do?\" - Merida is accused before she can answer.",
+        "underlying_emotion": "Bewildered, silenced before she can speak.",
+        "listener_state": "Dread that the gift will be turned against her."
+      },
+      {
+        "n": 3,
+        "what_happens": "Gerry drags her by the hair across the icy yard for not answering their father's summons; she explains that since the curse at sixteen she cannot hear the voice in the head the Coopers are summoned by, and has been punished for seven years as if she chose it.",
+        "underlying_emotion": "Pain and long resignation.",
+        "listener_state": "Sympathy and outrage; understands how cut off she is from her own family."
+      },
+      {
+        "n": 4,
+        "what_happens": "Her father walks past her into the coop, crouches over the ring, and his disgust turns to greed: \"Moonbloom,\".",
+        "underlying_emotion": "Fear at a look on his face she has not seen in seven years.",
+        "listener_state": "Unease - senses the father will exploit what is hers."
+      },
+      {
+        "n": 5,
+        "what_happens": "In the study her father reads the hymnal - the house where moonbloom grows shall rise above every house - then reads the next lines silently and shuts the book. Merida whispers that they grew around her; her mother assigns the blessing to Monique, and her father rules \"Then my daughter has been blessed.\"",
+        "underlying_emotion": "A flash of claim and hope, crushed and erased.",
+        "listener_state": "Injustice and anger; curiosity about the lines the father kept to himself."
+      },
+      {
+        "n": 6,
+        "what_happens": "That night Gerry replants every bloom under Monique's window, her father has the coop salted and makes her spread the salt with bleeding palms; she hides one missed stem in a gap in the planks.",
+        "underlying_emotion": "Pain, and a small defiant possessiveness - she will not give the Goddess's gift up entirely.",
+        "listener_state": "Roots for her small rebellion; fears it will be found."
+      },
+      {
+        "n": 7,
+        "what_happens": "At dawn Gerry finds the stem, still glowing, and grinds it into the salt under his heel: \"Stealing from your sister now?\"",
+        "underlying_emotion": "Grief and humiliation.",
+        "listener_state": "Anger at the cruelty; loss."
+      },
+      {
+        "n": 8,
+        "what_happens": "By evening Monique's blooms are grey while the stem that stayed beside Merida lived all night; her father chains her to an iron stake in the frozen garden, and a fresh ring rises around her. The flowers lived only near me. They rose only where I slept.",
+        "underlying_emotion": "Dawning understanding that she is the source, and that she is being used.",
+        "listener_state": "Realises she holds a real power; outrage that her family is harvesting it."
+      },
+      {
+        "n": 9,
+        "what_happens": "Every night she is chained in a different bed of the garden; every dawn Gerry cuts the ring away and her mother ribbons the stems under Monique's window: \"She's finally useful.\" Merida asks the moon why it cursed her and now gives her flowers.",
+        "underlying_emotion": "Cold, lonely, spiritually confused.",
+        "listener_state": "Ache for her; carries the question of why the Goddess both curses and blesses her."
+      },
+      {
+        "n": 10,
+        "what_happens": "Word spreads that the Beta's eldest is blessed; her father invites every royal Alpha in the realm to a Blessing Feast at the next full moon and lays a chair for each.",
+        "underlying_emotion": "Merida is passive and unseen while her father schemes.",
+        "listener_state": "Anticipation - the stakes widen to the most powerful wolves in the realm."
+      },
+      {
+        "n": 11,
+        "what_happens": "The night before the feast her father shows her a crown of moonbloom she must carry, veiled, behind her sister; he looks at the wound on her cheek that has never closed, then promises that if she carries it without disgrace she will sleep in her old room again.",
+        "underlying_emotion": "Shaky, overwhelming hope.",
+        "listener_state": "Hopes with her but suspects the promise is hollow."
+      },
+      {
+        "n": 12,
+        "what_happens": "In the corridor she overhears Marc tell her father of an Academy rumour that she is his mate; her father answers \"There is no rumor,\" and orders Marc to keep it that way.",
+        "underlying_emotion": "Heart pounding - something precious offered and buried in the same moment.",
+        "listener_state": "Foreboding about Marc and about how far her father will go."
+      },
+      {
+        "n": 13,
+        "what_happens": "At the feast in the moon hall her blooms line every wall; one chair at the high table stays empty all night; Marc stands at Cora's side. Her father threatens to wire the rag on, her mother tells her she is the help, and she walks unseen three steps behind Monique carrying the crown.",
+        "underlying_emotion": "Erased, obedient, holding her breath.",
+        "listener_state": "Suspense - waiting for it to go wrong; notices the empty chair."
+      },
+      {
+        "n": 14,
+        "what_happens": "Under the full moon her father lifts the crown from her hands and every bloom goes grey before it touches Monique's hair; for one breath her father looks afraid, then he blames her curse in front of the hall.",
+        "underlying_emotion": "Shock and bereavement - the Goddess has taken back the only thing she ever gave her.",
+        "listener_state": "Injustice; curiosity about the father's fear and about why the crown died."
+      },
+      {
+        "n": 15,
+        "what_happens": "Cora tells the hall that everything Merida touches rots; Marc, his succession at stake, rejects her with the formula and takes Cora's hand; her father announces \"Even her fated mate refuses her,\".",
+        "underlying_emotion": "Hollow, cold loss of a bond she never got to feel.",
+        "listener_state": "Heartbreak and outrage."
+      },
+      {
+        "n": 16,
+        "what_happens": "Her father tears the veil from her face himself, bares the open wound to the royal packs and throws the rag down; she crawls for it and his boot comes down on her hand.",
+        "underlying_emotion": "Exposed, agonised.",
+        "listener_state": "Horror; peak sympathy."
+      },
+      {
+        "n": 17,
+        "what_happens": "Her pheromones break loose, every male head turns, the hall calls her shameless; her father wrenches her up, tells her she will never speak in his house again and drags her past the empty chair toward the doors.",
+        "underlying_emotion": "Total abandonment - by family, mate and Goddess.",
+        "listener_state": "Rock bottom; desperate for someone to intervene."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "The moonbloom - flowers that rise only where Merida sleeps, read in the opening as the Moon Goddess's gift and a power acting around her",
+      "beat": 1,
+      "position": "1 of 17 (6%)",
+      "quote": "They had pushed up through the frozen ground in a perfect circle, tracing the exact shape of where my body had lain."
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": "One chair stayed empty all night.",
+      "note": "Darian is not named before the handover; the empty chair is revealed as his only after the base takes over."
+    },
+    "promises": [
+      {
+        "claim": "PS: the Moon Goddess's flowers grow only where she sleeps, and her father chains her in the garden to harvest them.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible; no moonbloom anywhere in chapters 1-100. Nearest: §4 the Moon Goddess chose Merida as host (ch 70)."
+      },
+      {
+        "claim": "PS and opening: the flowers mean the Moon Goddess has not abandoned her after all - she is favoured, not only cursed.",
+        "reading": "held back",
+        "bible_point": "§5 secret 27 and §4 - the Moon Goddess chose Merida as the Wolf Queen's host (ch 70); she renounces the Goddess in ch 22."
+      },
+      {
+        "claim": "PS: her father stole the blessing for her sister and told the pack the sister was blessed.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible; §2 Cooper family - sisters Monique and Mabel exist, no blessing story."
+      },
+      {
+        "claim": "PS: she is the cursed, wolfless daughter hidden behind a veil.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida (ch 1); base scene 1."
+      },
+      {
+        "claim": "PS: the future Werewolf King claimed her instead of her crowned sister.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 2 - claimed by Darian; §4 Darian is the next King (ch 25). The 'crowned sister' framing is invented."
+      },
+      {
+        "claim": "PS: why did he choose the one everyone was ashamed of?",
+        "reading": "held back",
+        "bible_point": "§5 secret 6 - why Darian married her; hinted ch 2, 5, 14, 19; revealed to the listener ch 23, 50, 54; never told to Merida."
+      },
+      {
+        "claim": "Opening: being wolfless, she cannot hear her father's summons in her head and is punished for it.",
+        "reading": "invented and harmless",
+        "bible_point": "§4 - pack members mind-link (ch 52, 72); without a wolf she cannot feel the bond (ch 56)."
+      },
+      {
+        "claim": "Opening: the hymnal has further lines about moonbloom that her father reads in silence and hides.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible; never paid off in chapters 1-100."
+      },
+      {
+        "claim": "Opening: her father shows fear when the crown dies - he knows or suspects something about what she is.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible. Nearest open threads: §5 secret 7 (family wants her to bear a son, reason open at ch 100) and secret 30 (Veronica knew her wolf survived); §2 Veronica ch 61 - father was furious at her concern."
+      },
+      {
+        "claim": "Opening: the wound on her cheek has never closed; she will not think about the night she got it.",
+        "reading": "held back",
+        "bible_point": "§5 secret 3 - she keeps it open herself (revealed to the listener ch 2); secret 13 - its origin, an attempted assault at the Academy, revealed ch 14."
+      },
+      {
+        "claim": "Opening: there is an Academy rumour that Marc is her mate, and her father suppresses it.",
+        "reading": "invented and harmless",
+        "bible_point": "§2 Merida ch 1 - Marc is her fated mate and rejects her; the father's suppression is not in the bible."
+      },
+      {
+        "claim": "Opening: the rejection and the claim happen at a Blessing Feast in the Cooper moon hall, not at the Lunar Ball.",
+        "reading": "contradicted",
+        "bible_point": "§4 - mates are found at the Lunar Ball (ch 1); §6 'What a promo must have planted' - Darian claimed her at the Lunar Ball."
+      },
+      {
+        "claim": "Opening: Marc rejects her because her father holds his succession and a cursed mate would cost it.",
+        "reading": "invented and harmless",
+        "bible_point": "§2 Merida ch 1 and base scene 3 - Marc rejects her and names Cora; the succession motive is not in the bible."
+      }
+    ]
+  },
+  {
+    "code": "RCPI9176",
+    "ps_that_ran": "ps1",
+    "ps_text": "My sisters wanted the Werewolf King. But he wanted me. A cursed freak.\nMy sisters wore silk dresses to impress the future Werewolf King. I wore the same filthy dress for three days because my father had locked me in an icehouse beneath their feet.\nThey practiced their sweet smiles while my mother fed me wolfsbane. They dreamed of becoming Queen while I begged for a blanket.\nThen my cursed body went into Heat, and my scent seeped through the floor. Everyone demanded to see the disgusting bitch hiding below. But when the King arrived, he wasn't disgusted by the scent. He wasn’t looking at my sisters. He was looking at me.\nWhy would the future Werewolf King reject the most beautiful she-wolves in the pack and choose a filthy, wolfless freak who had been locked away like an animal?\nTo understand why my family treated me like a filthy animal, you first need to know what made me so different from them.",
+    "handover": {
+      "q1_last_sentence": "That was the last moment of my old life.",
+      "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+      "base_scene": 4,
+      "note": "The base takes over partway into scene 4, at Darian's arrival. Before it, the opening retells the situations of scenes 3-4 in a new setting - the Cooper feast hall on the rehearsal night before the King's visit, not the Lunar Ball: Marc's public rejection and his choice of Cora, the veil pulled off (by her mother, tearing the wound open), the boot on her hand, the pheromone burst and her father dragging her to the doors. Scenes 1-2 (arrival at the Ball, laughter at the doors) have no counterpart. The base after the handover is lightly adapted (Darian arrives a day before he is expected). The file carries a production note on its first line, 'Produce the base as a separate asset', and a PS3 that reads 'Base'."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Every full moon her family strips on the back porch, shifts and runs into the hills while she gathers and mends their torn clothes; the Moon Goddess took her wolf at sixteen and left only a crescent brand; overnight she went from golden girl to the thing they had to hide.",
+        "underlying_emotion": "Lonely, left behind, quietly grieving.",
+        "listener_state": "Pity; grasps her exclusion from the one thing her kind does."
+      },
+      {
+        "n": 2,
+        "what_happens": "At dawn a royal messenger announces that the future Werewolf King will spend the last night of his progress under Beta Gabriel Cooper's roof in three days.",
+        "underlying_emotion": "A flicker of interest in a world event she is outside of.",
+        "listener_state": "Anticipation - the King is coming to this house."
+      },
+      {
+        "n": 3,
+        "what_happens": "Her father, delighted, writes Monique and Mabel's names to present to the King and seals the list. There was a third Cooper daughter. Her name was never on any list.",
+        "underlying_emotion": "Erased.",
+        "listener_state": "Injustice; wants her seen."
+      },
+      {
+        "n": 4,
+        "what_happens": "Her father looks at her veil - worn since the Academy sent her home with her cheek split open, a wound that will not close because she has no wolf - and at her uncontrollable Heat, and rules \"Until the King has come and gone, she doesn't exist.\" Her mother does not argue.",
+        "underlying_emotion": "Shame, expendability.",
+        "listener_state": "Dread of what hiding her will mean."
+      },
+      {
+        "n": 5,
+        "what_happens": "In the icehouse under the feast hall her mother brings the bitter brew laced with wolfsbane; Gerry forces her jaw open, \"Swallow it, freak,\" and her mother pours.",
+        "underlying_emotion": "Terror and betrayal by her own mother.",
+        "listener_state": "Horror and outrage."
+      },
+      {
+        "n": 6,
+        "what_happens": "Through the barred door her mother softly promises that when the King has gone she will sleep in her old room again; Merida chooses to believe her.",
+        "underlying_emotion": "Desperate hope, wilful not-thinking about whose hand held the cup.",
+        "listener_state": "Wary hope; suspects the promise."
+      },
+      {
+        "n": 7,
+        "what_happens": "On the second night she hears the rehearsal through the floor grates - Marc, the rumoured mate, with Cora laughing beside him, and her father pledging Marc his Beta seat; she tells herself the whispers meant nothing.",
+        "underlying_emotion": "Denial, jealousy, loneliness.",
+        "listener_state": "Foreboding about Marc and Cora."
+      },
+      {
+        "n": 8,
+        "what_happens": "She wakes to lavender: a moonflower, which opens only under the full moon on the Moon Shrine hill, has pushed up through the stone beside her hand; she hides it.",
+        "underlying_emotion": "Wonder, afraid to hope.",
+        "listener_state": "Intrigue - a sign she is more than cursed; wants to know what it means."
+      },
+      {
+        "n": 9,
+        "what_happens": "Gerry finds it and calls the family; her father sees sacrilege and theft; her mother rips it out, grinds it into a second cup with twice the wolfsbane, hesitates for one second, then tips it: \"This is for your own good.\"",
+        "underlying_emotion": "Despair, clinging to her mother's hesitation like a rope.",
+        "listener_state": "Outrage; a question planted about what her mother really feels."
+      },
+      {
+        "n": 10,
+        "what_happens": "At the final rehearsal feast above her, the double dose of wolfsbane drags her Heat out instead of burying it; her scent rises through the grates, the hall falls quiet and the Lunarstone Alpha asks what Gabriel keeps under his floor.",
+        "underlying_emotion": "Panic, helpless shame.",
+        "listener_state": "Suspense - discovery is coming."
+      },
+      {
+        "n": 11,
+        "what_happens": "Gerry drags her up into the hall in her three-day dress; her father tells the guests she leaves for the border outpost tonight; her mother looks at the floor and the promise is dead.",
+        "underlying_emotion": "Devastation - her last hope gone, a death sentence ahead.",
+        "listener_state": "Dread; the stakes are now her life."
+      },
+      {
+        "n": 12,
+        "what_happens": "She begs Marc to say she belongs somewhere; he weighs her father and the elders and rejects her with the formula, draws Cora to his side, and Cora tells her to go back under the floor.",
+        "underlying_emotion": "Hollowed out by a bond she never felt, breaking anyway.",
+        "listener_state": "Heartbreak."
+      },
+      {
+        "n": 13,
+        "what_happens": "Her father orders the rag off; her mother pulls the veil away, tearing the dried paste and splitting the wound open so blood runs down her cheek; she crawls for the veil and her father's boot comes down on her hand.",
+        "underlying_emotion": "Exposed, agonised.",
+        "listener_state": "Horror; peak sympathy."
+      },
+      {
+        "n": 14,
+        "what_happens": "The wolfsbane's numbness gives way and her scent pours out; every male's eyes flash gold; her father calls her a filthy cursed bitch, forbids her to speak, and drags her toward the doors and the border cart while her family looks away. That was the last moment of my old life.",
+        "underlying_emotion": "Annihilation - erased from her own home.",
+        "listener_state": "Rock bottom; desperate for rescue."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "A moonflower grows through the icehouse stone beside her hand - a sign of the Moon Goddess acting toward her",
+      "beat": 8,
+      "position": "8 of 14 (57%)",
+      "quote": "there, right beside my hand, a flower had pushed its way up through a crack in the stone."
+    },
+    "hero_in_the_opening": {
+      "role": "threat",
+      "quote": "\"Until the King has come and gone, she doesn't exist.\"",
+      "note": "Darian is present only as the coming 'future Werewolf King', never named before the handover; his visit is the reason she is hidden, poisoned and to be sent away. The PS has already told the listener he will choose her."
+    },
+    "promises": [
+      {
+        "claim": "PS: her sisters wanted the Werewolf King; he wanted her instead.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 2 - claimed by Darian; §4 Darian is the next King (ch 25). The sisters' courtship is invented."
+      },
+      {
+        "claim": "PS and opening: her father locked her in an icehouse beneath the feast hall for three days.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible; §2 Merida ch 2 - she is locked in the poultry shed."
+      },
+      {
+        "claim": "PS and opening: her mother fed her wolfsbane.",
+        "reading": "invented and harmless",
+        "bible_point": "§4 wolfsbane sedates werewolves (ch 93); a bitter herbal brew cuts a wolfless Heat (ch 48). Mother poisoning her is not in the bible."
+      },
+      {
+        "claim": "Opening: her mother hesitates and promises her old room - she cares more than she shows.",
+        "reading": "given in the first episodes",
+        "bible_point": "§5 secret 4 - Margaret's hidden care, hinted ch 3, advanced ch 6 (Azul), 8 and 13."
+      },
+      {
+        "claim": "PS: her Heat exposed her and the King looked at her, not her sisters.",
+        "reading": "given in the first episodes",
+        "bible_point": "Base scene 4; §2 Merida ch 1-2."
+      },
+      {
+        "claim": "PS: why would the future King choose a filthy, wolfless freak?",
+        "reading": "held back",
+        "bible_point": "§5 secret 6 - why Darian married her; never told to Merida by ch 100."
+      },
+      {
+        "claim": "PS: you need to know what made her so different from her family.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 1 - cursed and wolfless at sixteen."
+      },
+      {
+        "claim": "Opening: the future Werewolf King is touring the packs and families are presenting daughters to him.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible; nearest §5 secret 6 - Oscar's political reason (ch 5) and the ultimatum to leave the ball with a wife (base scene 6)."
+      },
+      {
+        "claim": "Opening: the wound came from the Academy a few months ago, and she will never answer how.",
+        "reading": "held back",
+        "bible_point": "§5 secret 13 - attempted assault at the Academy, revealed to the listener ch 14; secret 3 - she keeps it open herself (ch 2)."
+      },
+      {
+        "claim": "Opening: a moonflower that opens only in moonlight grew beside her - the Moon Goddess is marking her.",
+        "reading": "held back",
+        "bible_point": "§4 and §5 secret 27 - the Moon Goddess chose Merida as host (ch 70). The moonflower itself is not in the bible."
+      },
+      {
+        "claim": "Opening: her father will send her to the border outpost where rogues hunt.",
+        "reading": "invented and harmless",
+        "bible_point": "§2 Merida ch 3 - she is disowned and banished from the Lunarstone Pack instead."
+      },
+      {
+        "claim": "Opening: Marc is her rumoured mate and her father has promised him the Beta seat.",
+        "reading": "invented and harmless",
+        "bible_point": "§2 Merida ch 1 - Marc is her fated mate; the father's pledge is not in the bible."
+      },
+      {
+        "claim": "Opening: the rejection and the King's arrival happen in her father's feast hall, not at the Lunar Ball.",
+        "reading": "contradicted",
+        "bible_point": "§4 - mates are found at the Lunar Ball (ch 1); §6 'What a promo must have planted' - Darian claimed her at the Lunar Ball."
+      }
+    ]
+  },
+  {
+    "code": "NCPI9048",
+    "ps_that_ran": "ps1",
+    "ps_text": "I never would have dreamed I would be claimed at the Lunar ball! I was just a scarred, wolfless loser. Ever since the Moon Goddess cursed me on my sixteenth birthday, I’d been the kind of girl no one looks at but everyone abuses. My own family couldn’t stand the sight of me. The pack spat on me, mocked me, and whispered that I should never have been born.\nSo when Cora, the most popular girl in the pack, suddenly started being nice to me, I didn’t question it. I was too lonely to question it.\nThe night before the Ball, she showed up at my door with a beautiful dress and a promise: Marc Harris, the future Beta, my fated mate, was going to claim me in front of everyone.\nThat same night, my heat started. And as I stood alone at my bedroom window, I felt eyes on me in the dark. A scent drifted in on the wind, powerful, dangerous, and unlike anything I’d ever known. Something deep inside me stirred.\nSomeone was watching me. And I had no idea who.\nBut everything changed the night of the ball, they all thought I was nothing, but they didn't know the truth about who I really am and that my heat was only the beginning…",
+    "handover": {
+      "q1_last_sentence": "But I didn’t sleep. And all night long, I couldn’t shake the feeling that whoever was out there was still watching.",
+      "base_first_sentence": "The next night, I stood at the doors of the Lunar Ball in Cora’s silver dress and my mother’s veil, the weight of a thousand stares pressing down on me.",
+      "base_scene": 1,
+      "note": "The base takes over at scene 1, retold in the writer's words (it does not use the base's first line): father's veil order, mother's 'No one has to know she's ours', sisters scoffing, Gerry's threat. Scenes 2, 3 and 4 follow in order with many base lines kept. The base is threaded with this opening's set-up throughout: Cora's encouraging nod and her gloating that Merida believed her, the silver dress, the extra pot of tea failing, the boot on the hand dropped, and at Darian's arrival the watcher's scent from the window recognised. Topsheet calls it a Heat Base adaptation; the first slugline reads '16 year old Merida is on stage' at the Academy, which the text does not match (she is preparing at home)."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "The day before the Lunar Ball, the night the Moon Goddess reveals mate bonds, Merida feels her Heat coming; with no wolf since the curse at sixteen she cannot hold her scent in, and she begs the empty room “Not tomorrow,”.",
+        "underlying_emotion": "Panic and self-loathing at a body that betrays her.",
+        "listener_state": "Dread for the Ball; sympathy."
+      },
+      {
+        "n": 2,
+        "what_happens": "She scrubs herself raw, douses herself in perfume, chokes down her mother's bitter herbs and lays out the veil her mother insists on for her scar.",
+        "underlying_emotion": "Frantic, desperate control.",
+        "listener_state": "Sympathy; sense that it won't be enough."
+      },
+      {
+        "n": 3,
+        "what_happens": "Cora knocks; Merida explains how the most popular girl in the pack began, weeks ago, to greet her, walk with her and laugh with her. No one had laughed with me in years.",
+        "underlying_emotion": "Lonely, starved for warmth, overriding wariness.",
+        "listener_state": "Suspicion of Cora; worry for her."
+      },
+      {
+        "n": 4,
+        "what_happens": "Cora smells the Heat, does not mock, and says it is fate: Marc is going to claim her at the Ball in front of everyone - \"He’s your mate Merida. He has to choose you!\"",
+        "underlying_emotion": "Stunned, frightened hope.",
+        "listener_state": "Smells a trap; dread."
+      },
+      {
+        "n": 5,
+        "what_happens": "She knows better than to believe it but believes it anyway, imagining Marc crossing the ballroom to choose her.",
+        "underlying_emotion": "Yearning.",
+        "listener_state": "Protective; fears the fall."
+      },
+      {
+        "n": 6,
+        "what_happens": "Cora gives her a pale silver dress that slips off her shoulders, makes her promise to walk straight up to Marc in front of everyone, and something flickers across Cora's face that Merida dismisses.",
+        "underlying_emotion": "Gratitude, deliberately overlooking the warning.",
+        "listener_state": "Near-certain it is a set-up; tension."
+      },
+      {
+        "n": 7,
+        "what_happens": "That night, Heat building, she opens the window and feels unseen eyes on her from the dark garden; a scent of cedar, cold mint and rain on stone hits her, and in the hollow where her wolf should be, something stirs.",
+        "underlying_emotion": "Fear and pull at once - torn between running and leaning closer.",
+        "listener_state": "Thrill and intrigue - who is watching, and is something alive inside her?"
+      },
+      {
+        "n": 8,
+        "what_happens": "She slams the window, blames the Heat, brews another pot because her father would cast her out for good if anything went wrong tomorrow, and lies awake feeling watched.",
+        "underlying_emotion": "Anxious denial.",
+        "listener_state": "Suspense carried into the Ball."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "An unseen watcher outside her window whose scent reaches her (the base later shows the same scent as Darian's) - and something in her where her wolf should be stirs in answer",
+      "beat": 7,
+      "position": "7 of 8 (88%)",
+      "quote": "And deep inside me, in the hollow place where my wolf should have been, something stirred."
+    },
+    "hero_in_the_opening": {
+      "role": "both",
+      "quote": "I didn’t know whether to run or to lean closer.",
+      "note": "Darian is not named in the opening; he figures only as the unseen watcher and his scent, which the adapted base identifies at his arrival."
+    },
+    "promises": [
+      {
+        "claim": "PS: she was claimed at the Lunar Ball.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 2; base scene 6."
+      },
+      {
+        "claim": "PS and opening: she is scarred and wolfless, cursed by the Moon Goddess on her sixteenth birthday, and despised by family and pack.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 1; base scenes 1-4."
+      },
+      {
+        "claim": "PS and opening: Cora befriended her, gave her a dress and promised Marc would claim her - a trap.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible; base scene 2 has Marc's own promise and Cora as a known tormentor. The trap is paid off inside the promo's adapted base."
+      },
+      {
+        "claim": "PS: Marc Harris, the future Beta, is her fated mate.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 1."
+      },
+      {
+        "claim": "PS and opening: her Heat began the night before the Ball.",
+        "reading": "invented and harmless",
+        "bible_point": "§4 - a wolfless female's Heat draws every nearby male (ch 48); base scene 4 pheromone burst. The timing is invented."
+      },
+      {
+        "claim": "PS and opening: someone powerful watched her through her window the night before the Ball.",
+        "reading": "invented and harmless",
+        "bible_point": "Not in the bible; base scene 5 - Darian comes to the Ball unwillingly and first senses her there. Nearest: ch 16 she senses an unseen watcher in the woods (a vampire). Answered inside the promo's adapted base."
+      },
+      {
+        "claim": "PS and opening: something deep inside her stirred where her wolf should be.",
+        "reading": "held back",
+        "bible_point": "§5 secret 1 - Merida has a wolf; hinted ch 1, 2, 6; revealed to her ch 58."
+      },
+      {
+        "claim": "PS: they didn't know the truth about who she really is.",
+        "reading": "held back",
+        "bible_point": "§5 secrets 1 and 27 - her wolf (ch 58) is the Wolf Queen (ch 70)."
+      },
+      {
+        "claim": "PS: her Heat was only the beginning.",
+        "reading": "held back",
+        "bible_point": "§2 Merida ch 52-54 and §4 Heat rules (ch 45-55) - outside the episode 6-21 window."
+      },
+      {
+        "claim": "Opening: the Lunar Ball is the night the Moon Goddess reveals mate bonds.",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 - unmated wolves find their mates by scent at the Lunar Ball (ch 1)."
+      },
+      {
+        "claim": "Opening: her father would cast her out of the pack for good if anything went wrong.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 3 - disowned and banished; base scene 14."
+      }
+    ]
+  }
+]

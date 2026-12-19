@@ -1,0 +1,44 @@
+{
+ "groups": [
+  [
+   "RCPI5515",
+   "RCPI5903",
+   "RCPI5967"
+  ],
+  [
+   "RCPI8881",
+   "RCPI9127"
+  ],
+  [
+   "RCPI8900",
+   "RCPI9328"
+  ],
+  [
+   "RCPI8932",
+   "RCPI9119"
+  ],
+  [
+   "RCPI8983",
+   "RCPI9397"
+  ],
+  [
+   "RCPI8857",
+   "RCPI9349"
+  ],
+  [
+   "RCPI8622",
+   "NCPI9048",
+   "RCPI9044"
+  ]
+ ],
+ "to_read": [],
+ "settled": {
+  "how": "Pairs were re-measured on the writers own beats only (beats retelling base scenes removed). The five same-concept pairs scored 0.27-0.37; every other pair scored 0.20 or less and is a separate story. DreamGirl (RCPI8857, RCPI9349) and The Closing (RCPI8983, RCPI9397) were read beat by beat: one story each, the second version changing the dream content and adding a spoken line from the bier. The three HEAT adaptations were read: the same opening, beat for beat.",
+  "no_opening": [
+   "NCPI5477",
+   "RCPI5668",
+   "RCPI5687",
+   "RCPI5927"
+  ]
+ }
+}

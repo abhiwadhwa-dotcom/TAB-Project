@@ -1,0 +1,60 @@
+{
+  "base": "LC",
+  "protagonist": "Merida Cooper, a scarred, wolfless Omega of the Lunarstone Pack, cursed by the Moon Goddess at sixteen and despised by her own family",
+  "opening_situation": "Merida walks into the Lunar Ball in a borrowed dress with a dirty rag tied over her scarred face, while her father orders her to keep the veil on, her mother says no one has to know she is theirs, and her brother calls her a slut before leaving her alone at the doors.",
+  "scenes": [
+    {
+      "n": 1,
+      "events": "Merida arrives at the Lunar Ball in an oversized borrowed dress and a rag veil; her father orders her never to remove it, her mother disowns her in public terms, her sisters scoff and her brother Gerry calls her a slut and leaves her alone.",
+      "protagonist_feels": "shame and fear, used to being despised",
+      "listener_state": "pity and anger at her family; curious about the Alpha the first line promises; wants someone to see her",
+      "power": "her father and family, who hide her, insult her and walk away from her; Gerry threatens to hit her for the spectacle",
+      "threat": "public humiliation, and violence from her own brother, on the one night she had hoped for",
+      "assumes": "nothing beyond what the scene sets up: it opens looking back from after an Alpha chose her and explains she is scarred, wolfless and abused by her pack",
+      "quote": "And then there was me. Merida Cooper. In a secondhand dress and a dirty rag."
+    },
+    {
+      "n": 2,
+      "events": "At the ballroom doors the laughter starts, Cora and her gang mock the rag veil, Merida holds on to Marc's promise to claim her tonight, then sees Marc's hand resting on Cora's back.",
+      "protagonist_feels": "humiliation held down by a single hope, then cold disbelief",
+      "listener_state": "dread that the hope is false; wants Marc to prove the crowd wrong and fears he will not",
+      "power": "Cora and the crowd, who mock her openly; Marc, who holds the promise she is living on",
+      "threat": "her one hope, Marc's promise to claim her as his mate",
+      "assumes": "that she is wolfless and cursed, has been shamed by her own family, and is alone in a rag veil; that Cora is a known tormentor",
+      "quote": "Marc wouldn't do this to me. Not tonight. Not after everything he'd promised me."
+    },
+    {
+      "n": 3,
+      "events": "Merida reaches Marc; he rejects her as his mate before the crowd and names Cora as his choice; Cora rips the rag from her face and exposes the scar; the crowd mocks her and she drops to her knees, crawling toward the cloth.",
+      "protagonist_feels": "devastation and total exposure, collapsing into panic",
+      "listener_state": "outrage at Marc and Cora and pain for her; wants someone to stop it and sees no one who will",
+      "power": "Marc, who uses the mate bond to reject her in public; Cora, who strips her veil; the crowd, who laugh",
+      "threat": "her mate, her last shred of dignity, and the veil that was her only shield",
+      "assumes": "that Marc promised to claim her, that she has just seen his hand on Cora, and that the crowd already treats her as a scandal",
+      "quote": "It was the only shield I had left, the only way I could think of protecting my nearly-exhausted dignity."
+    },
+    {
+      "n": 4,
+      "events": "Her father's boot crushes her hand; the curse is told — at sixteen her wolf never came and a crescent brand appeared; her pheromones burst against her will, the room turns on her and her father drags her toward the exit; then a scent of pure power silences the room, Alpha Darian stands in the doorway, his eyes land on her, her pheromones vanish and he walks toward her.",
+      "protagonist_feels": "pain and hopeless resignation, then frightened, bewildered stillness",
+      "listener_state": "rock bottom held, then a jolt of suspense; wants to know what this feared Alpha wants with her and why her body obeys him",
+      "power": "her father, who crushes her hand and drags her out; then Darian, whose presence silences the room and tames the body she cannot control",
+      "threat": "being dragged home in disgrace with the night's last hope gone; then the unknown intent of the most dangerous Alpha alive",
+      "assumes": "that Marc has just rejected her in public and she is on her hands and knees reaching for her torn veil; that her father's cruelty is long-standing",
+      "quote": "Then, Alpha Darian started walking toward me, and my breath caught in my throat."
+    },
+    {
+      "n": 5,
+      "events": "From Darian's side: he despises the Lunar Ball, her scent stops him, his wolf names her as his, he cannot explain the possessiveness toward a wolfless girl, and he resolves to save her.",
+      "protagonist_feels": "not shown from inside; she lies on the floor, unaware of what is happening in him",
+      "listener_state": "first relief and charged anticipation, knowing more than Merida does; wants him to reach her and to know why a wolfless girl draws him",
+      "power": "Darian, through his wolf's claim on her, which he tries to push down and then obeys",
+      "threat": "for the first time, the threat steps back: she is about to be taken from her tormentors, but by a man who answers to no one",
+      "assumes": "that Merida is on the ballroom floor, scarred and wolfless, after Marc's rejection and her father's assault, and that her pheromones vanished when Darian's eyes landed on her",
+      "quote": "Mine. Protect her."
+    }
+  ],
+  "first_turn": {"scene": 5, "form": "claim", "quote": "Recognition. Possession. Mine."},
+  "curve": "The base opens at standing contempt — her own family hiding and insulting her — and the listener's pity is given one thread to hold: Marc's promise, which scene 2 builds up and undercuts in the same breath. Scene 3 breaks it in public, and the humiliation peaks as the veil is torn away and she crawls for it. Scene 4 adds her father's violence and the curse's history, holding the listener at the floor where no one is coming for her, then shifts the feeling from despair to suspense as a feared Alpha silences the room and her body submits to him. Scene 5 crosses into Darian's head so the listener learns before Merida does that his wolf has claimed her — the listener is now waiting for him to reach her, and to find out whether his claim is rescue or a new captivity.",
+  "engine": "Why does the most feared Alpha alive, whose wolf has just named the wolfless, cursed girl 'Mine', want her — and will his claim save her or own her?"
+}

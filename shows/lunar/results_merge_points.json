@@ -1,0 +1,363 @@
+{
+  "protagonist": {
+    "name": "Merida Cooper",
+    "suffering_quote": "Overnight, I became nothing. No wolf. No power. No worth."
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "first_sentence": "I never imagined an Alpha would choose me.",
+      "start_fraction": 0.0021,
+      "place": "Lunar Ball, grand ballroom, arriving with her family",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 2,
+      "first_sentence": "The Lunar Ball was a big deal, the one night that every she-wolf dreams of.",
+      "start_fraction": 0.0384,
+      "place": "Lunar Ball, ballroom entrance",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 3,
+      "first_sentence": "\"Marc?\"",
+      "start_fraction": 0.1036,
+      "place": "Lunar Ball, centre of the ballroom, before Marc and Cora",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 4,
+      "first_sentence": "And then a leather boot came down on my hand with a sickening thud.",
+      "start_fraction": 0.1823,
+      "place": "Lunar Ball, ballroom floor; her father; Darian enters",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 5,
+      "first_sentence": "Darian never liked the Lunar Ball.",
+      "start_fraction": 0.2962,
+      "place": "Lunar Ball, ballroom",
+      "pov": "Darian (third person, inside Merida's narration)"
+    },
+    {
+      "n": 6,
+      "first_sentence": "As he walked toward me, the crowd parted for him like water before a blade.",
+      "start_fraction": 0.3219,
+      "place": "Lunar Ball, ballroom; Darian claims her, Wendy and his father object",
+      "pov": "Merida (first person, brief Darian aside)"
+    },
+    {
+      "n": 7,
+      "first_sentence": "The drive home was a warzone.",
+      "start_fraction": 0.4197,
+      "place": "The family car, night",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 8,
+      "first_sentence": "When we reached the estate, he didn't take me inside.",
+      "start_fraction": 0.4419,
+      "place": "Cooper estate grounds, night",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 9,
+      "first_sentence": "Gerry slapped me across my face.",
+      "start_fraction": 0.4484,
+      "place": "Chicken coop, night",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 10,
+      "first_sentence": "Morning came cold and grey and with it the painful reminder…",
+      "start_fraction": 0.4813,
+      "place": "Chicken coop, morning",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 11,
+      "first_sentence": "I pressed my eye to a crack in the coop's wooden wall.",
+      "start_fraction": 0.5056,
+      "place": "Estate courtyard, seen from the coop",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 12,
+      "first_sentence": "\"Alpha Darian.\" My father's voice was smooth, rehearsed.",
+      "start_fraction": 0.5235,
+      "place": "Estate courtyard and path to the coop",
+      "pov": "Merida (first person, brief Darian aside)"
+    },
+    {
+      "n": 13,
+      "first_sentence": "Light flooded in, blinding me.",
+      "start_fraction": 0.6029,
+      "place": "Chicken coop, morning",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 14,
+      "first_sentence": "The Alpha’s words hung in the air like a blade.",
+      "start_fraction": 0.6163,
+      "place": "Estate courtyard; her father disowns her",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 15,
+      "first_sentence": "I was guided into the passenger seat.",
+      "start_fraction": 0.7,
+      "place": "Darian's car",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 16,
+      "first_sentence": "But while fear raged through me like wildfire, an entirely different storm was brewing inside Alpha Darian.",
+      "start_fraction": 0.7055,
+      "place": "Darian's car",
+      "pov": "Darian (third person, inside Merida's narration)"
+    },
+    {
+      "n": 17,
+      "first_sentence": "The engine then rumbled to life.",
+      "start_fraction": 0.7165,
+      "place": "Darian's car, convoy leaving the estate",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 18,
+      "first_sentence": "The Mystic Fury fortress rose out of the landscape like a mountain of stone and shadow.",
+      "start_fraction": 0.7384,
+      "place": "Mystic Fury fortress, exterior",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 19,
+      "first_sentence": "But what I didn’t know was that a storm was raging inside him.",
+      "start_fraction": 0.7704,
+      "place": "Mystic Fury fortress, exterior",
+      "pov": "Darian (third person, inside Merida's narration)"
+    },
+    {
+      "n": 20,
+      "first_sentence": "I followed, my eyes darting everywhere.",
+      "start_fraction": 0.7857,
+      "place": "Fortress courtyard",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 21,
+      "first_sentence": "Once inside the castle, Darian’s gaze flicked to an old woman standing by Jeffery.",
+      "start_fraction": 0.794,
+      "place": "Castle corridor",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 22,
+      "first_sentence": "I had no one to answer those questions.",
+      "start_fraction": 0.8058,
+      "place": "Guest quarters",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 23,
+      "first_sentence": "But in another part of the castle, Darian sat alone with thoughts that ran relentlessly through his mind.",
+      "start_fraction": 0.8352,
+      "place": "Darian's chamber, night",
+      "pov": "Darian (third person, inside Merida's narration)"
+    },
+    {
+      "n": 24,
+      "first_sentence": "The next morning, Madame Beatrice and the maids scrubbed me clean from head to toe and prepared me for the wedding.",
+      "start_fraction": 0.8656,
+      "place": "Guest room, wedding morning",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 25,
+      "first_sentence": "The ceremony was in the Sacred Lunar Courtyard, an open-air space reserved only for the weddings of the highest-ranking wolves.",
+      "start_fraction": 0.8812,
+      "place": "Sacred Lunar Courtyard",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 26,
+      "first_sentence": "He didn't miss the disapproving glares from the Council of Elders, or from Gabriel Cooper, my father.",
+      "start_fraction": 0.8916,
+      "place": "Sacred Lunar Courtyard, the aisle",
+      "pov": "Darian (third person, inside Merida's narration)"
+    },
+    {
+      "n": 27,
+      "first_sentence": "Just then, I reached the altar, stopping beside him.",
+      "start_fraction": 0.9005,
+      "place": "Lunar altar platform",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 28,
+      "first_sentence": "Do I accept?",
+      "start_fraction": 0.9128,
+      "place": "Lunar altar platform (CH 1)",
+      "pov": "Merida (first person)"
+    },
+    {
+      "n": 29,
+      "first_sentence": "The silence stretched.",
+      "start_fraction": 0.9361,
+      "place": "Lunar altar platform (CH 2)",
+      "pov": "Merida (first person, closing narrator questions)"
+    },
+    {
+      "n": 30,
+      "first_sentence": "The world stopped.",
+      "start_fraction": 0.963,
+      "place": "Lunar altar platform (CH 3)",
+      "pov": "Merida (first person, with Darian and his wolf)"
+    }
+  ],
+  "first_turn": {
+    "scene": 5,
+    "form": "claim",
+    "quote": "Recognition. Possession. Mine.",
+    "brought_by": "Alpha Darian Oaksmith and his wolf, privately, on first sight of her on the ballroom floor",
+    "why_nothing_earlier": "Marc's promise is only remembered and then broken in public. The narrator lines \"My fate was about to change forever and a way I could have never expected.\" and \"But then something happened that I will never forget for as long as I live.\" foretell and place nothing. Her pheromone burst is the curse acting against her and brings more abuse. The nearest earlier candidate is Darian's arrival in scene 4: his gaze lands on her and her pheromones go quiet (\"My pheromones, the ones I could never control, vanished.\") - his presence acts on her body, but no one has taken her side yet and her father still holds her by the arm. The first line where someone powerful turns toward her is the recognition inside Darian in scene 5; the open claim follows in scene 6: \"She belongs to me now.\" If the pheromone line were counted instead, the turn would sit in scene 4 and the merge-point list would be the same."
+  },
+  "quarter_line": {
+    "last_scene_starting_within_first_quarter": 4
+  },
+  "merge_points": [
+    {
+      "n": 1,
+      "first_sentence": "I never imagined an Alpha would choose me.",
+      "start_fraction": 0.0021,
+      "takes_for_granted": [
+        {
+          "item": "where the protagonist is",
+          "assumed": "A werewolf territory where she-wolves pursue Alphas; nothing earlier is needed, this is the base's own first line.",
+          "quote": "Certainly not when every she-wolf in the territoy was throwing herself at him, covering his muscular body with wet kisses."
+        },
+        {
+          "item": "what has been done to them",
+          "assumed": "The opening line looks back from after an Alpha has already chosen her.",
+          "quote": "I never imagined an Alpha would choose me."
+        },
+        {
+          "item": "who holds power",
+          "assumed": "The noble wolves of her pack rank above her.",
+          "quote": "I was the lowest of the low, not even fit to shine the shoes of the noble wolves in my pack."
+        },
+        {
+          "item": "what they know and do not know",
+          "assumed": "She goes to the Lunar Ball with hope and does not know how it will go.",
+          "quote": "But everything changed the night I attended the Lunar Ball, and not in the way I had hoped."
+        },
+        {
+          "item": "who or what is treated as familiar",
+          "assumed": "Her mother is named without introduction, as someone who already controls how she is seen.",
+          "quote": "Mother said it was important to cover the lower half of my face so that no one would see the ugly scar on my left cheek."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "first_sentence": "The Lunar Ball was a big deal, the one night that every she-wolf dreams of.",
+      "start_fraction": 0.0384,
+      "takes_for_granted": [
+        {
+          "item": "where the protagonist is",
+          "assumed": "Alone at the doors of the Lunar Ball, her family gone ahead, a rag over her face.",
+          "quote": "The second I stepped through those doors, the laughter started."
+        },
+        {
+          "item": "what has been done to them",
+          "assumed": "She is already cursed and wolfless.",
+          "quote": "But I should have known that a wolfless, cursed freak like me didn’t have the right to indulge in a dream like that. "
+        },
+        {
+          "item": "who holds power",
+          "assumed": "The Moon Goddess has condemned her and has not forgiven her.",
+          "quote": "Perhaps the Moon Goddess would finally forgive me tonight and bless my mate bond with Marc Harris, the future Beta of the Lunarstone pack. "
+        },
+        {
+          "item": "what they know and do not know",
+          "assumed": "She believes Marc will claim her tonight; she does not know he is with Cora.",
+          "quote": "Marc was going to claim me tonight. He'd promised."
+        },
+        {
+          "item": "who or what is treated as familiar",
+          "assumed": "Cora is a known tormentor from the Academy.",
+          "quote": "And then, cutting through the noise like a blade, came a voice I knew all too well."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "first_sentence": "\"Marc?\"",
+      "start_fraction": 0.1036,
+      "takes_for_granted": [
+        {
+          "item": "where the protagonist is",
+          "assumed": "Face to face with Marc in the middle of the ballroom, with Cora watching.",
+          "quote": "I glanced at Cora, who was watching this unfold with the satisfied smile of a cat watching a mouse walk into a trap."
+        },
+        {
+          "item": "what has been done to them",
+          "assumed": "She is already the pack's standing scandal, just mocked on her way in.",
+          "quote": "Already a small crowd was gathering around us, their ears pricked to find out the latest scandal surrounding me. "
+        },
+        {
+          "item": "who holds power",
+          "assumed": "Marc, future Beta, holds the mate bond and can reject it.",
+          "quote": "I, Marc Harris, future Beta of the Lunarstone Pack, reject you, Merida Cooper, as my mate."
+        },
+        {
+          "item": "what they know and do not know",
+          "assumed": "She remembers his promise to claim her and does not know he has chosen Cora.",
+          "quote": "Marc, I… you said…"
+        },
+        {
+          "item": "who or what is treated as familiar",
+          "assumed": "The Lunar Curse that marked her is treated as known.",
+          "quote": "She was going to make sure I drowned in a humiliation worse than anything I'd known since the night the Lunar Curse first marked me."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "first_sentence": "And then a leather boot came down on my hand with a sickening thud.",
+      "start_fraction": 0.1823,
+      "takes_for_granted": [
+        {
+          "item": "where the protagonist is",
+          "assumed": "On her hands and knees on the ballroom floor, reaching for her torn veil.",
+          "quote": "And then a leather boot came down on my hand with a sickening thud."
+        },
+        {
+          "item": "what has been done to them",
+          "assumed": "Her mate has just rejected her in public.",
+          "quote": "\"The nerve of her, pumping out a scent like that just seconds after being rejected.\""
+        },
+        {
+          "item": "who holds power",
+          "assumed": "Her father, who holds her body and her place in the family.",
+          "quote": "I looked up and saw my own father glaring down at me with sheer rage. "
+        },
+        {
+          "item": "what they know and do not know",
+          "assumed": "She believes her curse is fixed and that no one will come; she does not know why she was cursed.",
+          "quote": "I knew the answer. I knew the truth, this was a plight, my fate,  nothing could change it, and no one was coming for me."
+        },
+        {
+          "item": "who or what is treated as familiar",
+          "assumed": "Her father's cruelty is long-standing.",
+          "quote": "But the truth is, I'd stopped feeling surprised at my father's cruelty a long time ago. "
+        }
+      ]
+    }
+  ],
+  "base_ending": {
+    "last_scene": "CH 3, Lunar altar platform: Merida refuses Darian at the altar and he overrides her and orders the ceremony to proceed",
+    "what_it_plants_for_the_next_episode": "She has been forced into the marriage against her public 'no'; what Darian means to do with her, and why he and his wolf chose a wolfless girl, are left open.",
+    "quote": "\"It doesn’t matter what she says. I accept Merida Cooper as my wife.\" His voice was firm, leaving no room for argument. \"Proceed with the ceremony.\""
+  }
+}

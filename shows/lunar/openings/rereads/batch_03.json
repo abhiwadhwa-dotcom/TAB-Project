@@ -1,0 +1,541 @@
+[
+ {
+  "code": "RCPI9089",
+  "ps_that_ran": "base",
+  "ps_text": "",
+  "handover": {
+   "q1_last_sentence": "It was over.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4: the base's own text takes over at Merida's line about the moment she will never forget, after her father starts dragging her out; from there the base runs in order to the end, with the writer's threads stitched into it (Marc adds that the Elders proved she has no wolf, her father accuses her of shaming him before the Elders, the coop is 'Again', her prayer recalls the bowl, the Mystic Fury stares are set against the Moon Procession, the altar monologue names the Elders and Marc). The file is headed 'Produce the base as a separate asset' and the whole body sits under a 'Base:' label; no PS ran. Retold scenes and their changes: SCENE 1 (beat 12) — her father ties the rag himself at the ballroom doors and gives the veil order there; her mother's line kept as 'No one needs to know that you belong to us'; the sisters and Gerry walk in ahead with no slur, Gerry's pheromone sneer having been moved to the wash house days earlier; the scene's first line is not used (the frame line paraphrases it). SCENE 2 (beat 13) — the laughter at the doors becomes the herald reading the Moon Roll and calling her name; Cora's toilet-cloth line kept; Marc's promise is not recalled here because it was planted earlier (coop, Elders' chamber); the sight of Marc's hand on Cora's back is replaced by Marc crossing toward her with Cora's arm through his. SCENE 3 (beats 14-15) — Marc's rejection formula kept, his 'I would never claim you' tirade and his naming of Cora as mate cut; added: Merida understands the trap (he needed to kill the Academy whisper before the whole pack) and Cora says 'You fell so easily into our trap'; Cora tears the rag in two; the whispers shortened, one now warning that touching her spreads the curse; Cora's other taunts cut. SCENE 4 (beats 16-18) — boot and 'Useless bitch' kept, the father framed as finishing the vow he made on the Elders' steps; the curse backstory the base tells here is left out (her father told it to the Elders in beat 5); the pheromone burst is set up by Gerry's warning, a warrior steps toward her; the father's three lines kept; added: Marc does not look, Cora smiles, her mother turns away. Before the ball the writer adds a whole run of own scenes (Moon Roll, coop, Elders' chamber and blood bowl, Moon Procession, wash house) with no base counterpart."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Frame: seven years after the curse took her wolf, an Alpha walked into the Lunar Ball and chose her before every wolf in Lunarstone; nobody saw it coming.",
+    "underlying_emotion": "Retrospective wonder, still faintly disbelieving.",
+    "listener_state": "Promised a reversal before any pain is shown; curious how the lowest girl gets chosen.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "The Moon Roll goes up in the pack square: forty-one names in silver ink, none hers; she reads it three times anyway, then her father's guard drags her out by the neck on his order while the crowd parts in silence.",
+    "underlying_emotion": "Hollow, practised hope that she knows is foolish; humiliation.",
+    "listener_state": "Pity and indignation; sees how completely the pack has shut her out.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Thrown into the chicken coop where they hide her; she sits dry-eyed in the straw because crying means someone might hear.",
+    "underlying_emotion": "Numb endurance.",
+    "listener_state": "Aches for her isolation; settles into the bottom of her world.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Marc Harris, future Beta, who has never spoken to her, whispers through the slats that his wolf knows her scent and she is his mate; get on the Roll and he will claim her before everyone. She cannot feel a bond; she has only his word, and is too starved to wonder why.",
+    "underlying_emotion": "Breathless, disbelieving hope.",
+    "listener_state": "Hope tangled with suspicion: the narrator flags that she should have wondered, so the listener wonders for her.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "She petitions the Elders to be written on the Moon Roll; her father rises against her and tells the chamber the night of her sixteenth birthday, the wolf that never came, the crescent brand and the verdict of the Lunar Curse, calling her the stain on six generations.",
+    "underlying_emotion": "Shame at hearing her own life told as a lame horse's.",
+    "listener_state": "Outrage at the father; the curse is laid out in full.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "She bares the crescent on her shoulder to the chamber: the Goddess marked her, so whatever she is, she is hers. Her father laughs that a thief gets branded too, and the gallery roars.",
+    "underlying_emotion": "Shaking defiance, then a public slap-down.",
+    "listener_state": "Thrilled by her stand, then stung; the question of what the mark means is planted.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "The blood-bowl test: her drop sinks in the moon-water; the eldest pours it at her feet and declares not a drop of wolf in her — marked empty; the gallery echoes 'Empty.'",
+    "underlying_emotion": "Devastation, the last proof she was hoping for turned against her.",
+    "listener_state": "Crushed with her, yet doubting the verdict; wants the test proven wrong.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "Marc stands at the back and speaks for her — let the Goddess show it; the petition is granted. He does not look at her, and she believes he meant every word.",
+    "underlying_emotion": "Lifted, almost unbearable hope.",
+    "listener_state": "Relief edged with unease at his cold distance.",
+    "retells": "own"
+   },
+   {
+    "n": 9,
+    "what_happens": "Her father catches her on the steps and bruises her arm: she will pay for every step into that ballroom.",
+    "underlying_emotion": "Fear.",
+    "listener_state": "Dread; a threat is set that the ball will cash.",
+    "retells": "own"
+   },
+   {
+    "n": 10,
+    "what_happens": "The Moon Procession: forty-one girls in white petals; she walks last, veiled, and the crowd throws ash into her hair, eyes and mouth while her father watches and calls 'Now be seen.' She stops telling herself the Goddess marked her.",
+    "underlying_emotion": "Degradation, and faith going out.",
+    "listener_state": "Anger and grief; feels her last private belief die.",
+    "retells": "own"
+   },
+   {
+    "n": 11,
+    "what_happens": "Two days scrubbing ash out of her hair; Gerry warns that if she leaks her scent at the ball their father will kill her himself. Her pheromones pour out whenever she is scared and nothing stops them. Marc has not spoken to her since; she believes he is waiting for the ball.",
+    "underlying_emotion": "Weary dread under a thread of faith.",
+    "listener_state": "Anticipates the pheromone disaster and Marc's betrayal; dramatic irony.",
+    "retells": "own"
+   },
+   {
+    "n": 12,
+    "what_happens": "At the ballroom doors her father ties the dirty rag over her face himself and orders her never to take it off; her mother says no one needs to know she belongs to them; the family walks in without her and she follows in Monique's oversized dress.",
+    "underlying_emotion": "Smothered resignation.",
+    "listener_state": "Sympathy and foreboding as she walks in alone.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 13,
+    "what_happens": "The herald reads the Moon Roll and calls her name; the ballroom laughs; Cora mocks the rag as toilet cloth; she stands in the moonlight and looks for Marc.",
+    "underlying_emotion": "Exposed, clinging to one hope.",
+    "listener_state": "Wants Marc to keep his word; fears he won't.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 14,
+    "what_happens": "Marc crosses to her with Cora's arm through his and, expressionless, rejects her as his mate before the whole ballroom. She understands at once: he brought her before the Goddess only to kill the whisper and throw her away in public.",
+    "underlying_emotion": "Shocked, cold comprehension.",
+    "listener_state": "The suspected trap springs; fury at Marc.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 15,
+    "what_happens": "Cora gloats that she fell easily into their trap, tears the rag in two, and the ballroom sees her scar; whispers say a rogue did it, that she was born defective, that touching her spreads the curse.",
+    "underlying_emotion": "Naked shame.",
+    "listener_state": "Pity and rage at the crowd.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 16,
+    "what_happens": "Her legs give out; she crawls for the torn rag and her father's boot crushes her hand; 'Useless bitch' — he is finishing what he started.",
+    "underlying_emotion": "Agony and total abandonment.",
+    "listener_state": "Horror; the father's vow is paid.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 17,
+    "what_happens": "She thinks the Goddess has given her final answer; then the heat comes, exactly as Gerry warned, and her pheromones burst; every unmated male turns gold-eyed and the room calls her shameless.",
+    "underlying_emotion": "Helpless mortification.",
+    "listener_state": "Dread and injustice; the warned disaster arrives.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 18,
+    "what_happens": "Her father hauls her up, 'Shameless slut', 'Shut your whore mouth', and drags her toward the doors as the crowd steps back; Marc doesn't look, Cora smiles, her mother turns away. It was over.",
+    "underlying_emotion": "Defeat.",
+    "listener_state": "Rock bottom; aching for anyone to intervene.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "Marc Harris, future Beta, privately claims her as his mate through the coop slats (a feigned claim, exposed at the ball as a trap)",
+   "beat": 4,
+   "position": "4 of 18 (22%)",
+   "quote": "My wolf knows your scent. He's known it since the Academy. You're my mate, Merida."
+  },
+  "hero_in_the_opening": {
+   "role": "hope",
+   "quote": "Seven years after the curse took my wolf, an Alpha walked into the Lunar Ball and chose me in front of every wolf in Lunarstone."
+  },
+  "promises": [
+   {
+    "claim": "Frame: an Alpha will choose her at the Lunar Ball in front of every wolf in Lunarstone.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 2 (ch 2): Darian claims her at the ball; payoff map 1-2."
+   },
+   {
+    "claim": "Marc is her Goddess-given mate, and his wolf knows her scent.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 1 (ch 1): Marc's wolf knows her; he rejects her by formula."
+   },
+   {
+    "claim": "Marc courted her only to kill the Academy whisper by rejecting her before the whole pack; Cora was in on it.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 6, Ep 1 (ch 1): the rejection is given; the staged trap is the writer's own."
+   },
+   {
+    "claim": "The Moon Roll, the Moon Procession with petals and ash, and the blood-bowl test are customs of Lunarstone.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 4, world's rules (ch 1): mates are found by scent at the Lunar Ball; none of these customs appears."
+   },
+   {
+    "claim": "The blood bowl declares not a drop of wolf in her — the listener is led to wonder whether the test missed something.",
+    "reading": "held back",
+    "bible_point": "Section 5, secret 1 (ch 58 revealed to Merida; ch 99 a dormant wolf can stay hidden even from another wolf)."
+   },
+   {
+    "claim": "The Goddess put her own mark on Merida: whatever she is, she is the Goddess's; why brand something already thrown away?",
+    "reading": "held back",
+    "bible_point": "Section 4 (ch 70: the Moon Goddess chose Merida for the Wolf Queen); section 5, secret 48 (ch 98: there's more to that curse)."
+   },
+   {
+    "claim": "Her pheromones pour out whenever she is scared and her mother's bitter herbs do not stop them.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 4, world's rules (ch 48: a bitter herbal brew cuts the scent by about half)."
+   },
+   {
+    "claim": "Her father vows she will pay for every step into the ballroom; Gerry warns their father will kill her if she leaks.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 2-3 (ch 2-3): her father beats and disowns her; payoff map 3, 8 (ch 8 vow to kill)."
+   }
+  ]
+ },
+ {
+  "code": "RCPI9079",
+  "ps_that_ran": "ps3",
+  "ps_text": "I never imagined an Alpha would choose me. Certainly not when every she-wolf in the territory was throwing herself at him, covering his muscular body with wet kisses.\nI was just a scarred, wolfless loser Omega. The kind of girl that no one looks at but everyone abuses. They spat on me, they beat me with sticks and whips, they made me scrub the streets and pick up garbage. I was the lowest of the low, not even fit to shine the shoes of the noble wolves in my pack.\nBut everything changed the night I attended the Lunar Ball, and not in the way I had hoped.\nThe hardest part was knowing that I hadn't always been this worthless. There was a time when I was the pride of my pack, and everyone believed I was destined for greatness.",
+  "handover": {
+   "q1_last_sentence": "He dragged me toward the exit. It was over.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4: the base's own text takes over at the line about the moment she will never forget; the line before it echoes the base's 'He began dragging me toward the exit. It was over.' but with the base's 'The ball, the hope...' sentence rewritten and moved ahead of it, so the handover is set at the next line. From there the base runs in order to the end with the writer's threads stitched in (Even I, the girl who slept in the kennel; Darian takes the rag from her crushed fingers; the car recalls her father refusing her a seat seven years ago; Gerry does not send her back to the kennel; the kennels and training field recur; her grandmother's staff is ash). The PS block (PS 3) is the base's own scene-1 opening, with a bridge line about once being the pride of her pack. Retold scenes and their changes: SCENE 1 (beat 11) — her mother knotted the rag herself; the father's veil order kept; the mother's 'No one has to know she’s ours' line turned into narration; Gerry's slut slur and pheromone sneer cut; the sisters' feathered fans kept; the scene's first line is not in the body (it ran as the PS). SCENE 2 (beat 12) — the laughter, Cora's toilet-cloth line and the whispers kept (one now 'She's Marc Harris's mate? Her?'); Marc never promised anything — her hope comes from a rumour overheard in the Academy courtyard (beat 10), and the base's 'the one night that every she-wolf dreams of' passage is moved into that prequel; Marc's hand on Cora's back kept. SCENE 3 (beat 13) — 'Marc?' and his changing face kept; only the rejection formula, his tirade and naming of Cora cut; Cora's 'Poor wolfless Merida' and 'seduce my man' taunts cut, her curse-on-the-man line kept and shortened; the whispers kept; the scar is the Academy wound of beat 9. SCENE 4 (beats 14-15) — boot and 'Useless bitch' kept; the curse backstory the base tells here is left out (dramatized earlier in the ritual circle, beat 2); pheromones, shortened whispers and the father's three lines kept; she is dragged across the marble past Cora and Marc."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "At fifteen she outruns her brother Gerry barefoot before the whole pack; her father, who never smiles in public, lifts her onto his shoulders: next summer she'll outrun them all on four legs. Next summer she didn't run at all.",
+    "underlying_emotion": "Pure joy and pride, then the narrator's flat foreshadowing.",
+    "listener_state": "Warmth with a sudden drop of dread; knows this will be taken.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "At sixteen in the ritual circle her wolf never comes; a crescent sears into her shoulder, the priest declares the Lunar Curse, and a shameful scent pours from her for the first time; her father looks only at the faces around them.",
+    "underlying_emotion": "Terror and bewilderment — what had she done?",
+    "listener_state": "Grief for the fall; wants to know why.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Her father refuses her a seat in the car; she walks home barefoot behind the taillights. Overnight she became nothing.",
+    "underlying_emotion": "Abandonment.",
+    "listener_state": "Outrage at the father; pity.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Sent to her blind grandmother, who drills her with an ash staff until her palms bleed — no wolf will ever fight for her, so her hands will; every weekly letter home comes back unopened.",
+    "underlying_emotion": "Pain hardening into discipline; longing for home.",
+    "listener_state": "Senses a hidden strength being built; aches at the returned letters.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "At eighteen her father brings her home; she dares ask if he got her letters, and he marches her out of the house by the neck.",
+    "underlying_emotion": "Hope crushed into shock.",
+    "listener_state": "Indignation; dreads what he will do.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "He throws her into the kennel with the war hounds that crippled a stable boy; the hounds sniff her and turn away; Gerry crows that even the dogs won't touch her, and she becomes the kennel keeper. She reads it as indifference.",
+    "underlying_emotion": "Terror, then deeper worthlessness.",
+    "listener_state": "Fear, then intrigue: the hounds' refusal reads as a sign she cannot see.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "She keeps training in secret; Gerry fetches their father, who forces her to her knees, snaps the staff and burns it.",
+    "underlying_emotion": "Loss of the one thing left that was hers.",
+    "listener_state": "Anger at Gerry and the father; grief.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "At twenty she is the young warriors' practice target while the pack watches from the fence; her father says only: not the face, she serves at Monique's dinner tonight.",
+    "underlying_emotion": "Degraded endurance.",
+    "listener_state": "Disgust; the father's coldness lands as a punch.",
+    "retells": "own"
+   },
+   {
+    "n": 9,
+    "what_happens": "Months before the ball her left cheek is torn open at the Academy — she does not talk about that day; her mother seals it out of shame; it never closes clean, because she is not a true wolf.",
+    "underlying_emotion": "Buried trauma.",
+    "listener_state": "Disturbed curiosity about what happened; pity.",
+    "retells": "own"
+   },
+   {
+    "n": 10,
+    "what_happens": "Picking garbage in the Academy courtyard she overhears girls say the Goddess paired her with Marc Harris; for the first time in seven years she lets herself believe, and dreams of the ball for weeks.",
+    "underlying_emotion": "Fragile, starved hope.",
+    "listener_state": "Wants it for her while expecting the fall ('I should have known better').",
+    "retells": "own"
+   },
+   {
+    "n": 11,
+    "what_happens": "Ball night: her mother has knotted the rag over the scar; her father orders her never to take it off; the family walks in without looking back and she follows.",
+    "underlying_emotion": "Resigned, smothered shame.",
+    "listener_state": "Foreboding.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 12,
+    "what_happens": "Laughter, Cora's toilet-cloth jibe, whispers asking if she is Marc's mate; she keeps walking to find him — and sees his hand on Cora's lower back.",
+    "underlying_emotion": "Hope cracking into disbelief.",
+    "listener_state": "Dread as the betrayal shows itself.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 13,
+    "what_happens": "'Marc?' — his face turns to disgust and he rejects her as his mate aloud; Cora rips the rag away, the scar is bared, the whispers turn cruel, Cora calls her disgusting, and her knees give out as she crawls for the rag.",
+    "underlying_emotion": "Devastation and naked shame.",
+    "listener_state": "Rage at Marc and Cora; aching pity.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "Her father's boot crushes her hand; 'Useless bitch'.",
+    "underlying_emotion": "Agony, no surprise left.",
+    "listener_state": "Horror at the father.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 15,
+    "what_happens": "Her pheromones explode; the room turns on her; her father hauls her up — 'Shameless slut', 'Shut your whore mouth' — and drags her across the marble past Cora and Marc toward the exit. It was over.",
+    "underlying_emotion": "Helpless humiliation, defeat.",
+    "listener_state": "Rock bottom; desperate for anyone to step in.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "Her father, Beta Gabriel Cooper, before the curse: he lifts her on his shoulders before the pack and claims her future (taken away a year later)",
+   "beat": 1,
+   "position": "1 of 15 (7%)",
+   "quote": "Next summer, she'll outrun you all on four legs,"
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "PS: an Alpha will choose her, though every she-wolf throws herself at him.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 2 (ch 2): Darian claims her; payoff map 1-2."
+   },
+   {
+    "claim": "PS: she is a scarred, wolfless Omega whom everyone abuses.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 1 (ch 1); section 4 (the Lunar Curse takes her wolf)."
+   },
+   {
+    "claim": "PS bridge and beat 1: she was once the pride of her pack, destined for greatness, and was meant to run on four legs.",
+    "reading": "held back",
+    "bible_point": "Section 5, secret 1 (wolf revealed to Merida ch 58) and secret 27 (Valmora the Wolf Queen, ch 70)."
+   },
+   {
+    "claim": "The war hounds sniff her and turn away, as if nothing is in her — the listener is led to suspect something hidden.",
+    "reading": "held back",
+    "bible_point": "Section 4 (ch 99: a dormant wolf can stay hidden even from another wolf); section 5, secret 1."
+   },
+   {
+    "claim": "Her grandmother, blind, takes her in and arms her to fight without a wolf.",
+    "reading": "held back",
+    "bible_point": "Section 5, secret 30 and payoff map 60 (ch 60: her grandmother knew about the wolf all along); section 3 (ch 70: the only family who loved her). The staff training itself is the writer's own; in the bible Darian trains her from ch 71."
+   },
+   {
+    "claim": "Her scar was torn open at the Academy on a day she will not talk about, and it never closed clean.",
+    "reading": "held back",
+    "bible_point": "Section 5, secret 13 (the assault at the Academy, revealed to the listener ch 14) and secret 3 (she keeps it from healing, ch 2)."
+   },
+   {
+    "claim": "The Goddess paired her with Marc Harris.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 1 (ch 1): Marc's wolf knows her; he rejects her."
+   },
+   {
+    "claim": "Her father walked her out of the car, returned her letters, kennelled her and burned her staff.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 6, Ep 2-3 (ch 2-3): the father's cruelty and disowning are given; these incidents are the writer's own."
+   }
+  ]
+ },
+ {
+  "code": "RCPI9232",
+  "ps_that_ran": "ps1",
+  "ps_text": "For three hundred years, the Moon’s Tear had remained dark. An ancient prophecy said it would awaken only in the hands of someone silver could not burn.\nAnd somehow, that someone was me.\nI was a cursed, wolfless freak whom my own family treated worse than a servant. But when the sacred stone glowed in my hands, my father didn't celebrate. He slapped me and ordered me to keep quiet.\nThe next day, he accused me of stealing it and threatened to chop off my hand.\nBut everything changed when the most feared Alpha alive claimed me as his future queen. Why would the most powerful Alpha alive choose a cursed, wolfless girl like me?\nThe strangest part was that it all started with a chore my family thought was beneath them.",
+  "handover": {
+   "q1_last_sentence": "It was over.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4: the base's own text takes over at the line about the moment she will never forget, with the setting nouns changed (hall for ballroom), one added whisper that Mystic Fury never comes to see the Tear, and scene 5's first two paragraphs rewritten for the Night of the Tear (he came because his father demanded it); the hint line follows a few lines later. From there the base runs in order to the end with the Tear thread stitched in (Marc calls her a convicted thief; Darian forbids her father to lay a finger on her before he returns; Wendy says she was judged a thief; in the coop she looks at the hand that made the Tear glow; Darian reminds her father of his order; the disowning cites the Alpha leaving her punishment to him). The opening moves the base's ball to the Night of the Tear, a theft trial in the great hall before every visiting pack. Retold scenes and their changes: SCENE 1 (beat 10) — the father's veil order kept at the hall doors with an added 'Let them judge a thief, not a monster'; Gerry's pheromone sneer kept; the mother's and sisters' lines and the borrowed-dress arrival moved earlier (her mother throws Monique's old dress at her in the cellar); the rag covers her cheek. SCENE 2 (beat 11) — the mocking whispers as she is led in; her hope is Mabel's sworn testimony, not Marc's promise, and the turn is Mabel staring at the floor and saying nothing. SCENE 3 (beats 12-13) — Marc steps out with Cora on his arm (Cora is the Alpha's daughter) as the eyewitness; when an old man says a mate's word against his mate counts for nothing, Marc rejects her with the formula so his testimony stands; the verdict is Guilty; she learns Marc was her mate in the same breath; his tirade and Cora's taunts cut; Gerry, on the Alpha's order to bare her face, rips the rag, not Cora; the scar whispers kept. SCENE 4 (beats 14-15) — the boot lands on 'the hand that silver cannot burn'; 'Useless bitch' kept; the curse backstory the base tells here is moved into the vault (beat 2); pheromones and the father's three lines kept, whispers recast ('Rejected and convicted'); she lists mate, sister and father as betrayers."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "On the eve of the Night of the Tear she kneels alone in the keepers' vault polishing the relic's silver cradle — her job, because silver doesn't burn her — and lifts the Moon's Tear itself: dead grey in every keeper's hand for three hundred years, it glows silver in hers, breathing; a sharp breath sounds on the empty stairs.",
+    "underlying_emotion": "Awe frozen into fear.",
+    "listener_state": "Wonder and a jolt of dread: she has a power and someone saw.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "Seven years ago the Goddess took her wolf and left a crescent scar; silver has never burned her since — her mother says there's nothing left in her to burn. Nothing of the Moon touches her anymore, she has always believed.",
+    "underlying_emotion": "Habitual self-erasure, shaken.",
+    "listener_state": "Suspects she is wrong about herself.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Through the window she watches the Tear stay dark in her father's silk-covered hands before the Alpha, with Marc, his apprentice and rumoured her mate, at his side; she reads the Old Tongue carved under the cradle — the Tear sleeps until the hand silver cannot burn — and cannot laugh at it; Marc walks past her on the stairs as if she were the wall.",
+    "underlying_emotion": "Dawning, frightened belief; invisible to Marc.",
+    "listener_state": "Certainty she is the prophesied one; curiosity about Marc.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "At breakfast Gerry tells the table the runt made the Tear glow; everyone laughs except her father, who goes white and orders her to his study.",
+    "underlying_emotion": "Exposure, unease.",
+    "listener_state": "Suspense: the father knows something.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "In the study he makes her grip a silver knife by the blade — it doesn't burn — and when she tells the truth he slaps her and yanks the veil back over her scar, making her repeat that it did not light.",
+    "underlying_emotion": "Fear and confusion at being punished for the truth.",
+    "listener_state": "Outrage; sure the father is hiding what she is.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "By noon the Tear is gone; the Lunarstone Alpha gives her father until moonrise or he loses the keepership and his rank; her father promises the Tear and the thief; she watches Gerry carry a silk bundle into the root cellar where she sleeps.",
+    "underlying_emotion": "Sinking dread as she sees the frame being set.",
+    "listener_state": "Dramatic irony: knows the plant before anyone acts.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "Her father leads the enforcers straight to the cellar; Gerry lifts the Tear from her straw; Monique says only she could carry silver out; she cries that she saw Gerry, and nobody listens.",
+    "underlying_emotion": "Panic and injustice; the curse turned into proof.",
+    "listener_state": "Fury at the family's conspiracy.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "In the pack square she screams that the Tear lit for her and the prophecy is carved under the cradle; her father, the only one who reads the Old Tongue, says there are no words; her mother tells the crowd she thinks the Goddess talks to her; her father chains her wrists in silver and vows to cut off her hand tonight.",
+    "underlying_emotion": "Desperate truth-telling crushed by public lies.",
+    "listener_state": "Outrage, and dread of the sentence.",
+    "retells": "own"
+   },
+   {
+    "n": 9,
+    "what_happens": "Chained in the root cellar, Mabel whispers through the door that she saw Gerry and swears to say so at the feast; her mother throws Monique's old dress at her; one true voice is all she needs.",
+    "underlying_emotion": "Fragile hope.",
+    "listener_state": "Wants Mabel to keep her word; fears she won't.",
+    "retells": "own"
+   },
+   {
+    "n": 10,
+    "what_happens": "At the great hall doors her father orders her never to take off the veil — let them judge a thief, not a monster; Gerry sneers that he can smell her pheromones; she prays her body behaves.",
+    "underlying_emotion": "Dread of her own body.",
+    "listener_state": "Foreboding; the pheromone shame is planted.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 11,
+    "what_happens": "Led into the silent hall, the whispers start; the Alpha asks for an eyewitness; she finds Mabel, who chews her lip, stares at the floor and says nothing.",
+    "underlying_emotion": "Hope collapsing into betrayal.",
+    "listener_state": "Heartbreak at the sister's silence.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 12,
+    "what_happens": "Her father names Marc, who steps out with Cora on his arm and testifies he saw her on the vault stairs; when an old man at a visiting table says a mate's word against his mate counts for nothing, Marc rejects her as his mate so his word will stand. 'Guilty.' She learns he was her mate in the same breath he gives her away.",
+    "underlying_emotion": "Stunned, double betrayal.",
+    "listener_state": "Rage at Marc; the trial is rigged.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 13,
+    "what_happens": "The Alpha leaves her punishment to her father and orders her face bared; Gerry rips the rag away and the hall sees her scar; the whispers spread; her knees give out and she crawls for the torn rag.",
+    "underlying_emotion": "Naked shame.",
+    "listener_state": "Pity, anger at Gerry.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "Her father's boot crushes the hand that silver cannot burn; 'Useless bitch'. She is sure nothing worse can happen.",
+    "underlying_emotion": "Agony.",
+    "listener_state": "Horror — the hand from the prophecy is crushed.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 15,
+    "what_happens": "Her pheromones explode across the hall; the packs call her rejected and convicted; her father hauls her up — 'Shameless slut', 'Shut your whore mouth' — and drags her to the doors as every pack watches in silence. Mate, sister and father have all betrayed her. It was over.",
+    "underlying_emotion": "Defeat.",
+    "listener_state": "Rock bottom; waiting for someone to stop it.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "The Moon's Tear, a sacred relic: it glows in her hands — a power of hers acting",
+   "beat": 1,
+   "position": "1 of 15 (7%)",
+   "quote": "But in my hands, it lit up."
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "PS and opening: the Moon's Tear, dark for three hundred years, wakes only for someone silver cannot burn, and it wakes for her.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 4, world's rules: no Moon's Tear or silver rule exists in the bible; the relic thread has nowhere to return after the base."
+   },
+   {
+    "claim": "The prophecy marks her as chosen by the Moon: there is something in her the curse did not take.",
+    "reading": "held back",
+    "bible_point": "Section 5, secret 1 (her wolf, revealed to Merida ch 58) and secret 27 (Valmora the Wolf Queen, ch 70)."
+   },
+   {
+    "claim": "Her father knows what the glow means and hides it — he slaps her, denies the carved words, and frames her.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 5, secret 30 (ch 60: it is her grandmother who knew her wolf survived); the bible gives Gabriel no such knowledge."
+   },
+   {
+    "claim": "PS and opening: her father accuses her of theft and threatens to chop off her hand.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 6, Ep 2-3 (ch 2-3): the father's cruelty and disowning are given; the theft trial is the writer's own."
+   },
+   {
+    "claim": "PS: the most feared Alpha alive claims her as his future queen.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 2 (ch 2); section 4 (ch 92: his wife will be Queen)."
+   },
+   {
+    "claim": "PS: why would the most powerful Alpha alive choose a cursed, wolfless girl?",
+    "reading": "held back",
+    "bible_point": "Section 5, secret 6 (ch 23 smokescreen, ch 50 and 54 a pawn to be sacrificed; Merida never told)."
+   },
+   {
+    "claim": "Marc is her mate, and he rejects her to make his testimony stand.",
+    "reading": "given in the first episodes",
+    "bible_point": "Section 6, Ep 1 (ch 1): the rejection formula is given; the testimony motive is the writer's own."
+   },
+   {
+    "claim": "Mabel swears to testify for her and then stays silent.",
+    "reading": "invented and harmless",
+    "bible_point": "Section 2, the Cooper family; section 6, Ep 1-2: the sisters scorn her."
+   },
+   {
+    "claim": "Her scar is a wound that won't heal, and her father has never asked how she got it.",
+    "reading": "held back",
+    "bible_point": "Section 5, secret 3 (she keeps it from healing, ch 2) and secret 13 (the Academy assault, ch 14)."
+   }
+  ]
+ }
+]

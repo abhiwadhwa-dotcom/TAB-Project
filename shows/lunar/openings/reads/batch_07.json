@@ -1,0 +1,487 @@
+[
+  {
+    "code": "RCPI9233",
+    "ps_that_ran": "ps1",
+    "ps_text": "When the moon bled red three times, the high priestess revealed a terrifying prophecy about me.\nMy mother heard every single word. But she told my father only half the truth. And that half was enough to seal my fate.\nMy family decided to sacrifice me, their cursed, wolfless daughter, to the Moon Goddess. I was supposed to be locked away inside a temple for the rest of my miserable life.\nBut just when I thought my fate was sealed, the most powerful Alpha alive walked in and claimed me as his bride.\nThe man destined to become the Werewolf King had chosen a worthless runt like me. And I had no idea why.\nBut the part of the prophecy my mother kept hidden was about to change my life in ways none of us could have imagined.",
+    "handover": {
+      "q1_last_sentence": "I couldn’t feel a bond. But I could still say his name out loud.",
+      "base_first_sentence": "That evening, the Great Hall was full before the sun went down.",
+      "base_scene": 1,
+      "note": "Base scene 1 is retold inside the writer's Offering Night frame: the Great Hall arrival carries the father's veil order (\"Don’t you dare take off that veil, even if someone holds a knife to your throat.\"), the mother's \"After tonight, no one has to remember she was ours.\" and Gerry's pheromone insult. Scenes 2-4 follow in order, rewritten: Merida names Marc as her mate before the Moon-Mother to escape the offering, Marc rejects her at her father's order (\"Cut it, boy.\"), her MOTHER (not Cora) tears off the rag, her father's boot crushes her hand, her pheromones burst and he drags her toward the temple cart. Base wording returns at \"But then something happened that I will never forget for as long as I live.\" (end of scene 4). Scene 5 is renamed (\"Darian never liked Offering Night.\") and scene 6's first line is verbatim. The temple/offering frame is carried into later base text as well, so the base itself is rewritten through scene 5 and beyond."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Under a third red moon, Margaret stands at the shrine altar as wolfsbane ash crawls into a crescent - the same brand on her youngest daughter's shoulder that she has refused to look at for seven years.",
+        "underlying_emotion": "Margaret's dread, and the guilt of seven years of looking away.",
+        "listener_state": "Eerie unease; wants to know what the crescent means and who it points to."
+      },
+      {
+        "n": 2,
+        "what_happens": "The Moon-Mother gives the public message (\"The Goddess asks for what was cast down to be given back to her.\"), then whispers a private second half only Margaret hears: \"But she will never reach the temple. Before the Goddess can take her, another will claim her.\"",
+        "underlying_emotion": "Margaret's relief that it is only a pack message, then shaken by a secret meant for her alone.",
+        "listener_state": "Hooked by a secret prophecy; the listener now holds knowledge the family will not."
+      },
+      {
+        "n": 3,
+        "what_happens": "At home Margaret tells Gabriel only the first half. \"The second half stayed behind her teeth.\" Gabriel lights up and seizes on the Moon Offering: \"Let the Goddess have her back.\"",
+        "underlying_emotion": "Gabriel's eager relief at a sanctioned way to be rid of his shame; Margaret's silent complicity.",
+        "listener_state": "Dread for the daughter, sharpened by irony - the listener knows the half that was withheld."
+      },
+      {
+        "n": 4,
+        "what_happens": "A bucket tips in the hallway: Merida, scrubbing the floor, has heard every word her father said. Margaret registers that her daughter heard everything except the part that mattered; Merida takes over the narration.",
+        "underlying_emotion": "Merida's shock and heartbreak at being given away; Margaret's cold weight of guilt.",
+        "listener_state": "Sympathy for Merida, and a held tension: she does not know the claim is coming."
+      },
+      {
+        "n": 5,
+        "what_happens": "At dinner Merida sits on a stool in the corner, deaf to the pack link her family laughs through. Her father announces aloud that on Offering Night House Cooper will give her back to the Goddess before every stained pack; Monique jokes the temple will keep her face covered; Gerry laughs.",
+        "underlying_emotion": "Merida's isolation and swallowed humiliation.",
+        "listener_state": "Indignation at the family; wants someone to step in for her."
+      },
+      {
+        "n": 6,
+        "what_happens": "At the shrine under the red moon the crescent scar darkens and aches. The Moon-Mother presses her thumb to it, studies Merida, says nothing, then recites the rite's law aloud so Merida hears it: \"No one claimed by or bound to a living wolf can be given to the Goddess.\" Merida's heart beats faster without knowing why.",
+        "underlying_emotion": "Merida's fear, edged by a hope she cannot yet name.",
+        "listener_state": "Spots the loophole before Merida does; curious about the priestess's silence over the scar."
+      },
+      {
+        "n": 7,
+        "what_happens": "On the shrine steps the Moon-Mother asks Margaret, \"Did you tell your husband all I said?\" Margaret answers \"Every word.\" Merida hears the question but not its meaning.",
+        "underlying_emotion": "Margaret's composed lie; Merida's confusion.",
+        "listener_state": "Irony deepens; wants the mother's lie exposed."
+      },
+      {
+        "n": 8,
+        "what_happens": "Merida corners her mother in the laundry for the first time and begs to know what else the priestess said. Her mother's hand lifts toward the rag on Merida's cheek, then drops: \"You hear everything wrong, Merida. You can’t even hear us.\"",
+        "underlying_emotion": "Merida's frightened courage; the mother's buried tenderness pulled back into cruelty.",
+        "listener_state": "A flicker of hope that the mother cares, then the hurt of the rebuff; wants the secret out."
+      },
+      {
+        "n": 9,
+        "what_happens": "Her father revives the Begging: for almost four weeks Merida walks barefoot through Lunarstone, kneeling at every door - \"Forgive me for what I am.\" - while doors spit and slam and Gerry laughs behind her with the lamp.",
+        "underlying_emotion": "Endured degradation, worn down night after night.",
+        "listener_state": "Sustained anger at the pack; wants a reversal."
+      },
+      {
+        "n": 10,
+        "what_happens": "The last door is her own. Her whole family stands on the step; her father answers \"The Coopers don’t forgive... We give back.\" Gerry drags her by the hair into the herb cellar.",
+        "underlying_emotion": "Final rejection by her family; despair.",
+        "listener_state": "Outrage; the low point of the opening."
+      },
+      {
+        "n": 11,
+        "what_happens": "In the dark cellar she turns the law over, remembers the Academy rumour that Marc Harris is her mate, and decides to name him before the Goddess. Her mother throws down Monique's old gown without a word. \"I couldn’t feel a bond. But I could still say his name out loud.\"",
+        "underlying_emotion": "Desperate resolve - the one choice still hers.",
+        "listener_state": "Rooting for her plan while fearing it will fail; leans toward Offering Night."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "The Moon-Mother (the Lunarstone high priestess), who studies Merida's scar in silence and then recites the rite's law aloud so Merida hears the one way out",
+      "beat": 6,
+      "position": "6 of 11 (55%)",
+      "quote": "Then she stepped back and recited the rite’s one law aloud, so that my mother and I both heard it."
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": ""
+    },
+    "promises": [
+      {
+        "claim": "PS: \"When the moon bled red three times, the high priestess revealed a terrifying prophecy about me.\"",
+        "reading": "invented and harmless",
+        "bible_point": "§4 world's rules / §5 secrets timeline - no prophecy or red moon; the curse is ch 1"
+      },
+      {
+        "claim": "PS: \"My mother heard every single word. But she told my father only half the truth.\" - the mother is hiding something about Merida",
+        "reading": "held back",
+        "bible_point": "§5 secret 4, Margaret cares for Merida more than she shows (first hint ch 3, open at ch 100)"
+      },
+      {
+        "claim": "PS: \"My family decided to sacrifice me, their cursed, wolfless daughter, to the Moon Goddess.\" - a temple offering",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1 - in the show she goes to the Lunar Ball; no offering rite exists"
+      },
+      {
+        "claim": "PS: \"the most powerful Alpha alive walked in and claimed me as his bride.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 2 (ch 2)"
+      },
+      {
+        "claim": "PS: \"The man destined to become the Werewolf King\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1); §4 ch 25"
+      },
+      {
+        "claim": "PS: \"And I had no idea why.\" - why Darian chose her",
+        "reading": "held back",
+        "bible_point": "§5 secret 6, why Darian really married Merida (hinted ch 2, never told to her by ch 100)"
+      },
+      {
+        "claim": "PS: \"But the part of the prophecy my mother kept hidden was about to change my life\"",
+        "reading": "invented and harmless",
+        "bible_point": "§5 - no prophecy in the show; the hidden half (\"another will claim her\") is fulfilled by Darian's claim in ch 2"
+      },
+      {
+        "claim": "Opening: \"Before the Goddess can take her, another will claim her.\" - someone will claim Merida",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 2 (ch 2), Darian claims her"
+      },
+      {
+        "claim": "Opening: the crescent brand on her shoulder from the year she turned sixteen and her wolf never came",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 (ch 1), the Lunar Curse"
+      },
+      {
+        "claim": "Opening: \"Without a wolf, I was deaf to it.\" - she cannot use the pack link",
+        "reading": "held back",
+        "bible_point": "§4 mind-link (ch 52, 72); without a wolf a person cannot feel the mate bond (ch 56)"
+      },
+      {
+        "claim": "Opening: \"Lunarstone is a pack of healers\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 pack specialties (ch 6)"
+      },
+      {
+        "claim": "Opening: the Academy rumour that Marc Harris, future Beta of Lunarstone, is her mate, and she cannot feel the bond",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1); §4 ch 56"
+      },
+      {
+        "claim": "Opening: the rite's law \"No one claimed by or bound to a living wolf can be given to the Goddess.\" - a claim will save her from the temple",
+        "reading": "invented and harmless",
+        "bible_point": "§4 world's rules - no such rite; the base's claim (ch 2) is reframed as a rescue from the offering"
+      },
+      {
+        "claim": "Opening: the mother's hand lifting toward Merida's face before it drops - hidden care",
+        "reading": "held back",
+        "bible_point": "§5 secret 4 (ch 3, 6, 8, 13, 41; open at ch 100)"
+      },
+      {
+        "claim": "Opening: \"I had worn that rag for years, over a scar I refused to talk about.\"",
+        "reading": "held back",
+        "bible_point": "§5 secret 13, the scar's origin (ch 14); secret 3, she keeps it from healing (ch 2)"
+      }
+    ]
+  },
+  {
+    "code": "RCPI9135",
+    "ps_that_ran": "ps1",
+    "ps_text": "For seven years, I slept in a kennel, surrounded by vicious war hounds that could tear a grown werewolf apart. And why? Because the Moon Goddess cursed me with a body that had no wolf!\nMy father called me a useless bitch, my mother covered my scarred face with a filthy dog blanket, and my sisters treated me like garbage.\nBut one night, a terrifying Alpha caught my scent. The scent everyone despised.\nAnd suddenly, the most powerful man alive wanted the girl nobody would even touch as his bride.\nAnd it all began with a song that should never have been heard coming from a kennel.",
+    "handover": {
+      "q1_last_sentence": "That was all I wanted.",
+      "base_first_sentence": "The Lunarstone hall had no roof.",
+      "base_scene": 1,
+      "note": "Base scene 1 is retold as the writer's Moonrise Presentation in the open-roofed Lunarstone hall: father's veil order verbatim (\"Don't you dare take off that veil,\" ... \"even if someone holds a knife to your throat.\"), then the mother's line \"No one has to know she's ours.\" Scenes 2-4 follow in order, rewritten: the whispers at entry, the herald reads her as \"the Beta's ward\", she says her own name to the hall, MONIQUE (not Cora) tears off the veil, then Marc steps out holding Cora's hand and rejects her - so the unveiling comes before the rejection, reversing the base order. Then the boot, pheromones bursting despite the brew, and the drag to the doors. Base wording returns at \"But then something happened that I will never forget for as long as I live.\" (end of scene 4); scene 5 is renamed (\"Darian never liked the Moonrise Presentation.\"); scene 6's first line is verbatim."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Margaret wakes at midnight to the Lunarstone wolf-song - the lullaby mothers sing so a pup's wolf will know its name at sixteen - which she stopped singing over her youngest seven years ago, and follows it barefoot to the kennels.",
+        "underlying_emotion": "Margaret's startled, half-buried pull of memory.",
+        "listener_state": "Intrigue; who is singing, and why does it matter so much to her?"
+      },
+      {
+        "n": 2,
+        "what_happens": "In the kennel she finds her youngest daughter curled in the straw among chained war hounds, eyes closed, singing every note right. Margaret listens, then closes the door without a word.",
+        "underlying_emotion": "Margaret's suppressed tenderness, and her choice to walk away from it.",
+        "listener_state": "Pity for the girl; ache at the mother; a question planted - does she care?"
+      },
+      {
+        "n": 3,
+        "what_happens": "At breakfast Gabriel reads the summons to the Moonrise Presentation, where every unmated daughter will be named before visiting Alphas - all three of his. Gerry jokes about blindfolds; Gabriel: \"The whole territory will see what the Moon Goddess did to my house.\" Margaret: \"Not if she's covered\"",
+        "underlying_emotion": "Gabriel's shame turned to rage; Margaret's controlled concealment.",
+        "listener_state": "Dread; the family is already planning how to hide her."
+      },
+      {
+        "n": 4,
+        "what_happens": "Merida narrates: the Goddess took her wolf before it came and left a crescent on her shoulder; her father moved her in with the hounds; for seven years no one in her family said her name. She kept the song, and last night sang it aloud for the first time; nothing answered.",
+        "underlying_emotion": "Merida's loneliness and longing to be named and answered.",
+        "listener_state": "Deep sympathy, with irony - the listener knows her mother heard."
+      },
+      {
+        "n": 5,
+        "what_happens": "Her mother walks into the kennel for the first time in seven years. Merida hopes for one second she has come for her - then her mother ties a strip of kennel blanket over her face, and sets down the bitter brew: \"Drink it. Every drop,\" ... \"If that stench gets loose in front of the Alphas, this family is finished.\" The touch on her scar brings a memory halfway up before she pushes it down.",
+        "underlying_emotion": "Hope crushed into shame; a buried memory held off.",
+        "listener_state": "Hurt and frustration at the mother; curiosity about the scar."
+      },
+      {
+        "n": 6,
+        "what_happens": "On Naming Night, holding her sisters' cloaks at the back of the square, she sings along without realising; Monique shrieks \"The wolfless one is calling her wolf!\" and the square roars.",
+        "underlying_emotion": "Exposure and humiliation.",
+        "listener_state": "Cringe and protective anger."
+      },
+      {
+        "n": 7,
+        "what_happens": "She looks to her mother, who taught her the song. Her mother meets her eyes in front of everyone: \"There is nothing in you to sing to,\" and the song starts again without her.",
+        "underlying_emotion": "Betrayal by the one person she looked to.",
+        "listener_state": "Heartbreak; resentment of the mother sharpens."
+      },
+      {
+        "n": 8,
+        "what_happens": "Gerry drags her by the neck to the empty whelping pen, bolts her in, and taunts \"Go on, freak. Sing to your wolf now.\" She keeps silent all night and says the words to herself without a sound.",
+        "underlying_emotion": "Grief folded into quiet defiance.",
+        "listener_state": "Low point; admiration for what she keeps hold of."
+      },
+      {
+        "n": 9,
+        "what_happens": "The night before the Presentation Monique's cast-off gown lands in the straw. She drinks the brew to the last drop and lets herself hope: the herald will read her name aloud, and the pack whispers Marc Harris has felt a bond pulling him toward the Cooper house. \"My name. Just my name, out loud, in that hall.\"",
+        "underlying_emotion": "A small, fragile hope - to be named and to belong.",
+        "listener_state": "Anticipation braced with dread that the hope will be crushed in the hall."
+      }
+    ],
+    "opening_turn": {
+      "present": false,
+      "who": "",
+      "beat": null,
+      "position": "",
+      "quote": ""
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": ""
+    },
+    "promises": [
+      {
+        "claim": "PS: \"For seven years, I slept in a kennel, surrounded by vicious war hounds\"",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1-2 - no kennel in the show; she is locked in a poultry shed for one night (ch 2)"
+      },
+      {
+        "claim": "PS: \"the Moon Goddess cursed me with a body that had no wolf!\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 (ch 1), the Lunar Curse"
+      },
+      {
+        "claim": "PS: \"My father called me a useless bitch, my mother covered my scarred face with a filthy dog blanket, and my sisters treated me like garbage.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1-2 and the must-plant list (ch 1-3)"
+      },
+      {
+        "claim": "PS: \"But one night, a terrifying Alpha caught my scent.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1-2 (ch 1-2), her pheromones submit, Rhovan recognises her"
+      },
+      {
+        "claim": "PS: \"the most powerful man alive wanted the girl nobody would even touch as his bride.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 2 (ch 2)"
+      },
+      {
+        "claim": "PS: \"And it all began with a song that should never have been heard coming from a kennel.\"",
+        "reading": "invented and harmless",
+        "bible_point": "§5 secret 1, Merida has a wolf (revealed ch 58) - the show has no wolf-song"
+      },
+      {
+        "claim": "Opening: the wolf-song is sung so a wolf knows its name when it wakes; she sings to \"a wolf that never came\" - something may answer",
+        "reading": "held back",
+        "bible_point": "§5 secret 1, Merida has a wolf (hinted ch 1-2, revealed to her ch 58)"
+      },
+      {
+        "claim": "Opening: Margaret listens to the song in the doorway, then closes the door - she feels more than she shows",
+        "reading": "held back",
+        "bible_point": "§5 secret 4 (ch 3, 6, 8, 13; open at ch 100)"
+      },
+      {
+        "claim": "Opening: \"The scar there had never healed, because there was no wolf inside me to heal it\"",
+        "reading": "contradicted",
+        "bible_point": "§5 secret 3 - revealed to the listener in ch 2 that she keeps the scar from healing herself"
+      },
+      {
+        "claim": "Opening: \"a memory came halfway up before I pushed it back down\" - the scar has a hidden origin",
+        "reading": "held back",
+        "bible_point": "§5 secret 13, the attempted assault at the Academy (ch 14)"
+      },
+      {
+        "claim": "Opening: the bitter Lunarstone brew dulls her scent by half but never stops it",
+        "reading": "held back",
+        "bible_point": "§4 world's rules - a bitter herbal brew cuts the Heat scent by about half (ch 48)"
+      },
+      {
+        "claim": "Opening: \"Our pack are Healers\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 pack specialties (ch 6)"
+      },
+      {
+        "claim": "Opening: the whisper that Marc Harris, the future Beta, has felt a mate bond pulling him toward the Cooper house",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1), Marc is her mate and rejects her"
+      },
+      {
+        "claim": "Opening: \"I couldn't feel bonds. I had no wolf to feel them with.\"",
+        "reading": "held back",
+        "bible_point": "§4 world's rules - without a wolf a person cannot feel the mate bond (ch 56)"
+      }
+    ]
+  },
+  {
+    "code": "RCPI9080",
+    "ps_that_ran": "ps3",
+    "ps_text": "I never imagined an Alpha would choose me. Certainly not when every she-wolf in the territory was throwing herself at him, covering his muscular body with wet kisses.\nI was just a scarred, wolfless loser Omega. The kind of girl that no one looks at but everyone abuses. They spat on me, they beat me with sticks and whips, they made me scrub the streets and pick up garbage. I was the lowest of the low, not even fit to shine the shoes of the noble wolves in my pack.\nBut everything changed the night I attended the Lunar Ball, and not in the way I had hoped.",
+    "handover": {
+      "q1_last_sentence": "I should have known better.",
+      "base_first_sentence": "On the night of the Lunar Ball, my father let me out of the cellar.",
+      "base_scene": 1,
+      "note": "Base scene 1 is retold at the Cooper entrance hall before the ball: father's veil order verbatim inside a new speech (\"Don’t you dare take off that veil, even if someone holds a knife to your throat.\"), the mother's look away, Gerry's \"She reeks.\" Scene 1's own first lines (\"I never imagined an Alpha would choose me...\") were moved into PS 3, the PS that ran. Scenes 2-4 follow in order, rewritten to pay off the opening: the veil is the grandmother's coal-grey shawl, the ballroom mocks its cellar smell, Cora tears the shawl and reveals the Marc rumour was her trap, the father grinds his heel on her hand, her pheromones burst as at the river. Base wording returns at \"But then something happened that I will never forget for as long as I live.\" (end of scene 4); scene 5 (\"Darian never liked the Lunar Ball.\") and scene 6's first line are verbatim."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "As a child, Merida rides on her father's shoulders through the pack square; Beta Gabriel calls her his \"moonlight girl\" for her silver-white hair and says the Moon Goddess kissed her before she was born.",
+        "underlying_emotion": "Merida's childhood joy and pride in being her father's favourite.",
+        "listener_state": "Warmth, shadowed by the PS - the listener knows this love will be lost."
+      },
+      {
+        "n": 2,
+        "what_happens": "Summers with her blind grandmother Veronica, who wraps her in an old blue shawl. \"I believed I would always be loved like this.\"",
+        "underlying_emotion": "Secure, unquestioned love.",
+        "listener_state": "Tenderness; braced for the fall."
+      },
+      {
+        "n": 3,
+        "what_happens": "At her sixteenth-birthday awakening rite before the whole pack, nothing wakes; a branding pain sears her left shoulder and a crescent glows. The pack names the Lunar Curse. She waits for her father to lift her; \"He turned his back on me before the moon had set.\"",
+        "underlying_emotion": "Hope, then agony, then abandonment by the one who adored her.",
+        "listener_state": "Shock and heartbreak at the reversal."
+      },
+      {
+        "n": 4,
+        "what_happens": "The pack shuns the house; her father sends her to his mother's cottage. Expecting her grandmother to flinch, she is wrapped in the same blue shawl instead: \"You were my moonlight before the moon marked you,\" ... \"You still are.\"",
+        "underlying_emotion": "Dread of rejection dissolving into relief.",
+        "listener_state": "Comfort; attachment to the grandmother and the shawl."
+      },
+      {
+        "n": 5,
+        "what_happens": "Her father drags her back to Stormveil - \"A Beta who hides his shame looks weak,\" ... \"A Beta who breaks it looks strong.\" - and puts her on the street crews, scrubbing the square he once carried her through while wolves step on her fingers. Years pass; one attack leaves the scar on her face.",
+        "underlying_emotion": "Degradation hardening into numbness.",
+        "listener_state": "Anger at the father; sustained pity."
+      },
+      {
+        "n": 6,
+        "what_happens": "Seven years on, she serves at Monique's feast with a rag over her face while guests bet coins on how she got the scar. Her father tells the room \"She’s staff,\" ... \"Not family.\" She tells the listener the scar came from the Academy and she will never say how - and that it only stays unhealed as far as \"everyone thinks\".",
+        "underlying_emotion": "Humiliation held under a guarded secret.",
+        "listener_state": "Indignation; curiosity about the scar and her hidden reason."
+      },
+      {
+        "n": 7,
+        "what_happens": "Monique spills wine on her own shoes and makes Merida kneel and wipe them with her grandmother's blue shawl in front of a hundred guests, who laugh and clap.",
+        "underlying_emotion": "The one thing given her with love, desecrated; her breaking point.",
+        "listener_state": "Outrage; wants her out of that house."
+      },
+      {
+        "n": 8,
+        "what_happens": "She runs at moonrise for her grandmother's cottage; the family's wolves hunt her; terror pours her scent out and leaves a trail; at the river her brother Gerry, in wolf form, slams her into the mud.",
+        "underlying_emotion": "Desperate hope, then betrayal by her own body.",
+        "listener_state": "Breathless tension, then crushing defeat."
+      },
+      {
+        "n": 9,
+        "what_happens": "Gerry drags her by the hair through Stormveil at dawn past every window (\"Gabriel should have drowned her at sixteen.\"); her father throws her into the coal cellar: \"You ran like an animal,\" ... \"Now live like one.\"",
+        "underlying_emotion": "Total degradation and caged hopelessness.",
+        "listener_state": "The low point; revulsion at the family."
+      },
+      {
+        "n": 10,
+        "what_happens": "In the cellar among rats and coal sacks, the shawl going grey, she asks the questions she has stopped saying aloud: \"Was there anything left inside me that the curse hadn’t taken?\"",
+        "underlying_emotion": "Quiet despair, with a thread of wondering.",
+        "listener_state": "Sorrow; a seed of curiosity about what is still inside her."
+      },
+      {
+        "n": 11,
+        "what_happens": "Scrubbing the Academy steps, she braces for a kick - instead Marc Harris, future Beta of Lunarstone, sets her bucket upright and looks straight at her. Cora watches from the top of the steps.",
+        "underlying_emotion": "Startled at being seen; a first flicker of hope.",
+        "listener_state": "Hope tinged with suspicion - Cora is watching."
+      },
+      {
+        "n": 12,
+        "what_happens": "Days later Cora crouches beside her and whispers sweetly that Marc is her mate and will claim her at the Lunar Ball. Merida knows exactly who Cora is - \"And I believed her anyway.\" - and replays it nightly under the shawl. \"I should have known better.\"",
+        "underlying_emotion": "Hope chosen against what she knows.",
+        "listener_state": "Dread; expects the trap to spring at the ball."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "Marc Harris, future Beta of Lunarstone, who sets her bucket upright and looks straight at her (later shown to sit inside Cora's trap). Earlier, Grandma Veronica takes her side, but holds no power in the opening.",
+      "beat": 11,
+      "position": "11 of 12 (92%)",
+      "quote": "Instead, a hand reached down, set my bucket upright, and placed it beside me."
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": ""
+    },
+    "promises": [
+      {
+        "claim": "PS: \"I never imagined an Alpha would choose me.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 2 (ch 2)"
+      },
+      {
+        "claim": "PS: \"every she-wolf in the territory was throwing herself at him\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1), base scene 1"
+      },
+      {
+        "claim": "PS: \"They spat on me, they beat me with sticks and whips, they made me scrub the streets and pick up garbage.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1), base scene 1"
+      },
+      {
+        "claim": "PS: \"But everything changed the night I attended the Lunar Ball, and not in the way I had hoped.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1)"
+      },
+      {
+        "claim": "Opening: her father once adored her as his \"moonlight girl\"",
+        "reading": "invented and harmless",
+        "bible_point": "§2 cast, the Cooper family - not in the show"
+      },
+      {
+        "claim": "Opening: her blind grandmother Veronica loved her when no one else did",
+        "reading": "held back",
+        "bible_point": "§2 cast, Veronica (named ch 58, blind ch 60, the only family who cared ch 70)"
+      },
+      {
+        "claim": "Opening: \"You were my moonlight before the moon marked you,\" - the grandmother sees something in her the curse did not take",
+        "reading": "held back",
+        "bible_point": "§5 secret 30, Veronica knew Merida's wolf survived (ch 60)"
+      },
+      {
+        "claim": "Opening: the crescent brand on her left shoulder at her sixteenth-birthday awakening rite",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 (ch 1), the Lunar Curse"
+      },
+      {
+        "claim": "Opening: \"I got that scar at the Academy. I have never told anyone how, and I never will.\"",
+        "reading": "held back",
+        "bible_point": "§5 secret 13, the attempted assault at the Academy (ch 14)"
+      },
+      {
+        "claim": "Opening: \"A true wolf heals. I had no wolf to heal it for me. At least that’s what everyone thinks.\" - she keeps it from healing",
+        "reading": "given in the first episodes",
+        "bible_point": "§5 secret 3, revealed to the listener ch 2"
+      },
+      {
+        "claim": "Opening: terror pours her scent out of her against her will",
+        "reading": "given in the first episodes",
+        "bible_point": "§6 Ep 1 (ch 1), her pheromones explode"
+      },
+      {
+        "claim": "Opening: \"Was there anything left inside me that the curse hadn’t taken?\"",
+        "reading": "held back",
+        "bible_point": "§5 secret 1, Merida has a wolf (revealed ch 58)"
+      },
+      {
+        "claim": "Opening: Cora tells her Marc Harris is her mate and will claim her at the Lunar Ball",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1 - she already knows her mate is Marc; Cora's lie is the writer's addition"
+      },
+      {
+        "claim": "Opening: Stormveil as the Lunarstone pack's home square and streets",
+        "reading": "contradicted",
+        "bible_point": "§2 cast - the Council of Elders sits in Stormveil (ch 25, 70) and Albus treats her scar in Stormveil after she leaves home (ch 10)"
+      }
+    ]
+  }
+]

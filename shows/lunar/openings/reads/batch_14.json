@@ -1,0 +1,530 @@
+[
+  {
+    "code": "RCPI9079",
+    "ps_that_ran": "ps3",
+    "ps_text": "I never imagined an Alpha would choose me. Certainly not when every she-wolf in the territory was throwing herself at him, covering his muscular body with wet kisses.\nI was just a scarred, wolfless loser Omega. The kind of girl that no one looks at but everyone abuses. They spat on me, they beat me with sticks and whips, they made me scrub the streets and pick up garbage. I was the lowest of the low, not even fit to shine the shoes of the noble wolves in my pack.\nBut everything changed the night I attended the Lunar Ball, and not in the way I had hoped.\nThe hardest part was knowing that I hadn't always been this worthless. There was a time when I was the pride of my pack, and everyone believed I was destined for greatness.",
+    "handover": {
+      "q1_last_sentence": "Marc would claim me. The Goddess would bless it. And everything would change. I should have known better.",
+      "base_first_sentence": "On the night of the Lunar Ball, I walked into the hall with a dirty rag tied over my face, wearing Monique's old dress, two sizes too big for me.",
+      "base_scene": 1,
+      "note": "PS 3 is the base's own first two sentences; its block also carries two more base scene 1 lines and a bridge line (\"The hardest part was knowing that I hadn't always been this worthless.\") before the 'Base:' label. The story body then runs seven years of backstory (age fifteen to the weeks before the ball). The base takes over at the arrival at the Lunar Ball (scene 1), retold in the writer's words: father's veil order, mother's rag, family walking ahead; scenes 2, 3 and 4 follow in order (Cora's mockery, Marc's hand on Cora's back, the rejection, the rag ripped away, the boot, the pheromones, the drag to the exit, Darian in the doorway), then the base's own wording runs from scene 5 (\"Darian never liked the Lunar Ball.\"). The opening moves scene 2's first-line idea forward (\"The Lunar Ball was the one night every she-wolf dreamed of.\") into its last beat, before the arrival."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "At fifteen Merida races her older brother Gerry barefoot on the training grounds and wins; the pack roars her name and her father lifts her onto his shoulders: \"Next summer, she'll outrun you all on four legs\".",
+        "underlying_emotion": "Pride and belonging; she is her father's favourite for one afternoon.",
+        "listener_state": "Warmth shadowed by the PS's promise of a fall; waits for the loss."
+      },
+      {
+        "n": 2,
+        "what_happens": "\"I believed him. Every single one of us believed him. Next summer, I didn't run at all.\" At sixteen she stands in the ritual circle and her wolf never comes; a crescent moon brands her left shoulder and the priest declares \"The Lunar Curse. The Moon Goddess has rejected her.\"",
+        "underlying_emotion": "Terror and bewildered pain as the most sacred night turns to a brand.",
+        "listener_state": "Shock; the fall the first beat set up arrives; wants to know why."
+      },
+      {
+        "n": 3,
+        "what_happens": "A scent pours out of her for the first time and every male in the circle stares; her father looks at the crowd, not at her, and \"something in his eyes went out like a candle.\"",
+        "underlying_emotion": "Shame at her own body; the first loss of her father's regard.",
+        "listener_state": "Pity; registers the scent as her lifelong burden."
+      },
+      {
+        "n": 4,
+        "what_happens": "Her family drive off and her father refuses her a seat in the car; she walks home barefoot behind the taillights. \"Overnight, I became nothing.\"",
+        "underlying_emotion": "Abandonment; the floor of her world gives way.",
+        "listener_state": "Indignation at the father; hurts for her."
+      },
+      {
+        "n": 5,
+        "what_happens": "Sent to her blind grandmother's cottage, she is handed an ash staff and drilled until her palms bleed; the grandmother tells her \"No wolf will ever fight for you, girl. So these hands will.\"",
+        "underlying_emotion": "Hurt and confusion at harsh treatment, becoming a hard-won resolve.",
+        "listener_state": "Senses a training arc and a hidden strength; wants her to fight back."
+      },
+      {
+        "n": 6,
+        "what_happens": "She writes home every week and every letter comes back unopened.",
+        "underlying_emotion": "Longing for a family that has erased her.",
+        "listener_state": "Aches; wants someone at home to have cared."
+      },
+      {
+        "n": 7,
+        "what_happens": "At eighteen her father brings her home; hoping she is forgiven, she asks at dinner \"Father... did you get my letters?\" Every fork stops; he takes her by the neck and marches her out.",
+        "underlying_emotion": "A rush of hope, crushed into fear.",
+        "listener_state": "Dread as hope is punished; anger at the father."
+      },
+      {
+        "n": 8,
+        "what_happens": "He throws her into the kennel with five war hounds that once crippled a stable boy; they circle, sniff her, then turn away and lie down to sleep.",
+        "underlying_emotion": "Mortal terror, then bewilderment.",
+        "listener_state": "Fear for her, then curiosity: why did the hounds spare her?"
+      },
+      {
+        "n": 9,
+        "what_happens": "At dawn Gerry finds her untouched and shouts \"Even the dogs won't touch her!\"; the servants and sisters laugh. She becomes the kennel keeper and sleeps in the straw.",
+        "underlying_emotion": "Humiliation; she believes she is worth nothing, even to dogs.",
+        "listener_state": "Indignation; suspects there is more to the hounds than she believes."
+      },
+      {
+        "n": 10,
+        "what_happens": "She keeps training with the staff in secret; Gerry fetches their father, who forces her to her knees before the servants, snaps the staff and burns it.",
+        "underlying_emotion": "Grief at losing the only thing that was hers.",
+        "listener_state": "Outrage; wants the father and Gerry to pay."
+      },
+      {
+        "n": 11,
+        "what_happens": "At twenty she is made the practice target for young warriors while the pack watches from the fence; her father says only \"Not the face. She serves at Monique's dinner tonight.\" She serves that night with blood drying under her sleeves.",
+        "underlying_emotion": "Degradation endured in silence.",
+        "listener_state": "Rising anger at the whole pack; waits for a reversal."
+      },
+      {
+        "n": 12,
+        "what_happens": "At the Academy her left cheek is torn open; she will not speak of that day. Her mother seals it with herbs out of shame and the wound never closes clean.",
+        "underlying_emotion": "A trauma kept locked away; the final theft of her face.",
+        "listener_state": "Curiosity about what happened; sympathy deepens."
+      },
+      {
+        "n": 13,
+        "what_happens": "Picking rubbish from the Academy hedges she overhears that Marc Harris, future Beta, is her mate; for the first time in seven years she lets herself believe the Goddess has forgiven her.",
+        "underlying_emotion": "Fragile, dizzy hope.",
+        "listener_state": "Wants it for her while fearing it is a trap."
+      },
+      {
+        "n": 14,
+        "what_happens": "For weeks before the Lunar Ball she sings in the kennel, scratches off days, and pictures Marc crossing the ballroom to claim her. \"I should have known better.\"",
+        "underlying_emotion": "Hope grown into a dream, undercut by her own foreknowledge.",
+        "listener_state": "Dread; knows the ball will break her and wants to see how."
+      }
+    ],
+    "opening_turn": {
+      "present": false,
+      "who": "none. Nearest: the war hounds lie down instead of attacking (beat 8), which the text reads as indifference: \"As if there was nothing there at all.\"",
+      "beat": null,
+      "position": "",
+      "quote": ""
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": ""
+    },
+    "promises": [
+      {
+        "claim": "PS: an Alpha will choose her (\"I never imagined an Alpha would choose me.\").",
+        "reading": "given in the first episodes",
+        "bible_point": "§7 payoff map 1–2; §2 Merida ch 2 (claimed by Darian); base scene 6"
+      },
+      {
+        "claim": "PS block: once she was \"the pride of my pack, and everyone believed I was destined for greatness.\"",
+        "reading": "held back",
+        "bible_point": "§5 secret 27 and §7 payoff 70 (the Wolf Queen, ch 70); no pre-curse glory is described in the bible"
+      },
+      {
+        "claim": "Her father promises a wolf: \"Next summer, she'll outrun you all on four legs\"; it never comes.",
+        "reading": "held back",
+        "bible_point": "§5 secret 1 (Merida has a wolf; revealed ch 58)"
+      },
+      {
+        "claim": "At sixteen the Lunar Curse brands a crescent on her left shoulder and takes her wolf; the priest says the Moon Goddess has rejected her.",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 world rules (ch 1); §2 Merida (ch 1); the Goddess's real role is held back: §4 (the Moon Goddess chose Merida, ch 70) and §5 secret 48"
+      },
+      {
+        "claim": "Her uncontrollable scent first pours out at the curse ritual and draws every male.",
+        "reading": "given in the first episodes",
+        "bible_point": "§1 (wild pheromones); base scene 4; §4 Heat rule (ch 48)"
+      },
+      {
+        "claim": "She lived two years with her blind paternal grandmother, who trained her with a staff to fight.",
+        "reading": "held back",
+        "bible_point": "§2 Veronica (blind, ch 60; source of advice to train like a warrior, ch 58; the only family who cared, ch 70); §5 secret 30"
+      },
+      {
+        "claim": "Her letters home came back unopened; she asks whether her mother read them.",
+        "reading": "held back",
+        "bible_point": "§5 secret 4 (Margaret cares more than she shows; ch 3, 6, 8, 13)"
+      },
+      {
+        "claim": "War hounds that maul others lie down beside her.",
+        "reading": "held back",
+        "bible_point": "§5 secret 1 (her buried wolf); no hounds appear in the bible"
+      },
+      {
+        "claim": "She lived as kennel keeper and slept with the hounds.",
+        "reading": "invented and harmless",
+        "bible_point": "§2 Merida ch 2 (the base locks her in a poultry shed, not a kennel)"
+      },
+      {
+        "claim": "She kept training in secret and has fighting skill.",
+        "reading": "held back",
+        "bible_point": "§2 Merida (wants to be trained from ch 70; combat training begins ch 82; beats Wendy ch 92)"
+      },
+      {
+        "claim": "Her scar came from an Academy attack she will not talk about.",
+        "reading": "held back",
+        "bible_point": "§5 secret 13 (attempted assault at the Academy, ch 14)"
+      },
+      {
+        "claim": "Her mother sealed the wound out of shame and would not look at it.",
+        "reading": "held back",
+        "bible_point": "§5 secret 4 (Margaret's hidden care)"
+      },
+      {
+        "claim": "Marc Harris, future Beta, is her mate and she expects him to claim her at the ball.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 1 (Marc rejects her publicly); base scene 3"
+      }
+    ]
+  },
+  {
+    "code": "RCPI9093",
+    "ps_that_ran": "ps2",
+    "ps_text": "My father gave me away like a piece of trash. He’d rather turn me into another girl’s servant than kneel and apologise for me. To him, I was less valuable than his pride. Funny how that changed when the most powerful Alpha in the world announced he was coming back to marry me.\nMy father could tolerate any amount of cruelty towards me, but the one thing he couldn't tolerate was being embarrassed by his own daughter.",
+    "handover": {
+      "q1_last_sentence": "Never let them see you hope.",
+      "base_first_sentence": "That night, at the foot of the ballroom steps, my father knotted the rag over my face himself.",
+      "base_scene": 1,
+      "note": "The script opens with a production note (\"Produce the base as a separate asset\"); the PS 2 block carries a bridge line after the PS. The story body covers the month before the ball (Academy steps, Nightshade house). The base takes over at the arrival at the Lunar Ball (scene 1), retold in the writer's words and folded into the opening's own thread: father knots the rag, Gerry calls her \"runt\", mother tells the doorman \"The girl in the rag came with the servants.\" Scenes 2, 3 and 4 follow in order (Cora's mockery, Marc's hand on Cora's back, the rejection, Cora rips the rag, the boot, the pheromones, the drag, Darian in the doorway), with the opening's threads carried through them (Cora's \"That's for my dressing room.\", the moon above the doors). The base's own wording runs from scene 5 (\"Darian never liked the Lunar Ball.\")."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Merida scrubs the Academy steps with a bucket of grey water while the whole school sits inside for the Headmaster's closing speech; a wolfless girl keeps her head down.",
+        "underlying_emotion": "Practised invisibility and resignation.",
+        "listener_state": "Pity; settles into the world of her daily punishment."
+      },
+      {
+        "n": 2,
+        "what_happens": "Heat climbs in her body and her scent pours through the open doors into the hall; the speech falters.",
+        "underlying_emotion": "Panic and mortification at a body she cannot control.",
+        "listener_state": "Tension; dreads the exposure."
+      },
+      {
+        "n": 3,
+        "what_happens": "Marc Harris, the future Beta she has loved for a year, turns his head toward her in front of the whole Academy and holds her eyes; Cora goes white; the whisper runs: \"He turned his head for her.\" Merida grabs her bucket and runs.",
+        "underlying_emotion": "Shock and a dangerous flicker of being seen, turning to flight.",
+        "listener_state": "Thrill that someone noticed her, and fear of what Cora will do."
+      },
+      {
+        "n": 4,
+        "what_happens": "That night Alpha Aiden of the Nightshade Clan demands her father kneel in the pack square and apologise to Cora or face a feud; her father refuses — \"I won't kneel,\" he said. \"Not for her.\" — and offers Merida to serve Cora instead. Her mother says nothing.",
+        "underlying_emotion": "Watching from under the stairs: the old wound of being disowned, reopened.",
+        "listener_state": "Outrage at the father; wants him punished for choosing pride over her."
+      },
+      {
+        "n": 5,
+        "what_happens": "Her father hands her to the Nightshade gatekeeper like a parcel: \"Send it back the morning of the ball\". \"It. My father called me it.\"",
+        "underlying_emotion": "Dehumanised; stung by one word.",
+        "listener_state": "Anger; the PS's 'piece of trash' is now shown."
+      },
+      {
+        "n": 6,
+        "what_happens": "She sleeps on Cora's dressing-room floor with a rag over her face; by day she is Cora's maid and, at fittings, the footstool Cora stands on. \"Footstool\" becomes her name in the house.",
+        "underlying_emotion": "Grinding humiliation.",
+        "listener_state": "Indignation; wants Cora brought down."
+      },
+      {
+        "n": 7,
+        "what_happens": "At night she kneels at the window and prays to the moon, as every night since the curse took her wolf at sixteen: \"Moon Goddess, let one thing in me be mine.\"",
+        "underlying_emotion": "Quiet longing for something no one can take.",
+        "listener_state": "Tenderness; senses the prayer may be answered."
+      },
+      {
+        "n": 8,
+        "what_happens": "At her fitting party Cora makes her kneel and repeat the prayer before a dozen Academy girls, pours wine over her head, and whispers \"There's nothing in you.\"",
+        "underlying_emotion": "Her one private thing exposed and mocked.",
+        "listener_state": "Fury at Cora; dramatic hope that there is something in her."
+      },
+      {
+        "n": 9,
+        "what_happens": "A week before the ball Marc comes to see Cora's gown, finds Merida under Cora's feet, stares at her too long and asks \"Why is she here?\"; when Cora calls her the footstool, he does not laugh.",
+        "underlying_emotion": "A suppressed flicker of hope she talks herself out of.",
+        "listener_state": "Wants Marc to act; wary."
+      },
+      {
+        "n": 10,
+        "what_happens": "Cora drives her heel into Merida's back and hisses \"You'll pay for that at the ball.\"",
+        "underlying_emotion": "Pain swallowed in silence; fear of the ball.",
+        "listener_state": "Dread of what Cora is planning."
+      },
+      {
+        "n": 11,
+        "what_happens": "Cora boards up the window — \"No moon for you in my house.\" — and Merida prays to bare planks for the rest of the month; nobody answers.",
+        "underlying_emotion": "Despair; abandoned even by the Goddess.",
+        "listener_state": "Grief; wants the moon to answer her."
+      },
+      {
+        "n": 12,
+        "what_happens": "On her last night she overhears Cora crying to her mother that the Goddess might tie Marc to \"the Cooper runt\" tomorrow; Merida realises Cora is afraid of her.",
+        "underlying_emotion": "Small, warm, terrifying hope.",
+        "listener_state": "Hope rising alongside dread; expects the ball to decide it."
+      },
+      {
+        "n": 13,
+        "what_happens": "Sent home, her mother works paste into her scar without meeting her eyes: \"Hide it tonight,\" she said. \"That's all you're for.\" Merida keeps her secret and her rule: \"Never let them see you hope.\"",
+        "underlying_emotion": "Hope hidden behind a lifetime of self-protection.",
+        "listener_state": "Anticipation and dread of the ball."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "Marc Harris, future Beta and her mate, drawn by her scent",
+      "beat": 3,
+      "position": "3 of 13 (0.23)",
+      "quote": "And Marc turned his head."
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": ""
+    },
+    "promises": [
+      {
+        "claim": "PS: her father gave her away like trash, preferring to make her another girl's servant over kneeling to apologise.",
+        "reading": "invented and harmless",
+        "bible_point": "§2 Cora (Nightshade) and Alpha Aiden (ch 1); the Nightshade servitude is not in the bible; father's disowning is ch 3"
+      },
+      {
+        "claim": "PS: the most powerful Alpha in the world announced he was coming back to marry her.",
+        "reading": "given in the first episodes",
+        "bible_point": "§7 payoff 2; base scene 6 (wife in two days) and scenes 11–13 (he comes to her father's estate)"
+      },
+      {
+        "claim": "PS: her father's view of her changed once the Alpha announced the marriage (\"Funny how that changed\").",
+        "reading": "contradicted",
+        "bible_point": "§2 Gabriel Cooper ch 2–3 (beats her, locks her in the poultry shed, disowns and banishes her); the family's later wish for a son from the marriage is §5 secret 7 (ch 7)"
+      },
+      {
+        "claim": "Marc, her mate, is drawn to her scent and turned his head for her in front of the Academy.",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1 (Marc sees her, his wolf knows her, and he rejects her); §2 Merida ch 1"
+      },
+      {
+        "claim": "Cora fears the Goddess will tie Marc to Merida at the ball.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 1 (Marc is her mate and rejects her); base scene 3"
+      },
+      {
+        "claim": "Her prayer \"Moon Goddess, let one thing in me be mine.\" and Cora's \"There's nothing in you.\" point at something inside her.",
+        "reading": "held back",
+        "bible_point": "§5 secret 1 (her wolf: voice at ch 6, revealed ch 58); §2 Merida ch 2 (the scar as the one thing hers to control)"
+      },
+      {
+        "claim": "Cursed at sixteen, the crescent burned into her shoulder; the golden girl became the pack's disgrace.",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 world rules (ch 1); §2 Merida (ch 1)"
+      },
+      {
+        "claim": "Her scent/heat has betrayed her for seven years.",
+        "reading": "given in the first episodes",
+        "bible_point": "§1 (wild pheromones); base scene 4"
+      },
+      {
+        "claim": "Her scar is something she does not like to talk about.",
+        "reading": "held back",
+        "bible_point": "§5 secret 13 (Academy assault, ch 14)"
+      },
+      {
+        "claim": "Her mother treats the scar like a stain and says \"That's all you're for.\"",
+        "reading": "held back",
+        "bible_point": "§5 secret 4 (Margaret cares more than she shows)"
+      },
+      {
+        "claim": "Her father threatens her life if the rag comes off: \"Or you'll never cost me anything again.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "base scene 7 (father threatens her life); §2 Gabriel ch 8"
+      }
+    ]
+  },
+  {
+    "code": "RCPI9397",
+    "ps_that_ran": "ps2",
+    "ps_text": "Have you ever attended your own funeral? I have. I lay on a stone slab while my family laughed at my ugly face, my mate rejected me, and my father crushed my fingers beneath his boot. All because the Moon Goddess had cursed me with a body that couldn't summon a wolf.\nAnd in Lunarstone, that was enough to sentence a living girl to death.",
+    "handover": {
+      "q1_last_sentence": "No one was coming for me.",
+      "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+      "base_scene": 4,
+      "note": "Partway into scene 4. The script opens with a production note (\"Produce the base as a separate asset\"); the PS 2 block carries a bridge line. The opening relocates base scenes 1–4 from the ballroom into a funeral (the Law of Closing) in the Hall of Rest beside the ball: the family's veil order and Gerry's \"slut\" (scene 1), the mourners' mockery and Cora (scene 2), Marc's rejection and the veil torn off (scene 3), and the boot on her hand, the pheromone surge and her father dragging her to the doors (scene 4) all happen at her bier, so they are counted as the writer's own text. The base's own wording resumes at the arrival of Darian's scent inside scene 4, lightly edited (\"in the doorway, just beyond my mother and the last flame\"; \"iron double doors\"), and scene 5 is edited to place Darian at the Hall of Rest on his way to the ball. Read the other way, the family at the bier is scene 1 retold and the handover would fall at scene 1."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Elder Hollis reads the Law of Closing over Merida's body — \"Let her be mourned as the dead are mourned. Let her name be taken back.\" — \"And I was still breathing.\"",
+        "underlying_emotion": "Cold, numb dread at being declared dead alive.",
+        "listener_state": "Shock and fascination; hooked by a living girl at her own funeral."
+      },
+      {
+        "n": 2,
+        "what_happens": "She lies on the stone in a borrowed burial dress, washed like the dead, veiled from brow to chin, her violet eyes open beneath where no one can see.",
+        "underlying_emotion": "Trapped stillness; a hidden, watching self.",
+        "listener_state": "Claustrophobic horror; wants her to move."
+      },
+      {
+        "n": 3,
+        "what_happens": "Backstory: her wolf never woke at sixteen; a crescent brand appeared, the Elders declared her cursed, the Academy gave her a scar she never talks about; seven years and nothing stirred.",
+        "underlying_emotion": "Resigned grief.",
+        "listener_state": "Sympathy; learns the rules of her doom."
+      },
+      {
+        "n": 4,
+        "what_happens": "The Closing makes her a slave: at dawn a cart takes her to Lunarstable, the breeding stables, to bear werewolf soldiers she may never hold; it falls on the night of the Lunar Ball.",
+        "underlying_emotion": "Horror at a fate worse than death.",
+        "listener_state": "Outrage; a clock is set for dawn."
+      },
+      {
+        "n": 5,
+        "what_happens": "The law's last line — \"Unless a living wolf stand and claim her as his own before the last flame is out.\" — and Marc Harris's whispered promise behind the Academy well: \"Just lie still and wait for me.\"",
+        "underlying_emotion": "Clinging hope.",
+        "listener_state": "Hope, with suspicion; waits for the claim."
+      },
+      {
+        "n": 6,
+        "what_happens": "Her family come to the bier: her father orders the veil to stay so no one calls the face a Cooper's; her mother says \"After tonight, no one will remember her.\"; Gerry and her sisters mock her smell and Gerry hisses \"Keep your pheromones in tonight, slut.\"",
+        "underlying_emotion": "Erased by her own family; fear of her scent.",
+        "listener_state": "Anger at the family; dreads the scent escaping."
+      },
+      {
+        "n": 7,
+        "what_happens": "The iron doors open and a hundred mourners and Ball guests file past laying candles; the Elder snuffs a flame for each year as they mock her: \"Rest easy, runt.\"",
+        "underlying_emotion": "Humiliation under a countdown.",
+        "listener_state": "Tension rising with each candle; where is Marc?"
+      },
+      {
+        "n": 8,
+        "what_happens": "Her father's eulogy lifts her for one second — \"was the pride of this family\" — then: \"She died at sixteen,\" and tomorrow \"it\" goes to Lunarstable.",
+        "underlying_emotion": "A moment's hope, crushed by her father's rejection.",
+        "listener_state": "Fury at the father."
+      },
+      {
+        "n": 9,
+        "what_happens": "Marc has not come. Cora of the Nightshade Clan lays a poisonous nightshade flower on her heart: \"You poisoned everything you ever touched.\"",
+        "underlying_emotion": "Anxiety and swallowed hurt.",
+        "listener_state": "Worry that Marc is not coming; hatred of Cora."
+      },
+      {
+        "n": 10,
+        "what_happens": "Merida speaks aloud — \"I'm still breathing, Cora,\" — and the hall gasps; her father presses on her brand: \"One more word,\" he breathed, \"and I'll make the Closing true.\"",
+        "underlying_emotion": "A spark of defiance, met with a death threat.",
+        "listener_state": "Cheers her defiance, then fear for her life."
+      },
+      {
+        "n": 11,
+        "what_happens": "Marc steps up beside the bier before the last candle; she turns her fingers toward him, smiling under the veil.",
+        "underlying_emotion": "Relief and joy.",
+        "listener_state": "Hope, tinged with suspicion."
+      },
+      {
+        "n": 12,
+        "what_happens": "Marc releases the bond instead and whispers that the promise was a leash to keep her from running — Cora's bet; he rejects her with the formula, chooses Cora, and snuffs the sixth candle himself.",
+        "underlying_emotion": "Devastating betrayal; the last line of hope cut.",
+        "listener_state": "Outrage at Marc and Cora; wants someone else to claim her."
+      },
+      {
+        "n": 13,
+        "what_happens": "Cora tears the veil to pieces and exposes the scar; \"even the Moon Goddess can't stand to look at you\"; the pack, the guests, her sisters and Gerry laugh.",
+        "underlying_emotion": "Naked shame.",
+        "listener_state": "Pain; wants Cora and the crowd punished."
+      },
+      {
+        "n": 14,
+        "what_happens": "She reaches for a scrap of the veil and her father's boot crushes her hand: \"Can't you even die without shaming this family?\" He pins her to the bier.",
+        "underlying_emotion": "Agony; held down by her own father.",
+        "listener_state": "Horror; wants rescue."
+      },
+      {
+        "n": 15,
+        "what_happens": "Her mother lights the last candle with shaking hands; the flame leans sideways toward the open doors though the courtyard air is perfectly still.",
+        "underlying_emotion": "Merida notes something strange without hope.",
+        "listener_state": "Intrigue; something is coming from outside."
+      },
+      {
+        "n": 16,
+        "what_happens": "She stops fighting and waits for something inside her to answer; nothing does. \"Not with a wolf. With a candle.\"",
+        "underlying_emotion": "Surrender and despair.",
+        "listener_state": "Grief; aches for a reversal."
+      },
+      {
+        "n": 17,
+        "what_happens": "Choking on the smoke, her pheromones surge; every male turns, mates drag partners back; \"By the Goddess, at her own funeral?\" Her father: \"The dead,\" he snarled, \"don't do that.\"",
+        "underlying_emotion": "Helpless shame at her body.",
+        "listener_state": "Mortified for her; tension peaks."
+      },
+      {
+        "n": 18,
+        "what_happens": "The Elder orders the dead carried out; her mother carries the leaning flame toward the doors and her father drags her off the bier across the floor toward the threshold, where the last flame will be snuffed. \"No one was coming for me.\"",
+        "underlying_emotion": "Total hopelessness.",
+        "listener_state": "Desperate for someone to come; primed for an arrival."
+      }
+    ],
+    "opening_turn": {
+      "present": false,
+      "who": "none. Nearest: Marc arrives before the last candle as if to claim her (beat 11) but has come to reject her; the last flame leans toward the open doors (beat 15), toward something outside rather than toward Merida.",
+      "beat": null,
+      "position": "",
+      "quote": ""
+    },
+    "hero_in_the_opening": {
+      "role": "absent",
+      "quote": ""
+    },
+    "promises": [
+      {
+        "claim": "PS: she attended her own funeral, lying on a stone slab.",
+        "reading": "invented and harmless",
+        "bible_point": "§6 Ep 1 (the show's first episode is the Lunar Ball itself; no funeral or Law of Closing exists in the bible)"
+      },
+      {
+        "claim": "PS: her family laughed, her mate rejected her, her father crushed her fingers beneath his boot.",
+        "reading": "given in the first episodes",
+        "bible_point": "§2 Merida ch 1; §6 Ep 1; base scenes 3–4"
+      },
+      {
+        "claim": "PS: the Moon Goddess cursed her with a body that couldn't summon a wolf.",
+        "reading": "given in the first episodes",
+        "bible_point": "§4 world rules (ch 1); the reversal is held back: §4 (the Moon Goddess chose Merida, ch 70), §5 secrets 1 and 48"
+      },
+      {
+        "claim": "The Law of Closing: after seven years without a wolf, a cursed girl is mourned as dead, her name taken back, and sent as a slave to the Lunarstable breeding stables at dawn.",
+        "reading": "invented and harmless",
+        "bible_point": "§4 world rules (no such law); nearest: her father disowns and expels her from the pack, §2 Merida ch 3; her family wants a son from the marriage, §5 secret 7"
+      },
+      {
+        "claim": "A living wolf may stand and claim her before the last flame is out.",
+        "reading": "given in the first episodes",
+        "bible_point": "§7 payoff 1–2; base scene 6 (\"She belongs to me now.\")"
+      },
+      {
+        "claim": "Marc felt the mate pull and told the Elders; everyone knew he was bound to the cursed girl; his promise was a leash arranged with Cora and her father.",
+        "reading": "invented and harmless",
+        "bible_point": "§2 Merida ch 1 and §6 Ep 1 (she knows Marc is her mate; he rejects her publicly)"
+      },
+      {
+        "claim": "Marc rejects her and chooses Cora.",
+        "reading": "given in the first episodes",
+        "bible_point": "base scene 3; §2 Merida ch 1"
+      },
+      {
+        "claim": "Her father threatens to make her death real: \"and I'll make the Closing true.\"",
+        "reading": "given in the first episodes",
+        "bible_point": "base scene 7 (father threatens her life); §2 Gabriel ch 8"
+      },
+      {
+        "claim": "Her scar came from the Academy and will not heal; she never talks about it.",
+        "reading": "held back",
+        "bible_point": "§5 secret 13 (Academy assault, ch 14); §5 secret 3 (she keeps it from healing, ch 2)"
+      },
+      {
+        "claim": "Her mother has not looked at her in seven years, but her hands shake lighting the last flame.",
+        "reading": "held back",
+        "bible_point": "§5 secret 4 (Margaret cares more than she shows)"
+      },
+      {
+        "claim": "The last flame leans toward the open doors as if something outside drew breath.",
+        "reading": "given in the first episodes",
+        "bible_point": "base scene 4 (Darian's arrival)"
+      },
+      {
+        "claim": "She waits for something inside her to answer and nothing does.",
+        "reading": "held back",
+        "bible_point": "§5 secret 1 (her wolf: voice at ch 6, revealed ch 58)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,505 @@
+[
+  {
+    "code": "RCPI9203",
+    "ps_that_ran": "ps2",
+    "ps_text": "I was the kind of girl Alphas wouldn't even touch with their boots. A scarred, wolfless freak whose own family treated her worse than a filthy stray dog. My fated mate rejected me in front of hundreds of wolves, my sister exposed my ugly face, and my father crushed my hand beneath his heel.\nBut then the most powerful Alpha alive walked into that hall.\nEvery beautiful she-wolf was practically begging to warm his bed. Yet his golden eyes locked on me.\nAnd what he said next made my entire family wish I were dead.\nBut before he walked into my life and turned my family's world upside down, something horrifying was happening on his own land.",
+    "handover": {
+      "q1_last_sentence": "They could make me chisel stone, but they couldn't make me chisel the moon.",
+      "base_first_sentence": "On the night of the blood moon, daughters from every pack filled the moon hall in silk and jewels.",
+      "base_scene": 1,
+      "note": "The story body is labelled 'Base:' but opens with the writer's own setup (council chamber, prophecy stone, chisel, Cora and Marc behind the hedge). From the blood-moon night the script follows base scenes 1-4 in order by situation, retold inside the writer's world: scene 1 (veiled at the doors, father orders the face kept covered, mother keeps Monique away from her, Monique sneers), scene 2 (guests whisper, Marc beside Cora), scene 3 (Marc's rejection under the blood moon, rag ripped off - by Monique, not Cora - she crawls for it), scene 4 (father's heel breaks her hand, Heat bursts because Monique spilled the brew, she is dragged to the doors). The event is a Blood Moon Gathering at Gabriel Cooper's moon hall, not the Lunar Ball. The base's own wording resumes partway into scene 4 at 'But then something happened that I will never forget for as long as I live.' Writer threads carry into the base: the prophecy stone ('The wrong daughter'; Monique: 'That stone was carved for me'), Randalf's promise of 'the Goddess's chosen', and scene 7's family confrontation moved from the car to the emptied moon hall."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Council chamber at Mystic Fury: a fourth werewolf is found on the eastern border \"with his chest torn open and his heart gone\"; the elders say the packs doubt the next King can protect them and ask why he has no Luna.",
+        "underlying_emotion": "Darian stands silent by the window under the elders' pressure; the elders are alarmed.",
+        "listener_state": "Dread at an unknown heart-taking killer; curiosity about the heir under pressure."
+      },
+      {
+        "n": 2,
+        "what_happens": "Without consulting Darian, Randalf orders the messenger to announce that under the blood moon, at Beta Gabriel Cooper's moon hall, Darian will choose his bride. Darian: \"You've put me up for sale in a meat market\" Randalf: \"Come home with a wife.\"",
+        "underlying_emotion": "Darian's quiet, contained resentment; his father's cold command.",
+        "listener_state": "Anticipation of a bride contest; sees the hero is an unwilling prize."
+      },
+      {
+        "n": 3,
+        "what_happens": "At the Cooper table Gabriel reads the announcement; the family recalls the prophecy carved in their moon hall: \"When the moon bleeds over Lunarstone, the Beta's marked daughter will be chosen above every she-wolf beneath it.\" Gabriel smiles at Monique, whose wrist birthmark he calls the Goddess's kiss; the family celebrates.",
+        "underlying_emotion": "The family's greedy triumph; Gabriel's pride in Monique.",
+        "listener_state": "Expectation that the prophecy points to someone else; wants to know who is overlooked."
+      },
+      {
+        "n": 4,
+        "what_happens": "\"Nobody looked at me.\" Merida stands at the sideboard with a wine jug, barred from the family table for seven years; a crescent scar marks her shoulder too; at sixteen her wolf never came, the Lunar Curse burned the mark, and the golden girl became a disgrace.",
+        "underlying_emotion": "Merida's numb, long-practised exclusion over old grief at a lost place in her father's love.",
+        "listener_state": "Pity; recognition that she also bears a mark, so the prophecy might be hers."
+      },
+      {
+        "n": 5,
+        "what_happens": "At midnight she covers the prophecy stone with silk; the stone that warms for every Lunarstone wolf has stayed cold for her, but silver letters form under her palm on the blank band: \"The one they hide is the one the moon keeps.\" She touches the rag over her face.",
+        "underlying_emotion": "Shock and a startled, half-believing awe.",
+        "listener_state": "Thrill that the moon has singled her out; wants the line seen by everyone."
+      },
+      {
+        "n": 6,
+        "what_happens": "At breakfast she says \"The prophecy has another line.\" Gabriel drags her to the stone; in sunlight the band is blank. Monique calls her a liar; her mother tightens the rag and says \"There will never be a prophecy for a disgusting freak like you\"; Gerry twists her arm; Gabriel orders the rag kept on.",
+        "underlying_emotion": "Hope crushed into humiliation; she flinches and stays silent.",
+        "listener_state": "Indignation at the family; frustration that the proof vanished."
+      },
+      {
+        "n": 7,
+        "what_happens": "That night Gabriel hands her a chisel and mallet and makes her cut away the line; the words glow under each cut but only she can see them; Gerry orders \"Deeper\"; she gouges the whole band until her palms bleed.",
+        "underlying_emotion": "Anguish at being forced to destroy the one thing that named her.",
+        "listener_state": "Outrage and ache; holds the secret that only she can see the words."
+      },
+      {
+        "n": 8,
+        "what_happens": "Gerry locks her in the root cellar; she opens her fist on a chip of the stone she secretly saved, a curve of the first letter still on it, and hides it in a crack in the wall.",
+        "underlying_emotion": "Quiet, private defiance.",
+        "listener_state": "Relief that a piece of the promise survives; expects the chip to matter later."
+      },
+      {
+        "n": 9,
+        "what_happens": "Working among arriving envoys, she sees Alpha Aiden bring Cora, her Academy tormentor, to be presented to Darian; Gabriel's smile tightens because Cora outranks Monique.",
+        "underlying_emotion": "Merida keeps her eyes down, wary of her old tormentor.",
+        "listener_state": "Senses the bride contest tightening and a rival entering."
+      },
+      {
+        "n": 10,
+        "what_happens": "Behind a hedge she overhears Cora: \"unless you claim me first\", and Marc Harris: \"Not while the bond stands.\" Marc, rumoured at the Academy to be her mate, sees her and walks away.",
+        "underlying_emotion": "Confusion and a faint, unwanted stir of hope.",
+        "listener_state": "Intrigue: is Merida the bond Marc means; suspicion of what he plans."
+      },
+      {
+        "n": 11,
+        "what_happens": "Back in the cellar she reasons through the mating law (a rejection must be spoken under the moon before witnesses) and wonders why Marc told Cora and never her, then forces herself to stop hoping.",
+        "underlying_emotion": "Guarded longing pushed down by seven years of self-denial.",
+        "listener_state": "Wants the answer; fears a public rejection is being prepared."
+      },
+      {
+        "n": 12,
+        "what_happens": "She sees Marc leave her father's study with Gabriel's hand on his shoulder, the way he used to touch her when she was his favourite.",
+        "underlying_emotion": "Unease and a sting of old loss.",
+        "listener_state": "Suspicion that her father and Marc are arranging something against her."
+      },
+      {
+        "n": 13,
+        "what_happens": "The kitchen smells of her mother's bitter brew for her Heat, which worsens under a blood moon and can only be dulled by half; tomorrow she will be among Alphas at her most vulnerable; still she hopes the blood moon will show the hidden line. \"They could make me chisel stone, but they couldn't make me chisel the moon.\"",
+        "underlying_emotion": "Fear of exposure held against stubborn hope.",
+        "listener_state": "Dread of the Heat at the gathering, alongside hope for vindication under the blood moon."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "The prophecy stone / the moon: silver letters appear under Merida's palm",
+      "beat": 5,
+      "position": "5 of 13 (0.38)",
+      "quote": "Silver letters suddenly formed beneath my fingers. The one they hide is the one the moon keeps."
+    },
+    "hero_in_the_opening": {
+      "role": "hope",
+      "quote": "Darian Oaksmith, the future king, will choose his bride, and the Moon Goddess's chosen will be his."
+    },
+    "promises": [
+      {
+        "claim": "PS: her fated mate rejected her in front of hundreds of wolves",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 1 (ch 1): Marc's rejection; 4. rule: a mate is rejected by a spoken formula (ch 1)"
+      },
+      {
+        "claim": "PS: her sister exposed her face",
+        "reading": "contradicted",
+        "bible_point": "6. Ep 1 (ch 1): Cora rips off the veil (the script itself has Monique do it)"
+      },
+      {
+        "claim": "PS: her father crushed her hand beneath his heel",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 1 (ch 1); base scene 4"
+      },
+      {
+        "claim": "PS: the most powerful Alpha alive walked in and his golden eyes locked on her",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 1 (ch 1); 7. payoff 1"
+      },
+      {
+        "claim": "PS: what he said next made her entire family wish she were dead",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 2-3 (ch 2-3): father slaps and disowns her; 7. payoff 3 and 8 (ch 8: family vows to finish her)"
+      },
+      {
+        "claim": "PS + opening: something horrifying is happening on Darian's land - a killer tearing out werewolves' hearts, four dead",
+        "reading": "given in the first episodes",
+        "bible_point": "5. secret 5 (first hint ch 5, another body heart taken; answered ch 41: a vampire); 6. Ep 5"
+      },
+      {
+        "claim": "Darian's father orders him to come home with a wife",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 2 (ch 2): 'I gave you an ultimatum: leave this ball with a wife.'"
+      },
+      {
+        "claim": "The elders push for a Luna and propose the bride gathering",
+        "reading": "invented and harmless",
+        "bible_point": "6. Ep 5 (ch 5): the Council of Elders opposes the match"
+      },
+      {
+        "claim": "The bride selection is a Blood Moon Gathering at Gabriel Cooper's moon hall, not the Lunar Ball",
+        "reading": "contradicted",
+        "bible_point": "4. rule: mates are found by scent at the Lunar Ball (ch 1); 6. Ep 1"
+      },
+      {
+        "claim": "A prophecy stone foretells the Beta's marked daughter will be chosen; a hidden line says 'The one they hide is the one the moon keeps' - the moon has chosen Merida",
+        "reading": "held back",
+        "bible_point": "5. secrets 1 and 27 (ch 58 she has a wolf; ch 70 the Moon Goddess chose her as the Wolf Queen's host); the stone itself is not in the bible"
+      },
+      {
+        "claim": "Monique has a wolf-shaped birthmark called the Goddess's kiss and is the family's chosen daughter",
+        "reading": "invented and harmless",
+        "bible_point": "2. cast: Cooper family"
+      },
+      {
+        "claim": "At sixteen her wolf never came and the Lunar Curse burned a crescent mark; she went from golden girl to disgrace",
+        "reading": "given in the first episodes",
+        "bible_point": "4. rule: the Lunar Curse brands a crescent and takes her wolf (ch 1)"
+      },
+      {
+        "claim": "No one knows how she got her scar",
+        "reading": "held back",
+        "bible_point": "5. secret 13 (ch 14: an attempted assault at the Academy, revealed to the listener)"
+      },
+      {
+        "claim": "Her Heat comes with the full moon, worse under a blood moon; her mother's brew dulls her scent only by half; Lunarstone wolves are Healers",
+        "reading": "held back",
+        "bible_point": "4. rules: Heat and the bitter brew cutting scent by half (ch 48); Lunarstone the Healers (ch 6)"
+      },
+      {
+        "claim": "Marc's bond to Merida is real and he must break it before witnesses to claim Cora",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 1 (ch 1); 4. rule: rejection by spoken formula (ch 1)"
+      },
+      {
+        "claim": "Her father and Marc are arranging something together",
+        "reading": "invented and harmless",
+        "bible_point": "not in the bible"
+      },
+      {
+        "claim": "She secretly keeps a chip of the stone bearing part of the hidden line",
+        "reading": "invented and harmless",
+        "bible_point": "not in the bible; nothing pays it off"
+      }
+    ]
+  },
+  {
+    "code": "RCPI9328",
+    "ps_that_ran": "ps1",
+    "ps_text": "Alpha Darian had rejected every she-wolf who claimed to be his fated mate. Eventually, he stopped believing destiny existed at all.\nSo when his father and the Elders demanded he leave the Lunar Ball with a political bride to stop the bleeding of a failing territory, he accepted.\nThen one impossible scent made his wolf stake a claim on someone else.\nAnd, for the first time in twenty-seven years, Darian found himself hunting for destiny instead of running from it. Somewhere inside the ballroom, the wolfless girl carrying that impossible scent had no idea the strongest Alpha in the werewolf world had already started searching for her.",
+    "handover": {
+      "q1_last_sentence": "He had no idea that, after years of silence about fated mates, his wolf was finally about to wake.",
+      "base_first_sentence": "At that very moment, I was standing beneath those chandeliers with a rag tied over my face, and the whole of Lunarstone was calling me a liar.",
+      "base_scene": 1,
+      "note": "The opening is Darian's prelude only (his disbelief in fated mates and the car ride to Lunarstone). From the ballroom the script follows base scenes 1-4 in order, retold in the writer's words with additions: scene 1 (rag, mother: 'Cover the scar', father: 'That rag stays on', mother: let the pack think she wandered in alone, Gerry's threat), scene 2 (a long added backstory of Marc's kindness and promise; she finds Marc with Cora), scene 3 (she confronts him; he denies the promise, speaks the rejection formula, names Cora; Marc, not Cora, rips the rag; she drops to her knees), scene 4 from 'That was when the black boot came down on my hand.', where the base's wording largely resumes. Writer additions threaded into the retold base: the crowd calls her a liar (echoing Darian's 'liar number one hundred and one'), the scar's claw origin in an Academy restroom, Grandmother Veronica named. The topsheet says the rework removes the mate bond between Merida and Marc, yet Marc still speaks the formal rejection 'as my mate'."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "Merida, narrating, says even a street-scrubbing wolfless girl knew Alpha Darian's name, but it was long before she learned why he no longer believed a she-wolf. Darian's record: never lost a fight by sixteen, heir to the Werewolf throne by twenty-seven; he holds that the Moon Goddess, destiny and fated mates are \"fabricated stories.\"",
+        "underlying_emotion": "Darian's hard certainty in power, built over a belief he once held.",
+        "listener_state": "Intrigue at why he stopped believing; awe at how formidable he is."
+      },
+      {
+        "n": 2,
+        "what_happens": "A parade of she-wolves claim to be his fated mate: a fake prophecy bought from a rogue witch, staged bond encounters, a self-arranged attack, a shaman's ritual; each is exposed and removed. \"His wolf, Rhovan, never once stirred for any of them.\"",
+        "underlying_emotion": "Darian's contempt and settled cynicism.",
+        "listener_state": "Amused intrigue; senses a real mate will shatter his certainty."
+      },
+      {
+        "n": 3,
+        "what_happens": "He treats she-wolves as temporary and beds them freely; he ignores Jeffery's years of urging him to take a Luna; year after year Rhovan gives him nothing.",
+        "underlying_emotion": "Cold detachment over a buried emptiness.",
+        "listener_state": "Anticipation: waiting for the silent wolf to finally stir."
+      },
+      {
+        "n": 4,
+        "what_happens": "In the black car Jeffery relays his father's mind-linked message: \"Find a wife by the end of the Lunar Ball.\" Darian: \"That's not a message. It's a sentence.\"",
+        "underlying_emotion": "Dry resentment and resignation.",
+        "listener_state": "Stakes set for the ball; enjoys the banter."
+      },
+      {
+        "n": 5,
+        "what_happens": "Darian decides a wife is a treaty with a border pack's daughter, done before midnight; when Jeffery asks about a woman swearing she is his fated mate, he laughs: \"Then she'll be liar number one hundred and one. And she still won't be the woman I marry.\"",
+        "underlying_emotion": "Mocking confidence.",
+        "listener_state": "Dramatic irony: expects him to be proved wrong."
+      },
+      {
+        "n": 6,
+        "what_happens": "Out of habit he reaches inward for his wolf, \"much like running his thumb over a scar that had never quite healed\"; Rhovan stays silent.",
+        "underlying_emotion": "A hidden ache, hollowness where his wolf should answer.",
+        "listener_state": "Tenderness toward him; longing for the wolf to answer."
+      },
+      {
+        "n": 7,
+        "what_happens": "The car rounds the last bend and Lunarstone's Grand Ballroom glows below. \"He had no idea that, after years of silence about fated mates, his wolf was finally about to wake.\"",
+        "underlying_emotion": "Darian's indifference to what waits inside.",
+        "listener_state": "Anticipation of the meeting and of the wolf waking."
+      }
+    ],
+    "opening_turn": {
+      "present": false,
+      "who": "",
+      "beat": null,
+      "position": "",
+      "quote": ""
+    },
+    "hero_in_the_opening": {
+      "role": "both",
+      "quote": "Then she'll be liar number one hundred and one. And she still won't be the woman I marry."
+    },
+    "promises": [
+      {
+        "claim": "PS + opening: Darian rejected every she-wolf who claimed to be his fated mate and stopped believing destiny exists",
+        "reading": "invented and harmless",
+        "bible_point": "7. payoff 18 (ch 18: Darian has never had a mate or wife); the claimants are not in the bible"
+      },
+      {
+        "claim": "PS: his father and the Elders demanded he leave the Lunar Ball with a political bride",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 2 (ch 2) father's ultimatum; Ep 5 (ch 5) Oscar's political reason; but the Council of Elders opposes the match (ch 5)"
+      },
+      {
+        "claim": "PS: the bride is needed to stop the bleeding of a failing territory",
+        "reading": "invented and harmless",
+        "bible_point": "6. Ep 5 (ch 5): the stated reason is avoiding civil war among the royal packs"
+      },
+      {
+        "claim": "PS + opening: one impossible scent makes his wolf stake a claim; his wolf is about to wake",
+        "reading": "given in the first episodes",
+        "bible_point": "5. secret 2 (ch 2: 'Recognition. Possession. Mine.')"
+      },
+      {
+        "claim": "PS: for the first time Darian hunts for destiny instead of running from it",
+        "reading": "contradicted",
+        "bible_point": "7. payoffs 11 and 28 (ch 11, 28: Rhovan names her mate, Darian refuses to hear it); 5. secret 2 (accepts privately only ch 55-56)"
+      },
+      {
+        "claim": "PS: the wolfless girl with the scent does not know the strongest Alpha is searching for her",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 1-2 (ch 1-2)"
+      },
+      {
+        "claim": "Darian is undefeated, the most powerful Alpha, heir to the Werewolf throne at twenty-seven",
+        "reading": "given in the first episodes",
+        "bible_point": "4. rule: Darian is the next King (ch 25); 6. Ep 1 (ch 1) 'The future King of Werewolves'"
+      },
+      {
+        "claim": "Rhovan has been silent for years, never stirring for any she-wolf",
+        "reading": "invented and harmless",
+        "bible_point": "4. rule: wolves speak with their own wolf (ch 6)"
+      },
+      {
+        "claim": "Darian takes women to bed freely with no promises",
+        "reading": "invented and harmless",
+        "bible_point": "not in the bible"
+      },
+      {
+        "claim": "Jeffery is his Beta and has urged him for years to take a Luna",
+        "reading": "invented and harmless",
+        "bible_point": "2. cast: Darian's inner circle (Jeffery)"
+      },
+      {
+        "claim": "Darian means the marriage as a treaty, nothing more",
+        "reading": "given in the first episodes",
+        "bible_point": "5. secret 6 (ch 5 political reason; ch 23 smokescreen; ch 50, 54 a pawn to be sacrificed)"
+      }
+    ]
+  },
+  {
+    "code": "RCPI8929",
+    "ps_that_ran": "ps3",
+    "ps_text": "The future Werewolf King had one rule: he would never kneel before another living soul. Not for his father. Not even for the Moon Goddess herself. So imagine his fury when a Seer told him he'd one day bow at a woman's feet.\nMeanwhile, the woman fate had chosen for him didn't even have the right to stand up for her",
+    "handover": {
+      "q1_last_sentence": "Darian felt nothing. No anticipation. No joy.",
+      "base_first_sentence": "But in the Lunarstone Pack house…",
+      "base_scene": 1,
+      "note": "Third-person narration throughout. From the night of the Lunar Ball the script follows base scenes 1-4 in order, retold in the writer's words: scene 1 (the house prepares, mother throws Merida the rag in the attic, father orders it kept on, mother: 'Nobody needs to know you came with us', Gerry's pheromone jibe), scene 2 (girls mock the rag at the ballroom doors; she sees Marc's hand on Cora's back), scene 3 opens on the base's own first line 'Marc?' (Marc denies the promise and casts her off; Cora lifts the rag; she crawls for it), scene 4 (her father's boot grinds her hand; base wording resumes partway, with a stray first-person 'my father's' left in a third-person line). Scene 4 is extended: Gabriel marches her to apologise to Cora and Marc, then Darian's arrival is told from outside on the steps, where the Seer's words 'You'll smell her first. And you will bow at her feet.' return before base scene 5. The writer's Seer thread carries into the base."
+    },
+    "beats": [
+      {
+        "n": 1,
+        "what_happens": "In the Lunarstone pack house Cora backhands Merida; to the pack she is \"The Cursed One\", starved, whipped, Cora's favourite toy. When she snarls back after a kick, Cora beats her harder; Merida spits blood at Cora's boots.",
+        "underlying_emotion": "Merida's defiance under pain and degradation.",
+        "listener_state": "Outrage at the abuse; admiration for her spark."
+      },
+      {
+        "n": 2,
+        "what_happens": "The narrator says that spit got her thrown into the catacombs and set fate moving: a prophecy older than the packs is waking, and \"her true fated mate bled for the first time.\"",
+        "underlying_emotion": "Merida unaware; the narration carries foreboding.",
+        "listener_state": "Intrigue and anticipation of a fated bond."
+      },
+      {
+        "n": 3,
+        "what_happens": "Darian, who takes orders from no one, stands in the Seer Selene's chamber uneasy; she demands his hand and slashes it with a knife.",
+        "underlying_emotion": "Irritation masking unease.",
+        "listener_state": "Shock; curiosity about the ritual."
+      },
+      {
+        "n": 4,
+        "what_happens": "Cora hauls Merida down into the old catacombs and the door slams; Merida curls up, cries, wants to die; the narrator says a prophecy about her is being cast and a bond forged.",
+        "underlying_emotion": "Despair.",
+        "listener_state": "Pity, held up by dramatic-irony hope."
+      },
+      {
+        "n": 5,
+        "what_happens": "Selene drips Darian's blood on the crystal ball and chants \"With blood I bind, with fate I play\"; in the catacombs Merida feels the stone humming and the same words echo through her bones. \"Something was waking. And somehow, it was inside her too.\"",
+        "underlying_emotion": "Fear turning into eerie awe.",
+        "listener_state": "Thrill: she is linked to him and to something powerful."
+      },
+      {
+        "n": 6,
+        "what_happens": "Darian says he came only because the Elders threatened his claim to the throne; Selene calls him terrified, says he is not the hero, \"But your mate is\", and \"She is a child of the Moon Goddess.\" Darian: \"Impossible.\"",
+        "underlying_emotion": "Defiance cracking into shock.",
+        "listener_state": "Excitement that the cursed girl is divine."
+      },
+      {
+        "n": 7,
+        "what_happens": "Merida limps deeper, drawn to a glowing chamber of runes and a black-stone mirror that shows a golden-eyed man; a voice not her own speaks through her: \"The Werewolf King is broken.\" / \"The Moon’s child will mend him… or end him.\" She collapses: \"Who was she, really?\"",
+        "underlying_emotion": "Terror and bewilderment.",
+        "listener_state": "Awe; stakes raised; wants her identity revealed."
+      },
+      {
+        "n": 8,
+        "what_happens": "Selene says she is hidden, her power locked behind a curse, \"the key\" to his \"lock\"; if she does not fall in love with him by the next blood moon the wolf world will burn; the orb shows blood-soaked paths and a fractured crown. Darian: \"Who is she?\"",
+        "underlying_emotion": "Darian's fury giving way to dread.",
+        "listener_state": "Urgency from a ticking clock; wants him to find her."
+      },
+      {
+        "n": 9,
+        "what_happens": "In the catacombs Merida asks who she is: a name she has no right to use, no wolf, parents who wish she had never been born, invisible; she feels a pull as if someone demands her name, but turns to Marc's promise and whispers his name \"like a prayer.\"",
+        "underlying_emotion": "Loneliness, clinging to the only kindness she remembers.",
+        "listener_state": "Ache; dramatic irony that she wants the wrong man."
+      },
+      {
+        "n": 10,
+        "what_happens": "Selene cannot give the name: \"You’ll smell her first,\"; \"you will bow at her feet.\" Darian shouts \"I bow to no one!\" and flees; she calls after him to pray the girl chooses him.",
+        "underlying_emotion": "Pride shaken; flight from fear.",
+        "listener_state": "Anticipation of the scent moment; enjoys his coming comeuppance."
+      },
+      {
+        "n": 11,
+        "what_happens": "Outside under a sliver of moon Darian thinks of a fragile, hidden girl who has to love him, and asks who she is.",
+        "underlying_emotion": "Uncertain longing.",
+        "listener_state": "Yearning for the two to meet."
+      },
+      {
+        "n": 12,
+        "what_happens": "For two weeks Merida hides in her attic or is the pack's punching bag; she whispers that her one hope is Marc taking her away; the Lunar Ball is a week off, and Marc's courtyard promise is recalled: \"When the night comes, I will stand before the whole pack and choose you. Scar, curse and all.\"",
+        "underlying_emotion": "Endurance pinned to a single hope.",
+        "listener_state": "Pity; dread that the promise will break."
+      },
+      {
+        "n": 13,
+        "what_happens": "Darian visits every allied pack for two weeks and returns empty-handed, whispering that the prophecy may be a cruel trick.",
+        "underlying_emotion": "Frustration and despair as time runs out.",
+        "listener_state": "Impatience: she is within reach and he cannot find her."
+      },
+      {
+        "n": 14,
+        "what_happens": "His father orders him to find a wife at the Lunar Ball or have one chosen for him; exhausted, Darian agrees while his father talks politics.",
+        "underlying_emotion": "Weary resignation over an inner storm.",
+        "listener_state": "Tension: will he settle for the wrong wife."
+      },
+      {
+        "n": 15,
+        "what_happens": "The narrator reveals his secret mate is hidden in the Lunarstone Pack, in the very house hosting the ball; two packs, the same date on their calendars. \"Darian felt nothing. No anticipation. No joy.\"",
+        "underlying_emotion": "Darian numb and closed off.",
+        "listener_state": "Dramatic irony; anticipation of the paths converging."
+      }
+    ],
+    "opening_turn": {
+      "present": true,
+      "who": "The Seer's blood-binding spell: the chant reaches Merida and something wakes inside her",
+      "beat": 5,
+      "position": "5 of 15 (0.33)",
+      "quote": "Something was waking. And somehow, it was inside her too."
+    },
+    "hero_in_the_opening": {
+      "role": "hope",
+      "quote": "She didn’t know it then, but fate was leading her toward a king."
+    },
+    "promises": [
+      {
+        "claim": "PS: the future Werewolf King has one rule, never to kneel before anyone",
+        "reading": "invented and harmless",
+        "bible_point": "6. Ep 1 (ch 1): the most dangerous man in the room; no one tells him no"
+      },
+      {
+        "claim": "PS + opening: a Seer tells him he will one day bow at a woman's feet",
+        "reading": "invented and harmless",
+        "bible_point": "not in the bible; no Seer appears in ch 1-100"
+      },
+      {
+        "claim": "PS: the woman fate chose for him has no right to stand up for herself",
+        "reading": "given in the first episodes",
+        "bible_point": "5. secret 2 (fated mate, first hint ch 2); 6. Ep 1-3"
+      },
+      {
+        "claim": "Cora beats and torments Merida as her toy; the pack starves and whips her",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 1 (ch 1): Cora of the Nightshade Clan rips off her veil and shoves her down"
+      },
+      {
+        "claim": "A Seer's blood spell binds a bond between Darian and Merida",
+        "reading": "contradicted",
+        "bible_point": "4. rule: mates are found by scent at the Lunar Ball (ch 1); 5. secret 2 (the bond is fated, recognised ch 2)"
+      },
+      {
+        "claim": "Merida is a child of the Moon Goddess, her power locked behind a curse",
+        "reading": "held back",
+        "bible_point": "5. secrets 1, 27, 48 (ch 58 she has a wolf; ch 70 the Moon Goddess chose her; ch 98 more to the curse)"
+      },
+      {
+        "claim": "A voice not her own speaks through her and something wakes inside her",
+        "reading": "held back",
+        "bible_point": "5. secret 1 (ch 6 the voice and surge at the banquet; revealed ch 58)"
+      },
+      {
+        "claim": "If she does not love him by the next blood moon the wolf world will burn; she will mend the King or end him",
+        "reading": "contradicted",
+        "bible_point": "5. secrets 6 and 17 (ch 19, 50, 54: he married her as a pawn to be sacrificed in a long plan)"
+      },
+      {
+        "claim": "He will smell her first",
+        "reading": "given in the first episodes",
+        "bible_point": "5. secret 2 (ch 2); 7. payoff 1"
+      },
+      {
+        "claim": "The Elders threatened to strip his claim to the throne unless he heard the prophecy",
+        "reading": "invented and harmless",
+        "bible_point": "6. Ep 5 (ch 5): the Council opposes the match"
+      },
+      {
+        "claim": "Her parents wish she had never been born; she has no right to her family name",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 2-3 (ch 2-3): slapped and disowned"
+      },
+      {
+        "claim": "Marc promised in the Academy courtyard to choose her at the Lunar Ball",
+        "reading": "given in the first episodes",
+        "bible_point": "base scene 2; 6. Ep 1 (ch 1)"
+      },
+      {
+        "claim": "Darian searched every allied pack for two weeks",
+        "reading": "invented and harmless",
+        "bible_point": "not in the bible"
+      },
+      {
+        "claim": "His father orders him to find a wife at the Lunar Ball or have one chosen",
+        "reading": "given in the first episodes",
+        "bible_point": "6. Ep 2 (ch 2): the ultimatum"
+      },
+      {
+        "claim": "His mate is hidden in the Lunarstone pack house, which hosts the Lunar Ball",
+        "reading": "invented and harmless",
+        "bible_point": "6. Ep 1 (ch 1): the Lunar Ball (host not stated)"
+      }
+    ]
+  }
+]

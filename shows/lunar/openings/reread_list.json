@@ -1,0 +1,242 @@
+{
+ "RCPI8825": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 6,
+  "resume_sentence": "That\u2019s when Marc\u2019s voice cut through the silence."
+ },
+ "RCPI8853": {
+  "group": "winner",
+  "reader_scene": 3,
+  "verbatim_from": 4,
+  "resume_sentence": "I should have felt shocked."
+ },
+ "RCPI8857": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "resume_sentence": "I should have felt shocked."
+ },
+ "RCPI8879": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI8880": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI8881": {
+  "group": "near-miss",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI8884": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI8900": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "resume_sentence": "I should have felt shocked."
+ },
+ "RCPI8906": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI8929": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "That\u2019s when Marc\u2019s voice cut through the silence."
+ },
+ "RCPI8982": {
+  "group": "loser",
+  "reader_scene": 3,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI8983": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9038": {
+  "group": "loser",
+  "reader_scene": 3,
+  "verbatim_from": 4,
+  "resume_sentence": "This was just the plight of a wolfess disgrace."
+ },
+ "RCPI9044": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9079": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9080": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9089": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9090": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9093": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9104": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9116": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9119": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "resume_sentence": "This was just the plight of a wolfess disgrace."
+ },
+ "RCPI9127": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ },
+ "RCPI9134": {
+  "group": "loser",
+  "reader_scene": 3,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9135": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9136": {
+  "group": "near-miss",
+  "reader_scene": 3,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9156": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9157": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9158": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9175": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "He had zero patience for the petty politics, for desperate Alphas trying to shove their daughters at him."
+ },
+ "RCPI9176": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "resume_sentence": "He thought that a wound that should have healed if I were a true wolf."
+ },
+ "RCPI9177": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "His wolf rumbled, unsettled."
+ },
+ "RCPI9203": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "He thought that a wound that should have healed if I were a true wolf."
+ },
+ "RCPI9204": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9205": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9232": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9233": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "resume_sentence": "I could sense that his eyes then moved to my scar, a jagged, brutal gash slicing down my left cheek."
+ },
+ "RCPI9328": {
+  "group": "near-miss",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "resume_sentence": "I should have felt shocked."
+ },
+ "RCPI9349": {
+  "group": "near-miss",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "resume_sentence": "I should have felt shocked."
+ },
+ "RCPI9397": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "resume_sentence": "Darian never liked the Lunar Ball."
+ }
+}

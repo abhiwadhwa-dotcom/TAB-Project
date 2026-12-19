@@ -1,0 +1,539 @@
+[
+ {
+  "code": "RCPI9177",
+  "ps_that_ran": "ps1",
+  "ps_text": "The future Werewolf King had the entire kingdom at his feet. Gorgeous she-wolves begged for a place in his bed.\nBut he chose me. A cursed, wolfless disgrace with a hideous scar, whose own father treated her worse than the chickens he locked her up with.\nWithout even touching me, Alpha Darian announced that I would become his wife in forty-eight hours.\nThen he disappeared. That night, my family threatened to murder me and lied that I'd escaped.\nBut they had forgotten one terrifying thing. An Alpha like Darian could smell what belonged to him.\nBut the lie about my escape was only the latest ugly secret hidden behind the respectable walls of the Cooper estate.",
+  "handover": {
+   "q1_last_sentence": "I could survive one more night.",
+   "base_first_sentence": "The next night, the Naming Feast filled my father's great hall.",
+   "base_scene": 1,
+   "note": "The base is retold in the writer's own setting: the Lunar Ball becomes the Naming Feast in the Cooper great hall. From this line the script follows base scenes 1-4 in order - arrival with the father enforcing the veil (scene 1), Cora present and Merida holding Marc's promise behind his chair (scene 2), Marc's public rejection in the base's formula, here with Gabriel tearing the veil off instead of Cora (scene 3), then the boot on her hand (scene 4). Writer additions carried into the retold scenes: the oath-cup deal broken by the spill, Gabriel's link order 'Prove she means nothing to you. Now.', Marc's reason 'A Beta can't be bound to a girl who can't hear her own pack.' The base's own wording resumes clearly at 'A new scent cut through the air.' Darian's side (scene 5) is rewritten to the feast and the border killings. The opening's first section is told in third person from Margaret's side before switching to Merida's first person."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Breakfast at the Cooper table, told from Margaret's side: the family talks and laughs mind to mind in the pack link about Merida while she pours the tea, veiled, hearing none of it.",
+    "underlying_emotion": "Merida: watchful fear, eyes on the tablecloth; Margaret: cool detachment as she watches her family mock her daughter.",
+    "listener_state": "Uneasy curiosity at the device - a whole family laughing silently at a girl who cannot hear it; wants to know why she is shut out."
+   },
+   {
+    "n": 2,
+    "what_happens": "Gabriel orders 'Kneel' in the link; Merida keeps pouring because she heard nothing; he strikes the pot out of her hands, she says she cannot hear him, he answers 'Then stop being deaf,' and the family laughs without a sound.",
+    "underlying_emotion": "Merida: quiet, practised humiliation, holding herself still among the shards; Gabriel: contempt.",
+    "listener_state": "Indignation at the unfairness of punishing her for something she cannot do; sympathy locks onto her."
+   },
+   {
+    "n": 3,
+    "what_happens": "Margaret remembers the sixteenth birthday: the golden girl of the house, the wolf that never came, the crescent brand, cut out of the pack's mind; then the newer wound on her cheek that will not heal and that Merida will not explain, the veil it earns her, and the bitter brew Margaret boils before each Heat - the next due on the night of the Naming Feast.",
+    "underlying_emotion": "Margaret: clinical, emotionally withdrawn record-keeping of her daughter's fall; a flicker of memory she does not act on.",
+    "listener_state": "Pity for a fall from favour; questions planted - how did she get the wound, why won't she say; a ticking clock set on the feast night."
+   },
+   {
+    "n": 4,
+    "what_happens": "Merida takes over the telling: survival at her father's table means head down; the Naming Feast in seven days will name Marc Harris future Beta - the boy whispered to be her fated mate; her father tells her aloud that at the feast 'you will not exist.'",
+    "underlying_emotion": "Resigned endurance, sharpened by a private hope about Marc.",
+    "listener_state": "Settles into her voice; the feast becomes the destination; wants her to be seen there despite her father."
+   },
+   {
+    "n": 5,
+    "what_happens": "She reveals her secret: three weeks ago behind the Academy stables Marc, the only wolf who still speaks to her out loud, promised to choose her before everyone when he is named; the narration adds that she should have asked why he only said it where no one could hear.",
+    "underlying_emotion": "Warm, fragile hope - the one spoken promise she can trust.",
+    "listener_state": "Hope mixed with dread: the narrator has already signalled the promise is hollow; waiting to see it break."
+   },
+   {
+    "n": 6,
+    "what_happens": "Holding the promise, she lifts her head at the table and answers back, telling her father that a Beta who tries to hide his daughter is a coward. The room goes still; the family listens to her father's silent reply.",
+    "underlying_emotion": "Defiance born from borrowed courage; a jolt of fear at what she has done.",
+    "listener_state": "A small thrill at her first push-back, immediately tensed by the silence - waits for the price."
+   },
+   {
+    "n": 7,
+    "what_happens": "The price: in the great hall her father has the steward read every name at the feast - none is hers - then points to the floor; she will scrub the marble on her knees until the feast.",
+    "underlying_emotion": "Humiliation and exclusion made formal; no space left for her in the family.",
+    "listener_state": "Anger at the father's cruelty; the punishment answers her defiance and raises the stakes."
+   },
+   {
+    "n": 8,
+    "what_happens": "All afternoon the servants sabotage her work - a maid walks across the wet floor, a footman tips hearth ash over it - and laugh in the link; at sunset her mother walks past without looking down, answers her 'Please' only in the link, and the maids laugh.",
+    "underlying_emotion": "Grinding powerlessness; a child's plea to her mother refused.",
+    "listener_state": "Sympathy deepens; the mother's coldness stings; wants someone, anyone, to take her side."
+   },
+   {
+    "n": 9,
+    "what_happens": "At supper her father asks aloud how she did so she will know they discuss her; her mother answers in the link and the whole table laughs; Merida begs her to say it out loud once; Margaret: 'I said nothing. You heard nothing. You always hear nothing.'",
+    "underlying_emotion": "Desperation for one spoken word from her mother; crushing rejection.",
+    "listener_state": "Peak of the household cruelty; wants rescue or revenge."
+   },
+   {
+    "n": 10,
+    "what_happens": "Her father's verdict: after the feast she goes to scrub for the border patrols, where a wolfless girl does not come back - unless she stands veiled behind Marc's chair and carries his oath-cup without speaking or spilling. The family sees a punishment; she sees that she will be standing right behind Marc when he keeps his promise.",
+    "underlying_emotion": "Terror at the border sentence, turned at once into secret hope.",
+    "listener_state": "Dramatic irony: the listener expects the promise to fail and now knows exactly where she will be standing when it does; the spill-condition is a loaded gun."
+   },
+   {
+    "n": 11,
+    "what_happens": "The night before the feast her mother gives her the bitter brew and warns about her Heat; Gerry drags her to the chicken coop, where she is always put when guests come; she lies among the hens whispering Marc's promise until she believes it again: 'I could survive one more night.'",
+    "underlying_emotion": "Exhausted, clinging hope.",
+    "listener_state": "Anticipation of the feast night, with the Heat and the promise both primed to go off."
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "Marc Harris, future Beta, in a remembered promise",
+   "beat": 5,
+   "position": "5 of 11 (0.45)",
+   "quote": "\"When they name me, I'll choose you,\" he said. \"In front of everyone. No matter what anyone says.\"",
+   "note": "A false turn: the narration undercuts it at once - 'I should have asked myself why he only ever made it where no one else could hear.' - and it breaks at the rejection in the retold base. No power of Merida's own acts in the opening."
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "Darian is the future Werewolf King, desired by every she-wolf, and chose Merida.",
+    "quote": "The future Werewolf King had the entire kingdom at his feet.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (ch 1-2); §4 Darian is the next King (ch 25)"
+   },
+   {
+    "claim": "Her father treats her worse than the chickens he locks her up with.",
+    "quote": "whose own father treated her worse than the chickens he locked her up with.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2 (ch 2): locked in the poultry shed"
+   },
+   {
+    "claim": "Darian announced she would be his wife in forty-eight hours, then left.",
+    "quote": "Without even touching me, Alpha Darian announced that I would become his wife in forty-eight hours.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2 (ch 2): 'In two days, you will be my wife.'"
+   },
+   {
+    "claim": "That night her family threatened to murder her and lied that she had escaped.",
+    "quote": "That night, my family threatened to murder me and lied that I'd escaped.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2-3 (ch 2-3); base scenes 7 and 12"
+   },
+   {
+    "claim": "Darian can smell what belongs to him - he will find her; 'belonged to him' leans toward a fated bond.",
+    "quote": "An Alpha like Darian could smell what belonged to him.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 3 (ch 3) he finds her at the coop; the mate bond itself held back - §5 secret 2 (Merida learns ch 58)"
+   },
+   {
+    "claim": "The escape lie is only the latest of the Cooper estate's ugly hidden secrets.",
+    "quote": "But the lie about my escape was only the latest ugly secret hidden behind the respectable walls of the Cooper estate.",
+    "reading": "held back",
+    "bible_point": "§5 secrets 4 (Margaret's hidden care, open at ch 100) and 7 (the family wants a son, ch 7, reason open)"
+   },
+   {
+    "claim": "A wolfless girl cannot hear the pack link; Merida has been shut out of the family's mind-talk for seven years.",
+    "quote": "A girl with no wolf hears no link.",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules: pack members mind-link (ch 52, 72); the bible does not tie the link to having a wolf"
+   },
+   {
+    "claim": "Merida should have been the strongest of them all - a hint of a power the curse took.",
+    "quote": "Merida should have been the strongest of them all.",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (she has a wolf, revealed ch 58) and secret 27 (the Wolf Queen, ch 70)"
+   },
+   {
+    "claim": "The cheek wound is months old, will not heal, and nobody knows how she got it; Margaret believes no balm can close it on a body with no wolf.",
+    "quote": "Nobody in the house agreed on how she had got it, and Merida would not say.",
+    "reading": "held back",
+    "bible_point": "§5 secret 3 (she keeps it from healing, ch 2) and secret 13 (the Academy assault, ch 14)"
+   },
+   {
+    "claim": "Margaret's bitter brew cuts her Heat scent by half; the Heat falls on the feast night.",
+    "quote": "the only thing that could cut by half the scent the girl had never once been able to control.",
+    "reading": "held back",
+    "bible_point": "§4 world's rules: the bitter herbal brew and the wolfless Heat (ch 48)"
+   },
+   {
+    "claim": "Margaret is cold and complicit, refusing even a spoken word to her daughter.",
+    "quote": "I said nothing. You heard nothing. You always hear nothing.",
+    "reading": "held back",
+    "bible_point": "§5 secret 4: Margaret cares for Merida more than she shows (ch 3, 6, 8, 13; open at ch 100)"
+   },
+   {
+    "claim": "Marc is whispered to be her fated mate and promised to choose her.",
+    "quote": "At the Academy, they whispered that he was my fated mate.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1): Marc rejects her as his mate"
+   },
+   {
+    "claim": "After the feast she will be sent to scrub for the border patrols, where a wolfless girl does not come back.",
+    "quote": "After the feast, you'll be sent to scrub for the border patrols,",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 3 (ch 3): superseded when her father disowns her"
+   },
+   {
+    "claim": "The family always locks her in the chicken coop when guests come.",
+    "quote": "It was where they always put me when guests came to the estate,",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 2 (ch 2): the poultry shed after the ball"
+   }
+  ]
+ },
+ {
+  "code": "RCPI9104",
+  "ps_that_ran": "ps2",
+  "ps_text": "My fated mate promised to take me home and make me his. Instead, he rejected me in front of hundreds of wolves, while his new woman ripped the veil off my scarred face. To punish me for showing my face, my father crushed my hand beneath his boot, and everyone laughed. But their laughter died when the future Werewolf King walked in and claimed me for himself. Was the future Werewolf King rescuing me, or had I caught the eye of someone far worse than my family?\nBut before that night, my family had already made sure the entire pack knew exactly how worthless I was.",
+  "handover": {
+   "q1_last_sentence": "Tomorrow, someone would.",
+   "base_first_sentence": "I arrived at the ballroom in Monique’s cast-off gown.",
+   "base_scene": 1,
+   "note": "The base is retold closely at the Lunar Ball, in order: arrival in a sister's cast-off gown with parents, sisters and Gerry passing her (scene 1); whispers at the doors, Cora flicking her rag, Merida waiting on Marc's promise (scene 2); Marc's rejection in the base formula with Cora tearing the rag off (scene 3); the boot on her hand and the pheromones (scene 4). Writer additions carried into the retold scenes: lash scabs under the gown, Cora's whisper that the alley and the promise were Marc's set-up, a father of one of the market boys shouting that any man who takes her takes her curse, and Gabriel's 'Tomorrow, noon, the post'. The base's wording resumes at 'A new scent cut through the air.' The prayer is called back inside the base after Darian's claim. The script's first line is a production note: 'Produce the base as a separate asset'."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "At noon her family ties Merida to the whipping post beside the fountain in the Lunarstone pack square, the back of her dress cut open, her scent still hanging over the crowd; hundreds of wolves have come to watch.",
+    "underlying_emotion": "Shame and dread, held rigid; she is on public display.",
+    "listener_state": "Shock at the image; instant protectiveness; wants to know what she did."
+   },
+   {
+    "n": 2,
+    "what_happens": "Her father, Beta Gabriel Cooper, circles her, tightens the rag over her face and tells the crowd the veil stays on - let them see her back, not her face; the crowd approves; Gerry takes the whip, grinning.",
+    "underlying_emotion": "Degradation; her own father and brother staging her punishment.",
+    "listener_state": "Anger at the family; Gerry's grin makes him a villain at once."
+   },
+   {
+    "n": 3,
+    "what_happens": "The first crack; she slams into the post, bites her cheek until it bleeds and holds to the one thing she decided that morning - she will not scream.",
+    "underlying_emotion": "Pain met with stubborn will.",
+    "listener_state": "Wincing sympathy and respect for her endurance."
+   },
+   {
+    "n": 4,
+    "what_happens": "The backstory: at sixteen the Moon Goddess took her wolf and left a crescent scar on her shoulder; without a wolf a Beta's daughter is a stain; the cut on her face is newer, she never talks about it, it stays open for want of a wolf, and her father tied a rag over it the day she came home with it.",
+    "underlying_emotion": "Old grief and a buried memory she will not let surface.",
+    "listener_state": "Understands the curse; the face wound becomes a question - what happened to her?"
+   },
+   {
+    "n": 5,
+    "what_happens": "The second crack; she escapes into the night before: in the poultry shed, where she is locked whenever she shames them, she prays the prayer of seven years - 'Just once, let someone choose me.'",
+    "underlying_emotion": "Loneliness reduced to one small wish.",
+    "listener_state": "The prayer becomes the opening's promise - the listener wants it answered."
+   },
+   {
+    "n": 6,
+    "what_happens": "Mid-prayer under the full moon, the crescent on her shoulder turns ice-cold, then fades; she wonders whether the Goddess heard her or the curse is mocking her, and tells herself it was the draught.",
+    "underlying_emotion": "Startled awe she talks herself out of.",
+    "listener_state": "Intrigue - a sign that something in her responds to the moon; the listener believes it more than she does."
+   },
+   {
+    "n": 7,
+    "what_happens": "Next morning, hauling fish-stall garbage on the street crew, her pheromones break loose; five sons of the best families circle her, one grabs her, they turn on each other, and two end up bleeding in the gutter while she crouches behind the cart.",
+    "underlying_emotion": "Helpless fear of her own body; terror of the boys.",
+    "listener_state": "Alarm and injustice - she is the victim, yet it is plainly going to be blamed on her."
+   },
+   {
+    "n": 8,
+    "what_happens": "The boys' fathers pound on the Cooper gate; her father does not ask what happened, looks at her once, and sends for the rope.",
+    "underlying_emotion": "Resignation; no one even asks her side.",
+    "listener_state": "Outrage at the father; the whipping is now explained and unjust."
+   },
+   {
+    "n": 9,
+    "what_happens": "Back at the post she has lost count; the crowd cheers each stroke; she whispers the prayer, Gerry overhears and shouts it to the square - 'She's praying for someone to choose her!' - and the crowd roars with mockery; her father does not turn round.",
+    "underlying_emotion": "Her most private hope stripped and turned into a joke.",
+    "listener_state": "Peak humiliation; fierce wish for someone to answer the prayer and silence them."
+   },
+   {
+    "n": 10,
+    "what_happens": "She swallows the seven words and vows never to say them again, not even in the dark.",
+    "underlying_emotion": "Hope deliberately killed to survive.",
+    "listener_state": "Grief for her; the listener now holds the prayer for her and waits for someone to choose her."
+   },
+   {
+    "n": 11,
+    "what_happens": "A week later, fallen in the alley behind the tannery, Marc Harris - future Beta, who has never spoken to her - lifts her to her feet and says quietly 'I didn't laugh'; remembering the whispers that he is her mate, she lets herself wonder.",
+    "underlying_emotion": "Bewildered, tentative warmth.",
+    "listener_state": "Hope and suspicion together - is Marc the answer to the prayer, or a trap?"
+   },
+   {
+    "n": 12,
+    "what_happens": "The night before the Lunar Ball her father gives his terms through the shed slats; later Marc crouches outside and whispers that after the ball she will never sleep in the shed again - he is taking her home; she presses her palm to the wood and, for the first time in seven years, does not need the prayer: tomorrow someone will choose her.",
+    "underlying_emotion": "Overflowing hope, the prayer seemingly answered.",
+    "listener_state": "Anticipation of the ball, braced for betrayal; wants to see whether Marc keeps his word."
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "the crescent brand on her shoulder - she wonders if it is the Moon Goddess answering",
+   "beat": 6,
+   "position": "6 of 12 (0.50)",
+   "quote": "Halfway through the prayer, the crescent on my shoulder turned ice-cold.",
+   "note": "Later, at beat 11, Marc lifts her in the alley ('I didn’t laugh,' he said quietly) and at beat 12 promises to take her home - a false turn exposed in the retold scene 3 as his and Cora's set-up."
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "Her fated mate promised to take her home and make her his.",
+    "quote": "My fated mate promised to take me home and make me his.",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 1 (ch 1): she knows Marc is her mate; base scene 2 has his promise to claim her"
+   },
+   {
+    "claim": "He rejected her before hundreds of wolves while his new woman ripped the veil off her scarred face.",
+    "quote": "Instead, he rejected me in front of hundreds of wolves, while his new woman ripped the veil off my scarred face.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1)"
+   },
+   {
+    "claim": "Her father crushed her hand beneath his boot and everyone laughed.",
+    "quote": "my father crushed my hand beneath his boot, and everyone laughed.",
+    "reading": "given in the first episodes",
+    "bible_point": "base scene 4 (ch 1)"
+   },
+   {
+    "claim": "The future Werewolf King walked in and claimed her.",
+    "quote": "But their laughter died when the future Werewolf King walked in and claimed me for himself.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (ch 1-2)"
+   },
+   {
+    "claim": "Is Darian rescuing her, or is he someone far worse than her family?",
+    "quote": "Was the future Werewolf King rescuing me, or had I caught the eye of someone far worse than my family?",
+    "reading": "held back",
+    "bible_point": "§5 secret 6: why Darian married her - a pawn to be sacrificed (ch 50, 54); not answered inside Episodes 6-21"
+   },
+   {
+    "claim": "Her family publicly whipped her at a post in the pack square for her pheromones.",
+    "quote": "My family tied me to the whipping post at noon,",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 2 (ch 2): Gabriel's violence; §4 wounds heal slowly without a wolf (ch 2, 38)"
+   },
+   {
+    "claim": "Her pheromones drive males to fight over her; she cannot control them.",
+    "quote": "My scent poured out of me and filled the square. The scent that made male wolves go crazy.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1): her pheromones explode at the ball"
+   },
+   {
+    "claim": "The wound on her face stays open because there is no wolf inside her to close it.",
+    "quote": "Mine had stayed open for months, because there was no wolf inside me to close it.",
+    "reading": "contradicted",
+    "bible_point": "§5 secret 3: she keeps her own scar from healing - revealed to the listener in ch 2"
+   },
+   {
+    "claim": "She never lets herself remember how she got the face wound.",
+    "quote": "Some nights I woke with my hand pressed over it, and I did not let myself remember why.",
+    "reading": "held back",
+    "bible_point": "§5 secret 13: an attempted assault at the Academy (ch 14)"
+   },
+   {
+    "claim": "The crescent brand turns ice-cold at her prayer under the full moon - perhaps the Goddess heard her.",
+    "quote": "Was that her? Had the Goddess finally heard me, after seven years of silence?",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (her wolf, first hints ch 1-2, revealed ch 58) and secret 27 (the Moon Goddess chose her, ch 70)"
+   },
+   {
+    "claim": "Her prayer: someone will choose her.",
+    "quote": "Just once, let someone choose me.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (ch 1-2): Darian claims her"
+   },
+   {
+    "claim": "Marc whispers that after the ball she will never sleep in the shed again - he is taking her home.",
+    "quote": "“After the ball,” Marc whispered, “you’ll never sleep in this shed again. I’m taking you home with me.”",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 1 (ch 1): exposed by the rejection"
+   }
+  ]
+ },
+ {
+  "code": "RCPI9158",
+  "ps_that_ran": "ps3",
+  "ps_text": "My own mother held me underwater until I nearly stopped breathing. Not because I had committed some terrible crime, but because my cursed body released a scent that drove male wolves wild.\nMy father called me a filthy slut. My sisters called me a disgusting freak. And my fated mate rejected me in front of the entire pack.\nBut the moment Alpha Darian caught my scent, something impossible happened.\nThe future Werewolf King, a man who could have any woman, wanted me as his wife.\nWas Alpha Darian truly drawn to me as his destined bride, or was he just another powerful beast who wanted to use my cursed body for his own pleasure?\nAfter everything my family had done to me, I had learned that even the people who claimed to care for me could be the cruelest monsters.",
+  "handover": {
+   "q1_last_sentence": "I believed that all the way to the ice.",
+   "base_first_sentence": "The next night, the full moon hung so low over the river it looked close enough to touch.",
+   "base_scene": 1,
+   "note": "The base is retold in the writer's own setting: the Lunar Ball becomes the Frost Moon Crossing on the frozen river. From this line the script follows base scenes 1-4 in order - arrival with her father checking the rag and her mother standing apart as if watching someone else's daughters (scene 1); the walk and whispers on the bank, without Cora's gang at the doors or Marc's promise (a loose scene 2); Marc dragged out of the line by the Goddess and rejecting her in the base formula, with her sister Monique - not Cora - yanking off the rag and Cora mocking (scene 3); the boot on her hand on the ice (scene 4). The base's wording resumes at 'A new scent cut through the air.' Darian's side (scene 5) is rewritten to the Crossing and the border killings. The opening's first section is told in third person from Margaret's side, with a slip into first person: 'The sour stink of my pheromones, my heat that had clung to her for weeks was gone.'"
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "At dawn on the frozen river below Stormveil, told from Margaret's side: two maids break the ice and hold her youngest daughter under the black water while Margaret watches from the bank; when the girl stops fighting Margaret feels relief and nothing else.",
+    "underlying_emotion": "Merida: drowning panic giving way to limpness; Margaret: cold relief.",
+    "listener_state": "Shock and horror at a mother doing this; immediate urgency for the girl."
+   },
+   {
+    "n": 2,
+    "what_happens": "A maid reaches to loosen the rag over Merida's mouth to give her air; Margaret stops her - 'Never the face.' Gabriel's instruction is remembered - wash her until the pack can't smell his mistake. She is hauled up blue-lipped and choking; the heat-scent is gone.",
+    "underlying_emotion": "Merida: choking, near-drowned; Margaret: fixed on appearances over her child's breath.",
+    "listener_state": "Outrage that even air is refused to protect the family's image; the scent is planted as the 'crime'."
+   },
+   {
+    "n": 3,
+    "what_happens": "The wives along the washing stones stop to watch; for their benefit Margaret lifts two fingers - 'Again.' Asked if that is Gabriel's girl, she answers 'That's linen that won't come clean.' The wives laugh and go back to their washing.",
+    "underlying_emotion": "Merida: submerged, voiceless; Margaret: performing her control for the pack.",
+    "listener_state": "Disgust at a whole community treating it as chores; wants someone to step in - no one does."
+   },
+   {
+    "n": 4,
+    "what_happens": "Hauled out the second time Merida is shaking too hard to cough; Margaret walks up the bank and orders her put in the old lye-house to smell of nothing but lye by morning.",
+    "underlying_emotion": "Numb, frozen exhaustion.",
+    "listener_state": "Pity; the punishment continues past the river."
+   },
+   {
+    "n": 5,
+    "what_happens": "Merida takes over the telling: at sixteen her wolf never came; a crescent brand burned onto her shoulder - the Lunar Curse - and with it a scent that came in waves she could not stop; she had been the pride of the house, her father's 'little moon', and within a week he could not say her name; she stopped asking why.",
+    "underlying_emotion": "Long-buried grief and bewilderment, settled into resignation.",
+    "listener_state": "Understands the curse and the scent; feels the loss of a father's love."
+   },
+   {
+    "n": 6,
+    "what_happens": "The scar under the rag: she looks away from the memory of how she got it; her father tossed the cloth onto the kitchen table - a cursed daughter is pitied, one with that face they will laugh at, and at him.",
+    "underlying_emotion": "Avoidance; shame imposed by her father.",
+    "listener_state": "A question opens about the scar's origin; resentment of the father's vanity."
+   },
+   {
+    "n": 7,
+    "what_happens": "That night between the cold vats of the lye-house, soaked and without a blanket, she smells her own wrist - nothing; the scent that shamed her for seven years is gone, and the worst part is the relief; she cries without knowing if it is cold or gratitude.",
+    "underlying_emotion": "Bitter, confused relief at being erased.",
+    "listener_state": "Heartbreak that she is grateful for her abuse; suspicion that the scent will return."
+   },
+   {
+    "n": 8,
+    "what_happens": "The washing seems to work: days pass with no wave; on the sixth her father takes the family to rehearse the Frost Moon Crossing - on the first full moon of winter every unmated wolf walks the frozen river and the Goddess shows them their mates; Lunarstone hosts, with hundreds of wolves from visiting packs.",
+    "underlying_emotion": "Cautious, wary steadiness.",
+    "listener_state": "The big event is set; the listener knows a mate-showing ritual is the stage for her worst or best moment."
+   },
+   {
+    "n": 9,
+    "what_happens": "At the rehearsal she walks last in Monique's oversized gown; Gerry sniffs her like spoiled meat and announces 'I smell nothing,' and on the far bank her father drives an iron stake: she steps off there, and if one male turns his head she spends the winter in the lye-house and the spring under the ice.",
+    "underlying_emotion": "Fear under her father's death-threat; humiliation from Gerry.",
+    "listener_state": "Dread with a clear rule set - the listener now waits for a male to turn his head."
+   },
+   {
+    "n": 10,
+    "what_happens": "On the back stairs her mother ties a fresh, too-tight rag on her; Merida asks whether she still has to wear it if no one can smell her; Margaret: 'Nobody needs to smell you to see you.' - if it comes off, she has taken the Cooper name off with it.",
+    "underlying_emotion": "A small hope asked aloud and refused.",
+    "listener_state": "Another rule primed - the rag must not come off - which the listener expects to be broken."
+   },
+   {
+    "n": 11,
+    "what_happens": "In the lye-house that night, for the first time in seven years she does not dread the heat; she can cross the river as nothing at all - 'the closest thing to mercy the Moon Goddess had ever shown me' - and believes it 'all the way to the ice.'",
+    "underlying_emotion": "Fragile, sad peace.",
+    "listener_state": "Dramatic irony: the last line signals it will go wrong on the ice; anticipation of the Crossing."
+   }
+  ],
+  "opening_turn": {
+   "present": false,
+   "who": "",
+   "beat": null,
+   "position": "",
+   "quote": "",
+   "note": "No one turns toward Merida in the opening; the turn of the Goddess pulling Marc to her happens inside the retold base scene 3."
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "Her mother held her underwater until she nearly stopped breathing, for her scent.",
+    "quote": "My own mother held me underwater until I nearly stopped breathing.",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 1-2 (ch 1-2): the family's cruelty"
+   },
+   {
+    "claim": "Margaret feels only relief as her daughter stops fighting under the water.",
+    "quote": "Margaret noticed it the way she might notice a stain lifting from a tablecloth: with relief, and nothing else.",
+    "reading": "contradicted",
+    "bible_point": "§5 secret 4: Margaret cares for Merida more than she shows (ch 3, 6, 8, 13; open at ch 100)"
+   },
+   {
+    "claim": "Her cursed body releases a scent that drives male wolves wild.",
+    "quote": "because my cursed body released a scent that drove male wolves wild.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1): her pheromones explode at the ball"
+   },
+   {
+    "claim": "Her father called her a filthy slut; her sisters called her a disgusting freak.",
+    "quote": "My father called me a filthy slut. My sisters called me a disgusting freak.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (ch 1-2); base scenes 1 and 7"
+   },
+   {
+    "claim": "Her fated mate rejected her before the entire pack.",
+    "quote": "And my fated mate rejected me in front of the entire pack.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1)"
+   },
+   {
+    "claim": "The moment Darian caught her scent, something impossible happened.",
+    "quote": "But the moment Alpha Darian caught my scent, something impossible happened.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (ch 1-2): her pheromones vanish; 'Recognition. Possession. Mine.'"
+   },
+   {
+    "claim": "The future Werewolf King, who could have any woman, wanted her as his wife.",
+    "quote": "The future Werewolf King, a man who could have any woman, wanted me as his wife.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2 (ch 2)"
+   },
+   {
+    "claim": "Is Darian drawn to her as his destined bride, or a beast who wants to use her body?",
+    "quote": "Was Alpha Darian truly drawn to me as his destined bride, or was he just another powerful beast who wanted to use my cursed body for his own pleasure?",
+    "reading": "held back",
+    "bible_point": "§5 secret 2 (fated mate; Merida learns ch 58) and secret 6 (why he married her, ch 50, 54)"
+   },
+   {
+    "claim": "Even those who claimed to care for her could be the cruelest monsters.",
+    "quote": "even the people who claimed to care for me could be the cruelest monsters.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-3 (ch 1-3): her family"
+   },
+   {
+    "claim": "Washing in the river and lye removed her scent for six days.",
+    "quote": "The washing worked, or seemed to.",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules: only a bitter brew cuts the scent by about half (ch 48); the scent returns at the rejection"
+   },
+   {
+    "claim": "The curse came with a scent in waves she cannot stop.",
+    "quote": "with the curse I got a scent that came in waves I couldn't stop,",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules: the Lunar Curse takes her wolf (ch 1); the wolfless Heat (ch 48)"
+   },
+   {
+    "claim": "She was the pride of the Cooper house, her father's 'little moon', before the curse.",
+    "quote": "Before that morning, I was the pride of the Cooper house.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 cast, Cooper family"
+   },
+   {
+    "claim": "She looks away from the memory of how she got the scar.",
+    "quote": "When the memory of how I got it came close, I looked away from it,",
+    "reading": "held back",
+    "bible_point": "§5 secret 13: an attempted assault at the Academy (ch 14)"
+   },
+   {
+    "claim": "The Frost Moon Crossing: unmated wolves walk the frozen river and the Goddess shows them their mates.",
+    "quote": "On the first full moon of winter, every unmated wolf walks the frozen river by torchlight,",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules: unmated wolves find their mates by scent at the Lunar Ball (ch 1) - the Crossing stands in for the Ball"
+   },
+   {
+    "claim": "Her father threatens her life if any male turns his head toward her.",
+    "quote": "you'll spend the winter locked in that lye-house and the spring under the ice.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2 (ch 2): Gabriel threatens her life"
+   },
+   {
+    "claim": "If the rag comes off, she takes the Cooper name off with it.",
+    "quote": "If it comes off, you've taken the Cooper name off with it.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 3 (ch 3): she is disowned and expelled from the pack"
+   }
+  ]
+ }
+]

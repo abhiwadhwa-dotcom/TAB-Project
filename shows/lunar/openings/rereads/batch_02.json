@@ -1,0 +1,536 @@
+[
+ {
+  "code": "RCPI8983",
+  "ps_that_ran": "ps2",
+  "ps_text": "Have you ever attended your own funeral? I have. I lay on a stone slab while my family laughed at my ugly face, my mate rejected me, and my father crushed my fingers beneath his boot. All because the Moon Goddess had cursed me with a body that couldn't summon a wolf.\nAnd in Lunarstone, that was enough to sentence a living girl to death.",
+  "handover": {
+   "q1_last_sentence": "No one was coming for me.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "partway: the base's own text takes over late in scene 4, at Darian's scent cutting through the air, and runs in order to the end with small changes (the doorway is 'just beyond my mother and the last flame', the doors are iron, 'that hall' for 'that ballroom'; scene 5 has Darian stepping through the iron doors of the Hall of Rest; later scenes carry funeral and Lunarstable callbacks). Everything before is the opening. The writer moves the whole ball into her own funeral (the Law of Closing) in the Hall of Rest across the courtyard from the Ball, and retells scenes 1-4 there. Scene 1: the family's arrival lines become a viewing at the bier - father pulls the veil to her chin and will not have that face called a Cooper's (the knife line is dropped), mother says no one will remember her, Gerry smells her leaking and calls her slut, the sisters complain about the incense; the borrowed dress becomes a burial dress. Scene 2: Cora's paper-bag jibe is replaced by a poison nightshade laid on her chest; Merida answers back aloud; Marc's hand on Cora's back is dropped. Scene 3: Marc arrives as the law's rescuer, then privately reveals his three-week promise was a leash for her father and a bet with Cora; the rejection formula is kept word for word; Cora tears the veil and keeps the base's 'With a face that ugly' line; the scar rumours and Cora's 'curse him too' are dropped; Marc snuffs a candle himself. Scene 4: the boot is kept with a new line ('Can't you even die without shaming this family?') and the father pins her to the bier; the curse exposition is moved to the opening's start and changed (seven-year law, Academy scar); added: the mother lights the last flame with shaking hands and it leans toward the doors; the pheromones surge from smoke and grief and the hall recoils; the 'It's not my fault!' / 'Shut your whore mouth.' exchange is kept; the father drags her toward the threshold where her mother holds the last flame."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Elder Hollis reads the Law of Closing over Merida as she lies on a stone bier in a burial dress, veiled, still breathing, her eyes open where no one can see.",
+    "underlying_emotion": "Numb, watchful dread; a hidden, silent refusal to be dead.",
+    "listener_state": "Shock at a funeral held for a living girl; wants to know why and whether she will be buried.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "The law explained: her wolf never woke at sixteen, the crescent brand and the Academy scar; after seven years the pack 'closes' a cursed wolf, and at dawn a cart takes her to Lunarstable to be bred for soldiers.",
+    "underlying_emotion": "Resignation over a fate she has known was coming.",
+    "listener_state": "Horror at what waits at dawn; the stakes are set and a clock is running.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "The law's last line: a living wolf may claim her before the last flame. Three weeks ago Marc Harris, her known mate, swore to stop the Closing - 'Just lie still and wait for me.'",
+    "underlying_emotion": "Hope held tight like a rope.",
+    "listener_state": "Leans in on the rescue, but suspects the promise.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Before the doors open, her family looks her over: her father tugs the veil down so the Alphas won't see that face, her mother says no one will remember her, Gerry smells her leaking, the sisters complain of the smoke and Gerry calls her slut.",
+    "underlying_emotion": "Hurt she must swallow without moving; erased while still present.",
+    "listener_state": "Anger at the family's coldness; feels her isolation.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 5,
+    "what_happens": "A hundred mourners and Ball guests file past, candles are snuffed one per year, and they mock the 'corpse' instead of speaking kindly.",
+    "underlying_emotion": "Humiliation endured in stillness.",
+    "listener_state": "Rising indignation; counts the candles down with her.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "Her father addresses the guests: for one second he praises her, then says his daughter died at sixteen and what remains goes to Lunarstable tomorrow.",
+    "underlying_emotion": "A flare of hope crushed into grief.",
+    "listener_state": "Sharp outrage at the father; the cruelty lands harder for the lift before it.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "Cora lays a poison nightshade on her heart and whispers that she poisoned everything; Merida breaks the rule and says aloud ‘I'm still breathing, Cora’; her father presses her flat on the brand and threatens to make the Closing true.",
+    "underlying_emotion": "Defiance breaking through seven years of stillness, punished at once.",
+    "listener_state": "Cheers the defiance, then fears for her.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 8,
+    "what_happens": "Marc arrives before the last candle and lays his hand by hers - then releases the bond to the hall, whispers that the promise was a leash set for her father and Cora's bet, rejects her by the formula, takes Cora's hand and snuffs the sixth candle himself.",
+    "underlying_emotion": "Joy turning to devastation; the bond snaps.",
+    "listener_state": "Gut-punch of betrayal; the rescue they were waiting for is gone.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 9,
+    "what_happens": "Cora tears the veil to pieces; the scar is exposed by candlelight and Cora says the Goddess cursed her to spare everyone her ugliness; the hall and her family laugh.",
+    "underlying_emotion": "Total exposure and shame.",
+    "listener_state": "Pain on her behalf; wants someone to stop it.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 10,
+    "what_happens": "She slides off the bier for a scrap of lace and her father's boot crushes her hand; he calls her a useless bitch who can't even die without shaming the family and pins her down until the last candle is out.",
+    "underlying_emotion": "Agony and helplessness; clinging to the lace.",
+    "listener_state": "Fury at the father; the low point deepens.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 11,
+    "what_happens": "Her mother lights the last flame with shaking hands; the flame leans sideways toward the open doors though the air is still.",
+    "underlying_emotion": "Merida has given up watching for help.",
+    "listener_state": "Notices the omen and the mother's tremor; a flicker of something coming.",
+    "retells": "own"
+   },
+   {
+    "n": 12,
+    "what_happens": "She stops fighting and waits for a wolf to answer inside her; nothing does. ‘So this is how it ends, I thought.’",
+    "underlying_emotion": "Surrender.",
+    "listener_state": "Bleakest point; wants a miracle.",
+    "retells": "own"
+   },
+   {
+    "n": 13,
+    "what_happens": "Smoke and grief set off her pheromones; every male turns, the hall recoils, and her father snarls that the dead don't do that - ‘It's not my fault!’ - ‘Shut your whore mouth.’",
+    "underlying_emotion": "Shame at a body she cannot control.",
+    "listener_state": "Sympathy and dread as the scene tips into chaos.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 14,
+    "what_happens": "The Elder orders the dead carried out; her father drags her across the stone toward the threshold where her mother holds the last flame, and she knows no one is coming for her.",
+    "underlying_emotion": "Hopelessness; her life ending as the flame goes out.",
+    "listener_state": "Waiting for the flame to go out - and for someone to arrive.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": false,
+   "who": "",
+   "beat": null,
+   "position": "",
+   "quote": ""
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "PS: Merida attended her own funeral, lying on a stone slab while alive.",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 1 is the Lunar Ball; no funeral or Closing rite anywhere in §4 or the episodes"
+   },
+   {
+    "claim": "PS: her family laughed at her face, her mate rejected her, her father crushed her fingers beneath his boot.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1): Marc's rejection, Cora exposes the scar; base scene 4 boot"
+   },
+   {
+    "claim": "PS: the Moon Goddess cursed her with a body that couldn't summon a wolf.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 (ch 1) the Lunar Curse takes her wolf; §5 secret 1 (she has a wolf, revealed ch 58) and secret 48 stay held back"
+   },
+   {
+    "claim": "PS and opening: in Lunarstone a wolfless girl is sentenced to death - the Law of Closing takes back her name after seven years.",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world rules (no such law); §2 Gabriel ch 3 disowns and banishes her - the show's nearest equivalent"
+   },
+   {
+    "claim": "Opening: a closed wolf is sent as a slave to Lunarstable, to bear werewolf soldiers.",
+    "reading": "invented and harmless",
+    "bible_point": "§4 (no such institution); §5 secret 7 (her family wants her to bear Darian a son, ch 7) echoes it"
+   },
+   {
+    "claim": "Opening: the Academy gave her the scar that won't heal, and she never talks about it.",
+    "reading": "held back",
+    "bible_point": "§5 secret 13 (attempted assault at the Academy, ch 14); secret 3 (she keeps it from healing, ch 2)"
+   },
+   {
+    "claim": "Opening: Marc's promise to stop the Closing was a leash arranged so her father could keep her from running, on a bet with Cora.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Cooper family: Marc, her fated mate, whose wolf knows her before he rejects her (ch 1)"
+   },
+   {
+    "claim": "Opening: her mother's hands shake as she lights the last flame.",
+    "reading": "held back",
+    "bible_point": "§5 secret 4 (Margaret cares more than she shows, hinted ch 3, open at ch 100)"
+   },
+   {
+    "claim": "Opening: the last flame leans toward the open doors as if something outside drew breath.",
+    "reading": "invented and harmless",
+    "bible_point": "§7 payoff 1 (Darian enters, ch 1); nearest bible omen is the moon flickering purple at the wedding, §6 ep 6"
+   },
+   {
+    "claim": "Opening: her father declares his daughter died at sixteen and what remains is not his.",
+    "reading": "given in the first episodes",
+    "bible_point": "§7 payoff 3 (ch 3 her father casts her out)"
+   }
+  ]
+ },
+ {
+  "code": "RCPI9104",
+  "ps_that_ran": "ps2",
+  "ps_text": "My fated mate promised to take me home and make me his. Instead, he rejected me in front of hundreds of wolves, while his new woman ripped the veil off my scarred face. To punish me for showing my face, my father crushed my hand beneath his boot, and everyone laughed. But their laughter died when the future Werewolf King walked in and claimed me for himself. Was the future Werewolf King rescuing me, or had I caught the eye of someone far worse than my family?\nBut before that night, my family had already made sure the entire pack knew exactly how worthless I was.",
+  "handover": {
+   "q1_last_sentence": "The whole pack was watching, and not one of them moved. It was over.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "partway: the base's own text takes over late in scene 4, at Darian's scent cutting through the air, and runs in order to the end with small changes (the pheromone line now says they 'had sent two boys bleeding into the gutter and tied me to the post'; later scenes carry callbacks to the shed, the seven-word prayer and the crescent going cold). Everything before is the opening. The first half is the writer's own: a public whipping at the post, the shed prayer, the market brawl, Marc in the alley and through the shed slats. Scenes 1-4 are then retold at the ball. Scene 1: she arrives in Monique's cast-off gown with lash scabs; her father passes without a word (his terms were given the night before, so the veil-and-knife line is dropped); her mother says 'The wall, Merida'; the sisters pass; Gerry's 'slut' and pheromone sneer become a taunt about the whipping. Scene 2: the room has seen the post; Cora's paper-bag jibe becomes a flick of the rag knot and a joke about the brawl; Marc's hand on Cora's back is dropped and she waits by a pillar. Scene 3: Marc walks to the centre and rejects her without her approaching (the 'What are you doing here?' exchange and 'I would never claim you' are dropped; the formula is kept); Cora tears the rag and whispers that the alley and the promise were Marc's idea; the scar rumours are kept; a brawl boy's father, not Cora, says any man who takes her takes her curse. Scene 4: the boot is kept; her father's line becomes 'Seven years...'; the curse exposition moves to the post; the pheromones explode harder than in the market and fathers shield their sons; the 'whore mouth' exchange is replaced by his threat of the post tomorrow with the rag off and her 'I didn't ask for this!'; she swallows the prayer."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "At noon her family ties her to the whipping post in the pack square, back cut open, hundreds watching; her father checks the rag on her face so the pack sees her back, not her face, and hands the whip to a grinning Gerry.",
+    "underlying_emotion": "Fear held down; a resolve not to scream.",
+    "listener_state": "Shock and outrage at a public whipping; wants to know her crime.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "The first lash; she bites down and refuses to scream. The curse at sixteen, the crescent scar, the unhealed cut on her cheek that she will not remember, the rag worn ever since.",
+    "underlying_emotion": "Endurance and buried pain.",
+    "listener_state": "Pity and curiosity about the scar she won't explain.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Flashback to the night before: kneeling in the poultry shed she prays ‘Just once, let someone choose me.’ and the crescent on her shoulder turns ice-cold under the moon, then fades.",
+    "underlying_emotion": "Longing, then startled wonder and doubt.",
+    "listener_state": "Intrigue - was it the Goddess? A first sign of something hidden in her.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "In the market her pheromones leak; five boys from the best families fight over her and two end up bleeding; their fathers pound on the gate and her father sends for the rope.",
+    "underlying_emotion": "Helpless shame at her own body.",
+    "listener_state": "Understands the punishment and its injustice; dreads the scent.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "Back at the post the crowd cheers each lash; she whispers the prayer, Gerry overhears and shouts it to the square, and the crowd mocks it; she swallows the seven words and never says them again.",
+    "underlying_emotion": "Her last private hope made a joke; something inside her closes.",
+    "listener_state": "Heartbreak; wants that prayer answered all the more.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "A week later in an alley Marc Harris, the future Beta rumoured to be her mate, lifts her from the gutter and says ‘I didn’t laugh’ before walking away.",
+    "underlying_emotion": "Disbelief warming into cautious hope.",
+    "listener_state": "Hopes with her but is wary of the kindness.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "The night before the ball her father gives his terms through the shed slats; later Marc whispers through the slats that after the ball he is taking her home.",
+    "underlying_emotion": "Joy; for the first time she doesn't need the prayer.",
+    "listener_state": "Wants it to be true; braced for the fall.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "She arrives at the ball in Monique's cast-off gown with the silk catching on her scabs; father and mother pass her by ('The wall, Merida'), and Gerry murmurs that half the sons there watched him whip her.",
+    "underlying_emotion": "Smallness and dread.",
+    "listener_state": "Feels her isolation; tension builds toward the promise.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 9,
+    "what_happens": "The room has seen the post; Cora flicks the knot of her rag and jokes about the boys in the gutter; she keeps her eyes down and waits for Marc.",
+    "underlying_emotion": "Burning shame, held up by hope in Marc.",
+    "listener_state": "Waiting on Marc's move.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 10,
+    "what_happens": "Marc walks to the centre of the floor, looks straight at her - her heart leaps - and rejects her by the formula, then pulls Cora to his side.",
+    "underlying_emotion": "Hope at its peak, then blank disbelief.",
+    "listener_state": "Gut-punch; the promise collapses in public.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 11,
+    "what_happens": "Cora tears the rag from her face and whispers that the alley, the promise and 'taking you home' were Marc's idea, to watch her believe someone would choose her.",
+    "underlying_emotion": "Everything inside her goes still; the betrayal reframes every kindness.",
+    "listener_state": "Rage at Marc and Cora; grief for her.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 12,
+    "what_happens": "The scar rumours start; a brawl boy's father shouts that any man who takes her takes her curse, and the crowd steps back from her.",
+    "underlying_emotion": "Isolation; marked as contagious.",
+    "listener_state": "Feels the whole room turn against her.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 13,
+    "what_happens": "Her knees give; she crawls toward the torn rag and her father's boot comes down on her hand - ‘Seven years,’ he says.",
+    "underlying_emotion": "Agony and collapse.",
+    "listener_state": "Fury at the father; the low point.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 14,
+    "what_happens": "Her pheromones explode harder than in the market, fathers shield their sons, and her father hauls her up and promises the post tomorrow with the rag off; she swallows the prayer as he drags her to the doors while the whole pack watches.",
+    "underlying_emotion": "Hopelessness; she won't even let herself ask.",
+    "listener_state": "Desperate for someone to step in; the prayer hangs unanswered.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "the crescent brand on her shoulder answering her prayer - she wonders if it was the Moon Goddess",
+   "beat": 3,
+   "position": "3/14",
+   "quote": "Halfway through the prayer, the crescent on my shoulder turned ice-cold."
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "PS: her fated mate promised to take her home and make her his, then rejected her before hundreds of wolves.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1): Marc's public rejection; the promise itself is the base's (scene 2)"
+   },
+   {
+    "claim": "PS: his new woman ripped the veil off her scarred face and her father crushed her hand while everyone laughed.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1): Cora exposes the scar; base scene 4"
+   },
+   {
+    "claim": "PS: the future Werewolf King walked in and claimed her for himself.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (ch 1-2); §7 payoff 1-2"
+   },
+   {
+    "claim": "PS: was he rescuing her, or is he someone far worse than her family?",
+    "reading": "held back",
+    "bible_point": "§5 secret 6 (why Darian married her: smokescreen ch 23, a pawn to be sacrificed ch 50, 54)"
+   },
+   {
+    "claim": "Opening: her family has her publicly whipped at a post for the market brawl.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Gabriel (ch 2 slaps her, locks her in the poultry shed) - the show's punishments; no whipping"
+   },
+   {
+    "claim": "Opening: her pheromones drive male wolves to fight each other over her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 world rules (a wolfless female's Heat draws every nearby male, ch 48); §6 Ep 1 pheromones explode at the ball"
+   },
+   {
+    "claim": "Opening: the crescent turns ice-cold when she prays to be chosen - something answers her.",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (Merida has a wolf; first hint ch 1, revealed ch 58) and secret 48 (the curse is more than it seems)"
+   },
+   {
+    "claim": "Opening: the scar on her cheek stays open because she has no wolf, and she won't let herself remember how she got it.",
+    "reading": "held back",
+    "bible_point": "§5 secret 13 (Academy assault, ch 14) and secret 3 (she keeps it open, revealed to the listener ch 2)"
+   },
+   {
+    "claim": "Opening: her family locks her in the poultry shed whenever she shames them.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2 (ch 2): locked in the poultry shed"
+   },
+   {
+    "claim": "Opening: Marc's kindness in the alley and his promise were his own idea, a game to watch her believe.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Cooper family: Marc, her fated mate, whose wolf knows her before he rejects her (ch 1)"
+   },
+   {
+    "claim": "Opening: her prayer 'Just once, let someone choose me' - the listener waits for someone to choose her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§7 payoff 1-2 (Darian claims her, ch 1-2)"
+   }
+  ]
+ },
+ {
+  "code": "RCPI9080",
+  "ps_that_ran": "ps3",
+  "ps_text": "I never imagined an Alpha would choose me. Certainly not when every she-wolf in the territory was throwing herself at him, covering his muscular body with wet kisses.\nI was just a scarred, wolfless loser Omega. The kind of girl that no one looks at but everyone abuses. They spat on me, they beat me with sticks and whips, they made me scrub the streets and pick up garbage. I was the lowest of the low, not even fit to shine the shoes of the noble wolves in my pack.\nBut everything changed the night I attended the Lunar Ball, and not in the way I had hoped.",
+  "handover": {
+   "q1_last_sentence": "Nobody in that ballroom would lift a finger for me. Nobody ever had. It was over.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "partway: the base's own text takes over late in scene 4, at Darian's scent cutting through the air, and runs in order to the end with small changes (the pheromone line now says they 'had handed me to my brother at the river and shamed me in front of this entire ballroom'; at the estate 'Not even back to the cellar'; later scenes carry shawl callbacks). Everything before is the opening. The PS that ran is the base's own first three paragraphs (scene 1's opening lines), so the story body starts in the writer's own material: the adored childhood, Grandma Veronica and her blue shawl, the awakening rite, exile, the street crews, the feast, the flight and capture, the cellar, and Cora's lie about Marc. Scenes 1-4 are then retold. Scene 1: moved to the Cooper entrance hall on the night of the ball; the father's 'Don't you dare take off that veil, even if someone holds a knife to your throat' line is kept; the veil is her grandmother's coal-grey shawl and the dress Monique's old one; the mother turns away without the 'no one has to know she's ours' line; the sisters' scoffing and Gerry's 'slut' are dropped (Gerry says 'She reeks.'). Scene 2: the laughter mocks the grey cloth and the coal-cellar smell; Cora's paper-bag jibe and the memory of Marc's promise are dropped; Marc's hand on Cora's back is kept. Scene 3: Marc rejects her at once (the 'What are you doing here?' exchange and 'I would never claim you' are dropped; the formula is kept); Cora's taunt changes and Merida realises the trap was Cora's from the start; the shawl tears down the middle; short scar rumours kept. Scene 4: the boot is kept with a new line ('Crawling like a dog in front of the whole pack'); the curse exposition is moved to the awakening-rite flashback; the pheromones are tied to the river capture; the 'It's not my fault!' / 'Shut your whore mouth.' exchange is kept; her grandmother's shawl is left on the marble."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "Her father, Beta Gabriel Cooper, carries her on his shoulders through the pack square and calls her his moonlight girl, kissed by the Moon Goddess before birth.",
+    "underlying_emotion": "Secure, adored.",
+    "listener_state": "Warmth with foreboding - the PS has already told them how this ends.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "Summers with her blind grandmother Veronica, who wraps her in an old blue shawl; she believes she will always be loved like this.",
+    "underlying_emotion": "Contentment and trust.",
+    "listener_state": "Attaches to the grandmother and the shawl; senses the fall coming.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "At her sixteenth-birthday rite under the full moon her wolf does not come; a crescent brand burns into her shoulder; the pack names the Lunar Curse and her father turns his back before the moon sets.",
+    "underlying_emotion": "Terror, then abandonment by the person she trusted most.",
+    "listener_state": "Shock at the father's turn; the wound the story will press on.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "The pack shuns the house; her father sends her to Veronica, who wraps the same shawl around her: ‘You were my moonlight before the moon marked you’",
+    "underlying_emotion": "Relief and grief released.",
+    "listener_state": "Comfort, and a hope that this refuge holds.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "Her father fetches her back to break his shame in public and puts her on the street crews scrubbing the square he once carried her through; years of spit, stepped-on fingers, and an attack that left the scar she won't discuss.",
+    "underlying_emotion": "Endurance hardening into expecting nothing.",
+    "listener_state": "Indignation; curiosity about the scar.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "At Monique's feast she serves with a rag over her face while guests bet on her scar, her father tells the room she is staff, not family, and Monique makes her wipe spilled wine with her grandmother's shawl.",
+    "underlying_emotion": "Deep humiliation; the one thing given with love is used against her.",
+    "listener_state": "Anger; wants her out of that house.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "She runs at moonrise for her grandmother's cottage; the family's wolves hunt her, her own scent betrays her, and her brother Gerry pins her in the mud at the river.",
+    "underlying_emotion": "Desperate hope, then betrayal by her own body.",
+    "listener_state": "Hopes she escapes, then sinks with her.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "Gerry drags her home by the hair past every window; her father throws her into the cellar: ‘You ran like an animal,’ ‘Now live like one.’",
+    "underlying_emotion": "Degradation and despair.",
+    "listener_state": "Outrage; the bottom keeps dropping.",
+    "retells": "own"
+   },
+   {
+    "n": 9,
+    "what_happens": "In the cellar among the coal sacks she asks the questions she has stopped saying aloud: why me, why did my wolf never come.",
+    "underlying_emotion": "Quiet, aching bewilderment.",
+    "listener_state": "Shares the question of what the curse is.",
+    "retells": "own"
+   },
+   {
+    "n": 10,
+    "what_happens": "On the Academy steps Marc Harris sets her bucket upright and looks at her; Cora watches, then later whispers that Marc is her mate and will claim her at the Lunar Ball - and she believes it.",
+    "underlying_emotion": "Hope she knows she shouldn't trust.",
+    "listener_state": "Torn - wants it for her but smells a trap.",
+    "retells": "own"
+   },
+   {
+    "n": 11,
+    "what_happens": "On the night of the ball her father lets her out of the cellar and orders the veil kept on even at knifepoint; the only cloth she has is her grandmother's coal-grey shawl; her mother turns away and Gerry says she reeks.",
+    "underlying_emotion": "Small hope under shame.",
+    "listener_state": "Dread rising as she walks into the trap.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 12,
+    "what_happens": "The ballroom laughs at the grey cloth and the coal-cellar smell; she finds Marc with his hand on Cora's back and walks to him anyway.",
+    "underlying_emotion": "Sinking certainty, pushed aside by need.",
+    "listener_state": "Wants to stop her; knows what's coming.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 13,
+    "what_happens": "Marc rejects her before the whole ballroom; Cora's taunt makes her see the trap was Cora's from the start; Cora rips the shawl from her face and it tears down the middle; the scar is exposed.",
+    "underlying_emotion": "Devastation and the shame of having believed.",
+    "listener_state": "Anger at Cora and Marc; grief for the torn shawl.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "She crawls for the torn shawl and her father's boot cracks her hand; he calls her crawling like a dog in front of the whole pack.",
+    "underlying_emotion": "Agony and abandonment.",
+    "listener_state": "Fury at the father; the low point.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 15,
+    "what_happens": "Her pheromones explode - the same scent that betrayed her at the river; ‘Shameless slut.’ ‘It’s not my fault!’ ‘Shut your whore mouth.’ He drags her toward the doors, the shawl left torn on the marble, and no one moves.",
+    "underlying_emotion": "Hopelessness; nobody has ever lifted a finger for her.",
+    "listener_state": "Desperate for a rescuer; the room's silence is unbearable.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": false,
+   "who": "",
+   "beat": null,
+   "position": "",
+   "quote": ""
+  },
+  "hero_in_the_opening": {
+   "role": "absent",
+   "quote": ""
+  },
+  "promises": [
+   {
+    "claim": "PS: an Alpha would choose her, though every she-wolf in the territory throws herself at him.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (ch 1-2): Darian claims her; §7 payoff 1-2"
+   },
+   {
+    "claim": "PS: she was a scarred, wolfless Omega whom everyone abused - spat on, beaten, made to scrub streets.",
+    "reading": "given in the first episodes",
+    "bible_point": "§1 (her family treats her as a disgrace); base scene 1's own lines"
+   },
+   {
+    "claim": "PS: everything changed the night of the Lunar Ball, not as she had hoped.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (ch 1)"
+   },
+   {
+    "claim": "Opening: her father once adored her as his moonlight girl, kissed by the Moon Goddess before she was born.",
+    "reading": "held back",
+    "bible_point": "§4 world rules (the Moon Goddess chose Merida, ch 70); base scene 4's 'golden girl' line"
+   },
+   {
+    "claim": "Opening: her blind grandmother Veronica loved her when no one else did, and gave her the blue shawl.",
+    "reading": "held back",
+    "bible_point": "§3 Merida and Veronica (the only family who loved her, ch 70); §5 secrets 28 and 30 (Veronica's secret, ch 60) - outside the episode 6-21 window"
+   },
+   {
+    "claim": "Opening: at sixteen her wolf did not come and the crescent brand burned into her shoulder.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 (ch 1) the Lunar Curse brands her and takes her wolf"
+   },
+   {
+    "claim": "Opening: the scar never healed because she has no wolf - ‘At least that’s what everyone thinks.’",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 3 (she keeps it from healing, revealed to the listener ch 2)"
+   },
+   {
+    "claim": "Opening: she got the scar at the Academy and will never tell anyone how.",
+    "reading": "held back",
+    "bible_point": "§5 secret 13 (attempted assault at the Academy, revealed ch 14)"
+   },
+   {
+    "claim": "Opening: her father sends the family's wolves to hunt her and throws her into the cellar.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Gabriel (ch 2 locks her in the poultry shed; ch 8 threatens to finish what the curse started)"
+   },
+   {
+    "claim": "Opening: Cora set up the trap, telling her Marc was her mate and would claim her at the ball.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Cooper family: Marc is her fated mate (ch 1); §6 Ep 1 she already knows Marc is her mate"
+   }
+  ]
+ }
+]

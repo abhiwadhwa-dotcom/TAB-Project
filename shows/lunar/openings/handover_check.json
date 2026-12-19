@@ -1,0 +1,827 @@
+{
+ "NCPI5477": {
+  "group": "near-miss",
+  "reader_scene": 1,
+  "verbatim_from": 6,
+  "cov": [
+   0.97,
+   0.88,
+   0.43,
+   0.58,
+   0.0,
+   0.52,
+   0.9
+  ],
+  "beats": 0
+ },
+ "NCPI8600": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 6,
+  "cov": [
+   0.81,
+   0.88,
+   0.65,
+   0.78,
+   0.0,
+   0.71,
+   1.0
+  ],
+  "beats": 15
+ },
+ "NCPI9048": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": null,
+  "cov": [
+   0.09,
+   0.04,
+   0.22,
+   0.12,
+   0.57,
+   0.31,
+   0.43
+  ],
+  "beats": 8
+ },
+ "RCPI5515": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": null,
+  "cov": [
+   0.38,
+   0.88,
+   0.43,
+   0.49,
+   0.0,
+   0.26,
+   0.9
+  ],
+  "beats": 14
+ },
+ "RCPI5668": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": null,
+  "cov": [
+   0.97,
+   0.88,
+   0.67,
+   0.78,
+   0.0,
+   0.32,
+   1.0
+  ],
+  "beats": 0
+ },
+ "RCPI5687": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 6,
+  "cov": [
+   0.97,
+   0.88,
+   0.67,
+   0.78,
+   0.0,
+   0.71,
+   1.0
+  ],
+  "beats": 0
+ },
+ "RCPI5903": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": null,
+  "cov": [
+   0.38,
+   0.88,
+   0.43,
+   0.49,
+   0.0,
+   0.26,
+   0.9
+  ],
+  "beats": 14
+ },
+ "RCPI5927": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 1,
+  "cov": [
+   0.97,
+   0.98,
+   0.98,
+   1.0,
+   0.91,
+   1.0,
+   1.0
+  ],
+  "beats": 0
+ },
+ "RCPI5967": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": null,
+  "cov": [
+   0.94,
+   0.98,
+   0.98,
+   1.0,
+   0.7,
+   0.0,
+   0.0
+  ],
+  "beats": 12
+ },
+ "RCPI8622": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": null,
+  "cov": [
+   0.12,
+   0.04,
+   0.22,
+   0.12,
+   0.04,
+   0.31,
+   0.43
+  ],
+  "beats": 10
+ },
+ "RCPI8825": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 6,
+  "cov": [
+   0.16,
+   0.06,
+   0.27,
+   0.14,
+   0.17,
+   0.74,
+   1.0
+  ],
+  "beats": 12
+ },
+ "RCPI8853": {
+  "group": "winner",
+  "reader_scene": 3,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.43,
+   0.67,
+   1.0,
+   0.99,
+   1.0
+  ],
+  "beats": 10
+ },
+ "RCPI8857": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.4,
+   0.6,
+   0.74,
+   0.98,
+   1.0
+  ],
+  "beats": 11
+ },
+ "RCPI8879": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.19,
+   0.0,
+   0.38,
+   0.44,
+   1.0,
+   0.98,
+   1.0
+  ],
+  "beats": 10
+ },
+ "RCPI8880": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.22,
+   0.0,
+   0.38,
+   0.42,
+   0.96,
+   0.98,
+   1.0
+  ],
+  "beats": 12
+ },
+ "RCPI8881": {
+  "group": "near-miss",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.22,
+   0.02,
+   0.28,
+   0.47,
+   0.96,
+   0.96,
+   1.0
+  ],
+  "beats": 7
+ },
+ "RCPI8884": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.19,
+   0.0,
+   0.03,
+   0.33,
+   0.65,
+   0.6,
+   0.67
+  ],
+  "beats": 10
+ },
+ "RCPI8900": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.12,
+   0.55,
+   0.91,
+   0.96,
+   1.0
+  ],
+  "beats": 8
+ },
+ "RCPI8906": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "cov": [
+   0.19,
+   0.0,
+   0.18,
+   0.49,
+   1.0,
+   0.99,
+   1.0
+  ],
+  "beats": 11
+ },
+ "RCPI8929": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.19,
+   0.0,
+   0.0,
+   0.26,
+   0.65,
+   0.71,
+   0.67
+  ],
+  "beats": 15
+ },
+ "RCPI8932": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.02,
+   0.56,
+   0.87,
+   0.97,
+   0.95
+  ],
+  "beats": 12
+ },
+ "RCPI8942": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.03,
+   0.5,
+   0.7,
+   0.96,
+   1.0
+  ],
+  "beats": 14
+ },
+ "RCPI8982": {
+  "group": "loser",
+  "reader_scene": 3,
+  "verbatim_from": 5,
+  "cov": [
+   0.22,
+   0.0,
+   0.07,
+   0.3,
+   0.91,
+   0.93,
+   1.0
+  ],
+  "beats": 11
+ },
+ "RCPI8983": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "cov": [
+   0.16,
+   0.0,
+   0.05,
+   0.34,
+   0.91,
+   0.91,
+   1.0
+  ],
+  "beats": 16
+ },
+ "RCPI9022": {
+  "group": "near-miss",
+  "reader_scene": 4,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.02,
+   0.57,
+   0.87,
+   0.95,
+   1.0
+  ],
+  "beats": 16
+ },
+ "RCPI9023": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": null,
+  "cov": [
+   0.06,
+   0.02,
+   0.0,
+   0.05,
+   0.0,
+   0.09,
+   0.24
+  ],
+  "beats": 5
+ },
+ "RCPI9038": {
+  "group": "loser",
+  "reader_scene": 3,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.02,
+   0.58,
+   1.0,
+   0.97,
+   1.0
+  ],
+  "beats": 8
+ },
+ "RCPI9040": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.02,
+   0.58,
+   1.0,
+   0.95,
+   1.0
+  ],
+  "beats": 16
+ },
+ "RCPI9044": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.09,
+   0.04,
+   0.22,
+   0.33,
+   0.96,
+   0.97,
+   1.0
+  ],
+  "beats": 9
+ },
+ "RCPI9079": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.19,
+   0.02,
+   0.08,
+   0.4,
+   1.0,
+   0.98,
+   1.0
+  ],
+  "beats": 14
+ },
+ "RCPI9080": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.22,
+   0.0,
+   0.02,
+   0.35,
+   0.96,
+   0.96,
+   1.0
+  ],
+  "beats": 12
+ },
+ "RCPI9089": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.04,
+   0.0,
+   0.38,
+   0.96,
+   0.95,
+   0.95
+  ],
+  "beats": 18
+ },
+ "RCPI9090": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.03,
+   0.04,
+   0.0,
+   0.39,
+   0.96,
+   0.98,
+   1.0
+  ],
+  "beats": 13
+ },
+ "RCPI9093": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.0,
+   0.33,
+   0.96,
+   0.96,
+   1.0
+  ],
+  "beats": 13
+ },
+ "RCPI9104": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.02,
+   0.35,
+   0.96,
+   0.96,
+   1.0
+  ],
+  "beats": 12
+ },
+ "RCPI9116": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.02,
+   0.35,
+   0.96,
+   0.95,
+   1.0
+  ],
+  "beats": 21
+ },
+ "RCPI9119": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "cov": [
+   0.0,
+   0.0,
+   0.02,
+   0.56,
+   0.87,
+   0.97,
+   0.95
+  ],
+  "beats": 13
+ },
+ "RCPI9127": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.03,
+   0.02,
+   0.28,
+   0.47,
+   0.96,
+   0.96,
+   1.0
+  ],
+  "beats": 5
+ },
+ "RCPI9134": {
+  "group": "loser",
+  "reader_scene": 3,
+  "verbatim_from": 5,
+  "cov": [
+   0.06,
+   0.0,
+   0.02,
+   0.29,
+   0.78,
+   0.86,
+   0.95
+  ],
+  "beats": 14
+ },
+ "RCPI9135": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.03,
+   0.0,
+   0.02,
+   0.39,
+   0.87,
+   0.91,
+   1.0
+  ],
+  "beats": 9
+ },
+ "RCPI9136": {
+  "group": "near-miss",
+  "reader_scene": 3,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.0,
+   0.36,
+   0.83,
+   0.91,
+   1.0
+  ],
+  "beats": 14
+ },
+ "RCPI9156": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.03,
+   0.34,
+   0.83,
+   0.89,
+   1.0
+  ],
+  "beats": 10
+ },
+ "RCPI9157": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.0,
+   0.31,
+   0.83,
+   0.87,
+   1.0
+  ],
+  "beats": 16
+ },
+ "RCPI9158": {
+  "group": "winner",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.02,
+   0.28,
+   0.78,
+   0.84,
+   1.0
+  ],
+  "beats": 11
+ },
+ "RCPI9175": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.02,
+   0.32,
+   0.87,
+   0.89,
+   1.0
+  ],
+  "beats": 10
+ },
+ "RCPI9176": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.0,
+   0.32,
+   0.78,
+   0.88,
+   0.67
+  ],
+  "beats": 14
+ },
+ "RCPI9177": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.0,
+   0.32,
+   0.7,
+   0.89,
+   0.67
+  ],
+  "beats": 11
+ },
+ "RCPI9203": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.02,
+   0.3,
+   0.74,
+   0.88,
+   0.62
+  ],
+  "beats": 13
+ },
+ "RCPI9204": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.02,
+   0.31,
+   0.83,
+   0.89,
+   1.0
+  ],
+  "beats": 12
+ },
+ "RCPI9205": {
+  "group": "winner",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.0,
+   0.34,
+   0.78,
+   0.9,
+   0.67
+  ],
+  "beats": 17
+ },
+ "RCPI9232": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.03,
+   0.0,
+   0.02,
+   0.36,
+   0.7,
+   0.88,
+   1.0
+  ],
+  "beats": 22
+ },
+ "RCPI9233": {
+  "group": "loser",
+  "reader_scene": 1,
+  "verbatim_from": 5,
+  "cov": [
+   0.03,
+   0.0,
+   0.03,
+   0.35,
+   0.7,
+   0.85,
+   1.0
+  ],
+  "beats": 11
+ },
+ "RCPI9328": {
+  "group": "near-miss",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "cov": [
+   0.19,
+   0.0,
+   0.12,
+   0.55,
+   0.91,
+   0.96,
+   1.0
+  ],
+  "beats": 7
+ },
+ "RCPI9349": {
+  "group": "near-miss",
+  "reader_scene": 1,
+  "verbatim_from": 4,
+  "cov": [
+   0.0,
+   0.0,
+   0.4,
+   0.6,
+   0.96,
+   0.99,
+   1.0
+  ],
+  "beats": 10
+ },
+ "RCPI9397": {
+  "group": "loser",
+  "reader_scene": 4,
+  "verbatim_from": 5,
+  "cov": [
+   0.0,
+   0.0,
+   0.05,
+   0.34,
+   0.91,
+   0.91,
+   1.0
+  ],
+  "beats": 18
+ }
+}

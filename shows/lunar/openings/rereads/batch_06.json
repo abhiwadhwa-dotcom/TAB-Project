@@ -1,0 +1,670 @@
+[
+ {
+  "code": "RCPI9176",
+  "ps_that_ran": "ps1",
+  "ps_text": "My sisters wanted the Werewolf King. But he wanted me. A cursed freak.\nMy sisters wore silk dresses to impress the future Werewolf King. I wore the same filthy dress for three days because my father had locked me in an icehouse beneath their feet.\nThey practiced their sweet smiles while my mother fed me wolfsbane. They dreamed of becoming Queen while I begged for a blanket.\nThen my cursed body went into Heat, and my scent seeped through the floor. Everyone demanded to see the disgusting bitch hiding below. But when the King arrived, he wasn't disgusted by the scent. He wasn’t looking at my sisters. He was looking at me.\nWhy would the future Werewolf King reject the most beautiful she-wolves in the pack and choose a filthy, wolfless freak who had been locked away like an animal?\nTo understand why my family treated me like a filthy animal, you first need to know what made me so different from them.",
+  "handover": {
+   "q1_last_sentence": "That was the last moment of my old life.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4: the base's own text takes over at the scent of power, just before Darian appears in the doorway, and from there the script follows the base in order to the end, with its setting words swapped (feast hall, great doors, the King's progress, the border cart, the study instead of the car) and a few added sentences (he arrived a day early; two Cooper daughters had put on silk for him). Retold before it: SCENE 2 - moved from the ballroom doors to the icehouse under the floor: she hears Marc and Cora laughing together through the grates while her father toasts Marc's Beta seat; there is no mocking crowd at the doors and no promise from Marc, only Academy gossip that he is her mate and will reject her. SCENE 3 - moved to her father's feast hall on the eve of the King's visit: she begs Marc to say she belongs somewhere; he speaks the base's rejection formula word for word but does not name Cora as his mate in words (he draws her to his side); Cora adds 'Go back under the floor'; the veil is pulled off by her MOTHER on her FATHER's order, not ripped by Cora, and it tears open a wound still bleeding rather than exposing an old scar; Cora's long taunts and the crowd's rumours about the scar are left out. SCENE 4 - her father's boot comes down on her hand as she crawls for the veil; the 'plight of a wolfess disgrace' passage is left out (the curse history is told in the opening's first beat instead); her scent breaks loose because the wolfsbane's numbness gives way; her father's lines change ('Not one more word out of you'); he drags her toward the border cart rather than the exit, with her mother, sisters and Marc shown looking on. Everything before these scenes is the writer's own: the full-moon porch, the royal messenger, the list without her name, the icehouse, two doses of wolfsbane, the mother's promise, the moonflower, and the Heat leaking up through the floor."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "On full-moon nights her family strips on the back porch and turns into wolves while she stays behind mending their torn clothes; she explains the curse took her wolf at sixteen and left a crescent brand.",
+    "underlying_emotion": "Long-settled loneliness and quiet competence; grief worn down into routine.",
+    "listener_state": "Pity for a girl left on the steps while everyone she loves runs; curiosity about the curse and what it will cost her.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "At dawn a royal messenger announces the future Werewolf King will spend the last night of his progress under Beta Gabriel Cooper's roof, in three days.",
+    "underlying_emotion": "A flicker of something happening at last, held at a distance - it is not her news.",
+    "listener_state": "Anticipation: the King the PS promised is coming to this house; the listener waits for the collision.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Her father writes only Monique and Mabel on the list for the King and seals it; the third Cooper daughter, Merida, is never on any list.",
+    "underlying_emotion": "Erasure; the sting of being left out by her own father.",
+    "listener_state": "Indignation on her behalf, and dramatic irony - the PS said the King wants her, not the listed sisters.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Her father looks at her veil; she explains the Academy sent her home with her cheek split open and the wound will not close; he orders that until the King has gone she doesn't exist, and her mother does not argue.",
+    "underlying_emotion": "Shame and resignation; she knows she is the family's secret.",
+    "listener_state": "Anger at the father; a new question planted - what happened at the Academy, and why won't she answer?",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "She is locked in the icehouse beneath the feast hall; her mother brings the herbal brew laced with wolfsbane and Gerry forces her jaw open while their mother pours.",
+    "underlying_emotion": "Terror and betrayal - the healer mother is poisoning her.",
+    "listener_state": "Shock and outrage; the stakes turn physical; the listener wants someone to stop them.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "Through the door her mother softly promises that when the King has gone she will sleep in her old room again; Merida believes her.",
+    "underlying_emotion": "Desperate hope clung to against the evidence of whose hand held the cup.",
+    "listener_state": "Tenderness mixed with dread - the listener suspects the promise will break.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "On the second night she hears the house rehearse for the King through the floor grates - Marc Harris, her rumoured mate, laughing beside Cora while her father toasts Marc's future Beta seat; she tells herself it means nothing.",
+    "underlying_emotion": "Denial over a rising fear that her mate is already lost to Cora.",
+    "listener_state": "Unease; the listener reads the signs she refuses to and braces for the rejection.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 8,
+    "what_happens": "She wakes to the smell of lavender: a moonflower, which opens only in full moonlight on the Moon Shrine hill, has pushed up through the stone beside her hand.",
+    "underlying_emotion": "Wonder held down by fear - she does not dare call it a sign.",
+    "listener_state": "Lift and intrigue: something powerful has noticed her; the listener wants to know what she is.",
+    "retells": "own"
+   },
+   {
+    "n": 9,
+    "what_happens": "Gerry finds the flower; her father calls it theft and sacrilege; her mother rips it out, grinds it into a cup with twice the wolfsbane, hesitates for one second, then makes her drink it.",
+    "underlying_emotion": "Anguish at being made to swallow her own sign; she clings to the mother's one second of hesitation.",
+    "listener_state": "Fury and heartbreak; the listener notes the hesitation as a thread to watch.",
+    "retells": "own"
+   },
+   {
+    "n": 10,
+    "what_happens": "At the final rehearsal feast the double dose drags her Heat out instead of burying it; her scent rises through the grates, the hall falls silent, and the Alpha asks what Gabriel keeps under his floor.",
+    "underlying_emotion": "Panic and helplessness as her body betrays her.",
+    "listener_state": "Tension spikes - she is about to be exposed before the whole pack.",
+    "retells": "own"
+   },
+   {
+    "n": 11,
+    "what_happens": "Gerry drags her up into the hall in her three-day-old dress; her father says she leaves for the border outpost tonight; her mother looks at the floor and the promise of the old room dies.",
+    "underlying_emotion": "Humiliation and the collapse of her last hope.",
+    "listener_state": "Grief and anger at the mother; the listener wants rescue, and fears the border.",
+    "retells": "own"
+   },
+   {
+    "n": 12,
+    "what_happens": "She begs Marc to say she belongs somewhere; he looks at her father and the elders and speaks the rejection formula, then draws Cora to his side; Cora tells her to go back under the floor and the whispers start.",
+    "underlying_emotion": "Hollowing heartbreak - a bond she never felt breaks anyway.",
+    "listener_state": "Outrage at Marc and Cora; the listener's sympathy is at its peak.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 13,
+    "what_happens": "Her father orders the rag off her face; her mother pulls the veil away and the dried paste tears the wound open, blood running down her cheek in front of the hall.",
+    "underlying_emotion": "Raw exposure and shame; a wish to vanish back into the dark.",
+    "listener_state": "Horror and pity; the listener wants someone to step in.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "She crawls for the fallen veil and her father's boot comes down on her hand; she screams and no one moves.",
+    "underlying_emotion": "Blinding pain and total abandonment.",
+    "listener_state": "Rage at the father; the listener is waiting for the turn the PS promised.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 15,
+    "what_happens": "The wolfsbane's numbness gives way and her scent pours out; every male's eyes flash gold and the elders whisper she has no shame.",
+    "underlying_emotion": "Mortification - she wants to die.",
+    "listener_state": "Squirming pity, and anticipation: the scent the PS said reached the King is now loose.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 16,
+    "what_happens": "Her father, in a rage, forbids her ever to speak again and drags her across the hall toward the border cart while her mother, sisters and Marc look on; she calls it the last moment of her old life.",
+    "underlying_emotion": "Despair and finality; she believes she is being erased.",
+    "listener_state": "Lowest point; the listener is primed for the King's arrival to break the scene open.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "A moonflower - which opens only in full moonlight on the Moon Shrine hill - grows through the icehouse stone beside her hand: a sign from the moon acting toward her",
+   "beat": 8,
+   "position": "8 of 16 (0.50)",
+   "quote": "there, right beside my hand, a flower had pushed its way up through a crack in the stone."
+  },
+  "hero_in_the_opening": {
+   "role": "threat",
+   "quote": "Until the King has come and gone, she doesn't exist.",
+   "note": "Darian is never named before the handover; he figures only as the coming future Werewolf King, whose visit is why she is hidden, poisoned and to be sent to the border. The PS has already told the listener he will choose her."
+  },
+  "promises": [
+   {
+    "claim": "PS: her sisters wanted the Werewolf King, but he wanted her, a cursed freak.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (Darian claims her); §7 payoff 1-2"
+   },
+   {
+    "claim": "PS and opening: her father locked her in an icehouse beneath the feast hall for three days.",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 2 (she is locked in the poultry shed after the claim)"
+   },
+   {
+    "claim": "PS and opening: her mother fed her wolfsbane, twice.",
+    "reading": "invented and harmless",
+    "bible_point": "§4 world's rules (wolfsbane sedates werewolves, ch 93; a bitter herbal brew cuts the Heat scent by about half, ch 48)"
+   },
+   {
+    "claim": "PS: her Heat seeped through the floor and the King looked at her, not her sisters.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (her pheromones explode; they vanish when he looks at her); §4 (wolfless female's Heat draws every male, ch 48)"
+   },
+   {
+    "claim": "PS: why would the future Werewolf King reject the most beautiful she-wolves and choose a filthy, wolfless freak?",
+    "reading": "held back",
+    "bible_point": "§5 secret 6 (why Darian married her: ch 5 political reason, ch 23 smokescreen, ch 50/54 sacrifice; Merida never told)"
+   },
+   {
+    "claim": "PS bridge: to understand how her family treated her, you need to know what made her different from them.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (cursed and wolfless); §4 (the Lunar Curse takes her wolf, ch 1)"
+   },
+   {
+    "claim": "Opening: the future Werewolf King is on a progress through the packs and fathers present their daughters to him.",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 2 (Randolf's ultimatum: leave the ball with a wife)"
+   },
+   {
+    "claim": "Opening: the Academy sent her home with her cheek split open; the wound won't close and she will never say how she got it.",
+    "reading": "held back",
+    "bible_point": "§5 secret 13 (scar from an attempted assault at the Academy, revealed ch 14); secret 3 (she keeps it from healing, ch 2)"
+   },
+   {
+    "claim": "Opening: her mother hesitated over the cup and promised her old room back - she cares more than she shows.",
+    "reading": "held back",
+    "bible_point": "§5 secret 4 (Margaret cares more than she shows: ch 3, 6 Azul, 8, 13; open at ch 100)"
+   },
+   {
+    "claim": "Opening: a moonflower that opens only in full moonlight grew through the stone beside her - a sign from the Moon Goddess.",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (Merida has a wolf, ch 58) and secret 27 (the Moon Goddess chose her, Valmora, ch 70)"
+   },
+   {
+    "claim": "Opening: Marc is her rumoured mate; without a wolf she cannot feel the bond.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (she knows her mate is Marc Harris); §4 (without a wolf a person cannot feel the mate bond, ch 56)"
+   },
+   {
+    "claim": "Opening: her father has promised Marc his Beta seat, and plans to send her to the border outpost where rogues hunt.",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 2-3 (her father threatens her and disowns her)"
+   },
+   {
+    "claim": "Opening: the rejection and the claim happen in her father's feast hall the night before the King is due, not at the Lunar Ball.",
+    "reading": "contradicted",
+    "bible_point": "§6 What a promo must have planted (Darian claimed her at the Lunar Ball, publicly, after Marc rejected her)"
+   }
+  ]
+ },
+ {
+  "code": "RCPI9203",
+  "ps_that_ran": "ps2",
+  "ps_text": "I was the kind of girl Alphas wouldn't even touch with their boots. A scarred, wolfless freak whose own family treated her worse than a filthy stray dog. My fated mate rejected me in front of hundreds of wolves, my sister exposed my ugly face, and my father crushed my hand beneath his heel.\nBut then the most powerful Alpha alive walked into that hall.\nEvery beautiful she-wolf was practically begging to warm his bed. Yet his golden eyes locked on me.\nAnd what he said next made my entire family wish I were dead.\nBut before he walked into my life and turned my family's world upside down, something horrifying was happening on his own land.",
+  "handover": {
+   "q1_last_sentence": "It was over.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4: the base's own text takes over at the scent of power, just before Darian appears, and follows the base in order to the end with setting words changed (moon hall, blood moon, the doors Gerry had just thrown open, the root cellar) and added lines (the hall whispering that the heir chose the Beta's daughter 'Just like the stone said' - 'The wrong daughter'; Monique's 'That stone was carved for me'; the father offering Monique to Darian; Darian thinking of the four heart killings). The script's 'Base:' label sits before the council chamber, but everything down to 'It was over.' is the writer's own or retold. Retold before the handover: SCENE 2 - moved to a garden hedge the night before: she overhears Cora tell Marc to claim her and Marc answer 'Not while the bond stands'; Marc sees her and walks away; no crowd mocking her veil at the doors, and no promise from Marc - she knows only Academy rumours. SCENE 1 - the arrival on the blood-moon night: her father's veil order is kept in substance ('Not one inch of that face') and her mother keeps her distance ('The Alphas will smell the curse on you', said to Monique); Merida enters as Monique's train-bearer in plain grey, not in a borrowed dress; Monique knocks away the brew that would have dulled her Heat; guests whisper as she passes; Gerry's 'slut' line is left out. SCENE 3 - Marc steps forward before the presentation and speaks the rejection formula, then takes Cora's hand; Cora's father withdraws her from the selection; a guest jokes the prophecy meant Merida; MONIQUE, not Cora, rips away the rag; Cora's taunts are left out; the crowd's rumours about the scar are kept in short. SCENE 4 - her father's heel crushes her hand on her own chisel marks; the curse history passage is moved earlier (beat 4); her Heat floods out because the brew was spilled; the father's lines are kept ('Useless bitch', 'Shameless slut', 'Shut your whore mouth'); he orders Gerry to open the doors to get her out before the Oaksmith convoy arrives, and she brushes the blank stone as she is dragged."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "In the Mystic Fury council chamber the elders report a fourth wolf found with his heart torn out; they say the packs doubt a King with no Luna, and Randalf, without asking Darian, announces his son will choose a bride under the blood moon at Beta Gabriel Cooper's moon hall.",
+    "underlying_emotion": "Darian's cold, contained resentment at being managed; the elders' fear.",
+    "listener_state": "Unease about the heart-taking killer the PS promised; curiosity about where this bride choice will land.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "Darian tells his father he has put him up for sale in a meat market; Randalf answers that he has put him on a throne and orders him home with a wife.",
+    "underlying_emotion": "Defiance under duty.",
+    "listener_state": "Interest in a hero who despises the parade - the listener wants him to pick against it.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "At the Cooper hall the announcement is read; everyone knows the prophecy that the Beta's marked daughter will be chosen under a bleeding moon; her father beams at Monique and her wolf-shaped birthmark.",
+    "underlying_emotion": "Family triumph and greed; for Merida, a familiar exclusion.",
+    "listener_state": "Dramatic irony - the PS has told the listener the Alpha's eyes lock on Merida, not Monique.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "Nobody looks at Merida, who stands at the sideboard with a wine jug; she explains her wolf never came at sixteen, the Lunar Curse burned a crescent into her shoulder, and she fell from golden girl to disgrace.",
+    "underlying_emotion": "Bitter, quiet grief; she has learned to expect nothing.",
+    "listener_state": "Pity and the first link: she too carries a crescent mark - the listener suspects the prophecy is hers.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "Sent at midnight to cover the prophecy stone with silk, her palm brushes a blank band and silver letters form: 'The one they hide is the one the moon keeps.'",
+    "underlying_emotion": "Startled awe; an instinctive reach for the rag over her face.",
+    "listener_state": "Thrill - something powerful has named her; the listener wants the family to see it.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "At breakfast she says the prophecy has another line; in daylight the band stays blank; Monique calls her a liar, her mother tightens the rag and says there will never be a prophecy for a freak, Gerry twists her arm, her father orders the rag kept on.",
+    "underlying_emotion": "Humiliation and the sting of not being believed.",
+    "listener_state": "Frustration and indignation - the listener knows she is telling the truth.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "That night her father makes her chisel the line away by lantern light while only she can see it glow; her palms bleed; locked in the root cellar, she hides a chip of the stone in the wall.",
+    "underlying_emotion": "Grief at destroying her own sign, with a stubborn secret defiance.",
+    "listener_state": "Outrage, then a small held breath of hope at the hidden chip.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "Envoys arrive for the Gathering; Cora, Alpha Aiden's daughter and her Academy tormentor, arrives to be presented to Darian and outranks Monique.",
+    "underlying_emotion": "Dread at Cora's return.",
+    "listener_state": "Rivalry tension; the listener sees the field of brides forming against her.",
+    "retells": "own"
+   },
+   {
+    "n": 9,
+    "what_happens": "Carrying wine, she overhears Cora tell a man to claim her before the blood moon and Marc Harris answer 'Not while the bond stands'; Marc, her rumoured mate, sees her and walks away in silence.",
+    "underlying_emotion": "Confusion and a hope she will not let herself feel.",
+    "listener_state": "Suspicion that Marc is bound to Merida and means to break it; the listener braces.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 10,
+    "what_happens": "In the cellar she recalls the law that a bond must be rejected under the moon before witnesses; she sees her father with his hand on Marc's shoulder; her mother brews the medicine to dull a Heat that worsens under a blood moon; she hopes the blood moon will reveal the line to everyone.",
+    "underlying_emotion": "Guarded hope wrapped around fear of the coming night.",
+    "listener_state": "Dread of a public rejection and of her Heat among Alphas; a thin hope that the moon will speak for her.",
+    "retells": "own"
+   },
+   {
+    "n": 11,
+    "what_happens": "On the blood-moon night Monique's train knocks the brew from her hand and there is no second cup; her father grips her jaw - 'Not one inch of that face' - her mother keeps Monique away from her, and she follows Monique in as her train-bearer while guests whisper.",
+    "underlying_emotion": "Fear, with the Heat already starting, and degradation.",
+    "listener_state": "Tension - the listener knows the spilled brew is a fuse.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 12,
+    "what_happens": "At midnight red light floods the stone; she stares at the gouged band and nothing appears.",
+    "underlying_emotion": "Hope collapsing.",
+    "listener_state": "Disappointment, and a wish for the sign to return.",
+    "retells": "own"
+   },
+   {
+    "n": 13,
+    "what_happens": "Marc steps into the moonlight and rejects her as his mate before every pack; he takes Cora's hand, her father smiles at Monique's cleared path, and Merida understands the bond had been real all along.",
+    "underlying_emotion": "Devastation and a dawning, bitter clarity.",
+    "listener_state": "Outrage at Marc and at the father; peak sympathy.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 14,
+    "what_happens": "A guest jokes the prophecy meant her; Monique rips the rag from her face to show the scar, and the hall trades rumours about how she got it.",
+    "underlying_emotion": "Naked exposure and shame.",
+    "listener_state": "Fury at the sister; the listener wants rescue.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 15,
+    "what_happens": "Her knees give, she falls onto her own chisel scars and crawls for the rag; her father's heel crushes her hand against the stone - 'Useless bitch.'",
+    "underlying_emotion": "Blinding pain and abandonment.",
+    "listener_state": "Rage; the listener waits for the Alpha the PS promised.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 16,
+    "what_happens": "Without the brew her Heat overwhelms her; every male's eyes flash gold; the crowd calls her a disgusting freak; her father hauls her up, silences her and orders Gerry to open the doors to get her out before the Oaksmith convoy arrives.",
+    "underlying_emotion": "Mortification and helplessness.",
+    "listener_state": "Squirming pity and suspense - the convoy is coming as she is being thrown out.",
+    "retells": "base scene 4"
+   },
+   {
+    "n": 17,
+    "what_happens": "Dragged past the stone, her broken hand brushes the cold chisel marks - the hidden words are gone; no one stops her father.",
+    "underlying_emotion": "Despair: the moon kept nothing for her.",
+    "listener_state": "Lowest point; the listener is primed for the doors to open on Darian.",
+    "retells": "base scene 4"
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "The prophecy stone, under the moon: silver letters form beneath Merida's palm naming the hidden daughter as the one the moon keeps",
+   "beat": 5,
+   "position": "5 of 17 (0.29)",
+   "quote": "Silver letters suddenly formed beneath my fingers. The one they hide is the one the moon keeps."
+  },
+  "hero_in_the_opening": {
+   "role": "hope",
+   "quote": "\"You've put me up for sale in a meat market,\" Darian said quietly.",
+   "note": "Darian appears in the opening's first scene, in the council chamber, resenting the bride parade his father forces on him; he does not meet Merida before the handover, and is announced as the one who will choose the Moon Goddess's chosen."
+  },
+  "promises": [
+   {
+    "claim": "PS: her fated mate rejected her in front of hundreds of wolves.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (Marc's rejection formula before the room)"
+   },
+   {
+    "claim": "PS: her sister exposed her face.",
+    "reading": "contradicted",
+    "bible_point": "§6 Ep 1 (Cora of the Nightshade Clan rips off her veil)"
+   },
+   {
+    "claim": "PS: her father crushed her hand beneath his heel.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (her father's violence); §6 What a promo must have planted (her father is violent)"
+   },
+   {
+    "claim": "PS: the most powerful Alpha alive walked in and his golden eyes locked on her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (Darian enters; her pheromones vanish when he looks at her); §7 payoff 1"
+   },
+   {
+    "claim": "PS: what he said next made her whole family wish she were dead.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2-3 (father slaps and disowns her); §6 listening window (ch 8 father and brother vow to kill her)"
+   },
+   {
+    "claim": "PS and opening: something horrifying is happening on Darian's land - wolves found with their hearts torn out.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 5 (heart-taking killer, first hint ch 5; a vampire, revealed ch 41)"
+   },
+   {
+    "claim": "Opening: Darian's father orders him to come home with a wife.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2 (Randolf: 'I gave you an ultimatum: leave this ball with a wife.')"
+   },
+   {
+    "claim": "Opening: the elders want a Luna beside Darian and set up the bride choice at the Cooper moon hall.",
+    "reading": "invented and harmless",
+    "bible_point": "§6 Ep 5 (the Council of Elders opposes Merida)"
+   },
+   {
+    "claim": "Opening: the bride selection is a Blood Moon Gathering at her father's moon hall, not the Lunar Ball.",
+    "reading": "contradicted",
+    "bible_point": "§6 What a promo must have planted (Darian claimed her at the Lunar Ball, publicly); §4 (mates are found at the Lunar Ball, ch 1)"
+   },
+   {
+    "claim": "Opening: a prophecy stone says the Beta's marked daughter will be chosen, and a hidden line says 'The one they hide is the one the moon keeps.'",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (Merida has a wolf, ch 58) and secret 27 (the Moon Goddess chose her as host of the Wolf Queen, ch 70)"
+   },
+   {
+    "claim": "Opening: Monique has a wolf-shaped birthmark and is the family's favourite for the prophecy.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 The Cooper family"
+   },
+   {
+    "claim": "Opening: at sixteen her wolf never came and the Lunar Curse burned a crescent into her shoulder.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 (the Lunar Curse brands a crescent and takes her wolf, ch 1)"
+   },
+   {
+    "claim": "Opening: she has never told anyone how she got her scar.",
+    "reading": "held back",
+    "bible_point": "§5 secret 13 (attempted assault at the Academy, revealed to the listener ch 14)"
+   },
+   {
+    "claim": "Opening: her Heat comes with the full moon and worsens under a blood moon; her mother's brew dulls it only by half.",
+    "reading": "held back",
+    "bible_point": "§4 (wolfless female's Heat draws every male; a bitter brew cuts the scent by about half, ch 48)"
+   },
+   {
+    "claim": "Opening: Marc's bond to her is real and he must reject it under the moon before witnesses to claim Cora.",
+    "reading": "given in the first episodes",
+    "bible_point": "§4 (a mate is rejected by a spoken formula and the bond snaps, ch 1)"
+   },
+   {
+    "claim": "Opening: her father and Marc are arranging something privately.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 The Cooper family"
+   },
+   {
+    "claim": "Opening: she secretly keeps a chip of the stone with part of the hidden line.",
+    "reading": "invented and harmless",
+    "bible_point": "§8 open threads (no stone or chip in the show)"
+   }
+  ]
+ },
+ {
+  "code": "RCPI9119",
+  "ps_that_ran": "ps1",
+  "ps_text": "I never thought the most feared Alpha in the werewolf world would choose me. Every unmated she-wolf wanted to climb into Alpha Darian's bed. They would have begged him to mark them if he so much as looked at them.\nBut the ruthless, golden-eyed Alpha ignored every single one.\nInstead, he chose me. His savage inner wolf wanted me. A filthy, scarred, wolfless loser whose own family wouldn't even let her sit on a car seat. \nAnd the strangest part?\nEven he couldn't understand why his beast was so obsessed with me.\nBut to understand why his choice was so unbelievable, you need to know just how worthless I was in the eyes of my own family.",
+  "handover": {
+   "q1_last_sentence": "And I believed the marble.",
+   "base_first_sentence": "But then something happened that I will never forget for as long as I live.",
+   "base_scene": 4,
+   "note": "Partway into scene 4. The base's own text takes over at her father's 'Useless bitch' and the 'plight of a wolfess disgrace' passage that follows, which runs nearly word for word (the hint line). From 'But the night wasn't done with me yet.' the script compresses the pheromone burst and the drag to the exit in its own words (the base's 'I didn't choose it' passage and the father's 'Shameless slut' exchange are cut; Marc's eyes flash gold; her mother's hand twitches toward her) and adds three lines of its own - her reflection in the marble, 'Remember this', 'And I believed the marble.' - before the base text resumes word for word at 'But then something happened that I will never forget for as long as I live.' Read strictly as base text without interruption to the end, the handover would fall at that later line; within the hint's bound it is placed here. The base run also carries short added callbacks to the shrine (the hummingbird feeling now 'wide awake', the great black wolf from the moon water, Rhovan's restlessness from the mountain road, the car floor, 'Remember this' in the guest room). The 'Base:' label sits before the car scene, but the car ride, the shrine and the Darian cutaway are the writer's own. Retold before the handover: SCENE 1 - at the ballroom entrance her father's veil warning is kept in substance (a blade to her throat); her mother says 'If anyone asks, we've never met'; Gerry's 'I can smell you from here, slut' is kept; the borrowed two-sizes-too-big dress and the rag are planted earlier, in the car; the sisters' scoffing moves into the car, where Cora rides with them. SCENE 2 - she enters alone, heads turn and whisper; Cora's toilet-cloth jeers at the doors are left out; Marc's promise was planted earlier in the car (under the Academy oak); Marc walks straight toward her, then past her to kiss Cora - she watches it rather than noticing his hand on Cora's back. SCENE 3 - Marc laughs and mocks her for dressing up; she says 'You promised'; he speaks the rejection formula and names Cora his chosen; Cora slashes the veil knot with her claws (not a tug) and says 'There's your crack', calling back to the shrine; the crowd's rumours about the scar and Cora's long taunts are left out. SCENE 4 - the boot is told in the writer's own words ('The way a man grinds out a cigarette'). Handover moved on the build's review to the line from which the base's own text runs unbroken to the end; the stretch before it is the writer's own retelling of scene 4 and is now beats 17-18 of the opening."
+  },
+  "beats": [
+   {
+    "n": 1,
+    "what_happens": "On the night of the Lunar Ball she rides on the floor of her father's car at her sisters' feet, Cora's white heels resting on her borrowed dress, a dirty rag over her scar.",
+    "underlying_emotion": "Long-practised humiliation, held in silence.",
+    "listener_state": "Pity and irritation at the cruelty; the PS's car-seat line is paid at once.",
+    "retells": "own"
+   },
+   {
+    "n": 2,
+    "what_happens": "She explains the old Moon Goddess shrine where girls pray over the moon water before the Ball - she looked once at fifteen, before her wolf failed to come and the curse burned a crescent into her shoulder.",
+    "underlying_emotion": "Wistful grief for the girl she was.",
+    "listener_state": "Curiosity about the shrine; sympathy for a lost golden girl.",
+    "retells": "own"
+   },
+   {
+    "n": 3,
+    "what_happens": "Cora taunts that she will never know what it's like to be chosen; Merida stays silent, holding a secret: Marc Harris, her fated mate, promised to claim her at the Ball in front of everyone.",
+    "underlying_emotion": "Private, fragile hope against open contempt.",
+    "listener_state": "Dread - the listener suspects the promise will break; dramatic irony from the PS.",
+    "retells": "own"
+   },
+   {
+    "n": 4,
+    "what_happens": "At the shrine her dress tears on the car door; her father twists her wrist until the bones grind - 'Tonight is not about you' - and her mother only warns that people can see.",
+    "underlying_emotion": "Pain and a flinch of fear; she has learned to expect this.",
+    "listener_state": "Anger at the parents; the household's cruelty is fixed.",
+    "retells": "own"
+   },
+   {
+    "n": 5,
+    "what_happens": "An old shrine-keeper stops sweeping and stares at Merida, not at the Beta's family; Cora looks into the water and sees only her own face, then a cloud darkens it - she calls it a bad omen and storms off, leaving her clutch.",
+    "underlying_emotion": "Unease at being looked at; a flicker of satisfaction at Cora's fear.",
+    "listener_state": "Intrigue - the old woman knows something; a hint that the Goddess passed Cora over.",
+    "retells": "own"
+   },
+   {
+    "n": 6,
+    "what_happens": "Sent back for the clutch, alone, she unties her veil and looks into the water for the first time in seven years and whispers, 'Is there a future for me?'",
+    "underlying_emotion": "Timid, aching longing.",
+    "listener_state": "Tender anticipation; the listener wants the water to answer her.",
+    "retells": "own"
+   },
+   {
+    "n": 7,
+    "what_happens": "The water darkens and shows a silver wolf in place of her reflection, with an enormous black wolf behind it; something in her chest turns over in its sleep and a voice says 'Remember this.'",
+    "underlying_emotion": "Awe and breathless fear.",
+    "listener_state": "Thrill and wonder - she is not wolfless after all; the listener wants to know whose wolves these are.",
+    "retells": "own"
+   },
+   {
+    "n": 8,
+    "what_happens": "A thin dark crack runs across the water exactly where her scar is, and the vision is gone; only a cursed girl holding someone else's clutch remains.",
+    "underlying_emotion": "The wonder snatched away; doubt.",
+    "listener_state": "Intrigue about the scar's meaning; a small disappointment.",
+    "retells": "own"
+   },
+   {
+    "n": 9,
+    "what_happens": "Cora catches her with wet fingertips, slaps her and accuses her of stealing her blessing; the shrine-keeper watches with reverence; Cora drags a nail down her cheek along the crack's line and sneers that someone already carved it.",
+    "underlying_emotion": "Shock and humiliation, with a secret she cannot speak.",
+    "listener_state": "Outrage at Cora; the shrine-keeper's reverence confirms the listener's sense that Merida is special.",
+    "retells": "own"
+   },
+   {
+    "n": 10,
+    "what_happens": "Miles away, in the back of a black car, Alpha Darian Oaksmith feels his wolf Rhovan lift his head at nothing; he puts it down to nerves about the bride parade his father forced on him.",
+    "underlying_emotion": "Darian's restless irritation, and an instinct he dismisses.",
+    "listener_state": "Excitement - the black wolf in the water and the hero's wolf are linked; the listener waits for them to meet.",
+    "retells": "own"
+   },
+   {
+    "n": 11,
+    "what_happens": "At the ballroom entrance her father warns the veil stays on even with a blade at her throat; her mother tells her to stay away - they have never met; Gerry calls her a slut.",
+    "underlying_emotion": "Isolation and fear, steadied by the hope of Marc's promise.",
+    "listener_state": "Resentment of the family; anticipation of the Ball.",
+    "retells": "base scene 1"
+   },
+   {
+    "n": 12,
+    "what_happens": "She walks in alone; heads turn and whisper about the rag; she keeps walking, sure Marc will choose her and make them swallow every word.",
+    "underlying_emotion": "Defiant hope.",
+    "listener_state": "Dread - the listener expects the promise to break.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 13,
+    "what_happens": "Marc comes straight toward her through the crowd, and she starts to smile - then he walks past her and kisses Cora's cheek.",
+    "underlying_emotion": "Hope peaking, then cracking down the middle.",
+    "listener_state": "A gut-punch the listener saw coming; sympathy rises.",
+    "retells": "base scene 2"
+   },
+   {
+    "n": 14,
+    "what_happens": "She asks Marc to explain; he laughs, mocks her for dressing up, denies the promise and speaks the rejection formula before the hall, naming Cora as his chosen.",
+    "underlying_emotion": "Shattered disbelief; she feels a bond she never had snap.",
+    "listener_state": "Outrage at Marc; peak pity.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 15,
+    "what_happens": "Cora slashes the knot of her veil with her claws; the scar is bared to every wolf in Lunarstone - 'There's your crack' - and Merida drops to her knees scrabbling for the scraps.",
+    "underlying_emotion": "Naked exposure and desperate shame.",
+    "listener_state": "Fury at Cora; the listener wants someone to step in.",
+    "retells": "base scene 3"
+   },
+   {
+    "n": 16,
+    "what_happens": "Her father's boot comes down on her hand and he grinds it slowly into the marble; her scream rings off the chandeliers.",
+    "underlying_emotion": "Blinding pain and abandonment by her own father.",
+    "listener_state": "Rage and helplessness; the listener is waiting for the Alpha the PS promised.",
+    "retells": "base scene 4"
+   },
+   {
+    "what_happens": "Her father calls her a useless bitch; numb to it, she tells the curse: at sixteen her wolf never came, a brand of the Moon Goddess's curse appeared on her shoulder, and the family's golden girl became nothing; she asks why and answers that no one is coming.",
+    "underlying_emotion": "Worn-down resignation over grief for who she was.",
+    "listener_state": "Pity sharpened by the fall from golden girl to nothing; the curse is a question the listener now carries.",
+    "retells": "base scene 4",
+    "n": 17
+   },
+   {
+    "what_happens": "Her pheromones burst and every male turns, Marc too for a heartbeat before Cora pulls him close; the crowd calls her shameless; her father drags her to the exit on her knees; her mother's hand twitches toward her and folds back; in the marble she sees a broken girl, remembers the shrine's whisper and the silver wolf in the water, and believes the marble.",
+    "underlying_emotion": "Humiliation and despair, with a buried memory of something more that she lets go of.",
+    "listener_state": "Rock bottom, with the shrine thread held: the listener believes the water where she believes the marble, and waits for the night to turn.",
+    "retells": "base scene 4",
+    "n": 18
+   }
+  ],
+  "opening_turn": {
+   "present": true,
+   "who": "The moon water at the Goddess's shrine: it shows her a silver wolf in place of her reflection with a great black wolf behind it, and a voice says 'Remember this.'",
+   "beat": 7,
+   "position": "7 of 16 (0.44)",
+   "quote": "Where my reflection had been, stood a silver wolf. Pale as moonlight. Still as stone. Looking right at me."
+  },
+  "hero_in_the_opening": {
+   "role": "hope",
+   "quote": "In the back seat, Alpha Darian Oaksmith felt his wolf, Rhovan, lift his head at nothing.",
+   "note": "Darian appears once in the opening, in a cutaway to his car on the mountain road: his wolf stirs at the moment of her vision, before he has seen her. The great black wolf in the water points toward him."
+  },
+  "promises": [
+   {
+    "claim": "PS: the most feared Alpha in the werewolf world chose her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2 (Darian claims her at the Ball); §7 payoff 1-2"
+   },
+   {
+    "claim": "PS: every unmated she-wolf wanted Darian, and he ignored every one.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-2"
+   },
+   {
+    "claim": "PS: his savage inner wolf wanted her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 2 (Merida is Darian's fated mate; first hint ch 2, 'Recognition. Possession. Mine.')"
+   },
+   {
+    "claim": "PS and opening: her own family would not even let her sit on a car seat.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 The Cooper family; §6 Ep 1"
+   },
+   {
+    "claim": "PS: even Darian could not understand why his wolf was so obsessed with her.",
+    "reading": "given in the first episodes",
+    "bible_point": "§5 secret 2 (Darian refuses to hear it until ch 55-56); §7 payoff 11"
+   },
+   {
+    "claim": "PS bridge: you need to know how worthless she was in her own family's eyes.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1-3"
+   },
+   {
+    "claim": "Opening: the moon water shows her a silver wolf in place of her reflection - she has a wolf.",
+    "reading": "held back",
+    "bible_point": "§5 secret 1 (Merida has a wolf; revealed to her ch 58) and secret 27 (Valmora, the Wolf Queen, ch 70)"
+   },
+   {
+    "claim": "Opening: a great black wolf stands protectively behind the silver wolf, and Darian's wolf stirs at that moment.",
+    "reading": "held back",
+    "bible_point": "§4 (Darian shifts into a black wolf the size of a small horse, ch 90); §5 secret 2 (fated mates)"
+   },
+   {
+    "claim": "Opening: a voice like the Moon Goddess's says 'Remember this.'",
+    "reading": "held back",
+    "bible_point": "§6 How Ep 6-7 open (a voice whispers in her head at the banquet); §5 secret 1"
+   },
+   {
+    "claim": "Opening: her scar came from the Academy, from a day she does not talk about.",
+    "reading": "held back",
+    "bible_point": "§5 secret 13 (attempted assault at the Academy, revealed ch 14)"
+   },
+   {
+    "claim": "Opening: a crack across the water runs exactly where her scar is, tying the scar to her wolf.",
+    "reading": "invented and harmless",
+    "bible_point": "§5 secret 3 (she keeps the scar from healing); secret 48 (the curse is more than it seems)"
+   },
+   {
+    "claim": "Opening: an old shrine-keeper looks at her with reverence, as if she knows what Merida is.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 Minor characters (no shrine-keeper)"
+   },
+   {
+    "claim": "Opening: Cora believes she is the Goddess's chosen; her reflection shows nothing and a cloud darkens it.",
+    "reading": "invented and harmless",
+    "bible_point": "§2 The cast (Cora of the Nightshade Clan)"
+   },
+   {
+    "claim": "Opening: Marc secretly promised to claim her in front of everyone at the Ball.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 1 (she knows her mate is Marc Harris; he rejects her before the room)"
+   },
+   {
+    "claim": "Opening: Darian's father forced him to attend the Ball and warned him not to come home without a wife.",
+    "reading": "given in the first episodes",
+    "bible_point": "§6 Ep 2 (Randolf's ultimatum)"
+   },
+   {
+    "claim": "Opening: for seven years she has avoided every mirror in her father's house.",
+    "reading": "invented and harmless",
+    "bible_point": "§5 secret 3 (her maids hide the mirrors, ch 61/64)"
+   }
+  ]
+ }
+]
