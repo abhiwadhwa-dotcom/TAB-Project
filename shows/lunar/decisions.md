@@ -20,3 +20,6 @@ Not decisions; things in the scripts or the sheet worth fixing at source.
 - **Older scripts with no opening:** NCPI5477, RCPI5668, RCPI5687 and RCPI5927 run the base from its first line ("Produce the base as a separate asset"); they test PS only.
 - **Same opening, different PS, different result:** A Hundred Liars, Moon Water, The Closing, Dream Girl, HEAT and The Torn Veil each ran more than once (`openings/FINDINGS.md`). They are counted as one story each.
 - **Handovers:** read on one rule for every script — the handover is the line from which the script follows the base's own text to the end. For RCPI8900 and RCPI9119 that put the handover after a stretch of the writer's own retelling of scene 4, at "But then something happened that I will never forget for as long as I live."; that stretch is part of their openings.
+
+## Checkpoint 3 — borrowed arcs (2026-12-20)
+Abhi approved the list in `borrowing/arc_verdicts/SUMMARY.md`: ten arcs carry over rebuilt, three are dropped (ROF-F2, FITP-T3, BOAD Bride Auction), with one change — the stolen keepsake (ROF-G) carries no tie to her mother, because the mother's hidden care is held back to episode 100.

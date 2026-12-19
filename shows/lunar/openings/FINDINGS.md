@@ -36,8 +36,8 @@ rejection, the veil torn away, the father's boot** (RCPI8622 keeps all of it aft
 they add is a reason the night is worse than it looks, set before the ball or threaded through it:
 
 - **A rite turned against her** — her own funeral held while she lives (RCPI8983); a feast where her
-  father steals the Goddess's flowers that grow only around her (RCPI9205); a moonlit procession her
-  sisters put her name on as bait (RCPI8853); a river crossing after six days of being drowned and
+  father steals the Goddess's flowers that grow only around her (RCPI9205); a moonlit procession at the ball,
+  her name put on the list by her sisters as bait (RCPI8853); a river crossing after six days of being drowned and
   scrubbed scentless (RCPI9158).
 - **Darian on his way** — cut in between her scenes: in his car under his father's order to come home
   with a wife (RCPI8906, RCPI8900), dreaming of her for weeks (RCPI8857), told by a Seer he will bow at a
@@ -47,8 +47,8 @@ they add is a reason the night is worse than it looks, set before the ball or th
   (RCPI8942).
 - **A vision at a shrine** before the ball (RCPI8932).
 
-Four of the eleven move the night away from the Lunar Ball (RCPI8983, RCPI9205, RCPI8853, RCPI9158)
-and carry the change into the base after the handover.
+Three of the eleven move the night away from the Lunar Ball (RCPI8983, RCPI9205, RCPI9158) and carry
+the change into the base after the handover; RCPI8853 keeps the ball and turns it into a procession.
 
 ## Who turns toward her inside the opening
 
@@ -95,9 +95,12 @@ funeral? I have."*
 Inside the openings, what the winners promise is mostly what episodes 6–21 give. Where they reach past
 the window, they reach for the same things: why Darian really wants her (RCPI9205, RCPI8857, RCPI9158),
 what is inside her (RCPI8932, RCPI8853, RCPI8622, RCPI8929), the scar's origin (RCPI8983, RCPI9205,
-RCPI8900, RCPI9158, RCPI8932). Three winners have Merida feel a mate bond with Marc, which the show says a
-wolfless girl cannot (RCPI8853, RCPI8900; RCPI9158 has the bond drag Marc to her). Their PS and turns sell
-nothing beyond the window outright.
+RCPI8900, RCPI9158, RCPI8932). **Six winners have Merida feel the mate bond with Marc tug or snap** —
+RCPI8942 (*"The bond snapped."*), RCPI8932, RCPI8906, RCPI8983, RCPI8853, RCPI8900 — though the show says
+from episode 1 that she cannot: *"Because the Lunar Curse had stolen my bond before I ever had the chance
+to feel it."* (ch 1; `02`, ch 56). The base leaves it out. RCPI9205 keeps to the show (*"I had never even
+felt the bond, because I had no wolf to feel it with."*). Their PS and turns sell nothing beyond the window
+outright.
 
 ## The same opening can win and lose
 

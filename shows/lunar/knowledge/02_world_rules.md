@@ -71,7 +71,7 @@ something the show holds back (`05_true_to_show.md`).
 
 - A wolfless female's Heat draws every nearby male for days (ch 48); marking completes a bond (ch 55);
   mates mark with their fangs (ch 85).
-- Without a wolf a person cannot feel the mate bond (ch 56); through the bond Darian feels her pain (ch 98).
+- Without a wolf a person cannot feel the mate bond (ch 1, ch 56); through the bond Darian feels her pain (ch 98).
 - Merida's wolf needed mating with her mate to wake (ch 58); a dormant wolf can stay hidden even from
   another wolf (ch 99).
 - The Wolf Queen is a wolf who chooses her host; the Moon Goddess chose Merida (ch 70).
