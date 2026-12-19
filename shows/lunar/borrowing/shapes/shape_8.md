@@ -70,7 +70,7 @@
 - *Leaving the stage* — the listener holds Darian's order and his wolf's unrest. She holds neither. Nothing on his side has a face, a scent or a name for her.
 - *True to the show* —
   - Darian is Alpha of the Mystic Fury and the next Werewolf King (`02_world_rules.md`, *Packs, rank and the Crown*, ch 1, 25). He never liked the Lunar Ball (`01_base_anchors.md` scene 5). His father gave him the ultimatum to leave the ball with a wife (`03_characters.md`, *Darian* and *Randolf Oaksmith*, ch 2; base scene 6). Every she-wolf throws herself at him: *"Certainly not when every she-wolf in the territoy was throwing herself at him, covering his muscular body with wet kisses."* (`01_base_anchors.md` scene 1).
-  - Rhovan speaks in Darian's head and wants Merida (`02_world_rules.md`, *Wolves*, ch 6; `03_characters.md`, *Rhovan*, ch 2, 6). Darian refuses to hear what his wolf names (`05_true_to_show.md`, ch 11). A restlessness with no face before the ball is invented and harmless. A winner on this show has Darian dream of a girl for weeks.
+  - Rhovan speaks in Darian's head and wants Merida (`02_world_rules.md`, *Wolves*, ch 6; `03_characters.md`, *Rhovan*, ch 2, 6). Darian refuses to hear what his wolf names (`05_true_to_show.md`, ch 11). A restlessness with no face before the ball is invented and harmless. A winner on this show has Darian dream of a girl for weeks (RCPI8857).
   - Her sisters are Monique and Mabel (`03_characters.md`, ch 1). Dressing for the future King is invented and harmless. No one is promised to him in the base. The borrowed dress is the base's (`01_base_anchors.md` scene 1).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The house prepares for the night, and she reads it as one more night of laughter.** *(TAB: RCPI3298, RCPI3676, RCPI2064, RCPI7000.)* In TAB the hero's arrival ripples through the pack while the heroine works in the kitchen. Here the Cooper house dresses for the Lunar Ball. She takes it as a threat, and the listener reads it correctly.
@@ -97,7 +97,7 @@
 
 ### The turn
 
-There is no turn inside the opening. Beats 1–10 keep her at the bottom, and the cheapest winner on this show does the same. The turn comes after the handover and is the base's own. In scene 5, on Darian's side, his wolf names her — *"Recognition. Possession. Mine."* — and in scene 6 he claims her openly (`01_base_anchors.md` scenes 5–6). It is an event the show delivers: an Alpha choosing the girl her family hid, which the base's first line has already looked back on. It reveals nothing about what Merida is.
+There is no turn inside the opening. Beats 1–10 keep her at the bottom, and the cheapest winner on this show does the same (RCPI8983, $3.55). The turn comes after the handover and is the base's own. In scene 5, on Darian's side, his wolf names her — *"Recognition. Possession. Mine."* — and in scene 6 he claims her openly (`01_base_anchors.md` scenes 5–6). It is an event the show delivers: an Alpha choosing the girl her family hid, which the base's first line has already looked back on. It reveals nothing about what Merida is.
 
 ---
 

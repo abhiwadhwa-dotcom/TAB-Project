@@ -66,7 +66,7 @@
   - Gerry is the violent one; her sisters mock her — `03_characters.md`, Gerry, Monique and Mabel (base scene 9; ch 1, 6, 7).
   - The Lunar Ball is where unmated wolves find their mates — `02_world_rules.md`, *Mates and the Lunar Ball* (ch 1).
   - Invented and harmless: the hunt itself, and the line that no one is punished for what is done to a cursed wolf. Neither is in the show, and the show does not contradict either. The family threats the hunt previews come in the episodes a new listener hears first: Gerry chokes her (ch 7), and her father and brother vow to kill her (ch 8) — `05_true_to_show.md`, *What episodes 6–21 deliver*.
-  - Invented and harmless: a shrine to the Moon Goddess. A winner on this show uses one.
+  - Invented and harmless: a shrine to the Moon Goddess. A winner on this show uses one (RCPI8932, a vision at a shrine).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The cruelty comes across, as sport.** *(RCPI1626 b8; RCPI2173 b8; RCPI2174 b7.)* The hunters have nothing over her except a wolf. RCPI1626 lets the listener know it is sport through sound alone — howls, snarls and laughter. In TAB the hunters are girls of her own rank; here they are her own brother and sisters, so the cruelty comes from her own blood.
   - **The danger rises to one ceiling.** *(RCPI1626 b9–b11; RCPI2173 b9–b11; RCPI2174 b8–b10.)* Pursuit, then the hunters revealed, then her own admission that she cannot win, then the worst case: this time they might not stop. Nothing after it is more dangerous. There is no second wave and no closer call.

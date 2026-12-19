@@ -416,7 +416,7 @@ RCPI8983's own beats (CPI $3.55 on $276.97), unedited. Beside the show: Lunarsta
 
 ## 3. A sign before the ball
 
-**Status.** *From this show. 1 winner: RCPI8932 — CPI $4.55 on $168.34 spend* (`07`, RCPI8932). Written on TAB's *Magic Mirror* skeleton; it follows TAB's arc **FITP-T2**, which has been rebuilt for this show. That rebuilt version is added below as a path *borrowed from TAB's FITP-T2, not yet run here*. The same opening ran again with another PS and lost.
+**Status.** *From this show. 1 winner: RCPI8932 — CPI $4.55 on $168.34 spend* (`07`, RCPI8932). Written on TAB's *Magic Mirror* skeleton; it follows TAB's arc **FITP-T2**, which has been rebuilt for this show. That rebuilt version is added below as a path *borrowed from TAB's FITP-T2, not yet run here*. The same opening ran again with another PS and lost (RCPI9119, $8.29).
 
 **The shape.** Before the ball, on the road to it, the opening stops at a sacred place of the Moon Goddess and lets the listener watch it refuse the girl with rank and answer the girl with none. The listener enters pitying a girl kept on the floor of her own family's car and quietly rooting for the promise she is holding; Cora's dark water gives them the pleasure of seeing the cruel girl refused; then, alone and unveiled, Merida asks whether she has a future and the water answers her with a sign she cannot read. From that beat the listener holds a private certainty that she is marked for something — and that certainty is what the ball then tests: the sign is punished as theft, the ball takes Marc and the veil, and the crack the water drew along her scar comes back in Cora's mouth as the cloth is torn away. The listener reaches the handover on her knees with her, in pain for her, waiting for the sign to mean something.
 
@@ -700,7 +700,7 @@ The winner's own beats, RCPI8942, unedited: nothing in them is contradicted by t
 
 ## 5. The night before the ball
 
-**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same opening ran twice more and lost (NCPI9048, $14.66); a move it makes is still not a fault, because it won once.
+**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same opening ran twice more and lost (NCPI9048, $14.66; RCPI9044, $6.03); a move it makes is still not a fault, because it won once.
 
 **The shape.** The opening never reaches the ball. It stays in Merida's own room the day and night before it. Her body starts to betray her, and she hides it the way she always has. A girl who has always scorned her turns kind and talks her into hoping that Marc will claim her in front of everyone. The listener sees the trap that Merida refuses to see. Then, alone at her open window in the dark, she feels someone unseen watching her. A scent she has never smelled reaches her, and something stirs where her wolf should be. She tells herself it is nothing and lies awake. The listener goes into the ball carrying two open questions: when the trap will spring, and who was out there. The base then opens on the night of the ball.
 
@@ -918,7 +918,7 @@ The slugline's Lunar Academy auditorium is not used, because the text plays in h
   - Gerry is the violent one; her sisters mock her — `03_characters.md`, Gerry, Monique and Mabel (base scene 9; ch 1, 6, 7).
   - The Lunar Ball is where unmated wolves find their mates — `02_world_rules.md`, *Mates and the Lunar Ball* (ch 1).
   - Invented and harmless: the hunt itself, and the line that no one is punished for what is done to a cursed wolf. Neither is in the show, and the show does not contradict either. The family threats the hunt previews come in the episodes a new listener hears first: Gerry chokes her (ch 7), and her father and brother vow to kill her (ch 8) — `05_true_to_show.md`, *What episodes 6–21 deliver*.
-  - Invented and harmless: a shrine to the Moon Goddess. A winner on this show uses one.
+  - Invented and harmless: a shrine to the Moon Goddess. A winner on this show uses one (RCPI8932, a vision at a shrine).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The cruelty comes across, as sport.** *(RCPI1626 b8; RCPI2173 b8; RCPI2174 b7.)* The hunters have nothing over her except a wolf. RCPI1626 lets the listener know it is sport through sound alone — howls, snarls and laughter. In TAB the hunters are girls of her own rank; here they are her own brother and sisters, so the cruelty comes from her own blood.
   - **The danger rises to one ceiling.** *(RCPI1626 b9–b11; RCPI2173 b9–b11; RCPI2174 b8–b10.)* Pursuit, then the hunters revealed, then her own admission that she cannot win, then the worst case: this time they might not stop. Nothing after it is more dangerous. There is no second wave and no closer call.
@@ -1053,7 +1053,7 @@ Quoted lines are example wording for a writer, not the show's text. The turn is 
 
 **The shape.** The whole opening is a short block of narration, about seventy words, with no scene in it. It starts by giving the ending away — the future Werewolf King claimed her — and in the same breath sets against it the thing that makes that impossible: the same night, her own mate rejected her in front of the pack. The voice then steps back from her and lowers her rung by rung — the Beta's cursed daughter, struck, scarred, her face hidden under a rag, no wolf since sixteen — until there is nothing below. Then it turns and raises the world above her: the most feared Alpha alive comes to the Lunar Ball under an order to leave it with a wife, and no one tells him no. It stops on the moment everything changed — his eyes finding her on the ballroom floor — and keeps that moment back. The listener goes into the base knowing how the night ends and hungry for one particular scene, which the base plays at the end of its scene 4 and in scene 5.
 
-**How it differs from its neighbours.** The nearest is *4. The rejection told first*, which also starts on what the night did to her — but plays Marc's rejection as a scene, loops back through the ball and hands over in scene 4; this shape tells the ending, not the rejection, plays no scene at all, and hands over at the base's first line. Every other shape in this file carries story of its own before the base; this one carries none, which is how the base itself opens when it runs with no opening (`01`, scene 1).
+**How it differs from its neighbours.** The nearest is *4. The rejection told first*, which also starts on what the night did to her — but plays Marc's rejection as a scene, loops back through the ball and hands over in scene 4; this shape tells the ending, not the rejection, plays no scene at all, and hands over at the base's first line. Every other shape in this file carries story of its own before the base; this one carries none, which is how the base itself opens when it runs with no opening (NCPI5886; `01`, scene 1).
 
 ---
 
@@ -1113,7 +1113,7 @@ The source winners are one block with no separate middle or run-up; the stages b
 - *Leaving the stage* — the most powerful wolf alive must leave the ball with a wife, and nothing can stop him; she has not yet been placed in his sight.
 - *True to the show* — the most feared Alpha alive and the next Werewolf King (`03`, Darian, ch 1; `02`, ch 1, 25); his father's ultimatum to leave the ball with a wife (`03`, Darian and Randolf, ch 2; base scene 6); no one tells him no (`01`, *What a promo has to have planted*). Darian is a stranger to Merida, known only by name and rank (`04`, base scene 4).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
-  - **Scale first, then the weight that closes off escape.** ** Three steps up: a man of the greatest power exists and is coming; he is coming for a wife; something larger than any person stands behind it. Here the third step is his father's order and that no one tells him no. The source's third step was a planned marriage meant to hold a whole world together; the job — ruling out the hope that the night simply passes — is the same.
+  - **Scale first, then the weight that closes off escape.** *(RCPI1919, RCPI2245, RCPI3989 — read from the source's escalation.)* Three steps up: a man of the greatest power exists and is coming; he is coming for a wife; something larger than any person stands behind it. Here the third step is his father's order and that no one tells him no. The source's third step was a planned marriage meant to hold a whole world together; the job — ruling out the hope that the night simply passes — is the same.
   - **Not carried over: "was supposed to" — the planned match told as already failing.** *(RCPI1919, RCPI2245, RCPI3989.)* The source said the hero's marriage *was supposed to* hold the world together, so the listener knew the plan would break before it was described. It rests on a betrothal Darian does not have (`03`, Darian). The one hope in this show that was supposed to come true that night — Marc's claim (base scene 2) — is already spent in beat 2, told as broken.
 
 #### Handover — the moment named and held back (beat 9)
@@ -1250,7 +1250,7 @@ Quoted lines are example wording for a writer, not the show's text. The path is 
 - *Leaving the stage* — the listener holds Darian's order and his wolf's unrest. She holds neither. Nothing on his side has a face, a scent or a name for her.
 - *True to the show* —
   - Darian is Alpha of the Mystic Fury and the next Werewolf King (`02_world_rules.md`, *Packs, rank and the Crown*, ch 1, 25). He never liked the Lunar Ball (`01_base_anchors.md` scene 5). His father gave him the ultimatum to leave the ball with a wife (`03_characters.md`, *Darian* and *Randolf Oaksmith*, ch 2; base scene 6). Every she-wolf throws herself at him: *"Certainly not when every she-wolf in the territoy was throwing herself at him, covering his muscular body with wet kisses."* (`01_base_anchors.md` scene 1).
-  - Rhovan speaks in Darian's head and wants Merida (`02_world_rules.md`, *Wolves*, ch 6; `03_characters.md`, *Rhovan*, ch 2, 6). Darian refuses to hear what his wolf names (`05_true_to_show.md`, ch 11). A restlessness with no face before the ball is invented and harmless. A winner on this show has Darian dream of a girl for weeks.
+  - Rhovan speaks in Darian's head and wants Merida (`02_world_rules.md`, *Wolves*, ch 6; `03_characters.md`, *Rhovan*, ch 2, 6). Darian refuses to hear what his wolf names (`05_true_to_show.md`, ch 11). A restlessness with no face before the ball is invented and harmless. A winner on this show has Darian dream of a girl for weeks (RCPI8857).
   - Her sisters are Monique and Mabel (`03_characters.md`, ch 1). Dressing for the future King is invented and harmless. No one is promised to him in the base. The borrowed dress is the base's (`01_base_anchors.md` scene 1).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The house prepares for the night, and she reads it as one more night of laughter.** *(TAB: RCPI3298, RCPI3676, RCPI2064, RCPI7000.)* In TAB the hero's arrival ripples through the pack while the heroine works in the kitchen. Here the Cooper house dresses for the Lunar Ball. She takes it as a threat, and the listener reads it correctly.
@@ -1277,7 +1277,7 @@ Quoted lines are example wording for a writer, not the show's text. The path is 
 
 ### The turn
 
-There is no turn inside the opening. Beats 1–10 keep her at the bottom, and the cheapest winner on this show does the same. The turn comes after the handover and is the base's own. In scene 5, on Darian's side, his wolf names her — *"Recognition. Possession. Mine."* — and in scene 6 he claims her openly (`01_base_anchors.md` scenes 5–6). It is an event the show delivers: an Alpha choosing the girl her family hid, which the base's first line has already looked back on. It reveals nothing about what Merida is.
+There is no turn inside the opening. Beats 1–10 keep her at the bottom, and the cheapest winner on this show does the same (RCPI8983, $3.55). The turn comes after the handover and is the base's own. In scene 5, on Darian's side, his wolf names her — *"Recognition. Possession. Mine."* — and in scene 6 he claims her openly (`01_base_anchors.md` scenes 5–6). It is an event the show delivers: an Alpha choosing the girl her family hid, which the base's first line has already looked back on. It reveals nothing about what Merida is.
 
 ---
 
@@ -1433,7 +1433,7 @@ These changes leave the shape untested here: the feeling it carries is the sourc
 
 ### The turn
 
-None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse winner carries none. The turn falls after beat 12, in the base: Darian in the doorway (scene 4) and his wolf naming her in his own chapter — *"Recognition. Possession. Mine."* It is an event the show delivers, a powerful wolf turning toward her; nothing in the opening, and nothing about the comb, reveals what Merida is.
+None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse winner carries none (RCPI8983). The turn falls after beat 12, in the base: Darian in the doorway (scene 4) and his wolf naming her in his own chapter — *"Recognition. Possession. Mine."* It is an event the show delivers, a powerful wolf turning toward her; nothing in the opening, and nothing about the comb, reveals what Merida is.
 
 ---
 

@@ -88,7 +88,7 @@ These changes leave the shape untested here: the feeling it carries is the sourc
 
 ### The turn
 
-None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse winner carries none. The turn falls after beat 12, in the base: Darian in the doorway (scene 4) and his wolf naming her in his own chapter — *"Recognition. Possession. Mine."* It is an event the show delivers, a powerful wolf turning toward her; nothing in the opening, and nothing about the comb, reveals what Merida is.
+None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse winner carries none (RCPI8983). The turn falls after beat 12, in the base: Darian in the doorway (scene 4) and his wolf naming her in his own chapter — *"Recognition. Possession. Mine."* It is an event the show delivers, a powerful wolf turning toward her; nothing in the opening, and nothing about the comb, reveals what Merida is.
 
 ---
 

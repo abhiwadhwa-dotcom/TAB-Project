@@ -1,6 +1,6 @@
 ## 5. The night before the ball
 
-**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same opening ran twice more and lost (NCPI9048, $14.66); a move it makes is still not a fault, because it won once.
+**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same opening ran twice more and lost (NCPI9048, $14.66; RCPI9044, $6.03); a move it makes is still not a fault, because it won once.
 
 **The shape.** The opening never reaches the ball. It stays in Merida's own room the day and night before it. Her body starts to betray her, and she hides it the way she always has. A girl who has always scorned her turns kind and talks her into hoping that Marc will claim her in front of everyone. The listener sees the trap that Merida refuses to see. Then, alone at her open window in the dark, she feels someone unseen watching her. A scent she has never smelled reaches her, and something stirs where her wolf should be. She tells herself it is nothing and lies awake. The listener goes into the ball carrying two open questions: when the trap will spring, and who was out there. The base then opens on the night of the ball.
 
