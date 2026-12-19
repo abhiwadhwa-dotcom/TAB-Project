@@ -5,6 +5,22 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-12-20] — Both tools' build processes saved for every show; BOAD's arcs gain checklists and paths; the ideas tool built and tested.**
+
+Sessions 2026-12-13 (later) → 2026-12-20, Beat Evaluator / multi-show. Close checks: beat tables 136 against 128 Done (the 8 extras are the known test submissions); inventory statuses unchanged; one show-folder file committed at close.
+
+- **Loser reading dropped from the pipeline** (Abhi). Losers now only TEST faults: a fault needs no winner of the shape making the move — on this show or the shape's source show — and at least one losing story doing it (two = confirmed); a loser adds a fault only when two or more separate losing stories share a move no winner makes; candidates no loser commits wait outside the file.
+- **Standard arc layout for every show** (Abhi): status · shape · how it differs · what every winner does + where winners differ · stages (listener and heroine each enter/change/leave · who stands where · leaving the stage · true to the show · illustrative paths) · turn · handover · what breaks it · example path. BOAD's layout is the base, not TAB's.
+- **BOAD `09_opening_shapes.md`**: all five shapes in the standard layout; the four borrowed shapes gained checklists and per-stage illustrative paths told in BOAD's world, each naming its TAB source and "not yet run here"; scent/recognition moves dropped and listed as not carried over; each status names what every TAB winner of the arc had that BOAD changes.
+- **BOAD prompt**: fixes drawn from each stage's illustrative paths (named, with source); the winners' checklist reported as description beside the verdict. Dry run 3: RCPI8818 PASS; RCPI8612 PASS with the truth warning (it failed before only on the truth gate).
+- **Ideas tool** — a second Project per show, separate from the Beat Evaluator, because a tool built on winners only rearranges winners. Doors: SHOW · TELL · ARC (unborrowed arcs) · NEAR · COMP (Meta Ad Library: headlines only, copy-count signal; Abhi's team checks BigSpy impressions but cannot export) · WRITER. BOAD's: map of 72 promos tried (48 read by helpers, 802 quotes checked, 1 corrected), 53 raw ideas / 45 distinct, test premise passed the Beat Evaluator blind and matched no existing shape. Abhi loaded it.
+- **Processes saved show-agnostic**: `pipeline/ideas_tool/` and `pipeline/beat_evaluator/` (PROCESS, LESSONS 35, FILES, briefs, templates, shared scripts — each script tested on BOAD, the shape checker against four planted faults), `pipeline/library/README.md` (where each shape won and lost), and the command `/build-show <short>`. A fresh review against both conversations found 10 problems; all fixed.
+- **Decisions (Abhi)**: intake = base script + first 100 chapters + ad sheet CSV + landing episode per base; near-misses count at $100+ spend; borrowing CUTS moves that point toward what the new show holds back, for every show, though the truth check stays off the verdict.
+- **To raise with the BOAD team**: the brother is Myron (base, early chapters) and Soren (ch 43+); Drakovia / Dracovia.
+- **Next**: Lunar Curse through `/build-show`.
+
+---
+
 **[2026-12-13] — Multi-show tool begun: Bride of a Dragon pack built; merge-point rule locked; truth check out of the pipeline; rule test says the files describe, not diagnose.**
 
 Sessions 2026-12-08 → 2026-12-13. New top-level folders: `shows/` (one per show; `inputs/` gitignored) and
