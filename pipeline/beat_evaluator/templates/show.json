@@ -1,0 +1,34 @@
+{
+ "title": "The show's title, as the team writes it",
+ "short": "a short lowercase folder name, e.g. boad",
+ "protagonist": "the protagonist's first name",
+ "hero": "the hero's first name",
+ "cast": [
+  "every named person in the base and chapters 1-20, first names"
+ ],
+ "roles": [
+  "the role words the show uses for people: king, uncle, guard, maid, ..."
+ ],
+ "source_show_words": [
+  "names, places and world words of every show this one borrows from, to catch them leaking into this show's files"
+ ],
+ "held_back_words": [
+  "words for what this show holds back past the first episodes: e.g. bloodline, pendant, curse"
+ ],
+ "inputs": {
+  "base": "inputs/<base file>.txt",
+  "chapters": "inputs/<chapters file>.txt",
+  "ad_sheet": "inputs/<ad sheet>.json"
+ },
+ "landing_episode": "the episode a downloaded listener lands on",
+ "window": "the episodes a new listener hears first: landing episode to landing + 15",
+ "lines": {
+  "win_cpi": 5.0,
+  "win_spend": 100,
+  "loss_cpi": 6.0,
+  "loss_spend": 50
+ },
+ "source_shows": [
+  "the short names of the shows this one borrows from, as the files write them"
+ ]
+}

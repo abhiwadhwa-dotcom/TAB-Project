@@ -1,0 +1,632 @@
+[
+ {
+  "code": "NCPI8548",
+  "spend": 51.91,
+  "cpi": 17.3,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=15faKKIPOgVJ5mjGbLOjwkFr9D9AbpY7hTO9wzvZKMpw",
+  "saved": false,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8598",
+  "spend": 151.38,
+  "cpi": 6.31,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1XohL4uCF-jlRKWsfG1aHN-PI6S8LjZNBuvdNLVewRZ8",
+  "saved": false,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8632",
+  "spend": 121.66,
+  "cpi": 10.14,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1DC8KGWYRnm-ObVPpueZPDXFyMrGSwaXkTkM57IDzzY4",
+  "saved": false,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8638",
+  "spend": 112.62,
+  "cpi": 10.24,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1SvPmbDNWkWgfeJ9FWDPhWTv2aoVkZLRtjknmcjNWLP0",
+  "saved": false,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8680",
+  "spend": 101.1,
+  "cpi": 14.44,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1atM2mrTGDDlJNFOm67UNjGjUy8OpwjQk9yh2DIMTrQs",
+  "saved": false,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8006",
+  "spend": 106.09,
+  "cpi": 8.16,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1YCVqCP7tpaYyRBi59Hbjn5Ito5vxbuu6",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8037",
+  "spend": 112.39,
+  "cpi": 8.65,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1spKMGDwsGiaHhpAhPPfo2cxVZfQ2k7TX",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8038",
+  "spend": 104.18,
+  "cpi": 10.42,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=1N-xMsfuYN5x__e5Nf0lexnP8AGPs8f15",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8171",
+  "spend": 163.01,
+  "cpi": 6.04,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=15fwZGc9dxGm-wCY4YrE_2j-OZAGcgR89",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8240",
+  "spend": 101.05,
+  "cpi": 10.11,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=1N2VEl0Ul8qgJYtKPBu4yODYQBn9aZJlG",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8239",
+  "spend": 122.61,
+  "cpi": 8.76,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=1rxmxMQDgx2e2cacWts27A2CEgWMQStOY",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8241",
+  "spend": 92.27,
+  "cpi": 8.39,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1WhqFOC5Mujb2t0mpAIqTEeWic5LjHhsk_Q6zpMkuJGM",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8359",
+  "spend": 73.48,
+  "cpi": 14.7,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=1F1xmQD0OqzKUQttNnYZ-DXnB71kMoNwx",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8298",
+  "spend": 158.91,
+  "cpi": 4.54,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=15MN2PzYvJk5l1PFPIm98CsOcFd-4V6zZ",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8357",
+  "spend": 151.25,
+  "cpi": 7.56,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1Pf06Oh49ZJixQWulHtxNn5DCfBipVq0R",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8414",
+  "spend": 103.65,
+  "cpi": 11.52,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1lO7n3pF9FxqJpVVoqhJHGXjPkqUcdZ2K1WRKHzlZx34",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8358",
+  "spend": 92.84,
+  "cpi": 9.28,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1wfwSJyU1SpRa3GClE1eNVcYxLt0n0rxh",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8405",
+  "spend": 158.17,
+  "cpi": 7.19,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1U82_jUVezldH4b8IidSixjBW4aen3zCX",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8457",
+  "spend": 109.25,
+  "cpi": 12.14,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1BnAPeiS_xgZghjcW6MAp8Emq8KzbPMPNG4thiJ_oE2g",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8460",
+  "spend": 53.2,
+  "cpi": 26.6,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1OW--VLXBfmWntykexTzAEZGON7t54Nbn6a3s5JFEC6w",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8488",
+  "spend": 143.67,
+  "cpi": 8.98,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1lY1g-JgZXQOO8gvPB5jJ7NzW3UugQBo9nCteXYNWHJU",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8442",
+  "spend": 217.51,
+  "cpi": 3.82,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1ybvC_CjIMJ_GWlFIRbmHMNdLrYTqjM1L",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8497",
+  "spend": 56.17,
+  "cpi": 14.04,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1ExZzaI2MISJ5Q4FSHpfRD9jlw_hHZunW",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8489",
+  "spend": 252.68,
+  "cpi": 5.38,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1M1p8GjGDza-zPVz-I4pSuq4soGymotntrmIv0l0ukJc",
+  "saved": false,
+  "group": "near-miss"
+ },
+ {
+  "code": "RCPI8571",
+  "spend": 102.71,
+  "cpi": 10.27,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=19d4a3_pFlMbL8h2uKR85Rtn0JOfvrf3Q",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8579",
+  "spend": 57.9,
+  "cpi": 11.58,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=15jxqNvHBsJXQERfgTbzcEPtW1uyL7Kk7",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8530",
+  "spend": 35.27,
+  "cpi": 35.27,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1oEQUeYLXI1knGRArlcxXYe28hXz0ZDlaa95BLL8XUsY",
+  "saved": false,
+  "group": "too little spend to count"
+ },
+ {
+  "code": "RCPI8516",
+  "spend": 101.52,
+  "cpi": 11.28,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=1o05mhZxPBjRfbkbuSaY5Yj7VFr2Kd1SHlW-yq6LB0Aw",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8612",
+  "spend": 166.95,
+  "cpi": 4.28,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1lUjWdrUzid8YlGjNFjwwBQMKhIccIkhj",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8628",
+  "spend": 152.66,
+  "cpi": 6.94,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1g0layeSsqrnm3fZB4GGtxMr9hWjkyuNO",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8629",
+  "spend": 99.65,
+  "cpi": 12.46,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=11X9kTZREKxsHXxJ-X3o9xIBorzdSzxSfryOpDIS3Xrg",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8633",
+  "spend": 153.16,
+  "cpi": 8.06,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1iZu2KVceRB9T9Fbk6XAEUWVlenvlLiRoDtzER2ihMsg",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8645",
+  "spend": 208.2,
+  "cpi": 3.93,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1jp1ZRn7FkXSqTuvXs1nfv4siUVlgrf9z",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8566",
+  "spend": 151.18,
+  "cpi": 7.2,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1V7Abn9BhqrUs9-xnISQiDE__LwBHx7-GRS0jd-NGiLI",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8678",
+  "spend": 155.24,
+  "cpi": 5.97,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=1purqu469kl_unKY4HdD78BVkQw3S2Mxv",
+  "saved": false,
+  "group": "near-miss"
+ },
+ {
+  "code": "RCPI8663",
+  "spend": 151.03,
+  "cpi": 6.04,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1GXCd-CpwToShyC-8Y6ibM28spreZ51XT",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8698",
+  "spend": 128.87,
+  "cpi": 4.77,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1XT_rL3td-s5ZAUk7TLSJKjNLWOfjtkad6fvSS__OSzM",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8757",
+  "spend": 152.63,
+  "cpi": 7.27,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=101R_5yJgaJPrnAh3gsphG8exhSgCcwxJ-ZBqYuWI0Ug",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8712",
+  "spend": 151.86,
+  "cpi": 6.07,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=135X-sr8I5YVmscABtWWri3eZ6VMgpXlSL0uhG7KosPM",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8711",
+  "spend": 119.13,
+  "cpi": 7.01,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=17tdYs4lQFU9GJbd-aJ8Qs_NEiVjUwimA0wKgOkoAoTc",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8782",
+  "spend": 152.79,
+  "cpi": 6.37,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1XwuSdqjxN4iVKrx-3h3KgAZsAQOAFsIUZSzp7ZyJil0",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8781",
+  "spend": 52.06,
+  "cpi": 26.03,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1SCSotlLIRjr-4ltKDmS6MphHhT_YEjK9wcSKCKk5shI",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8818",
+  "spend": 113.69,
+  "cpi": 3.34,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1bhvbcUktmdSKLFTKiY7VT9QnbqBRrSFo",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8777",
+  "spend": 152.65,
+  "cpi": 7.63,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1GuxLfv_mtjA_h9oIhzGbN2OZ_ah2aZNVCzAJaQ5seTI",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8819",
+  "spend": 169.04,
+  "cpi": 3.25,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1-Hh1bYS3-6u4-ZrGxDMSXYi2Ug9sKTGW8cPvVdg9kNk",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8783",
+  "spend": 101.31,
+  "cpi": 10.13,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1PY1wEsMeuDvOxkxetgj4y21U3NOcUIYrOM6fRwG2oDA",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8821",
+  "spend": 95.37,
+  "cpi": 5.02,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1h5MHZ8pAv4c5aIoSem_1dBFbRS7Jyn5L37FKo0w4Xy8",
+  "saved": false,
+  "group": "near-miss"
+ },
+ {
+  "code": "RCPI8820",
+  "spend": 258.12,
+  "cpi": 3.31,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=12_Q5QOxibz5Lit1MlVQcE4HaHSB3uOpxm3nP-KpgP7E",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "NCPI8841",
+  "spend": 94.17,
+  "cpi": 7.24,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=18D9bLAgbcZiR61tz9coDodW_GJvvKjy3Y6SM-uTl9u0",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8840",
+  "spend": 158.36,
+  "cpi": 6.09,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1V8n3hMFxkWnFCwXBHLvDRFvn-szUj2EkgO2oioKQJck",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8842",
+  "spend": 101.91,
+  "cpi": 9.26,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1vABNENSTeemGTths0w85Hyenf2L4fYd_e-cZAyiTePo",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI8867",
+  "spend": 142.49,
+  "cpi": 3.65,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=10dVDpPcw4kg5ALb0QCSBWVKE4g0ZxJwx-4CRbaSSVAc",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "NCPI8859",
+  "spend": 132.05,
+  "cpi": 8.25,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1DjzdrJKlLwAYKayVmchr6NSnPDgmaYwV06bW0O9fTMA",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8858",
+  "spend": 210.15,
+  "cpi": 4.29,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1dt7yAl1U4Pwq8sXq0_FZhxLwLnbAFrv7_yzeyeoH8oc",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI8909",
+  "spend": 151.44,
+  "cpi": 8.41,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=18NkbyOjUtlLaq_X2Fm06D047FFKDfwveDd5yBVeUtak",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8962",
+  "spend": 151.99,
+  "cpi": 6.61,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=1xMvPzG0Wo2h2ai0EYD0mjIk84-U14UJujv6iL9DqQNQ",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI8967",
+  "spend": 241.55,
+  "cpi": 4.56,
+  "ps_ran": "ps3",
+  "link": "https://drive.google.com/open?id=18a2_KmnqFmysnjG6sIeAf1_Mnz8rxyQUVmslGJfkwSs",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI9086",
+  "spend": 153.22,
+  "cpi": 6.66,
+  "ps_ran": "base",
+  "link": "https://drive.google.com/open?id=1U_VRXxQm4y9m9rcUm6eqydhuSJf30jA_tB_s-9Hitv4",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI9087",
+  "spend": 258.55,
+  "cpi": 4.54,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1Y6RvsvTWbeAullRWOy71WamMio6FU-rgefXNM0P2-oA",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "RCPI9147",
+  "spend": 254.77,
+  "cpi": 5.54,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1oTcCJkdqTOhg7aen6DPOL11OQtGEhKTyMVLMU9oiuVo",
+  "saved": false,
+  "group": "near-miss"
+ },
+ {
+  "code": "RCPI9098",
+  "spend": 156.87,
+  "cpi": 6.03,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=16HHHoOG4khHVUi-dNPq3ML5Q0NSpbaS1Cr2WTRZAvfo",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI9145",
+  "spend": 153.23,
+  "cpi": 7.66,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1Jhxw4_FstdNImtTShgv31bLpKdDKiarfqDtKUEFaY3M",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI9091",
+  "spend": 153.24,
+  "cpi": 7.3,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=14mD2kvw_K25N-SXPEm85Q-eoYg2_MAGa_Cok-MRz66Y",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI9106",
+  "spend": 150.41,
+  "cpi": 8.36,
+  "ps_ran": "ps1",
+  "link": "https://docs.google.com/document/d/1rpBD2ksasoFZ78LGRuZW4Kw_QgDecwsIaYuuolexOrg/edit?usp=sharing",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI9056",
+  "spend": 126.06,
+  "cpi": 6.63,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1l2SPHS2hUjHRDNeV58_9rrLnjRa_ppT-",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI9107",
+  "spend": 67.89,
+  "cpi": 33.95,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1026iOLDSBxS1q9Th3ZYGoDG8y2bs85TsW9I8YaLSJTA",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI9273",
+  "spend": 99.23,
+  "cpi": 9.02,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=1pceiXJlJlMSjqep19xYv8T607kBB9aVS",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "RCPI9128",
+  "spend": 186.68,
+  "cpi": 6.02,
+  "ps_ran": "ps1",
+  "link": "https://docs.google.com/document/d/1BvyPzXcDVJ2puZsoQWj0wWsDa6xpO6UgrAkDUf_o4mw/edit?usp=sharing",
+  "saved": true,
+  "group": "loser"
+ },
+ {
+  "code": "NCPI9469",
+  "spend": 206.17,
+  "cpi": 4.48,
+  "ps_ran": "ps1",
+  "link": "https://drive.google.com/open?id=1toSQ-VSV5cZVThDVkYLbTqXCZ4B_tiyW",
+  "saved": true,
+  "group": "winner"
+ },
+ {
+  "code": "NCPI9510",
+  "spend": 5.53,
+  "cpi": null,
+  "ps_ran": "ps2",
+  "link": "https://drive.google.com/open?id=13IU7M_p6Nr-myi-Mt7QP3sBFJitXZz6c",
+  "saved": false,
+  "group": "too little spend to count"
+ }
+]
