@@ -27,8 +27,8 @@
 
 #### Opening — <what happens> (beats <n–m> of the example path)
 
-- *The listener* — what they feel and want by the end of the stage.
-- *<Protagonist>* — what she feels beneath what she does.
+- *The listener* — how they enter the stage, how that changes, and what they feel and want by its end.
+- *<Protagonist>* — how she enters the stage, how that changes, and what she feels beneath what she does by its end.
 - *Who stands where* — who holds power over her at this stage and how; who is absent.
 - *Leaving the stage* — what must be true when the stage ends.
 - *True to the show* — what the stage tells the listener, each claim with the file and chapter it rests on.
@@ -71,13 +71,13 @@ Each fault: what the opening does, what the listener feels instead, and its labe
 - *(the shape)* — the opening drops a move every winner of the shape makes;
 - *(found in losers)* — two or more separate losing stories make the move and no winner of the shape does;
 
-and its evidence from the fault test — *confirmed in <N> losing stories*, *seen once*, or *untested*.
+and its evidence from the fault test — *confirmed in <N> separate losing stories* or *seen once*, with the stories named.
 
 - **<Fault.>** <What it does; what the listener feels instead.> *(<label>.)* *(<evidence>.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
-- **<Move.>** <The winner and beat.>
+- **<Move.>** <The winner — on this show, or the shape's source show — and its beat.>
 
 ---
 

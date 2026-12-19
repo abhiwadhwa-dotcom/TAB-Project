@@ -73,7 +73,7 @@ For each beat, track:
 - What the beat does
 - The protagonist's state it leaves (underlying emotion)
 - The listener state it produces
-- Open thread count, inside the Listener state column, e.g. "dread of what waits upstairs [threads: 2]". A thread is a question the listener could state in one line and is waiting to have answered; it closes when the listener has the answer, whether or not the protagonist does. A count that drops to zero with no new thread opening is a collapse of the pull.
+- Open thread count, inside the Listener state column, written as the listener's state followed by `[threads: N]`. A thread is a question the listener could state in one line and is waiting to have answered; it closes when the listener has the answer, whether or not the protagonist does. A count that drops to zero with no new thread opening is a collapse of the pull.
 
 Flag any beat that damages the trajectory on either channel.
 
@@ -189,7 +189,7 @@ Part 4 — Listener track: the state needed and why it matters at the handover.
 
 Part 5 — The fix. The change that delivers both states at once, and why it works on both tracks. Draw it from the *Illustrative paths* of the stage the beat sits in, in the named shape's entry in `09`: name the path and the script it comes from, and for a borrowed path, that it has not yet run on this show. Paths marked *not carried over* explain why a move is absent here and are outside the offer. Where no path fits the beat, or no shape was named, the fix is your own, and say so.
 
-Part 6 — Evidence from this show. For a fault with losing stories behind it: those stories, what each did at this point, and its CPI — and a winner of the shape at the same point, for contrast. For an untested fault: say so. Where the submission is itself one of the openings in `07`, leave it out of its own evidence and say so.
+Part 6 — Evidence from this show. The losing stories behind the fault, what each did at this point, and its CPI — and a winner of the shape at the same point, for contrast. Where the submission is itself one of the openings in `07`, leave it out of its own evidence and say so.
 
 ---
 

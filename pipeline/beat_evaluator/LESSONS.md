@@ -12,7 +12,7 @@ Each line was learned the hard way on *The Alpha's Bride* or *Bride of a Dragon*
 
 4. **A win is CPI under $5 at $100+ spend; a loss is over $6 at $50+; $5–6 is a near-miss and never decides a rule.** These lines are company-wide.
 5. **No after-download data.** A promo's result is its cost per download.
-6. **Winners build the files. Losers test faults.** A fault counts only when no winner of that shape makes the move; it is confirmed when two or more separate losing stories do. A loser adds a new fault only when two or more separate losing stories make a move no winner of the shape makes. A loser's failure no fault explains is listed as unexplained.
+6. **Winners build the files. Losers test faults.** A fault counts only when no winner of that shape makes the move — on this show or the shape's source show — and at least one separate losing story does; two or more make it confirmed. A candidate no loser commits waits outside the file until one does. A loser adds a new fault only when two or more separate losing stories make a move no winner of the shape makes. A loser's failure no fault explains is listed as unexplained.
 7. **Near-copies count as one story.** Every count of evidence is a count of separate stories.
 8. **A shape resting on one story is described at full depth and named by its script;** it never claims that openings built this way win.
 9. **No script is cited as evidence about itself.** A submission that is one of the files' own openings is left out of its own evidence.

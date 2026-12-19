@@ -1,16 +1,18 @@
 """Build a show's map of every promo tried.
 
-Usage: python3 pipeline/ideas_tool/tools/build_map.py <show folder> <ad sheet json, relative to the show folder> ["Show title"]
-The ad sheet is the numbers sheet exported as {"values": [[header...], [row...], ...]} with the columns
+Usage: python3 pipeline/ideas_tool/tools/build_map.py <show folder> <ad sheet, relative to the show folder> ["Show title"]
+The ad sheet is the numbers sheet as a CSV export, or the Sheets connector's JSON {"values": [[header...], ...]}, with the columns
 'Ad name', 'Amount spent (USD)' and 'Cost per Install'; the promo code (RCPI/NCPI + digits) is read from 'Ad name'.
 Reads the helpers' entries from <show>/ideas/map_reads/group_*.md and hand-written lines for openings already
 described in depth from <show>/ideas/known_lines.json. Writes <show>/ideas/tried_map.md.
 """
-import glob, json, os, re, sys
+import csv, glob, json, os, re, sys
 
 S = os.path.abspath(sys.argv[1]) + '/'
 T = f' — {sys.argv[3]}' if len(sys.argv) > 3 else ''
-d = json.load(open(S + sys.argv[2]))['values']; h = d[0]
+p = S + sys.argv[2]
+d = [r for r in csv.reader(open(p, newline='', encoding='utf-8-sig'))] if p.lower().endswith('.csv') else json.load(open(p))['values']
+h = [c.strip() for c in d[0]]
 ia, isp, ic = h.index('Ad name'), h.index('Amount spent (USD)'), h.index('Cost per Install')
 num = {}
 for r in d[1:]:

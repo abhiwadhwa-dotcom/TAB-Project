@@ -18,9 +18,9 @@
  "inputs": {
   "base": "inputs/<base file>.txt",
   "chapters": "inputs/<chapters file>.txt",
-  "ad_sheet": "inputs/<ad sheet>.json"
+  "ad_sheet": "inputs/<ad sheet>.csv"
  },
- "landing_episode": "the episode a downloaded listener lands on",
+ "landing_episode": "the episode a downloaded listener lands on, for each base — e.g. {\"<base>\": 6}",
  "window": "the episodes a new listener hears first: landing episode to landing + 15",
  "lines": {
   "win_cpi": 5.0,

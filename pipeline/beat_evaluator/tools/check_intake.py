@@ -1,12 +1,13 @@
 """Step 0 — check a show's intake before any work starts, and sort its promos into winners, near-misses and losers.
 
 Usage: python3 pipeline/beat_evaluator/tools/check_intake.py <show folder>
-Reads <show>/show.json (copy templates/show.json and fill it). Checks the base, the chapters and the ad sheet exist;
+Reads <show>/show.json (copy templates/show.json and fill it). Checks the base, the chapters and the ad sheet exist
+(a CSV export, or the Sheets connector's JSON), and that the landing episode is filled;
 that the ad sheet has the columns the process needs; which promo scripts are saved and which must be fetched; and
 writes <show>/intake.json with every promo's code, spend, cost per download, PS that ran, script link, script saved
 or not, and its group by the company lines. Prints what is missing — ask the team for exactly that, once.
 """
-import json, os, re, sys
+import csv, json, os, re, sys
 
 CH = r'(?im)^\s*(?:chapter|ch\.?|episode|ep\.?)\s*(\d+)\b'
 
@@ -16,6 +17,9 @@ L = cfg['lines']
 missing = []
 for k in ('base', 'chapters', 'ad_sheet'):
     if not os.path.exists(S + cfg['inputs'][k]): missing.append(f"{k}: {cfg['inputs'][k]} not found")
+land = cfg.get('landing_episode')
+if not land or (isinstance(land, str) and not re.search(r'\d', land)):
+    missing.append('landing episode for each base (show.json "landing_episode")')
 if missing:
     print('MISSING:'); [print('  ', m) for m in missing]; sys.exit(1)
 
@@ -23,7 +27,10 @@ ch = open(S + cfg['inputs']['chapters']).read()
 nch = len(set(re.findall(CH, ch)))
 print(f"chapters: {nch} chapter headings found" + ('' if nch >= 50 else '  <- fewer than 50: ask for the first 100'))
 
-d = json.load(open(S + cfg['inputs']['ad_sheet']))['values']; h = d[0]
+def read_sheet(p):
+    if p.lower().endswith('.csv'): return [r for r in csv.reader(open(p, newline='', encoding='utf-8-sig'))]
+    return json.load(open(p))['values']
+d = read_sheet(S + cfg['inputs']['ad_sheet']); h = [c.strip() for c in d[0]]
 need = {'name': 'Ad name', 'link': 'Script Link', 'spend': 'Amount spent (USD)', 'cpi': 'Cost per Install', 'ps': 'PS Number'}
 cols = {}
 for k, c in need.items():
@@ -43,7 +50,7 @@ for r in d[1:]:
     code, sp, cp = m.group(0), num(r[cols['spend']]), num(r[cols['cpi']])
     if cp is not None and sp is not None and cp < L['win_cpi'] and sp >= L['win_spend']: g = 'winner'
     elif cp is not None and sp is not None and cp > L['loss_cpi'] and sp >= L['loss_spend']: g = 'loser'
-    elif cp is not None and L['win_cpi'] <= cp <= L['loss_cpi']: g = 'near-miss'
+    elif cp is not None and sp is not None and L['win_cpi'] <= cp <= L['loss_cpi'] and sp >= L['win_spend']: g = 'near-miss'
     else: g = 'too little spend to count'
     rows.append({'code': code, 'spend': sp, 'cpi': cp, 'ps_ran': r[cols['ps']], 'link': r[cols['link']],
                  'saved': os.path.exists(S + f'inputs/{code}.txt'), 'group': g})

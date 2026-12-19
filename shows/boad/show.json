@@ -93,7 +93,9 @@
   "chapters": "inputs/boad_chapters_1_100.txt",
   "ad_sheet": "inputs/boad_tab_raw.json"
  },
- "landing_episode": 6,
+ "landing_episode": {
+  "base": 6
+ },
  "window": "episodes 6-20",
  "lines": {
   "win_cpi": 5.0,

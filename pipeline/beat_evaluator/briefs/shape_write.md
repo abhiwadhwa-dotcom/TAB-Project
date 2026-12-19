@@ -22,7 +22,7 @@ What goes in the sections that need judgement:
 
 - **What every winner of this shape does** — only what is true of every winning script of the shape, each item with the scripts and beats that show it. For a borrowed shape: read from the source show's winners, rewritten in this show's terms, the source scripts named once at the top and the whole list marked borrowed; items about something this show lacks are dropped, with the count of dropped items and why.
 - **Illustrative paths**, under each stage — the different ways winners have played that stage, each naming its script. Only from real winning scripts. For a borrowed shape, each path names its source scripts and says it has not yet run here; a source path that depends on something this show lacks is listed as *Not carried over*, with the reason. A path the source show derived from a fix rather than a winner is not carried.
-- **What breaks it** — built as `pipeline/beat_evaluator/PROCESS.md` Step 7 sets out: candidate faults from what the base needs and from what every winner of the shape does, each labelled by its source; left for the fault test to confirm. Faults from losers are added by the fault test, not here.
+- **What breaks it** — built as `pipeline/beat_evaluator/PROCESS.md` Step 7 sets out: candidate faults from what the base needs and from what every winner of the shape does, each labelled by its source. The fault test (Step 9) keeps those a losing story commits and adds any faults found in losers.
 
 ## Every line is about this show
 

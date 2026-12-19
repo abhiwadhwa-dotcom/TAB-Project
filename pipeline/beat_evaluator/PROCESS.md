@@ -4,6 +4,8 @@
 
 **How it is made.** The same fixed engine for every show — this process, its briefs, its scripts, the instructions template — and a knowledge pack built for each show from its own base, chapters and tested promos, borrowing from every show already in the library (`pipeline/library/`).
 
+**How it runs.** Type `/build-show <short name>` in Claude Code: it runs every step below and stops only at the four checkpoints (`.claude/commands/build-show.md`).
+
 **Who reads this.** Anyone building a show's tool. Every path in the show's own folder is written `<show>/` — for example `shows/boad/`. Every file of the process lives in `pipeline/beat_evaluator/`. Before starting, read `LESSONS.md` (what every build is checked against) and `FILES.md` (what each file of the pack holds).
 
 ---
@@ -14,9 +16,10 @@
 |---|---|
 | **The base script** — the cracked promo whose base the show's promos run, with its code | The tool finds where the base can take over itself (Step 3). |
 | **The show's first 100 chapters** | The tool builds the story bible from them and the base. |
-| **The ad sheet, exported** — every tested promo: code, script link, spend, cost per download, which PS ran | Exported as a file, not linked: long sheets come back cut short through the connector. |
+| **The ad sheet, exported as CSV** — every tested promo: code, script link, spend, cost per download, which PS ran | Exported as a file, not linked: long sheets come back cut short through the connector. |
+| **The episode a downloaded listener lands on, for each base** | It sets the window of episodes a new listener hears first (landing episode to landing + 15). |
 
-Nothing else is asked for. The company lines decide every result: **a win is CPI under $5 at $100+ spend; a loss is over $6 at $50+; $5–6 is a near-miss and never decides a rule.** No after-download data is used.
+Nothing else is asked for. The company lines decide every result: **a win is CPI under $5 at $100+ spend; a loss is over $6 at $50+; $5–6 at $100+ is a near-miss and never decides a rule.** No after-download data is used.
 
 ## Where a person decides — four points only
 
@@ -49,7 +52,7 @@ Fill every `{…}` and `<show>` in a brief before giving it to a helper.
 ## Step 0 — Intake
 
 1. Make the show's folder: `shows/<short>/` with `inputs/` (gitignored), and copy `templates/show.json` to `<show>/show.json`. Fill it: title, short name, protagonist, hero, cast, role words, the shows it may borrow from and their world words, the words for what it holds back (fill these after Step 2), the input file names, the landing episode and the window a new listener hears first (landing episode to landing + 15).
-2. Put the base, the chapters and the exported ad sheet in `<show>/inputs/`.
+2. Put the base, the chapters and the ad sheet CSV in `<show>/inputs/`.
 3. Run `python3 pipeline/beat_evaluator/tools/check_intake.py <show>`. It checks the files and the sheet's columns, counts the chapters, sorts every promo into winner, near-miss, loser or too little spend, lists the scripts to fetch, and writes `<show>/intake.json`.
 4. Ask the team for anything missing, in one message. **Checkpoint 1.**
 
@@ -91,23 +94,23 @@ Write `02_world_rules.md`, `03_characters.md`, `04_relationships.md` and `05_tru
 
 1. **Group this show's winners into shapes** by reading `FINDINGS.md` and the beat tables: winners that move the listener the same way through the same stages are one shape. A shape with one winner is a shape; it is described at full depth and named by its script.
 2. **One helper per shape** with `briefs/shape_write.md`, writing to `<show>/borrowing/shapes/shape_<n>.md` in the standard layout (`templates/shape_entry.md`) — this show's own shapes from its winners, borrowed shapes from Step 6.
-3. **What breaks it — the candidate faults,** written into each entry from two sources only, each labelled:
+3. **What breaks it — the candidate faults,** written into each entry from two sources only, each labelled, for the fault test in Step 9 to keep or set aside:
    - *(the base)* — an opening that leaves out something the merge scene takes for granted, or sets up a relationship the base contradicts (`01`, `04`);
    - *(the shape)* — an opening that drops a move every winner of the shape makes (its checklist).
 4. Assemble `09_opening_shapes.md`: the file's opening notes (`FILES.md`), the contents, the entries. Run `python3 pipeline/beat_evaluator/tools/check_shapes.py <show>` and fix every problem; look over the lines it lists to review.
 
-## Step 8 — Test the faults with the losers
-
-One helper per shape with `briefs/fault_test.md`. Every candidate fault is placed: **confirmed** (no winner of the shape makes the move; two or more separate losing stories do), **seen once**, **untested**, or **not a fault on this show** (a winner of the shape makes it — it moves under *Not a fault on this show*). Moves two or more separate losing stories make and no winner of the shape makes are added as faults *found in losers*. Losers no fault explains are listed as unexplained. Write the results into each shape's *What breaks it*, with each fault's evidence.
-
-## Step 9 — Routing and the writing rules
+## Step 8 — Routing and the writing rules
 
 1. **`10_shape_routing.md`** — questions, in order, that name a shape from the body of an opening (never from its handover): each question separating one shape from the rest, by what the opening does. Test them on every winner by reading, blind to which shape it is: each should land on its own shape. Name every winner the questions miss, and set out *When two shapes remain* and *When no shape matches*.
 2. **`11_writing_rules.md`** — hypotheses about how this show's winners are written, each tested by reading the winners script by script, kept only where they hold, stated as what winners do with the winners each fails in. `prose_scan_show.py` measures the habits it can count, with the show's cast.
 
+## Step 9 — Test the faults with the losers
+
+The routing from Step 8 places each loser on a shape. One helper per shape with `briefs/fault_test.md`, given the shape's winners on this show and, for a borrowed shape, its source show's winners too — a move any winner of the shape makes, on any show, is not a fault. Every candidate fault is placed: **confirmed** (no winner of the shape makes the move; two or more separate losing stories do), **seen once** (one losing story does), or **not a fault on this show** (a winner of the shape makes it — it moves under *Not a fault on this show*, naming the winner). A candidate no losing story commits stays out of *What breaks it*, on the fault test's list of candidates waiting for a loser. Moves two or more separate losing stories make and no winner of the shape makes are added as faults *found in losers*. Losers no fault explains are listed as unexplained. Write the results into each shape's *What breaks it*, with each fault's evidence.
+
 ## Step 10 — The instructions
 
-Copy `templates/system_prompt.md` to `<show>/knowledge/12_system_prompt.md` and fill `{SHOW}`. Check that every file and section it points to exists under that name in the pack (`grep` each one), and that it carries no story content, no script codes, no names.
+Copy `templates/system_prompt.md` to `<show>/knowledge/12_system_prompt.md` and fill `{SHOW}`. Check that every file and section it points to exists under that name in the pack (`grep` each one), and that it carries no story content, no examples, no script codes, no names.
 
 ## Step 11 — Check everything
 
@@ -124,14 +127,15 @@ Copy `templates/system_prompt.md` to `<show>/knowledge/12_system_prompt.md` and 
 ## Step 12 — Load, and add to the library
 
 1. The Project holds `12` as the instructions and `01`–`07`, `09`–`11`, `13` as knowledge.
-2. Add the show's row to `pipeline/library/README.md`: its bases and curves, its shapes, and any rule it confirms.
+2. Add the show to `pipeline/library/README.md`: its bases and curves, a row for each of its shapes (the shows it has won on, the shows whose openings on it lost), and any rule it confirms.
 3. Build the show's ideas tool: `pipeline/ideas_tool/PROCESS.md`.
 4. Record the build in `data/CHANGELOG.md`.
 
 ## Keeping it current
 
 - **New promos:** fetch, read (`briefs/opening_read.md`), add winners to `07` and their stage paths to their shape's *Illustrative paths*; a borrowed item a new winner plays becomes this show's own. Re-run the fault test for a shape that gains losers.
-- **A borrowed shape's first results** decide it: a winner on it confirms it; openings built on it that lose are read against its faults.
+- **A borrowed shape's first results** decide it: a winner on it confirms it; openings built on it that lose are read against its faults. Each result is written into the library (`pipeline/library/README.md`), on the shape's row: the show it won on, or the show whose openings on it lost.
+- **A candidate fault waiting for a loser** joins *What breaks it* when a losing story commits it.
 
 ---
 
