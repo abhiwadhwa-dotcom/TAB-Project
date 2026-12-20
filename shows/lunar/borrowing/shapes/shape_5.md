@@ -51,7 +51,7 @@
 - *True to the show* —
   - Marc Harris is the future Beta of the Lunarstone Pack and her fated mate. He promised to claim her (`03_characters.md`, *Marc Harris*, ch 1; base scene 2).
   - Cora of the Nightshade Clan is her tormentor from school. She takes Marc and rips the rag from Merida's face (`03`, *Cora*, ch 1; base scenes 2–3).
-  - Cora's befriending is invented. It is read as harmless because it sets up the betrayal the base delivers (`07`, RCPI8622 promises).
+  - Cora's befriending is invented. It is read as harmless because it sets up the betrayal the base delivers (`05`, *Promises and facts*; not listed under Ahead or Against in `07`, RCPI8622).
   - In the base, Merida does not know Marc is with Cora (`04_relationships.md`, *What must be true when the base begins*).
 - *Illustrative paths* — from this show's RCPI8622.
   - **The kindness that came out of nowhere.** *(RCPI8622.)* A few weeks of small kindnesses — a hello in the market, a walk, a laugh *"Not at me. With me."* Then Cora turns up at her door with a garment bag. She sits on the bed, takes Merida's hands and says Marc told her he will do it in front of everyone. She gives her a silver dress that is too big. At the door she makes Merida promise. Each gift tightens the trap, and each tell lets the listener see it.

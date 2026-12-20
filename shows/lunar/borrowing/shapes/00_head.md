@@ -24,8 +24,8 @@ borrowed item becomes this show's own when a winner on this show plays it.
 Darian's scent reaches the room — always before his eyes land on her (`01_base_anchors.md`;
 `11_writing_rules.md`, habit 5). In none does Darian reach her inside the opening: the base's first turn — his
 wolf naming her his on first sight in scene 5 — is the base's to deliver. The turn an opening plays
-is an event — something speaks, grows, pulls or is shown to her — and no one in the opening names what
-Merida is; RCPI8932's sign shows her a silver wolf without naming it (shape 3, *Not a fault*). No one with
+is an event — something speaks, grows, pulls or is shown to her — and no shape's own checklist item or path names what
+Merida is. One winner's Seer does (RCPI8929 b6, b8, under shape 1's *Not a fault*); RCPI8932's sign shows her a silver wolf without naming it (shape 3, *Not a fault*). No one with
 power over her takes her side because of it before the base. His wolf's claim
 can be heard from his side before then, while he has not yet seen her: RCPI8929 has Rhovan roar *"Mine."*
 at her scent as his convoy arrives at Lunarstone (beat 21), and shape 1's borrowed path *The scent that shames her is the one

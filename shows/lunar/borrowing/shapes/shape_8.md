@@ -97,7 +97,7 @@
 
 ### The turn
 
-There is no turn inside the opening. Beats 1–10 keep her at the bottom, and the cheapest winner on this show does the same (RCPI8983, $3.55). The turn comes after the handover and is the base's own. In scene 5, on Darian's side, his wolf names her — *"Recognition. Possession. Mine."* — and in scene 6 he claims her openly (`01_base_anchors.md` scenes 5–6). It is an event the show delivers: an Alpha choosing the girl her family hid, which the base's first line has already looked back on. It reveals nothing about what Merida is.
+There is no turn inside the opening. Beats 1–10 keep her at the bottom; the turn is kept for the base. The turn comes after the handover and is the base's own. In scene 5, on Darian's side, his wolf names her — *"Recognition. Possession. Mine."* — and in scene 6 he claims her openly (`01_base_anchors.md` scenes 5–6). It is an event the show delivers: an Alpha choosing the girl her family hid, which the base's first line has already looked back on. It reveals nothing about what Merida is.
 
 ---
 
@@ -165,5 +165,4 @@ Quoted lines are example wording for a writer, not the show's text. The order to
 | 7 | Darian's side: the future Werewolf King, who despises the Lunar Ball, is ordered by his father to leave it with a wife. Every she-wolf in the territory throws herself at him, and he wants none of them. | Not on the page. She knows him only as a name. | Now holds what she does not: the most feared Alpha alive must take a wife tonight. |
 | 8 | Darian's side: Rhovan is restless for a she-wolf Darian has never seen, and Darian dismisses it. | Not on the page. | Wants him to listen to his wolf. The gap opens. |
 | 9 | The Cooper house gets ready for the ball. Her sisters dress to catch the future King's eye, and Merida is given a borrowed dress. **The celebration she is not part of.** | Apart, invisible from habit. | Indignation, and irony: the listener suspects which girl in this house he will take. |
-| 10 | Her mother hands her a dirty rag to tie over her scar: *"Keep it on. All night."* She is ordered to come behind the family with her face covered. She goes because she cannot refuse, dreading the laughter in that room and holding Marc's promise like a secret. **The forced motion.** | Dread of the room, and a hope she will not say aloud. | Dread-edged anticipation. The family hiding her is carrying her to the one night the man who must take a wife will see her. |
-| 11 **— HANDOVER** | … Merge: scene 1 — *"I never imagined an Alpha would choose me."* | Going in hoping, not knowing how it will go. | Leans in, holding what she cannot see. |
+| 10 **— HANDOVER** | Her mother hands her a dirty rag to tie over her scar: *"Keep it on. All night."* She is ordered to come behind the family with her face covered. She goes because she cannot refuse, dreading the laughter in that room and holding Marc's promise like a secret. **The forced motion.** … Merge: scene 1 — *"I never imagined an Alpha would choose me."* | Dread of the room, and a hope she will not say aloud. | Dread-edged anticipation. The family hiding her is carrying her to the one night the man who must take a wife will see her. |

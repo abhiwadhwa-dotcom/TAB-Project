@@ -79,7 +79,7 @@ Every question is about the body of the opening — its beats from the first lin
 #### Q4b. Does she pray to the Moon Goddess at a shrine, with nothing answering her?
 
 - **Yes** → **6. The answered prayer**. Stop here.
-  The listener learns of Darian only from the narration, at the end, while she prays for Marc.
+  The listener learns of Darian only at the end, from the narration or one last beat on his side, while she prays for Marc.
 - **No** → no shape in this file. See below.
 
 ### Q5. Does Darian's side get more than one stretch of its own — two or more cuts to him, or a prologue of his of two or more beats?
