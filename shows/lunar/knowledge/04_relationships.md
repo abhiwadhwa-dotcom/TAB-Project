@@ -69,7 +69,8 @@ wedding be called off (ch 5); **by ch 82** father and sons share an unnamed plan
 ## What an opening is checked for, between people
 
 - An opening that hands into scene 1 or 2 leaves Merida still hoping for Marc; one that hands into scene
-  3 or 4 leaves her already facing his rejection (scene 3) or already rejected (scene 4).
+  3 leaves her face to face with Marc, still holding his promise, having just seen his hand on Cora's
+  back; one that hands into scene 4 leaves her already rejected.
 - Darian is a stranger to Merida until the base brings him in (scene 4). An opening may show him from
   his own side; Merida knows him only by name and rank.
 - Her family's cruelty is already familiar when the base begins — the base names her father, mother and

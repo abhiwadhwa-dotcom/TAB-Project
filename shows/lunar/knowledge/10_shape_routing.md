@@ -55,8 +55,10 @@ Every question is about the body of the opening — its beats from the first lin
 ### Q3. Do the opening's first scenes happen years before the ball — the curse at sixteen and what her family took from her after it — played one after another before any scene near the ball?
 
 - **Yes** → **8. What was taken from her**. Stop here.
-  The listener watches her lose her place, her maid and her worth year by year; the ball comes last, with
-  Darian's side given a scene of its own before it.
+  The listener watches her lose her place, her maid and her worth year by year; the opening ends as she
+  goes to the ball, with Darian's side given a scene of its own before it. An opening that plays the years
+  and then runs on through the ball is this shape up to the ball, and is read from there against `01`'s
+  scene-4 list.
 - **No** → Q4. An opening that gives the curse and the years in a line or two of her voice, then plays
   its scenes near the ball, is a No.
 
@@ -109,7 +111,8 @@ Every question is about the body of the opening — its beats from the first lin
 
 Report the named shape in one of these, from its status line in `09_opening_shapes.md`:
 - **Won on this show** — *1. Darian on his way*, *2. A rite turned against her*, *3. A sign before the
-  ball*, *4. The rejection told first*, *5. The night before the ball*.
+  ball*, *4. The rejection told first*, *5. The night before the ball*. For shapes 2, 3 and 5 the winning
+  story also lost when run again; give the shape's status line with the state.
 - **Borrowed and not run here** — *6. The answered prayer*, *7. The ending told first*, *8. What was taken
   from her*, *9. The stolen keepsake*.
 

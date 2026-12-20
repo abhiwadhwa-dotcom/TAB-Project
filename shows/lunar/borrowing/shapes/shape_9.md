@@ -81,7 +81,7 @@ These changes leave the shape untested here: the feeling it carries is the sourc
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **Cut at the instant before the doors.** *(RCPI3256.)* The source cut the opening inside the moment she saw what was behind the door. Here the opening ends on the drag and hands to the base at the line just before Darian appears; she has not yet seen him.
   - **The pursuit still unfinished when the power arrives.** *(RCPI2470, RCPI3256.)* The comb is in her hand but she is being taken away from the ball with it — the pursuit has not ended in safety, so Darian's arrival lands on a girl still holding on, not one who has already won.
-  - **Level with her, not ahead.** *(RCPI3256.)* The listener does not know what is about to come through the doors any more than she does. On this show that needs an opening that does not retell the base's first line.
+  - **Level with her, not ahead.** *(RCPI3256.)* The listener does not know what is about to come through the doors any more than she does. Scene 1's first line, *"I never imagined an Alpha would choose me."*, tells the listener an Alpha chooses her, so on this show an opening level with her hands over past it, inside scene 4, as the example path does.
   - **Not carried over: hidden inside his room.** *(RCPI2470.)* The source heroine hid behind a curtain in the room the Alpha walked into. Here the base has her on the ballroom floor when Darian arrives (`01` scene 4), so she cannot be hidden in a private room.
 
 ---

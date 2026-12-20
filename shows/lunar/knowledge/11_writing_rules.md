@@ -37,7 +37,7 @@ In every winner, each named person enters with what they are to Merida — in th
   The most feared Alpha alive."* Rhovan arrives as *"his wolf"*, Jeffery as *"his Beta"*.
 
 A thing the scene will use enters the same way — what it is and whose: the silver pin *"Grandmother Veronica had
-pressed into my palm"* (RCPI8853 names the grandmother; `09`, shape 2, keeps her nameless, since she is held back), *"someone else's clutch"* (RCPI8932), the rag *"tied over the lower half of my face"*.
+pressed into my palm"* (RCPI8853), *"someone else's clutch"* (RCPI8932), the rag *"tied over the lower half of my face"*.
 
 ## 2. Every line of speech has a speaker the listener already knows
 

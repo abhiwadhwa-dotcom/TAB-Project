@@ -24,9 +24,10 @@ handover. Everything from the handover on is base and is not part of the evaluat
 **Finding the handover.** The handover is the line from which the script follows the base's own text,
 in order, to the end — small wording changes aside. Most openings on this show retell the base's ball
 in their own words and setting — Merida's arrival, Marc's rejection, the torn veil, her father's boot —
-and the base's own text takes over late in scene 4, as Darian arrives: most at *"But then something
-happened that I will never forget for as long as I live."*, a quarter of the way into the base, the
-rest a few lines either side of it.
+and the base's own text takes over late in scene 4, as Darian arrives: six at *"But then something
+happened that I will never forget for as long as I live."*, a quarter of the way into the base; one a
+few lines after it and one a line before it, at *"It was over."* Two hand over at scene 4's first line,
+her father's boot, and one at scene 1.
 Everything before the handover is the opening, the retold ball included; each base scene the opening
 retells is named by its situation and the turn inside it, and its changes from the base are part of
 the opening. A script that tells the whole base in its own words is read by situation: the handover is
@@ -43,8 +44,9 @@ the first scene below it follows, and three scenes in order confirm it.
   way. The writer is asked to confirm; the handover is then read against the last merge point the
   opening has passed through, and the base scenes it has rewritten are reported.
 - **Partway into a scene** — the usual case here, partway into scene 4, around the moment Darian's
-  scent reaches the room and before his eyes land on her: most winners at *"But then something happened
-  that I will never forget for as long as I live."*, one a few lines after it. The scene is named; everything
+  scent reaches the room and before his eyes land on her: six winners at *"But then something happened
+  that I will never forget for as long as I live."*, one a few lines after it, one a line before it
+  (*"It was over."*). The scene is named; everything
   the opening retells from it counts as the writer's own text. The opening is read against that scene's
   list and against the first base line it hands to: what that line reports, the opening may spend.
 
@@ -103,7 +105,7 @@ Scene positions are the share of the base's length at which each scene begins.
 **First line:** *"Darian never liked the Lunar Ball."*
 
 ### Scene 6 — base, not a merge point
-**The scene:** Darian crosses the room and says *"She belongs to me now."*; Marc objects and backs down; Merida says she is not an object; Darian covers her face with the veil and announces she will be his wife in two days; Wendy questions him; his father reminds him of the ultimatum to leave the ball with a wife; Darian orders Beta Gabriel to make preparations and leaves. (0.32)
+**The scene:** Darian crosses the room and says *"She belongs to me now."*; Marc objects and backs down; Merida says she is not an object; Darian covers her face with the veil and announces she will be his wife in two days; Wendy questions him; his father reminds him of the ultimatum to leave the ball with a wife; Darian orders her father, Beta Gabriel, to prepare for his return tomorrow, and leaves. (0.32)
 **First line:** *"As he walked toward me, the crowd parted for him like water before a blade."*
 
 ### Scene 7 — base, not a merge point

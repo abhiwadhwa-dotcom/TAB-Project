@@ -6,8 +6,9 @@ given as the median and the range across episodes, measured with the same scan u
 (`beat_evaluator/tools/prose_scan.py`).
 
 **What was measured.** Episodes 6–21 (the window a listener lands in), episodes 1–10, the base, and the
-openings of the eleven promos that drew cheap downloads. The openings sit inside the show's range on
-four habits and outside it on one: they ask far fewer questions than the episodes do.
+openings of the eleven promos that drew cheap downloads. On five of the six habits the openings'
+median sits inside the episodes' range; on one, questions, it sits below it: they ask far fewer
+questions than the episodes do.
 
 ---
 

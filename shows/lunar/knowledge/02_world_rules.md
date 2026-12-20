@@ -34,6 +34,8 @@ something the show holds back (`05_true_to_show.md`).
 - A mate is rejected by a spoken formula, in public, and the bond snaps (ch 1): *"I, Marc Harris,
   future Beta of the Lunarstone Pack, reject you, Merida Cooper, as my mate."*
 - A rejected she-wolf belongs to no one — the ground on which Darian claims her (base, scene 6).
+- No seer or oracle appears in chapters 1–100; mates know each other by scent and by their
+  wolves (ch 1; base, scene 5).
 
 ## Packs, rank and the Crown
 

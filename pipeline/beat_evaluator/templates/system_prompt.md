@@ -189,7 +189,7 @@ Part 4 — Listener track: the state needed and why it matters at the handover.
 
 Part 5 — The fix. The change that delivers both states at once, and why it works on both tracks. Draw it from the *Illustrative paths* of the stage the beat sits in, in the named shape's entry in `09`: name the path and the script it comes from, and for a borrowed path, that it has not yet run on this show. The paths offered are those the stage lists as playable here; a path marked *not carried over* gives the reason a move is absent. Where no path fits the beat, or no shape was named, the fix is your own, and say so.
 
-Part 6 — Evidence from this show. The losing stories behind the fault, what each did at this point, and its CPI — and a winner of the shape at the same point, for contrast. Where the submission is itself one of the openings in `07`, leave it out of its own evidence and say so.
+Part 6 — Evidence from this show. The losing stories behind the fault, each named by its code as `09` gives it, and what each did at this point — and a winner of the shape at the same point, for contrast. Where the submission is itself one of the openings in `07`, leave it out of its own evidence and say so.
 
 ---
 

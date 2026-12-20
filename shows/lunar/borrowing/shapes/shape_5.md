@@ -10,7 +10,7 @@
 
 ### What every winner of this shape does
 
-**From this show.** Read from its one winner, RCPI8622 (`07`; `07`).
+**From this show.** Read from its one winner, RCPI8622 (`07`, RCPI8622).
 
 1. **It stays on the eve of the ball and leaves the ball to the base.** All ten beats happen the day and night before, in her bedroom at the Cooper estate. The opening ends as she lies awake (beat 10), and the next thing the listener hears is the ball.
 2. **It opens on a private trouble in her own body that threatens tomorrow.** Her heat starts the day before. Other she-wolves' wolves keep their scent in check, but the curse took hers: *"Now my body did whatever it wanted, whenever it wanted."* She begs the empty room, *"Not tomorrow."* (beat 1). Then she goes through her practised hiding: she scrubs her skin raw, uses perfume, drinks her mother's bitter herbs, and lays out the veil her mother makes her wear (beat 2).
@@ -80,7 +80,7 @@
 - *True to the show* —
   - An opening that hands into scene 1 leaves Merida still hoping for Marc (`04`, *What an opening is checked for*).
   - Darian is a stranger to Merida until the base brings him in (`04`).
-  - The base's scene 2 has Cora and her gang mock Merida at the ballroom doors. It says they *"had already made my life at the Academy a living hell"*, and it has Marc's promise made to Merida's face: *"He'd looked me in the eyes and told me"* (`13_base_text.md`, scene 2). RCPI8622 told the whole base in its own words, so it could replace the doors scene with Cora's encouraging nod. A writer who hands over to the base's own text inherits scene 2 as written. *The example path below is edited to fit it.*
+  - The base's scene 2 has Cora and her gang mock Merida at the ballroom doors. It says they *"had already made my life at the Academy a living hell"*, and it has Marc's promise made to Merida's face: *"He'd looked me in the eyes and told me"* (`13_base_text.md`, scene 2). RCPI8622 told the whole base in its own words, so it could replace the doors scene with Cora's encouraging nod. A writer who hands over to the base's own text inherits scene 2 as written, so the opening's lately kind Cora meets the base's long-standing tormentor at the doors with no turn between. Such an opening either retells scene 2 in its own words, as RCPI8622 did, or is read against scene 2's list (`01` scene 2). The example path below is the winner's own.
 - *Illustrative paths* — from this show's RCPI8622.
   - **Awake till morning.** *(RCPI8622.)* *"It's the heat… That's all. It's making you crazy."* — and then the long night of still feeling watched. The next line the listener hears is the night of the ball.
 
@@ -115,7 +115,7 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_5.md`). No losing story sits on this shape: NCPI9048 is the winner's own opening run again with the same PS. None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_5.md`). No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -131,7 +131,7 @@ Each candidate was tested against this show's losing openings (build record `bor
 
 ### An example path
 
-RCPI8622's own beats, unedited. Beside the base: scene 2 has Cora as the girl who *"made my life at the Academy a living hell"*, and Marc giving the promise himself (*"He'd looked me in the eyes and told me"*); in this winner Cora is the pack's most popular girl, lately kind, and she brings the promise as news (beats 3, 5). The watcher stays unseen and unnamed in the opening, and nothing after the handover says the scent was Darian's.
+RCPI8622's own beats, unedited. Beside the base: scene 2 has Cora as the girl who *"made my life at the Academy a living hell"*, and Marc giving the promise himself (*"He'd looked me in the eyes and told me"*); in this winner Cora is the pack's most popular girl, lately kind, and she brings the promise as news (beats 3, 5). The watcher stays unseen and unnamed in the opening; only the script's own retelling of the base, after the handover, names the scent as Darian's. The base's own text gives his scent as *"pure power"* (`13_base_text.md`, scene 4), so a writer handing to the base's text leaves the watcher answered only by implication.
 
 The slugline's Lunar Academy auditorium is not used, because the text plays in her bedroom.
 

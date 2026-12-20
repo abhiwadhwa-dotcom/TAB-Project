@@ -162,11 +162,6 @@ These are TAB's winners of this shape; none has run on this show yet.
 - **Nobody helps her.** No friend, sibling or kind servant intervenes in any of the three.
 - **No errand or approach carries her to the merge.** None of the three has an errand or a door; the last beat is the narration's reveal (RCPI1626 b20; RCPI2173 b22; RCPI2174 b20–21).
 
-This show's own winners of other shapes make two more of the base's moves:
-
-- **Hearing that Darian might come.** RCPI8929, beat 13 (a rumour that the future Werewolf King might come).
-- **Darian senses her, dreams of her, or his wolf names her before the handover.** RCPI8857 b3 (the dream); RCPI8906 b5 (Rhovan: he will smell her first); RCPI8932 b8 (Rhovan lifts his head at nothing); and, handing over at scene 1, RCPI8622 b8–9 (eyes on her from the dark garden, a scent she has never smelled).
-
 ---
 
 ### An example path
