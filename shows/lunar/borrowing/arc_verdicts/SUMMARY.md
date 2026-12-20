@@ -21,11 +21,11 @@ Many of this show's promos were written on TAB skeletons, so five arcs have alre
 
 | Arc | What it becomes here | Nearest Lunar Curse opening | What every source winner had that this changes |
 |---|---|---|---|
-| ROF-A — the answered prayer | She prays at the ball; the answer is already in motion — Darian's father's order to leave with a wife | RCPI8906, RCPI8900 (last beat only) | the Goddess sending the answer |
+| ROF-A — the answered prayer | She prays at an old shrine the night before the ball; the answer is already in motion — Darian's father's order to leave with a wife | RCPI8906, RCPI8900 (last beat only) | the Goddess sending the answer |
 | ROF-B — the ending told first | The PS declares she will be claimed; the opening withholds how until his eyes find her | the base itself (NCPI5886) | "an Alpha would fall for me" becomes "claimed" |
 | ROF-C — his wolf knows her on sight | Rhovan's claim from Darian's side is the opening's turn; the collision becomes Marc's rejection | RCPI8929 (last beats) | her walking in on the hero with the rival |
 | ROF-D — what was taken from her, then forced to his door | The listener knows Darian must leave with a wife tonight; her family's order to attend veiled sends her | RCPI8983 | her stolen true identity; the errand to his door (no source winner did without it) |
-| ROF-G — the stolen keepsake | A comb from her living mother, which Cora takes and Merida goes after | RCPI8853 (the pin, never retrieved) | the keepsake's power or bloodline |
+| ROF-G — the stolen keepsake | A comb from Azul, her childhood maid, which Cora takes and Merida goes after | RCPI8853 (the pin, never retrieved) | the keepsake's power or bloodline |
 
 ## Dropped
 
