@@ -23,8 +23,9 @@ borrowed item becomes this show's own when a winner on this show plays it.
 **What they share.** Every shape hands over at base scene 1, or partway into scene 4 around the moment
 Darian's scent reaches the room — always before his eyes land on her (`01_base_anchors.md`;
 `11_writing_rules.md`, habit 5). In none does Darian reach her inside the opening: the base's first turn — his
-wolf naming her his on first sight in scene 5 — is the base's to deliver. The turn an opening plays is
-something Merida and the room do not know, and it changes nothing for her before the base. His wolf's claim
+wolf naming her his on first sight in scene 5 — is the base's to deliver. The turn an opening plays
+reveals nothing of what Merida is, and no one with power over her takes her side because of it before the
+base. His wolf's claim
 can be heard from his side before then, while he has not yet seen her: RCPI8929 has Rhovan roar *"Mine."*
 at her scent as his convoy arrives at Lunarstone (beat 21), and shape 1's borrowed path *The scent that shames her is the one
 that stops him* does the same. Shape 7 names that moment in narration as what

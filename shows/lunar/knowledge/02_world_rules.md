@@ -17,7 +17,7 @@ something the show holds back (`05_true_to_show.md`).
 - Wolves heal fast; without a wolf, wounds heal slowly (ch 2, 38).
 - A wolf can smell emotion (ch 14, 71) and read a heartbeat for lies (ch 61); Darian finds Merida in
   the coop by scent (base, scene 12).
-- No wolf can resist a direct Alpha command (ch 35). Merida, without a wolf, does (ch 35, 52).
+- No wolf can resist a direct Alpha command (ch 35). Merida, whose wolf has not woken, does (ch 35, 52).
 
 ## The Lunar Curse
 

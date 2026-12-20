@@ -9,7 +9,7 @@ the chapter a listener first meets them.
 
 ## Merida Cooper
 
-- **At the base's start:** the youngest daughter of Gabriel Cooper, Beta of the Lunarstone Pack (ch 1).
+- **At the base's start:** the youngest daughter of Gabriel Cooper, Beta of the Lunarstone Pack (ch 1; youngest: base, scene 7).
   Cursed at sixteen — wolfless, a crescent mark on her shoulder (ch 1); a scar down her left cheek she
   hides under a rag (base, scene 1); silver-white hair, violet eyes (ch 2; base, scene 5). The pack's
   laughing stock; her family treats her as a stain (ch 1).

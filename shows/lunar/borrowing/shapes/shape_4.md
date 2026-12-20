@@ -107,7 +107,7 @@ Each candidate was tested against this show's losing openings. No losing opening
 
 #### Not a fault on this show — a winner of this shape does it
 
-- **Merida feels the mate bond with Marc, and feels it snap, though she has no wolf.** RCPI8942, beats 1, 5 and 10 (*"The bond still tugged at my chest"*; *"The bond snapped."*). The show later says a person without a wolf cannot feel the bond (`02_world_rules.md`, ch 56).
+- **Merida feels the mate bond with Marc, and feels it snap, though her wolf has not woken.** RCPI8942, beats 1, 5 and 10 (*"The bond still tugged at my chest"*; *"The bond snapped."*). The show later says a person without a wolf cannot feel the bond (`02_world_rules.md`, ch 56).
 - **Merida speaks the acceptance formula herself** — not in the show. RCPI8942, beat 4.
 - **The curse is told inside the opening and then told again by the base.** RCPI8942, beat 3; the script's scene 4 retells it after the handover (*"The day my wolf failed to emerge when I turned sixteen…"*).
 - **A voice speaks inside her, hinting at what the show holds back.** RCPI8942, beat 12 (*"Chin up, little moon."*).

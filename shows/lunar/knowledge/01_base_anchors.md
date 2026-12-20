@@ -40,7 +40,10 @@ the first scene below it follows, and three scenes in order confirm it.
 
 - **Scene 1.** The opening hands over at the base's own first line, the arrival at the Lunar Ball. The
   handover is read against scene 1's *What it takes for granted* list below and the shape's *Handover*
-  stage in `09_opening_shapes.md`.
+  stage in `09_opening_shapes.md`. Scene 1 is where the base begins when it runs alone, with no opening
+  (NCPI5886, which won), so its own first lines state every item on that list — the she-wolves, the noble
+  wolves, her hope for the night, her mother's rag. An opening that hands over here sets up none of them
+  itself; the check is that nothing it plants contradicts them.
 - **Scene 2, 3 or 4.** The handover is read against that scene's *What it takes for granted* list
   below and its first line, together with the shape's *Handover* stage.
 - **Past scene 4.** The opening has replaced base scenes past the point where anything turns Merida's
