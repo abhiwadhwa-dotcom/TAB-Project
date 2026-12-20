@@ -102,8 +102,8 @@ Each handover line takes something for granted. The winners end their openings e
   words, in the base's order, and hands over at *"But then something happened…"*.
 - **After the scent has arrived** (RCPI8929) The base's next line, in RCPI8929's third person — *"But Merida felt something different"* — assumes the
   room has gone silent for him; the opening plays his convoy arriving and ends on the room's hush.
-- **At scene 1, *"I never imagined an Alpha would choose me."*** The base retells her walk into the ball
-  itself; RCPI8622 ends the night before, before she has set out.
+- **At scene 1, read by situation** (RCPI8622). Its retold base opens *"The next night, I stood at the
+  doors of the Lunar Ball…"*, and the opening ends the night before, before she has set out.
 
 ---
 

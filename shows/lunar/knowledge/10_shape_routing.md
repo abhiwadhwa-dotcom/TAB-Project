@@ -60,8 +60,8 @@ Every question is about the body of the opening — its beats from the first lin
   goes to the ball, with Darian's side given a scene of its own before it. An opening that plays the years
   and then runs on through the ball is this shape up to the ball, and is read from there against `01`'s
   scene-4 list.
-- **No** → Q4. An opening that gives the curse and the years in a line or two of her voice, then plays
-  its scenes near the ball, is a No.
+- **No** → Q4. An opening that tells the curse and the years as narration — in a line or two of her voice,
+  or over a few beats in any voice — then plays its scenes near the ball, is a No.
 
 ### Q4. Does every scene happen before the ball night?
 
@@ -100,8 +100,10 @@ Every question is about the body of the opening — its beats from the first lin
 
 - **Yes** → **9. The stolen keepsake**. Stop here.
   She chooses to cross the room after it and is still holding it when she is dragged toward the doors.
-  Something taken that she does not go after is a No. Reaching for the torn rag once her face is bared is
-  the base's own moment, in every opening, and is a No.
+  Something taken that she does not go after is a No. Reaching for the torn rag after the rejection, once
+  her face is bared, is the base's own moment, in every opening, and is a No. A veil that is itself a
+  keepsake, torn away before the rejection and gone after then, is a Yes (RCPI9127: a veil cut from her
+  grandmother's shawl).
 - **No** → Q8.
 
 ### Q8. Is the ball night staged as a rite of its own that her family runs, baits or profits from?

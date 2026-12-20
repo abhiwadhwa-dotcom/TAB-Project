@@ -22,7 +22,7 @@
 8. **She is the lowest member of the house that wrongs her, and at the handover the listener knows more about her night than she does.** *(TAB: all six stories, e.g. RCPI6091 b3, RCPI7000 b28.)* Changed: in TAB she is a servant in another family's house. Here it is her own family, where she is *"the lowest of the low"* (`01_base_anchors.md` scene 1). The listener knows Darian must leave the ball with a wife tonight (beat 7). She does not.
 9. **She reaches a floor where she has stopped wanting anything.** *(TAB's escalation record says every script reaches it: RCPI2064 b16, RCPI7000 b12, RCPI6176 b9.)* Here: beat 5.
 
-**Where its winners differ — choices, not rules.** These are TAB's list, keeping only what has a counterpart here. What is taken from her: in TAB a keepsake, a severed bond, or nothing but a missing wolf. Here it is fixed as her place. Whether her mother is alive: TAB varies, and here she is alive and cold. How many people share the work of hurting her. How much of the hero's side is on the page: TAB describes no pull from him in five winners and gives him an ache with no object in two (RCPI7000, RCPI6061). Whether the floor comes before or after the one returned want (RCPI2064 has the floor first; RCPI6176 has the want first). Whether a PS runs: five TAB winners run with none.
+**Where its winners differ — choices, not rules.** These are TAB's list, keeping only what has a counterpart here. What is taken from her: in TAB a keepsake, a severed bond, or nothing but a missing wolf. Here it is fixed as her place. Whether her mother is alive: TAB varies, and here she is alive and cold. How many people share the work of hurting her. How much of the hero's side is on the page: TAB describes no pull from him in two stories (the envelope and orphanage; the ruby ring, RCPI2064) and gives him an ache with no object in one (the witch, RCPI7000 and RCPI6061). Whether the floor comes before or after the one returned want (RCPI2064 has the floor first; RCPI6176 has the want first). Whether a PS runs: three of the six stories ran at least once with none (the envelope and orphanage, the ruby ring, the witch).
 
 ---
 
@@ -129,7 +129,7 @@ Each candidate was tested against this show's losing openings (build record). Fo
 
 #### Not a fault on this show — a winner of this shape does it
 
-- **Darian absent from the body of the opening.** Five TAB winners describe no pull from the hero's side (RCPI2064, RCPI3298, RCPI3215, RCPI3251, RCPI3283).
+- **Darian absent from the body of the opening.** Two TAB stories describe no pull from the hero's side: the envelope and orphanage (RCPI3215, RCPI3251, RCPI3283, RCPI3298) and the ruby ring (RCPI2064).
 - **Years compressed into one beat.** TAB: RCPI6091 b6, RCPI3676 b14.
 - **The one want arriving before the floor.** TAB: RCPI6176 b7–b8, then the floor at b9.
 - **Hesitating or flinching at the order.** TAB: RCPI3251 b13, RCPI3215 b13–b14, RCPI3676 b22, RCPI2064 b21.

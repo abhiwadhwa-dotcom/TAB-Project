@@ -26,7 +26,7 @@ Darian's scent reaches the room — always before his eyes land on her (`01_base
 wolf naming her his on first sight in scene 5 — is the base's to deliver. The turn an opening plays is
 something Merida and the room do not know, and it changes nothing for her before the base. His wolf's claim
 can be heard from his side before then, while he has not yet seen her: RCPI8929 has Rhovan roar *"Mine."*
-at her scent on the steps (beat 21), and shape 1's borrowed path *The scent that shames her is the one
+at her scent as his convoy arrives at Lunarstone (beat 21), and shape 1's borrowed path *The scent that shames her is the one
 that stops him* does the same. Shape 7 names that moment in narration as what
 is to come and holds it back; nothing of it is played.
 
