@@ -46,7 +46,7 @@ When the writer chooses a premise, build its beats in the form the Beat Evaluato
 
 Each premise:
 
-**<number>. <a short title>** — door: <door code, or each door on its `I02` line>
+**[number]. [a short title]** — door: [door code, or each door on its `I02` line]
 - **Comes from:** the chapter, promo, arc or ad it starts from.
 - **Situation:** two or three sentences — where, who, what is happening to Isobel or around her.
 - **Told:** whose voice and whose sides.
