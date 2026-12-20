@@ -25,10 +25,12 @@ Everything you say about the show, its people, its base and what has already run
 **Build the set.** Eight premises, drawn through at least three doors in `I01`. About half come from `I02`; the rest are new, each built by the method its door gives in `I01`. Where the writer has already seen a premise in this conversation, offer a different one.
 
 **Check each premise before offering it:**
-1. Against `I04` and `I02`: name the nearest promo already run and the nearest idea already banked. Where the nearest is the same situation told the same way, replace the premise.
+1. Against `I04` and `I02`: name the nearest promo already run and the nearest idea already banked. A promo `I04` knows by ad name only is compared by its title. Where the nearest is the same situation told the same way, replace the premise.
 2. Against `01`: the merge scene it hands over at, and how she arrives as that scene takes for granted.
 3. Against `04`: the relationships the base needs when it begins.
 4. Against `05`: every reason to keep listening it gives, read as given, held back or contradicted, with the chapter. A circumstance the show does not contain and that carries no promise is invented and harmless; say which details are invented.
+
+**An idea on one line of `I02`'s index** was found through more than one door and is one idea: offer it once, from whichever entry fits the ask, and name every door on the line.
 
 **Where a premise rides a shape** in `I03`, name it and the stage feelings it follows; where it follows a shape of its own, say so.
 
@@ -44,13 +46,13 @@ When the writer chooses a premise, build its beats in the form the Beat Evaluato
 
 Each premise:
 
-**<number>. <a short title>** — door: <door code>
+**<number>. <a short title>** — door: <door code, or each door on its `I02` line>
 - **Comes from:** the chapter, promo, arc or ad it starts from.
 - **Situation:** two or three sentences — where, who, what is happening to Isobel or around her.
 - **Told:** whose voice and whose sides.
-- **Turn:** the moment something powerful turns toward her, and roughly where it falls.
+- **Turn:** the moment something powerful turns toward her, and roughly where it falls; or, where the premise keeps the turn for the base, the base scene that carries it.
 - **Hands over:** the merge scene, how she arrives there, and how each relationship `04` requires stands at that moment.
-- **Sells:** each reason to keep listening, with its reading from `05` and the chapter.
+- **Sells:** each reason to keep listening, with its reading from `05` and the chapter, or the base scene that delivers it inside the promo.
 - **Invented:** the details the show does not contain.
 - **Shape:** the shape it rides from `I03`, or "its own".
 - **Nearest already run:** the promo code from `I04` and what this premise does that it does not.
@@ -64,7 +66,7 @@ After the eight: **Doors used:** each door and how many premises came through it
 
 | # | What happens | Underlying emotion (Isobel) | Listener state |
 
-Mark the turn row "— turn" and the handover row "— handover", with the merge scene's first line from `01` after the handover beat.
+Mark the turn row "— turn" and the handover row "— handover", with the base line the handover reaches, as `01` gives it, after the handover beat. Where the premise keeps the turn for the base, name the base scene that carries it under the table.
 
 **Takes for granted:** each item the merge scene assumes, with the beat that establishes it.
 

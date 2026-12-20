@@ -12,7 +12,7 @@ Every opening is a situation plus a way of telling it. Take a way of telling fro
 
 ## TAB — the arcs of *The Alpha's Bride* that were not borrowed
 
-Take one of the eleven arcs below and turn the reason it was set aside the way this show runs: a pull toward her becomes Damon's hatred for her father; a question about what she is becomes a question the first episodes do advance — how she survived the fire, answered by her body changing (ch 6–14); a promise that he falls for her becomes the question of whether his hatred will turn (ch 6–18). Name the arc and what was turned.
+Take one of the eleven arcs below and turn the reason it was set aside the way this show runs: a pull toward her becomes Damon's hatred for her father; a question about what she is becomes a question the first episodes do advance — how she survived the fire, answered by her body changing (ch 6–14); a promise that he falls for her becomes the question of whether his hatred will turn (ch 6–18). Name the arc and what was turned. The arcs that were borrowed are shapes in `I03`; a premise built on one rides that shape and names the door it came through.
 
 ## NEAR — promos that nearly worked
 
