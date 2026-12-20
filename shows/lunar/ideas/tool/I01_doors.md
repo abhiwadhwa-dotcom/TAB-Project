@@ -12,7 +12,7 @@ Every opening is a situation plus a way of telling it. Take a way of telling fro
 
 ## ARC — the arcs of *The Alpha's Bride* and *Bride of a Dragon* that were not borrowed
 
-Take one of the arcs below and turn the reason it was set aside the way this show runs: a recognition that lands on the rival becomes Marc's choice of Cora, which is the base's own (scene 3); the hero's public choice of her, which the base gives in scenes 5–6, becomes the question of whether Darian will come and whether his wolf's pull will win over his coldness (ch 2, 11); a question about what she is is advanced only as far as the first episodes go — the voice inside her, *"Soon."* (base scene 9) and at the banquet (ch 6) — and never answered. Name the arc and what was turned.
+Take one of the arcs below and turn the reason it was set aside the way this show runs: a recognition that lands on the rival becomes Marc's choice of Cora, which is the base's own (scene 3); the hero's public choice of her, which the base gives in scenes 5–6, becomes the question of whether Darian will come and whether his wolf's pull will win over his coldness (ch 2, 11); a question about what she is is advanced only as far as the first episodes go — the voice inside her, *"Soon."* (base scene 9) and at the banquet (ch 6) — and never answered. Name the arc and what was turned. The arcs that were borrowed are shapes in `I03`; a premise built on one rides that shape and names the door it came through.
 
 ## NEAR — promos that nearly worked
 
@@ -419,3 +419,29 @@ Source: the six promos that came close on Lunar Curse — cost per download betw
 
 
 ## Competitors' ads kept
+
+SOURCE: COMP. Meta's public Ad Library, US, searched 20 December 2026.
+
+### What the library allowed, and what it did not
+
+- **It gave:** for each ad, the page name, the ad id, the link title (the short line under the picture), and the day it started running. Nothing else came back.
+- **It did not give the ad's own words.** The body text, the voiceover and the video are not returned, and the ad's public page refused to open (403). Every premise below is read from a **title of one line**, not from an ad. Most titles in this genre are a button line ("Click to continue reading", "It's amazing! Click to read now!") and carry no story at all; only the short-drama pages put the story's name in the title.
+- **It gave no spend or results.** The only signs left are how long an ad has run and how many copies of the same title one advertiser runs.
+- **How long it has run told us nothing usable.** The library lists the newest ads first, so every titled premise it showed had started on 19 or 20 December. The ads that have run for months (Vibeshort-AllegedlyShockers, since 31 May, 202 days; a Korean novel page, 207 days; FicSpire, 158 days; Mokina, 136 days) carry a blank title, a button line, or a story from another genre in another language, so there is no premise to take from them. Searching for stopped ads by title did not find the titled premises either.
+- **So every premise kept below is kept on copies alone.** Read that sign with care: forty copies of one title going live within a day is a launch pattern, the way these networks upload a show, and says the company is betting on the premise, not that the premise has already paid.
+- **The search is loose.** A phrase search returns ads that do not contain the phrase (a search for "the Alpha chose me" returned parenting quizzes). Ten searches were run: rejected by her mate, wolfless, "cursed she-wolf", "rejected mate" alpha king, "the Alpha chose me", mate rejection ball, scarred omega, werewolf king chooses, fated mate rejected, and the show's premise in plain words. Two more looked for stopped copies of two titles.
+
+### Premises kept
+
+| Page(s) | Title, quoted | Running since | Copies seen | Sign |
+|---|---|---|---|---|
+| DramaBox / DramaboxLite network: 11 pages (Romance minidrama2, 6, 8, 9; Dramabox Lite-minidrama6, 8; minidrama reels; Romance minidramas; new drama&movies23, 24, 38) | "The Rejected Luna Claimed by the Alpha King" | 19–20 Dec (under a day) | 35 in one result of 50 | copies, across many pages |
+| A Book 11 | "🐺📖Why did the alpha lie to me? He swore that I was his mate, but now what was he doing? 😭😭" | 20 Dec | 20 | copies, one page |
+| Olivia Bennett | "They Called Her Wolfless Until Eight Alphas Knelt" | 20 Dec | 15 | copies, one page |
+| Caminos del Amor (7), QuietChapters4 (4), ReelChapters (3), Popular Short Dramas (1) | "Too Late Triplets, I'm Your Father's Mate" | 20 Dec | 15 | copies, across four pages |
+| Shortdrama-Liu-24 (4), Enjoy videos3 (2), EnjoyReels two (1), Wonderful drama (1) | "Kneel Before Me: The Rise of Alpha Amarah" | 20 Dec | 8 | copies, across four pages |
+| Dream Pages | "🐺They Forced a Pit Slave to Marry the Exiled Prince—Then He Caught His Fated Mate🔥" | 20 Dec | 7 | copies, one page |
+
+**Left out:** "Sent as a sacrifice, why do dragons call him king?" (CanvasDrama, Donny Bradtke; 3 copies, a male lead, a different territory); "💔 A Love Story?" (The Novel Collection, 12 copies; no premise in it); every button-line title. No page of the company's own (Pocket FM, Pocket FM Stories, Audio Adventures, or any page running The Alpha's Bride, Lunar Curse or Bride of a Dragon) appeared in the results.
+
+---

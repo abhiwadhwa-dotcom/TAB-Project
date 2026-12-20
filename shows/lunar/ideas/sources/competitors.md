@@ -26,6 +26,8 @@ SOURCE: COMP. Meta's public Ad Library, US, searched 20 December 2026.
 
 ---
 
+## Ideas
+
 ### COMP-1 — The ballroom bets on her
 - **Comes from:** "The Rejected Luna Claimed by the Alpha King", DramaBox network, e.g. ad 977310011980811 (DramaboxLite-Romance minidrama2) and ad 4010417292433052 (DramaBox-new drama&movies23). Sign: 35 copies across 11 pages. The title is this show's own premise; what it gives is that rejection and claim are both **public**, so the idea is to tell the night through the public.
 - **Situation:** Inside the Lunar Ball, before Merida arrives, the she-wolves and Cora's gang from the Academy are betting on whether "the cursed Cooper girl" will show, and whether Marc Harris will really claim her, as she has been telling herself he promised. Cora laughs that Marc's promise was the joke. Her family has come in without her, and the Coopers stand apart as if she were not theirs. Then the doors open and a girl comes in with a rag over her face.

@@ -37,6 +37,6 @@ A situation and a way of telling it. One idea = one opening a writer could build
 Re-read your file. For every sentence that says a character from the show did, said or felt something, check it against the file you took it from. Fix anything you cannot find.
 
 ## Output and limit
-Write your ideas to the output file your task names, appending as you go. Aim for 10–15 ideas. Your task gives your tool-call limit; if you reach it, stop, make sure every finished idea is in the file, and end your reply with `UNFINISHED`.
+Write to the output file your task names, appending as you go: first any lists or entries your task asks for at the top, then a heading `## Ideas`, then the ideas. Aim for 10–15 ideas. Your task gives your tool-call limit; if you reach it, stop, make sure every finished idea is in the file, and end your reply with `UNFINISHED`.
 
 Reply with only: the number of ideas written, how many you dropped as repeats, and anything that blocked you.

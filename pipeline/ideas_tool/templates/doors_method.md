@@ -13,7 +13,7 @@ Every opening is a situation plus a way of telling it. Take a way of telling fro
 
 ## ARC — the arcs of {SOURCE SHOW} that were not borrowed
 
-Take one of the arcs below and turn the reason it was set aside the way this show runs: {each reason, and what it becomes on this show, with the chapters the first episodes give it}. Name the arc and what was turned.
+Take one of the arcs below and turn the reason it was set aside the way this show runs: {each reason, and what it becomes on this show, with the chapters the first episodes give it}. Name the arc and what was turned. The arcs that were borrowed are shapes in `I03`; a premise built on one rides that shape and names the door it came through.
 
 ## NEAR — promos that nearly worked
 
