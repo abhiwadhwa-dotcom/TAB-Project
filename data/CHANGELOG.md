@@ -5,6 +5,21 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-12-20b] — Lunar Curse built through `/build-show`: Beat Evaluator pack locked, added to the library, ideas tool built and tested; pass rule made one rule in every tool.**
+
+Beat Evaluator / multi-show. The process's first run on a new show.
+
+- **Lunar Curse pack** (`shows/lunar/knowledge/`, 13 files): eleven winners, nine shapes (five from this show, four borrowed from TAB — ROF-A, ROF-B, ROF-D, ROF-G — not yet run here), routing questions tested on every winner. Eleven review rounds, a fresh reviewer each; must-fix faults per round 14 → 11 → 8 → 7 → 7 → 6 → 7 → 5 → 6, all fixed; the later rounds found consistency and pointer slips, not story errors. **Locked by Abhi** after round 11.
+- **Dry runs:** four winners PASS on their own shapes (one with prose); loser RCPI9233 FAIL at beat level with the same three faults on three runs. A fourth run passed it before the pass rule was fixed.
+- **Pass rule (Abhi, permanent):** an opening passes only when every stage works and the listener leans in at the handover; one weak beat is a FAIL with beat-level scope. Applied to the template, Lunar and BOAD (`shows/boad/knowledge/12_system_prompt.md`). Abhi to paste BOAD's new instructions into its Project.
+- **Library:** Lunar's base curve, its five shapes, and where TAB's arcs won and lost on it; merge-point rule confirmed on LC. ROF-D ran and lost on LC as *What was taken from her* (four stories; RCPI8879 follows TAB's RCPI3676, RCPI8884 follows RCPI6091).
+- **Ideas tool** (`shows/lunar/ideas/tool/`): map of 61 promos (11 from `07`, 45 read, 5 by ad name); 49 ideas from five doors, 39 distinct. Blind test: 8 premises; the most distinct (the whole ball reads her feelings by scent, she alone cannot read them back) became a beat plan that the Beat Evaluator passed blind as a new shape.
+- **Template fixes from the run:** ideas brief takes merge scenes and episode window as fill-ins and asks for an `## Ideas` heading; the ideas prompt covers ideas found through several doors, a turn kept for the base, base delivery inside the promo, promos known by name only; borrowed arcs ride their shape.
+- **Open:** the Beat Evaluator's route for an opening that matches no shape leaves three gaps (how to divide the stages with no turn; the evidence line; the habits and example-path comparison) — raised by the blind evaluation, not yet fixed, affects every show. Also the same opening with the same PS can win and later lose (RCPI8983 → RCPI9397; RCPI8622 → NCPI9048).
+- **Next:** Abhi loads Lunar's two Projects (Beat Evaluator: `12` as instructions, `01`–`07`, `09`–`11`, `13`; ideas tool: its `system_prompt.md`, I01–I05 and `01`–`05`). Decide the no-shape route fix.
+
+---
+
 **[2026-12-20] — Both tools' build processes saved for every show; BOAD's arcs gain checklists and paths; the ideas tool built and tested.**
 
 Sessions 2026-12-13 (later) → 2026-12-20, Beat Evaluator / multi-show. Close checks: beat tables 136 against 128 Done (the 8 extras are the known test submissions); inventory statuses unchanged; one show-folder file committed at close.
