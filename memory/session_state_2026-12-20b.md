@@ -18,5 +18,11 @@ metadata:
 - The Beat Evaluator's no-shape route leaves three gaps (stages with no turn; the evidence line; habits and example-path comparison). Raised by the blind evaluation (`shows/lunar/ideas/test/run1_evaluation.md`). Affects every show. Not fixed — Abhi's call, since the packs are locked.
 - Held for Abhi if asked: the same opening with the same PS can win and later lose (8983→9397, 8622→9048); 8884 follows TAB 6091 and 8879 follows 3676.
 
+## Loaded in Claude.ai (checked 2026-12-20 against file sizes)
+- **BOAD Writing Test:** 12 files (`01`–`11` and `13`, `08` included), new instructions.
+- **BOAD Ideas:** 10 files, new instructions and `I01`.
+- **Lunar Curse Writing Test:** 11 files, current instructions.
+- **Lunar Curse Ideas:** 10 files, current instructions.
+
 ## Next session — first thing
-Ask whether Abhi loaded Lunar's two Projects (Beat Evaluator: `12` as instructions, `01`–`07`, `09`–`11`, `13`; ideas: `shows/lunar/ideas/tool/system_prompt.md` + I01–I05 + `01`–`05`) and BOAD's new instructions. Then the no-shape route question.
+The no-shape route question (three gaps in the Beat Evaluator's route for an opening that matches no shape; affects every show).
