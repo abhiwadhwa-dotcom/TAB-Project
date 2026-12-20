@@ -138,9 +138,9 @@ The base's scene 4 also tells the curse and the pheromone burst before the hando
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). Six
+Each candidate was tested against this show's losing openings. Six
 separate losing stories sit on this shape: RCPI8825, RCPI9134, RCPI9135, RCPI9177, RCPI9232, RCPI9233.
-Candidates no losing story makes are kept in the build record until one does.
+Candidates no losing story makes are not listed.
 
 - **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)* The nearest a winner comes is RCPI8983's mother lighting the last flame *"with shaking hands"* (b11): a tremor, with no word or act toward her.
 - **She is deaf to the pack link, and her family's cruelty passes over her head in it.** The family's contempt is reported as happening where neither she nor the listener can hear it, instead of said to her face. *(found in losers.)* *(Confirmed in 2 separate losing stories: RCPI9177 b1, b9–10; RCPI9233 b5, b7.)* Read side by side, the two pack-link passages are written separately — RCPI9177 in the third person at her mother's table, RCPI9233 in her own voice from a stool in the corner — so they are two stories.
@@ -154,7 +154,7 @@ Candidates no losing story makes are kept in the build record until one does.
 - **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
 - **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
 - **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose in a room before the ball. A scent told as a standing shame, with no burst played, is not this fault — the base tells it so itself: *"My pheromones regularly leaked out against my will"* (`13_base_text.md`, scene 4).
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 

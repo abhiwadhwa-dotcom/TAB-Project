@@ -4,7 +4,7 @@
 
 **The shape.** The opening begins as the pack's story of a Cooper girl whose wolf never came, then snaps into Merida's own voice: that girl was her. Seven years of being kept like a stain go by in a line. On the night before the Lunar Ball her brother and sisters shift and hunt her through the woods for sport, and the danger rises to its worst and then fades without her beating it. She collapses at an old shrine of the Moon Goddess, the power that cursed her, and the climb from there is all inside her. She apologises for asking, recites what she is as fact, says she still believes, shrinks her ask to Marc keeping his promise, and prices it at everything. Nothing answers. Then the narration gets ahead of her. Across the territory, Alpha Darian, the most feared wolf alive, already has his father's order to leave tomorrow's Ball with a wife, and he wants no wife. The listener hands over into the Ball holding, alone, the knowledge that the man coming for her was set moving before she prayed and is not the one she prayed for.
 
-**How it differs from its neighbours.** *Darian on his way* also lets the listener know he is coming while she believes no one is, but it cuts between him and her ruin at the ball and hands over at scene 4. This shape leaves the ball to the base, gives Darian once, in the last beat, through the narration, and stakes the whole opening on her prayer. *A sign before the ball* and *The night before the ball* also end before the ball begins. Here, though, the sacred place shows her nothing, and no one watches her.
+**How it differs from its neighbours.** *Darian on his way* also lets the listener know he is coming while she believes no one is, but it cuts between him and her ruin at the ball and hands over at scene 4. This shape leaves the ball to the base, gives Darian once, in the last beat, through the narration, and stakes the whole opening on her prayer. *The night before the ball* also ends before the ball begins. *A sign before the ball* also goes to a sacred place before the ball, but there she is answered, and it then plays the ball. Here, though, the sacred place shows her nothing, and no one watches her.
 
 ---
 
@@ -148,7 +148,7 @@ Marc's broken promise, the torn veil and the father's boot are left for the base
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 

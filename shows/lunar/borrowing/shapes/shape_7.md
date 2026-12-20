@@ -102,7 +102,7 @@ There is none inside the opening; the shape keeps it back. The block names the m
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 

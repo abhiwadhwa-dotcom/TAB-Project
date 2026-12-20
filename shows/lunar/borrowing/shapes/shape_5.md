@@ -115,7 +115,7 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 

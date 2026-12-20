@@ -36,7 +36,7 @@ drops a move every winner of the shape makes; *(found in losers)*, a move two or
 make and no winner of the shape does — and its evidence from this show's losing openings: *confirmed in N
 separate losing stories* or *seen once*. A fault about the shape counts only losing openings built on that
 shape; a fault about the base counts any losing opening that hands over at the same base scene. A candidate
-no losing opening has made is not listed; it waits in the build record, so a shape with few losers
+no losing opening has made is not listed, so a shape with few losers
 has a short list. Near-copies count as one story. A losing opening that commits a fault does not show
 the fault cost it the result; it shows the move is not one a winner made. Moves a winner of the shape makes —
 on this show, or on the show a borrowed shape comes from — sit under *Not a fault on this show* at the end of

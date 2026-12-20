@@ -36,7 +36,7 @@ drops a move every winner of the shape makes; *(found in losers)*, a move two or
 make and no winner of the shape does — and its evidence from this show's losing openings: *confirmed in N
 separate losing stories* or *seen once*. A fault about the shape counts only losing openings built on that
 shape; a fault about the base counts any losing opening that hands over at the same base scene. A candidate
-no losing opening has made is not listed; it waits in the build record, so a shape with few losers
+no losing opening has made is not listed, so a shape with few losers
 has a short list. Near-copies count as one story. A losing opening that commits a fault does not show
 the fault cost it the result; it shows the move is not one a winner made. Moves a winner of the shape makes —
 on this show, or on the show a borrowed shape comes from — sit under *Not a fault on this show* at the end of
@@ -72,7 +72,7 @@ each list.
 
 **From this show.** Read from RCPI8906, RCPI8929, RCPI8857 and RCPI8900. The beats are from each winner's read in `07`, checked against the script.
 
-1. **Darian is on the page by the third beat, in a scene of his own.** He enters as a man going somewhere, not a name she has heard. RCPI8906 b3 (the car forty miles off); RCPI8929 b3 (the Seer's chamber); RCPI8857 b1 (the courtyard); RCPI8900 b1–2 (his record, told from after the fact).
+1. **Darian is on the page by the third beat, in a scene of his own.** He enters as a man going somewhere, not a name she has heard. RCPI8906 b3 (the car forty miles off); RCPI8929 b3 (the Seer's chamber); RCPI8857 b1–2 (introduced from outside, then the courtyard); RCPI8900 b1–2 (his record, told from after the fact).
 2. **His father's order to come home with a wife carries him to the ball.** He does not go there for her. RCPI8906 b3 (the black-sealed letter: *"You will leave the Lunar Ball with a wife."*); RCPI8929 b12 (*"Find one at that ball and strengthen the throne, or I will choose one for you."*); RCPI8857 b9 (*"You will go there and leave that ball with a wife, Darian. Or I will choose one for you."*); RCPI8900 b4 (*"Find a wife by the end of the Lunar Ball."*).
 3. **He is set up as closed: a man with a rule against bending, wanting, or believing.** The rule gives the night something to break. RCPI8906 b5 *"I kneel to no one,"* and b12, where he vows to reject any mate *"before she can say her name"*; RCPI8929 b10 *"I bow to no one!"*; RCPI8857 b2 *"Not interested."*, and b4, where he insists she *"isn't real"*; RCPI8900 b2–4, where fated mates are *"fabricated stories"* and any claimant is met with *"Then she'll be liar number one hundred and one."*
 4. **The listener is told, before either of them knows, that she is what waits at the end of his road.** RCPI8906 b5, where Rhovan says *"You'll smell her first"*; RCPI8929 b12, where the narrator places his mate *"in the very house hosting the ball"*; RCPI8857 b10 *"That girl was me."*; RCPI8900 b5–6, where his wolf *"was finally about to wake"* and then *"At that very moment, I was standing beneath those chandeliers."*
@@ -175,7 +175,7 @@ Beat 5 of 19. In the car, Rhovan stops pacing and tells Darian that something is
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). One losing story sits on this shape, RCPI9203, and it commits none of the list. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. One losing story sits on this shape, RCPI9203, and it commits none of the list. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
 - **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
@@ -183,7 +183,7 @@ Each candidate was tested against this show's losing openings (build record). On
 - **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)*
 - **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is somewhere else, then hears the base speak of the ballroom. *(the base.)* *(Seen once, borderline: RCPI9134 leaves one base line unchanged — "The ballroom erupted.")*
 - **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -368,9 +368,9 @@ The base's scene 4 also tells the curse and the pheromone burst before the hando
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). Six
+Each candidate was tested against this show's losing openings. Six
 separate losing stories sit on this shape: RCPI8825, RCPI9134, RCPI9135, RCPI9177, RCPI9232, RCPI9233.
-Candidates no losing story makes are kept in the build record until one does.
+Candidates no losing story makes are not listed.
 
 - **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)* The nearest a winner comes is RCPI8983's mother lighting the last flame *"with shaking hands"* (b11): a tremor, with no word or act toward her.
 - **She is deaf to the pack link, and her family's cruelty passes over her head in it.** The family's contempt is reported as happening where neither she nor the listener can hear it, instead of said to her face. *(found in losers.)* *(Confirmed in 2 separate losing stories: RCPI9177 b1, b9–10; RCPI9233 b5, b7.)* Read side by side, the two pack-link passages are written separately — RCPI9177 in the third person at her mother's table, RCPI9233 in her own voice from a stool in the corner — so they are two stories.
@@ -384,7 +384,7 @@ Candidates no losing story makes are kept in the build record until one does.
 - **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
 - **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
 - **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose in a room before the ball. A scent told as a standing shame, with no burst played, is not this fault — the base tells it so itself: *"My pheromones regularly leaked out against my will"* (`13_base_text.md`, scene 4).
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -445,11 +445,11 @@ RCPI8983's own beats (CPI $3.55 on $276.97), unedited. Beside the show: Lunarsta
 5. **Someone sees her correctly and says nothing.** Beats 3 and 7: the old shrine-keeper looks past Cora straight at Merida, and after the sign watches her *"with something that looked, impossibly, like reverence. She never said a word."*
 6. **The sign is punished as a theft.** Beat 7: Cora catches her wet-fingered, slaps her — *"You stole my blessing."* — and draws a nail along her scar, threatening to carve the same crack across her face.
 7. **Darian's wolf stirs from far away, from Darian's side, and does not reach her.** Beat 8: on the mountain road *"Alpha Darian Oaksmith felt his wolf, Rhovan, lift his head at nothing"*; Darian blames nerves over his father's order not to come home without a wife.
-8. **It retells the base's ball in order, in its own words: the veil order, her mother disowning her, Gerry, Marc, the rejection formula, the veil torn.** Beats 9–12 (base scenes 1–3, `knowledge/01_base_anchors.md`).
+8. **It retells the base's ball in order, in its own words: the veil order, her mother disowning her, Gerry, Marc, the rejection formula, the veil torn.** Beats 9–12 (base scenes 1–3, `01`).
 9. **It ties the sign to her ruin at the ball.** The crack the water drew along her scar (beat 6) becomes Cora's threat (beat 7) and returns as Cora tears the veil away: *"There’s your crack"* (beat 12).
 10. **It hands over with the sign unexplained and no one on her side.** Beat 12: on her knees, scrabbling for the scraps of the veil; the read gives the listener as waiting for rescue and for the vision to mean something (`07`, RCPI8932 beat 12).
 
-**Where its winners differ — choices, not rules.** One winner so far, so no choices between winners yet. The borrowed FITP-T2 version (below) makes two choices differently from RCPI8932: what the water shows (a pair of golden eyes looking at her, not a silver wolf with a black wolf behind it); and when her father hurts her (after the sign, as its sentence, not before it).
+**Where its winners differ — choices, not rules.** One winner on this show. The borrowed FITP-T2 version (below) makes two choices differently from RCPI8932: what the water shows (a pair of golden eyes looking at her, not a silver wolf with a black wolf behind it); and when her father hurts her (after the sign, as its sentence, not before it).
 
 ---
 
@@ -529,9 +529,9 @@ Beat 6 of 12: the water darkens and *"Where my reflection had been, stood a silv
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing story sits on this shape: RCPI9119 is the winner's own opening run again. The faults below are about the base, made by losing openings that hand over in scene 4. This shape is TAB's FITP-T2 played on this show, so FITP-T2's two source stories (RCPI3963/RCPI4013, RCPI4093) count as winners of the shape. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing story sits on this shape: RCPI9119 is the winner's own opening run again. The faults below are about the base, made by losing openings that hand over in scene 4. This shape is TAB's FITP-T2 played on this show, so FITP-T2's two source stories (RCPI3963/RCPI4013, RCPI4093) count as winners of the shape. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 - **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
 - **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
 - **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose in a room before the ball. A scent told as a standing shame, with no burst played, is not this fault — the base tells it so itself: *"My pheromones regularly leaked out against my will"* (`13_base_text.md`, scene 4).
@@ -597,7 +597,7 @@ RCPI8932's own twelve beats (`07`), unedited. Where it reaches past what the sho
 7. **Closes the loop at the rejection and picks up after it, without telling it twice.** Midnight, the bonds revealed, Marc's face going cold — and then *"Now his words were finished, and so was the bond."* (beat 10).
 8. **Strips her further once the loop closes.** Cora rips the rag from her face, shreds it, and the ballroom gasps at the scar (beat 11).
 9. **Puts the turn inside Merida, unnamed.** A voice she has never heard — *"Chin up, little moon."* — gives her the strength to lift her chin and walk (beat 12). It is never said what the voice is.
-10. **Keeps Darian out of its own story.** He is not seen, sensed or named before the boot; in the retold scene 4 the script cuts once to his car at the ballroom steps, where Rhovan lifts his head, and he never reaches her (`07`, RCPI8942, *Hands over*).
+10. **Keeps Darian out of its own story.** He is not seen, sensed or named before the boot; in the retold scene 4 the script cuts once to his car at the ballroom steps, where Rhovan lifts his head, and he never reaches her (`07`, RCPI8942, *Hands over*). That retold rest of scene 4 counts as the opening.
 11. **Ends on a last small humiliation on her way out, not on a rescue.** Marc toasts *"To my real mate"* and does not watch her go (beat 13); halfway to the doors she bends for the biggest scrap of her rag, the only cover she has left (beat 14).
 
 **Where its winners differ — choices, not rules.** One winner so far; there are no choices to compare yet.
@@ -671,7 +671,7 @@ Beat 12 of 14. With the rag torn away and her knees about to give, a voice from 
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape; the faults below are about the base, made by losing openings that hand over in scene 4. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing opening on this show sits on this shape; the faults below are about the base, made by losing openings that hand over in scene 4. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
 - **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
@@ -679,7 +679,7 @@ Each candidate was tested against this show's losing openings (build record). No
 - **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)*
 - **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is somewhere else, then hears the base speak of the ballroom. *(the base.)* *(Seen once, borderline: RCPI9134 leaves one base line unchanged — "The ballroom erupted.")*
 - **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -832,7 +832,7 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -873,7 +873,7 @@ The slugline's Lunar Academy auditorium is not used, because the text plays in h
 
 **The shape.** The opening begins as the pack's story of a Cooper girl whose wolf never came, then snaps into Merida's own voice: that girl was her. Seven years of being kept like a stain go by in a line. On the night before the Lunar Ball her brother and sisters shift and hunt her through the woods for sport, and the danger rises to its worst and then fades without her beating it. She collapses at an old shrine of the Moon Goddess, the power that cursed her, and the climb from there is all inside her. She apologises for asking, recites what she is as fact, says she still believes, shrinks her ask to Marc keeping his promise, and prices it at everything. Nothing answers. Then the narration gets ahead of her. Across the territory, Alpha Darian, the most feared wolf alive, already has his father's order to leave tomorrow's Ball with a wife, and he wants no wife. The listener hands over into the Ball holding, alone, the knowledge that the man coming for her was set moving before she prayed and is not the one she prayed for.
 
-**How it differs from its neighbours.** *Darian on his way* also lets the listener know he is coming while she believes no one is, but it cuts between him and her ruin at the ball and hands over at scene 4. This shape leaves the ball to the base, gives Darian once, in the last beat, through the narration, and stakes the whole opening on her prayer. *A sign before the ball* and *The night before the ball* also end before the ball begins. Here, though, the sacred place shows her nothing, and no one watches her.
+**How it differs from its neighbours.** *Darian on his way* also lets the listener know he is coming while she believes no one is, but it cuts between him and her ruin at the ball and hands over at scene 4. This shape leaves the ball to the base, gives Darian once, in the last beat, through the narration, and stakes the whole opening on her prayer. *The night before the ball* also ends before the ball begins. *A sign before the ball* also goes to a sacred place before the ball, but there she is answered, and it then plays the ball. Here, though, the sacred place shows her nothing, and no one watches her.
 
 ---
 
@@ -1017,7 +1017,7 @@ Marc's broken promise, the torn veil and the father's boot are left for the base
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -1163,7 +1163,7 @@ There is none inside the opening; the shape keeps it back. The block names the m
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 
@@ -1206,7 +1206,7 @@ Quoted lines are example wording for a writer, not the show's text. The path is 
 
 1. **Everyone who hurts her is brought in by what they do to her, never by a label.** *(TAB: a theft, a gift, a taunt, a slap. RCPI2064 b8, RCPI3676 b2, RCPI6176 b4.)* Here: Cora by the sport she makes of Merida at the Academy (beat 4), Gerry by his hand (beat 5), her parents by sending Azul away and hiding their daughter (beat 3).
 2. **Each of them holds one note.** *(TAB: no tormentor changes inside the opening. RCPI6176 b6 fakes a gentle apology that turns into worse.)* Here no one in her family softens on the page. Her mother's hidden care is hinted in the base (scene 24) and the window, never confirmed by ch 100 (`03_characters.md`, *Margaret Cooper*; `05_true_to_show.md`).
-3. **Someone in the house wants the hero, or the match.** *(TAB: RCPI2064 b17, RCPI3676 b15, RCPI6176 b1, RCPI7000 b24.)* Changed: in TAB this is her main tormentor. Here it is her sisters, who mock her and dress to catch the future King's eye (beat 9).
+3. **Someone in the house wants the hero, or the match.** *(TAB: RCPI2064 b17, RCPI3298 b11, RCPI3676 b15, RCPI6091 b9, RCPI6176 b1, RCPI7000 b24 — all six stories.)* Changed: in TAB this is her main tormentor. Here it is her sisters, who mock her and dress to catch the future King's eye (beat 9).
 4. **Nothing says what failing would cost them.** *(TAB: RCPI7000 b24, where the rival has no reason to think she will fail.)* Her sisters' night carries no stated cost.
 5. **The listener is never asked to feel anything for them.** *(TAB: every listener state that touches the rival is anger, disgust or appetite for her failure. RCPI7000 b25, RCPI6091 b11.)* Every listener state about her family and Cora is set against them.
 6. **She is moved toward the handover by an order she cannot refuse, and never chooses to go toward him.** *(TAB: all six stories, e.g. RCPI3298 b15, RCPI2064 b21, RCPI2458 b24.)* Changed: in TAB a servant one rank above her sends her to the hero's room under a raised hand. Here her family orders her to the ball behind them with her face covered (beat 10). Inside the base her father drags her toward the doorway where Darian appears (`01_base_anchors.md` scene 4).
@@ -1314,7 +1314,7 @@ An opening that plays this shape's years and then runs on through the ball is th
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). Four separate losing stories open on this shape's years: RCPI8879, RCPI8884, RCPI9079, RCPI9080. None follows it whole — each runs on through the ball and hands over partway into scene 4. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. Four separate losing stories open on this shape's years: RCPI8879, RCPI8884, RCPI9079, RCPI9080. None follows it whole — each runs on through the ball and hands over partway into scene 4. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **No one in her house wants the King.** Her sisters' hopes for the future King are missing or reduced to one line. Darian's order then lands on no one, and the listener's suspicion of which girl he will take has nothing to stand against. *(the shape, item 3.)* *(Seen once, in the shape's own terms: RCPI8884, where Darian's coming is on the page, b11, and no one in her house wants him. The other three never put his order on the page at all.)*
 - **Someone is on her side during the years.** Her grandmother takes her in after the curse, and the family later takes her back; the ledger of what was taken is partly paid back before the base, and the listener's anger at her family loosens. *(found in losers.)* *(Confirmed in 3 separate losing stories: RCPI8879 b8, RCPI9079 b4, RCPI9080 b4 — Grandmother Veronica each time.)* No TAB winner of the shape gives her an ally after the taking; RCPI3676's one would-be ally fails her (b4).
@@ -1327,7 +1327,7 @@ Each candidate was tested against this show's losing openings (build record). Fo
 - **Hesitating or flinching at the order.** TAB: RCPI3251 b13, RCPI3215 b13–b14, RCPI3676 b22, RCPI2064 b21.
 - **Dreading what the night will cost her.** TAB: RCPI3251 b11, RCPI6091 b9.
 - **A listener who arrives in protective dread rather than leaning toward the hero.** TAB: RCPI3298 b14, RCPI2064 b21, RCPI3676 b22, RCPI3251 b13.
-- **Not naming what the night will cost her as her death.** Ten of the eleven scripts do not, from all six stories.
+- **Not naming what the night will cost her as her death.** Nine of the eleven scripts do not, from all six stories.
 - **What was done to her, with nothing she wants.** TAB: RCPI7000 (b12–16) and RCPI6061 (b8–10) give her no want of her own before the errand.
 
 ---
@@ -1365,7 +1365,7 @@ These changes leave the shape untested here: the feeling it carries is the sourc
 
 **The shape.** The listener meets Merida holding the one thing that proves someone once protected her — a plain silver comb from Azul, with a charge never to take it off — and watches Cora take it from her at the ballroom doors and wear it to be claimed. Her one refusal fails; the low point is the promise broken. Then, for the first time, a girl who never fights back goes after something: she crosses the ballroom toward Cora and Marc, is rejected in front of everyone, and crawls past her own torn veil to close her hand on the comb under her father's boot. The listener reaches the doors with her dragged toward the exit, the comb and a scrap of the rag in her crushed fist, wanting someone to be standing there — and the base puts Darian in the doorway.
 
-**How it differs from its neighbours.** Nearest is *What was taken from her* (8), where something is taken and she is pushed toward the meeting by the people who wronged her; here she chooses to go after the keepsake herself. *A rite turned against her* (2) also takes something from her in public, but there she does not go after it.
+**How it differs from its neighbours.** Nearest is *What was taken from her* (8), where something is taken and she is pushed toward the meeting by the people who wronged her; here she chooses to go after the keepsake herself. *A rite turned against her* (2) also takes something from her in public, but there she does not go after it: RCPI8853 has her grandmother's pin given with a charge (b7), and Cora rips it away and wears it (b10), and she lets it go.
 
 ---
 
@@ -1399,7 +1399,7 @@ These changes leave the shape untested here: the feeling it carries is the sourc
 - *Leaving the stage* — the comb is in Cora's hair, the listener watched it taken, and Merida has refused once and lost.
 - *True to the show* — the Lunar Ball is the night mates are found (`02` *Mates and the Lunar Ball*, ch 1). At the doors her father orders the veil kept on and her mother says no one has to know she is theirs (`01` scene 1; `03` Margaret, ch 1). Cora, Alpha Aiden's daughter, her tormentor from school, mocks the rag at the doors (`03` Cora, ch 1; `01` scene 2). Azul was her childhood maid, the only one in the house who protected her, sent away the day the curse marked her (`03` Azul; ch 6). The comb itself is invented and harmless: no keepsake of Merida's is in the show (`03`), and it carries no power. Refusing to be treated as property is in character (`03` Merida, ch 2: *"I am not some object to be passed around"*).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
-  - **Taken in public, in front of her.** *(RCPI3256.)* Cora asks for the comb as a favour, Merida says no — her first refusal — and Cora's girls hold her while Cora tears it out and puts it on. The listener watches the taking, so the pursuit that follows is felt, not just understood. In the source the object also held the truth of who she was; here it holds only the memory of being protected.
+  - **Taken in public, in front of her.** *(RCPI3256.)* Cora asks for the comb as a favour, Merida says no — her first refusal — and Cora's girls hold her while Cora tears it out and puts it on. The listener watches the taking, so the pursuit that follows is felt, not just understood. On this show RCPI8853 (shape 2) plays the taking — the pin given with a charge (b7), torn away and worn by Cora (b10) — without the pursuit. In the source the object also held the truth of who she was; here it holds only the memory of being protected.
   - **Taken long ago, seen again tonight.** *(RCPI2470.)* The comb was taken years before — shown, not told, in a short memory of Cora pulling it from her hair at school — and tonight Merida sees it glinting in Cora's hair at the ball. Years of loss collapse into one thing she can reach. In the source the heroine had spent those years as the rival's servant; Merida has not, so the years are told through the comb alone.
 
 #### Middle — the promise broken, and the choice to go after it (beats 5–6)
@@ -1463,7 +1463,7 @@ None inside the opening: its 12 beats carry no turn, as the cheapest Lunar Curse
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). One losing story sits on this shape, *TornVeil* (RCPI9127; its near-miss RCPI8881 is the same story). Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. One losing story sits on this shape, *TornVeil* (RCPI9127; its near-miss RCPI8881 is the same story). Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **The keepsake has no charge, or the charge never comes back.** The comb is just a pretty thing she owns, or Azul's words are never heard again when she decides. The pursuit reads as wanting jewellery back, and the listener has nothing to will her forward with. *(the shape — items 1, 11.)* *(Seen once: RCPI9127 — the veil cut from her grandmother's shawl carries her love but no word from her; what moves her on the floor is an inner "Survive" (b10).)*
 - **Cora takes it as plain theft.** She grabs it with no claim of right. The listener loses the sting of a thief who believes the thing is hers to take. *(the shape — item 3.)* *(Seen once: RCPI9127 — Cora orders the veil off and destroys it with no claim that it is hers (b5, b7).)*
@@ -1473,7 +1473,7 @@ Each candidate was tested against this show's losing openings (build record). On
 - **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)*
 - **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is somewhere else, then hears the base speak of the ballroom. *(the base.)* *(Seen once, borderline: RCPI9134 leaves one base line unchanged — "The ballroom erupted.")*
 - **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 

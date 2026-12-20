@@ -82,7 +82,7 @@ Every question is about the body of the opening — its beats from the first lin
   The listener learns of Darian only from the narration, at the end, while she prays for Marc.
 - **No** → no shape in this file. See below.
 
-### Q5. Does Darian's side get more than one stretch of its own — two or more cuts to him, or a prologue of his told over several beats?
+### Q5. Does Darian's side get more than one stretch of its own — two or more cuts to him, or a prologue of his of two or more beats?
 
 - **Yes** → **1. Darian on his way**. Stop here.
   Her night at the ball and his road toward it run side by side — in a prologue of his, or cut between
@@ -118,8 +118,8 @@ Every question is about the body of the opening — its beats from the first lin
 
 Report the named shape in one of these, from its status line in `09_opening_shapes.md`:
 - **Won on this show** — *1. Darian on his way*, *2. A rite turned against her*, *3. A sign before the
-  ball*, *4. The rejection told first*, *5. The night before the ball*. For shapes 2, 3 and 5 the winning
-  story also lost when run again; give the shape's status line with the state.
+  ball*, *4. The rejection told first*, *5. The night before the ball*. For shapes 3 and 5 the winning
+  story also lost when run again, and for shape 2 one of its four winning stories did; give the shape's status line with the state.
 - **Borrowed and not run here** — *6. The answered prayer*, *7. The ending told first*, *8. What was taken
   from her*, *9. The stolen keepsake*.
 

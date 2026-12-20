@@ -21,7 +21,7 @@
 7. **Closes the loop at the rejection and picks up after it, without telling it twice.** Midnight, the bonds revealed, Marc's face going cold — and then *"Now his words were finished, and so was the bond."* (beat 10).
 8. **Strips her further once the loop closes.** Cora rips the rag from her face, shreds it, and the ballroom gasps at the scar (beat 11).
 9. **Puts the turn inside Merida, unnamed.** A voice she has never heard — *"Chin up, little moon."* — gives her the strength to lift her chin and walk (beat 12). It is never said what the voice is.
-10. **Keeps Darian out of its own story.** He is not seen, sensed or named before the boot; in the retold scene 4 the script cuts once to his car at the ballroom steps, where Rhovan lifts his head, and he never reaches her (`07`, RCPI8942, *Hands over*).
+10. **Keeps Darian out of its own story.** He is not seen, sensed or named before the boot; in the retold scene 4 the script cuts once to his car at the ballroom steps, where Rhovan lifts his head, and he never reaches her (`07`, RCPI8942, *Hands over*). That retold rest of scene 4 counts as the opening.
 11. **Ends on a last small humiliation on her way out, not on a rescue.** Marc toasts *"To my real mate"* and does not watch her go (beat 13); halfway to the doors she bends for the biggest scrap of her rag, the only cover she has left (beat 14).
 
 **Where its winners differ — choices, not rules.** One winner so far; there are no choices to compare yet.
@@ -95,7 +95,7 @@ Beat 12 of 14. With the rag torn away and her knees about to give, a voice from 
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape; the faults below are about the base, made by losing openings that hand over in scene 4. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. No losing opening on this show sits on this shape; the faults below are about the base, made by losing openings that hand over in scene 4. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
 - **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
@@ -103,7 +103,7 @@ Each candidate was tested against this show's losing openings (build record). No
 - **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)*
 - **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is somewhere else, then hears the base speak of the ballroom. *(the base.)* *(Seen once, borderline: RCPI9134 leaves one base line unchanged — "The ballroom erupted.")*
 - **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
-- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 

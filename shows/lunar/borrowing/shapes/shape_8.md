@@ -14,7 +14,7 @@
 
 1. **Everyone who hurts her is brought in by what they do to her, never by a label.** *(TAB: a theft, a gift, a taunt, a slap. RCPI2064 b8, RCPI3676 b2, RCPI6176 b4.)* Here: Cora by the sport she makes of Merida at the Academy (beat 4), Gerry by his hand (beat 5), her parents by sending Azul away and hiding their daughter (beat 3).
 2. **Each of them holds one note.** *(TAB: no tormentor changes inside the opening. RCPI6176 b6 fakes a gentle apology that turns into worse.)* Here no one in her family softens on the page. Her mother's hidden care is hinted in the base (scene 24) and the window, never confirmed by ch 100 (`03_characters.md`, *Margaret Cooper*; `05_true_to_show.md`).
-3. **Someone in the house wants the hero, or the match.** *(TAB: RCPI2064 b17, RCPI3676 b15, RCPI6176 b1, RCPI7000 b24.)* Changed: in TAB this is her main tormentor. Here it is her sisters, who mock her and dress to catch the future King's eye (beat 9).
+3. **Someone in the house wants the hero, or the match.** *(TAB: RCPI2064 b17, RCPI3298 b11, RCPI3676 b15, RCPI6091 b9, RCPI6176 b1, RCPI7000 b24 — all six stories.)* Changed: in TAB this is her main tormentor. Here it is her sisters, who mock her and dress to catch the future King's eye (beat 9).
 4. **Nothing says what failing would cost them.** *(TAB: RCPI7000 b24, where the rival has no reason to think she will fail.)* Her sisters' night carries no stated cost.
 5. **The listener is never asked to feel anything for them.** *(TAB: every listener state that touches the rival is anger, disgust or appetite for her failure. RCPI7000 b25, RCPI6091 b11.)* Every listener state about her family and Cora is set against them.
 6. **She is moved toward the handover by an order she cannot refuse, and never chooses to go toward him.** *(TAB: all six stories, e.g. RCPI3298 b15, RCPI2064 b21, RCPI2458 b24.)* Changed: in TAB a servant one rank above her sends her to the hero's room under a raised hand. Here her family orders her to the ball behind them with her face covered (beat 10). Inside the base her father drags her toward the doorway where Darian appears (`01_base_anchors.md` scene 4).
@@ -122,7 +122,7 @@ An opening that plays this shape's years and then runs on through the ball is th
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record). Four separate losing stories open on this shape's years: RCPI8879, RCPI8884, RCPI9079, RCPI9080. None follows it whole — each runs on through the ball and hands over partway into scene 4. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings. Four separate losing stories open on this shape's years: RCPI8879, RCPI8884, RCPI9079, RCPI9080. None follows it whole — each runs on through the ball and hands over partway into scene 4. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 - **No one in her house wants the King.** Her sisters' hopes for the future King are missing or reduced to one line. Darian's order then lands on no one, and the listener's suspicion of which girl he will take has nothing to stand against. *(the shape, item 3.)* *(Seen once, in the shape's own terms: RCPI8884, where Darian's coming is on the page, b11, and no one in her house wants him. The other three never put his order on the page at all.)*
 - **Someone is on her side during the years.** Her grandmother takes her in after the curse, and the family later takes her back; the ledger of what was taken is partly paid back before the base, and the listener's anger at her family loosens. *(found in losers.)* *(Confirmed in 3 separate losing stories: RCPI8879 b8, RCPI9079 b4, RCPI9080 b4 — Grandmother Veronica each time.)* No TAB winner of the shape gives her an ally after the taking; RCPI3676's one would-be ally fails her (b4).
@@ -135,7 +135,7 @@ Each candidate was tested against this show's losing openings (build record). Fo
 - **Hesitating or flinching at the order.** TAB: RCPI3251 b13, RCPI3215 b13–b14, RCPI3676 b22, RCPI2064 b21.
 - **Dreading what the night will cost her.** TAB: RCPI3251 b11, RCPI6091 b9.
 - **A listener who arrives in protective dread rather than leaning toward the hero.** TAB: RCPI3298 b14, RCPI2064 b21, RCPI3676 b22, RCPI3251 b13.
-- **Not naming what the night will cost her as her death.** Ten of the eleven scripts do not, from all six stories.
+- **Not naming what the night will cost her as her death.** Nine of the eleven scripts do not, from all six stories.
 - **What was done to her, with nothing she wants.** TAB: RCPI7000 (b12–16) and RCPI6061 (b8–10) give her no want of her own before the errand.
 
 ---

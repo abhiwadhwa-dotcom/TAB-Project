@@ -88,7 +88,7 @@ into Cora's hair (RCPI8853); the moonbloom stem is ground under Gerry's heel (RC
 Each handover line takes something for granted. The winners end their openings exactly there:
 
 - **At *"But then something happened that I will never forget for as long as I live."*** The line assumes
-  she is being dragged out and the night is lost. Six winners hand over here, and four end on that loss in
+  she is being dragged out and the night is lost. Six winners end their own opening here (eight hand over here; the other two are below), and four end on that loss in
   her own words — *"No one was coming for me."* (RCPI8900, RCPI8983) · *"Nobody stepped out of the line for
   me. Nobody ever would."* (RCPI9158) · *"There was nothing left in that hall that wanted me."* (RCPI9205).
   RCPI8857 ends on a stir she cannot name — *"I didn't understand it."* — and RCPI8906 outside, on Darian's

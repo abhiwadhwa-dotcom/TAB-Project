@@ -211,7 +211,7 @@ Scene positions are the share of the base's length at which each scene begins.
 # How the base ends — the show's version
 
 **Where the promos stop.** Ten of the eleven winning promos run the base to the end of scene 28 and stop
-on the priest's question, *"Do I accept?"*, with the closing questions and the download call; her "No"
+on Merida's question to herself, *"Do I accept?"*, after the priest's question, with the closing questions and the download call; her "No"
 (scene 29) and Darian's override (scene 30) are left for the episodes. RCPI8622, which retells the base
 in its own words, runs on through her "No" and stops before the override. Only the base run with no
 opening (NCPI5886) plays the override. A promo that stops at the end of scene 28 or 29 stops where the
