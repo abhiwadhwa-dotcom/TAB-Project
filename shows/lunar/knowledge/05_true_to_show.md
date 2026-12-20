@@ -54,7 +54,7 @@ and Merida's habit of reopening the scar (to the listener, ch 2; hinted to other
 | The curse is more than it seems | ch 58 | still open at ch 100 |
 
 The mate bond is not held back from the listener: the base itself has Darian's wolf claim her (scene 5)
-and call her "our mate" (scenes 16, 23).
+and call her "our mate" (scenes 12, 16, 23).
 
 ## Promises and facts — how each is read
 

@@ -81,7 +81,7 @@ Flag any beat that damages the trajectory on either channel.
 2. The listener's state against its *The listener* line.
 3. Is a specific forward question open at the stage end? Where the stage answers one, has a larger one replaced it in the same beat?
 
-**The turn.** Read the named shape's *The turn* section for the form its turn takes. Name the beat that carries the opening's turn and say where it falls. Where the named shape's *The turn* section places none inside the opening, report that the opening keeps it back for the base, as that section describes. Otherwise, where no beat carries one, report it as a failure at the stage where the shape's turn falls, or — with no shape — of the span before the handover.
+**The turn.** Read the named shape's *The turn* section for the form its turn takes. Name the beat that carries the opening's turn, quoting it, and the stage it falls in, against where the named shape's *The turn* section places it — inside the opening, or kept back for the base. A turn the shape places inside the opening that falls at another stage, or that no beat carries, is reported as a failure at the stage where the shape's turn falls; with no shape, of the span before the handover.
 
 **The handover.** Find the beat that reaches a merge point in `01_base_anchors.md`. Report: *"Handover: beat [N] — base scene [S]. Beats [N+1] onward: [base content / none]."* Read the case it falls in as `01`'s "Where the handover falls" says. Check, item by item, that the opening has established what that scene takes for granted, and read the scene's first line under `11_writing_rules.md`.
 
@@ -97,7 +97,7 @@ Where the beats continue past the handover, those beats are base territory, and 
 3. Does one specific question lead into the base, with any others pointing the same way?
 
 **FIX SCOPE — derive from Step 2 before Step 3:**
-- **Beat-level:** one channel fails at one localized beat while the other stays on track, or both fail at a single beat. Fix = 1–3 beats.
+- **Beat-level:** one channel fails at one localized beat while the other stays on track, or both fail at a single beat. Several such beats, each local, with every stage end holding, are beat-level too. Fix = 1–3 beats each.
 - **Arc-level:** one or both channels hold through at least one stage boundary, then fail from a specific beat across a section. Fix = restructure that section.
 - **Concept-level:** both channels fail from the opening beats through every boundary. The premise cannot reach this base as built.
 
@@ -123,7 +123,7 @@ Answer each fault in the list *applies* or *does not apply*, with the beat. Wher
 
 **Rule 3 — Evidence priority.** At the same stage and scope, the fault with the stronger evidence on this show outranks the other.
 
-**Rule 4 — When to surface two.** Surface a second fault only when it sits at a different stage and is not a downstream consequence of the first; explain the cascade.
+**Rule 4 — Root causes and what is reported.** The verdict names a second root cause where it sits at a different stage and is not a downstream consequence of the first, and explains the cascade. Every fault that applies is reported under *What breaks* in the order Rules 1–3 give, and every flagged beat has its entry in PART 2.
 
 ### STEP 4 — Verdict
 

@@ -63,7 +63,7 @@
 - *Leaving the stage* — the rite is well under way, the family's cruelty is in the open before the pack, she has spoken once and been silenced, and the hope is still standing.
 - *True to the show* —
   - Her family despises her — her father orders the veil, her mother says *"No one has to know she's ours."*, Gerry calls her a slut — `04_relationships.md`, What must be true when the base begins (base, scene 1; ch 1); `03_characters.md`, Margaret Cooper (ch 1).
-  - Her mother's care is held back and open through ch 100 — `03_characters.md`, Margaret Cooper (ch 41); `05_true_to_show.md`, What the show holds back. A shaking hand may hint it (RCPI8983, beat 11); none of the four winners shows her mother taking her side.
+  - Her mother's care is hinted inside the first episodes and never confirmed by ch 100 — `03_characters.md`, Margaret Cooper (ch 41); `05_true_to_show.md`, *What episodes 6–21 deliver*. A shaking hand may hint it (RCPI8983, beat 11); none of the four winners shows her mother taking her side.
   - Cora of the Nightshade Clan, daughter of Alpha Aiden, her tormentor from school — `03_characters.md`, Cora (ch 1; base, scene 2).
   - Her sisters Monique and Mabel mock her — `03_characters.md`, Gerry, Monique and Mabel Cooper (ch 1, 6).
 - *Illustrative paths* — from this show's RCPI8983, RCPI9205, RCPI9158, RCPI8853.
@@ -110,7 +110,7 @@
 
 ### The turn
 
-The example path has none: RCPI8983, the cheapest winner, holds her at the bottom from beat 8 to the handover (14 beats), and its beat 11 carries an omen in a turn's place — the last flame leans *"Toward the open iron doors and the dark courtyard beyond"*. The omen points at the doors Darian is about to come through; it says nothing about what she is. A turn is a choice in this shape, not a rule. The other three winners carry one:
+The example path has none: RCPI8983, the cheapest winner, holds her at the bottom from beat 8 to the handover (beats 8–14 of 14), and its beat 11 carries an omen in a turn's place — the last flame leans *"Toward the open iron doors and the dark courtyard beyond"*. The omen points at the doors Darian is about to come through; it says nothing about what she is. A turn is a choice in this shape, not a rule. The other three winners carry one:
 - **RCPI9205, beat 1 of 17** — the Moon Goddess's flowers grow around her sleeping body: *"What was new was the ring of flowers around me."* The flowers are never explained and are taken from her by beat 13.
 - **RCPI8853, beat 6 of 17** — a voice inside her: *"But beneath the shame, something warm stirred in my chest."* and then *"Walk."* It is not named; the base gives her a voice of its own (*"Soon."*, scene 9) and what it is stays held back to ch 58 (`05_true_to_show.md`).
 - **RCPI9158, beat 11 of 17** — *"But the Goddess had dragged him out of that line for me."* Undone in the next beat by the rejection.
@@ -138,9 +138,9 @@ The base's scene 4 also tells the curse and the pheromone burst before the hando
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_2.md`). Six
+Each candidate was tested against this show's losing openings (build record). Six
 separate losing stories sit on this shape: RCPI8825, RCPI9134, RCPI9135, RCPI9177, RCPI9232, RCPI9233.
-Candidates no losing story makes are kept in that file until one does.
+Candidates no losing story makes are kept in the build record until one does.
 
 - **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 3 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9).)* The nearest a winner comes is RCPI8983's mother lighting the last flame *"with shaking hands"* (b11): a tremor, with no word or act toward her.
 - **She is deaf to the pack link, and her family's cruelty passes over her head in it.** The family's contempt is reported as happening where neither she nor the listener can hear it, instead of said to her face. *(found in losers.)* *(Confirmed in 2 separate losing stories: RCPI9177 b1, b9–10; RCPI9233 b5, b7.)* The near-copy measure reads them as separate stories; the pack-link passage is worded closely in both.
@@ -153,7 +153,8 @@ Candidates no losing story makes are kept in that file until one does.
 - **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the shape; the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
 - **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
 - **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
-- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose before the ball.
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose in a room before the ball. A scent told as a standing shame, with no burst played, is not this fault — the base tells it so itself: *"My pheromones regularly leaked out against my will"* (`13_base_text.md`, scene 4).
+- **Her father is not established as the one who holds power over her.** Scene 4 treats his cruelty as long-standing; an opening that never shows him hurting her leaves the boot unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 

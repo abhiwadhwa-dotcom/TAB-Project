@@ -38,7 +38,7 @@
   - At sixteen the Lunar Curse took her wolf (`02`, *The Lunar Curse*, ch 1; base scene 4).
   - Her pheromones burst against her will (`02`; base scene 4).
   - Her mother keeps the lower half of her face covered to hide the scar (`01_base_anchors.md`, scene 1).
-  - The base gives the leak: *"My pheromones regularly leaked out against my will, a heat overcoming my body"* (`13_base_text.md`, scene 4). Her heat starting the night before and her mother's bitter herbs are invented and harmless.
+  - The base gives the leak: *"My pheromones regularly leaked out against my will, a heat overcoming my body"* (`13_base_text.md`, scene 4). Her heat starting the night before and her mother's bitter herbs are the show's, held back to ch 48 (`02_world_rules.md`, *Rules the show introduces later*); this winner reaches ahead for them.
 - *Illustrative paths* — from this show's RCPI8622.
   - **The body that won't obey.** *(RCPI8622.)* The heat starts on the worst possible day. She explains it through the curse, begs the empty room, then goes through her routine of hiding. The listener's first question is about her own body, before anyone has harmed her.
 
@@ -92,7 +92,7 @@ Beat 9 of 10: *"And deep inside me, in the hollow place where my wolf should hav
 
 It is an event, not a revelation. Something happens to her body in answer to a scent, and she can neither name it nor explain it — she tells herself it is the heat (beat 10). The show itself delivers events of this kind in the window. Her pheromones go quiet for Darian at the ball (base scene 4). A voice says *"Soon."* in the coop (base scene 9). In episode 6 a voice tells her to flip the wedding table (`05`, ch 6–7). What the stir *is* — her wolf — is held back until ch 58 (`05`), and the opening never says it.
 
-The watcher in beat 8 is not the turn: he watches her but does not recognise her, claim her or take her side (`07`, RCPI8622 `opening_turn` note).
+The watcher in beat 8 is not the turn: he watches her but does not recognise her, claim her or take her side (`07`, RCPI8622, *The turn inside the opening*).
 
 ---
 
@@ -115,7 +115,7 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_5.md`). No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings (build record). No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 

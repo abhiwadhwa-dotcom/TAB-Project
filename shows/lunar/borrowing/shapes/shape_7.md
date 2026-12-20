@@ -32,7 +32,7 @@
 
 ### Stages
 
-The source winners are one block with no separate middle or run-up; the stages below follow the turns inside the block — the ending declared, her descent, the world's ascent, the cut (source `relationships.md` ROF-B §5–6).
+The source winners are one block with no separate middle or run-up; the stages below follow the turns inside the block — the ending declared, her descent, the world's ascent, the cut.
 
 #### Opening — the ending declared, and the fact that makes it impossible (beats 1–2 of the example path)
 
@@ -53,7 +53,7 @@ The source winners are one block with no separate middle or run-up; the stages b
 - *Leaving the stage* — she is at the bottom; nothing about her is left that could rise on its own, and the question of her wolf is closed, not opened.
 - *True to the show* — the Beta's youngest daughter (`03`, Merida, ch 1); struck — her father's boot at the ball (`03`, Gabriel; base scene 4) and at home (`03`, Gabriel, ch 2); scarred, her face under a rag (`03`, Merida; base scene 1); the pack's laughing stock (`03`, Merida, ch 1); cursed at sixteen, wolfless, a crescent mark on her shoulder (`02`, *The Lunar Curse*, ch 1; base scene 4). That she has a wolf is held back to ch 58 (`05`, table).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
-  - **Her suffering in three quick phrases.** *(RCPI1919, RCPI2245.)* The rungs come in rapid accumulation, each narrowing her by one degree — proposed wording: *struck, scarred, her face hidden under a rag* — then the last rung on its own: no wolf. The contrast with the Alpha who comes next is at its widest once all of them have landed. The source's three were a beating, hunger and a failure to shift; hunger has no source in this show's files and becomes the scar, and the failure to shift becomes the curse that took her wolf.
+  - **Her suffering in three quick phrases.** *(RCPI1919, RCPI2245.)* The rungs come in rapid accumulation, each narrowing her by one degree — proposed wording: *struck, scarred, her face hidden under a rag* — then the last rung on its own: no wolf. The contrast with the Alpha who comes next is at its widest once all of them have landed. The source's three were a beating, hunger and a failure to shift; here the scar takes hunger's place, because the scar and the rag are what base scene 1 plants (`01`, scene 1), and the failure to shift becomes the curse that took her wolf.
   - **Not carried over: the deepest rung left open as a question about her wolf.** *(RCPI2245 b5, RCPI3989 b7.)* In the source show this is not a fault: those runs let the failure to shift open a question. It is not carried over here because what is inside her is held back to ch 58 (`05`, table); here the curse closes it.
 
 #### Run-up — the world rising against her (beats 6–8)
@@ -81,7 +81,7 @@ The source winners are one block with no separate middle or run-up; the stages b
 
 ### The turn
 
-There is none inside the opening; the shape keeps it back. The block names the moment at beat 9 of 9 and stops. The turn is the base's own first turn in Merida's favour: Darian's gaze landing on her and her pheromones going quiet at the end of scene 4, and his wolf's *"Recognition. Possession. Mine."* in scene 5 (`01`, *Where the base takes over*). It is something Darian does — he sees her, his wolf claims her — an event the show delivers, not a revelation of what Merida is.
+There is none inside the opening; the shape keeps it back. The block names the moment at beat 9 of 9 and stops. The turn is the base's own first turn in Merida's favour: his wolf's *"Recognition. Possession. Mine."* in scene 5; Darian's gaze landing on her and her pheromones going quiet at the end of scene 4 lead into it (`01`, *Where the base takes over*). It is something Darian does — he sees her, his wolf claims her — an event the show delivers, not a revelation of what Merida is.
 
 ---
 
@@ -102,7 +102,7 @@ There is none inside the opening; the shape keeps it back. The block names the m
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_7.md`). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 

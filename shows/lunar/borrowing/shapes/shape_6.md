@@ -114,7 +114,7 @@
   - **Not carried over: his contempt for the woman he is promised to.** *(RCPI2173 b22; RCPI2174 b21.)* He has no betrothed (`03_characters.md`). Contempt aimed at Merida herself would not carry over either: in scene 5 he resolves to save her, and fear of him as her enemy is not what this base builds on (`01_base_anchors.md`, scene 5).
   - **Not carried over: the answer already bound to another woman.** *(RCPI1626, RCPI2173, RCPI2174.)* Same reason; his father's order takes its place.
   - **Not carried over: the Goddess sent him.** *(RCPI1626, RCPI2173, RCPI2174.)* Held back to ch 70 (`02_world_rules.md`, *Rules the show introduces later*; `05_true_to_show.md`, table).
-  - **Not carried over: a hard cut into the hero's own room.** *(RCPI2173 b22; RCPI2174 b21.)* This base opens on Merida's own first line, not on Darian (`01_base_anchors.md`, scene 1).
+  - **Not carried over: a hard cut into the hero's own room.** *(RCPI2173 b22; RCPI2174 b21.)* This shape ends on the narration's look-ahead in Merida's own voice (example path, beat 17), which names Darian without cutting to him; a cut into his room would end it on his side instead.
   - **Not carried over: an outside trigger between the peak and the door — a name announced, a commotion that puts her in motion.** TAB built this path as a fix for losing scripts; no winner does it.
 
 ---
@@ -148,7 +148,7 @@ Marc's broken promise, the torn veil and the father's boot are left for the base
 
 ### What breaks it
 
-Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_6.md`). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+Each candidate was tested against this show's losing openings (build record). No losing opening on this show sits on this shape, and none of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are kept in the build record until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
 #### Not a fault on this show — a winner of this shape does it
 

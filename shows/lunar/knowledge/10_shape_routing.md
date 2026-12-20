@@ -68,7 +68,8 @@ Every question is about the body of the opening — its beats from the first lin
 - **Yes** → Q4a.
 - **No** → Q5. An opening whose first run of scenes is set before the ball night and then runs on through the
   ball is read at Q4a and Q4b on those first scenes; where one of them names a shape, the opening is that
-  shape up to the ball, and is read from there against `01`'s scene-4 list.
+  shape up to the ball, and is read from there against `01`'s scene-4 list. Where neither names a shape, go
+  on to Q5.
 
 #### Q4a. Does someone outside her family turn kind and send her toward Marc, while someone unseen watches her?
 

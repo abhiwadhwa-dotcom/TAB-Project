@@ -41,7 +41,7 @@ the chapter a listener first meets them.
 
 - Darian's wolf, who speaks in his head (ch 2, named ch 6). Wants Darian to claim, mate and mark Merida
   (ch 6, 11). In the base he names her *"Mine"* at first sight (scene 5) and calls her *"our mate"*
-  (scenes 16, 23). Can take Darian over in a rage (ch 35).
+  (scenes 12, 16, 23). Can take Darian over in a rage (ch 35).
 
 ## Gabriel Cooper
 
@@ -67,7 +67,7 @@ the chapter a listener first meets them.
 ## Marc Harris
 
 - Future Beta of Lunarstone and Merida's fated mate (ch 1). Promised to claim her; rejects her in
-  public at the Lunar Ball for Cora (ch 1; base, scene 3). Gone from the story after the ball.
+  public at the Lunar Ball for Cora (ch 1; base, scene 3). Gone from the story after the ball; mentioned once more at ch 58.
 
 ## Cora (of the Nightshade Clan)
 
