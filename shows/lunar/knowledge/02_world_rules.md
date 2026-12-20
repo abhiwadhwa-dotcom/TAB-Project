@@ -72,7 +72,7 @@ something the show holds back (`05_true_to_show.md`).
 
 ## Rules the show introduces later
 
-- A wolfless female's Heat draws every nearby male for days, and a bitter herbal brew cuts the scent by about half (ch 48); marking completes a bond (ch 55);
+- A wolfless female's Heat draws every nearby male for days, and a bitter herbal brew, her mother's, cuts the scent by about half (ch 48); marking completes a bond (ch 55);
   mates mark with their fangs (ch 85).
 - Without a wolf a person cannot feel the mate bond (ch 56); through the bond Darian feels her pain (ch 98).
 - Merida's wolf needed mating with her mate to wake (ch 58); a dormant wolf can stay hidden even from

@@ -89,7 +89,7 @@ Where the beats continue past the handover, those beats are base territory, and 
 
 **The people.** Run each check in `04_relationships.md`'s "What an opening is checked for, between people", against the named shape's *Who stands where* lines and `03_characters.md`. For each, give the beat that installs it, or the gap.
 
-**The shape's winners' habits.** For each item in the named shape's *What every winner of this shape does*, give the beat that does it, or say the opening does without it. Items under *Where its winners differ* are the writer's choice. This is a description of the opening for the writer; the verdict rests on the stage checks and the handover.
+**The shape's winners' habits.** For each item in the named shape's *What every winner of this shape does*, give the beat that does it, or "not in this opening". Items under *Where its winners differ* are the writer's choice. This is a description of the opening for the writer; the verdict rests on the stage checks and the handover.
 
 **The handover stage.** Three checks at the handover beat, against the named shape's *Handover* stage and the merge scene's *What it takes for granted* list in `01`:
 1. The protagonist's state at the merge moment.
