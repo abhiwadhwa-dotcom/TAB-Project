@@ -35,7 +35,7 @@
 - *Who stands where* — at the start her family and her maid, Azul, are around her. After the curse her father and mother decide what she is: the family's stain, kept out of sight. Azul is sent away. Darian is nowhere: a name she will only ever know by rank.
 - *Leaving the stage* — she is wolfless and marked, Azul is gone, and her family treats her as a stain. Nothing has said what caused the curse, and nothing about her is promised.
 - *True to the show* —
-  - Merida is the youngest daughter of Gabriel Cooper, Beta of the Lunarstone Pack (`03_characters.md`, *Merida Cooper*, ch 1).
+  - Merida is the youngest daughter of Gabriel Cooper, Beta of the Lunarstone Pack (`03_characters.md`, *Merida Cooper*; base scene 7).
   - Azul was her childhood maid, dismissed when the curse struck (`03_characters.md`, *Azul*, ch 6).
   - At sixteen her wolf never came and a crescent mark appeared on her shoulder. Everyone reads it as the Moon Goddess's judgment, and the cursed are a stain on family and pack (`02_world_rules.md`, *The Lunar Curse*, ch 1; base scene 4).
   - Her mother's *"No one has to know she's ours."* (`03_characters.md`, *Margaret Cooper*, ch 1) is spoken at the ball in base scene 1. This stage shows the hiding it comes from and leaves the line to the base.
@@ -107,7 +107,7 @@ There is no turn inside the opening. Beats 1–10 keep her at the bottom, and th
 
 **The opening's last beat:** ordered to come behind her family with the rag over her face, Merida goes toward the doors of the Lunar Ball, dreading the room and holding Marc's promise.
 
-**What scene 1 takes for granted, and where the opening establishes it:**
+**What scene 1 takes for granted, and what the opening plants that agrees with it** — base scene 1 states each item itself (`01`, *Scene 1*):
 - *Where she is: a werewolf territory where she-wolves throw themselves at Alphas* — beat 7: every she-wolf in the territory throws herself at Darian.
 - *What was done to her: the first line looks back from after an Alpha has chosen her* — beats 7–9: the listener knows the future King must take a wife tonight and suspects which girl. The opening never says he will choose her, so the first line confirms a suspicion.
 - *Who holds power: the noble wolves of her pack; she is the lowest of the low* — beats 3 and 5: her family's ruling and the years under it.
@@ -124,8 +124,17 @@ An opening that plays this shape's years and then runs on through the ball is th
 
 Each candidate was tested against this show's losing openings. Four separate losing stories open on this shape's years: RCPI8879, RCPI8884, RCPI9079, RCPI9080. None follows it whole — each runs on through the ball and hands over partway into scene 4. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
+An opening on this shape that runs on through the ball and hands over in scene 4 is read against the faults about the base that every scene-4 shape carries:
+
+- **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
+- **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose in a room before the ball. A scent told as a standing shame, with no burst played, is not this fault — the base tells it so itself: *"My pheromones regularly leaked out against my will"* (`13_base_text.md`, scene 4).
+- **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 6 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9); RCPI8879 b8, RCPI9079 b4 and RCPI9080 b4 — her grandmother taking her in after the curse.)*
+- **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is somewhere else, then hears the base speak of the ballroom. *(the base.)* *(Seen once, borderline: RCPI9134 leaves one base line unchanged — "The ballroom erupted.")*
+- **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
+
 - **No one in her house wants the King.** Her sisters' hopes for the future King are missing or reduced to one line. Darian's order then lands on no one, and the listener's suspicion of which girl he will take has nothing to stand against. *(the shape, item 3.)* *(Seen once, in the shape's own terms: RCPI8884, where Darian's coming is on the page, b11, and no one in her house wants him. The other three never put his order on the page at all.)*
-- **Someone is on her side during the years.** Her grandmother takes her in after the curse, and the family later takes her back; the ledger of what was taken is partly paid back before the base, and the listener's anger at her family loosens. *(found in losers.)* *(Confirmed in 3 separate losing stories: RCPI8879 b8, RCPI9079 b4, RCPI9080 b4 — Grandmother Veronica each time.)* Read side by side, RCPI9079 and RCPI9080 are written separately: RCPI9079 opens on her beating Gerry in a race at fifteen, RCPI9080 on her father carrying her through the pack square. No TAB winner of the shape gives her an ally after the taking; RCPI3676's one would-be ally fails her (b4).
 
 #### Not a fault on this show — a winner of this shape does it
 

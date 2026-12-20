@@ -16,8 +16,9 @@ questions than the episodes do.
 
 Merida tells the story in the first person, past tense — *"I never imagined an Alpha would choose me."*
 (base, scene 1). Darian tells his own sections in the first person too, from episode 2 (headed *Told from Darian's
-perspective*); from episode 3 they are headed *DARIAN'S POINT OF VIEW* — *"The Cooper Estate wasn't much to look at."* (ep 3). From episode 9 some
-scenes are told in the third person — Wendy's (ep 9, 11), and from episode 15 some of Merida's own.
+perspective*); from episode 3 they are headed *DARIAN'S POINT OF VIEW* — *"The Cooper Estate wasn't much to look at."* (ep 3). From episode 8 some
+scenes are told in the third person — a servant's (ep 8), Wendy's (ep 9, 11), and from episode 15 some of
+Merida's own.
 The base crosses to Darian in five scenes (5, 16, 19, 23, 26), in the third person — *"Darian never liked the Lunar Ball."*
 (scene 5); all five are told about him in the third person inside her looking-back voice — in scene 5, *"His eyes fell on me."* Ten of the eleven winning openings are told by Merida — RCPI9158 after three opening beats on her mother's side, in the third person — and six of those cut to Darian's side
 in the third person, as the base does; RCPI8929 is told in the third person throughout.

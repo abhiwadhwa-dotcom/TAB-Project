@@ -74,8 +74,10 @@ wedding be called off (ch 5); **by ch 82** father and sons share an unnamed plan
 - Darian is a stranger to Merida until the base brings him in (scene 4). An opening may show him from
   his own side; Merida knows him only by name and rank.
 - Her family's cruelty is already familiar when the base begins — the base names her father, mother and
-  brother without introduction (scene 1).
+  brother without introduction (scene 1). An opening that hands into scene 4 has her family on the page
+  and cruel before the boot. One that hands into scene 1 leaves them to the base; the check there is that
+  nothing in the opening shows them otherwise (`01`, *Scene 1*).
 - Her father's violence at the ball (scene 4) is the base's; an opening that hands into scene 4 has her
   already on the floor, her veil torn away; one that hands in partway into scene 4 has her being dragged
-  toward the exit by her father, believing the night is lost — in ten of the eleven winners; RCPI8929 has
-  her father forcing her to kneel, and hands over after the room has gone silent.
+  toward the exit by her father, believing the night is lost — in nine of the ten winners that hand in partway into scene 4; the tenth,
+  RCPI8929, has her father forcing her to kneel, and hands over after the room has gone silent.

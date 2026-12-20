@@ -1,6 +1,6 @@
 ## 5. The night before the ball
 
-**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same beats ran again and lost as NCPI9048 ($14.66), and again as the first part of RCPI9044 ($6.03), which then runs on through the ball and hands over in scene 4, where it is read against scene 4's list; a move it makes is still not a fault, because it won once.
+**Status.** *From this show. 1 winner: RCPI8622 (HEAT), $4.83 on $251.08 spend.* The same beats ran again and lost as NCPI9048 ($14.66), and again as the first part of RCPI9044 ($6.03), which then runs on through the ball and hands over in scene 4, where it is read against scene 4's list; a move it shares with RCPI8622's opening is still not a fault, because it won once; its run through the ball is read against the scene-4 faults below.
 
 **The shape.** The opening never reaches the ball. It stays in Merida's own room the day and night before it. Her body starts to betray her, and she hides it the way she always has. A girl who has always scorned her turns kind and talks her into hoping that Marc will claim her in front of everyone. The listener sees the trap that Merida refuses to see. Then, alone at her open window in the dark, she feels someone unseen watching her. A scent she has never smelled reaches her, and something stirs where her wolf should be. She tells herself it is nothing and lies awake. The listener goes into the ball carrying two open questions: when the trap will spring, and who was out there. The base then opens on the night of the ball.
 
@@ -104,9 +104,9 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 
 **The opening's last beat:** she lies awake through the night before the ball, still feeling watched. Scene 1's first line looks back from after an Alpha has chosen her, then opens on the night she walks into the ball.
 
-**What scene 1 takes for granted, and where the opening establishes it:**
-- *Where she is: a werewolf territory where she-wolves throw themselves at Alphas* — beat 1, partly. The ball is *"the one night of the year when the Moon Goddess revealed mate bonds. The night every she-wolf in the Lunarstone Pack dreamed about."* Alphas are not mentioned.
-- *What was done to her: the first line looks back from after an Alpha has already chosen her* — not set up inside the opening; the base's own first line gives it.
+**What scene 1 takes for granted, and what the opening plants that agrees with it** — base scene 1 states each item itself (`01`, *Scene 1*):
+- *Where she is: a werewolf territory where she-wolves throw themselves at Alphas* — beat 1: the ball is *"the one night of the year when the Moon Goddess revealed mate bonds. The night every she-wolf in the Lunarstone Pack dreamed about."* Scene 1 states the Alphas itself.
+- *What was done to her: the first line looks back from after an Alpha has already chosen her* — left to the base's own first line.
 - *Who holds power: the noble wolves of her pack* — beats 3 and 5. Cora, the most popular girl in the pack, *"for years she'd looked straight through me"*. There are pitying whispers in the halls, and her family *"couldn't stand to look at her"*.
 - *What she knows and does not know: she goes to the ball with hope and does not know how it will go* — beats 5–7. She believes Marc will claim her, and she has promised to walk up to him.
 - *Treated as familiar: her mother, already controlling how she is seen* — beat 2. She lays out *"the veil… the one my mother insisted on so no one would have to look at the scar on my left cheek"*, and drinks her mother's bitter herbs.
@@ -116,6 +116,16 @@ RCPI8622 told the whole base in its own words, so its handover is read by situat
 ### What breaks it
 
 Each candidate was tested against this show's losing openings. No losing story sits on this shape: NCPI9048 and RCPI9044 are the winner's own opening run again (NCPI9048 with the same PS; RCPI9044 runs on into the ball). None of the three losing stories that hand over at scene 1 makes a candidate on the list, so the list is empty. Candidates no losing story makes are not listed. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
+
+An opening on this shape that runs on through the ball and hands over in scene 4 is read against the faults about the base that every scene-4 shape carries:
+
+- **The base's order broken: the veil torn before the rejection.** The base runs Marc's rejection, then the veil torn, then her father's boot (`01` scenes 3–4), and every winning opening that plays them keeps that order. *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories: RCPI9127 b7 then b13; RCPI9135 b13 then b14.)*
+- **The boot given to someone else.** In the base the boot on her hand is her father's (`01` scene 4). *(the base — an opening that retells scenes 3–4.)* *(Confirmed in 2 separate losing stories, each giving it to her brother Gerry: RCPI9127 b9; RCPI8982 b13.)*
+- **The heat breaks loose in public before the ball.** Her scent floods a room of other wolves inside the opening, before the night of the ball. That spends the burst the base delivers as new in scene 4 (*"just seconds after being rejected"*), and the listener has already heard it. *(the base — an opening that hands over in scene 4.)* *(Confirmed in 5 separate losing stories, each handing over in scene 4: RCPI9093 b1, RCPI9104 b4, RCPI9040 b1, RCPI9157 b6, RCPI9156 b4.)* No winner's scent breaks loose in a room before the ball. A scent told as a standing shame, with no burst played, is not this fault — the base tells it so itself: *"My pheromones regularly leaked out against my will"* (`13_base_text.md`, scene 4).
+- **Her family is shown sorry for her, reaching to help her, or taking her side.** The base treats her father's cruelty as long-standing and names her family without introduction (`01_base_anchors.md`, scene 4; `04_relationships.md`); the listener's anger at them, which the base relies on, goes soft. *(the base.)* *(Confirmed in 6 separate losing stories: RCPI9135 — her mother's grief, shut away (b2, b5); RCPI9233 — her mother's hand rising toward the rag (b3, b7); RCPI9232 — her sister Mabel swearing to speak for her (b9); RCPI8879 b8, RCPI9079 b4 and RCPI9080 b4 — her grandmother taking her in after the curse.)*
+- **Moves the night off the Lunar Ball and leaves the base's ballroom lines unchanged after the handover.** The listener is told she is somewhere else, then hears the base speak of the ballroom. *(the base.)* *(Seen once, borderline: RCPI9134 leaves one base line unchanged — "The ballroom erupted.")*
+- **The curse is not told before the handover.** The listener does not know why the pack treats her this way. *(the base.)* *(Seen once, borderline: RCPI9233, which leaves the base's curse passage out and gives only its pieces, b1, b5.)*
+- **Her father does not appear before the boot.** Scene 4 treats his cruelty as long-standing; an opening in which he is not on the page before the boot leaves it unexplained. *(the base.)* *(Seen once: RCPI9040, where her father appears in no beat before the boot.)*
 
 #### Not a fault on this show — a winner of this shape does it
 
