@@ -127,7 +127,7 @@ Where the beats continue past the handover, those beats are base territory, and 
 3. Does one specific question lead into the base, with any others pointing the same way?
 
 **FIX SCOPE — derive from 2B before 2D:**
-- **Beat-level:** one channel fails at one localized beat while the other stays on track, or both fail at a single beat. Fix = 1–3 beats.
+- **Beat-level:** one channel fails at one localized beat while the other stays on track, or both fail at a single beat. Several such beats, each local, with every stage end holding, are beat-level too. Fix = 1–3 beats each.
 - **Arc-level:** one or both channels hold through at least one stage boundary, then fail from a specific beat across a section. Fix = restructure that section.
 - **Concept-level:** both channels fail from the opening beats through every boundary. The premise cannot reach this base as built.
 
@@ -147,7 +147,7 @@ Name any claim the opening shares with `05`'s "Claims that broke the promos that
 
 #### Sub-step 2D — What breaks this shape
 
-**If 2B passes:** the opening is sound on its trajectory. Say which shape it is and where it diverges from that shape's example path, and carry the 2C reading as its warning. An opening that matches no shape and passes 2B is still a clean PASS.
+**If every stage check and the three handover checks hold:** the opening is sound on its trajectory. Say which shape it is and where it diverges from that shape's example path, and carry the 2C reading as its warning. An opening that matches no shape and holds on every check is still a clean PASS.
 
 **Otherwise:** run the named shape's *What breaks it* list in `09` — that shape's and no other; with no shape, the lists `10` names for that case.
 
@@ -183,7 +183,7 @@ Surface all of the following.
 - **What breaks:** the faults from 2D, each with its label, root cause first.
 - **Merge arrival state:** the listener's state and the protagonist's at the handover beat — for the listener, the question they hold, what they lean toward, what they must not already know; for the protagonist, what she knows, does not know, feels and expects.
 - **Fix scope:** for a FAIL, beat-level, arc-level or concept-level. A PASS carries no fix scope; its corrections are listed under *True to the show*.
-- **Pass / Fail:** PASS when the listener leans forward into the base at the handover beat. FAIL names the trajectory failure. The true-to-the-show reading is reported as a warning beside it, whichever the verdict.
+- **Pass / Fail:** PASS when every stage check holds on both channels and the listener leans forward into the base at the handover beat. FAIL when any of them does not, naming the trajectory failure — a failure at one beat is a FAIL with beat-level scope, even where the handover holds. The true-to-the-show reading is reported as a warning beside it, whichever the verdict.
 
 ### STEP 4 — The PS and the opening together
 
