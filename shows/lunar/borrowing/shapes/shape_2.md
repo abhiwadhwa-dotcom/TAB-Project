@@ -20,7 +20,7 @@
 6. **She speaks once against what is done to her, and is put down for it.** RCPI8983: *"I'm still breathing, Cora"* — her father presses her flat on the brand (beat 7). RCPI9205: "They grew around me" — her mother and father give the flowers to Monique (beat 5). RCPI9158: *"I didn't choose this!"* — *"or I'll close it in the river."* (beat 16). RCPI8853: *"Please," I said. "Just take my name off."* — Cora and her gang slap and beat her (beat 5; the plea is in the script, not the beat table).
 7. **Marc rejects her by the show's formula, word for word, at the rite's public peak, with Cora at his side.** *"I, Marc Harris, future Beta of the Lunarstone Pack, reject you, Merida Cooper, as my mate."* — RCPI8983 beat 8; RCPI9205 beat 14; RCPI9158 beat 12; RCPI8853 beat 12.
 8. **The veil is torn, she crawls for the cloth, and her father's boot comes down on her hand.** RCPI8983 beats 9–10; RCPI9205 beats 15–16; RCPI9158 beats 14–16; RCPI8853 beats 13–14.
-9. **Her pheromones burst, the crowd calls her shameless, and her father drags her toward the way out.** RCPI8983 beats 13–14; RCPI9205 beat 17; RCPI9158 beats 13, 17; RCPI8853 beats 16–17.
+9. **Her pheromones burst, the room turns on her, and her father drags her toward the way out.** RCPI8983 beats 13–14; RCPI9205 beat 17; RCPI9158 beats 13, 17; RCPI8853 beats 16–17.
 10. **Darian never reaches her, and the opening ends with her dragged out and nobody stepping in.** He is absent from RCPI8983, RCPI9205 and RCPI9158 (RCPI9205 shows only his empty chair, beats 12, 17); in RCPI8853 he is on the road, from his own side, and does not arrive (beat 9). Last lines: *"No one was coming for me."* (RCPI8983); *"There was nothing left in that hall that wanted me. Not my family. Not my mate. Not even the Goddess."* (RCPI9205); *"Nobody stepped out of the line for me. Nobody ever would."* (RCPI9158); dragged across the marble, rag in her crushed hand (RCPI8853).
 
 **Where its winners differ — choices, not rules.**
@@ -43,7 +43,7 @@
 - *Who stands where* — the pack's law or her father holds her fate; the rite has a date and an audience. Marc is present only as a promise or a rumour. Darian is absent.
 - *Leaving the stage* — the listener knows what the rite will do to her if it completes, what the curse is, and what single thing could save her.
 - *True to the show* —
-  - At sixteen the Lunar Curse took her wolf and left a crescent mark on her shoulder — `02_world_rules.md`, The Lunar Curse (ch 1; base, scene 4).
+  - At sixteen her wolf never came and a crescent mark appeared on her shoulder, read by everyone as the curse — `02_world_rules.md`, The Lunar Curse (ch 1; base, scene 4).
   - Everyone reads the curse as the Moon Goddess's judgment: the cursed are a stain on their family and pack — `02_world_rules.md`, The Lunar Curse (ch 1; base, scenes 2–4).
   - Marc is her mate and she believes he will claim her: *"Marc was going to claim me tonight. He'd promised."* — `01_base_anchors.md`, scene 2; `04_relationships.md`, What must be true when the base begins.
   - Unmated wolves find their mates by scent at the Lunar Ball — `02_world_rules.md`, Mates and the Lunar Ball (ch 1). A rite invented in its place is not in the show and is harmless (`05_true_to_show.md`, Promises and facts; RCPI8983's Law of Closing and RCPI9205's moonbloom are read *invented and harmless* in `07`). RCPI9158's crossing, where the Goddess shows mates without scent, is read *contradicted* there.

@@ -18,7 +18,8 @@ changed, and they cannot look back for a name.
 
 ## 1. A person arrives with what they are to her
 
-In every winner, each named person enters with what they are to Merida — in the same sentence or the next:
+In ten of the eleven winners, each named person enters with what they are to Merida — in the same sentence or
+the next (in RCPI8853, Cora's tie comes a scene later):
 
 - **Family by relation.** *"My father, Beta Gabriel Cooper"* · *"My brother Gerry"* · *"My sisters,
   Monique and Mabel"*. Where a winner skips the word, the family group does the work: the Coopers leave

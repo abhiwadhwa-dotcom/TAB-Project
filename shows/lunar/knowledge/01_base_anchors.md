@@ -26,7 +26,8 @@ in order, to the end — small wording changes aside. Most openings on this show
 in their own words and setting — Merida's arrival, Marc's rejection, the torn veil, her father's boot —
 and the base's own text takes over late in scene 4, as Darian arrives: eight at *"But then something
 happened that I will never forget for as long as I live."*, a quarter of the way into the base; one a
-few lines after it and one a line before it, at *"It was over."*; one at scene 1. Two of the eight
+few lines after it and one a line before it, at *"It was over."*; and one (RCPI8622) retells the whole base in its own words, so its handover is read by situation
+at scene 1 (below). Two of the eight
 (RCPI8932, RCPI8942) end their own story at scene 4's first line, her father's boot, and retell the rest
 of scene 4 in their own words, in the base's order, up to the handover; that retelling is part of the
 opening.

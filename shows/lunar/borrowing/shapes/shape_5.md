@@ -35,10 +35,10 @@
 - *Leaving the stage* — The listener knows she is cursed and wolfless, that her scent is out of her control, that the ball is tomorrow, and that her mother keeps her scarred face covered.
 - *True to the show* —
   - At the Lunar Ball the Moon Goddess reveals mate bonds (`02_world_rules.md`, *Mates and the Lunar Ball*, ch 1).
-  - At sixteen the Lunar Curse took her wolf (`02`, *The Lunar Curse*, ch 1; base scene 4).
+  - At sixteen her wolf never came (`02`, *The Lunar Curse*, ch 1; base scene 4).
   - Her pheromones burst against her will (`02`; base scene 4).
   - Her mother keeps the lower half of her face covered to hide the scar (`01_base_anchors.md`, scene 1).
-  - The base gives the leak: *"My pheromones regularly leaked out against my will, a heat overcoming my body"* (`13_base_text.md`, scene 4). Her heat starting the night before and her mother's bitter herbs are the show's, held back to ch 48 (`02_world_rules.md`, *Rules the show introduces later*); this winner reaches ahead for them.
+  - The base gives the leak: *"My pheromones regularly leaked out against my will, a heat overcoming my body"* (`13_base_text.md`, scene 4). A Heat and a bitter brew against it are the show's, held back to ch 48 (`02_world_rules.md`, *Rules the show introduces later*); this winner reaches ahead for them, and her mother giving her the brew is the winner's own.
 - *Illustrative paths* — from this show's RCPI8622.
   - **The body that won't obey.** *(RCPI8622.)* The heat starts on the worst possible day. She explains it through the curse, begs the empty room, then goes through her routine of hiding. The listener's first question is about her own body, before anyone has harmed her.
 
@@ -80,7 +80,7 @@
 - *True to the show* —
   - An opening that hands into scene 1 leaves Merida still hoping for Marc (`04`, *What an opening is checked for*).
   - Darian is a stranger to Merida until the base brings him in (`04`).
-  - The base's scene 2 has Cora and her gang mock Merida at the ballroom doors. It says they *"had already made my life at the Academy a living hell"*, and it has Marc's promise made to Merida's face: *"He'd looked me in the eyes and told me"* (`13_base_text.md`, scene 2). RCPI8622 told the whole base in its own words, so it could replace the doors scene with Cora's encouraging nod. A writer who hands over to the base's own text inherits scene 2 as written, so the opening's lately kind Cora meets the base's long-standing tormentor at the doors with no turn between. Such an opening either retells scene 2 in its own words, as RCPI8622 did, or is read against scene 2's list (`01` scene 2). The example path below is the winner's own.
+  - The base's scene 2 has Cora and her gang mock Merida at the ballroom doors. It says they *"had already made my life at the Academy a living hell"*, and it has Marc's promise made to Merida's face: *"He'd looked me in the eyes and told me"* (`13_base_text.md`, scene 2). RCPI8622 told the whole base in its own words, so it could replace the doors scene with Cora's encouraging nod. A writer who hands over to the base's own text inherits scene 2 as written, so the opening's lately kind Cora meets the base's long-standing tormentor at the doors with no turn between. At the handover, check which it does: retells scene 2 in its own words, as RCPI8622 did, or hands to the base's own text, which then says Marc made the promise to her face and Cora has always tormented her — a kind Cora handing into that text is a seam to report. The example path below is the winner's own.
 - *Illustrative paths* — from this show's RCPI8622.
   - **Awake till morning.** *(RCPI8622.)* *"It's the heat… That's all. It's making you crazy."* — and then the long night of still feeling watched. The next line the listener hears is the night of the ball.
 

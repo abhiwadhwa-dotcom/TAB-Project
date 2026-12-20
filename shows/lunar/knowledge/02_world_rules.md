@@ -21,7 +21,8 @@ something the show holds back (`05_true_to_show.md`).
 
 ## The Lunar Curse
 
-- At sixteen the Lunar Curse took Merida's wolf and left a crescent mark on her shoulder (ch 1; base,
+- At sixteen Merida's wolf never came and a crescent mark appeared on her shoulder; everyone reads it as
+  the Lunar Curse taking her wolf, and that it is there, asleep, is held back to ch 58 (`05`) (ch 1; base,
   scene 4: *"I only received a scar on my shoulder, the brand of the Moon Goddess's curse."*).
 - The curse is read by everyone as the Moon Goddess's judgment: the cursed are a stain on their family
   and their pack (ch 1; base, scenes 2–4).

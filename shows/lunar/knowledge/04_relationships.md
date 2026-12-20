@@ -77,4 +77,5 @@ wedding be called off (ch 5); **by ch 82** father and sons share an unnamed plan
   brother without introduction (scene 1).
 - Her father's violence at the ball (scene 4) is the base's; an opening that hands into scene 4 has her
   already on the floor, her veil torn away; one that hands in partway into scene 4 has her being dragged
-  toward the exit by her father, believing the night is lost.
+  toward the exit by her father, believing the night is lost — in ten of the eleven winners; RCPI8929 has
+  her father forcing her to kneel, and hands over after the room has gone silent.
