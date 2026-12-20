@@ -20,10 +20,14 @@ told in this show's world; each names the TAB scripts it comes from and is marke
 a TAB move rests on something this show does not have or holds back, the entry says what replaces it. A
 borrowed item becomes this show's own when a winner on this show plays it.
 
-**What they share.** Every shape hands over at base scene 1, at scene 4's first line (her father's boot), or partway into scene 4 around the moment
+**What they share.** Every shape hands over at base scene 1, or partway into scene 4 around the moment
 Darian's scent reaches the room — always before his eyes land on her (`01_base_anchors.md`;
 `11_writing_rules.md`, habit 5). In none does Darian reach her inside the opening: the base's first turn — his
-wolf naming her his in scene 5 — is the base's to deliver. Shape 7 names that moment in narration as what
+wolf naming her his on first sight in scene 5 — is the base's to deliver. The turn an opening plays is
+something Merida and the room do not know, and it changes nothing for her before the base. His wolf's claim
+can be heard from his side before then, while he has not yet seen her: RCPI8929 has Rhovan roar *"Mine."*
+at her scent on the steps (beat 21), and shape 1's borrowed path *The scent that shames her is the one
+that stops him* does the same. Shape 7 names that moment in narration as what
 is to come and holds it back; nothing of it is played.
 
 **How to read *What breaks it*.** Each fault carries its source — *(the base)*, an opening that leaves out
@@ -150,7 +154,7 @@ each list.
 
 ### The turn
 
-Beat 5 of 19. In the car, Rhovan stops pacing and tells Darian that something is waiting at the ball: *"You'll smell her first. And when you do, you'll kneel."* Something powerful turns toward Merida from Darian's side before he has seen her. This is an event the show delivers, not a revelation of what she is. The base's own first turn is the same kind of moment: on first sight Rhovan names her, *"Recognition. Possession. Mine."* (`01` scene 5). The window keeps it going when Rhovan names her Darian's mate and Darian refuses to hear it (`05`, *Does his wolf want her?*, ch 11). The mate bond is not held back from the listener (`05`). What it does to her side — that she has a wolf, that she is the Wolf Queen — is not touched (`05` table, ch 58, ch 70).
+Beat 5 of 19. In the car, Rhovan stops pacing and tells Darian that something is waiting at the ball: *"You'll smell her first. And when you do, you'll kneel."* Something powerful turns toward Merida from Darian's side before he has seen her. This is an event the show delivers, not a revelation of what she is. The base's own first turn is the same kind of moment: on first sight Rhovan names her, *"Recognition. Possession. Mine."* (`01` scene 5). Merida and the room know nothing of either, and neither changes anything for her before the base. RCPI8929 goes furthest: at her scent on the steps Rhovan roars *"Mine."* (beat 21) — his claim heard from his side before he has seen her; the borrowed path *The scent that shames her is the one that stops him* does the same. The window keeps it going when Rhovan names her Darian's mate and Darian refuses to hear it (`05`, *Does his wolf want her?*, ch 11). The mate bond is not held back from the listener (`05`). What it does to her side — that she has a wolf, that she is the Wolf Queen — is not touched (`05` table, ch 58, ch 70).
 
 ---
 
@@ -194,7 +198,7 @@ Each candidate was tested against this show's losing openings (build record `bor
 
 ### An example path
 
-RCPI8906's own beats (Two Roads, $3.88 on $131.78, the winner the writing takes its manner from in `07`). No edits: nothing it promises is contradicted by the show, and the one thing it reaches ahead for — *"Not yet"* — is the same kind of thing the base gives in scene 9 (`07`, *The opening the writing takes its manner from*).
+RCPI8906's own beats (Two Roads, $3.88 on $131.78, the winner the writing takes its manner from in `07`). No edits: the one point the show says otherwise — she feels the bond with Marc pull and tear (ch 56) — is a move the winner makes and is kept, noted at beats 9 and 11; the one thing it reaches ahead for — *"Not yet"* — is the same kind of thing the base gives in scene 9 (`07`, *The opening the writing takes its manner from*).
 
 | # | What happens | Underlying emotion (Merida's) | Listener state |
 |---|---|---|---|
@@ -292,7 +296,7 @@ RCPI8906's own beats (Two Roads, $3.88 on $131.78, the winner the writing takes 
   - **The viewing and the father's eulogy.** *(RCPI8983, beats 4–7.)* Her family looks her over at the bier, the mourners snuff the candles and mock the corpse, her father praises her for one second then says *"Whatever has been lying in my house for seven years wearing her face was never my daughter."*; Cora lays a poison flower on her heart; she says aloud *"I'm still breathing, Cora"* and her father pins her. The lift before the eulogy makes the cruelty land harder.
   - **Walking behind the crown.** *(RCPI9205, beats 12–13.)* At the feast her father threatens to wire the rag on, her mother calls her the help, she walks three steps behind Monique carrying the crown that lives only in her hands; it dies under the full moon and her father blames her curse. The listener knows the truth and the hall does not.
   - **It works, for half the crossing.** *(RCPI9158, beats 9–10.)* Her father checks the knot, her mother has already moved off to the wives, and on the ice the males look straight through her; Gerry calls *"Still nothing. Good."* The listener waits for it to break.
-  - **Beaten in the corridor, then standing up.** *(RCPI8853, beats 5–9.)* Cora's gang beat her and tear her dress; a voice inside says *"Walk."*; she pins the dress with a keepsake pin and goes back in; the procession breaks other girls; one cut-away beat shows Darian on the road, his wolf restless. The pin is her grandmother's in the script — the grandmother arrives at ch 58–60 (`03_characters.md`, *Later arrivals*), so a writer keeps it nameless.
+  - **Beaten in the corridor, then standing up.** *(RCPI8853, beats 5–9.)* Cora's gang beat her and tear her dress; a voice inside says *"Walk."*; she pins the dress with a keepsake pin and goes back in; the procession breaks other girls; one cut-away beat shows Darian on the road, his wolf restless. In the script the pin is the one *"Grandmother Veronica had pressed into my palm"*. Held back: the grandmother arrives at ch 58–60 (`03_characters.md`, *Later arrivals*).
 
 #### Run-up — the hope breaks at the rite's public peak (beats 8–10)
 
@@ -343,7 +347,7 @@ Each is an event — something grows, something speaks, someone is pulled — an
 
 ### The handover
 
-**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."* All four winners hand over partway into it: RCPI8983, RCPI9205 and RCPI9158 at the base's *"But then something happened that I will never forget for as long as I live."*; RCPI8853 a few lines earlier, at *"It was over."* (`07`, handover).
+**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."* All four winners hand over partway into it: RCPI8983, RCPI9205 and RCPI9158 at the base's *"But then something happened that I will never forget for as long as I live."*; RCPI8853 the line before, at *"It was over."* (`07`, handover).
 
 **The opening's last beat:** her father dragging her toward the way out in front of the pack, the torn veil in her crushed hand, and her certainty that no one is coming — the threshold the base's next line, Darian's scent cutting through the air, opens on.
 
@@ -505,7 +509,7 @@ Beat 6 of 12: the water darkens and *"Where my reflection had been, stood a silv
 
 ### The handover
 
-**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."*
+**Merge point:** scene 4 — partway, at *"But then something happened that I will never forget for as long as I live."* The opening's own story ends at scene 4's first line, *"And then a leather boot came down on my hand with a sickening thud."*; RCPI8932 then retells the rest of scene 4 in its own words, in the base's order — the boot, the curse, her pheromones, the drag toward the exit, the marble showing her a broken girl — and the base's own text takes over at that line. The list below is read where the opening's own story ends.
 
 **The opening's last beat:** on her hands and knees on the ballroom floor, scrabbling for the scraps of the torn veil (RCPI8932: *"In a last attempt to hide myself, no matter how futile it seemed, I dropped to my knees, scrabbling for the scraps."*) — the hand on the floor that scene 4's first line lands on.
 
@@ -535,7 +539,7 @@ Each candidate was tested against this show's losing openings (build record `bor
 - **Her father hurts her before the sign, not as its punishment.** RCPI8932, beat 3.
 - **Cora rides in the Cooper family's car; an invented shrine and shrine-keeper.** RCPI8932, beats 1 and 3.
 - **The scar's origin hinted (*"from the Academy, from a day I don't talk about"*).** RCPI8932, beat 5.
-- **The opening ends before scene 4's first line and retells it in its own words.** RCPI8932, beat 12 and handover.
+- **The opening's own story ends before scene 4's first line, and the rest of scene 4 is retold in the writer's words up to the handover.** RCPI8932, beat 12 and after.
 - **The sacred place does not refuse Cora first.** TAB, FITP-T2: RCPI4093 b5–6, where the temple voice answers her and no rival is refused.
 - **No cut to Darian's side.** TAB, FITP-T2: RCPI4093, whose only mention of the hero is word that he is arriving (b8).
 
@@ -585,7 +589,7 @@ RCPI8932's own twelve beats (`07`), unedited. Where it reaches past what the sho
 7. **Closes the loop at the rejection and picks up after it, without telling it twice.** Midnight, the bonds revealed, Marc's face going cold — and then *"Now his words were finished, and so was the bond."* (beat 10).
 8. **Strips her further once the loop closes.** Cora rips the rag from her face, shreds it, and the ballroom gasps at the scar (beat 11).
 9. **Puts the turn inside Merida, unnamed.** A voice she has never heard — *"Chin up, little moon."* — gives her the strength to lift her chin and walk (beat 12). It is never said what the voice is.
-10. **Keeps Darian out of the opening entirely.** He is not seen, sensed or named before the handover (`07`: hero in the opening, absent).
+10. **Keeps Darian out of its own story.** He is not seen, sensed or named before the boot; in the retold scene 4 the script cuts once to his car at the ballroom steps, where Rhovan lifts his head, and he never reaches her (`07`, RCPI8942, *Hands over*).
 11. **Ends on a last small humiliation on her way out, not on a rescue.** Marc toasts *"To my real mate"* and does not watch her go (beat 13); halfway to the doors she bends for the biggest scrap of her rag, the only cover she has left (beat 14).
 
 **Where its winners differ — choices, not rules.** One winner so far; there are no choices to compare yet.
@@ -644,7 +648,7 @@ Beat 12 of 14. With the rag torn away and her knees about to give, a voice from 
 
 ### The handover
 
-**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."*
+**Merge point:** scene 4 — partway, at *"But then something happened that I will never forget for as long as I live."* The opening's own story ends at scene 4's first line, *"And then a leather boot came down on my hand with a sickening thud."*; RCPI8942 then retells the rest of scene 4 in its own words, in the base's order — the boot, her father's words, the curse, her pheromones, the drag toward the exit — with one cut to Darian's car at the ballroom steps, where Rhovan lifts his head, and the base's own text takes over at that line. The list below is read where the opening's own story ends.
 
 **The opening's last beat:** halfway to the doors, she bends for the biggest scrap of her rag and reaches for it — *"I bent and reached for it."* RCPI8942's base resumes in the writer's words: *"Just as my fingertips brushed the fabric, a leather boot came down on my hand."*
 
@@ -671,8 +675,8 @@ Each candidate was tested against this show's losing openings (build record `bor
 - **Merida speaks the acceptance formula herself** — not in the show. RCPI8942, beat 4.
 - **The curse is told inside the opening and then told again by the base.** RCPI8942, beat 3; the script's scene 4 retells it after the handover (*"The day my wolf failed to emerge when I turned sixteen…"*).
 - **A voice speaks inside her, hinting at what the show holds back.** RCPI8942, beat 12 (*"Chin up, little moon."*).
-- **Darian is absent from the whole opening.** RCPI8942.
-- **The handover falls at the start of scene 4, the boot, rather than at Darian's arrival later in scene 4.** RCPI8942, beat 14.
+- **Darian absent from the opening's own story, seen once in the retold scene 4.** RCPI8942.
+- **The opening's own story ends at the start of scene 4, the boot, and the rest of scene 4 is retold in the writer's words up to the handover.** RCPI8942, beat 14 and after.
 
 ---
 
@@ -883,7 +887,7 @@ The slugline's Lunar Academy auditorium is not used, because the text plays in h
 16. **The listener learns before she does that the answer was set moving before she prayed — and that is the last beat.** In all three it is the final beat (RCPI1626 b20 of 20; RCPI2173 b22 of 22; RCPI2174 b20–21 of 21). Here it is Darian under his father's order, and he is not Marc.
 17. **At that last beat the feeling belongs to the listener, not to any character.** *(RCPI1626 b20; RCPI2173 b22; RCPI2174 b20–21.)*
 
-**Where its winners differ — choices, not rules.** Translated from TAB's list, keeping only what has a counterpart here: who speaks the list of what she is (she does, or the narration does); whether the hunters are named as her brother and sisters when the hunt starts or recognised only as it closes; whether the narration states outright that the man coming will take her, or stops at his order. TAB's winners also differ on whether one beat of the narrator's tentative hope comes before the reveal and on where the opening ends. Neither is a choice here: the hope beat is not carried over (see *Run-up*), and the opening must end on the reveal at scene 1.
+**Where its winners differ — choices, not rules.** Translated from TAB's list, keeping only what has a counterpart here: who speaks the list of what she is (she does, or the narration does); whether the hunters are named as her brother and sisters when the hunt starts or recognised only as it closes; whether the narration states outright that the man coming will take her, or stops at his order. TAB's winners also differ on whether one beat of the narrator's tentative hope comes before the reveal and on where the opening ends. Neither is a choice here: the hope beat is not carried over (see *Run-up*), and the example ends on the reveal, at scene 1.
 
 ---
 
@@ -1118,7 +1122,7 @@ The source winners are one block with no separate middle or run-up; the stages b
 - *Merida* — frozen just before the consequence; the narrator knows what she saw, and does not say.
 - *Who stands where* — Darian's gaze, about to land; Merida on the floor. Who put her there — her father, Marc, Cora — is left for the base to show.
 - *Leaving the stage* — the moment is named and unspent; the listener has heard *claimed* and *rejected* and *on the floor*, and none of it has been played.
-- *True to the show* — she is on her hands and knees on the ballroom floor when his eyes land on her (`01`, scene 4); his wolf names her in scene 5 — *"Recognition. Possession. Mine."* (`01`, scene 5). Base scene 1 opens looking back from after an Alpha chose her (`01`, scene 1).
+- *True to the show* — she is being dragged toward the exit by her father when his eyes land on her (`01`, scene 4); his wolf names her in scene 5 — *"Recognition. Possession. Mine."* (`01`, scene 5). Base scene 1 opens looking back from after an Alpha chose her (`01`, scene 1).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The moment named, then cut off.** *(RCPI1919, RCPI2245, RCPI3989.)* The block stops mid-sentence on the instant that changed everything — proposed wording: *Everything changed the moment his eyes found her on the ballroom floor…* "Moment" points at one instant; the trailing off refuses to show it. The listener holds a scene they need to see rather than a mystery to solve. In the source she walked in on him; here he finds her — the moment turned around, which no source winner did.
 
@@ -1300,7 +1304,6 @@ An opening that plays this shape's years and then runs on through the ball is th
 
 Each candidate was tested against this show's losing openings (build record `borrowing/fault_tests/shape_8.md`). Four separate losing stories open on this shape's years: RCPI8879, RCPI8884, RCPI9079, RCPI9080. None follows it whole — each runs on through the ball and hands over partway into scene 4. Candidates no losing story makes are kept in that file until one does. A fault about the shape counts only losing openings built on this shape; a fault about the base counts any losing opening that hands over at the same base scene.
 
-- **The years run on through the ball to scene 4.** The opening plays this shape's years, then the ball, and hands over partway into scene 4, so Marc's broken promise is told inside it and the want the whole ledger narrowed down to is spent before the base. *(found in losers; the shape.)* *(Confirmed in 4 separate losing stories: RCPI8879, RCPI8884, RCPI9079, RCPI9080.)* TAB's winners of the shape stop at the door.
 - **No one in her house wants the King.** Her sisters' hopes for the future King are missing or reduced to one line. Darian's order then lands on no one, and the listener's suspicion of which girl he will take has nothing to stand against. *(the shape, item 3.)* *(Seen once, in the shape's own terms: RCPI8884, where Darian's coming is on the page, b11, and no one in her house wants him. The other three never put his order on the page at all.)*
 - **Someone is on her side during the years.** Her grandmother takes her in after the curse, and the family later takes her back; the ledger of what was taken is partly paid back before the base, and the listener's anger at her family loosens. *(found in losers.)* *(Confirmed in 3 separate losing stories: RCPI8879 b8, RCPI9079 b4, RCPI9080 b4 — Grandmother Veronica each time.)* No TAB winner of the shape gives her an ally after the taking; RCPI3676's one would-be ally fails her (b4).
 

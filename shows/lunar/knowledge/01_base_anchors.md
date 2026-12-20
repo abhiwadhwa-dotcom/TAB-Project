@@ -24,10 +24,12 @@ handover. Everything from the handover on is base and is not part of the evaluat
 **Finding the handover.** The handover is the line from which the script follows the base's own text,
 in order, to the end — small wording changes aside. Most openings on this show retell the base's ball
 in their own words and setting — Merida's arrival, Marc's rejection, the torn veil, her father's boot —
-and the base's own text takes over late in scene 4, as Darian arrives: six at *"But then something
+and the base's own text takes over late in scene 4, as Darian arrives: eight at *"But then something
 happened that I will never forget for as long as I live."*, a quarter of the way into the base; one a
-few lines after it and one a line before it, at *"It was over."* Two hand over at scene 4's first line,
-her father's boot, and one at scene 1.
+few lines after it and one a line before it, at *"It was over."*; one at scene 1. Two of the eight
+(RCPI8932, RCPI8942) end their own story at scene 4's first line, her father's boot, and retell the rest
+of scene 4 in their own words, in the base's order, up to the handover; that retelling is part of the
+opening.
 Everything before the handover is the opening, the retold ball included; each base scene the opening
 retells is named by its situation and the turn inside it, and its changes from the base are part of
 the opening. A script that tells the whole base in its own words is read by situation: the handover is
@@ -39,12 +41,12 @@ the first scene below it follows, and three scenes in order confirm it.
   handover is read against scene 1's *What it takes for granted* list below and the shape's *Handover*
   stage in `09_opening_shapes.md`.
 - **Scene 2, 3 or 4.** The handover is read against that scene's *What it takes for granted* list
-  below and its first line, in place of a shape's *Handover* stage.
+  below and its first line, together with the shape's *Handover* stage.
 - **Past scene 4.** The opening has replaced base scenes past the point where anything turns Merida's
   way. The writer is asked to confirm; the handover is then read against the last merge point the
   opening has passed through, and the base scenes it has rewritten are reported.
 - **Partway into a scene** — the usual case here, partway into scene 4, around the moment Darian's
-  scent reaches the room and before his eyes land on her: six winners at *"But then something happened
+  scent reaches the room and before his eyes land on her: eight winners at *"But then something happened
   that I will never forget for as long as I live."*, one a few lines after it, one a line before it
   (*"It was over."*). The scene is named; everything
   the opening retells from it counts as the writer's own text. The opening is read against that scene's
@@ -207,6 +209,13 @@ Scene positions are the share of the base's length at which each scene begins.
 ---
 
 # How the base ends — the show's version
+
+**Where the promos stop.** Ten of the eleven winning promos run the base to the end of scene 28 and stop
+on the priest's question, *"Do I accept?"*, with the closing questions and the download call; her "No"
+(scene 29) and Darian's override (scene 30) are left for the episodes. RCPI8622, which retells the base
+in its own words, runs on through her "No" and stops before the override. Only the base run with no
+opening (NCPI5886) plays the override. A promo that stops at the end of scene 28 or 29 stops where the
+winners do.
 
 The base stops at Darian's override: *"It doesn’t matter what she says. I accept Merida Cooper as my
 wife." His voice was firm, leaving no room for argument. "Proceed with the ceremony."* In the show

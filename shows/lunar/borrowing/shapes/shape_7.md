@@ -73,7 +73,7 @@ The source winners are one block with no separate middle or run-up; the stages b
 - *Merida* — frozen just before the consequence; the narrator knows what she saw, and does not say.
 - *Who stands where* — Darian's gaze, about to land; Merida on the floor. Who put her there — her father, Marc, Cora — is left for the base to show.
 - *Leaving the stage* — the moment is named and unspent; the listener has heard *claimed* and *rejected* and *on the floor*, and none of it has been played.
-- *True to the show* — she is on her hands and knees on the ballroom floor when his eyes land on her (`01`, scene 4); his wolf names her in scene 5 — *"Recognition. Possession. Mine."* (`01`, scene 5). Base scene 1 opens looking back from after an Alpha chose her (`01`, scene 1).
+- *True to the show* — she is being dragged toward the exit by her father when his eyes land on her (`01`, scene 4); his wolf names her in scene 5 — *"Recognition. Possession. Mine."* (`01`, scene 5). Base scene 1 opens looking back from after an Alpha chose her (`01`, scene 1).
 - *Illustrative paths* — borrowed from TAB, rewritten for this show; not yet run here.
   - **The moment named, then cut off.** *(RCPI1919, RCPI2245, RCPI3989.)* The block stops mid-sentence on the instant that changed everything — proposed wording: *Everything changed the moment his eyes found her on the ballroom floor…* "Moment" points at one instant; the trailing off refuses to show it. The listener holds a scene they need to see rather than a mystery to solve. In the source she walked in on him; here he finds her — the moment turned around, which no source winner did.
 

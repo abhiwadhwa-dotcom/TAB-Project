@@ -49,7 +49,7 @@ missed, and none lands on two shapes.**
 ## Where two shapes could both fit
 
 None among the winners. The closest call is RCPI8932 against shape 1: it cuts to Darian's car once (b8).
-One beat is a glimpse; shape 1 runs his road beside her night. Q5's "two or more beats" is the line
+One cut is a glimpse; shape 1 runs his road beside her night. Q5's "more than one stretch of its own" is the line
 between them.
 
 ---
@@ -68,12 +68,12 @@ The same eight questions, run on every losing opening (38 read; four promos carr
 | **2. A rite turned against her** | RCPI8825, RCPI9134, RCPI9135, RCPI9177, RCPI9232, RCPI9233, RCPI9397 | — | RCPI9397 is *The Closing* (winner RCPI8983) run again with the same PS. RCPI8825's rite is the Run of the Moon; it hands over at base scene 6, after Darian has reached her inside the opening (b14–22) — past scene 4, so reported. |
 | **3. A sign before the ball** | RCPI9119 | — | *Moon Water* (winner RCPI8932) run again with a different PS. |
 | **4. The rejection told first** | — | — | No losing opening. |
-| **5. The night before the ball** | NCPI9048 | — | *HEAT* (winner RCPI8622) run again with the same PS. |
+| **5. The night before the ball** | NCPI9048, RCPI9044 | — | *HEAT* (winner RCPI8622) run again: NCPI9048 with the same PS; RCPI9044 runs on into the ball and is this shape up to it (Q4). |
 | **6. The answered prayer** | — | — | No losing opening. |
 | **7. The ending told first** | — | — | No losing opening. |
 | **8. What was taken from her** | RCPI8879, RCPI8884, RCPI9079, RCPI9080 | — | Four separate stories, each opening years before the ball with the curse and what followed it played as scenes. None cuts to Darian's side as the shape does, and all four hand over partway into scene 4 with her hope already broken. |
 | **9. The stolen keepsake** | RCPI9127 | RCPI8881 | One story, *TornVeil*: the veil is cut from her grandmother's shawl; she refuses Cora (*"No"*), and crawls after the strips before Marc's rejection. |
-| **No shape** | NCPI8600, RCPI5515 / 5903 / 5967 (one story), RCPI8880, RCPI8982, RCPI9023, RCPI9038, RCPI9040, RCPI9044, RCPI9089, RCPI9090, RCPI9093, RCPI9104, RCPI9116, RCPI9156, RCPI9157, RCPI9175, RCPI9176, RCPI9204 | RCPI9022, RCPI9136 | 19 separate stories, and RCPI9044 — the winning opening RCPI8622 run on into the ball. |
+| **No shape** | NCPI8600, RCPI5515 / 5903 / 5967 (one story), RCPI8880, RCPI8982, RCPI9023, RCPI9038, RCPI9040, RCPI9089, RCPI9090, RCPI9093, RCPI9104, RCPI9116, RCPI9156, RCPI9157, RCPI9175, RCPI9176, RCPI9204 | RCPI9022, RCPI9136 | 19 separate stories. |
 
 ## The openings that match no shape
 
@@ -82,9 +82,6 @@ are alike: the night stays the Lunar Ball as the base tells it, renamed at most 
 Feast, an Accord); the listener is never on Darian's side; nothing on that night is set out with rules of its
 own; the opening builds its own days before the ball — a dowry no one takes, a portrait she is painted out
 of, a ledger of blood tests, a theft she is framed for — and then plays the base's run-up in order.
-
-RCPI9044 is the same opening as the winner RCPI8622 (*HEAT*) run on past the night before into the ball
-itself, so it falls out of shape 5 at Q4.
 
 Three of the nineteen come close to shape 2 and fail only on whether her family runs the night: RCPI9089 (the
 Moon Roll — the Elders run it, and her father speaks against her), RCPI9157 (the Accord, where the Alpha makes

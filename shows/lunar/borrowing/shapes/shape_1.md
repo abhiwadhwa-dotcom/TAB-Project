@@ -94,7 +94,7 @@
 
 ### The turn
 
-Beat 5 of 19. In the car, Rhovan stops pacing and tells Darian that something is waiting at the ball: *"You'll smell her first. And when you do, you'll kneel."* Something powerful turns toward Merida from Darian's side before he has seen her. This is an event the show delivers, not a revelation of what she is. The base's own first turn is the same kind of moment: on first sight Rhovan names her, *"Recognition. Possession. Mine."* (`01` scene 5). The window keeps it going when Rhovan names her Darian's mate and Darian refuses to hear it (`05`, *Does his wolf want her?*, ch 11). The mate bond is not held back from the listener (`05`). What it does to her side — that she has a wolf, that she is the Wolf Queen — is not touched (`05` table, ch 58, ch 70).
+Beat 5 of 19. In the car, Rhovan stops pacing and tells Darian that something is waiting at the ball: *"You'll smell her first. And when you do, you'll kneel."* Something powerful turns toward Merida from Darian's side before he has seen her. This is an event the show delivers, not a revelation of what she is. The base's own first turn is the same kind of moment: on first sight Rhovan names her, *"Recognition. Possession. Mine."* (`01` scene 5). Merida and the room know nothing of either, and neither changes anything for her before the base. RCPI8929 goes furthest: at her scent on the steps Rhovan roars *"Mine."* (beat 21) — his claim heard from his side before he has seen her; the borrowed path *The scent that shames her is the one that stops him* does the same. The window keeps it going when Rhovan names her Darian's mate and Darian refuses to hear it (`05`, *Does his wolf want her?*, ch 11). The mate bond is not held back from the listener (`05`). What it does to her side — that she has a wolf, that she is the Wolf Queen — is not touched (`05` table, ch 58, ch 70).
 
 ---
 
@@ -138,7 +138,7 @@ Each candidate was tested against this show's losing openings (build record `bor
 
 ### An example path
 
-RCPI8906's own beats (Two Roads, $3.88 on $131.78, the winner the writing takes its manner from in `07`). No edits: nothing it promises is contradicted by the show, and the one thing it reaches ahead for — *"Not yet"* — is the same kind of thing the base gives in scene 9 (`07`, *The opening the writing takes its manner from*).
+RCPI8906's own beats (Two Roads, $3.88 on $131.78, the winner the writing takes its manner from in `07`). No edits: the one point the show says otherwise — she feels the bond with Marc pull and tear (ch 56) — is a move the winner makes and is kept, noted at beats 9 and 11; the one thing it reaches ahead for — *"Not yet"* — is the same kind of thing the base gives in scene 9 (`07`, *The opening the writing takes its manner from*).
 
 | # | What happens | Underlying emotion (Merida's) | Listener state |
 |---|---|---|---|

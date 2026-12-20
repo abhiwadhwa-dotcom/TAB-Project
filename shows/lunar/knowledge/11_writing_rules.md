@@ -28,16 +28,18 @@ In every winner, each named person enters with what they are to Merida — in th
   rank: RCPI8929 through the promise — *"to Marc's hand around hers, to the promise he had made her"* — and
   RCPI9158 bare — *"Marc Harris. He didn't step out. He was pulled."* — because the rite it has just
   explained tells the listener what he is: at the Crossing, the wolf who stops is your mate.
-- **Cora by her title, or by what she does to Merida.** Six winners give her title when she first
-  appears: *"Cora. Daughter of Alpha Aiden of the Nightshade Clan."* RCPI8622 calls her the most popular
-  girl in the pack. The other four (RCPI8857, RCPI8906, RCPI8942, RCPI9158) bring her in on the act itself —
+- **Cora by her title, or by what she does to Merida.** Four winners give her title when she first
+  appears (RCPI8983, RCPI9205, RCPI8932, RCPI8900): *"Cora. Daughter of Alpha Aiden of the Nightshade
+  Clan."* (RCPI8983). RCPI8622 calls her the most popular girl in the pack. Five (RCPI8857, RCPI8906,
+  RCPI8929, RCPI8942, RCPI9158) bring her in on the act itself —
   *"Cora's backhand snapped my head sideways"* (RCPI8906), *"Cora was waiting at the ballroom doors with
-  her girls"* (RCPI8942) — and the act is her introduction: the girl who hurts Merida in public.
+  her girls"* (RCPI8942) — and the act is her introduction: the girl who hurts Merida in public. RCPI8853 is the one winner where the
+  tie comes later: she is first named in Mabel's line, *"Cora's idea,"* and her title follows a scene later.
 - **Darian by his rank and his reputation, together.** *"Alpha Darian Oaksmith of the Mystic Fury pack.
   The most feared Alpha alive."* Rhovan arrives as *"his wolf"*, Jeffery as *"his Beta"*.
 
-A thing the scene will use enters the same way — what it is and whose: the silver pin *"Grandmother Veronica had
-pressed into my palm"* (RCPI8853), *"someone else's clutch"* (RCPI8932), the rag *"tied over the lower half of my face"*.
+A thing the scene will use enters the same way — what it is and whose: *"someone else's clutch"* (RCPI8932), the rag
+*"tied over the lower half of my face"*.
 
 ## 2. Every line of speech has a speaker the listener already knows
 
@@ -63,7 +65,7 @@ earlier"* · *"That night"* · *"Within the hour"* · *"The next night"* · *"Se
 already in action: *"Gerry came for me before Mabel had finished screaming his name."* · *"Cora was waiting
 at the ballroom doors with her girls."*
 
-A cut to Darian's side names him, his wolf or his car in its first words: *"Inside Darian, Rhovan would not
+A cut to Darian's side names him, his wolf or his car in its first sentence: *"Inside Darian, Rhovan would not
 settle."* · *"Just outside the ballroom, Darian's car was halfway up the drive"* · *"What I didn't know was
 that at that same moment, forty miles away, a black car…"* The listener is never left to work out from the
 scene's contents that the story has moved to him.
@@ -94,9 +96,10 @@ Each handover line takes something for granted. The winners end their openings e
   the doorway are the base's in all six.
 - **At *"It was over."*** (RCPI8853) The line assumes her father is already dragging her; the opening ends
   on the drag across the marble.
-- **At the father's boot** (RCPI8932, RCPI8942) The line assumes her hand is reaching for the torn rag; each
-  opening ends on the reach: *"I dropped to my knees, scrabbling for the scraps."* (RCPI8932) · *"I bent and
-  reached for it."* (RCPI8942)
+- **Their own story ends at the father's boot** (RCPI8932, RCPI8942) The boot assumes her hand is reaching
+  for the torn rag; each ends its own story on the reach: *"I dropped to my knees, scrabbling for the scraps."*
+  (RCPI8932) · *"I bent and reached for it."* (RCPI8942). Each then retells the rest of scene 4 in its own
+  words, in the base's order, and hands over at *"But then something happened…"*.
 - **After the scent has arrived** (RCPI8929) The base's next line, in RCPI8929's third person — *"But Merida felt something different"* — assumes the
   room has gone silent for him; the opening plays his convoy arriving and ends on the room's hush.
 - **At scene 1, *"I never imagined an Alpha would choose me."*** The base retells her walk into the ball

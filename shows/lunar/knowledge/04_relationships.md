@@ -76,4 +76,5 @@ wedding be called off (ch 5); **by ch 82** father and sons share an unnamed plan
 - Her family's cruelty is already familiar when the base begins — the base names her father, mother and
   brother without introduction (scene 1).
 - Her father's violence at the ball (scene 4) is the base's; an opening that hands into scene 4 has her
-  already on the floor, her veil torn away.
+  already on the floor, her veil torn away; one that hands in partway into scene 4 has her being dragged
+  toward the exit by her father, believing the night is lost.

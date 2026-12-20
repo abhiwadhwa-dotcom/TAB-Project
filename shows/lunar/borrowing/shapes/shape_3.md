@@ -88,7 +88,7 @@ Beat 6 of 12: the water darkens and *"Where my reflection had been, stood a silv
 
 ### The handover
 
-**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."*
+**Merge point:** scene 4 — partway, at *"But then something happened that I will never forget for as long as I live."* The opening's own story ends at scene 4's first line, *"And then a leather boot came down on my hand with a sickening thud."*; RCPI8932 then retells the rest of scene 4 in its own words, in the base's order — the boot, the curse, her pheromones, the drag toward the exit, the marble showing her a broken girl — and the base's own text takes over at that line. The list below is read where the opening's own story ends.
 
 **The opening's last beat:** on her hands and knees on the ballroom floor, scrabbling for the scraps of the torn veil (RCPI8932: *"In a last attempt to hide myself, no matter how futile it seemed, I dropped to my knees, scrabbling for the scraps."*) — the hand on the floor that scene 4's first line lands on.
 
@@ -118,7 +118,7 @@ Each candidate was tested against this show's losing openings (build record `bor
 - **Her father hurts her before the sign, not as its punishment.** RCPI8932, beat 3.
 - **Cora rides in the Cooper family's car; an invented shrine and shrine-keeper.** RCPI8932, beats 1 and 3.
 - **The scar's origin hinted (*"from the Academy, from a day I don't talk about"*).** RCPI8932, beat 5.
-- **The opening ends before scene 4's first line and retells it in its own words.** RCPI8932, beat 12 and handover.
+- **The opening's own story ends before scene 4's first line, and the rest of scene 4 is retold in the writer's words up to the handover.** RCPI8932, beat 12 and after.
 - **The sacred place does not refuse Cora first.** TAB, FITP-T2: RCPI4093 b5–6, where the temple voice answers her and no rival is refused.
 - **No cut to Darian's side.** TAB, FITP-T2: RCPI4093, whose only mention of the hero is word that he is arriving (b8).
 

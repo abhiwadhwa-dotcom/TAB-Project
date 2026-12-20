@@ -70,7 +70,7 @@
   - **The viewing and the father's eulogy.** *(RCPI8983, beats 4–7.)* Her family looks her over at the bier, the mourners snuff the candles and mock the corpse, her father praises her for one second then says *"Whatever has been lying in my house for seven years wearing her face was never my daughter."*; Cora lays a poison flower on her heart; she says aloud *"I'm still breathing, Cora"* and her father pins her. The lift before the eulogy makes the cruelty land harder.
   - **Walking behind the crown.** *(RCPI9205, beats 12–13.)* At the feast her father threatens to wire the rag on, her mother calls her the help, she walks three steps behind Monique carrying the crown that lives only in her hands; it dies under the full moon and her father blames her curse. The listener knows the truth and the hall does not.
   - **It works, for half the crossing.** *(RCPI9158, beats 9–10.)* Her father checks the knot, her mother has already moved off to the wives, and on the ice the males look straight through her; Gerry calls *"Still nothing. Good."* The listener waits for it to break.
-  - **Beaten in the corridor, then standing up.** *(RCPI8853, beats 5–9.)* Cora's gang beat her and tear her dress; a voice inside says *"Walk."*; she pins the dress with a keepsake pin and goes back in; the procession breaks other girls; one cut-away beat shows Darian on the road, his wolf restless. The pin is her grandmother's in the script — the grandmother arrives at ch 58–60 (`03_characters.md`, *Later arrivals*), so a writer keeps it nameless.
+  - **Beaten in the corridor, then standing up.** *(RCPI8853, beats 5–9.)* Cora's gang beat her and tear her dress; a voice inside says *"Walk."*; she pins the dress with a keepsake pin and goes back in; the procession breaks other girls; one cut-away beat shows Darian on the road, his wolf restless. In the script the pin is the one *"Grandmother Veronica had pressed into my palm"*. Held back: the grandmother arrives at ch 58–60 (`03_characters.md`, *Later arrivals*).
 
 #### Run-up — the hope breaks at the rite's public peak (beats 8–10)
 
@@ -121,7 +121,7 @@ Each is an event — something grows, something speaks, someone is pulled — an
 
 ### The handover
 
-**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."* All four winners hand over partway into it: RCPI8983, RCPI9205 and RCPI9158 at the base's *"But then something happened that I will never forget for as long as I live."*; RCPI8853 a few lines earlier, at *"It was over."* (`07`, handover).
+**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."* All four winners hand over partway into it: RCPI8983, RCPI9205 and RCPI9158 at the base's *"But then something happened that I will never forget for as long as I live."*; RCPI8853 the line before, at *"It was over."* (`07`, handover).
 
 **The opening's last beat:** her father dragging her toward the way out in front of the pack, the torn veil in her crushed hand, and her certainty that no one is coming — the threshold the base's next line, Darian's scent cutting through the air, opens on.
 

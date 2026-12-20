@@ -17,7 +17,7 @@ how the opening is built; whether it works is read against the shape's entry.
 
 ## Before the questions — where the base begins
 
-Find the handover first (`01_base_anchors.md`). Every shape here hands over at base scene 1, at scene 4's first line (her father's boot), or partway into scene 4 around the moment
+Find the handover first (`01_base_anchors.md`). Every shape here hands over at base scene 1, or partway into scene 4 around the moment
 Darian's scent reaches the room — always before his eyes land on her. An opening whose base begins past scene 4 has
 replaced the base's first turn; report it, and ask the writer before going further. The questions below
 still name its shape.
@@ -26,10 +26,11 @@ still name its shape.
 
 - **The ball night** — the night of the Lunar Ball, or whatever the opening turns that night into (a
   funeral, a feast, a river crossing). An opening reaches it when any of its scenes is set on that night.
-- **A scene on Darian's side** — a run of beats in which Merida is absent and the listener is with Darian
-  or his wolf: in his car, his chambers, a seer's chamber, his father's study. A prologue before Merida
-  first appears counts. Merida's own telling jumping ahead of her — *"What I didn't know…"* — is not a scene
-  on his side; it stays with her.
+- **A scene on Darian's side** — a run of beats played with Merida absent, in which Darian or his wolf
+  speaks or acts: in his car, his chambers, a seer's chamber, his father's study. A prologue before Merida
+  first appears counts. What leads into the run does not matter: Merida's own telling may open it —
+  *"What I didn't know was that at that same moment…"* — and it still counts. A look-ahead in her voice
+  that stays one line, with nothing of his played, is hers.
 - **A rite of its own** — a ceremony the opening sets out with its own rules before it is turned on her:
   who is called, what happens to whom, what comes at the end. The Lunar Ball retold as the base tells it is
   not a rite of its own.
@@ -65,7 +66,9 @@ Every question is about the body of the opening — its beats from the first lin
 ### Q4. Does every scene happen before the ball night?
 
 - **Yes** → Q4a.
-- **No** → Q5.
+- **No** → Q5. An opening whose first run of scenes is set before the ball night and then runs on through the
+  ball is read at Q4a and Q4b on those first scenes; where one of them names a shape, the opening is that
+  shape up to the ball, and is read from there against `01`'s scene-4 list.
 
 #### Q4a. Does someone outside her family turn kind and send her toward Marc, while someone unseen watches her?
 
@@ -78,7 +81,7 @@ Every question is about the body of the opening — its beats from the first lin
   The listener learns of Darian only from the narration, at the end, while she prays for Marc.
 - **No** → no shape in this file. See below.
 
-### Q5. Does the opening give Darian's side two or more beats of its own?
+### Q5. Does Darian's side get more than one stretch of its own — two or more cuts to him, or a prologue of his told over several beats?
 
 - **Yes** → **1. Darian on his way**. Stop here.
   Her night at the ball and his road toward it run side by side — in a prologue of his, or cut between
@@ -88,7 +91,8 @@ Every question is about the body of the opening — its beats from the first lin
 ### Q6. Before the ball begins — on an earlier day, or on her way there — does she go to a sacred place of the Moon Goddess and, alone, receive a sign meant for her?
 
 - **Yes** → **3. A sign before the ball**. Stop here.
-  She asks, privately, and is answered with something she cannot read; the ball then tests it.
+  She asks, privately, and is answered with something she cannot read; the ball then tests it. The
+  earlier day is a day before a ball the opening goes on to play.
 - **No** → Q7.
 
 ### Q7. Before the rejection, is something of hers taken, and does she choose to go after it herself?
@@ -125,9 +129,9 @@ no weights.
 
 Say so plainly: the opening matches none of the shapes in this file. Report the answers you did get, and
 run the rest of the evaluation on the two things that hold for every winning opening on this show:
-- the handover is at base scene 1, at scene 4's first line (her father's boot), or partway into scene 4 around the moment
-Darian's scent reaches the room — always before his eyes land on her, and the opening sets up everything that scene takes for granted
-  (`01_base_anchors.md`, the scene's list);
+- the handover is at base scene 1, or partway into scene 4 around the moment Darian's scent reaches the
+  room — always before his eyes land on her — and the opening sets up everything that scene takes for
+  granted (`01_base_anchors.md`, the scene's list);
 - Darian does not reach her inside the opening.
 
 A new shape is not a fault. Report the record as it stands: on this show every winning opening matches a

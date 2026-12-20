@@ -21,7 +21,7 @@
 7. **Closes the loop at the rejection and picks up after it, without telling it twice.** Midnight, the bonds revealed, Marc's face going cold — and then *"Now his words were finished, and so was the bond."* (beat 10).
 8. **Strips her further once the loop closes.** Cora rips the rag from her face, shreds it, and the ballroom gasps at the scar (beat 11).
 9. **Puts the turn inside Merida, unnamed.** A voice she has never heard — *"Chin up, little moon."* — gives her the strength to lift her chin and walk (beat 12). It is never said what the voice is.
-10. **Keeps Darian out of the opening entirely.** He is not seen, sensed or named before the handover (`07`: hero in the opening, absent).
+10. **Keeps Darian out of its own story.** He is not seen, sensed or named before the boot; in the retold scene 4 the script cuts once to his car at the ballroom steps, where Rhovan lifts his head, and he never reaches her (`07`, RCPI8942, *Hands over*).
 11. **Ends on a last small humiliation on her way out, not on a rescue.** Marc toasts *"To my real mate"* and does not watch her go (beat 13); halfway to the doors she bends for the biggest scrap of her rag, the only cover she has left (beat 14).
 
 **Where its winners differ — choices, not rules.** One winner so far; there are no choices to compare yet.
@@ -80,7 +80,7 @@ Beat 12 of 14. With the rag torn away and her knees about to give, a voice from 
 
 ### The handover
 
-**Merge point:** scene 4 — first line: *"And then a leather boot came down on my hand with a sickening thud."*
+**Merge point:** scene 4 — partway, at *"But then something happened that I will never forget for as long as I live."* The opening's own story ends at scene 4's first line, *"And then a leather boot came down on my hand with a sickening thud."*; RCPI8942 then retells the rest of scene 4 in its own words, in the base's order — the boot, her father's words, the curse, her pheromones, the drag toward the exit — with one cut to Darian's car at the ballroom steps, where Rhovan lifts his head, and the base's own text takes over at that line. The list below is read where the opening's own story ends.
 
 **The opening's last beat:** halfway to the doors, she bends for the biggest scrap of her rag and reaches for it — *"I bent and reached for it."* RCPI8942's base resumes in the writer's words: *"Just as my fingertips brushed the fabric, a leather boot came down on my hand."*
 
@@ -107,8 +107,8 @@ Each candidate was tested against this show's losing openings (build record `bor
 - **Merida speaks the acceptance formula herself** — not in the show. RCPI8942, beat 4.
 - **The curse is told inside the opening and then told again by the base.** RCPI8942, beat 3; the script's scene 4 retells it after the handover (*"The day my wolf failed to emerge when I turned sixteen…"*).
 - **A voice speaks inside her, hinting at what the show holds back.** RCPI8942, beat 12 (*"Chin up, little moon."*).
-- **Darian is absent from the whole opening.** RCPI8942.
-- **The handover falls at the start of scene 4, the boot, rather than at Darian's arrival later in scene 4.** RCPI8942, beat 14.
+- **Darian absent from the opening's own story, seen once in the retold scene 4.** RCPI8942.
+- **The opening's own story ends at the start of scene 4, the boot, and the rest of scene 4 is retold in the writer's words up to the handover.** RCPI8942, beat 14 and after.
 
 ---
 

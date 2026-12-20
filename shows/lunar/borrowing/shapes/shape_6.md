@@ -30,7 +30,7 @@
 16. **The listener learns before she does that the answer was set moving before she prayed — and that is the last beat.** In all three it is the final beat (RCPI1626 b20 of 20; RCPI2173 b22 of 22; RCPI2174 b20–21 of 21). Here it is Darian under his father's order, and he is not Marc.
 17. **At that last beat the feeling belongs to the listener, not to any character.** *(RCPI1626 b20; RCPI2173 b22; RCPI2174 b20–21.)*
 
-**Where its winners differ — choices, not rules.** Translated from TAB's list, keeping only what has a counterpart here: who speaks the list of what she is (she does, or the narration does); whether the hunters are named as her brother and sisters when the hunt starts or recognised only as it closes; whether the narration states outright that the man coming will take her, or stops at his order. TAB's winners also differ on whether one beat of the narrator's tentative hope comes before the reveal and on where the opening ends. Neither is a choice here: the hope beat is not carried over (see *Run-up*), and the opening must end on the reveal at scene 1.
+**Where its winners differ — choices, not rules.** Translated from TAB's list, keeping only what has a counterpart here: who speaks the list of what she is (she does, or the narration does); whether the hunters are named as her brother and sisters when the hunt starts or recognised only as it closes; whether the narration states outright that the man coming will take her, or stops at his order. TAB's winners also differ on whether one beat of the narrator's tentative hope comes before the reveal and on where the opening ends. Neither is a choice here: the hope beat is not carried over (see *Run-up*), and the example ends on the reveal, at scene 1.
 
 ---
 

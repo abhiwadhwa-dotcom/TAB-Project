@@ -82,7 +82,7 @@ Flag any beat that damages the trajectory on either channel.
 2. The listener's state against its *The listener* line.
 3. Is a specific forward question open at the stage end? Where the stage answers one, has a larger one replaced it in the same beat?
 
-**The turn.** Read the named shape's *The turn* section for the form its turn takes. Name the beat that carries the opening's turn and say where it falls. Where no beat carries a turn, report it as a failure at the stage where the shape's turn falls, or — with no shape — of the span before the handover.
+**The turn.** Read the named shape's *The turn* section for the form its turn takes. Name the beat that carries the opening's turn and say where it falls. Where the named shape's *The turn* section places none inside the opening, report that the opening keeps it back for the base, as that section describes. Otherwise, where no beat carries one, report it as a failure at the stage where the shape's turn falls, or — with no shape — of the span before the handover.
 
 **The handover.** Find the beat that reaches a merge point in `01_base_anchors.md`. Report: *"Handover: beat [N] — base scene [S]. Beats [N+1] onward: [base content / none]."* Read the case it falls in as `01`'s "Where the handover falls" says. Check, item by item, that the opening has established what that scene takes for granted, and read the scene's first line under `11_writing_rules.md`.
 
@@ -92,7 +92,7 @@ Where the beats continue past the handover, those beats are base territory, and 
 
 **The shape's winners' habits.** For each item in the named shape's *What every winner of this shape does*, give the beat that does it, or say the opening does without it. Items under *Where its winners differ* are the writer's choice. This is a description of the opening for the writer; the verdict rests on the stage checks and the handover.
 
-**The handover stage.** Three checks at the handover beat, against the named shape's *Handover* stage, or the scene's list where `01` says to read that instead:
+**The handover stage.** Three checks at the handover beat, against the named shape's *Handover* stage and the merge scene's *What it takes for granted* list in `01`:
 1. The protagonist's state at the merge moment.
 2. Is the listener leaning forward into the base? Where the lean is absent, name which of the four replacing postures the beats produce (reference at the end).
 3. Does one specific question lead into the base, with any others pointing the same way?
@@ -104,7 +104,7 @@ Where the beats continue past the handover, those beats are base territory, and 
 
 ### STEP 3 — What breaks this shape
 
-**If Step 2 passes:** the opening is sound on its trajectory. Say which shape it is and where it diverges from that shape's example path. An opening that matches no shape and passes Step 2 is still a clean PASS.
+**If every stage check and the three handover checks hold:** the opening is sound on its trajectory. Say which shape it is and where it diverges from that shape's example path. An opening that matches no shape and holds on every check is still a clean PASS.
 
 **Otherwise:** run the named shape's *What breaks it* list in `09` — that shape's and no other; with no shape, the checks in `10`'s "When no shape matches".
 
@@ -114,7 +114,7 @@ Report each fault with its label and its evidence, as `09` gives them.
 
 Say in the verdict where the named shape's evidence stands, in the states `10` gives.
 
-If no listed fault applies to a failing opening: novel failure — the diagnosis from Step 2 is the complete output; say the show's evidence holds no precedent for it.
+Answer each fault in the list *applies* or *does not apply*, with the beat. Where every answer is *does not apply*, the diagnosis from Step 2 is the complete output, and the show's evidence holds no precedent for it.
 
 **When more than one fault applies — priority rules:**
 
@@ -135,7 +135,7 @@ Surface all of the following.
 - **What breaks:** the faults from Step 3, each with its label and evidence, root cause first.
 - **Merge arrival state:** the listener's state and the protagonist's at the handover beat — for the listener, the question they hold, what they lean toward, what they must not already know; for the protagonist, what she knows, does not know, feels and expects.
 - **Fix scope:** for a FAIL, beat-level, arc-level or concept-level. A PASS carries no fix scope.
-- **Pass / Fail:** PASS when the listener leans forward into the base at the handover beat. FAIL names the trajectory failure.
+- **Pass / Fail:** PASS when every stage check holds on both channels and the listener leans forward into the base at the handover beat. FAIL when any of them does not, naming the trajectory failure — a failure at one beat is a FAIL with beat-level scope, even where the handover holds.
 
 ---
 
@@ -189,7 +189,7 @@ Part 4 — Listener track: the state needed and why it matters at the handover.
 
 Part 5 — The fix. The change that delivers both states at once, and why it works on both tracks. Draw it from the *Illustrative paths* of the stage the beat sits in, in the named shape's entry in `09`: name the path and the script it comes from, and for a borrowed path, that it has not yet run on this show. The paths offered are those the stage lists as playable here; a path marked *not carried over* gives the reason a move is absent. Where no path fits the beat, or no shape was named, the fix is your own, and say so.
 
-Part 6 — Evidence from this show. The losing stories behind the fault, each named by its code as `09` gives it, and what each did at this point — and a winner of the shape at the same point, for contrast. Where the submission is itself one of the openings in `07`, leave it out of its own evidence and say so.
+Part 6 — Evidence from this show. The losing stories behind the fault, each named by its code as `09` gives it, and what each did at this point — and a winner of the shape at the same point, for contrast. Where the submission is itself one of the stories the evidence names — an opening in `07` or a losing story in `09` — its evidence is the other stories, and the entry names it as that story.
 
 ---
 
