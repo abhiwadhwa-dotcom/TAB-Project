@@ -18,6 +18,6 @@ Every show's Beat Evaluator holds the same files, with the same numbers and the 
 | `12_system_prompt.md` | The tool's instructions | `templates/system_prompt.md`, filled | Step 10 | — |
 | `13_base_text.md` | The base text, for line-by-line comparison | The base as it runs, scene by scene, with the scene numbers of `01` | Step 3 | the base |
 
-**What the Project holds:** `12` pasted as the instructions; `01`–`07`, `09`–`11` and `13` uploaded.
+**What the Project holds:** `12` pasted as the instructions; `01`–`07`, `09`–`11` and `13` uploaded, and `08` where the show has built it (BOAD has).
 
 **What the shapes cite for facts:** every *True to the show* line in `09` cites `02`, `03`, `04` or `05` with a chapter for a fact of the show, `01` or `13` with a scene for what the base does, and `07` for what a winner did. The tool reads `05` for facts only; it does not grade an opening on it.
