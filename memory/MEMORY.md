@@ -1,6 +1,7 @@
 # Memory Index
 
-- [Session state — 2026-12-20b](session_state_2026-12-20b.md) — **CURRENT. Lunar Curse built via /build-show: Beat Evaluator locked after 11 reviews, in the library, ideas tool built and blind-tested. Pass rule: every stage must work (all tools). NEXT: Abhi loads Lunar's two Projects + BOAD's new instructions; no-shape route gaps open.**
+- [Session state — 2026-12-21](session_state_2026-12-21.md) — **CURRENT. Team builds shows from the browser (tested); /update-show built — learns as the build does, a fresh verifier checks every change; company-wide move waiting on IT. NEXT: PS — the tool neither judges nor writes PS.**
+- [Session state — 2026-12-20b](session_state_2026-12-20b.md) — (superseded) Lunar Curse built via /build-show: Beat Evaluator locked after 11 reviews, in the library, ideas tool built and blind-tested. Pass rule: every stage must work (all tools). NEXT: Abhi loads Lunar's two Projects + BOAD's new instructions; no-shape route gaps open.**
 - [Session state — 2026-12-20](session_state_2026-12-20.md) — (superseded) Both tools' build processes saved for every show (pipeline/beat_evaluator, pipeline/ideas_tool, /build-show, library). BOAD arcs in the standard layout; BOAD ideas tool built and loaded. Losers only test faults; borrowing cuts held-back moves. NEXT: Lunar Curse via /build-show.**
 - [Session state — 2026-12-13](session_state_2026-12-13.md) — (superseded) Multi-show tool started; BOAD pack built; merge-point rule locked; truth check out of the pipeline; rule test 56/57 faults done by winners.
 - [Session state — 2026-12-08](session_state_2026-12-08.md) — No work; opened and closed. (superseded) Notes a clock gap (no work between 27 Sept and 8 Dec) and that the Google Drive connector was absent.
