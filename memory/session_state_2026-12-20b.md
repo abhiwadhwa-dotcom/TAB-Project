@@ -26,3 +26,7 @@ metadata:
 
 ## Next session — first thing
 The no-shape route question (three gaps in the Beat Evaluator's route for an opening that matches no shape; affects every show).
+
+## 2026-12-21 addition — the builder opened to the team
+- `ONBOARDING.md` written (team guide to `/build-show`); `CLAUDE.md` step 1b sends build sessions straight to it. GitHub is level with this machine.
+- Waiting on Abhi: confirm the guide's wording, then it is shared as a link teammates open in Claude Code; Abhi adds each teammate to the GitHub project.

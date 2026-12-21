@@ -5,6 +5,15 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-12-21] — The show builder opened to the team.**
+
+1. `ONBOARDING.md`: a guide for a teammate to build their own show's Writing Test and Ideas tool with `/build-show` — what to install and connect, what to gather, the four checkpoints, loading the two Claude.ai Projects, and sending the show back on a branch for Abhi to accept into the library.
+2. `CLAUDE.md` step 1b: a build session follows `/build-show` and the guide, skips the owner's start questions, and leaves `memory/` session files to the owner.
+3. Two paths tied to this machine made project paths (`pipeline/beat_evaluator/briefs/merge_points.md`, `pipeline/tools/check_bible_quotes.py`). `PROCESS.md` Step 12 now lists `08` where the show has built it, as `FILES.md` does.
+4. GitHub brought level: 82 saves pushed.
+
+---
+
 **[2026-12-20b] — Lunar Curse built through `/build-show`: Beat Evaluator pack locked, added to the library, ideas tool built and tested; pass rule made one rule in every tool.**
 
 Beat Evaluator / multi-show. The process's first run on a new show.
