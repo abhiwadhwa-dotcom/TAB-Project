@@ -11,6 +11,7 @@ and what stage the project is in. Read this before starting any session.
 2. `CLAUDE.md` step 1b: a build session follows `/build-show` and the guide, skips the owner's start questions, and leaves `memory/` session files to the owner.
 3. Two paths tied to this machine made project paths (`pipeline/beat_evaluator/briefs/merge_points.md`, `pipeline/tools/check_bible_quotes.py`). `PROCESS.md` Step 12 now lists `08` where the show has built it, as `FILES.md` does.
 4. GitHub brought level: 82 saves pushed.
+5. **The build runs from the browser.** Claude Code on the web (claude.ai/code) runs `/build-show` on the GitHub project, so the team needs no install and no copy of the project. A show's files come from one Google Drive folder (`PROCESS.md` Step 0; link kept in `show.json` as `inputs_folder`); the branch is pushed after every step so a new session picks up; the show comes back as a pull request. Tested from this machine: a 100-chapter Google Doc (922 KB) and a small Doc both downloaded whole straight to a file. New `tools/docx_to_txt.py` turns a Word file into text: on Lunar's chapters it gives text identical to the file Lunar was built from. Not yet tried in a website session.
 
 ---
 

@@ -14,4 +14,6 @@ A show that falls outside the helper split (for example, many more promos than t
 
 **Where it picks up.** Each step writes its outputs into the show's folder. When the command is run again for a show already started, check which step's outputs exist and continue from the first step whose outputs are missing; say which step that is before starting.
 
+**On the website (a cloud session).** The show's files come from the Google Drive folder the person gives (`PROCESS.md` Step 0); record its link in `show.json` as `inputs_folder`. Work on a branch named for the show. Commit and push the branch at the end of every step, so a new session on that branch picks up where the last one stopped, downloading the inputs again from `inputs_folder`. At the end, push the branch and tell the person to press *Create PR* and let Abhi know.
+
 **How to report.** At each checkpoint and at the end, in plain story language: where the build stands, what the person is asked to decide, and nothing else. Record each finished step in `data/CHANGELOG.md` at the end of the session, and each checkpoint's decision in the show's own `<show>/decisions.md`.

@@ -16,8 +16,10 @@
 |---|---|
 | **The base script** — the cracked promo whose base the show's promos run, with its code | The tool finds where the base can take over itself (Step 3). |
 | **The show's first 100 chapters** | The tool builds the story bible from them and the base. |
-| **The ad sheet, exported as CSV** — every tested promo: code, script link, spend, cost per download, which PS ran | Exported as a file, not linked: long sheets come back cut short through the connector. |
+| **The ad sheet, exported as CSV** — every tested promo: code, script link, spend, cost per download, which PS ran | Exported as a file (*File → Download → CSV* on the show's tab), not linked: long sheets come back cut short through the connector. |
 | **The episode a downloaded listener lands on, for each base** | It sets the window of episodes a new listener hears first (landing episode to landing + 15). |
+
+These come as one **Google Drive folder** holding the three files, with the landing episode in the message; or, on a computer with the project, put straight into `<show>/inputs/`.
 
 Nothing else is asked for. The company lines decide every result: **a win is CPI under $5 at $100+ spend; a loss is over $6 at $50+; $5–6 at $100+ is a near-miss and never decides a rule.** No after-download data is used.
 
@@ -52,7 +54,7 @@ Fill every `{…}` and `<show>` in a brief before giving it to a helper.
 ## Step 0 — Intake
 
 1. Make the show's folder: `shows/<short>/` with `inputs/` (gitignored), and copy `templates/show.json` to `<show>/show.json`. Fill it: title, short name, protagonist, hero, cast, role words, the shows it may borrow from and their world words, the words for what it holds back (fill these after Step 2), the input file names, the landing episode and the window a new listener hears first (landing episode to landing + 15).
-2. Put the base, the chapters and the ad sheet CSV in `<show>/inputs/`.
+2. Put the base, the chapters and the ad sheet CSV in `<show>/inputs/`. From a Drive folder: list its files with the Drive connector (`search_files`, `parentId = '<folder id>'`), download each with `download_file_content` (a Google Doc as `text/plain`), and copy the file the connector saves into `<show>/inputs/` under the name `show.json` gives it. The file is copied as it arrived, never retyped; a Word file arrives as `.docx` and becomes text with `python3 pipeline/beat_evaluator/tools/docx_to_txt.py <in.docx> <out.txt>`. Check the chapters file holds the last chapter's heading.
 3. Run `python3 pipeline/beat_evaluator/tools/check_intake.py <show>`. It checks the files and the sheet's columns, counts the chapters, sorts every promo into winner, near-miss, loser or too little spend, lists the scripts to fetch, and writes `<show>/intake.json`.
 4. Ask the team for anything missing, in one message. **Checkpoint 1.**
 

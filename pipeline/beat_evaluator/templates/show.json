@@ -20,6 +20,7 @@
   "chapters": "inputs/<chapters file>.txt",
   "ad_sheet": "inputs/<ad sheet>.csv"
  },
+ "inputs_folder": "the Google Drive folder link the three files came from, when they came from Drive",
  "landing_episode": "the episode a downloaded listener lands on, for each base — e.g. {\"<base>\": 6}",
  "window": "the episodes a new listener hears first: landing episode to landing + 15",
  "lines": {
