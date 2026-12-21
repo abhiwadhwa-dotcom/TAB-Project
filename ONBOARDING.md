@@ -80,10 +80,10 @@ When your show has tested more promos, its tools can learn from them.
 
    `Update the show tools for tower with its new results, following .claude/commands/update-show.md. The ad sheet is in this Google Drive folder: <link>.`
 
-3. **It finds what is new,** reads the new openings, and has the show's Writing Test judge each one blind.
-4. **Whatever agrees with what the tools already know goes in by itself:** a new winner's opening, a new path through a stage, a fault more losers have now made.
-5. **Whatever goes against it is brought to you, one at a time.** For example, a new winner may make a move the tools call a fault. You see what the tools say now and what the new winner did, and you decide. Only what you accept goes in.
-6. **At the end it tells you which files to upload again** to your two Claude.ai Projects. Press **Create PR** and tell Abhi, as with a build.
+3. **It reads the new scripts the way a new show's are read,** then re-learns the show from its old and new openings together.
+4. **It adds what the new results teach, and takes out what they disprove.** For example, a new winner may make a move the tools called a fault, so that move stops being one.
+5. **A separate checker goes over every change at the end.** It confirms each change from the scripts and makes sure the tools' files still agree with each other. Anything it cannot confirm is put back as it was.
+6. **At the end it tells you what changed and which files to upload again** to your two Claude.ai Projects. Then press **Create PR**, as with a build.
 
 ## Working alongside others
 

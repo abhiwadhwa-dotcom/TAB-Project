@@ -129,10 +129,10 @@ Copy `templates/system_prompt.md` to `<show>/knowledge/12_system_prompt.md` and 
 ## Step 12 — Load, and add to the library
 
 1. The Project holds `12` as the instructions and `01`–`07`, `09`–`11`, `13` as knowledge, and `08` where the show has built it.
-2. Add the show to `pipeline/library/README.md`: its bases and curves, a row for each of its shapes (the shows it has won on, the shows whose openings on it lost), and any rule it confirms. Read the library's rows and rules against this show's results first: where they go against a row or a rule — a shape the library records as winning that lost here, a rule this show's winners break — raise it with the show's owner and write in only what the owner accepts.
+2. Add the show to `pipeline/library/README.md`: its bases and curves, a row for each of its shapes (the shows it has won on, the shows whose openings on it lost), and any rule it confirms. Read the library's rows and rules against this show's results first: where this show's results go against a row or a rule — a shape the library records as winning that lost here, a rule this show's winners break — record this show's result beside it, so the library never states more than its shows bear out.
 3. Build the show's ideas tool: `pipeline/ideas_tool/PROCESS.md`.
 4. Record the build in `data/CHANGELOG.md`.
 
 ## Keeping it current
 
-New promo results are taught to the show's tools by `/update-show <short name>`: `UPDATE.md`. New results add to the files; whatever would change what the files already say is held for the show's owner.
+New promo results are taught to the show's tools by `/update-show <short name>`: `UPDATE.md`. The new scripts are read as in Step 5 and the show's learning re-run over old and new openings together.
