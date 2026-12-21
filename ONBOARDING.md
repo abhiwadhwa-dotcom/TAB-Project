@@ -37,9 +37,9 @@ The results lines are fixed for every show:
 ## Building it
 
 1. **Open [claude.ai/code](https://claude.ai/code)** and start a session on the **TAB-Project** repository.
-2. **Type the command** with your show's short name, a lowercase name such as `lunar`. Add the folder link and the landing episode in the same message, for example:
+2. **Ask for the build in one message**, with your show's short name (a lowercase name such as `tower`), the folder link and the landing episode. Choose **Opus** as the model. For example:
 
-   `/build-show tower — files: <Drive folder link> — listeners land on episode 6`
+   `Build the show tools for tower, following .claude/commands/build-show.md. Files are in this Google Drive folder: <link> — listeners land on episode 6.`
 
 3. **Answer at the four stops.** The build works through every step on its own and stops four times to ask you:
    - **what is missing** from your files;
@@ -48,7 +48,7 @@ The results lines are fixed for every show:
    - **the final pack**, before you load it.
 
    Answer from what you know of the show. These are the calls only someone who knows it can make.
-4. **Leave and come back.** A build is long. You can close the tab: it keeps running, and you return to it from your session list. If a session ends, start a new one, choose your show's branch and type `/build-show <short name>` again. It picks up from the first unfinished step and tells you which step that is.
+4. **Leave and come back.** A build is long and uses a lot of your Claude allowance; if you reach your limit, carry on in the same session once your allowance resets. You can close the tab: it keeps running, and you return to it from your session list. At the first stop the build tells you the name of the branch it saves to, which starts with `claude/`; note it. If a session ends, start a new one on that branch and ask again to build the show tools for your show. It picks up from the first unfinished step and tells you which step that is.
 
 ## Loading the finished tools
 
