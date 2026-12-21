@@ -17,6 +17,9 @@ metadata:
 - **Company-wide move — Abhi is meeting IT.** Needs: a private repo under a Pocket FM GitHub organisation; Claude's GitHub app on it; GitHub connector + Claude Code on the web + Drive/Sheets connectors switched on in Pocket FM's Claude settings; 2–3 people who accept changes, main copy locked; teammates' access. When the repo exists: move a clean copy (pipeline, library, BOAD and Lunar files — no TAB diagnostic history, no personal notes), and change the guide's four mentions of Abhi to the people IT names.
 - The Beat Evaluator's no-shape route gaps (from 2026-12-20b) — still open, Abhi's call.
 
+## Company copy
+`~/Desktop/show-tools.zip` (511 files, no inputs) handed to Abhi for IT: a snapshot of today. Once the company repo exists it becomes the place to work; anything changed here after 2026-12-21 must be carried over.
+
 ## Next session — first thing
 **PS (the ad text before the opening).** Today the tool sets a submitted PS aside (`LESSONS.md` 21: "PS learning and PS writing are a later step"); it neither judges nor writes PS. Abhi wants it built next. BOAD already has an `08_ps_patterns.md`; TAB had PS work (12 PS patterns + 5 PS failure signatures, 2026-08-11). Start by reading those and LESSONS 21, then show Abhi a plan before building.
 

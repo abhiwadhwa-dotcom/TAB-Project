@@ -75,7 +75,7 @@ The episodes and scripts you gave are used during the build and are never added 
 
 When your show has tested more promos, its tools can learn from them.
 
-1. **Put the ad sheet, as it stands now, in a Drive folder,** as a CSV file: the whole tab, old promos and new.
+1. **Put the ad sheet, as it stands now, in a Drive folder,** as a CSV file: the whole tab, old promos and new. Add the base script and the chapters the show was built from.
 2. **Start a session on TAB-Project at claude.ai/code** and ask, for example:
 
    `Update the show tools for tower with its new results, following .claude/commands/update-show.md. The ad sheet is in this Google Drive folder: <link>.`

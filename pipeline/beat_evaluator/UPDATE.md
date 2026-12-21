@@ -15,6 +15,7 @@
 | Give | Notes |
 |---|---|
 | **The ad sheet, as it stands now, exported as CSV** | The whole tab, old promos and new. In a Google Drive folder (link in the message) or in `<show>/inputs/`. |
+| **The base script and the chapters the show was built from** | Only where they are not already in `<show>/inputs/` — always, on the website. The checks read them. Same folder. |
 
 The company lines decide every result, as in the build: **a win is CPI under $5 at $100+ spend; a loss is over $6 at $50+; $5–6 at $100+ is a near-miss and never decides a rule.**
 
@@ -36,7 +37,7 @@ An update with more than 15 new promos that count is raised with the person runn
 
 ## Step U0 — What is new
 
-1. Put the sheet in `<show>/inputs/` (from a Drive folder, as in `PROCESS.md` Step 0).
+1. Put the sheet in `<show>/inputs/`, with the base and chapters where they are not there already (from a Drive folder, as in `PROCESS.md` Step 0, under the names `show.json` gives).
 2. `python3 pipeline/beat_evaluator/tools/diff_intake.py <show> <sheet> <update>` — writes `<update>/new_results.json`: promos not in the files before, and promos whose group has changed with more spend (for example, a near-miss now a winner).
 3. Where nothing new counts (only near-misses and promos with too little spend), say so and stop.
 4. Copy `<show>/knowledge/` to `<update>/before/`, untouched, for the verifier.
