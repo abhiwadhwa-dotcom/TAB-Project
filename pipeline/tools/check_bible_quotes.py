@@ -1,6 +1,6 @@
 """Check every quote in the story-bible part files appears word for word in its chapter file."""
 import json,glob,re,sys
-SHOW=sys.argv[1]  # e.g. /Users/abhiwadhwa/Documents/TAB-Project/shows/tab
+SHOW=sys.argv[1]  # e.g. shows/tab
 def norm(s): return re.sub(r'\s+',' ',s.replace('’',"'").replace('‘',"'").replace('“','"').replace('”','"').replace('—','-').replace('–','-')).strip().lower()
 def quotes(o):
     if isinstance(o,dict):

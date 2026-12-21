@@ -1,7 +1,7 @@
 <!-- Fill {SHOW} and <show> before giving this to a helper. -->
 # Merge points — brief
 
-You are finding where promo openings for *{SHOW}* may hand over to the show's base. Apply the rule in `/Users/abhiwadhwa/Documents/TAB-Project/beat_evaluator/handover_study/merge_point_rule.md` exactly, every step, to the base in `<show>/inputs/<base file>`. Read the rule in full first, then the base in full.
+You are finding where promo openings for *{SHOW}* may hand over to the show's base. Apply the rule in `beat_evaluator/handover_study/merge_point_rule.md` exactly, every step, to the base in `<show>/inputs/<base file>`. Read the rule in full first, then the base in full.
 
 ## What to produce — one JSON object
 

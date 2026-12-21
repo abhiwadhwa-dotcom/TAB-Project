@@ -126,7 +126,7 @@ Copy `templates/system_prompt.md` to `<show>/knowledge/12_system_prompt.md` and 
 
 ## Step 12 — Load, and add to the library
 
-1. The Project holds `12` as the instructions and `01`–`07`, `09`–`11`, `13` as knowledge.
+1. The Project holds `12` as the instructions and `01`–`07`, `09`–`11`, `13` as knowledge, and `08` where the show has built it.
 2. Add the show to `pipeline/library/README.md`: its bases and curves, a row for each of its shapes (the shows it has won on, the shows whose openings on it lost), and any rule it confirms.
 3. Build the show's ideas tool: `pipeline/ideas_tool/PROCESS.md`.
 4. Record the build in `data/CHANGELOG.md`.
