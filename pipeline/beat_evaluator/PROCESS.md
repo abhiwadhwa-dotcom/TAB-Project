@@ -129,18 +129,10 @@ Copy `templates/system_prompt.md` to `<show>/knowledge/12_system_prompt.md` and 
 ## Step 12 — Load, and add to the library
 
 1. The Project holds `12` as the instructions and `01`–`07`, `09`–`11`, `13` as knowledge, and `08` where the show has built it.
-2. Add the show to `pipeline/library/README.md`: its bases and curves, a row for each of its shapes (the shows it has won on, the shows whose openings on it lost), and any rule it confirms.
+2. Add the show to `pipeline/library/README.md`: its bases and curves, a row for each of its shapes (the shows it has won on, the shows whose openings on it lost), and any rule it confirms. Read the library's rows and rules against this show's results first: where they go against a row or a rule — a shape the library records as winning that lost here, a rule this show's winners break — raise it with the show's owner and write in only what the owner accepts.
 3. Build the show's ideas tool: `pipeline/ideas_tool/PROCESS.md`.
 4. Record the build in `data/CHANGELOG.md`.
 
 ## Keeping it current
 
-- **New promos:** fetch, read (`briefs/opening_read.md`), add winners to `07` and their stage paths to their shape's *Illustrative paths*; a borrowed item a new winner plays becomes this show's own. Re-run the fault test for a shape that gains losers.
-- **A borrowed shape's first results** decide it: a winner on it confirms it; openings built on it that lose are read against its faults. Each result is written into the library (`pipeline/library/README.md`), on the shape's row: the show it won on, or the show whose openings on it lost.
-- **A candidate fault waiting for a loser** joins *What breaks it* when a losing story commits it.
-
----
-
-## Worked example
-
-*Bride of a Dragon* (`shows/boad/`), built 2026-12-08 to 12-20, before this process was written down — it is the build this process is drawn from. Its files differ from a new build in three ways that later decisions changed: it has `08_ps_patterns.md` (PS is now a later step), it carries a "true to the show" warning (now out of the process), and its *What breaks it* faults come from TAB's losers and from its own promos that lost listeners after download (now built as Steps 7–8 set out). The shared scripts reproduce its checks: `check_intake.py` finds its 13 winners, the same 13 in its `07`; `check_shapes.py` passes its reviewed shapes file and catches four faults planted in a copy; `near_copies.py` finds its three known near-copy pairs; `prose_scan_show.py` matches its own prose scan.
+New promo results are taught to the show's tools by `/update-show <short name>`: `UPDATE.md`. New results add to the files; whatever would change what the files already say is held for the show's owner.

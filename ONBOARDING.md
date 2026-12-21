@@ -71,6 +71,20 @@ When the build finishes, press **Create PR** in the session and tell Abhi. Once 
 
 The episodes and scripts you gave are used during the build and are never added to GitHub.
 
+## Updating your show when new promos have run
+
+When your show has tested more promos, its tools can learn from them.
+
+1. **Put the ad sheet, as it stands now, in a Drive folder,** as a CSV file: the whole tab, old promos and new.
+2. **Start a session on TAB-Project at claude.ai/code** and ask, for example:
+
+   `Update the show tools for tower with its new results, following .claude/commands/update-show.md. The ad sheet is in this Google Drive folder: <link>.`
+
+3. **It finds what is new,** reads the new openings, and has the show's Writing Test judge each one blind.
+4. **Whatever agrees with what the tools already know goes in by itself:** a new winner's opening, a new path through a stage, a fault more losers have now made.
+5. **Whatever goes against it is brought to you, one at a time.** For example, a new winner may make a move the tools call a fault. You see what the tools say now and what the new winner did, and you decide. Only what you accept goes in.
+6. **At the end it tells you which files to upload again** to your two Claude.ai Projects. Press **Create PR** and tell Abhi, as with a build.
+
 ## Working alongside others
 
 - **One person builds a show.** Your work goes in your own `shows/<short name>/` folder. The build also adds your show to the shared library (`pipeline/library/README.md`) and the project log (`data/CHANGELOG.md`); that part is expected.

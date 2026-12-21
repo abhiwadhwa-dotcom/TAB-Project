@@ -1,6 +1,6 @@
 # The company pipeline — building a show's tools
 
-Two tools per show, each built by its own process from the same show folder (`shows/<short>/`). `/build-show <short>` runs both, stopping only where a person decides.
+Two tools per show, each built by its own process from the same show folder (`shows/<short>/`). `/build-show <short>` runs both, stopping only where a person decides. `/update-show <short>` teaches both a show's new promo results (`beat_evaluator/UPDATE.md`).
 
 | Tool | What it does | Process |
 |---|---|---|

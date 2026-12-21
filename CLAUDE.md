@@ -24,7 +24,7 @@ until proven otherwise.
 ## SESSION START PROTOCOL (do this every time, unprompted)
 
 1. Read this file (CLAUDE.md) in full.
-1b. **Building a show.** When the person types `/build-show`, or says they are building the tools for a show, this is a build session: follow `.claude/commands/build-show.md` and `ONBOARDING.md`, and skip steps 2–6 below. At its close, record the session in `data/CHANGELOG.md` and the checkpoint decisions in the show's own `decisions.md`; the session-state files in `memory/` belong to the project owner's sessions and stay as they are. The standing rules below on plain language and on helpers still apply.
+1b. **Building or updating a show.** When the person types `/build-show` or `/update-show`, or says they are building or updating the tools for a show, this is a build session: follow `.claude/commands/build-show.md` or `.claude/commands/update-show.md`, with `ONBOARDING.md`, and skip steps 2–6 below. At its close, record the session in `data/CHANGELOG.md` and the checkpoint decisions in the show's own `decisions.md`; the session-state files in `memory/` belong to the project owner's sessions and stay as they are. The standing rules below on plain language and on helpers still apply.
 2. **Ask the user which tool this session is for: Beat Evaluator or Diagnostic Tool.**
    Do NOT proceed past this step until answered. The answer determines which subsequent
    steps apply:
