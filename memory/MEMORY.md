@@ -1,6 +1,6 @@
 # Memory Index
 
-- [Session state — 2026-12-24](session_state_2026-12-24.md) — **CURRENT. Short session: what to give for a new show. TAB-in-company-copy question open. NEXT: PS.**
+- [Session state — 2026-12-24](session_state_2026-12-24.md) — **CURRENT. TAB added to the company copy; awaiting a screenshot to confirm its live files. PS later, when Abhi asks.**
 - [Session state — 2026-12-21](session_state_2026-12-21.md) — (superseded) Team builds shows from the browser; /update-show built; company copy zipped for IT.
 - [Session state — 2026-12-20b](session_state_2026-12-20b.md) — (superseded) Lunar Curse built via /build-show: Beat Evaluator locked after 11 reviews, in the library,…
 - [Session state — 2026-12-20](session_state_2026-12-20.md) — (superseded) Both tools' build processes saved for every show (pipeline/beat_evaluator, pipeline/ideas_to…

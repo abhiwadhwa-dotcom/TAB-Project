@@ -11,9 +11,10 @@ metadata:
 - Answered: what to share to build a new show's files — the base script (with code), the first 100 chapters (one file), the show's ad-sheet tab as CSV (code, script link, spend, cost per install, PS number), the landing episode per base, and a short folder name; the promo scripts must be shared on Drive. No files changed.
 
 ## Open
-- **TAB in the company copy (`show-tools.zip`):** offered to add a TAB folder — the live TAB Writing Test (checked against Abhi's TAB Writing Test Project), TAB's promo readings and story bible, marked as built the older way. Abhi has not answered.
+- **TAB added to the company copy** (`shows/tab/` in `show-tools.zip`, rebuilt on the Desktop). WAITING: Abhi's screenshot of the TAB Writing Test Project to confirm its files match the eleven in the copy (sizes in CHANGELOG [2026-12-24]). 27 of TAB's "winners" are near-misses by company lines.
+- PS work: Abhi will pick it up after some time — not next by default.
 - **Company project:** with Pocket FM's IT; the zip on the Desktop is the 2026-12-21 snapshot.
 - No-shape route gaps (Beat Evaluator) — Abhi's call.
 
 ## Next session — first thing
-PS work, unless Abhi brings a new show's files (then `/build-show`). See `session_state_2026-12-21.md` for the PS starting points.
+Confirm the TAB files against the TAB Writing Test Project screenshot. Then whatever Abhi brings; PS when he asks (starting points in `session_state_2026-12-21.md`).

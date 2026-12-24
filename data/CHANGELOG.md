@@ -5,6 +5,15 @@ and what stage the project is in. Read this before starting any session.
 
 ---
 
+**[2026-12-24] — TAB added to the company copy (`~/Desktop/show-tools.zip`).**
+
+1. `shows/tab/` in the copy: the Writing Test's instructions (`system_prompt_v2_writing.md`) and the ten knowledge files it names, from `beat_evaluator/tool/restore_2026_08_13/`; 128 TAB opening readings (the 136 beat tables less the 8 September writer test submissions); `openings/results.json` built from `inventory.json` (base, CPI, spend, company-line group, and whether the tool read it as winner or loser); TAB's story bible; a `README.md` saying TAB was built before the process and is rebuilt with `/build-show` to join the standard layout.
+2. Found: 27 openings TAB's tool reads as winners are near-misses by the company lines (35 winners, 27 near-misses, 66 losers among the 128).
+3. In the copy, the library and `prose_scan.py` point at `shows/tab/tool/`; the earlier single file under `beat_evaluator/tool/` is gone from the copy. `prose_scan.py`'s TAB baseline was checked to run from the new place.
+4. **Not yet confirmed:** that these eleven files are what the TAB Writing Test Project holds (sizes: instructions 42.7 kB; winner_templates 1582.4 kB, winning_openings 252.0, relationships 456.8, base_anchors 27.0, ps_q1_mapping 12.3, world_rules 11.4, writing_rules 8.6, arc_routing 8.4, characters 6.4, tab_prose 3.7). Awaiting Abhi's screenshot.
+
+---
+
 **[2026-12-21] — The show builder opened to the team.**
 
 1. `ONBOARDING.md`: a guide for a teammate to build their own show's Writing Test and Ideas tool with `/build-show` — what to install and connect, what to gather, the four checkpoints, loading the two Claude.ai Projects, and sending the show back on a branch for Abhi to accept into the library.
